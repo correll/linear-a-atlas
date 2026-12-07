@@ -198,3 +198,36 @@ footer.site h4 { font-family: var(--serif); font-size: 1.2rem; margin: 0 0 6px; 
 .side details[open] summary::after { content: " ▴"; }
 .side details > div { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
 @media (min-width: 821px) { .side details summary { display: none; } }
+
+/* map-first home */
+.maphead { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 30px; margin-bottom: 10px; }
+.maptitle { font-size: clamp(1.9rem, 4vw, 3rem); font-weight: 700; margin: 0; }
+.maptitle em { font-style: normal; color: var(--red); }
+.mapintro { max-width: 430px; margin: 0; }
+main section.page#page-home { padding-top: 22px; }
+.maptools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0 8px; }
+.mapsearch { font: 16px var(--sans); color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; min-width: min(100%, 300px); }
+.mapstage { max-width: 1500px; margin: 0 auto; padding: 0 12px; }
+.mapbox { background: var(--sea); border-radius: 14px; border: 1px solid var(--line); overflow: hidden; position: relative; }
+.mapbox.plain { background: var(--card); }
+#map, #sem { height: min(74vh, 760px); min-height: 420px; }
+#map svg, #sem svg { width: 100%; height: 100%; touch-action: none; cursor: grab; }
+#map svg:active, #sem svg:active { cursor: grabbing; }
+.zoombtns { position: absolute; right: 12px; top: 12px; display: flex; flex-direction: column; gap: 6px; }
+.zoombtns button { width: 36px; height: 36px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); font-size: 1.3rem; line-height: 1; cursor: pointer; color: var(--ink); }
+.zoombtns button:hover { background: var(--deep); color: var(--plaster); }
+.maphint { position: absolute; left: 12px; bottom: 10px; font-size: .8rem; color: var(--muted); background: rgba(251, 246, 234, .85); padding: 3px 8px; border-radius: 6px; pointer-events: none; }
+.legend button { font: inherit; background: none; border: 0; padding: 2px 4px; cursor: pointer; color: var(--muted); border-radius: 4px; }
+.legend button[aria-pressed="false"] { opacity: .4; text-decoration: line-through; }
+.hovercard { position: fixed; z-index: 70; pointer-events: none; width: 240px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 10px 26px rgba(40, 25, 10, .22); overflow: hidden; font-size: .85rem; }
+.hovercard .hi { background: #fff; height: 150px; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid var(--line); }
+.hovercard .hi img { max-width: 100%; max-height: 146px; object-fit: contain; }
+.hovercard .hb { padding: 8px 10px; }
+.hovercard .hb b { font-family: var(--mono); font-size: .95rem; }
+.hovercard .hb .r { font-family: var(--mono); font-size: .78rem; color: var(--muted); margin-top: 3px; max-height: 3.4em; overflow: hidden; }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.t tr.click { cursor: pointer; }
+.t tr.click:hover td { background: var(--plaster-2); }
+.wordlink { font-family: var(--mono); background: none; border: 0; padding: 0; color: var(--blue); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; font-size: .95em; }
+.stats { margin-top: 18px; }
+@media (max-width: 720px) { #map, #sem { height: 68vh; } .mapstage { padding: 0; } .mapbox { border-radius: 0; border-left: 0; border-right: 0; } }

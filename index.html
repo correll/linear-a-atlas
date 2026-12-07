@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linear A Atlas</title>
-<meta name="description" content="Every Linear A inscription in one place, linked to its findspot, seal, scribe, images and publications, with statistical tests and their controls.">
+<meta name="description" content="Every Linear A inscription in one place, on a zoomable map, linked to its findspot, seal, scribe, images and publications, with statistical tests and their controls.">
 <link rel="icon" href="assets/img/labrys.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,44 +17,51 @@
   <div class="wrap bar">
     <a class="brand" href="#/"><img src="assets/img/labrys.svg" alt=""><b>Linear A Atlas</b><span aria-hidden="true">𐘇𐘳𐘚𐙕𐘮𐘱</span></a>
     <nav class="main" aria-label="Sections">
-      <a href="#/" data-nav="home">Overview</a>
+      <a href="#/" data-nav="home">Map</a>
       <a href="#/atlas" data-nav="atlas">Objects</a>
-      <a href="#/map" data-nav="map">Map</a>
+      <a href="#/meaning" data-nav="meaning">Meaning map</a>
+      <a href="#/words" data-nav="words">Words</a>
+      <a href="#/seals" data-nav="seals">Seals</a>
       <a href="#/findings" data-nav="findings">Findings</a>
-      <a href="#/data" data-nav="data">Data &amp; methods</a>
+      <a href="#/data" data-nav="data">Data</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <!-- OVERVIEW -->
+  <!-- MAP (home) -->
   <section class="page" id="page-home">
     <div class="wrap">
-      <div class="hero">
+      <div class="maphead">
         <div>
           <div class="kicker">The undeciphered script of Bronze Age Crete</div>
-          <h1>Linear A <em>Atlas</em></h1>
-          <p class="lede">Every known Linear A inscription in one place, each linked to its findspot, object, scribe, seal, measurements, images and publications. Alongside it, a set of statistical tests, each run against a control, including the ones that failed.</p>
-          <p><a class="btn" href="#/atlas">Browse the objects</a> <a class="btn ghost" href="#/findings">Read the findings</a></p>
+          <h1 class="maptitle">Every Linear A inscription, <em>where it was found</em></h1>
         </div>
-        <div class="tablet" aria-label="The opening words of the Minoan libation formula in Linear A signs">
-          <div class="glyphline">𐘇𐘳𐘚𐙕𐘮𐘱</div>
-          <div class="glyphline" style="font-size:clamp(1.6rem,3.6vw,2.4rem);opacity:.8">𐘱𐘞𐘞𐘴𐘋</div>
-          <div class="glyphcap">A-TA-I-*301-WA-JA · JA-SA-SA-RA-ME: the opening of the libation formula, carved on stone offering tables at peak and cave sanctuaries across Crete.</div>
-        </div>
+        <p class="muted small mapintro">Zoom in and each findspot opens into its objects, one dot per inscription. Point at a dot to see the object; tap to open its record. Readings use Linear B sound values by convention.</p>
       </div>
+      <div class="maptools">
+        <input type="search" id="m-q" class="mapsearch" placeholder="Highlight a word, ID or seal (e.g. KU-RO)" autocomplete="off" spellcheck="false" aria-label="Highlight objects">
+        <button class="chip" data-view="crete" type="button">Crete</button>
+        <button class="chip" data-view="aegean" type="button">Aegean</button>
+        <button class="chip" data-layer="words" aria-pressed="true" type="button">Shared words</button>
+        <button class="chip" data-layer="seals" aria-pressed="true" type="button">Same seal</button>
+        <span class="mapcount muted small" id="m-count"></span>
+      </div>
+      <div class="legend" id="map-legend"></div>
+    </div>
+    <div class="mapstage">
+      <div class="mapbox"><div class="chart" id="map"></div>
+        <div class="zoombtns"><button type="button" id="z-in" aria-label="Zoom in">+</button><button type="button" id="z-out" aria-label="Zoom out">−</button></div>
+        <div class="maphint" id="m-hint">Scroll or pinch to zoom · drag to pan</div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="siteinfo card" id="siteinfo"><p class="muted" style="margin:0">Tap a findspot for its profile, its objects and the papers on it.</p></div>
       <div class="stats" id="stats"></div>
-      <div class="kicker">What the data say so far</div>
-      <div class="grid2" id="home-findings"></div>
-      <div class="card" style="margin-top:22px">
-        <h3>How to use this</h3>
-        <p><b>Objects</b> lists every inscription with its drawing and photo; open one to see what is known about it and what it connects to (same scribe, same seal, same rare word, the same word in Linear B). <b>Map</b> places the findspots. <b>Findings</b> sets out each test with its numbers and control. <b>Data &amp; methods</b> has every file behind the site and where it came from.</p>
-        <p class="muted small" style="margin:0">Readings use Linear B sound values by convention. That they carry over is itself tested here; it does not mean the language is understood.</p>
-      </div>
     </div>
   </section>
 
-  <!-- ATLAS -->
+  <!-- OBJECTS -->
   <section class="page" id="page-atlas">
     <div class="wrap">
       <div class="kicker">Objects</div>
@@ -67,6 +74,7 @@
           <label>Site<select id="f-site"><option value="">All sites</option></select></label>
           <label>Object<select id="f-group"><option value="">All objects</option></select></label>
           <label>Period<select id="f-period"><option value="">All periods</option></select></label>
+          <label>Cluster<select id="f-cluster"><option value="">All clusters</option></select></label>
           <label class="check"><input type="checkbox" id="f-seal"> With a seal impression</label>
           <label class="check"><input type="checkbox" id="f-lb"> Has a word found in Linear B</label>
           <label class="check"><input type="checkbox" id="f-diff"> SigLA reads it differently</label>
@@ -83,19 +91,59 @@
     </div>
   </section>
 
-  <!-- MAP -->
-  <section class="page" id="page-map">
+  <!-- MEANING MAP -->
+  <section class="page" id="page-meaning">
     <div class="wrap">
-      <div class="kicker">Findspots</div>
-      <h2>Where Linear A was found</h2>
-      <p class="lede">Circle size is the number of inscriptions; colour is the most common kind of object. Grey lines join sites that share a word; red dashed lines join sites where the same seal stamped clay. Tap a site.</p>
+      <div class="kicker">Meaning map</div>
+      <h2>Inscriptions placed by what they say</h2>
+      <p class="lede">Each dot is an inscription. Dots sit close when their texts share words, pairs of signs or commodity signs, wherever they were found. Zoom, point at a dot to see it, tap to open it.</p>
       <div class="maptools">
-        <button class="chip" data-view="crete" aria-pressed="true" type="button">Crete</button>
-        <button class="chip" data-view="aegean" aria-pressed="false" type="button">Whole Aegean</button>
-        <span class="legend" id="map-legend"></span>
+        <button class="chip" data-colour="group" aria-pressed="true" type="button">Colour by object</button>
+        <button class="chip" data-colour="cluster" aria-pressed="false" type="button">Colour by cluster</button>
+        <button class="chip" data-colour="site" aria-pressed="false" type="button">Colour by region</button>
+        <span class="legend" id="sem-legend"></span>
       </div>
-      <div class="mapbox"><div class="chart" id="map"></div></div>
-      <div class="siteinfo card" id="siteinfo"><p class="muted" style="margin:0">Tap a site on the map.</p></div>
+    </div>
+    <div class="mapstage"><div class="mapbox plain"><div class="chart" id="sem"></div></div></div>
+    <div class="wrap">
+      <h3 style="margin-top:22px">Clusters</h3>
+      <p class="muted small">Fourteen groups of inscriptions with similar content (k-means on the same features). Tap a cluster to pick it out on the map.</p>
+      <div class="tablewrap"><table class="t" id="clusters"></table></div>
+      <p class="muted small" style="margin-top:12px">Method: whole words (2+ signs), adjacent sign pairs and logograms as features, weighted by rarity (TF-IDF), reduced to 50 dimensions and laid out with t-SNE (cosine distance). Distances between far-apart groups mean little; only closeness counts.</p>
+    </div>
+  </section>
+
+  <!-- WORDS -->
+  <section class="page" id="page-words">
+    <div class="wrap">
+      <div class="kicker">Words</div>
+      <h2>The vocabulary</h2>
+      <p class="lede">Every word of two or more signs, where it occurs, what it goes with, and whether Linear B has it.</p>
+      <div class="maptools"><input type="search" id="w-q" class="mapsearch" placeholder="Find a word (e.g. SA-RA₂ or KU-RO)" autocomplete="off" spellcheck="false" aria-label="Find a word"></div>
+      <div id="wordinfo" class="card" style="margin-bottom:18px"><p class="muted" style="margin:0">Tap a word in any table to see everything about it.</p></div>
+      <div class="tabs" id="wtabs"></div>
+      <div id="wtab"></div>
+    </div>
+  </section>
+
+  <!-- SEALS -->
+  <section class="page" id="page-seals">
+    <div class="wrap">
+      <div class="kicker">Seals</div>
+      <h2>Seals, sealings and who wrote what</h2>
+      <p class="lede">At Haghia Triada, hundreds of clay nodules carry both a seal impression and a short written mark. Linking seal to mark to tablet is the closest the record comes to a chain of handling.</p>
+      <div class="card">
+        <h3>Each seal goes with one set of written marks</h3>
+        <p class="muted">Hanging nodules with an identified seal, five or more per seal: how many carry *301 or ZE (blue) and how many KA, KU, SI, RO or TE (red).</p>
+        <div class="chart" id="sealchart"></div>
+      </div>
+      <h3 style="margin-top:26px">Some seals always wrote, some never did</h3>
+      <div class="tablewrap"><table class="t" id="sealpractice"></table></div>
+      <h3 style="margin-top:26px">Haghia Triada roundels</h3>
+      <p class="muted small">Seal 142 stamped thirteen roundels that carry only a word; other seals' roundels carry commodity signs.</p>
+      <div class="tablewrap"><table class="t" id="roundels"></table></div>
+      <h3 style="margin-top:26px">Seals used at more than one site</h3>
+      <div class="tablewrap"><table class="t" id="sealsites"></table></div>
     </div>
   </section>
 
@@ -108,13 +156,12 @@
       <div class="filters" id="find-filters"></div>
       <div id="findings"></div>
       <div class="card" style="margin-top:8px">
-        <h3>Seal by seal: the two groups of written marks</h3>
-        <p class="muted">Haghia Triada hanging nodules with an identified seal: for each seal with five or more, how many nodules carry *301 or ZE (blue) and how many KA, KU, SI, RO or TE (red).</p>
-        <div class="chart" id="sealchart"></div>
-      </div>
-      <div class="card" style="margin-top:16px">
         <h3>The locality control, side by side</h3>
         <div class="tablewrap"><table class="t" id="linbtable"></table></div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Locality by object type</h3>
+        <div class="tablewrap"><table class="t" id="localitytable"></table></div>
       </div>
     </div>
   </section>
@@ -129,21 +176,24 @@
           <h3>Sources</h3>
           <ul>
             <li><b>Texts:</b> the Linear A corpus as normalised in <a href="https://pypi.org/project/pyaegean/">pyaegean</a>, following GORILA (Godart &amp; Olivier, <i>Recueil des inscriptions en linéaire A</i>, 1976-85).</li>
-            <li><b>Images and object notes:</b> <a href="https://lineara.xyz/">lineara.xyz</a> (images © École française d'Athènes; commentary by John Younger). Linked, not copied.</li>
+            <li><b>Images, object notes, Linear B parallels:</b> <a href="https://lineara.xyz/">lineara.xyz</a> (images © École française d'Athènes; commentary by John Younger). Images and commentary are linked, not copied.</li>
             <li><b>Measurements and a second reading:</b> SigLA, the database of Linear A signs (Salgarella &amp; Castellan), via pyaegean.</li>
             <li><b>Linear B:</b> the DAMOS database (University of Oslo), via pyaegean.</li>
-            <li><b>Haghia Triada sealings:</b> the DBAS-HTC catalogue, University of Florence (Jasink &amp; Valinoti), at the <a href="https://www.aegean-museum.it/musint2/en/crete/queries.inc.php">Musint II</a> site.</li>
+            <li><b>Haghia Triada sealings:</b> the DBAS-HTC catalogue, University of Florence, at the <a href="https://www.aegean-museum.it/musint2/en/crete/queries.inc.php">Musint II</a> site.</li>
             <li><b>Coastline:</b> Natural Earth.</li>
           </ul>
         </div>
         <div class="card">
           <h3>Methods, briefly</h3>
           <p>Every test compares an observed count with a control in which the thing being tested is destroyed and everything else kept: sound values shuffled among signs, documents shuffled among sites or deposits, marks shuffled among nodules, texts scrambled. p-values are the share of controls that do at least as well. Word-context associations use a hypergeometric test with Benjamini-Hochberg control at 5%.</p>
-          <p>The analysis scripts are in the <code>analysis/</code> folder of the repository. They were written for a working environment and read local copies of the sources; paths will need adjusting.</p>
+          <p>The analysis scripts are in the <code>analysis/</code> folder of the repository. They read local copies of the sources; paths will need adjusting.</p>
         </div>
       </div>
       <h3 style="margin-top:26px">Files</h3>
       <div class="tablewrap"><table class="t" id="files"></table></div>
+      <h3 style="margin-top:26px">Corpus audit</h3>
+      <p class="muted small">Problems found in the corpus: object labels that disagree with their ID series, totals that do not balance, rare signs.</p>
+      <div class="tablewrap" style="max-height:420px"><table class="t" id="audit"></table></div>
       <h3 style="margin-top:26px">Licences</h3>
       <p>Code: MIT. Derived data: CC BY-NC-SA 4.0, matching the licences of SigLA and DAMOS. Images and commentary stay with their owners and are only linked. If you use the data, cite the original sources above.</p>
     </div>
@@ -152,11 +202,12 @@
 
 <div class="panel-bg" id="panel-bg"></div>
 <aside class="panel" id="panel" aria-label="Object record" aria-hidden="true"></aside>
+<div class="hovercard" id="hovercard" hidden></div>
 
 <div class="frieze wave" aria-hidden="true"></div>
 <footer class="site">
   <div class="wrap cols">
-    <div><h4>Linear A Atlas</h4><p>An open, testable map of what is known about Linear A. Built as a working resource; every number links to the file it comes from.</p></div>
+    <div><h4>Linear A Atlas</h4><p>An open, testable map of what is known about Linear A. Every number links to the file it comes from.</p></div>
     <div><h4>Images</h4><p>Drawings and photos © École française d'Athènes (GORILA), served by <a href="https://lineara.xyz/">lineara.xyz</a>.</p></div>
     <div><h4>Repository</h4><p>Code, data and analysis scripts on <a href="https://github.com/correll/linear-a-atlas">GitHub</a>.</p></div>
   </div>
