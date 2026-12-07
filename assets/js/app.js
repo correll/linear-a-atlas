@@ -831,6 +831,7 @@
     missing_docs: 'Linear A documents cited in the literature or listed in Del Freo 2016–2021 but absent from the corpus, and entries without a full reading.',
     word_glosses: 'Meanings proposed for Linear A words in the papers read, with the citing works.',
     loanword_tests: 'Proposed commodity loanwords tested against the goods recorded with them.',
+    formula_slots: 'Variation of each libation-formula word and whether it follows region.',
     papers: 'Papers linked to sites.', literature: 'About 600 works with access status, kind of publication, topics, cited inscriptions and words, and an auto-generated profile.', lit_objects: 'For each inscription, the works that cite it.', lit_words: 'For each Linear A word, the works that discuss it.', lit_stats: 'Counts behind the Literature page.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',
   };
   async function renderData() {

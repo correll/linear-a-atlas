@@ -190,6 +190,13 @@
 "origin": "Gordon; Best"
 },
 {
+"id": "H30",
+"type": "hypothesis",
+"title": "Minoan put the verb first (VSO)",
+"text": "The default Minoan word order was verb–subject–object.",
+"origin": "Davis 2026"
+},
+{
 "id": "H24",
 "type": "hypothesis",
 "title": "The Egyptian 'Keftiu' spell is Minoan",
@@ -419,6 +426,12 @@
 "finding": "loanwords"
 },
 {
+"id": "E_slot",
+"type": "evidence",
+"title": "Formula 'verb' is the most fixed word (11 of 15)",
+"finding": "formulaslots"
+},
+{
 "id": "T1",
 "type": "future",
 "title": "A bilingual text (Linear A with Egyptian, Akkadian or Greek)",
@@ -477,6 +490,12 @@
 "type": "future",
 "title": "The GORILA supplement and the missing Khania roundels and nodules",
 "text": "Would complete the sealing documents the seal tests rely on."
+},
+{
+"id": "T12",
+"type": "future",
+"title": "Connected Linear A prose with a recurring verb-like word",
+"text": "The only way to test word order beyond one formula."
 },
 {
 "id": "T8",
@@ -729,6 +748,18 @@
 {
 "source": "H26",
 "target": "H1",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "E_slot",
+"target": "H30",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "H30",
+"target": "H7",
 "rel": "requires",
 "w": 1
 },
@@ -1143,6 +1174,18 @@
 {
 "source": "T11",
 "target": "H20",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T12",
+"target": "H30",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T12",
+"target": "H19",
 "rel": "would test",
 "w": 1
 },

@@ -679,108 +679,6 @@
   ]
  },
  {
-  "id": "knossosnames",
-  "area": "Script and language",
-  "status": "holds",
-  "title": "Knossos Linear B kept Minoan names; Pylos matches are Greek words",
-  "claim": "Linear A words of three or more signs turn up in Knossos Linear B 20 times more often than shuffled sign values allow, and they are Cretan places and people. The few Pylos matches are ordinary Greek words, so the match is not about Linear B in general.",
-  "numbers": [
-   {
-    "label": "Linear A words (3+ signs) in Knossos Linear B",
-    "observed": 7,
-    "control": "0.34 with shuffled sign values (p 0.0002)"
-   },
-   {
-    "label": "Linear A words (3+ signs) in Pylos Linear B",
-    "observed": 4,
-    "control": "0.30 with shuffled values; all four are Greek words (ma-te-re, i-ja-te, da-ma-te, a-ro-te)"
-   },
-   {
-    "label": "Knossos excess over Pylos, scaled by vocabulary",
-    "observed": 2.2,
-    "control": "0.0 with shuffled values (p 0.003)"
-   }
-  ],
-  "detail": "Knossos: PA-I-TO (Phaistos), SE-TO-I-JA, SU-KI-RI-TA (Sybrita), DA-I-PI-TA, KI-DA-RO, PA-RA-NE, I-TA-JA: places on the sheep and land tablets and personal names. Thebes and Mycenae: none. This is the first source of anchors: Minoan names that a Greek-writing office copied down.",
-  "caveat": "Seven words. Shared names show that the sign values and names carried over, not what the words mean in Minoan.",
-  "data": [
-   "anchor_knossos"
-  ]
- },
- {
-  "id": "placenamesgeo",
-  "area": "Script and language",
-  "status": "against",
-  "title": "Look-alikes of later Cretan place names are not found near those places",
-  "claim": "Many Linear A words resemble ancient Cretan place names once spelled the Linear B way, but the look-alikes are no closer to the place they resemble than any other Linear A word. Resemblance alone is not evidence.",
-  "numbers": [
-   {
-    "label": "Ancient Cretan names tested (Pleiades)",
-    "observed": 277
-   },
-   {
-    "label": "Look-alike pairs within 25 km of the namesake",
-    "observed": "31 of 164",
-    "control": "27.5 for random Linear A words (p 0.22)"
-   },
-   {
-    "label": "Median distance word–namesake",
-    "observed": "64 km"
-   }
-  ],
-  "detail": "Pairs need three matching consonants (P/B, T/D, K/G/Q, R/L merged; s, nasals and liquids before a consonant may drop, as in Linear B spelling). More words match than with scrambled consonant classes (86 vs 44), but that only shows both languages favour the same consonants. The map test is the one that would separate names from coincidences, and it finds nothing.",
-  "caveat": "Administrative centres record other places, so a true name can be written far away. The test would still show an excess if names were common; it does not.",
-  "data": [
-   "anchor_tests"
-  ]
- },
- {
-  "id": "lyktos",
-  "area": "Script and language",
-  "status": "open",
-  "title": "RI-KA-TA: Lyktos as the Egyptians wrote it?",
-  "claim": "An Egyptian list of Aegean places from the reign of Amenhotep III (Kom el-Hetan, about 1350 BC) writes Lyktos as ri-ka-ta. The same three signs, RI-KA-TA, head an entry on tablet HT 146 from Haghia Triada.",
-  "numbers": [
-   {
-    "label": "Egyptian Cretan place names with an exact Linear A match",
-    "observed": "1 of 5",
-    "control": "chance of any exact match with shuffled sign values: 0.006"
-   },
-   {
-    "label": "Non-Cretan names on the same Egyptian list with an exact Linear A match",
-    "observed": "0 of 8",
-    "control": "Mycenae, Thebes, Messana, Nauplion, Kythera, Ilios, Danaoi, Keftiu"
-   },
-   {
-    "label": "Distance Haghia Triada – Lyktos",
-    "observed": "55 km"
-   }
-  ],
-  "detail": "HT 146 lists four entries of 30 units each: QE, RI-*305, MA, RI-KA-TA. Linear B spells the town ru-ki-to (Greek Lyktos), so the Egyptian form is closer to the Linear A word than to the Greek one, which is what we would expect if Egyptian scribes heard a Minoan name. A related candidate: U-MI-NA-SI (HT 28, HT 117) against Amnisos (a-mi-ni-so), with an extra U-.",
-  "caveat": "One tablet, no commodity sign, and Egyptian group writing is uncertain about vowels. A candidate anchor, not a reading.",
-  "data": [
-   "anchor_tests"
-  ]
- },
- {
-  "id": "keftiunames",
-  "area": "Script and language",
-  "status": "against",
-  "title": "The Egyptian 'names of Keftiu' match no better than random",
-  "claim": "The seven foreign names on the writing board 'To make names of Keftiu' (BM 5647) find Linear A look-alikes as often as random names built from the same consonants.",
-  "numbers": [
-   {
-    "label": "Names with a Linear A look-alike",
-    "observed": "5 of 7",
-    "control": "5.0 for random names (p 1.0)"
-   }
-  ],
-  "detail": "The names are short (two or three consonants), so look-alikes are guaranteed. Like the Keftiu spell, the list cannot anchor anything until there is a longer or bilingual text.",
-  "data": [
-   "anchor_tests"
-  ]
- },
- {
   "id": "roles2",
   "area": "Administration",
   "status": "holds",
@@ -873,6 +771,139 @@
   "detail": "A word naming a kind of grain and a word naming someone who receives grain both end up on grain tablets, so this test cannot separate the loanword reading from the recipient reading of KU-NI-SU (see 'Grain-linked words are recipients'). What would: KU-NI-SU replacing the grain sign in an entry, or standing next to a different grain sign each time.",
   "data": [
    "loanword_tests"
+  ]
+ },
+ {
+  "id": "knossosnames",
+  "area": "Script and language",
+  "status": "holds",
+  "title": "Knossos Linear B kept Minoan names; Pylos matches are Greek words",
+  "claim": "Linear A words of three or more signs turn up in Knossos Linear B 20 times more often than shuffled sign values allow, and they are Cretan places and people. The few Pylos matches are ordinary Greek words, so the match is not about Linear B in general.",
+  "numbers": [
+   {
+    "label": "Linear A words (3+ signs) in Knossos Linear B",
+    "observed": 7,
+    "control": "0.34 with shuffled sign values (p 0.0002)"
+   },
+   {
+    "label": "Linear A words (3+ signs) in Pylos Linear B",
+    "observed": 4,
+    "control": "0.30 with shuffled values; all four are Greek words (ma-te-re, i-ja-te, da-ma-te, a-ro-te)"
+   },
+   {
+    "label": "Knossos excess over Pylos, scaled by vocabulary",
+    "observed": 2.2,
+    "control": "0.0 with shuffled values (p 0.003)"
+   }
+  ],
+  "detail": "Knossos: PA-I-TO (Phaistos), SE-TO-I-JA, SU-KI-RI-TA (Sybrita), DA-I-PI-TA, KI-DA-RO, PA-RA-NE, I-TA-JA: places on the sheep and land tablets and personal names. Thebes and Mycenae: none. This is the first source of anchors: Minoan names that a Greek-writing office copied down.",
+  "caveat": "Seven words. Shared names show that the sign values and names carried over, not what the words mean in Minoan.",
+  "data": [
+   "anchor_knossos"
+  ]
+ },
+ {
+  "id": "placenamesgeo",
+  "area": "Script and language",
+  "status": "against",
+  "title": "Look-alikes of later Cretan place names are not found near those places",
+  "claim": "Many Linear A words resemble ancient Cretan place names once spelled the Linear B way, but the look-alikes are no closer to the place they resemble than any other Linear A word. Resemblance alone is not evidence.",
+  "numbers": [
+   {
+    "label": "Ancient Cretan names tested (Pleiades)",
+    "observed": 277
+   },
+   {
+    "label": "Look-alike pairs within 25 km of the namesake",
+    "observed": "31 of 164",
+    "control": "27.5 for random Linear A words (p 0.22)"
+   },
+   {
+    "label": "Median distance word–namesake",
+    "observed": "64 km"
+   }
+  ],
+  "detail": "Pairs need three matching consonants (P/B, T/D, K/G/Q, R/L merged; s, nasals and liquids before a consonant may drop, as in Linear B spelling). More words match than with scrambled consonant classes (86 vs 44), but that only shows both languages favour the same consonants. The map test is the one that would separate names from coincidences, and it finds nothing.",
+  "caveat": "Administrative centres record other places, so a true name can be written far away. The test would still show an excess if names were common; it does not.",
+  "data": [
+   "anchor_tests"
+  ]
+ },
+ {
+  "id": "lyktos",
+  "area": "Script and language",
+  "status": "open",
+  "title": "RI-KA-TA: Lyktos as the Egyptians wrote it?",
+  "claim": "An Egyptian list of Aegean places from the reign of Amenhotep III (Kom el-Hetan, about 1350 BC) writes Lyktos as ri-ka-ta. The same three signs, RI-KA-TA, head an entry on tablet HT 146 from Haghia Triada.",
+  "numbers": [
+   {
+    "label": "Egyptian Cretan place names with an exact Linear A match",
+    "observed": "1 of 5",
+    "control": "chance of any exact match with shuffled sign values: 0.006"
+   },
+   {
+    "label": "Non-Cretan names on the same Egyptian list with an exact Linear A match",
+    "observed": "0 of 8",
+    "control": "Mycenae, Thebes, Messana, Nauplion, Kythera, Ilios, Danaoi, Keftiu"
+   },
+   {
+    "label": "Distance Haghia Triada – Lyktos",
+    "observed": "55 km"
+   }
+  ],
+  "detail": "HT 146 lists four entries of 30 units each: QE, RI-*305, MA, RI-KA-TA. Linear B spells the town ru-ki-to (Greek Lyktos), so the Egyptian form is closer to the Linear A word than to the Greek one, which is what we would expect if Egyptian scribes heard a Minoan name. A related candidate: U-MI-NA-SI (HT 28, HT 117) against Amnisos (a-mi-ni-so), with an extra U-.",
+  "caveat": "One tablet, no commodity sign, and Egyptian group writing is uncertain about vowels. A candidate anchor, not a reading. Of the 105 papers read in full, only Davis 2026 mentions the Egyptian ri-ka-ta, and none links it to HT 146.",
+  "data": [
+   "anchor_tests"
+  ]
+ },
+ {
+  "id": "keftiunames",
+  "area": "Script and language",
+  "status": "against",
+  "title": "The Egyptian 'names of Keftiu' match no better than random",
+  "claim": "The seven foreign names on the writing board 'To make names of Keftiu' (BM 5647) find Linear A look-alikes as often as random names built from the same consonants.",
+  "numbers": [
+   {
+    "label": "Names with a Linear A look-alike",
+    "observed": "5 of 7",
+    "control": "5.0 for random names (p 1.0)"
+   }
+  ],
+  "detail": "The names are short (two or three consonants), so look-alikes are guaranteed. Like the Keftiu spell, the list cannot anchor anything until there is a longer or bilingual text.",
+  "data": [
+   "anchor_tests"
+  ]
+ },
+ {
+  "id": "formulaslots",
+  "area": "Script and language",
+  "status": "open",
+  "title": "Word order: the libation formula cannot settle 'verb first' yet",
+  "claim": "Davis reads the offering formula as verb–subject–object, with A-TA-I-*301-WA-JA as the verb. If that word were an inflected verb, its endings should vary with who gives; instead it is the most fixed word in the formula, and none of its variants follow the region.",
+  "numbers": [
+   {
+    "label": "A-TA-I-*301-WA-JA: inscriptions with the standard form",
+    "observed": "11 of 15",
+    "control": "variants not tied to region (p 0.15)"
+   },
+   {
+    "label": "JA-SA-SA-RA-ME: standard form",
+    "observed": "7 of 14"
+   },
+   {
+    "label": "U-NA-KA-NA-SI: standard form",
+    "observed": "4 of 12"
+   },
+   {
+    "label": "Only slot whose variant follows region: I-PI-NA-MA / I-PI-NA-MI-NA",
+    "observed": "p 0.03"
+   }
+  ],
+  "detail": "A fixed first word fits a set liturgical phrase ('he/she gives', always in one person) as well as a non-verb. A test of word order needs connected prose outside the formula, or Linear A administrative sentences with a verb-like word in a fixed slot; neither exists in quantity. The 2024 Knossos ivory ring is the longest single text and could help once its reading is in the corpus.",
+  "data": [
+   "formula_slots",
+   "formula"
   ]
  }
 ]

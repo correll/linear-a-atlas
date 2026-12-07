@@ -28,6 +28,7 @@ H = [  # id, title, text, origin
  ("H27", "Look-alikes of Greek place names reveal Linear A words", "A Linear A word that resembles a later Cretan place name is that place.", "common approach"),
  ("H28", "Cretan Hieroglyphic writes the Linear A language", "The two Cretan scripts record the same language, so shared signs had shared values.", "Davis 2026"),
  ("H29", "KU-NI-SU is a Semitic loan for emmer", "KU-NI-SU names a kind of grain, borrowed from Akkadian kunāšu.", "Gordon; Best"),
+ ("H30", "Minoan put the verb first (VSO)", "The default Minoan word order was verb–subject–object.", "Davis 2026"),
  ("H24", "The Egyptian 'Keftiu' spell is Minoan", "The Keftiu incantation in an Egyptian papyrus preserves Linear A words.", "proposed"),
 ]
 E = [  # id, title, finding id, status
@@ -68,6 +69,7 @@ E = [  # id, title, finding id, status
  ("E_discD", "Davis's 14 Disc homomorphs beat 3 controls (p 0.004–0.04)", "discdavis"),
  ("E_chD", "Hieroglyphic homomorphs: no better than frequency (p 0.56)", "chdavis"),
  ("E_loan", "KU-NI-SU on grain documents 3 of 3 (p 0.024)", "loanwords"),
+ ("E_slot", "Formula 'verb' is the most fixed word (11 of 15)", "formulaslots"),
 ]
 L = [  # from, to, relation, weight
  ("E_topo", "H1", "supports", 2), ("E_ab", "H1", "supports", 2), ("E_init", "H1", "supports", 2),
@@ -85,7 +87,7 @@ L = [  # from, to, relation, weight
  ("E_knpy", "H25", "supports", 2), ("E_knpy", "H1", "supports", 1), ("E_knpy", "H5", "undermines", 1),
  ("E_geo", "H27", "undermines", 2), ("E_lyk", "H26", "supports", 1), ("E_lyk", "H1", "supports", 1), ("E_kfn", "H24", "undermines", 1),
  ("H26", "H1", "requires", 1),
- ("E_loan", "H29", "supports", 1), ("E_loan", "H15", "supports", 1), ("H29", "H15", "contradicts", 1), ("H29", "H1", "requires", 1),
+ ("E_slot", "H30", "undermines", 1), ("H30", "H7", "requires", 1), ("E_loan", "H29", "supports", 1), ("E_loan", "H15", "supports", 1), ("H29", "H15", "contradicts", 1), ("H29", "H1", "requires", 1),
  ("E_discD", "H17", "supports", 1), ("E_chD", "H28", "undermines", 1), ("H28", "H2", "requires", 1), ("E_discD", "H1", "supports", 1),
  ("E_onelang", "H2", "supports", 2), ("E_onelang", "H3", "undermines", 1),
  ("E_roles2", "H15", "supports", 1), ("E_roles2", "H25", "supports", 1), ("E_roles2", "H11", "supports", 1),
@@ -109,6 +111,7 @@ T = [  # future observations that would decide things
  ("T9", "RI-KA-TA on a tablet from Lyktos or next to a place-name list", "Would turn the Egyptian match into an anchor.", ["H26"]),
  ("T10", "A new tablet archive outside Haghia Triada", "Each 50 tablets add about 8 classifiable words; the main route to more tests.", ["H2", "H3", "H15", "H21", "H26"]),
  ("T11", "The GORILA supplement and the missing Khania roundels and nodules", "Would complete the sealing documents the seal tests rely on.", ["H9", "H10", "H20"]),
+ ("T12", "Connected Linear A prose with a recurring verb-like word", "The only way to test word order beyond one formula.", ["H30", "H19"]),
  ("T8", "A second object printed with Phaistos-Disc stamps", "More text is the only way to test any Disc reading.", ["H17"]),
 ]
 nodes = [{"id": i, "type": "hypothesis", "title": t, "text": x, "origin": o} for i, t, x, o in H]
