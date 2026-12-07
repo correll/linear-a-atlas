@@ -1,0 +1,22 @@
+[
+ {"id": "vocabdistance", "area": "Places and people", "status": "against",
+  "title": "Shared vocabulary does not fall off with distance",
+  "claim": "Neighbouring sites share no more Linear A words than sites at opposite ends of Crete. The local vocabulary is not a dialect gradient; it looks like each place's own names.",
+  "numbers": [
+   {"label": "Correlation of distance with shared words (12 sites, 66 pairs)", "observed": -0.10, "control": "0.00 with sites shuffled on the map (Mantel p 0.21)"},
+   {"label": "Share of words in common, pairs within 30 km", "observed": "2.1%"},
+   {"label": "Share of words in common, pairs over 80 km apart", "observed": "2.7%"}
+  ],
+  "detail": "Shared words are counted against the smaller vocabulary of each pair. The only pair sharing much is Haghia Triada with Phaistos (14%), 2 km apart. Taken with the locality result (75% of repeated words at one site, Linear B the same), this points to names of people and places, not to regional languages.",
+  "caveat": "Only 12 sites have eight or more distinct words; most of the corpus is Haghia Triada.",
+  "data": ["geo_tests"]},
+ {"id": "sacredlandscape", "area": "Places and people", "status": "open",
+  "title": "Do Linear A offering sites become Greek sanctuaries?",
+  "claim": "Linear A votive findspots lie a median 10 km from a sanctuary used in Greek or Roman times, the same as administrative sites. Pleiades lists too few Cretan sanctuaries (20) to say whether cult places carried over.",
+  "numbers": [
+   {"label": "Votive sites: median distance to a later sanctuary", "observed": "9.9 km"},
+   {"label": "Administrative-only sites", "observed": "9.3 km", "control": "p 0.71 with site labels shuffled"}
+  ],
+  "detail": "Continuity matters because later cult names (Dikte, Diktynna, Eileithyia) are used as anchors. Kato Syme, where Linear A offering tables were found, is itself a Greek sanctuary of Hermes and Aphrodite; Psykhro and Iouktas lie close to later cult caves. A fuller sanctuary list (cult caves, peak sanctuaries) is needed.",
+  "data": ["geo_tests"]}
+]

@@ -458,7 +458,7 @@
     "control": "9.2 expected"
    }
   ],
-  "caveat": "Applies to Davis's 2026 claim of a 94% fit. The Disc remains undeciphered.",
+  "caveat": "That test placed Davis's 15 values on randomly chosen Disc signs, because his sign-by-sign table was not available to us. With his actual table the Disc does beat its controls, modestly: see the next finding.",
   "data": []
  },
  {
@@ -481,6 +481,329 @@
   "data": [
    "audit",
    "reading_diffs"
+  ]
+ },
+ {
+  "id": "knossosnames",
+  "area": "Script and language",
+  "status": "holds",
+  "title": "Knossos Linear B kept Minoan names; Pylos matches are Greek words",
+  "claim": "Linear A words of three or more signs turn up in Knossos Linear B 20 times more often than shuffled sign values allow, and they are Cretan places and people. The few Pylos matches are ordinary Greek words, so the match is not about Linear B in general.",
+  "numbers": [
+   {
+    "label": "Linear A words (3+ signs) in Knossos Linear B",
+    "observed": 7,
+    "control": "0.34 with shuffled sign values (p 0.0002)"
+   },
+   {
+    "label": "Linear A words (3+ signs) in Pylos Linear B",
+    "observed": 4,
+    "control": "0.30 with shuffled values; all four are Greek words (ma-te-re, i-ja-te, da-ma-te, a-ro-te)"
+   },
+   {
+    "label": "Knossos excess over Pylos, scaled by vocabulary",
+    "observed": 2.2,
+    "control": "0.0 with shuffled values (p 0.003)"
+   }
+  ],
+  "detail": "Knossos: PA-I-TO (Phaistos), SE-TO-I-JA, SU-KI-RI-TA (Sybrita), DA-I-PI-TA, KI-DA-RO, PA-RA-NE, I-TA-JA: places on the sheep and land tablets and personal names. Thebes and Mycenae: none. This is the first source of anchors: Minoan names that a Greek-writing office copied down.",
+  "caveat": "Seven words. Shared names show that the sign values and names carried over, not what the words mean in Minoan.",
+  "data": [
+   "anchor_knossos"
+  ]
+ },
+ {
+  "id": "placenamesgeo",
+  "area": "Script and language",
+  "status": "against",
+  "title": "Look-alikes of later Cretan place names are not found near those places",
+  "claim": "Many Linear A words resemble ancient Cretan place names once spelled the Linear B way, but the look-alikes are no closer to the place they resemble than any other Linear A word. Resemblance alone is not evidence.",
+  "numbers": [
+   {
+    "label": "Ancient Cretan names tested (Pleiades)",
+    "observed": 277
+   },
+   {
+    "label": "Look-alike pairs within 25 km of the namesake",
+    "observed": "31 of 164",
+    "control": "27.5 for random Linear A words (p 0.22)"
+   },
+   {
+    "label": "Median distance word–namesake",
+    "observed": "64 km"
+   }
+  ],
+  "detail": "Pairs need three matching consonants (P/B, T/D, K/G/Q, R/L merged; s, nasals and liquids before a consonant may drop, as in Linear B spelling). More words match than with scrambled consonant classes (86 vs 44), but that only shows both languages favour the same consonants. The map test is the one that would separate names from coincidences, and it finds nothing.",
+  "caveat": "Administrative centres record other places, so a true name can be written far away. The test would still show an excess if names were common; it does not.",
+  "data": [
+   "anchor_tests"
+  ]
+ },
+ {
+  "id": "lyktos",
+  "area": "Script and language",
+  "status": "open",
+  "title": "RI-KA-TA: Lyktos as the Egyptians wrote it?",
+  "claim": "An Egyptian list of Aegean places from the reign of Amenhotep III (Kom el-Hetan, about 1350 BC) writes Lyktos as ri-ka-ta. The same three signs, RI-KA-TA, head an entry on tablet HT 146 from Haghia Triada.",
+  "numbers": [
+   {
+    "label": "Egyptian Cretan place names with an exact Linear A match",
+    "observed": "1 of 5",
+    "control": "chance of any exact match with shuffled sign values: 0.006"
+   },
+   {
+    "label": "Distance Haghia Triada – Lyktos",
+    "observed": "55 km"
+   }
+  ],
+  "detail": "HT 146 lists four entries of 30 units each: QE, RI-*305, MA, RI-KA-TA. Linear B spells the town ru-ki-to (Greek Lyktos), so the Egyptian form is closer to the Linear A word than to the Greek one, which is what we would expect if Egyptian scribes heard a Minoan name. A related candidate: U-MI-NA-SI (HT 28, HT 117) against Amnisos (a-mi-ni-so), with an extra U-.",
+  "caveat": "One tablet, no commodity sign, and Egyptian group writing is uncertain about vowels. A candidate anchor, not a reading.",
+  "data": [
+   "anchor_tests"
+  ]
+ },
+ {
+  "id": "keftiunames",
+  "area": "Script and language",
+  "status": "against",
+  "title": "The Egyptian 'names of Keftiu' match no better than random",
+  "claim": "The seven foreign names on the writing board 'To make names of Keftiu' (BM 5647) find Linear A look-alikes as often as random names built from the same consonants.",
+  "numbers": [
+   {
+    "label": "Names with a Linear A look-alike",
+    "observed": "5 of 7",
+    "control": "5.0 for random names (p 1.0)"
+   }
+  ],
+  "detail": "The names are short (two or three consonants), so look-alikes are guaranteed. Like the Keftiu spell, the list cannot anchor anything until there is a longer or bilingual text.",
+  "data": [
+   "anchor_tests"
+  ]
+ },
+ {
+  "id": "vocabdistance",
+  "area": "Places and people",
+  "status": "against",
+  "title": "Shared vocabulary does not fall off with distance",
+  "claim": "Neighbouring sites share no more Linear A words than sites at opposite ends of Crete. The local vocabulary is not a dialect gradient; it looks like each place's own names.",
+  "numbers": [
+   {
+    "label": "Correlation of distance with shared words (12 sites, 66 pairs)",
+    "observed": -0.1,
+    "control": "0.00 with sites shuffled on the map (Mantel p 0.21)"
+   },
+   {
+    "label": "Share of words in common, pairs within 30 km",
+    "observed": "2.1%"
+   },
+   {
+    "label": "Share of words in common, pairs over 80 km apart",
+    "observed": "2.7%"
+   }
+  ],
+  "detail": "Shared words are counted against the smaller vocabulary of each pair. The only pair sharing much is Haghia Triada with Phaistos (14%), 2 km apart. Taken with the locality result (75% of repeated words at one site, Linear B the same), this points to names of people and places, not to regional languages.",
+  "caveat": "Only 12 sites have eight or more distinct words; most of the corpus is Haghia Triada.",
+  "data": [
+   "geo_tests"
+  ]
+ },
+ {
+  "id": "sacredlandscape",
+  "area": "Places and people",
+  "status": "open",
+  "title": "Do Linear A offering sites become Greek sanctuaries?",
+  "claim": "Linear A votive findspots lie a median 10 km from a sanctuary used in Greek or Roman times, the same as administrative sites. Pleiades lists too few Cretan sanctuaries (20) to say whether cult places carried over.",
+  "numbers": [
+   {
+    "label": "Votive sites: median distance to a later sanctuary",
+    "observed": "9.9 km"
+   },
+   {
+    "label": "Administrative-only sites",
+    "observed": "9.3 km",
+    "control": "p 0.71 with site labels shuffled"
+   }
+  ],
+  "detail": "Continuity matters because later cult names (Dikte, Diktynna, Eileithyia) are used as anchors. Kato Syme, where Linear A offering tables were found, is itself a Greek sanctuary of Hermes and Aphrodite; Psykhro and Iouktas lie close to later cult caves. A fuller sanctuary list (cult caves, peak sanctuaries) is needed.",
+  "data": [
+   "geo_tests"
+  ]
+ },
+ {
+  "id": "onelanguage",
+  "area": "Script and language",
+  "status": "holds",
+  "title": "Sign patterns differ across Crete no more than within one language",
+  "claim": "How signs follow one another inside words is compared between regions, each against random regroupings of the same documents. Linear A regions differ about as much as Knossos and Pylos Linear B do, which share one language, and far less than Linear A differs from Linear B.",
+  "numbers": [
+   {
+    "label": "East vs west Crete (excess over random splits)",
+    "observed": "1.04×",
+    "control": "p 0.25"
+   },
+   {
+    "label": "Haghia Triada tablets vs tablets elsewhere",
+    "observed": "1.78×"
+   },
+   {
+    "label": "Same language: Knossos vs Pylos Linear B",
+    "observed": "1.49×"
+   },
+   {
+    "label": "Same sites, different genre: tablets vs offering texts",
+    "observed": "1.70×"
+   },
+   {
+    "label": "Different script and language: Linear A vs Linear B",
+    "observed": "3.12×"
+   }
+  ],
+  "detail": "Divergence is the Jensen-Shannon distance between sign-pair distributions (with word starts and ends), divided by its mean over 1,000 random splits of the same documents. Haghia Triada stands out most, but by about as much as genre alone moves the numbers. This supports Davis's statistically argued view that Linear A writes one language across Crete.",
+  "caveat": "Small regions (the west has 80 words). Names dominate the tablets, so this measures spelling habits of names as much as the language.",
+  "data": [
+   "power"
+  ]
+ },
+ {
+  "id": "power",
+  "area": "Script and language",
+  "status": "open",
+  "title": "Where new texts would help most",
+  "claim": "Only 49 words occur on three or more documents, the minimum for the role tests. Subsampling the corpus shows that number grows faster than the corpus: doubling the texts would roughly triple it. Per document, tablets from archives add the most.",
+  "numbers": [
+   {
+    "label": "Words on 3+ documents now",
+    "observed": 49
+   },
+   {
+    "label": "Projected at 2× the corpus",
+    "observed": "about 150",
+    "control": "power-law fit, exponent 1.5"
+   },
+   {
+    "label": "New classifiable words per 50 new tablets",
+    "observed": 8.5
+   },
+   {
+    "label": "per 50 new sealings",
+    "observed": 4.1
+   },
+   {
+    "label": "per 50 new offering objects",
+    "observed": 2.4
+   },
+   {
+    "label": "per 50 new graffiti and pottery texts",
+    "observed": 0.8
+   }
+  ],
+  "detail": "Yields come from held-out real documents added back to an 80% sample, repeated 300 times. An archive deposit like Haghia Triada's is worth three to ten times more, document for document, than offering tables or graffiti. Projections beyond the observed range are rough: growth must slow eventually.",
+  "data": [
+   "power"
+  ]
+ },
+ {
+  "id": "discdavis",
+  "area": "Phaistos Disc",
+  "status": "holds",
+  "title": "With Davis's own sign matches, the Disc reads more like Linear A than chance",
+  "claim": "Davis matched 14 Disc signs to Linear A signs by shape alone. With those values, 16 of the 23 distinct sign pairs inside Disc words occur inside Linear A words. That beats three controls: values shuffled among the 14 signs, frequency-matched random values, and a Disc with its signs scrambled.",
+  "numbers": [
+   {
+    "label": "Disc pairs found in Linear A words",
+    "observed": "16 of 23",
+    "control": "Davis reports 17 of 23 with Younger's transcription"
+   },
+   {
+    "label": "Values shuffled among the 14 signs",
+    "observed": "10.9 of 23",
+    "control": "p 0.027"
+   },
+   {
+    "label": "Frequency-matched random values",
+    "observed": "11.7 of 23",
+    "control": "p 0.043"
+   },
+   {
+    "label": "Disc scrambled, same values (hit rate)",
+    "observed": "49%",
+    "control": "real Disc 70%, p 0.004"
+   }
+  ],
+  "detail": "Mapping (Evans number → Linear A): 19 DA, 31 KU, 34 PI, 12 QE, 45 RA₂, 22 SA, 35 TE, 25 *86, 08 I, 16 KI, 29 MA, 23 NA, 36 NI, 07 TI (Davis 2026, Table 8.2). Counting every pair occurrence rather than distinct pairs gives 30 of 42 against 17.8–20.7 expected, the same picture. This supports a link between the Disc's script and Linear A's sign sequences; it does not give a reading of the Disc.",
+  "caveat": "Modest effect from 23 pairs. The homomorphs were chosen by a researcher who knew the text; a blind re-matching of shapes by others would make the test stronger.",
+  "data": [
+   "disc_davis"
+  ]
+ },
+ {
+  "id": "chdavis",
+  "area": "Script and language",
+  "status": "against",
+  "title": "Cretan Hieroglyphic: Davis's sign matches do no better than frequency alone",
+  "claim": "Davis matched 21 Hieroglyphic signs to Linear A signs by shape and found that Hieroglyphic sign pairs then occur in Linear A more than chance. On the complete index of Hieroglyphic sign groups the result repeats against his control, but any mapping that pairs frequent signs with frequent signs does as well.",
+  "numbers": [
+   {
+    "label": "Hieroglyphic pairs found in Linear A words",
+    "observed": "35 of 76",
+    "control": "Davis: 32 of 60 on his text"
+   },
+   {
+    "label": "Values shuffled among the 21 signs (Davis's control)",
+    "observed": "24.9",
+    "control": "p 0.034"
+   },
+   {
+    "label": "Frequency-matched random values",
+    "observed": "35.1",
+    "control": "p 0.56"
+   },
+   {
+    "label": "Hieroglyphic groups scrambled (hit rate)",
+    "observed": "43.9%",
+    "control": "real 46.1%, p 0.30"
+   },
+   {
+    "label": "Same test against Linear B",
+    "observed": "44 of 76",
+    "control": "frequency-matched 42.0, p 0.35"
+   }
+  ],
+  "detail": "Sequences: 364 distinct Hieroglyphic sign groups transcribed by number in Civitillo's index (appendix to Cretan Hieroglyphic, CUP 2024). Mapping from Davis 2026, Table 9.2. The Disc test survives the frequency-matched control (p 0.043); this one does not. So the claim that Hieroglyphic writes the Linear A language is not supported by sign-pair statistics once frequency is controlled.",
+  "caveat": "Seal inscriptions are formulaic and short. The index was parsed automatically from the PDF; a few misread numbers are possible.",
+  "data": [
+   "ch_davis"
+  ]
+ },
+ {
+  "id": "roles2",
+  "area": "Administration",
+  "status": "holds",
+  "title": "Fusing place, goods, position and object type sorts words into roles",
+  "claim": "Each repeated word is scored on how tied it is to one site, to one kind of goods, to the first or last line, to numbers or commodity signs, and to offering objects, each against random documents of the same kind. The four Linear A words that Knossos Linear B also uses as names all come out as names.",
+  "numbers": [
+   {
+    "label": "Words with two or more documents classified",
+    "observed": 131
+   },
+   {
+    "label": "Classed as names of people or places",
+    "observed": 40
+   },
+   {
+    "label": "Knossos Linear B names classed as names",
+    "observed": "4 of 4",
+    "control": "chance 0.009 at the 31% base rate"
+   },
+   {
+    "label": "Libation-formula words classed as formula",
+    "observed": "3 of 3"
+   }
+  ],
+  "detail": "Names: site-bound and followed by a number (PA-I-TO, KI-DA-RO, PA-RA-NE, DA-I-PI-TA, SA-RU, DI-DE-RU, TA-NA-TI). Goods terms: followed by commodity signs or tied to one commodity (SA-RA₂, A-DU, KU-NI-SU, DA-ME, KI-RE-TA-NA). Headings: first word, no number (I-RA₂, KA-PA, SI-KA, A-SI-JA-KA). KU-RO comes out as the summary term. Misses: KI-RO and PO-TO-KU-RO, which occur at Haghia Triada only and look like names to the model.",
+  "caveat": "Rules are simple and Haghia Triada dominates. The rules put KU-NI-SU, DA-ME and KI-RE-TA-NA with goods terms, while the earlier role model (see 'Grain-linked words are recipients') put them with recipients: they sit right before the grain sign about half the time. Treat those as unresolved. Clay fabric and sign-shape (hand) data would add independent evidence; they are not in the corpus yet.",
+  "data": [
+   "word_roles2"
   ]
  }
 ]

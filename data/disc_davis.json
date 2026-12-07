@@ -1,0 +1,142 @@
+{
+ "token_pairs": {
+  "disc_pairs_scored": 42,
+  "observed": 30,
+  "davis_reported": "17/23 (his corpus)",
+  "null_permuted_values": {
+   "mean": 19.74,
+   "p": 0.0281
+  },
+  "null_scrambled_disc": {
+   "mean": 17.81,
+   "p": 0.0005
+  },
+  "null_frequency_matched": {
+   "mean": 20.68,
+   "p": 0.0446
+  },
+  "mapping": {
+   "19": "DA",
+   "31": "KU",
+   "34": "PI",
+   "12": "QE",
+   "45": "RA₂",
+   "22": "SA",
+   "35": "TE",
+   "25": "*86",
+   "08": "I",
+   "16": "KI",
+   "29": "MA",
+   "23": "NA",
+   "36": "NI",
+   "07": "TI"
+  },
+  "pairs": [
+   "29-45 -> MA-RA₂ yes",
+   "45-07 -> RA₂-TI yes",
+   "29-29 -> MA-MA yes",
+   "29-34 -> MA-PI yes",
+   "45-07 -> RA₂-TI yes",
+   "07-12 -> TI-QE no",
+   "19-35 -> DA-TE yes",
+   "12-31 -> QE-KU yes",
+   "12-31 -> QE-KU yes",
+   "12-31 -> QE-KU yes",
+   "23-19 -> NA-DA yes",
+   "19-35 -> DA-TE yes",
+   "12-22 -> QE-SA no",
+   "45-07 -> RA₂-TI yes",
+   "07-35 -> TI-TE yes",
+   "22-25 -> SA-*86 no",
+   "16-23 -> KI-NA yes",
+   "29-36 -> MA-NI no",
+   "36-07 -> NI-TI yes",
+   "07-08 -> TI-I no",
+   "29-08 -> MA-I yes",
+   "29-45 -> MA-RA₂ yes",
+   "45-07 -> RA₂-TI yes",
+   "22-29 -> SA-MA yes",
+   "29-36 -> MA-NI no",
+   "36-07 -> NI-TI yes",
+   "07-08 -> TI-I no",
+   "34-23 -> PI-NA yes",
+   "23-25 -> NA-*86 no",
+   "07-45 -> TI-RA₂ yes",
+   "45-07 -> RA₂-TI yes",
+   "07-23 -> TI-NA yes",
+   "22-29 -> SA-MA yes",
+   "29-36 -> MA-NI no",
+   "36-07 -> NI-TI yes",
+   "07-08 -> TI-I no",
+   "35-23 -> TE-NA no",
+   "23-07 -> NA-TI yes",
+   "29-34 -> MA-PI yes",
+   "34-23 -> PI-NA yes",
+   "23-25 -> NA-*86 no",
+   "45-07 -> RA₂-TI yes"
+  ]
+ },
+ "unique_pairs": {
+  "disc_pairs_scored": 23,
+  "observed": 16,
+  "davis_reported": "17/23 (his corpus)",
+  "null_permuted_values": {
+   "mean": 10.85,
+   "p": 0.0267
+  },
+  "null_scrambled_disc": {
+   "mean": 15.3,
+   "p": 0.464
+  },
+  "null_frequency_matched": {
+   "mean": 11.67,
+   "p": 0.0428
+  },
+  "mapping": {
+   "19": "DA",
+   "31": "KU",
+   "34": "PI",
+   "12": "QE",
+   "45": "RA₂",
+   "22": "SA",
+   "35": "TE",
+   "25": "*86",
+   "08": "I",
+   "16": "KI",
+   "29": "MA",
+   "23": "NA",
+   "36": "NI",
+   "07": "TI"
+  },
+  "pairs": [
+   "07-08 -> TI-I no",
+   "07-12 -> TI-QE no",
+   "07-23 -> TI-NA yes",
+   "07-35 -> TI-TE yes",
+   "07-45 -> TI-RA₂ yes",
+   "12-22 -> QE-SA no",
+   "12-31 -> QE-KU yes",
+   "16-23 -> KI-NA yes",
+   "19-35 -> DA-TE yes",
+   "22-25 -> SA-*86 no",
+   "22-29 -> SA-MA yes",
+   "23-07 -> NA-TI yes",
+   "23-19 -> NA-DA yes",
+   "23-25 -> NA-*86 no",
+   "29-08 -> MA-I yes",
+   "29-29 -> MA-MA yes",
+   "29-34 -> MA-PI yes",
+   "29-36 -> MA-NI no",
+   "29-45 -> MA-RA₂ yes",
+   "34-23 -> PI-NA yes",
+   "35-23 -> TE-NA no",
+   "36-07 -> NI-TI yes",
+   "45-07 -> RA₂-TI yes"
+  ],
+  "scrambled_disc_hit_rate": {
+   "observed": 0.696,
+   "scrambled_mean": 0.49,
+   "p": 0.0035
+  }
+ }
+}

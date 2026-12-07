@@ -1,0 +1,66 @@
+# Linear A Atlas — working notes for Claude
+
+## Goal
+Build the deepest linked dataset on Linear A (and later the Phaistos Disc): every object, word, seal,
+scribe, findspot and paper connected, with every claim tested against a control.
+The site (GitHub Pages, repo `correll/linear-a-atlas`) is the public face; `data/*.json` is the product.
+
+## Owner's working hypotheses (test, don't assume)
+- H-a: Linear A and Linear B are unrelated beyond reused sign shapes. (Under pressure: Linear B sound
+  values work on Linear A in our own tests; the literature mostly argues for continuity.)
+- H-b: Words carry locally different meanings.
+- H-c: Seal series are chains of provenance.
+
+## Rules
+- Every result gets a control (shuffled sign values, shuffled sites, Linear B run of the same test) and
+  goes into `data/findings.json` with status holds / against / open / correction.
+- Never publish copyrighted text: no abstracts, no passages, no images in the repo. Link instead.
+  Profiles and summaries are generated from computed features or written fresh.
+- Never bypass bot checks or CAPTCHAs; list those sources for the owner.
+- PDFs and full texts stay local: `~/Downloads/linear-a-papers/` on the Mac, `/home/claude/lit/texts/` in the cloud.
+
+## Five research directions (work through in order)
+Status: [ ] not started · [~] in progress · [x] first pass done
+
+1. [x] **Scattered-bilingual anchor lexicon.** Gather Minoan words preserved by others and test each
+   source against Linear A with shuffled-value controls:
+   Minoan personal and place names in Linear B at Knossos (DAMOS); Cretan place and god names
+   (Dikte, Diktynna, Britomartis, Ida, -nth-/-ss- names; Pleiades); Hesychius' Cretan glosses;
+   Egyptian Keftiu names and the Rekhmire Keftiu goods; Eteocretan (Praisos, Dreros);
+   Mari "Kaptara" goods; Ugaritic Kothar-wa-Khasis of Kaphtor; Odyssey 19 on Crete's languages.
+   Output: `data/anchors.json`, `data/anchor_tests.json`, findings, hypothesis-graph nodes.
+2. [x] **Semantic geomapping.** Same map for Linear A words, later place names, cult sites, Linear B
+   Knossos place names and the transaction network. Test distance, not just resemblance: is a look-alike
+   closer to its namesake than chance? Output: `data/geo_tests.json`, map layer.
+3. [x] **Multimodal word roles.** Predict where each word turns up from place, goods, seal, scribe, size,
+   date and (later) sign shapes / clay. Place-driven → name; goods-driven → commodity/transaction term;
+   seal/office-driven → title. Output: `data/word_roles2.json`.
+4. [x] **Statistics the field asks for.** Replicate Davis-style syllabotactic tests with stricter nulls;
+   test verb-first order beyond the libation formula; power analysis: how many new texts, from which kind
+   of site, would make each test decisive ("where to dig"). Output: `data/power.json`.
+5. [x] **Joint Linear A / Cretan Hieroglyphic / Phaistos Disc model.** Davis: same language. Test with a
+   controlled sign-homomorph model; remember our result that Disc "fits" alone are not diagnostic.
+
+## Data and pipeline
+- Corpora: `pyaegean` (`aegean.load('lineara'|'damos'|'sigla')`), lineara.xyz repo clone
+  (`/home/claude/dl/lineara/repo`), DBAS Haghia Triada seals (`/home/claude/dl/dbas`).
+- Analysis outputs: `/home/claude/work`, `/home/claude/work/enrich`; site build: `analysis/*.py`.
+- Literature: `analysis/literature_build.py` (OpenAlex harvest in `/home/claude/lit/openalex.json`).
+- The cloud container has no general network. The Mac's built-in browser does: fetch same-origin and
+  trigger a download (lands in `~/Downloads`), then `device_stage_files` into the container.
+  The owner's browser has institutional access to Cambridge Core and De Gruyter (throttle: ≤1 request
+  per few seconds; HTTP 202 means slow down).
+- Sync: commit in the cloud repo → `git bundle` → `device_commit_files` to `~/Downloads` →
+  `git pull` in `~/Downloads/linear-a-atlas` → owner runs `git push`.
+- Site check: local server on port 8765 + Playwright (d3 from `/tmp/d3pkg`).
+
+## Progress log
+- D1 (first pass): Knossos LB keeps Minoan names (p 0.003 vs Pylos); place-name look-alikes fail the map test;
+  RI-KA-TA = Egyptian ri-ka-ta (Lyktos) candidate (chance 0.006); Keftiu names no better than random.
+  Next: Eteocretan texts (Gordon 1975 text in lit/texts), Hesychius Cretan glosses with commodity contexts.
+- D2 (first pass): vocabulary sharing shows no distance decay (Mantel p 0.21); sacred-landscape test
+  inconclusive (Pleiades too sparse). Next: fuller sanctuary list, geolocated transaction network.
+- D3 (first pass): rule-based fusion of site/goods/position/object type; 4/4 Knossos names recovered (chance 0.009). Next: add clay fabric and sign-shape hands when available.
+- D4 (first pass): regional sign-pattern divergence ≤ genre/KN-PY levels (one language); 49 classifiable words, ~3× at 2× corpus; tablets 8.5 words/50 docs vs graffiti 0.8. Word-order test beyond the formula not done (too little connected text).
+- D5 (first pass): Davis's Table 8.2 Disc homomorphs beat permuted (p .027), frequency-matched (p .043) and scrambled-Disc (p .004) controls; earlier 'disc' finding caveated. Cretan Hieroglyphic part waits for a CH corpus (CHIC); Davis Table 9.2 mapping is recorded in the D5 notes.
+- D5 CH: Davis Table 9.2 on Civitillo's CH index: passes permuted-value control (p .034) but not frequency-matched (p .56) or scrambled (p .30). Disc survives frequency control (p .043).

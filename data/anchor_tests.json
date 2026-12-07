@@ -1,0 +1,1698 @@
+{
+ "linear_b_sites": {
+  "per_site": {
+   "KN": {
+    "vocab": 3965,
+    "observed": 23,
+    "shuffled_mean": 9.85,
+    "shuffled_max": 22,
+    "ratio": 2.3,
+    "p": 0.0005
+   },
+   "PY": {
+    "vocab": 3305,
+    "observed": 16,
+    "shuffled_mean": 6.29,
+    "shuffled_max": 20,
+    "ratio": 2.5,
+    "p": 0.004
+   },
+   "TH": {
+    "vocab": 673,
+    "observed": 4,
+    "shuffled_mean": 1.47,
+    "shuffled_max": 8,
+    "ratio": 2.7,
+    "p": 0.0575
+   },
+   "KH": {
+    "vocab": 29,
+    "observed": 0,
+    "shuffled_mean": 0.0,
+    "shuffled_max": 0,
+    "ratio": 0.0,
+    "p": 1.0
+   }
+  },
+  "kn_over_py_observed": 1.2,
+  "kn_over_py_shuffled_median": 1.33,
+  "p_kn_enriched": 0.5807,
+  "words_only_at_knossos": [
+   "A-MA",
+   "A-RE",
+   "DA-I-PI-TA",
+   "DU-RI",
+   "I-TA-JA",
+   "KI-DA-RO",
+   "MA-DI",
+   "MA-RI",
+   "MI-TI",
+   "PA-DE",
+   "PA-I-TO",
+   "PA-RA-NE",
+   "PA-RE",
+   "SE-TO-I-JA",
+   "SI-RA",
+   "SU-KI-RI-TA",
+   "TI-MA",
+   "U-SU"
+  ]
+ },
+ "cretan_place_names": {
+  "n_names": 277,
+  "count_test": {
+   "min_consonants_2": {
+    "words_matching": 296,
+    "pairs": 898,
+    "shuffled_mean": 231.5,
+    "p": 0.0163
+   },
+   "min_consonants_3": {
+    "words_matching": 86,
+    "pairs": 164,
+    "shuffled_mean": 44.4,
+    "p": 0.0003
+   }
+  },
+  "map_test": {
+   "min_consonants_2": {
+    "pairs": 889,
+    "within_25km": 126,
+    "random_word_mean": 120.5,
+    "p": 0.2746,
+    "median_km": 69.0,
+    "close_pairs": [
+     [
+      0,
+      "Kastellion",
+      "KA-TA-RE",
+      [
+       "Khania"
+      ]
+     ],
+     [
+      2,
+      "Phaistos",
+      "PA-DE",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      2,
+      "Phaistos",
+      "PA-I-TO",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      2,
+      "Phaistos",
+      "PI-TA-JA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      3,
+      "Eltynia",
+      "U-TI-NU",
+      [
+       "Iouktas"
+      ]
+     ],
+     [
+      4,
+      "Biannos",
+      "PA₃-NI-WI",
+      [
+       "Syme"
+      ]
+     ],
+     [
+      4,
+      "Dikte",
+      "A-DI-KI-TE",
+      [
+       "Palaikastro"
+      ]
+     ],
+     [
+      6,
+      "Gortyn",
+      "U-QE-TI",
+      [
+       "Platanos"
+      ]
+     ],
+     [
+      6,
+      "Kommos",
+      "KU-MA-JU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      6,
+      "Omphalion",
+      "PU-RA",
+      [
+       "Knossos"
+      ]
+     ],
+     [
+      6,
+      "Petra",
+      "PI-TE-RI",
+      [
+       "Palaikastro"
+      ]
+     ],
+     [
+      7,
+      "Eltynia",
+      "DI-NA-U",
+      [
+       "Haghia Triada",
+       "Knossos"
+      ]
+     ],
+     [
+      7,
+      "Istron",
+      "SI-DA-RO",
+      [
+       "Gournia"
+      ]
+     ],
+     [
+      7,
+      "Kastellos",
+      "KA-TA-RE",
+      [
+       "Khania"
+      ]
+     ],
+     [
+      8,
+      "Matala",
+      "JA-MI-DA-RE",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      8,
+      "Matalon",
+      "JA-MI-DA-RE",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      9,
+      "Matala",
+      "MA-TE-RE",
+      [
+       "Phaistos"
+      ]
+     ],
+     [
+      9,
+      "Matalon",
+      "MA-TE-RE",
+      [
+       "Phaistos"
+      ]
+     ],
+     [
+      10,
+      "Soulia",
+      "A-SA-RA₂",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      10,
+      "Soulia",
+      "SA-RA",
+      [
+       "Haghia Triada",
+       "Samothrace"
+      ]
+     ],
+     [
+      10,
+      "Soulia",
+      "SA-RA₂",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      10,
+      "Soulia",
+      "SA-RE-JU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      10,
+      "Soulia",
+      "SA-RO",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      10,
+      "Soulia",
+      "SA-RU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      10,
+      "Soulia",
+      "SI-RA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      10,
+      "Soulia",
+      "SI-RU",
+      [
+       "Haghia Triada",
+       "Palaikastro"
+      ]
+     ],
+     [
+      10,
+      "Soulia",
+      "SU-RE",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      11,
+      "Gavaliana",
+      "I-KU-RI-NA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      11,
+      "Gavaliana",
+      "KA-RO-NA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      11,
+      "Kamares",
+      "KI-MA-RU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      11,
+      "Kamares",
+      "KI-MI-RA₂",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      11,
+      "Kamares",
+      "KU-MA-RO",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      12,
+      "Ziros",
+      "SA-RI",
+      [
+       "Zakros"
+      ]
+     ],
+     [
+      13,
+      "Antiskari",
+      "DA-QE-RA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Kastri 2",
+      "KI-DA-RO",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "A-KA-RU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "I-KI-RA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "KA-RA₂",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "KA-RU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "KI-RA",
+      [
+       "Haghia Triada",
+       "Zakros"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "KI-RO",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "KO-RU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "KU-RE",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "KU-RE-JU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "KU-RO",
+      [
+       "Haghia Triada",
+       "Phaistos",
+       "Zakros"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "QA-RA₂-WA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "QA-RU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "QE-RA₂-JA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Korion",
+      "QE-RA₂-U",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Lasaia",
+      "A-RI-SU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Lasaia",
+      "RE-SU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Lasaia",
+      "RE-ZA",
+      [
+       "Haghia Triada",
+       "Khania"
+      ]
+     ],
+     [
+      13,
+      "Lasaia",
+      "RU-SA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Lasoia",
+      "A-RI-SU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Lasoia",
+      "RE-SU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Lasoia",
+      "RE-ZA",
+      [
+       "Haghia Triada",
+       "Khania"
+      ]
+     ],
+     [
+      13,
+      "Lasoia",
+      "RU-SA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Minoa",
+      "MI-NA",
+      [
+       "Khania"
+      ]
+     ],
+     [
+      13,
+      "Soulia",
+      "AU-SI-RE",
+      [
+       "Phaistos"
+      ]
+     ],
+     [
+      13,
+      "Tylisos",
+      "A-DA-RA",
+      [
+       "Knossos"
+      ]
+     ]
+    ]
+   },
+   "min_consonants_3": {
+    "pairs": 164,
+    "within_25km": 31,
+    "random_word_mean": 27.5,
+    "p": 0.2169,
+    "median_km": 64.2,
+    "close_pairs": [
+     [
+      0,
+      "Kastellion",
+      "KA-TA-RE",
+      [
+       "Khania"
+      ]
+     ],
+     [
+      4,
+      "Dikte",
+      "A-DI-KI-TE",
+      [
+       "Palaikastro"
+      ]
+     ],
+     [
+      6,
+      "Petra",
+      "PI-TE-RI",
+      [
+       "Palaikastro"
+      ]
+     ],
+     [
+      7,
+      "Istron",
+      "SI-DA-RO",
+      [
+       "Gournia"
+      ]
+     ],
+     [
+      7,
+      "Kastellos",
+      "KA-TA-RE",
+      [
+       "Khania"
+      ]
+     ],
+     [
+      8,
+      "Matala",
+      "JA-MI-DA-RE",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      8,
+      "Matalon",
+      "JA-MI-DA-RE",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      9,
+      "Matala",
+      "MA-TE-RE",
+      [
+       "Phaistos"
+      ]
+     ],
+     [
+      9,
+      "Matalon",
+      "MA-TE-RE",
+      [
+       "Phaistos"
+      ]
+     ],
+     [
+      11,
+      "Gavaliana",
+      "I-KU-RI-NA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      11,
+      "Gavaliana",
+      "KA-RO-NA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      11,
+      "Kamares",
+      "KI-MA-RU",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      11,
+      "Kamares",
+      "KI-MI-RA₂",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      11,
+      "Kamares",
+      "KU-MA-RO",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Antiskari",
+      "DA-QE-RA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      13,
+      "Kastri 2",
+      "KI-DA-RO",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      14,
+      "Gortyn",
+      "KI-RE-TA₂",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      14,
+      "Gortyn",
+      "KI-RI-TA₂",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      14,
+      "Gortyn",
+      "QA-RE-TO",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      14,
+      "Gortyna",
+      "KI-DI-NI",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      14,
+      "Gortyna",
+      "KI-RE-TA-NA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      14,
+      "Gortyna",
+      "QE-TU-NE",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      16,
+      "Rhittenia",
+      "O-RA₂-DI-NE",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      19,
+      "Setaea/Etis",
+      "SI-TE-TU",
+      [
+       "Zakros"
+      ]
+     ],
+     [
+      20,
+      "Panormos",
+      "I-PI-NA-MA",
+      [
+       "Apodoulou",
+       "Iouktas",
+       "Kophinas",
+       "Troullos",
+       "Vrysinas"
+      ]
+     ],
+     [
+      22,
+      "Pothereus",
+      "PA-DA-RU",
+      [
+       "Tylissos"
+      ]
+     ],
+     [
+      23,
+      "Rhizenia",
+      "RU-ZU-NA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      23,
+      "Rhyzenia",
+      "RU-ZU-NA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      23,
+      "Rizenia",
+      "RU-ZU-NA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      23,
+      "Rizinia",
+      "RU-ZU-NA",
+      [
+       "Haghia Triada"
+      ]
+     ],
+     [
+      24,
+      "Pannona",
+      "PA₃-NI-NA",
+      [
+       "Haghia Triada"
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "egyptian": {
+  "items": [
+   {
+    "source": "BM 5647 'names of Keftiu'",
+    "form": "I-sa-ha-ra",
+    "skeleton": "SR",
+    "linear_a": [
+     "A-SA-RA₂",
+     "A-ZU-RA",
+     "AU-SI-RE",
+     "SA-RA",
+     "SA-RA₂",
+     "SA-RE-JU",
+     "SA-RI",
+     "SA-RO",
+     "SA-RU",
+     "SI-RA",
+     "SI-RU",
+     "SU-RE"
+    ]
+   },
+   {
+    "source": "BM 5647 'names of Keftiu'",
+    "form": "Na-su-ja",
+    "skeleton": "NS",
+    "linear_a": [
+     "E-NA-SI",
+     "JA-I-NWA-ZA",
+     "NA-SI",
+     "NU-SE"
+    ]
+   },
+   {
+    "source": "BM 5647 'names of Keftiu'",
+    "form": "I-ka-su",
+    "skeleton": "KS",
+    "linear_a": [
+     "KA-SA",
+     "KA-SI",
+     "QA-SA"
+    ]
+   },
+   {
+    "source": "BM 5647 'names of Keftiu'",
+    "form": "Bi-n-ta-si-ra",
+    "skeleton": "PNTSR",
+    "linear_a": []
+   },
+   {
+    "source": "BM 5647 'names of Keftiu'",
+    "form": "I-ti-na-i",
+    "skeleton": "TN",
+    "linear_a": [
+     "A-DI-NE",
+     "A-TA-NA",
+     "A-TA-NA-JE",
+     "DE-NU",
+     "DI-NA",
+     "DI-NA-U",
+     "JE-TA-NA",
+     "TA-NE",
+     "TE-NI",
+     "TI-NA",
+     "TI-NI",
+     "TI-NU-JA",
+     "TU-NU",
+     "U-TI-NU",
+     "WA-DI-NI",
+     "WI-DI-NA"
+    ]
+   },
+   {
+    "source": "BM 5647 'names of Keftiu'",
+    "form": "Pi-na-ru-ti",
+    "skeleton": "PNRT",
+    "linear_a": []
+   },
+   {
+    "source": "BM 5647 'names of Keftiu'",
+    "form": "Ru-sa",
+    "skeleton": "RS",
+    "linear_a": [
+     "A-RI-SU",
+     "RE-SA",
+     "RE-SU",
+     "RE-ZA",
+     "RU-SA"
+    ]
+   },
+   {
+    "source": "Kom el-Hetan (Amenhotep III)",
+    "form": "’a-m-ni-š",
+    "greek": "Amnisos",
+    "skeleton": "MNS",
+    "linear_a": [
+     "U-MI-NA-SI"
+    ]
+   },
+   {
+    "source": "Kom el-Hetan (Amenhotep III)",
+    "form": "bei-š-ta-ya",
+    "greek": "Phaistos",
+    "skeleton": "PST",
+    "linear_a": []
+   },
+   {
+    "source": "Kom el-Hetan (Amenhotep III)",
+    "form": "ku-tu-na-ya",
+    "greek": "Kydonia",
+    "skeleton": "KTN",
+    "linear_a": [
+     "KI-DI-NI",
+     "QE-TU-NE"
+    ]
+   },
+   {
+    "source": "Kom el-Hetan (Amenhotep III)",
+    "form": "ku-nu-š",
+    "greek": "Knossos",
+    "skeleton": "KNS",
+    "linear_a": [
+     "KU-NI-SU"
+    ]
+   },
+   {
+    "source": "Kom el-Hetan (Amenhotep III)",
+    "form": "ri-ka-ta",
+    "greek": "Lyktos",
+    "skeleton": "RKT",
+    "linear_a": [
+     "RI-KA-TA"
+    ]
+   }
+  ],
+  "keftiu_names_with_match": 5,
+  "keftiu_random_mean": 5.04,
+  "p": 1.0
+ },
+ "pregreek": [
+  {
+   "form": "argetos",
+   "gloss": "juniper",
+   "source": "Hesychius, Cretan",
+   "skeletons": [
+    "KT",
+    "RKT"
+   ],
+   "linear_a": [
+    "A-KA-TA",
+    "GRA-TI-E",
+    "I-KU-TA",
+    "JA-KU-TI",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA",
+    "KI-TA-I",
+    "KO-A-DU-WA",
+    "KU-DA",
+    "KU-TA",
+    "QA-TI-JU",
+    "QE-TI",
+    "QE-TU",
+    "RI-KA-TA",
+    "U-QE-TI"
+   ],
+   "sites": {
+    "A-KA-TA": [
+     "Knossos"
+    ],
+    "GRA-TI-E": [
+     "Petras"
+    ],
+    "I-KU-TA": [
+     "Haghia Triada"
+    ],
+    "JA-KU-TI": [
+     "Knossos"
+    ],
+    "KA-DI": [
+     "Zakros"
+    ],
+    "KA-TI": [
+     "Haghia Triada"
+    ],
+    "KI-DA": [
+     "Haghia Triada"
+    ],
+    "KI-TA": [
+     "Haghia Triada"
+    ],
+    "KI-TA-I": [
+     "Haghia Triada"
+    ],
+    "KO-A-DU-WA": [
+     "Tylissos"
+    ],
+    "KU-DA": [
+     "Haghia Triada"
+    ],
+    "KU-TA": [
+     "Haghia Triada"
+    ],
+    "QA-TI-JU": [
+     "Zakros"
+    ],
+    "QE-TI": [
+     "Haghia Triada"
+    ],
+    "QE-TU": [
+     "Haghia Triada"
+    ],
+    "RI-KA-TA": [
+     "Haghia Triada"
+    ],
+    "U-QE-TI": [
+     "Platanos"
+    ]
+   }
+  },
+  {
+   "form": "daukos",
+   "gloss": "wild carrot",
+   "source": "Hesychius, Cretan",
+   "skeletons": [
+    "TK"
+   ],
+   "linear_a": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DE-JU-KU",
+    "DI-KI",
+    "DU-KA",
+    "E-TA₂-QE",
+    "TA-KE",
+    "TE-KE",
+    "TE-KI"
+   ],
+   "sites": {
+    "DA-KA": [
+     "Haghia Triada"
+    ],
+    "DA-KI": [
+     "Haghia Triada"
+    ],
+    "DA-KU": [
+     "Selakanos"
+    ],
+    "DE-JU-KU": [
+     "Haghia Triada"
+    ],
+    "DI-KI": [
+     "Zakros"
+    ],
+    "DU-KA": [
+     "Milos"
+    ],
+    "E-TA₂-QE": [
+     "Phaistos"
+    ],
+    "TA-KE": [
+     "Zakros"
+    ],
+    "TE-KE": [
+     "Haghia Triada"
+    ],
+    "TE-KI": [
+     "Haghia Triada"
+    ]
+   }
+  },
+  {
+   "form": "likhazai",
+   "gloss": "to throw",
+   "source": "Hesychius, Cretan",
+   "skeletons": [
+    "RKS"
+   ],
+   "linear_a": [],
+   "sites": {}
+  },
+  {
+   "form": "thapta",
+   "gloss": "fly, gnat",
+   "source": "Hesychius, Cretan",
+   "skeletons": [
+    "TPT"
+   ],
+   "linear_a": [
+    "DA-I-PI-TA",
+    "DU-PI-TE-WA",
+    "TU-PI-TA"
+   ],
+   "sites": {
+    "DA-I-PI-TA": [
+     "Zakros"
+    ],
+    "DU-PI-TE-WA": [
+     "Malia"
+    ],
+    "TU-PI-TA": [
+     "Poros Herakleiou"
+    ]
+   }
+  },
+  {
+   "form": "othrun",
+   "gloss": "mountain",
+   "source": "Hesychius, Cretan",
+   "skeletons": [
+    "TR"
+   ],
+   "linear_a": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA",
+    "DA-RE",
+    "DU-RA",
+    "DU-RI",
+    "DU-RU-WI",
+    "E-TO-RI",
+    "TA-RA",
+    "TE-JA-RE",
+    "TE-RI",
+    "U-TA-RO",
+    "WI-TE-RO"
+   ],
+   "sites": {
+    "A-DA-RA": [
+     "Knossos"
+    ],
+    "A-DA-RO": [
+     "Arkhalkhori"
+    ],
+    "A-DU-RE": [
+     "Khania"
+    ],
+    "A-TA-RE": [
+     "Zakros"
+    ],
+    "A-TI-RU": [
+     "Zakros"
+    ],
+    "DA-RA": [
+     "Phaistos"
+    ],
+    "DA-RE": [
+     "Haghia Triada",
+     "Khania",
+     "Palaikastro"
+    ],
+    "DU-RA": [
+     "Malia"
+    ],
+    "DU-RI": [
+     "Phaistos"
+    ],
+    "DU-RU-WI": [
+     "Haghia Triada"
+    ],
+    "E-TO-RI": [
+     "Zakros"
+    ],
+    "TA-RA": [
+     "Haghia Triada"
+    ],
+    "TE-JA-RE": [
+     "Haghia Triada"
+    ],
+    "TE-RI": [
+     "Arkhalkhori",
+     "Haghia Triada",
+     "Phaistos"
+    ],
+    "U-TA-RO": [
+     "Haghia Triada"
+    ],
+    "WI-TE-RO": [
+     "Haghia Triada"
+    ]
+   }
+  },
+  {
+   "form": "britu",
+   "gloss": "sweet",
+   "source": "Hesychius, Cretan",
+   "skeletons": [
+    "PRT"
+   ],
+   "linear_a": [
+    "PA-RI-DE"
+   ],
+   "sites": {
+    "PA-RI-DE": [
+     "Khania"
+    ]
+   }
+  },
+  {
+   "form": "britomartis",
+   "gloss": "'sweet maiden', Cretan goddess",
+   "source": "Hesychius; Solinus",
+   "skeletons": [
+    "PRTMRT",
+    "PRTMT"
+   ],
+   "linear_a": [],
+   "sites": {}
+  },
+  {
+   "form": "dikte",
+   "gloss": "Mt Dikte",
+   "source": "toponym",
+   "skeletons": [
+    "TKT"
+   ],
+   "linear_a": [
+    "A-DI-KI-TE",
+    "DE-KI-TI",
+    "JA-DI-KI-TU"
+   ],
+   "sites": {
+    "A-DI-KI-TE": [
+     "Palaikastro"
+    ],
+    "DE-KI-TI": [
+     "Khania"
+    ],
+    "JA-DI-KI-TU": [
+     "Iouktas"
+    ]
+   }
+  },
+  {
+   "form": "diktunna",
+   "gloss": "Cretan goddess",
+   "source": "theonym",
+   "skeletons": [
+    "TKTN"
+   ],
+   "linear_a": [],
+   "sites": {}
+  },
+  {
+   "form": "daburinthos",
+   "gloss": "labyrinth (Linear B da-pu2-ri-to)",
+   "source": "Knossos Linear B",
+   "skeletons": [
+    "TPRNT",
+    "TPRT"
+   ],
+   "linear_a": [],
+   "sites": {}
+  },
+  {
+   "form": "labrus",
+   "gloss": "double axe (Lydian/Carian)",
+   "source": "Plutarch",
+   "skeletons": [
+    "RPR"
+   ],
+   "linear_a": [],
+   "sites": {}
+  },
+  {
+   "form": "welkhanos",
+   "gloss": "Cretan Zeus/Velchanos",
+   "source": "theonym",
+   "skeletons": [
+    "KN",
+    "RKN"
+   ],
+   "linear_a": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "sites": {
+    "A-KO-A-NE": [
+     "Palaikastro"
+    ],
+    "KA-NA": [
+     "Haghia Triada"
+    ],
+    "KA-NE": [
+     "Arkhalkhori"
+    ],
+    "KI-NU": [
+     "Arkhalkhori"
+    ],
+    "KU-NI": [
+     "Haghia Triada"
+    ],
+    "QA-NE": [
+     "Khania"
+    ]
+   }
+  },
+  {
+   "form": "eleuthuia",
+   "gloss": "birth goddess (Linear B e-re-u-ti-ja, Amnisos)",
+   "source": "theonym",
+   "skeletons": [
+    "RT"
+   ],
+   "linear_a": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "AU-RE-TE",
+    "I-JA-RE-DI-JA",
+    "RA-TE",
+    "RA₂-DU",
+    "RA₂-TI",
+    "RE-TA₂",
+    "RE-TI",
+    "RE-TU",
+    "RI-DA-U",
+    "RI-TA-JE",
+    "RU-DI"
+   ],
+   "sites": {
+    "A-RA-TU": [
+     "Zakros"
+    ],
+    "A-RA-U-DA": [
+     "Khania"
+    ],
+    "A-RE-DA-I": [
+     "Haghia Triada"
+    ],
+    "A-RO-TE": [
+     "Crete"
+    ],
+    "AU-RE-TE": [
+     "Khania"
+    ],
+    "I-JA-RE-DI-JA": [
+     "Iouktas"
+    ],
+    "RA-TE": [
+     "Zakros"
+    ],
+    "RA₂-DU": [
+     "Haghia Triada"
+    ],
+    "RA₂-TI": [
+     "Haghia Triada"
+    ],
+    "RE-TA₂": [
+     "Haghia Triada"
+    ],
+    "RE-TI": [
+     "Malia",
+     "Milos"
+    ],
+    "RE-TU": [
+     "Haghia Triada"
+    ],
+    "RI-DA-U": [
+     "Larani"
+    ],
+    "RI-TA-JE": [
+     "Khania"
+    ],
+    "RU-DI": [
+     "Haghia Triada",
+     "Zakros"
+    ]
+   }
+  },
+  {
+   "form": "asterios",
+   "gloss": "Cretan king",
+   "source": "myth",
+   "skeletons": [
+    "STR",
+    "TR"
+   ],
+   "linear_a": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA",
+    "DA-RE",
+    "DU-RA",
+    "DU-RI",
+    "DU-RU-WI",
+    "E-TO-RI",
+    "JA-SI-DA-RA",
+    "SI-DA-RE",
+    "SI-DA-RO",
+    "TA-RA",
+    "TE-JA-RE",
+    "TE-RI",
+    "U-TA-RO",
+    "WI-TE-RO",
+    "ZU-DI-RA"
+   ],
+   "sites": {
+    "A-DA-RA": [
+     "Knossos"
+    ],
+    "A-DA-RO": [
+     "Arkhalkhori"
+    ],
+    "A-DU-RE": [
+     "Khania"
+    ],
+    "A-TA-RE": [
+     "Zakros"
+    ],
+    "A-TI-RU": [
+     "Zakros"
+    ],
+    "DA-RA": [
+     "Phaistos"
+    ],
+    "DA-RE": [
+     "Haghia Triada",
+     "Khania",
+     "Palaikastro"
+    ],
+    "DU-RA": [
+     "Malia"
+    ],
+    "DU-RI": [
+     "Phaistos"
+    ],
+    "DU-RU-WI": [
+     "Haghia Triada"
+    ],
+    "E-TO-RI": [
+     "Zakros"
+    ],
+    "JA-SI-DA-RA": [
+     "Phaistos"
+    ],
+    "SI-DA-RE": [
+     "Haghia Triada"
+    ],
+    "SI-DA-RO": [
+     "Gournia"
+    ],
+    "TA-RA": [
+     "Haghia Triada"
+    ],
+    "TE-JA-RE": [
+     "Haghia Triada"
+    ],
+    "TE-RI": [
+     "Arkhalkhori",
+     "Haghia Triada",
+     "Phaistos"
+    ],
+    "U-TA-RO": [
+     "Haghia Triada"
+    ],
+    "WI-TE-RO": [
+     "Haghia Triada"
+    ],
+    "ZU-DI-RA": [
+     "Haghia Triada"
+    ]
+   }
+  },
+  {
+   "form": "ariadne",
+   "gloss": "Cretan princess",
+   "source": "myth",
+   "skeletons": [
+    "RTN"
+   ],
+   "linear_a": [
+    "O-RA₂-DI-NE"
+   ],
+   "sites": {
+    "O-RA₂-DI-NE": [
+     "Haghia Triada"
+    ]
+   }
+  },
+  {
+   "form": "pasiphae",
+   "gloss": "Cretan queen",
+   "source": "myth",
+   "skeletons": [
+    "PSP"
+   ],
+   "linear_a": [],
+   "sites": {}
+  },
+  {
+   "form": "minos",
+   "gloss": "Cretan king",
+   "source": "myth",
+   "skeletons": [
+    "MN"
+   ],
+   "linear_a": [
+    "MI-NA",
+    "MI-NE"
+   ],
+   "sites": {
+    "MI-NA": [
+     "Khania"
+    ],
+    "MI-NE": [
+     "Trypiti"
+    ]
+   }
+  },
+  {
+   "form": "rhadamanthus",
+   "gloss": "Cretan judge",
+   "source": "myth",
+   "skeletons": [
+    "RTMNT",
+    "RTMT"
+   ],
+   "linear_a": [],
+   "sites": {}
+  },
+  {
+   "form": "idaia",
+   "gloss": "of Mt Ida",
+   "source": "toponym",
+   "skeletons": [],
+   "linear_a": [],
+   "sites": {}
+  },
+  {
+   "form": "akakallis",
+   "gloss": "Cretan nymph / narcissus (Hesychius)",
+   "source": "myth",
+   "skeletons": [
+    "KKR"
+   ],
+   "linear_a": [
+    "KE-KI-RU",
+    "KI-KI-RA-JA",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "sites": {
+    "KE-KI-RU": [
+     "Haghia Triada"
+    ],
+    "KI-KI-RA-JA": [
+     "Haghia Triada"
+    ],
+    "QA-KU-RE": [
+     "Haghia Triada"
+    ],
+    "QA-QA-RU": [
+     "Haghia Triada"
+    ],
+    "QE-KU-RE": [
+     "Haghia Triada"
+    ]
+   }
+  },
+  {
+   "form": "kaptara",
+   "gloss": "Crete (Akkadian)",
+   "source": "Mari",
+   "skeletons": [
+    "KPTR"
+   ],
+   "linear_a": [],
+   "sites": {}
+  },
+  {
+   "form": "keftiu",
+   "gloss": "Crete (Egyptian)",
+   "source": "Egyptian",
+   "skeletons": [
+    "KT"
+   ],
+   "linear_a": [
+    "A-KA-TA",
+    "GRA-TI-E",
+    "I-KU-TA",
+    "JA-KU-TI",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA",
+    "KI-TA-I",
+    "KO-A-DU-WA",
+    "KU-DA",
+    "KU-TA",
+    "QA-TI-JU",
+    "QE-TI",
+    "QE-TU",
+    "U-QE-TI"
+   ],
+   "sites": {
+    "A-KA-TA": [
+     "Knossos"
+    ],
+    "GRA-TI-E": [
+     "Petras"
+    ],
+    "I-KU-TA": [
+     "Haghia Triada"
+    ],
+    "JA-KU-TI": [
+     "Knossos"
+    ],
+    "KA-DI": [
+     "Zakros"
+    ],
+    "KA-TI": [
+     "Haghia Triada"
+    ],
+    "KI-DA": [
+     "Haghia Triada"
+    ],
+    "KI-TA": [
+     "Haghia Triada"
+    ],
+    "KI-TA-I": [
+     "Haghia Triada"
+    ],
+    "KO-A-DU-WA": [
+     "Tylissos"
+    ],
+    "KU-DA": [
+     "Haghia Triada"
+    ],
+    "KU-TA": [
+     "Haghia Triada"
+    ],
+    "QA-TI-JU": [
+     "Zakros"
+    ],
+    "QE-TI": [
+     "Haghia Triada"
+    ],
+    "QE-TU": [
+     "Haghia Triada"
+    ],
+    "U-QE-TI": [
+     "Platanos"
+    ]
+   }
+  }
+ ]
+}

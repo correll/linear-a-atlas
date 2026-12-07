@@ -1,0 +1,217 @@
+{
+ "regions": {
+  "Central (other) vs East": {
+   "observed": 0.1476,
+   "random_split_mean": 0.1262,
+   "excess": 1.17,
+   "p": 0.004,
+   "words": [
+    222,
+    187
+   ]
+  },
+  "Central (other) vs Haghia Triada": {
+   "observed": 0.2251,
+   "random_split_mean": 0.1029,
+   "excess": 2.19,
+   "p": 0.001,
+   "words": [
+    222,
+    581
+   ]
+  },
+  "Central (other) vs West": {
+   "observed": 0.1414,
+   "random_split_mean": 0.1271,
+   "excess": 1.11,
+   "p": 0.0889,
+   "words": [
+    222,
+    80
+   ]
+  },
+  "East vs Haghia Triada": {
+   "observed": 0.2153,
+   "random_split_mean": 0.1056,
+   "excess": 2.04,
+   "p": 0.001,
+   "words": [
+    187,
+    581
+   ]
+  },
+  "East vs West": {
+   "observed": 0.1449,
+   "random_split_mean": 0.1389,
+   "excess": 1.04,
+   "p": 0.2527,
+   "words": [
+    187,
+    80
+   ]
+  },
+  "Haghia Triada vs West": {
+   "observed": 0.1852,
+   "random_split_mean": 0.1069,
+   "excess": 1.73,
+   "p": 0.001,
+   "words": [
+    581,
+    80
+   ]
+  }
+ },
+ "control_same_language_KN_vs_PY": {
+  "observed": 0.2008,
+  "random_split_mean": 0.135,
+  "excess": 1.49,
+  "p": 0.001,
+  "words": [
+   581,
+   489
+  ]
+ },
+ "control_different_script_LA_vs_KN": {
+  "observed": 0.3323,
+  "random_split_mean": 0.1064,
+  "excess": 3.12,
+  "p": 0.001,
+  "words": [
+   1070,
+   1071
+  ]
+ },
+ "LA_HT_vs_rest": {
+  "observed": 0.2084,
+  "random_split_mean": 0.0973,
+  "excess": 2.14,
+  "p": 0.001,
+  "words": [
+   581,
+   489
+  ]
+ },
+ "power": {
+  "documents_with_words": 464,
+  "curve": [
+   {
+    "fraction": 0.1,
+    "documents": 46,
+    "classifiable_words": 1.6
+   },
+   {
+    "fraction": 0.2,
+    "documents": 93,
+    "classifiable_words": 4.6
+   },
+   {
+    "fraction": 0.3,
+    "documents": 139,
+    "classifiable_words": 8.7
+   },
+   {
+    "fraction": 0.4,
+    "documents": 186,
+    "classifiable_words": 13.5
+   },
+   {
+    "fraction": 0.5,
+    "documents": 232,
+    "classifiable_words": 19.0
+   },
+   {
+    "fraction": 0.6,
+    "documents": 278,
+    "classifiable_words": 25.8
+   },
+   {
+    "fraction": 0.7,
+    "documents": 325,
+    "classifiable_words": 31.2
+   },
+   {
+    "fraction": 0.8,
+    "documents": 371,
+    "classifiable_words": 37.4
+   },
+   {
+    "fraction": 0.9,
+    "documents": 418,
+    "classifiable_words": 43.6
+   },
+   {
+    "fraction": 1.0,
+    "documents": 464,
+    "classifiable_words": 49.0
+   }
+  ],
+  "growth_exponent": 1.51,
+  "projection": {
+   "1x corpus": 53,
+   "2x corpus": 150,
+   "3x corpus": 278,
+   "5x corpus": 602,
+   "10x corpus": 1721
+  },
+  "yield_by_find_type": {
+   "Administrative clay": {
+    "documents_in_corpus": 281,
+    "words_per_document": 2.91,
+    "new_classifiable_words_per_50_docs": 24.3
+   },
+   "Sealing devices": {
+    "documents_in_corpus": 50,
+    "words_per_document": 1.14,
+    "new_classifiable_words_per_50_docs": 10.1
+   },
+   "Religious / votive": {
+    "documents_in_corpus": 77,
+    "words_per_document": 2.08,
+    "new_classifiable_words_per_50_docs": 19.5
+   },
+   "Pottery & graffiti": {
+    "documents_in_corpus": 56,
+    "words_per_document": 1.18,
+    "new_classifiable_words_per_50_docs": 14.5
+   }
+  },
+  "yield_heldout_per_50_docs": {
+   "Administrative clay": 8.5,
+   "Sealing devices": 4.1,
+   "Religious / votive": 2.4,
+   "Pottery & graffiti": 0.8
+  }
+ },
+ "genre_matched": {
+  "admin: HT vs other sites": {
+   "observed": 0.1856,
+   "random_split_mean": 0.1043,
+   "excess": 1.78,
+   "p": 0.001,
+   "words": [
+    531,
+    285
+   ]
+  },
+  "admin+sealing: HT vs other sites": {
+   "observed": 0.1879,
+   "random_split_mean": 0.1028,
+   "excess": 1.83,
+   "p": 0.001,
+   "words": [
+    571,
+    300
+   ]
+  },
+  "other sites: admin vs votive": {
+   "observed": 0.2084,
+   "random_split_mean": 0.1228,
+   "excess": 1.7,
+   "p": 0.001,
+   "words": [
+    285,
+    147
+   ]
+  }
+ }
+}

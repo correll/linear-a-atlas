@@ -155,6 +155,34 @@
 "origin": "Davis 2026 and others"
 },
 {
+"id": "H25",
+"type": "hypothesis",
+"title": "Knossos Linear B preserves Minoan names",
+"text": "Greek-writing scribes at Knossos copied Minoan personal and place names.",
+"origin": "standard view"
+},
+{
+"id": "H26",
+"type": "hypothesis",
+"title": "RI-KA-TA is Lyktos",
+"text": "The Linear A word RI-KA-TA is the town the Egyptians wrote ri-ka-ta and the Greeks Lyktos.",
+"origin": "this project"
+},
+{
+"id": "H27",
+"type": "hypothesis",
+"title": "Look-alikes of Greek place names reveal Linear A words",
+"text": "A Linear A word that resembles a later Cretan place name is that place.",
+"origin": "common approach"
+},
+{
+"id": "H28",
+"type": "hypothesis",
+"title": "Cretan Hieroglyphic writes the Linear A language",
+"text": "The two Cretan scripts record the same language, so shared signs had shared values.",
+"origin": "Davis 2026"
+},
+{
 "id": "H24",
 "type": "hypothesis",
 "title": "The Egyptian 'Keftiu' spell is Minoan",
@@ -324,6 +352,60 @@
 "finding": "keftiu"
 },
 {
+"id": "E_knpy",
+"type": "evidence",
+"title": "Linear A names in Knossos Linear B, not Pylos (p 0.003)",
+"finding": "knossosnames"
+},
+{
+"id": "E_geo",
+"type": "evidence",
+"title": "Place-name look-alikes not near their namesake (p 0.22)",
+"finding": "placenamesgeo"
+},
+{
+"id": "E_lyk",
+"type": "evidence",
+"title": "RI-KA-TA = Egyptian ri-ka-ta (chance 0.006)",
+"finding": "lyktos"
+},
+{
+"id": "E_kfn",
+"type": "evidence",
+"title": "'Names of Keftiu' match no better than random",
+"finding": "keftiunames"
+},
+{
+"id": "E_decay",
+"type": "evidence",
+"title": "Shared words do not fall off with distance",
+"finding": "vocabdistance"
+},
+{
+"id": "E_roles2",
+"type": "evidence",
+"title": "Fused-evidence roles recover 4 of 4 Knossos names",
+"finding": "roles2"
+},
+{
+"id": "E_onelang",
+"type": "evidence",
+"title": "Regional sign patterns vary like one language (1.0–1.8× vs 3.1× for LA–LB)",
+"finding": "onelanguage"
+},
+{
+"id": "E_discD",
+"type": "evidence",
+"title": "Davis's 14 Disc homomorphs beat 3 controls (p 0.004–0.04)",
+"finding": "discdavis"
+},
+{
+"id": "E_chD",
+"type": "evidence",
+"title": "Hieroglyphic homomorphs: no better than frequency (p 0.56)",
+"finding": "chdavis"
+},
+{
 "id": "T1",
 "type": "future",
 "title": "A bilingual text (Linear A with Egyptian, Akkadian or Greek)",
@@ -364,6 +446,18 @@
 "type": "future",
 "title": "The same word with different commodities at two sites, in the same position",
 "text": "The pattern local meaning predicts and a single language does not."
+},
+{
+"id": "T9",
+"type": "future",
+"title": "RI-KA-TA on a tablet from Lyktos or next to a place-name list",
+"text": "Would turn the Egyptian match into an anchor."
+},
+{
+"id": "T10",
+"type": "future",
+"title": "A new tablet archive outside Haghia Triada",
+"text": "Each 50 tablets add about 8 classifiable words; the main route to more tests."
 },
 {
 "id": "T8",
@@ -569,7 +663,133 @@
 "source": "E_disc",
 "target": "H17",
 "rel": "undermines",
+"w": 1
+},
+{
+"source": "E_knpy",
+"target": "H25",
+"rel": "supports",
 "w": 2
+},
+{
+"source": "E_knpy",
+"target": "H1",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_knpy",
+"target": "H5",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "E_geo",
+"target": "H27",
+"rel": "undermines",
+"w": 2
+},
+{
+"source": "E_lyk",
+"target": "H26",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_lyk",
+"target": "H1",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_kfn",
+"target": "H24",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "H26",
+"target": "H1",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "E_discD",
+"target": "H17",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_chD",
+"target": "H28",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "H28",
+"target": "H2",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "E_discD",
+"target": "H1",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_onelang",
+"target": "H2",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_onelang",
+"target": "H3",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "E_roles2",
+"target": "H15",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_roles2",
+"target": "H25",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_roles2",
+"target": "H11",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_decay",
+"target": "H22",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "E_decay",
+"target": "H21",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_decay",
+"target": "H3",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "H27",
+"target": "H1",
+"rel": "requires",
+"w": 1
 },
 {
 "source": "E_keftiu",
@@ -826,6 +1046,42 @@
 {
 "source": "T7",
 "target": "H21",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T9",
+"target": "H26",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T10",
+"target": "H2",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T10",
+"target": "H3",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T10",
+"target": "H15",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T10",
+"target": "H21",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T10",
+"target": "H26",
 "rel": "would test",
 "w": 1
 },

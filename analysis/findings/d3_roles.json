@@ -1,0 +1,33 @@
+[
+ {
+  "id": "roles2",
+  "area": "Administration",
+  "status": "holds",
+  "title": "Fusing place, goods, position and object type sorts words into roles",
+  "claim": "Each repeated word is scored on how tied it is to one site, to one kind of goods, to the first or last line, to numbers or commodity signs, and to offering objects, each against random documents of the same kind. The four Linear A words that Knossos Linear B also uses as names all come out as names.",
+  "numbers": [
+   {
+    "label": "Words with two or more documents classified",
+    "observed": 131
+   },
+   {
+    "label": "Classed as names of people or places",
+    "observed": 40
+   },
+   {
+    "label": "Knossos Linear B names classed as names",
+    "observed": "4 of 4",
+    "control": "chance 0.009 at the 31% base rate"
+   },
+   {
+    "label": "Libation-formula words classed as formula",
+    "observed": "3 of 3"
+   }
+  ],
+  "detail": "Names: site-bound and followed by a number (PA-I-TO, KI-DA-RO, PA-RA-NE, DA-I-PI-TA, SA-RU, DI-DE-RU, TA-NA-TI). Goods terms: followed by commodity signs or tied to one commodity (SA-RA₂, A-DU, KU-NI-SU, DA-ME, KI-RE-TA-NA). Headings: first word, no number (I-RA₂, KA-PA, SI-KA, A-SI-JA-KA). KU-RO comes out as the summary term. Misses: KI-RO and PO-TO-KU-RO, which occur at Haghia Triada only and look like names to the model.",
+  "caveat": "Rules are simple and Haghia Triada dominates. The rules put KU-NI-SU, DA-ME and KI-RE-TA-NA with goods terms, while the earlier role model (see 'Grain-linked words are recipients') put them with recipients: they sit right before the grain sign about half the time. Treat those as unresolved. Clay fabric and sign-shape (hand) data would add independent evidence; they are not in the corpus yet.",
+  "data": [
+   "word_roles2"
+  ]
+ }
+]

@@ -463,6 +463,7 @@
       ...AB.filter((a) => a.word === w).map((a) => el('p', { class: 'small' }, el('b', { text: 'In Linear B: ' }), `${a.linear_b_series} — ${a.linear_b_use}`)),
       ...PAR.filter((a) => a.word === w).map((a) => el('p', { class: 'small' }, el('b', { text: a.kind + ': ' }), el('span', { class: 'mono', text: a.linear_b }))),
       el('div', { class: 'rel' }, ...objs.map((o) => el('button', { type: 'button', text: o.id, onclick: () => openObject(o.id) }))),
+      await wordRole(w),
       await wordLit(w),
       el('p', { style: 'margin:6px 0 0' }, el('a', { href: '#/', onclick: () => { setTimeout(() => { const i = $('#m-q'); if (i) { i.value = w; i.dispatchEvent(new Event('input')); } }, 60); }, text: 'Show on the map' })));
     box.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -721,6 +722,13 @@
   const litMap = async () => { if (!LITMAP) LITMAP = new Map((await load('literature')).map((r) => [r.id, r])); return LITMAP; };
   const shortAuth = (r) => (r.authors && r.authors.length ? r.authors[0].split(' ').slice(-1)[0] + (r.n_authors > 2 ? ' et al.' : r.n_authors === 2 ? ' & ' + r.authors[1].split(' ').slice(-1)[0] : '') : 'Anon.');
   const litLink = (r) => (safeUrl(r.url) ? el('a', { href: r.url, target: '_blank', rel: 'noopener', title: r.title, text: `${shortAuth(r)} ${r.year || ''}` }) : el('span', { title: r.title, text: `${shortAuth(r)} ${r.year || ''}` }));
+  async function wordRole(w) {
+    const R = (await load('word_roles2')).roles.find((r) => r.word === w);
+    if (!R) return '';
+    const bits = [`${R.docs} documents at ${R.sites} site${R.sites === 1 ? '' : 's'}`, `followed by a number ${Math.round(R.then_number * 100)}%`, `by a commodity sign ${Math.round(R.then_logogram * 100)}%`, `first word ${Math.round(R.first * 100)}%`];
+    if (R.goods) bits.push(`most often with ${R.goods} (${Math.round(R.goods_share * 100)}%)`);
+    return el('p', { class: 'small' }, el('b', { text: 'Likely role: ' }), R.role, el('span', { class: 'muted', text: ' — ' + bits.join('; ') + '.' }));
+  }
   async function wordLit(w) {
     const LW = (await load('lit_words'))[w];
     if (!LW || !LW.length) return '';
@@ -789,6 +797,10 @@
     word_network: 'Pairs of words found on the same documents beyond chance.',
     quantities: 'Recorded quantities by commodity.', commodity_pairs: 'Goods recorded together on tablets, observed vs expected.', scribe_commodity: 'Scribes and the goods they recorded, with a within-site control.',
     hypotheses: 'Hypotheses, observations, future finds, and the links between them.',
+    word_roles2: 'Each repeated word scored on site, goods, scribe, position and object type, with its likely role.', anchor_tests: 'Minoan words kept by other cultures (Egyptian, Greek place names, pre-Greek words) tested against Linear A.', anchor_knossos: 'Linear A words in Knossos, Pylos, Thebes and Mycenae Linear B against shuffled values.', geo_tests: 'Distance tests: shared vocabulary and sanctuary continuity.',
+    power: 'Regional sign-pattern divergence with controls, and corpus-growth projections by find type.',
+    disc_davis: 'Replication of Davis (2026) Phaistos Disc test with his 14 homomorphs and three controls.',
+    ch_davis: 'Replication of Davis (2026) Cretan Hieroglyphic test with three controls.',
     papers: 'Papers linked to sites.', literature: 'About 600 works with access status, kind of publication, topics, cited inscriptions and words, and an auto-generated profile.', lit_objects: 'For each inscription, the works that cite it.', lit_words: 'For each Linear A word, the works that discuss it.', lit_stats: 'Counts behind the Literature page.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',
   };
   async function renderData() {

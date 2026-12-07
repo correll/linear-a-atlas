@@ -23,6 +23,10 @@ H = [  # id, title, text, origin
  ("H10", "Roundels are receipts naming people", "Roundels recorded individual transactions; seal 142's roundels name the people involved.", "Hallager 1996"),
  ("H20", "Seals trace chains of handling between sites", "The same seals at several sites mark goods or documents moving between them.", "your hypothesis"),
  ("H17", "The Phaistos Disc is in the Linear A language", "The Disc can be read with values derived from Linear A.", "Davis 2026 and others"),
+ ("H25", "Knossos Linear B preserves Minoan names", "Greek-writing scribes at Knossos copied Minoan personal and place names.", "standard view"),
+ ("H26", "RI-KA-TA is Lyktos", "The Linear A word RI-KA-TA is the town the Egyptians wrote ri-ka-ta and the Greeks Lyktos.", "this project"),
+ ("H27", "Look-alikes of Greek place names reveal Linear A words", "A Linear A word that resembles a later Cretan place name is that place.", "common approach"),
+ ("H28", "Cretan Hieroglyphic writes the Linear A language", "The two Cretan scripts record the same language, so shared signs had shared values.", "Davis 2026"),
  ("H24", "The Egyptian 'Keftiu' spell is Minoan", "The Keftiu incantation in an Egyptian papyrus preserves Linear A words.", "proposed"),
 ]
 E = [  # id, title, finding id, status
@@ -53,6 +57,15 @@ E = [  # id, title, finding id, status
  ("E_cross", "Same seals stamped clay at several sites", "sealmarks"),
  ("E_disc", "Disc 'fits' are matched by scrambled Discs", "disc"),
  ("E_keftiu", "Keftiu spell matches no more than random", "keftiu"),
+ ("E_knpy", "Linear A names in Knossos Linear B, not Pylos (p 0.003)", "knossosnames"),
+ ("E_geo", "Place-name look-alikes not near their namesake (p 0.22)", "placenamesgeo"),
+ ("E_lyk", "RI-KA-TA = Egyptian ri-ka-ta (chance 0.006)", "lyktos"),
+ ("E_kfn", "'Names of Keftiu' match no better than random", "keftiunames"),
+ ("E_decay", "Shared words do not fall off with distance", "vocabdistance"),
+ ("E_roles2", "Fused-evidence roles recover 4 of 4 Knossos names", "roles2"),
+ ("E_onelang", "Regional sign patterns vary like one language (1.0–1.8× vs 3.1× for LA–LB)", "onelanguage"),
+ ("E_discD", "Davis's 14 Disc homomorphs beat 3 controls (p 0.004–0.04)", "discdavis"),
+ ("E_chD", "Hieroglyphic homomorphs: no better than frequency (p 0.56)", "chdavis"),
 ]
 L = [  # from, to, relation, weight
  ("E_topo", "H1", "supports", 2), ("E_ab", "H1", "supports", 2), ("E_init", "H1", "supports", 2),
@@ -66,7 +79,14 @@ L = [  # from, to, relation, weight
  ("E_sara", "H14", "supports", 2), ("E_roles", "H15", "supports", 2), ("E_net", "H15", "supports", 1),
  ("E_scribe", "H16", "supports", 1), ("E_sealmark", "H9", "supports", 2), ("E_practice", "H9", "supports", 2),
  ("E_142", "H10", "supports", 1), ("E_cross", "H20", "supports", 1),
- ("E_disc", "H17", "undermines", 2), ("E_keftiu", "H24", "undermines", 1),
+ ("E_disc", "H17", "undermines", 1),
+ ("E_knpy", "H25", "supports", 2), ("E_knpy", "H1", "supports", 1), ("E_knpy", "H5", "undermines", 1),
+ ("E_geo", "H27", "undermines", 2), ("E_lyk", "H26", "supports", 1), ("E_lyk", "H1", "supports", 1), ("E_kfn", "H24", "undermines", 1),
+ ("H26", "H1", "requires", 1),
+ ("E_discD", "H17", "supports", 1), ("E_chD", "H28", "undermines", 1), ("H28", "H2", "requires", 1), ("E_discD", "H1", "supports", 1),
+ ("E_onelang", "H2", "supports", 2), ("E_onelang", "H3", "undermines", 1),
+ ("E_roles2", "H15", "supports", 1), ("E_roles2", "H25", "supports", 1), ("E_roles2", "H11", "supports", 1),
+ ("E_decay", "H22", "undermines", 1), ("E_decay", "H21", "supports", 1), ("E_decay", "H3", "undermines", 1), ("H27", "H1", "requires", 1), ("E_keftiu", "H24", "undermines", 1),
  # dependencies between hypotheses: X requires Y
  ("H8", "H1", "requires", 1), ("H10", "H1", "requires", 1), ("H6", "H1", "requires", 1), ("H17", "H1", "requires", 1), ("H24", "H1", "requires", 1),
  ("H23", "H1", "requires", 1), ("H15", "H11", "requires", 1), ("H12", "H11", "requires", 1), ("H14", "H11", "requires", 1),
@@ -83,6 +103,8 @@ T = [  # future observations that would decide things
  ("T5", "A Haghia Triada seal on a nodule found elsewhere, with its mark", "Would show the seal offices worked between sites.", ["H9", "H20"]),
  ("T6", "Seal 142's names on a tablet listing people", "Would confirm the roundel words are names.", ["H10", "H15"]),
  ("T7", "The same word with different commodities at two sites, in the same position", "The pattern local meaning predicts and a single language does not.", ["H3", "H21"]),
+ ("T9", "RI-KA-TA on a tablet from Lyktos or next to a place-name list", "Would turn the Egyptian match into an anchor.", ["H26"]),
+ ("T10", "A new tablet archive outside Haghia Triada", "Each 50 tablets add about 8 classifiable words; the main route to more tests.", ["H2", "H3", "H15", "H21", "H26"]),
  ("T8", "A second object printed with Phaistos-Disc stamps", "More text is the only way to test any Disc reading.", ["H17"]),
 ]
 nodes = [{"id": i, "type": "hypothesis", "title": t, "text": x, "origin": o} for i, t, x, o in H]
