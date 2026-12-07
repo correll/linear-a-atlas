@@ -161,7 +161,7 @@
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePanel(); });
 
   /* ---------- MAP (home) ---------- */
-  const M = { q: '', layers: { words: true, seals: true }, hidden: new Set(), k: 1, mode: 'group' };
+  const M = { q: '', layers: { words: true, seals: true, anchors: true, places: false }, hidden: new Set(), k: 1, mode: 'group' };
   const periodBin = (p) => (!p ? 'Unknown' : /^MMI(A|B)?$|^MMII$/.test(p) ? 'MM I–II' : /^MMIII/.test(p) ? 'MM III' : p === 'LMIA' ? 'LM IA' : p === 'LMIB' ? 'LM IB' : p === 'LMI' ? 'LM I' : 'Later');
   const COMS = ['grain', 'wine', 'oil', 'olives', 'figs', 'cyperus', 'people', 'livestock', 'cloth', 'none'];
   const MODES = {
@@ -215,6 +215,21 @@
       .attr('x1', (e) => proj([e.a_lon, e.a_lat])[0]).attr('y1', (e) => proj([e.a_lon, e.a_lat])[1]).attr('x2', (e) => proj([e.b_lon, e.b_lat])[0]).attr('y2', (e) => proj([e.b_lon, e.b_lat])[1])
       .attr('stroke', '#a33a2b').attr('stroke-width', 2).attr('stroke-dasharray', '5 3').attr('vector-effect', 'non-scaling-stroke')
       .on('pointermove', (ev, e) => tip.show(ev, `${e.a} – ${e.b}`, [`Same seal: ${e.seal}`, e.motif, `${e.km} km apart`])).on('pointerleave', () => tip.hide());
+    const AM = await load('anchors_map').catch(() => ({ links: [], places: [] }));
+    const gPlaces = root.insert('g', () => gSites.node()), gAnch = root.insert('g', () => gSites.node());
+    gPlaces.selectAll('circle').data(AM.places).join('circle').attr('cx', (p) => proj([p.lon, p.lat])[0]).attr('cy', (p) => proj([p.lon, p.lat])[1])
+      .attr('fill', '#8b7f6e').attr('fill-opacity', 0.55)
+      .on('pointermove', (ev, p) => tip.show(ev, p.name, ['Later (Greek or Roman) place, Pleiades', p.type])).on('pointerleave', () => tip.hide());
+    const ACOL = { accepted: '#2a5b8a', candidate: '#c8892f', weak: '#b9a47c', rejected: '#a33a2b' };
+    const AL = AM.links.flatMap((l) => l.sites.map((s) => ({ ...l, s })));
+    gAnch.selectAll('line').data(AL).join('line')
+      .attr('x1', (d) => proj([d.s.lon, d.s.lat])[0]).attr('y1', (d) => proj([d.s.lon, d.s.lat])[1]).attr('x2', (d) => proj([d.lon, d.lat])[0]).attr('y2', (d) => proj([d.lon, d.lat])[1])
+      .attr('stroke', (d) => ACOL[d.status]).attr('stroke-width', 2.2).attr('stroke-dasharray', (d) => (d.status === 'accepted' ? null : '2 3')).attr('vector-effect', 'non-scaling-stroke')
+      .on('pointermove', (ev, d) => tip.show(ev, `${d.word} → ${d.place}`, [`Found at ${d.s.site}`, d.source, `Status: ${d.status}`])).on('pointerleave', () => tip.hide());
+    const PL = d3.groups(AM.links, (l) => l.place).map(([place, ls]) => ({ place, lat: ls[0].lat, lon: ls[0].lon, ls }));
+    gAnch.selectAll('path').data(PL).join('path').attr('d', d3.symbol(d3.symbolDiamond, 60)())
+      .attr('transform', (p) => `translate(${proj([p.lon, p.lat])})`).attr('fill', (p) => ACOL[p.ls[0].status]).attr('stroke', '#fbf6ea').attr('vector-effect', 'non-scaling-stroke')
+      .on('pointermove', (ev, p) => tip.show(ev, p.place, p.ls.map((l) => `${l.word}: ${l.source} (${l.status})`))).on('pointerleave', () => tip.hide());
     const rS = d3.scaleSqrt([0, d3.max(sites, (s) => s.n)], [3.5, 26]);
     const siteG = gSites.selectAll('circle').data(sites.slice().sort((a, b) => b.n - a.n)).join('circle')
       .attr('cx', (s) => s.x).attr('cy', (s) => s.y).attr('fill', (s) => gcol(s.dom)).attr('fill-opacity', 0.8).attr('stroke', '#fbf6ea').attr('vector-effect', 'non-scaling-stroke')
@@ -246,6 +261,9 @@
       const vis = (o) => !M.hidden.has(mcat(o));
       gWords.style('display', M.layers.words ? null : 'none');
       gSeals.style('display', M.layers.seals ? null : 'none');
+      gAnch.style('display', M.layers.anchors ? null : 'none');
+      gPlaces.style('display', M.layers.places ? null : 'none').selectAll('circle').attr('r', 2.2 / k);
+      gAnch.selectAll('path').attr('transform', (p) => `translate(${proj([p.lon, p.lat])}) scale(${1 / k})`);
       siteG.attr('fill', (s) => { const v = s.objs.filter(vis); return v.length ? MODES[M.mode].col(d3.greatest(d3.rollups(v, (x) => x.length, mcat), (d) => d[1])[0]) : 'transparent'; })
         .attr('r', (s) => rS(q ? s.objs.filter((o) => omatch(o, q) && vis(o)).length || 0.0001 : s.objs.filter(vis).length || 0.0001) / k)
         .style('display', showObj ? 'none' : null).attr('stroke-width', 1);
@@ -801,6 +819,7 @@
     power: 'Regional sign-pattern divergence with controls, and corpus-growth projections by find type.',
     disc_davis: 'Replication of Davis (2026) Phaistos Disc test with his 14 homomorphs and three controls.',
     ch_davis: 'Replication of Davis (2026) Cretan Hieroglyphic test with three controls.',
+    anchors_map: 'Map layer: proposed links between Linear A words and later places (status accepted, candidate, weak, rejected), and ancient Cretan places from Pleiades.',
     papers: 'Papers linked to sites.', literature: 'About 600 works with access status, kind of publication, topics, cited inscriptions and words, and an auto-generated profile.', lit_objects: 'For each inscription, the works that cite it.', lit_words: 'For each Linear A word, the works that discuss it.', lit_stats: 'Counts behind the Literature page.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',
   };
   async function renderData() {
