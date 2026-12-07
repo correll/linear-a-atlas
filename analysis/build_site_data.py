@@ -12,6 +12,8 @@ ab = {r["word"] for r in json.load(open(f"{W}/out/ab_matches.json"))}
 keep = ["id", "site", "region", "object", "group", "period", "scribe", "findspot", "words", "logograms", "reading", "cluster",
         "museum", "gorila", "shape", "material", "schoep_type", "seal", "seal_motif", "seal_source", "seal_note", "context_note",
         "h_cm", "w_cm", "t_cm", "sigla_reading", "reading_differs", "n_signs", "kuro", "edition_link"]
+Y = json.load(open(f"{W}/enrich/younger.json"))
+NOT_NAMES = {"Wc", "Wb", "Eph", "Stockholm", "August", "West Magazines", "Kadmos", "Mp", "Khron", "Oxford", "Auro", "Paris", "Nov", "January", "Fall", "London", "Melos", "Aug", "July", "Davis", "Younger", "Freo"}
 objs = []
 for o in json.load(open(f"{W}/out/objects.json")):
     r = {k: o.get(k) for k in keep}
@@ -26,6 +28,20 @@ for o in json.load(open(f"{W}/out/objects.json")):
     if g: r["glyphs"] = g
     lb = [w for w in (o.get("words") or "").split() if w.replace("₂", "2").replace("₃", "3") in ab]
     if lb: r["in_linear_b"] = lb
+    fams = []
+    for t in (o.get("logograms") or "").split():
+        f = ("grain" if t.startswith("GRA") else "wine" if t.startswith("VIN") else "oil" if t.startswith("OLE") else "olives" if t.startswith("OLIV")
+             else "figs" if t == "NI" else "cyperus" if t.startswith("CYP") else "people" if t.startswith("VIR") or t.startswith("MUL")
+             else "livestock" if re.match(r"(\*21|\*22|\*85|OVI|CAP|SUS|BOS)", t) else "cloth" if t.startswith("TELA") or t.startswith("*164") else None)
+        if f and f not in fams: fams.append(f)
+    if fams: r["commodities"] = fams
+    if o["id"].startswith(("HTWa", "HTWb", "HTWc", "KHWa", "ZAWa")) or o.get("object") in ("Nodule", "Roundel", "Sealing"):
+        m = (o.get("words") or o.get("logograms") or "").strip()
+        r["mark"] = "*301 / ZE" if m in ("*301", "ZE") else "KA / KU / SI / RO / TE / I" if m in ("KA", "KU", "SI", "RO", "TE", "I") else ("other mark" if m else None)
+        if not r["mark"]: r.pop("mark")
+    if os.path.exists(f"/home/claude/dl/lineara/repo/papers/{o['id']}.pdf"): r["publication"] = f"https://lineara.xyz/papers/{o['id']}.pdf"
+    sch = [x for x in Y.get(o["id"], {}).get("scholars", []) if x not in NOT_NAMES]
+    if sch: r["discussed_by"] = sch
     objs.append(r)
 json.dump(objs, open(f"{OUT}/objects.json", "w"), ensure_ascii=False, separators=(",", ":"))
 copy = ["object_links", "sites", "links", "coastline", "words", "clusters", "word_context", "toponym_hits", "toponym_summary",

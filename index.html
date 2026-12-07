@@ -43,6 +43,8 @@
         <input type="search" id="m-q" class="mapsearch" placeholder="Highlight a word, ID or seal (e.g. KU-RO)" autocomplete="off" spellcheck="false" aria-label="Highlight objects">
         <button class="chip" data-view="crete" type="button">Crete</button>
         <button class="chip" data-view="aegean" type="button">Aegean</button>
+        <label class="small muted" style="display:flex;align-items:center;gap:6px">Colour by <select id="m-colour" class="mapselect">
+          <option value="group">object type</option><option value="period">period</option><option value="commodity">commodity</option><option value="mark">mark on nodule</option><option value="cluster">meaning-map cluster</option></select></label>
         <button class="chip" data-layer="words" aria-pressed="true" type="button">Shared words</button>
         <button class="chip" data-layer="seals" aria-pressed="true" type="button">Same seal</button>
         <span class="mapcount muted small" id="m-count"></span>

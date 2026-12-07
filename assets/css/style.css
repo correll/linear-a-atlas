@@ -231,3 +231,5 @@ main section.page#page-home { padding-top: 22px; }
 .wordlink { font-family: var(--mono); background: none; border: 0; padding: 0; color: var(--blue); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; font-size: .95em; }
 .stats { margin-top: 18px; }
 @media (max-width: 720px) { #map, #sem { height: 68vh; } .mapstage { padding: 0; } .mapbox { border-radius: 0; border-left: 0; border-right: 0; } }
+
+.mapselect { font: 15px var(--sans); color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; }

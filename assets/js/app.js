@@ -63,7 +63,7 @@
     HC.replaceChildren(
       el('div', { class: 'hi' }, src ? el('img', { src, alt: '' }) : el('span', { style: 'font-family:var(--lina);font-size:2rem;color:var(--stone)', text: '𐘀' })),
       el('div', { class: 'hb' }, el('b', { text: o.id }), el('div', { text: [o.object, o.site, o.period].filter(Boolean).join(' · ') }),
-        o.findspot ? el('div', { class: 'muted', text: o.findspot }) : '', o.reading ? el('div', { class: 'r', text: o.reading }) : '', o.seal ? el('div', { class: 'muted', text: o.seal }) : ''));
+        o.findspot ? el('div', { class: 'muted', text: o.findspot }) : '', o.reading ? el('div', { class: 'r', text: o.reading }) : '', o.seal ? el('div', { class: 'muted', text: o.seal }) : '', o.commodities ? el('div', { class: 'muted', text: 'Goods: ' + o.commodities.join(', ') }) : ''));
     HC.hidden = false;
     const W = window.innerWidth, H = window.innerHeight, w = 240, h = HC.offsetHeight || 260;
     let x = ev.clientX + 16, y = ev.clientY + 16;
@@ -109,10 +109,16 @@
     if (o.seal) row('Seal', `${o.seal}${o.seal_motif ? ': ' + o.seal_motif : ''}${o.seal_source ? ' (' + o.seal_source + ')' : ''}`);
     row('Note', o.seal_note);
     if (o.in_linear_b) row('Also in Linear B', o.in_linear_b.join(', '), 'mono');
+    if (o.commodities) row('Goods recorded', o.commodities.join(', '));
+    if (o.discussed_by) row('Discussed by', o.discussed_by.join(', ') + ' (named in Younger\'s commentary)');
+    const PAR = await load('linear_b_parallels');
+    const pw = PAR.filter((p) => wl.includes(p.word));
+    if (pw.length) row('Linear B parallels', pw.map((p, i) => [i ? '; ' : '', el('span', { class: 'mono', text: p.word }), ` ${p.kind}: `, el('span', { class: 'mono', text: p.linear_b })]).flat());
+    if (o.mark) row('Mark group', o.mark);
     if (o.cluster != null) row('Meaning-map cluster', String(o.cluster + 1));
     body.append(dl);
     const links = el('p', {});
-    [['GORILA page', o.edition_link], ['lineara.xyz record & commentary', 'https://lineara.xyz/items/' + encodeURIComponent(o.id) + '.html']].forEach(([t, u]) => {
+    [['GORILA page', o.edition_link], ['Publication (PDF)', o.publication], ['lineara.xyz record & commentary', 'https://lineara.xyz/items/' + encodeURIComponent(o.id) + '.html']].forEach(([t, u]) => {
       if (safeUrl(u)) links.append(el('a', { class: 'btn ghost', href: u, target: '_blank', rel: 'noopener', text: t }), ' ');
     });
     body.append(links);
@@ -148,7 +154,17 @@
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePanel(); });
 
   /* ---------- MAP (home) ---------- */
-  const M = { q: '', layers: { words: true, seals: true }, groups: new Set(GROUPS), k: 1 };
+  const M = { q: '', layers: { words: true, seals: true }, hidden: new Set(), k: 1, mode: 'group' };
+  const periodBin = (p) => (!p ? 'Unknown' : /^MMI(A|B)?$|^MMII$/.test(p) ? 'MM I–II' : /^MMIII/.test(p) ? 'MM III' : p === 'LMIA' ? 'LM IA' : p === 'LMIB' ? 'LM IB' : p === 'LMI' ? 'LM I' : 'Later');
+  const COMS = ['grain', 'wine', 'oil', 'olives', 'figs', 'cyperus', 'people', 'livestock', 'cloth', 'none'];
+  const MODES = {
+    group: { cats: GROUPS, cat: (o) => (GROUPS.includes(o.group) ? o.group : 'Other'), col: gcol },
+    period: { cats: ['MM I–II', 'MM III', 'LM IA', 'LM I', 'LM IB', 'Later', 'Unknown'], cat: (o) => periodBin(o.period), col: d3.scaleOrdinal(['MM I–II', 'MM III', 'LM IA', 'LM I', 'LM IB', 'Later', 'Unknown'], ['#7b4a7a', '#2a5b8a', '#3f8a8a', '#6b7738', '#a33a2b', '#c8892f', '#b9ad98']) },
+    commodity: { cats: COMS, cat: (o) => (o.commodities && o.commodities[0]) || 'none', col: d3.scaleOrdinal(COMS, ['#c8892f', '#7b4a7a', '#6b7738', '#3f8a8a', '#a33a2b', '#2a5b8a', '#1c3b57', '#d06a3a', '#9c7a2e', '#cfc4ae']) },
+    mark: { cats: ['*301 / ZE', 'KA / KU / SI / RO / TE / I', 'other mark', 'not a sealing'], cat: (o) => o.mark || 'not a sealing', col: d3.scaleOrdinal(['*301 / ZE', 'KA / KU / SI / RO / TE / I', 'other mark', 'not a sealing'], ['#2a5b8a', '#a33a2b', '#c8892f', '#cfc4ae']) },
+    cluster: { cats: d3.range(14).map((c) => 'Cluster ' + (c + 1)).concat(['none']), cat: (o) => (o.cluster != null ? 'Cluster ' + (o.cluster + 1) : 'none'), col: (c) => (c === 'none' ? '#cfc4ae' : CLUSTER_COL[(+c.split(' ')[1] - 1) % 14]) },
+  };
+  const mcat = (o) => MODES[M.mode].cat(o), mcol = (o) => MODES[M.mode].col(mcat(o));
   function landOf(c) {
     let g = Array.isArray(c) ? c[0] : c;
     if (g && g.data && !g.geometry && !g.coordinates) g = g.data;
@@ -200,7 +216,7 @@
       .on('click', (ev, s) => { tip.hide(); siteInfo(s); zoomTo(s); });
     // objects
     const ALL = sites.flatMap((s) => s.objs.map((o, i) => ({ o, s, i })));
-    const dots = gObj.selectAll('circle').data(ALL).join('circle').attr('fill', (d) => gcol(d.o.group)).attr('stroke', '#fbf6ea').attr('vector-effect', 'non-scaling-stroke').style('cursor', 'pointer')
+    const dots = gObj.selectAll('circle').data(ALL).join('circle').attr('stroke', '#fbf6ea').attr('vector-effect', 'non-scaling-stroke').style('cursor', 'pointer')
       .on('pointermove', (ev, d) => hoverObject(ev, d.o)).on('pointerleave', hideHover).on('click', (ev, d) => openObject(d.o.id));
     const leads = gLead.selectAll('line').data(sites).join('line').attr('stroke', '#6e6253').attr('stroke-width', 1).attr('stroke-dasharray', '2 2').attr('vector-effect', 'non-scaling-stroke');
     const labels = gLab.selectAll('text').data(sites).join('text').text((s) => s.site).attr('text-anchor', 'middle')
@@ -220,16 +236,17 @@
     }
     function paint() {
       const k = M.k, showObj = k >= SHOWK, q = M.q, sp = SPACING * spread(M.lk || k), dt = DOT * Math.min(2.2, Math.pow(spread(k), 0.7));
-      const vis = (o) => M.groups.has(GROUPS.includes(o.group) ? o.group : 'Other');
+      const vis = (o) => !M.hidden.has(mcat(o));
       gWords.style('display', M.layers.words ? null : 'none');
       gSeals.style('display', M.layers.seals ? null : 'none');
-      siteG.attr('r', (s) => rS(q ? s.objs.filter((o) => omatch(o, q) && vis(o)).length || 0.0001 : s.objs.filter(vis).length || 0.0001) / k)
+      siteG.attr('fill', (s) => { const v = s.objs.filter(vis); return v.length ? MODES[M.mode].col(d3.greatest(d3.rollups(v, (x) => x.length, mcat), (d) => d[1])[0]) : 'transparent'; })
+        .attr('r', (s) => rS(q ? s.objs.filter((o) => omatch(o, q) && vis(o)).length || 0.0001 : s.objs.filter(vis).length || 0.0001) / k)
         .style('display', showObj ? 'none' : null).attr('stroke-width', 1);
       gObj.style('display', showObj ? null : 'none');
       gLead.style('display', showObj ? null : 'none');
       if (showObj) {
         const kk = M.lk || k;
-        dots.attr('cx', (d) => d.s.cx + (sp * Math.sqrt(d.i + 0.5) * Math.cos(d.i * 2.39996)) / kk)
+        dots.attr('fill', (d) => mcol(d.o)).attr('cx', (d) => d.s.cx + (sp * Math.sqrt(d.i + 0.5) * Math.cos(d.i * 2.39996)) / kk)
           .attr('cy', (d) => d.s.cy + (sp * Math.sqrt(d.i + 0.5) * Math.sin(d.i * 2.39996)) / kk)
           .attr('r', (d) => (q && omatch(d.o, q) ? dt * 1.7 : dt) / k)
           .attr('fill-opacity', (d) => (!vis(d.o) ? 0 : q ? (omatch(d.o, q) ? 1 : 0.12) : 0.9))
@@ -266,7 +283,17 @@
     $$('[data-view]').forEach((b) => b.addEventListener('click', () => fitTo(b.dataset.view === 'crete' ? CRETE : AEG)));
     $$('[data-layer]').forEach((b) => b.addEventListener('click', () => { const k = b.dataset.layer; M.layers[k] = !M.layers[k]; b.setAttribute('aria-pressed', String(M.layers[k])); paint(); }));
     $('#m-q').addEventListener('input', debounce((e) => { M.q = e.target.value.trim(); paint(); }, 200));
-    $('#map-legend').replaceChildren(...GROUPS.map((g) => el('button', { type: 'button', 'aria-pressed': 'true', onclick: (e) => { if (M.groups.has(g)) M.groups.delete(g); else M.groups.add(g); e.currentTarget.setAttribute('aria-pressed', String(M.groups.has(g))); paint(); } }, el('i', { style: `background:${gcol(g)}` }), g)));
+    const legend = () => {
+      const counts = d3.rollup(OBJ, (v) => v.length, mcat);
+      $('#map-legend').replaceChildren(...MODES[M.mode].cats.filter((c) => counts.get(c)).map((c) => el('button', { type: 'button', 'aria-pressed': String(!M.hidden.has(c)), onclick: (e) => { if (M.hidden.has(c)) M.hidden.delete(c); else M.hidden.add(c); e.currentTarget.setAttribute('aria-pressed', String(!M.hidden.has(c))); paint(); } }, el('i', { style: `background:${MODES[M.mode].col(c)}` }), `${c} (${fmt(counts.get(c))})`)));
+    };
+    const reorder = () => { // group each findspot's dots by the current colour so they form rings
+      const cats = MODES[M.mode].cats, idx = new Map();
+      sites.forEach((s) => s.objs.slice().sort((a, b) => cats.indexOf(mcat(a)) - cats.indexOf(mcat(b)) || natural(a.id, b.id)).forEach((o, i) => idx.set(o.id, i)));
+      ALL.forEach((d) => { d.i = idx.get(d.o.id); });
+    };
+    $('#m-colour').addEventListener('change', (e) => { M.mode = e.target.value; M.hidden = new Set(); reorder(); legend(); paint(); });
+    legend();
     { // zoom level of the Crete view; objects open up a bit beyond it
       const a = proj(CRETE[0]), b = proj(CRETE[1]);
       SHOWK = Math.min(W / Math.abs(b[0] - a[0]), H / Math.abs(b[1] - a[1])) * 0.95 * 2.2;
