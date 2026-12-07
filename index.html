@@ -25,6 +25,7 @@
       <a href="#/stats" data-nav="stats">Statistics</a>
       <a href="#/hypotheses" data-nav="hypotheses">Hypotheses</a>
       <a href="#/findings" data-nav="findings">Findings</a>
+      <a href="#/literature" data-nav="literature">Literature</a>
       <a href="#/data" data-nav="data">Data</a>
     </nav>
   </div>
@@ -234,6 +235,35 @@
         <h3>Locality by object type</h3>
         <div class="tablewrap"><table class="t" id="localitytable"></table></div>
       </div>
+    </div>
+  </section>
+
+  <!-- LITERATURE -->
+  <section class="page" id="page-literature">
+    <div class="wrap">
+      <div class="kicker">Literature</div>
+      <h2>What has been written, and what we could read</h2>
+      <p class="lede">Works on Linear A, its neighbouring scripts and Minoan administration, gathered from OpenAlex. Where a paper could be opened, its full text was read by machine and linked to the objects and words it cites. Each profile below is generated from those computed features. No abstracts or passages are reproduced, so follow the link to read the work itself.</p>
+      <div class="stats" id="lit-stats"></div>
+      <div class="grid2" style="margin-top:18px">
+        <div class="card"><h3>Most-discussed inscriptions</h3><p class="small muted">Number of works citing each document (works read in full or with an abstract).</p><div class="rel" id="lit-objs"></div></div>
+        <div class="card"><h3>Most-discussed words</h3><p class="small muted">Linear A words found in two or more works.</p><div class="rel" id="lit-words"></div></div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Where scholarly attention goes</h3>
+        <p class="small muted">Citations from the works read, per surviving document at each site. Sanctuary sites with stone libation vessels draw several times more attention per object than the Haghia Triada archive, where most of the text is.</p>
+        <div class="tablewrap"><table class="t" id="lit-att"></table></div>
+      </div>
+      <div class="filters" id="lit-filters" style="margin-top:22px">
+        <input type="search" id="lit-q" class="mapsearch" placeholder="Search title, author, inscription or word" autocomplete="off" spellcheck="false" aria-label="Search the literature">
+        <select id="lit-access" class="mapselect" aria-label="Access"><option value="">Any access</option></select>
+        <select id="lit-kind" class="mapselect" aria-label="Kind of publication"><option value="">Any kind</option></select>
+        <select id="lit-topic" class="mapselect" aria-label="Topic"><option value="">Any topic</option></select>
+        <select id="lit-sort" class="mapselect" aria-label="Sort"><option value="read">Read first</option><option value="cited">Most cited</option><option value="new">Newest</option><option value="old">Oldest</option><option value="objs">Most inscriptions</option></select>
+        <span class="small muted" id="lit-count"></span>
+      </div>
+      <div id="lit-list"></div>
+      <p style="text-align:center"><button class="btn ghost" type="button" id="lit-more">Show more</button></p>
     </div>
   </section>
 

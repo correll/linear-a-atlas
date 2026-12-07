@@ -53,3 +53,7 @@ metadata: John Younger via lineara.xyz. Measurements: SigLA. Linear B: DAMOS. Ha
 DBAS-HTC (University of Florence). Coastline: Natural Earth.
 
 Code: MIT. Data: CC BY-NC-SA 4.0.
+
+## Literature layer
+
+`analysis/literature_build.py` builds `data/literature.json`, `lit_objects.json`, `lit_words.json` and `lit_stats.json` from an OpenAlex harvest (about 600 works) and from full texts extracted from the PDFs we could open. Profiles are generated from computed features: topics, cited inscriptions, Linear A words and distinctive terms. Abstracts and paper text are not redistributed. The PDFs and extracted texts stay local and are not in this repository.

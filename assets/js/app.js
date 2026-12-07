@@ -28,7 +28,7 @@
   const objects = async () => { if (!OBJ.length) { OBJ = await load('objects'); OBJMAP = new Map(OBJ.map((o) => [o.id, o])); } return OBJ; };
 
   /* ---------- router ---------- */
-  const pages = ['home', 'atlas', 'meaning', 'words', 'seals', 'stats', 'hypotheses', 'findings', 'data'];
+  const pages = ['home', 'atlas', 'meaning', 'words', 'seals', 'stats', 'hypotheses', 'findings', 'literature', 'data'];
   const rendered = {};
   function route() {
     const h = location.hash.replace(/^#\/?/, '');
@@ -36,7 +36,7 @@
     const page = pages.includes(p) ? p : 'home';
     pages.forEach((x) => $('#page-' + x).classList.toggle('on', x === page));
     $$('[data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === page));
-    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, data: renderData })[page](); }
+    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData })[page](); }
     if (page === 'atlas' && id) openObject(decodeURIComponent(id));
     else if (page === 'words' && id) showWord(decodeURIComponent(id));
     else { closePanel(true); window.scrollTo({ top: 0 }); }
@@ -114,6 +114,13 @@
     const PAR = await load('linear_b_parallels');
     const pw = PAR.filter((p) => wl.includes(p.word));
     if (pw.length) row('Linear B parallels', pw.map((p, i) => [i ? '; ' : '', el('span', { class: 'mono', text: p.word }), ` ${p.kind}: `, el('span', { class: 'mono', text: p.linear_b })]).flat());
+    const LO = (await load('lit_objects'))[o.id];
+    if (LO && LO.length) {
+      const LIT = await litMap();
+      const pre = (r) => /preprint|repository/.test(r.kind);
+      const LS = LO.filter(([wid]) => LIT.has(wid)).sort((a, b) => pre(LIT.get(a[0])) - pre(LIT.get(b[0])) || b[1] - a[1]);
+      row('In the literature', LS.slice(0, 8).map(([wid, n], i) => { const r = LIT.get(wid); return [i ? '; ' : '', litLink(r), n > 1 ? ` (${n}×)` : '', pre(r) ? el('span', { class: 'muted', title: r.kind, text: ' [not peer-reviewed]' }) : '']; }).flat().concat(LS.length > 8 ? [` and ${LS.length - 8} more`] : []));
+    }
     if (o.mark) row('Mark group', o.mark);
     if (o.cluster != null) row('Meaning-map cluster', String(o.cluster + 1));
     body.append(dl);
@@ -456,6 +463,7 @@
       ...AB.filter((a) => a.word === w).map((a) => el('p', { class: 'small' }, el('b', { text: 'In Linear B: ' }), `${a.linear_b_series} — ${a.linear_b_use}`)),
       ...PAR.filter((a) => a.word === w).map((a) => el('p', { class: 'small' }, el('b', { text: a.kind + ': ' }), el('span', { class: 'mono', text: a.linear_b }))),
       el('div', { class: 'rel' }, ...objs.map((o) => el('button', { type: 'button', text: o.id, onclick: () => openObject(o.id) }))),
+      await wordLit(w),
       el('p', { style: 'margin:6px 0 0' }, el('a', { href: '#/', onclick: () => { setTimeout(() => { const i = $('#m-q'); if (i) { i.value = w; i.dispatchEvent(new Event('input')); } }, 60); }, text: 'Show on the map' })));
     box.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
@@ -708,6 +716,56 @@
       f.data && f.data.length ? el('div', { class: 'files' }, 'Data: ', ...f.data.map((d) => el('a', { href: DATA + d + '.json', text: d + '.json' }))) : '');
   }
 
+  /* ---------- LITERATURE ---------- */
+  let LITMAP = null;
+  const litMap = async () => { if (!LITMAP) LITMAP = new Map((await load('literature')).map((r) => [r.id, r])); return LITMAP; };
+  const shortAuth = (r) => (r.authors && r.authors.length ? r.authors[0].split(' ').slice(-1)[0] + (r.n_authors > 2 ? ' et al.' : r.n_authors === 2 ? ' & ' + r.authors[1].split(' ').slice(-1)[0] : '') : 'Anon.');
+  const litLink = (r) => (safeUrl(r.url) ? el('a', { href: r.url, target: '_blank', rel: 'noopener', title: r.title, text: `${shortAuth(r)} ${r.year || ''}` }) : el('span', { title: r.title, text: `${shortAuth(r)} ${r.year || ''}` }));
+  async function wordLit(w) {
+    const LW = (await load('lit_words'))[w];
+    if (!LW || !LW.length) return '';
+    const LIT = await litMap();
+    return el('p', { class: 'small' }, el('b', { text: 'In the literature: ' }), ...LW.slice(0, 10).map(([wid, n], i) => { const r = LIT.get(wid); return r ? [i ? '; ' : '', litLink(r), n > 1 ? ` (${n}×)` : '', /preprint/.test(r.kind) ? el('span', { class: 'muted', text: ' [not peer-reviewed]' }) : ''] : ''; }).flat());
+  }
+  const ACC = { 'full text read': 'read', 'open access (not yet read)': 'oa', paywalled: 'pay', 'behind a bot check': 'bot' };
+  async function renderLiterature() {
+    const [L, S] = await Promise.all([load('literature'), load('lit_stats')]);
+    await objects();
+    $('#lit-stats').replaceChildren(...[[S.n_works, 'works catalogued'], [S.fulltext, 'read in full by machine'], [S.access['open access (not yet read)'] || 0, 'open access, queued'], [S.access.paywalled || 0, 'paywalled'], [S.objects_cited, 'inscriptions cited']].map(([v, l]) => el('div', { class: 'stat' }, el('b', { text: fmt(v) }), el('span', { text: l }))));
+    $('#lit-objs').replaceChildren(...S.top_objects.slice(0, 30).map(([id, n]) => el('button', { type: 'button', title: `${n} works`, text: `${id} · ${n}`, onclick: () => openObject(id) })));
+    $('#lit-words').replaceChildren(...S.top_words.slice(0, 30).map(([w, n]) => el('button', { type: 'button', class: 'mono', title: `${n} works`, text: `${w} · ${n}`, onclick: () => { location.hash = '#/words/' + encodeURIComponent(w); } })));
+    $('#lit-att').replaceChildren(el('thead', {}, el('tr', {}, ...['Site', 'Documents', 'Citations in works', 'Per document'].map((h, i) => el('th', { class: i ? 'n' : null, text: h })))),
+      el('tbody', {}, ...S.attention_by_site.map((r) => el('tr', {}, el('td', { text: r.site }), el('td', { class: 'n', text: fmt(r.documents) }), el('td', { class: 'n', text: fmt(r.paper_mentions) }), el('td', { class: 'n', text: r.per_document.toFixed(2) })))));
+    const opts = (sel, vals) => { const s = $(sel); vals.forEach((v) => s.append(el('option', { value: v, text: v }))); };
+    opts('#lit-access', Object.keys(S.access));
+    opts('#lit-kind', Object.keys(S.kind));
+    opts('#lit-topic', S.topics.map((t) => t[0]));
+    let shown = 60;
+    const draw = () => {
+      const q = $('#lit-q').value.trim().toLowerCase(), a = $('#lit-access').value, k = $('#lit-kind').value, t = $('#lit-topic').value, so = $('#lit-sort').value;
+      let R = L.filter((r) => (!a || r.access === a) && (!k || r.kind === k) && (!t || r.topics.includes(t)) &&
+        (!q || [r.title, r.venue, ...(r.authors || []), ...r.inscriptions, ...r.words].join(' ').toLowerCase().includes(q)));
+      const key = { read: (r) => [-r.fulltext, -r.cited], cited: (r) => [-r.cited], new: (r) => [-(r.year || 0)], old: (r) => [r.year || 9999], objs: (r) => [-r.n_inscriptions] }[so];
+      R = R.slice().sort((x, y) => { const kx = key(x), ky = key(y); for (let i = 0; i < kx.length; i++) if (kx[i] !== ky[i]) return kx[i] - ky[i]; return 0; });
+      $('#lit-count').textContent = `${fmt(R.length)} works`;
+      $('#lit-list').replaceChildren(...R.slice(0, shown).map(litCard));
+      $('#lit-more').hidden = R.length <= shown;
+    };
+    ['#lit-access', '#lit-kind', '#lit-topic', '#lit-sort'].forEach((s) => $(s).addEventListener('change', () => { shown = 60; draw(); }));
+    $('#lit-q').addEventListener('input', debounce(() => { shown = 60; draw(); }, 150));
+    $('#lit-more').addEventListener('click', () => { shown += 90; draw(); });
+    draw();
+  }
+  function litCard(r) {
+    const title = safeUrl(r.url) ? el('a', { href: r.url, target: '_blank', rel: 'noopener', text: r.title }) : r.title;
+    return el('article', { class: 'litrow' },
+      el('div', { class: 'head' }, el('span', { class: 'pill acc-' + (ACC[r.access] || 'pay'), text: r.access }), el('span', { class: 'area', text: r.kind }), r.cited ? el('span', { class: 'area', text: `cited ${r.cited}×` }) : ''),
+      el('h3', {}, title),
+      el('p', { class: 'small muted' }, [(r.authors || []).join(', ') + (r.n_authors > 4 ? ' et al.' : ''), r.year, r.venue].filter(Boolean).join(' · ')),
+      el('p', { class: 'small', text: r.profile }),
+      r.inscriptions.length ? el('div', { class: 'rel' }, ...r.inscriptions.slice(0, 14).map((id) => el('button', { type: 'button', text: id, onclick: () => openObject(id) }))) : '');
+  }
+
   /* ---------- DATA ---------- */
   const FILES = {
     objects: 'One record per inscribed object: text, glyphs, findspot, scribe, museum number, size, seal, SigLA reading, meaning-map position, image links.',
@@ -731,7 +789,7 @@
     word_network: 'Pairs of words found on the same documents beyond chance.',
     quantities: 'Recorded quantities by commodity.', commodity_pairs: 'Goods recorded together on tablets, observed vs expected.', scribe_commodity: 'Scribes and the goods they recorded, with a within-site control.',
     hypotheses: 'Hypotheses, observations, future finds, and the links between them.',
-    papers: 'Papers linked to sites.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',
+    papers: 'Papers linked to sites.', literature: 'About 600 works with access status, kind of publication, topics, cited inscriptions and words, and an auto-generated profile.', lit_objects: 'For each inscription, the works that cite it.', lit_words: 'For each Linear A word, the works that discuss it.', lit_stats: 'Counts behind the Literature page.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',
   };
   async function renderData() {
     $('#files').replaceChildren(el('thead', {}, el('tr', {}, el('th', { text: 'File' }), el('th', { text: 'What it holds' }))),
