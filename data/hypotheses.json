@@ -183,6 +183,13 @@
 "origin": "Davis 2026"
 },
 {
+"id": "H29",
+"type": "hypothesis",
+"title": "KU-NI-SU is a Semitic loan for emmer",
+"text": "KU-NI-SU names a kind of grain, borrowed from Akkadian kunāšu.",
+"origin": "Gordon; Best"
+},
+{
 "id": "H24",
 "type": "hypothesis",
 "title": "The Egyptian 'Keftiu' spell is Minoan",
@@ -404,6 +411,12 @@
 "type": "evidence",
 "title": "Hieroglyphic homomorphs: no better than frequency (p 0.56)",
 "finding": "chdavis"
+},
+{
+"id": "E_loan",
+"type": "evidence",
+"title": "KU-NI-SU on grain documents 3 of 3 (p 0.024)",
+"finding": "loanwords"
 },
 {
 "id": "T1",
@@ -715,6 +728,30 @@
 },
 {
 "source": "H26",
+"target": "H1",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "E_loan",
+"target": "H29",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_loan",
+"target": "H15",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "H29",
+"target": "H15",
+"rel": "contradicts",
+"w": 1
+},
+{
+"source": "H29",
 "target": "H1",
 "rel": "requires",
 "w": 1

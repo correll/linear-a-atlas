@@ -27,6 +27,7 @@ H = [  # id, title, text, origin
  ("H26", "RI-KA-TA is Lyktos", "The Linear A word RI-KA-TA is the town the Egyptians wrote ri-ka-ta and the Greeks Lyktos.", "this project"),
  ("H27", "Look-alikes of Greek place names reveal Linear A words", "A Linear A word that resembles a later Cretan place name is that place.", "common approach"),
  ("H28", "Cretan Hieroglyphic writes the Linear A language", "The two Cretan scripts record the same language, so shared signs had shared values.", "Davis 2026"),
+ ("H29", "KU-NI-SU is a Semitic loan for emmer", "KU-NI-SU names a kind of grain, borrowed from Akkadian kunāšu.", "Gordon; Best"),
  ("H24", "The Egyptian 'Keftiu' spell is Minoan", "The Keftiu incantation in an Egyptian papyrus preserves Linear A words.", "proposed"),
 ]
 E = [  # id, title, finding id, status
@@ -66,6 +67,7 @@ E = [  # id, title, finding id, status
  ("E_onelang", "Regional sign patterns vary like one language (1.0–1.8× vs 3.1× for LA–LB)", "onelanguage"),
  ("E_discD", "Davis's 14 Disc homomorphs beat 3 controls (p 0.004–0.04)", "discdavis"),
  ("E_chD", "Hieroglyphic homomorphs: no better than frequency (p 0.56)", "chdavis"),
+ ("E_loan", "KU-NI-SU on grain documents 3 of 3 (p 0.024)", "loanwords"),
 ]
 L = [  # from, to, relation, weight
  ("E_topo", "H1", "supports", 2), ("E_ab", "H1", "supports", 2), ("E_init", "H1", "supports", 2),
@@ -83,6 +85,7 @@ L = [  # from, to, relation, weight
  ("E_knpy", "H25", "supports", 2), ("E_knpy", "H1", "supports", 1), ("E_knpy", "H5", "undermines", 1),
  ("E_geo", "H27", "undermines", 2), ("E_lyk", "H26", "supports", 1), ("E_lyk", "H1", "supports", 1), ("E_kfn", "H24", "undermines", 1),
  ("H26", "H1", "requires", 1),
+ ("E_loan", "H29", "supports", 1), ("E_loan", "H15", "supports", 1), ("H29", "H15", "contradicts", 1), ("H29", "H1", "requires", 1),
  ("E_discD", "H17", "supports", 1), ("E_chD", "H28", "undermines", 1), ("H28", "H2", "requires", 1), ("E_discD", "H1", "supports", 1),
  ("E_onelang", "H2", "supports", 2), ("E_onelang", "H3", "undermines", 1),
  ("E_roles2", "H15", "supports", 1), ("E_roles2", "H25", "supports", 1), ("E_roles2", "H11", "supports", 1),

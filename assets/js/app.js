@@ -94,6 +94,8 @@
     if (o.glyphs) body.append(el('div', { class: 'glyphs', 'aria-label': 'Text in Linear A signs', text: o.glyphs }));
     const dl = el('dl', { class: 'kv' });
     const row = (k, v, cls) => { if (v == null || v === '' || (Array.isArray(v) && !v.length)) return; dl.append(el('dt', { text: k }), el('dd', { class: cls || null }, v)); };
+    if (o.provisional) row('Status', [el('span', { class: 'flag', text: 'From the literature, not in GORILA or SigLA. ' }), o.source || '', ' ', safeUrl(o.source_url) ? el('a', { href: o.source_url, target: '_blank', rel: 'noopener', text: 'source' }) : '']);
+    if (o.note) row('Note', o.note);
     row('Reading', o.reading, 'mono');
     if (o.sigla_reading) row('SigLA reads', o.reading_differs ? [el('span', { class: 'mono', text: o.sigla_reading }), el('span', { class: 'flag', text: '  differs' })] : el('span', { class: 'mono', text: o.sigla_reading }));
     const wl = (o.words || '').split(' ').filter((w) => w.includes('-'));
@@ -482,6 +484,7 @@
       ...PAR.filter((a) => a.word === w).map((a) => el('p', { class: 'small' }, el('b', { text: a.kind + ': ' }), el('span', { class: 'mono', text: a.linear_b }))),
       el('div', { class: 'rel' }, ...objs.map((o) => el('button', { type: 'button', text: o.id, onclick: () => openObject(o.id) }))),
       await wordRole(w),
+      await wordGloss(w),
       await wordLit(w),
       el('p', { style: 'margin:6px 0 0' }, el('a', { href: '#/', onclick: () => { setTimeout(() => { const i = $('#m-q'); if (i) { i.value = w; i.dispatchEvent(new Event('input')); } }, 60); }, text: 'Show on the map' })));
     box.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -747,6 +750,11 @@
     if (R.goods) bits.push(`most often with ${R.goods} (${Math.round(R.goods_share * 100)}%)`);
     return el('p', { class: 'small' }, el('b', { text: 'Likely role: ' }), R.role, el('span', { class: 'muted', text: ' — ' + bits.join('; ') + '.' }));
   }
+  async function wordGloss(w) {
+    const G = (await load('word_glosses'))[w];
+    if (!G || !G.length) return '';
+    return el('p', { class: 'small' }, el('b', { text: 'Meanings proposed in the literature: ' }), ...G.slice(0, 6).map((g, i) => [i ? '; ' : '', `‘${g.gloss}’ (${g.refs.join(', ')}${g.peer_reviewed ? '' : ', not peer-reviewed'})`]).flat(), el('span', { class: 'muted', text: ' — extracted automatically; proposals, not readings.' }));
+  }
   async function wordLit(w) {
     const LW = (await load('lit_words'))[w];
     if (!LW || !LW.length) return '';
@@ -821,6 +829,8 @@
     ch_davis: 'Replication of Davis (2026) Cretan Hieroglyphic test with three controls.',
     anchors_map: 'Map layer: proposed links between Linear A words and later places (status accepted, candidate, weak, rejected), and ancient Cretan places from Pleiades.',
     missing_docs: 'Linear A documents cited in the literature or listed in Del Freo 2016–2021 but absent from the corpus, and entries without a full reading.',
+    word_glosses: 'Meanings proposed for Linear A words in the papers read, with the citing works.',
+    loanword_tests: 'Proposed commodity loanwords tested against the goods recorded with them.',
     papers: 'Papers linked to sites.', literature: 'About 600 works with access status, kind of publication, topics, cited inscriptions and words, and an auto-generated profile.', lit_objects: 'For each inscription, the works that cite it.', lit_words: 'For each Linear A word, the works that discuss it.', lit_stats: 'Counts behind the Literature page.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',
   };
   async function renderData() {
