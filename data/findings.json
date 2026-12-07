@@ -810,5 +810,37 @@
   "data": [
    "word_roles2"
   ]
+ },
+ {
+  "id": "coverage",
+  "area": "Script and language",
+  "status": "open",
+  "title": "The online corpus misses mostly sealing documents",
+  "claim": "Checked against the 74 papers read in full and Del Freo's 2016–2021 report on new texts, the corpus behind this site (Younger / lineara.xyz, GORILA-based) is well kept for tablets and inscribed objects but misses whole runs of sealing documents and some recent readings.",
+  "numbers": [
+   {
+    "label": "New Linear A items in Del Freo's 2016–2021 report that we hold",
+    "observed": "17 of 23"
+   },
+   {
+    "label": "Documents cited in the papers but absent from the corpus",
+    "observed": 19,
+    "control": "after removing Linear B and OCR errors"
+   },
+   {
+    "label": "Khania roundels in the corpus",
+    "observed": 101,
+    "control": "Hallager counts 121 inventoried in the Khania Museum"
+   },
+   {
+    "label": "Recent finds held without a full reading",
+    "observed": "3 (KN Zg 57a, 57b, 58)"
+   }
+  ],
+  "detail": "Missing runs: Khania roundels KH Wc 1001–1025, Khania nodules KH Wa 2000-series and KH Wd, the Haghia Triada dome noduli (HT We 1019–1021). Missing single items: PO Zg 1 (Poros, LM IIIA1), THE Zb 14 (Akrotiri), VRY Za 4 (Vrysinas), SY Zb 9 (Syme), PK Za 2, PS Za 1, KN Zb 36a–d (wine signs on a pithos), a 2019 Kommos fragment. The 2024 Knossos ivory ring and handle (KN Zg 57, 58), with about 119 signs together, are in the corpus as entries but without the readings of the 2025 edition. A GORILA supplement by Del Freo and Zurbach was reported in its final stages in 2021.",
+  "caveat": "Sealing documents are exactly what the seal analyses here use, so the seal results rest on an incomplete set. Some listed IDs may sit in the corpus under another number.",
+  "data": [
+   "missing_docs"
+  ]
  }
 ]

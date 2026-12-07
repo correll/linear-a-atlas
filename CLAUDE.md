@@ -41,6 +41,13 @@ Status: [ ] not started · [~] in progress · [x] first pass done
 5. [x] **Joint Linear A / Cretan Hieroglyphic / Phaistos Disc model.** Davis: same language. Test with a
    controlled sign-homomorph model; remember our result that Disc "fits" alone are not diagnostic.
 
+6. [~] **Grow the corpus from the literature.** Databases (GORILA-based: lineara.xyz, SigLA, pyaegean)
+   miss documents published later or only cited in papers (e.g. PO Zg 1, THE Zb 14, SY Zb 9, PK Za 2,
+   HT We 1019–1021, the 2024 Knossos ivory sceptre with ~119 signs). Scan every full text for cited IDs not in
+   the corpus (`/home/claude/lit/missing_scan.py`), then take readings from the publishing papers
+   (Kadmos, Ariadne, SMEA, BSA, AURA) and add them with source and status. Output: `data/missing_docs.json`,
+   later `data/objects_added.json`.
+
 ## Data and pipeline
 - Corpora: `pyaegean` (`aegean.load('lineara'|'damos'|'sigla')`), lineara.xyz repo clone
   (`/home/claude/dl/lineara/repo`), DBAS Haghia Triada seals (`/home/claude/dl/dbas`).
@@ -67,3 +74,5 @@ Status: [ ] not started · [~] in progress · [x] first pass done
 - D1 Eteocretan: skipped for now: corpus tiny (5 texts) and our only copy is garbled OCR; PHI Greek Inscriptions (IC III vi, Praisos) has texts if needed. Non-Cretan Egyptian names: 0/8 exact LA matches (control for RI-KA-TA).
 - D3 revision: words right before a commodity sign are labelled 'recipient or kind of goods' (31 words): Linear B puts recipients in that slot, so position can't decide. Next for D3: an LB-trained classifier (Knossos/Pylos lists, where classes are known) applied to LA.
 - D2 map: 'Word → place' layer (accepted/candidate/weak/rejected anchors) and 'Later place names' (165 Pleiades places) on the home map; data/anchors_map.json.
+- Kadmos: works from an article page with ?licenseType=restricted + in-page pdf.js; site throttles (HTTP 202) after ~15 papers. Keep to ~1 paper/min. Remaining list: /home/claude/lit/dg.json minus texts/.
+- D6 first pass: data/missing_docs.json; 17/23 of Del Freo 2016–21 new items held; gaps = Khania roundels KH Wc 1001–1025, KH Wa 2000s, KH Wd, HT We dome noduli; KN Zg 57/58 held without readings. Hallager's CMS-Beiheft chapter (Heidelberg Propylaeum) is behind a bot check — owner to open. Kadmos texts: 72 full texts now.

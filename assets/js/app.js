@@ -820,6 +820,7 @@
     disc_davis: 'Replication of Davis (2026) Phaistos Disc test with his 14 homomorphs and three controls.',
     ch_davis: 'Replication of Davis (2026) Cretan Hieroglyphic test with three controls.',
     anchors_map: 'Map layer: proposed links between Linear A words and later places (status accepted, candidate, weak, rejected), and ancient Cretan places from Pleiades.',
+    missing_docs: 'Linear A documents cited in the literature or listed in Del Freo 2016–2021 but absent from the corpus, and entries without a full reading.',
     papers: 'Papers linked to sites.', literature: 'About 600 works with access status, kind of publication, topics, cited inscriptions and words, and an auto-generated profile.', lit_objects: 'For each inscription, the works that cite it.', lit_words: 'For each Linear A word, the works that discuss it.', lit_stats: 'Counts behind the Literature page.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',
   };
   async function renderData() {

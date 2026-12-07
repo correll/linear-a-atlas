@@ -105,6 +105,7 @@ T = [  # future observations that would decide things
  ("T7", "The same word with different commodities at two sites, in the same position", "The pattern local meaning predicts and a single language does not.", ["H3", "H21"]),
  ("T9", "RI-KA-TA on a tablet from Lyktos or next to a place-name list", "Would turn the Egyptian match into an anchor.", ["H26"]),
  ("T10", "A new tablet archive outside Haghia Triada", "Each 50 tablets add about 8 classifiable words; the main route to more tests.", ["H2", "H3", "H15", "H21", "H26"]),
+ ("T11", "The GORILA supplement and the missing Khania roundels and nodules", "Would complete the sealing documents the seal tests rely on.", ["H9", "H10", "H20"]),
  ("T8", "A second object printed with Phaistos-Disc stamps", "More text is the only way to test any Disc reading.", ["H17"]),
 ]
 nodes = [{"id": i, "type": "hypothesis", "title": t, "text": x, "origin": o} for i, t, x, o in H]
