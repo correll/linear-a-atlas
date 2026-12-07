@@ -1,0 +1,293 @@
+[
+ {
+  "kind": "prefix",
+  "sign": "A",
+  "pairs": 11,
+  "expected": 0.65,
+  "examples": [
+   "SA-RA₂ / A-SA-RA₂",
+   "TA-NA-TE / A-TA-NA-TE",
+   "KI-RO / A-KI-RO",
+   "RA-NA-RE / A-RA-NA-RE"
+  ]
+ },
+ {
+  "kind": "prefix",
+  "sign": "I",
+  "pairs": 9,
+  "expected": 0.37,
+  "examples": [
+   "TA-JA / I-TA-JA",
+   "DA-MA-TE / I-DA-MA-TE",
+   "JA-PA / I-JA-PA",
+   "DA-DA / I-DA-DA"
+  ]
+ },
+ {
+  "kind": "prefix",
+  "sign": "SI",
+  "pairs": 6,
+  "expected": 0.32,
+  "examples": [
+   "I-SI / SI-I-SI",
+   "*805-MI / SI-*805-MI",
+   "MI-TA / SI-MI-TA",
+   "DA-RE / SI-DA-RE"
+  ]
+ },
+ {
+  "kind": "prefix",
+  "sign": "KA",
+  "pairs": 5,
+  "expected": 0.14,
+  "examples": [
+   "SA-RU / KA-SA-RU",
+   "KU-PA / KA-KU-PA",
+   "RE-RO / KA-RE-RO",
+   "I-KA / KA-I-KA"
+  ]
+ },
+ {
+  "kind": "prefix",
+  "sign": "KI",
+  "pairs": 4,
+  "expected": 0.19,
+  "examples": [
+   "MA-RU / KI-MA-RU",
+   "SA-NE / KI-SA-NE",
+   "RE-ZA / KI-RE-ZA",
+   "RE-TA₂ / KI-RE-TA₂"
+  ]
+ },
+ {
+  "kind": "prefix",
+  "sign": "KU",
+  "pairs": 3,
+  "expected": 0.11,
+  "examples": [
+   "RU-MA / KU-RU-MA",
+   "PA-JA / KU-PA-JA",
+   "MA-JU / KU-MA-JU"
+  ]
+ },
+ {
+  "kind": "prefix",
+  "sign": "PA",
+  "pairs": 3,
+  "expected": 0.07,
+  "examples": [
+   "JA-RE / PA-JA-RE",
+   "I-KI / PA-I-KI",
+   "TA-NE / PA-TA-NE"
+  ]
+ },
+ {
+  "kind": "prefix",
+  "sign": "PI",
+  "pairs": 3,
+  "expected": 0.09,
+  "examples": [
+   "TA-RA / PI-TA-RA",
+   "TA-JA / PI-TA-JA",
+   "TE-RI / PI-TE-RI"
+  ]
+ },
+ {
+  "kind": "prefix",
+  "sign": "MI",
+  "pairs": 3,
+  "expected": 0.08,
+  "examples": [
+   "DA-RA / MI-DA-RA",
+   "NU-TE / MI-NU-TE",
+   "KI-SA-NE / MI-KI-SA-NE"
+  ]
+ },
+ {
+  "kind": "prefix",
+  "sign": "DA",
+  "pairs": 3,
+  "expected": 0.14,
+  "examples": [
+   "NA-SI / DA-NA-SI",
+   "TA-RA / DA-TA-RA",
+   "U-*49 / DA-U-*49"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "JA",
+  "pairs": 8,
+  "expected": 0.53,
+  "examples": [
+   "JA-SA / JA-SA-JA",
+   "KU-PA / KU-PA-JA",
+   "A-MA / A-MA-JA",
+   "A-RI / A-RI-JA"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "TE",
+  "pairs": 6,
+  "expected": 0.22,
+  "examples": [
+   "A-TA-NA / A-TA-NA-TE",
+   "I-JA / I-JA-TE",
+   "A-DI-KI-TE / A-DI-KI-TE-TE",
+   "DU-RI / DU-RI-TE"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "NA",
+  "pairs": 6,
+  "expected": 0.34,
+  "examples": [
+   "PA₃-NI / PA₃-NI-NA",
+   "*118-MI / *118-MI-NA",
+   "DA-KU / DA-KU-NA",
+   "U-NA-KA / U-NA-KA-NA"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "RA",
+  "pairs": 6,
+  "expected": 0.33,
+  "examples": [
+   "JA-SA-SA / JA-SA-SA-RA",
+   "A-DA / A-DA-RA",
+   "MI-DA / MI-DA-RA",
+   "I-KI / I-KI-RA"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "ME",
+  "pairs": 6,
+  "expected": 0.1,
+  "examples": [
+   "JA-SA-SA-RA / JA-SA-SA-RA-ME",
+   "MA-RU / MA-RU-ME",
+   "I-JA-PA / I-JA-PA-ME",
+   "SA-RA / SA-RA-ME"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "RE",
+  "pairs": 6,
+  "expected": 0.29,
+  "examples": [
+   "PA-JA / PA-JA-RE",
+   "DU-RA / DU-RA-RE",
+   "TE-JA / TE-JA-RE",
+   "A-TA / A-TA-RE"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "TI",
+  "pairs": 5,
+  "expected": 0.17,
+  "examples": [
+   "RI-RU-MA / RI-RU-MA-TI",
+   "JA-KU / JA-KU-TI",
+   "SA-MA / SA-MA-TI",
+   "DA-KU-SE-NE / DA-KU-SE-NE-TI"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "SE",
+  "pairs": 5,
+  "expected": 0.12,
+  "examples": [
+   "RU-MA-TA / RU-MA-TA-SE",
+   "DU-RE-ZA / DU-RE-ZA-SE",
+   "TU-ME / TU-ME-SE",
+   "DI-KI / DI-KI-SE"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "TA",
+  "pairs": 5,
+  "expected": 0.23,
+  "examples": [
+   "KI-DA / KI-DA-TA",
+   "A-MI / A-MI-TA",
+   "RU-MA / RU-MA-TA",
+   "TI-NI / TI-NI-TA"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "RO",
+  "pairs": 4,
+  "expected": 0.11,
+  "examples": [
+   "A-DA / A-DA-RO",
+   "KI-DA / KI-DA-RO",
+   "DI-NA / DI-NA-RO",
+   "SA-MA / SA-MA-RO"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "NE",
+  "pairs": 4,
+  "expected": 0.08,
+  "examples": [
+   "PA-RA / PA-RA-NE",
+   "QE-TU / QE-TU-NE",
+   "PA-TA / PA-TA-NE",
+   "*21F-TU / *21F-TU-NE"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "MI",
+  "pairs": 3,
+  "expected": 0.13,
+  "examples": [
+   "MA-I / MA-I-MI",
+   "I-DA / I-DA-MI",
+   "JA-RE / JA-RE-MI"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "PA₃",
+  "pairs": 3,
+  "expected": 0.05,
+  "examples": [
+   "JA-KI / JA-KI-PA₃",
+   "JA-WA / JA-WA-PA₃",
+   "KU-PA₃ / KU-PA₃-PA₃"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "PA",
+  "pairs": 3,
+  "expected": 0.14,
+  "examples": [
+   "KA-KU / KA-KU-PA",
+   "I-JA / I-JA-PA",
+   "A-RI / A-RI-PA"
+  ]
+ },
+ {
+  "kind": "suffix",
+  "sign": "SA",
+  "pairs": 3,
+  "expected": 0.15,
+  "examples": [
+   "QA-*118 / QA-*118-SA",
+   "A-JE / A-JE-SA",
+   "JA-SA / JA-SA-SA"
+  ]
+ }
+]

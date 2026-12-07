@@ -1,0 +1,55 @@
+# Linear A Atlas
+
+**Site:** https://correll.github.io/linear-a-atlas/
+
+Every known Linear A inscription in one place, each linked to its findspot, object, scribe, seal,
+measurements, images and publications, together with a set of statistical tests, each run against a
+control, including the ones that failed.
+
+## What is here
+
+| Page | What it shows |
+|---|---|
+| Objects | All 1,721 inscribed objects, with drawing/photo (linked from lineara.xyz), Linear A glyphs, reading, SigLA's reading, findspot, scribe, museum number, size, seal, and links to connected objects |
+| Map | Findspots, shared words between sites, and seals that stamped clay at more than one site |
+| Findings | Each test with the observed number and its control |
+| Data & methods | Every data file, sources and licences |
+
+## Headline results
+
+- Linear B sound values carry over: 11 Linear A words occur letter for letter in Linear B, against 0.7 on average with shuffled values (6 at most in 2,000 shuffles).
+- Vocabulary is local to sites, but Greek Linear B is local in the same way (75% vs 74% of repeated words at one site), so locality is no evidence of locally different meanings.
+- At Haghia Triada each seal goes with one of two sets of written marks (*301/ZE or KA/KU/SI/RO/TE), confirmed on an independent seal catalogue; whether a nodule was written on at all depended on the seal.
+- Tablet format is set by the site, not by the scribe.
+- The libation formula keeps a fixed word order everywhere; east Crete spells it differently.
+
+See the Findings page for numbers, controls, caveats and the negative results.
+
+## Layout
+
+```
+index.html            single-page site (no build step)
+assets/css, js, img   styles, app code (d3 v7 from cdnjs), motifs
+data/                 JSON data behind every number (CC BY-NC-SA 4.0, see DATA_LICENSE.md)
+analysis/             Python scripts that produced the data
+```
+
+The analysis scripts were written in a working environment and read local copies of the sources
+(pyaegean corpora, a clone of the lineara.xyz repository, the DBAS-HTC catalogue); paths will need adjusting.
+`analysis/build_site_data.py` assembles `data/` from their outputs. `analysis/checker/` is a small tool
+that checks what a new find would confirm or contradict.
+
+## Run locally
+
+```
+python3 -m http.server
+```
+then open http://localhost:8000.
+
+## Credits
+
+Texts: GORILA via pyaegean. Images © École française d'Athènes, served by lineara.xyz. Commentary and
+metadata: John Younger via lineara.xyz. Measurements: SigLA. Linear B: DAMOS. Haghia Triada sealings:
+DBAS-HTC (University of Florence). Coastline: Natural Earth.
+
+Code: MIT. Data: CC BY-NC-SA 4.0.
