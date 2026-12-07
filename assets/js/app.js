@@ -28,7 +28,7 @@
   const objects = async () => { if (!OBJ.length) { OBJ = await load('objects'); OBJMAP = new Map(OBJ.map((o) => [o.id, o])); } return OBJ; };
 
   /* ---------- router ---------- */
-  const pages = ['home', 'atlas', 'meaning', 'words', 'seals', 'findings', 'data'];
+  const pages = ['home', 'atlas', 'meaning', 'words', 'seals', 'stats', 'hypotheses', 'findings', 'data'];
   const rendered = {};
   function route() {
     const h = location.hash.replace(/^#\/?/, '');
@@ -36,7 +36,7 @@
     const page = pages.includes(p) ? p : 'home';
     pages.forEach((x) => $('#page-' + x).classList.toggle('on', x === page));
     $$('[data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === page));
-    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, seals: renderSeals, findings: renderFindings, data: renderData })[page](); }
+    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, data: renderData })[page](); }
     if (page === 'atlas' && id) openObject(decodeURIComponent(id));
     else if (page === 'words' && id) showWord(decodeURIComponent(id));
     else { closePanel(true); window.scrollTo({ top: 0 }); }
@@ -484,6 +484,203 @@
     table('#sealsites', [['Seal', 'seal'], ['Motif', 'motif'], ['CMS', 'cms'], ['Sites (nodules)', 'sites'], ['Inscribed documents', (r) => el('span', { class: 'mono', text: r.inscribed })], ['Signs', 'signs'], ['Source', (r) => (safeUrl(r.source_url) ? el('a', { href: r.source_url, target: '_blank', rel: 'noopener', text: (r.source || 'source').split(',')[0] }) : r.source)]], SS);
   }
 
+  /* ---------- STATISTICS ---------- */
+  async function renderStats() {
+    const [AM, SP, NET, Q, G, SC] = await Promise.all([load('assoc_matrix'), load('sign_position'), load('word_network'), load('quantities'), load('commodity_pairs'), load('scribe_commodity')]);
+    // matrix
+    {
+      const box = $('#st-matrix'), V = AM.vars, n = V.length;
+      const w = Math.max(560, box.clientWidth || 900), left = 130, top = 120, cs = Math.min(46, (w - left - 10) / n);
+      const svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${left + cs * n + 70} ${top + cs * n + 10}`).attr('role', 'img').attr('aria-label', 'Association matrix');
+      const tip = tipFor(box);
+      const col = d3.scaleSequential([0, 1], d3.interpolateRgbBasis(['#f6eedc', '#e3b44c', '#c25b3f', '#7a2a1f']));
+      const cell = new Map(AM.cells.map((c) => [c.a + '|' + c.b, c]).concat(AM.cells.map((c) => [c.b + '|' + c.a, c])));
+      V.forEach((a, i) => {
+        svg.append('text').text(a).attr('x', left - 6).attr('y', top + i * cs + cs / 2).attr('dy', '0.35em').attr('text-anchor', 'end').attr('font-size', 12).attr('fill', '#2a231c');
+        svg.append('text').text(a).attr('transform', `translate(${left + i * cs + cs / 2},${top - 6}) rotate(-50)`).attr('font-size', 12).attr('fill', '#2a231c');
+        V.forEach((b, j) => {
+          if (i === j) return;
+          const c = cell.get(a + '|' + b); if (!c) return;
+          const sig = c.q < 0.05;
+          const g = svg.append('g').attr('transform', `translate(${left + j * cs},${top + i * cs})`);
+          g.append('rect').attr('width', cs - 2).attr('height', cs - 2).attr('rx', 3).attr('fill', sig ? col(c.v) : '#efe7d6').attr('stroke', '#fbf6ea');
+          if (c.by_construction) g.append('circle').attr('cx', (cs - 2) / 2).attr('cy', (cs - 2) / 2).attr('r', cs * 0.18).attr('fill', 'none').attr('stroke', '#fbf6ea').attr('stroke-width', 1.5);
+          if (sig && cs > 30) g.append('text').text(d3.format('.2f')(c.v).replace(/^0/, '')).attr('x', (cs - 2) / 2).attr('y', (cs - 2) / 2).attr('dy', '0.35em').attr('text-anchor', 'middle').attr('font-size', 10.5).attr('fill', c.v > 0.5 ? '#fbf6ea' : '#2a231c').style('pointer-events', 'none');
+          g.on('pointermove', (ev) => tip.show(ev, `${c.a} × ${c.b}`, [`Cramér's V ${c.v} (shuffled: ${c.null_max} at most)`, `q = ${c.q}, n = ${fmt(c.n)}`, c.by_construction ? 'Linked by construction' : ''])).on('pointerleave', () => tip.hide());
+        });
+      });
+    }
+    // sign position scatters
+    const scatter = (id, fa, fb, rho) => {
+      const box = $(id), w = box.clientWidth || 460, h = Math.min(380, w * 0.8), m = { l: 44, r: 12, t: 10, b: 38 };
+      const svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('role', 'img');
+      const mx = d3.max(SP.rows, (r) => Math.max(r[fa], r[fb])) * 1.05;
+      const x = d3.scaleLinear([0, mx], [m.l, w - m.r]), y = d3.scaleLinear([0, mx], [h - m.b, m.t]);
+      svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(5, '%')).attr('color', '#6e6253');
+      svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5, '%')).attr('color', '#6e6253');
+      svg.append('line').attr('x1', x(0)).attr('y1', y(0)).attr('x2', x(mx)).attr('y2', y(mx)).attr('stroke', '#cfc4ae').attr('stroke-dasharray', '4 3');
+      svg.append('text').text('Linear A').attr('x', w - m.r).attr('y', h - 4).attr('text-anchor', 'end').attr('font-size', 11).attr('fill', '#6e6253');
+      svg.append('text').text('Linear B (Knossos)').attr('x', m.l + 4).attr('y', m.t + 10).attr('font-size', 11).attr('fill', '#6e6253');
+      const tip = tipFor(box);
+      svg.selectAll('g.s').data(SP.rows).join('g').attr('transform', (r) => `translate(${x(r[fa])},${y(r[fb])})`)
+        .call((g) => { g.append('circle').attr('r', 4).attr('fill', '#2a5b8a').attr('fill-opacity', 0.75); g.append('text').text((r) => r.sign).attr('x', 5).attr('y', -4).attr('font-size', 9.5).attr('fill', '#6e6253'); })
+        .on('pointermove', (ev, r) => tip.show(ev, r.sign, [`Linear A: ${d3.format('.0%')(r[fa])} of ${r.a_n} uses`, `Linear B: ${d3.format('.0%')(r[fb])} of ${r.b_n} uses`])).on('pointerleave', () => tip.hide());
+      svg.append('text').text(`ρ = ${rho}`).attr('x', w - m.r - 4).attr('y', m.t + 12).attr('text-anchor', 'end').attr('font-size', 13).attr('font-weight', 700).attr('fill', '#a33a2b');
+    };
+    scatter('#st-signpos', 'a_initial', 'b_initial', SP.tests.initial.rho);
+    scatter('#st-signfin', 'a_final', 'b_final', SP.tests.final.rho);
+    // word network
+    {
+      const box = $('#st-net'), w = box.clientWidth || 900, h = 520;
+      const svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('role', 'img');
+      const nodes = NET.nodes.map((n) => ({ ...n })), byW = new Map(nodes.map((n) => [n.word, n]));
+      const links = NET.edges.map((e) => ({ source: byW.get(e.a), target: byW.get(e.b), k: e.together }));
+      const sites = [...new Set(nodes.map((n) => n.site))]; const sc = d3.scaleOrdinal(sites, ['#a33a2b', '#2a5b8a', '#c8892f', '#6b7738', '#7b4a7a', '#3f8a8a']);
+      const sim = d3.forceSimulation(nodes).force('l', d3.forceLink(links).distance(60).strength(0.6)).force('c', d3.forceManyBody().strength(-160)).force('x', d3.forceX(w / 2).strength(0.06)).force('y', d3.forceY(h / 2).strength(0.09)).force('col', d3.forceCollide(26));
+      const L = svg.append('g').selectAll('line').data(links).join('line').attr('stroke', '#8b7f6e').attr('stroke-opacity', 0.5).attr('stroke-width', (l) => 0.8 + l.k * 0.8);
+      const N = svg.append('g').selectAll('g').data(nodes).join('g').style('cursor', 'pointer')
+        .call(d3.drag().on('start', (ev, d) => { if (!ev.active) sim.alphaTarget(0.3).restart(); d.fx = d.x; d.fy = d.y; }).on('drag', (ev, d) => { d.fx = ev.x; d.fy = ev.y; }).on('end', (ev, d) => { if (!ev.active) sim.alphaTarget(0); d.fx = null; d.fy = null; }))
+        .on('click', (ev, d) => { location.hash = '#/words/' + encodeURIComponent(d.word); });
+      N.append('circle').attr('r', (d) => 4 + Math.sqrt(d.n) * 1.6).attr('fill', (d) => sc(d.site)).attr('stroke', '#fbf6ea');
+      N.append('text').text((d) => d.word).attr('x', (d) => 6 + Math.sqrt(d.n) * 1.6).attr('y', 4).attr('font-size', 11).attr('font-family', 'var(--mono)').attr('fill', '#2a231c').attr('paint-order', 'stroke').attr('stroke', '#fbf6ea').attr('stroke-width', 3);
+      sim.on('tick', () => {
+        nodes.forEach((d) => { d.x = Math.max(20, Math.min(w - 90, d.x)); d.y = Math.max(16, Math.min(h - 16, d.y)); });
+        L.attr('x1', (l) => l.source.x).attr('y1', (l) => l.source.y).attr('x2', (l) => l.target.x).attr('y2', (l) => l.target.y);
+        N.attr('transform', (d) => `translate(${d.x},${d.y})`);
+      });
+    }
+    // quantities
+    {
+      const box = $('#st-quant'), rows = Q.rows.filter((r) => r.entries >= 10), w = box.clientWidth || 460, bh = 20, left = 90, h = rows.length * (bh + 6) + 24;
+      const svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('role', 'img').attr('aria-label', 'Share of entries with fractions by commodity');
+      const x = d3.scaleLinear([0, 100], [left, w - 40]);
+      rows.forEach((r, i) => {
+        const y = i * (bh + 6) + 4;
+        svg.append('text').text(r.commodity).attr('x', left - 8).attr('y', y + bh / 2).attr('dy', '0.35em').attr('text-anchor', 'end').attr('font-size', 12).attr('fill', '#2a231c');
+        svg.append('rect').attr('x', x(0)).attr('y', y).attr('width', x(r.share_with_fractions_pct) - x(0)).attr('height', bh).attr('rx', 2).attr('fill', r.commodity === 'people' ? '#2a5b8a' : '#c8892f');
+        svg.append('text').text(r.share_with_fractions_pct + '%').attr('x', x(r.share_with_fractions_pct) + 4).attr('y', y + bh / 2).attr('dy', '0.35em').attr('font-size', 11).attr('fill', '#6e6253');
+      });
+      svg.append('text').text('entries with a fraction').attr('x', w - 40).attr('y', h - 4).attr('text-anchor', 'end').attr('font-size', 11).attr('fill', '#6e6253');
+      $('#st-quant-t').replaceChildren(el('thead', {}, el('tr', {}, ...['Commodity', 'Entries', 'Median', 'Mean', 'Max', 'Round tens %'].map((t, i) => el('th', { class: i ? 'n' : null, text: t })))),
+        el('tbody', {}, ...Q.rows.map((r) => el('tr', {}, el('td', { text: r.commodity }), ...['entries', 'median', 'mean', 'max', 'share_round_10_pct'].map((k) => el('td', { class: 'n', text: r[k] }))))));
+    }
+    $('#st-goods').replaceChildren(el('thead', {}, el('tr', {}, ...['Goods', 'Together', 'Expected', 'Ratio', 'q'].map((t, i) => el('th', { class: i ? 'n' : null, text: t })))),
+      el('tbody', {}, ...G.pairs.slice().sort((a, b) => (b.ratio || 0) - (a.ratio || 0)).map((r) => el('tr', { style: r.q_more < 0.05 ? 'font-weight:700' : null }, el('td', { text: `${r.a} + ${r.b}` }), el('td', { class: 'n', text: r.together }), el('td', { class: 'n', text: r.expected }), el('td', { class: 'n', text: r.ratio == null ? '' : r.ratio }), el('td', { class: 'n', text: r.q_more })))));
+    $('#st-scribe-note').textContent = `Tablets by scribes with four or more tablets carrying commodity signs, and how often each commodity appears. Scribe and commodity are linked beyond chance even when goods are shuffled only among tablets of the same site (p = ${SC.p_within_site.toFixed(3)}).`;
+    const coms = ['grain', 'wine', 'oil', 'olives', 'figs', 'cyperus', 'people', 'livestock', 'cloth'];
+    const rows = SC.table.filter((r) => r.tablets >= 4).sort((a, b) => b.tablets - a.tablets);
+    const heat = d3.scaleSequential([0, 1], d3.interpolateRgb('#fbf6ea', '#a33a2b'));
+    $('#st-scribe').replaceChildren(el('thead', {}, el('tr', {}, el('th', { text: 'Scribe' }), el('th', { class: 'n', text: 'Tablets' }), ...coms.map((c) => el('th', { class: 'n', text: c })))),
+      el('tbody', {}, ...rows.map((r) => el('tr', {}, el('td', { text: r.scribe }), el('td', { class: 'n', text: r.tablets }), ...coms.map((c) => el('td', { class: 'n', style: `background:${heat((r[c] || 0) / r.tablets)}`, text: r[c] || '' }))))));
+  }
+
+  /* ---------- HYPOTHESES ---------- */
+  async function renderHypotheses() {
+    const [D, F] = await Promise.all([load('hypotheses'), load('findings')]);
+    const N = D.nodes.map((n) => ({ ...n })), byId = new Map(N.map((n) => [n.id, n]));
+    const LK = D.links.map((l) => ({ ...l, s: byId.get(l.source), t: byId.get(l.target) }));
+    const off = new Set();
+    const STC = { 'well supported': '#2a5b8a', supported: '#5a86b0', open: '#c8892f', undermined: '#a33a2b', 'at risk': '#7b4a7a', 'switched off': '#8b7f6e' };
+    function compute(offSet) {
+      const st = new Map();
+      N.filter((n) => n.type === 'hypothesis').forEach((h) => {
+        if (offSet.has(h.id)) { st.set(h.id, 'switched off'); return; }
+        let s = 0;
+        LK.filter((l) => l.target === h.id && l.s.type === 'evidence' && !offSet.has(l.source)).forEach((l) => { s += l.rel === 'supports' ? l.w : l.rel === 'undermines' ? -l.w : 0; });
+        h.score = s;
+        st.set(h.id, s >= 3 ? 'well supported' : s >= 1 ? 'supported' : s === 0 ? 'open' : 'undermined');
+      });
+      // propagate risk through 'requires'
+      let changed = true;
+      while (changed) {
+        changed = false;
+        LK.filter((l) => l.rel === 'requires').forEach((l) => {
+          const dep = st.get(l.target);
+          if ((dep === 'undermined' || dep === 'switched off' || dep === 'at risk') && !['switched off', 'at risk', 'undermined'].includes(st.get(l.source))) { st.set(l.source, 'at risk'); changed = true; }
+        });
+      }
+      return st;
+    }
+    const base = compute(new Set());
+    // load: how many hypotheses change status if a node is switched off
+    const loadRank = N.filter((n) => n.type !== 'future').map((n) => {
+      const s2 = compute(new Set([n.id])); let c = 0;
+      s2.forEach((v, k) => { if (k !== n.id && v !== base.get(k)) c += 1; });
+      return { n, c };
+    }).sort((a, b) => b.c - a.c);
+    $('#hy-load').replaceChildren(el('thead', {}, el('tr', {}, el('th', { text: 'If this were false' }), el('th', { class: 'n', text: 'Hypotheses affected' }))),
+      el('tbody', {}, ...loadRank.filter((x) => x.c > 0).slice(0, 12).map((x) => el('tr', { class: 'click', onclick: () => select(x.n.id) }, el('td', { text: x.n.title }), el('td', { class: 'n', text: x.c })))));
+    // layout: three columns
+    const box = $('#hy-graph'), W = Math.max(980, box.clientWidth || 1200);
+    const colW = [W * 0.31, W * 0.31, W * 0.27], gx = [10, W * 0.355, W * 0.715], rowH = 30;
+    const ev = N.filter((n) => n.type === 'evidence'), hy = N.filter((n) => n.type === 'hypothesis'), fu = N.filter((n) => n.type === 'future');
+    // order evidence by the position of the hypothesis they point to, to reduce crossings
+    const hIndex = new Map(hy.map((h, i) => [h.id, i]));
+    ev.forEach((e) => { const ts = LK.filter((l) => l.source === e.id).map((l) => hIndex.get(l.target)); e.ord = d3.mean(ts); });
+    ev.sort((a, b) => a.ord - b.ord);
+    fu.forEach((f) => { const ts = LK.filter((l) => l.source === f.id).map((l) => hIndex.get(l.target)); f.ord = d3.mean(ts); });
+    fu.sort((a, b) => a.ord - b.ord);
+    const H = Math.max(ev.length, hy.length) * rowH + 60;
+    const place = (arr, c) => arr.forEach((n, i) => { n.x = gx[c]; n.w = colW[c]; n.y = 40 + i * (H - 60) / arr.length; n.h = 24; });
+    place(ev, 0); place(hy, 1); place(fu, 2);
+    const svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Graph of hypotheses and evidence');
+    [['Observations', 0], ['Hypotheses', 1], ['Future finds that would decide', 2]].forEach(([t, c]) => svg.append('text').text(t).attr('x', gx[c]).attr('y', 18).attr('font-family', 'var(--serif)').attr('font-size', 17).attr('font-weight', 700).attr('fill', '#2a231c'));
+    const RC = { supports: '#2a5b8a', undermines: '#a33a2b', requires: '#6e6253', contradicts: '#7b4a7a', 'would test': '#c8892f' };
+    const path = (l) => {
+      if (l.s.type === 'hypothesis' && l.t.type === 'hypothesis') { // arc on the right edge of the column
+        const x = l.s.x + l.s.w, y1 = l.s.y + 12, y2 = l.t.y + 12, bulge = 14 + Math.abs(y2 - y1) * 0.12;
+        return `M${x},${y1} C${x + bulge},${y1} ${x + bulge},${y2} ${x},${y2}`;
+      }
+      const [a, b] = l.s.type === 'future' ? [l.t, l.s] : [l.s, l.t];
+      const x1 = a.x + a.w, y1 = a.y + 12, x2 = b.x, y2 = b.y + 12, mx = (x1 + x2) / 2;
+      return `M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}`;
+    };
+    const links = svg.append('g').selectAll('path').data(LK).join('path').attr('class', 'hy-link').attr('d', path).attr('fill', 'none')
+      .attr('stroke', (l) => RC[l.rel]).attr('stroke-width', (l) => (l.rel === 'supports' || l.rel === 'undermines' ? 0.8 + l.w * 0.8 : 1.2)).attr('stroke-opacity', 0.55)
+      .attr('stroke-dasharray', (l) => (l.rel === 'requires' ? '4 3' : l.rel === 'would test' ? '2 3' : l.rel === 'contradicts' ? '7 3' : null));
+    const nodes = svg.append('g').selectAll('g').data(N).join('g').attr('class', 'hy-node').attr('transform', (n) => `translate(${n.x},${n.y})`).on('click', (ev, n) => select(n.id));
+    nodes.append('rect').attr('width', (n) => n.w).attr('height', 24).attr('rx', (n) => (n.type === 'hypothesis' ? 12 : 4));
+    nodes.append('text').attr('x', 10).attr('y', 16).text((n) => { const t = n.title, max = Math.floor(n.w / 6.3); return t.length > max ? t.slice(0, max - 1) + '…' : t; });
+    nodes.append('title').text((n) => n.title);
+    const legend = $('#hy-tools');
+    legend.replaceChildren(...Object.entries(STC).map(([k, c]) => el('span', { class: 'statepill', style: `background:${c}`, text: k })),
+      el('span', { class: 'small muted', style: 'margin-left:8px' }, 'Lines: ', el('b', { style: 'color:#2a5b8a', text: 'supports' }), ' · ', el('b', { style: 'color:#a33a2b', text: 'undermines' }), ' · ', el('b', { style: 'color:#6e6253', text: 'requires' }), ' · ', el('b', { style: 'color:#7b4a7a', text: 'contradicts' }), ' · ', el('b', { style: 'color:#c8892f', text: 'would test' })),
+      el('button', { class: 'chip', type: 'button', text: 'Reset', onclick: () => { off.clear(); paint(); select(null); } }));
+    let sel = null;
+    function paint() {
+      const st = compute(off);
+      nodes.classed('off', (n) => off.has(n.id));
+      nodes.select('rect').attr('fill', (n) => (n.type === 'hypothesis' ? STC[st.get(n.id)] : n.type === 'evidence' ? '#fbf6ea' : '#f6ead0'))
+        .attr('stroke', (n) => (n.type === 'hypothesis' ? STC[st.get(n.id)] : n.type === 'evidence' ? '#2a5b8a' : '#c8892f'));
+      nodes.select('text').attr('fill', (n) => (n.type === 'hypothesis' && !off.has(n.id) ? '#fff' : null));
+      if (sel) {
+        const nb = new Set([sel]); LK.forEach((l) => { if (l.source === sel) nb.add(l.target); if (l.target === sel) nb.add(l.source); });
+        nodes.classed('dim', (n) => !nb.has(n.id)); links.classed('dim', (l) => l.source !== sel && l.target !== sel);
+      } else { nodes.classed('dim', false); links.classed('dim', false); }
+      if (sel) info(sel, st);
+    }
+    function info(id, st) {
+      const n = byId.get(id), box2 = $('#hy-info');
+      const inc = LK.filter((l) => l.target === id), out = LK.filter((l) => l.source === id);
+      const INV = { requires: 'needed by', 'would test': 'could be decided by', supports: 'supported by', undermines: 'undermined by', contradicts: 'contradicts' };
+      const li = (l, other) => el('li', {}, el('span', { style: `color:${RC[l.rel]};font-weight:700`, text: (other === l.s ? INV[l.rel] : l.rel) + ' ' }), el('a', { href: '#/hypotheses', onclick: (e) => { e.preventDefault(); select(other.id); }, text: other.title }));
+      const f = n.finding && F.find((x) => x.id === n.finding);
+      const changed = []; if (off.size) { const b = compute(new Set()), s = compute(off); s.forEach((v, k) => { if (v !== b.get(k)) changed.push(`${byId.get(k).title}: ${b.get(k)} → ${v}`); }); }
+      box2.replaceChildren(
+        el('div', { class: 'small muted', style: 'font-weight:700;text-transform:uppercase;letter-spacing:.06em', text: n.type === 'future' ? 'Future find' : n.type }),
+        el('h3', { text: n.title }),
+        n.type === 'hypothesis' ? el('p', {}, el('span', { class: 'statepill', style: `background:${STC[st.get(id)]}`, text: st.get(id) }), ` score ${n.score ?? 0}`, n.origin ? ` · ${n.origin}` : '') : '',
+        n.text ? el('p', { text: n.text }) : '',
+        f ? el('p', { class: 'small' }, 'From the finding ', el('a', { href: '#/findings', text: f.title }), '.') : '',
+        inc.length ? el('div', {}, el('p', { class: 'small muted', style: 'margin:0', text: 'Pointing here' }), el('ul', {}, ...inc.map((l) => li(l, l.s)))) : '',
+        out.length ? el('div', {}, el('p', { class: 'small muted', style: 'margin:0', text: 'Pointing out' }), el('ul', {}, ...out.map((l) => li(l, l.t)))) : '',
+        n.type !== 'future' ? el('button', { class: 'btn', type: 'button', text: off.has(id) ? 'Switch it back on' : 'Suppose this is false', onclick: () => { if (off.has(id)) off.delete(id); else off.add(id); paint(); } }) : el('p', { class: 'small muted', text: `One find here would bear on ${out.length} hypotheses at once.` }),
+        changed.length ? el('div', { style: 'margin-top:12px' }, el('p', { class: 'small', style: 'font-weight:700;margin:0', text: 'With your switches, these change:' }), el('ul', {}, ...changed.map((c) => el('li', { class: 'small', text: c })))) : '');
+    }
+    function select(id) { sel = id; paint(); if (!id) $('#hy-info').replaceChildren(el('p', { class: 'muted', style: 'margin:0', text: 'Tap a node to see what it rests on and what rests on it.' })); }
+    paint();
+  }
+
   /* ---------- FINDINGS ---------- */
   async function renderFindings() {
     const F = await load('findings');
@@ -529,6 +726,11 @@
     size_tests: 'Tablet size by scribe and site.',
     seal_marks: 'Seals and their written marks at Haghia Triada.', seal_tests: 'Seal-mark and seal-hand association tests.', seal_practice: 'Share of each seal\'s nodules that carry writing.', seal_practice_test: 'Test that writing is per-seal.', ht_roundels: 'Haghia Triada roundels with seal, reading, hand.',
     formula: 'Libation-formula word forms by inscription.', morph: 'Prefix and suffix pairs.', kober3: 'Kober-style alternation test.', roles: 'Word-role classifier.', keftiu: 'Keftiu spell test.', genre: 'Recipient recurrence vs Linear B offering tablets.',
+    assoc_matrix: 'Association (Cramér\'s V) between every pair of object attributes, with permutation and BH-corrected q values.',
+    sign_position: 'How often each sign starts or ends a word, in Linear A and in Linear B at Knossos.',
+    word_network: 'Pairs of words found on the same documents beyond chance.',
+    quantities: 'Recorded quantities by commodity.', commodity_pairs: 'Goods recorded together on tablets, observed vs expected.', scribe_commodity: 'Scribes and the goods they recorded, with a within-site control.',
+    hypotheses: 'Hypotheses, observations, future finds, and the links between them.',
     papers: 'Papers linked to sites.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',
   };
   async function renderData() {

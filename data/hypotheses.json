@@ -1,0 +1,839 @@
+{
+"nodes": [
+{
+"id": "H1",
+"type": "hypothesis",
+"title": "Linear B sound values (mostly) hold for Linear A",
+"text": "Signs shared with Linear B had roughly the same sound values in Linear A.",
+"origin": "standard view"
+},
+{
+"id": "H5",
+"type": "hypothesis",
+"title": "Mycenaeans reused the shapes only",
+"text": "Linear B took over Linear A's sign shapes but not their sounds.",
+"origin": "your hypothesis"
+},
+{
+"id": "H2",
+"type": "hypothesis",
+"title": "One language across Minoan Crete",
+"text": "Linear A writes a single language (with regional spelling) at all sites.",
+"origin": "standard view"
+},
+{
+"id": "H22",
+"type": "hypothesis",
+"title": "Regional spelling or dialects",
+"text": "Different parts of Crete spelled the same words differently.",
+"origin": "this project"
+},
+{
+"id": "H4",
+"type": "hypothesis",
+"title": "The language is not Greek",
+"text": "Linear A's language is unrelated to Greek.",
+"origin": "standard view"
+},
+{
+"id": "H23",
+"type": "hypothesis",
+"title": "Inflects like Greek",
+"text": "Linear A words change endings the way Greek nouns do (Kober's triplets).",
+"origin": "tested"
+},
+{
+"id": "H19",
+"type": "hypothesis",
+"title": "Prefixes A- and I- are grammar",
+"text": "Linear A builds words with prefixes such as A- and I-.",
+"origin": "Duhoux; this project"
+},
+{
+"id": "H6",
+"type": "hypothesis",
+"title": "Related to an Anatolian language",
+"text": "Linear A's language belongs with Luwian or another Anatolian language.",
+"origin": "proposed (Palmer, Finkelberg and others)"
+},
+{
+"id": "H3",
+"type": "hypothesis",
+"title": "Words meant different things at different sites",
+"text": "Meaning was local: the same written word could mean different things in different places.",
+"origin": "your hypothesis"
+},
+{
+"id": "H21",
+"type": "hypothesis",
+"title": "Conventions are set by the settlement",
+"text": "Vocabulary, names and tablet formats were set by each community, not by each office or scribe.",
+"origin": "this project"
+},
+{
+"id": "H7",
+"type": "hypothesis",
+"title": "The libation formula is a fixed liturgy",
+"text": "The religious formula on offering tables was recited in a fixed order.",
+"origin": "Davis 2013"
+},
+{
+"id": "H8",
+"type": "hypothesis",
+"title": "A-DI-KI-TE is Mount Dikte",
+"text": "The formula names Dikte, as Valério argued.",
+"origin": "Valério 2008"
+},
+{
+"id": "H11",
+"type": "hypothesis",
+"title": "KU-RO means 'total'",
+"text": "KU-RO introduces the sum of the entries above it.",
+"origin": "standard view"
+},
+{
+"id": "H12",
+"type": "hypothesis",
+"title": "KI-RO marks a shortfall",
+"text": "KI-RO introduces amounts owed or missing.",
+"origin": "standard view"
+},
+{
+"id": "H13",
+"type": "hypothesis",
+"title": "Fraction signs are measures",
+"text": "Fraction signs subdivide units of capacity or weight, not counts.",
+"origin": "Bennett; Corazza et al. 2021"
+},
+{
+"id": "H14",
+"type": "hypothesis",
+"title": "SA-RA₂ is a store or allocation",
+"text": "SA-RA₂ heads fixed bundles of goods: a central store or allotment.",
+"origin": "this project"
+},
+{
+"id": "H15",
+"type": "hypothesis",
+"title": "Grain-linked words are recipients",
+"text": "KU-NI-SU, DA-ME, SA-RU, MI-NU-TE, DI-DE-RU name people or places receiving goods, not kinds of grain.",
+"origin": "Best; this project"
+},
+{
+"id": "H16",
+"type": "hypothesis",
+"title": "Scribes specialised by goods",
+"text": "Individual scribes handled particular commodities, like Linear B departments.",
+"origin": "this project"
+},
+{
+"id": "H9",
+"type": "hypothesis",
+"title": "Seals stood for offices with fixed procedures",
+"text": "Each seal belonged to an official or office that used its own set of written marks, or none.",
+"origin": "Pope 1960; Hallager 1996; this project"
+},
+{
+"id": "H10",
+"type": "hypothesis",
+"title": "Roundels are receipts naming people",
+"text": "Roundels recorded individual transactions; seal 142's roundels name the people involved.",
+"origin": "Hallager 1996"
+},
+{
+"id": "H20",
+"type": "hypothesis",
+"title": "Seals trace chains of handling between sites",
+"text": "The same seals at several sites mark goods or documents moving between them.",
+"origin": "your hypothesis"
+},
+{
+"id": "H17",
+"type": "hypothesis",
+"title": "The Phaistos Disc is in the Linear A language",
+"text": "The Disc can be read with values derived from Linear A.",
+"origin": "Davis 2026 and others"
+},
+{
+"id": "H24",
+"type": "hypothesis",
+"title": "The Egyptian 'Keftiu' spell is Minoan",
+"text": "The Keftiu incantation in an Egyptian papyrus preserves Linear A words.",
+"origin": "proposed"
+},
+{
+"id": "E_topo",
+"type": "evidence",
+"title": "3 Cretan place names match (random values: 0.13)",
+"finding": "values"
+},
+{
+"id": "E_ab",
+"type": "evidence",
+"title": "11 Linear A words found in Linear B (shuffled: 0.7)",
+"finding": "values"
+},
+{
+"id": "E_init",
+"type": "evidence",
+"title": "Sign behaviour at word starts matches Linear B (ρ 0.68)",
+"finding": "signpos"
+},
+{
+"id": "E_fin",
+"type": "evidence",
+"title": "Word endings do not match Linear B (ρ 0.14)",
+"finding": "signpos"
+},
+{
+"id": "E_o",
+"type": "evidence",
+"title": "o-syllables rare: 9% of words vs 65% in Linear B",
+"finding": "phonotactics"
+},
+{
+"id": "E_kn",
+"type": "evidence",
+"title": "Linear A closer to Knossos names than Pylos",
+"finding": "phonotactics"
+},
+{
+"id": "E_kober",
+"type": "evidence",
+"title": "Kober-style alternations only marginal",
+"finding": "kober"
+},
+{
+"id": "E_morph",
+"type": "evidence",
+"title": "A- and I- prefix pairs far above chance",
+"finding": "morph"
+},
+{
+"id": "E_locA",
+"type": "evidence",
+"title": "75% of repeated words at one site (26% at random)",
+"finding": "locality"
+},
+{
+"id": "E_locB",
+"type": "evidence",
+"title": "Linear B shows the same: 74% vs 31%",
+"finding": "locality"
+},
+{
+"id": "E_dep",
+"type": "evidence",
+"title": "Haghia Triada deposits share vocabulary freely",
+"finding": "locality"
+},
+{
+"id": "E_size",
+"type": "evidence",
+"title": "Tablet size set by site, not scribe",
+"finding": "tabletsize"
+},
+{
+"id": "E_order",
+"type": "evidence",
+"title": "Formula word order fixed: 42 of 42 pairs",
+"finding": "formula"
+},
+{
+"id": "E_east",
+"type": "evidence",
+"title": "East Crete spells the formula differently (p 0.002)",
+"finding": "formula"
+},
+{
+"id": "E_kuro",
+"type": "evidence",
+"title": "KU-RO totals balance by commodity: 10 of 27 (random 1.2)",
+"finding": "accounts"
+},
+{
+"id": "E_kiro",
+"type": "evidence",
+"title": "KI tallies work as sub-totals (HT 118)",
+"finding": "accounts"
+},
+{
+"id": "E_quant",
+"type": "evidence",
+"title": "People never take fractions; cyperus half the time",
+"finding": "quantities"
+},
+{
+"id": "E_sara",
+"type": "evidence",
+"title": "SA-RA₂ heads two fixed bundles (38 of 46 pairs)",
+"finding": "sara"
+},
+{
+"id": "E_roles",
+"type": "evidence",
+"title": "Role model: grain-linked words behave as recipients (78%)",
+"finding": "recipients"
+},
+{
+"id": "E_net",
+"type": "evidence",
+"title": "Those words co-occur as a group on the same tablets",
+"finding": "wordnet"
+},
+{
+"id": "E_scribe",
+"type": "evidence",
+"title": "Scribes lean to particular goods, within site (p 0.006)",
+"finding": "scribegoods"
+},
+{
+"id": "E_sealmark",
+"type": "evidence",
+"title": "Each seal goes with one set of marks (MI 0.78 vs ≤0.21)",
+"finding": "sealmarks"
+},
+{
+"id": "E_practice",
+"type": "evidence",
+"title": "Writing on nodules depends on the seal",
+"finding": "sealpractice"
+},
+{
+"id": "E_142",
+"type": "evidence",
+"title": "Seal 142's roundels carry only words, in pairs",
+"finding": "roundels"
+},
+{
+"id": "E_cross",
+"type": "evidence",
+"title": "Same seals stamped clay at several sites",
+"finding": "sealmarks"
+},
+{
+"id": "E_disc",
+"type": "evidence",
+"title": "Disc 'fits' are matched by scrambled Discs",
+"finding": "disc"
+},
+{
+"id": "E_keftiu",
+"type": "evidence",
+"title": "Keftiu spell matches no more than random",
+"finding": "keftiu"
+},
+{
+"id": "T1",
+"type": "future",
+"title": "A bilingual text (Linear A with Egyptian, Akkadian or Greek)",
+"text": "Would fix sound values and meanings at once."
+},
+{
+"id": "T2",
+"type": "future",
+"title": "A long Linear A text (200+ signs, connected prose)",
+"text": "Would show grammar: inflection, prefixes, word order."
+},
+{
+"id": "T3",
+"type": "future",
+"title": "A tablet whose KU-RO fails on a complete, clean text",
+"text": "One clear counter-example would weaken 'total'."
+},
+{
+"id": "T4",
+"type": "future",
+"title": "Libation formula in west Crete with east-Cretan spellings",
+"text": "Would separate dialect from local workshop habits."
+},
+{
+"id": "T5",
+"type": "future",
+"title": "A Haghia Triada seal on a nodule found elsewhere, with its mark",
+"text": "Would show the seal offices worked between sites."
+},
+{
+"id": "T6",
+"type": "future",
+"title": "Seal 142's names on a tablet listing people",
+"text": "Would confirm the roundel words are names."
+},
+{
+"id": "T7",
+"type": "future",
+"title": "The same word with different commodities at two sites, in the same position",
+"text": "The pattern local meaning predicts and a single language does not."
+},
+{
+"id": "T8",
+"type": "future",
+"title": "A second object printed with Phaistos-Disc stamps",
+"text": "More text is the only way to test any Disc reading."
+}
+],
+"links": [
+{
+"source": "E_topo",
+"target": "H1",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_ab",
+"target": "H1",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_init",
+"target": "H1",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_topo",
+"target": "H5",
+"rel": "undermines",
+"w": 2
+},
+{
+"source": "E_ab",
+"target": "H5",
+"rel": "undermines",
+"w": 2
+},
+{
+"source": "E_init",
+"target": "H5",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "E_fin",
+"target": "H4",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_o",
+"target": "H4",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_fin",
+"target": "H23",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "E_kober",
+"target": "H23",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "E_kn",
+"target": "H2",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_morph",
+"target": "H19",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_locA",
+"target": "H3",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_locB",
+"target": "H3",
+"rel": "undermines",
+"w": 2
+},
+{
+"source": "E_dep",
+"target": "H3",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "E_locA",
+"target": "H21",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_dep",
+"target": "H21",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_size",
+"target": "H21",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_order",
+"target": "H7",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_east",
+"target": "H22",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_order",
+"target": "H2",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_kuro",
+"target": "H11",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_kiro",
+"target": "H12",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_quant",
+"target": "H13",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_sara",
+"target": "H14",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_roles",
+"target": "H15",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_net",
+"target": "H15",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_scribe",
+"target": "H16",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_sealmark",
+"target": "H9",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_practice",
+"target": "H9",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_142",
+"target": "H10",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_cross",
+"target": "H20",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_disc",
+"target": "H17",
+"rel": "undermines",
+"w": 2
+},
+{
+"source": "E_keftiu",
+"target": "H24",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "H8",
+"target": "H1",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H10",
+"target": "H1",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H6",
+"target": "H1",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H17",
+"target": "H1",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H24",
+"target": "H1",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H23",
+"target": "H1",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H15",
+"target": "H11",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H12",
+"target": "H11",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H14",
+"target": "H11",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H20",
+"target": "H9",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H10",
+"target": "H9",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H22",
+"target": "H2",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H7",
+"target": "H2",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H6",
+"target": "H4",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H17",
+"target": "H2",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H5",
+"target": "H1",
+"rel": "contradicts",
+"w": 1
+},
+{
+"source": "H3",
+"target": "H2",
+"rel": "contradicts",
+"w": 1
+},
+{
+"source": "H3",
+"target": "H21",
+"rel": "contradicts",
+"w": 1
+},
+{
+"source": "T1",
+"target": "H1",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T1",
+"target": "H5",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T1",
+"target": "H2",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T1",
+"target": "H4",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T1",
+"target": "H6",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T1",
+"target": "H8",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T1",
+"target": "H17",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T2",
+"target": "H19",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T2",
+"target": "H23",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T2",
+"target": "H6",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T2",
+"target": "H4",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T3",
+"target": "H11",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T3",
+"target": "H12",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T3",
+"target": "H14",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T3",
+"target": "H15",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T4",
+"target": "H22",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T4",
+"target": "H7",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T4",
+"target": "H2",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T5",
+"target": "H9",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T5",
+"target": "H20",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T6",
+"target": "H10",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T6",
+"target": "H15",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T7",
+"target": "H3",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T7",
+"target": "H21",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T8",
+"target": "H17",
+"rel": "would test",
+"w": 1
+}
+]
+}

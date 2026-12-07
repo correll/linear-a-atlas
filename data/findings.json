@@ -1,101 +1,486 @@
 [
- {"id":"values","area":"Script and language","status":"holds","title":"Linear B sound values work on Linear A",
-  "claim":"Read with Linear B values, Linear A words turn into names that Linear B also knows.",
-  "numbers":[{"label":"Cretan place names matched","observed":3,"control":"0.13 on average, 2 at most, over 20,000 random value assignments"},
-             {"label":"Linear A words (3+ signs) found letter for letter in Linear B","observed":11,"control":"0.71 on average, 6 at most, over 2,000 shuffles"}],
-  "detail":"PA-I-TO (Phaistos) turns up on tablets found 2 km from Phaistos; SU-KI-RI-TA (Sybrita) and PA-I-TO are places on Knossos sheep tablets; PA-RA-NE, I-TA-JA and DA-I-PI-TA are people in Linear B.",
-  "caveat":"This shows the sign values carried over, not that the languages are related. Three matches (DA-MA-TE, I-JA-TE, MA-TE-RE) are ordinary Greek words in Linear B and are best treated as chance.",
-  "data":["toponym_summary","toponym_hits","ab_matches","ab_summary"]},
- {"id":"phonotactics","area":"Script and language","status":"holds","title":"Linear A sounds most like the names at Knossos",
-  "claim":"The sign patterns of Linear A words are closer to the Linear B vocabulary of Knossos than of Pylos, but far from both.",
-  "numbers":[{"label":"Distance to Knossos vocabulary (signs)","observed":0.464,"control":"0.510 to Pylos; Knossos closer in 300 of 300 samples"},
-             {"label":"Words with an o-syllable","observed":"9%","control":"about 65% in Linear B"}],
-  "detail":"Leaving o-syllables out, Linear A is still 0.37 from Knossos and 0.44 from Pylos, against 0.23 between the two Linear B sites.",
-  "caveat":"Jensen-Shannon distance between sign distributions of equal-sized word lists. Fits Minoan names surviving in the Knossos tablets; does not identify the language.",
-  "data":["phonotactics"]},
- {"id":"locality","area":"Was meaning local?","status":"against","title":"Vocabulary is local, but so is Linear B's",
-  "claim":"Linear A tablet words mostly stay at one site, but Greek Linear B does exactly the same, so this is no evidence that words meant different things in different places.",
-  "numbers":[{"label":"Linear A: repeated words at a single site","observed":"75%","control":"26% if tablets were scattered at random"},
-             {"label":"Linear B (Greek): repeated words at a single site","observed":"74%","control":"31% at random"}],
-  "detail":"Inside Haghia Triada the four tablet deposits share their vocabulary freely (27% in one deposit vs 24% at random), while Knossos's 22 Linear B deposits keep their own (43% vs 9%).",
-  "caveat":"Local names and local business produce locality in any language. Same code run on both corpora.",
-  "data":["locality","linb_control","deposit_tests"]},
- {"id":"tabletsize","area":"Was meaning local?","status":"holds","title":"Tablet format is set by the place, not the scribe",
-  "claim":"Tablets by one scribe are no more alike in size than tablets by different scribes; tablets from one site are.",
-  "numbers":[{"label":"Spread within scribes (size)","observed":0.95,"control":"1 = no grouping; p = 0.18"},
-             {"label":"Spread within sites (size and thickness)","observed":0.89,"control":"beyond every one of 5,000 shuffles"}],
-  "detail":"302 tablets with measured dimensions from SigLA.",
-  "caveat":"Broken tablets add noise; only fifteen scribes have three or more measured tablets.",
-  "data":["size_tests"]},
- {"id":"sealmarks","area":"Seals and administration","status":"holds","title":"Each seal goes with one set of written marks",
-  "claim":"At Haghia Triada, seals whose nodules carry *301 or ZE almost never carry KA, KU, SI, RO or TE, and the reverse.",
-  "numbers":[{"label":"Seal-mark association (mutual information), 794 nodules","observed":0.779,"control":"0.206 at most over 5,000 shuffles"},
-             {"label":"Same test on the DBAS-HTC catalogue alone","observed":0.798,"control":"0.203 at most"}],
-  "detail":"Two groups of seals, two sets of marks. Each seal, that is each official or office, used one set.",
-  "caveat":"Noticed by hand by Pope (1960) and Hallager (1996); this is the first full count against a control. What *301 and ZE stand for is open.",
-  "data":["seal_marks","seal_tests"]},
- {"id":"sealpractice","area":"Seals and administration","status":"holds","title":"Whether a nodule was written on depended on the seal",
-  "claim":"Some seals' nodules were nearly always inscribed, others never: three kinds of sealer, not two.",
-  "numbers":[{"label":"Seals with 5+ nodules: always (80%+) / never written","observed":"17 / 6","control":"of 25 seals"},
-             {"label":"Spread of the written share across seals (chi-square)","observed":648.9,"control":"25.1 on average, 60.7 at most if every nodule had the same chance"}],
-  "detail":"The never-written seals include the one Cretan Hieroglyphic prism seal used at Haghia Triada.",
-  "caveat":"All counts from the DBAS-HTC catalogue (Jasink and Valinoti).",
-  "data":["seal_practice","seal_practice_test"]},
- {"id":"roundels","area":"Seals and administration","status":"open","title":"Roundels: one seal for names, other seals for goods",
-  "claim":"Thirteen Haghia Triada roundels carry one geometric seal and only a word each, with no commodity sign; roundels with other seals carry commodity signs.",
-  "numbers":[{"label":"Words on the seal-142 roundels","observed":"PA-SE-JA, TA-NI-KA, WA-DI-NI, ZU-DI-RA, *333-DI-(NA)-SU-KA twice each","control":"KA-RE-RO, WA-O-MI once"}],
-  "detail":"PA-SE-JA reappears on tablet HT 93 with 20 units; KA-KU-PA, on two cyperus roundels (one stamped with the main KA-group ring), heads tablet HT 16. A short chain from seal to word to tablet.",
-  "caveat":"Reading the words as personal names fits Hallager's view of roundels as receipts, but is not proved.",
-  "data":["ht_roundels"]},
- {"id":"formula","area":"Religion","status":"holds","title":"The libation formula has a fixed order, and east Crete spells it differently",
-  "claim":"Wherever the words of the religious formula occur together, they come in the same order; Palaikastro and east Crete use variant spellings.",
-  "numbers":[{"label":"Ordered word pairs consistent with one sequence","observed":"42 of 42","control":"about 1.6 in 10 billion by chance"},
-             {"label":"Canonical spellings, east vs central and west","observed":"3 of 12","control":"35 of 47; Fisher p = 0.0024"}],
-  "caveat":"Builds on Davis (2013) on the formula's structure and Valério (2008) on A-DI-KI-TE (Dikte).",
-  "data":["formula"]},
- {"id":"accounts","area":"Accounting","status":"holds","title":"Totals add up commodity by commodity",
-  "claim":"KU-RO totals balance far more often when entries are summed per commodity column, and KI tallies work as sub-totals.",
-  "numbers":[{"label":"KU-RO totals that balance, commodity-aware","observed":"10 of 27","control":"1.18 with random entries"},
-             {"label":"KU-RO totals that balance, simple suffix sums","observed":"9 of 25","control":"1.15 at random"}],
-  "detail":"HT 118: KI 10 + 4 + 1 = 15. On HT 102, SA-RA₂ grain 976 + 33 + 33 + 10 + 3 + 5 = KU-RO 1060.",
-  "caveat":"Fraction values follow Corazza et al. (2021); several unbalanced totals sit on broken tablets.",
-  "data":["audit"]},
- {"id":"sara","area":"Accounting","status":"holds","title":"SA-RA₂ opens two fixed bundles of goods",
-  "claim":"SA-RA₂ heads a grain-oil-NI-wine bundle on 8 tablets and a cyperus-NI-wine-oil bundle on 4, behaving like a central store.",
-  "numbers":[{"label":"Commodity order pairs that fit the two bundles","observed":"38 of 46","control":""}],
-  "data":["genre"]},
- {"id":"recipients","area":"Accounting","status":"holds","title":"Grain-linked words are recipients, not kinds of grain",
-  "claim":"KU-NI-SU, DA-ME, SA-RU, MI-NU-TE and DI-DE-RU behave like the people or places receiving goods.",
-  "numbers":[{"label":"Word roles classified from position and context (leave-one-out)","observed":"78%","control":"24% with scrambled labels"}],
-  "detail":"DA-ME and KI-RE-TA-NA share a slot with PA-I-TO (Phaistos) on HT 120, so they are probably places.",
-  "caveat":"Best (1984-85) already argued KU-NI-SU is not 'wheat'. Place names are misclassified by the role model.",
-  "data":["roles"]},
- {"id":"morph","area":"Script and language","status":"holds","title":"Prefixes A- and I- are real",
-  "claim":"Pairs like SA-RA₂ / A-SA-RA₂ and TA-JA / I-TA-JA occur far more often than chance.",
-  "numbers":[{"label":"Word pairs differing by an A- prefix","observed":11,"control":"0.65 expected"},{"label":"by an I- prefix","observed":9,"control":"0.37 expected"}],
-  "caveat":"Known since Duhoux; this is a count against a control.",
-  "data":["morph"]},
- {"id":"kober","area":"Script and language","status":"against","title":"Kober-style sound alternations are not convincing",
-  "claim":"Pairs of words differing in one sign share a vowel or consonant only a little more than chance once sign frequency is controlled.",
-  "numbers":[{"label":"Shared vowel / consonant","observed":"497 / 154","control":"469 / 140 expected; p = 0.06 / 0.07"}],
-  "data":["kober3"]},
- {"id":"keftiu","area":"Script and language","status":"against","title":"The Egyptian 'Keftiu' spell does not match",
-  "claim":"The consonant skeleton of the Keftiu incantation finds no more Linear A words than random skeletons do.",
-  "numbers":[{"label":"Spell words with a Linear A match","observed":"2 of 4","control":"1.46 at random; p = 0.45"}],
-  "data":["keftiu"]},
- {"id":"disc","area":"Phaistos Disc","status":"against","title":"Readings of the Phaistos Disc that 'fit' are not diagnostic",
-  "claim":"A proposed sign mapping that fits the Disc well fits scrambled Discs just as well.",
-  "numbers":[{"label":"Fit of the real Disc","observed":"90-97%","control":"88-96% for scrambled Discs with 15 values fixed"},
-             {"label":"MSF 2024 mapping: pairs confirmed","observed":"5 of 18","control":"9.2 expected"}],
-  "caveat":"Applies to Davis's 2026 claim of a 94% fit. The Disc remains undeciphered.",
-  "data":[]},
- {"id":"ht123","area":"Corrections","status":"correction","title":"The HT 123 fraction lead does not hold",
-  "claim":"A column sum on HT 123 looked like it could fix the values of fractions A and H. GORILA prints the key entry as '4 A[', uncertain and broken.",
-  "numbers":[],
-  "caveat":"Checked against GORILA I, pp. 210-211.",
-  "data":[]},
- {"id":"datafixes","area":"Corrections","status":"correction","title":"Data problems found and fixed",
-  "claim":"Zakros tablets ZA 1-33 were labelled stone vessels; fraction values followed the older Bennett scheme and rare fractions were dropped; Younger's commentary gives the wrong CMS number for 52 Haghia Triada nodules (right Levi number, wrong CMS); SigLA and GORILA readings differ on 150 objects.",
-  "numbers":[],
-  "data":["audit","reading_diffs"]}
+ {
+  "id": "values",
+  "area": "Script and language",
+  "status": "holds",
+  "title": "Linear B sound values work on Linear A",
+  "claim": "Read with Linear B values, Linear A words turn into names that Linear B also knows.",
+  "numbers": [
+   {
+    "label": "Cretan place names matched",
+    "observed": 3,
+    "control": "0.13 on average, 2 at most, over 20,000 random value assignments"
+   },
+   {
+    "label": "Linear A words (3+ signs) found letter for letter in Linear B",
+    "observed": 11,
+    "control": "0.71 on average, 6 at most, over 2,000 shuffles"
+   }
+  ],
+  "detail": "PA-I-TO (Phaistos) turns up on tablets found 2 km from Phaistos; SU-KI-RI-TA (Sybrita) and PA-I-TO are places on Knossos sheep tablets; PA-RA-NE, I-TA-JA and DA-I-PI-TA are people in Linear B.",
+  "caveat": "This shows the sign values carried over, not that the languages are related. Three matches (DA-MA-TE, I-JA-TE, MA-TE-RE) are ordinary Greek words in Linear B and are best treated as chance.",
+  "data": [
+   "toponym_summary",
+   "toponym_hits",
+   "ab_matches",
+   "ab_summary"
+  ]
+ },
+ {
+  "id": "phonotactics",
+  "area": "Script and language",
+  "status": "holds",
+  "title": "Linear A sounds most like the names at Knossos",
+  "claim": "The sign patterns of Linear A words are closer to the Linear B vocabulary of Knossos than of Pylos, but far from both.",
+  "numbers": [
+   {
+    "label": "Distance to Knossos vocabulary (signs)",
+    "observed": 0.464,
+    "control": "0.510 to Pylos; Knossos closer in 300 of 300 samples"
+   },
+   {
+    "label": "Words with an o-syllable",
+    "observed": "9%",
+    "control": "about 65% in Linear B"
+   }
+  ],
+  "detail": "Leaving o-syllables out, Linear A is still 0.37 from Knossos and 0.44 from Pylos, against 0.23 between the two Linear B sites.",
+  "caveat": "Jensen-Shannon distance between sign distributions of equal-sized word lists. Fits Minoan names surviving in the Knossos tablets; does not identify the language.",
+  "data": [
+   "phonotactics"
+  ]
+ },
+ {
+  "id": "signpos",
+  "area": "Script and language",
+  "status": "holds",
+  "title": "Word beginnings behave like Linear B; word endings do not",
+  "claim": "How often each sign starts a word in Linear A tracks how often it starts a word in Linear B at Knossos. How often it ends a word does not.",
+  "numbers": [
+   {
+    "label": "Correlation of word-initial rates, 48 shared signs",
+    "observed": 0.676,
+    "control": "0.546 at most over 5,000 shuffles of the signs"
+   },
+   {
+    "label": "Correlation of word-final rates",
+    "observed": 0.14,
+    "control": "p = 0.17, no better than chance"
+   }
+  ],
+  "detail": "Beginnings carry the sounds (vowel signs A, I, U start words in both scripts); endings carry the grammar, and the grammar differs.",
+  "caveat": "Spearman rank correlation over word types. Supports sound continuity and a different language at the same time.",
+  "data": [
+   "sign_position"
+  ]
+ },
+ {
+  "id": "locality",
+  "area": "Was meaning local?",
+  "status": "against",
+  "title": "Vocabulary is local, but so is Linear B's",
+  "claim": "Linear A tablet words mostly stay at one site, but Greek Linear B does exactly the same, so this is no evidence that words meant different things in different places.",
+  "numbers": [
+   {
+    "label": "Linear A: repeated words at a single site",
+    "observed": "75%",
+    "control": "26% if tablets were scattered at random"
+   },
+   {
+    "label": "Linear B (Greek): repeated words at a single site",
+    "observed": "74%",
+    "control": "31% at random"
+   }
+  ],
+  "detail": "Inside Haghia Triada the four tablet deposits share their vocabulary freely (27% in one deposit vs 24% at random), while Knossos's 22 Linear B deposits keep their own (43% vs 9%).",
+  "caveat": "Local names and local business produce locality in any language. Same code run on both corpora.",
+  "data": [
+   "locality",
+   "linb_control",
+   "deposit_tests"
+  ]
+ },
+ {
+  "id": "tabletsize",
+  "area": "Was meaning local?",
+  "status": "holds",
+  "title": "Tablet format is set by the place, not the scribe",
+  "claim": "Tablets by one scribe are no more alike in size than tablets by different scribes; tablets from one site are.",
+  "numbers": [
+   {
+    "label": "Spread within scribes (size)",
+    "observed": 0.95,
+    "control": "1 = no grouping; p = 0.18"
+   },
+   {
+    "label": "Spread within sites (size and thickness)",
+    "observed": 0.89,
+    "control": "beyond every one of 5,000 shuffles"
+   }
+  ],
+  "detail": "302 tablets with measured dimensions from SigLA.",
+  "caveat": "Broken tablets add noise; only fifteen scribes have three or more measured tablets.",
+  "data": [
+   "size_tests"
+  ]
+ },
+ {
+  "id": "matrix",
+  "area": "Was meaning local?",
+  "status": "open",
+  "title": "What goes with what: all object attributes",
+  "claim": "Of 74 pairs of object attributes (site, period, object type, commodity, mark, cluster, seal, size, scribe, text length and more), 58 are associated beyond 300 shuffles; the Statistics page shows them all, with the ones that hold by construction marked.",
+  "numbers": [
+   {
+    "label": "Strongest not by construction: site and seal",
+    "observed": 0.709,
+    "control": "Cramér's V; 0.09 at most when shuffled"
+   },
+   {
+    "label": "Reading disagreements and nodule mark",
+    "observed": 0.422,
+    "control": "0.21 at most: SigLA and GORILA disagree mostly on some marks"
+   }
+  ],
+  "data": [
+   "assoc_matrix"
+  ]
+ },
+ {
+  "id": "sealmarks",
+  "area": "Seals and administration",
+  "status": "holds",
+  "title": "Each seal goes with one set of written marks",
+  "claim": "At Haghia Triada, seals whose nodules carry *301 or ZE almost never carry KA, KU, SI, RO or TE, and the reverse.",
+  "numbers": [
+   {
+    "label": "Seal-mark association (mutual information), 794 nodules",
+    "observed": 0.779,
+    "control": "0.206 at most over 5,000 shuffles"
+   },
+   {
+    "label": "Same test on the DBAS-HTC catalogue alone",
+    "observed": 0.798,
+    "control": "0.203 at most"
+   }
+  ],
+  "detail": "Two groups of seals, two sets of marks. Each seal, that is each official or office, used one set.",
+  "caveat": "Noticed by hand by Pope (1960) and Hallager (1996); this is the first full count against a control. What *301 and ZE stand for is open.",
+  "data": [
+   "seal_marks",
+   "seal_tests"
+  ]
+ },
+ {
+  "id": "sealpractice",
+  "area": "Seals and administration",
+  "status": "holds",
+  "title": "Whether a nodule was written on depended on the seal",
+  "claim": "Some seals' nodules were nearly always inscribed, others never: three kinds of sealer, not two.",
+  "numbers": [
+   {
+    "label": "Seals with 5+ nodules: always (80%+) / never written",
+    "observed": "17 / 6",
+    "control": "of 25 seals"
+   },
+   {
+    "label": "Spread of the written share across seals (chi-square)",
+    "observed": 648.9,
+    "control": "25.1 on average, 60.7 at most if every nodule had the same chance"
+   }
+  ],
+  "detail": "The never-written seals include the one Cretan Hieroglyphic prism seal used at Haghia Triada.",
+  "caveat": "All counts from the DBAS-HTC catalogue (Jasink and Valinoti).",
+  "data": [
+   "seal_practice",
+   "seal_practice_test"
+  ]
+ },
+ {
+  "id": "roundels",
+  "area": "Seals and administration",
+  "status": "open",
+  "title": "Roundels: one seal for names, other seals for goods",
+  "claim": "Thirteen Haghia Triada roundels carry one geometric seal and only a word each, with no commodity sign; roundels with other seals carry commodity signs.",
+  "numbers": [
+   {
+    "label": "Words on the seal-142 roundels",
+    "observed": "PA-SE-JA, TA-NI-KA, WA-DI-NI, ZU-DI-RA, *333-DI-(NA)-SU-KA twice each",
+    "control": "KA-RE-RO, WA-O-MI once"
+   }
+  ],
+  "detail": "PA-SE-JA reappears on tablet HT 93 with 20 units; KA-KU-PA, on two cyperus roundels (one stamped with the main KA-group ring), heads tablet HT 16. A short chain from seal to word to tablet.",
+  "caveat": "Reading the words as personal names fits Hallager's view of roundels as receipts, but is not proved.",
+  "data": [
+   "ht_roundels"
+  ]
+ },
+ {
+  "id": "formula",
+  "area": "Religion",
+  "status": "holds",
+  "title": "The libation formula has a fixed order, and east Crete spells it differently",
+  "claim": "Wherever the words of the religious formula occur together, they come in the same order; Palaikastro and east Crete use variant spellings.",
+  "numbers": [
+   {
+    "label": "Ordered word pairs consistent with one sequence",
+    "observed": "42 of 42",
+    "control": "about 1.6 in 10 billion by chance"
+   },
+   {
+    "label": "Canonical spellings, east vs central and west",
+    "observed": "3 of 12",
+    "control": "35 of 47; Fisher p = 0.0024"
+   }
+  ],
+  "caveat": "Builds on Davis (2013) on the formula's structure and Valério (2008) on A-DI-KI-TE (Dikte).",
+  "data": [
+   "formula"
+  ]
+ },
+ {
+  "id": "accounts",
+  "area": "Accounting",
+  "status": "holds",
+  "title": "Totals add up commodity by commodity",
+  "claim": "KU-RO totals balance far more often when entries are summed per commodity column, and KI tallies work as sub-totals.",
+  "numbers": [
+   {
+    "label": "KU-RO totals that balance, commodity-aware",
+    "observed": "10 of 27",
+    "control": "1.18 with random entries"
+   },
+   {
+    "label": "KU-RO totals that balance, simple suffix sums",
+    "observed": "9 of 25",
+    "control": "1.15 at random"
+   }
+  ],
+  "detail": "HT 118: KI 10 + 4 + 1 = 15. On HT 102, SA-RA₂ grain 976 + 33 + 33 + 10 + 3 + 5 = KU-RO 1060.",
+  "caveat": "Fraction values follow Corazza et al. (2021); several unbalanced totals sit on broken tablets.",
+  "data": [
+   "audit"
+  ]
+ },
+ {
+  "id": "quantities",
+  "area": "Accounting",
+  "status": "holds",
+  "title": "People are counted whole; goods are measured",
+  "claim": "Entries for people almost never carry fraction signs, while cyperus, wine, oil and figs often do, so fraction signs are parts of measures.",
+  "numbers": [
+   {
+    "label": "Entries with fractions: people",
+    "observed": "2%",
+    "control": "cyperus 52%, wine 33%, oil and figs 28%, grain 15%"
+   },
+   {
+    "label": "Do quantities differ by commodity?",
+    "observed": "yes",
+    "control": "Kruskal-Wallis p ≈ 2e-11"
+   }
+  ],
+  "detail": "Grain is recorded in round tens a third of the time (median 10); oil and figs in small amounts (median 2-3).",
+  "caveat": "Numbers are assigned to the last commodity sign before them; totals after KU-RO are left out.",
+  "data": [
+   "quantities"
+  ]
+ },
+ {
+  "id": "scribegoods",
+  "area": "Accounting",
+  "status": "holds",
+  "title": "Scribes lean towards particular goods",
+  "claim": "Within the same site, a scribe's tablets favour particular commodities more than chance, like the departments of the Linear B palaces, though much less sharply.",
+  "numbers": [
+   {
+    "label": "Scribe-commodity association (mutual information), 101 tablets, 23 scribes",
+    "observed": 0.551,
+    "control": "0.484 on average, shuffling goods within each site; p = 0.006"
+   }
+  ],
+  "detail": "Khania scribe 2 writes cyperus on all 10 of his tablets; Haghia Triada scribe 9 writes mostly about people.",
+  "caveat": "Small numbers per scribe. Scribe attributions are GORILA's.",
+  "data": [
+   "scribe_commodity"
+  ]
+ },
+ {
+  "id": "wordnet",
+  "area": "Accounting",
+  "status": "open",
+  "title": "Words that keep company",
+  "claim": "66 pairs of words appear on the same documents far more often than chance, forming a few tight groups.",
+  "numbers": [
+   {
+    "label": "Significant word pairs (5% false discovery rate)",
+    "observed": 66,
+    "control": "33 words; hypergeometric test against their frequencies"
+   }
+  ],
+  "detail": "One group is the grain recipients (KU-NI-SU, DA-ME, SA-RU, MI-NU-TE, DI-DE-RU); one is *306-TU, *324-DI-RA and PA-DE; one is the libation formula; KU-RO pairs with KI-RO and with SA-RA₂.",
+  "caveat": "Groups of words that always appear together are candidates for fixed lists (people, places, offerings); what they are is open.",
+  "data": [
+   "word_network"
+  ]
+ },
+ {
+  "id": "goods",
+  "area": "Accounting",
+  "status": "open",
+  "title": "Which goods are recorded together",
+  "claim": "Every pair of commodities that co-occurs beyond chance does so on multi-commodity tablets; the strongest are oil with olives, cyperus with figs, and wine with figs.",
+  "numbers": [
+   {
+    "label": "Oil and olives on the same tablet",
+    "observed": 10,
+    "control": "1.95 expected"
+   },
+   {
+    "label": "Cyperus and figs",
+    "observed": 21,
+    "control": "6.7 expected"
+   }
+  ],
+  "caveat": "Hypergeometric test over tablets, Benjamini-Hochberg at 5%. No commodity pair is significantly avoided.",
+  "data": [
+   "commodity_pairs"
+  ]
+ },
+ {
+  "id": "sara",
+  "area": "Accounting",
+  "status": "holds",
+  "title": "SA-RA₂ opens two fixed bundles of goods",
+  "claim": "SA-RA₂ heads a grain-oil-NI-wine bundle on 8 tablets and a cyperus-NI-wine-oil bundle on 4, behaving like a central store.",
+  "numbers": [
+   {
+    "label": "Commodity order pairs that fit the two bundles",
+    "observed": "38 of 46",
+    "control": ""
+   }
+  ],
+  "data": [
+   "genre"
+  ]
+ },
+ {
+  "id": "recipients",
+  "area": "Accounting",
+  "status": "holds",
+  "title": "Grain-linked words are recipients, not kinds of grain",
+  "claim": "KU-NI-SU, DA-ME, SA-RU, MI-NU-TE and DI-DE-RU behave like the people or places receiving goods.",
+  "numbers": [
+   {
+    "label": "Word roles classified from position and context (leave-one-out)",
+    "observed": "78%",
+    "control": "24% with scrambled labels"
+   }
+  ],
+  "detail": "DA-ME and KI-RE-TA-NA share a slot with PA-I-TO (Phaistos) on HT 120, so they are probably places.",
+  "caveat": "Best (1984-85) already argued KU-NI-SU is not 'wheat'. Place names are misclassified by the role model.",
+  "data": [
+   "roles"
+  ]
+ },
+ {
+  "id": "morph",
+  "area": "Script and language",
+  "status": "holds",
+  "title": "Prefixes A- and I- are real",
+  "claim": "Pairs like SA-RA₂ / A-SA-RA₂ and TA-JA / I-TA-JA occur far more often than chance.",
+  "numbers": [
+   {
+    "label": "Word pairs differing by an A- prefix",
+    "observed": 11,
+    "control": "0.65 expected"
+   },
+   {
+    "label": "by an I- prefix",
+    "observed": 9,
+    "control": "0.37 expected"
+   }
+  ],
+  "caveat": "Known since Duhoux; this is a count against a control.",
+  "data": [
+   "morph"
+  ]
+ },
+ {
+  "id": "kober",
+  "area": "Script and language",
+  "status": "against",
+  "title": "Kober-style sound alternations are not convincing",
+  "claim": "Pairs of words differing in one sign share a vowel or consonant only a little more than chance once sign frequency is controlled.",
+  "numbers": [
+   {
+    "label": "Shared vowel / consonant",
+    "observed": "497 / 154",
+    "control": "469 / 140 expected; p = 0.06 / 0.07"
+   }
+  ],
+  "data": [
+   "kober3"
+  ]
+ },
+ {
+  "id": "keftiu",
+  "area": "Script and language",
+  "status": "against",
+  "title": "The Egyptian 'Keftiu' spell does not match",
+  "claim": "The consonant skeleton of the Keftiu incantation finds no more Linear A words than random skeletons do.",
+  "numbers": [
+   {
+    "label": "Spell words with a Linear A match",
+    "observed": "2 of 4",
+    "control": "1.46 at random; p = 0.45"
+   }
+  ],
+  "data": [
+   "keftiu"
+  ]
+ },
+ {
+  "id": "disc",
+  "area": "Phaistos Disc",
+  "status": "against",
+  "title": "Readings of the Phaistos Disc that 'fit' are not diagnostic",
+  "claim": "A proposed sign mapping that fits the Disc well fits scrambled Discs just as well.",
+  "numbers": [
+   {
+    "label": "Fit of the real Disc",
+    "observed": "90-97%",
+    "control": "88-96% for scrambled Discs with 15 values fixed"
+   },
+   {
+    "label": "MSF 2024 mapping: pairs confirmed",
+    "observed": "5 of 18",
+    "control": "9.2 expected"
+   }
+  ],
+  "caveat": "Applies to Davis's 2026 claim of a 94% fit. The Disc remains undeciphered.",
+  "data": []
+ },
+ {
+  "id": "ht123",
+  "area": "Corrections",
+  "status": "correction",
+  "title": "The HT 123 fraction lead does not hold",
+  "claim": "A column sum on HT 123 looked like it could fix the values of fractions A and H. GORILA prints the key entry as '4 A[', uncertain and broken.",
+  "numbers": [],
+  "caveat": "Checked against GORILA I, pp. 210-211.",
+  "data": []
+ },
+ {
+  "id": "datafixes",
+  "area": "Corrections",
+  "status": "correction",
+  "title": "Data problems found and fixed",
+  "claim": "Zakros tablets ZA 1-33 were labelled stone vessels; fraction values followed the older Bennett scheme and rare fractions were dropped; Younger's commentary gives the wrong CMS number for 52 Haghia Triada nodules (right Levi number, wrong CMS); SigLA and GORILA readings differ on 150 objects.",
+  "numbers": [],
+  "data": [
+   "audit",
+   "reading_diffs"
+  ]
+ }
 ]

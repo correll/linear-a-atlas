@@ -1,0 +1,832 @@
+{
+"docs": 559,
+"nodes": [
+{
+"word": "*28B-NU-MA-RE",
+"n": 3,
+"site": "Zakros"
+},
+{
+"word": "*306-TU",
+"n": 4,
+"site": "Haghia Triada"
+},
+{
+"word": "*324-DI-RA",
+"n": 3,
+"site": "Haghia Triada"
+},
+{
+"word": "A-DU",
+"n": 10,
+"site": "Haghia Triada"
+},
+{
+"word": "A-KA-RU",
+"n": 3,
+"site": "Haghia Triada"
+},
+{
+"word": "A-TA-I-*301-WA-JA",
+"n": 11,
+"site": "Syme"
+},
+{
+"word": "DA-ME",
+"n": 4,
+"site": "Haghia Triada"
+},
+{
+"word": "DA-RE",
+"n": 7,
+"site": "Haghia Triada"
+},
+{
+"word": "DA-RI-DA",
+"n": 4,
+"site": "Haghia Triada"
+},
+{
+"word": "DA-SI-*118",
+"n": 4,
+"site": "Haghia Triada"
+},
+{
+"word": "DI-DE-RU",
+"n": 3,
+"site": "Haghia Triada"
+},
+{
+"word": "DI-NA-U",
+"n": 5,
+"site": "Haghia Triada"
+},
+{
+"word": "I-PI-NA-MA",
+"n": 6,
+"site": "Iouktas"
+},
+{
+"word": "JA-SA-SA-RA-ME",
+"n": 7,
+"site": "Iouktas"
+},
+{
+"word": "KA-PA",
+"n": 6,
+"site": "Haghia Triada"
+},
+{
+"word": "KI-RO",
+"n": 12,
+"site": "Haghia Triada"
+},
+{
+"word": "KU-NI-SU",
+"n": 5,
+"site": "Haghia Triada"
+},
+{
+"word": "KU-PA₃-NU",
+"n": 7,
+"site": "Haghia Triada"
+},
+{
+"word": "KU-RO",
+"n": 34,
+"site": "Haghia Triada"
+},
+{
+"word": "MA-DI",
+"n": 6,
+"site": "Haghia Triada"
+},
+{
+"word": "MI-NU-TE",
+"n": 4,
+"site": "Haghia Triada"
+},
+{
+"word": "PA-DE",
+"n": 3,
+"site": "Haghia Triada"
+},
+{
+"word": "PA-TA-NE",
+"n": 3,
+"site": "Haghia Triada"
+},
+{
+"word": "QA-QA-RU",
+"n": 3,
+"site": "Haghia Triada"
+},
+{
+"word": "QE-RA₂-U",
+"n": 3,
+"site": "Haghia Triada"
+},
+{
+"word": "RE-ZA",
+"n": 3,
+"site": "Haghia Triada"
+},
+{
+"word": "SA-RA₂",
+"n": 20,
+"site": "Haghia Triada"
+},
+{
+"word": "SA-RU",
+"n": 6,
+"site": "Haghia Triada"
+},
+{
+"word": "SI-PI-KI",
+"n": 3,
+"site": "Zakros"
+},
+{
+"word": "SI-RU-TE",
+"n": 7,
+"site": "Iouktas"
+},
+{
+"word": "TA-I-AROM",
+"n": 3,
+"site": "Haghia Triada"
+},
+{
+"word": "TA-NA-TI",
+"n": 4,
+"site": "Haghia Triada"
+},
+{
+"word": "U-NA-KA-NA-SI",
+"n": 4,
+"site": "Iouktas"
+}
+],
+"edges": [
+{
+"a": "KI-RO",
+"b": "KU-PA₃-NU",
+"together": 3,
+"a_n": 12,
+"b_n": 7,
+"expected": 0.15,
+"p": 0.000253,
+"q": 0.0005
+},
+{
+"a": "KU-PA₃-NU",
+"b": "MA-DI",
+"together": 2,
+"a_n": 7,
+"b_n": 6,
+"expected": 0.075,
+"p": 0.00197,
+"q": 0.00267
+},
+{
+"a": "DA-RE",
+"b": "TA-NA-TI",
+"together": 2,
+"a_n": 7,
+"b_n": 4,
+"expected": 0.05,
+"p": 0.000798,
+"q": 0.0012
+},
+{
+"a": "*306-TU",
+"b": "*324-DI-RA",
+"together": 3,
+"a_n": 4,
+"b_n": 3,
+"expected": 0.021,
+"p": 1.38e-07,
+"q": 0.0
+},
+{
+"a": "*306-TU",
+"b": "DI-NA-U",
+"together": 2,
+"a_n": 4,
+"b_n": 5,
+"expected": 0.036,
+"p": 0.000382,
+"q": 0.00066
+},
+{
+"a": "*306-TU",
+"b": "KU-RO",
+"together": 4,
+"a_n": 4,
+"b_n": 34,
+"expected": 0.243,
+"p": 1.15e-05,
+"q": 4e-05
+},
+{
+"a": "*306-TU",
+"b": "PA-DE",
+"together": 3,
+"a_n": 4,
+"b_n": 3,
+"expected": 0.021,
+"p": 1.38e-07,
+"q": 0.0
+},
+{
+"a": "*306-TU",
+"b": "TA-I-AROM",
+"together": 2,
+"a_n": 4,
+"b_n": 3,
+"expected": 0.021,
+"p": 0.000115,
+"q": 0.00032
+},
+{
+"a": "*324-DI-RA",
+"b": "DI-NA-U",
+"together": 2,
+"a_n": 3,
+"b_n": 5,
+"expected": 0.027,
+"p": 0.000192,
+"q": 0.00043
+},
+{
+"a": "*324-DI-RA",
+"b": "KU-RO",
+"together": 3,
+"a_n": 3,
+"b_n": 34,
+"expected": 0.182,
+"p": 0.000207,
+"q": 0.00043
+},
+{
+"a": "*324-DI-RA",
+"b": "PA-DE",
+"together": 3,
+"a_n": 3,
+"b_n": 3,
+"expected": 0.016,
+"p": 3.45e-08,
+"q": 0.0
+},
+{
+"a": "*324-DI-RA",
+"b": "TA-I-AROM",
+"together": 2,
+"a_n": 3,
+"b_n": 3,
+"expected": 0.016,
+"p": 5.76e-05,
+"q": 0.00019
+},
+{
+"a": "DI-NA-U",
+"b": "KU-RO",
+"together": 2,
+"a_n": 5,
+"b_n": 34,
+"expected": 0.304,
+"p": 0.032,
+"q": 0.03506
+},
+{
+"a": "DI-NA-U",
+"b": "PA-DE",
+"together": 2,
+"a_n": 5,
+"b_n": 3,
+"expected": 0.027,
+"p": 0.000192,
+"q": 0.00043
+},
+{
+"a": "DI-NA-U",
+"b": "TA-I-AROM",
+"together": 2,
+"a_n": 5,
+"b_n": 3,
+"expected": 0.027,
+"p": 0.000192,
+"q": 0.00043
+},
+{
+"a": "KU-RO",
+"b": "PA-DE",
+"together": 3,
+"a_n": 34,
+"b_n": 3,
+"expected": 0.182,
+"p": 0.000207,
+"q": 0.00043
+},
+{
+"a": "KU-RO",
+"b": "TA-I-AROM",
+"together": 3,
+"a_n": 34,
+"b_n": 3,
+"expected": 0.182,
+"p": 0.000207,
+"q": 0.00043
+},
+{
+"a": "PA-DE",
+"b": "TA-I-AROM",
+"together": 2,
+"a_n": 3,
+"b_n": 3,
+"expected": 0.016,
+"p": 5.76e-05,
+"q": 0.00019
+},
+{
+"a": "DA-RE",
+"b": "DA-RI-DA",
+"together": 2,
+"a_n": 7,
+"b_n": 4,
+"expected": 0.05,
+"p": 0.000798,
+"q": 0.0012
+},
+{
+"a": "DA-SI-*118",
+"b": "KU-RO",
+"together": 3,
+"a_n": 4,
+"b_n": 34,
+"expected": 0.243,
+"p": 0.000792,
+"q": 0.0012
+},
+{
+"a": "KU-RO",
+"b": "RE-ZA",
+"together": 2,
+"a_n": 34,
+"b_n": 3,
+"expected": 0.182,
+"p": 0.0104,
+"q": 0.01193
+},
+{
+"a": "DA-RI-DA",
+"b": "DA-SI-*118",
+"together": 2,
+"a_n": 4,
+"b_n": 4,
+"expected": 0.029,
+"p": 0.00023,
+"q": 0.00047
+},
+{
+"a": "DA-RI-DA",
+"b": "KU-RO",
+"together": 2,
+"a_n": 4,
+"b_n": 34,
+"expected": 0.243,
+"p": 0.02,
+"q": 0.02258
+},
+{
+"a": "A-DU",
+"b": "DA-ME",
+"together": 2,
+"a_n": 10,
+"b_n": 4,
+"expected": 0.072,
+"p": 0.0017,
+"q": 0.00239
+},
+{
+"a": "A-DU",
+"b": "DI-DE-RU",
+"together": 2,
+"a_n": 10,
+"b_n": 3,
+"expected": 0.054,
+"p": 0.000857,
+"q": 0.00126
+},
+{
+"a": "A-DU",
+"b": "KU-NI-SU",
+"together": 2,
+"a_n": 10,
+"b_n": 5,
+"expected": 0.089,
+"p": 0.0028,
+"q": 0.00358
+},
+{
+"a": "A-DU",
+"b": "MI-NU-TE",
+"together": 2,
+"a_n": 10,
+"b_n": 4,
+"expected": 0.072,
+"p": 0.0017,
+"q": 0.00239
+},
+{
+"a": "A-DU",
+"b": "SA-RU",
+"together": 2,
+"a_n": 10,
+"b_n": 6,
+"expected": 0.107,
+"p": 0.00416,
+"q": 0.00522
+},
+{
+"a": "A-KA-RU",
+"b": "KU-NI-SU",
+"together": 2,
+"a_n": 3,
+"b_n": 5,
+"expected": 0.027,
+"p": 0.000192,
+"q": 0.00043
+},
+{
+"a": "A-KA-RU",
+"b": "SA-RU",
+"together": 2,
+"a_n": 3,
+"b_n": 6,
+"expected": 0.032,
+"p": 0.000287,
+"q": 0.00054
+},
+{
+"a": "DA-ME",
+"b": "DI-DE-RU",
+"together": 3,
+"a_n": 4,
+"b_n": 3,
+"expected": 0.021,
+"p": 1.38e-07,
+"q": 0.0
+},
+{
+"a": "DA-ME",
+"b": "KU-NI-SU",
+"together": 3,
+"a_n": 4,
+"b_n": 5,
+"expected": 0.036,
+"p": 1.38e-06,
+"q": 1e-05
+},
+{
+"a": "DA-ME",
+"b": "MI-NU-TE",
+"together": 3,
+"a_n": 4,
+"b_n": 4,
+"expected": 0.029,
+"p": 5.52e-07,
+"q": 0.0
+},
+{
+"a": "DA-ME",
+"b": "SA-RU",
+"together": 3,
+"a_n": 4,
+"b_n": 6,
+"expected": 0.043,
+"p": 2.75e-06,
+"q": 1e-05
+},
+{
+"a": "DI-DE-RU",
+"b": "KU-NI-SU",
+"together": 3,
+"a_n": 3,
+"b_n": 5,
+"expected": 0.027,
+"p": 3.45e-07,
+"q": 0.0
+},
+{
+"a": "DI-DE-RU",
+"b": "MI-NU-TE",
+"together": 3,
+"a_n": 3,
+"b_n": 4,
+"expected": 0.021,
+"p": 1.38e-07,
+"q": 0.0
+},
+{
+"a": "DI-DE-RU",
+"b": "SA-RU",
+"together": 3,
+"a_n": 3,
+"b_n": 6,
+"expected": 0.032,
+"p": 6.91e-07,
+"q": 0.0
+},
+{
+"a": "KU-NI-SU",
+"b": "MI-NU-TE",
+"together": 3,
+"a_n": 5,
+"b_n": 4,
+"expected": 0.036,
+"p": 1.38e-06,
+"q": 1e-05
+},
+{
+"a": "KU-NI-SU",
+"b": "SA-RU",
+"together": 4,
+"a_n": 5,
+"b_n": 6,
+"expected": 0.054,
+"p": 1.86e-08,
+"q": 0.0
+},
+{
+"a": "MI-NU-TE",
+"b": "SA-RU",
+"together": 3,
+"a_n": 4,
+"b_n": 6,
+"expected": 0.043,
+"p": 2.75e-06,
+"q": 1e-05
+},
+{
+"a": "KI-RO",
+"b": "KU-RO",
+"together": 5,
+"a_n": 12,
+"b_n": 34,
+"expected": 0.73,
+"p": 0.000361,
+"q": 0.00064
+},
+{
+"a": "KU-PA₃-NU",
+"b": "KU-RO",
+"together": 4,
+"a_n": 7,
+"b_n": 34,
+"expected": 0.426,
+"p": 0.000353,
+"q": 0.00064
+},
+{
+"a": "KA-PA",
+"b": "KU-RO",
+"together": 2,
+"a_n": 6,
+"b_n": 34,
+"expected": 0.365,
+"p": 0.0462,
+"q": 0.04829
+},
+{
+"a": "KA-PA",
+"b": "SA-RA₂",
+"together": 3,
+"a_n": 6,
+"b_n": 20,
+"expected": 0.215,
+"p": 0.000734,
+"q": 0.0012
+},
+{
+"a": "KU-RO",
+"b": "SA-RA₂",
+"together": 4,
+"a_n": 34,
+"b_n": 20,
+"expected": 1.216,
+"p": 0.0276,
+"q": 0.03072
+},
+{
+"a": "KI-RO",
+"b": "SA-RU",
+"together": 2,
+"a_n": 12,
+"b_n": 6,
+"expected": 0.129,
+"p": 0.00605,
+"q": 0.00745
+},
+{
+"a": "KU-RO",
+"b": "PA-TA-NE",
+"together": 2,
+"a_n": 34,
+"b_n": 3,
+"expected": 0.182,
+"p": 0.0104,
+"q": 0.01193
+},
+{
+"a": "KU-RO",
+"b": "SA-RU",
+"together": 2,
+"a_n": 34,
+"b_n": 6,
+"expected": 0.365,
+"p": 0.0462,
+"q": 0.04829
+},
+{
+"a": "DA-ME",
+"b": "QE-RA₂-U",
+"together": 2,
+"a_n": 4,
+"b_n": 3,
+"expected": 0.021,
+"p": 0.000115,
+"q": 0.00032
+},
+{
+"a": "DI-DE-RU",
+"b": "QE-RA₂-U",
+"together": 2,
+"a_n": 3,
+"b_n": 3,
+"expected": 0.016,
+"p": 5.76e-05,
+"q": 0.00019
+},
+{
+"a": "KU-NI-SU",
+"b": "QE-RA₂-U",
+"together": 2,
+"a_n": 5,
+"b_n": 3,
+"expected": 0.027,
+"p": 0.000192,
+"q": 0.00043
+},
+{
+"a": "MI-NU-TE",
+"b": "QE-RA₂-U",
+"together": 2,
+"a_n": 4,
+"b_n": 3,
+"expected": 0.021,
+"p": 0.000115,
+"q": 0.00032
+},
+{
+"a": "QE-RA₂-U",
+"b": "SA-RU",
+"together": 2,
+"a_n": 3,
+"b_n": 6,
+"expected": 0.032,
+"p": 0.000287,
+"q": 0.00054
+},
+{
+"a": "KU-RO",
+"b": "MA-DI",
+"together": 2,
+"a_n": 34,
+"b_n": 6,
+"expected": 0.365,
+"p": 0.0462,
+"q": 0.04829
+},
+{
+"a": "KU-RO",
+"b": "QA-QA-RU",
+"together": 2,
+"a_n": 34,
+"b_n": 3,
+"expected": 0.182,
+"p": 0.0104,
+"q": 0.01193
+},
+{
+"a": "A-TA-I-*301-WA-JA",
+"b": "I-PI-NA-MA",
+"together": 3,
+"a_n": 11,
+"b_n": 6,
+"expected": 0.118,
+"p": 0.00011,
+"q": 0.00032
+},
+{
+"a": "A-TA-I-*301-WA-JA",
+"b": "JA-SA-SA-RA-ME",
+"together": 2,
+"a_n": 11,
+"b_n": 7,
+"expected": 0.138,
+"p": 0.00702,
+"q": 0.00849
+},
+{
+"a": "A-TA-I-*301-WA-JA",
+"b": "SI-RU-TE",
+"together": 4,
+"a_n": 11,
+"b_n": 7,
+"expected": 0.138,
+"p": 2.78e-06,
+"q": 1e-05
+},
+{
+"a": "A-TA-I-*301-WA-JA",
+"b": "U-NA-KA-NA-SI",
+"together": 2,
+"a_n": 11,
+"b_n": 4,
+"expected": 0.079,
+"p": 0.00207,
+"q": 0.00275
+},
+{
+"a": "I-PI-NA-MA",
+"b": "JA-SA-SA-RA-ME",
+"together": 2,
+"a_n": 6,
+"b_n": 7,
+"expected": 0.075,
+"p": 0.00197,
+"q": 0.00267
+},
+{
+"a": "I-PI-NA-MA",
+"b": "SI-RU-TE",
+"together": 5,
+"a_n": 6,
+"b_n": 7,
+"expected": 0.075,
+"p": 2.81e-10,
+"q": 0.0
+},
+{
+"a": "I-PI-NA-MA",
+"b": "U-NA-KA-NA-SI",
+"together": 2,
+"a_n": 6,
+"b_n": 4,
+"expected": 0.043,
+"p": 0.000572,
+"q": 0.00096
+},
+{
+"a": "JA-SA-SA-RA-ME",
+"b": "SI-RU-TE",
+"together": 2,
+"a_n": 7,
+"b_n": 7,
+"expected": 0.088,
+"p": 0.00274,
+"q": 0.00357
+},
+{
+"a": "JA-SA-SA-RA-ME",
+"b": "U-NA-KA-NA-SI",
+"together": 3,
+"a_n": 7,
+"b_n": 4,
+"expected": 0.05,
+"p": 4.81e-06,
+"q": 2e-05
+},
+{
+"a": "SI-RU-TE",
+"b": "U-NA-KA-NA-SI",
+"together": 2,
+"a_n": 7,
+"b_n": 4,
+"expected": 0.05,
+"p": 0.000798,
+"q": 0.0012
+},
+{
+"a": "*28B-NU-MA-RE",
+"b": "SI-PI-KI",
+"together": 3,
+"a_n": 3,
+"b_n": 3,
+"expected": 0.016,
+"p": 3.45e-08,
+"q": 0.0
+}
+]
+}

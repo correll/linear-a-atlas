@@ -22,6 +22,8 @@
       <a href="#/meaning" data-nav="meaning">Meaning map</a>
       <a href="#/words" data-nav="words">Words</a>
       <a href="#/seals" data-nav="seals">Seals</a>
+      <a href="#/stats" data-nav="stats">Statistics</a>
+      <a href="#/hypotheses" data-nav="hypotheses">Hypotheses</a>
       <a href="#/findings" data-nav="findings">Findings</a>
       <a href="#/data" data-nav="data">Data</a>
     </nav>
@@ -146,6 +148,73 @@
       <div class="tablewrap"><table class="t" id="roundels"></table></div>
       <h3 style="margin-top:26px">Seals used at more than one site</h3>
       <div class="tablewrap"><table class="t" id="sealsites"></table></div>
+    </div>
+  </section>
+
+  <!-- STATISTICS -->
+  <section class="page" id="page-stats">
+    <div class="wrap">
+      <div class="kicker">Statistics</div>
+      <h2>Correlations, with their controls</h2>
+      <p class="lede">Everything that goes with everything else across the 1,721 objects, and the patterns inside the texts. Every number is compared with what shuffling gives.</p>
+      <div class="card">
+        <h3>What goes with what</h3>
+        <p class="muted small">Strength of association between object attributes (bias-corrected Cramér's V, 0 = none, 1 = complete). Pale cells are not significant after 300 shuffles and Benjamini-Hochberg correction; a ring marks pairs that are linked by construction (for example, only nodules carry nodule marks). Point at a cell for the numbers.</p>
+        <div class="chart" id="st-matrix"></div>
+      </div>
+      <div class="grid2" style="margin-top:16px">
+        <div class="card">
+          <h3>Word beginnings vs Linear B</h3>
+          <p class="muted small">Each dot is a sign used in both scripts: how often it starts a word in Linear A (across) and in Linear B at Knossos (up). Beginnings line up (ρ = 0.68); endings, on the right, do not (ρ = 0.14).</p>
+          <div class="chart" id="st-signpos"></div>
+        </div>
+        <div class="card">
+          <h3>Word endings vs Linear B</h3>
+          <p class="muted small">The same for the last sign of a word. Different endings mean a different grammar.</p>
+          <div class="chart" id="st-signfin"></div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Words that keep company</h3>
+        <p class="muted small">Pairs of words found on the same documents more often than chance (hypergeometric test, 5% false discovery rate). Line width is the number of shared documents; colour is the main site. Drag to rearrange; tap a word to open it.</p>
+        <div class="chart" id="st-net" style="height:520px"></div>
+      </div>
+      <div class="grid2" style="margin-top:16px">
+        <div class="card">
+          <h3>Quantities by commodity</h3>
+          <p class="muted small">Entries on tablets, by the commodity they follow. People are almost never given fractions; measured goods often are.</p>
+          <div class="chart" id="st-quant"></div>
+          <div class="tablewrap"><table class="t" id="st-quant-t"></table></div>
+        </div>
+        <div class="card">
+          <h3>Goods recorded together</h3>
+          <p class="muted small">Tablets carrying both commodities, against the number expected from how common each is.</p>
+          <div class="tablewrap" style="max-height:420px"><table class="t" id="st-goods"></table></div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Scribes and the goods they recorded</h3>
+        <p class="muted small" id="st-scribe-note"></p>
+        <div class="tablewrap"><table class="t" id="st-scribe"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HYPOTHESES -->
+  <section class="page" id="page-hypotheses">
+    <div class="wrap">
+      <div class="kicker">Hypotheses</div>
+      <h2>What depends on what</h2>
+      <p class="lede">Hypotheses in the middle, the observations that bear on them on the left, and the future finds that would decide them on the right. Many can be true at once; some rest on others. Tap any node, then switch it off to see what falls with it.</p>
+      <div class="maptools" id="hy-tools"></div>
+    </div>
+    <div class="mapstage"><div class="mapbox plain hygraph"><div class="chart" id="hy-graph"></div></div></div>
+    <div class="wrap">
+      <div class="grid2" style="margin-top:16px">
+        <div class="card" id="hy-info"><p class="muted" style="margin:0">Tap a node to see what it rests on and what rests on it.</p></div>
+        <div class="card"><h3>Most load-bearing</h3><p class="muted small">How many hypotheses change status if this one observation or hypothesis turned out false.</p><div class="tablewrap"><table class="t" id="hy-load"></table></div></div>
+      </div>
+      <p class="muted small" style="margin-top:14px">How status is worked out: each observation adds its weight (1 or 2) to the hypotheses it supports and subtracts it from those it undermines. A hypothesis scoring 3 or more is well supported, 1-2 supported, 0 open, below 0 undermined. A hypothesis that requires one that is undermined or switched off is at risk. Weights are judgement calls, set out in <a href="data/hypotheses.json">hypotheses.json</a>.</p>
     </div>
   </section>
 
