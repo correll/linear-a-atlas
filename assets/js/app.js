@@ -127,7 +127,7 @@
     if (o.cluster != null) row('Meaning-map cluster', String(o.cluster + 1));
     body.append(dl);
     const links = el('p', {});
-    [['GORILA page', o.edition_link], ['Publication (PDF)', o.publication], ['lineara.xyz record & commentary', 'https://lineara.xyz/items/' + encodeURIComponent(o.id) + '.html']].forEach(([t, u]) => {
+    [['GORILA page', o.edition_link], ['Publication (PDF)', o.publication], ['lineara.xyz record & commentary', o.provisional ? null : 'https://lineara.xyz/items/' + encodeURIComponent(o.id) + '.html']].forEach(([t, u]) => {
       if (safeUrl(u)) links.append(el('a', { class: 'btn ghost', href: u, target: '_blank', rel: 'noopener', text: t }), ' ');
     });
     body.append(links);
