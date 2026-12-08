@@ -21,7 +21,7 @@ Last review: 8 Dec 2026, small hours. Numbers come from `data/findings.json` (64
 ### All hypotheses
 
 <!-- AUTO -->
-Generated from the data files: 64 findings (29 hold, 26 open, 7 against, 2 corrections); 136 p-values in the ledger, 82 survive Benjamini–Hochberg at 5%.
+Generated from the data files: 64 findings (29 hold, 26 open, 7 against, 2 corrections); 138 p-values in the ledger, 83 survive Benjamini–Hochberg at 5%.
 
 | Hypothesis | Support : against (weighted links) |
 |---|---|

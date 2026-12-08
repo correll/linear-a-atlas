@@ -62,7 +62,7 @@ E = [  # id, title, finding id, status
  ("E_endent", "LA word endings as varied as word middles; Greek has a few dominant endings", "endingspread"),
     ("E_affinv", "Prefix and suffix signs stand out equally in Linear A; Greek stands out in suffixes only", "affixinventory"),
     ("E_nameend", "Persons in lists end in -U/-RE/-RU as Greek persons end in -o", "nameendings"),
-    ("E_vpos", "E and O gather at word ends in Linear A (3.1×), much less in Greek (1.3–1.7×)", "vowelposition"),
+    ("E_vpos", "E gathers at word ends in Linear A (+0.19, Greek −0.09); O is rare everywhere", "vowelposition"),
     ("E_adapt", "13 Linear A words turn up at Knossos with a Greek -o (1.6 expected); none at Pylos", "greekadaptation"),
     ("E_chstruct", "Hieroglyphic words built like Linear A (endings, two-sign words, affixes); Disc words not", "chdiscstructure"),
  ("E_vinit", "Offering texts favour I-/JA- words (33% vs 11% of families)", "votiveinitials"),

@@ -756,6 +756,13 @@
    "detail": "signs we can see added to a whole word (w → w + one sign) are e/o in 35 of 111 cases (32%), final signs of other words in 29% (p 0.64): the e/o at word ends cannot be traced to the identifiable suffixes, so the pattern stands but Davis's mechanism is not shown",
    "script": "inline",
    "date": "2026-12-07"
+  },
+  {
+   "check": "e and o separately",
+   "verdict": "weakens",
+   "detail": "the late excess is e, not o: Linear A e last minus first +0.19 (p 0.0001), o +0.01 (p 0.10); SigLA e +0.21, o +0.02. Cypriot Greek, which writes final consonants with a dead -e, shows e +0.22; Knossos e -0.09, o +0.37. So the result is 'e is a word-final vowel', which fits a late, secondary e but also an ending or a spelling convention",
+   "script": "analysis/robust/rb_vowelposition_eo.py",
+   "date": "2026-12-07"
   }
  ],
  "tabletsize": [
