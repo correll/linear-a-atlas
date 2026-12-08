@@ -38,3 +38,17 @@ T = sorted(set(N)); runs = [ent(random.Random(i).sample(T, min(255, len(T)))) fo
 res['Linear B words before VIR/MUL'] = {m: round(float(np.mean([r[m] for r in runs])), 3) for m in runs[0]}
 print('names control', res['Linear B words before VIR/MUL'])
 json.dump(dict(sample_words=n, results=res), open('/home/claude/linear-a-atlas/data/position_entropy.json', 'w'), indent=1)
+# word length of undamaged word types (2+ signs)
+def wlen(c, keep=lambda i: True):
+    W = set()
+    for d in aegean.load(c):
+        if not keep(d.id): continue
+        for w in d.words:
+            raw = list(w.signs or w.text.split('-'))
+            if any(ch in w.text + ''.join(raw) for ch in '[]?'): continue
+            s = tuple(x.upper() for x in raw)
+            if len(s) >= 2 and all(re.match(r'^[A-Z]+[₂₃]?$', x) for x in s): W.add(s)
+    L = [len(w) for w in W]; return dict(types=len(L), mean=round(float(np.mean(L)), 2), two_sign_share=round(L.count(2) / len(L), 2))
+res['word_length'] = {'Linear A': wlen('lineara'), 'Linear B Knossos': wlen('damos', lambda i: i.startswith('KN')), 'Linear B Pylos': wlen('damos', lambda i: i.startswith('PY')), 'Cypriot (Greek)': wlen('cypriot')}
+print(res['word_length'])
+json.dump(dict(sample_words=n, results=res), open('/home/claude/linear-a-atlas/data/position_entropy.json', 'w'), indent=1)
