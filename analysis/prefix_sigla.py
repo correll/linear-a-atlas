@@ -1,7 +1,7 @@
 """Replication of the prefix-pair test (prefix_lb.py) on the SigLA transcription."""
 import json, re
 src = open('/home/claude/linear-a-atlas/analysis/prefix_lb.py').read()
-exec(src.split("def vocab")[0]); exec("def pairs" + src.split("def pairs")[1].split("# whole-site")[0])
+exec(src.split("def vocab")[0]); exec("def pairs" + src.split("def pairs")[1].split("VA = vocab")[0])
 O = json.load(open('/home/claude/linear-a-atlas/data/objects.json'))
 V = set()
 for o in O:
