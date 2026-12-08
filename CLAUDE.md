@@ -33,6 +33,9 @@ What already constrains the problem:
 - Accounts: KU-RO is a sum line under one rule (9 of 32 exact, chance 0.7; step 35). Per-artifact score: 104 artifacts,
   25% of words read, 33 dark, harsh mean 0.036 (unchanged since the baseline; the limit is anchors outside Haghia Triada).
 - Test beds: Knossos ↔ Pylos only; Thebes, Mycenae, Tiryns and Khania are too small or damaged for a keyed check.
+- Literature check (8 Dec, `analysis/publication_status.py`, `notes/2026-12-08-literature-check.md`): of the 24 strongest
+  findings 7 are published results we replicate, 12 partly published (our test is new), 5 unpublished. Every new
+  finding gets a label there before it is called new.
 Lessons that shape the design (each cost us a wrong turn):
 1. **A score can be gamed.** On Linear B, kinds found by search beat the true kinds on usage-based scores, even on
    held-out documents (step 10). No factor enters the objective until the true Linear B reading is its optimum.
@@ -162,7 +165,7 @@ the handful accepted today; share of 4+ word artifacts above chance; an honest B
   The cloud copy `/home/claude/linear-a-atlas` is stale after 5a07109; use it only for long computations.
 - Corpora: `aegean.load('lineara'|'damos'|'cypriot'|'sigla')`. Linear B gold kinds: `analysis/lb_gold.py`.
   Downloaded lexicons and name lists (cloud only): `/home/claude/dl/lex`, `/home/claude/dl/names`.
-- After any change: `findings_add.py <file>` → `pvalues_build.py` → `knowledge_build.py` → `hypotheses_build.py`
+- After any change: `findings_add.py <file>` → `publication_status.py` (re-attaches the literature labels) → `pvalues_build.py` → `knowledge_build.py` → `hypotheses_build.py`
   → `bigpicture_build.py`; `node --check assets/js/app.js`; new data files get a line in app.js FILES.
 - Downloads: the Mac's built-in browser (institutional access to Cambridge Core and De Gruyter; ≤1 request per
   few seconds); files land in `~/Downloads`. The Mac shell has no network; the cloud shell reaches GitHub only.

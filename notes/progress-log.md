@@ -68,3 +68,4 @@
 - 8 Dec: step 37 voi: on LB at LA size, +10 anchors = +1.3 settled key words (71% right), +50 tablets = +1.5 (93%), +1 unit list = +0.2; best-placed anchors no better (vote splitting).
 - 8 Dec: step 38 list_rules: current list rule beats independent-vote and adjacent-only rules in both archive directions; kept.
 - 8 Dec: Thebes checked as G3 test bed: 24 parseable lists, 2 key words — not usable without a hand key. Report and CLAUDE.md 'Where we stand' updated (steps 35–38).
+- 8 Dec: literature check of 24 strongest findings (publication_status.py): 7 published, 12 partly, 5 unpublished; greekadaptation corrected (8 of 14 pairs already known). Luwian retry: jsdelivr refuses the >50 MB repo; GitHub clone shows only a 29 KB Palaeolexicon Luwian list — no large lexicon available there.

@@ -203,27 +203,11 @@
    "survives_bh": true
   },
   {
-   "finding": "greekadaptation",
-   "status": "holds",
-   "label": "Linear A words (3+ signs) whose -o form is a Knossos word",
-   "p": 0.0001,
-   "bh_threshold": 0.00855,
-   "survives_bh": true
-  },
-  {
-   "finding": "greekadaptation",
-   "status": "holds",
-   "label": "Words of 2+ signs (short stems included)",
-   "p": 0.0001,
-   "bh_threshold": 0.00888,
-   "survives_bh": true
-  },
-  {
    "finding": "chdiscstructure",
    "status": "open",
    "label": "Phaistos Disc against 10,000 random Linear A vocabularies of its size (52 word types)",
    "p": 0.0001,
-   "bh_threshold": 0.00921,
+   "bh_threshold": 0.00855,
    "survives_bh": true
   },
   {
@@ -231,7 +215,7 @@
    "status": "holds",
    "label": "Leave-one-out accuracy, 4 kinds, 42 words",
    "p": 0.0001,
-   "bh_threshold": 0.00954,
+   "bh_threshold": 0.00888,
    "survives_bh": true
   },
   {
@@ -239,7 +223,7 @@
    "status": "holds",
    "label": "Without the -RE/-RU ending as a feature",
    "p": 0.0001,
-   "bh_threshold": 0.00987,
+   "bh_threshold": 0.00921,
    "survives_bh": true
   },
   {
@@ -247,7 +231,7 @@
    "status": "holds",
    "label": "Linear A with only features Linear B also has (no offering-object share, no ending)",
    "p": 0.0001,
-   "bh_threshold": 0.0102,
+   "bh_threshold": 0.00954,
    "survives_bh": true
   },
   {
@@ -255,7 +239,7 @@
    "status": "open",
    "label": "Meanings proposed from outside Linear A (16 words)",
    "p": 0.0001,
-   "bh_threshold": 0.01053,
+   "bh_threshold": 0.00987,
    "survives_bh": true
   },
   {
@@ -263,7 +247,7 @@
    "status": "open",
    "label": "Proposed place names (5 words)",
    "p": 0.0001,
-   "bh_threshold": 0.01086,
+   "bh_threshold": 0.0102,
    "survives_bh": true
   },
   {
@@ -271,7 +255,7 @@
    "status": "open",
    "label": "Step 2: Linear A's own outside labels, plus Linear B prototypes, plus local search (leave-one-out, 42 words)",
    "p": 0.0001,
-   "bh_threshold": 0.01118,
+   "bh_threshold": 0.01053,
    "survives_bh": true
   },
   {
@@ -279,7 +263,7 @@
    "status": "open",
    "label": "Step 5: are lists one kind of word? Pairs of labelled entries on the same document",
    "p": 0.0001,
-   "bh_threshold": 0.01151,
+   "bh_threshold": 0.01086,
    "survives_bh": true
   },
   {
@@ -287,13 +271,29 @@
    "status": "open",
    "label": "Step 6: one combined score (usage fit + list fit), improved by local search over all 953 word types (leave-one-out on 42 labelled words)",
    "p": 0.0001,
-   "bh_threshold": 0.01184,
+   "bh_threshold": 0.01118,
    "survives_bh": true
   },
   {
    "finding": "meaningsearch",
    "status": "open",
    "label": "Step 35 (plan P4): the KU-RO totals as a constraint problem — which entries does a total cover?",
+   "p": 0.0001,
+   "bh_threshold": 0.01151,
+   "survives_bh": true
+  },
+  {
+   "finding": "greekadaptation",
+   "status": "holds",
+   "label": "Linear A words (3+ signs) whose -o form is a Knossos word",
+   "p": 0.0001,
+   "bh_threshold": 0.01184,
+   "survives_bh": true
+  },
+  {
+   "finding": "greekadaptation",
+   "status": "holds",
+   "label": "Words of 2+ signs (short stems included)",
    "p": 0.0001,
    "bh_threshold": 0.01217,
    "survives_bh": true
@@ -307,25 +307,25 @@
    "survives_bh": true
   },
   {
-   "finding": "greekadaptation",
-   "status": "holds",
-   "label": "Replication on SigLA",
-   "p": 0.0002,
-   "bh_threshold": 0.01283,
-   "survives_bh": true
-  },
-  {
    "finding": "chdiscstructure",
    "status": "open",
    "label": "Phaistos Disc against 10,000 random Linear A vocabularies of its size (52 word types)",
    "p": 0.0002,
-   "bh_threshold": 0.01316,
+   "bh_threshold": 0.01283,
    "survives_bh": true
   },
   {
    "finding": "meaningsearch",
    "status": "open",
    "label": "Linear B → Linear A, 22 words with outside labels (≥2 uses)",
+   "p": 0.0002,
+   "bh_threshold": 0.01316,
+   "survives_bh": true
+  },
+  {
+   "finding": "greekadaptation",
+   "status": "holds",
+   "label": "Replication on SigLA",
    "p": 0.0002,
    "bh_threshold": 0.01349,
    "survives_bh": true

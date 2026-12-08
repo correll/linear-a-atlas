@@ -31,7 +31,13 @@
    "ab_summary"
   ],
   "sigla_replication": "yes",
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "published",
+   "prior": "Reading Linear A with Linear B values goes back to Furumark (1956); Packard (1974) tested it statistically and Raison (1978) found the result stronger once context is used; Steele and Meissner (2017) argue it is legitimate as an approximation.",
+   "ours": "The count of Cretan place names against shuffled sign values is our replication.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "phonotactics",
@@ -93,7 +99,13 @@
    "sign_position"
   ],
   "updated": "2026-12-07",
-  "sigla_replication": "yes"
+  "sigla_replication": "yes",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Sign frequencies by word position were tabulated for Linear B (Ktistopoulos, Minos) and for Linear A (Packard 1974).",
+   "ours": "The comparison of initial and final positions between the two scripts was not found in print.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "locality",
@@ -168,7 +180,13 @@
   "data": [
    "size_tests"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "partly published",
+   "prior": "Tomas (2011; 2012; 2017) on Linear A tablet making: Haghia Triada tablets were shaped without regard to text length.",
+   "ours": "The scribe-versus-site test is unpublished.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "matrix",
@@ -217,7 +235,13 @@
   "data": [
    "seal_marks",
    "seal_tests"
-  ]
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "Noticed by hand by Pope (1960) and Hallager (1996, The Minoan Roundel and Other Sealed Documents).",
+   "ours": "The full count against a control is unpublished.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "sealpractice",
@@ -290,7 +314,13 @@
   "data": [
    "formula"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "published",
+   "prior": "Davis (2013, Kadmos 52: word order of the libation formula; 2014, Minoan Stone Vessels with Linear A Inscriptions); Valério (2008) on A-DI-KI-TE.",
+   "ours": "The order count against shuffles is our replication.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "accounts",
@@ -326,7 +356,13 @@
    "audit",
    "kuro_damage"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "published",
+   "prior": "Bennett (1950) on fractional quantities and Minoan bookkeeping; Corazza, Ferrara, Montecchi, Tamburini and Valério (2021) on fraction values with the totals.",
+   "ours": "Summing per commodity column, and the single section rule of step 35 (9 of 32 exact, chance 0.7), are our quantifications.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "quantities",
@@ -350,7 +386,13 @@
   "caveat": "Numbers are assigned to the last commodity sign before them; totals after KU-RO are left out.",
   "data": [
    "quantities"
-  ]
+  ],
+  "publication": {
+   "status": "published",
+   "prior": "Fraction signs belong to measured commodities (Bennett 1950; Corazza et al. 2021; Montecchi 2021).",
+   "ours": "The people-versus-goods count is ours.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "scribegoods",
@@ -514,7 +556,13 @@
   ],
   "detail": "A stricter null (signs reshuffled among words of the same length, position by position) and a Linear B control separate the two: the I- excess is specific to Linear A, while an A- excess of about the same size appears in Greek too, so A- pairs alone say less than they seemed to.",
   "updated": "2026-12-07",
-  "sigla_replication": "partly"
+  "sigla_replication": "partly",
+  "publication": {
+   "status": "published",
+   "prior": "Duhoux (1997) on i-; Owens (1999) and Thomas (2020) on ja-/a-.",
+   "ours": "The Linear B control (no I- excess; A- excess as large in Greek) is ours.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "kober",
@@ -561,7 +609,13 @@
   "detail": "Shared vowels do not rise above chance at any position. The final-position effect fits words that keep a stem and change a final vowel, or a final syllable, which could be inflection, derivation or spelling. That it is weaker than in Greek fits the other results that Linear A has no small set of favourite endings.",
   "caveat": "Many pairs are two-sign words, where 'stem' is a single sign; special signs (PA₃, RA₂, TA₂) are counted with the consonant Linear B gives them. Frequency-matched null: values permuted only among signs of similar frequency. Knossos comparison uses whole tablets, not random words. Status 'holds' for the word-end effect after SigLA replication, a Linear B positive control and split-half replication (see robustness checks); the all-positions test stays weak.",
   "updated": "2026-12-07",
-  "sigla_replication": "yes"
+  "sigla_replication": "yes",
+  "publication": {
+   "status": "published",
+   "prior": "Linear A has almost nothing like Kober's inflectional trios (Davis 2026, introduction).",
+   "ours": "The measured comparison with Greek is ours.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "keftiu",
@@ -775,7 +829,13 @@
   "caveat": "Each site's tablets come from one or two deposits and one moment (mostly LM IB destruction), so this is a snapshot of what each archive happened to be handling, not a whole economy.",
   "data": [
    "site_economy"
-  ]
+  ],
+  "publication": {
+   "status": "published",
+   "prior": "Palmer (1995) and Schoep (1999; 2002) described how the Linear A administrations differ from site to site and argued that they were independent.",
+   "ours": "The shuffle test is our quantification.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "roleslb",
@@ -966,7 +1026,13 @@
    "anchor_knossos"
   ],
   "updated": "2026-12-07",
-  "sigla_replication": "yes"
+  "sigla_replication": "yes",
+  "publication": {
+   "status": "partly published",
+   "prior": "Linear A / Linear B name pairs were listed by Gordon (1966) and in Younger's online Linear A Lexicon; Steele and Meissner (2017) discuss them; Firth (1993; Minos 39, 2016) analysed the non-Greek names of Knossos statistically.",
+   "ours": "The rate against shuffled sign values and the Knossos-versus-Pylos contrast are unpublished.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "placenamesgeo",
@@ -1128,7 +1194,13 @@
    "power"
   ],
   "updated": "2026-12-07",
-  "sigla_replication": "yes"
+  "sigla_replication": "yes",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Related: Davis's syllabotactic comparisons (Linear A with the Phaistos Disc and with Cretan Hieroglyphic); Firth (Minos 39, 2016) reports regional variation in free vowels, which sits in some tension with our result.",
+   "ours": "The regional comparison against Knossos-Pylos variation was not found in print.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "power",
@@ -1326,7 +1398,13 @@
   "data": [
    "ration_ratios",
    "ration_ratios_lb"
-  ]
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "Best (Kadmos 1972, 1973; 'Fractions and food rations in Linear A') proposed fixed ration rules at Haghia Triada (grain partly replaced by figs, or double barley).",
+   "ours": "The test that ratios stay steady across tablets against shuffled quantities is unpublished.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "dikte",
@@ -1351,7 +1429,13 @@
   "data": [
    "dikte"
   ],
-  "added": "2026-12-07"
+  "added": "2026-12-07",
+  "publication": {
+   "status": "partly published",
+   "prior": "Valério (2008) on A-DI-KI-TE / Dikte.",
+   "ours": "The site-concentration test is ours.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "endingspread",
@@ -1473,7 +1557,13 @@
    "kiro"
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-08"
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "partly published",
+   "prior": "KI-RO as 'owed, deficit' since the 1950s (Nagy 1963; Hooker 1975; Younger); Davis and Valério studied the 1-lists of HT 85 and HT 117 (names and designations of people).",
+   "ours": "The count of 1-entries after KI-RO against a control (p 1e-7) is unpublished.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "ligaturesites",
@@ -1619,7 +1709,13 @@
    "nodule_marks"
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "partly published",
+   "prior": "Hallager (1996); Weingarten (1987) on seal use at Haghia Triada.",
+   "ours": "The mixing test and its replication on the DBAS-HTC catalogue are unpublished.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "rings",
@@ -1707,7 +1803,13 @@
   "data": [
    "votive_initials"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "partly published",
+   "prior": "Prefixes in formula words: Duhoux (1997, i- 'to/in'), Facchetti (1999, (j)a-), Owens (1999), Thomas (Kadmos 2020).",
+   "ours": "The comparison of word families on offering objects with administrative tablets is unpublished.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "vowelagree",
@@ -1802,7 +1904,13 @@
    "affix_kn_subsets"
   ],
   "sigla_replication": "partly",
-  "updated": "2026-12-08"
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "partly published",
+   "prior": "Duhoux (1978) on Minoan prefixes; Davis (2026, Undeciphered Aegean Scripts) on Minoan morphology.",
+   "ours": "The every-sign affix test against reshuffled vocabularies is unpublished.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "alternations",
@@ -1967,57 +2075,13 @@
    "vowel_position"
   ],
   "sigla_replication": "yes",
-  "updated": "2026-12-08"
- },
- {
-  "id": "greekadaptation",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-08",
-  "title": "Knossos Linear B writes Minoan names with a Greek -o: thirteen pairs, eight times chance",
-  "claim": "Take every Linear A word of three or more signs, change the vowel of its last sign to -o, and look for the result in the Linear B tablets. At Knossos 13 such forms exist, against 1.6 expected with Linear A sign values shuffled; at Pylos, far from Crete, 2 against 1.1. More than half of the Linear A forms end in -RE or -RU (7 of 13, against 8% of eligible words), the endings that persons in Linear A lists favour. The Linear B forms stand almost all in personnel and shepherd lists (As, B, Dc, De, Dv): Minoan personal names, given the Greek masculine ending -o(s). Two such pairs were known (DI-DE-RU / di-de-ro, PA-JA-RE / pa-ja-ro); the others are new candidates.",
-  "numbers": [
-   {
-    "label": "Linear A words (3+ signs) whose -o form is a Knossos word",
-    "observed": "13",
-    "control": "1.57 with shuffled sign values (p 0.0001: none of 10,000 shuffles reached 13)"
-   },
-   {
-    "label": "Same with -a and -e instead of -o",
-    "observed": "4 and 0",
-    "control": "0.53 and 0.20 expected (-a p 0.002, 10,000 shuffles): -a forms also exceed chance, but a third as often as -o; -e never",
-    "kind": "control"
-   },
-   {
-    "label": "Same search at Pylos",
-    "observed": "2 (-o), 2 (-a)",
-    "control": "1.06 and 0.51 expected (p 0.29 and 0.10, 10,000 shuffles): no effect away from Crete",
-    "kind": "control"
-   },
-   {
-    "label": "Linear A forms ending in -RE or -RU",
-    "observed": "7 of 13",
-    "control": "33 of 427 eligible words (8%); binomial p 2×10⁻⁵"
-   },
-   {
-    "label": "Replication on SigLA",
-    "observed": "11 at Knossos",
-    "control": "1.30 expected (p 0.0002, 10,000 shuffles); Pylos 1 vs 0.86"
-   },
-   {
-    "label": "Words of 2+ signs (short stems included)",
-    "observed": "48 at Knossos",
-    "control": "24.6 expected (p 0.0001, 10,000 shuffles): about twice chance, many short coincidences"
-   }
-  ],
-  "detail": "New candidate pairs: A-RA-NA-RE / a-ra-na-ro (KN As, before VIR), A-TI-RU / a-ti-ro (KN Dc, a shepherd), KA-SA-RU / ka-sa-ro (KN Dv), KA-TA-RE / ka-ta-ro, QA-QA-RU / qa-qa-ro (KN As), SI-KI-RA / si-ki-ro, TA-NA-TE and TA-NA-TI / ta-na-to (KN De, a shepherd), A-KA-TA / a-ka-to (KN Dv), A-TA-NA / a-ta-no (KN As). The -a forms are probably women's names (QA-TI-JU / qa-ti-ja before VIR is an exception). One pair is not a name: KU-PA-RI (Petras) / ku-pa-ro, the Linear B word for cyperus (Greek kypeiros), a lead that the Linear A word may be the source of the Greek one, or a coincidence.",
-  "caveat": "A match is a resemblance of three-sign strings, not proof of identity; the shuffle control says how many to expect by chance, not which pairs are right. Exact matches (same spelling in both scripts) are counted in 'Knossos Linear B kept Minoan names' and left out here. Prior work: Steele and Meissner (2017) on the names written in both scripts; Salgarella (2025) on -RU and -RE as Greek -os.",
-  "data": [
-   "greek_adaptation",
-   "greek_adaptation_3plus",
-   "greek_adaptation_sigla"
-  ],
-  "sigla_replication": "yes"
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "partly published",
+   "prior": "The rarity of o-series signs in Linear A is long known (Packard 1974; later discussions of the o-series gap in Minos). Davis (2026, ch. 3) posits five vowels for Minoan; our text's reference to a three-vowel prediction by Davis still needs checking against the book.",
+   "ours": "The position profile of e and o against Greek is unpublished as far as found.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "chdiscstructure",
@@ -2067,7 +2131,13 @@
   "caveat": "Hieroglyphic groups come mostly from seals, short and formulaic (the 'Archanes formula' recurs); a short-word, formulaic genre could look like Linear A for that reason alone. The Disc is one text of 61 words; its dominant first and last signs could be a feature of its content (a refrain, a determinative) rather than of the language. Reading direction does not matter here, since both ends of Disc words are concentrated. Non-Greek languages other than Minoan could share Linear A's profile, so a match is consistency, not proof.",
   "data": [
    "structure_ch_disc"
-  ]
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "Davis compared Linear A with the Phaistos Disc and with Cretan Hieroglyphic by syllabotactics, using sign values (chapter 'Investigations into the language(s) behind Cretan Hieroglyphic and Linear A').",
+   "ours": "The comparison without any sign values is unpublished.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "roles3",
@@ -2111,7 +2181,13 @@
   "caveat": "Small labelled set; persons dominate. Labels carry their own uncertainty (a Linear B match can be chance; see 'Knossos Linear B writes Minoan names with a Greek -o'). Nearest-centroid on standardised features, chosen before looking at results; no tuning. The method works on Linear B, where kinds are known, but less well than on Linear A; the Linear A labels may be easier cases (transaction terms such as KU-RO are unusually distinctive) — the accuracy is an upper bound on what usage alone tells.",
   "data": [
    "roles3"
-  ]
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Related: Davis and Valério on names and designations in HT 85 and 117.",
+   "ours": "Learning word kinds from usage, checked against outside labels and Linear B.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "goodslexicon",
@@ -2346,7 +2422,13 @@
    "proposals.json",
    "proposals_verdicts.json"
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "unpublished",
+   "prior": "The proposals tested are published (120 from 14 sources).",
+   "ours": "Testing published meanings in groups against where words stand.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "network",
@@ -2783,6 +2865,69 @@
    "sealing_words.json",
    "sign_variants.json",
    "readings.json"
-  ]
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Related: cognate-matching methods of Luo, Cao and Barzilay (2019) and Luo et al. (2021); ancient-scripts-datasets (Nacryos 2026).",
+   "ours": "The evidence store, its Linear B calibration and gates, meaning-constrained language matching, the per-artifact score and the KU-RO constraint solve.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "greekadaptation",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-08",
+  "title": "Knossos Linear B writes Minoan names with a Greek -o: thirteen pairs, eight times chance",
+  "claim": "Take every Linear A word of three or more signs, change the vowel of its last sign to -o, and look for the result in the Linear B tablets. At Knossos 13 such forms exist, against 1.6 expected with Linear A sign values shuffled; at Pylos, far from Crete, 2 against 1.1. More than half of the Linear A forms end in -RE or -RU (7 of 13, against 8% of eligible words), the endings that persons in Linear A lists favour. The Linear B forms stand almost all in personnel and shepherd lists (As, B, Dc, De, Dv): Minoan personal names, given the Greek masculine ending -o(s). Most of the pairs were already known: Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro), and eight of the fourteen pairs below are in published or online lists (A-RA-NA-RE: Gordon 1966; DI-DE-RU, PA-JA-RE, QA-QA-RU, SI-KI-RA, TA-NA-TI, KU-PA-RI: Younger's Linear A Lexicon; KA-SA-RU: later compilations). New here are the test against chance and six candidates: A-TI-RU, KA-TA-RE, TA-NA-TE (beside the known TA-NA-TI), A-KA-TA, A-TA-NA and QA-TI-JU.",
+  "numbers": [
+   {
+    "label": "Linear A words (3+ signs) whose -o form is a Knossos word",
+    "observed": "13",
+    "control": "1.57 with shuffled sign values (p 0.0001: none of 10,000 shuffles reached 13)"
+   },
+   {
+    "label": "Same with -a and -e instead of -o",
+    "observed": "4 and 0",
+    "control": "0.53 and 0.20 expected (-a p 0.002, 10,000 shuffles): -a forms also exceed chance, but a third as often as -o; -e never",
+    "kind": "control"
+   },
+   {
+    "label": "Same search at Pylos",
+    "observed": "2 (-o), 2 (-a)",
+    "control": "1.06 and 0.51 expected (p 0.29 and 0.10, 10,000 shuffles): no effect away from Crete",
+    "kind": "control"
+   },
+   {
+    "label": "Linear A forms ending in -RE or -RU",
+    "observed": "7 of 13",
+    "control": "33 of 427 eligible words (8%); binomial p 2×10⁻⁵"
+   },
+   {
+    "label": "Replication on SigLA",
+    "observed": "11 at Knossos",
+    "control": "1.30 expected (p 0.0002, 10,000 shuffles); Pylos 1 vs 0.86"
+   },
+   {
+    "label": "Words of 2+ signs (short stems included)",
+    "observed": "48 at Knossos",
+    "control": "24.6 expected (p 0.0001, 10,000 shuffles): about twice chance, many short coincidences"
+   }
+  ],
+  "detail": "Pairs: A-RA-NA-RE / a-ra-na-ro (KN As, before VIR), A-TI-RU / a-ti-ro (KN Dc, a shepherd), KA-SA-RU / ka-sa-ro (KN Dv), KA-TA-RE / ka-ta-ro, QA-QA-RU / qa-qa-ro (KN As), SI-KI-RA / si-ki-ro, TA-NA-TE and TA-NA-TI / ta-na-to (KN De, a shepherd), A-KA-TA / a-ka-to (KN Dv), A-TA-NA / a-ta-no (KN As). The -a forms are probably women's names (QA-TI-JU / qa-ti-ja before VIR is an exception). One pair is not a name: KU-PA-RI (Petras) / ku-pa-ro, the Linear B word for cyperus (Greek kypeiros), a lead that the Linear A word may be the source of the Greek one, or a coincidence.",
+  "caveat": "A match is a resemblance of three-sign strings, not proof of identity; the shuffle control says how many to expect by chance, not which pairs are right. Exact matches (same spelling in both scripts) are counted in 'Knossos Linear B kept Minoan names' and left out here. Prior work: Steele and Meissner (2017) on the names written in both scripts; Salgarella (2025) on -RU and -RE as Greek -os.",
+  "data": [
+   "greek_adaptation",
+   "greek_adaptation_3plus",
+   "greek_adaptation_sigla"
+  ],
+  "sigla_replication": "yes",
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "partly published",
+   "prior": "Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro, DI-DE-RU / di-de-ro); eight of our fourteen pairs are already listed (Gordon 1966; Younger's Linear A Lexicon; later compilations); Salgarella (2025) on -RU and -RE as Greek -os; Steele and Meissner (2017).",
+   "ours": "The shuffle test (13 against 1.6), the -RE/-RU excess and six candidate pairs (A-TI-RU, KA-TA-RE, TA-NA-TE, A-KA-TA, A-TA-NA, QA-TI-JU) are unpublished.",
+   "checked": "2026-12-08"
+  }
  }
 ]
