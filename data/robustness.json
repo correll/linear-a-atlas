@@ -36,6 +36,13 @@
    "detail": "10 totals balance with the older values (Bennett) and 10 with Corazza et al. 2021; only HT 123+124 involves the disputed signs, so no total depends on the choice",
    "script": "analysis/glyph_totals.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run columns",
+   "verdict": "holds",
+   "detail": "re-running analysis/columns.py: 27 totals checked per column, 10 balance; shuffled mean 1.18, max 7, as quoted",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "formula": [
@@ -410,6 +417,13 @@
    "verdict": "holds",
    "detail": "east vs west 1.04× random (p 0.25), against 1.49× for Knossos vs Pylos, 1.70× for tablets vs offering texts and 3.12× for Linear A vs Linear B",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run stats4",
+   "verdict": "holds",
+   "detail": "re-running analysis/stats4.py: east vs west 1.04× random (p 0.25), Knossos vs Pylos 1.11–1.17×… as quoted; Linear A vs Linear B 2.0–2.2× (p 0.001)",
+   "script": "",
    "date": "2026-12-07"
   }
  ],
@@ -1151,6 +1165,13 @@
    "detail": "Davis's match rate repeats (35 of 76) but frequency-matched random values give 35.1 (p 0.56) and scrambled groups 43.9% vs 46.1%: the 'against' verdict is robust to the control used",
    "script": "see finding",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run ch_davis",
+   "verdict": "holds",
+   "detail": "re-running analysis/ch_davis.py: Davis's own control p 0.034; frequency-matched control not significant, as quoted",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "discdavis": [
@@ -1166,6 +1187,13 @@
    "verdict": "weakens",
    "detail": "with Davis's values the Disc's overall sign company does not resemble Linear A's (see 'Readings of the Phaistos Disc'), so the pair result may come from a few frequent pairs",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run disc_davis",
+   "verdict": "holds",
+   "detail": "re-running analysis/disc_davis.py: shuffled values p 0.028, frequency-matched p 0.045 (finding 0.027, 0.043)",
+   "script": "",
    "date": "2026-12-07"
   }
  ],
@@ -1201,6 +1229,13 @@
    "detail": "simulated on the real 12 sites: decay length 25 km (sharing 24.5× higher at 20 km than at 100 km): power 100%; decay length 50 km (sharing 5.0× higher at 20 km than at 100 km): power 99%; decay length 100 km (sharing 2.2× higher at 20 km than at 100 km): power 69%; decay length 200 km (sharing 1.5× higher at 20 km than at 100 km): power 23%. A strong gradient would have been seen; a gentle one (decay length 100 km or more) could be missed",
    "script": "analysis/robust/rb_vocabdistance_power.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run geo2",
+   "verdict": "holds",
+   "detail": "re-running analysis/geo2.py: Spearman −0.096, Mantel p 0.21, 2.1% vs 2.7% shared within 30 km and over 80 km, as quoted",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "sacredlandscape": [
@@ -1218,6 +1253,13 @@
    "verdict": "holds",
    "detail": "random consonant skeletons find Linear A matches as often (1.46 on average vs 2 observed, p 0.45)",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run keftiu",
+   "verdict": "holds",
+   "detail": "re-running analysis/keftiu.py: 2 of 4 spell words matched; random skeletons 1.46 (p 0.45), as quoted",
+   "script": "",
    "date": "2026-12-07"
   }
  ],
