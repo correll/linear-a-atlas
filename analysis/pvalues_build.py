@@ -5,8 +5,12 @@ rows = []
 for f in F:
     for n in f.get("numbers", []):
         txt = f"{n.get('observed', '')} {n.get('control', '')}"
-        for m in re.finditer(r"p\s*(?:=|<|≤)?\s*(0?\.\d+|1\.0)", txt):
-            rows.append(dict(finding=f["id"], status=f["status"], label=n["label"], p=float(m.group(1))))
+        SUP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻", "0123456789-")
+        for m in re.finditer(r"p\s*(?:=|<|≤)?\s*(0?\.\d+|1\.0|\d(?:\.\d+)?\s*×\s*10[⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)", txt):
+            v = m.group(1)
+            if "×" in v:
+                a, e = v.split("×"); v = float(a) * 10 ** int(e.strip()[2:].translate(SUP))
+            rows.append(dict(finding=f["id"], status=f["status"], label=n["label"], p=float(v)))
 rows.sort(key=lambda r: r["p"]); m = len(rows)
 for i, r in enumerate(rows, 1): r["bh_threshold"] = round(0.05 * i / m, 5)
 k = max([i for i, r in enumerate(rows, 1) if r["p"] <= r["bh_threshold"]] or [0])

@@ -731,18 +731,18 @@
   /* ---------- FINDINGS ---------- */
   async function renderFindings() {
     const F = await load('findings');
-    const areas = ['All', ...new Set(F.map((f) => f.area))];
+    const areas = ['All', ...(F.some((f) => f.added || f.updated) ? ['Recent'] : []), ...new Set(F.map((f) => f.area))];
     let cur = 'All';
     const draw = () => {
       $('#find-filters').replaceChildren(...areas.map((a) => el('button', { class: 'chip', type: 'button', 'aria-pressed': String(a === cur), text: a, onclick: () => { cur = a; draw(); } })));
-      $('#findings').replaceChildren(...F.filter((f) => cur === 'All' || f.area === cur).map(findingCard));
+      $('#findings').replaceChildren(...F.filter((f) => cur === 'All' || f.area === cur || (cur === 'Recent' && (f.added || f.updated))).map(findingCard));
     };
     draw();
     const PV = await load('pvalues').catch(() => null);
     if (PV) {
       $('#pv-sum').textContent = `${PV.n} p-values are stated in the findings above; ${PV.survive} stay below the Benjamini–Hochberg threshold for a 5% false-discovery rate across all of them. Tests on the 'against' side are meant to come out large.`;
       $('#pvtable').replaceChildren(el('thead', {}, el('tr', {}, ...['Finding', 'Test', 'p', 'BH threshold', 'Survives'].map((x, i) => el('th', { class: i > 1 ? 'n' : null, text: x })))),
-        el('tbody', {}, ...PV.rows.map((r) => el('tr', {}, el('td', {}, el('a', { href: '#/findings', onclick: () => setTimeout(() => { const e = $('#f-' + r.finding); if (e) e.scrollIntoView({ behavior: 'smooth' }); }, 50), text: r.finding })), el('td', { text: r.label }), el('td', { class: 'n', text: r.p }), el('td', { class: 'n', text: r.bh_threshold }), el('td', { class: 'n', text: r.survives_bh ? 'yes' : '—' })))));
+        el('tbody', {}, ...PV.rows.map((r) => el('tr', {}, el('td', {}, el('a', { href: '#/findings', onclick: () => setTimeout(() => { const e = $('#f-' + r.finding); if (e) e.scrollIntoView({ behavior: 'smooth' }); }, 50), text: r.finding })), el('td', { text: r.label }), el('td', { class: 'n', text: r.p < 0.0001 ? '<0.0001' : r.p }), el('td', { class: 'n', text: r.bh_threshold }), el('td', { class: 'n', text: r.survives_bh ? 'yes' : '—' })))));
     }
     const R = await load('linb_control');
     $('#linbtable').replaceChildren(el('thead', {}, el('tr', {}, ...['Script', 'Level', 'Scope', 'Tablets', 'Repeated words', 'In one place %', 'If random %'].map((h, i) => el('th', { class: i > 2 ? 'n' : null, text: h })))),
@@ -753,7 +753,7 @@
   }
   function findingCard(f) {
     return el('article', { class: 'finding ' + f.status, id: 'f-' + f.id },
-      el('div', { class: 'head' }, el('span', { class: 'pill ' + f.status, text: STATUS[f.status] }), el('span', { class: 'area', text: f.area })),
+      el('div', { class: 'head' }, el('span', { class: 'pill ' + f.status, text: STATUS[f.status] }), el('span', { class: 'area', text: f.area }), f.added ? el('span', { class: 'area', text: 'added ' + f.added }) : f.updated ? el('span', { class: 'area', text: 'updated ' + f.updated }) : ''),
       el('h3', { text: f.title }), el('p', { text: f.claim }),
       f.numbers && f.numbers.length ? el('div', { class: 'nums' }, ...f.numbers.map((n) => el('div', { class: 'num' }, el('div', { class: 'v' + (String(n.observed).length > 16 ? ' long' : ''), text: typeof n.observed === 'number' ? fmt(n.observed) : n.observed }), el('div', { class: 'l', text: n.label }), n.control ? el('div', { class: 'c', text: 'Control: ' + n.control }) : ''))) : '',
       f.detail ? el('p', { text: f.detail }) : '',
