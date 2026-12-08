@@ -64,7 +64,9 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 ## Places and religion
 
 - **Religious words begin with I- and JA-.** A third of word families on offering objects begin with I-, JA- or
-  U- against a tenth on tablets (p 4×10⁻⁶); A- does not differ; Greek offering texts show no such effect.
+  U- against a tenth on tablets (p 4×10⁻⁶), also with the libation-formula words left out (31% vs 11%) and
+  with any one sanctuary left out; A- does not differ; Greek offering texts show no such effect. Most of
+  these words have no bare form attested, so I-/JA- are not yet shown to be detachable prefixes.
   A- and JA- alternate on the same stems (A-/JA-SA-SA-RA-ME). Religious words are also longer (3.6 vs 2.9
   signs; in Linear B 3.7 vs 3.6). Religious word families also travel more
   between sites than administrative ones (0.73× vs 0.37× of their random spread); in Linear B it is the
