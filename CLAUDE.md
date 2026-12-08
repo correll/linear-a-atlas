@@ -129,7 +129,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       sign value, of a bilingual; feed `data/power.json` and the future-finds list.) Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
       a personnel list outside Haghia Triada, a bilingual, an undeciphered sign's value), the expected gain in
       settled words. Feeds "where to dig" (`data/power.json`) and the hypothesis graph's future finds.
-- [ ] **P6 Site.** Lexicon page: every word with its distribution, its evidence in bits and its artifacts; an
+- [~] **P6 Site.** (8 Dec: evidence-store kinds shown on each word page as 'is probably a …' with probability, factors and bits, via
+      knowledge facts; lexicon page, artifact page with its score and the network view still to do.) Lexicon page: every word with its distribution, its evidence in bits and its artifacts; an
       artifact page with the reading and its sense score; the network as a view.
 Measures of success: types with a calibrated kind at 80%+ (now 65); types with a class; concepts at 70%+ beyond
 the handful accepted today; share of 4+ word artifacts above chance; an honest Bayes factor per language.

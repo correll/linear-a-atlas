@@ -1,6 +1,6 @@
 # Where the decipherment stands (kept up to date)
 
-Last review: 8 Dec 2026, early morning. Current counts are in the generated block under "All hypotheses" (from
+Last review: 8 Dec 2026, afternoon (after the constraint-optimisation steps 16–27). Current counts are in the generated block under "All hypotheses" (from
 `data/findings.json`, `data/hypotheses.json` and `data/pvalues.json`; rebuild with `analysis/bigpicture_build.py`).
 Every permutation test uses 10,000 draws (`data/perm10k.json`).
 
@@ -14,7 +14,10 @@ Every permutation test uses 10,000 draws (`data/perm10k.json`).
 | Owner's H-b (words meant different things at different sites) | against (1 : 6) | Linear B shows the same locality; the cross-site tests are not able to tell local meaning |
 | Owner's H-c (seal series are chains of provenance) | some support (seals as offices 6 : 0; chains 2 : 0) | rings cross sites; marks per seal |
 | Accounting | KU-RO total, KI-RO lists of persons with one unit each (holds), fractions as measures, fixed ration scales, grain words are recipients | arithmetic, ratios, held-out tests |
-| Word kinds | persons, places, transaction terms and formula words can be told apart from usage (71% vs 26%, Linear B control 46% vs 25%); with confidences checked on Linear B (8 Dec): of 953 word types, 65 have a kind at 80%+ (42 outside labels, 6 usage fits at 90%+, 17 list-spread with 2+ neighbours), 23 at about 70%, 86 at about 60%, the rest open | roles3, meaningsearch steps 14–15 |
+| Word kinds | evidence store (8 Dec, steps 16–26): each factor with its Linear B hit rate, combined per word. 284 of 995 word types have evidence; 139 have a kind at 80%+ (93 persons incl. recipient designations, 22 goods/vessel signs or names, 10 places, 9 transaction terms, 5 formula words), 122 at 90%+. A joint solver passed its Linear B gate and failed on Linear A's own labels: not used | meaningsearch, data/evidence.json |
+| Per-artifact score (8 Dec) | 104 artifacts of 4+ words: 25% of words read at kind level on average, 33 artifacts dark (25 of 48 outside Haghia Triada, 8 of 56 there), harsh global mean 0.036. One new anchor at Zakros would reach 21 words, at Palaikastro 12 of 13 | data/artifact_coverage.json, data/voi_anchors.json |
+| Language priors (8 Dec) | matching that requires form and meaning to fit finds Greek in Linear B (24 vs 10.6, p 0.0001; Hebrew 11 vs 7.9, Akkadian 2 vs 3.2) and needs about 40 terms with a semantic field; Linear A has about 15: Greek 4 vs 4.6, Hebrew 2 vs 2.8, Akkadian 2 vs 1.3. No language supported, none excluded by this test | data/language_hyp.json |
+| Cultural priors (8 Dec) | in Linear B farm-goods documents the 25 commonest words are terms (23) not names (2); words on 6+ tablets are persons 8–14%; a quantity of 1 marks a person only inside runs of 3+ such entries (72% person or title) | data/concept_prior.json, frequency_prior.json, unit_lists.json |
 | Word network (8 Dec) | 1,787 links from account structure; on Linear B a heading's kind cannot be read from its entries, frames of transaction words do not identify meanings, derivation pairs do mark places (Linear A has one); names stay at their site | network |
 | Lexicon | roles are stable across documents (68% vs 35% held-out); goods are not (+0.15 vs Linear B +0.50) | goodslexicon |
 | Published proposals (8 Dec) | 120 proposals from 14 sources: as a whole they fit (0.80 vs 0.35, meanings shuffled 0.43); 39 fit singly, 7 do not, 52 are too rare to judge | vocabbench |
