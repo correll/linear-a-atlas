@@ -1548,7 +1548,7 @@
   "area": "Script and language",
   "status": "open",
   "added": "2026-12-07",
-  "title": "Word endings say little about a word's role",
+  "title": "Word endings say little about a word's role — but at this size they say little in Greek either",
   "claim": "If Minoan marked case or word class with endings, the last sign of a word should go with its role on the tablets (name, heading, word before a commodity, formula word). The association is weak: at the edge of chance for the full final sign, and not significant for its vowel once religious formula words are left out.",
   "numbers": [
    {
@@ -1565,14 +1565,20 @@
     "label": "Headings ending in -A",
     "observed": "11 of 16",
     "control": "27 of 80 other administrative words (post hoc)"
+   },
+   {
+    "label": "Same test on Linear B (Knossos + Pylos), 200 samples of 116 words",
+    "observed": "p < 0.05 in 18% of samples (final sign), 28% (final vowel)",
+    "control": "median p 0.29 and 0.15: Greek case endings are not detected at Linear A's size",
+    "kind": "control"
    }
   ],
   "detail": "The clearest pattern is that headings mostly end in -A (KA-PA, SI-KA and similar), and names often end in -U. With 116 classified words these are leads, not results.",
-  "caveat": "Roles come from the finding 'Fusing place, goods, position and object type sorts words into roles' and are themselves uncertain; MI with sparse cells is noisy, which the shuffle control accounts for. Re-run on 7 Dec 2026 after the roles were recounted with the two faces of a tablet as one document: before, 120 words gave p 0.034 for the final sign and p 0.054 for the vowel; the change shows how fragile the result is.",
+  "caveat": "Roles come from the finding 'Fusing place, goods, position and object type sorts words into roles' and are themselves uncertain; MI with sparse cells is noisy, which the shuffle control accounts for. Re-run on 7 Dec 2026 after the roles were recounted with the two faces of a tablet as one document: before, 120 words gave p 0.034 for the final sign and p 0.054 for the vowel; the change shows how fragile the result is. Linear B control (8 Dec): the same test on Greek, whose endings mark case, finds the link in only a fifth to a quarter of samples of this size, so the Linear A result is uninformative about case marking.",
   "data": [
    "endings_roles"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
  },
  {
   "id": "nameendings",

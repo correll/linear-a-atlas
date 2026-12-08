@@ -1109,7 +1109,7 @@
     ration_tablets: 'Pairs of goods given to several recipients on one tablet: how constant is the proportion?',
     spelling_variants: 'Near-identical word pairs (one sign different): do they share a site? Linear A vs Linear B.',
     kuro_damage: 'Every checkable KU-RO total, whether it balances, and whether the text is damaged.',
-    endings_roles: 'Final sign of a word vs its role on the tablets.',
+    endings_roles_lb: 'Linear B control for endings vs role: 200 samples of 116 Knossos and Pylos words.', endings_roles: 'Final sign of a word vs its role on the tablets.',
     sign_neighbors: 'Each sign\'s closest match by the company it keeps inside words; tests whether Linear B consonant and vowel labels group in Linear A.',
     vowel_merge: 'Vowel grouping of sign contexts under merged-vowel schemes (e.g. a three-vowel system), Linear A vs Linear B.',
     roles_lb: 'The Linear A position rules run on Linear B, with the picked words sorted by hand into names and common words.',
