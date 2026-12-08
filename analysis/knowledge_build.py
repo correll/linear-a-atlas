@@ -102,6 +102,23 @@ for cw, forms in canon.items():
         if fw and "[" not in fw:
             fact("w:" + fw, "variant_of", "w:" + cw, "measured", "measured", finding="formula", note=f"same slot of the libation formula ({n}×)")
 
+# affix inventory (finding 'affixinventory'): signs that stand out as prefixes or suffixes
+AI = {r["corpus"]: r for r in J("affix_inventory")}; AS = J("affix_inventory_sigla")
+for kind in ("prefix", "suffix"):
+    sig = {r["sign"]: r for r in AS[kind]}
+    for r in AI["Linear A"][kind]:
+        if r["p"] > 0.05: continue
+        m = "m:" + (r["sign"] + "-" if kind == "prefix" else "-" + r["sign"])
+        s2 = sig.get(r["sign"])
+        rep = f"; SigLA {s2['pairs']} vs {s2['expected']} (p {s2['p']})" if s2 else "; fewer than 2 pairs on SigLA"
+        fact(m, "productive_" + kind, f"{r['pairs']} pairs vs {r['expected']} expected (p {r['p']}, q {r['q']})" + rep, "measured", "measured",
+             finding="affixinventory", lit_o=True, score=r["p"])
+    for r in AS[kind]:
+        if r["q"] < 0.05 and not any(x["sign"] == r["sign"] and x["p"] <= 0.05 for x in AI["Linear A"][kind]):
+            m = "m:" + (r["sign"] + "-" if kind == "prefix" else "-" + r["sign"])
+            fact(m, "productive_" + kind, f"on SigLA only: {r['pairs']} pairs vs {r['expected']} expected (q {r['q']})", "measured", "measured",
+                 finding="affixinventory", lit_o=True, score=r["p"])
+
 # findings that discuss a word
 wordset = {w["word"] for w in words}
 tok = re.compile(r"\b[A-Z*0-9₂₃]+(?:-[A-Z*0-9₂₃]+)+\b")
