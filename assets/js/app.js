@@ -662,7 +662,7 @@
   /* ---------- HYPOTHESES ---------- */
   /* ---------- knowledge graph ---------- */
   let KG = null, KGIDX = null, KGSTATE = { tab: 'grammar', rule: 'all' };
-  const KTYPE_COL = { word: '#a33a2b', affix: '#2a5b8a', place: '#6b7738', commodity: '#c8892f', 'Linear B': '#7b4a7a', grammar: '#1c3b57', finding: '#3f8a8a', source: '#5a6e9c', group: '#d06a3a', site: '#9c7a2e' };
+  const KTYPE_COL = { word: '#a33a2b', affix: '#2a5b8a', place: '#6b7738', commodity: '#c8892f', 'Linear B': '#7b4a7a', grammar: '#1c3b57', finding: '#3f8a8a', source: '#5a6e9c', group: '#d06a3a', site: '#9c7a2e', sign: '#b04b6a', series: '#4c7a3d' };
   const KLAY_COL = { literature: '#2a5b8a', measured: '#6b7738', derived: '#c8892f' };
   const KPRED = { means: 'means', names_place: 'names the place', derived_from: 'is built on', has_prefix: 'has the prefix', has_suffix: 'has the suffix', contains: 'contains',
     parallels: 'matches Linear B', same_as_linear_b: 'is also written in Linear B', root_in_linear_b: 'shares a root with Linear B', role: 'role on the tablets', goes_with: 'goes with',
@@ -671,9 +671,9 @@
     compound_of: 'may be a compound with', same_stem_as: 'same stem as', same_ending_part_as: 'same ending part as', related_meaning: 'may mean', shares_function_with: 'shares its function with',
     term_for: 'may name a kind of, or recipient of', heading_for: 'heads lists of', receives_or_gives: 'gives or receives', probably: 'is probably a', local_variant_of: 'may be a local form of',
     affix_reading: 'affix reading', conflict: 'disagreement', productive_prefix: 'stands out as a prefix', productive_suffix: 'stands out as a suffix', allomorph_of: 'is a form of',
-    alternates_with: 'alternates with', is: 'is', doubt: 'doubted:', used_as: 'is used as', function: 'function', heads: 'heads', opens: 'opens', found_at: 'is found at' };
+    alternates_with: 'alternates with', is: 'is', doubt: 'doubted:', in_series: 'belongs to', position: 'position in words', value_support: 'its Linear B value is', company_predicts: 'its company predicts', value_check: 'value check', keeps_company: 'its signs keep company', sound: 'may sound as', explains: 'explains', used_as: 'is used as', function: 'function', heads: 'heads', opens: 'opens', found_at: 'is found at' };
   const KINV = { derived_from: 'is the base of', has_prefix: 'is the prefix of', has_suffix: 'is the suffix of', contains: 'is contained in', names_place: 'is named by', variant_of: 'has the variant',
-    discussed_in: 'discusses', only_at: 'is the only site of', in_group: 'includes', compound_of: 'is part of the compound', goes_with: 'goes with', stands_before_sign: 'stands after',
+    discussed_in: 'discusses', in_series: 'includes', only_at: 'is the only site of', in_group: 'includes', compound_of: 'is part of the compound', goes_with: 'goes with', stands_before_sign: 'stands after',
     parallels: 'is matched in Linear A by', same_as_linear_b: 'is the Linear A word', root_in_linear_b: 'shares a root with', allomorph_of: 'has the form', alternates_with: 'alternates with',
     shares_tablets_with: 'shares tablets with', same_stem_as: 'same stem as', same_ending_part_as: 'same ending part as', local_variant_of: 'may have the local form', shares_function_with: 'lends its function to' };
   const kpred = (p) => KPRED[p] || p.replace(/_/g, ' ');
@@ -696,7 +696,7 @@
     };
     const drawHits = (L) => $('#kg-hits').replaceChildren(...L.map((e) => el('button', { class: 'chip', type: 'button', text: (e.type === 'finding' ? e.title : e.label) + ' · ' + e.type, onclick: () => { location.hash = '#/knowledge/' + encodeURIComponent(e.id); } })));
     $('#kg-q').addEventListener('input', debounce((e) => drawHits(hits(e.target.value)), 150));
-    drawHits(['g:Minoan', 'm:I-', 'm:-TI', 'w:KI-RO', 'w:KU-RO', 'w:SA-RA₂', 'grp:5'].map((i) => KG.entities[i]).filter(Boolean));
+    drawHits(['g:Minoan', 'm:I-', 'm:-TI', 'w:KI-RO', 'w:KU-RO', 'w:SA-RA₂', 'ser:D', 'grp:5'].map((i) => KG.entities[i]).filter(Boolean));
     drawKgTabs(); drawKgTab();
   }
   function kgFactLine(f, me) {
@@ -780,10 +780,10 @@
     const box = $('#kg-tab'), T = KG.tables, F = KG.facts;
     const factRow = (f) => [el('span', { class: 'pill lay-' + f.layer, text: f.layer }), kgLink(f.s), kpred(f.p), f.literal ? f.o : kgLink(f.o), [(f.refs || []).join(', '), f.finding ? 'finding ' + f.finding : '', f.rule ? 'rule ' + f.rule : '', f.note || ''].filter(Boolean).join(' · ')];
     if (KGSTATE.tab === 'grammar') {
-      const R = F.filter((f) => (f.s.startsWith('g:') || f.s.startsWith('m:')) && f.p !== 'discussed_in');
+      const R = F.filter((f) => (f.s.startsWith('g:') || f.s.startsWith('m:') || f.s.startsWith('ser:') || (f.s.startsWith('sg:') && f.p !== 'in_series')) && f.p !== 'discussed_in');
       const order = { literature: 0, measured: 1, derived: 2 };
       R.sort((a, b) => a.s.localeCompare(b.s) || order[a.layer] - order[b.layer]);
-      box.replaceChildren(el('p', { class: 'muted small', text: 'Everything said about the language as a whole (sounds, word order, affixation, accounting conventions) and about each prefix and suffix, published and measured side by side.' }),
+      box.replaceChildren(el('p', { class: 'muted small', text: 'Everything said about the language as a whole (sounds, word order, affixation, accounting conventions), about each prefix and suffix, and about the signs and their sound values, published and measured side by side.' }),
         kgTable([['Layer'], ['About'], ['Says'], ['What'], ['Source']], R.map(factRow)));
     } else if (KGSTATE.tab === 'derived') {
       const rules = KG.rules;

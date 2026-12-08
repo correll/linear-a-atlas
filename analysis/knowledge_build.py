@@ -12,6 +12,7 @@ sys.path.insert(0, "/home/claude/linear-a-atlas/analysis")
 import knowledge_seed as SEED
 import knowledge_rules as RULES
 import knowledge_measure as MEAS
+import knowledge_signs as SIGNS
 
 ROOT = "/home/claude/linear-a-atlas/data/"
 J = lambda n: json.load(open(ROOT + n + ".json"))
@@ -24,7 +25,7 @@ FACTS = []
 def ent(i, **kw):
     if i not in E:
         typ = {"w": "word", "m": "affix", "pl": "place", "c": "commodity", "lb": "Linear B", "g": "grammar",
-               "s": "site", "f": "finding", "src": "source", "grp": "group"}[i.split(":")[0]]
+               "s": "site", "f": "finding", "src": "source", "grp": "group", "sg": "sign", "ser": "series"}[i.split(":")[0]]
         E[i] = dict(id=i, type=typ, label=i.split(":", 1)[1])
     E[i].update({k: v for k, v in kw.items() if v is not None})
     return i
@@ -163,10 +164,18 @@ for gi, c in enumerate(sorted(nx.community.louvain_communities(G, weight="weight
         fact("w:" + w, "in_group", gid, "measured", "measured", note=f"shares tablets with others in the group (most often {', '.join(top[:3])})")
 mtables["groups"] = groups
 
+# sign layer
+sents, sfacts = SIGNS.run()
+for k, v in sents.items(): E[k] = v
+for d in sfacts:
+    fact(d["s"], d["p"], d["o"], d["layer"], d["status"], refs=d["refs"], works=d["works"], finding=d["finding"], rule=d["rule"], note=d["note"], lit_o=d["literal"])
+
 # ---- derived layer ----------------------------------------------------------------------------
 corpus = RULES.corpus()
 derived, rules_meta, tables = RULES.run(E, FACTS, corpus)
 tables.update(mtables)
+rules_meta += [dict(id="R12", title="Check a sign's value against its company", text="Where the consonant predicted from a sign's company (its neighbours in words) matches the Linear B value, the value gains support; where it differs, the value is flagged. The prediction is right about one time in four, so a flag is a prompt, not a verdict."),
+               dict(id="R13", title="Join a sound hypothesis to a measured alternation", text="Where a published sound value explains a measured spelling alternation, the two are linked.")]
 for d in derived:
     fact(d["s"], d["p"], d["o"], "derived", "derived", rule=d["rule"], note=d.get("note", ""), score=d.get("score"),
          lit_o=d.get("literal", False), refs=d.get("refs", ()), works=d.get("works", ()))
@@ -190,6 +199,7 @@ for f in FF:
     deg[f["s"]] += 1
     if not f.get("literal"): deg[f["o"]] += 1
 for k in ents: ents[k]["degree"] = deg[k]
+for m in rules_meta: m["n"] = sum(f.get("rule") == m["id"] for f in FF)
 out = dict(note="Knowledge graph of Linear A grammar and vocabulary. layer: literature (published claims, paraphrased), "
                 "measured (this project's data and findings), derived (made by the rules listed). status: accepted / proposed / "
                 "contested for literature; measured; derived. Derived facts are leads for testing, not results.",
