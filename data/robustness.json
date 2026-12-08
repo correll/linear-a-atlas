@@ -186,6 +186,13 @@
    "detail": "Replication on the SigLA transcription (80 repeated words): 81% at one site (24% with documents drawn at random)",
    "script": "*_sigla.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B control",
+   "verdict": "holds",
+   "detail": "Linear B vocabulary is just as local (74% at one site vs 31% random), which is why the finding argues against local meaning from locality alone",
+   "script": "see finding",
+   "date": "2026-12-07"
   }
  ],
  "morph": [
@@ -195,6 +202,13 @@
    "detail": "Replication on the SigLA transcription (508 word types; fewer words than the main corpus): A- 9 vs 2.4; I- 3 vs 0.9 (p 0.005 and 0.05: both still above chance, I- on few pairs)",
    "script": "*_sigla.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B control",
+   "verdict": "weakens",
+   "detail": "I- pairs are not a Greek pattern (Knossos 1 vs 2.1), but Greek shows a similar A- excess, so A- is not shown to be special",
+   "script": "see finding",
+   "date": "2026-12-07"
   }
  ],
  "knossosnames": [
@@ -203,6 +217,13 @@
    "verdict": "holds",
    "detail": "Replication on the SigLA transcription (321 word types of 3+ signs): 6 in Knossos Linear B, 1 in Pylos (0.31 with shuffled sign values (p 0.0005); adds A-TI-KA)",
    "script": "*_sigla.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "Pylos comparison",
+   "verdict": "holds",
+   "detail": "Pylos matches are 4, all ordinary Greek words; Knossos excess over Pylos scaled by vocabulary 2.2 (p 0.003)",
+   "script": "see finding",
    "date": "2026-12-07"
   }
  ],
@@ -222,6 +243,13 @@
    "detail": "Sign-company correlation, Haghia Triada vs rest, on the SigLA transcription (382 words each): r 0.42 (p 0.002; same range as Knossos vs Pylos)",
    "script": "*_sigla.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "genre and script controls",
+   "verdict": "holds",
+   "detail": "east vs west 1.04× random (p 0.25), against 1.49× for Knossos vs Pylos, 1.70× for tablets vs offering texts and 3.12× for Linear A vs Linear B",
+   "script": "see finding",
+   "date": "2026-12-07"
   }
  ],
  "alternations": [
@@ -230,6 +258,13 @@
    "verdict": "holds",
    "detail": "D~R word pairs on the SigLA transcription (499 words): 8 (2.1 expected (p 0.05))",
    "script": "*_sigla.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B control",
+   "verdict": "holds",
+   "detail": "D~R pairs at Knossos 5 vs 1.9 expected (p 0.14), so the Linear A excess (14 vs 2.4) is not a Linear B habit",
+   "script": "see finding",
    "date": "2026-12-07"
   }
  ],
@@ -249,6 +284,20 @@
    "detail": "Same test on the independent SigLA transcription (1,004 words, 40 signs): 35% (8% (p 0.0003))",
    "script": "*_sigla.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "leave series out",
+   "verdict": "weakens",
+   "detail": "dropping the R series, then R and N, then R, N and W: main corpus 19%, 16%, 17% (p 0.05–0.10); SigLA 31%, 29%, 24% (p 0.0003–0.03)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "third script (Cypriot)",
+   "verdict": "holds",
+   "detail": "the method finds consonants in Cypriot Greek too (17% vs 9% chance), so it is not tuned to Linear B",
+   "script": "see finding",
+   "date": "2026-12-07"
   }
  ],
  "endingspread": [
@@ -257,6 +306,13 @@
    "verdict": "holds",
    "detail": "Same on the SigLA transcription: −0.02 bits; top-5 endings 29% (unchanged)",
    "script": "*_sigla.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B names",
+   "verdict": "holds",
+   "detail": "Greek names written before VIR or MUL also show concentrated endings (last − middle −1.05 bits), so the Linear A result is not because Linear A tablets list names",
+   "script": "see finding",
    "date": "2026-12-07"
   }
  ],
@@ -276,6 +332,13 @@
    "detail": "Same on the SigLA transcription: 0.93× shuffled (24.9% vs 26.6%)",
    "script": "*_sigla.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B and Cypriot",
+   "verdict": "holds",
+   "detail": "Knossos 1.23×, Pylos 1.31× shared vowels; Linear A 0.98×",
+   "script": "see finding",
+   "date": "2026-12-07"
   }
  ],
  "affixinventory": [
@@ -285,6 +348,13 @@
    "detail": "Replication on SigLA (508 words): prefixes A- (9 vs 2.3), SI- (6 vs 0.9), KA- (4 vs 1.0) stand out; no suffix does (I- 3 vs 0.9 (q 0.10); -TI 4 vs 0.9 (q 0.06))",
    "script": "*_sigla.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "size-matched Linear B",
+   "verdict": "holds",
+   "detail": "Knossos tablets drawn to Linear A's 782 words: 4–10 suffix signs still stand out (Linear A: 1)",
+   "script": "see finding",
+   "date": "2026-12-07"
   }
  ],
  "vowelposition": [
@@ -293,6 +363,159 @@
    "verdict": "holds",
    "detail": "Replication on SigLA (321 words): last 4.0× (2.7–6.1); next-to-last 2.2× (1.5–3.6) (first syllable 7.8% e/o)",
    "script": "*_sigla.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B control",
+   "verdict": "holds",
+   "detail": "last/first 1.7× at Knossos and 1.3× at Pylos against 3.1× in Linear A; next-to-last 1.0× in Greek",
+   "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "by site and genre",
+   "verdict": "holds",
+   "detail": "Haghia Triada words 3.0×, other sites 3.1×, offering texts 3.8×",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "tabletsize": [
+  {
+   "check": "faces merged",
+   "verdict": "holds",
+   "detail": "counting each tablet once: within scribes 0.96 of the overall spread (p 0.21), within sites 0.87 (p 0.001); same conclusion",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "scribegoods": [
+  {
+   "check": "faces merged",
+   "verdict": "holds",
+   "detail": "scribe-commodity MI 0.555 against 0.492 shuffling goods within site (p 0.012), 88 tablets",
+   "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "same-hand word sharing without face pairs",
+   "verdict": "weakens",
+   "detail": "+6.6 points (p 0.034) instead of +8.5 (p 0.013) once the two faces of a tablet are not counted as a pair",
+   "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B comparison",
+   "verdict": "holds",
+   "detail": "Knossos hands sampled to Haghia Triada's counts share words +20 points (5–95% +6 to +41); Haghia Triada sits at the low end: weaker specialisation, not none",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "scribefractions": [
+  {
+   "check": "whole tablets shuffled",
+   "verdict": "weakens",
+   "detail": "with whole tablets moved between hands (faces merged): χ² 68 vs 47 (p 0.04); the entry-level p 0.0003 overstated it; sites show no difference once goods and size are held (p 0.20)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "loanwords": [
+  {
+   "check": "faces merged",
+   "verdict": "weakens",
+   "detail": "KU-NI-SU on grain tablets 2 of 2 (p 0.08) rather than 3 of 3 documents (p 0.024)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "ligaturesites": [
+  {
+   "check": "faces merged",
+   "verdict": "holds",
+   "detail": "14 of 21 ligatures vs 11 of 29 words at 2+ sites (p 0.04)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B control",
+   "verdict": "holds",
+   "detail": "in Linear B ligatures and words spread alike (36% vs 34%), so the Linear A contrast is not built into the method",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "kiro": [
+  {
+   "check": "per tablet",
+   "verdict": "weakens",
+   "detail": "counted per tablet (all entries 1): 2 of 7 KI-RO tablets vs 6 of 58 others (p 0.20); the entry-level result leans on clustering",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "votiveinitials": [
+  {
+   "check": "leave each sanctuary out",
+   "verdict": "holds",
+   "detail": "29–36% with Iouktas, Palaikastro, Syme or Knossos left out (p ≤ 0.0001)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "without formula words",
+   "verdict": "holds",
+   "detail": "24 of 78 (31%) against 11% once libation-formula families are dropped (p 3×10⁻⁵)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B control",
+   "verdict": "holds",
+   "detail": "Greek religious series show no such preference (5% vs 4%, p 0.20)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "nameendings": [
+  {
+   "check": "leave one tablet out",
+   "verdict": "holds",
+   "detail": "14.5–18.8% of persons end -RE/-RU with any one tablet left out, against 6%",
+   "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "by site",
+   "verdict": "weakens",
+   "detail": "Haghia Triada 12 of 57 (21%); the Palaikastro and Zakros lists 1 of 19 (5%): the pattern rests on Haghia Triada",
+   "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B control",
+   "verdict": "holds",
+   "detail": "the same procedure on Knossos recovers Greek -o (67% vs 50%, p 0.0014)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "roles2": [
+  {
+   "check": "faces merged",
+   "verdict": "holds",
+   "detail": "no word changes role; 125 words; Knossos check 3 of 3 (chance 0.026); Hogan cross-check 47 of 64",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "roleslb": [
+  {
+   "check": "method check",
+   "verdict": "holds",
+   "detail": "in Linear B 38 of 42 heading words are names, but 'followed by a number' picks common words as often as names (7 of 19), so that class was relabelled",
+   "script": "see finding",
    "date": "2026-12-07"
   }
  ]
