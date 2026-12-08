@@ -80,7 +80,11 @@ only for totals, persons and places, and only as groups. Published meanings from
 
 ## 4. Next steps without new data
 
-- Feed more published meanings into the bench (most remaining proposals are libation glosses or were chosen to fit
-  known contexts; Nagy 1963's Greek-like headings and Davis 2026's Anatolian comparisons are the next sets).
-- A document grammar: heading – entries – total, and what the words outside that frame are.
-- Keep every new test at 10,000 draws, with a Linear B control at Linear A's size.
+- A document grammar (heading – entries – total) to find the words outside that frame; two-word entries are too
+  few (18) to settle modifier order, so this needs a different angle.
+- The S/T-final place-name lead: pre-registered now, to be tested when more words get outside labels.
+- Word-final e as an ending: which e-endings (-ME, -TE, -RE, -SE, -NE) go with which contexts, once more pairs exist.
+- Keep every new test at 10,000 draws with a Linear B control at Linear A's size, and check the power of every
+  negative result before calling it 'against' (three were downgraded to 'open' or qualified on 8 Dec).
+- Most published word meanings are libation glosses or etymologies chosen to fit known contexts; the bench can
+  only filter those. New published proposals can be added to `analysis/vocab_bench.py` as they appear.
