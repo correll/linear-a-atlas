@@ -101,7 +101,10 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       (8 Dec, `co/name_vs_group.py`: name vs designation is NOT separable by goods-sign-after, quantity size, tablet
       count or position — Linear B 50–62% leave-one-out; Linear A 'goods sign follows' 5 of 9 designations, 26 of 31
       names. Needs another kind of evidence: morphology, or headings that name a group.)
-- [ ] **P2 Concept inventory and cultural priors.** Build W per genre (accounts, offering texts, inscribed
+- [~] **P2 Concept inventory and cultural priors.** (8 Dec, `co/concept_prior.py` → `data/concept_prior.json`: 15 fields
+      from the Linear B hand key with token shares, overall and in farm-goods documents; 23 of the 25 commonest
+      words there are terms, not names → frequency prior to be gated (G1, G5); still to do: Near Eastern accounts,
+      offering-text genre, archaeology of goods per site, concept-level glosses.) Build W per genre (accounts, offering texts, inscribed
       vessels and jewellery) from Linear B, Ugaritic/Akkadian accounts and votive texts, and Aegean archaeology:
       concept, kind, expected rank and share of tokens, typical slot, typical quantity. Test the prior on Linear
       B with half the gold held out. Emotions and abstractions enter only with their measured (near-zero) rate.

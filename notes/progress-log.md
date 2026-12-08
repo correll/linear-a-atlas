@@ -51,3 +51,4 @@
 - 8 Dec: quantity factor (co/quantity.py) and combination gate (co/combine_check.py); evidence store now 303 words, 87 at 80%+. Scripts under analysis/co/ must guard their main code (`if __name__`) because they import each other.
 - 8 Dec: joint kind solver (co/solve.py): Linear B gate passed at coupling 0.2 (80%+ beliefs 90% right), strong coupling overconfident; Linear A leave-one-out 30–41% vs 52% majority → not used; new gate G5; '100+ → place' withdrawn.
 - 8 Dec: co/anchors.py (55 anchors: roles3 labels + 13 Linear B name matches from Younger); blind check 9/9 rows 'person'; list_calibration, evidence and solve now use them. Evidence store 129 words at 80%+. Solver still fails G5 (62% vs 65%).
+- 8 Dec: P2 first cut (co/concept_prior.py): fields and token shares; top-25 words are terms 23/25 in Linear B. name_vs_group: slot features do not separate names from titles.
