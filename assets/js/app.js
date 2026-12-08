@@ -548,6 +548,13 @@
         });
       });
     }
+    // Linear A against Greek
+    load('structure_compare').then((SC2) => {
+      if (!$('#st-greek')) return;
+      $('#st-greek').replaceChildren(el('thead', {}, el('tr', {}, ...['Measure', 'Linear A', 'Greek: Linear B', 'Greek: Cypriot'].map((t, i) => el('th', { class: i ? 'n' : null, text: t })))),
+        el('tbody', {}, ...SC2.rows.map((r) => el('tr', { class: 'click', onclick: () => { location.hash = '#/findings'; setTimeout(() => { const e = $('#f-' + r.finding); if (e) e.scrollIntoView({ behavior: 'smooth' }); }, 300); } },
+          el('td', {}, el('div', { text: r.measure }), el('div', { class: 'muted small', text: r.unit })), el('td', { class: 'n', text: String(r.linear_a) }), el('td', { class: 'n', text: String(r.linear_b) }), el('td', { class: 'n', text: String(r.cypriot) })))));
+    }).catch(() => {});
     // sign company heatmaps
     load('company_matrix').then((CM) => {
       const keys = Object.keys(CM).filter((k) => CM[k].signs);
@@ -916,6 +923,7 @@
     position_entropy: 'How varied the first, middle and last signs of words are: Linear A, Linear B (Knossos, Pylos), Cypriot.',
     suffix_lb: 'Word + final-sign pairs against position-shuffled vocabularies, Linear A vs Knossos and Pylos Linear B.',
     vowel_harmony: 'Share of neighbouring signs with the same vowel vs reshuffled words: Linear A, Linear B, Cypriot.',
+    structure_compare: 'Seven structural measures, Linear A vs Greek in Linear B and the Cypriot syllabary (assembled from the individual tests).',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',

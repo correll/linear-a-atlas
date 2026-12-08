@@ -1,0 +1,61 @@
+{
+ "note": "Linear B values are Knossos / Pylos where two are given. See each finding for samples and controls.",
+ "rows": [
+  {
+   "measure": "Signs with the same Linear B consonant keep the same company",
+   "finding": "signcompany",
+   "unit": "closest sign shares consonant (chance in brackets)",
+   "linear_a": "21% (7%)",
+   "linear_b": "39% (5%)",
+   "cypriot": "17% (9%), 425 words"
+  },
+  {
+   "measure": "Signs with the same vowel keep the same company",
+   "finding": "signcompany",
+   "unit": "closest sign shares vowel (chance)",
+   "linear_a": "28% (24%)",
+   "linear_b": "41% (20%) at Linear A size",
+   "cypriot": "37% (20%)"
+  },
+  {
+   "measure": "Last sign of a word less varied than middle signs",
+   "finding": "endingspread",
+   "unit": "entropy last − middle, bits",
+   "linear_a": -0.02,
+   "linear_b": "-1.02 / -0.86",
+   "cypriot": -0.83
+  },
+  {
+   "measure": "Word + final sign pairs (endings, enclitics)",
+   "finding": "suffixpairs",
+   "unit": "× chance",
+   "linear_a": 1.8,
+   "linear_b": "2.5 / 4.1",
+   "cypriot": "—"
+  },
+  {
+   "measure": "I- + word pairs",
+   "finding": "morph",
+   "unit": "× chance",
+   "linear_a": 4.2,
+   "linear_b": "0.5",
+   "cypriot": "—"
+  },
+  {
+   "measure": "Neighbouring signs share a vowel",
+   "finding": "vowelagree",
+   "unit": "× reshuffled",
+   "linear_a": 0.98,
+   "linear_b": "1.23 / 1.31",
+   "cypriot": 1.05
+  },
+  {
+   "measure": "Two-sign words",
+   "finding": "endingspread",
+   "unit": "share of word types",
+   "linear_a": 0.37,
+   "linear_b": "0.15 / 0.08",
+   "cypriot": 0.21
+  }
+ ]
+}
