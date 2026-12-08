@@ -72,6 +72,40 @@ def kaikki_index(lang):
         n += 1
         for k in LT.key_list(LT.render(sca)): I[k].append((rom, gl))
     return I, n
+DE_EN = [  # German gloss words -> English keywords that the field regexes (language_test.KEYS) recognise
+ (r"ganz|gesamt|Summe|alle[sr]?\b", "all whole total"), (r"schuld|fehlen|Mangel", "owe debt lack"),
+ (r"\bgeben|Gabe|schenk|zahl|Lohn|bring|liefer|kauf|Preis|wiegen|wägen", "give gift pay bring buy price weigh"),
+ (r"Feld|\bLand\b|Acker|säen|Saat|besitz|Grundstück|bauen", "land field sow seed possess built"),
+ (r"Schmied|Hirt|Weber|Walker|Bote|Wächter|Biene|Honig|Ruderer|Handwerker|Arbeiter", "smith shepherd weaver fuller messenger keeper bee honey rower craftsman worker"),
+ (r"König|Herr\b|Herrscher|Fürst|Statthalter|Volk|Ältest|\bRat\b|Befehlshaber|königlich", "king lord ruler chief governor people elder council commander royal"),
+ (r"Knabe|Junge|Mädchen|Kind|Sohn|Tochter|Jüngling|Sklav|Diener|Magd", "boy girl child son daughter youth slave servant"),
+ (r"Gott|Göttin|göttlich|Priester|heilig|Herrin|Tempel|verehr", "god goddess divine priest priestess holy lady temple worship"),
+ (r"Stoff|Kleid|Gewand|Bronze|Kupfer|Öl\b|Olive|Leinen|Flachs|Wolle|Elfenbein|Gewürz|Purpur|\brot\b", "cloth garment bronze copper oil olive linen flax wool ivory spice purple red"),
+ (r"\bRad\b|Wagen|Tisch|Schemel|Schwert|Becher|Gefäß|Helm|Zügel", "wheel chariot table footstool sword cup vessel helmet rein"),
+ (r"\bneu|\balt\b|groß|klein|\bjung|weiß|\bfrei|besser|bemalt|jährlich", "new old great large small young white free better painted yearly"),
+ (r"Monat|\bJahr|Mond", "month year moon"),
+ (r"\bvon\b|\bbei\b|\bmit\b|haben|halten|\bund\b|nicht|\bauf\b|über|\bfür\b|\bweil\b|unter|\bnach\b|\btun\b|arbeiten", "from by with have hold and not upon over for because among after do work"),
+ (r"Stadt|Dorf|Berg|\bOrt\b|Fluss", "city village mountain place river")]
+def hittite_hpm_index():
+    """Hittite word forms with German meanings from 7,099 glossed texts of the Hethitologie Portal Mainz (Zenodo
+    14266302, CC BY 4.0). Syllabically written forms only (Sumerograms and Akkadograms left out); the German meaning is
+    mapped to English field keywords (DE_EN) so the same field test applies. Inflected forms are kept as attested."""
+    import unicodedata
+    p = os.path.join(LEX, "hittite_hpm_glossed.csv")
+    if not os.path.exists(p): return None, 0
+    I = collections.defaultdict(list); seen = set()
+    for r in csv.DictReader(open(p, encoding="utf-8")):
+        tr = re.sub(r"\{[^}]*\}|[\[\]⸢⸣<>()!?*]", "", r.get("translit") or ""); de = (r.get("trans_de") or "").strip()
+        if not tr or not de or re.search(r"[A-ZŠḪ]", tr) or (tr, de) in seen: continue
+        seen.add((tr, de))
+        x = tr.lower().replace("-", "").replace("š", "s").replace("ḫ", "k").replace("h", "k").replace("q", "k").replace("y", "j")
+        x = "".join(c for c in unicodedata.normalize("NFD", x) if unicodedata.category(c) != "Mn")
+        sca = "".join(c for c in x.upper() if c.isalpha() and c.isascii())
+        if len(sca) < 2: continue
+        en = " ".join(e for pat, e in DE_EN if re.search(pat, de, re.I))
+        for k in LT.key_list(LT.render(sca)): I[k].append((tr, de + " [" + en + "]"))
+    return I, len(seen)
+
 if __name__ == "__main__":
     FINE = dict(LT.KEYS); TB = {w: f for f, s in LT.FIELD.items() for w in s.split()}
     COARSE = {"LA transaction": "|".join(FINE[k] for k in ("total, so much", "owed, not delivered", "delivery, payment, allocation")),
@@ -87,7 +121,7 @@ if __name__ == "__main__":
         if k == "transaction" and "-" in w: WIDE.setdefault(w, "LA transaction")
     for w, x in led.items():
         if x["kind"] == "place" and x["posterior"] >= .5: WIDE.setdefault(w, "LA place")
-    lists = [("Greek (Dodson)", LT.greek_index(), 5408), ("Hebrew (Strong)",) + hebrew_index(), ("Akkadian (Oracc)",) + akkadian_index(), ("Hittite (Wiktionary)",) + kaikki_index("Hittite"), ("Ugaritic (Wiktionary)",) + kaikki_index("Ugaritic")] + [(NAMES[c],) + tsv_index(c) for c in NAMES]
+    lists = [("Greek (Dodson)", LT.greek_index(), 5408), ("Hebrew (Strong)",) + hebrew_index(), ("Akkadian (Oracc)",) + akkadian_index(), ("Hittite (Wiktionary)",) + kaikki_index("Hittite"), ("Hittite (HPM glossed texts)",) + hittite_hpm_index(), ("Ugaritic (Wiktionary)",) + kaikki_index("Ugaritic")] + [(NAMES[c],) + tsv_index(c) for c in NAMES]
     out = {"linear_a_terms": len(TA), "linear_b_terms": len(TB), "languages": {}}
     for name, I, n in lists:
         if I is None: out["languages"][name] = "list not available"; print(name, "not available"); continue

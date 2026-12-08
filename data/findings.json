@@ -2679,6 +2679,127 @@
   }
  },
  {
+  "id": "greekadaptation",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-08",
+  "title": "Knossos Linear B writes Minoan names with a Greek -o: thirteen pairs, eight times chance",
+  "claim": "Take every Linear A word of three or more signs, change the vowel of its last sign to -o, and look for the result in the Linear B tablets. At Knossos 13 such forms exist, against 1.6 expected with Linear A sign values shuffled; at Pylos, far from Crete, 2 against 1.1. More than half of the Linear A forms end in -RE or -RU (7 of 13, against 8% of eligible words), the endings that persons in Linear A lists favour. The Linear B forms stand almost all in personnel and shepherd lists (As, B, Dc, De, Dv): Minoan personal names, given the Greek masculine ending -o(s). Most of the pairs were already known: Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro), and eight of the fourteen pairs below are in published or online lists (A-RA-NA-RE: Gordon 1966; DI-DE-RU, PA-JA-RE, QA-QA-RU, SI-KI-RA, TA-NA-TI, KU-PA-RI: Younger's Linear A Lexicon; KA-SA-RU: later compilations). New here are the test against chance and six candidates: A-TI-RU, KA-TA-RE, TA-NA-TE (beside the known TA-NA-TI), A-KA-TA, A-TA-NA and QA-TI-JU.",
+  "numbers": [
+   {
+    "label": "Linear A words (3+ signs) whose -o form is a Knossos word",
+    "observed": "13",
+    "control": "1.57 with shuffled sign values (p 0.0001: none of 10,000 shuffles reached 13)"
+   },
+   {
+    "label": "Same with -a and -e instead of -o",
+    "observed": "4 and 0",
+    "control": "0.53 and 0.20 expected (-a p 0.002, 10,000 shuffles): -a forms also exceed chance, but a third as often as -o; -e never",
+    "kind": "control"
+   },
+   {
+    "label": "Same search at Pylos",
+    "observed": "2 (-o), 2 (-a)",
+    "control": "1.06 and 0.51 expected (p 0.29 and 0.10, 10,000 shuffles): no effect away from Crete",
+    "kind": "control"
+   },
+   {
+    "label": "Linear A forms ending in -RE or -RU",
+    "observed": "7 of 13",
+    "control": "33 of 427 eligible words (8%); binomial p 2×10⁻⁵"
+   },
+   {
+    "label": "Replication on SigLA",
+    "observed": "11 at Knossos",
+    "control": "1.30 expected (p 0.0002, 10,000 shuffles); Pylos 1 vs 0.86"
+   },
+   {
+    "label": "Words of 2+ signs (short stems included)",
+    "observed": "48 at Knossos",
+    "control": "24.6 expected (p 0.0001, 10,000 shuffles): about twice chance, many short coincidences"
+   }
+  ],
+  "detail": "Pairs: A-RA-NA-RE / a-ra-na-ro (KN As, before VIR), A-TI-RU / a-ti-ro (KN Dc, a shepherd), KA-SA-RU / ka-sa-ro (KN Dv), KA-TA-RE / ka-ta-ro, QA-QA-RU / qa-qa-ro (KN As), SI-KI-RA / si-ki-ro, TA-NA-TE and TA-NA-TI / ta-na-to (KN De, a shepherd), A-KA-TA / a-ka-to (KN Dv), A-TA-NA / a-ta-no (KN As). The -a forms are probably women's names (QA-TI-JU / qa-ti-ja before VIR is an exception). One pair is not a name: KU-PA-RI (Petras) / ku-pa-ro, the Linear B word for cyperus (Greek kypeiros), a lead that the Linear A word may be the source of the Greek one, or a coincidence.",
+  "caveat": "A match is a resemblance of three-sign strings, not proof of identity; the shuffle control says how many to expect by chance, not which pairs are right. Exact matches (same spelling in both scripts) are counted in 'Knossos Linear B kept Minoan names' and left out here. Prior work: Steele and Meissner (2017) on the names written in both scripts; Salgarella (2025) on -RU and -RE as Greek -os.",
+  "data": [
+   "greek_adaptation",
+   "greek_adaptation_3plus",
+   "greek_adaptation_sigla"
+  ],
+  "sigla_replication": "yes",
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "partly published",
+   "prior": "Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro, DI-DE-RU / di-de-ro); eight of our fourteen pairs are already listed (Gordon 1966; Younger's Linear A Lexicon; KA-SA-RU, discussed by Gordon in Antiquity, 'Notes on Minoan Linear A', is paired with ka-sa-ro in later compilations); Salgarella (2025) on -RU and -RE as Greek -os; Steele and Meissner (2017).",
+   "ours": "The shuffle test (13 against 1.6), the -RE/-RU excess and six candidate pairs (A-TI-RU, KA-TA-RE, TA-NA-TE, A-KA-TA, A-TA-NA, QA-TI-JU) are unpublished.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "discdavis",
+  "area": "Phaistos Disc",
+  "status": "open",
+  "title": "With Davis's sign matches, Disc sign pairs fit Linear A better than chance, but the Disc's overall sign pattern does not",
+  "claim": "Davis matched 14 Disc signs to Linear A signs by shape alone. With those values, 16 of the 23 distinct sign pairs inside Disc words occur inside Linear A words. That beats three controls: values shuffled among the 14 signs, frequency-matched random values, and a Disc with its signs scrambled.",
+  "numbers": [
+   {
+    "label": "Disc pairs found in Linear A words",
+    "observed": "16 of 23",
+    "control": "Davis reports 17 of 23 with Younger's transcription"
+   },
+   {
+    "label": "Values shuffled among the 14 signs",
+    "observed": "10.9 of 23",
+    "control": "p 0.027"
+   },
+   {
+    "label": "Frequency-matched random values",
+    "observed": "11.7 of 23",
+    "control": "p 0.043"
+   },
+   {
+    "label": "Disc scrambled, same values (hit rate)",
+    "observed": "49%",
+    "control": "real Disc 70%, p 0.004"
+   },
+   {
+    "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
+    "observed": 4,
+    "control": "1.6 with permuted values, 1.9 with a scrambled Disc (p 0.10–0.12): not significant"
+   },
+   {
+    "label": "Second test: sign-company structure of the Disc read with Davis's values vs Linear A (13 mapped signs, 106 tokens)",
+    "observed": "r −0.16 (p 0.89)",
+    "control": "Linear A samples of 61 words vs the rest: r 0.39–0.67; values shuffled: −0.15 to 0.23"
+   },
+   {
+    "label": "Davis 2026 (BSA): fit after choosing the free values — does a high share mean anything?",
+    "observed": "Real Disc: with the 14 shape-matched values fixed and the other 31 signs given distinct Linear A values by search, at most 100 of its 115 distinct word-internal pairs occur in Linear A words (87%); 99 on average at the controls' search effort",
+    "control": "Same Disc text with its signs relabelled, so the shape-matched values sit on other signs: 85% on average, up to 92%, and 28% of 1,000 relabellings fit as well as the real Disc (p 0.28). Placing the shape matches where Davis puts them gives no detectable advantage. Scrambled Discs (signs shuffled over the text) fit 78% (max 85%), but have about 161 distinct pairs against 115, so they are not a like-for-like control. Davis reports 108 of 115 (94%) with his own values, which were not available here; none of our 2,000 fits reached 108, so his values either use more freedom (shared values, a larger sign pool, his own word list) or carry a signal our search cannot find",
+    "kind": "control"
+   },
+   {
+    "label": "Held-out version of the test (8 Dec): free values fitted on half the words, scored on pairs from the other half",
+    "observed": "Real Disc: 43% of held-out pairs occur in Linear A (95% range 33-52%). Positive control, Disc-sized Linear A texts with values hidden except 14 anchors: 42% (32-53%). Negative control, Disc-sized Greek (Knossos Linear B) texts: 33% (24-42%). Disc with signs relabelled (shape matches misplaced): 37% (27-47%)",
+    "control": "300 draws, each with its own 70/30 split of Linear A documents (pairs only from the 70%) and 4 half-splits of the text. The method separates Linear A from Greek at this size, with overlap. The Disc scores like a Linear A text and above Greek (2% of Greek draws reach the Disc's mean), but its shape anchors help only a little: 14% of relabelled draws reach the Disc's mean. So the Disc's sign sequences are compatible with Linear A once values are fitted; the specific shape-based values are not confirmed",
+    "kind": "control"
+   }
+  ],
+  "detail": "Mapping (Evans number → Linear A): 19 DA, 31 KU, 34 PI, 12 QE, 45 RA₂, 22 SA, 35 TE, 25 *86, 08 I, 16 KI, 29 MA, 23 NA, 36 NI, 07 TI (Davis 2026, Table 8.2). Counting every pair occurrence rather than distinct pairs gives 30 of 42 against 17.8–20.7 expected, the same picture. This supports a link between the Disc's script and Linear A's sign sequences; it does not give a reading of the Disc. A second, global test disagrees: under Davis's values the Disc's signs do not keep the same company as in Linear A, while 61-word samples of Linear A itself already do. The pair test rewards a handful of attested sign pairs; the company test asks whether the whole pattern fits. With 106 mapped tokens both are fragile.",
+  "caveat": "Modest effect from 23 pairs. The homomorphs were chosen by a researcher who knew the text; a blind re-matching of shapes by others would make the test stronger. Davis (Annual of the British School at Athens, online 2 Dec 2026) gives values for all Disc signs and reports 108 of 115 adjacent pairs attested in Linear A. His values were not available here; the 8 Dec control (data/disc_fit_all.json) shows that fitting the free values already gives 85-92% even with the shape matches misplaced.",
+  "data": [
+   "disc_company",
+   "disc_davis"
+  ],
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "partly published",
+   "prior": "Davis (Oxford Journal of Archaeology, 2018) found Disc sign pairs, under his shape-based values, behave like Linear A's; Davis (Annual of the British School at Athens, online 2 Dec 2026) assigns experimental values to all Disc signs and reports 108 of 115 pairs attested in Linear A.",
+   "ours": "Our controls (shuffled and frequency-matched values, scrambled Disc), the global company test (which disagrees), and the 8 Dec fit-the-free-values control: relabelled Discs fit 85-92% after the same search, so a high share after fitting is weak evidence; a held-out, calibrated version (Linear A and Greek texts of Disc size as positive and negative controls) puts the Disc with Linear A (43% vs 42%, Greek 33%) but finds only weak support for the shape anchors (relabelled 37%, 14% of draws reach the Disc).",
+   "checked": "2026-12-08"
+  }
+ },
+ {
   "id": "meaningsearch",
   "area": "Script and language",
   "status": "open",
@@ -3016,9 +3137,15 @@
     "observed": "Fitted on one Linear B archive, tested on the other, 55 anchors, 200 draws. Current rule (commonest neighbour kind, hit rate by votes and unanimity): Knossos→Pylos 13.6 words at 80%+ per draw, 83% right, log-loss 0.86; Pylos→Knossos 7.9, 88%, 0.91. Each neighbour as an independent weak vote: 9.6 (81%) and 1.3 (85%), log-loss 1.02 and 1.14. Only neighbours within two entries: 5.0 (72%) and 0.7, log-loss 1.01 and 1.17",
     "control": "The current rule settles more words at equal or better accuracy and predicts better in both directions, so it stays. Vote splitting (step 37) is real but cheaper to live with than the alternatives; neighbours on one tablet are not independent votes, and close neighbours are not more alike than distant ones. G5 on Linear A's anchors (leave-one-out): all three rules 83-88% right against 94% for always saying 'person' — Linear A's anchors are almost all persons, so this check has little power",
     "kind": "count"
+   },
+   {
+    "label": "Step 39 (plan P3): a large Hittite lexicon — 11,779 attested word forms with German meanings from 7,099 glossed texts (Hethitologie Portal Mainz via Zenodo 14266302, CC BY 4.0)",
+    "observed": "Linear B control: 2 meaning-fitting matches out of 44 form matches against 1.8 with fields shuffled (p 0.58), so Hittite correctly does not look like Greek. Linear A: 1 of 11 against 1.4 (core terms, p 0.86); wide term set 6 of 58 against 7.0 (p 0.81)",
+    "control": "10,000 field shuffles. The size excuse is gone for Hittite: with twenty times the earlier list, Linear A shows no Hittite signal. The limit is now on the Linear A side (about a dozen terms with a field, where about forty are needed). German meanings are mapped to the English field keywords by a fixed list (DE_EN in co/language_hyp.py)",
+    "kind": "count"
    }
   ],
-  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Steps 8–9 built the per-artifact score the owner asked for and showed its central danger: free search makes every artifact 'make sense' better than the true reading does. A usable score must rank the true Greek reading above everything the search finds; that is now the acceptance test for any new score. Step 10 settles it for usage-based scores: on Greek, kinds chosen by search predict even held-out documents better than the true kinds, and anchoring 90% of words does not let the search recover the rest. 'Making sense' measured by usage cannot single out the true reading; the score needs evidence that only true meanings carry (names found in other archives, places on the map, goods signs, arithmetic, cognates). Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings). Step 11 tried cognate matching (Luo, Cao & Barzilay 2019; Luo et al. 2021 used neural versions): Linear A words read with Linear B values were matched to 14 public word lists of candidate languages. Calibrated on Linear B, the method only finds Greek when the Greek list is built from the very words tested; with those held out, Greek's excess falls to 1.30 on Knossos words (p 0.16) and 2.15 on words from all sites (p 0.0004); Knossos Linear B is rich in Minoan names, as is Linear A. At Linear A's size and with lists of a few hundred to two thousand words, matching by written form has no power to identify a language, so the Linear A results (nothing above 1.5×) neither support nor exclude any candidate. Larger lists (a full Greek, Akkadian or Hittite dictionary) would add chance matches as fast as true ones unless meanings are checked too: next, match only where the gloss fits the word's kind and slot. Prior work: the ancient-scripts-datasets repository (Nacryos 2026) ran a reimplementation of Luo et al.'s phonetic-prior model on Linear A against 18 languages (Phrygian ranked first, Hittite last); its own validation run on known languages ranks Latin last of five for Oscan, so that ranking carries no weight either. Step 12 pooled the evidence instead: whole sound profiles of the vocabularies. This works on Linear B (an independent Greek list is closer than any other language by a wide margin, even for name-heavy Knossos). On Linear A it gives no stable answer: Anatolian lists (Lycian, Hittite) are closest on all features, Hurrian on sounds alone, and Greek moves from 9th to 3rd once o and u are merged — the scarcity of o is most of what separates Linear A from Greek. Lists compiled as stems or citation forms distort length and endings, so the next comparison should use material compiled the same way in every language: personal names, which are also Linear A's largest word class. Step 13 compared personal names. Linear A names sit closest to the Hittite-archive names on vowels (a- and i-rich, almost no o) and closest to Knossos Linear B names on consonants and length — the latter fits finding that Knossos Linear B keeps Minoan names. Whether the vowel closeness is Anatolian or just 'non-Greek written in cuneiform' needs names of other languages in the same transcription (Akkadian, Aramaic, Hurrian, Urartian, Elamite): the Neo-Assyrian prosopography network data (Jauhiainen & Alstola 2022) labels each name's language. Step 13b answered that: against nine languages in one cuneiform transcription, Linear A names sit about equally close to Egyptian, Iranian, Anatolian, West Semitic, Elamite and Aramaic names (0.25–0.32), far from Akkadian and Phoenician, and farthest from Greek. The Hittite-archive closeness is therefore not specifically Anatolian; name profiles separate Greek from non-Greek and little else at Linear A's size. Step 14 checked whether the confidence attached to each kind can be believed: on Linear B at Linear A's size, words given 90%+ were right 90% of the time and words given 70–90% about 70%; lower shares overstate. The site now shows a calibrated 'is probably a …' for the 34 Linear A words with 70%+ agreement, with the Linear B hit rate for that level. Step 15 did the same for kinds spread along lists: one labelled neighbour gives about 60% on Linear B, two or more about 80%; each list-spread Linear A word now carries the rate for its evidence. Step 16 began the constraint-optimisation plan (CLAUDE.md): an evidence store with one row per word and factor (data/evidence.json), a larger Linear B key, and a new factor — a word whose quantity is 1 is a person about half the time on Linear B, and four times in five when its list neighbours agree. That raises the Linear A words with a kind at 80%+ from 61 to 87. Step 17: passing beliefs along lists helps a little on Linear B when the coupling is weak and makes the solver overconfident when it is strong; on Linear A's own labelled words it does worse than guessing the commonest kind, because the quantity pattern of each kind differs between the scripts. Consequences: a new gate (a factor must also beat the commonest kind on Linear A's own labels, leave-one-out), the '100+ means place' half of the quantity factor is withdrawn, and the per-word evidence store stays the result of record. Step 18 added anchors from published Linear B name matches; they agreed with what the evidence store already said (9 of 9 rows) and, used as anchors, lift the words with a kind at 80%+ to 129. Step 19 began the concept inventory: 15 semantic fields with their Linear B frequencies. Its first use is a warning: very frequent words are almost never personal names in Linear B, so Linear A's frequent 'persons' need a second look (designation, recipient group or term) before the frequency prior is admitted as a factor (it must pass the transfer gate first). Step 22: unlike form matching alone (steps 11–13), matching that also requires the meaning to fit does identify Greek in Linear B, even with a lexicon of Greek a thousand years younger. This is the usable form of the language prior. For Linear A it needs two things we do not yet have: glossed lexicons of the candidate languages on the working machine, and more Linear A words with a field finer than 'transaction' or 'religious' (40 terms give 74% power, 15 give under a third). Step 23 ran the language hypotheses. The method separates Greek from Hebrew for Linear B, as it should. For Linear A nothing shows, and the bottleneck is now explicit: lexicons of a few hundred glossed words are useless (large Akkadian, Hittite and Luwian glossaries are needed), and Linear A has about 15 terms with a field where 40 or more are needed. Step 35 treated the totals as constraints: one plain rule (a total covers everything since the previous total, or since KI-RO) explains the totals about as well as any per-tablet choice of rule, far above chance. KU-RO as a sum line is solid; the totals hold no further information about sections or about fraction values other than 1/2.",
+  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Steps 8–9 built the per-artifact score the owner asked for and showed its central danger: free search makes every artifact 'make sense' better than the true reading does. A usable score must rank the true Greek reading above everything the search finds; that is now the acceptance test for any new score. Step 10 settles it for usage-based scores: on Greek, kinds chosen by search predict even held-out documents better than the true kinds, and anchoring 90% of words does not let the search recover the rest. 'Making sense' measured by usage cannot single out the true reading; the score needs evidence that only true meanings carry (names found in other archives, places on the map, goods signs, arithmetic, cognates). Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings). Step 11 tried cognate matching (Luo, Cao & Barzilay 2019; Luo et al. 2021 used neural versions): Linear A words read with Linear B values were matched to 14 public word lists of candidate languages. Calibrated on Linear B, the method only finds Greek when the Greek list is built from the very words tested; with those held out, Greek's excess falls to 1.30 on Knossos words (p 0.16) and 2.15 on words from all sites (p 0.0004); Knossos Linear B is rich in Minoan names, as is Linear A. At Linear A's size and with lists of a few hundred to two thousand words, matching by written form has no power to identify a language, so the Linear A results (nothing above 1.5×) neither support nor exclude any candidate. Larger lists (a full Greek, Akkadian or Hittite dictionary) would add chance matches as fast as true ones unless meanings are checked too: next, match only where the gloss fits the word's kind and slot. Prior work: the ancient-scripts-datasets repository (Nacryos 2026) ran a reimplementation of Luo et al.'s phonetic-prior model on Linear A against 18 languages (Phrygian ranked first, Hittite last); its own validation run on known languages ranks Latin last of five for Oscan, so that ranking carries no weight either. Step 12 pooled the evidence instead: whole sound profiles of the vocabularies. This works on Linear B (an independent Greek list is closer than any other language by a wide margin, even for name-heavy Knossos). On Linear A it gives no stable answer: Anatolian lists (Lycian, Hittite) are closest on all features, Hurrian on sounds alone, and Greek moves from 9th to 3rd once o and u are merged — the scarcity of o is most of what separates Linear A from Greek. Lists compiled as stems or citation forms distort length and endings, so the next comparison should use material compiled the same way in every language: personal names, which are also Linear A's largest word class. Step 13 compared personal names. Linear A names sit closest to the Hittite-archive names on vowels (a- and i-rich, almost no o) and closest to Knossos Linear B names on consonants and length — the latter fits finding that Knossos Linear B keeps Minoan names. Whether the vowel closeness is Anatolian or just 'non-Greek written in cuneiform' needs names of other languages in the same transcription (Akkadian, Aramaic, Hurrian, Urartian, Elamite): the Neo-Assyrian prosopography network data (Jauhiainen & Alstola 2022) labels each name's language. Step 13b answered that: against nine languages in one cuneiform transcription, Linear A names sit about equally close to Egyptian, Iranian, Anatolian, West Semitic, Elamite and Aramaic names (0.25–0.32), far from Akkadian and Phoenician, and farthest from Greek. The Hittite-archive closeness is therefore not specifically Anatolian; name profiles separate Greek from non-Greek and little else at Linear A's size. Step 14 checked whether the confidence attached to each kind can be believed: on Linear B at Linear A's size, words given 90%+ were right 90% of the time and words given 70–90% about 70%; lower shares overstate. The site now shows a calibrated 'is probably a …' for the 34 Linear A words with 70%+ agreement, with the Linear B hit rate for that level. Step 15 did the same for kinds spread along lists: one labelled neighbour gives about 60% on Linear B, two or more about 80%; each list-spread Linear A word now carries the rate for its evidence. Step 16 began the constraint-optimisation plan (CLAUDE.md): an evidence store with one row per word and factor (data/evidence.json), a larger Linear B key, and a new factor — a word whose quantity is 1 is a person about half the time on Linear B, and four times in five when its list neighbours agree. That raises the Linear A words with a kind at 80%+ from 61 to 87. Step 17: passing beliefs along lists helps a little on Linear B when the coupling is weak and makes the solver overconfident when it is strong; on Linear A's own labelled words it does worse than guessing the commonest kind, because the quantity pattern of each kind differs between the scripts. Consequences: a new gate (a factor must also beat the commonest kind on Linear A's own labels, leave-one-out), the '100+ means place' half of the quantity factor is withdrawn, and the per-word evidence store stays the result of record. Step 18 added anchors from published Linear B name matches; they agreed with what the evidence store already said (9 of 9 rows) and, used as anchors, lift the words with a kind at 80%+ to 129. Step 19 began the concept inventory: 15 semantic fields with their Linear B frequencies. Its first use is a warning: very frequent words are almost never personal names in Linear B, so Linear A's frequent 'persons' need a second look (designation, recipient group or term) before the frequency prior is admitted as a factor (it must pass the transfer gate first). Step 22: unlike form matching alone (steps 11–13), matching that also requires the meaning to fit does identify Greek in Linear B, even with a lexicon of Greek a thousand years younger. This is the usable form of the language prior. For Linear A it needs two things we do not yet have: glossed lexicons of the candidate languages on the working machine, and more Linear A words with a field finer than 'transaction' or 'religious' (40 terms give 74% power, 15 give under a third). Step 23 ran the language hypotheses. The method separates Greek from Hebrew for Linear B, as it should. For Linear A nothing shows, and the bottleneck is now explicit: lexicons of a few hundred glossed words are useless (large Akkadian, Hittite and Luwian glossaries are needed), and Linear A has about 15 terms with a field where 40 or more are needed. Step 35 treated the totals as constraints: one plain rule (a total covers everything since the previous total, or since KI-RO) explains the totals about as well as any per-tablet choice of rule, far above chance. KU-RO as a sum line is solid; the totals hold no further information about sections or about fraction values other than 1/2. Step 39 removed the lexicon bottleneck for Hittite: a lexicon of 11,779 attested forms finds nothing for Linear A, while correctly finding nothing Greek-like in Linear B.",
   "caveat": "Exploratory design: two feature sets were tried (the second adds 'closes a list of 3+' and 'in a list of 3+'); both are reported here and the second is the one in the script. Knossos and Pylos archives hold different series, which itself makes transfer hard; Linear A's outside labels are few (22 words with 2+ uses).",
   "data": [
    "meaning_search",
@@ -3070,127 +3197,6 @@
    "status": "unpublished",
    "prior": "Related: cognate-matching methods of Luo, Cao and Barzilay (2019) and Luo et al. (2021); ancient-scripts-datasets (Nacryos 2026).",
    "ours": "The evidence store, its Linear B calibration and gates, meaning-constrained language matching, the per-artifact score and the KU-RO constraint solve.",
-   "checked": "2026-12-08"
-  }
- },
- {
-  "id": "greekadaptation",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-08",
-  "title": "Knossos Linear B writes Minoan names with a Greek -o: thirteen pairs, eight times chance",
-  "claim": "Take every Linear A word of three or more signs, change the vowel of its last sign to -o, and look for the result in the Linear B tablets. At Knossos 13 such forms exist, against 1.6 expected with Linear A sign values shuffled; at Pylos, far from Crete, 2 against 1.1. More than half of the Linear A forms end in -RE or -RU (7 of 13, against 8% of eligible words), the endings that persons in Linear A lists favour. The Linear B forms stand almost all in personnel and shepherd lists (As, B, Dc, De, Dv): Minoan personal names, given the Greek masculine ending -o(s). Most of the pairs were already known: Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro), and eight of the fourteen pairs below are in published or online lists (A-RA-NA-RE: Gordon 1966; DI-DE-RU, PA-JA-RE, QA-QA-RU, SI-KI-RA, TA-NA-TI, KU-PA-RI: Younger's Linear A Lexicon; KA-SA-RU: later compilations). New here are the test against chance and six candidates: A-TI-RU, KA-TA-RE, TA-NA-TE (beside the known TA-NA-TI), A-KA-TA, A-TA-NA and QA-TI-JU.",
-  "numbers": [
-   {
-    "label": "Linear A words (3+ signs) whose -o form is a Knossos word",
-    "observed": "13",
-    "control": "1.57 with shuffled sign values (p 0.0001: none of 10,000 shuffles reached 13)"
-   },
-   {
-    "label": "Same with -a and -e instead of -o",
-    "observed": "4 and 0",
-    "control": "0.53 and 0.20 expected (-a p 0.002, 10,000 shuffles): -a forms also exceed chance, but a third as often as -o; -e never",
-    "kind": "control"
-   },
-   {
-    "label": "Same search at Pylos",
-    "observed": "2 (-o), 2 (-a)",
-    "control": "1.06 and 0.51 expected (p 0.29 and 0.10, 10,000 shuffles): no effect away from Crete",
-    "kind": "control"
-   },
-   {
-    "label": "Linear A forms ending in -RE or -RU",
-    "observed": "7 of 13",
-    "control": "33 of 427 eligible words (8%); binomial p 2×10⁻⁵"
-   },
-   {
-    "label": "Replication on SigLA",
-    "observed": "11 at Knossos",
-    "control": "1.30 expected (p 0.0002, 10,000 shuffles); Pylos 1 vs 0.86"
-   },
-   {
-    "label": "Words of 2+ signs (short stems included)",
-    "observed": "48 at Knossos",
-    "control": "24.6 expected (p 0.0001, 10,000 shuffles): about twice chance, many short coincidences"
-   }
-  ],
-  "detail": "Pairs: A-RA-NA-RE / a-ra-na-ro (KN As, before VIR), A-TI-RU / a-ti-ro (KN Dc, a shepherd), KA-SA-RU / ka-sa-ro (KN Dv), KA-TA-RE / ka-ta-ro, QA-QA-RU / qa-qa-ro (KN As), SI-KI-RA / si-ki-ro, TA-NA-TE and TA-NA-TI / ta-na-to (KN De, a shepherd), A-KA-TA / a-ka-to (KN Dv), A-TA-NA / a-ta-no (KN As). The -a forms are probably women's names (QA-TI-JU / qa-ti-ja before VIR is an exception). One pair is not a name: KU-PA-RI (Petras) / ku-pa-ro, the Linear B word for cyperus (Greek kypeiros), a lead that the Linear A word may be the source of the Greek one, or a coincidence.",
-  "caveat": "A match is a resemblance of three-sign strings, not proof of identity; the shuffle control says how many to expect by chance, not which pairs are right. Exact matches (same spelling in both scripts) are counted in 'Knossos Linear B kept Minoan names' and left out here. Prior work: Steele and Meissner (2017) on the names written in both scripts; Salgarella (2025) on -RU and -RE as Greek -os.",
-  "data": [
-   "greek_adaptation",
-   "greek_adaptation_3plus",
-   "greek_adaptation_sigla"
-  ],
-  "sigla_replication": "yes",
-  "updated": "2026-12-08",
-  "publication": {
-   "status": "partly published",
-   "prior": "Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro, DI-DE-RU / di-de-ro); eight of our fourteen pairs are already listed (Gordon 1966; Younger's Linear A Lexicon; KA-SA-RU, discussed by Gordon in Antiquity, 'Notes on Minoan Linear A', is paired with ka-sa-ro in later compilations); Salgarella (2025) on -RU and -RE as Greek -os; Steele and Meissner (2017).",
-   "ours": "The shuffle test (13 against 1.6), the -RE/-RU excess and six candidate pairs (A-TI-RU, KA-TA-RE, TA-NA-TE, A-KA-TA, A-TA-NA, QA-TI-JU) are unpublished.",
-   "checked": "2026-12-08"
-  }
- },
- {
-  "id": "discdavis",
-  "area": "Phaistos Disc",
-  "status": "open",
-  "title": "With Davis's sign matches, Disc sign pairs fit Linear A better than chance, but the Disc's overall sign pattern does not",
-  "claim": "Davis matched 14 Disc signs to Linear A signs by shape alone. With those values, 16 of the 23 distinct sign pairs inside Disc words occur inside Linear A words. That beats three controls: values shuffled among the 14 signs, frequency-matched random values, and a Disc with its signs scrambled.",
-  "numbers": [
-   {
-    "label": "Disc pairs found in Linear A words",
-    "observed": "16 of 23",
-    "control": "Davis reports 17 of 23 with Younger's transcription"
-   },
-   {
-    "label": "Values shuffled among the 14 signs",
-    "observed": "10.9 of 23",
-    "control": "p 0.027"
-   },
-   {
-    "label": "Frequency-matched random values",
-    "observed": "11.7 of 23",
-    "control": "p 0.043"
-   },
-   {
-    "label": "Disc scrambled, same values (hit rate)",
-    "observed": "49%",
-    "control": "real Disc 70%, p 0.004"
-   },
-   {
-    "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
-    "observed": 4,
-    "control": "1.6 with permuted values, 1.9 with a scrambled Disc (p 0.10–0.12): not significant"
-   },
-   {
-    "label": "Second test: sign-company structure of the Disc read with Davis's values vs Linear A (13 mapped signs, 106 tokens)",
-    "observed": "r −0.16 (p 0.89)",
-    "control": "Linear A samples of 61 words vs the rest: r 0.39–0.67; values shuffled: −0.15 to 0.23"
-   },
-   {
-    "label": "Davis 2026 (BSA): fit after choosing the free values — does a high share mean anything?",
-    "observed": "Real Disc: with the 14 shape-matched values fixed and the other 31 signs given distinct Linear A values by search, at most 100 of its 115 distinct word-internal pairs occur in Linear A words (87%); 99 on average at the controls' search effort",
-    "control": "Same Disc text with its signs relabelled, so the shape-matched values sit on other signs: 85% on average, up to 92%, and 28% of 1,000 relabellings fit as well as the real Disc (p 0.28). Placing the shape matches where Davis puts them gives no detectable advantage. Scrambled Discs (signs shuffled over the text) fit 78% (max 85%), but have about 161 distinct pairs against 115, so they are not a like-for-like control. Davis reports 108 of 115 (94%) with his own values, which were not available here; none of our 2,000 fits reached 108, so his values either use more freedom (shared values, a larger sign pool, his own word list) or carry a signal our search cannot find",
-    "kind": "control"
-   },
-   {
-    "label": "Held-out version of the test (8 Dec): free values fitted on half the words, scored on pairs from the other half",
-    "observed": "Real Disc: 43% of held-out pairs occur in Linear A (95% range 33-52%). Positive control, Disc-sized Linear A texts with values hidden except 14 anchors: 42% (32-53%). Negative control, Disc-sized Greek (Knossos Linear B) texts: 33% (24-42%). Disc with signs relabelled (shape matches misplaced): 37% (27-47%)",
-    "control": "300 draws, each with its own 70/30 split of Linear A documents (pairs only from the 70%) and 4 half-splits of the text. The method separates Linear A from Greek at this size, with overlap. The Disc scores like a Linear A text and above Greek (2% of Greek draws reach the Disc's mean), but its shape anchors help only a little: 14% of relabelled draws reach the Disc's mean. So the Disc's sign sequences are compatible with Linear A once values are fitted; the specific shape-based values are not confirmed",
-    "kind": "control"
-   }
-  ],
-  "detail": "Mapping (Evans number → Linear A): 19 DA, 31 KU, 34 PI, 12 QE, 45 RA₂, 22 SA, 35 TE, 25 *86, 08 I, 16 KI, 29 MA, 23 NA, 36 NI, 07 TI (Davis 2026, Table 8.2). Counting every pair occurrence rather than distinct pairs gives 30 of 42 against 17.8–20.7 expected, the same picture. This supports a link between the Disc's script and Linear A's sign sequences; it does not give a reading of the Disc. A second, global test disagrees: under Davis's values the Disc's signs do not keep the same company as in Linear A, while 61-word samples of Linear A itself already do. The pair test rewards a handful of attested sign pairs; the company test asks whether the whole pattern fits. With 106 mapped tokens both are fragile.",
-  "caveat": "Modest effect from 23 pairs. The homomorphs were chosen by a researcher who knew the text; a blind re-matching of shapes by others would make the test stronger. Davis (Annual of the British School at Athens, online 2 Dec 2026) gives values for all Disc signs and reports 108 of 115 adjacent pairs attested in Linear A. His values were not available here; the 8 Dec control (data/disc_fit_all.json) shows that fitting the free values already gives 85-92% even with the shape matches misplaced.",
-  "data": [
-   "disc_company",
-   "disc_davis"
-  ],
-  "updated": "2026-12-08",
-  "publication": {
-   "status": "partly published",
-   "prior": "Davis (Oxford Journal of Archaeology, 2018) found Disc sign pairs, under his shape-based values, behave like Linear A's; Davis (Annual of the British School at Athens, online 2 Dec 2026) assigns experimental values to all Disc signs and reports 108 of 115 pairs attested in Linear A.",
-   "ours": "Our controls (shuffled and frequency-matched values, scrambled Disc), the global company test (which disagrees), and the 8 Dec fit-the-free-values control: relabelled Discs fit 85-92% after the same search, so a high share after fitting is weak evidence; a held-out, calibrated version (Linear A and Greek texts of Disc size as positive and negative controls) puts the Disc with Linear A (43% vs 42%, Greek 33%) but finds only weak support for the shape anchors (relabelled 37%, 14% of draws reach the Disc).",
    "checked": "2026-12-08"
   }
  }
