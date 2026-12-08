@@ -3172,6 +3172,12 @@
     "observed": "Real Disc: with the 14 shape-matched values fixed and the other 31 signs given distinct Linear A values by search, at most 100 of its 115 distinct word-internal pairs occur in Linear A words (87%); 99 on average at the controls' search effort",
     "control": "Same Disc text with its signs relabelled, so the shape-matched values sit on other signs: 85% on average, up to 92%, and 28% of 1,000 relabellings fit as well as the real Disc (p 0.28). Placing the shape matches where Davis puts them gives no detectable advantage. Scrambled Discs (signs shuffled over the text) fit 78% (max 85%), but have about 161 distinct pairs against 115, so they are not a like-for-like control. Davis reports 108 of 115 (94%) with his own values, which were not available here; none of our 2,000 fits reached 108, so his values either use more freedom (shared values, a larger sign pool, his own word list) or carry a signal our search cannot find",
     "kind": "control"
+   },
+   {
+    "label": "Held-out version of the test (8 Dec): free values fitted on half the words, scored on pairs from the other half",
+    "observed": "Real Disc: 43% of held-out pairs occur in Linear A (95% range 33-52%). Positive control, Disc-sized Linear A texts with values hidden except 14 anchors: 42% (32-53%). Negative control, Disc-sized Greek (Knossos Linear B) texts: 33% (24-42%). Disc with signs relabelled (shape matches misplaced): 37% (27-47%)",
+    "control": "300 draws, each with its own 70/30 split of Linear A documents (pairs only from the 70%) and 4 half-splits of the text. The method separates Linear A from Greek at this size, with overlap. The Disc scores like a Linear A text and above Greek (2% of Greek draws reach the Disc's mean), but its shape anchors help only a little: 14% of relabelled draws reach the Disc's mean. So the Disc's sign sequences are compatible with Linear A once values are fitted; the specific shape-based values are not confirmed",
+    "kind": "control"
    }
   ],
   "detail": "Mapping (Evans number → Linear A): 19 DA, 31 KU, 34 PI, 12 QE, 45 RA₂, 22 SA, 35 TE, 25 *86, 08 I, 16 KI, 29 MA, 23 NA, 36 NI, 07 TI (Davis 2026, Table 8.2). Counting every pair occurrence rather than distinct pairs gives 30 of 42 against 17.8–20.7 expected, the same picture. This supports a link between the Disc's script and Linear A's sign sequences; it does not give a reading of the Disc. A second, global test disagrees: under Davis's values the Disc's signs do not keep the same company as in Linear A, while 61-word samples of Linear A itself already do. The pair test rewards a handful of attested sign pairs; the company test asks whether the whole pattern fits. With 106 mapped tokens both are fragile.",
@@ -3184,7 +3190,7 @@
   "publication": {
    "status": "partly published",
    "prior": "Davis (Oxford Journal of Archaeology, 2018) found Disc sign pairs, under his shape-based values, behave like Linear A's; Davis (Annual of the British School at Athens, online 2 Dec 2026) assigns experimental values to all Disc signs and reports 108 of 115 pairs attested in Linear A.",
-   "ours": "Our controls (shuffled and frequency-matched values, scrambled Disc), the global company test (which disagrees), and the 8 Dec fit-the-free-values control: relabelled Discs fit 85-92% after the same search, so a high share after fitting is weak evidence.",
+   "ours": "Our controls (shuffled and frequency-matched values, scrambled Disc), the global company test (which disagrees), and the 8 Dec fit-the-free-values control: relabelled Discs fit 85-92% after the same search, so a high share after fitting is weak evidence; a held-out, calibrated version (Linear A and Greek texts of Disc size as positive and negative controls) puts the Disc with Linear A (43% vs 42%, Greek 33%) but finds only weak support for the shape anchors (relabelled 37%, 14% of draws reach the Disc).",
    "checked": "2026-12-08"
   }
  }
