@@ -21,7 +21,7 @@ def profile(V):
             pos[k][0] += v in "EO"; pos[k][1] += 1
     return {k: round(a / b, 3) for k, (a, b) in pos.items()}
 def stat(p): return (p["penult"] + p["last"]) / 2 - (p["first"] + p["middle"]) / 2 if p["middle"] == p["middle"] else 0
-def test(V, name, n=2000):
+def test(V, name, n=10000):
     obs = profile(V); o = stat(obs); null = []
     W = [list(w) for w in V if len(w) >= 3]
     for _ in range(n):
@@ -31,7 +31,7 @@ def test(V, name, n=2000):
         null.append(stat(profile(S)))
     null = np.array(null)
     r = dict(corpus=name, words=len(W), e_o_share_by_position=obs, late_minus_early=round(o, 3), null_mean=round(float(null.mean()), 3),
-             p_late=round(float(((null >= o).sum() + 1) / (n + 1)), 4))
+             p_late=round(float(((null >= o).sum() + 1) / (n + 1)), 5))
     print(r); return r
 O = json.load(open("/home/claude/linear-a-atlas/data/objects.json"))
 VS = set()
@@ -39,7 +39,7 @@ for ob in O:
     for w in (ob.get("sigla_reading") or "").split():
         s = tuple(x.upper() for x in w.split("-"))
         if len(s) >= 2 and all(re.match(r"^[A-Z]+[₂₃]?$", x) for x in s): VS.add(s)
-res = [test(vocab("lineara"), "Linear A"), test(VS, "Linear A (SigLA)"), test(vocab("damos", "KN"), "Linear B Knossos", 500), test(vocab("damos", "PY"), "Linear B Pylos", 500)]
+res = [test(vocab("lineara"), "Linear A"), test(VS, "Linear A (SigLA)"), test(vocab("damos", "KN"), "Linear B Knossos", 10000), test(vocab("damos", "PY"), "Linear B Pylos", 10000)]
 json.dump(res, open("/home/claude/linear-a-atlas/data/vowel_position.json", "w"), indent=1, ensure_ascii=False)
 
 # ratios against the first syllable, with bootstrap intervals over words
@@ -48,7 +48,7 @@ def ratios(V):
 boot = {}
 for name, V in (("Linear A", vocab("lineara")), ("Linear A (SigLA)", VS), ("Linear B Knossos", vocab("damos", "KN")), ("Linear B Pylos", vocab("damos", "PY"))):
     W = [w for w in V if len(w) >= 3]; R1, R2 = [], []
-    for _ in range(1000):
+    for _ in range(10000):
         S = [W[rng.randrange(len(W))] for _ in W]
         a, b = ratios(S); R1.append(a); R2.append(b)
     a, b = ratios(W)

@@ -2,7 +2,7 @@
 -ro (DI-DE-RU / di-de-ro, PA-JA-RE / pa-ja-ro; Steele & Meissner 2017). Search systematically: for every Linear A
 word of 2+ signs, replace the vowel of its last sign by -o and look for the result in Knossos and Pylos Linear B.
 Exact matches are excluded (they are counted in 'Knossos Linear B kept Minoan names'). Control: Linear A sign values
-shuffled among signs (5,000 draws), and the same search with -a and -e instead of -o."""
+shuffled among signs (10,000 draws), and the same search with -a and -e instead of -o."""
 import collections, random, json, re
 import numpy as np, aegean
 rng = random.Random(21)
@@ -36,10 +36,10 @@ res = {}
 for site in ("KN", "PY"):
     for v in ("O", "A", "E"):
         obs = hits(ident, v, site); null = []
-        for _ in range(2000):
+        for _ in range(10000):
             p = syll[:]; rng.shuffle(p); null.append(len(hits(dict(zip(syll, p)), v, site)))
         null = np.array(null)
-        res[f"{site} -{v.lower()}"] = dict(observed=len(obs), shuffled_mean=round(float(null.mean()), 2), p=round(float(((null >= len(obs)).sum() + 1) / 2001), 4),
+        res[f"{site} -{v.lower()}"] = dict(observed=len(obs), shuffled_mean=round(float(null.mean()), 2), p=round(float(((null >= len(obs)).sum() + 1) / 10001), 5),
                                            pairs=sorted(obs))
         print(site, v, len(obs), round(null.mean(), 2), res[f"{site} -{v.lower()}"]["p"], sorted(obs)[:20])
 json.dump(res, open(f"/home/claude/linear-a-atlas/data/greek_adaptation{'' if MINLEN == 2 else '_3plus'}.json", "w"), indent=1, ensure_ascii=False)

@@ -26,9 +26,9 @@ res = {}
 for site in ("KN", "PY"):
     for v in ("O", "A", "E"):
         obs = hits({s: s for s in syll}, v, site); null = []
-        for _ in range(2000):
+        for _ in range(10000):
             p = syll[:]; rng.shuffle(p); null.append(len(hits(dict(zip(syll, p)), v, site)))
         null = np.array(null)
-        res[f"{site} -{v.lower()}"] = dict(observed=len(obs), shuffled_mean=round(float(null.mean()), 2), p=round(float(((null >= len(obs)).sum() + 1) / 2001), 4), pairs=sorted(obs))
+        res[f"{site} -{v.lower()}"] = dict(observed=len(obs), shuffled_mean=round(float(null.mean()), 2), p=round(float(((null >= len(obs)).sum() + 1) / 10001), 5), pairs=sorted(obs))
         print(site, v, len(obs), round(null.mean(), 2), res[f"{site} -{v.lower()}"]["p"], sorted(obs))
 json.dump(res, open("/home/claude/linear-a-atlas/data/greek_adaptation_sigla.json", "w"), indent=1, ensure_ascii=False)

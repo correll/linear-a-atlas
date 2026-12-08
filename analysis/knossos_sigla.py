@@ -18,6 +18,6 @@ for d in aegean.load('damos'):
 signs = sorted({x for w in LA for x in w})
 count = lambda mp: {k: sum(tuple(mp[x] for x in w) in v for w in LA) for k, v in V.items()}
 obs = count({s: s for s in signs}); rng = random.Random(1); nk = []
-for _ in range(2000):
+for _ in range(10000):
     p = signs[:]; rng.shuffle(p); nk.append(count(dict(zip(signs, p)))['KN'])
-print(len(LA), obs, np.mean(nk), (np.sum(np.array(nk) >= obs['KN']) + 1) / 2001, ['-'.join(w) for w in LA if w in V['KN']])
+print(len(LA), obs, np.mean(nk), (np.sum(np.array(nk) >= obs['KN']) + 1) / 10001, ['-'.join(w) for w in LA if w in V['KN']])

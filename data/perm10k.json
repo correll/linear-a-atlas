@@ -38,5 +38,85 @@
   "script": "analysis/roles3_lb.py",
   "note": "168 of 200 size-matched subsets significant (2,000 shuffles each)",
   "date": "2026-12-07"
+ },
+ {
+  "finding": "greekadaptation",
+  "label": "Linear A words (3+ signs) whose -o form is a Knossos word",
+  "old_p": 0.0005,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/greek_adaptation.py 3",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "greekadaptation",
+  "label": "Replication on SigLA",
+  "old_p": 0.001,
+  "new_p": 0.0002,
+  "nperm": 10000,
+  "script": "analysis/greek_adaptation_sigla.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "greekadaptation",
+  "label": "Words of 2+ signs (short stems included)",
+  "old_p": 0.0005,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/greek_adaptation.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "greekadaptation",
+  "label": "-a instead of -o, Knossos (3+ signs)",
+  "old_p": null,
+  "new_p": 0.0024,
+  "nperm": 10000,
+  "script": "analysis/greek_adaptation.py 3",
+  "note": "new p; was reported as an expectation only",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "knossosnames",
+  "label": "Replication on the SigLA",
+  "old_p": 0.0005,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/knossos_sigla.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "values",
+  "label": "Replication on the SigLA",
+  "old_p": 0.0005,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/values_sigla.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "ligaturesites",
+  "label": "Both against",
+  "old_p": 0.0005,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/ligatures_sites.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "vowelposition",
+  "label": "E/O share by position, Linear A",
+  "old_p": 0.0005,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/vowel_position.py",
+  "note": "",
+  "date": "2026-12-07"
  }
 ]

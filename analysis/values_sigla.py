@@ -14,6 +14,6 @@ for d in aegean.load('damos'):
 signs = sorted({x for w in LA for x in w})
 cnt = lambda mp: sum(tuple(mp[x] for x in w) in LB for w in LA)
 o = cnt({s: s for s in signs}); rng = random.Random(4); nl = []
-for _ in range(2000):
+for _ in range(10000):
     p = signs[:]; rng.shuffle(p); nl.append(cnt(dict(zip(signs, p))))
-nl = np.array(nl); print(len(LA), o, nl.mean(), nl.max(), (np.sum(nl >= o) + 1) / 2001, sorted('-'.join(w) for w in LA if w in LB))
+nl = np.array(nl); print(len(LA), o, nl.mean(), nl.max(), (np.sum(nl >= o) + 1) / 10001, sorted('-'.join(w) for w in LA if w in LB))
