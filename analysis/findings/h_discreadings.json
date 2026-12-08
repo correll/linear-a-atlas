@@ -23,13 +23,33 @@
     "observed": "Real-Disc readings are over-represented among the top 100 (48% against 30% of the pool, Greek; 39% against 8%, Linear A), but only through the vocabulary score, which reflects the longer search used for the real Disc; on every other component the top real readings equal or trail the scrambled ones, and no reading has neighbouring words that share a tablet",
     "control": "2,000 Greek and 1,680 Linear A readings of 10 scrambled Discs ranked in the same pool",
     "kind": "control"
+   },
+   {
+    "label": "Word-placement solver (beam search over whole vocabulary words): positive control",
+    "observed": "Disc-shaped Greek texts with every word in the vocabulary: true reading recovered exactly (5 of 5). Half the words known: readings scoring about the truth, 55-72% of syllables right (one failure). A quarter known: wrong readings outscore the truth (about 20 against 10-14), 1% of syllables right",
+    "control": "So the solver works, but when few of a text's words are in the vocabulary, the best-scoring reading is wrong. A top score is not evidence of a correct reading",
+    "kind": "control"
+   },
+   {
+    "label": "Word-placement solver on the Disc",
+    "observed": "Greek vocabulary: real Disc 16.75 words read, scrambled Discs 13.96 on average (max 15.75; 0 of 30 reach the real Disc). Linear A vocabulary: 13.5 against 12.5 (5 of 30 reach it)",
+    "control": "The real Disc's advantage with Greek words is likely structural: many Disc words share their first signs (the 02-12 opening), which a vocabulary with common word beginnings fills easily; scrambling breaks that. Given the positive control, the best readings are not candidates for a decipherment",
+    "kind": "control"
+   },
+   {
+    "label": "The owner's sampler: 10,000 readings built word by word, each word drawn from the Linear B vocabulary with a bias for common words and for words that follow the previous one on the tablets, then translated",
+    "observed": "On average 22% of the Disc's words get a Linear B word and 8% get an English gloss (the rest are names, unglossed words or left unread); neighbouring words that also stand together on a tablet: 0.05 per reading. Scrambled Discs (2,000): 19%, 6%, 0.06",
+    "control": "The slightly higher share read on the real Disc comes from its repeated words (scrambling breaks repeats). No reading makes sense when translated: the best ones are strings of land-tenure, place and personal-name words with three quarters of the text unread (examples in data/disc_samples.json). Linear B's vocabulary is that of accounts, so it cannot supply connected sentences in any case",
+    "kind": "control"
    }
   ],
-  "detail": "The generated readings are kept (data/disc_readings_list.tsv; ranked: data/disc_ranked_top.tsv) as a demonstration of how many readings the Disc admits, not as candidates. A usable generator needs more power: a solver that places whole vocabulary words into the Disc's word slots with constraint propagation (longest words first), checked first on the positive control.",
+  "detail": "The owner's proposal was carried out in three forms: annealing over sign values, a word-placement solver, and a word-by-word sampler biased by Linear B usage, with translation. All three produce many readings with the Disc's exact structure; none produces a reading that makes sense, and scrambled Discs fare about as well. The solver's positive control shows why a best-scoring reading is not a decipherment when few of the text's words are in the vocabulary. Files: data/disc_readings_list.tsv, data/disc_ranked_top.tsv, data/disc_solver_readings.tsv, data/disc_samples.tsv (top of 10,000 sampled readings with English glosses).",
   "caveat": "Vocabularies are word forms as attested (Linear B is mostly names; Linear A meanings unknown). The Disc's reading direction and word division follow the standard transcription. The positive control's texts use more distinct signs than the Disc.",
   "data": [
    "disc_readings",
    "disc_ranked",
+   "disc_solver",
+   "disc_samples",
    "disc_text"
   ]
  }

@@ -38,8 +38,9 @@ What already constrains the problem:
 - Step 40: no route found to ~40 Linear A terms with a field (Greek-ending matches 8 two-sign words vs 3.8 chance;
   qualifiers are ligatures; formula words already counted). Language identification by meaning is blocked until new texts.
 - Disc readings (owner's idea, 8 Dec; `analysis/disc_readings.py`, `disc_rank.py`): 843 Greek / 154 Linear A readings near
-  the best, no better than scrambled Discs; positive control fails (true 48.5, found 10.4). Next: word-placement CSP solver,
-  validated on the positive control first.
+  the best, no better than scrambled Discs; positive control fails (true 48.5, found 10.4). Solver (`disc_solver.py`): recovers Greek test texts when all words
+  are known, but outscores the truth with wrong readings when only a quarter are; Disc 16.75 vs scrambled 14.0. Sampler with
+  English glosses (`disc_sampler.py`, 10,000 readings): no reading makes sense.
 - Davis's full Disc mapping (BSA, online 2 Dec 2026: 108/115): his values not accessible; our control
   (`analysis/disc_fit_all.py`, `disc_fit_relabel.py`) shows search-fitted free values give 87% on the real Disc and
   85% (max 92%) on relabelled Discs (p 0.28). If his values become available, run them through these controls. Held-out version

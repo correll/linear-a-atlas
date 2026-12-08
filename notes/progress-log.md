@@ -74,3 +74,4 @@
 - 8 Dec: step 39 Hittite HPM lexicon (11,779 forms): no Linear A signal; LB control null as expected.
 - 8 Dec: step 40 (negative): more LA terms with a field not obtainable from current texts; language test stays underpowered.
 - 8 Dec: discreadings: generated structure-preserving Disc readings (LB/LA vocab); not better than scrambled; generator lacks power (positive control).
+- 8 Dec: disc_solver (positive control passes when words known) and disc_sampler (10,000 glossed readings): no sensible reading; scrambled Discs fare about as well.
