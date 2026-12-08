@@ -197,6 +197,13 @@
 "origin": "Davis 2026"
 },
 {
+"id": "H31",
+"type": "hypothesis",
+"title": "Allotments followed fixed ration scales",
+"text": "Goods given together were measured out in set proportions, as in Linear B ration lists.",
+"origin": "this project"
+},
+{
 "id": "H24",
 "type": "hypothesis",
 "title": "The Egyptian 'Keftiu' spell is Minoan",
@@ -432,6 +439,24 @@
 "finding": "formulaslots"
 },
 {
+"id": "E_lmB",
+"type": "evidence",
+"title": "Linear B words also change company between sites (46 words, p<0.001)",
+"finding": "localmeaning"
+},
+{
+"id": "E_ration",
+"type": "evidence",
+"title": "Grain:oil ≈3:1, figs:wine ≈4:5 across tablets (p ≤0.001)",
+"finding": "rations"
+},
+{
+"id": "E_rings",
+"type": "evidence",
+"title": "6 of 7 cross-site seals are rings (base 31%, p 0.004)",
+"finding": "rings"
+},
+{
 "id": "T1",
 "type": "future",
 "title": "A bilingual text (Linear A with Egyptian, Akkadian or Greek)",
@@ -470,8 +495,8 @@
 {
 "id": "T7",
 "type": "future",
-"title": "The same word with different commodities at two sites, in the same position",
-"text": "The pattern local meaning predicts and a single language does not."
+"title": "A transaction term (like KU-RO) used in a different role at another site",
+"text": "Linear B shows that changing company alone is not diagnostic; a changed role would be."
 },
 {
 "id": "T9",
@@ -755,6 +780,48 @@
 "source": "E_slot",
 "target": "H30",
 "rel": "undermines",
+"w": 1
+},
+{
+"source": "E_lmB",
+"target": "H3",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "E_rings",
+"target": "H20",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_rings",
+"target": "H9",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_ration",
+"target": "H31",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_ration",
+"target": "H13",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_ration",
+"target": "H14",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "H31",
+"target": "H11",
+"rel": "requires",
 "w": 1
 },
 {

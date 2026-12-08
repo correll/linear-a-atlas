@@ -606,40 +606,6 @@
   ]
  },
  {
-  "id": "discdavis",
-  "area": "Phaistos Disc",
-  "status": "holds",
-  "title": "With Davis's own sign matches, the Disc reads more like Linear A than chance",
-  "claim": "Davis matched 14 Disc signs to Linear A signs by shape alone. With those values, 16 of the 23 distinct sign pairs inside Disc words occur inside Linear A words. That beats three controls: values shuffled among the 14 signs, frequency-matched random values, and a Disc with its signs scrambled.",
-  "numbers": [
-   {
-    "label": "Disc pairs found in Linear A words",
-    "observed": "16 of 23",
-    "control": "Davis reports 17 of 23 with Younger's transcription"
-   },
-   {
-    "label": "Values shuffled among the 14 signs",
-    "observed": "10.9 of 23",
-    "control": "p 0.027"
-   },
-   {
-    "label": "Frequency-matched random values",
-    "observed": "11.7 of 23",
-    "control": "p 0.043"
-   },
-   {
-    "label": "Disc scrambled, same values (hit rate)",
-    "observed": "49%",
-    "control": "real Disc 70%, p 0.004"
-   }
-  ],
-  "detail": "Mapping (Evans number → Linear A): 19 DA, 31 KU, 34 PI, 12 QE, 45 RA₂, 22 SA, 35 TE, 25 *86, 08 I, 16 KI, 29 MA, 23 NA, 36 NI, 07 TI (Davis 2026, Table 8.2). Counting every pair occurrence rather than distinct pairs gives 30 of 42 against 17.8–20.7 expected, the same picture. This supports a link between the Disc's script and Linear A's sign sequences; it does not give a reading of the Disc.",
-  "caveat": "Modest effect from 23 pairs. The homomorphs were chosen by a researcher who knew the text; a blind re-matching of shapes by others would make the test stronger.",
-  "data": [
-   "disc_davis"
-  ]
- },
- {
   "id": "chdavis",
   "area": "Script and language",
   "status": "against",
@@ -904,6 +870,144 @@
   "caveat": "Much of the roundel gap is uninscribed roundels (e.g. MA Wc 12–14 and several Knossos pieces), which an inscription corpus leaves out by design but which the seal analyses need. Some listed IDs may sit in the corpus under another number.",
   "data": [
    "missing_docs"
+  ]
+ },
+ {
+  "id": "localmeaning",
+  "area": "Places and people",
+  "status": "open",
+  "title": "A word keeping different company at different sites does not prove local meaning",
+  "claim": "The obvious test of locally different meanings is a word that goes with different goods at different sites. Linear A has only 4 words with enough cross-site entries to test, and they show no excess. Linear B, where one language is certain, shows the pattern strongly: so the pattern cannot tell local meaning from local names and local book-keeping.",
+  "numbers": [
+   {
+    "label": "Linear A words at 2+ sites with 3+ commodity entries",
+    "observed": 4,
+    "control": "divergence 1.00 vs 0.91 shuffled (p 0.15)"
+   },
+   {
+    "label": "Linear B words (Knossos, Pylos, Thebes, Mycenae), same test",
+    "observed": 46,
+    "control": "divergence 0.88 vs 0.67 shuffled (p < 0.001)"
+   }
+  ],
+  "detail": "Divergence is the mean difference between a word's commodity-sign profiles at two sites (total variation distance, 0 to 1), compared with the same entries reshuffled between sites. Linear B words such as personal names recur at Knossos and Pylos for different people with different goods; the same would happen in Linear A. A diagnostic test needs a word whose role is clear (a transaction term such as KU-RO) changing role between sites, not just its company.",
+  "caveat": "This removes one line of support for local meaning (and the 'future find' that relied on it); it does not refute local meaning.",
+  "data": [
+   "local_meaning"
+  ]
+ },
+ {
+  "id": "discdavis",
+  "area": "Phaistos Disc",
+  "status": "holds",
+  "title": "With Davis's own sign matches, the Disc reads more like Linear A than chance",
+  "claim": "Davis matched 14 Disc signs to Linear A signs by shape alone. With those values, 16 of the 23 distinct sign pairs inside Disc words occur inside Linear A words. That beats three controls: values shuffled among the 14 signs, frequency-matched random values, and a Disc with its signs scrambled.",
+  "numbers": [
+   {
+    "label": "Disc pairs found in Linear A words",
+    "observed": "16 of 23",
+    "control": "Davis reports 17 of 23 with Younger's transcription"
+   },
+   {
+    "label": "Values shuffled among the 14 signs",
+    "observed": "10.9 of 23",
+    "control": "p 0.027"
+   },
+   {
+    "label": "Frequency-matched random values",
+    "observed": "11.7 of 23",
+    "control": "p 0.043"
+   },
+   {
+    "label": "Disc scrambled, same values (hit rate)",
+    "observed": "49%",
+    "control": "real Disc 70%, p 0.004"
+   },
+   {
+    "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
+    "observed": 4,
+    "control": "1.6 with permuted values, 1.9 with a scrambled Disc (p 0.10–0.12): not significant"
+   }
+  ],
+  "detail": "Mapping (Evans number → Linear A): 19 DA, 31 KU, 34 PI, 12 QE, 45 RA₂, 22 SA, 35 TE, 25 *86, 08 I, 16 KI, 29 MA, 23 NA, 36 NI, 07 TI (Davis 2026, Table 8.2). Counting every pair occurrence rather than distinct pairs gives 30 of 42 against 17.8–20.7 expected, the same picture. This supports a link between the Disc's script and Linear A's sign sequences; it does not give a reading of the Disc.",
+  "caveat": "Modest effect from 23 pairs. The homomorphs were chosen by a researcher who knew the text; a blind re-matching of shapes by others would make the test stronger.",
+  "data": [
+   "disc_davis"
+  ]
+ },
+ {
+  "id": "rings",
+  "area": "Seals and administration",
+  "status": "holds",
+  "title": "Rings are the seals that cross between sites, and they seldom carry writing",
+  "claim": "At Haghia Triada 31% of seals are rings (mostly metal). Of the seals known to have stamped clay both there and at other sites, 6 of 7 are rings. Rings also sit on a different class of nodule than stone seals, and their nodules rarely carry a written mark.",
+  "numbers": [
+   {
+    "label": "Cross-site seals from Haghia Triada that are rings",
+    "observed": "6 of 7",
+    "control": "31% base rate (binomial p 0.004)"
+   },
+   {
+    "label": "Rings on nodule class Wb (DBAS-HTC coding)",
+    "observed": "27 of 47 rings",
+    "control": "39 of 107 other seals; seal kind × nodule class p 0.005"
+   },
+   {
+    "label": "Seals with a written mark on their nodules",
+    "observed": "21% of rings",
+    "control": "31% of other seals"
+   }
+  ],
+  "detail": "Seal kinds and nodule classes from the Florence DBAS-HTC catalogue (154 seals). The cross-site set (Knossos, Sklavokambos, Gournia, Zakros, Thera) comes from Montecchi's study of 'replica rings' and Hallager. This fits seal chains of provenance at the top of the administration: ring holders, not ordinary seal users, sealed what moved between centres.",
+  "caveat": "The cross-site list was compiled by scholars studying rings, so rings are over-searched; a systematic match of all Haghia Triada seals against other sites' sealings (CMS) would remove that bias.",
+  "data": [
+   "seals",
+   "seal_links"
+  ]
+ },
+ {
+  "id": "rations",
+  "area": "Administration",
+  "status": "holds",
+  "title": "Goods were allotted in fixed proportions",
+  "claim": "When one entry receives several goods, their quantities keep steady ratios from tablet to tablet: about 3 grain to 1 oil, 4 figs to 5 wine, 2 cyperus to 1 figs, 1 *304 to 1 oil. Shuffling each commodity's quantities between entries gives ratios twice as scattered. Allotments followed a scale, as Linear B rations do.",
+  "numbers": [
+   {
+    "label": "Grain : oil, 17 tablets",
+    "observed": "≈ 3 : 1",
+    "control": "spread 0.99 vs 2.14 shuffled (p 0.001)"
+   },
+   {
+    "label": "Figs : wine, 11 tablets",
+    "observed": "≈ 4 : 5",
+    "control": "spread 0.70 vs 2.01 (p 0.0002)"
+   },
+   {
+    "label": "Cyperus : figs, 11 tablets",
+    "observed": "≈ 2 : 1",
+    "control": "p 0.005"
+   },
+   {
+    "label": "*304 : oil, 9 tablets",
+    "observed": "≈ 1 : 1",
+    "control": "p 0.009"
+   },
+   {
+    "label": "Pairs tested",
+    "observed": 14,
+    "control": "the four above survive Benjamini–Hochberg at 5%"
+   },
+   {
+    "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
+    "observed": "1.9 : 1 vs 2.2 : 1",
+    "control": "both steadier than shuffled (p 0.03, p 0.01)"
+   }
+  ],
+  "detail": "Entries are a word followed by commodity signs and numbers (fractions added). Spread is the standard deviation of the log ratio, averaged per tablet so that one long tablet cannot dominate; the control draws each commodity's quantity at random from all its recorded quantities. The steady pairs come from Haghia Triada and also Arkhalkhori, Zakros and Khania. Pairs with olives (OLIV) or QA₂ show no fixed proportion. Running the same parse on Linear B (measures converted to whole units) also finds steady pairs. Grain to figs comes out about 2 : 1 in both scripts; grain to oil and figs to wine do not match (Linear B 1.2 : 1 and 0.4 : 1), and Linear B has too few entries to say more.",
+  "caveat": "A household that receives more of everything also produces steady ratios; that is what an allotment scale is. Which unit each commodity sign counts (and so the absolute amounts) is unknown.",
+  "data": [
+   "ration_ratios",
+   "ration_ratios_lb"
   ]
  }
 ]

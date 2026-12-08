@@ -1,0 +1,47 @@
+[
+ {
+  "id": "rations",
+  "area": "Administration",
+  "status": "holds",
+  "title": "Goods were allotted in fixed proportions",
+  "claim": "When one entry receives several goods, their quantities keep steady ratios from tablet to tablet: about 3 grain to 1 oil, 4 figs to 5 wine, 2 cyperus to 1 figs, 1 *304 to 1 oil. Shuffling each commodity's quantities between entries gives ratios twice as scattered. Allotments followed a scale, as Linear B rations do.",
+  "numbers": [
+   {
+    "label": "Grain : oil, 17 tablets",
+    "observed": "≈ 3 : 1",
+    "control": "spread 0.99 vs 2.14 shuffled (p 0.001)"
+   },
+   {
+    "label": "Figs : wine, 11 tablets",
+    "observed": "≈ 4 : 5",
+    "control": "spread 0.70 vs 2.01 (p 0.0002)"
+   },
+   {
+    "label": "Cyperus : figs, 11 tablets",
+    "observed": "≈ 2 : 1",
+    "control": "p 0.005"
+   },
+   {
+    "label": "*304 : oil, 9 tablets",
+    "observed": "≈ 1 : 1",
+    "control": "p 0.009"
+   },
+   {
+    "label": "Pairs tested",
+    "observed": 14,
+    "control": "the four above survive Benjamini–Hochberg at 5%"
+   },
+   {
+    "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
+    "observed": "1.9 : 1 vs 2.2 : 1",
+    "control": "both steadier than shuffled (p 0.03, p 0.01)"
+   }
+  ],
+  "detail": "Entries are a word followed by commodity signs and numbers (fractions added). Spread is the standard deviation of the log ratio, averaged per tablet so that one long tablet cannot dominate; the control draws each commodity's quantity at random from all its recorded quantities. The steady pairs come from Haghia Triada and also Arkhalkhori, Zakros and Khania. Pairs with olives (OLIV) or QA₂ show no fixed proportion. Running the same parse on Linear B (measures converted to whole units) also finds steady pairs. Grain to figs comes out about 2 : 1 in both scripts; grain to oil and figs to wine do not match (Linear B 1.2 : 1 and 0.4 : 1), and Linear B has too few entries to say more.",
+  "caveat": "A household that receives more of everything also produces steady ratios; that is what an allotment scale is. Which unit each commodity sign counts (and so the absolute amounts) is unknown.",
+  "data": [
+   "ration_ratios",
+   "ration_ratios_lb"
+  ]
+ }
+]

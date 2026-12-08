@@ -1,0 +1,1093 @@
+{
+ "linear_a": {
+  "words": 4,
+  "mean_divergence": 1.0,
+  "null_mean": 0.909,
+  "p": 0.148,
+  "per_word": [
+   {
+    "word": "KU-PA",
+    "occurrences": 3,
+    "sites": [
+     "Khania",
+     "Zakros"
+    ],
+    "divergence": 1.0,
+    "null": 0.66,
+    "p": 0.323,
+    "profile": {
+     "Khania": {
+      "CYP": 1
+     },
+     "Zakros": {
+      "GRA": 2
+     }
+    }
+   },
+   {
+    "word": "KU-RO",
+    "occurrences": 13,
+    "sites": [
+     "Haghia Triada",
+     "Phaistos",
+     "Zakros"
+    ],
+    "divergence": 1.0,
+    "null": 0.97,
+    "p": 0.453,
+    "profile": {
+     "Phaistos": {
+      "CAPm": 1
+     },
+     "Haghia Triada": {
+      "CYP": 2,
+      "*414": 1,
+      "KU": 1,
+      "NI": 2,
+      "*86": 1,
+      "GRA": 1,
+      "KI": 1,
+      "OLIV": 1,
+      "*307": 1
+     },
+     "Zakros": {
+      "VIN": 1
+     }
+    }
+   },
+   {
+    "word": "MA-DI",
+    "occurrences": 5,
+    "sites": [
+     "Haghia Triada",
+     "Phaistos"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "Phaistos": {
+      "*21M": 1
+     },
+     "Haghia Triada": {
+      "DA": 1,
+      "DI": 1,
+      "JU": 1,
+      "KI": 1
+     }
+    }
+   },
+   {
+    "word": "A-DU",
+    "occurrences": 7,
+    "sites": [
+     "Haghia Triada",
+     "Khania",
+     "Tylissos"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "Khania": {
+      "ZA": 1,
+      "CYP": 1
+     },
+     "Tylissos": {
+      "OLE": 1
+     },
+     "Haghia Triada": {
+      "*307": 1,
+      "VIR": 1,
+      "GRA": 1,
+      "TE": 1
+     }
+    }
+   }
+  ]
+ },
+ "linear_b": {
+  "words": 46,
+  "mean_divergence": 0.882,
+  "null_mean": 0.674,
+  "p": 0.0,
+  "per_word": [
+   {
+    "word": "ko-wo",
+    "occurrences": 89,
+    "sites": [
+     "KN",
+     "MY",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.65,
+    "p": 0.0,
+    "profile": {
+     "PY": {
+      "DA": 24,
+      "TA": 10,
+      "NI": 19,
+      "VIR": 30,
+      "*153": 1
+     },
+     "MY": {
+      "LANA": 1
+     },
+     "KN": {
+      "GRA": 4
+     }
+    }
+   },
+   {
+    "word": "ko-re-te",
+    "occurrences": 29,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.32,
+    "p": 0.0,
+    "profile": {
+     "PY": {
+      "AES": 14,
+      "AUR": 5,
+      "*154": 4
+     },
+     "KN": {
+      "*258": 1,
+      "BOS": 5
+     }
+    }
+   },
+   {
+    "word": "o-pe-ro",
+    "occurrences": 23,
+    "sites": [
+     "KN",
+     "MY",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.8,
+    "p": 0.004,
+    "profile": {
+     "PY": {
+      "VIR": 7,
+      "HORD": 1,
+      "*146": 3,
+      "M": 1,
+      "RI": 1,
+      "*152": 1
+     },
+     "MY": {
+      "KU": 1
+     },
+     "KN": {
+      "*171": 2,
+      "TELA;2": 2,
+      "*209VAS": 2,
+      "AROM": 1,
+      "ROTA": 1
+     }
+    }
+   },
+   {
+    "word": "we-we-si-jo",
+    "occurrences": 17,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.2,
+    "p": 0.01,
+    "profile": {
+     "PY": {
+      "AES": 2
+     },
+     "KN": {
+      "OVIS:m": 15
+     }
+    }
+   },
+   {
+    "word": "ko-wa",
+    "occurrences": 8,
+    "sites": [
+     "PY",
+     "TH"
+    ],
+    "divergence": 1.0,
+    "null": 0.4,
+    "p": 0.016,
+    "profile": {
+     "PY": {
+      "DA": 1,
+      "NI": 2
+     },
+     "TH": {
+      "Z": 5
+     }
+    }
+   },
+   {
+    "word": "a-pu-do-si",
+    "occurrences": 8,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.52,
+    "p": 0.024,
+    "profile": {
+     "PY": {
+      "*146": 3
+     },
+     "KN": {
+      "OLE": 3,
+      "M": 1,
+      "TELA;1": 1
+     }
+    }
+   },
+   {
+    "word": "ra-pte-re",
+    "occurrences": 10,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.18,
+    "p": 0.078,
+    "profile": {
+     "PY": {
+      "VIR": 9
+     },
+     "KN": {
+      "OLE": 1
+     }
+    }
+   },
+   {
+    "word": "po-ro-ko-re-te",
+    "occurrences": 18,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.57,
+    "p": 0.114,
+    "profile": {
+     "PY": {
+      "AES": 11,
+      "N": 5,
+      "AUR": 1
+     },
+     "KN": {
+      "X": 1
+     }
+    }
+   },
+   {
+    "word": "ka-wi-jo",
+    "occurrences": 7,
+    "sites": [
+     "PY",
+     "TH"
+    ],
+    "divergence": 1.0,
+    "null": 0.71,
+    "p": 0.142,
+    "profile": {
+     "PY": {
+      "VIR": 1
+     },
+     "TH": {
+      "FAR": 3,
+      "V": 3
+     }
+    }
+   },
+   {
+    "word": "ko-no",
+    "occurrences": 5,
+    "sites": [
+     "KN",
+     "MY"
+    ],
+    "divergence": 1.0,
+    "null": 0.58,
+    "p": 0.174,
+    "profile": {
+     "MY": {
+      "E": 2,
+      "DE": 1
+     },
+     "KN": {
+      "MA": 2
+     }
+    }
+   },
+   {
+    "word": "o-pa",
+    "occurrences": 8,
+    "sites": [
+     "KN",
+     "TH"
+    ],
+    "divergence": 1.0,
+    "null": 0.77,
+    "p": 0.204,
+    "profile": {
+     "TH": {
+      "*171": 3
+     },
+     "KN": {
+      "TELA;1": 1,
+      "VIR": 1,
+      "X": 1,
+      "GRA": 1,
+      "OVIS:m": 1
+     }
+    }
+   },
+   {
+    "word": "e-ra",
+    "occurrences": 9,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.41,
+    "p": 0.216,
+    "profile": {
+     "PY": {
+      "AUR": 1
+     },
+     "KN": {
+      "OVIS:m": 7,
+      "OVIS:f": 1
+     }
+    }
+   },
+   {
+    "word": "qa-si-re-wi-ja",
+    "occurrences": 4,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.49,
+    "p": 0.242,
+    "profile": {
+     "PY": {
+      "HORD": 3
+     },
+     "KN": {
+      "VIR": 1
+     }
+    }
+   },
+   {
+    "word": "pe-ma",
+    "occurrences": 4,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.5,
+    "p": 0.25,
+    "profile": {
+     "PY": {
+      "GRA": 3
+     },
+     "KN": {
+      "AROM": 1
+     }
+    }
+   },
+   {
+    "word": "re-u-ka",
+    "occurrences": 4,
+    "sites": [
+     "KN",
+     "MY"
+    ],
+    "divergence": 1.0,
+    "null": 0.51,
+    "p": 0.258,
+    "profile": {
+     "MY": {
+      "V": 3
+     },
+     "KN": {
+      "TELA;4": 1
+     }
+    }
+   },
+   {
+    "word": "]-jo",
+    "occurrences": 7,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.74,
+    "p": 0.282,
+    "profile": {
+     "PY": {
+      "VIR": 1,
+      "*146": 1
+     },
+     "KN": {
+      "OVIS:m": 3,
+      "OLE": 1,
+      "M": 1
+     }
+    }
+   },
+   {
+    "word": "ka-pa",
+    "occurrences": 6,
+    "sites": [
+     "KN",
+     "PY",
+     "TH"
+    ],
+    "divergence": 0.67,
+    "null": 0.31,
+    "p": 0.288,
+    "profile": {
+     "PY": {
+      "OLIV": 1
+     },
+     "TH": {
+      "OLIV": 4
+     },
+     "KN": {
+      "GRA": 1
+     }
+    }
+   },
+   {
+    "word": "pe-re",
+    "occurrences": 3,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.65,
+    "p": 0.296,
+    "profile": {
+     "PY": {
+      "CAP": 1
+     },
+     "KN": {
+      "LANA": 2
+     }
+    }
+   },
+   {
+    "word": "ko-u-ra",
+    "occurrences": 7,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.81,
+    "p": 0.306,
+    "profile": {
+     "PY": {
+      "TELA": 1
+     },
+     "KN": {
+      "TELA;x": 1,
+      "TELA;1": 3,
+      "*161": 2
+     }
+    }
+   },
+   {
+    "word": "ku-pi-ri-jo",
+    "occurrences": 6,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.86,
+    "p": 0.32,
+    "profile": {
+     "PY": {
+      "OVIS:m": 1
+     },
+     "KN": {
+      "OLE": 2,
+      "AROM": 2,
+      "*202VAS": 1
+     }
+    }
+   },
+   {
+    "word": "a3-so-ni-jo",
+    "occurrences": 3,
+    "sites": [
+     "MY",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.67,
+    "p": 0.34,
+    "profile": {
+     "PY": {
+      "AES": 2
+     },
+     "MY": {
+      "RE": 1
+     }
+    }
+   },
+   {
+    "word": "ko-ru",
+    "occurrences": 3,
+    "sites": [
+     "KN",
+     "TH"
+    ],
+    "divergence": 1.0,
+    "null": 0.67,
+    "p": 0.348,
+    "profile": {
+     "TH": {
+      "Z": 2
+     },
+     "KN": {
+      "GAL": 1
+     }
+    }
+   },
+   {
+    "word": "pe-re-ke-we",
+    "occurrences": 3,
+    "sites": [
+     "MY",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.69,
+    "p": 0.384,
+    "profile": {
+     "PY": {
+      "VIR": 2
+     },
+     "MY": {
+      "LANA": 1
+     }
+    }
+   },
+   {
+    "word": "pa-ra-ja",
+    "occurrences": 4,
+    "sites": [
+     "KN",
+     "TH"
+    ],
+    "divergence": 1.0,
+    "null": 0.82,
+    "p": 0.474,
+    "profile": {
+     "TH": {
+      "LANA": 1
+     },
+     "KN": {
+      "*256": 2,
+      "TELA;x": 1
+     }
+    }
+   },
+   {
+    "word": "ku-su-to-ro-qa",
+    "occurrences": 4,
+    "sites": [
+     "KN",
+     "TH"
+    ],
+    "divergence": 1.0,
+    "null": 0.84,
+    "p": 0.516,
+    "profile": {
+     "TH": {
+      "T": 1,
+      "HORD": 2
+     },
+     "KN": {
+      "VIR": 1
+     }
+    }
+   },
+   {
+    "word": "o-no",
+    "occurrences": 6,
+    "sites": [
+     "KN",
+     "MY",
+     "PY"
+    ],
+    "divergence": 0.67,
+    "null": 0.67,
+    "p": 0.686,
+    "profile": {
+     "PY": {
+      "LANA": 2
+     },
+     "MY": {
+      "LANA": 1
+     },
+     "KN": {
+      "OLE": 2,
+      "EQU:f": 1
+     }
+    }
+   },
+   {
+    "word": "to-so",
+    "occurrences": 16,
+    "sites": [
+     "KN",
+     "MY",
+     "PY",
+     "TH"
+    ],
+    "divergence": 0.81,
+    "null": 0.84,
+    "p": 0.692,
+    "profile": {
+     "MY": {
+      "VIR": 1,
+      "GRA": 1
+     },
+     "PY": {
+      "GRA": 1
+     },
+     "TH": {
+      "O": 1
+     },
+     "KN": {
+      "OLE": 1,
+      "GRA": 2,
+      "LANA": 1,
+      "M": 1,
+      "OVIS:m": 1,
+      "X": 2,
+      "VIR": 4
+     }
+    }
+   },
+   {
+    "word": "to-sa",
+    "occurrences": 7,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 0.95,
+    "p": 0.714,
+    "profile": {
+     "PY": {
+      "SA": 1
+     },
+     "KN": {
+      "TELA": 1,
+      "MUL": 2,
+      "LANA": 1,
+      "AROM": 1,
+      "*150": 1
+     }
+    }
+   },
+   {
+    "word": "do-e-ro",
+    "occurrences": 10,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 0.5,
+    "null": 0.53,
+    "p": 0.736,
+    "profile": {
+     "PY": {
+      "CAP:f": 2
+     },
+     "KN": {
+      "VIR": 2,
+      "CAP:f": 4,
+      "OVIS:m": 1,
+      "OVIS:f": 1
+     }
+    }
+   },
+   {
+    "word": "si-to",
+    "occurrences": 4,
+    "sites": [
+     "KN",
+     "MY",
+     "TH"
+    ],
+    "divergence": 0.83,
+    "null": 0.83,
+    "p": 0.836,
+    "profile": {
+     "MY": {
+      "GRA": 1
+     },
+     "TH": {
+      "GRA": 1,
+      "OLIV": 1
+     },
+     "KN": {
+      "LUNA": 1
+     }
+    }
+   },
+   {
+    "word": "di-we",
+    "occurrences": 3,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "AUR": 1
+     },
+     "KN": {
+      "OLE": 1,
+      "HORD": 1
+     }
+    }
+   },
+   {
+    "word": "]-ṛọ",
+    "occurrences": 3,
+    "sites": [
+     "KN",
+     "TH"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "TH": {
+      "Z": 1,
+      "V": 1
+     },
+     "KN": {
+      "*212VAS": 1
+     }
+    }
+   },
+   {
+    "word": "e-to-wo-ko",
+    "occurrences": 3,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 0.5,
+    "null": 0.68,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "X": 1,
+      "V": 1
+     },
+     "KN": {
+      "V": 1
+     }
+    }
+   },
+   {
+    "word": "do-e-ra",
+    "occurrences": 4,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 0.33,
+    "null": 0.47,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "MUL": 1
+     },
+     "KN": {
+      "MUL": 2,
+      "*209VAS": 1
+     }
+    }
+   },
+   {
+    "word": "a-ke-ti-ri-ja",
+    "occurrences": 3,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 0.0,
+    "null": 0.0,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "MUL": 2
+     },
+     "KN": {
+      "MUL": 1
+     }
+    }
+   },
+   {
+    "word": "po-ku-ta",
+    "occurrences": 6,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 0.25,
+    "null": 0.33,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "VIR": 2
+     },
+     "KN": {
+      "VIR": 3,
+      "OVIS:m": 1
+     }
+    }
+   },
+   {
+    "word": "e-[",
+    "occurrences": 4,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "*146": 1,
+      "U": 1,
+      "X": 1
+     },
+     "KN": {
+      "OLIV": 1
+     }
+    }
+   },
+   {
+    "word": "da-mo",
+    "occurrences": 11,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 0.0,
+    "null": 0.0,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "GRA": 10
+     },
+     "KN": {
+      "GRA": 1
+     }
+    }
+   },
+   {
+    "word": "]-we",
+    "occurrences": 4,
+    "sites": [
+     "KN",
+     "PY",
+     "TH"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "OLE": 1
+     },
+     "TH": {
+      "FAR": 1
+     },
+     "KN": {
+      "*211VAS": 1,
+      "LANA": 1
+     }
+    }
+   },
+   {
+    "word": "pa-ro",
+    "occurrences": 3,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "GRA": 1
+     },
+     "KN": {
+      "CAP:m": 1,
+      "OVIS:m": 1
+     }
+    }
+   },
+   {
+    "word": "a-to-mo",
+    "occurrences": 3,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "ZE": 1,
+      "AUR": 1
+     },
+     "KN": {
+      "SUS": 1
+     }
+    }
+   },
+   {
+    "word": "pa-na-re-jo",
+    "occurrences": 3,
+    "sites": [
+     "KN",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "HORD": 1
+     },
+     "KN": {
+      "VIR": 1,
+      "*177": 1
+     }
+    }
+   },
+   {
+    "word": "a-ko-ro-ta",
+    "occurrences": 3,
+    "sites": [
+     "KN",
+     "MY"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "MY": {
+      "*190": 1,
+      "LANA": 1
+     },
+     "KN": {
+      "*150": 1
+     }
+    }
+   },
+   {
+    "word": "ka-sa-to",
+    "occurrences": 4,
+    "sites": [
+     "MY",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "X": 1,
+      "AES": 1
+     },
+     "MY": {
+      "*190": 1,
+      "LANA": 1
+     }
+    }
+   },
+   {
+    "word": "po-ti-ni-ja",
+    "occurrences": 4,
+    "sites": [
+     "MY",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "OVIS:m": 1,
+      "OLE": 1,
+      "AUR": 1
+     },
+     "MY": {
+      "*190": 1
+     }
+    }
+   },
+   {
+    "word": "a-ke-ti-ri-ja-i",
+    "occurrences": 3,
+    "sites": [
+     "MY",
+     "PY"
+    ],
+    "divergence": 1.0,
+    "null": 1.0,
+    "p": 1.0,
+    "profile": {
+     "PY": {
+      "HORD": 1,
+      "KA": 1
+     },
+     "MY": {
+      "V": 1
+     }
+    }
+   }
+  ]
+ }
+}

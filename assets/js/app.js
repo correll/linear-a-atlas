@@ -832,6 +832,9 @@
     word_glosses: 'Meanings proposed for Linear A words in the papers read, with the citing works.',
     loanword_tests: 'Proposed commodity loanwords tested against the goods recorded with them.',
     formula_slots: 'Variation of each libation-formula word and whether it follows region.',
+    local_meaning: 'Cross-site commodity profiles of shared words, Linear A and Linear B, against shuffles.',
+    ration_ratios: 'Ratios between goods given to the same entry, with shuffled controls.',
+    ration_ratios_lb: 'The same ration-ratio test on Linear B (units converted).', disc_words: 'Phaistos Disc words read with Davis values against Linear A words, with controls.',
     papers: 'Papers linked to sites.', literature: 'About 600 works with access status, kind of publication, topics, cited inscriptions and words, and an auto-generated profile.', lit_objects: 'For each inscription, the works that cite it.', lit_words: 'For each Linear A word, the works that discuss it.', lit_stats: 'Counts behind the Literature page.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',
   };
   async function renderData() {

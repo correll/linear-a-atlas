@@ -1,0 +1,13 @@
+[
+ {"id": "rings", "area": "Seals and administration", "status": "holds",
+  "title": "Rings are the seals that cross between sites, and they seldom carry writing",
+  "claim": "At Haghia Triada 31% of seals are rings (mostly metal). Of the seals known to have stamped clay both there and at other sites, 6 of 7 are rings. Rings also sit on a different class of nodule than stone seals, and their nodules rarely carry a written mark.",
+  "numbers": [
+   {"label": "Cross-site seals from Haghia Triada that are rings", "observed": "6 of 7", "control": "31% base rate (binomial p 0.004)"},
+   {"label": "Rings on nodule class Wb (DBAS-HTC coding)", "observed": "27 of 47 rings", "control": "39 of 107 other seals; seal kind × nodule class p 0.005"},
+   {"label": "Seals with a written mark on their nodules", "observed": "21% of rings", "control": "31% of other seals"}
+  ],
+  "detail": "Seal kinds and nodule classes from the Florence DBAS-HTC catalogue (154 seals). The cross-site set (Knossos, Sklavokambos, Gournia, Zakros, Thera) comes from Montecchi's study of 'replica rings' and Hallager. This fits seal chains of provenance at the top of the administration: ring holders, not ordinary seal users, sealed what moved between centres.",
+  "caveat": "The cross-site list was compiled by scholars studying rings, so rings are over-searched; a systematic match of all Haghia Triada seals against other sites' sealings (CMS) would remove that bias.",
+  "data": ["seals", "seal_links"]}
+]
