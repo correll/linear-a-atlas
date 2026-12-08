@@ -146,6 +146,23 @@ Later the same evening:
 5. Word groups 4 (Zakros wine list) and 7 (HT 7, 87, 117): recurring personnel; check whether the same names keep the same order and numbers (a register copied between tablets).
 6. Converging-evidence persons without a Linear B match (KU-PA₃-NU, TA-NA-TI, TE-TU, DA-RE): candidates for name endings and for H25.
 
+## Night: testing every finding
+
+Asked to test all findings. Each check is stored in `data/robustness.json` (script in `analysis/robust/`) and shown under its finding on the site ("Robustness checks"). 118 checks on 57 findings so far: 84 hold, 23 weaken, 11 not possible with these data.
+
+Kinds of check: second transcription (SigLA); tablet faces merged; whole tablets shuffled instead of entries; leave one site or tablet out; split by site; split-half replication (documents split at random 20 times); frequency-matched nulls; Linear B positive controls at Linear A's size; batch-size sensitivity for nodules; ascertainment-bias sensitivity; other random seeds.
+
+What changed:
+- Data fix: pyaegean labels the 44 Zakros tablets 'Stone vessel'. `analysis/support.py` takes object types from objects.json; roles, genre and parse scripts patched and re-run (conclusions unchanged; role accuracy 78%).
+- formula: the 'east Crete spells it differently' part is really Palaikastro (13 of 14 eastern occurrences) and is p 0.0075 by word but p 0.13 by inscription; title and hypothesis weight adjusted.
+- kober: restated. Split by position, words that differ only in the last sign keep its consonant beyond chance (106 vs 83, p 0.0025; SigLA 57 vs 43.5, p 0.02; both halves 20 of 20), as in Greek but about half as strongly; nothing at word starts. Now open, not against.
+- nodulemarks and rings set to open: the KU/KA/SI/RO mix by seal is lost if nodules came in batches of more than three; 6 of 7 cross-site rings is lost if rings were twice as likely to be traced.
+- siteeconomy: the commodity mix holds with whole tablets shuffled (p 0.0004, now including Zakros), but only the cyperus scale difference holds with one value per tablet.
+- KI-RO: within the same tablets, entries after KI-RO are 1 far more often than entries before it (25 of 38 vs 4 of 25, p 0.0001; worst leave-one-out p 0.009).
+- SA-RA₂ bundles: order learned from the other tablets predicts the held-out tablet (29 of 39 pairs, p 0.002).
+- Held: sound values and Knossos names under frequency-matched shuffles and with 4+-sign words only; sign position without vowel signs; phonotactics without shared words and against names only; votive initials within word lengths (odds ratio 3.9); quantities, accounts (glyph rebuild, both fraction systems), seal practice (batches up to 20), roundels, word roles (other seeds).
+- Tried and dropped: collapsing runs of catalogue numbers as sealing batches (GORILA numbers nodules by seal and inscription, so runs are the editors' order).
+
 ## Corrections and lessons (found by checking our own work)
 
 - The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.
