@@ -26,6 +26,10 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 - **Hieroglyphic and the Disc** read with Davis's values do not show Linear A's company structure
   (r 0.06 and −0.16, against 0.4–0.7 for Linear A samples of the same size).
 
+- **Which values to trust.** A per-sign score (company in both transcriptions, word-initial rate, anchor
+  words) ranks RO, DA, RE, TE, WA, RI, MA, TO, KU, KI as best supported and ZU, ZA, KE, JU, SE, ME, SU, JA
+  as least (Statistics page; `data/value_support.json`). Descriptive.
+
 ## Linear B as a check on our own methods
 
 - The rule "followed by a number ⇒ name" picks common words (ko-wo 'boys', me-zo-e 'larger') as often as
