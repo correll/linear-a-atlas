@@ -114,8 +114,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       20 / 40 / 80 terms. Linear A vs Greek: 1 vs 1.3. Step 23, `co/language_hyp.py`: lexicons in `~/Downloads/linear-a-lexicons/` (fetch through the
       built-in browser from cdn.jsdelivr.net/gh/<owner>/<repo>@<commit>/…, raw.githubusercontent blocks fetch);
       control ok (Linear B: Greek 24 vs 10.6, Hebrew 11 vs 7.9 n.s.); Linear A: Greek 4 vs 4.6, Hebrew 2 vs 2.8.
-      Blockers: (a) candidate lists of 139–503 glossed words are useless — get large glossaries (ORACC Akkadian,
-      eDiAna Luwian [xlw.tsv download pending], a Hittite glossary, Hurrian); (b) only ~15 Linear A terms have a
+      Blockers: (a) candidate lists of 139–503 glossed words are useless — large lists so far: Greek (Dodson), Hebrew (Strong), Akkadian (Oracc via ANEE, Zenodo 4646662: Linear A 2 vs 1.3,
+      n.s.); still needed: Luwian (eDiAna, xlw.tsv download did not land), a Hittite glossary, Hurrian; (b) only ~15 Linear A terms have a
       field; 40+ needed.) Run the solver once per language hypothesis, with that language's
       lexicon as a prior on concept choices, and compare total evidence against the same lexicon shuffled.
       Power first: how big a Bayes factor does blind Linear B give for Greek at Linear A's size?

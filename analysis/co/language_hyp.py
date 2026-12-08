@@ -1,7 +1,8 @@
 """Plan P3: one run per language hypothesis with meaning-constrained matching (co/language_test.py). Glossed word
 lists of candidate languages (ancient-scripts-datasets, Nacryos 2026, CC BY-SA 4.0: Wiktionary, eDiAna, Palaeolexicon;
 kept outside the repository in ~/Downloads/linear-a-lexicons): Hittite, Luwian, Hurrian, Urartian, Ugaritic,
-Proto-Semitic, Etruscan, Lycian, Elamite; Greek = Dodson's lexicon. For each list:
+Proto-Semitic, Etruscan, Lycian, Elamite; Greek = Dodson's lexicon; Hebrew = Strong's dictionary; Akkadian = Oracc
+lemmas with translations (ANEE Lexical Portal dataset). For each list:
   control  Linear B terms with their fine semantic fields: only Greek should stand out;
   test     Linear A terms (kind at 80%+ in the evidence store) with coarse fields.
 Score = form-matched terms whose matched word has a gloss in the term's field; null = fields shuffled among the terms
@@ -37,6 +38,22 @@ def hebrew_index():
         gl = (e.get("strongs_def") or "") + "; " + (e.get("kjv_def") or "")
         for k in LT.key_list(LT.render(sca)): I[k].append((e.get("xlit"), gl))
     return I, len(D)
+def akkadian_index():
+    """Akkadian lemmas with English translations from Oracc, as collected in the ANEE Lexical Portal dataset
+    (University of Helsinki, Zenodo 4646662, CC BY-SA 3.0): dictionary forms only (logograms and proper names left out)."""
+    import unicodedata
+    p = os.path.join(LEX, "anee", "wordsWithTranslation")
+    if not os.path.exists(p): return None, 0
+    I = collections.defaultdict(list); n = 0
+    for line in open(p, encoding="utf-8"):
+        if "\t" not in line: continue
+        w, gl = line.rstrip("\n").split("\t", 1)
+        if not w or not w[0].islower() or "." in w or "-" in w: continue
+        x = w.lower().replace("š", "s").replace("ṣ", "s").replace("ṭ", "t").replace("ḫ", "k").replace("h", "k").replace("q", "k").replace("y", "j")
+        x = "".join(c for c in unicodedata.normalize("NFD", x) if unicodedata.category(c) != "Mn")
+        sca = "".join(c for c in x.upper() if c.isalpha() and c.isascii()); n += 1
+        for k in LT.key_list(LT.render(sca)): I[k].append((w, gl))
+    return I, n
 if __name__ == "__main__":
     FINE = dict(LT.KEYS); TB = {w: f for f, s in LT.FIELD.items() for w in s.split()}
     COARSE = {"LA transaction": "|".join(FINE[k] for k in ("total, so much", "owed, not delivered", "delivery, payment, allocation")),
@@ -44,7 +61,7 @@ if __name__ == "__main__":
               "LA place": r"\b(city|town|village|mountain|place|land|river)\b"}
     led = json.load(open(ROOT + "/data/evidence.json"))["ledger"]
     TA = {w: "LA " + x["kind"] for w, x in led.items() if x["posterior"] >= .8 and x["kind"] in ("transaction", "religious", "place")}
-    lists = [("Greek (Dodson)", LT.greek_index(), 5408), ("Hebrew (Strong)",) + hebrew_index()] + [(NAMES[c],) + tsv_index(c) for c in NAMES]
+    lists = [("Greek (Dodson)", LT.greek_index(), 5408), ("Hebrew (Strong)",) + hebrew_index(), ("Akkadian (Oracc)",) + akkadian_index()] + [(NAMES[c],) + tsv_index(c) for c in NAMES]
     out = {"linear_a_terms": len(TA), "linear_b_terms": len(TB), "languages": {}}
     for name, I, n in lists:
         if I is None: out["languages"][name] = "list not available"; print(name, "not available"); continue
