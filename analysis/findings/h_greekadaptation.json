@@ -1,0 +1,22 @@
+[
+ {
+  "id": "greekadaptation",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-08",
+  "title": "Knossos Linear B writes Minoan names with a Greek -o: thirteen pairs, eight times chance",
+  "claim": "Take every Linear A word of three or more signs, change the vowel of its last sign to -o, and look for the result in the Linear B tablets. At Knossos 13 such forms exist, against 1.6 expected with Linear A sign values shuffled; at Pylos, far from Crete, 2 against 1.1. More than half of the Linear A forms end in -RE or -RU (7 of 13, against 8% of eligible words), the endings that persons in Linear A lists favour. The Linear B forms stand almost all in personnel and shepherd lists (As, B, Dc, De, Dv): Minoan personal names, given the Greek masculine ending -o(s). Two such pairs were known (DI-DE-RU / di-de-ro, PA-JA-RE / pa-ja-ro); the others are new candidates.",
+  "numbers": [
+   {"label": "Linear A words (3+ signs) whose -o form is a Knossos word", "observed": "13", "control": "1.57 with shuffled sign values (p 0.0005)"},
+   {"label": "Same with -a and -e instead of -o", "observed": "4 and 0", "control": "0.51 and 0.20 expected", "kind": "control"},
+   {"label": "Same search at Pylos", "observed": "2 (-o), 2 (-a)", "control": "1.07 and 0.49 expected: no effect away from Crete", "kind": "control"},
+   {"label": "Linear A forms ending in -RE or -RU", "observed": "7 of 13", "control": "33 of 427 eligible words (8%); binomial p 2×10⁻⁵"},
+   {"label": "Replication on SigLA", "observed": "11 at Knossos", "control": "1.28 expected (p 0.001); Pylos 1 vs 0.88"},
+   {"label": "Words of 2+ signs (short stems included)", "observed": "48 at Knossos", "control": "24.9 expected (p 0.0005): about twice chance, many short coincidences"}
+  ],
+  "detail": "New candidate pairs: A-RA-NA-RE / a-ra-na-ro (KN As, before VIR), A-TI-RU / a-ti-ro (KN Dc, a shepherd), KA-SA-RU / ka-sa-ro (KN Dv), KA-TA-RE / ka-ta-ro, QA-QA-RU / qa-qa-ro (KN As), SI-KI-RA / si-ki-ro, TA-NA-TE and TA-NA-TI / ta-na-to (KN De, a shepherd), A-KA-TA / a-ka-to (KN Dv), A-TA-NA / a-ta-no (KN As). The -a forms are probably women's names (QA-TI-JU / qa-ti-ja before VIR is an exception). One pair is not a name: KU-PA-RI (Petras) / ku-pa-ro, the Linear B word for cyperus (Greek kypeiros), a lead that the Linear A word may be the source of the Greek one, or a coincidence.",
+  "caveat": "A match is a resemblance of three-sign strings, not proof of identity; the shuffle control says how many to expect by chance, not which pairs are right. Exact matches (same spelling in both scripts) are counted in 'Knossos Linear B kept Minoan names' and left out here. Prior work: Steele and Meissner (2017) on the names written in both scripts; Salgarella (2025) on -RU and -RE as Greek -os.",
+  "data": ["greek_adaptation", "greek_adaptation_3plus", "greek_adaptation_sigla"],
+  "sigla_replication": "yes"
+ }
+]

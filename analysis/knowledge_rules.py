@@ -166,7 +166,7 @@ def run(E, FACTS, voc):
     # R8: personal names from Linear B ---------------------------------------------------------------
     places = {f["s"] for f in FACTS if f["p"] == "names_place"}
     for f in FACTS:
-        if f["p"] == "same_as_linear_b" and f["s"] not in places:
+        if f["p"] in ("same_as_linear_b", "adapted_in_linear_b_as") and f["s"] not in places:
             r = role.get(f["s"], "")
             if "local entry" in r or "entry word" in r or any(g["p"] == "in_linear_b_as" and g["s"] == f["s"] and "name" in g["o"] for g in FACTS):
                 add("R8", f["s"], "probably", "personal name", f"the same word is in Linear B ({f['note'][:40]}…) and here it is an entry word followed by numbers; words shared with Knossos Linear B are mostly names (finding 'anchors')", literal=True)

@@ -87,6 +87,9 @@ for x in J("linear_b_parallels"):
 for x in J("ab_matches"):     # tested Linear A / Linear B matches of 3+ signs (finding 'knossosnames')
     fact("w:" + x["word"], "in_linear_b_as", x["linear_b_use"], "measured", "measured", finding="knossosnames",
          note=f"{x['linear_b_series']}; {x['linear_b_n']} Linear B and {x['linear_a_n']} Linear A documents", lit_o=True)
+for x in J("greek_adaptation_3plus")["KN -o"]["pairs"] + J("greek_adaptation_3plus")["KN -a"]["pairs"]:
+    fact("w:" + x[0], "adapted_in_linear_b_as", "lb:" + x[1].lower(), "measured", "measured", finding="greekadaptation",
+         note="same stem with the final vowel changed (Greek adaptation of a Minoan word)")
 for x in J("toponym_hits"):
     fact("w:" + x["word"], "names_place", "pl:" + x["linear_b_place"], "measured", "measured", finding="toponyms",
          note=f"found {x['km']} km from the place ({x['doc']})")

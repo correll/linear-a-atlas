@@ -1372,5 +1372,35 @@
    "script": "see finding",
    "date": "2026-12-07"
   }
+ ],
+ "greekadaptation": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "11 Knossos forms against 1.28 expected (p 0.001)",
+   "script": "analysis/greek_adaptation_sigla.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "Pylos control",
+   "verdict": "holds",
+   "detail": "2 against 1.07 at Pylos: the effect belongs to Knossos",
+   "script": "analysis/greek_adaptation.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "other vowels",
+   "verdict": "holds",
+   "detail": "-a forms 4 vs 0.51 (women's names?), -e forms 0 vs 0.20: the effect is not any vowel swap",
+   "script": "analysis/greek_adaptation.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "short words",
+   "verdict": "weakens",
+   "detail": "with 2-sign words included the excess is only about twice chance (48 vs 24.9), so short matches are mostly coincidence; the finding rests on 3+ sign words",
+   "script": "analysis/greek_adaptation.py",
+   "date": "2026-12-07"
+  }
  ]
 }
