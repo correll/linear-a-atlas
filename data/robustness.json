@@ -52,6 +52,13 @@
    "detail": "counting each inscription once (canonical only if all its formula words are): 1 of 9 Palaikastro/east vs 13 of 32 elsewhere, p 0.13",
    "script": "analysis/robust (inline)",
    "date": "2026-12-07"
+  },
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "n/a",
+   "detail": "SigLA transcribes only 8 offering texts, too few to repeat a test on religious inscriptions",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "sealmarks": [
@@ -495,6 +502,20 @@
    "detail": "counted per tablet (all entries 1): 2 of 7 KI-RO tablets vs 6 of 58 others (p 0.20); the entry-level result leans on clustering",
    "script": "see finding",
    "date": "2026-12-07"
+  },
+  {
+   "check": "within the same tablets",
+   "verdict": "holds",
+   "detail": "on the 7 documents with KI-RO, entries after KI-RO are 1 in 25 of 38 cases, entries before it in 4 of 25 (Fisher p 0.00011)",
+   "script": "analysis/robust/rb_kiro.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "leave one tablet out",
+   "verdict": "holds",
+   "detail": "with any one KI-RO tablet left out the after/before contrast stays at p ≤ 0.0089 (worst case without HT117a: 15 of 28 vs 4 of 25)",
+   "script": "analysis/robust/rb_kiro.py",
+   "date": "2026-12-07"
   }
  ],
  "votiveinitials": [
@@ -517,6 +538,13 @@
    "verdict": "holds",
    "detail": "Greek religious series show no such preference (5% vs 4%, p 0.20)",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "n/a",
+   "detail": "SigLA transcribes only 8 offering texts, too few to repeat a test on religious inscriptions",
+   "script": "",
    "date": "2026-12-07"
   }
  ],
@@ -558,6 +586,72 @@
    "verdict": "holds",
    "detail": "in Linear B 38 of 42 heading words are names, but 'followed by a number' picks common words as often as names (7 of 19), so that class was relabelled",
    "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "rations": [
+  {
+   "check": "one ratio per tablet",
+   "verdict": "holds",
+   "detail": "the median ratio of each tablet, so a tablet counts once: grain:oil p 0.0002 (17 tablets), figs:wine p 0.0002 (11 tablets)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B comparison",
+   "verdict": "holds",
+   "detail": "grain:figs 1.9:1 in Linear A and 2.2:1 in Linear B entries, both steadier than shuffled (p 0.03, 0.01)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "goods": [
+  {
+   "check": "faces merged",
+   "verdict": "holds",
+   "detail": "oil with olives 12 vs 4.5 expected, cyperus with figs 22 vs 14.8, wine with figs 17 vs 10.7 (p 0.0001, 0.008, 0.01)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "dikte": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "n/a",
+   "detail": "SigLA transcribes only 8 offering texts, too few to repeat a test on religious inscriptions",
+   "script": "",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "leave one Palaikastro text out",
+   "verdict": "weakens",
+   "detail": "with one of the three Palaikastro DI-KI-TE texts dropped: 2 of 4 vs 1 of 21 (p 0.06); the count is too small to survive losing a single text",
+   "script": "inline",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "one more DI-KI-TE text elsewhere",
+   "verdict": "weakens",
+   "detail": "if one more non-Palaikastro text carried the word (3 of 5 vs 2 of 21) p becomes 0.03",
+   "script": "inline",
+   "date": "2026-12-07"
+  }
+ ],
+ "formulaslots": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "n/a",
+   "detail": "SigLA transcribes only 8 offering texts, too few to repeat a test on religious inscriptions",
+   "script": "",
+   "date": "2026-12-07"
+  }
+ ],
+ "roundels": [
+  {
+   "check": "exact test",
+   "verdict": "holds",
+   "detail": "roundels with a commodity sign: seal 142 0 of 12, other seals 9 of 10 (Fisher p 0.0000); one seal against several, so this compares one sealer's habit with the rest",
+   "script": "analysis/robust (inline)",
    "date": "2026-12-07"
   }
  ]
