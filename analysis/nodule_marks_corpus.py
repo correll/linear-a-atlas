@@ -30,3 +30,16 @@ out = dict(nodules=len(R), seals=len(seals), marks=dict(collections.Counter(ms).
            busy_seals={s: dict(per[s].most_common()) for s in seals if sum(per[s].values()) >= 10})
 print(json.dumps({k: v for k, v in out.items() if k != 'busy_seals'}, indent=0))
 json.dump(out, open('/home/claude/linear-a-atlas/data/nodule_marks.json', 'w'), indent=1, ensure_ascii=False)
+# replication on the DBAS-HTC nodule-level catalogue (ht_catB: range of nodules, sign, count, CMS seal)
+dper = collections.defaultdict(collections.Counter)
+for line in open('/home/claude/dl/dbas/ht_catB.txt'):
+    _, rg, sign, cnt, cms = line.strip().split('|')
+    if cms == '-': continue
+    a = rg.split()[1].split('-'); n = int(a[1]) - int(a[0]) + 1 if len(a) == 2 else 1
+    dper[cms][sign] += n
+M = ('KU', 'KA', 'SI', 'RO')
+dbusy = [s for s, c in dper.items() if sum(c[m] for m in M) >= 10 and max(c[m] for m in M) < 0.9 * sum(c[m] for m in M)]
+DT = np.array([[dper[s][m] for m in M] for s in dbusy]); dchi, dp, _, _ = chi2_contingency(DT)
+print('DBAS', dbusy, round(float(dchi), 1), dp)
+out['kukasiro_homogeneity_dbas'] = dict(seals=dbusy, table=DT.tolist(), chi2=round(float(dchi), 1), p=float(dp))
+json.dump(out, open('/home/claude/linear-a-atlas/data/nodule_marks.json', 'w'), indent=1, ensure_ascii=False)
