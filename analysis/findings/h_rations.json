@@ -48,7 +48,7 @@
    }
   ],
   "detail": "Entries are a word followed by commodity signs and numbers (fractions added). Spread is the standard deviation of the log ratio, averaged per tablet so that one long tablet cannot dominate; the control draws each commodity's quantity at random from all its recorded quantities. The steady pairs come from Haghia Triada and also Arkhalkhori, Zakros and Khania. Pairs with olives (OLIV) or QA₂ show no fixed proportion. Running the same parse on Linear B (measures converted to whole units) also finds steady pairs. Grain to figs comes out about 2 : 1 in both scripts; grain to oil and figs to wine do not match (Linear B 1.2 : 1 and 0.4 : 1), and Linear B has too few entries to say more. Within single tablets the clearest case is HT 123+124a, where every recipient gets *308 at about a quarter of its olive amount; the column totals (olives 93½, *308 25) match the lines.",
-  "caveat": "A household that receives more of everything also produces steady ratios; that is what an allotment scale is. Which unit each commodity sign counts (and so the absolute amounts) is unknown.",
+  "caveat": "A household that receives more of everything also produces steady ratios; that is what an allotment scale is. Which unit each commodity sign counts (and so the absolute amounts) is unknown. Using one ratio per tablet (the median of its entries), so that entries of one tablet do not count separately, gives the same result: grain:oil p 0.0002 (17 tablets), figs:wine p 0.0002 (11), cyperus:figs p 0.005 (11), *304:oil p 0.009 (9).",
   "data": [
    "ration_ratios",
    "ration_ratios_lb"
