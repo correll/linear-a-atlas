@@ -684,6 +684,13 @@
    "detail": "pairs that merely share a two-sign sequence (1261 pairs) are at the same site 22% of the time and in the same kind of text 53%, against 46% and 41% for prefix and suffix pairs",
    "script": "analysis/robust/rb_affixpairs_related.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/affix_inventory.py: I- (p 0.001, q 0.02) and -ME (p 0.001, q 0.029) stand out again; A- q 0.05–0.06; Knossos and Pylos again show only suffix signs below q 0.05",
+   "script": "analysis/affix_inventory.py",
+   "date": "2026-12-07"
   }
  ],
  "vowelposition": [
