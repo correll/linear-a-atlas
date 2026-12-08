@@ -2392,9 +2392,69 @@
     "label": "How many words must be fixed (anchors) before the search recovers the rest? Linear B, 8 kinds",
     "observed": "10% anchors: 20%; 50%: 26%; 90%: 31% of free words right",
     "control": "guessing the commonest kind: 25%, 24%, 29%: usage-based search does not recover kinds even with most words anchored"
+   },
+   {
+    "label": "Step 11, positive control: Knossos Linear B words (cut to Linear A's vocabulary size) against Greek forms, strict match (consonants and vowels as the syllabary writes them), 10,000 pseudo-vocabularies",
+    "observed": "80 matches (Greek list built from Linear B itself); 15 with the Greek forms of the sampled words held out",
+    "control": "16.0 and 11.6 expected; excess 5.0 (p 0.0001) and 1.30 (p 0.16)",
+    "kind": "control"
+   },
+   {
+    "label": "Step 11, Linear A words read with Linear B values against 14 candidate word lists (Hittite, Luwian, Hurrian, Urartian, Hattic, Ugaritic, Phoenician, Eblaite, Proto-Semitic, Etruscan, Lycian, Lydian, Elamite, Greek), strict match",
+    "observed": "Largest excesses: Greek 1.51 (22 vs 14.6, p 0.02), Hattic 1.46 (34 vs 23.3, p 0.004), Hurrian 1.29 (p 0.09); others 0.97–1.24",
+    "control": "Held-out Greek gives 1.30 on Knossos words (name-heavy) and 2.15 on words from all Linear B sites; Linear A's best (1.51) sits between, so no language stands out; Hattic p × 14 lists = 0.06; an independent 2,000-word Ancient Greek list (not drawn from Linear B) gives Linear A 1.13 (p 0.27), and Linear B itself only 1.39 (all sites, p 0.07) and 1.28 (Knossos, p 0.10)",
+    "kind": "control"
+   },
+   {
+    "label": "Step 11, loose match (consonant skeleton only)",
+    "observed": "Every list shows excess on both scripts (Linear A 0.78–1.26, Linear B 1.06–1.50)",
+    "control": "Real words share sound patterns with any language more than shuffled words do; loose matching cannot tell languages apart",
+    "kind": "control"
+   },
+   {
+    "label": "Step 11, power: held-out Greek on Linear B words from all sites (Knossos, Pylos and others), strict match, 10,000 draws",
+    "observed": "Linear A's size: 20 matches, excess 2.15 (p 0.0004); 1.5×, 2×, 3× that size: 2.21, 2.27, 2.63 (2,000 draws each, all p 0.0005)",
+    "control": "Knossos words alone at Linear A's size: 1.30 (p 0.16); the method works only when most words are ordinary vocabulary, and Linear A's words are mostly names",
+    "kind": "control"
+   },
+   {
+    "label": "Step 12, positive control: sound profile (vowels, consonant classes, final vowel, length, vowel-initial words) of Linear B words at Linear A's vocabulary size against 15 word lists, 1,000 resamples",
+    "observed": "A Greek list is closest in every resample (all sites and Knossos); the independent Greek list is second only to the Linear-B-derived one (distance 0.12 and 0.17; next language 0.63)",
+    "control": "Holds with o and u merged and with structural features only; on sounds alone Hattic is closest for Knossos in 38% of resamples",
+    "kind": "control"
+   },
+   {
+    "label": "Step 12, Linear A against the same 15 lists",
+    "observed": "All features: Lycian (0.20) and Hittite (0.22) closest, Greek 9th (0.39), Semitic lists last; o and u merged: Lycian, Hittite, then Greek 3rd (0.24); sounds only: Hurrian (0.04); structure only: Lycian, Hittite, Etruscan, Greek",
+    "control": "No list fits Linear A as closely as Greek fits Linear B, and the closest list changes with the features used; length and final-vowel shares depend on how each list was compiled (stems, citation forms)",
+    "kind": "control"
+   },
+   {
+    "label": "Step 13, personal names: sound-profile distance of Linear A persons (246) to Linear B persons (Pylos 123, Knossos 87) and Hittite-archive names (2,137, Laroche's list via BONUS_SCRIBA), 1,000 resamples at equal size",
+    "observed": "All features: Hittite-archive 0.30, Knossos 0.68, Pylos 0.76; o and u merged: 0.28, 0.37, 0.51; without vowels: Knossos 0.09, Hittite-archive 0.14, Pylos 0.29",
+    "control": "Pylos vs Knossos names 0.19 (0.14 without vowels); split halves 0.02–0.08. The vowels (many a and i, almost no o) put Linear A names beside cuneiform names; consonants and length put them beside Knossos names, which include Minoan names. A cuneiform name list of a non-Anatolian language is needed before the Hittite-archive closeness means anything",
+    "kind": "control"
+   },
+   {
+    "label": "Step 13b, Linear A persons against names of 9 languages in one cuneiform transcription (Neo-Assyrian prosopography, Jauhiainen & Alstola 2022), plus Hittite-archive and Pylos names; all sets resampled to 40 names, 1,000 draws",
+    "observed": "Closest: Egyptian 0.25 (closest in 36% of draws), Iranian 0.29, Anatolian 0.29, West Semitic 0.30, Elamite 0.32, Aramaic 0.32, Hittite-archive 0.33; far: Phoenician 0.46, Akkadian 0.52, Pylos (Greek) 0.75; o and u merged: same order, Pylos 0.53",
+    "control": "Power at 40 names is weak: half of a set finds its own other half first in 96% (Akkadian), 94% (Hittite archive), 100% (Pylos) but only 0–59% for the smaller sets; Knossos Linear B names pick Pylos in 100%. Linear A names look like non-Greek, non-Akkadian names in cuneiform spelling generally, not like any one language",
+    "kind": "control"
+   },
+   {
+    "label": "Step 14, are the kind confidences honest? Leave-one-out ensembles (500 fits each); accuracy by the share of fits agreeing",
+    "observed": "Linear A (42 labelled words): share ≥0.9 right 13 of 13, 0.7–0.9 73%, 0.5–0.7 62%, <0.5 40%. Linear B at Linear A's size and mix (30 subsets, 1,260 calls): ≥0.9 90%, 0.7–0.9 69%, 0.5–0.7 42%, <0.5 29%",
+    "control": "Labels shuffled (Linear A): 23% right overall, and a share ≥0.9 came up once in 420 calls (wrong). Shares of 0.9+ can be trusted; 0.7–0.9 overstate by about 10 points; below 0.7 they overstate by 15–20 points",
+    "kind": "control"
+   },
+   {
+    "label": "Step 15, how far a kind spread along a list can be trusted: Linear B leave-one-out with 42 known neighbours (30 draws), split by evidence",
+    "observed": "One labelled neighbour: 61% right (unanimous) and 27% (mixed); two: 89–95%; three or more: 72–78%",
+    "control": "Linear A: 89 of the 111 list-spread words rest on a single neighbour (about 60% on Linear B), 18 on two or more (about 80%); Linear A's own leave-one-out has only 6 testable words (4 right)",
+    "kind": "control"
    }
   ],
-  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Steps 8–9 built the per-artifact score the owner asked for and showed its central danger: free search makes every artifact 'make sense' better than the true reading does. A usable score must rank the true Greek reading above everything the search finds; that is now the acceptance test for any new score. Step 10 settles it for usage-based scores: on Greek, kinds chosen by search predict even held-out documents better than the true kinds, and anchoring 90% of words does not let the search recover the rest. 'Making sense' measured by usage cannot single out the true reading; the score needs evidence that only true meanings carry (names found in other archives, places on the map, goods signs, arithmetic, cognates). Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings).",
+  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Steps 8–9 built the per-artifact score the owner asked for and showed its central danger: free search makes every artifact 'make sense' better than the true reading does. A usable score must rank the true Greek reading above everything the search finds; that is now the acceptance test for any new score. Step 10 settles it for usage-based scores: on Greek, kinds chosen by search predict even held-out documents better than the true kinds, and anchoring 90% of words does not let the search recover the rest. 'Making sense' measured by usage cannot single out the true reading; the score needs evidence that only true meanings carry (names found in other archives, places on the map, goods signs, arithmetic, cognates). Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings). Step 11 tried cognate matching (Luo, Cao & Barzilay 2019; Luo et al. 2021 used neural versions): Linear A words read with Linear B values were matched to 14 public word lists of candidate languages. Calibrated on Linear B, the method only finds Greek when the Greek list is built from the very words tested; with those held out, Greek's excess falls to 1.30 on Knossos words (p 0.16) and 2.15 on words from all sites (p 0.0004); Knossos Linear B is rich in Minoan names, as is Linear A. At Linear A's size and with lists of a few hundred to two thousand words, matching by written form has no power to identify a language, so the Linear A results (nothing above 1.5×) neither support nor exclude any candidate. Larger lists (a full Greek, Akkadian or Hittite dictionary) would add chance matches as fast as true ones unless meanings are checked too: next, match only where the gloss fits the word's kind and slot. Prior work: the ancient-scripts-datasets repository (Nacryos 2026) ran a reimplementation of Luo et al.'s phonetic-prior model on Linear A against 18 languages (Phrygian ranked first, Hittite last); its own validation run on known languages ranks Latin last of five for Oscan, so that ranking carries no weight either. Step 12 pooled the evidence instead: whole sound profiles of the vocabularies. This works on Linear B (an independent Greek list is closer than any other language by a wide margin, even for name-heavy Knossos). On Linear A it gives no stable answer: Anatolian lists (Lycian, Hittite) are closest on all features, Hurrian on sounds alone, and Greek moves from 9th to 3rd once o and u are merged — the scarcity of o is most of what separates Linear A from Greek. Lists compiled as stems or citation forms distort length and endings, so the next comparison should use material compiled the same way in every language: personal names, which are also Linear A's largest word class. Step 13 compared personal names. Linear A names sit closest to the Hittite-archive names on vowels (a- and i-rich, almost no o) and closest to Knossos Linear B names on consonants and length — the latter fits finding that Knossos Linear B keeps Minoan names. Whether the vowel closeness is Anatolian or just 'non-Greek written in cuneiform' needs names of other languages in the same transcription (Akkadian, Aramaic, Hurrian, Urartian, Elamite): the Neo-Assyrian prosopography network data (Jauhiainen & Alstola 2022) labels each name's language. Step 13b answered that: against nine languages in one cuneiform transcription, Linear A names sit about equally close to Egyptian, Iranian, Anatolian, West Semitic, Elamite and Aramaic names (0.25–0.32), far from Akkadian and Phoenician, and farthest from Greek. The Hittite-archive closeness is therefore not specifically Anatolian; name profiles separate Greek from non-Greek and little else at Linear A's size. Step 14 checked whether the confidence attached to each kind can be believed: on Linear B at Linear A's size, words given 90%+ were right 90% of the time and words given 70–90% about 70%; lower shares overstate. The site now shows a calibrated 'is probably a …' for the 34 Linear A words with 70%+ agreement, with the Linear B hit rate for that level. Step 15 did the same for kinds spread along lists: one labelled neighbour gives about 60% on Linear B, two or more about 80%; each list-spread Linear A word now carries the rate for its evidence.",
   "caveat": "Exploratory design: two feature sets were tried (the second adds 'closes a list of 3+' and 'in a list of 3+'); both are reported here and the second is the one in the script. Knossos and Pylos archives hold different series, which itself makes transfer hard; Linear A's outside labels are few (22 words with 2+ uses).",
   "data": [
    "meaning_search",
@@ -2407,7 +2467,45 @@
    "doc_score_min4",
    "score_search",
    "score_search_prior",
-   "truth_test"
+   "truth_test",
+   "cognate_scan.json",
+   "cognate_scan_strict.json",
+   "cognate_scan_lb.json",
+   "cognate_scan_lb_strict.json",
+   "profile_match.json",
+   "profile_match_ou.json",
+   "name_profiles.json",
+   "name_profiles_pna.json",
+   "name_profiles_pna_ou.json",
+   "kind_calibration.json",
+   "list_calibration.json"
+  ]
+ },
+ {
+  "id": "splaces",
+  "area": "Script and language",
+  "status": "against",
+  "added": "2026-12-08",
+  "title": "Pre-registered test: Linear A place names do not end in S- or T-series signs more than other words",
+  "claim": "A lead of 7 December (5 of 8 place-like words ended in SA/SE/SI/SO/SU, as in pre-Greek Knossos, Amnisos, Tylissos) was set aside to be tested on words labelled later. Of 38 words the combined kind model and list spreading later called places (leaving out the lead's words and all outside labels), 2 end in an S-series sign (5%, other words 7%) and 3 in a T-series sign (8%, others 15%).",
+  "numbers": [
+   {
+    "label": "S-final share, model-called places vs other words",
+    "observed": "2 of 38 (5%)",
+    "control": "26 of 358 (7%); enrichment p 0.7752",
+    "kind": "control"
+   },
+   {
+    "label": "Power: chance of so few if the lead were true",
+    "observed": "S: 0.0081; T: 0.0106",
+    "control": "assuming only 30% of true places end in S (the lead had 62%) and place calls right 60% of the time (calibrated on Linear B)",
+    "kind": "power"
+   }
+  ],
+  "detail": "The lead does not survive its own pre-registered test: words the models call places end in S or T no more often than other words, and a lead as strong as claimed would have shown up (chance of so few under the lead about 1%). The original 5 of 8 was most likely chance among 14 consonant series tried. Cretan place names kept in Knossos Linear B end in -so only 3 of 13 times as well.",
+  "caveat": "Place calls by the models are noisy (about 60-70% right on Linear B); the power calculation takes that into account but assumes the Linear B rate carries over.",
+  "data": [
+   "splaces_test.json"
   ]
  }
 ]

@@ -1,0 +1,29 @@
+[
+ {
+  "id": "splaces",
+  "area": "Script and language",
+  "status": "against",
+  "added": "2026-12-08",
+  "title": "Pre-registered test: Linear A place names do not end in S- or T-series signs more than other words",
+  "claim": "A lead of 7 December (5 of 8 place-like words ended in SA/SE/SI/SO/SU, as in pre-Greek Knossos, Amnisos, Tylissos) was set aside to be tested on words labelled later. Of 38 words the combined kind model and list spreading later called places (leaving out the lead's words and all outside labels), 2 end in an S-series sign (5%, other words 7%) and 3 in a T-series sign (8%, others 15%).",
+  "numbers": [
+   {
+    "label": "S-final share, model-called places vs other words",
+    "observed": "2 of 38 (5%)",
+    "control": "26 of 358 (7%); enrichment p 0.7752",
+    "kind": "control"
+   },
+   {
+    "label": "Power: chance of so few if the lead were true",
+    "observed": "S: 0.0081; T: 0.0106",
+    "control": "assuming only 30% of true places end in S (the lead had 62%) and place calls right 60% of the time (calibrated on Linear B)",
+    "kind": "power"
+   }
+  ],
+  "detail": "The lead does not survive its own pre-registered test: words the models call places end in S or T no more often than other words, and a lead as strong as claimed would have shown up (chance of so few under the lead about 1%). The original 5 of 8 was most likely chance among 14 consonant series tried. Cretan place names kept in Knossos Linear B end in -so only 3 of 13 times as well.",
+  "caveat": "Place calls by the models are noisy (about 60-70% right on Linear B); the power calculation takes that into account but assumes the Linear B rate carries over.",
+  "data": [
+   "splaces_test.json"
+  ]
+ }
+]

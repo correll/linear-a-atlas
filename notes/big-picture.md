@@ -20,7 +20,7 @@ Every permutation test uses 10,000 draws (`data/perm10k.json`).
 ### All hypotheses
 
 <!-- AUTO -->
-Generated from the data files: 66 findings (30 hold, 29 open, 5 against, 2 corrections); 151 p-values in the ledger, 94 survive Benjamini–Hochberg at 5%.
+Generated from the data files: 67 findings (30 hold, 29 open, 6 against, 2 corrections); 151 p-values in the ledger, 94 survive Benjamini–Hochberg at 5%.
 
 | Hypothesis | Support : against (weighted links) |
 |---|---|
@@ -82,7 +82,7 @@ only for totals, persons and places, and only as groups. Published meanings from
 
 - A document grammar (heading – entries – total) to find the words outside that frame; two-word entries are too
   few (18) to settle modifier order, so this needs a different angle.
-- The S/T-final place-name lead: pre-registered now, to be tested when more words get outside labels.
+- The S/T-final place-name lead: tested 8 Dec on later model labels and rejected (finding `splaces`).
 - Word-final e as an ending: which e-endings (-ME, -TE, -RE, -SE, -NE) go with which contexts, once more pairs exist.
 - Keep every new test at 10,000 draws with a Linear B control at Linear A's size, and check the power of every
   negative result before calling it 'against' (three were downgraded to 'open' or qualified on 8 Dec).
