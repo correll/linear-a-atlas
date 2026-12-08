@@ -97,7 +97,6 @@
     if (o.provisional) row('Status', [el('span', { class: 'flag', text: 'From the literature, not in GORILA or SigLA. ' }), o.source || '', ' ', safeUrl(o.source_url) ? el('a', { href: o.source_url, target: '_blank', rel: 'noopener', text: 'source' }) : '']);
     if (o.note) row('Note', o.note);
     if (o.reading) row('Reading', [el('span', { class: 'mono', text: o.reading }), /\b(gives|dedication|divine|favour|requesting|this)\b/.test(o.reading) ? el('div', { class: 'muted small', text: 'From lineara.xyz: logograms are shown in English, and some words carry interpretive glosses (e.g. "gives") that are not readings.' }) : '']);
-    row('Words', o.words, 'mono');
     if (o.sigla_reading) row('SigLA reads', o.reading_differs ? [el('span', { class: 'mono', text: o.sigla_reading }), el('span', { class: 'flag', text: '  differs' })] : el('span', { class: 'mono', text: o.sigla_reading }));
     const wl = (o.words || '').split(' ').filter((w) => w.includes('-'));
     if (wl.length) row('Words', wl.map((w, i) => [i ? ', ' : '', el('button', { class: 'wordlink', type: 'button', text: w, onclick: () => { location.hash = '#/words/' + encodeURIComponent(w); } })]).flat());
