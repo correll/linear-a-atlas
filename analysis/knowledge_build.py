@@ -213,6 +213,21 @@ for d in derived:
     fact(d["s"], d["p"], d["o"], "derived", "derived", rule=d["rule"], note=d.get("note", ""), score=d.get("score"),
          lit_o=d.get("literal", False), refs=d.get("refs", ()), works=d.get("works", ()))
 
+# R19: published affixes against the affix test --------------------------------------------------
+AIn = {("m:" + (r["sign"] + "-" if k == "prefix" else "-" + r["sign"])): r for k in ("prefix", "suffix") for r in J("affix_inventory")[0][k]}
+ASg = {("m:" + (r["sign"] + "-" if k == "prefix" else "-" + r["sign"])): r for k in ("prefix", "suffix") for r in J("affix_inventory_sigla")[k]}
+pub = sorted({f["s"] for f in FACTS if f["layer"] == "literature" and f["s"].startswith("m:") and f["s"].count("-") == 1})
+r19 = []
+for m in pub:
+    a, s = AIn.get(m), ASg.get(m)
+    def d(r): return f"{r['pairs']} vs {r['expected']} (p {r['p']})" if r else "under 2 pairs"
+    ok_a, ok_s = bool(a and a["p"] < 0.05), bool(s and s["p"] < 0.05)
+    verdict = "enriched on both transcriptions" if ok_a and ok_s else "enriched on one transcription" if ok_a or ok_s else "not enriched in either transcription"
+    fact(m, "affix_test", verdict, "derived", "derived", rule="R19", lit_o=True, note=f"lineara.xyz {d(a)}; SigLA {d(s)}")
+    r19.append(dict(affix=m[2:], verdict=verdict, main=d(a), sigla=d(s)))
+tables["published_affixes"] = r19
+rules_meta.append(dict(id="R19", title="Check published affixes against the affix test", text="Every single-sign affix proposed in print is looked up in the affix test (finding 'affixinventory') on both transcriptions."))
+
 # R18: competing published readings of the same thing -----------------------------------------------
 comp = collections.defaultdict(list)
 for f in FACTS:
