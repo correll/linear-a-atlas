@@ -511,6 +511,13 @@
    "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
    "script": "analysis/robust/rb_splithalf.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "within word lengths",
+   "verdict": "holds",
+   "detail": "last/first e-o ratio by length — Linear A: 3 signs 2.4× (286 words), 4 signs 3.9× (135 words), 5+ signs 7.3× (69 words); Knossos: 3 signs 2.0× (534 words), 4 signs 1.7× (482 words), 5+ signs 1.2× (159 words)",
+   "script": "inline",
+   "date": "2026-12-07"
   }
  ],
  "tabletsize": [
@@ -680,6 +687,13 @@
    "verdict": "holds",
    "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
    "script": "analysis/robust/rb_splithalf.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "same word length",
+   "verdict": "holds",
+   "detail": "within word lengths (2, 3, 4+ signs): pooled odds ratio 3.1 for a person to end in -RE/-RU (Mantel-Haenszel p 0.0006)",
+   "script": "analysis/robust/rb_nameendings_length.py",
    "date": "2026-12-07"
   }
  ],
