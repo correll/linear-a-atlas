@@ -1362,5 +1362,25 @@
    "sign_neighbors",
    "vowel_merge"
   ]
+ },
+ {
+  "id": "scribefractions",
+  "area": "Accounting",
+  "status": "holds",
+  "added": "2026-12-07",
+  "title": "Some scribes write fractions far more than others, whatever the goods",
+  "claim": "At Haghia Triada the share of entries carrying a fraction differs between hands much more than the goods and the size of the amounts explain. Scribe 10 writes a fraction in all 7 of his entries and Scribe 1 in half of his, while Scribe 9 does so in 3 of 30 and Scribes 4 and 7 never. Either hands handled different kinds of transaction (small measured issues against bulk receipts) or they were trained to measure differently.",
+  "numbers": [
+   {
+    "label": "Hand × fraction use, 290 entries by 19 hands (χ²)",
+    "observed": 68.4,
+    "control": "35.0 with hands shuffled among entries of the same commodity and size class (p 0.0003)"
+   }
+  ],
+  "detail": "Size classes: whole part under 5, 5–19, 20 and over, so that small amounts (which need fractions more) are compared with small amounts.",
+  "caveat": "Hand attributions are GORILA's; fractions as read in the corpus (including the uncertain sign written ≈).",
+  "data": [
+   "scribe_fractions"
+  ]
  }
 ]
