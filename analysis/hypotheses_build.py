@@ -88,7 +88,7 @@ E = [  # id, title, finding id, status
  ("E_rings", "6 of 7 cross-site seals are rings (base 31%, p 0.004)", "rings"),
  ("E_econ", "Each archive records different goods (χ² 145 vs 32)", "siteeconomy"),
  ("E_kirol", "KI-RO lists: names with 1 each, KU-RO = count", "kiro"),
- ("E_marks", "KU/KA/SI/RO marks in the same mix on every busy seal", "nodulemarks"),
+ ("E_marks", "Marks shared across seals, but each seal has its own mix (p 7e-6)", "nodulemarks"),
  ("E_dr", "D~R alternation 5.7× in Linear A vs 2.6× in Linear B", "alternations"),
 ]
 L = [  # from, to, relation, weight

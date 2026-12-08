@@ -935,7 +935,7 @@
     value_support: 'Per-sign support for the Linear B value in Linear A: sign company, word-initial rate and anchor words.',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
-    nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',
+    nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them, counted nodule by nodule in the corpus.',
     alternations: 'Consonant alternations between near-identical words, Linear A vs Linear B.',
     papers: 'Papers linked to sites.', literature: 'About 600 works with access status, kind of publication, topics, cited inscriptions and words, and an auto-generated profile.', lit_objects: 'For each inscription, the works that cite it.', lit_words: 'For each Linear A word, the works that discuss it.', lit_stats: 'Counts behind the Literature page.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',
   };

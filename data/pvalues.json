@@ -1,6 +1,6 @@
 {
  "n": 81,
- "survive": 39,
+ "survive": 40,
  "rows": [
   {
    "finding": "kiro",
@@ -11,11 +11,19 @@
    "survives_bh": true
   },
   {
+   "finding": "nodulemarks",
+   "status": "holds",
+   "label": "KU/KA/SI/RO proportions across the six busy seals that mix them",
+   "p": 7e-06,
+   "bh_threshold": 0.00123,
+   "survives_bh": true
+  },
+  {
    "finding": "signpos",
    "status": "holds",
    "label": "Replication on the SigLA transcription (40 shared signs)",
    "p": 5e-05,
-   "bh_threshold": 0.00123,
+   "bh_threshold": 0.00185,
    "survives_bh": true
   },
   {
@@ -23,21 +31,13 @@
    "status": "open",
    "label": "Same, Linear A (70 pairs)",
    "p": 0.0001,
-   "bh_threshold": 0.00185,
+   "bh_threshold": 0.00247,
    "survives_bh": true
   },
   {
    "finding": "rations",
    "status": "holds",
    "label": "Figs : wine, 11 tablets",
-   "p": 0.0002,
-   "bh_threshold": 0.00247,
-   "survives_bh": true
-  },
-  {
-   "finding": "nodulemarks",
-   "status": "open",
-   "label": "Distinct marks per seal, summed over 43 seals (137 marked impressions)",
    "p": 0.0002,
    "bh_threshold": 0.00309,
    "survives_bh": true
@@ -51,11 +51,19 @@
    "survives_bh": true
   },
   {
+   "finding": "nodulemarks",
+   "status": "holds",
+   "label": "Distinct marks per seal, summed over 28 seals (773 marked nodules)",
+   "p": 0.0002,
+   "bh_threshold": 0.00432,
+   "survives_bh": true
+  },
+  {
    "finding": "siteeconomy",
    "status": "holds",
    "label": "Commodity mix differs between 5 sites (266 entries)",
    "p": 0.0003,
-   "bh_threshold": 0.00432,
+   "bh_threshold": 0.00494,
    "survives_bh": true
   },
   {
@@ -63,7 +71,7 @@
    "status": "holds",
    "label": "Hand × fraction use, 290 entries by 19 hands (χ²)",
    "p": 0.0003,
-   "bh_threshold": 0.00494,
+   "bh_threshold": 0.00556,
    "survives_bh": true
   },
   {
@@ -71,7 +79,7 @@
    "status": "holds",
    "label": "Same test on the independent SigLA transcription (1,004 words, 40 signs)",
    "p": 0.0003,
-   "bh_threshold": 0.00556,
+   "bh_threshold": 0.00617,
    "survives_bh": true
   },
   {
@@ -79,7 +87,7 @@
    "status": "holds",
    "label": "Leaving out the R series, then R and N, then R, N and W",
    "p": 0.0003,
-   "bh_threshold": 0.00617,
+   "bh_threshold": 0.00679,
    "survives_bh": true
   },
   {
@@ -87,7 +95,7 @@
    "status": "holds",
    "label": "Replication on the SigLA transcription (321 word types of 3+ signs)",
    "p": 0.0005,
-   "bh_threshold": 0.00679,
+   "bh_threshold": 0.00741,
    "survives_bh": true
   },
   {
@@ -95,7 +103,7 @@
    "status": "open",
    "label": "Same word, different slot at another site (what follows it, whether it heads the text)",
    "p": 0.0005,
-   "bh_threshold": 0.00741,
+   "bh_threshold": 0.00802,
    "survives_bh": true
   },
   {
@@ -103,7 +111,7 @@
    "status": "open",
    "label": "Both against documents drawn at random",
    "p": 0.0005,
-   "bh_threshold": 0.00802,
+   "bh_threshold": 0.00864,
    "survives_bh": true
   },
   {
@@ -111,7 +119,7 @@
    "status": "holds",
    "label": "Replication on the SigLA transcription (321 word types of 3+ signs)",
    "p": 0.0005,
-   "bh_threshold": 0.00864,
+   "bh_threshold": 0.00926,
    "survives_bh": true
   },
   {
@@ -119,7 +127,7 @@
    "status": "holds",
    "label": "HT 123+124a: olives and *308 to four recipients (31/8¼, 31½/8¾, 16/4, 15/4¼)",
    "p": 0.0007,
-   "bh_threshold": 0.00926,
+   "bh_threshold": 0.00988,
    "survives_bh": true
   },
   {
@@ -127,7 +135,7 @@
    "status": "holds",
    "label": "Grain : oil, 17 tablets",
    "p": 0.001,
-   "bh_threshold": 0.00988,
+   "bh_threshold": 0.01049,
    "survives_bh": true
   },
   {
@@ -135,7 +143,7 @@
    "status": "open",
    "label": "Held-out Linear A signs whose consonant is predicted correctly (3 neighbours)",
    "p": 0.002,
-   "bh_threshold": 0.01049,
+   "bh_threshold": 0.01111,
    "survives_bh": true
   },
   {
@@ -143,7 +151,7 @@
    "status": "holds",
    "label": "Sign-company correlation, Haghia Triada vs rest, on the SigLA transcription (382 words each)",
    "p": 0.002,
-   "bh_threshold": 0.01111,
+   "bh_threshold": 0.01173,
    "survives_bh": true
   },
   {
@@ -151,7 +159,7 @@
    "status": "holds",
    "label": "Canonical spellings, east vs central and west",
    "p": 0.0024,
-   "bh_threshold": 0.01173,
+   "bh_threshold": 0.01235,
    "survives_bh": true
   },
   {
@@ -159,7 +167,7 @@
    "status": "holds",
    "label": "Knossos excess over Pylos, scaled by vocabulary",
    "p": 0.003,
-   "bh_threshold": 0.01235,
+   "bh_threshold": 0.01296,
    "survives_bh": true
   },
   {
@@ -167,7 +175,7 @@
    "status": "holds",
    "label": "Cross-site seals from Haghia Triada that are rings",
    "p": 0.004,
-   "bh_threshold": 0.01296,
+   "bh_threshold": 0.01358,
    "survives_bh": true
   },
   {
@@ -175,7 +183,7 @@
    "status": "open",
    "label": "Disc scrambled, same values (hit rate)",
    "p": 0.004,
-   "bh_threshold": 0.01358,
+   "bh_threshold": 0.0142,
    "survives_bh": true
   },
   {
@@ -183,7 +191,7 @@
    "status": "holds",
    "label": "Closest-profile sign has the same consonant, Linear A (47 syllabic signs, pure vowels left out)",
    "p": 0.004,
-   "bh_threshold": 0.0142,
+   "bh_threshold": 0.01481,
    "survives_bh": true
   },
   {
@@ -191,7 +199,7 @@
    "status": "holds",
    "label": "I- pairs against vocabularies with signs reshuffled by position",
    "p": 0.005,
-   "bh_threshold": 0.01481,
+   "bh_threshold": 0.01543,
    "survives_bh": true
   },
   {
@@ -199,7 +207,7 @@
    "status": "holds",
    "label": "Replication on the SigLA transcription (508 word types; fewer words than the main corpus)",
    "p": 0.005,
-   "bh_threshold": 0.01543,
+   "bh_threshold": 0.01605,
    "survives_bh": true
   },
   {
@@ -207,7 +215,7 @@
    "status": "holds",
    "label": "Rings on nodule class Wb (DBAS-HTC coding)",
    "p": 0.005,
-   "bh_threshold": 0.01605,
+   "bh_threshold": 0.01667,
    "survives_bh": true
   },
   {
@@ -215,7 +223,7 @@
    "status": "holds",
    "label": "Cyperus : figs, 11 tablets",
    "p": 0.005,
-   "bh_threshold": 0.01667,
+   "bh_threshold": 0.01728,
    "survives_bh": true
   },
   {
@@ -223,7 +231,7 @@
    "status": "open",
    "label": "Pairs with added -ME, Linear A",
    "p": 0.005,
-   "bh_threshold": 0.01728,
+   "bh_threshold": 0.0179,
    "survives_bh": true
   },
   {
@@ -231,7 +239,7 @@
    "status": "holds",
    "label": "Scribe-commodity association (mutual information), 101 tablets, 23 scribes",
    "p": 0.006,
-   "bh_threshold": 0.0179,
+   "bh_threshold": 0.01852,
    "survives_bh": true
   },
   {
@@ -239,7 +247,7 @@
    "status": "holds",
    "label": "*304 : oil, 9 tablets",
    "p": 0.009,
-   "bh_threshold": 0.01852,
+   "bh_threshold": 0.01914,
    "survives_bh": true
   },
   {
@@ -247,7 +255,7 @@
    "status": "holds",
    "label": "A- pairs, same test",
    "p": 0.01,
-   "bh_threshold": 0.01914,
+   "bh_threshold": 0.01975,
    "survives_bh": true
   },
   {
@@ -255,7 +263,7 @@
    "status": "holds",
    "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
    "p": 0.01,
-   "bh_threshold": 0.01975,
+   "bh_threshold": 0.02037,
    "survives_bh": true
   },
   {
@@ -263,7 +271,7 @@
    "status": "holds",
    "label": "Same association with the faces of each tablet merged (88 tablets)",
    "p": 0.012,
-   "bh_threshold": 0.02037,
+   "bh_threshold": 0.02099,
    "survives_bh": true
   },
   {
@@ -271,7 +279,7 @@
    "status": "holds",
    "label": "Median cyperus entry: Haghia Triada vs Khania",
    "p": 0.012,
-   "bh_threshold": 0.02099,
+   "bh_threshold": 0.0216,
    "survives_bh": true
   },
   {
@@ -279,7 +287,7 @@
    "status": "holds",
    "label": "Haghia Triada tablet pairs by the same hand that share a word, minus pairs by different hands (two faces of one tablet not counted as a pair)",
    "p": 0.013,
-   "bh_threshold": 0.0216,
+   "bh_threshold": 0.02222,
    "survives_bh": true
   },
   {
@@ -287,7 +295,7 @@
    "status": "open",
    "label": "Formula texts with the DI-KI-TE word, Palaikastro",
    "p": 0.014,
-   "bh_threshold": 0.02222,
+   "bh_threshold": 0.02284,
    "survives_bh": true
   },
   {
@@ -295,7 +303,7 @@
    "status": "holds",
    "label": "KH 7a: people and cyperus on three lines",
    "p": 0.017,
-   "bh_threshold": 0.02284,
+   "bh_threshold": 0.02346,
    "survives_bh": true
   },
   {
@@ -303,7 +311,7 @@
    "status": "holds",
    "label": "Median people entry: Haghia Triada vs Khania",
    "p": 0.018,
-   "bh_threshold": 0.02346,
+   "bh_threshold": 0.02407,
    "survives_bh": true
   },
   {
@@ -311,7 +319,7 @@
    "status": "open",
    "label": "KU-NI-SU on grain documents",
    "p": 0.024,
-   "bh_threshold": 0.02407,
+   "bh_threshold": 0.02469,
    "survives_bh": true
   },
   {
@@ -319,7 +327,7 @@
    "status": "open",
    "label": "Values shuffled among the 14 signs",
    "p": 0.027,
-   "bh_threshold": 0.02469,
+   "bh_threshold": 0.02531,
    "survives_bh": false
   },
   {
@@ -327,21 +335,13 @@
    "status": "open",
    "label": "Only slot whose variant follows region: I-PI-NA-MA / I-PI-NA-MI-NA",
    "p": 0.03,
-   "bh_threshold": 0.02531,
+   "bh_threshold": 0.02593,
    "survives_bh": false
   },
   {
    "finding": "rations",
    "status": "holds",
    "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
-   "p": 0.03,
-   "bh_threshold": 0.02593,
-   "survives_bh": false
-  },
-  {
-   "finding": "nodulemarks",
-   "status": "open",
-   "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
    "p": 0.03,
    "bh_threshold": 0.02654,
    "survives_bh": false
@@ -355,11 +355,19 @@
    "survives_bh": false
   },
   {
+   "finding": "nodulemarks",
+   "status": "holds",
+   "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
+   "p": 0.03,
+   "bh_threshold": 0.02778,
+   "survives_bh": false
+  },
+  {
    "finding": "scribegoods",
    "status": "holds",
    "label": "Haghia Triada tablet pairs by the same hand that share a word, minus pairs by different hands (two faces of one tablet not counted as a pair)",
    "p": 0.034,
-   "bh_threshold": 0.02778,
+   "bh_threshold": 0.0284,
    "survives_bh": false
   },
   {
@@ -367,7 +375,7 @@
    "status": "open",
    "label": "Final sign vs role, 120 words",
    "p": 0.034,
-   "bh_threshold": 0.0284,
+   "bh_threshold": 0.02901,
    "survives_bh": false
   },
   {
@@ -375,7 +383,7 @@
    "status": "against",
    "label": "Values shuffled among the 21 signs (Davis's control)",
    "p": 0.034,
-   "bh_threshold": 0.02901,
+   "bh_threshold": 0.02963,
    "survives_bh": false
   },
   {
@@ -383,21 +391,13 @@
    "status": "open",
    "label": "Ligatures on 3+ administrative documents found at 2+ sites",
    "p": 0.037,
-   "bh_threshold": 0.02963,
+   "bh_threshold": 0.03025,
    "survives_bh": false
   },
   {
    "finding": "scribegoods",
    "status": "holds",
    "label": "Guessing a tablet's hand from its words, goods, ligatures, fractions and width (nearest neighbour, 89 tablets, 15 hands)",
-   "p": 0.04,
-   "bh_threshold": 0.03025,
-   "survives_bh": false
-  },
-  {
-   "finding": "nodulemarks",
-   "status": "open",
-   "label": "Mark vs seal kind (ring, hard stone, soft stone…)",
    "p": 0.04,
    "bh_threshold": 0.03086,
    "survives_bh": false

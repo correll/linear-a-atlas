@@ -1031,43 +1031,6 @@
   "updated": "2026-12-07"
  },
  {
-  "id": "nodulemarks",
-  "area": "Seals and administration",
-  "status": "open",
-  "title": "Within the KU/KA/SI/RO set, every busy seal uses the same mix",
-  "claim": "This refines 'Each seal goes with one set of written marks'. Among seals using the KU, KA, SI, RO set, the four marks occur in the same proportions on every busy seal, so inside that set the mark classifies the transaction, not the person sealing. A few small seals carry one recurring mark: sign 301 on seal 1 (5 of 6), ZE on seal 110 (5 of 6), KU on seal 117 (5 of 6).",
-  "numbers": [
-   {
-    "label": "Distinct marks per seal, summed over 43 seals (137 marked impressions)",
-    "observed": 80,
-    "control": "95.9 with marks shuffled (p 0.0002): marks are somewhat tied to seals"
-   },
-   {
-    "label": "KU/KA/SI/RO proportions across the six seals using them most",
-    "observed": "χ² 6.1",
-    "control": "p 0.99 for difference: the same mix on every seal",
-    "kind": "control"
-   },
-   {
-    "label": "Mark vs seal kind (ring, hard stone, soft stone…)",
-    "observed": "MI 0.23",
-    "control": "0.17 shuffled (p 0.04)"
-   },
-   {
-    "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
-    "observed": "4 (KU, KA, SI, TE)",
-    "control": "about 1.5 expected if 11 mark signs were drawn from ~60 syllabic signs (p 0.03); ZE (21 marks) and RO (20) occur once each on tablets"
-   }
-  ],
-  "detail": "Seals 11, 28, 70 and 101, which account for most nodules, each carry four to seven different marks. Hallager (1996) makes the matching point for Khania roundels: one seal (his seal 13) was pressed on roundels written by at least three different hands, so seal and scribe were separate roles. Part of the code is shared with the tablets: KU, KA, SI and TE are also standard one-sign abbreviations in tablet entries, while ZE and RO, frequent as marks, are almost absent there and look like nodule-only marks. The busiest seal, the ring CMS II.6 11 (two men walking; 253 nodules in the corpus), carries single-sign marks KA (58), SI (50), KU (42), RO (31), I (20) and also full words I-RA₂ (7), SI-KA (5) and DA-KA (5), written by at least three different hands. The marks I and SI could abbreviate the first two words; this is a lead, not a test. These three words are among the frequent words the literature hardly discusses. All of these come from one deposit (Portico 11 and Room 13). GORILA gives each mark on this seal essentially one hand (I: 17 of 18 to Wa Scribe 63; SI: 39 of 39 to Scribe 68; KU: 34 of 35 to Scribe 84) and the full words to other hands, but hands on one-sign marks can only be told apart within the same sign, so this cannot show whether a mark names its writer.",
-  "caveat": "Marks as recorded in DBAS-HTC; illegible marks and uninscribed nodules are not counted. Seal numbers follow DBAS.",
-  "data": [
-   "nodule_marks"
-  ],
-  "added": "2026-12-07",
-  "updated": "2026-12-07"
- },
- {
   "id": "scribefractions",
   "area": "Accounting",
   "status": "holds",
@@ -1704,6 +1667,37 @@
   "caveat": "Readings from lineara.xyz via pyaegean; only whole-number entries counted.",
   "data": [
    "kiro"
+  ],
+  "added": "2026-12-07",
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "nodulemarks",
+  "area": "Seals and administration",
+  "status": "holds",
+  "title": "Seals share one set of nodule marks but each uses it in its own mix",
+  "claim": "This refines 'Each seal goes with one set of written marks'. Counted nodule by nodule, the marks KU, KA, SI and RO recur on many seals, so they are a shared code, but each busy seal uses them in its own proportions, and some seals use one mark almost only: CMS II.6 117 has KU on 37 of 38 nodules, CMS II.6 110 has *301 on 120 of 136. Marks are tied to the seal (the office) more than a common code alone would give.",
+  "numbers": [
+   {
+    "label": "Distinct marks per seal, summed over 28 seals (773 marked nodules)",
+    "observed": 75,
+    "control": "140 with marks shuffled among nodules (p 0.0002)"
+   },
+   {
+    "label": "KU/KA/SI/RO proportions across the six busy seals that mix them",
+    "observed": "χ² 51.4, Cramér's V 0.21",
+    "control": "p 7×10⁻⁶: the mix differs from seal to seal"
+   },
+   {
+    "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
+    "observed": "4 (KU, KA, SI, TE)",
+    "control": "about 1.5 expected if 11 mark signs were drawn from ~60 syllabic signs (p 0.03); ZE and RO occur once each on tablets"
+   }
+  ],
+  "detail": "Busy seals: CMS II.6 11 (KA 58, SI 50, KU 42, RO 31, I 20, *301 15, TA 11, ZE 7), CMS II.6 101 (KU 31, KA 27, RO 21, SI 15), CMS II.6 28 (KA 27, RO 14, KU 8). An earlier version of this finding counted the marks recorded in the DBAS-HTC catalogue's mark field and concluded that busy seals used the same mix; those numbers are far below the nodule counts in the corpus (e.g. KA 4 vs 58 on CMS II.6 11), so that field is not a count of nodules, and the conclusion is withdrawn. Part of the code is shared with the tablets: KU, KA, SI and TE are also standard one-sign abbreviations in tablet entries, while ZE and RO, frequent as marks, are almost absent there. The ring CMS II.6 11 (two men walking; 253 nodules) also carries full words I-RA₂ (7), SI-KA (5) and DA-KA (5), written by at least three different hands; the marks I and SI could abbreviate the first two (a lead, not a test). All come from one deposit (Portico 11 and Room 13). GORILA gives each mark on this seal essentially one hand (I: 17 of 18 to Wa Scribe 63; SI: 39 of 39 to Scribe 68; KU: 34 of 35 to Scribe 84), but hands on one-sign marks can only be told apart within the same sign. Hallager (1996) notes for Khania roundels that one seal (his seal 13) was pressed on roundels written by at least three different hands, so seal and scribe were separate roles.",
+  "caveat": "Seal attributions are Younger's (CMS numbers) as given in lineara.xyz; one-sign readings only; illegible marks left out.",
+  "data": [
+   "nodule_marks"
   ],
   "added": "2026-12-07",
   "updated": "2026-12-07"
