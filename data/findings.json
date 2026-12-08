@@ -1220,42 +1220,6 @@
   "updated": "2026-12-07"
  },
  {
-  "id": "signcompany",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-07",
-  "title": "Signs that Linear B gives the same consonant keep the same company in Linear A",
-  "claim": "Profile each Linear A sign by the signs that come before and after it inside words and by where it stands in the word. A sign's closest match in this profile shares its Linear B consonant (RO with RE, SU with SI, KU with KI, NU with NA, TE with TI) four times as often as chance. If the Mycenaeans had kept only the shapes, the Linear B consonant labels would be arbitrary for Linear A and this could not happen. Vowels do not group this way in Linear A, though they do in Linear B.",
-  "numbers": [
-   {
-    "label": "Closest-profile sign has the same consonant, Linear A (47 syllabic signs, pure vowels left out)",
-    "observed": "21%",
-    "control": "7% with labels shuffled among signs of similar frequency (p 0.004)"
-   },
-   {
-    "label": "Same consonant, Linear B (65 signs)",
-    "observed": "39%",
-    "control": "5% (p 0.001)"
-   },
-   {
-    "label": "Same vowel, Linear A",
-    "observed": "28%",
-    "control": "24% (p 0.35); Linear B cut to Linear A's size gives 30–51%"
-   },
-   {
-    "label": "Same vowel in Linear A if E=I and O=U (a three-vowel system)",
-    "observed": "32%",
-    "control": "33% shuffled (p 0.61); no merger of vowels (E=I, O=U, E=A, O=A) brings out grouping"
-   }
-  ],
-  "detail": "In Linear B much of the vowel grouping comes from Greek endings (-o/-a/-e forms of one word in the same contexts). Its absence in Linear A, even when Linear B is cut down to the same number of words, fits the other signs that Linear A endings do not behave like Greek inflection. Merging vowels to test a smaller Minoan vowel system does not help either. RA₂ (Linear B rya) is closest to RA, as its value predicts; PU₂ is not close to PU. Profiles for undeciphered signs are in the data file (e.g. *301 is closest to ZU, DU, SE; *118 to RU, NE, PU), but these are weak leads.",
-  "caveat": "Signs with at least 12 occurrences; Hellinger similarity of context counts. A consonant series could also share contexts for graphic or scribal reasons, but context here is the neighbouring signs, not the shapes.",
-  "data": [
-   "sign_neighbors",
-   "vowel_merge"
-  ]
- },
- {
   "id": "chdavis",
   "area": "Script and language",
   "status": "against",
@@ -1299,5 +1263,41 @@
    "ch_davis"
   ],
   "updated": "2026-12-07"
+ },
+ {
+  "id": "signcompany",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-07",
+  "title": "Signs that Linear B gives the same consonant keep the same company in Linear A",
+  "claim": "Profile each Linear A sign by the signs that come before and after it inside words and by where it stands in the word. A sign's closest match in this profile shares its Linear B consonant (RO with RE, SU with SI, KU with KI, NU with NA, TE with TI) four times as often as chance. If the Mycenaeans had kept only the shapes, the Linear B consonant labels would be arbitrary for Linear A and this could not happen. Vowels do not group this way in Linear A, though they do in Linear B.",
+  "numbers": [
+   {
+    "label": "Closest-profile sign has the same consonant, Linear A (47 syllabic signs, pure vowels left out)",
+    "observed": "21%",
+    "control": "7% with labels shuffled among signs of similar frequency (p 0.004)"
+   },
+   {
+    "label": "Same consonant, Linear B (65 signs)",
+    "observed": "39%",
+    "control": "5% (p 0.001)"
+   },
+   {
+    "label": "Same vowel, Linear A",
+    "observed": "28%",
+    "control": "24% (p 0.35); Linear B cut to Linear A's size gives 30–51%"
+   },
+   {
+    "label": "Same vowel in Linear A if E=I and O=U (a three-vowel system)",
+    "observed": "32%",
+    "control": "33% shuffled (p 0.61); no merger of vowels (E=I, O=U, E=A, O=A) brings out grouping"
+   }
+  ],
+  "detail": "In Linear B much of the vowel grouping comes from Greek endings (-o/-a/-e forms of one word in the same contexts). Its absence in Linear A, even when Linear B is cut down to the same number of words, fits the other signs that Linear A endings do not behave like Greek inflection. Merging vowels to test a smaller Minoan vowel system does not help either. Series differ: R, N and W signs keep close company with each other, while the P and Z series do not (ZA and ZU are among each other's least similar signs), so those are the Linear B values most worth doubting for Linear A. RA₂ (Linear B rya) is closest to RA, as its value predicts; PU₂ is not close to PU. Profiles for undeciphered signs are in the data file (e.g. *301 is closest to ZU, DU, SE; *118 to RU, NE, PU), but these are weak leads.",
+  "caveat": "Signs with at least 12 occurrences; Hellinger similarity of context counts. A consonant series could also share contexts for graphic or scribal reasons, but context here is the neighbouring signs, not the shapes.",
+  "data": [
+   "sign_neighbors",
+   "vowel_merge"
+  ]
  }
 ]
