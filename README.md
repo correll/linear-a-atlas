@@ -25,7 +25,7 @@ decide most. Every permutation test uses 10,000 draws; old and new p-values are 
 
 ## Headline results
 
-- Linear B sound values carry over: 11 Linear A words occur letter for letter in Linear B, against 0.7 on average with shuffled values (6 at most in 2,000 shuffles).
+- Linear B sound values carry over: 11 Linear A words occur letter for letter in Linear B, against 0.7 on average with shuffled values (6 at most in 10,000 shuffles).
 - Vocabulary is local to sites, but Greek Linear B is local in the same way (75% vs 74% of repeated words at one site), so locality is no evidence of locally different meanings.
 - At Haghia Triada each seal goes with one of two sets of written marks (*301/ZE or KA/KU/SI/RO/TE), confirmed on an independent seal catalogue; whether a nodule was written on at all depended on the seal.
 - Tablet format is set by the site, not by the scribe.
