@@ -101,7 +101,9 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       total / deficit / heading term; formula verb / deity / dedicant; goods qualifier. Each class needs G1.
       (8 Dec, `co/name_vs_group.py`: name vs designation is NOT separable by goods-sign-after, quantity size, tablet
       count or position — Linear B 50–62% leave-one-out; Linear A 'goods sign follows' 5 of 9 designations, 26 of 31
-      names. Needs another kind of evidence: morphology, or headings that name a group.)
+      names. Needs another kind of evidence: morphology, or headings that name a group.
+      `co/ending_classes.py`: endings separate titles from names in Linear B (73% vs 49%), but Linear A list persons end
+      like the anchored names (p 0.66): no designation class visible.)
 - [~] **P2 Concept inventory and cultural priors.** (8 Dec, `co/concept_prior.py` → `data/concept_prior.json`: 15 fields
       from the Linear B hand key with token shares, overall and in farm-goods documents; 23 of the 25 commonest
       words there are terms, not names; frequency prior gated and admitted for words on 6+ tablets (`co/frequency_prior.py`:
