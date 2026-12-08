@@ -519,7 +519,7 @@
  {
   "id": "kober",
   "area": "Script and language",
-  "status": "open",
+  "status": "holds",
   "title": "Kober-style alternations: only at word ends, and weaker than in Greek",
   "claim": "Taken over all positions, pairs of words that differ in one sign share a vowel or consonant only a little more than chance. Split by position, the picture changes: where two words differ only in their last sign, the two signs share a consonant more often than chance (SA-RA / SA-RO / SA-RU / SA-RI, KI-RA / KI-RO / KI-RU, A-RA / A-RE / A-RI / A-RU, TI-NA / TI-NI), the pattern Alice Kober used on Linear B. At the start of words there is no such effect. Greek Linear B at the same vocabulary size shows the same final-position effect about twice as strongly.",
   "numbers": [
@@ -559,7 +559,7 @@
    "kober3"
   ],
   "detail": "Shared vowels do not rise above chance at any position. The final-position effect fits words that keep a stem and change a final vowel, or a final syllable, which could be inflection, derivation or spelling. That it is weaker than in Greek fits the other results that Linear A has no small set of favourite endings.",
-  "caveat": "Many pairs are two-sign words, where 'stem' is a single sign; special signs (PA₃, RA₂, TA₂) are counted with the consonant Linear B gives them. Frequency-matched null: values permuted only among signs of similar frequency. Knossos comparison uses whole tablets, not random words.",
+  "caveat": "Many pairs are two-sign words, where 'stem' is a single sign; special signs (PA₃, RA₂, TA₂) are counted with the consonant Linear B gives them. Frequency-matched null: values permuted only among signs of similar frequency. Knossos comparison uses whole tablets, not random words. Status 'holds' for the word-end effect after SigLA replication, a Linear B positive control and split-half replication (see robustness checks); the all-positions test stays weak.",
   "updated": "2026-12-07",
   "sigla_replication": "yes"
  },
@@ -1531,101 +1531,6 @@
   "sigla_replication": "partly"
  },
  {
-  "id": "vowelagree",
-  "area": "Script and language",
-  "status": "open",
-  "added": "2026-12-07",
-  "title": "Neighbouring syllables share a vowel in Linear B, not in Linear A",
-  "claim": "In Linear B, two neighbouring signs in a word share their vowel a quarter to a third more often than when signs are reshuffled. Linear B spelling produces this: a consonant cluster is written with an empty vowel copied from the next syllable (ko-no-so for Knōssos). Linear A shows no such agreement. Either Minoan words had few consonant clusters, or the copy-vowel spelling rule was a Mycenaean addition rather than something inherited with the script.",
-  "numbers": [
-   {
-    "label": "Adjacent signs with the same vowel, Linear A (328-word samples)",
-    "observed": "0.98× shuffled",
-    "control": "27.5% vs 27.9%"
-   },
-   {
-    "label": "Same on the SigLA transcription",
-    "observed": "0.93× shuffled",
-    "control": "24.9% vs 26.6%"
-   },
-   {
-    "label": "Same, Linear B Knossos and Pylos",
-    "observed": "1.23× and 1.31×",
-    "control": "26.7% vs 21.7%; 29.1% vs 22.3%",
-    "kind": "control"
-   },
-   {
-    "label": "Same, Cypriot syllabary (Greek, other spelling rules)",
-    "observed": "1.05×",
-    "control": "24.0% vs 22.8%",
-    "kind": "control"
-   },
-   {
-    "label": "Adjacent identical signs (SA-SA, DI-DI, TE-TE…)",
-    "observed": "Linear A 2.0% of pairs, 0.81× reshuffled; SigLA 0.72×",
-    "control": "Knossos 0.47×, Pylos 0.49×, Cypriot 0.08×: Greek avoids repeating a syllable, Linear A much less so",
-    "kind": "control"
-   }
-  ],
-  "detail": "Word types without damage, sampled to the size of the Cypriot corpus; signs reshuffled within first, middle and last positions so that position effects are kept. The Cypriot syllabary follows its own rules for writing clusters and shows a smaller effect.",
-  "caveat": "A language with vowel harmony would push Linear A the other way; a language that avoids repeating vowels could hide a small copy-vowel effect. The test rests on the Linear B vowel values holding for Linear A, which 'Signs that Linear B gives the same consonant keep the same company' supports for consonants but not clearly for vowels. Haghia Triada alone (0.93×) and the other sites together (0.99×) give the same result. Prior work: the Linear B and Cypriot cluster-spelling rules are set out by Woodard (1997); Davis (2026, §5.4) looks for them in six Linear A words that may match Linear B words. This test asks the same question across the whole corpus.",
-  "data": [
-   "vowel_harmony"
-  ],
-  "sigla_replication": "yes"
- },
- {
-  "id": "votiveinitials",
-  "area": "Religion",
-  "status": "open",
-  "added": "2026-12-07",
-  "title": "Religious texts favour words that begin with I- or JA-",
-  "claim": "Counting word families (first three signs) so that spelling variants of one formula word count once, a third of the families on offering objects begin with I-, JA- or U-, against a tenth on administrative tablets. I- (I-DA-MA-TE, I-PI-NA-MA, I-NA-JA-RE-TA…) and JA- (JA-SA-SA-RA-ME, JA-DI-KI-TU, JA-KI-SI-KI-NU…) each stand out; A- does not. Together with the I- prefix pairs (see 'Prefix I- is real') and the A-/JA- alternations this may point to prefixes of the religious register; but most of these religious words have no bare form attested anywhere (I-: 3 of 15; JA-: 1 of 15), so for most of them the I- or JA- cannot yet be shown to be detachable.",
-  "numbers": [
-   {
-    "label": "Word families beginning with I-, JA- or U-",
-    "observed": "28 of 86 on offering objects (33%)",
-    "control": "37 of 337 on administrative clay (11%); Fisher p 4×10⁻⁶"
-   },
-   {
-    "label": "I- alone / JA- alone",
-    "observed": "13 and 11 of 86",
-    "control": "17 and 11 of 337 (p 0.003 and 0.001)"
-   },
-   {
-    "label": "A-",
-    "observed": "13 of 86",
-    "control": "43 of 337 (p 0.34)"
-   },
-   {
-    "label": "Mean length of word types (signs), offering objects vs administrative clay",
-    "observed": "3.63 vs 2.85",
-    "control": "Mann-Whitney p 4×10⁻⁸; Linear B religious series vs other tablets 3.71 vs 3.64 (p 0.61)"
-   },
-   {
-    "label": "Stems found with both A- and JA- in front (-SA-SA-RA, -SA-SA-RA-ME, -WA-PI)",
-    "observed": 3,
-    "control": "0.36 expected in position-shuffled vocabularies (p 0.013), among the most enriched pairs of alternating first signs"
-   },
-   {
-    "label": "Linear B religious series (KN Fp, Fs, Gg; PY Fr, Tn, Un) vs all other Knossos and Pylos tablets",
-    "observed": "I-/JA-/U- families 5% vs 4%",
-    "control": "no difference (p 0.20): offering texts in Greek do not favour these beginnings",
-    "kind": "control"
-   },
-   {
-    "label": "Religious I-/JA- words whose bare form (without the first sign) is attested",
-    "observed": "I-: 3 of 15 (I-DA-DA, I-DA-MA-TE, I-JA-PA); JA-: 1 of 15 (JA-SA-SA-RA-ME)",
-    "control": "descriptive"
-   }
-  ],
-  "detail": "JA-SA-SA-RA-ME and A-SA-SA-RA-ME, JA-DI-KI-TU and A-DI-KI-TE show JA- and A- alternating on the same formula words: two forms of one prefix, or two prefixes in one slot. The ends of words, by contrast, hardly differ between offering objects and tablets (word families by last three signs; the most different ending, -TE, is 11 of 88 against 19 of 338, p 0.03 before any correction for the ~20 endings compared): what marks the religious register is how words begin. Inscribed pottery and graffiti sit in between (8 of 40 families, 20%), and words on sealing documents never begin this way (0 of 20).",
-  "caveat": "Religious texts are few and formulaic; the family key (first three signs) is rough, and some I-/JA- words may be names or places (I-DA is probably Mount Ida). Leaving out any one sanctuary (Iouktas, Palaikastro, Syme or Knossos) keeps the share at 29–36% (p ≤ 0.0001). Leaving out the libation-formula words themselves (SA-SA-RA, U-NA-KA-NA, I-PI-NA-MA, SI-RU-TE, DI-KI-TE, A-TA-I-*301 families) leaves 24 of 78 (31%) against 11% (p 3×10⁻⁵): the pattern is not just the formula. With families defined by the first two signs only (the strictest grouping) it is still 25% against 12% (p 0.005). Facchetti (1999) already separated a prefix (j)a- in formula words such as ja-di-ki-tu; Duhoux (1997) read i- as a prefix meaning 'to/in' (I-DA-MA-TE beside DA-MA-TE); Owens (1999) took the ja-/a- alternation as a sign of a laryngeal; Thomas (Kadmos 2020) argues from the formula's syntax that ja-sa-sa-ra-me is not i- + a-sa-sa-ra-me and that a verb-first language would be heavily prefixing. What is new here is the count across all offering texts against the tablets, and the Linear B control; the count does not decide between these readings.",
-  "data": [
-   "votive_initials"
-  ]
- },
- {
   "id": "kiro",
   "area": "Accounting",
   "status": "open",
@@ -1974,6 +1879,103 @@
    "seals",
    "seal_links"
   ],
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "votiveinitials",
+  "area": "Religion",
+  "status": "holds",
+  "added": "2026-12-07",
+  "title": "Religious texts favour words that begin with I- or JA-",
+  "claim": "Counting word families (first three signs) so that spelling variants of one formula word count once, a third of the families on offering objects begin with I-, JA- or U-, against a tenth on administrative tablets. I- (I-DA-MA-TE, I-PI-NA-MA, I-NA-JA-RE-TA…) and JA- (JA-SA-SA-RA-ME, JA-DI-KI-TU, JA-KI-SI-KI-NU…) each stand out; A- does not. Together with the I- prefix pairs (see 'Prefix I- is real') and the A-/JA- alternations this may point to prefixes of the religious register; but most of these religious words have no bare form attested anywhere (I-: 3 of 15; JA-: 1 of 15), so for most of them the I- or JA- cannot yet be shown to be detachable.",
+  "numbers": [
+   {
+    "label": "Word families beginning with I-, JA- or U-",
+    "observed": "28 of 86 on offering objects (33%)",
+    "control": "37 of 337 on administrative clay (11%); Fisher p 4×10⁻⁶"
+   },
+   {
+    "label": "I- alone / JA- alone",
+    "observed": "13 and 11 of 86",
+    "control": "17 and 11 of 337 (p 0.003 and 0.001)"
+   },
+   {
+    "label": "A-",
+    "observed": "13 of 86",
+    "control": "43 of 337 (p 0.34)"
+   },
+   {
+    "label": "Mean length of word types (signs), offering objects vs administrative clay",
+    "observed": "3.63 vs 2.85",
+    "control": "Mann-Whitney p 4×10⁻⁸; Linear B religious series vs other tablets 3.71 vs 3.64 (p 0.61)"
+   },
+   {
+    "label": "Stems found with both A- and JA- in front (-SA-SA-RA, -SA-SA-RA-ME, -WA-PI)",
+    "observed": 3,
+    "control": "0.36 expected in position-shuffled vocabularies (p 0.013), among the most enriched pairs of alternating first signs"
+   },
+   {
+    "label": "Linear B religious series (KN Fp, Fs, Gg; PY Fr, Tn, Un) vs all other Knossos and Pylos tablets",
+    "observed": "I-/JA-/U- families 5% vs 4%",
+    "control": "no difference (p 0.20): offering texts in Greek do not favour these beginnings",
+    "kind": "control"
+   },
+   {
+    "label": "Religious I-/JA- words whose bare form (without the first sign) is attested",
+    "observed": "I-: 3 of 15 (I-DA-DA, I-DA-MA-TE, I-JA-PA); JA-: 1 of 15 (JA-SA-SA-RA-ME)",
+    "control": "descriptive"
+   }
+  ],
+  "detail": "JA-SA-SA-RA-ME and A-SA-SA-RA-ME, JA-DI-KI-TU and A-DI-KI-TE show JA- and A- alternating on the same formula words: two forms of one prefix, or two prefixes in one slot. The ends of words, by contrast, hardly differ between offering objects and tablets (word families by last three signs; the most different ending, -TE, is 11 of 88 against 19 of 338, p 0.03 before any correction for the ~20 endings compared): what marks the religious register is how words begin. Inscribed pottery and graffiti sit in between (8 of 40 families, 20%), and words on sealing documents never begin this way (0 of 20).",
+  "caveat": "Religious texts are few and formulaic; the family key (first three signs) is rough, and some I-/JA- words may be names or places (I-DA is probably Mount Ida). Leaving out any one sanctuary (Iouktas, Palaikastro, Syme or Knossos) keeps the share at 29–36% (p ≤ 0.0001). Leaving out the libation-formula words themselves (SA-SA-RA, U-NA-KA-NA, I-PI-NA-MA, SI-RU-TE, DI-KI-TE, A-TA-I-*301 families) leaves 24 of 78 (31%) against 11% (p 3×10⁻⁵): the pattern is not just the formula. With families defined by the first two signs only (the strictest grouping) it is still 25% against 12% (p 0.005). Facchetti (1999) already separated a prefix (j)a- in formula words such as ja-di-ki-tu; Duhoux (1997) read i- as a prefix meaning 'to/in' (I-DA-MA-TE beside DA-MA-TE); Owens (1999) took the ja-/a- alternation as a sign of a laryngeal; Thomas (Kadmos 2020) argues from the formula's syntax that ja-sa-sa-ra-me is not i- + a-sa-sa-ra-me and that a verb-first language would be heavily prefixing. What is new here is the count across all offering texts against the tablets, and the Linear B control; the count does not decide between these readings. Status raised to 'holds' on 7 Dec after the robustness checks below (all hold).",
+  "data": [
+   "votive_initials"
+  ],
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "vowelagree",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-07",
+  "title": "Neighbouring syllables share a vowel in Linear B, not in Linear A",
+  "claim": "In Linear B, two neighbouring signs in a word share their vowel a quarter to a third more often than when signs are reshuffled. Linear B spelling produces this: a consonant cluster is written with an empty vowel copied from the next syllable (ko-no-so for Knōssos). Linear A shows no such agreement. Either Minoan words had few consonant clusters, or the copy-vowel spelling rule was a Mycenaean addition rather than something inherited with the script.",
+  "numbers": [
+   {
+    "label": "Adjacent signs with the same vowel, Linear A (328-word samples)",
+    "observed": "0.98× shuffled",
+    "control": "27.5% vs 27.9%"
+   },
+   {
+    "label": "Same on the SigLA transcription",
+    "observed": "0.93× shuffled",
+    "control": "24.9% vs 26.6%"
+   },
+   {
+    "label": "Same, Linear B Knossos and Pylos",
+    "observed": "1.23× and 1.31×",
+    "control": "26.7% vs 21.7%; 29.1% vs 22.3%",
+    "kind": "control"
+   },
+   {
+    "label": "Same, Cypriot syllabary (Greek, other spelling rules)",
+    "observed": "1.05×",
+    "control": "24.0% vs 22.8%",
+    "kind": "control"
+   },
+   {
+    "label": "Adjacent identical signs (SA-SA, DI-DI, TE-TE…)",
+    "observed": "Linear A 2.0% of pairs, 0.81× reshuffled; SigLA 0.72×",
+    "control": "Knossos 0.47×, Pylos 0.49×, Cypriot 0.08×: Greek avoids repeating a syllable, Linear A much less so",
+    "kind": "control"
+   }
+  ],
+  "detail": "Word types without damage, sampled to the size of the Cypriot corpus; signs reshuffled within first, middle and last positions so that position effects are kept. The Cypriot syllabary follows its own rules for writing clusters and shows a smaller effect.",
+  "caveat": "A language with vowel harmony would push Linear A the other way; a language that avoids repeating vowels could hide a small copy-vowel effect. The test rests on the Linear B vowel values holding for Linear A, which 'Signs that Linear B gives the same consonant keep the same company' supports for consonants but not clearly for vowels. Haghia Triada alone (0.93×) and the other sites together (0.99×) give the same result. Prior work: the Linear B and Cypriot cluster-spelling rules are set out by Woodard (1997); Davis (2026, §5.4) looks for them in six Linear A words that may match Linear B words. This test asks the same question across the whole corpus. Status raised to 'holds' on 7 Dec after the robustness checks below (all hold).",
+  "data": [
+   "vowel_harmony"
+  ],
+  "sigla_replication": "yes",
   "updated": "2026-12-07"
  }
 ]

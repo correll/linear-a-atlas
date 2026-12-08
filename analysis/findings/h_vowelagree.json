@@ -2,7 +2,7 @@
  {
   "id": "vowelagree",
   "area": "Script and language",
-  "status": "open",
+  "status": "holds",
   "added": "2026-12-07",
   "title": "Neighbouring syllables share a vowel in Linear B, not in Linear A",
   "claim": "In Linear B, two neighbouring signs in a word share their vowel a quarter to a third more often than when signs are reshuffled. Linear B spelling produces this: a consonant cluster is written with an empty vowel copied from the next syllable (ko-no-so for Knōssos). Linear A shows no such agreement. Either Minoan words had few consonant clusters, or the copy-vowel spelling rule was a Mycenaean addition rather than something inherited with the script.",
@@ -37,10 +37,11 @@
    }
   ],
   "detail": "Word types without damage, sampled to the size of the Cypriot corpus; signs reshuffled within first, middle and last positions so that position effects are kept. The Cypriot syllabary follows its own rules for writing clusters and shows a smaller effect.",
-  "caveat": "A language with vowel harmony would push Linear A the other way; a language that avoids repeating vowels could hide a small copy-vowel effect. The test rests on the Linear B vowel values holding for Linear A, which 'Signs that Linear B gives the same consonant keep the same company' supports for consonants but not clearly for vowels. Haghia Triada alone (0.93×) and the other sites together (0.99×) give the same result. Prior work: the Linear B and Cypriot cluster-spelling rules are set out by Woodard (1997); Davis (2026, §5.4) looks for them in six Linear A words that may match Linear B words. This test asks the same question across the whole corpus.",
+  "caveat": "A language with vowel harmony would push Linear A the other way; a language that avoids repeating vowels could hide a small copy-vowel effect. The test rests on the Linear B vowel values holding for Linear A, which 'Signs that Linear B gives the same consonant keep the same company' supports for consonants but not clearly for vowels. Haghia Triada alone (0.93×) and the other sites together (0.99×) give the same result. Prior work: the Linear B and Cypriot cluster-spelling rules are set out by Woodard (1997); Davis (2026, §5.4) looks for them in six Linear A words that may match Linear B words. This test asks the same question across the whole corpus. Status raised to 'holds' on 7 Dec after the robustness checks below (all hold).",
   "data": [
    "vowel_harmony"
   ],
-  "sigla_replication": "yes"
+  "sigla_replication": "yes",
+  "updated": "2026-12-07"
  }
 ]
