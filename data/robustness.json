@@ -459,6 +459,13 @@
    "detail": "analysis/sign_neighbors.py reproduces the main numbers exactly (consonant match 28.8% vs 5.4%, p 0.0005); the committed file also carries control results added by later scripts, which a lone re-run drops",
    "script": "analysis/sign_neighbors.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "control code rebuilt",
+   "verdict": "holds",
+   "detail": "the controls stored in data/sign_neighbors.json had no saved script; analysis/sign_neighbors_controls.py now rebuilds them: Linear A numbers reproduce exactly (consonant 28.8%, without vowel signs 21.3%, frequency-stratified 21.3% vs 7.2%, p 0.004) and Linear B (70 signs, 38.6%); Linear B cut to Linear A's size gives consonant 24–31% (stored 20–29%), vowel 26–38% (stored 30–41%)",
+   "script": "analysis/sign_neighbors_controls.py",
+   "date": "2026-12-07"
   }
  ],
  "endingspread": [

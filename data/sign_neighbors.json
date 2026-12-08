@@ -256,80 +256,96 @@
  },
  "controls": [
   {
-   "corpus": "Linear A",
-   "exclude_pure_vowels": false,
    "signs": 52,
    "vowel_match": 0.25,
-   "vowel_null": 0.214,
-   "p_vowel": 0.3187,
+   "vowel_null": 0.211,
+   "p_vowel": 0.3137,
    "consonant_match": 0.288,
-   "consonant_null": 0.054,
-   "p_consonant": 0.001
+   "consonant_null": 0.055,
+   "p_consonant": 0.001,
+   "corpus": "Linear A",
+   "exclude_pure_vowels": false
   },
   {
-   "corpus": "Linear A",
-   "exclude_pure_vowels": true,
    "signs": 47,
    "vowel_match": 0.277,
-   "vowel_null": 0.22,
-   "p_vowel": 0.2458,
+   "vowel_null": 0.219,
+   "p_vowel": 0.2418,
    "consonant_match": 0.213,
-   "consonant_null": 0.058,
-   "p_consonant": 0.002
+   "consonant_null": 0.059,
+   "p_consonant": 0.003,
+   "corpus": "Linear A",
+   "exclude_pure_vowels": true
   },
   {
-   "corpus": "Linear B",
-   "exclude_pure_vowels": false,
    "signs": 70,
    "vowel_match": 0.386,
-   "vowel_null": 0.197,
-   "p_vowel": 0.001,
+   "vowel_null": 0.2,
+   "p_vowel": 0.002,
    "consonant_match": 0.386,
-   "consonant_null": 0.046,
-   "p_consonant": 0.001
+   "consonant_null": 0.044,
+   "p_consonant": 0.001,
+   "corpus": "Linear B",
+   "exclude_pure_vowels": false
   },
   {
-   "corpus": "Linear B",
-   "exclude_pure_vowels": true,
    "signs": 65,
    "vowel_match": 0.4,
-   "vowel_null": 0.201,
-   "p_vowel": 0.002,
+   "vowel_null": 0.195,
+   "p_vowel": 0.001,
    "consonant_match": 0.385,
-   "consonant_null": 0.047,
-   "p_consonant": 0.001
+   "consonant_null": 0.048,
+   "p_consonant": 0.001,
+   "corpus": "Linear B",
+   "exclude_pure_vowels": true
   }
  ],
  "frequency_stratified": {
   "consonant": {
    "observed": 0.213,
-   "null": 0.074,
-   "p": 0.0042
+   "null": 0.072,
+   "p": 0.004
   },
   "vowel": {
    "observed": 0.277,
-   "null": 0.242,
-   "p": 0.35
+   "null": 0.245,
+   "p": 0.3676
   }
  },
  "linear_b_subsampled_to_linear_a_size": {
   "runs": 20,
-  "consonant_mean": 0.292,
-  "consonant_min": 0.204,
-  "vowel_mean": 0.412,
-  "vowel_min": 0.3
+  "consonant_mean": 0.314,
+  "consonant_min": 0.24,
+  "vowel_mean": 0.378,
+  "vowel_min": 0.255
  },
  "series_fit": [
+  {
+   "sign": "O",
+   "count": 12,
+   "siblings": [
+    "U",
+    "A",
+    "I",
+    "E"
+   ],
+   "mean_rank": 0.031,
+   "closest": [
+    "U",
+    "A",
+    "E"
+   ]
+  },
   {
    "sign": "RO",
    "count": 92,
    "siblings": [
-    "RE",
     "RA",
+    "RE",
     "RU",
     "RI"
    ],
-   "mean_rank": 0.083,
+   "mean_rank": 0.066,
    "closest": [
     "RE",
     "SE",
@@ -337,40 +353,14 @@
    ]
   },
   {
-   "sign": "WA",
-   "count": 42,
-   "siblings": [
-    "WI"
-   ],
-   "mean_rank": 0.089,
-   "closest": [
-    "SI",
-    "SE",
-    "RE"
-   ]
-  },
-  {
-   "sign": "WI",
-   "count": 20,
-   "siblings": [
-    "WA"
-   ],
-   "mean_rank": 0.111,
-   "closest": [
-    "JA",
-    "TE",
-    "DI"
-   ]
-  },
-  {
    "sign": "NU",
    "count": 57,
    "siblings": [
     "NA",
-    "NI",
-    "NE"
+    "NE",
+    "NI"
    ],
-   "mean_rank": 0.126,
+   "mean_rank": 0.099,
    "closest": [
     "NA",
     "TI",
@@ -382,10 +372,10 @@
    "count": 145,
    "siblings": [
     "NU",
-    "NI",
-    "NE"
+    "NE",
+    "NI"
    ],
-   "mean_rank": 0.126,
+   "mean_rank": 0.099,
    "closest": [
     "NU",
     "DA",
@@ -396,16 +386,42 @@
    "sign": "RE",
    "count": 109,
    "siblings": [
-    "RU",
+    "RO",
     "RA",
-    "RI",
-    "RO"
+    "RU",
+    "RI"
    ],
-   "mean_rank": 0.133,
+   "mean_rank": 0.105,
    "closest": [
     "RU",
     "RA",
     "TI"
+   ]
+  },
+  {
+   "sign": "WI",
+   "count": 20,
+   "siblings": [
+    "WA"
+   ],
+   "mean_rank": 0.105,
+   "closest": [
+    "JA",
+    "TE",
+    "DI"
+   ]
+  },
+  {
+   "sign": "WA",
+   "count": 42,
+   "siblings": [
+    "WI"
+   ],
+   "mean_rank": 0.105,
+   "closest": [
+    "SI",
+    "SE",
+    "RE"
    ]
   },
   {
@@ -416,7 +432,7 @@
     "MI",
     "ME"
    ],
-   "mean_rank": 0.156,
+   "mean_rank": 0.123,
    "closest": [
     "RA",
     "MA",
@@ -427,12 +443,12 @@
    "sign": "RA",
    "count": 107,
    "siblings": [
+    "RO",
     "RE",
     "RU",
-    "RI",
-    "RO"
+    "RI"
    ],
-   "mean_rank": 0.161,
+   "mean_rank": 0.127,
    "closest": [
     "MA",
     "RE",
@@ -440,15 +456,31 @@
    ]
   },
   {
+   "sign": "U",
+   "count": 64,
+   "siblings": [
+    "A",
+    "O",
+    "I",
+    "E"
+   ],
+   "mean_rank": 0.154,
+   "closest": [
+    "I",
+    "SI",
+    "A"
+   ]
+  },
+  {
    "sign": "TU",
    "count": 62,
    "siblings": [
+    "TA",
     "TI",
     "TE",
-    "TA",
     "TO"
    ],
-   "mean_rank": 0.2,
+   "mean_rank": 0.167,
    "closest": [
     "DU",
     "KA",
@@ -456,28 +488,46 @@
    ]
   },
   {
-   "sign": "QA",
-   "count": 43,
+   "sign": "A",
+   "count": 177,
    "siblings": [
-    "QE"
+    "U",
+    "O",
+    "I",
+    "E"
    ],
-   "mean_rank": 0.222,
+   "mean_rank": 0.171,
    "closest": [
-    "KI",
-    "JA",
-    "KU"
+    "I",
+    "KU",
+    "DA"
+   ]
+  },
+  {
+   "sign": "NE",
+   "count": 50,
+   "siblings": [
+    "NU",
+    "NA",
+    "NI"
+   ],
+   "mean_rank": 0.199,
+   "closest": [
+    "ME",
+    "RE",
+    "JU"
    ]
   },
   {
    "sign": "RI",
    "count": 76,
    "siblings": [
+    "RO",
     "RA",
     "RE",
-    "RU",
-    "RO"
+    "RU"
    ],
-   "mean_rank": 0.233,
+   "mean_rank": 0.202,
    "closest": [
     "RA",
     "DI",
@@ -488,11 +538,11 @@
    "sign": "DA",
    "count": 129,
    "siblings": [
-    "DU",
     "DI",
+    "DU",
     "DE"
    ],
-   "mean_rank": 0.244,
+   "mean_rank": 0.205,
    "closest": [
     "KI",
     "KA",
@@ -500,29 +550,58 @@
    ]
   },
   {
-   "sign": "NE",
-   "count": 50,
+   "sign": "E",
+   "count": 22,
    "siblings": [
-    "NA",
-    "NU",
-    "NI"
+    "U",
+    "A",
+    "O",
+    "I"
    ],
-   "mean_rank": 0.244,
+   "mean_rank": 0.206,
    "closest": [
-    "ME",
-    "RE",
-    "JU"
+    "O",
+    "KA",
+    "TE"
+   ]
+  },
+  {
+   "sign": "QA",
+   "count": 43,
+   "siblings": [
+    "QE"
+   ],
+   "mean_rank": 0.211,
+   "closest": [
+    "KI",
+    "JA",
+    "KU"
+   ]
+  },
+  {
+   "sign": "DE",
+   "count": 33,
+   "siblings": [
+    "DI",
+    "DU",
+    "DA"
+   ],
+   "mean_rank": 0.211,
+   "closest": [
+    "NA",
+    "DA",
+    "JA"
    ]
   },
   {
    "sign": "NI",
    "count": 59,
    "siblings": [
-    "NA",
     "NU",
+    "NA",
     "NE"
    ],
-   "mean_rank": 0.252,
+   "mean_rank": 0.216,
    "closest": [
     "RE",
     "RI",
@@ -533,11 +612,11 @@
    "sign": "DU",
    "count": 74,
    "siblings": [
-    "DA",
     "DI",
+    "DA",
     "DE"
    ],
-   "mean_rank": 0.259,
+   "mean_rank": 0.234,
    "closest": [
     "SI",
     "JA",
@@ -545,29 +624,14 @@
    ]
   },
   {
-   "sign": "DE",
-   "count": 33,
-   "siblings": [
-    "DA",
-    "DI",
-    "DU"
-   ],
-   "mean_rank": 0.267,
-   "closest": [
-    "NA",
-    "DA",
-    "JA"
-   ]
-  },
-  {
    "sign": "ME",
    "count": 40,
    "siblings": [
+    "MU",
     "MA",
-    "MI",
-    "MU"
+    "MI"
    ],
-   "mean_rank": 0.274,
+   "mean_rank": 0.234,
    "closest": [
     "NE",
     "RE",
@@ -579,15 +643,63 @@
    "count": 17,
    "siblings": [
     "TA",
-    "TE",
     "TU",
-    "TI"
+    "TI",
+    "TE"
    ],
-   "mean_rank": 0.294,
+   "mean_rank": 0.237,
    "closest": [
     "SA",
     "TA",
     "JA"
+   ]
+  },
+  {
+   "sign": "RU",
+   "count": 85,
+   "siblings": [
+    "RO",
+    "RA",
+    "RE",
+    "RI"
+   ],
+   "mean_rank": 0.246,
+   "closest": [
+    "RE",
+    "TA",
+    "RA"
+   ]
+  },
+  {
+   "sign": "I",
+   "count": 153,
+   "siblings": [
+    "U",
+    "A",
+    "O",
+    "E"
+   ],
+   "mean_rank": 0.246,
+   "closest": [
+    "A",
+    "U",
+    "SI"
+   ]
+  },
+  {
+   "sign": "TE",
+   "count": 98,
+   "siblings": [
+    "TA",
+    "TU",
+    "TI",
+    "TO"
+   ],
+   "mean_rank": 0.254,
+   "closest": [
+    "TI",
+    "MA",
+    "KA"
    ]
   },
   {
@@ -598,98 +710,23 @@
     "DA",
     "DE"
    ],
-   "mean_rank": 0.296,
+   "mean_rank": 0.257,
    "closest": [
     "TA",
     "KI",
     "KA"
-   ]
-  },
-  {
-   "sign": "RU",
-   "count": 85,
-   "siblings": [
-    "RE",
-    "RA",
-    "RI",
-    "RO"
-   ],
-   "mean_rank": 0.3,
-   "closest": [
-    "RE",
-    "TA",
-    "RA"
-   ]
-  },
-  {
-   "sign": "TE",
-   "count": 98,
-   "siblings": [
-    "TI",
-    "TA",
-    "TU",
-    "TO"
-   ],
-   "mean_rank": 0.3,
-   "closest": [
-    "TI",
-    "MA",
-    "KA"
-   ]
-  },
-  {
-   "sign": "QE",
-   "count": 38,
-   "siblings": [
-    "QA"
-   ],
-   "mean_rank": 0.356,
-   "closest": [
-    "MA",
-    "SI",
-    "DA"
-   ]
-  },
-  {
-   "sign": "JE",
-   "count": 14,
-   "siblings": [
-    "JA",
-    "JU"
-   ],
-   "mean_rank": 0.356,
-   "closest": [
-    "JA",
-    "RE",
-    "PA"
-   ]
-  },
-  {
-   "sign": "KU",
-   "count": 137,
-   "siblings": [
-    "KI",
-    "KA",
-    "KO",
-    "KE"
-   ],
-   "mean_rank": 0.361,
-   "closest": [
-    "KI",
-    "DA",
-    "DU"
    ]
   },
   {
    "sign": "TI",
    "count": 99,
    "siblings": [
-    "TE",
     "TA",
     "TU",
+    "TE",
     "TO"
    ],
-   "mean_rank": 0.361,
+   "mean_rank": 0.294,
    "closest": [
     "MI",
     "KA",
@@ -700,12 +737,12 @@
    "sign": "TA",
    "count": 136,
    "siblings": [
+    "TU",
     "TI",
     "TE",
-    "TO",
-    "TU"
+    "TO"
    ],
-   "mean_rank": 0.378,
+   "mean_rank": 0.316,
    "closest": [
     "KA",
     "DA",
@@ -713,15 +750,29 @@
    ]
   },
   {
+   "sign": "JE",
+   "count": 14,
+   "siblings": [
+    "JA",
+    "JU"
+   ],
+   "mean_rank": 0.316,
+   "closest": [
+    "JA",
+    "RE",
+    "PA"
+   ]
+  },
+  {
    "sign": "KO",
    "count": 14,
    "siblings": [
-    "KA",
     "KI",
+    "KE",
     "KU",
-    "KE"
+    "KA"
    ],
-   "mean_rank": 0.378,
+   "mean_rank": 0.333,
    "closest": [
     "PI",
     "JA",
@@ -729,19 +780,19 @@
    ]
   },
   {
-   "sign": "KI",
-   "count": 110,
+   "sign": "KU",
+   "count": 137,
    "siblings": [
-    "KU",
+    "KI",
+    "KE",
     "KA",
-    "KO",
-    "KE"
+    "KO"
    ],
-   "mean_rank": 0.417,
+   "mean_rank": 0.342,
    "closest": [
+    "KI",
     "DA",
-    "KU",
-    "KA"
+    "A"
    ]
   },
   {
@@ -752,11 +803,55 @@
     "SE",
     "SA"
    ],
-   "mean_rank": 0.422,
+   "mean_rank": 0.345,
    "closest": [
     "SI",
     "DU",
     "JU"
+   ]
+  },
+  {
+   "sign": "QE",
+   "count": 38,
+   "siblings": [
+    "QA"
+   ],
+   "mean_rank": 0.368,
+   "closest": [
+    "MA",
+    "I",
+    "U"
+   ]
+  },
+  {
+   "sign": "MA",
+   "count": 108,
+   "siblings": [
+    "MU",
+    "MI",
+    "ME"
+   ],
+   "mean_rank": 0.38,
+   "closest": [
+    "KA",
+    "JA",
+    "DA"
+   ]
+  },
+  {
+   "sign": "KI",
+   "count": 110,
+   "siblings": [
+    "KE",
+    "KU",
+    "KA",
+    "KO"
+   ],
+   "mean_rank": 0.382,
+   "closest": [
+    "DA",
+    "KU",
+    "KA"
    ]
   },
   {
@@ -767,7 +862,7 @@
     "SE",
     "SA"
    ],
-   "mean_rank": 0.43,
+   "mean_rank": 0.392,
    "closest": [
     "DA",
     "KI",
@@ -775,29 +870,14 @@
    ]
   },
   {
-   "sign": "MA",
-   "count": 108,
-   "siblings": [
-    "MI",
-    "ME",
-    "MU"
-   ],
-   "mean_rank": 0.444,
-   "closest": [
-    "KA",
-    "JA",
-    "DA"
-   ]
-  },
-  {
    "sign": "SA",
    "count": 134,
    "siblings": [
+    "SU",
     "SI",
-    "SE",
-    "SU"
+    "SE"
    ],
-   "mean_rank": 0.452,
+   "mean_rank": 0.398,
    "closest": [
     "DA",
     "JA",
@@ -809,11 +889,11 @@
    "count": 115,
    "siblings": [
     "KI",
+    "KE",
     "KU",
-    "KO",
-    "KE"
+    "KO"
    ],
-   "mean_rank": 0.478,
+   "mean_rank": 0.421,
    "closest": [
     "MA",
     "TA",
@@ -824,11 +904,11 @@
    "sign": "MI",
    "count": 90,
    "siblings": [
+    "MU",
     "MA",
-    "ME",
-    "MU"
+    "ME"
    ],
-   "mean_rank": 0.504,
+   "mean_rank": 0.421,
    "closest": [
     "TA",
     "TI",
@@ -839,11 +919,11 @@
    "sign": "SE",
    "count": 60,
    "siblings": [
+    "SU",
     "SI",
-    "SA",
-    "SU"
+    "SA"
    ],
-   "mean_rank": 0.519,
+   "mean_rank": 0.421,
    "closest": [
     "TA",
     "RE",
@@ -857,7 +937,7 @@
     "JA",
     "JE"
    ],
-   "mean_rank": 0.567,
+   "mean_rank": 0.482,
    "closest": [
     "NE",
     "SU",
@@ -871,7 +951,7 @@
     "JE",
     "JU"
    ],
-   "mean_rank": 0.622,
+   "mean_rank": 0.535,
    "closest": [
     "MA",
     "DA",
@@ -882,30 +962,16 @@
    "sign": "KE",
    "count": 15,
    "siblings": [
-    "KA",
     "KI",
     "KU",
+    "KA",
     "KO"
    ],
-   "mean_rank": 0.639,
+   "mean_rank": 0.561,
    "closest": [
     "NA",
     "JA",
     "DE"
-   ]
-  },
-  {
-   "sign": "PI",
-   "count": 54,
-   "siblings": [
-    "PA",
-    "PU"
-   ],
-   "mean_rank": 0.656,
-   "closest": [
-    "MI",
-    "KA",
-    "JA"
    ]
   },
   {
@@ -915,11 +981,25 @@
     "PI",
     "PU"
    ],
-   "mean_rank": 0.667,
+   "mean_rank": 0.596,
    "closest": [
     "KI",
     "KA",
     "MI"
+   ]
+  },
+  {
+   "sign": "PI",
+   "count": 54,
+   "siblings": [
+    "PA",
+    "PU"
+   ],
+   "mean_rank": 0.605,
+   "closest": [
+    "MI",
+    "KA",
+    "JA"
    ]
   },
   {
@@ -929,7 +1009,7 @@
     "PA",
     "PI"
    ],
-   "mean_rank": 0.711,
+   "mean_rank": 0.667,
    "closest": [
     "DU",
     "RU",
@@ -942,7 +1022,7 @@
    "siblings": [
     "ZU"
    ],
-   "mean_rank": 0.822,
+   "mean_rank": 0.737,
    "closest": [
     "SE",
     "TA",
@@ -955,7 +1035,7 @@
    "siblings": [
     "ZA"
    ],
-   "mean_rank": 0.933,
+   "mean_rank": 0.842,
    "closest": [
     "PA₃",
     "DA",
