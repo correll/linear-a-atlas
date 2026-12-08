@@ -59,13 +59,13 @@ Status: [ ] not started · [~] in progress · [x] first pass done
 ## To-do (owner, 8 Dec morning; keep updated, tick when done)
 Owner's three standing tasks, worked on independently:
 - [ ] **A. Import all published vocabulary proposals and run them through the test bench.**
-  - [~] (8 Dec: 120 rows from Younger's lexicon and 13 other sources in `analysis/proposals.py`; still to add: Davis 2026 chapters, Duhoux, Best, Owens, Palmer, Georgiev, Nagy, fringe proposals as a negative control) Harvest word → meaning proposals from every paper in `~/Downloads/linear-a-papers` and the literature
+  - [~] (8 Dec: 120 rows from Younger's lexicon and 13 other sources in `analysis/proposals.py`; Younger's misctexts/religioustexts pages blocked to the fetch tool (robots) — try the browser; still to add: Davis 2026 chapters, Duhoux, Best, Owens, Palmer, Georgiev, Nagy, fringe proposals as a negative control) Harvest word → meaning proposals from every paper in `~/Downloads/linear-a-papers` and the literature
         list (Younger's online lexicon, Davis 2014/2026, Salgarella 2025, Facchetti, Duhoux, Valério, Finkelberg,
         Gordon's Semitic list, Best, Owens, Uchitel, Schrijver, Thomas, Neumann, Palmer, Georgiev). Record word,
         gloss (paraphrased), kind implied, author, year, page; no quoted text.
   - [x] (8 Dec: `vocab_bench.py` + `proposals_verdicts.py`; 'heading' category added; transaction rule counts the whole heading) Map each gloss to a testable prediction (kind, slot, arithmetic, place, goods) and run `vocab_bench.py`
         per author and per proposal, with the meanings-shuffled and frequency-matched nulls (10,000 draws).
-  - [ ] Add missing well-known items: single-sign words (TE, KU …) and KU-DO-NI; meaning_check facts for all.
+  - [x] (8 Dec: pyaegean tokenises single-sign words such as TE as logograms, so they are under signs, not words; KU-DO-NI is not attested in the Linear A corpus — it is the Linear B form ku-do-ni-ja; meaning_check facts now cover every bench entry.) Add missing well-known items.
   - [~] Re-examine the bench misses: KI-RO stands inside lists after an entry's quantity (a sub-amount the rules do not encode) — needs a rule fixed in advance and tested on Linear B (o-pe-ro); SU-KI-RI-TA has one use (Phaistos, within 30 km of Sybrita): too rare to judge; I-DA's 5 uses are all farther than 30 km from Mount Ida.
 - [ ] **B. Turn the list of kinds into a network (relations after 'kind'; test each on Linear B first).**
   - [x] (8 Dec, finding `network`: 1,787 links; heading kind NOT predictable from entry kinds on Linear B) Belongs-to: heading → entries → total on each document (persons/goods under a place, office or person).
