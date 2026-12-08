@@ -82,10 +82,11 @@ def lb_translit(s):
 def greek_lex(exclude=frozenset()):
     """exclude: Linear B words (sign tuples) whose Greek equivalents are left out, so that a Linear B vocabulary is
     matched only against Greek words attested in other Linear B words (held-out control)"""
-    rows = []
-    for line in open("/home/claude/dl/lex/NeuroDecipher/data/linear_b-greek.cog").read().splitlines()[1:]:
+    rows = []; lines = open("/home/claude/dl/lex/NeuroDecipher/data/linear_b-greek.cog").read().splitlines()[1:]
+    banned = {w for line in lines for lb, g in [line.split("\t")] if lb_translit(lb) in exclude for w in g.split("|")}
+    for line in lines:
         lb, g = line.split("\t")
-        if lb_translit(lb) in exclude: continue
+        if lb_translit(lb) in exclude or any(w in banned for w in g.split("|")): continue
         for w in g.split("|"):
             w = "".join(c for c in unicodedata.normalize("NFD", w) if unicodedata.category(c) != "Mn")
             rows.append((w, "".join(GREEK.get(c, "") for c in w), "-"))
@@ -111,9 +112,12 @@ if __name__ == "__main__":
     CORP = os.environ.get("SCAN_CORPUS", "lineara")
     if CORP == "lineara": V = la_vocab()
     else:                                                     # Linear B positive control: Knossos words, cut to Linear A's vocabulary size
-        VB = sorted(la_vocab("damos", lambda i: i[:2] == "KN")); V = set(random.Random(1).sample(VB, min(len(VB), len(la_vocab()))))
+        MULT = float(os.environ.get("SCAN_SIZE", "1"))            # power runs: multiples of Linear A's vocabulary size
+        VB = sorted(la_vocab("damos", (lambda i: i[:2] == "KN") if os.environ.get("SCAN_POOL", "KN") == "KN" else (lambda i: True)))
+        V = set(random.Random(1).sample(VB, min(len(VB), int(MULT * len(la_vocab())))))
     rng = random.Random(12); P = [pseudo(V, rng) for _ in range(N)]
     res = {}
+    if os.environ.get("SCAN_GREEK_ONLY"): LANGS.clear()
     langs = [(c, n, lex(c)) for c, n in LANGS.items() if os.path.exists(LEXDIR + c + ".tsv")] + [("grc", "Greek (Mycenaean-attested forms)", greek_lex())]
     if CORP != "lineara": langs.append(("grc-ho", "Greek, held out (forms of the sampled words removed)", greek_lex(frozenset(V))))
     for code, name, rows in langs:
@@ -122,4 +126,4 @@ if __name__ == "__main__":
         res[name] = dict(entries=len(rows), keys=len(I), matches=obs, pseudo_mean=round(float(null.mean()), 2), excess=round(obs / max(null.mean(), 0.1), 2),
                          p=float(((null >= obs).sum() + 1) / (N + 1)), examples=hits[:40])
         print(f"{name:32s} {len(rows):5d} entries  {obs:4d} matches  pseudo {null.mean():6.1f}  excess {res[name]['excess']:.2f}  p {res[name]['p']:.4f}")
-    json.dump(dict(la_words=len(V), draws=N, languages=res), open("/home/claude/linear-a-atlas/data/cognate_scan%s%s.json" % ("" if CORP == "lineara" else "_lb", "_strict" if STRICT else ""), "w"), indent=1, ensure_ascii=False)
+    json.dump(dict(la_words=len(V), draws=N, languages=res), open("/home/claude/linear-a-atlas/data/cognate_scan%s%s.json" % ("" if CORP == "lineara" else "_lb", "_strict" if STRICT else "") + (("_x" + os.environ["SCAN_SIZE"]) if os.environ.get("SCAN_SIZE", "1") != "1" else ""), "w"), indent=1, ensure_ascii=False)
