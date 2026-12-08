@@ -598,6 +598,12 @@
 "finding": "nodulemarks"
 },
 {
+"id": "E_goodslex",
+"type": "evidence",
+"title": "Goods vocabulary not learnable from Linear A (held-out +0.15) as from Linear B (+0.50)",
+"finding": "goodslexicon"
+},
+{
 "id": "E_bench",
 "type": "evidence",
 "title": "Published meanings from outside Linear A fit where their words stand (0.68 vs 0.36); Semitic etymologies fit only as chosen",
@@ -1166,6 +1172,12 @@
 {
 "source": "E_bench",
 "target": "H29",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_goodslex",
+"target": "H15",
 "rel": "supports",
 "w": 1
 },
