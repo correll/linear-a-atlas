@@ -132,6 +132,20 @@ New findings from this work:
 - Exploratory: a-i inside words commoner than at Knossos (p 0.05); e-u (Greek -eus) almost absent (1 word vs 62).
 - Tensions now listed in the graph: SA-RA₂ (store bundle here vs a class of people, Schrijver), H = 1/3 (Schrijver) vs 1/16 (Corazza) and our HT 123 caveat, VSO (Davis) vs our formula-slot result, A- as prefix vs our Greek-level count, vowel harmony (Younger 2015) vs no vowel agreement here, Pope 1960 on countermarks.
 
+Later the same evening:
+- vowelposition (holds): e/o signs are 3.1× as common in the last syllable as the first in Linear A (SigLA 4.0×), against 1.7× Knossos and 1.3× Pylos; next-to-last 1.5× (SigLA 2.2×) against 1.0× in Greek. Quantifies Davis 2026 hyp. 19; new hypothesis node H34 (three basic vowels).
+- Davis hyp. 22 (exploratory): n/r/s/t syllables are final-heavy in Linear A (22% → 59%) but also in Greek (19% → 45%); signs added to whole words are no more often n/r/s/t or e/o than final signs in general (63% vs 66%). Weak support at best.
+- Rule R19 checks every published single-sign affix against the affix test: only -TI (and A-) stand out on both transcriptions; I- and -ME on one; -RE, -RO, -RU, -TE, -TU, -JA, JA- on neither.
+- Tried and dropped: '-TI forms turn up at other sites than their bases' (3 of 5, but 59% for all suffix pairs).
+
+### What the graph suggests testing next
+1. -TI as 'from': the only published suffix that survives on both transcriptions; collect every -TI word with a place-name or person base and check the contexts (needs a reading of each document).
+2. SA-RA₂: our counts (heads fixed bundles of goods, before commodity signs) against Schrijver's class of 100 ration receivers on HT 94; check whether SA-RA₂ entries ever behave like a count of people.
+3. Fractions H and D: Schrijver (1/3, 1/5) against Corazza et al. (1/16, 1/6); our accounts data could score each assignment on the tablets whose sums are complete.
+4. Name endings by site: do -RE/-RU persons concentrate at Haghia Triada only, or hold at Khania and Zakros lists too?
+5. Word groups 4 (Zakros wine list) and 7 (HT 7, 87, 117): recurring personnel; check whether the same names keep the same order and numbers (a register copied between tablets).
+6. Converging-evidence persons without a Linear B match (KU-PA₃-NU, TA-NA-TI, TE-TU, DA-RE): candidates for name endings and for H25.
+
 ## Corrections and lessons (found by checking our own work)
 
 - The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.
