@@ -26,7 +26,7 @@ FACTS = []
 def ent(i, **kw):
     if i not in E:
         typ = {"w": "word", "m": "affix", "pl": "place", "c": "commodity", "lb": "Linear B", "g": "grammar",
-               "s": "site", "f": "finding", "src": "source", "grp": "group", "sg": "sign", "ser": "series"}[i.split(":")[0]]
+               "s": "site", "f": "finding", "src": "source", "grp": "group", "sg": "sign", "ser": "series", "frac": "fraction"}[i.split(":")[0]]
         E[i] = dict(id=i, type=typ, label=i.split(":", 1)[1])
     E[i].update({k: v for k, v in kw.items() if v is not None})
     return i
@@ -49,7 +49,7 @@ for w in words:
 
 # ---- literature layer --------------------------------------------------------------------------
 for s, p, o, status, refs, works, note in SEED.FACTS:
-    is_lit = not re.match(r"^(w|m|pl|c|lb|g):", o)
+    is_lit = not re.match(r"^(w|m|pl|c|lb|g|frac|sg|ser):", o)
     fact(s, p, o, "literature", status, refs, works, note=note, lit_o=is_lit)
 
 for s, p, o, fid, rel in SEED.PROJECT:

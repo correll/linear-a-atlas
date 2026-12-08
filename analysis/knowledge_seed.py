@@ -140,6 +140,16 @@ FACTS = [
     # ---- figs ------------------------------------------------------------------------------------------
     ("w:KI-KI-NA", "means", "sycamore figs", "proposed", ["Neumann 1960"], [S25, N63], "Cf. a Greek gloss for the sycamore fruit; HT 88."),
     ("w:KI-KI-NA", "goes_with", "c:FIC", "accepted", ["Neumann 1960"], [N63], "Follows the fig sign on HT 88."),
+    # ---- fractions and rations (Schrijver 2014) -------------------------------------------------------
+    ("frac:J", "value", "1/2", "accepted", ["Bennett 1980", "Schrijver 2014"], [S14], "Supported by summing tablets such as HT 104."),
+    ("frac:J", "value", "1/4 or 3/4", "contested", ["Was 1971", "Facchetti 1994", "Pugliese Carratelli 1945"], [S14], "Argued against by Schrijver."),
+    ("frac:E", "value", "1/4", "accepted", ["Bennett 1980"], [S14], ""),
+    ("frac:H", "value", "1/3", "proposed", ["Schrijver 2014"], [S14], "From HT 123a."),
+    ("frac:D", "value", "1/5", "proposed", ["Schrijver 2014"], [S14], "From the rations on HT 94."),
+    ("g:Accounting", "additions", "KU-RO sums are exact; the rare mismatches may be deliberate (HT 94: 111 listed, 110 entitled)", "proposed", ["Schrijver 2014"], [S14], ""),
+    ("g:Accounting", "measures", "Linear B units are usually assumed: 96 litres dry, 28.8 litres liquid", "proposed", ["Schoep 2002"], [S14], "An assumption, not a finding."),
+    ("w:SA-RA₂", "means", "a class of people receiving rations (100 of them on HT 94)", "proposed", ["Schrijver 2014"], [S14], "Their rations stand in a fixed ratio, 3 : 2 for *303 and figs."),
+    ("g:Accounting", "ration_ratio", "*303 and figs are given in the ratio 3 : 2 to different groups", "proposed", ["Schrijver 2014"], [S14], "HT 94."),
 ]
 
 # What this project's findings add (layer 'measured'). Last field: how it sits with the literature.
@@ -164,7 +174,9 @@ PROJECT = [
     ("g:Accounting", "counting", "people are counted in whole numbers; goods are measured with fractions", "quantities", ""),
     ("g:Accounting", "totals", "KU-RO totals add up commodity by commodity", "accounts", "agrees: KU-RO 'total'"),
     ("g:Accounting", "grain_words", "words tied to grain are recipients, not kinds of grain", "recipients", ""),
-    ("g:Accounting", "rations", "goods were allotted in fixed proportions", "rations", ""),
+    ("g:Accounting", "rations", "goods were allotted in steady ratios from tablet to tablet (about 3 grain to 1 oil, 4 figs to 5 wine, 2 cyperus to 1 figs)", "rations", "agrees: Schrijver 2014 (fixed ratios on HT 94)"),
+    ("frac:H", "lead", "the HT 123 entry that would fix the values of A and H is uncertain and broken in GORILA, so it cannot decide them", "ht123", "tension: Schrijver 2014 takes H = 1/3 from HT 123a"),
+    ("w:SA-RA₂", "context", "heads a fixed bundle of grain, oil, figs and wine on 8 tablets, and of cyperus, figs, wine and oil on 4, like a central store", "sara", "tension: Schrijver 2014 reads it as a class of people receiving rations"),
     ("w:KI-RO", "heads", "lists of persons with one unit each, closed by a KU-RO equal to their number", "kiro", "agrees: 'owed' (Younger); answers Hooker 1975's doubt"),
     ("w:SA-RA₂", "opens", "two fixed bundles of goods", "sara", ""),
     ("w:KU-NI-SU", "goes_with", "grain (2 of 2 tablets)", "loanwords", "agrees: 'emmer' (Pope, Gordon)"),
