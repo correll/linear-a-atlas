@@ -1,0 +1,13 @@
+[
+ {"id": "spellvariants", "area": "Script and language", "status": "open",
+  "title": "Words differing in their last sign stay together in Linear B, not in Linear A",
+  "claim": "In Linear B, pairs of words that differ only in the final sign (mostly case or number forms of one word) turn up at the same site far more than random pairs. In Linear A such pairs are spread across sites like random pairs. If Linear A endings were inflections of local words, as in Greek, they should cluster the way Linear B's do.",
+  "numbers": [
+   {"label": "Last-sign variant pairs found at no common site, Linear B (2,010 pairs)", "observed": "39%", "control": "53% for random pairs of matched length and spread (p 0.001)"},
+   {"label": "Same, Linear A (70 pairs)", "observed": "74%", "control": "71% random (no clustering); 52% expected with Linear B's clustering (p 0.0001)"},
+   {"label": "Variant pairs differing inside the word, Linear A (95 pairs)", "observed": "64%", "control": "72% random (p 0.08 for fewer): no excess of cross-site spellings"}
+  ],
+  "detail": "The internal-sign result also gives no support to regional spelling beyond the libation-formula variants: near-identical words are not more often split between sites than chance.",
+  "caveat": "Linear A site sets are dominated by Haghia Triada, and words of 3+ signs only. Linear A pairs differing in the last sign could still be inflections if Minoan inflected names and places that recur across sites more than Linear B's do.",
+  "data": ["spelling_variants"]}
+]

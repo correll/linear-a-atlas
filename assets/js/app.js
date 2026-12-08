@@ -861,6 +861,7 @@
     site_economy: 'Goods recorded and quantity scale by site.',
     pvalues: 'Every p-value stated in the findings, with Benjamini–Hochberg correction.',
     ration_tablets: 'Pairs of goods given to several recipients on one tablet: how constant is the proportion?',
+    spelling_variants: 'Near-identical word pairs (one sign different): do they share a site? Linear A vs Linear B.',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',
     alternations: 'Consonant alternations between near-identical words, Linear A vs Linear B.',
