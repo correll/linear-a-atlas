@@ -162,5 +162,5 @@ the handful accepted today; share of 4+ word artifacts above chance; an honest B
   → `bigpicture_build.py`; `node --check assets/js/app.js`; new data files get a line in app.js FILES.
 - Downloads: the Mac's built-in browser (institutional access to Cambridge Core and De Gruyter; ≤1 request per
   few seconds); files land in `~/Downloads`. The Mac shell has no network; the cloud shell reaches GitHub only.
-- Notes: `notes/big-picture.md` (state), `notes/2026-12-08-meaning-search.md` (steps 1–15),
+- Notes: `notes/big-picture.md` (state), `notes/2026-12-08-constraint-optimisation.md` (report on steps 16–32), `notes/2026-12-08-meaning-search.md` (steps 1–15),
   `notes/progress-log.md` (history and every lesson learned; append there, not here).
