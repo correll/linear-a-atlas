@@ -1,0 +1,75 @@
+# Offline hypothesis tests, 7 December 2026
+
+Two hours of work on data already in the repository: no new downloads. Every result below is a finding on the
+site (Findings → Recent) with its numbers, controls and data file. Scripts are in `analysis/` (see
+`analysis/README.md`).
+
+## The main new method: signs that keep company
+
+Each syllabic sign is described by the signs that come before and after it inside words, and by where it
+stands in the word. Two signs with similar profiles "keep the same company". Linear B (Greek, values known)
+and the Cypriot syllabary (Greek, a different script) serve as controls.
+
+- **Linear B consonants group in Linear A.** A sign's closest match shares its Linear B consonant 21% of the
+  time against 7% chance (p 0.004, frequency-stratified). This is hard to reconcile with "the Mycenaeans
+  kept only the shapes" (owner's H-a / H5).
+- **Vowels do not.** In Linear B and in Cypriot, same-vowel signs also group (from Greek endings); in Linear A
+  they do not, even at equal sample size and with merged vowel systems. Only the I-signs keep together.
+- **Some series are suspect.** R, N and W hang together in both scripts; P (the tightest series in Linear B)
+  and Z are among the loosest in Linear A (new lead hypothesis H33).
+- **As a predictor** the method gets a held-out sign's consonant right 23% of the time (3× chance) and places
+  RA₂ with R, QA with K and TA₂ with J, as their Linear B values rya, kʷa, tya predict.
+- **One language.** Company structure correlates between Haghia Triada and the rest of Crete (r 0.47) as
+  much as between Knossos and Pylos (r 0.44–0.58), and hardly between Linear A and Linear B (r 0.08).
+- **Hieroglyphic and the Disc** read with Davis's values do not show Linear A's company structure
+  (r 0.06 and −0.16, against 0.4–0.7 for Linear A samples of the same size).
+
+## Linear B as a check on our own methods
+
+- The rule "followed by a number ⇒ name" picks common words (ko-wo 'boys', me-zo-e 'larger') as often as
+  names in Linear B; headings are almost all names. The Linear A label is now "local entry word".
+- Same-hand vocabulary sharing at Knossos: +20 points (Haghia Triada +8.5).
+- Prefix pairs: an A- excess appears in Greek too; the I- excess is specific to Linear A.
+- Words differing in their last sign co-occur by site in Linear B (inflected forms), not in Linear A.
+- Words change their slot between Knossos and Pylos without changing meaning, so a changed slot cannot show a
+  local meaning (owner's H-b); future find T7 reworded.
+- Random subsamples of a *vocabulary* break word families and gave a false contrast once; use whole-site
+  vocabularies or samples of text.
+
+## Administration and seals
+
+- KI-RO heads lists of names with 1 each, closed by a KU-RO equal to the count (HT 88, 94b, 117a): fits
+  'owing', like Linear B o-pe-ro. Entry-level p 1×10⁻⁷, tablet-level p 0.20.
+- KU-RO audit split by damage: 7 of 14 totals balance on undamaged texts; two misses are by a fraction, two
+  totals exceed everything on the face (carried totals).
+- Within one tablet, HT 123+124a gives *308 at about a quarter of the olives to every recipient.
+- Scribes differ in how often they write fractions, beyond goods and amount size (p 0.0003).
+- Nodule marks: KU/KA/SI/RO occur in the same mix on every busy seal (a shared code); KU, KA, SI, TE are
+  also tablet abbreviations, ZE and RO are not. The ring CMS II.6 11 also carries the words I-RA₂, SI-KA,
+  DA-KA — frequent words the literature hardly mentions.
+
+## Places and religion
+
+- The DI-KI-TE word is at home in Palaikastro (3 of 5 formula texts vs 1 of 21 elsewhere, p 0.014), the site
+  of the Greek sanctuary of Diktaian Zeus.
+- D~R alternation is enriched in Linear A (5.7×) but not Linear B (2.6×), as Davis's fricative D predicts;
+  weak (p 0.03, does not survive correction), and the company predictor does not place D with R.
+
+## Site changes
+
+Hypotheses page ranks future finds by how many statuses they would flip; findings carry added/updated dates
+and a Recent filter; Statistics has sign-company heatmaps and a series table; Literature lists frequent
+words the literature passes over; literature word matching now handles subscripts.
+
+## Tried and dropped
+
+LB to-so totals as calibration (almost all damaged); MM→LM IB vocabulary continuity (21 word types);
+east/west and votive/admin company comparisons (too small); acrophony of abbreviations (not separable from
+frequency).
+
+## Next steps that need no new data
+
+1. Extend the company method to sign *pairs* (ligatures) and to logograms, to type unknown signs.
+2. Use headings (reliable names in Linear B) as the Minoan name list for anchor tests.
+3. Seal CMS II.6 11: tabulate marks vs full words by deposit and hand to test the abbreviation lead.
+4. Re-run the p-value ledger with controls excluded, so only primary tests are corrected.
