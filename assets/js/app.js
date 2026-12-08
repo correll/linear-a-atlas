@@ -548,6 +548,39 @@
         });
       });
     }
+    // sign company heatmaps
+    load('company_matrix').then((CM) => {
+      const keys = Object.keys(CM).filter((k) => CM[k].signs);
+      if (CM.series_cohesion && $('#st-cohesion')) $('#st-cohesion').replaceChildren(
+        el('caption', { class: 'muted small', style: 'text-align:left;caption-side:top', text: 'How close each consonant series sits together: ' + CM.series_cohesion.note }),
+        el('thead', {}, el('tr', {}, el('th', { text: 'Consonant' }), el('th', { class: 'n', text: 'Linear A' }), el('th', { class: 'n', text: 'Linear B' }))),
+        el('tbody', {}, ...CM.series_cohesion.rows.map((r) => el('tr', {}, el('td', { text: r.series }), el('td', { class: 'n', text: r.linear_a ?? '—' }), el('td', { class: 'n', text: r.linear_b ?? '—' })))));
+      [['#st-compA', keys[0]], ['#st-compB', keys[1]]].forEach(([id, k]) => {
+        const box = $(id); if (!box || !CM[k]) return;
+        const M = CM[k], n = M.signs.length, lab = 34, cs = Math.max(6, Math.min(11, ((box.clientWidth || 440) - lab - 4) / n));
+        const svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${lab + cs * n + 4} ${lab + cs * n + 4}`).attr('role', 'img').attr('aria-label', 'Sign similarity heatmap, ' + k);
+        const tip = tipFor(box);
+        const col = d3.scaleSequential([-1, 2.5], d3.interpolateRgbBasis(['#fbf6ea', '#e3b44c', '#c25b3f', '#5a1d14'])).clamp(true);
+        M.signs.forEach((a, i) => {
+          svg.append('text').text(a).attr('x', lab - 3).attr('y', lab + i * cs + cs / 2).attr('dy', '0.35em').attr('text-anchor', 'end').attr('font-size', Math.min(8, cs * 0.8)).attr('fill', '#2a231c');
+          svg.append('text').text(a).attr('transform', `translate(${lab + i * cs + cs / 2},${lab - 3}) rotate(-90)`).attr('font-size', Math.min(8, cs * 0.8)).attr('fill', '#2a231c');
+          M.signs.forEach((b, j) => {
+            if (i === j) return;
+            const v = M.z[i][j];
+            svg.append('rect').attr('x', lab + j * cs).attr('y', lab + i * cs).attr('width', cs - 0.5).attr('height', cs - 0.5).attr('fill', col(v))
+              .on('pointermove', (ev) => tip.show(ev, `${a} and ${b}`, [`similarity ${v > 0 ? '+' : ''}${v} s.d. (after removing each sign's general similarity)`, M.series[i] === M.series[j] ? 'same Linear B consonant' : ''])).on('pointerleave', () => tip.hide());
+          });
+        });
+        // series boundaries
+        let start = 0;
+        for (let i = 1; i <= n; i++) {
+          if (i === n || M.series[i] !== M.series[start]) {
+            svg.append('rect').attr('x', lab + start * cs).attr('y', lab + start * cs).attr('width', (i - start) * cs).attr('height', (i - start) * cs).attr('fill', 'none').attr('stroke', '#2a231c').attr('stroke-width', 0.8).style('pointer-events', 'none');
+            start = i;
+          }
+        }
+      });
+    }).catch(() => {});
     // sign position scatters
     const scatter = (id, fa, fb, rho) => {
       const box = $(id), w = box.clientWidth || 460, h = Math.min(380, w * 0.8), m = { l: 44, r: 12, t: 10, b: 38 };
@@ -870,6 +903,7 @@
     scribe_vocab_lb: 'Same-hand vs different-hand word sharing: Haghia Triada vs Knossos Linear B hands sampled to match.',
     prefix_lb: 'Prefix pairs (w and X-w) against position-shuffled vocabularies, Linear A vs Knossos and Pylos Linear B.',
     company_regions: 'Correlation of sign-company structure between regions (Linear A) and between Knossos and Pylos (Linear B).',
+    company_matrix: 'Sign-company similarity matrices (row z-scores) for the Stats page heatmaps.',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',
