@@ -782,9 +782,9 @@
     const factRow = (f) => [el('span', { class: 'pill lay-' + f.layer, text: f.layer }), kgLink(f.s), kpred(f.p), f.literal ? f.o : kgLink(f.o), [(f.refs || []).join(', '), f.finding ? 'finding ' + f.finding : '', f.rule ? 'rule ' + f.rule : '', f.note || ''].filter(Boolean).join(' · ')];
     if (KGSTATE.tab === 'lexicon') {
       const R = T.lexicon;
-      box.replaceChildren(el('p', { class: 'muted small', text: `One line per word with anything known about it (${R.length} words): published readings, the kind of word the evidence converges on, candidate meanings made by the rules, affixes, role on the tablets and word group. Words with published readings first, then by weight of evidence.` }),
-        kgTable([['Word'], ['Inscr.', 1], ['Published readings'], ['Kind (lines)'], ['Candidates (derived)'], ['Affixes'], ['Role'], ['Group']],
-          R.slice(0, 400).map((r) => [kgLink('w:' + r.word, r.word), r.docs, r.glosses.join('; '), r.kind ? `${r.kind} (${r.evidence})` : '', r.candidates.join('; '), r.affixes.join(' '), r.role, r.group ? kgLink(r.group, r.group.replace('grp:', 'group ')) : ''])),
+      box.replaceChildren(el('p', { class: 'muted small', text: `One line per word with anything known about it (${R.length} words): published readings and whether they fit where the word stands (vocabulary bench), the kind of word the evidence converges on, where it usually stands, candidate meanings made by the rules, affixes, role on the tablets and word group. Words with published readings first, then by weight of evidence.` }),
+        kgTable([['Word'], ['Inscr.', 1], ['Published readings'], ['Meaning checked'], ['Kind (lines)'], ['Usually'], ['Candidates (derived)'], ['Affixes'], ['Role'], ['Group']],
+          R.slice(0, 400).map((r) => [kgLink('w:' + r.word, r.word), r.docs, r.glosses.join('; '), (r.checks || []).join('; '), r.kind ? `${r.kind} (${r.evidence})` : '', r.usually || '', r.candidates.join('; '), r.affixes.join(' '), r.role, r.group ? kgLink(r.group, r.group.replace('grp:', 'group ')) : ''])),
         R.length > 400 ? el('p', { class: 'muted small', text: 'Showing 400; search above for the rest.' }) : null);
     } else if (KGSTATE.tab === 'grammar') {
       const R = F.filter((f) => (f.s.startsWith('g:') || f.s.startsWith('m:') || f.s.startsWith('frac:') || f.s.startsWith('ser:') || (f.s.startsWith('sg:') && f.p !== 'in_series')) && f.p !== 'discussed_in');

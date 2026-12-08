@@ -329,8 +329,10 @@ for w, L in byw.items():
     role = next((f["o"] for f in L2 if f["p"] == "role"), "")
     grp = next((f["o"] for f in L2 if f["p"] == "in_group"), "")
     e = E.get(w, {})
+    usually = next((f["o"] + f" ({f['note'].split(' of ')[0]})" for f in L if f["p"] == "usually"), "")
+    checks = sorted({f["o"].split(" its prediction")[0] for f in L if f["p"] == "meaning_check"})
     lex.append(dict(word=w[2:], docs=e.get("n_docs", 0), kind=kind, evidence=kind_scores[0][0] if kind_scores else 0,
-                    glosses=gl, candidates=cand, affixes=aff, role=role, group=grp, statements=len(L)))
+                    glosses=gl, candidates=cand, affixes=aff, role=role, usually=usually, checks=checks, group=grp, statements=len(L)))
 lex.sort(key=lambda r: (-(len(r["glosses"]) > 0), -r["evidence"], -r["docs"], r["word"]))
 tables["lexicon"] = lex
 
