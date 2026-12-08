@@ -63,8 +63,10 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 
 - **Religious words begin with I- and JA-.** A third of word families on offering objects begin with I-, JA- or
   U- against a tenth on tablets (p 4×10⁻⁶); A- does not differ; Greek offering texts show no such effect.
-  A- and JA- alternate on the same stems (A-/JA-SA-SA-RA-ME). Religious word families also travel more
-  between sites than administrative ones (0.73× vs 0.37× of their random spread).
+  A- and JA- alternate on the same stems (A-/JA-SA-SA-RA-ME). Religious words are also longer (3.6 vs 2.9
+  signs; in Linear B 3.7 vs 3.6). Religious word families also travel more
+  between sites than administrative ones (0.73× vs 0.37× of their random spread); in Linear B it is the
+  reverse (0.22× vs 0.50×): Greek offering lists are local, the Minoan formula is shared.
 
 - The DI-KI-TE word is at home in Palaikastro (3 of 5 formula texts vs 1 of 21 elsewhere, p 0.014), the site
   of the Greek sanctuary of Diktaian Zeus.
