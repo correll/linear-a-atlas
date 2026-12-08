@@ -1462,5 +1462,28 @@
    "script": "analysis/roles3_lb.py",
    "date": "2026-12-07"
   }
+ ],
+ "goodslexicon": [
+  {
+   "check": "guess threshold 40% and 70%",
+   "verdict": "holds",
+   "detail": "40%: Linear A +0.17 (7 of 50 splits), Linear B +0.49 (46 of 50); 70%: Linear A +0.13 (0 of 25 splits), Linear B +0.55 (38 of 50)",
+   "script": "analysis/robust/rb_goodslexicon.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "role lexicon without the 10 commonest words",
+   "verdict": "holds",
+   "detail": "leaving out *411-VS, A-DU, A-TA-I-*301-WA-JA, DA-RE, I-RA₂, JA-SA-SA-RA-ME, KI-RO, KU-PA₃-NU, KU-RO, SA-RA₂: held-out role right 67% vs 36% shuffled, 50 of 50 splits",
+   "script": "analysis/robust/rb_goodslexicon.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "one site each (Haghia Triada vs Knossos at the same size)",
+   "verdict": "n/a",
+   "detail": "Haghia Triada (91 goods documents): held-out excess +0.14, 18 of 50 splits significant; Knossos cut to 91 documents leaves only about 3 guessable words per split (excess +0.41, 0 of 45 significant), too few to compare: the one-site version cannot decide",
+   "script": "analysis/robust/rb_goodslexicon.py",
+   "date": "2026-12-07"
+  }
  ]
 }
