@@ -205,6 +205,14 @@ Tried: blind goods-loan test (`analysis/loan_goods.py`): Linear B words tied to 
 - Bench v2: meanings-shuffled null (do the specific meanings matter?), a quantity may be a goods sign plus a number, totals checked by arithmetic where the text allows (KU-RO matches the sum above it in 57% of checkable cases vs 15% for similar words), Linear B control with 38 known words (0.45 vs 0.21 and 0.25, p 0.0001 both). The Linear B run exposed rule limits (to-so heads lines; genitive owners).
 - Knowledge graph: 37 words with a stable role (`usually`), bench verdicts as `meaning_check` facts.
 
+### Lead: words ending in an S-series sign look like place names
+
+Among the 42 outside-labelled and 150-odd usage-classified words (roles3), words whose last sign is SA/SE/SI/SO/SU
+are places 5 of 8 times against 15% for other words (one-sided Fisher p 0.008; S is the most place-like of 14
+final-consonant series, so about p 0.1 after correction). The words: TU-RU-SA (labelled), A-SE, DU-RE-ZA-SE,
+U-*34-SI, KU-NI-SU (usage only). This would fit the pre-Greek -s(s)- of Cretan place names (Knossos, Amnisos,
+Tylissos; Linear B ko-no-so, a-mi-ni-so, tu-ri-so), but it rests on 8 words. Test again when roles3 can label more.
+
 ## Corrections and lessons (found by checking our own work)
 
 - The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.
