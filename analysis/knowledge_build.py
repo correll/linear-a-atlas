@@ -107,6 +107,8 @@ RLAB = {"head": "heads its document", "close": "closes a numbered list", "entry"
 for w, x in J("role_cv")["word_roles"].items():   # role stable across documents (cross-validated as a class: finding goodslexicon)
     if x["share"] >= 0.7:
         fact("w:" + w, "usually", RLAB[x["role"]], "measured", "measured", finding="goodslexicon", lit_o=True, note=f"{round(100 * x['share'])}% of {x['uses']} uses on {x['documents']} documents")
+for w, k in J("list_homogeneity")["Linear A words given a kind by their list"]["words"].items():   # kind from list neighbours (meaningsearch, step 5)
+    fact("w:" + w, "list_suggests", k, "derived", "model", finding="meaningsearch", lit_o=True, note="commonest kind of the outside-labelled entries on the same documents (Linear B check: 72% right)")
 for x in J("toponym_hits"):
     fact("w:" + x["word"], "names_place", "pl:" + x["linear_b_place"], "measured", "measured", finding="toponyms",
          note=f"found {x['km']} km from the place ({x['doc']})")

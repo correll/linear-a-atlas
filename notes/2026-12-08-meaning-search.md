@@ -25,6 +25,8 @@ whether it makes sense, and improve the mapping by local search; word kinds make
 
 - Step 4 (`analysis/kind_ensemble.py`): 2,000 bootstrap fits give each frequent word a kind with a confidence: 6 of 55 words ≥90%, 34 ≥70% (scrambled corpus: 0 and 19). The model knows only 4 kinds (Linear A has no outside labels for goods, titles or qualifiers), so vessel words come out as transaction terms.
 
+- Step 5 (`analysis/list_homogeneity.py`): lists are one kind of word (Linear B 79% of entry pairs vs 27%; Linear A 71% vs 51%, p 0.05). Spreading kinds along lists is 72% right in Linear B (leave-one-out, vs 34%); in Linear A it gives 111 mostly once-used words a kind (98 persons, 13 places). This reaches the 84% of word types used only once, which usage profiles cannot.
+
 ## What this means for the proposal
 
 The score is everything. Usage profiles and kind sequences are too weak a score, even in Greek; Greek document

@@ -43,6 +43,17 @@
     "label": "Step 4: kind of every frequent unlabelled word with its uncertainty (55 words, 2,000 bootstrap fits)",
     "observed": "6 words get one kind in ≥90% of fits, 34 in ≥70% (median 75%): SA-RU, *28B-NU-MA-RE, *324-DI-RA, SI-PI-KI, QA-*310-I person; DU-RE-ZA-SE, KI-RE-TA-NA place",
     "control": "scrambled corpus (words shuffled among slots): 0 at ≥90%, 19 at ≥70% (median 65%)"
+   },
+   {
+    "label": "Step 5: are lists one kind of word? Pairs of labelled entries on the same document",
+    "observed": "Linear A 71% same kind (31 pairs, 11 documents)",
+    "control": "51% with kinds shuffled (p 0.05); Linear B gold 79% vs 27% (151 documents, p 0.0001)"
+   },
+   {
+    "label": "Kind spread along lists (a word takes the commonest kind of the labelled entries beside it; totals and debts left out)",
+    "observed": "Linear B, leave-one-out: 72% right (68 words)",
+    "control": "34% by always guessing the commonest kind; Linear A: 4 of 6 checkable words right. 111 Linear A entry words, mostly used once, get a kind this way: 98 persons, 13 places",
+    "kind": "exploratory"
    }
   ],
   "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings).",
@@ -51,7 +62,8 @@
    "meaning_search",
    "meaning_search_semi",
    "total_words",
-   "kind_ensemble"
+   "kind_ensemble",
+   "list_homogeneity"
   ]
  }
 ]
