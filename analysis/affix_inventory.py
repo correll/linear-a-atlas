@@ -41,6 +41,6 @@ def run(V, name, n):
     return dict(corpus=name, vocab=len(V), **out)
 
 if __name__ == "__main__":
-    res = [run(vocab("lineara"), "Linear A", 1000), run(vocab("damos", "KN"), "Linear B Knossos", 200),
-           run(vocab("damos", "PY"), "Linear B Pylos", 200)]
+    res = [run(vocab("lineara"), "Linear A", 10000), run(vocab("damos", "KN"), "Linear B Knossos", 10000),
+           run(vocab("damos", "PY"), "Linear B Pylos", 10000)]
     json.dump(res, open("/home/claude/linear-a-atlas/data/affix_inventory.json", "w"), indent=1, ensure_ascii=False)

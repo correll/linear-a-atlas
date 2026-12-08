@@ -29,13 +29,13 @@ def run(D, name):
             rows.append((w, S[a], S[b]))
     obs = np.mean([tv(a, b) for _, a, b in rows])
     null = []
-    for _ in range(2000):
+    for _ in range(10000):
         x = []
         for _, a, b in rows:
             p = a + b; rng.shuffle(p); x.append(tv(p[:len(a)], p[len(a):]))
         null.append(np.mean(x))
     null = np.array(null)
-    r = dict(corpus=name, word_site_pairs=len(rows), mean_tv=round(float(obs), 3), null_mean=round(float(null.mean()), 3), excess=round(float(obs - null.mean()), 3), p=round(float(((null >= obs).sum() + 1) / 2001), 4),
+    r = dict(corpus=name, word_site_pairs=len(rows), mean_tv=round(float(obs), 3), null_mean=round(float(null.mean()), 3), excess=round(float(obs - null.mean()), 3), p=round(float(((null >= obs).sum() + 1) / 10001), 4),
              examples=sorted([(w, round(tv(a, b), 2)) for w, a, b in rows], key=lambda x: -x[1])[:10])
     print(r); return r
 res = [run(occ('lineara', lambda i: O.get(i)), 'Linear A'), run(occ('damos', lambda i: i.split()[0] if i.split()[0] in ('KN', 'PY', 'TH', 'MY', 'TI') else None), 'Linear B')]

@@ -30,7 +30,7 @@ def vote(s, known, S, idx, lab, k):
     sc = collections.Counter()
     for r, t in enumerate(nb): sc[lab[t]] += S[idx[s], idx[t]]
     return sc.most_common(1)[0][0], [(t, round(float(S[idx[s], idx[t]]), 3)) for t in nb]
-def evaluate(W, name, ks=(1, 3, 5), reps=1000, seed=0):
+def evaluate(W, name, ks=(1, 3, 5), reps=10000, seed=0):
     rng = random.Random(seed)
     signs, idx, S, cnt = profile(W)
     known = [s for s in signs if split(s) and split(s)[0] != '']
@@ -45,7 +45,7 @@ def evaluate(W, name, ks=(1, 3, 5), reps=1000, seed=0):
                 v = [lab[s] for s in st]; rng.shuffle(v); l.update(zip(st, v))
             nl.append(np.mean([vote(s, known, S, idx, l, k)[0] == l[s] for s in known]))
         nl = np.array(nl)
-        out[f'k={k}'] = dict(accuracy=round(float(acc), 3), chance=round(float(nl.mean()), 3), p=round(float(((nl >= acc).sum() + 1) / (reps + 1)), 4))
+        out[f'k={k}'] = dict(accuracy=round(float(acc), 3), chance=round(float(nl.mean()), 3), p=round(float(((nl >= acc).sum() + 1) / (reps + 1)), 5))
     print(name, len(known), out)
     return dict(corpus=name, signs=len(known), loo=out), (signs, idx, S, cnt, known, lab)
 WA = words('lineara'); WB = random.Random(1).sample(words('damos', lambda i: i.startswith('KN')), len(WA))

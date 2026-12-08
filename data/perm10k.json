@@ -318,5 +318,85 @@
   "script": "analysis/alternations_sigla.py",
   "note": "",
   "date": "2026-12-07"
+ },
+ {
+  "finding": "kober",
+  "label": "Final-sign pairs sharing a consonant, Linear A",
+  "old_p": 0.0025,
+  "new_p": 0.0015,
+  "nperm": 10000,
+  "script": "analysis/robust/rb_kober_position.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "kober",
+  "label": "Replication on SigLA",
+  "old_p": 0.02,
+  "new_p": 0.019,
+  "nperm": 10000,
+  "script": "analysis/robust/rb_kober_sigla.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "signvalues",
+  "label": "Held-out Linear A signs",
+  "old_p": 0.002,
+  "new_p": 0.0008,
+  "nperm": 10000,
+  "script": "analysis/sign_value_knn.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "signvalues",
+  "label": "Same predictor on Linear B",
+  "old_p": 0.001,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/sign_value_knn.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "affixinventory",
+  "label": "Signs that stand out",
+  "old_p": 0.001,
+  "new_p": 0.0003,
+  "nperm": 10000,
+  "script": "analysis/affix_inventory.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "affixinventory",
+  "label": "KA- and SI- as prefixes",
+  "old_p": 0.012,
+  "new_p": 0.011,
+  "nperm": 10000,
+  "script": "analysis/affix_inventory.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "affixinventory",
+  "label": "Are the pairs related words?",
+  "old_p": 0.0005,
+  "new_p": 0.0003,
+  "nperm": 10000,
+  "script": "analysis/robust/rb_affixpairs_related.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "localmeaning",
+  "label": "Same word, different slot",
+  "old_p": 0.0005,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/role_shift.py",
+  "note": "",
+  "date": "2026-12-07"
  }
 ]

@@ -10,12 +10,12 @@
    {
     "label": "Held-out Linear A signs whose consonant is predicted correctly (3 neighbours)",
     "observed": "23% of 47",
-    "control": "7% with labels shuffled among signs of similar frequency (p 0.002)"
+    "control": "7% with labels shuffled among signs of similar frequency (p 0.0008, 10,000 shuffles)"
    },
    {
     "label": "Same predictor on Linear B at the same size",
     "observed": "30% of 53",
-    "control": "8% (p 0.001)",
+    "control": "8.5% (p 0.0001)",
     "kind": "control"
    },
    {

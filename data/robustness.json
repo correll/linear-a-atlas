@@ -337,17 +337,17 @@
    "date": "2026-12-07"
   },
   {
-   "check": "are the pairs related words?",
-   "verdict": "holds",
-   "detail": "prefix pairs (82): same site 46% vs 28% for matched random pairs (p 0.0005), same kind of text 71% vs 58% (p 0.0095); suffix pairs (111): same site 41% vs 29% for matched random pairs (p 0.0060), same kind of text 75% vs 57% (p 0.0005)",
-   "script": "analysis/robust/rb_affixpairs_related.py",
-   "date": "2026-12-07"
-  },
-  {
    "check": "re-run prefix_sigla",
    "verdict": "holds",
    "detail": "re-running prefix_sigla: A- 9 vs 2.37 (p 0.01; finding quotes 0.005), I- 3 vs 0.89 (p 0.07; finding 0.05): same counts, p moves with the shuffles",
    "script": "",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "are the pairs related words?",
+   "verdict": "holds",
+   "detail": "prefix pairs (82): same site 46% vs 28% for matched random pairs (p 0.0003), same kind of text 71% vs 57% (p 0.0086); suffix pairs (111): same site 41% vs 29% for matched random pairs (p 0.0059), same kind of text 75% vs 57% (p 0.0001)",
+   "script": "analysis/robust/rb_affixpairs_related.py",
    "date": "2026-12-07"
   }
  ],
@@ -605,13 +605,6 @@
    "date": "2026-12-07"
   },
   {
-   "check": "are the pairs related words?",
-   "verdict": "holds",
-   "detail": "prefix pairs (82): same site 46% vs 28% for matched random pairs (p 0.0005), same kind of text 71% vs 58% (p 0.0095); suffix pairs (111): same site 41% vs 29% for matched random pairs (p 0.0060), same kind of text 75% vs 57% (p 0.0005)",
-   "script": "analysis/robust/rb_affixpairs_related.py",
-   "date": "2026-12-07"
-  },
-  {
    "check": "re-run (other hash seed)",
    "verdict": "holds",
    "detail": "re-running the script gives 111 pairs vs 61.0 expected (finding: 111 vs 61) and -ME 6 vs 0.58 (p 0.005); permutation numbers move in the second decimal only",
@@ -623,6 +616,13 @@
    "verdict": "holds",
    "detail": "re-running suffix_sigla: -TI 4 vs 0.86 and -SE 3 vs 0.78 enriched on SigLA, as quoted",
    "script": "",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "are the pairs related words?",
+   "verdict": "holds",
+   "detail": "prefix pairs (82): same site 46% vs 28% for matched random pairs (p 0.0003), same kind of text 71% vs 57% (p 0.0086); suffix pairs (111): same site 41% vs 29% for matched random pairs (p 0.0059), same kind of text 75% vs 57% (p 0.0001)",
+   "script": "analysis/robust/rb_affixpairs_related.py",
    "date": "2026-12-07"
   }
  ],
@@ -686,9 +686,16 @@
    "date": "2026-12-07"
   },
   {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/affix_inventory.py: I- (p 0.001, q 0.02) and -ME (p 0.001, q 0.029) stand out again; A- q 0.05–0.06; Knossos and Pylos again show only suffix signs below q 0.05",
+   "script": "analysis/affix_inventory.py",
+   "date": "2026-12-07"
+  },
+  {
    "check": "are the pairs related words?",
    "verdict": "holds",
-   "detail": "prefix pairs (82): same site 46% vs 28% for matched random pairs (p 0.0005), same kind of text 71% vs 58% (p 0.0095); suffix pairs (111): same site 41% vs 29% for matched random pairs (p 0.0060), same kind of text 75% vs 57% (p 0.0005)",
+   "detail": "prefix pairs (82): same site 46% vs 28% for matched random pairs (p 0.0003), same kind of text 71% vs 57% (p 0.0086); suffix pairs (111): same site 41% vs 29% for matched random pairs (p 0.0059), same kind of text 75% vs 57% (p 0.0001)",
    "script": "analysis/robust/rb_affixpairs_related.py",
    "date": "2026-12-07"
   },
@@ -697,13 +704,6 @@
    "verdict": "holds",
    "detail": "pairs that merely share a two-sign sequence (1261 pairs) are at the same site 22% of the time and in the same kind of text 53%, against 46% and 41% for prefix and suffix pairs",
    "script": "analysis/robust/rb_affixpairs_related.py",
-   "date": "2026-12-07"
-  },
-  {
-   "check": "re-run",
-   "verdict": "holds",
-   "detail": "re-running analysis/affix_inventory.py: I- (p 0.001, q 0.02) and -ME (p 0.001, q 0.029) stand out again; A- q 0.05–0.06; Knossos and Pylos again show only suffix signs below q 0.05",
-   "script": "analysis/affix_inventory.py",
    "date": "2026-12-07"
   }
  ],
@@ -1154,13 +1154,6 @@
    "date": "2026-12-07"
   },
   {
-   "check": "second transcription (SigLA)",
-   "verdict": "holds",
-   "detail": "SigLA (508 words): final-sign pairs share a consonant 57 times against 43.5 (p 0.020); initial 32 against 33.3 (p 0.61)",
-   "script": "analysis/robust/rb_kober_sigla.py",
-   "date": "2026-12-07"
-  },
-  {
    "check": "split-half replication",
    "verdict": "holds",
    "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
@@ -1179,6 +1172,13 @@
    "verdict": "weakens",
    "detail": "word-end pairs that keep the consonant share a site in 40 of 106 cases (38%), pairs that change it in 340 of 1076 (32%; p 0.12); same kind of text 67% vs 59% (p 0.06)",
    "script": "analysis/robust/rb_kober_related.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "SigLA (508 words): final-sign pairs share a consonant 57 times against 43.4 (p 0.019); initial 32 against 33.3 (p 0.60)",
+   "script": "analysis/robust/rb_kober_sigla.py",
    "date": "2026-12-07"
   }
  ],

@@ -26,10 +26,10 @@ res = {}
 for kp in ("prefix", "suffix"):
     P = [(a, b) for a, b, k in pairs if k == kp]
     os_, ok = rates(P); ns, nk = [], []
-    for _ in range(2000):
+    for _ in range(10000):
         R = [(rng.choice(bydocs[min(W[a]["n_docs"], 4)]), rng.choice(bydocs[min(W[b]["n_docs"], 4)])) for a, b in P]
         x, y = rates(R); ns.append(x); nk.append(y)
-    ps = (sum(x >= os_ for x in ns) + 1) / 2001; pk = (sum(y >= ok for y in nk) + 1) / 2001
+    ps = (sum(x >= os_ for x in ns) + 1) / 10001; pk = (sum(y >= ok for y in nk) + 1) / 10001
     res[kp] = (len(P), os_, np.mean(ns), ps, ok, np.mean(nk), pk); print(kp, res[kp])
 txt = "; ".join(f"{k} pairs ({v[0]}): same site {v[1]:.0%} vs {v[2]:.0%} for matched random pairs (p {v[3]:.4f}), same kind of text {v[4]:.0%} vs {v[5]:.0%} (p {v[6]:.4f})" for k, v in res.items())
 for fid in ("affixinventory", "morph", "suffixpairs"):

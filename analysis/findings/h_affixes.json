@@ -14,8 +14,8 @@
    },
    {
     "label": "Signs that stand out (corrected q < 0.05), Linear A",
-    "observed": "prefix I- (p 0.001); suffix -ME (p 0.001)",
-    "control": "Knossos: 0 prefixes, 18 suffixes; Pylos: 0 prefixes, 19 suffixes"
+    "observed": "prefixes I- (p 0.0003) and A- (p 0.004, q 0.04); suffix -ME (p 0.0001); 10,000 shuffles",
+    "control": "Knossos: 0 prefixes, 16 suffixes; Pylos: 1 prefix (E-), 19 suffixes"
    },
    {
     "label": "Knossos tablets drawn to Linear A's vocabulary size (782), five draws",
@@ -30,13 +30,13 @@
    },
    {
     "label": "KA- and SI- as prefixes on lineara.xyz",
-    "observed": "KA- 5 vs 1.5 (p 0.012); SI- 5 vs 1.7 (p 0.017)",
-    "control": "q 0.08 each after correction"
+    "observed": "KA- 5 vs 1.5 (p 0.011); SI- 5 vs 1.6 (p 0.015)",
+    "control": "q 0.06 each after correction"
    },
    {
     "label": "Are the pairs related words? Word and word-plus-one-sign at the same site",
     "observed": "prefix pairs 46%, suffix pairs 41%",
-    "control": "28–29% for random pairs with the same document counts (p 0.0005, 0.006); 22% for pairs that merely share two signs"
+    "control": "28–29% for random pairs with the same document counts (p 0.0003, 0.006; 10,000 draws); 22% for pairs that merely share two signs"
    }
   ],
   "detail": "Examples: I-DA-MA-TE / DA-MA-TE, I-KI-RA / KI-RA; SI-DA-RE / DA-RE, SI-KI-RA / KI-RA, SI-MI-TA / MI-TA; KA-KU-PA / KU-PA, KA-SA-RU / SA-RU, KA-NU-TI / NU-TI. KI-RA takes both I- and SI-. This extends 'Prefix I- is real' and 'Linear A adds endings to words less than Greek does' to every sign at once, and gives SI- and KA- as new prefix candidates. The two members of a pair turn up at the same site and in the same kind of text more often than chance, so most pairs are related words rather than accidents of spelling.",

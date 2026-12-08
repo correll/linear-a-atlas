@@ -531,17 +531,17 @@
    {
     "label": "Final-sign pairs sharing a consonant, Linear A (1,182 pairs)",
     "observed": "106",
-    "control": "83 expected (1.28×; p 0.0025)"
+    "control": "83 expected (1.28×; p 0.0015, 10,000 draws)"
    },
    {
     "label": "Initial-sign pairs sharing a consonant",
     "observed": "66 of 948",
-    "control": "65 expected (p 0.47)"
+    "control": "65 expected (p 0.46)"
    },
    {
     "label": "Replication on SigLA (508 words): final-sign pairs sharing a consonant",
     "observed": "57",
-    "control": "43.5 expected (p 0.020); initial 32 vs 33.3"
+    "control": "43.4 expected (p 0.019, 10,000 draws); initial 32 vs 33.3"
    },
    {
     "label": "Final-sign pairs sharing a consonant, Knossos tablets drawn to Linear A's size (3 draws)",
@@ -821,7 +821,7 @@
    {
     "label": "Same word, different slot at another site (what follows it, whether it heads the text)",
     "observed": "Linear A: only 2 testable word-site pairs",
-    "control": "Linear B: 85 pairs, slot differs well beyond chance (distance 0.63 vs 0.42, p 0.0005), with the same meaning"
+    "control": "Linear B: 85 pairs, slot differs well beyond chance (distance 0.63 vs 0.42, p 0.0001, 10,000 shuffles), with the same meaning"
    }
   ],
   "detail": "Divergence is the mean difference between a word's commodity-sign profiles at two sites (total variation distance, 0 to 1), compared with the same entries reshuffled between sites. Linear B words such as personal names recur at Knossos and Pylos for different people with different goods; the same would happen in Linear A. A diagnostic test needs a word whose role is clear (a transaction term such as KU-RO) changing role between sites, not just its company. Even a change of slot is not diagnostic: in Linear B the same word often sits in a different place in the entry at Knossos and at Pylos (different tablet formats), without any change of meaning.",
@@ -1174,12 +1174,12 @@
    {
     "label": "Held-out Linear A signs whose consonant is predicted correctly (3 neighbours)",
     "observed": "23% of 47",
-    "control": "7% with labels shuffled among signs of similar frequency (p 0.002)"
+    "control": "7% with labels shuffled among signs of similar frequency (p 0.0008, 10,000 shuffles)"
    },
    {
     "label": "Same predictor on Linear B at the same size",
     "observed": "30% of 53",
-    "control": "8% (p 0.001)",
+    "control": "8.5% (p 0.0001)",
     "kind": "control"
    },
    {
@@ -1805,8 +1805,8 @@
    },
    {
     "label": "Signs that stand out (corrected q < 0.05), Linear A",
-    "observed": "prefix I- (p 0.001); suffix -ME (p 0.001)",
-    "control": "Knossos: 0 prefixes, 18 suffixes; Pylos: 0 prefixes, 19 suffixes"
+    "observed": "prefixes I- (p 0.0003) and A- (p 0.004, q 0.04); suffix -ME (p 0.0001); 10,000 shuffles",
+    "control": "Knossos: 0 prefixes, 16 suffixes; Pylos: 1 prefix (E-), 19 suffixes"
    },
    {
     "label": "Knossos tablets drawn to Linear A's vocabulary size (782), five draws",
@@ -1821,13 +1821,13 @@
    },
    {
     "label": "KA- and SI- as prefixes on lineara.xyz",
-    "observed": "KA- 5 vs 1.5 (p 0.012); SI- 5 vs 1.7 (p 0.017)",
-    "control": "q 0.08 each after correction"
+    "observed": "KA- 5 vs 1.5 (p 0.011); SI- 5 vs 1.6 (p 0.015)",
+    "control": "q 0.06 each after correction"
    },
    {
     "label": "Are the pairs related words? Word and word-plus-one-sign at the same site",
     "observed": "prefix pairs 46%, suffix pairs 41%",
-    "control": "28–29% for random pairs with the same document counts (p 0.0005, 0.006); 22% for pairs that merely share two signs"
+    "control": "28–29% for random pairs with the same document counts (p 0.0003, 0.006; 10,000 draws); 22% for pairs that merely share two signs"
    }
   ],
   "detail": "Examples: I-DA-MA-TE / DA-MA-TE, I-KI-RA / KI-RA; SI-DA-RE / DA-RE, SI-KI-RA / KI-RA, SI-MI-TA / MI-TA; KA-KU-PA / KU-PA, KA-SA-RU / SA-RU, KA-NU-TI / NU-TI. KI-RA takes both I- and SI-. This extends 'Prefix I- is real' and 'Linear A adds endings to words less than Greek does' to every sign at once, and gives SI- and KA- as new prefix candidates. The two members of a pair turn up at the same site and in the same kind of text more often than chance, so most pairs are related words rather than accidents of spelling.",

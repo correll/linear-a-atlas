@@ -4,7 +4,7 @@ import sys,io,contextlib,random,collections,re
 sys.path.insert(0,'/home/claude/linear-a-atlas/analysis'); sys.path.insert(0,'/home/claude/linear-a-atlas/analysis/robust')
 exec(open('/home/claude/linear-a-atlas/analysis/robust/rb_kober.py').read().split('A = run(')[0])
 import aegean
-def run_pos(V,pos,n=2000):
+def run_pos(V,pos,n=10000):
     V={w for w in V if all(cv(s) for s in w)}
     by=collections.defaultdict(list)
     for w in V:
