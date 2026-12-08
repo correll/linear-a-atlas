@@ -106,6 +106,17 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
   7 vs 0.59; closer to Knossos than Pylos (0.395 vs 0.455); 81% of repeated words at one site (24% random);
   Haghia Triada vs rest company r 0.42. Findings carry a 'replicated on SigLA' badge.
 
+## Corrections and lessons (found by checking our own work)
+
+- The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.
+- The two faces of one tablet are separate objects; in pairwise tests they inflate results (hand classifier
+  31% → 15%; same-hand word sharing +8.5 → +6.6).
+- Shuffling entries one by one overstates tests where entries cluster on tablets (fractions by hand
+  p 0.0003 → 0.04).
+- Random subsamples of a vocabulary break word families; use whole-site vocabularies.
+- The sign-company result leans on the R series and on two-sign words and is unclear in each half of the
+  corpus: now 'open', weight lowered.
+
 ## Site changes
 
 Hypotheses page ranks future finds by how many statuses they would flip; findings carry added/updated dates
@@ -131,3 +142,4 @@ match).
 4. Review older findings for comparison runs still counted in the p-value ledger (today's and the obvious
    Linear B ones are marked `"kind": "control"`).
 5. Run the new language tests on the Knossos sceptre text (KN Zg 57/58) once its reading is entered.
+6. Re-check older pairwise and permutation tests (before today) for the faces and entry-clustering issues.
