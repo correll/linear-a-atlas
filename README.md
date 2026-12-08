@@ -40,6 +40,10 @@ See the Findings page for numbers, controls, caveats and the negative results.
 
 Derived statements are leads for testing, not results. The site's Knowledge page searches the graph, shows every statement about a word, affix, sign or topic, and lists the tables behind each rule.
 
+## Robustness
+
+Every finding has been put through the checks that fit it, and the results are stored in `data/robustness.json` (scripts in `analysis/robust/`) and shown under each finding on the site: a second transcription (SigLA), counting the two faces of a tablet once, shuffling whole tablets instead of single entries, leaving one site or tablet out, splitting the documents into random halves, frequency-matched nulls, Linear B positive controls at Linear A's size, sensitivity to sealing batches and to research bias, other random seeds, and re-running the original script. A check "weakens" a finding when the result shrinks or loses significance under it; several findings were restated or set back to "open" this way. `data/PROVENANCE.md` says which script makes each data file.
+
 ## Layout
 
 ```

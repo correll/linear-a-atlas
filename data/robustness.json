@@ -1051,6 +1051,13 @@
    "detail": "re-running analysis/ratios.py, analysis/ratios_tablet.py, analysis/ratios_lb.py reproduces the committed data files (key order aside)",
    "script": "",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-paired within the same entries",
+   "verdict": "holds",
+   "detail": "GRA:OLE 22 entries, spread 0.98 vs 1.76 re-paired (p 0.0002); NI:VIN 11 entries, spread 0.70 vs 0.98 re-paired (p 0.0518); CYP:NI 11 entries, spread 0.89 vs 1.42 re-paired (p 0.0180); *304:OLE 10 entries, spread 0.71 vs 1.26 re-paired (p 0.0160). Keeping exactly these entries' amounts and only re-pairing them is the stricter null: big entries get big amounts of both goods anyway",
+   "script": "analysis/robust/rb_rations_repair.py",
+   "date": "2026-12-07"
   }
  ],
  "goods": [
