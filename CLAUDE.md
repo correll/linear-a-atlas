@@ -7,7 +7,8 @@ The site (GitHub Pages, repo `correll/linear-a-atlas`) is the public face; `data
 
 ## Owner's working hypotheses (test, don't assume)
 - H-a: Linear A and Linear B are unrelated beyond reused sign shapes. (Under pressure: Linear B sound
-  values work on Linear A in our own tests; the literature mostly argues for continuity.)
+  values work on Linear A in our own tests; signs with the same LB consonant keep the same company in LA
+  (p .004; SigLA p .0003). The *languages* differ: endings, vowels, I- prefix, no copy-vowel spelling.)
 - H-b: Words carry locally different meanings.
 - H-c: Seal series are chains of provenance.
 
@@ -40,6 +41,11 @@ Status: [ ] not started · [~] in progress · [x] first pass done
    of site, would make each test decisive ("where to dig"). Output: `data/power.json`.
 5. [x] **Joint Linear A / Cretan Hieroglyphic / Phaistos Disc model.** Davis: same language. Test with a
    controlled sign-homomorph model; remember our result that Disc "fits" alone are not diagnostic.
+
+7. [~] **Linear B / Greek as a test bed for every method.** Run each Linear A method on Linear B (and the
+   Cypriot syllabary) where answers are known, before trusting it on Linear A. Done: role rules, prefixes,
+   suffixes, endings, sign company, vowel agreement, scribe sharing, slot shifts, ligature spread.
+   Output: `data/structure_compare.json` (Statistics page table).
 
 6. [~] **Grow the corpus from the literature.** Databases (GORILA-based: lineara.xyz, SigLA, pyaegean)
    miss documents published later or only cited in papers (e.g. PO Zg 1, THE Zb 14, SY Zb 9, PK Za 2,
