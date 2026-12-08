@@ -1,13 +1,33 @@
 [
- {"id": "suffixpairs", "area": "Script and language", "status": "open", "added": "2026-12-07",
+ {
+  "id": "suffixpairs",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-07",
   "title": "Linear A adds endings to words less than Greek does, and its commonest added ending is -ME",
-  "claim": "Count pairs of attested words where one is the other plus a final sign (SA-RA / SA-RA-ME), against vocabularies reshuffled position by position. Greek Linear B has two to four times the chance number, almost all from known endings and enclitics (-o, -qe 'and', -de, -jo, -i). Linear A has fewer (1.8×), and its most enriched added sign is -ME, mostly on words of the libation formula: (J)A-SA-SA-RA / -ME, SA-RA / SA-RA-ME, I-JA-PA / I-JA-PA-ME, also A-RA-TU / A-RA-TU-ME and MA-RU / MA-RU-ME.",
+  "claim": "Count pairs of attested words where one is the other plus a final sign (SA-RA / SA-RA-ME), against vocabularies reshuffled position by position. Greek Linear B has two to four times the chance number, almost all from known endings and enclitics (-o, -qe 'and', -de, -jo, -i). Linear A has fewer (1.8×), and its most enriched added sign is -ME: half of the pairs are libation-formula words ((J)A-SA-SA-RA / -ME, SA-RA / SA-RA-ME), the rest administrative (I-JA-PA / I-JA-PA-ME at Khania, A-RA-TU / A-RA-TU-ME on a roundel with a goat sign, MA-RU / MA-RU-ME at Haghia Triada).",
   "numbers": [
-   {"label": "Word + final-sign pairs, Linear A (782 words)", "observed": "111", "control": "61 expected (1.8×)"},
-   {"label": "Same, Linear B Knossos (1,382) and Pylos (1,702)", "observed": "172 and 277", "control": "71 and 66 expected (2.4× and 4.2×)", "kind": "control"},
-   {"label": "Pairs with added -ME, Linear A", "observed": 6, "control": "0.6 expected (p 0.005)"}
+   {
+    "label": "Word + final-sign pairs, Linear A (782 words)",
+    "observed": "111",
+    "control": "61 expected (1.8×)"
+   },
+   {
+    "label": "Same, Linear B Knossos (1,382) and Pylos (1,702)",
+    "observed": "172 and 277",
+    "control": "71 and 66 expected (2.4× and 4.2×)",
+    "kind": "control"
+   },
+   {
+    "label": "Pairs with added -ME, Linear A",
+    "observed": 6,
+    "control": "0.6 expected (p 0.005)"
+   }
   ],
   "detail": "Other enriched Linear A additions are -RA, -SE and -TI (each 2–3× expected); -TE pairs include A-DI-KI-TE / A-DI-KI-TE-TE and SI-RU / SI-RU-TE. Together with 'Linear A has no small set of favourite word endings', this points to some suffixation, but not a Greek-style system of a few endings on most words.",
-  "caveat": "Whole-site vocabularies (not random subsamples, which break up word families). A pair can also arise from two unrelated words; -ME pairs cluster in one religious formula, so they may be one word family rather than a general suffix.",
-  "data": ["suffix_lb"]}
+  "caveat": "Whole-site vocabularies (not random subsamples, which break up word families). A pair can also arise from two unrelated words; half the -ME pairs come from one religious formula, so the count partly reflects one word family.",
+  "data": [
+   "suffix_lb"
+  ]
+ }
 ]
