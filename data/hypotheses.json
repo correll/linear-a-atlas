@@ -314,6 +314,12 @@
 "finding": "dikte"
 },
 {
+"id": "E_comp",
+"type": "evidence",
+"title": "Signs with the same LB consonant share contexts in LA (p .004)",
+"finding": "signcompany"
+},
+{
 "id": "E_var",
 "type": "evidence",
 "title": "Last-sign variants cluster by site in LB, not LA",
@@ -721,6 +727,24 @@
 "source": "E_dikte",
 "target": "H8",
 "rel": "supports",
+"w": 1
+},
+{
+"source": "E_comp",
+"target": "H1",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "E_comp",
+"target": "H5",
+"rel": "undermines",
+"w": 2
+},
+{
+"source": "E_comp",
+"target": "H23",
+"rel": "undermines",
 "w": 1
 },
 {

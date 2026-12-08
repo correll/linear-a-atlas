@@ -1,0 +1,322 @@
+{
+ "signs": 59,
+ "known": 52,
+ "vowel_match": 0.25,
+ "vowel_null": 0.211,
+ "p_vowel": 0.3028,
+ "consonant_match": 0.288,
+ "consonant_null": 0.054,
+ "p_consonant": 0.0005,
+ "unknown": {
+  "*306": {
+   "count": 15,
+   "nearest": [
+    [
+     "A",
+     0.624
+    ],
+    [
+     "U",
+     0.586
+    ],
+    [
+     "O",
+     0.564
+    ],
+    [
+     "TA₂",
+     0.562
+    ],
+    [
+     "QE",
+     0.556
+    ]
+   ],
+   "vowel_vote": [
+    [
+     "A",
+     2
+    ],
+    [
+     "U",
+     1
+    ]
+   ]
+  },
+  "*21F": {
+   "count": 18,
+   "nearest": [
+    [
+     "QE",
+     0.656
+    ],
+    [
+     "SI",
+     0.654
+    ],
+    [
+     "MA",
+     0.634
+    ],
+    [
+     "TE",
+     0.622
+    ],
+    [
+     "MI",
+     0.618
+    ]
+   ],
+   "vowel_vote": [
+    [
+     "E",
+     2
+    ],
+    [
+     "I",
+     2
+    ]
+   ]
+  },
+  "*301": {
+   "count": 36,
+   "nearest": [
+    [
+     "ZU",
+     0.654
+    ],
+    [
+     "DU",
+     0.639
+    ],
+    [
+     "SE",
+     0.633
+    ],
+    [
+     "PI",
+     0.63
+    ],
+    [
+     "DA",
+     0.615
+    ]
+   ],
+   "vowel_vote": [
+    [
+     "U",
+     2
+    ],
+    [
+     "E",
+     1
+    ]
+   ]
+  },
+  "*118": {
+   "count": 23,
+   "nearest": [
+    [
+     "RU",
+     0.657
+    ],
+    [
+     "NE",
+     0.632
+    ],
+    [
+     "PU",
+     0.617
+    ],
+    [
+     "RE",
+     0.616
+    ],
+    [
+     "E",
+     0.608
+    ]
+   ],
+   "vowel_vote": [
+    [
+     "E",
+     3
+    ],
+    [
+     "U",
+     2
+    ]
+   ]
+  },
+  "VIN": {
+   "count": 12,
+   "nearest": [
+    [
+     "RA₂",
+     0.629
+    ],
+    [
+     "PU",
+     0.567
+    ],
+    [
+     "TA₂",
+     0.553
+    ],
+    [
+     "RO",
+     0.546
+    ],
+    [
+     "NE",
+     0.543
+    ]
+   ],
+   "vowel_vote": [
+    [
+     "A",
+     2
+    ],
+    [
+     "U",
+     1
+    ]
+   ]
+  },
+  "VS": {
+   "count": 34,
+   "nearest": [
+    [
+     "RO",
+     0.56
+    ],
+    [
+     "RA₂",
+     0.535
+    ],
+    [
+     "ME",
+     0.519
+    ],
+    [
+     "NE",
+     0.517
+    ],
+    [
+     "TA₂",
+     0.516
+    ]
+   ],
+   "vowel_vote": [
+    [
+     "A",
+     2
+    ],
+    [
+     "E",
+     2
+    ]
+   ]
+  },
+  "*411": {
+   "count": 15,
+   "nearest": [
+    [
+     "A",
+     0.462
+    ],
+    [
+     "QA",
+     0.404
+    ],
+    [
+     "O",
+     0.392
+    ],
+    [
+     "U",
+     0.384
+    ],
+    [
+     "KU",
+     0.384
+    ]
+   ],
+   "vowel_vote": [
+    [
+     "A",
+     2
+    ],
+    [
+     "U",
+     2
+    ]
+   ]
+  }
+ },
+ "controls": [
+  {
+   "corpus": "Linear A",
+   "exclude_pure_vowels": false,
+   "signs": 52,
+   "vowel_match": 0.25,
+   "vowel_null": 0.214,
+   "p_vowel": 0.3187,
+   "consonant_match": 0.288,
+   "consonant_null": 0.054,
+   "p_consonant": 0.001
+  },
+  {
+   "corpus": "Linear A",
+   "exclude_pure_vowels": true,
+   "signs": 47,
+   "vowel_match": 0.277,
+   "vowel_null": 0.22,
+   "p_vowel": 0.2458,
+   "consonant_match": 0.213,
+   "consonant_null": 0.058,
+   "p_consonant": 0.002
+  },
+  {
+   "corpus": "Linear B",
+   "exclude_pure_vowels": false,
+   "signs": 70,
+   "vowel_match": 0.386,
+   "vowel_null": 0.197,
+   "p_vowel": 0.001,
+   "consonant_match": 0.386,
+   "consonant_null": 0.046,
+   "p_consonant": 0.001
+  },
+  {
+   "corpus": "Linear B",
+   "exclude_pure_vowels": true,
+   "signs": 65,
+   "vowel_match": 0.4,
+   "vowel_null": 0.201,
+   "p_vowel": 0.002,
+   "consonant_match": 0.385,
+   "consonant_null": 0.047,
+   "p_consonant": 0.001
+  }
+ ],
+ "frequency_stratified": {
+  "consonant": {
+   "observed": 0.213,
+   "null": 0.074,
+   "p": 0.0042
+  },
+  "vowel": {
+   "observed": 0.277,
+   "null": 0.242,
+   "p": 0.35
+  }
+ },
+ "linear_b_subsampled_to_linear_a_size": {
+  "runs": 20,
+  "consonant_mean": 0.292,
+  "consonant_min": 0.204,
+  "vowel_mean": 0.412,
+  "vowel_min": 0.3
+ }
+}
