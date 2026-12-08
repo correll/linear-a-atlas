@@ -116,14 +116,20 @@
     "label": "Replication on the SigLA transcription (80 repeated words)",
     "observed": "81% at one site",
     "control": "24% with documents drawn at random"
+   },
+   {
+    "label": "Repeated word families found at 2+ sites, against documents of the same kind drawn at random",
+    "observed": "offering objects 69% (0.73× random); tablets and other administrative clay 29% (0.37× random)",
+    "control": "both local (p 0.002 and 0.0005), the administrative vocabulary about twice as much: religious words travel, names and headings stay home"
    }
   ],
   "detail": "Inside Haghia Triada the four tablet deposits share their vocabulary freely (27% in one deposit vs 24% at random), while Knossos's 22 Linear B deposits keep their own (43% vs 9%).",
   "caveat": "Local names and local business produce locality in any language. Same code run on both corpora.",
   "data": [
-   "locality",
+   "deposit_tests",
+   "genre_spread",
    "linb_control",
-   "deposit_tests"
+   "locality"
   ],
   "sigla_replication": "yes",
   "updated": "2026-12-07"
