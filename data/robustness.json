@@ -332,7 +332,7 @@
   {
    "check": "re-run prefix_sigla",
    "verdict": "holds",
-   "detail": "re-running prefix_sigla: A- 9 vs 2.37 (p 0.01), I- 3 vs 0.89 (p 0.07) on SigLA, as quoted",
+   "detail": "re-running prefix_sigla: A- 9 vs 2.37 (p 0.01; finding quotes 0.005), I- 3 vs 0.89 (p 0.07; finding 0.05): same counts, p moves with the shuffles",
    "script": "",
    "date": "2026-12-07"
   }
@@ -902,6 +902,13 @@
    "verdict": "holds",
    "detail": "re-running analysis/votive_initials.py reproduces the committed data files (key order aside)",
    "script": "",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run initial_alternation",
+   "verdict": "holds",
+   "detail": "A-/JA- alternation 3 pairs vs 0.34 expected (p 0.01; finding 0.013)",
+   "script": "analysis/initial_alternation.py",
    "date": "2026-12-07"
   }
  ],
