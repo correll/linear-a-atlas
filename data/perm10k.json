@@ -538,5 +538,45 @@
   "script": "analysis/size_measured.py",
   "note": "",
   "date": "2026-12-07"
+ },
+ {
+  "finding": "values",
+  "label": "Linear A words (3+ signs) found letter for letter",
+  "old_p": null,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/enrich/ab_names.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "signpos",
+  "label": "Correlation of word-initial rates",
+  "old_p": 0.0002,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/stats_more.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "tabletsize",
+  "label": "Spread within sites",
+  "old_p": 0.0002,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/size_measured.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "sealmarks",
+  "label": "Seal-mark association",
+  "old_p": 0.0002,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/enrich/sealmarks2.py",
+  "note": "",
+  "date": "2026-12-07"
  }
 ]

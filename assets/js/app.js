@@ -958,11 +958,15 @@
   async function renderFindings() {
     const F = await load('findings');
     ROB = await load('robustness').catch(() => ({}));
-    const areas = ['All', ...(F.some((f) => f.added || f.updated) ? ['Recent'] : []), ...new Set(F.map((f) => f.area))];
+    const PV0 = await load('pvalues').catch(() => null);
+    const SURV = new Set(PV0 ? PV0.rows.filter((r) => r.survives_bh).map((r) => r.finding) : []);
+    const strong = (f) => { const rb = ROB[f.id] || []; return f.status === 'holds' && SURV.has(f.id) && rb.filter((x) => x.verdict === 'holds').length >= 3 && !rb.some((x) => x.verdict === 'weakens'); };
+    const areas = ['All', ...(F.some(strong) ? ['Strongest'] : []), ...(F.some((f) => f.added || f.updated) ? ['Recent'] : []), ...new Set(F.map((f) => f.area))];
     let cur = 'All';
     const draw = () => {
       $('#find-filters').replaceChildren(...areas.map((a) => el('button', { class: 'chip', type: 'button', 'aria-pressed': String(a === cur), text: a, onclick: () => { cur = a; draw(); } })));
-      $('#findings').replaceChildren(...F.filter((f) => cur === 'All' || f.area === cur || (cur === 'Recent' && (f.added || f.updated))).map(findingCard));
+      const L = F.filter((f) => cur === 'All' || f.area === cur || (cur === 'Recent' && (f.added || f.updated)) || (cur === 'Strongest' && strong(f)));
+      $('#findings').replaceChildren(...(cur === 'Strongest' ? [el('p', { class: 'muted small', text: 'Findings that hold, have a p-value that survives the correction across all findings, and have passed three or more robustness checks with none weakening them.' })] : []), ...L.map(findingCard));
     };
     draw();
     const RV = Object.values(ROB).flat(); const rc = (v) => RV.filter((x) => x.verdict === v).length;

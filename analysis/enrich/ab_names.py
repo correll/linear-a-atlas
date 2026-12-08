@@ -26,7 +26,7 @@ signs = sorted({s for w in awords for s in w.split("-")})
 def count(mapping):
     return sum(1 for w in awords if "-".join(mapping[s] for s in w.split("-")) in bset)
 null = []
-for _ in range(2000):
+for _ in range(10000):
     sh = signs[:]; random.shuffle(sh); null.append(count(dict(zip(signs, sh))))
 print("null mean", sum(null) / len(null), "max", max(null))
 rows = []
@@ -34,4 +34,4 @@ for w in obs:
     occ = bocc[w]; sites = collections.Counter(s for s, _, _ in occ); ser = collections.Counter(f"{s[:2].upper() if s else '?'} {x}" for s, x, _ in occ)
     rows.append({"word": w.upper(), "linear_a": ", ".join(sorted(where[w])[:6]), "linear_a_n": len(where[w]), "linear_b_n": len(occ), "linear_b_sites": ", ".join(f"{k} {v}" for k, v in sites.most_common()), "linear_b_series": ", ".join(f"{k} {v}" for k, v in ser.most_common(5))})
 for r in rows: print(r)
-json.dump({"rows": rows, "a_words": len(awords), "matches": len(obs), "null_mean": round(sum(null) / len(null), 2), "null_max": max(null), "p": (1 + sum(v >= len(obs) for v in null)) / 2001}, open("enrich/ab_names.json", "w"), ensure_ascii=False, indent=0)
+json.dump({"rows": rows, "a_words": len(awords), "matches": len(obs), "null_mean": round(sum(null) / len(null), 2), "null_max": max(null), "p": (1 + sum(v >= len(obs) for v in null)) / 10001}, open("enrich/ab_names.json", "w"), ensure_ascii=False, indent=0)

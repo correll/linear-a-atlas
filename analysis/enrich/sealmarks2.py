@@ -8,7 +8,7 @@ rows = [(o["seal"], mark(o), o["scribe"], o["seal_motif"]) for o in O]
 def mi(p):
     n = len(p); a = collections.Counter(x for x, _ in p); b = collections.Counter(y for _, y in p); j = collections.Counter(p)
     return sum(c / n * math.log(c * n / (a[x] * b[y])) for (x, y), c in j.items())
-def test(pairs, name, n=5000, minc=3):
+def test(pairs, name, n=10000, minc=3):
     c1 = collections.Counter(x for x, _ in pairs); c2 = collections.Counter(y for _, y in pairs)
     pairs = [(x, y) for x, y in pairs if x and y and c1[x] >= minc and c2[y] >= minc]
     xs = [x for x, _ in pairs]; ys = [y for _, y in pairs]; obs = mi(pairs); null = []
