@@ -546,6 +546,13 @@
    "detail": "SigLA transcribes only 8 offering texts, too few to repeat a test on religious inscriptions",
    "script": "",
    "date": "2026-12-07"
+  },
+  {
+   "check": "same word length",
+   "verdict": "holds",
+   "detail": "comparing words of the same length (2, 3, 4, 5+ signs; word types, not families): pooled odds ratio 3.9 for an I-/JA-/U- start in offering texts (Mantel-Haenszel p 7.7e-09)",
+   "script": "analysis/robust/rb_votive_length.py",
+   "date": "2026-12-07"
   }
  ],
  "nameendings": [
@@ -631,8 +638,8 @@
   },
   {
    "check": "one more DI-KI-TE text elsewhere",
-   "verdict": "weakens",
-   "detail": "if one more non-Palaikastro text carried the word (3 of 5 vs 2 of 21) p becomes 0.03",
+   "verdict": "holds",
+   "detail": "if one more non-Palaikastro text carried the word (3 of 5 vs 2 of 21) the contrast stays at p 0.03",
    "script": "inline",
    "date": "2026-12-07"
   }
