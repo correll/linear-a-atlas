@@ -33,8 +33,9 @@ What already constrains the problem:
 - Accounts: KU-RO is a sum line under one rule (9 of 32 exact, chance 0.7; step 35). Per-artifact score: 104 artifacts,
   25% of words read, 33 dark, harsh mean 0.036 (unchanged since the baseline; the limit is anchors outside Haghia Triada).
 - Test beds: Knossos ↔ Pylos only; Thebes, Mycenae, Tiryns and Khania are too small or damaged for a keyed check.
-- To do: run Davis's full Phaistos Disc mapping (BSA, online 2 Dec 2026: 108 of 115 pairs in Linear A) through our
-  controls (shuffled/frequency-matched values, scrambled Disc, global company test).
+- Davis's full Disc mapping (BSA, online 2 Dec 2026: 108/115): his values not accessible; our control
+  (`analysis/disc_fit_all.py`, `disc_fit_relabel.py`) shows search-fitted free values give 87% on the real Disc and
+  85% (max 92%) on relabelled Discs (p 0.28). If his values become available, run them through these controls.
 - Literature check (8 Dec, `analysis/publication_status.py`, `notes/2026-12-08-literature-check.md`): all 66 research findings
   labelled: 7 published results we replicate, 26 partly published (our test is new), 33 unpublished (incl. tests of
   others' published claims). Every new

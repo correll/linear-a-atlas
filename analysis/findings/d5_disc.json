@@ -35,10 +35,16 @@
     "label": "Second test: sign-company structure of the Disc read with Davis's values vs Linear A (13 mapped signs, 106 tokens)",
     "observed": "r −0.16 (p 0.89)",
     "control": "Linear A samples of 61 words vs the rest: r 0.39–0.67; values shuffled: −0.15 to 0.23"
+   },
+   {
+    "label": "Davis 2026 (BSA): fit after choosing the free values — does a high share mean anything?",
+    "observed": "Real Disc: with the 14 shape-matched values fixed and the other 31 signs given distinct Linear A values by search, at most 100 of its 115 distinct word-internal pairs occur in Linear A words (87%); 99 on average at the controls' search effort",
+    "control": "Same Disc text with its signs relabelled, so the shape-matched values sit on other signs: 85% on average, up to 92%, and 28% of 1,000 relabellings fit as well as the real Disc (p 0.28). Placing the shape matches where Davis puts them gives no detectable advantage. Scrambled Discs (signs shuffled over the text) fit 78% (max 85%), but have about 161 distinct pairs against 115, so they are not a like-for-like control. Davis reports 108 of 115 (94%) with his own values, which were not available here; none of our 2,000 fits reached 108, so his values either use more freedom (shared values, a larger sign pool, his own word list) or carry a signal our search cannot find",
+    "kind": "control"
    }
   ],
   "detail": "Mapping (Evans number → Linear A): 19 DA, 31 KU, 34 PI, 12 QE, 45 RA₂, 22 SA, 35 TE, 25 *86, 08 I, 16 KI, 29 MA, 23 NA, 36 NI, 07 TI (Davis 2026, Table 8.2). Counting every pair occurrence rather than distinct pairs gives 30 of 42 against 17.8–20.7 expected, the same picture. This supports a link between the Disc's script and Linear A's sign sequences; it does not give a reading of the Disc. A second, global test disagrees: under Davis's values the Disc's signs do not keep the same company as in Linear A, while 61-word samples of Linear A itself already do. The pair test rewards a handful of attested sign pairs; the company test asks whether the whole pattern fits. With 106 mapped tokens both are fragile.",
-  "caveat": "Modest effect from 23 pairs. The homomorphs were chosen by a researcher who knew the text; a blind re-matching of shapes by others would make the test stronger. Davis (Annual of the British School at Athens, online 2 Dec 2026) now gives values for all Disc signs and reports 108 of 115 adjacent pairs attested in Linear A; that mapping has not yet been run through these controls.",
+  "caveat": "Modest effect from 23 pairs. The homomorphs were chosen by a researcher who knew the text; a blind re-matching of shapes by others would make the test stronger. Davis (Annual of the British School at Athens, online 2 Dec 2026) gives values for all Disc signs and reports 108 of 115 adjacent pairs attested in Linear A. His values were not available here; the 8 Dec control (data/disc_fit_all.json) shows that fitting the free values already gives 85-92% even with the shape matches misplaced.",
   "data": [
    "disc_company",
    "disc_davis"

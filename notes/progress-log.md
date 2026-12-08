@@ -69,3 +69,4 @@
 - 8 Dec: step 38 list_rules: current list rule beats independent-vote and adjacent-only rules in both archive directions; kept.
 - 8 Dec: Thebes checked as G3 test bed: 24 parseable lists, 2 key words — not usable without a hand key. Report and CLAUDE.md 'Where we stand' updated (steps 35–38).
 - 8 Dec: literature check of 24 strongest findings (publication_status.py): 7 published, 12 partly, 5 unpublished; greekadaptation corrected (8 of 14 pairs already known). Luwian retry: jsdelivr refuses the >50 MB repo; GitHub clone shows only a 29 KB Palaeolexicon Luwian list — no large lexicon available there.
+- 8 Dec: Davis BSA 2026 Disc claim tested without his values: free values fitted by search give 87% real vs 85% relabelled (p 0.28, 1,000 runs; 1,000 scrambled at 78% but not like-for-like); none of 2,000 fits reached his 108/115.
