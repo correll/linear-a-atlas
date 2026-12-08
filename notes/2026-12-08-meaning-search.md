@@ -23,6 +23,8 @@ whether it makes sense, and improve the mapping by local search; word kinds make
 - Step 3 (`analysis/total_words.py`): arithmetic as the check for 'total': only KU-RO (4 of 12 checkable, p 0.002);
   no second total word.
 
+- Step 4 (`analysis/kind_ensemble.py`): 2,000 bootstrap fits give each frequent word a kind with a confidence: 6 of 55 words ≥90%, 34 ≥70% (scrambled corpus: 0 and 19). The model knows only 4 kinds (Linear A has no outside labels for goods, titles or qualifiers), so vessel words come out as transaction terms.
+
 ## What this means for the proposal
 
 The score is everything. Usage profiles and kind sequences are too weak a score, even in Greek; Greek document

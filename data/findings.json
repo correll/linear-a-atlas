@@ -2339,6 +2339,11 @@
     "label": "Step 3: words followed by the sum of the entries before them (162 checkable positions on undamaged documents)",
     "observed": "KU-RO 4 of 12 (p 0.002); no other word more than once",
     "control": "any entry equals the running sum 4.9% of the time; DU-PA₃-NA, A-I and *86-SI-*118-KA match once each (HT 115b, HT 140), as chance allows: arithmetic finds no second 'total'"
+   },
+   {
+    "label": "Step 4: kind of every frequent unlabelled word with its uncertainty (55 words, 2,000 bootstrap fits)",
+    "observed": "6 words get one kind in ≥90% of fits, 34 in ≥70% (median 75%): SA-RU, *28B-NU-MA-RE, *324-DI-RA, SI-PI-KI, QA-*310-I person; DU-RE-ZA-SE, KI-RE-TA-NA place",
+    "control": "scrambled corpus (words shuffled among slots): 0 at ≥90%, 19 at ≥70% (median 65%)"
    }
   ],
   "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings).",
@@ -2346,7 +2351,8 @@
   "data": [
    "meaning_search",
    "meaning_search_semi",
-   "total_words"
+   "total_words",
+   "kind_ensemble"
   ]
  }
 ]
