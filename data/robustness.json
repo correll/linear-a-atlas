@@ -1345,6 +1345,13 @@
    "detail": "re-running analysis/keftiu.py: 2 of 4 spell words matched; random skeletons 1.46 (p 0.45), as quoted",
    "script": "",
    "date": "2026-12-07"
+  },
+  {
+   "check": "power",
+   "verdict": "weakens",
+   "detail": "with 4 spell words and 1.46 matches expected at random, only all 4 matching would reach p < 0.05 (p 0.018); 3 of 4 gives p 0.14. The test can show a strong match but cannot rule out a real one",
+   "script": "analysis/robust (inline)",
+   "date": "2026-12-08"
   }
  ],
  "keftiunames": [
@@ -1354,6 +1361,13 @@
    "detail": "random names from the same consonants find look-alikes as often (5.0 vs 5)",
    "script": "see finding",
    "date": "2026-12-07"
+  },
+  {
+   "check": "power",
+   "verdict": "weakens",
+   "detail": "random names already find a Linear A look-alike 5 times in 7 (71%), so even 7 of 7 would give p 0.09: look-alike matching cannot test the Keftiu names at all",
+   "script": "analysis/robust (inline)",
+   "date": "2026-12-08"
   }
  ],
  "placenamesgeo": [
@@ -1363,6 +1377,13 @@
    "detail": "look-alikes within 25 km of their namesake 31 of 164 against 27.5 for random Linear A words (p 0.22)",
    "script": "see finding",
    "date": "2026-12-07"
+  },
+  {
+   "check": "power",
+   "verdict": "weakens",
+   "detail": "the test needs about 41 genuine pairs if 50% of them lie within 25 km, 25 genuine pairs if 70% of them lie within 25 km, 18 genuine pairs if 90% of them lie within 25 km (of 164 look-alikes) to reach p < 0.05 with 80% power; so it rules out many genuine look-alikes, not a few",
+   "script": "analysis/robust/rb_placenames_power.py",
+   "date": "2026-12-08"
   }
  ],
  "disc": [
