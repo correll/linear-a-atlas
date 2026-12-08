@@ -7,7 +7,7 @@ O = [o for o in json.load(open("/home/claude/linear-a-atlas/data/objects.json"))
 R = {r["word"]: r["role"] for r in json.load(open("/home/claude/linear-a-atlas/data/word_roles2.json"))["roles"]}
 def ws(o, names_only=False):
     w = {x for x in (o.get("words") or "").split() if "-" in x and "*" not in x}
-    return {x for x in w if R.get(x, "").startswith("name")} if names_only else w
+    return {x for x in w if R.get(x, "").startswith("local entry word")} if names_only else w
 for names_only in (False, True):
     T = [(o["scribe"], ws(o, names_only)) for o in O]
     T = [t for t in T if t[1]]
