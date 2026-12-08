@@ -44,3 +44,7 @@ ends = sorted(((fisher_exact([[cR[s], len(RE_) - cR[s]], [cA[s], len(AE) - cA[s]
 out['endings_contrast'] = [dict(sign=s, votive=a, admin=c, p=p) for p, s, a, c in ends[:8]]
 print(out['endings_contrast'][:3])
 json.dump(out, open('/home/claude/linear-a-atlas/data/votive_initials.json', 'w'), indent=1)
+# all object groups
+out['by_group'] = {g: [sum(f[0] in ('I', 'JA', 'U') for f in S), len(S)] for g, S in V.items()}
+print(out['by_group'])
+json.dump(out, open('/home/claude/linear-a-atlas/data/votive_initials.json', 'w'), indent=1)
