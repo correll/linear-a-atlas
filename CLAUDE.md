@@ -56,6 +56,28 @@ Status: [ ] not started · [~] in progress · [x] first pass done
    endings vs role (Greek case endings undetectable at Linear A's size), vowel positions (Knossos, Cypriot).
    Output: `data/structure_compare.json` (Statistics page table).
 
+## To-do (owner, 8 Dec morning; keep updated, tick when done)
+Owner's three standing tasks, worked on independently:
+- [ ] **A. Import all published vocabulary proposals and run them through the test bench.**
+  - [ ] Harvest word → meaning proposals from every paper in `~/Downloads/linear-a-papers` and the literature
+        list (Younger's online lexicon, Davis 2014/2026, Salgarella 2025, Facchetti, Duhoux, Valério, Finkelberg,
+        Gordon's Semitic list, Best, Owens, Uchitel, Schrijver, Thomas, Neumann, Palmer, Georgiev). Record word,
+        gloss (paraphrased), kind implied, author, year, page; no quoted text.
+  - [ ] Map each gloss to a testable prediction (kind, slot, arithmetic, place, goods) and run `vocab_bench.py`
+        per author and per proposal, with the meanings-shuffled and frequency-matched nulls (10,000 draws).
+  - [ ] Add missing well-known items: single-sign words (TE, KU …) and KU-DO-NI; meaning_check facts for all.
+  - [ ] Re-examine the two bench misses: KI-RO 'deficit' and SU-KI-RI-TA 'Sybrita'.
+- [ ] **B. Turn the list of kinds into a network (relations after 'kind'; test each on Linear B first).**
+  - [ ] Belongs-to: heading → entries → total on each document (persons/goods under a place, office or person).
+  - [ ] Derivation: X / X-JA (place → 'of that place') pairs, checked against geography; Linear B -i-jo/-i-ja control.
+  - [ ] Finer classes inside a kind: words that substitute in the same slot (co-hyponyms), Linear B check.
+  - [ ] Opposites and variants: KU-RO vs KI-RO; spelling variants.
+  - [ ] Argument frames for transaction words (what stands before and after A-DU, U-MI-NA-SI, KI-RO …).
+  - [ ] Same person across documents (prosopography), link to seals (H-c).
+  - [ ] Output `data/word_network.json`; site view; relations as knowledge facts with a Linear B hit rate.
+- [ ] **C. Housekeeping.** findings.json must be refreshed (`findings_add.py`) after every finding edit; word-kind
+      models use the -RE/-RU ending, so ending tests must not reuse those kinds; graph lacks single-sign words.
+
 ## Data and pipeline
 - Corpora: `pyaegean` (`aegean.load('lineara'|'damos'|'sigla')`), lineara.xyz repo clone
   (`/home/claude/dl/lineara/repo`), DBAS Haghia Triada seals (`/home/claude/dl/dbas`).
