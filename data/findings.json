@@ -1516,10 +1516,16 @@
     "label": "Share of word types ending in the 5 commonest final signs",
     "observed": "Linear A 30%",
     "control": "Knossos 50%, Pylos 41%, Cypriot 46%"
+   },
+   {
+    "label": "Linear B words written just before VIR or MUL (people, mostly names; 324 types)",
+    "observed": "last − middle −1.05 bits; top-5 endings 51%",
+    "control": "so Greek names show the concentrated endings too",
+    "kind": "control"
    }
   ],
   "detail": "Word types of three or more signs, sampled to the size of the Cypriot corpus, 20–50 samples each. This sits with 'Word beginnings behave like Linear B; word endings do not', 'Words differing in their last sign stay together in Linear B, not in Linear A' and the missing vowel grouping in 'Signs that Linear B gives the same consonant keep the same company'.",
-  "caveat": "Linear A word lists mix names, headings and formula words; a language with case endings mostly on common nouns could still look like this if tablets list mainly names. Linear B tablets also list many names, and still show the effect.",
+  "caveat": "Linear A word lists mix names, headings and formula words. Greek personal names alone (Linear B words before the man/woman signs) show the same concentrated endings as Greek words in general, so a list made mostly of names would not hide them.",
   "data": [
    "position_entropy"
   ]
