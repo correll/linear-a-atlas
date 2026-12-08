@@ -72,4 +72,4 @@ frequency).
 1. Extend the company method to sign *pairs* (ligatures) and to logograms, to type unknown signs.
 2. Use headings (reliable names in Linear B) as the Minoan name list for anchor tests.
 3. Seal CMS II.6 11: tabulate marks vs full words by deposit and hand to test the abbreviation lead.
-4. Re-run the p-value ledger with controls excluded, so only primary tests are corrected.
+4. Mark the remaining control runs in older findings with `"kind": "control"` (done for today's), so the p-value ledger corrects only primary tests.

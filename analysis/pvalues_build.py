@@ -4,6 +4,8 @@ F = json.load(open("data/findings.json"))
 rows = []
 for f in F:
     for n in f.get("numbers", []):
+        if n.get("kind") == "control":  # comparison runs (e.g. on Linear B), not claims
+            continue
         txt = f"{n.get('observed', '')} {n.get('control', '')}"
         SUP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻", "0123456789-")
         for m in re.finditer(r"p\s*(?:=|<|≤)?\s*(0?\.\d+|1\.0|\d(?:\.\d+)?\s*×\s*10[⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)", txt):

@@ -954,36 +954,6 @@
   "added": "2026-12-07"
  },
  {
-  "id": "spellvariants",
-  "area": "Script and language",
-  "status": "open",
-  "title": "Words differing in their last sign stay together in Linear B, not in Linear A",
-  "claim": "In Linear B, pairs of words that differ only in the final sign (mostly case or number forms of one word) turn up at the same site far more than random pairs. In Linear A such pairs are spread across sites like random pairs. If Linear A endings were inflections of local words, as in Greek, they should cluster the way Linear B's do.",
-  "numbers": [
-   {
-    "label": "Last-sign variant pairs found at no common site, Linear B (2,010 pairs)",
-    "observed": "39%",
-    "control": "53% for random pairs of matched length and spread (p 0.001)"
-   },
-   {
-    "label": "Same, Linear A (70 pairs)",
-    "observed": "74%",
-    "control": "71% random (no clustering); 52% expected with Linear B's clustering (p 0.0001)"
-   },
-   {
-    "label": "Variant pairs differing inside the word, Linear A (95 pairs)",
-    "observed": "64%",
-    "control": "72% random (p 0.08 for fewer): no excess of cross-site spellings"
-   }
-  ],
-  "detail": "The internal-sign result also gives no support to regional spelling beyond the libation-formula variants: near-identical words are not more often split between sites than chance.",
-  "caveat": "Linear A site sets are dominated by Haghia Triada, and words of 3+ signs only. Linear A pairs differing in the last sign could still be inflections if Minoan inflected names and places that recur across sites more than Linear B's do.",
-  "data": [
-   "spelling_variants"
-  ],
-  "added": "2026-12-07"
- },
- {
   "id": "dikte",
   "area": "Religion",
   "status": "open",
@@ -1277,83 +1247,6 @@
   ]
  },
  {
-  "id": "nodulemarks",
-  "area": "Seals and administration",
-  "status": "open",
-  "title": "Within the KU/KA/SI/RO set, every busy seal uses the same mix",
-  "claim": "This refines 'Each seal goes with one set of written marks'. Among seals using the KU, KA, SI, RO set, the four marks occur in the same proportions on every busy seal, so inside that set the mark classifies the transaction, not the person sealing. A few small seals carry one recurring mark: sign 301 on seal 1 (5 of 6), ZE on seal 110 (5 of 6), KU on seal 117 (5 of 6).",
-  "numbers": [
-   {
-    "label": "Distinct marks per seal, summed over 43 seals (137 marked impressions)",
-    "observed": 80,
-    "control": "95.9 with marks shuffled (p 0.0002): marks are somewhat tied to seals"
-   },
-   {
-    "label": "KU/KA/SI/RO proportions across the six seals using them most",
-    "observed": "χ² 6.1",
-    "control": "p 0.99 for difference: the same mix on every seal"
-   },
-   {
-    "label": "Mark vs seal kind (ring, hard stone, soft stone…)",
-    "observed": "MI 0.23",
-    "control": "0.17 shuffled (p 0.04)"
-   },
-   {
-    "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
-    "observed": "4 (KU, KA, SI, TE)",
-    "control": "about 1.5 expected if 11 mark signs were drawn from ~60 syllabic signs (p 0.03); ZE (21 marks) and RO (20) occur once each on tablets"
-   }
-  ],
-  "detail": "Seals 11, 28, 70 and 101, which account for most nodules, each carry four to seven different marks. Hallager (1996) makes the matching point for Khania roundels: one seal (his seal 13) was pressed on roundels written by at least three different hands, so seal and scribe were separate roles. Part of the code is shared with the tablets: KU, KA, SI and TE are also standard one-sign abbreviations in tablet entries, while ZE and RO, frequent as marks, are almost absent there and look like nodule-only marks. The busiest seal, the ring CMS II.6 11 (two men walking; 253 nodules in the corpus), carries single-sign marks KA (58), SI (50), KU (42), RO (31), I (20) and also full words I-RA₂ (7), SI-KA (5) and DA-KA (5), written by at least three different hands. The marks I and SI could abbreviate the first two words; this is a lead, not a test. These three words are among the frequent words the literature hardly discusses.",
-  "caveat": "Marks as recorded in DBAS-HTC; illegible marks and uninscribed nodules are not counted. Seal numbers follow DBAS.",
-  "data": [
-   "nodule_marks"
-  ],
-  "added": "2026-12-07",
-  "updated": "2026-12-07"
- },
- {
-  "id": "alternations",
-  "area": "Script and language",
-  "status": "open",
-  "title": "D and R alternate in Linear A more than in Linear B; PU₂ and PU do not",
-  "claim": "Davis proposes that Linear A D was a dental fricative close to l/r, and PU₂ a bilabial fricative. Word pairs differing only in one consonant show D~R alternation 5.7 times the relabelled expectation in Linear A against 2.6 times in Knossos Linear B. PU₂~PU pairs occur once, below expectation.",
-  "numbers": [
-   {
-    "label": "D~R word pairs, Linear A (768 words)",
-    "observed": 14,
-    "control": "2.4 expected with consonants relabelled (p 0.03)"
-   },
-   {
-    "label": "D~R word pairs, Knossos Linear B (1,442 words)",
-    "observed": 5,
-    "control": "1.9 expected (p 0.14)"
-   },
-   {
-    "label": "PU₂~PU word pairs, Linear A",
-    "observed": 1,
-    "control": "2.7 expected"
-   },
-   {
-    "label": "D and R series by context similarity (same-vowel sign pairs), rank among consonant pairs",
-    "observed": "5th of 115 in Linear A",
-    "control": "63rd of 77 in Linear B cut to the same size; but D in Linear A is also close to K, T and S"
-   },
-   {
-    "label": "Company-based predictor with the D series held out: where do DA, DE, DI, DU go?",
-    "observed": "K, N, K, S",
-    "control": "none placed with R"
-   }
-  ],
-  "detail": "A pair is two words of equal length identical except for the consonant of one syllable (same vowel). Many consonant pairs are enriched in both scripts (K~S, K~T, R~T), because related forms and names share frames; D~R ranks fifth in Linear A and is not among the enriched pairs in Linear B, which is the direction Davis's hypothesis predicts.",
-  "caveat": "With dozens of consonant pairs tested, p 0.03 does not survive correction; read this as weak support. The null (random relabelling of consonants) keeps each consonant's frequency but not its position preferences.",
-  "data": [
-   "alternations"
-  ],
-  "added": "2026-12-07",
-  "updated": "2026-12-07"
- },
- {
   "id": "chdavis",
   "area": "Script and language",
   "status": "against",
@@ -1448,6 +1341,116 @@
    "disc_company",
    "disc_davis"
   ],
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "alternations",
+  "area": "Script and language",
+  "status": "open",
+  "title": "D and R alternate in Linear A more than in Linear B; PU₂ and PU do not",
+  "claim": "Davis proposes that Linear A D was a dental fricative close to l/r, and PU₂ a bilabial fricative. Word pairs differing only in one consonant show D~R alternation 5.7 times the relabelled expectation in Linear A against 2.6 times in Knossos Linear B. PU₂~PU pairs occur once, below expectation.",
+  "numbers": [
+   {
+    "label": "D~R word pairs, Linear A (768 words)",
+    "observed": 14,
+    "control": "2.4 expected with consonants relabelled (p 0.03)"
+   },
+   {
+    "label": "D~R word pairs, Knossos Linear B (1,442 words)",
+    "observed": 5,
+    "control": "1.9 expected (p 0.14)",
+    "kind": "control"
+   },
+   {
+    "label": "PU₂~PU word pairs, Linear A",
+    "observed": 1,
+    "control": "2.7 expected"
+   },
+   {
+    "label": "D and R series by context similarity (same-vowel sign pairs), rank among consonant pairs",
+    "observed": "5th of 115 in Linear A",
+    "control": "63rd of 77 in Linear B cut to the same size; but D in Linear A is also close to K, T and S"
+   },
+   {
+    "label": "Company-based predictor with the D series held out: where do DA, DE, DI, DU go?",
+    "observed": "K, N, K, S",
+    "control": "none placed with R"
+   }
+  ],
+  "detail": "A pair is two words of equal length identical except for the consonant of one syllable (same vowel). Many consonant pairs are enriched in both scripts (K~S, K~T, R~T), because related forms and names share frames; D~R ranks fifth in Linear A and is not among the enriched pairs in Linear B, which is the direction Davis's hypothesis predicts.",
+  "caveat": "With dozens of consonant pairs tested, p 0.03 does not survive correction; read this as weak support. The null (random relabelling of consonants) keeps each consonant's frequency but not its position preferences.",
+  "data": [
+   "alternations"
+  ],
+  "added": "2026-12-07",
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "spellvariants",
+  "area": "Script and language",
+  "status": "open",
+  "title": "Words differing in their last sign stay together in Linear B, not in Linear A",
+  "claim": "In Linear B, pairs of words that differ only in the final sign (mostly case or number forms of one word) turn up at the same site far more than random pairs. In Linear A such pairs are spread across sites like random pairs. If Linear A endings were inflections of local words, as in Greek, they should cluster the way Linear B's do.",
+  "numbers": [
+   {
+    "label": "Last-sign variant pairs found at no common site, Linear B (2,010 pairs)",
+    "observed": "39%",
+    "control": "53% for random pairs of matched length and spread (p 0.001)",
+    "kind": "control"
+   },
+   {
+    "label": "Same, Linear A (70 pairs)",
+    "observed": "74%",
+    "control": "71% random (no clustering); 52% expected with Linear B's clustering (p 0.0001)"
+   },
+   {
+    "label": "Variant pairs differing inside the word, Linear A (95 pairs)",
+    "observed": "64%",
+    "control": "72% random (p 0.08 for fewer): no excess of cross-site spellings"
+   }
+  ],
+  "detail": "The internal-sign result also gives no support to regional spelling beyond the libation-formula variants: near-identical words are not more often split between sites than chance.",
+  "caveat": "Linear A site sets are dominated by Haghia Triada, and words of 3+ signs only. Linear A pairs differing in the last sign could still be inflections if Minoan inflected names and places that recur across sites more than Linear B's do.",
+  "data": [
+   "spelling_variants"
+  ],
+  "added": "2026-12-07"
+ },
+ {
+  "id": "nodulemarks",
+  "area": "Seals and administration",
+  "status": "open",
+  "title": "Within the KU/KA/SI/RO set, every busy seal uses the same mix",
+  "claim": "This refines 'Each seal goes with one set of written marks'. Among seals using the KU, KA, SI, RO set, the four marks occur in the same proportions on every busy seal, so inside that set the mark classifies the transaction, not the person sealing. A few small seals carry one recurring mark: sign 301 on seal 1 (5 of 6), ZE on seal 110 (5 of 6), KU on seal 117 (5 of 6).",
+  "numbers": [
+   {
+    "label": "Distinct marks per seal, summed over 43 seals (137 marked impressions)",
+    "observed": 80,
+    "control": "95.9 with marks shuffled (p 0.0002): marks are somewhat tied to seals"
+   },
+   {
+    "label": "KU/KA/SI/RO proportions across the six seals using them most",
+    "observed": "χ² 6.1",
+    "control": "p 0.99 for difference: the same mix on every seal",
+    "kind": "control"
+   },
+   {
+    "label": "Mark vs seal kind (ring, hard stone, soft stone…)",
+    "observed": "MI 0.23",
+    "control": "0.17 shuffled (p 0.04)"
+   },
+   {
+    "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
+    "observed": "4 (KU, KA, SI, TE)",
+    "control": "about 1.5 expected if 11 mark signs were drawn from ~60 syllabic signs (p 0.03); ZE (21 marks) and RO (20) occur once each on tablets"
+   }
+  ],
+  "detail": "Seals 11, 28, 70 and 101, which account for most nodules, each carry four to seven different marks. Hallager (1996) makes the matching point for Khania roundels: one seal (his seal 13) was pressed on roundels written by at least three different hands, so seal and scribe were separate roles. Part of the code is shared with the tablets: KU, KA, SI and TE are also standard one-sign abbreviations in tablet entries, while ZE and RO, frequent as marks, are almost absent there and look like nodule-only marks. The busiest seal, the ring CMS II.6 11 (two men walking; 253 nodules in the corpus), carries single-sign marks KA (58), SI (50), KU (42), RO (31), I (20) and also full words I-RA₂ (7), SI-KA (5) and DA-KA (5), written by at least three different hands. The marks I and SI could abbreviate the first two words; this is a lead, not a test. These three words are among the frequent words the literature hardly discusses.",
+  "caveat": "Marks as recorded in DBAS-HTC; illegible marks and uninscribed nodules are not counted. Seal numbers follow DBAS.",
+  "data": [
+   "nodule_marks"
+  ],
+  "added": "2026-12-07",
   "updated": "2026-12-07"
  }
 ]
