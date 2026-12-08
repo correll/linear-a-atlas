@@ -24,13 +24,20 @@
     "observed": "1 (SU-KI-RI-TA / SU-KI-RI-TE-I-JA)",
     "control": "Linear B at full size: 201 pairs",
     "kind": "count"
+   },
+   {
+    "label": "Same name on several tablets (persons by outside label or list neighbours; recipient groups and grain words set aside)",
+    "observed": "26 names on 2+ tablets; 8 of them at 2+ sites (KU-PA₃-NU, DA-RE, SA-MA, PA-JA-RE, RE-ZA, *21F-*118, A-RI-NI-TA, U-*49)",
+    "control": "23.8 expected at 2+ sites if their tablets were drawn at random from all tablets (p 0.0001 for so few): names stay at their site",
+    "kind": "control"
    }
   ],
-  "detail": "The network is useful as a map (who stands with whom, which totals cover which entries; data/word_network.json), but the links themselves do not yet say what words mean. Recurring links (the same pair on 2+ documents) are almost all the fixed lists already known (finding 'wordnet', e.g. KU-NI-SU, SA-RU, DA-ME, DI-DE-RU, MI-NU-TE on HT 86 and 95). The one Linear B-tested inference that works, derivation, finds a place only where Linear A writes an adjective from it, which it almost never does in the surviving texts.",
+  "detail": "The network is useful as a map (who stands with whom, which totals cover which entries; data/word_network.json), but the links themselves do not yet say what words mean. Recurring links (the same pair on 2+ documents) are almost all the fixed lists already known (finding 'wordnet', e.g. KU-NI-SU, SA-RU, DA-ME, DI-DE-RU, MI-NU-TE on HT 86 and 95). The one Linear B-tested inference that works, derivation, finds a place only where Linear A writes an adjective from it, which it almost never does in the surviving texts. Names recur within a site far more than across sites; the 8 names found at two sites (Haghia Triada with Zakros, Khania, Phaistos or Palaikastro) are candidates for people who moved, or for common names (data/prosopography.json).",
   "caveat": "Faces of one tablet are counted as separate documents in the edge list. Entry kinds for Linear A come from outside labels and list spreading only (not from the ending-based models).",
   "data": [
    "word_network.json",
-   "derivation_pairs.json"
+   "derivation_pairs.json",
+   "prosopography.json"
   ]
  }
 ]
