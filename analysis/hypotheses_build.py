@@ -77,7 +77,7 @@ E = [  # id, title, finding id, status
  ("E_ration", "Grain:oil ≈3:1, figs:wine ≈4:5 across tablets (p ≤0.001)", "rations"),
  ("E_rings", "6 of 7 cross-site seals are rings (base 31%, p 0.004)", "rings"),
  ("E_econ", "Each archive records different goods (χ² 145 vs 32)", "siteeconomy"),
- ("E_kiro", "KI-RO lists: names with 1 each, KU-RO = count", "kiro"),
+ ("E_kirol", "KI-RO lists: names with 1 each, KU-RO = count", "kiro"),
  ("E_marks", "KU/KA/SI/RO marks in the same mix on every busy seal", "nodulemarks"),
  ("E_dr", "D~R alternation 5.7× in Linear A vs 2.6× in Linear B", "alternations"),
 ]
@@ -97,7 +97,7 @@ L = [  # from, to, relation, weight
  ("E_knpy", "H25", "supports", 2), ("E_knpy", "H1", "supports", 1), ("E_knpy", "H5", "undermines", 1),
  ("E_geo", "H27", "undermines", 2), ("E_lyk", "H26", "supports", 1), ("E_lyk", "H1", "supports", 1), ("E_kfn", "H24", "undermines", 1),
  ("H26", "H1", "requires", 1),
- ("E_slot", "H30", "undermines", 1), ("E_lmB", "H3", "undermines", 1), ("E_econ", "H21", "supports", 2), ("E_dr", "H32", "supports", 1), ("E_marks", "H9", "supports", 1), ("E_kiro", "H12", "supports", 1), ("E_kiro", "H11", "supports", 1), ("H32", "H1", "requires", 1), ("E_rings", "H20", "supports", 1), ("E_rings", "H9", "supports", 1), ("E_ration", "H31", "supports", 2), ("E_ration", "H13", "supports", 1), ("E_ration", "H14", "supports", 1), ("H31", "H11", "requires", 1), ("H30", "H7", "requires", 1), ("E_loan", "H29", "supports", 1), ("E_loan", "H15", "supports", 1), ("H29", "H15", "contradicts", 1), ("H29", "H1", "requires", 1),
+ ("E_slot", "H30", "undermines", 1), ("E_lmB", "H3", "undermines", 1), ("E_econ", "H21", "supports", 2), ("E_dr", "H32", "supports", 1), ("E_marks", "H9", "supports", 1), ("E_kirol", "H12", "supports", 1), ("E_kirol", "H11", "supports", 1), ("H32", "H1", "requires", 1), ("E_rings", "H20", "supports", 1), ("E_rings", "H9", "supports", 1), ("E_ration", "H31", "supports", 2), ("E_ration", "H13", "supports", 1), ("E_ration", "H14", "supports", 1), ("H31", "H11", "requires", 1), ("H30", "H7", "requires", 1), ("E_loan", "H29", "supports", 1), ("E_loan", "H15", "supports", 1), ("H29", "H15", "contradicts", 1), ("H29", "H1", "requires", 1),
  ("E_discD", "H17", "supports", 1), ("E_chD", "H28", "undermines", 1), ("H28", "H2", "requires", 1), ("E_discD", "H1", "supports", 1),
  ("E_onelang", "H2", "supports", 2), ("E_onelang", "H3", "undermines", 1),
  ("E_roles2", "H15", "supports", 1), ("E_roles2", "H25", "supports", 1), ("E_roles2", "H11", "supports", 1),
@@ -130,6 +130,7 @@ nodes += [{"id": i, "type": "future", "title": t, "text": x} for i, t, x, _ in T
 links = [{"source": a, "target": b, "rel": r, "w": w} for a, b, r, w in L]
 links += [{"source": i, "target": h, "rel": "would test", "w": 1} for i, _, _, hs in T for h in hs]
 ids = {n["id"] for n in nodes}
+assert len(ids) == len(nodes), "duplicate node id"
 assert all(l["source"] in ids and l["target"] in ids for l in links)
 json.dump({"nodes": nodes, "links": links}, open("data/hypotheses.json", "w"), ensure_ascii=False, indent=0)
 print(len(nodes), "nodes", len(links), "links")
