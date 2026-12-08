@@ -3,7 +3,7 @@ against position-shuffled pseudo-vocabularies (pseudo() from prefix_lb.py)."""
 import collections, itertools
 import numpy as np
 src = open('/home/claude/linear-a-atlas/analysis/prefix_lb.py').read()
-exec(src.split("VA = vocab")[0])
+exec(src.split("if __name__")[0])
 VA = vocab('lineara')
 def alt(V):
     stems = collections.defaultdict(set)
