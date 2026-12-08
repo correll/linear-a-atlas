@@ -98,6 +98,7 @@ E = [  # id, title, finding id, status
  ("E_kirol", "KI-RO lists: names with 1 each, KU-RO = count", "kiro"),
  ("E_marks", "Marks shared across seals, but each seal has its own mix (p 7e-6)", "nodulemarks"),
  ("E_goodslex", "Goods vocabulary not learnable from Linear A (held-out +0.15) as from Linear B (+0.50)", "goodslexicon"),
+ ("E_frame", "Linear A accounts are bare lists (7% in-list words vs Linear B 26%)", "docframe"),
  ("E_bench", "Published meanings from outside Linear A fit where their words stand (0.68 vs 0.36); Semitic etymologies fit only as chosen", "vocabbench"),
  ("E_dr", "D~R alternation only 1.5× once consonant frequency is kept (p 0.07; Linear B 1.3×)", "alternations"),
 ]

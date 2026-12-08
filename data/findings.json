@@ -2268,5 +2268,36 @@
    "lexicon_cv",
    "role_cv"
   ]
+ },
+ {
+  "id": "docframe",
+  "area": "Administration",
+  "status": "holds",
+  "added": "2026-12-08",
+  "title": "Linear A accounts are bare lists: few words stand between the entries",
+  "claim": "On administrative documents with two or more entries, every word is a heading, an entry (followed by a quantity), a total, or a word inside the list without a quantity (sub-headings, qualifiers, verbs, prepositions). In Linear A 77% of words are entries and 8% stand inside without a quantity; in Knossos and Pylos Linear B 34% are entries and 42% stand inside. Per document, Linear A averages 7% such words and 69% of documents have none; Linear B averages 26% and 36% have none.",
+  "numbers": [
+   {
+    "label": "Share of 'inside, no quantity' words per document, Linear A (146 documents)",
+    "observed": "7% (none on 69% of documents)",
+    "control": "Linear B 26% (none on 36%, 418 documents); difference 16–22 points (95% bootstrap interval, 10,000 draws)"
+   },
+   {
+    "label": "By site",
+    "observed": "Haghia Triada 6%, Khania 11%, Zakros 12%",
+    "control": "Knossos 26%, Pylos 26%"
+   },
+   {
+    "label": "Commonest inside words",
+    "observed": "Linear A: KI-RO (3), A-DU (2), then single words",
+    "control": "Linear B: pa-ro 'from' (77), to-so-de 'so much here' (75), e-ke 'holds' (62), pe-mo 'seed' (48), o-na-to 'lease' (34), o-da-a2 'and thus' (33)",
+    "kind": "control"
+   }
+  ],
+  "detail": "Greek accounts carry small sentences: prepositions, verbs of holding and giving, connectives, ownership. Linear A accounts carry almost none of this; what stands between entries are transaction terms (KI-RO, A-DU) and a handful of single words. So the accounts hold little syntax to read — word order and verb forms must come from the offering texts and the few longer inscriptions.",
+  "caveat": "Linear B includes land-tenure and personnel series written as sentences, which Linear A's archives may simply not have; the contrast is between archives as they survive, not a claim that Minoan had no syntax. Roles are assigned mechanically (a word followed by a number or by a goods sign and a number is an entry).",
+  "data": [
+   "doc_frame"
+  ]
  }
 ]

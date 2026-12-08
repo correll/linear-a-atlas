@@ -20,7 +20,7 @@ Every permutation test uses 10,000 draws (`data/perm10k.json`).
 ### All hypotheses
 
 <!-- AUTO -->
-Generated from the data files: 64 findings (29 hold, 28 open, 5 against, 2 corrections); 142 p-values in the ledger, 87 survive Benjamini–Hochberg at 5%.
+Generated from the data files: 65 findings (30 hold, 28 open, 5 against, 2 corrections); 142 p-values in the ledger, 87 survive Benjamini–Hochberg at 5%.
 
 | Hypothesis | Support : against (weighted links) |
 |---|---|

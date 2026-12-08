@@ -244,5 +244,6 @@ PROJECT = [
     ("g:Hieroglyphic", "word_structure", "Cretan Hieroglyphic words are built like Linear A words (same length mix, same sign-position contrast); Phaistos Disc words are not", "chdiscstructure", "genre-sensitive: Linear A offering texts differ from Linear A accounts"),
     ("g:Accounting", "goods_words", "words keep their place in a document across tablets (68% held-out vs 35%) but not their goods (+0.15 vs Linear B +0.50 at equal size): goods are written with signs, words name people, places and transactions", "goodslexicon", "agrees: grain words are recipients"),
     ("g:Accounting", "persons_get", "small numbers: words known from Linear B to be personal names are followed by a median of 2 (35% exactly 1), totals by 58, places by 8", "roles3", "agrees: KI-RO lists of persons with one unit"),
+    ("g:Accounting", "list_syntax", "accounts are bare lists: 7% of words per document stand between entries without a quantity, against 26% in Linear B (prepositions, verbs, connectives)", "docframe", ""),
     ("g:Minoan", "word_kinds", "persons, places, transaction terms and formula words can be told apart from usage alone (71% vs 26% shuffled, 42 outside-labelled words)", "roles3", ""),
 ]
