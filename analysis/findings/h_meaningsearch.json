@@ -71,9 +71,19 @@
     "observed": "13 different words in 14 inscriptions, each used once at one sanctuary (JA-DI-KI-TU at Iouktas, A-DI-KI-TE(-TE) at Palaikastro, TU-RU-SA at Kophinas, I-DA-MI at Syme…)",
     "control": "the fixed formula words recur at 3–5 sites each: the second slot is the variable one — place, deity or dedicant",
     "kind": "exploratory"
+   },
+   {
+    "label": "Step 8: a per-artifact sense score (slot fit learned from the labelled words) and a global score that one gibberish artifact pulls down (power mean, exponent −2), artifacts of 4+ words",
+    "observed": "Linear A with the combined kinds: global 0.463, 6% of 95 artifacts below chance",
+    "control": "kinds shuffled among words: 0.217 (p 0.001); Linear B gold kinds 0.493 vs shuffled 0.414 (p 0.005); same with 3, 5 or 6+ words"
+   },
+   {
+    "label": "Step 9: local search on that score, blind on Greek (Pylos slot fit, Knossos words)",
+    "observed": "the search raises the score to 0.57 — above the true kinds' 0.38 — while recovering 14% of kinds (chance level)",
+    "control": "anchored by each word's usage fit and the expected kind mix: 21% → 24%, score 0.50: the score can be gamed, and the true reading is not its optimum"
    }
   ],
-  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings).",
+  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Steps 8–9 built the per-artifact score the owner asked for and showed its central danger: free search makes every artifact 'make sense' better than the true reading does. A usable score must rank the true Greek reading above everything the search finds; that is now the acceptance test for any new score. Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings).",
   "caveat": "Exploratory design: two feature sets were tried (the second adds 'closes a list of 3+' and 'in a list of 3+'); both are reported here and the second is the one in the script. Knossos and Pylos archives hold different series, which itself makes transfer hard; Linear A's outside labels are few (22 words with 2+ uses).",
   "data": [
    "meaning_search",
@@ -82,7 +92,10 @@
    "kind_ensemble",
    "list_homogeneity",
    "combined_kinds",
-   "formula_slot2"
+   "formula_slot2",
+   "doc_score_min4",
+   "score_search",
+   "score_search_prior"
   ]
  }
 ]

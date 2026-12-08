@@ -31,6 +31,9 @@ whether it makes sense, and improve the mapping by local search; word kinds make
 
 - Step 7 (offering texts): the word after A-TA-I-*301-WA-JA is a different word at every sanctuary (13 words in 14 inscriptions, used once each), while the fixed formula words recur at 3–5 sites: the second slot is the variable one (place, deity or dedicant). JA-DI-KI-TU at Iouktas joins A-DI-KI-TE(-TE) at Palaikastro as a Dikte-like word.
 
+- Step 8 (`analysis/doc_score.py`): per-artifact score = how well each word's kind fits its slot (head, entry, close, inside, phrase, offering), as pointwise information learned from the labelled words, mapped to 0–1 (0.5 = chance). Global = power mean with exponent −2, so one gibberish artifact pulls it down hard; also geometric mean, minimum, share below chance. Linear A combined kinds 0.46 vs 0.22 shuffled (p 0.001); Linear B gold 0.49 vs 0.41 (p 0.005); stable for 3–6+ words. Worst Linear A artifacts: ZA Zb 3, PK Za 11, PK Za 12, SY Za 2 (offering texts).
+- Step 9 (`analysis/score_search.py`, `analysis/score_search_prior.py`): local search on that score. Blind Greek: the search pushes the score to 0.57, above the true kinds' 0.38, with 14% recovery (chance). Anchored by usage fit and the expected kind mix: 21% → 24%. **The score can be gamed; the truth is not its optimum.** Acceptance test for any score from now on: on Linear B, the true reading must outscore everything the search finds.
+
 ## What this means for the proposal
 
 The score is everything. Usage profiles and kind sequences are too weak a score, even in Greek; Greek document
