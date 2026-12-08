@@ -114,6 +114,8 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 - Shuffling entries one by one overstates tests where entries cluster on tablets (fractions by hand
   p 0.0003 → 0.04).
 - Random subsamples of a vocabulary break word families; use whole-site vocabularies.
+- Older finding corrected the same way: KU-NI-SU on grain is 2 of 2 tablets (p 0.08), not 3 of 3 documents
+  (p 0.024); the word-role counts also treat faces as documents (re-run pending).
 - The sign-company result leans on the R series and on two-sign words and is unclear in each half of the
   corpus: now 'open', weight lowered.
 

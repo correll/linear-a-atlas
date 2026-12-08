@@ -83,7 +83,7 @@ E = [  # id, title, finding id, status
  ("E_onelang", "Regional sign patterns vary like one language (1.0–1.8× vs 3.1× for LA–LB)", "onelanguage"),
  ("E_discD", "Davis's 14 Disc homomorphs beat 3 controls (p 0.004–0.04)", "discdavis"),
  ("E_chD", "Hieroglyphic homomorphs: no better than frequency (p 0.56)", "chdavis"),
- ("E_loan", "KU-NI-SU on grain documents 3 of 3 (p 0.024)", "loanwords"),
+ ("E_loan", "KU-NI-SU on grain tablets 2 of 2 (p 0.08)", "loanwords"),
  ("E_slot", "Formula 'verb' is the most fixed word (11 of 15)", "formulaslots"),
  ("E_lmB", "Linear B words also change company between sites (46 words, p<0.001)", "localmeaning"),
  ("E_ration", "Grain:oil ≈3:1, figs:wine ≈4:5 across tablets (p ≤0.001)", "rations"),
