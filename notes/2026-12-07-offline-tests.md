@@ -82,18 +82,25 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 ## Site changes
 
 Hypotheses page ranks future finds by how many statuses they would flip; findings carry added/updated dates
-and a Recent filter; Statistics has sign-company heatmaps and a series table; Literature lists frequent
-words the literature passes over; literature word matching now handles subscripts.
+and a Recent filter; Statistics has a 'Linear A against Greek' table, sign-company heatmaps and a series
+table; Literature lists frequent words the literature passes over, and word matching now handles subscripts;
+the object panel flags lineara.xyz lines that carry interpretive glosses ('gives', 'this dedication') rather
+than readings; the map's 'Word → place' layer links DI-KI-TE to the Diktaian Zeus sanctuary at Palaikastro.
 
 ## Tried and dropped
 
 LB to-so totals as calibration (almost all damaged); MM→LM IB vocabulary continuity (21 word types);
-east/west and votive/admin company comparisons (too small); acrophony of abbreviations (not separable from
-frequency).
+east/west and votive/admin company comparisons (too small); acrophony of abbreviations and of ligature
+components (not separable from frequency); affixed-word share votive vs admin (34% vs 34%); writing density
+by scribe (p 0.21, broken tablets); brute-force values for *301/*118 via Linear B matches (only 2-sign words
+match).
 
 ## Next steps that need no new data
 
 1. Extend the company method to sign *pairs* (ligatures) and to logograms, to type unknown signs.
 2. Use headings (reliable names in Linear B) as the Minoan name list for anchor tests.
-3. Seal CMS II.6 11: tabulate marks vs full words by deposit and hand to test the abbreviation lead.
-4. Mark the remaining control runs in older findings with `"kind": "control"` (done for today's), so the p-value ledger corrects only primary tests.
+3. Seal CMS II.6 11: the abbreviation lead (I ↔ I-RA₂, SI ↔ SI-KA) needs nodule-level data on
+   counter-marks or joins; deposit and GORILA hands cannot decide it.
+4. Review older findings for comparison runs still counted in the p-value ledger (today's and the obvious
+   Linear B ones are marked `"kind": "control"`).
+5. Run the new language tests on the Knossos sceptre text (KN Zg 57/58) once its reading is entered.
