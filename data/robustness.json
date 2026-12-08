@@ -210,6 +210,13 @@
    "detail": "against Linear B words written before VIR/MUL (people) only, 156-word samples: Knossos 0.459, Pylos 0.498; Knossos closer in 293 of 300",
    "script": "analysis/robust/rb_phonotactics.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "split-half replication",
+   "verdict": "holds",
+   "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
+   "script": "analysis/robust/rb_splithalf2.py",
+   "date": "2026-12-07"
   }
  ],
  "signpos": [
@@ -232,6 +239,13 @@
    "verdict": "holds",
    "detail": "signs with 20+ words in both scripts: ρ 0.63 (p 0.0002)",
    "script": "inline",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "split-half replication",
+   "verdict": "holds",
+   "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
+   "script": "analysis/robust/rb_splithalf2.py",
    "date": "2026-12-07"
   }
  ],
@@ -430,6 +444,13 @@
    "detail": "same-vowel neighbours against shuffled words: Haghia Triada 1.02×, other sites 1.03×, Knossos 1.18×, Pylos 1.12× (214-word samples)",
    "script": "analysis/robust/rb_sitesplit_words.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "split-half replication",
+   "verdict": "holds",
+   "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
+   "script": "analysis/robust/rb_splithalf2.py",
+   "date": "2026-12-07"
   }
  ],
  "affixinventory": [
@@ -601,6 +622,13 @@
    "verdict": "holds",
    "detail": "comparing words of the same length (2, 3, 4, 5+ signs; word types, not families): pooled odds ratio 3.9 for an I-/JA-/U- start in offering texts (Mantel-Haenszel p 7.7e-09)",
    "script": "analysis/robust/rb_votive_length.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "split-half replication",
+   "verdict": "holds",
+   "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
+   "script": "analysis/robust/rb_splithalf2.py",
    "date": "2026-12-07"
   }
  ],
