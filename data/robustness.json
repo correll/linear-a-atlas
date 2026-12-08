@@ -861,9 +861,9 @@
  "vocabdistance": [
   {
    "check": "power",
-   "verdict": "n/a",
-   "detail": "12 sites with 66 pairs; no simulation of a planted dialect gradient has been run, so a weak gradient cannot be excluded",
-   "script": "see finding",
+   "verdict": "holds",
+   "detail": "simulated on the real 12 sites: decay length 25 km (sharing 24.5× higher at 20 km than at 100 km): power 100%; decay length 50 km (sharing 5.0× higher at 20 km than at 100 km): power 99%; decay length 100 km (sharing 2.2× higher at 20 km than at 100 km): power 69%; decay length 200 km (sharing 1.5× higher at 20 km than at 100 km): power 23%. A strong gradient would have been seen; a gentle one (decay length 100 km or more) could be missed",
+   "script": "analysis/robust/rb_vocabdistance_power.py",
    "date": "2026-12-07"
   }
  ],

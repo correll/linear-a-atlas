@@ -147,6 +147,15 @@ for f in findings:
     for w in sorted(set(tok.findall(text)) & wordset):
         fact("w:" + w, "discussed_in", "f:" + f["id"], "measured", "measured", finding=f["id"])
 
+# robustness of each finding (data/robustness.json)
+ROBF = J("robustness")
+for fid, L in ROBF.items():
+    c = collections.Counter(x["verdict"] for x in L)
+    weak = [x["check"] for x in L if x["verdict"] in ("weakens", "fails")]
+    ent("f:" + fid, title=next((f["title"] for f in findings if f["id"] == fid), fid))
+    fact("f:" + fid, "robustness", f"{c['holds']} of {len(L)} checks hold" + (f"; weakens under: {', '.join(weak)}" if weak else ""), "measured", "measured",
+         finding=fid, lit_o=True)
+
 # literature that discusses a word (top works by mentions)
 for w, L in J("lit_words").items():
     for wid, n in L[:3]:
