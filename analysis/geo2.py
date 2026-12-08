@@ -63,7 +63,7 @@ def spearman(x, y):
 r_obs = spearman(D, Y)
 idx = {s: i for i, s in enumerate(sites)}
 nulls = []
-for _ in range(5000):   # Mantel: permute site labels of the distance matrix
+for _ in range(10000):   # Mantel: permute site labels of the distance matrix
     perm = sites[:]; rng.shuffle(perm); m = dict(zip(sites, perm))
     Dp = np.array([km(xy(m[a]), xy(m[b])) for a, b in pairs])
     nulls.append(spearman(Dp, Y))

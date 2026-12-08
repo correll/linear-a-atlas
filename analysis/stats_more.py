@@ -56,9 +56,9 @@ for a, b in itertools.combinations(names, 2):
     if chi is None: continue
     null = []
     yy = y[:]
-    for _ in range(300):
+    for _ in range(10000):
         random.shuffle(yy); null.append(cramer(x, yy)[0])
-    p = (1 + sum(nv >= v for nv in null)) / 301
+    p = (1 + sum(nv >= v for nv in null)) / 10001
     cells.append({"a": a, "b": b, "n": len(pairs), "v": round(v, 3), "null_max": round(max(null), 3), "p": p})
 q = bh([c["p"] for c in cells])
 for c, qq in zip(cells, q): c["q"] = round(float(qq), 4)
@@ -123,9 +123,9 @@ for lab, f in [("initial", ini), ("final", fin)]:
     a = [f(PA, s) for s in shared]; b = [f(PB, s) for s in shared]
     rho = stats.spearmanr(a, b).correlation
     null = []
-    for _ in range(5000):
+    for _ in range(10000):
         bb = b[:]; random.shuffle(bb); null.append(stats.spearmanr(a, bb).correlation)
-    res4[lab] = {"rho": round(float(rho), 3), "null_max": round(float(max(null)), 3), "p": (1 + sum(x >= rho for x in null)) / 5001}
+    res4[lab] = {"rho": round(float(rho), 3), "null_max": round(float(max(null)), 3), "p": (1 + sum(x >= rho for x in null)) / 10001}
 sp_rows = [{"sign": s.upper(), "a_n": sum(PA[s]), "a_initial": round(ini(PA, s), 3), "a_final": round(fin(PA, s), 3), "b_n": sum(PB[s]), "b_initial": round(ini(PB, s), 3), "b_final": round(fin(PB, s), 3)} for s in shared]
 json.dump({"signs": len(shared), "tests": res4, "rows": sp_rows}, open("data/sign_position.json", "w"), indent=0)
 print("4 sign position:", len(shared), "signs", res4)

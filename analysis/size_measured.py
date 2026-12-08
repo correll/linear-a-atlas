@@ -12,7 +12,7 @@ def within(X, g):
     d = collections.defaultdict(list)
     for x, k in zip(X, g): d[k].append(x)
     return float(np.mean([np.var(v, axis=0).sum() for v in d.values() for _ in v]))
-def test(rows, key, feat, label, scope, minc=3, n=5000):
+def test(rows, key, feat, label, scope, minc=3, n=10000):
     rr = [r for r in rows if r[key]]; c = collections.Counter(r[key] for r in rr); rr = [r for r in rr if c[r[key]] >= minc]
     X = np.array([feat(r) for r in rr]); g = [r[key] for r in rr]; obs = within(X, g); null = []
     for _ in range(n): gg = g[:]; random.shuffle(gg); null.append(within(X, gg))

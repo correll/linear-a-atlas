@@ -1,6 +1,6 @@
 {
  "n": 127,
- "survive": 77,
+ "survive": 75,
  "rows": [
   {
    "finding": "votiveinitials",
@@ -277,16 +277,16 @@
   {
    "finding": "vocabbench",
    "status": "open",
-   "label": "Meanings proposed from outside Linear A (16 words)",
-   "p": 0.0006,
+   "label": "Semitic etymologies (Gordon 1975; S. Davis 1959; 7 words)",
+   "p": 0.0004,
    "bh_threshold": 0.01378,
    "survives_bh": true
   },
   {
    "finding": "vocabbench",
    "status": "open",
-   "label": "Semitic etymologies (Gordon 1975; S. Davis 1959; 7 words)",
-   "p": 0.0007,
+   "label": "Meanings proposed from outside Linear A (16 words)",
+   "p": 0.0006,
    "bh_threshold": 0.01417,
    "survives_bh": true
   },
@@ -608,22 +608,14 @@
    "label": "D~R word pairs, Linear A (768 words)",
    "p": 0.03,
    "bh_threshold": 0.02992,
-   "survives_bh": true
-  },
-  {
-   "finding": "vocabbench",
-   "status": "open",
-   "label": "Transaction terms (Younger 2024 and others; 7 words)",
-   "p": 0.03,
-   "bh_threshold": 0.03031,
-   "survives_bh": true
+   "survives_bh": false
   },
   {
    "finding": "chdavis",
    "status": "against",
    "label": "Values shuffled among the 21 signs (Davis's control)",
    "p": 0.034,
-   "bh_threshold": 0.03071,
+   "bh_threshold": 0.03031,
    "survives_bh": false
   },
   {
@@ -631,7 +623,7 @@
    "status": "open",
    "label": "Ligatures on 3+ administrative documents found at 2+ sites",
    "p": 0.037,
-   "bh_threshold": 0.0311,
+   "bh_threshold": 0.03071,
    "survives_bh": false
   },
   {
@@ -639,7 +631,7 @@
    "status": "open",
    "label": "Only slot whose variant follows region: I-PI-NA-MA / I-PI-NA-MI-NA",
    "p": 0.04,
-   "bh_threshold": 0.0315,
+   "bh_threshold": 0.0311,
    "survives_bh": false
   },
   {
@@ -647,7 +639,7 @@
    "status": "open",
    "label": "Same, shuffling whole tablets between hands (faces merged, 60 tablets)",
    "p": 0.04,
-   "bh_threshold": 0.03189,
+   "bh_threshold": 0.0315,
    "survives_bh": false
   },
   {
@@ -655,7 +647,7 @@
    "status": "holds",
    "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
    "p": 0.04,
-   "bh_threshold": 0.03228,
+   "bh_threshold": 0.03189,
    "survives_bh": false
   },
   {
@@ -663,7 +655,7 @@
    "status": "open",
    "label": "Frequency-matched random values",
    "p": 0.043,
-   "bh_threshold": 0.03268,
+   "bh_threshold": 0.03228,
    "survives_bh": false
   },
   {
@@ -671,7 +663,7 @@
    "status": "holds",
    "label": "Guessing a tablet's hand from its words, goods, ligatures, fractions and width (nearest neighbour, 89 tablets, 15 hands)",
    "p": 0.045,
-   "bh_threshold": 0.03307,
+   "bh_threshold": 0.03268,
    "survives_bh": false
   },
   {
@@ -679,7 +671,7 @@
    "status": "open",
    "label": "Leaving out the R series, then R and N, then R, N and W",
    "p": 0.05,
-   "bh_threshold": 0.03346,
+   "bh_threshold": 0.03307,
    "survives_bh": false
   },
   {
@@ -687,7 +679,7 @@
    "status": "open",
    "label": "Final sign vs role, 116 words",
    "p": 0.054,
-   "bh_threshold": 0.03386,
+   "bh_threshold": 0.03346,
    "survives_bh": false
   },
   {
@@ -695,7 +687,7 @@
    "status": "holds",
    "label": "Shared vowel / consonant, all positions (frequency-matched null)",
    "p": 0.06,
-   "bh_threshold": 0.03425,
+   "bh_threshold": 0.03386,
    "survives_bh": false
   },
   {
@@ -703,7 +695,7 @@
    "status": "holds",
    "label": "Figs : wine, 10 tablets (faces merged)",
    "p": 0.06,
-   "bh_threshold": 0.03465,
+   "bh_threshold": 0.03425,
    "survives_bh": false
   },
   {
@@ -711,7 +703,7 @@
    "status": "open",
    "label": "D~R word pairs on the SigLA transcription (499 words)",
    "p": 0.06,
-   "bh_threshold": 0.03504,
+   "bh_threshold": 0.03465,
    "survives_bh": false
   },
   {
@@ -719,7 +711,7 @@
    "status": "open",
    "label": "Semitic etymologies (Gordon 1975; S. Davis 1959; 7 words)",
    "p": 0.06,
-   "bh_threshold": 0.03543,
+   "bh_threshold": 0.03504,
    "survives_bh": false
   },
   {
@@ -727,7 +719,7 @@
    "status": "holds",
    "label": "Hogan's transaction type of a tablet vs its scribe (65 Haghia Triada tablets, 10 types)",
    "p": 0.07,
-   "bh_threshold": 0.03583,
+   "bh_threshold": 0.03543,
    "survives_bh": false
   },
   {
@@ -735,7 +727,7 @@
    "status": "open",
    "label": "Variant pairs differing inside the word, Linear A (95 pairs)",
    "p": 0.07,
-   "bh_threshold": 0.03622,
+   "bh_threshold": 0.03583,
    "survives_bh": false
   },
   {
@@ -743,7 +735,7 @@
    "status": "open",
    "label": "D~R word pairs, Linear A (768 words)",
    "p": 0.07,
-   "bh_threshold": 0.03661,
+   "bh_threshold": 0.03622,
    "survives_bh": false
   },
   {
@@ -751,7 +743,7 @@
    "status": "open",
    "label": "KU-NI-SU on grain tablets, faces merged (HT 86, HT 95; HT 10 records no goods)",
    "p": 0.08,
-   "bh_threshold": 0.03701,
+   "bh_threshold": 0.03661,
    "survives_bh": false
   },
   {
@@ -759,7 +751,7 @@
    "status": "open",
    "label": "All four together",
    "p": 0.086,
-   "bh_threshold": 0.0374,
+   "bh_threshold": 0.03701,
    "survives_bh": false
   },
   {
@@ -767,13 +759,21 @@
    "status": "open",
    "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
    "p": 0.1,
-   "bh_threshold": 0.0378,
+   "bh_threshold": 0.0374,
    "survives_bh": false
   },
   {
    "finding": "rations",
    "status": "holds",
    "label": "HT 123+124a: olives and *308 to four recipients (31/8¼, 31½/8¾, 16/4, 15/4¼)",
+   "p": 0.12,
+   "bh_threshold": 0.0378,
+   "survives_bh": false
+  },
+  {
+   "finding": "vocabbench",
+   "status": "open",
+   "label": "Transaction terms (Younger 2024 and others; 7 words)",
    "p": 0.12,
    "bh_threshold": 0.03819,
    "survives_bh": false
@@ -955,25 +955,25 @@
    "survives_bh": false
   },
   {
+   "finding": "vocabbench",
+   "status": "open",
+   "label": "Transaction terms (Younger 2024 and others; 7 words)",
+   "p": 0.37,
+   "bh_threshold": 0.04724,
+   "survives_bh": false
+  },
+  {
    "finding": "keftiu",
    "status": "against",
    "label": "Spell words with a Linear A match",
    "p": 0.45,
-   "bh_threshold": 0.04724,
+   "bh_threshold": 0.04764,
    "survives_bh": false
   },
   {
    "finding": "kober",
    "status": "holds",
    "label": "Initial-sign pairs sharing a consonant",
-   "p": 0.46,
-   "bh_threshold": 0.04764,
-   "survives_bh": false
-  },
-  {
-   "finding": "vocabbench",
-   "status": "open",
-   "label": "Transaction terms (Younger 2024 and others; 7 words)",
    "p": 0.46,
    "bh_threshold": 0.04803,
    "survives_bh": false

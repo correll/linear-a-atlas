@@ -2139,7 +2139,7 @@
    {
     "label": "Accepted Linear A readings (KU-RO, PO-TO-KU-RO, KI-RO, PA-I-TO, SU-KI-RI-TA, DI-DE-RU, PA-JA-RE)",
     "observed": "fit 0.91",
-    "control": "0.55 similar words (p 0.002); 0.72 meanings shuffled (p 0.02)",
+    "control": "0.54 similar words (p 0.003); 0.64 meanings shuffled (p 0.01). A total is now checked by its arithmetic wherever the text allows: KU-RO equals the sum above it in 57% of checkable cases, against 15% for similar words",
     "kind": "control"
    },
    {
@@ -2149,13 +2149,13 @@
    },
    {
     "label": "Semitic etymologies (Gordon 1975; S. Davis 1959; 7 words)",
-    "observed": "fit 0.50",
-    "control": "0.18 similar words (p 0.0007); 0.35 meanings shuffled (p 0.06). The etymologies were chosen to fit contexts already known (wheat words beside the wheat sign), so this checks consistency, not the language"
+    "observed": "fit 0.46",
+    "control": "0.16 similar words (p 0.0004); 0.30 meanings shuffled (p 0.06). The etymologies were chosen to fit contexts already known (wheat words beside the wheat sign), so this checks consistency, not the language"
    },
    {
     "label": "Transaction terms (Younger 2024 and others; 7 words)",
-    "observed": "fit 0.73",
-    "control": "0.47 similar words (p 0.03); shuffling 'total' and 'owed' among them changes nothing (p 0.46): the rules cannot tell the two apart"
+    "observed": "fit 0.62",
+    "control": "0.46 similar words (p 0.12); meanings shuffled p 0.37. KU-RA 'total' never matches the sum where it can be checked; DA-I does (once)"
    },
    {
     "label": "Proposed place names (5 words)",
@@ -2180,7 +2180,7 @@
    }
   ],
   "detail": "The bench (analysis/vocab_bench.py, data/vocab_bench.json) takes any list of word → meaning and scores it on every Linear A document. Every entry carries its basis: 'internal' (inferred from Linear A usage — the bench then only checks consistency), 'context-chosen' (an outside etymology picked because it fits a known context), 'findspot' (formula words, defined by where they are found) or 'external' (outside evidence, where a good fit is real support). It is a filter: it can show that a proposed meaning does not fit, and that a set of independent proposals fits better than chance; it cannot show that a meaning is right. Next: more published vocabularies (Luwian, Greek and other proposals), finer predictions (arithmetic for totals, formula slots), and the same bench on Linear B with known meanings.",
-  "caveat": "Small and uneven: many proposed words occur once. The rules are coarse: on Linear B they miss genitive owners (we-da-ne-wo) and to-so written before goods signs until a 'quantity' was allowed to be a goods sign plus a number; KI-RO 'deficit' introduces sub-lists. Place coordinates are approximate; Dikte is allowed both the Psychro cave and the Palaikastro temple of Diktaian Zeus. The frequency-matched null keeps each word's number of uses but not its site or genre.",
+  "caveat": "Small and uneven: many proposed words occur once. The rules are coarse: on Linear B they miss genitive owners (we-da-ne-wo) and to-so written before goods signs until a 'quantity' was allowed to be a goods sign plus a number; KI-RO 'deficit' introduces sub-lists. Linear B to-so mostly heads a line or stands before other words and damaged numbers, so the 'total' rule (written for Linear A accounts) misses it. Place coordinates are approximate; Dikte is allowed both the Psychro cave and the Palaikastro temple of Diktaian Zeus. The frequency-matched null keeps each word's number of uses but not its site or genre.",
   "data": [
    "vocab_bench",
    "vocab_bench_lb",

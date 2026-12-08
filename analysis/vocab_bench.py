@@ -41,6 +41,22 @@ for d in aegean.load(CORPUS):
         return k == "numeral" or (k == "logogram" and i + 2 < len(toks) and toks[i + 2].kind.value == "numeral")
     numbered = [i for i, t in enumerate(toks[:-1]) if t.kind.value == "word" and qty(i)]
     words = [i for i, t in enumerate(toks) if t.kind.value == "word"]
+    FR = {"¹⁄₂": .5, "¹⁄₄": .25, "¹⁄₃": 1 / 3, "¹⁄₈": .125, "³⁄₄": .75, "²⁄₃": 2 / 3, "¹⁄₆": 1 / 6, "¹⁄₅": .2, "¹⁄₁₆": 1 / 16}
+    def val(i):   # the quantity after word i: consecutive numerals (fractions read where the corpus gives a value)
+        j = i + 1
+        if j < len(toks) and toks[j].kind.value == "logogram": j += 1
+        v, ok = 0.0, False
+        while j < len(toks) and toks[j].kind.value == "numeral":
+            x = toks[j].text
+            if x.isdigit(): v += int(x); ok = True
+            elif x in FR: v += FR[x]; ok = True
+            j += 1
+        return v if ok else None
+    vals = {i: val(i) for i in numbered}
+    def arith(i):   # does the number after word i equal the sum of the numbered entries before it (back to the last such match)?
+        prev = [vals[k] for k in numbered if k < i and vals[k] is not None]
+        if len(prev) < 2 or vals.get(i) is None or any(ch in "".join(t.text for t in toks) for ch in "[]"): return None
+        return abs(sum(prev) - vals[i]) <= 0.5
     logos = {re.split(r"[+\s:;\[]", t.text)[0] for t in toks if t.kind.value == "logogram"}
     kind = str(support(d) or "") if CORPUS == "lineara" else "tablet"
     site = o.get("site") or d.meta.site
@@ -48,7 +64,7 @@ for d in aegean.load(CORPUS):
         nx = toks[i + 1].kind.value if i + 1 < len(toks) else "end"
         occ[toks[i].text].append(dict(
             doc=d.id, num=qty(i), logo=nx == "logogram", first=i == words[0],
-            last_num=bool(numbered) and i in numbered[-2:], first_num=bool(numbered) and i == numbered[0],
+            last_num=bool(numbered) and i in numbered[-2:], arith=arith(i) if i in numbered else None, first_num=bool(numbered) and i == numbered[0],
             list3=len(numbered) >= 3, admin=o.get("group") == "Administrative clay" or "tablet" in kind.lower(), votive=o.get("group") == "Religious / votive" and "tablet" not in kind.lower(),
             logos=logos, site=SITES.get(site) or LBSITE.get(site), sanctuary=site in SANCT))
 freq = {w: len(v) for w, v in occ.items()}
@@ -58,7 +74,8 @@ def km(a, b):
     return math.hypot(dx, dy)
 
 def hit(cat, x):
-    if cat == "total": return x["num"] and x["last_num"]
+    if cat == "total":   # the sum checks out where it can be checked (undamaged text, 2+ entries before); else it closes the list
+        return x["arith"] if x["arith"] is not None else (x["num"] and x["last_num"])
     if cat == "transaction": return x["first"] or (x["num"] and (x["first_num"] or x["last_num"]))
     if cat == "person": return x["num"] and x["list3"] and x["admin"]
     if cat == "recipient": return x["num"] or x["logo"]
