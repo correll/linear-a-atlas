@@ -13,6 +13,7 @@ import knowledge_seed as SEED
 import knowledge_rules as RULES
 import knowledge_measure as MEAS
 import knowledge_signs as SIGNS
+import knowledge_goods as GOODS
 
 ROOT = "/home/claude/linear-a-atlas/data/"
 J = lambda n: json.load(open(ROOT + n + ".json"))
@@ -173,11 +174,26 @@ for k, v in sents.items(): E[k] = v
 for d in sfacts:
     fact(d["s"], d["p"], d["o"], d["layer"], d["status"], refs=d["refs"], works=d["works"], finding=d["finding"], rule=d["rule"], note=d["note"], lit_o=d["literal"])
 
+# goods layer
+gents, gfacts = GOODS.run()
+for k, v in gents.items(): E.setdefault(k, v)
+for d in gfacts:
+    fact(d["s"], d["p"], d["o"], d["layer"], d["status"], refs=d["refs"], works=d["works"], finding=d["finding"], rule=d["rule"], note=d["note"], lit_o=d["literal"])
+# R16: a ligature built on a known commodity sign is a kind of that commodity
+for k in list(E):
+    if k.startswith("c:") and "+" in k:
+        base = k[2:].split("+")[0]
+        added = k[2:].split("+")[1:]
+        if base in GOODS.LOGO and not all(len(a) == 1 for a in added):
+            fact(k, "kind_of", "c:" + GOODS.LOGO[base], "derived", "derived", rule="R16",
+                 note=f"{base} with {k[2:].split('+', 1)[1]} added; the added sign may name the kind or its use")
+
 # ---- derived layer ----------------------------------------------------------------------------
 corpus = RULES.corpus()
 derived, rules_meta, tables = RULES.run(E, FACTS, corpus)
 tables.update(mtables)
 rules_meta += [dict(id="R12", title="Check a sign's value against its company", text="Where the consonant predicted from a sign's company (its neighbours in words) matches the Linear B value, the value gains support; where it differs, the value is flagged. The prediction is right about one time in four, so a flag is a prompt, not a verdict."),
+               dict(id="R16", title="Ligatures name kinds of goods", text="A commodity sign with another sign joined to it (OLE+KI, GRA+PA) is taken as a kind of the base commodity."),
                dict(id="R13", title="Join a sound hypothesis to a measured alternation", text="Where a published sound value explains a measured spelling alternation, the two are linked.")]
 for d in derived:
     fact(d["s"], d["p"], d["o"], "derived", "derived", rule=d["rule"], note=d.get("note", ""), score=d.get("score"),
