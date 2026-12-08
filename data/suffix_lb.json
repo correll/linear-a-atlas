@@ -3,91 +3,91 @@
   "corpus": "Linear A",
   "vocab": 782,
   "pairs": 111,
-  "expected": 61.1,
+  "expected": 62.3,
   "top": [
    {
-    "prefix": "OLE",
+    "added_sign": "ME",
+    "pairs": 6,
+    "expected": 0.55,
+    "ratio": 10.9,
+    "p": 0.005
+   },
+   {
+    "added_sign": "OLE",
     "pairs": 1,
     "expected": 0.0,
     "ratio": 10.0,
     "p": 0.005
    },
    {
-    "prefix": "ME",
-    "pairs": 6,
-    "expected": 0.64,
-    "ratio": 9.4,
+    "added_sign": "SE",
+    "pairs": 4,
+    "expected": 0.92,
+    "ratio": 4.3,
     "p": 0.005
    },
    {
-    "prefix": "RA",
+    "added_sign": "RA",
     "pairs": 6,
-    "expected": 2.19,
+    "expected": 2.23,
     "ratio": 2.7,
     "p": 0.0149
    },
    {
-    "prefix": "SE",
-    "pairs": 4,
-    "expected": 1.02,
-    "ratio": 3.9,
+    "added_sign": "PA",
+    "pairs": 3,
+    "expected": 0.68,
+    "ratio": 4.4,
     "p": 0.0199
    },
    {
-    "prefix": "TI",
+    "added_sign": "TI",
     "pairs": 5,
-    "expected": 1.77,
-    "ratio": 2.8,
+    "expected": 1.9,
+    "ratio": 2.6,
     "p": 0.0199
    },
    {
-    "prefix": "PA",
-    "pairs": 3,
-    "expected": 0.81,
-    "ratio": 3.7,
-    "p": 0.0299
-   },
-   {
-    "prefix": "MU",
-    "pairs": 2,
-    "expected": 0.35,
-    "ratio": 5.6,
-    "p": 0.0597
-   },
-   {
-    "prefix": "TE",
+    "added_sign": "TE",
     "pairs": 6,
-    "expected": 2.89,
+    "expected": 2.88,
     "ratio": 2.1,
-    "p": 0.0597
+    "p": 0.0398
    },
    {
-    "prefix": "DE",
+    "added_sign": "MU",
     "pairs": 2,
-    "expected": 0.53,
-    "ratio": 3.8,
-    "p": 0.0647
+    "expected": 0.39,
+    "ratio": 5.2,
+    "p": 0.0547
    },
    {
-    "prefix": "PA₃",
+    "added_sign": "PA₃",
     "pairs": 3,
-    "expected": 1.01,
-    "ratio": 3.0,
-    "p": 0.0796
+    "expected": 1.16,
+    "ratio": 2.6,
+    "p": 0.0995
    },
    {
-    "prefix": "JA",
+    "added_sign": "RO",
+    "pairs": 4,
+    "expected": 2.02,
+    "ratio": 2.0,
+    "p": 0.0995
+   },
+   {
+    "added_sign": "JA",
     "pairs": 7,
-    "expected": 3.88,
+    "expected": 3.8,
     "ratio": 1.8,
-    "p": 0.0846
+    "p": 0.0995
    },
    {
-    "prefix": "I",
+    "added_sign": "DE",
     "pairs": 2,
-    "expected": 0.56,
-    "ratio": 3.5,
-    "p": 0.0945
+    "expected": 0.58,
+    "ratio": 3.4,
+    "p": 0.1144
    }
   ]
  },
@@ -95,90 +95,90 @@
   "corpus": "Linear B Knossos",
   "vocab": 1382,
   "pairs": 172,
-  "expected": 71.2,
+  "expected": 69.6,
   "top": [
    {
-    "prefix": "PI",
+    "added_sign": "E",
+    "pairs": 6,
+    "expected": 0.23,
+    "ratio": 25.7,
+    "p": 0.0164
+   },
+   {
+    "added_sign": "PI",
     "pairs": 4,
     "expected": 0.17,
     "ratio": 24.0,
     "p": 0.0164
    },
    {
-    "prefix": "O",
-    "pairs": 8,
-    "expected": 0.42,
-    "ratio": 19.2,
-    "p": 0.0164
-   },
-   {
-    "prefix": "E",
-    "pairs": 6,
-    "expected": 0.35,
-    "ratio": 17.1,
-    "p": 0.0164
-   },
-   {
-    "prefix": "DE",
+    "added_sign": "DE",
     "pairs": 7,
+    "expected": 0.5,
+    "ratio": 14.0,
+    "p": 0.0164
+   },
+   {
+    "added_sign": "I",
+    "pairs": 5,
     "expected": 0.45,
-    "ratio": 15.6,
+    "ratio": 11.1,
     "p": 0.0164
    },
    {
-    "prefix": "I",
-    "pairs": 5,
-    "expected": 0.4,
-    "ratio": 12.5,
-    "p": 0.0164
-   },
-   {
-    "prefix": "NE",
-    "pairs": 5,
-    "expected": 0.52,
-    "ratio": 9.7,
-    "p": 0.0164
-   },
-   {
-    "prefix": "NA",
-    "pairs": 5,
-    "expected": 0.72,
-    "ratio": 7.0,
-    "p": 0.0164
-   },
-   {
-    "prefix": "QE",
+    "added_sign": "O",
     "pairs": 8,
-    "expected": 1.5,
-    "ratio": 5.3,
+    "expected": 0.8,
+    "ratio": 10.0,
     "p": 0.0164
    },
    {
-    "prefix": "TE",
+    "added_sign": "NE",
     "pairs": 5,
-    "expected": 0.95,
-    "ratio": 5.3,
+    "expected": 0.65,
+    "ratio": 7.7,
     "p": 0.0164
    },
    {
-    "prefix": "WA",
-    "pairs": 4,
-    "expected": 0.77,
-    "ratio": 5.2,
+    "added_sign": "QE",
+    "pairs": 8,
+    "expected": 1.27,
+    "ratio": 6.3,
     "p": 0.0164
    },
    {
-    "prefix": "JO",
+    "added_sign": "TE",
+    "pairs": 5,
+    "expected": 0.92,
+    "ratio": 5.5,
+    "p": 0.0164
+   },
+   {
+    "added_sign": "NA",
+    "pairs": 5,
+    "expected": 0.92,
+    "ratio": 5.5,
+    "p": 0.0164
+   },
+   {
+    "added_sign": "SI",
+    "pairs": 3,
+    "expected": 0.55,
+    "ratio": 5.5,
+    "p": 0.0164
+   },
+   {
+    "added_sign": "JO",
     "pairs": 27,
-    "expected": 5.97,
-    "ratio": 4.5,
+    "expected": 5.87,
+    "ratio": 4.6,
     "p": 0.0164
    },
    {
-    "prefix": "JA",
+    "added_sign": "JA",
     "pairs": 10,
-    "expected": 3.1,
-    "ratio": 3.2,
+    "expected": 2.75,
+    "ratio": 3.6,
     "p": 0.0164
    }
   ]
@@ -187,89 +187,89 @@
   "corpus": "Linear B Pylos",
   "vocab": 1702,
   "pairs": 277,
-  "expected": 66.4,
+  "expected": 68.2,
   "top": [
    {
-    "prefix": "O",
-    "pairs": 28,
-    "expected": 1.0,
-    "ratio": 28.0,
-    "p": 0.0164
-   },
-   {
-    "prefix": "QE",
-    "pairs": 27,
-    "expected": 1.43,
-    "ratio": 18.8,
-    "p": 0.0164
-   },
-   {
-    "prefix": "I",
+    "added_sign": "I",
     "pairs": 13,
-    "expected": 0.78,
-    "ratio": 16.6,
+    "expected": 0.53,
+    "ratio": 24.4,
     "p": 0.0164
    },
    {
-    "prefix": "SE",
-    "pairs": 3,
-    "expected": 0.2,
-    "ratio": 15.0,
+    "added_sign": "QE",
+    "pairs": 27,
+    "expected": 1.25,
+    "ratio": 21.6,
     "p": 0.0164
    },
    {
-    "prefix": "RI",
-    "pairs": 2,
-    "expected": 0.13,
-    "ratio": 15.0,
+    "added_sign": "O",
+    "pairs": 28,
+    "expected": 1.45,
+    "ratio": 19.3,
     "p": 0.0164
    },
    {
-    "prefix": "DE",
+    "added_sign": "DE",
     "pairs": 22,
-    "expected": 1.65,
-    "ratio": 13.3,
+    "expected": 1.15,
+    "ratio": 19.1,
     "p": 0.0164
    },
    {
-    "prefix": "JO",
-    "pairs": 51,
-    "expected": 5.55,
-    "ratio": 9.2,
+    "added_sign": "SE",
+    "pairs": 3,
+    "expected": 0.25,
+    "ratio": 12.0,
     "p": 0.0164
    },
    {
-    "prefix": "RE",
+    "added_sign": "NI",
+    "pairs": 1,
+    "expected": 0.0,
+    "ratio": 10.0,
+    "p": 0.0164
+   },
+   {
+    "added_sign": "RE",
     "pairs": 6,
-    "expected": 0.93,
-    "ratio": 6.4,
+    "expected": 0.67,
+    "ratio": 9.0,
     "p": 0.0164
    },
    {
-    "prefix": "SI",
+    "added_sign": "JO",
+    "pairs": 51,
+    "expected": 5.72,
+    "ratio": 8.9,
+    "p": 0.0164
+   },
+   {
+    "added_sign": "SI",
     "pairs": 4,
-    "expected": 0.7,
-    "ratio": 5.7,
+    "expected": 0.67,
+    "ratio": 6.0,
     "p": 0.0164
    },
    {
-    "prefix": "NE",
-    "pairs": 5,
-    "expected": 0.93,
-    "ratio": 5.4,
-    "p": 0.0164
-   },
-   {
-    "prefix": "E",
+    "added_sign": "E",
     "pairs": 7,
-    "expected": 1.38,
-    "ratio": 5.1,
+    "expected": 1.2,
+    "ratio": 5.8,
     "p": 0.0164
    },
    {
-    "prefix": "TE",
+    "added_sign": "TE",
     "pairs": 9,
-    "expected": 1.75,
+    "expected": 1.68,
+    "ratio": 5.3,
+    "p": 0.0164
+   },
+   {
+    "added_sign": "NE",
+    "pairs": 5,
+    "expected": 0.98,
     "ratio": 5.1,
     "p": 0.0164
    }

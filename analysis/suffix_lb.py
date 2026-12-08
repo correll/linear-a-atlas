@@ -37,12 +37,12 @@ def run(V, name, n=200):
     rows = []
     for k, v in obs.items():
         s = np.array(sims[k] + [0] * (n - len(sims[k])))
-        rows.append(dict(prefix=k, pairs=v, expected=round(float(s.mean()), 2), ratio=round(v / max(s.mean(), 0.1), 1), p=round(float(((s >= v).sum() + 1) / (n + 1)), 4)))
+        rows.append(dict(added_sign=k, pairs=v, expected=round(float(s.mean()), 2), ratio=round(v / max(s.mean(), 0.1), 1), p=round(float(((s >= v).sum() + 1) / (n + 1)), 4)))
     rows.sort(key=lambda r: -r['ratio'])
     tot = sum(obs.values()); te = sum(np.mean(sims[k]) for k in sims)
     print(name, 'vocab', len(V), 'all prefix pairs', tot, 'expected', round(te, 1))
     for r in rows[:6]: print('   ', r)
-    print('    top:', [(r['prefix'],r['pairs'],r['expected'],r['p']) for r in sorted(rows,key=lambda r:r['p'])[:8]])
+    print('    top:', [(r['added_sign'],r['pairs'],r['expected'],r['p']) for r in sorted(rows,key=lambda r:r['p'])[:8]])
     return dict(corpus=name, vocab=len(V), pairs=tot, expected=round(float(te), 1), top=rows)
 VA = vocab('lineara'); VB = vocab('damos')
 res = [run(VA, 'Linear A', 200), run(vocab('damos', 'KN'), 'Linear B Knossos', 60), run(vocab('damos', 'PY'), 'Linear B Pylos', 60)]
