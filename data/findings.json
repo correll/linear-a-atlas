@@ -66,13 +66,19 @@
     "label": "Correlation of word-final rates",
     "observed": 0.14,
     "control": "p = 0.17, no better than chance"
+   },
+   {
+    "label": "Replication on the SigLA transcription (40 shared signs)",
+    "observed": "initial ρ 0.60, final ρ 0.20",
+    "control": "initial p 0.00005; final p 0.22"
    }
   ],
   "detail": "Beginnings carry the sounds (vowel signs A, I, U start words in both scripts); endings carry the grammar, and the grammar differs.",
   "caveat": "Spearman rank correlation over word types. Supports sound continuity and a different language at the same time.",
   "data": [
    "sign_position"
-  ]
+  ],
+  "updated": "2026-12-07"
  },
  {
   "id": "locality",
