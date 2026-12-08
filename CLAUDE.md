@@ -26,7 +26,7 @@ Corpus: 995 word types, 1,381 tokens; 835 types (84%) occur once; 114 artifacts 
 What already constrains the problem:
 - Sound values: Linear B values mostly hold (12 : 1). Language: not Greek (7 : 0); no candidate language can be
   identified at this size (word matching, vocabulary profiles and name profiles all fail or tie; steps 11–13).
-- Kinds: 87 types have a kind at 80%+ (evidence store, step 16; 61 before the quantity factor), 303 have some evidence. Goods words are
+- Kinds: 90 types have a kind at 80%+ (evidence store, steps 16–17; 61 before the quantity factor), 283 have some evidence. Goods words are
   not learnable (goods are written with signs). Meanings are not local.
 - Published proposals: 120 from 14 sources; as a set they fit (0.80 vs 0.35), 39 fit singly, 7 do not.
 - Network: 1,787 links; names stay at their site; derivation pairs mark places in Linear B but Linear A has one.
@@ -37,7 +37,9 @@ Lessons that shape the design (each cost us a wrong turn):
 3. **Most evidence is per class, not per word.** Published meanings pass as groups; single hapaxes cannot be judged.
 4. **Structure differs between the scripts** (Linear A accounts are bare lists; Linear B writes totals before the
    goods sign), so Linear B calibrates *rates and weights*, not document templates.
-5. Faces of one tablet are one document; shuffle tablets, not entries; never subsample a vocabulary; never pipe a
+5. **Passing Linear B's gate is not enough.** The joint kind solver passed on Linear B and scored 30% on Linear
+   A's labelled words (commonest kind 52%): quantity patterns per kind differ between the scripts (step 17).
+6. Faces of one tablet are one document; shuffle tablets, not entries; never subsample a vocabulary; never pipe a
    data-writing script into `head`; the kind models use -RE/-RU, so ending tests must not reuse their output.
 
 ## The plan: vocabulary as constraint optimisation
@@ -58,7 +60,7 @@ fix (*301, *118, the P/J/Z series); a language hypothesis L (isolate, Anatolian,
 `score(assignment) = Σ_factors log LR`. Families, with what we already know about each:
 | Family | Factors | State |
 |---|---|---|
-| S statistical | slot/usage kind model; list homogeneity; quantity size (1 = person, large = goods, fractions = measures); role stability; affix families (I-/A-/JA-, final e, -JA); rank–frequency match to the concept prior | usage, lists and quantity size calibrated (quantity 1 → person 51%, with list agreement 85%; 100+ → place 73%); the rest to build |
+| S statistical | slot/usage kind model; list homogeneity; quantity size (1 = person, large = goods, fractions = measures); role stability; affix families (I-/A-/JA-, final e, -JA); rank–frequency match to the concept prior | usage, lists and quantity size calibrated (quantity 1 → person 51%, with list agreement 85%; '100+ → place' withdrawn: no transfer); the rest to build |
 | G graph | siblings in a list share a class; same stem → related meaning; variants → same meaning; same hand, seal or tablet series → same domain; derivation X / X-JA → place | lists 79% vs 27% on Linear B; derivation works; heading→entry and frames carry nothing (dropped) |
 | P place | named place within 30 km of the findspot; site-bound unit entries are persons; words crossing sites are terms, not names; the formula's slot 2 is sanctuary-specific | place rule and "names stay home" measured; cross-site factor calibrated 8 Dec (`co/crosssite.py`): Linear B words at both Knossos and Pylos are places 3 of 76 against 52 of 155 at one site; persons no different in the hand key (13% vs 12%). But Knossos and Pylos are 300 km apart, Linear A sites share an island, so use only as a weak factor against 'place' |
 | C cultural | concept inventory per genre with prior frequencies; goods known at the site from archaeology and logograms; later Cretan cult names; Egyptian and Near Eastern mentions of Keftiu/Kaptara goods | to build (phase 2) |
@@ -79,6 +81,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
 - G3 second test bed, so factors are not tuned to Greek: the Cypriot syllabary (in pyaegean) and one non-Greek
   account archive (Ugaritic or Akkadian administrative texts with glosses, from open data).
 - G4 scrambled-corpus and shuffled-lexicon controls for every Linear A run.
+- G5 transfer (added 8 Dec after step 17): a factor or solver that passes on Linear B must also beat the commonest
+  kind on Linear A's own outside-labelled words, leave-one-out, before its output is used.
 
 ### 3. Phases (tick with date; a phase ends with a finding, a notes entry and a big-picture review)
 - [ ] **P0 Foundations.**
@@ -89,6 +93,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
         pyaegean's Greek lexicon and the Linear B–Greek cognate list help), split Knossos/Pylos.
   - [ ] Factor interface: `analysis/co/factors.py` (each factor: applies(word), log LR table, Linear B fit),
         `analysis/co/solve.py` (annealing with restarts, exact for small sub-problems), `analysis/co/gates.py`.
+        (8 Dec: `co/solve.py` = message passing along lists; passes G1 at weak coupling, fails G5 → not used.
+        Next: learn per-kind likelihoods from Linear A's own anchors with shrinkage toward Linear B; more anchors.)
 - [ ] **P1 Kinds and classes as a joint problem.** Re-derive kinds with all S, G, P factors at once (target: from
       65 to 150+ types at 80%+, calibrated). Add classes: person / recipient group / title; place / ethnic;
       total / deficit / heading term; formula verb / deity / dedicant; goods qualifier. Each class needs G1.

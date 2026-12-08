@@ -8,7 +8,7 @@ Factors so far (all from existing, controlled outputs):
   arithmetic followed by the sum of the entries above it (total_words; KU-RO only), hit rate assumed 0.95 (flagged)
   derivation base of an X / X-JA pair: place 20 of 31 on Linear B
   findspot   every use on an offering object: religious/formula word (rate from Linear A's own labelled words)
-  quantity   median quantity after the word: 1 -> person (51% on Linear B), 100+ -> place (73%)
+  quantity   median quantity after the word: 1 -> person (51% on Linear B; Linear A labelled words 4 of 4). The 100+ -> place rate does not transfer and is not used
   bench      a published meaning that fits / does not fit its prediction: recorded, no bits yet (needs calibration)
 Prior: flat over the five kinds. The hit rates are accuracies measured under Linear B's own mix of kinds, so they
 already contain a prior; with a flat prior a word with one factor gets exactly that factor's hit rate (a first run
@@ -57,7 +57,7 @@ QF = J("quantity_factor")   # size of the quantity after the word, shares from L
 for w, x in QF["Linear A words"].items():
     c = x["quantity_class"]
     if c == "one": add(w, "quantity", "person", QF["Linear B"]["one"]["person_share"], f"median quantity 1 over {x['uses_with_quantity']} uses", "Linear B words with quantity 1 are persons this often")
-    if c == "100+": add(w, "quantity", "place", QF["Linear B"]["100+"]["place_share"], f"median quantity {x['median']}", "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)")
+    # 100+ -> place (73% on Linear B) is NOT used: Linear A's own labelled words with 100+ are 0 of 3 places, and the joint solve showed Linear B quantity patterns do not transfer (co/solve.py)
 for r in J("proposals_verdicts")["rows"]:
     if r["verdict"] in ("fits", "fits better than 95% of similar words", "does not fit"):
         add(r["word"], "bench", {"total": "transaction", "heading": "transaction", "formula": "religious", "recipient": "other"}.get(r["cat"].split(":")[0], r["cat"].split(":")[0] if r["cat"].split(":")[0] in KINDS else "other"),

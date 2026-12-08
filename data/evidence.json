@@ -1,8 +1,8 @@
 {
  "summary": {
   "word_types": 995,
-  "with_evidence": 303,
-  "rows": 428,
+  "with_evidence": 283,
+  "rows": 403,
   "by_factor": {
    "anchor": 42,
    "usage": 55,
@@ -10,16 +10,16 @@
    "arithmetic": 1,
    "derivation": 1,
    "findspot": 9,
-   "quantity": 160,
+   "quantity": 135,
    "bench": 49
   },
-  "posterior_80": 87,
-  "posterior_90": 54,
+  "posterior_80": 90,
+  "posterior_90": 57,
   "two_or_more_factors": 53,
-  "conflicts": 20,
+  "conflicts": 15,
   "kinds_at_80": {
-   "transaction": 8,
-   "person": 63,
+   "transaction": 10,
+   "person": 64,
    "place": 11,
    "religious": 5
   }
@@ -98,14 +98,12 @@
   "A-RA-NA-RE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.72,
-   "bits": 3.36,
+   "posterior": 0.9,
+   "bits": 5.17,
    "factors": [
     "anchor"
    ],
-   "conflicts": [
-    "place"
-   ]
+   "conflicts": []
   },
   "A-KA-RU": {
    "uses": 3,
@@ -604,16 +602,6 @@
    ],
    "conflicts": []
   },
-  "DU-AROM-A": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "KA-KU-PA": {
    "uses": 3,
    "kind": "place",
@@ -849,46 +837,6 @@
    ],
    "conflicts": []
   },
-  "KI-DE-MA-*323-NA": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "*815-SU-PA₃-RA": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "*815-PA-TA-QE": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "SU-RE": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "I-KU-TA": {
    "uses": 1,
    "kind": "person",
@@ -914,16 +862,6 @@
    "kind": "person",
    "posterior": 0.51,
    "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "KI-DA-TA": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
    "factors": [
     "quantity"
    ],
@@ -1055,14 +993,12 @@
   "A-DU": {
    "uses": 10,
    "kind": "transaction",
-   "posterior": 0.72,
-   "bits": 3.36,
+   "posterior": 0.9,
+   "bits": 5.17,
    "factors": [
     "anchor"
    ],
-   "conflicts": [
-    "place"
-   ]
+   "conflicts": []
   },
   "RE-DI-SE": {
    "uses": 1,
@@ -1546,16 +1482,6 @@
    ],
    "conflicts": []
   },
-  "A-RA-JU": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "KU-PA": {
    "uses": 4,
    "kind": "transaction",
@@ -1865,14 +1791,12 @@
   "PO-TO-KU-RO": {
    "uses": 2,
    "kind": "transaction",
-   "posterior": 0.72,
-   "bits": 3.36,
+   "posterior": 0.9,
+   "bits": 5.17,
    "factors": [
     "anchor"
    ],
-   "conflicts": [
-    "place"
-   ]
+   "conflicts": []
   },
   "*188-DU": {
    "uses": 3,
@@ -2203,18 +2127,6 @@
   },
   "*409-VS": {
    "uses": 5,
-   "kind": "place",
-   "posterior": 0.482,
-   "bits": 1.89,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": [
-    "transaction"
-   ]
-  },
-  "*408-VS": {
-   "uses": 4,
    "kind": "transaction",
    "posterior": 0.688,
    "bits": 3.14,
@@ -2223,33 +2135,13 @@
    ],
    "conflicts": []
   },
-  "JA-KU-TI": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
+  "*408-VS": {
+   "uses": 4,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "bits": 3.14,
    "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "JA-DU-RA-TI": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "PO-DI-PA₃": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
+    "usage"
    ],
    "conflicts": []
   },
@@ -2270,16 +2162,6 @@
    "bits": 2.32,
    "factors": [
     "findspot"
-   ],
-   "conflicts": []
-  },
-  "JA-DI-WI": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
    ],
    "conflicts": []
   },
@@ -2305,15 +2187,13 @@
   },
   "A-JA": {
    "uses": 3,
-   "kind": "place",
-   "posterior": 0.653,
-   "bits": 2.91,
+   "kind": "transaction",
+   "posterior": 0.415,
+   "bits": 1.5,
    "factors": [
-    "quantity"
+    "usage"
    ],
-   "conflicts": [
-    "transaction"
-   ]
+   "conflicts": []
   },
   "I-DA": {
    "uses": 5,
@@ -2646,76 +2526,6 @@
    ],
    "conflicts": []
   },
-  "QI-VIN+TE": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "KA-A-SI-TE": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "*309B-*34-PU-PI": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "*309-JU-KI": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "*309-RI-WA-JU": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "*309B-RI-JU": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "PA-OLE+MI": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "JA-TO-JA": {
    "uses": 1,
    "kind": "person",
@@ -2806,16 +2616,6 @@
    "bits": 2.62,
    "factors": [
     "list"
-   ],
-   "conflicts": []
-  },
-  "*34-JU-TE-MI": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
    ],
    "conflicts": []
   },
@@ -3124,16 +2924,6 @@
    "bits": 5.17,
    "factors": [
     "anchor"
-   ],
-   "conflicts": []
-  },
-  "DU-JU": {
-   "uses": 1,
-   "kind": "place",
-   "posterior": 0.733,
-   "bits": 3.46,
-   "factors": [
-    "quantity"
    ],
    "conflicts": []
   },
@@ -5370,16 +5160,6 @@
    "note": "Linear B words with quantity 1 are persons this often"
   },
   {
-   "word": "A-RA-NA-RE",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 105",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
    "word": "MU-RU",
    "factor": "quantity",
    "kind": "person",
@@ -5520,16 +5300,6 @@
    "note": "Linear B words with quantity 1 are persons this often"
   },
   {
-   "word": "DU-AROM-A",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 684",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
    "word": "KO-RU",
    "factor": "quantity",
    "kind": "person",
@@ -5630,46 +5400,6 @@
    "note": "Linear B words with quantity 1 are persons this often"
   },
   {
-   "word": "KI-DE-MA-*323-NA",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 400",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "*815-SU-PA₃-RA",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 300",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "*815-PA-TA-QE",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 3000",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "SU-RE",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 108",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
    "word": "I-KU-TA",
    "factor": "quantity",
    "kind": "person",
@@ -5698,16 +5428,6 @@
    "bits": 2.06,
    "assumed": false,
    "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KI-DA-TA",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 134",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
   },
   {
    "word": "TI-DU-NI",
@@ -5880,16 +5600,6 @@
    "note": "Linear B words with quantity 1 are persons this often"
   },
   {
-   "word": "A-DU",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 350.0",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
    "word": "KU-PA₃-PA₃",
    "factor": "quantity",
    "kind": "person",
@@ -6058,16 +5768,6 @@
    "bits": 2.06,
    "assumed": false,
    "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-RA-JU",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 123",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
   },
   {
    "word": "NA-*21F-NE-MI-NA",
@@ -6280,16 +5980,6 @@
    "note": "Linear B words with quantity 1 are persons this often"
   },
   {
-   "word": "PO-TO-KU-RO",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 274.0",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
    "word": "A-NA",
    "factor": "quantity",
    "kind": "person",
@@ -6428,56 +6118,6 @@
    "bits": 2.06,
    "assumed": false,
    "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "JA-KU-TI",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 240",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "JA-DU-RA-TI",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 105",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "PO-DI-PA₃",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 110",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "JA-DI-WI",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 100",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "A-JA",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 123",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
   },
   {
    "word": "RU-PI-*305-MI",
@@ -6730,76 +6370,6 @@
    "note": "Linear B words with quantity 1 are persons this often"
   },
   {
-   "word": "QI-VIN+TE",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 120",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "KA-A-SI-TE",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 120",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "*309B-*34-PU-PI",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 500",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "*309-JU-KI",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 100",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "*309-RI-WA-JU",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 160",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "*309B-RI-JU",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 250",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
-   "word": "PA-OLE+MI",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 220",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
    "word": "JA-PA",
    "factor": "quantity",
    "kind": "person",
@@ -6808,16 +6378,6 @@
    "bits": 2.06,
    "assumed": false,
    "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "*34-JU-TE-MI",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 180",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
   },
   {
    "word": "WI-RA-RE-MI-TE",
@@ -6920,16 +6480,6 @@
    "note": "Linear B words with quantity 1 are persons this often"
   },
   {
-   "word": "DU-JU",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 100",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
-  },
-  {
    "word": "PI-*314",
    "factor": "quantity",
    "kind": "person",
@@ -6948,16 +6498,6 @@
    "bits": 2.06,
    "assumed": false,
    "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "*409-VS",
-   "factor": "quantity",
-   "kind": "place",
-   "value": "median quantity 217",
-   "hit_rate": 0.733,
-   "bits": 3.46,
-   "assumed": false,
-   "note": "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)"
   },
   {
    "word": "DA-I-PI-TA",

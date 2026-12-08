@@ -1,0 +1,2866 @@
+{
+ "Linear B": {
+  "entry_words_with_key": 172,
+  "prior": {
+   "person": 0.258,
+   "place": 0.264,
+   "other": 0.478
+  },
+  "likelihood_quantity_given_kind": {
+   "person": {
+    "one": 0.554,
+    "2-9": 0.163,
+    "10-99": 0.25,
+    "100+": 0.033
+   },
+   "place": {
+    "one": 0.096,
+    "2-9": 0.16,
+    "10-99": 0.5,
+    "100+": 0.245
+   },
+   "other": {
+    "one": 0.241,
+    "2-9": 0.418,
+    "10-99": 0.3,
+    "100+": 0.041
+   }
+  },
+  "by_coupling": {
+   "0/0": {
+    "accuracy": 0.557,
+    "log_score": -1.313,
+    "share_80plus": 0.0,
+    "accuracy_80plus": null,
+    "accuracy_60_80": 0.721
+   },
+   "0.1/1": {
+    "accuracy": 0.586,
+    "log_score": -1.28,
+    "share_80plus": 0.037,
+    "accuracy_80plus": 0.883,
+    "accuracy_60_80": 0.712
+   },
+   "0.2/1": {
+    "accuracy": 0.595,
+    "log_score": -1.27,
+    "share_80plus": 0.073,
+    "accuracy_80plus": 0.895,
+    "accuracy_60_80": 0.698
+   },
+   "0.3/1": {
+    "accuracy": 0.591,
+    "log_score": -1.272,
+    "share_80plus": 0.114,
+    "accuracy_80plus": 0.844,
+    "accuracy_60_80": 0.691
+   },
+   "0.5/1": {
+    "accuracy": 0.591,
+    "log_score": -1.298,
+    "share_80plus": 0.232,
+    "accuracy_80plus": 0.745,
+    "accuracy_60_80": 0.691
+   },
+   "0.1/8": {
+    "accuracy": 0.586,
+    "log_score": -1.273,
+    "share_80plus": 0.053,
+    "accuracy_80plus": 0.909,
+    "accuracy_60_80": 0.7
+   },
+   "0.2/8": {
+    "accuracy": 0.593,
+    "log_score": -1.269,
+    "share_80plus": 0.108,
+    "accuracy_80plus": 0.905,
+    "accuracy_60_80": 0.669
+   },
+   "0.3/8": {
+    "accuracy": 0.595,
+    "log_score": -1.29,
+    "share_80plus": 0.232,
+    "accuracy_80plus": 0.731,
+    "accuracy_60_80": 0.701
+   },
+   "0.5/8": {
+    "accuracy": 0.598,
+    "log_score": -1.414,
+    "share_80plus": 0.356,
+    "accuracy_80plus": 0.691,
+    "accuracy_60_80": 0.686
+   },
+   "0.9/8": {
+    "accuracy": 0.59,
+    "log_score": -2.017,
+    "share_80plus": 0.611,
+    "accuracy_80plus": 0.643,
+    "accuracy_60_80": 0.664
+   }
+  }
+ },
+ "gate": "passed",
+ "coupling_used": "0.2/8",
+ "Linear A leave-one-out, Linear B likelihoods": {
+  "words": 27,
+  "accuracy": 0.296,
+  "majority": 0.519,
+  "accuracy_80plus": [
+   2,
+   4
+  ],
+  "rows": [
+   [
+    "KU-RO",
+    "other",
+    "other",
+    1.0
+   ],
+   [
+    "PO-TO-KU-RO",
+    "other",
+    "place",
+    0.63
+   ],
+   [
+    "KU-RA",
+    "other",
+    "other",
+    0.56
+   ],
+   [
+    "DA-I",
+    "other",
+    "other",
+    0.48
+   ],
+   [
+    "KI-RO",
+    "other",
+    "other",
+    0.88
+   ],
+   [
+    "A-DU",
+    "other",
+    "place",
+    0.64
+   ],
+   [
+    "KA-I-RO",
+    "other",
+    "other",
+    0.71
+   ],
+   [
+    "KI-RA",
+    "other",
+    "other",
+    0.74
+   ],
+   [
+    "PA-I-TO",
+    "place",
+    "other",
+    0.8
+   ],
+   [
+    "I-DA",
+    "place",
+    "other",
+    0.7
+   ],
+   [
+    "PA-SE-JA",
+    "place",
+    "other",
+    0.49
+   ],
+   [
+    "KU-PA-RI",
+    "place",
+    "other",
+    0.44
+   ],
+   [
+    "RI-RU-MA",
+    "place",
+    "other",
+    0.5
+   ],
+   [
+    "DI-DE-RU",
+    "person",
+    "other",
+    0.63
+   ],
+   [
+    "PA-JA-RE",
+    "person",
+    "other",
+    0.67
+   ],
+   [
+    "DA-I-PI-TA",
+    "person",
+    "other",
+    0.79
+   ],
+   [
+    "I-TA-JA",
+    "person",
+    "other",
+    0.53
+   ],
+   [
+    "PA-RA-NE",
+    "person",
+    "person",
+    0.48
+   ],
+   [
+    "A-RA-NA-RE",
+    "person",
+    "place",
+    0.66
+   ],
+   [
+    "A-TI-RU",
+    "person",
+    "other",
+    0.76
+   ],
+   [
+    "KA-SA-RU",
+    "person",
+    "other",
+    0.74
+   ],
+   [
+    "QA-QA-RU",
+    "person",
+    "other",
+    0.83
+   ],
+   [
+    "TA-NA-TE",
+    "person",
+    "other",
+    0.72
+   ],
+   [
+    "TA-NA-TI",
+    "person",
+    "other",
+    0.55
+   ],
+   [
+    "KU-NI-TE",
+    "person",
+    "other",
+    0.45
+   ],
+   [
+    "KU-RU-KU",
+    "person",
+    "person",
+    0.53
+   ],
+   [
+    "QA-TI-JU",
+    "person",
+    "other",
+    0.75
+   ]
+  ]
+ },
+ "Linear A leave-one-out, Linear A's own likelihoods": {
+  "words": 27,
+  "accuracy": 0.407,
+  "majority": 0.519,
+  "accuracy_80plus": [
+   4,
+   5
+  ],
+  "rows": [
+   [
+    "KU-RO",
+    "other",
+    "person",
+    1.0
+   ],
+   [
+    "PO-TO-KU-RO",
+    "other",
+    "person",
+    0.47
+   ],
+   [
+    "KU-RA",
+    "other",
+    "person",
+    0.47
+   ],
+   [
+    "DA-I",
+    "other",
+    "person",
+    0.45
+   ],
+   [
+    "KI-RO",
+    "other",
+    "person",
+    0.7
+   ],
+   [
+    "A-DU",
+    "other",
+    "person",
+    0.51
+   ],
+   [
+    "KA-I-RO",
+    "other",
+    "person",
+    0.67
+   ],
+   [
+    "KI-RA",
+    "other",
+    "person",
+    0.63
+   ],
+   [
+    "PA-I-TO",
+    "place",
+    "person",
+    0.64
+   ],
+   [
+    "I-DA",
+    "place",
+    "person",
+    0.57
+   ],
+   [
+    "PA-SE-JA",
+    "place",
+    "person",
+    0.4
+   ],
+   [
+    "KU-PA-RI",
+    "place",
+    "person",
+    0.38
+   ],
+   [
+    "RI-RU-MA",
+    "place",
+    "person",
+    0.41
+   ],
+   [
+    "DI-DE-RU",
+    "person",
+    "other",
+    0.42
+   ],
+   [
+    "PA-JA-RE",
+    "person",
+    "person",
+    0.92
+   ],
+   [
+    "DA-I-PI-TA",
+    "person",
+    "person",
+    0.61
+   ],
+   [
+    "I-TA-JA",
+    "person",
+    "other",
+    0.39
+   ],
+   [
+    "PA-RA-NE",
+    "person",
+    "person",
+    0.83
+   ],
+   [
+    "A-RA-NA-RE",
+    "person",
+    "other",
+    0.73
+   ],
+   [
+    "A-TI-RU",
+    "person",
+    "person",
+    0.51
+   ],
+   [
+    "KA-SA-RU",
+    "person",
+    "person",
+    0.56
+   ],
+   [
+    "QA-QA-RU",
+    "person",
+    "person",
+    0.46
+   ],
+   [
+    "TA-NA-TE",
+    "person",
+    "person",
+    0.59
+   ],
+   [
+    "TA-NA-TI",
+    "person",
+    "person",
+    0.91
+   ],
+   [
+    "KU-NI-TE",
+    "person",
+    "person",
+    0.35
+   ],
+   [
+    "KU-RU-KU",
+    "person",
+    "person",
+    0.84
+   ],
+   [
+    "QA-TI-JU",
+    "person",
+    "person",
+    0.54
+   ]
+  ]
+ },
+ "transfer": "Linear B's quantity likelihoods and kind mix do not carry over to Linear A's labelled words",
+ "Linear A": {
+  "entry_words": 481,
+  "at_80": 24,
+  "at_90": 2,
+  "kinds_at_80": {
+   "other": 24
+  },
+  "lexicon": {
+   "*118-MI": {
+    "kind": "other",
+    "belief": 0.754,
+    "anchor": false
+   },
+   "*188-*308": {
+    "kind": "other",
+    "belief": 0.522,
+    "anchor": false
+   },
+   "*188-*86": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "*188-DU": {
+    "kind": "other",
+    "belief": 0.522,
+    "anchor": false
+   },
+   "*21F-*118": {
+    "kind": "other",
+    "belief": 0.796,
+    "anchor": false
+   },
+   "*21F-TU": {
+    "kind": "person",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "*21F-TU-NE": {
+    "kind": "other",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "*28B-NU-MA-RE": {
+    "kind": "other",
+    "belief": 0.648,
+    "anchor": false
+   },
+   "*28B-TI": {
+    "kind": "other",
+    "belief": 0.761,
+    "anchor": false
+   },
+   "*304+PA-CYP+D": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "*304+PA-DA-*47-KU": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "*305-RU": {
+    "kind": "other",
+    "belief": 0.788,
+    "anchor": false
+   },
+   "*305-WA-NA": {
+    "kind": "place",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "*306-KI-TA₂": {
+    "kind": "other",
+    "belief": 0.768,
+    "anchor": false
+   },
+   "*306-TU": {
+    "kind": "other",
+    "belief": 0.916,
+    "anchor": false
+   },
+   "*306-TU-JA": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "*306-VIR+*307": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "*307+*387-GRA+QE": {
+    "kind": "other",
+    "belief": 0.506,
+    "anchor": false
+   },
+   "*309-DA-PU": {
+    "kind": "place",
+    "belief": 0.426,
+    "anchor": false
+   },
+   "*309-JU-KI": {
+    "kind": "place",
+    "belief": 0.722,
+    "anchor": false
+   },
+   "*309-RI-JU": {
+    "kind": "other",
+    "belief": 0.698,
+    "anchor": false
+   },
+   "*309-RI-WA-JU": {
+    "kind": "place",
+    "belief": 0.722,
+    "anchor": false
+   },
+   "*309B-*34-PU-PI": {
+    "kind": "place",
+    "belief": 0.722,
+    "anchor": false
+   },
+   "*309B-KI-PU": {
+    "kind": "place",
+    "belief": 0.426,
+    "anchor": false
+   },
+   "*309B-RI-JU": {
+    "kind": "place",
+    "belief": 0.722,
+    "anchor": false
+   },
+   "*309C-DA-JU": {
+    "kind": "place",
+    "belief": 0.426,
+    "anchor": false
+   },
+   "*309C-RU-KA": {
+    "kind": "place",
+    "belief": 0.426,
+    "anchor": false
+   },
+   "*312-TA": {
+    "kind": "other",
+    "belief": 0.706,
+    "anchor": false
+   },
+   "*312-TA₂": {
+    "kind": "other",
+    "belief": 0.439,
+    "anchor": false
+   },
+   "*318-*306": {
+    "kind": "other",
+    "belief": 0.522,
+    "anchor": false
+   },
+   "*322-RI": {
+    "kind": "other",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "*323-*317": {
+    "kind": "person",
+    "belief": 0.475,
+    "anchor": false
+   },
+   "*323-*344": {
+    "kind": "person",
+    "belief": 0.475,
+    "anchor": false
+   },
+   "*324-DI-RA": {
+    "kind": "other",
+    "belief": 0.894,
+    "anchor": false
+   },
+   "*327-JU": {
+    "kind": "other",
+    "belief": 0.759,
+    "anchor": false
+   },
+   "*34-JU-TE-MI": {
+    "kind": "place",
+    "belief": 0.707,
+    "anchor": false
+   },
+   "*363-KE-MA-SE": {
+    "kind": "other",
+    "belief": 0.763,
+    "anchor": false
+   },
+   "*403-VS": {
+    "kind": "other",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "*406-VS": {
+    "kind": "other",
+    "belief": 0.741,
+    "anchor": false
+   },
+   "*409-VS": {
+    "kind": "place",
+    "belief": 0.697,
+    "anchor": false
+   },
+   "*412-VS-VIN": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "*415-VS-SU-PU": {
+    "kind": "place",
+    "belief": 0.435,
+    "anchor": false
+   },
+   "*416-VS-KA-RO-PA₃": {
+    "kind": "place",
+    "belief": 0.435,
+    "anchor": false
+   },
+   "*47-TE": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "*539-*118": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "*554-*118": {
+    "kind": "other",
+    "belief": 0.731,
+    "anchor": false
+   },
+   "*560-RE": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "*806-VIN": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "*815-PA-TA-QE": {
+    "kind": "place",
+    "belief": 0.728,
+    "anchor": false
+   },
+   "*815-QA-PA₃": {
+    "kind": "place",
+    "belief": 0.435,
+    "anchor": false
+   },
+   "*815-SU-PA₃-RA": {
+    "kind": "place",
+    "belief": 0.728,
+    "anchor": false
+   },
+   "*86-KA": {
+    "kind": "other",
+    "belief": 0.486,
+    "anchor": false
+   },
+   "*86-SI-*118-KA": {
+    "kind": "other",
+    "belief": 0.756,
+    "anchor": false
+   },
+   "*86-SI-NI": {
+    "kind": "other",
+    "belief": 0.498,
+    "anchor": false
+   },
+   "A-DA": {
+    "kind": "other",
+    "belief": 0.496,
+    "anchor": false
+   },
+   "A-DA-RO": {
+    "kind": "other",
+    "belief": 0.439,
+    "anchor": false
+   },
+   "A-DE": {
+    "kind": "other",
+    "belief": 0.764,
+    "anchor": false
+   },
+   "A-DI-NE": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "A-DU": {
+    "kind": "other",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "A-DU-KU-MI-NA": {
+    "kind": "person",
+    "belief": 0.554,
+    "anchor": false
+   },
+   "A-DU-NI-TA-NA": {
+    "kind": "other",
+    "belief": 0.439,
+    "anchor": false
+   },
+   "A-DU-RE": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "A-DU-ZA": {
+    "kind": "person",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "A-I": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "A-JA": {
+    "kind": "place",
+    "belief": 0.697,
+    "anchor": false
+   },
+   "A-KA-RU": {
+    "kind": "other",
+    "belief": 0.449,
+    "anchor": false
+   },
+   "A-KI-PI-E-TE": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "A-KI-RO": {
+    "kind": "other",
+    "belief": 0.761,
+    "anchor": false
+   },
+   "A-KU-JU-PA-*118": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "A-KU-MI-NA": {
+    "kind": "person",
+    "belief": 0.554,
+    "anchor": false
+   },
+   "A-KU-TU-*361": {
+    "kind": "other",
+    "belief": 0.753,
+    "anchor": false
+   },
+   "A-MA-JA": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "A-MI-DA-O": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "A-MI-DA-U": {
+    "kind": "person",
+    "belief": 0.554,
+    "anchor": false
+   },
+   "A-MI-TA": {
+    "kind": "other",
+    "belief": 0.764,
+    "anchor": false
+   },
+   "A-NA": {
+    "kind": "person",
+    "belief": 0.473,
+    "anchor": false
+   },
+   "A-PU₂-NA-DU": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "A-RA-JU": {
+    "kind": "place",
+    "belief": 0.604,
+    "anchor": false
+   },
+   "A-RA-JU-U-DE-ZA": {
+    "kind": "other",
+    "belief": 0.768,
+    "anchor": false
+   },
+   "A-RA-NA-RE": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "A-RA-TU": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "A-RE-DA-I": {
+    "kind": "other",
+    "belief": 0.737,
+    "anchor": false
+   },
+   "A-RI-NI-TA": {
+    "kind": "person",
+    "belief": 0.486,
+    "anchor": false
+   },
+   "A-RI-SU": {
+    "kind": "other",
+    "belief": 0.727,
+    "anchor": false
+   },
+   "A-RU": {
+    "kind": "other",
+    "belief": 0.798,
+    "anchor": false
+   },
+   "A-RU-DA-RA": {
+    "kind": "other",
+    "belief": 0.754,
+    "anchor": false
+   },
+   "A-RU-RA": {
+    "kind": "other",
+    "belief": 0.762,
+    "anchor": false
+   },
+   "A-SA-DA-KA": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "A-SE": {
+    "kind": "other",
+    "belief": 0.734,
+    "anchor": false
+   },
+   "A-SE-TU-*21F": {
+    "kind": "person",
+    "belief": 0.467,
+    "anchor": false
+   },
+   "A-SI": {
+    "kind": "other",
+    "belief": 0.793,
+    "anchor": false
+   },
+   "A-SI-DA-TO-I": {
+    "kind": "other",
+    "belief": 0.529,
+    "anchor": false
+   },
+   "A-SU-JA": {
+    "kind": "other",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "A-SU-MI-*118": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "A-SU-PU-WA": {
+    "kind": "other",
+    "belief": 0.774,
+    "anchor": false
+   },
+   "A-TA-*350": {
+    "kind": "other",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "A-TA-NA-TE": {
+    "kind": "person",
+    "belief": 0.554,
+    "anchor": false
+   },
+   "A-TI-RU": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "A-TO-*349-TO-I": {
+    "kind": "other",
+    "belief": 0.731,
+    "anchor": false
+   },
+   "A-TU": {
+    "kind": "person",
+    "belief": 0.554,
+    "anchor": false
+   },
+   "AU-RE-TE": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "AU-SI-RE": {
+    "kind": "other",
+    "belief": 0.494,
+    "anchor": false
+   },
+   "DA-I": {
+    "kind": "other",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "DA-I-PI-TA": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "DA-KI": {
+    "kind": "other",
+    "belief": 0.757,
+    "anchor": false
+   },
+   "DA-KU-NA": {
+    "kind": "other",
+    "belief": 0.497,
+    "anchor": false
+   },
+   "DA-KU-SE-NE": {
+    "kind": "other",
+    "belief": 0.759,
+    "anchor": false
+   },
+   "DA-KU-SE-NE-TI": {
+    "kind": "other",
+    "belief": 0.486,
+    "anchor": false
+   },
+   "DA-ME": {
+    "kind": "other",
+    "belief": 0.525,
+    "anchor": false
+   },
+   "DA-MI-NU": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "DA-NE-KU-TI": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "DA-QE-RA": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "DA-RE": {
+    "kind": "other",
+    "belief": 0.893,
+    "anchor": false
+   },
+   "DA-RI-DA": {
+    "kind": "other",
+    "belief": 0.882,
+    "anchor": false
+   },
+   "DA-RU-*329": {
+    "kind": "other",
+    "belief": 0.731,
+    "anchor": false
+   },
+   "DA-SI-*118": {
+    "kind": "other",
+    "belief": 0.748,
+    "anchor": false
+   },
+   "DA-TA-RE": {
+    "kind": "person",
+    "belief": 0.48,
+    "anchor": false
+   },
+   "DA-TU": {
+    "kind": "other",
+    "belief": 0.504,
+    "anchor": false
+   },
+   "DE-DI": {
+    "kind": "person",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "DE-JU-KU": {
+    "kind": "other",
+    "belief": 0.472,
+    "anchor": false
+   },
+   "DE-ME-TE": {
+    "kind": "person",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "DE-MI": {
+    "kind": "other",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "DI-DE-RU": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "DI-DI": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "DI-DI-ZA-KE": {
+    "kind": "other",
+    "belief": 0.471,
+    "anchor": false
+   },
+   "DI-JA-I": {
+    "kind": "other",
+    "belief": 0.737,
+    "anchor": false
+   },
+   "DI-KI": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "DI-KI-SE": {
+    "kind": "person",
+    "belief": 0.475,
+    "anchor": false
+   },
+   "DI-NA": {
+    "kind": "other",
+    "belief": 0.769,
+    "anchor": false
+   },
+   "DI-NA-RO": {
+    "kind": "other",
+    "belief": 0.745,
+    "anchor": false
+   },
+   "DI-NA-U": {
+    "kind": "other",
+    "belief": 0.869,
+    "anchor": false
+   },
+   "DI-RI-NA": {
+    "kind": "other",
+    "belief": 0.571,
+    "anchor": false
+   },
+   "DU-AROM-A": {
+    "kind": "place",
+    "belief": 0.604,
+    "anchor": false
+   },
+   "DU-DA-MA": {
+    "kind": "other",
+    "belief": 0.5,
+    "anchor": false
+   },
+   "DU-JA": {
+    "kind": "other",
+    "belief": 0.743,
+    "anchor": false
+   },
+   "DU-JU": {
+    "kind": "place",
+    "belief": 0.697,
+    "anchor": false
+   },
+   "DU-ME-DI": {
+    "kind": "other",
+    "belief": 0.522,
+    "anchor": false
+   },
+   "DU-NE-MI": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "DU-PA₃-NA": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "DU-RA": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "DU-RE-ZA-SE": {
+    "kind": "other",
+    "belief": 0.804,
+    "anchor": false
+   },
+   "DU-RI": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "DU-RI-TE": {
+    "kind": "other",
+    "belief": 0.731,
+    "anchor": false
+   },
+   "DU-SU-NI": {
+    "kind": "other",
+    "belief": 0.745,
+    "anchor": false
+   },
+   "DU-ZU-WA": {
+    "kind": "other",
+    "belief": 0.734,
+    "anchor": false
+   },
+   "E-*82": {
+    "kind": "other",
+    "belief": 0.475,
+    "anchor": false
+   },
+   "E-KA": {
+    "kind": "place",
+    "belief": 0.523,
+    "anchor": false
+   },
+   "E-KU-RU": {
+    "kind": "other",
+    "belief": 0.782,
+    "anchor": false
+   },
+   "E-NA-SI": {
+    "kind": "other",
+    "belief": 0.476,
+    "anchor": false
+   },
+   "GRA-PA₃": {
+    "kind": "other",
+    "belief": 0.472,
+    "anchor": false
+   },
+   "GRA-TI-E": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "I-*308": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "I-*331": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "I-*47": {
+    "kind": "other",
+    "belief": 0.761,
+    "anchor": false
+   },
+   "I-DA": {
+    "kind": "place",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "I-DE": {
+    "kind": "other",
+    "belief": 0.75,
+    "anchor": false
+   },
+   "I-DU-NE-SI": {
+    "kind": "other",
+    "belief": 0.768,
+    "anchor": false
+   },
+   "I-DU-TI": {
+    "kind": "other",
+    "belief": 0.486,
+    "anchor": false
+   },
+   "I-GRA+PA": {
+    "kind": "other",
+    "belief": 0.461,
+    "anchor": false
+   },
+   "I-KA": {
+    "kind": "other",
+    "belief": 0.776,
+    "anchor": false
+   },
+   "I-KI-RA": {
+    "kind": "person",
+    "belief": 0.501,
+    "anchor": false
+   },
+   "I-KU-JU-TI-*28B": {
+    "kind": "other",
+    "belief": 0.439,
+    "anchor": false
+   },
+   "I-KU-PI": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "I-KU-TA": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "I-MI-SA-RA": {
+    "kind": "other",
+    "belief": 0.536,
+    "anchor": false
+   },
+   "I-OLIV": {
+    "kind": "other",
+    "belief": 0.475,
+    "anchor": false
+   },
+   "I-QA-*118": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "I-RU-JA": {
+    "kind": "other",
+    "belief": 0.743,
+    "anchor": false
+   },
+   "I-SE": {
+    "kind": "place",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "I-TA-JA": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "I-TI": {
+    "kind": "other",
+    "belief": 0.558,
+    "anchor": false
+   },
+   "I-TI-NI-SA": {
+    "kind": "other",
+    "belief": 0.504,
+    "anchor": false
+   },
+   "JA-*21F": {
+    "kind": "other",
+    "belief": 0.814,
+    "anchor": false
+   },
+   "JA-*345": {
+    "kind": "other",
+    "belief": 0.499,
+    "anchor": false
+   },
+   "JA-DI-WI": {
+    "kind": "place",
+    "belief": 0.697,
+    "anchor": false
+   },
+   "JA-DU-RA-TI": {
+    "kind": "place",
+    "belief": 0.697,
+    "anchor": false
+   },
+   "JA-KU": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "JA-KU-TI": {
+    "kind": "place",
+    "belief": 0.697,
+    "anchor": false
+   },
+   "JA-MA-U-TI": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "JA-MI-DA-RE": {
+    "kind": "other",
+    "belief": 0.487,
+    "anchor": false
+   },
+   "JA-PA": {
+    "kind": "person",
+    "belief": 0.467,
+    "anchor": false
+   },
+   "JA-PI": {
+    "kind": "other",
+    "belief": 0.731,
+    "anchor": false
+   },
+   "JA-RE": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "JA-RE-MI": {
+    "kind": "person",
+    "belief": 0.554,
+    "anchor": false
+   },
+   "JA-SA-MU": {
+    "kind": "other",
+    "belief": 0.763,
+    "anchor": false
+   },
+   "JA-SU-MA-TU-OLIV": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "JA-TO-JA": {
+    "kind": "other",
+    "belief": 0.739,
+    "anchor": false
+   },
+   "JA-WA-PI": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "JE-DI": {
+    "kind": "other",
+    "belief": 0.797,
+    "anchor": false
+   },
+   "KA-A-SI-TE": {
+    "kind": "place",
+    "belief": 0.767,
+    "anchor": false
+   },
+   "KA-DI": {
+    "kind": "other",
+    "belief": 0.829,
+    "anchor": false
+   },
+   "KA-DU-MA-NE": {
+    "kind": "person",
+    "belief": 0.484,
+    "anchor": false
+   },
+   "KA-I-RO": {
+    "kind": "other",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "KA-JU": {
+    "kind": "person",
+    "belief": 0.48,
+    "anchor": false
+   },
+   "KA-KI": {
+    "kind": "other",
+    "belief": 0.455,
+    "anchor": false
+   },
+   "KA-KU": {
+    "kind": "other",
+    "belief": 0.761,
+    "anchor": false
+   },
+   "KA-NU-TI": {
+    "kind": "other",
+    "belief": 0.455,
+    "anchor": false
+   },
+   "KA-PA": {
+    "kind": "other",
+    "belief": 0.522,
+    "anchor": false
+   },
+   "KA-PA-QE": {
+    "kind": "other",
+    "belief": 0.74,
+    "anchor": false
+   },
+   "KA-PO-RU": {
+    "kind": "person",
+    "belief": 0.514,
+    "anchor": false
+   },
+   "KA-QA": {
+    "kind": "other",
+    "belief": 0.724,
+    "anchor": false
+   },
+   "KA-RO-NA": {
+    "kind": "other",
+    "belief": 0.762,
+    "anchor": false
+   },
+   "KA-SA-RU": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "KA-TI": {
+    "kind": "other",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "KA-U-ZU-NI": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "KE-KI-RU": {
+    "kind": "person",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "KI-*310-RE": {
+    "kind": "person",
+    "belief": 0.471,
+    "anchor": false
+   },
+   "KI-DA-RO": {
+    "kind": "other",
+    "belief": 0.771,
+    "anchor": false
+   },
+   "KI-DA-TA": {
+    "kind": "place",
+    "belief": 0.697,
+    "anchor": false
+   },
+   "KI-DE-MA-*323-NA": {
+    "kind": "place",
+    "belief": 0.728,
+    "anchor": false
+   },
+   "KI-DI-NI": {
+    "kind": "other",
+    "belief": 0.741,
+    "anchor": false
+   },
+   "KI-KI-NA": {
+    "kind": "other",
+    "belief": 0.746,
+    "anchor": false
+   },
+   "KI-MA-RU": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "KI-NI-MA": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "KI-NU": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "KI-RA": {
+    "kind": "other",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "KI-RE-TA-NA": {
+    "kind": "other",
+    "belief": 0.493,
+    "anchor": false
+   },
+   "KI-RE-TA₂": {
+    "kind": "other",
+    "belief": 0.529,
+    "anchor": false
+   },
+   "KI-RE-ZA": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "KI-RI-SI": {
+    "kind": "other",
+    "belief": 0.733,
+    "anchor": false
+   },
+   "KI-RI-TA₂": {
+    "kind": "other",
+    "belief": 0.55,
+    "anchor": false
+   },
+   "KI-RO": {
+    "kind": "other",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "KI-TA": {
+    "kind": "other",
+    "belief": 0.737,
+    "anchor": false
+   },
+   "KI-TA-I": {
+    "kind": "other",
+    "belief": 0.504,
+    "anchor": false
+   },
+   "KO-A-DU-WA": {
+    "kind": "other",
+    "belief": 0.753,
+    "anchor": false
+   },
+   "KO-E": {
+    "kind": "other",
+    "belief": 0.476,
+    "anchor": false
+   },
+   "KO-JA": {
+    "kind": "other",
+    "belief": 0.499,
+    "anchor": false
+   },
+   "KO-RU": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "KO-SA-I-TI": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "KU-*321": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "KU-DA": {
+    "kind": "other",
+    "belief": 0.487,
+    "anchor": false
+   },
+   "KU-KU-DA-RA": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "KU-ME-TA": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "KU-NI": {
+    "kind": "other",
+    "belief": 0.731,
+    "anchor": false
+   },
+   "KU-NI-SU": {
+    "kind": "other",
+    "belief": 0.599,
+    "anchor": false
+   },
+   "KU-NI-TE": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "KU-PA": {
+    "kind": "other",
+    "belief": 0.86,
+    "anchor": false
+   },
+   "KU-PA-JA": {
+    "kind": "other",
+    "belief": 0.466,
+    "anchor": false
+   },
+   "KU-PA-RI": {
+    "kind": "place",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "KU-PA-ZU": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "KU-PA₃": {
+    "kind": "other",
+    "belief": 0.771,
+    "anchor": false
+   },
+   "KU-PA₃-NA-TU": {
+    "kind": "other",
+    "belief": 0.589,
+    "anchor": false
+   },
+   "KU-PA₃-NU": {
+    "kind": "other",
+    "belief": 0.63,
+    "anchor": false
+   },
+   "KU-PA₃-PA₃": {
+    "kind": "person",
+    "belief": 0.48,
+    "anchor": false
+   },
+   "KU-PI": {
+    "kind": "person",
+    "belief": 0.489,
+    "anchor": false
+   },
+   "KU-RA": {
+    "kind": "other",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "KU-RA-MU": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "KU-RE-JU": {
+    "kind": "other",
+    "belief": 0.8,
+    "anchor": false
+   },
+   "KU-RO": {
+    "kind": "other",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "KU-RU-KU": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "KU-ZU-NA": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "KU-ZU-NI": {
+    "kind": "other",
+    "belief": 0.612,
+    "anchor": false
+   },
+   "MA-*321": {
+    "kind": "other",
+    "belief": 0.478,
+    "anchor": false
+   },
+   "MA-DI": {
+    "kind": "other",
+    "belief": 0.873,
+    "anchor": false
+   },
+   "MA-I-MI": {
+    "kind": "other",
+    "belief": 0.536,
+    "anchor": false
+   },
+   "MA-JU": {
+    "kind": "other",
+    "belief": 0.753,
+    "anchor": false
+   },
+   "MA-KA-I-SE": {
+    "kind": "other",
+    "belief": 0.73,
+    "anchor": false
+   },
+   "MA-KA-I-TA": {
+    "kind": "other",
+    "belief": 0.788,
+    "anchor": false
+   },
+   "MA-KI-DE-TE": {
+    "kind": "other",
+    "belief": 0.764,
+    "anchor": false
+   },
+   "MA-RE": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "MA-RI-RE-I": {
+    "kind": "other",
+    "belief": 0.757,
+    "anchor": false
+   },
+   "MA-RU": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "MA-RU-ME": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "MA-SI": {
+    "kind": "other",
+    "belief": 0.439,
+    "anchor": false
+   },
+   "MA-TE-RE": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "MA-TE-TI": {
+    "kind": "person",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "MA-TI-ZA-I-TE": {
+    "kind": "person",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "MA-ZA": {
+    "kind": "other",
+    "belief": 0.764,
+    "anchor": false
+   },
+   "MA-ZU": {
+    "kind": "other",
+    "belief": 0.776,
+    "anchor": false
+   },
+   "ME-KI-DI": {
+    "kind": "person",
+    "belief": 0.489,
+    "anchor": false
+   },
+   "ME-ZA": {
+    "kind": "other",
+    "belief": 0.831,
+    "anchor": false
+   },
+   "MI-KA": {
+    "kind": "other",
+    "belief": 0.468,
+    "anchor": false
+   },
+   "MI-KI-SE-NA": {
+    "kind": "other",
+    "belief": 0.48,
+    "anchor": false
+   },
+   "MI-NU-TE": {
+    "kind": "other",
+    "belief": 0.534,
+    "anchor": false
+   },
+   "MI-RU-TA-RA-RE": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "MI-TI": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "MI-TU": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "MI-ZA-SE": {
+    "kind": "other",
+    "belief": 0.763,
+    "anchor": false
+   },
+   "MU-RU": {
+    "kind": "other",
+    "belief": 0.626,
+    "anchor": false
+   },
+   "NA-*21F-NE": {
+    "kind": "other",
+    "belief": 0.729,
+    "anchor": false
+   },
+   "NA-*21F-NE-MI-NA": {
+    "kind": "person",
+    "belief": 0.514,
+    "anchor": false
+   },
+   "NA-DA-RE": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "NA-KI": {
+    "kind": "person",
+    "belief": 0.638,
+    "anchor": false
+   },
+   "NA-TI": {
+    "kind": "other",
+    "belief": 0.726,
+    "anchor": false
+   },
+   "NE-*22M": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "NE-KI": {
+    "kind": "other",
+    "belief": 0.753,
+    "anchor": false
+   },
+   "NE-MI-NA": {
+    "kind": "other",
+    "belief": 0.484,
+    "anchor": false
+   },
+   "NE-TI": {
+    "kind": "person",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "NI-MI": {
+    "kind": "person",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "O-KA-MI-ZA-SI-I-NA": {
+    "kind": "person",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "O-RA₂-DI-NE": {
+    "kind": "other",
+    "belief": 0.74,
+    "anchor": false
+   },
+   "O-TA-NI-ZA-SE": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "O-TE-JA": {
+    "kind": "person",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "O-TI": {
+    "kind": "other",
+    "belief": 0.741,
+    "anchor": false
+   },
+   "OLE-*307": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "OLE-JA": {
+    "kind": "other",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "OLE-TA": {
+    "kind": "other",
+    "belief": 0.731,
+    "anchor": false
+   },
+   "PA-DA-SU-TI": {
+    "kind": "other",
+    "belief": 0.486,
+    "anchor": false
+   },
+   "PA-DE": {
+    "kind": "other",
+    "belief": 0.894,
+    "anchor": false
+   },
+   "PA-I-KI": {
+    "kind": "other",
+    "belief": 0.761,
+    "anchor": false
+   },
+   "PA-I-TO": {
+    "kind": "place",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "PA-JA": {
+    "kind": "other",
+    "belief": 0.734,
+    "anchor": false
+   },
+   "PA-JA-RE": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "PA-NU-QE": {
+    "kind": "other",
+    "belief": 0.729,
+    "anchor": false
+   },
+   "PA-OLE+MI": {
+    "kind": "place",
+    "belief": 0.644,
+    "anchor": false
+   },
+   "PA-RA-NE": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "PA-SE": {
+    "kind": "other",
+    "belief": 0.55,
+    "anchor": false
+   },
+   "PA-SE-JA": {
+    "kind": "place",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "PA-TA-DA": {
+    "kind": "other",
+    "belief": 0.494,
+    "anchor": false
+   },
+   "PA-TA-NE": {
+    "kind": "other",
+    "belief": 0.519,
+    "anchor": false
+   },
+   "PA₃-*188": {
+    "kind": "other",
+    "belief": 0.7,
+    "anchor": false
+   },
+   "PA₃-KA-RA-TI": {
+    "kind": "other",
+    "belief": 0.498,
+    "anchor": false
+   },
+   "PA₃-NI": {
+    "kind": "other",
+    "belief": 0.622,
+    "anchor": false
+   },
+   "PA₃-NI-NA": {
+    "kind": "other",
+    "belief": 0.5,
+    "anchor": false
+   },
+   "PI-*310-A": {
+    "kind": "other",
+    "belief": 0.782,
+    "anchor": false
+   },
+   "PI-*314": {
+    "kind": "other",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "PI-*34-TE": {
+    "kind": "other",
+    "belief": 0.731,
+    "anchor": false
+   },
+   "PI-KU-ZU": {
+    "kind": "other",
+    "belief": 0.733,
+    "anchor": false
+   },
+   "PI-MU": {
+    "kind": "other",
+    "belief": 0.511,
+    "anchor": false
+   },
+   "PI-NU": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "PI-RU-E-JU": {
+    "kind": "other",
+    "belief": 0.445,
+    "anchor": false
+   },
+   "PI-SA": {
+    "kind": "other",
+    "belief": 0.772,
+    "anchor": false
+   },
+   "PI-TA-JA": {
+    "kind": "other",
+    "belief": 0.478,
+    "anchor": false
+   },
+   "PI-TA-KE-SI": {
+    "kind": "person",
+    "belief": 0.554,
+    "anchor": false
+   },
+   "PI-TA-RA": {
+    "kind": "person",
+    "belief": 0.475,
+    "anchor": false
+   },
+   "PO-DI-PA₃": {
+    "kind": "place",
+    "belief": 0.697,
+    "anchor": false
+   },
+   "PO-TO-KU-RO": {
+    "kind": "other",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "PU-DE": {
+    "kind": "other",
+    "belief": 0.778,
+    "anchor": false
+   },
+   "PU-MA-KU": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "PU-NI-KA-*363": {
+    "kind": "other",
+    "belief": 0.729,
+    "anchor": false
+   },
+   "PU-RA₂": {
+    "kind": "other",
+    "belief": 0.569,
+    "anchor": false
+   },
+   "PU-VIN": {
+    "kind": "other",
+    "belief": 0.504,
+    "anchor": false
+   },
+   "PU₂-RA₂": {
+    "kind": "place",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "QA-*118-SA": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "QA-*310-I": {
+    "kind": "other",
+    "belief": 0.544,
+    "anchor": false
+   },
+   "QA-NE": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "QA-NU-MA": {
+    "kind": "other",
+    "belief": 0.466,
+    "anchor": false
+   },
+   "QA-PU": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "QA-QA-RU": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "QA-RA₂-WA": {
+    "kind": "other",
+    "belief": 0.454,
+    "anchor": false
+   },
+   "QA-RE-TO": {
+    "kind": "other",
+    "belief": 0.506,
+    "anchor": false
+   },
+   "QA-RU": {
+    "kind": "other",
+    "belief": 0.782,
+    "anchor": false
+   },
+   "QA-TI-DA-TE": {
+    "kind": "other",
+    "belief": 0.772,
+    "anchor": false
+   },
+   "QA-TI-JU": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "QA-TI-KI": {
+    "kind": "other",
+    "belief": 0.729,
+    "anchor": false
+   },
+   "QE-KA": {
+    "kind": "other",
+    "belief": 0.823,
+    "anchor": false
+   },
+   "QE-PI-TA": {
+    "kind": "other",
+    "belief": 0.478,
+    "anchor": false
+   },
+   "QE-PU": {
+    "kind": "other",
+    "belief": 0.859,
+    "anchor": false
+   },
+   "QE-RA₂-JA": {
+    "kind": "other",
+    "belief": 0.769,
+    "anchor": false
+   },
+   "QE-RA₂-U": {
+    "kind": "other",
+    "belief": 0.75,
+    "anchor": false
+   },
+   "QE-SI-ZU-E": {
+    "kind": "other",
+    "belief": 0.555,
+    "anchor": false
+   },
+   "QE-SU-PU": {
+    "kind": "person",
+    "belief": 0.554,
+    "anchor": false
+   },
+   "QE-TU": {
+    "kind": "other",
+    "belief": 0.506,
+    "anchor": false
+   },
+   "QE-TU-NE": {
+    "kind": "other",
+    "belief": 0.52,
+    "anchor": false
+   },
+   "QI-VIN+TE": {
+    "kind": "place",
+    "belief": 0.767,
+    "anchor": false
+   },
+   "RA-NA-TU-SU": {
+    "kind": "person",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "RA-O-DI-KI": {
+    "kind": "other",
+    "belief": 0.445,
+    "anchor": false
+   },
+   "RA-TI-SE": {
+    "kind": "other",
+    "belief": 0.486,
+    "anchor": false
+   },
+   "RA₂-RO-RE": {
+    "kind": "other",
+    "belief": 0.764,
+    "anchor": false
+   },
+   "RA₂-TI": {
+    "kind": "other",
+    "belief": 0.489,
+    "anchor": false
+   },
+   "RE-DI-SE": {
+    "kind": "other",
+    "belief": 0.483,
+    "anchor": false
+   },
+   "RE-SA": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "RE-TA₂": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "RE-TI": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "RE-ZA": {
+    "kind": "other",
+    "belief": 0.803,
+    "anchor": false
+   },
+   "RI-*305": {
+    "kind": "other",
+    "belief": 0.439,
+    "anchor": false
+   },
+   "RI-JA": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "RI-KA-TA": {
+    "kind": "other",
+    "belief": 0.439,
+    "anchor": false
+   },
+   "RI-MI-SI": {
+    "kind": "other",
+    "belief": 0.499,
+    "anchor": false
+   },
+   "RI-RU-MA": {
+    "kind": "place",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "RI-SU-MA": {
+    "kind": "other",
+    "belief": 0.713,
+    "anchor": false
+   },
+   "RI-TA-MA-NU-WI": {
+    "kind": "other",
+    "belief": 0.713,
+    "anchor": false
+   },
+   "RO-NI": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "RO-SI-RA": {
+    "kind": "other",
+    "belief": 0.753,
+    "anchor": false
+   },
+   "RU-MA": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "RU-MA-TA": {
+    "kind": "other",
+    "belief": 0.787,
+    "anchor": false
+   },
+   "RU-MA-TA-SE": {
+    "kind": "other",
+    "belief": 0.766,
+    "anchor": false
+   },
+   "RU-NA": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "RU-NI": {
+    "kind": "person",
+    "belief": 0.501,
+    "anchor": false
+   },
+   "RU-PI-*305-MI": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "RU-SA": {
+    "kind": "other",
+    "belief": 0.735,
+    "anchor": false
+   },
+   "RU-ZU-NA": {
+    "kind": "other",
+    "belief": 0.486,
+    "anchor": false
+   },
+   "SA-*301-RI": {
+    "kind": "other",
+    "belief": 0.475,
+    "anchor": false
+   },
+   "SA-*323-MI": {
+    "kind": "person",
+    "belief": 0.484,
+    "anchor": false
+   },
+   "SA-DI": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "SA-JA-MA": {
+    "kind": "place",
+    "belief": 0.435,
+    "anchor": false
+   },
+   "SA-MA": {
+    "kind": "other",
+    "belief": 0.866,
+    "anchor": false
+   },
+   "SA-MA-RO": {
+    "kind": "person",
+    "belief": 0.48,
+    "anchor": false
+   },
+   "SA-MA-TI": {
+    "kind": "other",
+    "belief": 0.54,
+    "anchor": false
+   },
+   "SA-MI-DA-E": {
+    "kind": "other",
+    "belief": 0.763,
+    "anchor": false
+   },
+   "SA-QE-RI": {
+    "kind": "other",
+    "belief": 0.486,
+    "anchor": false
+   },
+   "SA-RA": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "SA-RA-DI": {
+    "kind": "other",
+    "belief": 0.773,
+    "anchor": false
+   },
+   "SA-RA₂": {
+    "kind": "other",
+    "belief": 0.951,
+    "anchor": false
+   },
+   "SA-RO": {
+    "kind": "other",
+    "belief": 0.81,
+    "anchor": false
+   },
+   "SA-RO-QE": {
+    "kind": "other",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "SA-RU": {
+    "kind": "other",
+    "belief": 0.687,
+    "anchor": false
+   },
+   "SA-VIN": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "SE-SA-PA₃": {
+    "kind": "other",
+    "belief": 0.445,
+    "anchor": false
+   },
+   "SI+ME-KI-*118": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "SI+SE-NI": {
+    "kind": "other",
+    "belief": 0.761,
+    "anchor": false
+   },
+   "SI+TA2-*304": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "SI-CYP": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "SI-DA-RE": {
+    "kind": "other",
+    "belief": 0.832,
+    "anchor": false
+   },
+   "SI-DI-JA": {
+    "kind": "person",
+    "belief": 0.473,
+    "anchor": false
+   },
+   "SI-DU-*34-KU-MI": {
+    "kind": "other",
+    "belief": 0.545,
+    "anchor": false
+   },
+   "SI-I-SI": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "SI-KI-NE": {
+    "kind": "other",
+    "belief": 0.466,
+    "anchor": false
+   },
+   "SI-MI-TA": {
+    "kind": "other",
+    "belief": 0.735,
+    "anchor": false
+   },
+   "SI-PI-KI": {
+    "kind": "other",
+    "belief": 0.84,
+    "anchor": false
+   },
+   "SI-RA": {
+    "kind": "person",
+    "belief": 0.522,
+    "anchor": false
+   },
+   "SI-RU": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "SI-RU-MA-RI-TA₂": {
+    "kind": "other",
+    "belief": 0.536,
+    "anchor": false
+   },
+   "SI-TE-TU": {
+    "kind": "other",
+    "belief": 0.499,
+    "anchor": false
+   },
+   "SI-TU": {
+    "kind": "other",
+    "belief": 0.766,
+    "anchor": false
+   },
+   "SI-TU-RA₂-RE": {
+    "kind": "other",
+    "belief": 0.769,
+    "anchor": false
+   },
+   "SU-JU-TA": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "SU-PU₂": {
+    "kind": "other",
+    "belief": 0.731,
+    "anchor": false
+   },
+   "SU-PU₂-*188": {
+    "kind": "person",
+    "belief": 0.529,
+    "anchor": false
+   },
+   "SU-RE": {
+    "kind": "place",
+    "belief": 0.697,
+    "anchor": false
+   },
+   "TA-HIDE+B": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "TA-I-AROM": {
+    "kind": "other",
+    "belief": 0.898,
+    "anchor": false
+   },
+   "TA-MA-PI": {
+    "kind": "other",
+    "belief": 0.754,
+    "anchor": false
+   },
+   "TA-MI": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "TA-NA-TE": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "TA-NA-TI": {
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
+   },
+   "TA-NE": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "TA-PI-SI-DI": {
+    "kind": "other",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "TA-RA": {
+    "kind": "other",
+    "belief": 0.773,
+    "anchor": false
+   },
+   "TA-RI-NA": {
+    "kind": "other",
+    "belief": 0.45,
+    "anchor": false
+   },
+   "TA-TI": {
+    "kind": "other",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "TA₂-TA-RE": {
+    "kind": "person",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "TA₂-TI-TE": {
+    "kind": "person",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "TE-*301": {
+    "kind": "other",
+    "belief": 0.756,
+    "anchor": false
+   },
+   "TE-AROM": {
+    "kind": "other",
+    "belief": 0.515,
+    "anchor": false
+   },
+   "TE-GRA+F": {
+    "kind": "other",
+    "belief": 0.703,
+    "anchor": false
+   },
+   "TE-JA-RE": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "TE-KE": {
+    "kind": "other",
+    "belief": 0.779,
+    "anchor": false
+   },
+   "TE-KI": {
+    "kind": "other",
+    "belief": 0.601,
+    "anchor": false
+   },
+   "TE-NI": {
+    "kind": "other",
+    "belief": 0.478,
+    "anchor": false
+   },
+   "TE-RI": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "TE-TU": {
+    "kind": "other",
+    "belief": 0.612,
+    "anchor": false
+   },
+   "TI-DU-NI": {
+    "kind": "person",
+    "belief": 0.522,
+    "anchor": false
+   },
+   "TO-*49-RE": {
+    "kind": "person",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "TU-*21F-RI-NA": {
+    "kind": "other",
+    "belief": 0.459,
+    "anchor": false
+   },
+   "TU-JU-MA": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "TU-MA": {
+    "kind": "person",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "TU-ME-SE": {
+    "kind": "other",
+    "belief": 0.475,
+    "anchor": false
+   },
+   "TU-MI-TI-ZA-SE": {
+    "kind": "other",
+    "belief": 0.471,
+    "anchor": false
+   },
+   "TU-PA-RI": {
+    "kind": "other",
+    "belief": 0.488,
+    "anchor": false
+   },
+   "TU-RU-NU-SE-ME": {
+    "kind": "other",
+    "belief": 0.439,
+    "anchor": false
+   },
+   "TU-SU": {
+    "kind": "person",
+    "belief": 0.512,
+    "anchor": false
+   },
+   "TU-SU-PU₂": {
+    "kind": "person",
+    "belief": 0.522,
+    "anchor": false
+   },
+   "U-*325-ZA": {
+    "kind": "other",
+    "belief": 0.844,
+    "anchor": false
+   },
+   "U-*49": {
+    "kind": "other",
+    "belief": 0.782,
+    "anchor": false
+   },
+   "U-DE-ZA": {
+    "kind": "other",
+    "belief": 0.768,
+    "anchor": false
+   },
+   "U-DI-MI": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "U-JU": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "U-NA-NA": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "U-NU-*21F": {
+    "kind": "other",
+    "belief": 0.732,
+    "anchor": false
+   },
+   "U-RE-WI": {
+    "kind": "person",
+    "belief": 0.501,
+    "anchor": false
+   },
+   "U-SU": {
+    "kind": "person",
+    "belief": 0.508,
+    "anchor": false
+   },
+   "U-TA₂": {
+    "kind": "other",
+    "belief": 0.513,
+    "anchor": false
+   },
+   "U-TI": {
+    "kind": "person",
+    "belief": 0.523,
+    "anchor": false
+   },
+   "VIR+KA-VIN": {
+    "kind": "other",
+    "belief": 0.754,
+    "anchor": false
+   },
+   "WA-*362": {
+    "kind": "other",
+    "belief": 0.764,
+    "anchor": false
+   },
+   "WA-DU-NI-MI": {
+    "kind": "other",
+    "belief": 0.806,
+    "anchor": false
+   },
+   "WA-TU-MA-RE": {
+    "kind": "other",
+    "belief": 0.439,
+    "anchor": false
+   },
+   "WI-DI-NA": {
+    "kind": "other",
+    "belief": 0.776,
+    "anchor": false
+   },
+   "WI-DU": {
+    "kind": "other",
+    "belief": 0.439,
+    "anchor": false
+   },
+   "WI-JA-SU-MA-TI-TI": {
+    "kind": "person",
+    "belief": 0.505,
+    "anchor": false
+   },
+   "WI-RA-RE-MI-TE": {
+    "kind": "other",
+    "belief": 0.494,
+    "anchor": false
+   },
+   "WI-SA": {
+    "kind": "other",
+    "belief": 0.421,
+    "anchor": false
+   },
+   "WI-SA-SA-NE": {
+    "kind": "other",
+    "belief": 0.775,
+    "anchor": false
+   },
+   "ZA-*321": {
+    "kind": "other",
+    "belief": 0.496,
+    "anchor": false
+   },
+   "ZA-SI-ZU": {
+    "kind": "other",
+    "belief": 0.761,
+    "anchor": false
+   },
+   "ZU-*22F-DI": {
+    "kind": "other",
+    "belief": 0.532,
+    "anchor": false
+   },
+   "ZU-*301-SE-DE-*21F-*118": {
+    "kind": "other",
+    "belief": 0.774,
+    "anchor": false
+   },
+   "ZU-DU": {
+    "kind": "other",
+    "belief": 0.498,
+    "anchor": false
+   },
+   "ZU-JU-PU₂": {
+    "kind": "person",
+    "belief": 0.501,
+    "anchor": false
+   },
+   "ZU-SU": {
+    "kind": "other",
+    "belief": 0.471,
+    "anchor": false
+   }
+  }
+ }
+}
