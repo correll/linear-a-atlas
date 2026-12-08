@@ -863,6 +863,7 @@
     ration_tablets: 'Pairs of goods given to several recipients on one tablet: how constant is the proportion?',
     spelling_variants: 'Near-identical word pairs (one sign different): do they share a site? Linear A vs Linear B.',
     kuro_damage: 'Every checkable KU-RO total, whether it balances, and whether the text is damaged.',
+    endings_roles: 'Final sign of a word vs its role on the tablets.',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',
