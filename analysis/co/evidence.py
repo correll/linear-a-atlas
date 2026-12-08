@@ -8,7 +8,8 @@ Factors so far (all from existing, controlled outputs):
   arithmetic followed by the sum of the entries above it (total_words; KU-RO only), hit rate assumed 0.95 (flagged)
   derivation base of an X / X-JA pair: place 20 of 31 on Linear B
   findspot   every use on an offering object: religious/formula word (rate from Linear A's own labelled words)
-  quantity   median quantity after the word: 1 -> person (51% on Linear B; Linear A labelled words 4 of 4). The 100+ -> place rate does not transfer and is not used
+  unit list  the word stands in a run of 3+ entries with 1 each: person or title 72% on Linear B (co/unit_lists.py);
+             replaces the cruder 'median quantity 1' factor of step 16
   frequency  on 6+ tablets: a person only 14% of the time on Linear B (counts against 'person')
   bench      a published meaning that fits / does not fit its prediction: recorded, no bits yet (needs calibration)
 Prior: flat over the five kinds. The hit rates are accuracies measured under Linear B's own mix of kinds, so they
@@ -55,11 +56,11 @@ for p in D["Linear A"]: add(p["base"], "derivation", "place", lb["places_among_b
 rl = [w for w, k in lab.items() if n[w] and vot[w] == n[w]]; rate = sum(lab[w] == "religious" for w in rl) / max(len(rl), 1)
 for w in n:
     if vot[w] == n[w] and n[w] >= 2: add(w, "findspot", "religious", rate, f"{n[w]} uses, all on offering objects", f"rate among labelled offering-only words ({len(rl)})")
-QF = J("quantity_factor")   # size of the quantity after the word, shares from Linear B (co/quantity.py)
-for w, x in QF["Linear A words"].items():
-    c = x["quantity_class"]
-    if c == "one": add(w, "quantity", "person", QF["Linear B"]["one"]["person_share"], f"median quantity 1 over {x['uses_with_quantity']} uses", "Linear B words with quantity 1 are persons this often")
-    # 100+ -> place (73% on Linear B) is NOT used: Linear A's own labelled words with 100+ are 0 of 3 places, and the joint solve showed Linear B quantity patterns do not transfer (co/solve.py)
+UL = J("unit_lists")   # step 25: the 'quantity 1' signal lives in unit lists (runs of 3+ entries with 1 each): Linear B words there are
+# persons 49% and persons or titles 72% (our 'person' includes designations); quantity 1 elsewhere: persons 10% -> not used
+_ul = UL["Linear B"]["in_unit_lists"]; _rate = (_ul["kinds"].get("person", 0) + _ul["kinds"].get("title", 0)) / _ul["words"]
+for w in UL["Linear A words in unit lists"]:
+    add(w, "unit list", "person", _rate, "in a run of 3+ entries with 1 each", "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons")
 FP = J("frequency_prior")   # words on 6+ tablets are seldom personal names (co/frequency_prior.py): Linear B 8-14% of labelled words, Linear A anchors 1 of 8
 for w, x in FP["Linear A words on 4+ tablets"].items():
     if x["tablets"] >= 6: add(w, "frequency", "person", FP["Linear B"]["6-9"]["person_share_of_labelled"], f"on {x['tablets']} tablets", "a low rate counts against 'person'")

@@ -1,8 +1,8 @@
 {
  "summary": {
   "word_types": 995,
-  "with_evidence": 312,
-  "rows": 476,
+  "with_evidence": 267,
+  "rows": 427,
   "by_factor": {
    "anchor": 55,
    "usage": 55,
@@ -10,17 +10,17 @@
    "arithmetic": 1,
    "derivation": 1,
    "findspot": 9,
-   "quantity": 135,
+   "unit list": 86,
    "frequency": 15,
    "bench": 49
   },
-  "posterior_80": 129,
-  "posterior_90": 79,
-  "two_or_more_factors": 81,
-  "conflicts": 26,
+  "posterior_80": 118,
+  "posterior_90": 105,
+  "two_or_more_factors": 71,
+  "conflicts": 25,
   "kinds_at_80": {
    "transaction": 10,
-   "person": 104,
+   "person": 93,
    "place": 10,
    "religious": 5
   }
@@ -89,12 +89,12 @@
   "KU-PA₃-NU": {
    "uses": 8,
    "kind": "person",
-   "posterior": 0.995,
-   "bits": 9.73,
+   "posterior": 0.998,
+   "bits": 11.01,
    "factors": [
     "anchor",
     "frequency",
-    "quantity",
+    "unit list",
     "usage"
    ],
    "conflicts": []
@@ -154,11 +154,10 @@
   "MU-RU": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -174,25 +173,17 @@
   },
   "MA-DI": {
    "uses": 6,
-   "kind": "transaction",
-   "posterior": 0.531,
-   "bits": 2.18,
+   "kind": "person",
+   "posterior": 0.804,
+   "bits": 4.03,
    "factors": [
-    "usage"
+    "frequency",
+    "list",
+    "unit list"
    ],
    "conflicts": [
-    "person"
+    "transaction"
    ]
-  },
-  "TA-PI-SI-DI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
   },
   "KA-PA": {
    "uses": 6,
@@ -210,10 +201,9 @@
   "DA-QE-RA": {
    "uses": 3,
    "kind": "person",
-   "posterior": 0.902,
-   "bits": 5.2,
+   "posterior": 0.688,
+   "bits": 3.14,
    "factors": [
-    "quantity",
     "usage"
    ],
    "conflicts": []
@@ -221,21 +211,21 @@
   "WA-DU-NI-MI": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.9,
-   "bits": 5.17,
+   "posterior": 0.989,
+   "bits": 8.51,
    "factors": [
-    "anchor"
+    "anchor",
+    "unit list"
    ],
    "conflicts": []
   },
   "RA-TI-SE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -316,22 +306,23 @@
   "TA-NA-TI": {
    "uses": 4,
    "kind": "person",
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.989,
+   "bits": 8.51,
    "factors": [
     "anchor",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "DA-RE": {
    "uses": 7,
    "kind": "person",
-   "posterior": 0.914,
-   "bits": 5.4,
+   "posterior": 0.991,
+   "bits": 8.74,
    "factors": [
     "frequency",
     "list",
+    "unit list",
     "usage"
    ],
    "conflicts": []
@@ -339,11 +330,11 @@
   "TE-TU": {
    "uses": 3,
    "kind": "person",
-   "posterior": 0.995,
-   "bits": 9.52,
+   "posterior": 0.998,
+   "bits": 10.8,
    "factors": [
     "list",
-    "quantity",
+    "unit list",
     "usage"
    ],
    "conflicts": []
@@ -351,10 +342,9 @@
   "*21F-TU-NE": {
    "uses": 3,
    "kind": "person",
-   "posterior": 0.902,
-   "bits": 5.2,
+   "posterior": 0.688,
+   "bits": 3.14,
    "factors": [
-    "quantity",
     "usage"
    ],
    "conflicts": []
@@ -374,11 +364,10 @@
   "PA₃-KA-RA-TI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -395,11 +384,11 @@
   "QA-*310-I": {
    "uses": 4,
    "kind": "person",
-   "posterior": 0.996,
-   "bits": 10.1,
+   "posterior": 0.999,
+   "bits": 11.39,
    "factors": [
     "list",
-    "quantity",
+    "unit list",
     "usage"
    ],
    "conflicts": []
@@ -417,11 +406,10 @@
   "SU-PU₂-*188": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -438,11 +426,11 @@
   "PA-JA-RE": {
    "uses": 4,
    "kind": "person",
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.989,
+   "bits": 8.51,
    "factors": [
     "anchor",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
@@ -459,10 +447,11 @@
   "PA-DE": {
    "uses": 3,
    "kind": "person",
-   "posterior": 0.978,
-   "bits": 7.46,
+   "posterior": 0.998,
+   "bits": 10.8,
    "factors": [
     "list",
+    "unit list",
     "usage"
    ],
    "conflicts": []
@@ -470,10 +459,11 @@
   "*306-TU": {
    "uses": 4,
    "kind": "person",
-   "posterior": 0.943,
-   "bits": 6.05,
+   "posterior": 0.994,
+   "bits": 9.39,
    "factors": [
     "list",
+    "unit list",
     "usage"
    ],
    "conflicts": []
@@ -481,9 +471,10 @@
   "DI-NA-U": {
    "uses": 6,
    "kind": "person",
-   "posterior": 0.415,
-   "bits": 1.5,
+   "posterior": 0.878,
+   "bits": 4.85,
    "factors": [
+    "unit list",
     "usage"
    ],
    "conflicts": []
@@ -491,10 +482,11 @@
   "*324-DI-RA": {
    "uses": 3,
    "kind": "person",
-   "posterior": 0.994,
-   "bits": 9.46,
+   "posterior": 0.999,
+   "bits": 12.8,
    "factors": [
     "list",
+    "unit list",
     "usage"
    ],
    "conflicts": []
@@ -512,18 +504,19 @@
   "A-RU": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.833,
-   "bits": 4.32,
+   "posterior": 0.981,
+   "bits": 7.66,
    "factors": [
-    "list"
+    "list",
+    "unit list"
    ],
    "conflicts": []
   },
   "KU-RO": {
    "uses": 37,
    "kind": "transaction",
-   "posterior": 0.999,
-   "bits": 11.55,
+   "posterior": 0.997,
+   "bits": 10.17,
    "factors": [
     "anchor",
     "arithmetic"
@@ -557,10 +550,11 @@
   "DA-RI-DA": {
    "uses": 4,
    "kind": "person",
-   "posterior": 0.978,
-   "bits": 7.46,
+   "posterior": 0.998,
+   "bits": 10.8,
    "factors": [
     "list",
+    "unit list",
     "usage"
    ],
    "conflicts": []
@@ -568,21 +562,21 @@
   "ME-ZA": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.63,
-   "bits": 2.77,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
-    "list"
+    "list",
+    "unit list"
    ],
    "conflicts": []
   },
   "U-TI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.954,
-   "bits": 6.38,
+   "posterior": 0.833,
+   "bits": 4.32,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -616,26 +610,6 @@
    ],
    "conflicts": []
   },
-  "*322-RI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "A-SU-JA": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "VIR+[?]-I": {
    "uses": 2,
    "kind": "place",
@@ -643,16 +617,6 @@
    "bits": 2.77,
    "factors": [
     "list"
-   ],
-   "conflicts": []
-  },
-  "QE-TU-NE": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
    ],
    "conflicts": []
   },
@@ -722,10 +686,11 @@
   "SI-DA-RE": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.833,
-   "bits": 4.32,
+   "posterior": 0.981,
+   "bits": 7.66,
    "factors": [
-    "list"
+    "list",
+    "unit list"
    ],
    "conflicts": []
   },
@@ -771,16 +736,6 @@
    ],
    "conflicts": []
   },
-  "KO-RU": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "MA-RU-ME": {
    "uses": 3,
    "kind": "person",
@@ -791,74 +746,54 @@
    ],
    "conflicts": []
   },
-  "SI+ME-KI-*118": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "*539-*118": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "RU-NI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "U-RE-WI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "A-RI-NI-TA": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "ZU-JU-PU₂": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "I-KI-RA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
@@ -945,11 +880,10 @@
   "SA-*323-MI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -976,41 +910,10 @@
   "KA-DU-MA-NE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "I-KU-TA": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "KI-*310-RE": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "*403-VS": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -1027,113 +930,44 @@
   "KI-DA-RO": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.9,
-   "bits": 5.17,
+   "posterior": 0.989,
+   "bits": 8.51,
    "factors": [
-    "anchor"
+    "anchor",
+    "unit list"
    ],
    "conflicts": []
   },
   "TI-DU-NI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.954,
-   "bits": 6.38,
+   "posterior": 0.981,
+   "bits": 7.66,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "SI-RA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.954,
-   "bits": 6.38,
+   "posterior": 0.981,
+   "bits": 7.66,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "TU-SU-PU₂": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.954,
-   "bits": 6.38,
+   "posterior": 0.981,
+   "bits": 7.66,
    "factors": [
     "list",
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "ZU-DU": {
-   "uses": 2,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "MA-RE": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "SI-RU": {
-   "uses": 2,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "RI-JA": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "KA-TI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "TA-MI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "TU-PA-RI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
@@ -1172,41 +1006,44 @@
   "KI-RE-TA₂": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.63,
-   "bits": 2.77,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
-    "list"
+    "list",
+    "unit list"
    ],
    "conflicts": []
   },
   "QE-KA": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.63,
-   "bits": 2.77,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
-    "list"
+    "list",
+    "unit list"
    ],
    "conflicts": []
   },
   "RE-DI-SE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "SA-RU": {
    "uses": 6,
    "kind": "person",
-   "posterior": 0.985,
-   "bits": 8.04,
+   "posterior": 0.999,
+   "bits": 11.39,
    "factors": [
     "list",
+    "unit list",
     "usage"
    ],
    "conflicts": []
@@ -1258,55 +1095,55 @@
   "PI-TA-KE-SI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "JA-RE-MI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "DI-KI-SE": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "QE-SU-PU": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "KU-RU-KU": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.989,
+   "bits": 8.51,
    "factors": [
     "anchor",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
@@ -1323,11 +1160,11 @@
   "A-TU": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
@@ -1344,67 +1181,57 @@
   "KU-PA₃-PA₃": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "KA-JU": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "SA-MA-RO": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.989,
+   "bits": 8.51,
    "factors": [
     "anchor",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "DA-TA-RE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "SI-RU-MA-RI-TA₂": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "TE-RI": {
    "uses": 3,
-   "kind": "transaction",
-   "posterior": 0.552,
-   "bits": 2.3,
+   "kind": "person",
+   "posterior": 0.462,
+   "bits": 1.78,
    "factors": [
-    "usage"
+    "unit list"
    ],
    "conflicts": [
-    "person"
+    "transaction"
    ]
   },
   "GRA-PA₃": {
@@ -1462,14 +1289,12 @@
   "DE-JU-KU": {
    "uses": 1,
    "kind": "place",
-   "posterior": 0.487,
-   "bits": 1.93,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
     "list"
    ],
-   "conflicts": [
-    "person"
-   ]
+   "conflicts": []
   },
   "O-TI": {
    "uses": 1,
@@ -1504,21 +1329,21 @@
   "TU-MA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "PA-TA-NE": {
    "uses": 3,
    "kind": "person",
-   "posterior": 0.995,
-   "bits": 9.52,
+   "posterior": 0.998,
+   "bits": 10.8,
    "factors": [
     "list",
-    "quantity",
+    "unit list",
     "usage"
    ],
    "conflicts": []
@@ -1526,40 +1351,20 @@
   "DE-DI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "KE-KI-RU": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "DE-ME-TE": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "*21F-TU": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
@@ -1586,33 +1391,33 @@
   "*323-*317": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "PI-TA-RA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "*323-*344": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
@@ -1686,16 +1491,6 @@
    ],
    "conflicts": []
   },
-  "DA-KU-NA": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "KI-RA": {
    "uses": 2,
    "kind": "transaction",
@@ -1729,11 +1524,10 @@
   "NA-*21F-NE-MI-NA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -1750,22 +1544,20 @@
   "PA-RA-NE": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.9,
+   "bits": 5.17,
    "factors": [
-    "anchor",
-    "quantity"
+    "anchor"
    ],
    "conflicts": []
   },
   "KA-PO-RU": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -1782,11 +1574,10 @@
   "DU-PA₃-NA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -1803,165 +1594,163 @@
   "*306-TU-JA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
   "A-I": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
   "U-SU": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "MI-TU": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "KU-RA-MU": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "MA-RU": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "TU-JU-MA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "U-DI-MI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "MI-RU-TA-RA-RE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "TE-JA-RE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.989,
+   "bits": 8.51,
    "factors": [
     "anchor",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "NA-DA-RE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "KU-KU-DA-RA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.989,
+   "bits": 8.51,
    "factors": [
     "anchor",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "KO-SA-I-TI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "DA-MI-NU": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "DA-NE-KU-TI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.886,
-   "bits": 4.96,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
@@ -2038,22 +1827,21 @@
   "JA-MI-DA-RE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.954,
-   "bits": 6.38,
+   "posterior": 0.981,
+   "bits": 7.66,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "KU-DA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.954,
-   "bits": 6.38,
+   "posterior": 0.833,
+   "bits": 4.32,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -2100,90 +1888,31 @@
   "A-NA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "SI-DI-JA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "U-*49": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.63,
-   "bits": 2.77,
+   "posterior": 0.945,
+   "bits": 6.11,
    "factors": [
-    "list"
-   ],
-   "conflicts": []
-  },
-  "DU-NE-MI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "*304+PA-DA-*47-KU": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "VIR+[?]-*329": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "MI-KA": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "PU-MA-KU": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "*86-SI-NI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
+    "list",
+    "unit list"
    ],
    "conflicts": []
   },
@@ -2238,16 +1967,6 @@
    "bits": 5.14,
    "factors": [
     "usage"
-   ],
-   "conflicts": []
-  },
-  "WI-JA-SU-MA-TI-TI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
    ],
    "conflicts": []
   },
@@ -2324,46 +2043,6 @@
    ],
    "conflicts": []
   },
-  "AU-RE-TE": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "SI+TA2-*304": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "A-TA-*350": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "I-KU-PI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "KA-TA-RE": {
    "uses": 1,
    "kind": "person",
@@ -2398,11 +2077,10 @@
   "NA-KI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -2528,113 +2206,43 @@
    ],
    "conflicts": []
   },
-  "RU-PI-*305-MI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "TO-*49-RE": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "GRA-TI-E": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "OLE-*307": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "JA-WA-PI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "A-SE-TU-*21F": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "*412-VS-VIN": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "AU-SI-RE": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "PA-TA-DA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "DU-RI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "NE-*22M": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
@@ -2651,10 +2259,10 @@
   "A-MI-DA-O": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
@@ -2669,113 +2277,113 @@
    ],
    "conflicts": []
   },
-  "NE-TI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "A-DU-ZA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "TA₂-TA-RE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "TA₂-TI-TE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "O-KA-MI-ZA-SI-I-NA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "O-TE-JA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "RA-NA-TU-SU": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "NI-MI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "TU-SU": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "MA-TI-ZA-I-TE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "MA-TE-TI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
+   "posterior": 0.717,
+   "bits": 3.34,
    "factors": [
-    "quantity"
+    "unit list"
+   ],
+   "conflicts": []
+  },
+  "MA-KA-I-TA": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.717,
+   "bits": 3.34,
+   "factors": [
+    "unit list"
    ],
    "conflicts": []
   },
@@ -2829,16 +2437,6 @@
    ],
    "conflicts": []
   },
-  "JA-SU-MA-TU-OLIV": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "QA-SA-RA-KU": {
    "uses": 1,
    "kind": "person",
@@ -2872,11 +2470,10 @@
   "JA-PA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -2975,10 +2572,11 @@
   "DA-I-PI-TA": {
    "uses": 2,
    "kind": "person",
-   "posterior": 0.9,
-   "bits": 5.17,
+   "posterior": 0.989,
+   "bits": 8.51,
    "factors": [
-    "anchor"
+    "anchor",
+    "unit list"
    ],
    "conflicts": []
   },
@@ -3025,11 +2623,10 @@
   "WI-RA-RE-MI-TE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.9,
+   "bits": 5.17,
    "factors": [
-    "anchor",
-    "quantity"
+    "anchor"
    ],
    "conflicts": []
   },
@@ -3046,44 +2643,44 @@
   "A-KU-MI-NA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.954,
-   "bits": 6.38,
+   "posterior": 0.981,
+   "bits": 7.66,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "A-TA-NA-TE": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.954,
-   "bits": 6.38,
+   "posterior": 0.981,
+   "bits": 7.66,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "A-MI-DA-U": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.954,
-   "bits": 6.38,
+   "posterior": 0.981,
+   "bits": 7.66,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
   "A-DU-KU-MI-NA": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.954,
-   "bits": 6.38,
+   "posterior": 0.981,
+   "bits": 7.66,
    "factors": [
     "list",
-    "quantity"
+    "unit list"
    ],
    "conflicts": []
   },
@@ -3169,34 +2766,13 @@
    ],
    "conflicts": []
   },
-  "SA-*301-RI": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "I-OLIV": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "ME-KI-DI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -3223,11 +2799,10 @@
   "KU-PI": {
    "uses": 1,
    "kind": "person",
-   "posterior": 0.876,
-   "bits": 4.83,
+   "posterior": 0.63,
+   "bits": 2.77,
    "factors": [
-    "list",
-    "quantity"
+    "list"
    ],
    "conflicts": []
   },
@@ -3251,16 +2826,6 @@
    ],
    "conflicts": []
   },
-  "SI-TE-TU": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
   "KU-RA": {
    "uses": 2,
    "kind": "transaction",
@@ -3278,26 +2843,6 @@
    "bits": 2.32,
    "factors": [
     "findspot"
-   ],
-   "conflicts": []
-  },
-  "PI-*314": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
-   ],
-   "conflicts": []
-  },
-  "OLE-JA": {
-   "uses": 1,
-   "kind": "person",
-   "posterior": 0.51,
-   "bits": 2.06,
-   "factors": [
-    "quantity"
    ],
    "conflicts": []
   }
@@ -6074,1354 +5619,864 @@
    "note": "rate among labelled offering-only words (9)"
   },
   {
-   "word": "KU-PA₃-NU",
-   "factor": "quantity",
+   "word": "*306-TU",
+   "factor": "unit list",
    "kind": "person",
-   "value": "median quantity 1 over 7 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
    "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "MU-RU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 2 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TA-PI-SI-DI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "RA-TI-SE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TA-NA-TI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 3 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TE-TU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 3 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "*21F-TU-NE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "PA₃-KA-RA-TI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "SU-PU₂-*188",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "QA-*310-I",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 3 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "PA-JA-RE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 4 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "U-TI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "*322-RI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-SU-JA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "QE-TU-NE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KO-RU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "SI+ME-KI-*118",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "*539-*118",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "RU-NI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "U-RE-WI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-RI-NI-TA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 2 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "ZU-JU-PU₂",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "I-KI-RA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "SA-*323-MI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KA-DU-MA-NE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "I-KU-TA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KI-*310-RE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "*403-VS",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TI-DU-NI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "SI-RA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TU-SU-PU₂",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "MA-RE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "SI-RU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "RI-JA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "DA-QE-RA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KA-TI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TA-MI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TU-PA-RI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "RE-DI-SE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "PI-TA-KE-SI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "JA-RE-MI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "DI-KI-SE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 2 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "QE-SU-PU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KU-RU-KU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-TU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KU-PA₃-PA₃",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KA-JU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "SA-MA-RO",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "DA-TA-RE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "SI-RU-MA-RI-TA₂",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "DE-JU-KU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TU-MA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "PA-TA-NE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 2 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "DE-DI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KE-KI-RU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "DE-ME-TE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "*21F-TU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
    "word": "*323-*317",
-   "factor": "quantity",
+   "factor": "unit list",
    "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
    "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "PI-TA-RA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
    "word": "*323-*344",
-   "factor": "quantity",
+   "factor": "unit list",
    "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
    "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
-   "word": "ZU-DU",
-   "factor": "quantity",
+   "word": "*324-DI-RA",
+   "factor": "unit list",
    "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
    "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "DA-KU-NA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "NA-*21F-NE-MI-NA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "PA-RA-NE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KA-PO-RU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "DU-PA₃-NA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "*306-TU-JA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-I",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "U-SU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "MI-TU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KU-RA-MU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "MA-RU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TU-JU-MA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "U-DI-MI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "MI-RU-TA-RA-RE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TE-JA-RE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "NA-DA-RE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KU-KU-DA-RA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KO-SA-I-TI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "DA-MI-NU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "DA-NE-KU-TI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "JA-MI-DA-RE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "KU-DA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-NA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "SI-DI-JA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "DU-NE-MI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "*304+PA-DA-*47-KU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "VIR+[?]-*329",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "MI-KA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "PU-MA-KU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "*86-SI-NI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "WI-JA-SU-MA-TI-TI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "AU-RE-TE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "SI+TA2-*304",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-TA-*350",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "I-KU-PI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "NA-KI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "RU-PI-*305-MI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TO-*49-RE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "GRA-TI-E",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "OLE-*307",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "JA-WA-PI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-SE-TU-*21F",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "*412-VS-VIN",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "AU-SI-RE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "PA-TA-DA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "DU-RI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "NE-*22M",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TE-RI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-MI-DA-O",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "NE-TI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-DU-ZA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TA₂-TA-RE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TA₂-TI-TE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "O-KA-MI-ZA-SI-I-NA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "O-TE-JA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "RA-NA-TU-SU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "NI-MI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "TU-SU",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "MA-TI-ZA-I-TE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "MA-TE-TI",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "JA-SU-MA-TU-OLIV",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "JA-PA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "WI-RA-RE-MI-TE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-KU-MI-NA",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-TA-NA-TE",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
-  },
-  {
-   "word": "A-MI-DA-U",
-   "factor": "quantity",
-   "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
-   "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
    "word": "A-DU-KU-MI-NA",
-   "factor": "quantity",
+   "factor": "unit list",
    "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
    "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
-   "word": "SA-*301-RI",
-   "factor": "quantity",
+   "word": "A-DU-ZA",
+   "factor": "unit list",
    "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
    "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
-   "word": "I-OLIV",
-   "factor": "quantity",
+   "word": "A-KU-MI-NA",
+   "factor": "unit list",
    "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
    "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
-   "word": "ME-KI-DI",
-   "factor": "quantity",
+   "word": "A-MI-DA-O",
+   "factor": "unit list",
    "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
    "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
-   "word": "KU-PI",
-   "factor": "quantity",
+   "word": "A-MI-DA-U",
+   "factor": "unit list",
    "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
    "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
-   "word": "SI-TE-TU",
-   "factor": "quantity",
+   "word": "A-NA",
+   "factor": "unit list",
    "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
    "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
-   "word": "PI-*314",
-   "factor": "quantity",
+   "word": "A-RI-NI-TA",
+   "factor": "unit list",
    "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
    "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
-   "word": "OLE-JA",
-   "factor": "quantity",
+   "word": "A-RU",
+   "factor": "unit list",
    "kind": "person",
-   "value": "median quantity 1 over 1 uses",
-   "hit_rate": 0.51,
-   "bits": 2.06,
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
    "assumed": false,
-   "note": "Linear B words with quantity 1 are persons this often"
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "A-TA-NA-TE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "A-TU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "AU-SI-RE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "DA-I-PI-TA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "DA-MI-NU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "DA-NE-KU-TI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "DA-RE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "DA-RI-DA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "DA-TA-RE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "DE-DI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "DI-KI-SE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "DI-NA-U",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "DU-RI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "I-KI-RA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "JA-MI-DA-RE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "JA-RE-MI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "KA-JU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "KE-KI-RU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "KI-DA-RO",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "KI-RE-TA₂",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "KO-SA-I-TI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "KU-KU-DA-RA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "KU-PA₃-NU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "KU-PA₃-PA₃",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "KU-RA-MU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "KU-RO",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "KU-RU-KU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "MA-DI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "MA-KA-I-TA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "MA-RU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "MA-TE-TI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "MA-TI-ZA-I-TE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "ME-ZA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "MI-RU-TA-RA-RE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "MI-TU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "NA-DA-RE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "NE-*22M",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "NI-MI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "O-KA-MI-ZA-SI-I-NA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "O-TE-JA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "PA-DE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "PA-JA-RE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "PA-TA-DA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "PA-TA-NE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "PI-TA-KE-SI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "PI-TA-RA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "QA-*310-I",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "QE-KA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "QE-SU-PU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "RA-NA-TU-SU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "RE-DI-SE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "RU-NI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "SA-MA-RO",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "SA-RU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "SI-DA-RE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "SI-DI-JA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "SI-RA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "TA-NA-TI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "TA₂-TA-RE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "TA₂-TI-TE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "TE-JA-RE",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "TE-RI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "TE-TU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "TI-DU-NI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "TU-JU-MA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "TU-MA",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "TU-SU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "TU-SU-PU₂",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "U-*49",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "U-DI-MI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "U-RE-WI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "U-SU",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "WA-DU-NI-MI",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "ZU-JU-PU₂",
+   "factor": "unit list",
+   "kind": "person",
+   "value": "in a run of 3+ entries with 1 each",
+   "hit_rate": 0.717,
+   "bits": 3.34,
+   "assumed": false,
+   "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
    "word": "KU-RO",
