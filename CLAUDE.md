@@ -65,8 +65,10 @@ Status: [ ] not started · [~] in progress · [x] first pass done
   trigger a download (lands in `~/Downloads`), then `device_stage_files` into the container.
   The owner's browser has institutional access to Cambridge Core and De Gruyter (throttle: ≤1 request
   per few seconds; HTTP 202 means slow down).
-- Sync: commit in the cloud repo → `git bundle` → `device_commit_files` to `~/Downloads` →
-  `git pull` in `~/Downloads/linear-a-atlas` → owner runs `git push`.
+- Sync (owner, 8 Dec: no bundles): commit in the cloud repo → send the changed files and write them with
+  `device_commit_files` straight into `~/Downloads/linear-a-atlas/<path>` → commit there with `device_bash`
+  (same message) → owner runs `git push`. The two repos then hold the same trees; check with
+  `git rev-parse HEAD^{tree}` on both sides.
 - Site check: local server on port 8765 + Playwright (d3 from `/tmp/d3pkg`).
 
 ## Progress log
