@@ -189,6 +189,20 @@
    "detail": "Replication on the SigLA transcription (705 words): 0.395 to Knossos (0.455 to Pylos; Knossos closer in 300 of 300 samples)",
    "script": "*_sigla.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "shared words removed",
+   "verdict": "holds",
+   "detail": "with every word also written in Linear A removed from both Linear B lists (24 at Knossos, 16 at Pylos): distance to Knossos 0.444, to Pylos 0.487; Knossos closer in 300 of 300 samples",
+   "script": "analysis/robust/rb_phonotactics.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "person names only",
+   "verdict": "holds",
+   "detail": "against Linear B words written before VIR/MUL (people) only, 156-word samples: Knossos 0.459, Pylos 0.498; Knossos closer in 293 of 300",
+   "script": "analysis/robust/rb_phonotactics.py",
+   "date": "2026-12-07"
   }
  ],
  "signpos": [
@@ -651,6 +665,13 @@
    "detail": "SigLA transcribes only 8 offering texts, too few to repeat a test on religious inscriptions",
    "script": "",
    "date": "2026-12-07"
+  },
+  {
+   "check": "small numbers",
+   "verdict": "weakens",
+   "detail": "the variants of each formula word number 3–8 inscriptions; the 'most fixed word' ranking could change with one new text",
+   "script": "see finding",
+   "date": "2026-12-07"
   }
  ],
  "roundels": [
@@ -682,6 +703,155 @@
    "verdict": "holds",
    "detail": "SigLA (508 words): final-sign pairs share a consonant 57 times against 43.5 (p 0.020); initial 32 against 33.3 (p 0.61)",
    "script": "analysis/robust/rb_kober_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "wordnet": [
+  {
+   "check": "faces merged",
+   "verdict": "holds",
+   "detail": "counting each tablet once, 90 word pairs still share tablets beyond chance (hypergeometric, 5% false discovery rate); they fall into seven groups, one of them the libation formula (knowledge graph)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "localmeaning": [
+  {
+   "check": "Linear B positive control",
+   "verdict": "holds",
+   "detail": "the same divergence test finds Linear B words keeping different company at different sites (46 words, p < 0.001), so the test has power where data allow; Linear A has only 4 testable words",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "chdavis": [
+  {
+   "check": "frequency-matched control",
+   "verdict": "holds",
+   "detail": "Davis's match rate repeats (35 of 76) but frequency-matched random values give 35.1 (p 0.56) and scrambled groups 43.9% vs 46.1%: the 'against' verdict is robust to the control used",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "discdavis": [
+  {
+   "check": "three controls",
+   "verdict": "holds",
+   "detail": "shuffled values p 0.027, frequency-matched values p 0.043, scrambled Disc p 0.004: all three beaten; whole-word matches are not (p 0.10–0.12)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "sign-company structure",
+   "verdict": "weakens",
+   "detail": "with Davis's values the Disc's overall sign company does not resemble Linear A's (see 'Readings of the Phaistos Disc'), so the pair result may come from a few frequent pairs",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "lyktos": [
+  {
+   "check": "non-Cretan names on the same list",
+   "verdict": "holds",
+   "detail": "0 of 8 non-Cretan names on the Kom el-Hetan list match a Linear A word; the one Cretan match has a 0.006 chance under shuffled values",
+   "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "one match only",
+   "verdict": "weakens",
+   "detail": "the result rests on a single word on a single tablet (HT 146); one reading change would remove it",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "endingsroles": [
+  {
+   "check": "faces merged",
+   "verdict": "weakens",
+   "detail": "after counting the two faces of a tablet once, final sign vs role went from p 0.034 to p 0.054, and the vowel test from p 0.054 to p 0.15",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "vocabdistance": [
+  {
+   "check": "power",
+   "verdict": "n/a",
+   "detail": "12 sites with 66 pairs; no simulation of a planted dialect gradient has been run, so a weak gradient cannot be excluded",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "sacredlandscape": [
+  {
+   "check": "coverage of the gazetteer",
+   "verdict": "n/a",
+   "detail": "Pleiades lists 20 Cretan sanctuaries, too few to test continuity of cult places",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "keftiu": [
+  {
+   "check": "method",
+   "verdict": "holds",
+   "detail": "random consonant skeletons find Linear A matches as often (1.46 on average vs 2 observed, p 0.45)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "keftiunames": [
+  {
+   "check": "method",
+   "verdict": "holds",
+   "detail": "random names from the same consonants find look-alikes as often (5.0 vs 5)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "placenamesgeo": [
+  {
+   "check": "method",
+   "verdict": "holds",
+   "detail": "look-alikes within 25 km of their namesake 31 of 164 against 27.5 for random Linear A words (p 0.22)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "disc": [
+  {
+   "check": "scrambled Discs",
+   "verdict": "holds",
+   "detail": "a fitted mapping fits scrambled Discs about as well (88–96% vs 90–97%)",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "matrix": [
+  {
+   "check": "what holds by construction",
+   "verdict": "n/a",
+   "detail": "associations that follow from how data were coded (scribe and mark on nodules) are flagged on the Statistics page; the rest are descriptive",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "coverage": [
+  {
+   "check": "descriptive",
+   "verdict": "n/a",
+   "detail": "counts of documents missing from the corpus; no test",
+   "script": "see finding",
+   "date": "2026-12-07"
+  }
+ ],
+ "power": [
+  {
+   "check": "descriptive",
+   "verdict": "n/a",
+   "detail": "projections of how much new text would decide each question; no test",
+   "script": "see finding",
    "date": "2026-12-07"
   }
  ]
