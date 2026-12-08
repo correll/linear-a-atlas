@@ -102,12 +102,12 @@
  "gate": "passed",
  "coupling_used": "0.2/8",
  "Linear A leave-one-out, Linear B likelihoods": {
-  "words": 27,
-  "accuracy": 0.296,
-  "majority": 0.519,
+  "words": 37,
+  "accuracy": 0.297,
+  "majority": 0.649,
   "accuracy_80plus": [
    2,
-   4
+   5
   ],
   "rows": [
    [
@@ -138,7 +138,7 @@
     "KI-RO",
     "other",
     "other",
-    0.88
+    0.86
    ],
    [
     "A-DU",
@@ -192,13 +192,13 @@
     "DI-DE-RU",
     "person",
     "other",
-    0.63
+    0.61
    ],
    [
     "PA-JA-RE",
     "person",
     "other",
-    0.67
+    0.63
    ],
    [
     "DA-I-PI-TA",
@@ -252,7 +252,7 @@
     "TA-NA-TI",
     "person",
     "other",
-    0.55
+    0.5
    ],
    [
     "KU-NI-TE",
@@ -271,16 +271,76 @@
     "person",
     "other",
     0.75
+   ],
+   [
+    "KI-DA-RO",
+    "person",
+    "other",
+    0.63
+   ],
+   [
+    "KU-PA₃-NU",
+    "person",
+    "other",
+    0.57
+   ],
+   [
+    "KU-PA₃-NA-TU",
+    "person",
+    "other",
+    0.44
+   ],
+   [
+    "KU-KU-DA-RA",
+    "person",
+    "person",
+    0.55
+   ],
+   [
+    "QA-RA₂-WA",
+    "person",
+    "other",
+    0.45
+   ],
+   [
+    "SA-MA-RO",
+    "person",
+    "person",
+    0.5
+   ],
+   [
+    "SI-MI-TA",
+    "person",
+    "other",
+    0.73
+   ],
+   [
+    "TE-JA-RE",
+    "person",
+    "person",
+    0.55
+   ],
+   [
+    "WA-DU-NI-MI",
+    "person",
+    "other",
+    0.8
+   ],
+   [
+    "WI-RA-RE-MI-TE",
+    "person",
+    "other",
+    0.49
    ]
   ]
  },
  "Linear A leave-one-out, Linear A's own likelihoods": {
-  "words": 27,
-  "accuracy": 0.407,
-  "majority": 0.519,
+  "words": 37,
+  "accuracy": 0.622,
+  "majority": 0.649,
   "accuracy_80plus": [
-   4,
-   5
+   10,
+   12
   ],
   "rows": [
    [
@@ -293,103 +353,103 @@
     "PO-TO-KU-RO",
     "other",
     "person",
-    0.47
+    0.49
    ],
    [
     "KU-RA",
     "other",
     "person",
-    0.47
+    0.63
    ],
    [
     "DA-I",
     "other",
     "person",
-    0.45
+    0.58
    ],
    [
     "KI-RO",
     "other",
     "person",
-    0.7
+    0.85
    ],
    [
     "A-DU",
     "other",
     "person",
-    0.51
+    0.52
    ],
    [
     "KA-I-RO",
     "other",
     "person",
-    0.67
+    0.75
    ],
    [
     "KI-RA",
     "other",
     "person",
-    0.63
+    0.73
    ],
    [
     "PA-I-TO",
     "place",
     "person",
-    0.64
+    0.77
    ],
    [
     "I-DA",
     "place",
     "person",
-    0.57
+    0.66
    ],
    [
     "PA-SE-JA",
     "place",
     "person",
-    0.4
+    0.55
    ],
    [
     "KU-PA-RI",
     "place",
     "person",
-    0.38
+    0.52
    ],
    [
     "RI-RU-MA",
     "place",
     "person",
-    0.41
+    0.54
    ],
    [
     "DI-DE-RU",
     "person",
-    "other",
-    0.42
+    "person",
+    0.62
    ],
    [
     "PA-JA-RE",
     "person",
     "person",
-    0.92
+    0.97
    ],
    [
     "DA-I-PI-TA",
     "person",
     "person",
-    0.61
+    0.73
    ],
    [
     "I-TA-JA",
     "person",
-    "other",
-    0.39
+    "person",
+    0.46
    ],
    [
     "PA-RA-NE",
     "person",
     "person",
-    0.83
+    0.93
    ],
    [
     "A-RA-NA-RE",
@@ -401,59 +461,119 @@
     "A-TI-RU",
     "person",
     "person",
-    0.51
+    0.65
    ],
    [
     "KA-SA-RU",
     "person",
     "person",
-    0.56
+    0.68
    ],
    [
     "QA-QA-RU",
     "person",
     "person",
-    0.46
+    0.6
    ],
    [
     "TA-NA-TE",
     "person",
     "person",
-    0.59
+    0.7
    ],
    [
     "TA-NA-TI",
     "person",
     "person",
-    0.91
+    0.97
    ],
    [
     "KU-NI-TE",
     "person",
     "person",
-    0.35
+    0.51
    ],
    [
     "KU-RU-KU",
     "person",
     "person",
-    0.84
+    0.93
    ],
    [
     "QA-TI-JU",
     "person",
     "person",
-    0.54
+    0.67
+   ],
+   [
+    "KI-DA-RO",
+    "person",
+    "person",
+    0.8
+   ],
+   [
+    "KU-PA₃-NU",
+    "person",
+    "person",
+    0.99
+   ],
+   [
+    "KU-PA₃-NA-TU",
+    "person",
+    "person",
+    0.55
+   ],
+   [
+    "KU-KU-DA-RA",
+    "person",
+    "person",
+    0.93
+   ],
+   [
+    "QA-RA₂-WA",
+    "person",
+    "person",
+    0.48
+   ],
+   [
+    "SA-MA-RO",
+    "person",
+    "person",
+    0.92
+   ],
+   [
+    "SI-MI-TA",
+    "person",
+    "person",
+    0.68
+   ],
+   [
+    "TE-JA-RE",
+    "person",
+    "person",
+    0.93
+   ],
+   [
+    "WA-DU-NI-MI",
+    "person",
+    "person",
+    0.74
+   ],
+   [
+    "WI-RA-RE-MI-TE",
+    "person",
+    "person",
+    0.92
    ]
   ]
  },
  "transfer": "Linear B's quantity likelihoods and kind mix do not carry over to Linear A's labelled words",
  "Linear A": {
   "entry_words": 481,
-  "at_80": 24,
+  "at_80": 22,
   "at_90": 2,
   "kinds_at_80": {
-   "other": 24
+   "other": 22
   },
   "lexicon": {
    "*118-MI": {
@@ -483,7 +603,7 @@
    },
    "*21F-TU": {
     "kind": "person",
-    "belief": 0.488,
+    "belief": 0.49,
     "anchor": false
    },
    "*21F-TU-NE": {
@@ -513,7 +633,7 @@
    },
    "*305-RU": {
     "kind": "other",
-    "belief": 0.788,
+    "belief": 0.786,
     "anchor": false
    },
    "*305-WA-NA": {
@@ -528,7 +648,7 @@
    },
    "*306-TU": {
     "kind": "other",
-    "belief": 0.916,
+    "belief": 0.903,
     "anchor": false
    },
    "*306-TU-JA": {
@@ -613,22 +733,22 @@
    },
    "*323-*317": {
     "kind": "person",
-    "belief": 0.475,
+    "belief": 0.525,
     "anchor": false
    },
    "*323-*344": {
     "kind": "person",
-    "belief": 0.475,
+    "belief": 0.525,
     "anchor": false
    },
    "*324-DI-RA": {
     "kind": "other",
-    "belief": 0.894,
+    "belief": 0.888,
     "anchor": false
    },
    "*327-JU": {
     "kind": "other",
-    "belief": 0.759,
+    "belief": 0.742,
     "anchor": false
    },
    "*34-JU-TE-MI": {
@@ -873,12 +993,12 @@
    },
    "A-RI-SU": {
     "kind": "other",
-    "belief": 0.727,
+    "belief": 0.726,
     "anchor": false
    },
    "A-RU": {
     "kind": "other",
-    "belief": 0.798,
+    "belief": 0.776,
     "anchor": false
    },
    "A-RU-DA-RA": {
@@ -908,7 +1028,7 @@
    },
    "A-SI": {
     "kind": "other",
-    "belief": 0.793,
+    "belief": 0.792,
     "anchor": false
    },
    "A-SI-DA-TO-I": {
@@ -963,7 +1083,7 @@
    },
    "AU-SI-RE": {
     "kind": "other",
-    "belief": 0.494,
+    "belief": 0.491,
     "anchor": false
    },
    "DA-I": {
@@ -978,7 +1098,7 @@
    },
    "DA-KI": {
     "kind": "other",
-    "belief": 0.757,
+    "belief": 0.732,
     "anchor": false
    },
    "DA-KU-NA": {
@@ -998,17 +1118,17 @@
    },
    "DA-ME": {
     "kind": "other",
-    "belief": 0.525,
+    "belief": 0.503,
     "anchor": false
    },
    "DA-MI-NU": {
     "kind": "person",
-    "belief": 0.508,
+    "belief": 0.556,
     "anchor": false
    },
    "DA-NE-KU-TI": {
     "kind": "person",
-    "belief": 0.508,
+    "belief": 0.556,
     "anchor": false
    },
    "DA-QE-RA": {
@@ -1018,12 +1138,12 @@
    },
    "DA-RE": {
     "kind": "other",
-    "belief": 0.893,
+    "belief": 0.891,
     "anchor": false
    },
    "DA-RI-DA": {
     "kind": "other",
-    "belief": 0.882,
+    "belief": 0.875,
     "anchor": false
    },
    "DA-RU-*329": {
@@ -1033,22 +1153,22 @@
    },
    "DA-SI-*118": {
     "kind": "other",
-    "belief": 0.748,
+    "belief": 0.737,
     "anchor": false
    },
    "DA-TA-RE": {
     "kind": "person",
-    "belief": 0.48,
+    "belief": 0.515,
     "anchor": false
    },
    "DA-TU": {
     "kind": "other",
-    "belief": 0.504,
+    "belief": 0.503,
     "anchor": false
    },
    "DE-DI": {
     "kind": "person",
-    "belief": 0.488,
+    "belief": 0.49,
     "anchor": false
    },
    "DE-JU-KU": {
@@ -1058,7 +1178,7 @@
    },
    "DE-ME-TE": {
     "kind": "person",
-    "belief": 0.488,
+    "belief": 0.49,
     "anchor": false
    },
    "DE-MI": {
@@ -1078,7 +1198,7 @@
    },
    "DI-DI-ZA-KE": {
     "kind": "other",
-    "belief": 0.471,
+    "belief": 0.439,
     "anchor": false
    },
    "DI-JA-I": {
@@ -1098,7 +1218,7 @@
    },
    "DI-NA": {
     "kind": "other",
-    "belief": 0.769,
+    "belief": 0.747,
     "anchor": false
    },
    "DI-NA-RO": {
@@ -1108,7 +1228,7 @@
    },
    "DI-NA-U": {
     "kind": "other",
-    "belief": 0.869,
+    "belief": 0.868,
     "anchor": false
    },
    "DI-RI-NA": {
@@ -1123,12 +1243,12 @@
    },
    "DU-DA-MA": {
     "kind": "other",
-    "belief": 0.5,
+    "belief": 0.472,
     "anchor": false
    },
    "DU-JA": {
     "kind": "other",
-    "belief": 0.743,
+    "belief": 0.741,
     "anchor": false
    },
    "DU-JU": {
@@ -1158,7 +1278,7 @@
    },
    "DU-RE-ZA-SE": {
     "kind": "other",
-    "belief": 0.804,
+    "belief": 0.803,
     "anchor": false
    },
    "DU-RI": {
@@ -1238,7 +1358,7 @@
    },
    "I-DU-NE-SI": {
     "kind": "other",
-    "belief": 0.768,
+    "belief": 0.766,
     "anchor": false
    },
    "I-DU-TI": {
@@ -1248,7 +1368,7 @@
    },
    "I-GRA+PA": {
     "kind": "other",
-    "belief": 0.461,
+    "belief": 0.459,
     "anchor": false
    },
    "I-KA": {
@@ -1293,7 +1413,7 @@
    },
    "I-RU-JA": {
     "kind": "other",
-    "belief": 0.743,
+    "belief": 0.741,
     "anchor": false
    },
    "I-SE": {
@@ -1323,7 +1443,7 @@
    },
    "JA-*345": {
     "kind": "other",
-    "belief": 0.499,
+    "belief": 0.482,
     "anchor": false
    },
    "JA-DI-WI": {
@@ -1353,7 +1473,7 @@
    },
    "JA-MI-DA-RE": {
     "kind": "other",
-    "belief": 0.487,
+    "belief": 0.472,
     "anchor": false
    },
    "JA-PA": {
@@ -1423,7 +1543,7 @@
    },
    "KA-JU": {
     "kind": "person",
-    "belief": 0.48,
+    "belief": 0.515,
     "anchor": false
    },
    "KA-KI": {
@@ -1438,7 +1558,7 @@
    },
    "KA-NU-TI": {
     "kind": "other",
-    "belief": 0.455,
+    "belief": 0.454,
     "anchor": false
    },
    "KA-PA": {
@@ -1483,7 +1603,7 @@
    },
    "KE-KI-RU": {
     "kind": "person",
-    "belief": 0.488,
+    "belief": 0.49,
     "anchor": false
    },
    "KI-*310-RE": {
@@ -1492,9 +1612,9 @@
     "anchor": false
    },
    "KI-DA-RO": {
-    "kind": "other",
-    "belief": 0.771,
-    "anchor": false
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
    },
    "KI-DA-TA": {
     "kind": "place",
@@ -1513,7 +1633,7 @@
    },
    "KI-KI-NA": {
     "kind": "other",
-    "belief": 0.746,
+    "belief": 0.724,
     "anchor": false
    },
    "KI-MA-RU": {
@@ -1538,12 +1658,12 @@
    },
    "KI-RE-TA-NA": {
     "kind": "other",
-    "belief": 0.493,
+    "belief": 0.492,
     "anchor": false
    },
    "KI-RE-TA₂": {
     "kind": "other",
-    "belief": 0.529,
+    "belief": 0.503,
     "anchor": false
    },
    "KI-RE-ZA": {
@@ -1573,7 +1693,7 @@
    },
    "KI-TA-I": {
     "kind": "other",
-    "belief": 0.504,
+    "belief": 0.503,
     "anchor": false
    },
    "KO-A-DU-WA": {
@@ -1588,7 +1708,7 @@
    },
    "KO-JA": {
     "kind": "other",
-    "belief": 0.499,
+    "belief": 0.482,
     "anchor": false
    },
    "KO-RU": {
@@ -1598,7 +1718,7 @@
    },
    "KO-SA-I-TI": {
     "kind": "person",
-    "belief": 0.508,
+    "belief": 0.556,
     "anchor": false
    },
    "KU-*321": {
@@ -1608,13 +1728,13 @@
    },
    "KU-DA": {
     "kind": "other",
-    "belief": 0.487,
+    "belief": 0.472,
     "anchor": false
    },
    "KU-KU-DA-RA": {
     "kind": "person",
-    "belief": 0.508,
-    "anchor": false
+    "belief": 0.99,
+    "anchor": true
    },
    "KU-ME-TA": {
     "kind": "other",
@@ -1628,7 +1748,7 @@
    },
    "KU-NI-SU": {
     "kind": "other",
-    "belief": 0.599,
+    "belief": 0.571,
     "anchor": false
    },
    "KU-NI-TE": {
@@ -1662,18 +1782,18 @@
     "anchor": false
    },
    "KU-PA₃-NA-TU": {
-    "kind": "other",
-    "belief": 0.589,
-    "anchor": false
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
    },
    "KU-PA₃-NU": {
-    "kind": "other",
-    "belief": 0.63,
-    "anchor": false
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
    },
    "KU-PA₃-PA₃": {
     "kind": "person",
-    "belief": 0.48,
+    "belief": 0.515,
     "anchor": false
    },
    "KU-PI": {
@@ -1688,7 +1808,7 @@
    },
    "KU-RA-MU": {
     "kind": "person",
-    "belief": 0.508,
+    "belief": 0.556,
     "anchor": false
    },
    "KU-RE-JU": {
@@ -1713,7 +1833,7 @@
    },
    "KU-ZU-NI": {
     "kind": "other",
-    "belief": 0.612,
+    "belief": 0.609,
     "anchor": false
    },
    "MA-*321": {
@@ -1723,7 +1843,7 @@
    },
    "MA-DI": {
     "kind": "other",
-    "belief": 0.873,
+    "belief": 0.843,
     "anchor": false
    },
    "MA-I-MI": {
@@ -1733,7 +1853,7 @@
    },
    "MA-JU": {
     "kind": "other",
-    "belief": 0.753,
+    "belief": 0.707,
     "anchor": false
    },
    "MA-KA-I-SE": {
@@ -1758,12 +1878,12 @@
    },
    "MA-RI-RE-I": {
     "kind": "other",
-    "belief": 0.757,
+    "belief": 0.732,
     "anchor": false
    },
    "MA-RU": {
     "kind": "person",
-    "belief": 0.508,
+    "belief": 0.556,
     "anchor": false
    },
    "MA-RU-ME": {
@@ -1808,7 +1928,7 @@
    },
    "ME-ZA": {
     "kind": "other",
-    "belief": 0.831,
+    "belief": 0.812,
     "anchor": false
    },
    "MI-KA": {
@@ -1818,17 +1938,17 @@
    },
    "MI-KI-SE-NA": {
     "kind": "other",
-    "belief": 0.48,
+    "belief": 0.479,
     "anchor": false
    },
    "MI-NU-TE": {
     "kind": "other",
-    "belief": 0.534,
+    "belief": 0.51,
     "anchor": false
    },
    "MI-RU-TA-RA-RE": {
     "kind": "person",
-    "belief": 0.508,
+    "belief": 0.556,
     "anchor": false
    },
    "MI-TI": {
@@ -1838,7 +1958,7 @@
    },
    "MI-TU": {
     "kind": "person",
-    "belief": 0.508,
+    "belief": 0.556,
     "anchor": false
    },
    "MI-ZA-SE": {
@@ -1848,7 +1968,7 @@
    },
    "MU-RU": {
     "kind": "other",
-    "belief": 0.626,
+    "belief": 0.591,
     "anchor": false
    },
    "NA-*21F-NE": {
@@ -1863,7 +1983,7 @@
    },
    "NA-DA-RE": {
     "kind": "person",
-    "belief": 0.508,
+    "belief": 0.556,
     "anchor": false
    },
    "NA-KI": {
@@ -1873,7 +1993,7 @@
    },
    "NA-TI": {
     "kind": "other",
-    "belief": 0.726,
+    "belief": 0.724,
     "anchor": false
    },
    "NE-*22M": {
@@ -1948,7 +2068,7 @@
    },
    "PA-DE": {
     "kind": "other",
-    "belief": 0.894,
+    "belief": 0.888,
     "anchor": false
    },
    "PA-I-KI": {
@@ -1998,17 +2118,17 @@
    },
    "PA-TA-DA": {
     "kind": "other",
-    "belief": 0.494,
+    "belief": 0.491,
     "anchor": false
    },
    "PA-TA-NE": {
     "kind": "other",
-    "belief": 0.519,
+    "belief": 0.502,
     "anchor": false
    },
    "PA₃-*188": {
     "kind": "other",
-    "belief": 0.7,
+    "belief": 0.696,
     "anchor": false
    },
    "PA₃-KA-RA-TI": {
@@ -2018,12 +2138,12 @@
    },
    "PA₃-NI": {
     "kind": "other",
-    "belief": 0.622,
+    "belief": 0.621,
     "anchor": false
    },
    "PA₃-NI-NA": {
     "kind": "other",
-    "belief": 0.5,
+    "belief": 0.472,
     "anchor": false
    },
    "PI-*310-A": {
@@ -2078,7 +2198,7 @@
    },
    "PI-TA-RA": {
     "kind": "person",
-    "belief": 0.475,
+    "belief": 0.525,
     "anchor": false
    },
    "PO-DI-PA₃": {
@@ -2113,7 +2233,7 @@
    },
    "PU-VIN": {
     "kind": "other",
-    "belief": 0.504,
+    "belief": 0.503,
     "anchor": false
    },
    "PU₂-RA₂": {
@@ -2128,7 +2248,7 @@
    },
    "QA-*310-I": {
     "kind": "other",
-    "belief": 0.544,
+    "belief": 0.49,
     "anchor": false
    },
    "QA-NE": {
@@ -2152,9 +2272,9 @@
     "anchor": true
    },
    "QA-RA₂-WA": {
-    "kind": "other",
-    "belief": 0.454,
-    "anchor": false
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
    },
    "QA-RE-TO": {
     "kind": "other",
@@ -2163,7 +2283,7 @@
    },
    "QA-RU": {
     "kind": "other",
-    "belief": 0.782,
+    "belief": 0.779,
     "anchor": false
    },
    "QA-TI-DA-TE": {
@@ -2183,7 +2303,7 @@
    },
    "QE-KA": {
     "kind": "other",
-    "belief": 0.823,
+    "belief": 0.804,
     "anchor": false
    },
    "QE-PI-TA": {
@@ -2193,17 +2313,17 @@
    },
    "QE-PU": {
     "kind": "other",
-    "belief": 0.859,
+    "belief": 0.858,
     "anchor": false
    },
    "QE-RA₂-JA": {
     "kind": "other",
-    "belief": 0.769,
+    "belief": 0.747,
     "anchor": false
    },
    "QE-RA₂-U": {
     "kind": "other",
-    "belief": 0.75,
+    "belief": 0.743,
     "anchor": false
    },
    "QE-SI-ZU-E": {
@@ -2242,8 +2362,8 @@
     "anchor": false
    },
    "RA-TI-SE": {
-    "kind": "other",
-    "belief": 0.486,
+    "kind": "person",
+    "belief": 0.478,
     "anchor": false
    },
    "RA₂-RO-RE": {
@@ -2257,8 +2377,8 @@
     "anchor": false
    },
    "RE-DI-SE": {
-    "kind": "other",
-    "belief": 0.483,
+    "kind": "person",
+    "belief": 0.482,
     "anchor": false
    },
    "RE-SA": {
@@ -2278,7 +2398,7 @@
    },
    "RE-ZA": {
     "kind": "other",
-    "belief": 0.803,
+    "belief": 0.782,
     "anchor": false
    },
    "RI-*305": {
@@ -2298,7 +2418,7 @@
    },
    "RI-MI-SI": {
     "kind": "other",
-    "belief": 0.499,
+    "belief": 0.482,
     "anchor": false
    },
    "RI-RU-MA": {
@@ -2323,7 +2443,7 @@
    },
    "RO-SI-RA": {
     "kind": "other",
-    "belief": 0.753,
+    "belief": 0.707,
     "anchor": false
    },
    "RU-MA": {
@@ -2358,7 +2478,7 @@
    },
    "RU-SA": {
     "kind": "other",
-    "belief": 0.735,
+    "belief": 0.702,
     "anchor": false
    },
    "RU-ZU-NA": {
@@ -2388,13 +2508,13 @@
    },
    "SA-MA": {
     "kind": "other",
-    "belief": 0.866,
+    "belief": 0.848,
     "anchor": false
    },
    "SA-MA-RO": {
     "kind": "person",
-    "belief": 0.48,
-    "anchor": false
+    "belief": 0.99,
+    "anchor": true
    },
    "SA-MA-TI": {
     "kind": "other",
@@ -2428,7 +2548,7 @@
    },
    "SA-RO": {
     "kind": "other",
-    "belief": 0.81,
+    "belief": 0.809,
     "anchor": false
    },
    "SA-RO-QE": {
@@ -2438,7 +2558,7 @@
    },
    "SA-RU": {
     "kind": "other",
-    "belief": 0.687,
+    "belief": 0.659,
     "anchor": false
    },
    "SA-VIN": {
@@ -2458,7 +2578,7 @@
    },
    "SI+SE-NI": {
     "kind": "other",
-    "belief": 0.761,
+    "belief": 0.76,
     "anchor": false
    },
    "SI+TA2-*304": {
@@ -2473,7 +2593,7 @@
    },
    "SI-DA-RE": {
     "kind": "other",
-    "belief": 0.832,
+    "belief": 0.825,
     "anchor": false
    },
    "SI-DI-JA": {
@@ -2497,9 +2617,9 @@
     "anchor": false
    },
    "SI-MI-TA": {
-    "kind": "other",
-    "belief": 0.735,
-    "anchor": false
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
    },
    "SI-PI-KI": {
     "kind": "other",
@@ -2508,7 +2628,7 @@
    },
    "SI-RA": {
     "kind": "person",
-    "belief": 0.522,
+    "belief": 0.559,
     "anchor": false
    },
    "SI-RU": {
@@ -2533,7 +2653,7 @@
    },
    "SI-TU-RA₂-RE": {
     "kind": "other",
-    "belief": 0.769,
+    "belief": 0.747,
     "anchor": false
    },
    "SU-JU-TA": {
@@ -2548,7 +2668,7 @@
    },
    "SU-PU₂-*188": {
     "kind": "person",
-    "belief": 0.529,
+    "belief": 0.534,
     "anchor": false
    },
    "SU-RE": {
@@ -2563,7 +2683,7 @@
    },
    "TA-I-AROM": {
     "kind": "other",
-    "belief": 0.898,
+    "belief": 0.897,
     "anchor": false
    },
    "TA-MA-PI": {
@@ -2608,7 +2728,7 @@
    },
    "TA-TI": {
     "kind": "other",
-    "belief": 0.508,
+    "belief": 0.506,
     "anchor": false
    },
    "TA₂-TA-RE": {
@@ -2638,22 +2758,22 @@
    },
    "TE-JA-RE": {
     "kind": "person",
-    "belief": 0.508,
-    "anchor": false
+    "belief": 0.99,
+    "anchor": true
    },
    "TE-KE": {
     "kind": "other",
-    "belief": 0.779,
+    "belief": 0.778,
     "anchor": false
    },
    "TE-KI": {
     "kind": "other",
-    "belief": 0.601,
+    "belief": 0.588,
     "anchor": false
    },
    "TE-NI": {
     "kind": "other",
-    "belief": 0.478,
+    "belief": 0.445,
     "anchor": false
    },
    "TE-RI": {
@@ -2663,12 +2783,12 @@
    },
    "TE-TU": {
     "kind": "other",
-    "belief": 0.612,
+    "belief": 0.572,
     "anchor": false
    },
    "TI-DU-NI": {
     "kind": "person",
-    "belief": 0.522,
+    "belief": 0.559,
     "anchor": false
    },
    "TO-*49-RE": {
@@ -2678,17 +2798,17 @@
    },
    "TU-*21F-RI-NA": {
     "kind": "other",
-    "belief": 0.459,
+    "belief": 0.454,
     "anchor": false
    },
    "TU-JU-MA": {
     "kind": "person",
-    "belief": 0.508,
+    "belief": 0.556,
     "anchor": false
    },
    "TU-MA": {
     "kind": "person",
-    "belief": 0.488,
+    "belief": 0.49,
     "anchor": false
    },
    "TU-ME-SE": {
@@ -2718,27 +2838,27 @@
    },
    "TU-SU-PU₂": {
     "kind": "person",
-    "belief": 0.522,
+    "belief": 0.559,
     "anchor": false
    },
    "U-*325-ZA": {
     "kind": "other",
-    "belief": 0.844,
+    "belief": 0.843,
     "anchor": false
    },
    "U-*49": {
     "kind": "other",
-    "belief": 0.782,
+    "belief": 0.781,
     "anchor": false
    },
    "U-DE-ZA": {
     "kind": "other",
-    "belief": 0.768,
+    "belief": 0.759,
     "anchor": false
    },
    "U-DI-MI": {
     "kind": "person",
-    "belief": 0.508,
+    "belief": 0.556,
     "anchor": false
    },
    "U-JU": {
@@ -2753,7 +2873,7 @@
    },
    "U-NU-*21F": {
     "kind": "other",
-    "belief": 0.732,
+    "belief": 0.731,
     "anchor": false
    },
    "U-RE-WI": {
@@ -2763,7 +2883,7 @@
    },
    "U-SU": {
     "kind": "person",
-    "belief": 0.508,
+    "belief": 0.556,
     "anchor": false
    },
    "U-TA₂": {
@@ -2787,9 +2907,9 @@
     "anchor": false
    },
    "WA-DU-NI-MI": {
-    "kind": "other",
-    "belief": 0.806,
-    "anchor": false
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
    },
    "WA-TU-MA-RE": {
     "kind": "other",
@@ -2812,9 +2932,9 @@
     "anchor": false
    },
    "WI-RA-RE-MI-TE": {
-    "kind": "other",
-    "belief": 0.494,
-    "anchor": false
+    "kind": "person",
+    "belief": 0.99,
+    "anchor": true
    },
    "WI-SA": {
     "kind": "other",
@@ -2848,7 +2968,7 @@
    },
    "ZU-DU": {
     "kind": "other",
-    "belief": 0.498,
+    "belief": 0.497,
     "anchor": false
    },
    "ZU-JU-PU₂": {
@@ -2858,7 +2978,7 @@
    },
    "ZU-SU": {
     "kind": "other",
-    "belief": 0.471,
+    "belief": 0.439,
     "anchor": false
    }
   }

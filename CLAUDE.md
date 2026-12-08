@@ -26,7 +26,7 @@ Corpus: 995 word types, 1,381 tokens; 835 types (84%) occur once; 114 artifacts 
 What already constrains the problem:
 - Sound values: Linear B values mostly hold (12 : 1). Language: not Greek (7 : 0); no candidate language can be
   identified at this size (word matching, vocabulary profiles and name profiles all fail or tie; steps 11–13).
-- Kinds: 90 types have a kind at 80%+ (evidence store, steps 16–17; 61 before the quantity factor), 283 have some evidence. Goods words are
+- Kinds: 129 types have a kind at 80%+ (104 of them 'person', which includes recipient designations), 79 at 90%+, 312 have some evidence (evidence store, steps 16–18; 55 anchors in `co/anchors.py`). Goods words are
   not learnable (goods are written with signs). Meanings are not local.
 - Published proposals: 120 from 14 sources; as a set they fit (0.80 vs 0.35), 39 fit singly, 7 do not.
 - Network: 1,787 links; names stay at their site; derivation pairs mark places in Linear B but Linear A has one.

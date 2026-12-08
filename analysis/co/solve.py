@@ -74,7 +74,8 @@ if __name__ == "__main__":
         json.dump(out, open(ROOT + "/data/solve_kinds.json", "w"), indent=1, ensure_ascii=False); sys.exit()
     best = max(ok, key=lambda a: res[a]["log_score"]); out["coupling_used"] = best; print("coupling used", best)
     best, brounds = float(best.split("/")[0]), int(best.split("/")[1])
-    docsA, qcA = load("lineara", lambda i: True); lab = {w: k3(k) for w, k in json.load(open(ROOT + "/data/roles3.json"))["labelled"].items()}
+    docsA, qcA = load("lineara", lambda i: True); sys.path.insert(0, ROOT + "/analysis/co"); from anchors import anchors
+    lab = {w: k3(k) for w, (k, s) in anchors().items()}
     def loo(own):
         lo = []
         for w in [w for w in lab if w in qcA]:

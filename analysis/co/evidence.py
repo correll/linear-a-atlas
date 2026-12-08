@@ -42,7 +42,8 @@ def calp(s):
         lo, hi = map(float, b.split("-"))
         if lo <= s < hi or (hi == 1.0 and s >= lo): return x["accuracy"]
 lab = J("roles3")["labelled"]
-for w, k in lab.items(): add(w, "anchor", k, .90, "outside label", "Linear B match, place on the map or accepted reading", True)
+import sys; sys.path.insert(0, ROOT + "/analysis/co"); from anchors import anchors
+for w, (k, s) in anchors().items(): add(w, "anchor", k, .90, s, "Linear B match, place on the map or accepted reading", True)
 for w, x in J("kind_ensemble")["lexicon"].items(): add(w, "usage", x["kind"], calp(x["share"]), x["share"], "share of 2,000 fits; hit rate from Linear B")
 for w, x in J("list_calibration")["Linear A words given a kind by their list"]["words"].items():
     if x["linear_b_hit_rate"] is not None: add(w, "list", x["kind"], x["linear_b_hit_rate"], x["evidence"], "labelled neighbours in the same lists")

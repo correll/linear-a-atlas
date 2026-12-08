@@ -29,7 +29,8 @@ for s in range(30):
         if w in known or not near.get(w): continue
         top, st = strength(near[w]); rows[st][0] += top == GM[w]; rows[st][1] += 1
 out["Linear B, 42 known neighbours (30 draws)"] = {k: dict(words=n, accuracy=round(r / n, 3)) for k, (r, n) in sorted(rows.items())}
-LAB = json.load(open(os.path.join(os.path.dirname(HERE), "data/roles3.json")))["labelled"]
+sys.path.insert(0, os.path.join(HERE, "co")); from anchors import anchors
+LAB = {w: k for w, (k, s) in anchors().items()}   # 8 Dec: roles3 labels plus Linear B name matches from Younger's lexicon
 LABM = {w: k for w, k in LAB.items() if k != "transaction"}
 nearA = propagate("lineara", lambda i: True, LABM)
 out["Linear A labelled words (leave-one-out)"] = calib(nearA, LABM, LABM)
