@@ -218,6 +218,13 @@
 "origin": "this atlas (lead)"
 },
 {
+"id": "H34",
+"type": "hypothesis",
+"title": "Minoan had three basic vowels, a, i and u",
+"text": "E and o were later, secondary vowels, arising mostly at word ends where endings were added (Davis 2026, hyp. 19).",
+"origin": "Davis 2026"
+},
+{
 "id": "H24",
 "type": "hypothesis",
 "title": "The Egyptian 'Keftiu' spell is Minoan",
@@ -926,6 +933,18 @@
 "source": "E_vpos",
 "target": "H4",
 "rel": "supports",
+"w": 1
+},
+{
+"source": "E_vpos",
+"target": "H34",
+"rel": "supports",
+"w": 2
+},
+{
+"source": "H34",
+"target": "H1",
+"rel": "requires",
 "w": 1
 },
 {
