@@ -46,6 +46,8 @@ whether it makes sense, and improve the mapping by local search; word kinds make
 
 - Step 13b (owner allowed the download): PNA network node list (Jauhiainen & Alstola 2022, Zenodo 6220409; 17,387 persons, language of each name as PNA gives it). Sets of 40 names: Linear A persons closest to Egyptian (0.25), Iranian, Anatolian (0.29), West Semitic (0.30), Elamite, Aramaic (0.32), Hittite-archive (0.33); Phoenician 0.46, Akkadian 0.52, Pylos 0.75. Power check: a half-set finds its own other half 96% (Akkadian), 94% (Hittite archive), 100% (Pylos), 0–59% for the small sets. Knossos names pick Pylos 100%. Linear A names are 'non-Greek, non-Akkadian, in cuneiform-like spelling', no single language. Name profiles have reached their limit at this size.
 
+- Step 14 (`analysis/kind_calibration.py`): calibration of the kind ensemble's confidence. Leave-one-out: Linear A ≥0.9 → 13/13 right, 0.7–0.9 → 73%, 0.5–0.7 → 62%, <0.5 → 40%; Linear B at Linear A's size: 90%, 69%, 42%, 29%; shuffled labels: one ≥0.9 call in 420. Shares ≥0.9 are honest; lower ones overstate. Knowledge graph: new fact `kind_calibrated` for the 34 words with ≥70% (note gives the Linear B hit rate). Not added to the convergence rule (same evidence as `usage_suggests`).
+
 ## What this means for the proposal
 
 The score is everything. Usage profiles and kind sequences are too weak a score, even in Greek; Greek document
