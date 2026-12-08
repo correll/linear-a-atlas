@@ -1,6 +1,7 @@
 """Do religious texts favour words that begin with I-, JA- or U-? Word families (first three signs) of 3+ sign
 words on votive objects vs administrative clay, Fisher exact tests."""
 import json, collections
+import numpy as np
 from scipy.stats import fisher_exact
 O = json.load(open('/home/claude/linear-a-atlas/data/objects.json'))
 V = collections.defaultdict(set)
@@ -47,4 +48,21 @@ json.dump(out, open('/home/claude/linear-a-atlas/data/votive_initials.json', 'w'
 # all object groups
 out['by_group'] = {g: [sum(f[0] in ('I', 'JA', 'U') for f in S), len(S)] for g, S in V.items()}
 print(out['by_group'])
+json.dump(out, open('/home/claude/linear-a-atlas/data/votive_initials.json', 'w'), indent=1)
+# word length by genre, with the Linear B religious series as control
+from scipy.stats import mannwhitneyu
+RW = {w for o in O if o.get('group') == 'Religious / votive' for w in (o.get('words') or '').split() if '-' in w and '*' not in w}
+AW = {w for o in O if o.get('group') == 'Administrative clay' for w in (o.get('words') or '').split() if '-' in w and '*' not in w}
+RBW, ABW = set(), set()
+for d in aegean.load('damos'):
+    p = d.id.split()
+    if p[0] not in ('KN', 'PY') or len(p) < 2: continue
+    m = re.match(r'[A-Za-z]+', p[1]); ser = m.group(0) if m else ''
+    rel = (p[0] == 'KN' and ser in ('Fp', 'Fs', 'Gg')) or (p[0] == 'PY' and ser in ('Fr', 'Tn', 'Un'))
+    for w in d.words:
+        if '-' in w.text and '[' not in w.text and ']' not in w.text: (RBW if rel else ABW).add(w.text)
+ln = lambda S: [len(w.split('-')) for w in S]
+out['length'] = dict(linear_a=[float(np.mean(ln(RW))), float(np.mean(ln(AW))), float(mannwhitneyu(ln(RW), ln(AW)).pvalue)],
+                     linear_b=[float(np.mean(ln(RBW))), float(np.mean(ln(ABW))), float(mannwhitneyu(ln(RBW), ln(ABW)).pvalue)])
+print(out['length'])
 json.dump(out, open('/home/claude/linear-a-atlas/data/votive_initials.json', 'w'), indent=1)
