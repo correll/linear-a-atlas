@@ -1,143 +1,133 @@
 # Linear A Atlas — working notes for Claude
 
 ## Goal
-Build the deepest linked dataset on Linear A (and later the Phaistos Disc): every object, word, seal,
-scribe, findspot and paper connected, with every claim tested against a control.
+Understand Linear A as far as the evidence allows, and show exactly how far that is.
+The method (owner, 8 Dec 2026): treat the vocabulary as a **constraint optimisation problem**. Every word gets a
+meaning (or "unknown"); statistical, graph, geographical, cultural and related-language evidence are constraints;
+the best assignments are searched for, and every artifact is scored on whether its reading makes sense.
 The site (GitHub Pages, repo `correll/linear-a-atlas`) is the public face; `data/*.json` is the product.
 
-## Owner's working hypotheses (test, don't assume)
-- H-a: Linear A and Linear B are unrelated beyond reused sign shapes. (Under pressure: Linear B sound
-  values work on Linear A in our own tests; signs with the same LB consonant keep the same company in LA
-  (p .004; SigLA p .0003; but leans on R/N/W and is unclear in site halves, so status open). The *languages* differ: endings, vowels, I- prefix, no copy-vowel spelling.)
-- H-b: Words carry locally different meanings.
-- H-c: Seal series are chains of provenance.
+## Standing rules (owner's instructions; they override habit)
+- Every result gets a control: shuffles (10,000 draws wherever feasible), and the same test on Linear B at Linear
+  A's size. Results go into a finding file (`analysis/findings/*.json` → `findings_add.py` → `data/findings.json`)
+  with status holds / against / open / correction. Check the power of a negative before calling it "against".
+- Check the literature before claiming anything is new; credit prior work in the finding.
+- Never publish copyrighted text, abstracts or images; paraphrase and link. PDFs and word lists stay local
+  (`~/Downloads/linear-a-papers/`, `/home/claude/dl/`). Never bypass bot checks.
+- Work directly in `~/Downloads/linear-a-atlas` on the Mac (see Pipeline). No bundles, no file cards. Commit there
+  with the attribution trailers; the owner pushes.
+- Keep going unprompted: set a `send_later` reminder at the end of each stretch. Never ask the owner to click.
+- Review the big picture (`notes/big-picture.md`) after every phase; keep the plan below ticked and dated.
+- Owner's hypotheses are tested, not assumed: H-a (A and B share only sign shapes: against, 0 : 7), H-b (local
+  meanings: against, 1 : 6), H-c (seal series are provenance chains: some support).
 
-## Rules
-- Every result gets a control (shuffled sign values, shuffled sites, Linear B run of the same test) and
-  goes into `data/findings.json` with status holds / against / open / correction.
-- Never publish copyrighted text: no abstracts, no passages, no images in the repo. Link instead.
-  Profiles and summaries are generated from computed features or written fresh.
-- Never bypass bot checks or CAPTCHAs; list those sources for the owner.
-- PDFs and full texts stay local: `~/Downloads/linear-a-papers/` on the Mac, `/home/claude/lit/texts/` in the cloud.
+## Where we stand (8 Dec 2026; details in `notes/big-picture.md`, history in `notes/progress-log.md`)
+Corpus: 995 word types, 1,381 tokens; 835 types (84%) occur once; 114 artifacts have 4+ words, 67 have 6+.
+What already constrains the problem:
+- Sound values: Linear B values mostly hold (12 : 1). Language: not Greek (7 : 0); no candidate language can be
+  identified at this size (word matching, vocabulary profiles and name profiles all fail or tie; steps 11–13).
+- Kinds: 65 types have a kind at 80%+ checked confidence, 23 at ~70%, 86 at ~60% (steps 14–15). Goods words are
+  not learnable (goods are written with signs). Meanings are not local.
+- Published proposals: 120 from 14 sources; as a set they fit (0.80 vs 0.35), 39 fit singly, 7 do not.
+- Network: 1,787 links; names stay at their site; derivation pairs mark places in Linear B but Linear A has one.
+Lessons that shape the design (each cost us a wrong turn):
+1. **A score can be gamed.** On Linear B, kinds found by search beat the true kinds on usage-based scores, even on
+   held-out documents (step 10). No factor enters the objective until the true Linear B reading is its optimum.
+2. **Confidence must be calibrated** on Linear B at Linear A's size before it is shown (steps 14–15).
+3. **Most evidence is per class, not per word.** Published meanings pass as groups; single hapaxes cannot be judged.
+4. **Structure differs between the scripts** (Linear A accounts are bare lists; Linear B writes totals before the
+   goods sign), so Linear B calibrates *rates and weights*, not document templates.
+5. Faces of one tablet are one document; shuffle tablets, not entries; never subsample a vocabulary; never pipe a
+   data-writing script into `head`; the kind models use -RE/-RU, so ending tests must not reuse their output.
 
-## Five research directions (work through in order)
-Status: [ ] not started · [~] in progress · [x] first pass done
+## The plan: vocabulary as constraint optimisation
 
-1. [x] **Scattered-bilingual anchor lexicon.** Gather Minoan words preserved by others and test each
-   source against Linear A with shuffled-value controls:
-   Minoan personal and place names in Linear B at Knossos (DAMOS); Cretan place and god names
-   (Dikte, Diktynna, Britomartis, Ida, -nth-/-ss- names; Pleiades); Hesychius' Cretan glosses;
-   Egyptian Keftiu names and the Rekhmire Keftiu goods; Eteocretan (Praisos, Dreros);
-   Mari "Kaptara" goods; Ugaritic Kothar-wa-Khasis of Kaphtor; Odyssey 19 on Crete's languages.
-   Output: `data/anchors.json`, `data/anchor_tests.json`, findings, hypothesis-graph nodes.
-2. [x] **Semantic geomapping.** Same map for Linear A words, later place names, cult sites, Linear B
-   Knossos place names and the transaction network. Test distance, not just resemblance: is a look-alike
-   closer to its namesake than chance? Output: `data/geo_tests.json`, map layer.
-3. [x] **Multimodal word roles.** Predict where each word turns up from place, goods, seal, scribe, size,
-   date and (later) sign shapes / clay. Place-driven → name; goods-driven → commodity/transaction term;
-   seal/office-driven → title. Output: `data/word_roles2.json`.
-4. [x] **Statistics the field asks for.** Replicate Davis-style syllabotactic tests with stricter nulls;
-   test verb-first order beyond the libation formula; power analysis: how many new texts, from which kind
-   of site, would make each test decisive ("where to dig"). Output: `data/power.json`.
-5. [x] **Joint Linear A / Cretan Hieroglyphic / Phaistos Disc model.** Davis: same language. Test with a
-   controlled sign-homomorph model; remember our result that Disc "fits" alone are not diagnostic.
+### 1. Formulation
+**Variables.** For each word type w: kind k(w); class within the kind s(w); concept c(w) from a concept inventory
+W, or NAME, or UNKNOWN; a split into stem and affix. Global variables: values of the few signs Linear B does not
+fix (*301, *118, the P/J/Z series); a language hypothesis L (isolate, Anatolian, Semitic, Hurrian, Greek).
+**Hard constraints** (an assignment that breaks one is thrown out):
+- H1 arithmetic: a "total" must equal the sum above it where the text is whole; a "deficit" must not exceed it.
+- H2 typing: a concept implies its kind; a kind implies the slots it may stand in.
+- H3 one word, one meaning across sites (H-b is against); spelling variants share a meaning.
+- H4 exclusivity: a concept such as "total" is carried by at most a few words; two words in one list are not
+  the same concept.
+- H5 abstention is always allowed: UNKNOWN and NAME have a fixed, calibrated prior cost, so the optimiser
+  is never forced to invent a meaning.
+**Soft constraints** (factors). Each is a log-likelihood ratio *measured on Linear B*, never a hand-set weight:
+`score(assignment) = Σ_factors log LR`. Families, with what we already know about each:
+| Family | Factors | State |
+|---|---|---|
+| S statistical | slot/usage kind model; list homogeneity; quantity size (1 = person, large = goods, fractions = measures); role stability; affix families (I-/A-/JA-, final e, -JA); rank–frequency match to the concept prior | usage and lists calibrated; the rest to build |
+| G graph | siblings in a list share a class; same stem → related meaning; variants → same meaning; same hand, seal or tablet series → same domain; derivation X / X-JA → place | lists 79% vs 27% on Linear B; derivation works; heading→entry and frames carry nothing (dropped) |
+| P place | named place within 30 km of the findspot; site-bound unit entries are persons; words crossing sites are terms, not names; the formula's slot 2 is sanctuary-specific | place rule and "names stay home" measured; cross-site factor to calibrate on Knossos vs Pylos |
+| C cultural | concept inventory per genre with prior frequencies; goods known at the site from archaeology and logograms; later Cretan cult names; Egyptian and Near Eastern mentions of Keftiu/Kaptara goods | to build (phase 2) |
+| L language | Linear B sound values; Minoan names kept at Knossos; Greek -o adaptations; loanword candidates; a weak cognate prior per language hypothesis, weight = its measured LR (about 1.3–2 at this size) | name matches hold; cognate LR measured in steps 11–13 |
+**Objective for search:** the summed log LR. **Objective for reporting** (owner, 8 Dec): every artifact of 4+
+words gets its own sense score in 0–1; the global score is the power mean with exponent −2, so one gibberish
+artifact pulls it down hard. Both are reported, with the list of artifacts that stay gibberish.
+**Output is a distribution, not one answer:** per word, the share of solutions (annealing runs, bootstrap of the
+evidence) giving each kind/class/concept, calibrated on Linear B, plus an **evidence ledger in bits**: which
+factors contributed how much. A kind needs ~2 bits, a class ~4, a concept among 200 ~8; a hapax in a list has
+about 1. The ledger shows which words can be settled at all and what evidence would settle the next ones.
 
-6. [x] **Grow the corpus from the literature.** (8 Dec: the missing documents hold no sign groups except KN Zg 57/58, readings forthcoming, and PO Zg 1; see `data/missing_docs.json`.) Databases (GORILA-based: lineara.xyz, SigLA, pyaegean)
-   miss documents published later or only cited in papers (e.g. PO Zg 1, THE Zb 14, SY Zb 9, PK Za 2,
-   HT We 1019–1021, the 2024 Knossos ivory sceptre with ~119 signs). Scan every full text for cited IDs not in
-   the corpus (`/home/claude/lit/missing_scan.py`), then take readings from the publishing papers
-   (Kadmos, Ariadne, SMEA, BSA, AURA) and add them with source and status. Output: `data/missing_docs.json`,
-   later `data/objects_added.json`.
+### 2. Gates (nothing reaches Linear A without them)
+- G1 admission: on Linear B gold, the true assignment scores at least as high as anything the search finds with
+  that factor added (the step-10 test, `analysis/truth_test.py`). A factor that fails is dropped or re-specified.
+- G2 blind Linear B: the whole pipeline run on Linear B with the words made opaque, at Linear A's size and with
+  a Knossos-only (name-heavy) variant; report accuracy per level (kind, class, concept) and calibration.
+- G3 second test bed, so factors are not tuned to Greek: the Cypriot syllabary (in pyaegean) and one non-Greek
+  account archive (Ugaritic or Akkadian administrative texts with glosses, from open data).
+- G4 scrambled-corpus and shuffled-lexicon controls for every Linear A run.
 
-7. [~] **Linear B / Greek as a test bed for every method.** Run each Linear A method on Linear B (and the
-   Cypriot syllabary) where answers are known, before trusting it on Linear A. Done: role rules, prefixes,
-   suffixes, endings, sign company, vowel agreement, scribe sharing, slot shifts, ligature spread; 8 Dec: word
-   kinds (roles3_lb), vocabulary bench, goods and role lexicons, Greek -o adaptation (Pylos), final-e endings,
-   endings vs role (Greek case endings undetectable at Linear A's size), vowel positions (Knossos, Cypriot).
-   Output: `data/structure_compare.json` (Statistics page table).
+### 3. Phases (tick with date; a phase ends with a finding, a notes entry and a big-picture review)
+- [ ] **P0 Foundations.**
+  - [ ] Evidence store: one table `data/evidence.json` — (word, factor, value, log LR, source finding) — built
+        from the existing outputs (roles3, kind_ensemble, list_calibration, total_words, proposals_verdicts,
+        word_network, derivation_pairs, prosopography, knowledge facts, geo tests).
+  - [ ] Larger Linear B gold: from 191 to 800+ words with kind, class and concept (standard Mycenaean readings;
+        pyaegean's Greek lexicon and the Linear B–Greek cognate list help), split Knossos/Pylos.
+  - [ ] Factor interface: `analysis/co/factors.py` (each factor: applies(word), log LR table, Linear B fit),
+        `analysis/co/solve.py` (annealing with restarts, exact for small sub-problems), `analysis/co/gates.py`.
+- [ ] **P1 Kinds and classes as a joint problem.** Re-derive kinds with all S, G, P factors at once (target: from
+      65 to 150+ types at 80%+, calibrated). Add classes: person / recipient group / title; place / ethnic;
+      total / deficit / heading term; formula verb / deity / dedicant; goods qualifier. Each class needs G1.
+- [ ] **P2 Concept inventory and cultural priors.** Build W per genre (accounts, offering texts, inscribed
+      vessels and jewellery) from Linear B, Ugaritic/Akkadian accounts and votive texts, and Aegean archaeology:
+      concept, kind, expected rank and share of tokens, typical slot, typical quantity. Test the prior on Linear
+      B with half the gold held out. Emotions and abstractions enter only with their measured (near-zero) rate.
+- [ ] **P3 Language priors as hypotheses.** Run the solver once per language hypothesis, with that language's
+      lexicon as a prior on concept choices, and compare total evidence against the same lexicon shuffled.
+      Power first: how big a Bayes factor does blind Linear B give for Greek at Linear A's size?
+- [ ] **P4 Linear A runs.** Full solve; lexicon with marginals and bit ledger; per-artifact scores and the
+      gibberish list; comparison with every published proposal (which the optimiser prefers, and why).
+- [ ] **P5 What would help most.** Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
+      a personnel list outside Haghia Triada, a bilingual, an undeciphered sign's value), the expected gain in
+      settled words. Feeds "where to dig" (`data/power.json`) and the hypothesis graph's future finds.
+- [ ] **P6 Site.** Lexicon page: every word with its distribution, its evidence in bits and its artifacts; an
+      artifact page with the reading and its sense score; the network as a view.
+Measures of success: types with a calibrated kind at 80%+ (now 65); types with a class; concepts at 70%+ beyond
+the handful accepted today; share of 4+ word artifacts above chance; an honest Bayes factor per language.
 
-## To-do (owner, 8 Dec morning; keep updated, tick when done)
-Owner's three standing tasks, worked on independently:
-- [ ] **A. Import all published vocabulary proposals and run them through the test bench.**
-  - [~] (8 Dec: 120 rows from Younger's lexicon and 13 other sources in `analysis/proposals.py`; Younger's misctexts/religioustexts pages blocked to the fetch tool (robots) — try the browser; still to add: Davis 2026 chapters, Duhoux, Best, Owens, Palmer, Georgiev, Nagy, fringe proposals as a negative control) Harvest word → meaning proposals from every paper in `~/Downloads/linear-a-papers` and the literature
-        list (Younger's online lexicon, Davis 2014/2026, Salgarella 2025, Facchetti, Duhoux, Valério, Finkelberg,
-        Gordon's Semitic list, Best, Owens, Uchitel, Schrijver, Thomas, Neumann, Palmer, Georgiev). Record word,
-        gloss (paraphrased), kind implied, author, year, page; no quoted text.
-  - [x] (8 Dec: `vocab_bench.py` + `proposals_verdicts.py`; 'heading' category added; transaction rule counts the whole heading) Map each gloss to a testable prediction (kind, slot, arithmetic, place, goods) and run `vocab_bench.py`
-        per author and per proposal, with the meanings-shuffled and frequency-matched nulls (10,000 draws).
-  - [x] (8 Dec: pyaegean tokenises single-sign words such as TE as logograms, so they are under signs, not words; KU-DO-NI is not attested in the Linear A corpus — it is the Linear B form ku-do-ni-ja; meaning_check facts now cover every bench entry.) Add missing well-known items.
-  - [~] Re-examine the bench misses: KI-RO stands inside lists after an entry's quantity (a sub-amount the rules do not encode) — needs a rule fixed in advance and tested on Linear B (o-pe-ro); SU-KI-RI-TA has one use (Phaistos, within 30 km of Sybrita): too rare to judge; I-DA's 5 uses are all farther than 30 km from Mount Ida.
-- [ ] **B. Turn the list of kinds into a network (relations after 'kind'; test each on Linear B first).**
-  - [x] (8 Dec, finding `network`: 1,787 links; heading kind NOT predictable from entry kinds on Linear B) Belongs-to: heading → entries → total on each document (persons/goods under a place, office or person).
-  - [x] (8 Dec: works on Linear B, 20 of 31 bases are places; Linear A has 1 pair) Derivation: X / X-JA (place → 'of that place') pairs, checked against geography; Linear B -i-jo/-i-ja control.
-  - [~] Finer classes inside a kind: the recurring sibling sets are the fixed lists of finding `wordnet`; goods-based classes are not learnable (finding `goodslexicon`). Open: heading-defined groups of persons once more lists are read.
-  - [~] Opposites and variants: KU-RO vs KI-RO is covered by finding `kiro`; spelling variants by `spellvariants`/`variants`. (8 Dec: a 'sub-amount' rule — after a quantity and followed by one — does not single out KI-RO, 0.44 vs 0.30 for similar words; Linear B o-pe-ro 0.16 vs 0.00.)
-  - [x] (8 Dec, `frames.py`: frames do not identify meaning classes even inside Linear B, 36% vs 24%, p 0.27; descriptive frames kept) Argument frames for transaction words (what stands before and after A-DU, U-MI-NA-SI, KI-RO …).
-  - [~] (8 Dec: `prosopography.py`; names stay at their site, 8 cross sites) Same person across documents (prosopography); seals link checked: HT–Zakros is the top pair for both names (4) and rings (3), but expected by archive size.
-  - [~] Output `data/word_network.json` (done); site view and relation facts still to do — only derivation has a Linear B hit rate worth showing.
-- [ ] **C. Housekeeping.** findings.json must be refreshed (`findings_add.py`) after every finding edit; word-kind
-      models use the -RE/-RU ending, so ending tests must not reuse those kinds; graph lacks single-sign words.
+### 4. Open items carried over
+- Proposal sources still to add: Younger's other pages (blocked to the fetch tool), Davis 2026 chapters, Duhoux,
+  Best, Owens, Palmer, Georgiev, Nagy; fringe proposals as a negative control. KI-RO's in-list position needs a
+  rule fixed in advance. PO Zg 1 reading (Dimopoulou, Olivier & Rethemiotakis 1993) not yet seen.
+- Earlier directions 1–7 and the 8 Dec to-do list: `notes/directions-and-todo-until-2026-12-08.md` (all first
+  passes done).
 
-## Data and pipeline
-- Corpora: `pyaegean` (`aegean.load('lineara'|'damos'|'sigla')`), lineara.xyz repo clone
-  (`/home/claude/dl/lineara/repo`), DBAS Haghia Triada seals (`/home/claude/dl/dbas`).
-- Analysis outputs: `/home/claude/work`, `/home/claude/work/enrich`; site build: `analysis/*.py`.
-- Literature: `analysis/literature_build.py` (OpenAlex harvest in `/home/claude/lit/openalex.json`).
-- The cloud container has no general network. The Mac's built-in browser does: fetch same-origin and
-  trigger a download (lands in `~/Downloads`), then `device_stage_files` into the container.
-  The owner's browser has institutional access to Cambridge Core and De Gruyter (throttle: ≤1 request
-  per few seconds; HTTP 202 means slow down).
-- Working copy (owner, 8 Dec): work directly in `~/Downloads/linear-a-atlas` on the Mac through `device_bash`
-  (`~/mnt/Downloads/linear-a-atlas` in that shell); no bundles, no file cards. Python env: `~/venv` (uv; pyaegean
-  0.80.0, numpy 2.5.3, scipy, networkx, pandas) — recreate with `uv venv -p 3.12 ~/venv` + `uv pip install` if the
-  session is new. Scripts read the repository root from `ATLAS_ROOT` (default `/home/claude/linear-a-atlas`), so run
-  `export ATLAS_ROOT=$PWD` first. device_bash calls stop after 45 s and background jobs die when the call ends: vectorise, or split long jobs into chunks that save partial results. Commit
-  there; the owner runs `git push`.
-- Site check: local server on port 8765 + Playwright (d3 from `/tmp/d3pkg`).
-
-## Progress log
-- D1 (first pass): Knossos LB keeps Minoan names (p 0.003 vs Pylos); place-name look-alikes fail the map test;
-  RI-KA-TA = Egyptian ri-ka-ta (Lyktos) candidate (chance 0.006); Keftiu names no better than random.
-  Next: Eteocretan texts (Gordon 1975 text in lit/texts), Hesychius Cretan glosses with commodity contexts.
-- D2 (first pass): vocabulary sharing shows no distance decay (Mantel p 0.21); sacred-landscape test
-  inconclusive (Pleiades too sparse). Next: fuller sanctuary list, geolocated transaction network.
-- D3 (first pass): rule-based fusion of site/goods/position/object type; 4/4 Knossos names recovered (chance 0.009); with faces merged (7 Dec) 3/3, chance 0.026. Next: add clay fabric and sign-shape hands when available.
-- D4 (first pass): regional sign-pattern divergence ≤ genre/KN-PY levels (one language); 49 classifiable words, ~3× at 2× corpus; tablets 8.5 words/50 docs vs graffiti 0.8. Word-order test beyond the formula not done (too little connected text).
-- D5 (first pass): Davis's Table 8.2 Disc homomorphs beat permuted (p .027), frequency-matched (p .043) and scrambled-Disc (p .004) controls; earlier 'disc' finding caveated. Cretan Hieroglyphic part waits for a CH corpus (CHIC); Davis Table 9.2 mapping is recorded in the D5 notes.
-- D5 CH: Davis Table 9.2 on Civitillo's CH index: passes permuted-value control (p .034) but not frequency-matched (p .56) or scrambled (p .30). Disc survives frequency control (p .043).
-- D1 Eteocretan: skipped for now: corpus tiny (5 texts) and our only copy is garbled OCR; PHI Greek Inscriptions (IC III vi, Praisos) has texts if needed. Non-Cretan Egyptian names: 0/8 exact LA matches (control for RI-KA-TA).
-- D3 revision: words right before a commodity sign are labelled 'recipient or kind of goods' (31 words): Linear B puts recipients in that slot, so position can't decide. Next for D3: an LB-trained classifier (Knossos/Pylos lists, where classes are known) applied to LA.
-- D2 map: 'Word → place' layer (accepted/candidate/weak/rejected anchors) and 'Later place names' (165 Pleiades places) on the home map; data/anchors_map.json.
-- Kadmos: works from an article page with ?licenseType=restricted + in-page pdf.js; site throttles (HTTP 202) after ~15 papers. Keep to ~1 paper/min. Remaining list: /home/claude/lit/dg.json minus texts/.
-- D6 first pass: data/missing_docs.json; 17/23 of Del Freo 2016–21 new items held; gaps = Khania roundels KH Wc 1001–1025, KH Wa 2000s, KH Wd, HT We dome noduli; KN Zg 57/58 held without readings. Hallager's CMS-Beiheft chapter (Heidelberg Propylaeum) is behind a bot check — owner to open. Kadmos texts: 72 full texts now.
-- Run analysis/add_literature_objects.py after build_site_data.py (adds POZg1, SYZb9 as provisional). word_glosses.json from /home/claude/lit/glosses.py. Loanword test: KU-NI-SU 3/3 grain (p .024), can't separate from recipient reading.
-- KU ScholarWorks (Younger) PDFs W2100933537 W1608725009 W1916312294 W2098009361 W2060549477 are image scans (no text layer); OCR needs the files in the workspace (tesseract is installed) — base64 transfer too large; use device downloads once the pane's download prompt is accepted. Loading tesseract.js into third-party pages was blocked by the safety check: don't.
-- D4 word order: formula_slots.json; first slot most fixed (11/15), can't test VSO. Library: 105 full texts (Valério 2016 thesis first 150 pp).
-- Hallager 'The use of seals on the Minoan roundel' (CMS Beiheft) read: 171 roundels (1996) vs 150 in corpus; gap mostly uninscribed. Text in lit/texts_Hallager_CH07.txt (not in OpenAlex list). Browser downloads DO arrive in ~/Downloads, just delayed by minutes.
-- OCR route works: browser download (arrives in ~/Downloads after ~1–3 min) → device_stage_files → /home/claude/lit/ocr.sh (tesseract). Done for 5 Younger KU scans. Library 111 full texts; Kadmos complete except W2007851869 (404).
-- Run analysis/pvalues_build.py after changing findings (BH ledger on Findings page).
-- Offline stretch (no downloads): Hypotheses page now ranks future finds by how many statuses they'd flip (bilingual top). New tests: D~R alternation 5.7× in LA vs 2.6× LB (p .03, weak; H32); nodule marks KU/KA/SI/RO in same mix on all busy seals (refines sealmarks; H9); within-tablet ration constancy (HT 123+124a olives:*308 ≈3.7:1); KI-RO heads unit-entry name lists with KU-RO = count on HT 88/94b/117a (entry p 1e-7, tablet p .20; H12). JA- prefix 'votive' signal is just JA-SA-SA-RA-ME (not recorded). Analysis scripts now copied into analysis/.
-- Offline stretch, part 2: sign-company test (signs' in-word neighbours; LB consonant labels group in LA, p .004 freq-stratified; vowels don't, even with merged vowels; P/J/Z series loose → H33 lead). LB validation of role rules: 'followed by a number' = names only 7/19 in LB → label renamed 'local entry word'; headings 38/42 names. Knossos control for same-hand sharing (+20 vs LA +8.5). DI-KI-TE at Palaikastro (3/5 vs 1/21, H8). KU-RO audit split by damage (5 clean far-failures, likely carried totals). Prefix test vs LB whole-site vocab: I- LA-specific, A- excess also in Greek. Words differing in last sign co-occur by site in LB, not LA (H23 down). Findings carry 'added'/'updated' dates + a 'Recent' filter.
-- Caution learned: never random-subsample a *vocabulary* for LB controls (breaks word families, gave a false contrast); use whole-site vocabularies or sample texts.
-- Tried and dropped (too little data / not usable): LB to-so totals as a KU-RO calibration (60 tablets, almost all damaged or summary); MM→LM IB vocabulary continuity (21 MM word types; 14% vs 20% found later, p .26); east vs west sign-company (135 west words); admin vs votive sign-company (r .12 vs admin halves .13–.46); acrophony of one-sign abbreviations (ρ initial .46 vs overall .43). Sign predictor (company kNN) right 23% vs 7% chance; places RA₂→R, QA→K, TA₂→J. Literature word matching now handles subscripts (SA-RA₂ was being counted as SA-RA).
-- Replications on SigLA readings (objects.json 'sigla_reading') now exist for sign company, endings, Knossos names, word-initial rates, prefixes (`analysis/*_sigla.py`). Use them as the standard robustness check for any new language test. Stats page has a 'Linear A against Greek' table built by analysis/structure_compare.py (rerun after changing those tests).
-- Data caution: objects.json 'reading' is pyaegean's `translations` line from lineara.xyz (logograms in English, some words replaced by interpretive glosses like 'gives', 'this dedication'). Use 'words', pyaegean tokens or 'sigla_reading' for analysis; the object panel now flags glossed lines.
-- Also tried, nothing: affixed-word share votive vs admin (34% vs 34%); writing density by scribe (p .21; broken tablets); acrophony of ligature components (p .11); brute-force values for *301/*118 via LB matches (2-sign words only, uninformative); mythic names (only I-DA, DI-KI-TU).
-- Commodity-sign typing by co-occurrence + fraction rate + size (logogram_company): no usable validation (known goods each form their own class); dropped.
-- Offline stretch, part 3: Linear A vs Greek structural battery (endings entropy, suffix pairs with -ME, vowel agreement/copy-vowel, word length; Cypriot as a second Greek script) → Stats table; ligatures shared across sites vs words; fractions by hand not site; CH and Disc fail the company test with Davis values; KI-RO lists recur with KU-PA₃-NU (exploratory). p-ledger skips rows with "kind": "control" or "exploratory". Findings have a sigla_replication field (badge). Object panel flags glossed reading lines. H8 reworded ("names Dikte"). Notes for the owner: notes/2026-12-07-offline-tests.md.
-- Caution learned: the two faces of one tablet (HT 7a/7b…) are separate objects; in pairwise or nearest-neighbour tests they share hand, words and goods and inflate results. Exclude same-base pairs (re.sub(r'[a-e]$','',id)). Applied to scribegoods (+8.5 → +6.6, still p .034; MI holds with faces merged).
-- Correction: /home/claude/dl/dbas/ht_seals.txt 'marks' field (e.g. RO=4/KA=4 for seal 11) is NOT a nodule count; use the corpus (objects.json seal + one-sign reading) or ht_catB.txt (nodule ranges). The nodulemarks finding was rebuilt on those (seal-specific mixes, p 7e-6) and its earlier "same mix" claim withdrawn.
-- Conditional entropy of the next sign within words: LA 3.42 vs Greek 3.22–3.38 bits at equal size; uninformative.
-- Genre (offering objects vs tablets), part 4: religious word families begin with I-/JA-/U- 33% vs 11% (LB religious series 5% vs 4%), are longer (3.6 vs 2.9 signs; LB 3.7 vs 3.6), and travel between sites more (0.73× vs 0.37× random; LB reverse 0.22× vs 0.50×); endings and compound-like words do not differ by genre. A-/JA- alternate on the same stems (3 vs 0.36). The Stats 'Linear A against Greek' table now has nine rows.
-- Signs over/under-used in offering texts (JA, *301, I, WA up; KU, RO, RI down) mostly reflect the formula and KU-RO; not recorded. Religious I-/JA- words rarely have a bare form attested (I- 3/15, JA- 1/15). Rings use the KU/KA/SI/RO set more (7/9 vs stones 10/21, p .23; lead).
-- Caution learned: entry-level permutations overstate tests where entries cluster on tablets (fractions by hand p .0003 → .04 when whole tablets are shuffled). Prefer tablet-level shuffles.
-- Correction: loanwords KU-NI-SU 3/3 → 2/2 tablets (faces of HT 86 counted twice). roles2 document counts also count faces separately; re-run with faces merged is pending (would change word_roles2.json and dependent tests).
-- roles2 faces trial (/tmp/roles2_faces.py): no role changes, 6 single-tablet words drop (PA-RA-NE → Knossos check 3/3), 125 words. Adopted 7 Dec (roles2.py merges faces; endingsroles re-run: final sign p 0.034 → 0.054, vowel p 0.15). Note roles2.py writes anchors/word_roles2.json relative to cwd (run from /home/claude/work).
-- End of offline stretch (7 Dec, ~21:00). Mac repo ahead of origin by ~210 commits: owner to git push. Start next session from notes/2026-12-07-offline-tests.md ('Corrections and lessons', 'Next steps').
-
-- 7 Dec (evening): Knowledge graph (Direction 8). `analysis/knowledge_build.py` → `data/knowledge.json`; seed of literature claims in `knowledge_seed.py` (paraphrase only, refs + local work ids; PROJECT list = our findings as grammar statements); rules R1–R14 in `knowledge_rules.py` (+R12/R13 in `knowledge_signs.py`); corpus measures in `knowledge_measure.py`. Rebuild after any change to findings/roles/words. New findings: affixinventory (prefix vs suffix signal, KN size-matched control, SigLA), nameendings (persons in 'word 1' lists end -RE/-RU/-U; KN control -o). Site: #/knowledge page.
-
-- 7–8 Dec night: robustness battery. `analysis/robust/record.py` → `data/robustness.json` (shown under each finding). Zakros tablets mislabelled 'Stone vessel' by pyaegean → `analysis/support.py`. Rebuilt missing scripts: sign_neighbors_controls.py, series_cohesion.py, formula_slots.py; saved glosses.py, size_measured.py, affix_kn_subsets.py; prefix_lb.py guarded (`if __name__`). Status changes: formula (Palaikastro only), kober restated (word-end consonant effect, holds), nodulemarks/rings → open, votiveinitials/vowelagree → holds, alternations stays open (p 0.03). See notes file.
-- 8 Dec (small hours): roles3 (word kind from usage against outside labels; `analysis/roles3.py`, Linear B control `analysis/roles3_lb.py`), power for name endings outside HT (`analysis/power_new.py`), chdiscstructure, greekadaptation; knowledge graph gets `usage_suggests` and adaptation as R17 lines; T15–T17 future finds.
-- 8 Dec (night): owner asked for 10,000 permutations wherever feasible → `data/perm10k.json` ledger, `analysis/robust/setp.py` (edit a finding row + log). alternations corrected with a frequency-kept null. New: vocabulary test bench (`analysis/vocab_bench.py`, finding vocabbench), blind goods-loan test (`analysis/loan_goods.py`). Rule from now on: new permutation tests use 10,000 draws unless the run would take more than ~10 min.
-- 8 Dec (early morning): goodslexicon (roles learnable, goods not), vocab bench v2 (meanings-shuffled null, arithmetic for totals, Linear B control), kiro and affixinventory → holds, vowelposition refined (late vowel is e alone; e-signs likeliest added endings, p 0.004; o rare), Strongest filter on Findings, `notes/big-picture.md` (+ `analysis/bigpicture_build.py`), `notes/2026-12-08-night-report.md`. Lead: S/T-final words look like places. Rule: never pipe a data-writing script into `head`.
+## Pipeline
+- Working copy: `~/Downloads/linear-a-atlas` on the Mac through `device_bash` (`~/mnt/Downloads/linear-a-atlas`
+  in that shell). Python: `~/venv` (uv; pyaegean 0.80.0, numpy 2.5.3, scipy, networkx, pandas); if the session
+  is new: `uv venv -p 3.12 ~/venv` and `VIRTUAL_ENV=~/venv uv pip install pyaegean==0.80.0 numpy==2.5.3 scipy
+  networkx pandas`. Run `export ATLAS_ROOT=$PWD` first (scripts default to `/home/claude/linear-a-atlas`).
+  Calls stop after 45 s and background jobs die with the call: vectorise, or save partial results in chunks.
+  The cloud copy `/home/claude/linear-a-atlas` is stale after 5a07109; use it only for long computations.
+- Corpora: `aegean.load('lineara'|'damos'|'cypriot'|'sigla')`. Linear B gold kinds: `analysis/lb_gold.py`.
+  Downloaded lexicons and name lists (cloud only): `/home/claude/dl/lex`, `/home/claude/dl/names`.
+- After any change: `findings_add.py <file>` → `pvalues_build.py` → `knowledge_build.py` → `hypotheses_build.py`
+  → `bigpicture_build.py`; `node --check assets/js/app.js`; new data files get a line in app.js FILES.
+- Downloads: the Mac's built-in browser (institutional access to Cambridge Core and De Gruyter; ≤1 request per
+  few seconds); files land in `~/Downloads`. The Mac shell has no network; the cloud shell reaches GitHub only.
+- Notes: `notes/big-picture.md` (state), `notes/2026-12-08-meaning-search.md` (steps 1–15),
+  `notes/progress-log.md` (history and every lesson learned; append there, not here).
