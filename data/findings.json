@@ -429,12 +429,25 @@
     "label": "by an I- prefix",
     "observed": 9,
     "control": "0.37 expected"
+   },
+   {
+    "label": "I- pairs against vocabularies with signs reshuffled by position",
+    "observed": "8 vs 1.9 (p 0.005)",
+    "control": "Linear B Knossos: 1 vs 2.1; I- is not a Greek pattern"
+   },
+   {
+    "label": "A- pairs, same test",
+    "observed": "11 vs 5.0 (p 0.01)",
+    "control": "Linear B Pylos 10 vs 4.8, Knossos 8 vs 5.4: Greek shows a similar A- excess (a- 'un-', names)"
    }
   ],
   "caveat": "Known since Duhoux; this is a count against a control.",
   "data": [
-   "morph"
-  ]
+   "morph",
+   "prefix_lb"
+  ],
+  "detail": "A stricter null (signs reshuffled among words of the same length, position by position) and a Linear B control separate the two: the I- excess is specific to Linear A, while an A- excess of about the same size appears in Greek too, so A- pairs alone say less than they seemed to.",
+  "updated": "2026-12-07"
  },
  {
   "id": "kober",
