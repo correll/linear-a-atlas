@@ -1,0 +1,4677 @@
+{
+ "summary": {
+  "word_types": 995,
+  "with_evidence": 191,
+  "rows": 268,
+  "by_factor": {
+   "anchor": 42,
+   "usage": 55,
+   "list": 111,
+   "arithmetic": 1,
+   "derivation": 1,
+   "findspot": 9,
+   "bench": 49
+  },
+  "posterior_80": 61,
+  "posterior_90": 49,
+  "two_or_more_factors": 15,
+  "conflicts": 13,
+  "kinds_at_80": {
+   "transaction": 10,
+   "person": 35,
+   "place": 11,
+   "religious": 5
+  }
+ },
+ "priors": {
+  "accounts": {
+   "person": 0.2,
+   "place": 0.2,
+   "transaction": 0.2,
+   "religious": 0.2,
+   "other": 0.2
+  },
+  "offering_only": {
+   "person": 0.2,
+   "place": 0.2,
+   "transaction": 0.2,
+   "religious": 0.2,
+   "other": 0.2
+  }
+ },
+ "ledger": {
+  "QE-RA₂-U": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.732,
+   "bits": 3.45,
+   "factors": [
+    "list"
+   ],
+   "conflicts": [
+    "transaction"
+   ]
+  },
+  "KI-RO": {
+   "uses": 16,
+   "kind": "transaction",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "ZU-SU": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "DI-DI-ZA-KE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KU-PA₃-NU": {
+   "uses": 8,
+   "kind": "person",
+   "posterior": 0.969,
+   "bits": 6.98,
+   "factors": [
+    "list",
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "A-RA-NA-RE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "A-KA-RU": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.415,
+   "bits": 1.5,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "KI-RE-TA-NA": {
+   "uses": 4,
+   "kind": "place",
+   "posterior": 0.664,
+   "bits": 2.98,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": [
+    "person"
+   ]
+  },
+  "MA-DI": {
+   "uses": 6,
+   "kind": "place",
+   "posterior": 0.858,
+   "bits": 4.6,
+   "factors": [
+    "list"
+   ],
+   "conflicts": [
+    "transaction"
+   ]
+  },
+  "KA-PA": {
+   "uses": 6,
+   "kind": "person",
+   "posterior": 0.512,
+   "bits": 2.07,
+   "factors": [
+    "list"
+   ],
+   "conflicts": [
+    "transaction"
+   ]
+  },
+  "DA-QE-RA": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "SA-MA": {
+   "uses": 4,
+   "kind": "transaction",
+   "posterior": 0.491,
+   "bits": 1.95,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": [
+    "person"
+   ]
+  },
+  "PA₃-NI-NA": {
+   "uses": 3,
+   "kind": "transaction",
+   "posterior": 0.288,
+   "bits": 0.69,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "I-RU-JA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "DU-JA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "TA-NA-TI": {
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "DA-RE": {
+   "uses": 7,
+   "kind": "person",
+   "posterior": 0.969,
+   "bits": 6.98,
+   "factors": [
+    "list",
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "TE-TU": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.931,
+   "bits": 5.76,
+   "factors": [
+    "list",
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "*21F-TU-NE": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "JE-DI": {
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.512,
+   "bits": 2.07,
+   "factors": [
+    "list"
+   ],
+   "conflicts": [
+    "place"
+   ]
+  },
+  "PA₃-KA-RA-TI": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "TE-*301": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.89,
+   "bits": 5.02,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "QA-*310-I": {
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.997,
+   "bits": 10.15,
+   "factors": [
+    "list",
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "SI-KI-RA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "SU-PU₂-*188": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "PA₃-*188": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "PA-JA-RE": {
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "SA-RO": {
+   "uses": 4,
+   "kind": "transaction",
+   "posterior": 0.415,
+   "bits": 1.5,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "PA-DE": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "*306-TU": {
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "DI-NA-U": {
+   "uses": 6,
+   "kind": "person",
+   "posterior": 0.415,
+   "bits": 1.5,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "*324-DI-RA": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.898,
+   "bits": 5.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "TA-I-AROM": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.415,
+   "bits": 1.5,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "A-RU": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KU-RO": {
+   "uses": 37,
+   "kind": "transaction",
+   "posterior": 0.999,
+   "bits": 11.42,
+   "factors": [
+    "anchor",
+    "arithmetic"
+   ],
+   "conflicts": []
+  },
+  "KU-NI-SU": {
+   "uses": 5,
+   "kind": "person",
+   "posterior": 0.71,
+   "bits": 3.29,
+   "factors": [
+    "list"
+   ],
+   "conflicts": [
+    "place"
+   ]
+  },
+  "U-*325-ZA": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "DA-RI-DA": {
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "U-TI": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.89,
+   "bits": 5.02,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "TA-RI-NA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.89,
+   "bits": 5.02,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "*312-TA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.89,
+   "bits": 5.02,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KA-SA-RU": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "VIR+[?]-I": {
+   "uses": 2,
+   "kind": "place",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "DA-I": {
+   "uses": 2,
+   "kind": "transaction",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "RE-ZA": {
+   "uses": 3,
+   "kind": "transaction",
+   "posterior": 0.491,
+   "bits": 1.95,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": [
+    "person"
+   ]
+  },
+  "DA-SI-*118": {
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "U-*34-SI": {
+   "uses": 3,
+   "kind": "place",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "KA-KU-PA": {
+   "uses": 3,
+   "kind": "place",
+   "posterior": 0.415,
+   "bits": 1.5,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "SA-RA₂": {
+   "uses": 20,
+   "kind": "place",
+   "posterior": 0.388,
+   "bits": 1.34,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": [
+    "person"
+   ]
+  },
+  "MA-RU-ME": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.415,
+   "bits": 1.5,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "A-RI-NI-TA": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "TA-TI": {
+   "uses": 2,
+   "kind": "place",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "JA-*21F": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "VIR+KA-VIN": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-RU-DA-RA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "I-TA-JA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "U-MI-NA-SI": {
+   "uses": 2,
+   "kind": "transaction",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "RU-MA-TA": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "DI-JA-I": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "SA-*323-MI": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KI-TA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-RE-DA-I": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KA-DU-MA-NE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "TI-DU-NI": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "SI-RA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "TU-SU-PU₂": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-SE": {
+   "uses": 4,
+   "kind": "place",
+   "posterior": 0.415,
+   "bits": 1.5,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "RI-SU-MA": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-DU": {
+   "uses": 10,
+   "kind": "transaction",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "SA-RU": {
+   "uses": 6,
+   "kind": "person",
+   "posterior": 0.992,
+   "bits": 8.97,
+   "factors": [
+    "list",
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "DI-DE-RU": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "QA-RA₂-WA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "DA-ME": {
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.692,
+   "bits": 3.17,
+   "factors": [
+    "list"
+   ],
+   "conflicts": [
+    "transaction"
+   ]
+  },
+  "MI-NU-TE": {
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.71,
+   "bits": 3.29,
+   "factors": [
+    "list"
+   ],
+   "conflicts": [
+    "transaction"
+   ]
+  },
+  "PI-TA-KE-SI": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "JA-RE-MI": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "DI-KI-SE": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "QE-SU-PU": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KU-RU-KU": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "A-RA": {
+   "uses": 3,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "A-TU": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KI-KI-NA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KU-PA₃-PA₃": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KA-JU": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "SA-MA-RO": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "DA-TA-RE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "TE-RI": {
+   "uses": 3,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "GRA-PA₃": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "DI-RI-NA": {
+   "uses": 2,
+   "kind": "place",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KI-DI-NI": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "I-GRA+PA": {
+   "uses": 3,
+   "kind": "place",
+   "posterior": 0.71,
+   "bits": 3.29,
+   "factors": [
+    "list"
+   ],
+   "conflicts": [
+    "person"
+   ]
+  },
+  "QA-QA-RU": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "DE-JU-KU": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "O-TI": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "*406-VS": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "PA-SE-JA": {
+   "uses": 3,
+   "kind": "place",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "PA-TA-NE": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "KA-NU-TI": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "PA-I-TO": {
+   "uses": 2,
+   "kind": "place",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "NA-TI": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "DI-RE-DI-NA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "RO-KE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KA-RI-*310-I": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KI-RA": {
+   "uses": 2,
+   "kind": "transaction",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "KU-PA": {
+   "uses": 4,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "RI-TA-MA-NU-WI": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "NA-*21F-NE-MI-NA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "SE-KU-TU": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "PA-RA-NE": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "KA-PO-RU": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "NU-WI": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "DU-PA₃-NA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KU-RU-MA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "*306-TU-JA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-I": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-RI-SU": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.269,
+   "bits": 0.56,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "RI-RU-MA": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "*306-KI-TA₂": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-RA-JU-U-DE-ZA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "PO-TO-KU-RO": {
+   "uses": 2,
+   "kind": "transaction",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "*188-DU": {
+   "uses": 3,
+   "kind": "transaction",
+   "posterior": 0.415,
+   "bits": 1.5,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "U-*49": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-RI": {
+   "uses": 3,
+   "kind": "transaction",
+   "posterior": 0.415,
+   "bits": 1.5,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "DA-KA": {
+   "uses": 5,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "I-RA₂": {
+   "uses": 8,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "SI-KA": {
+   "uses": 6,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "*304+PA-CYP+D": {
+   "uses": 3,
+   "kind": "transaction",
+   "posterior": 0.898,
+   "bits": 5.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "A-TA-I-*301-WA-JA": {
+   "uses": 11,
+   "kind": "religious",
+   "posterior": 0.978,
+   "bits": 7.49,
+   "factors": [
+    "anchor",
+    "findspot"
+   ],
+   "conflicts": []
+  },
+  "JA-SA-SA-RA-ME": {
+   "uses": 7,
+   "kind": "religious",
+   "posterior": 0.978,
+   "bits": 7.49,
+   "factors": [
+    "anchor",
+    "findspot"
+   ],
+   "conflicts": []
+  },
+  "U-NA-KA-NA-SI": {
+   "uses": 4,
+   "kind": "religious",
+   "posterior": 0.978,
+   "bits": 7.49,
+   "factors": [
+    "anchor",
+    "findspot"
+   ],
+   "conflicts": []
+  },
+  "I-PI-NA-MA": {
+   "uses": 6,
+   "kind": "religious",
+   "posterior": 0.978,
+   "bits": 7.49,
+   "factors": [
+    "anchor",
+    "findspot"
+   ],
+   "conflicts": []
+  },
+  "SI-RU-TE": {
+   "uses": 7,
+   "kind": "religious",
+   "posterior": 0.978,
+   "bits": 7.49,
+   "factors": [
+    "anchor",
+    "findspot"
+   ],
+   "conflicts": []
+  },
+  "JA-SA": {
+   "uses": 4,
+   "kind": "transaction",
+   "posterior": 0.415,
+   "bits": 1.5,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "KA-TA-RE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "*21F-*118": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.813,
+   "bits": 4.12,
+   "factors": [
+    "list",
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "KU-NI-TE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "NA-KI": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "*86-RO": {
+   "uses": 4,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "*411-VS": {
+   "uses": 15,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "*409-VS": {
+   "uses": 5,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "*408-VS": {
+   "uses": 4,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "bits": 3.14,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "A-KA-TA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "I-JA": {
+   "uses": 2,
+   "kind": "religious",
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": []
+  },
+  "TU-RU-SA": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "A-MA": {
+   "uses": 3,
+   "kind": "transaction",
+   "posterior": 0.415,
+   "bits": 1.5,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "A-JA": {
+   "uses": 3,
+   "kind": "transaction",
+   "posterior": 0.415,
+   "bits": 1.5,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "I-DA": {
+   "uses": 5,
+   "kind": "place",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "KU-PA-RI": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "E-KA": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "SU-KI-RI-TA": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.985,
+   "bits": 8.03,
+   "factors": [
+    "anchor",
+    "derivation"
+   ],
+   "conflicts": []
+  },
+  "I-PI-NA-MI-NA": {
+   "uses": 2,
+   "kind": "religious",
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": []
+  },
+  "A-DI-KI-TE-TE": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "A-DI-KI-TE": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "JA-JA": {
+   "uses": 2,
+   "kind": "religious",
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": []
+  },
+  "SE-TO-I-JA": {
+   "uses": 1,
+   "kind": "place",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "JA-TO-JA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-TI-RU": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "JA-PA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "TU-ME-SE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "QE-SI-ZU-E": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "*28B-NU-MA-RE": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.982,
+   "bits": 7.75,
+   "factors": [
+    "list",
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "SI-PI-KI": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.982,
+   "bits": 7.75,
+   "factors": [
+    "list",
+    "usage"
+   ],
+   "conflicts": []
+  },
+  "E-*82": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KA-DI": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-TA-RE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "TA-I-NU-MA-PA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "MA-KA-I-SE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "DA-I-PI-TA": {
+   "uses": 2,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "KA-I-RO": {
+   "uses": 1,
+   "kind": "transaction",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "A-TA-NA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "TA-NA-TE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "A-KU-MI-NA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.89,
+   "bits": 5.02,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-TA-NA-TE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.89,
+   "bits": 5.02,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-MI-DA-U": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.89,
+   "bits": 5.02,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-DU-KU-MI-NA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.89,
+   "bits": 5.02,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "DU-RE-ZA-SE": {
+   "uses": 3,
+   "kind": "person",
+   "posterior": 0.547,
+   "bits": 2.27,
+   "factors": [
+    "list"
+   ],
+   "conflicts": [
+    "place"
+   ]
+  },
+  "WA-*362": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "MA-ZA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "MA-KI-DE-TE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-DE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "A-MI-TA": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "RA₂-RO-RE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KA-KU-NE-TE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "ME-KI-DI": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "PU-NI-KA-*363": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "QA-TI-JU": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "KU-PI": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "TU-MI-TI-ZA-SE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "PA-NU-QE": {
+   "uses": 1,
+   "kind": "person",
+   "posterior": 0.605,
+   "bits": 2.62,
+   "factors": [
+    "list"
+   ],
+   "conflicts": []
+  },
+  "KU-RA": {
+   "uses": 2,
+   "kind": "transaction",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "anchor"
+   ],
+   "conflicts": []
+  },
+  "I-DA-MA-TE": {
+   "uses": 2,
+   "kind": "religious",
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": []
+  }
+ },
+ "rows": [
+  {
+   "word": "KU-RO",
+   "factor": "anchor",
+   "kind": "transaction",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "PO-TO-KU-RO",
+   "factor": "anchor",
+   "kind": "transaction",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "KU-RA",
+   "factor": "anchor",
+   "kind": "transaction",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "DA-I",
+   "factor": "anchor",
+   "kind": "transaction",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "KI-RO",
+   "factor": "anchor",
+   "kind": "transaction",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "U-MI-NA-SI",
+   "factor": "anchor",
+   "kind": "transaction",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "A-DU",
+   "factor": "anchor",
+   "kind": "transaction",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "KA-I-RO",
+   "factor": "anchor",
+   "kind": "transaction",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "KI-RA",
+   "factor": "anchor",
+   "kind": "transaction",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "PA-I-TO",
+   "factor": "anchor",
+   "kind": "place",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "SU-KI-RI-TA",
+   "factor": "anchor",
+   "kind": "place",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "TU-RU-SA",
+   "factor": "anchor",
+   "kind": "place",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "A-DI-KI-TE",
+   "factor": "anchor",
+   "kind": "place",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "A-DI-KI-TE-TE",
+   "factor": "anchor",
+   "kind": "place",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "I-DA",
+   "factor": "anchor",
+   "kind": "place",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "SE-TO-I-JA",
+   "factor": "anchor",
+   "kind": "place",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "PA-SE-JA",
+   "factor": "anchor",
+   "kind": "place",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "KU-PA-RI",
+   "factor": "anchor",
+   "kind": "place",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "RI-RU-MA",
+   "factor": "anchor",
+   "kind": "place",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "DI-DE-RU",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "PA-JA-RE",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "A-TA-I-*301-WA-JA",
+   "factor": "anchor",
+   "kind": "religious",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "JA-SA-SA-RA-ME",
+   "factor": "anchor",
+   "kind": "religious",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "U-NA-KA-NA-SI",
+   "factor": "anchor",
+   "kind": "religious",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "I-PI-NA-MA",
+   "factor": "anchor",
+   "kind": "religious",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "SI-RU-TE",
+   "factor": "anchor",
+   "kind": "religious",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "DA-I-PI-TA",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "I-TA-JA",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "PA-RA-NE",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "A-KA-TA",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "A-RA-NA-RE",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "A-TA-NA",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "A-TI-RU",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "KA-SA-RU",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "KA-TA-RE",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "QA-QA-RU",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "SI-KI-RA",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "TA-NA-TE",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "TA-NA-TI",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "KU-NI-TE",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "KU-RU-KU",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "QA-TI-JU",
+   "factor": "anchor",
+   "kind": "person",
+   "value": "outside label",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "Linear B match, place on the map or accepted reading"
+  },
+  {
+   "word": "QE-RA₂-U",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.75,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "KU-PA₃-NU",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.867,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "A-KA-RU",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.581,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "KI-RE-TA-NA",
+   "factor": "usage",
+   "kind": "place",
+   "value": 0.814,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "MA-DI",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.86,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "KA-PA",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.658,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "DA-QE-RA",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.735,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "SA-MA",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.781,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "PA₃-NI-NA",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.486,
+   "hit_rate": 0.288,
+   "bits": 0.69,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "DA-RE",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.717,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "TE-TU",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.794,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "*21F-TU-NE",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.752,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "JE-DI",
+   "factor": "usage",
+   "kind": "place",
+   "value": 0.653,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "QA-*310-I",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.907,
+   "hit_rate": 0.898,
+   "bits": 5.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "SA-RO",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.513,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "PA-DE",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.811,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "*306-TU",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.772,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "DI-NA-U",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.503,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "*324-DI-RA",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.909,
+   "hit_rate": 0.898,
+   "bits": 5.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "TA-I-AROM",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.641,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "KU-NI-SU",
+   "factor": "usage",
+   "kind": "place",
+   "value": 0.595,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "U-*325-ZA",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.705,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "DA-RI-DA",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.887,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "RE-ZA",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.778,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "DA-SI-*118",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.705,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "U-*34-SI",
+   "factor": "usage",
+   "kind": "place",
+   "value": 0.73,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "KA-KU-PA",
+   "factor": "usage",
+   "kind": "place",
+   "value": 0.643,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "SA-RA₂",
+   "factor": "usage",
+   "kind": "place",
+   "value": 0.545,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "MA-RU-ME",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.592,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "A-SE",
+   "factor": "usage",
+   "kind": "place",
+   "value": 0.586,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "SA-RU",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.961,
+   "hit_rate": 0.898,
+   "bits": 5.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "DA-ME",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.488,
+   "hit_rate": 0.288,
+   "bits": 0.69,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "MI-NU-TE",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.654,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "A-RA",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.743,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "TE-RI",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.787,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "I-GRA+PA",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.544,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "PA-TA-NE",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.88,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "KU-PA",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.776,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "*188-DU",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.583,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "A-RI",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.696,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "DA-KA",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.777,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "I-RA₂",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.777,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "SI-KA",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.777,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "*304+PA-CYP+D",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.929,
+   "hit_rate": 0.898,
+   "bits": 5.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "JA-SA",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.557,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "*21F-*118",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.662,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "*86-RO",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.777,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "*411-VS",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.777,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "*409-VS",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.86,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "*408-VS",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.777,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "A-MA",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.642,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "A-JA",
+   "factor": "usage",
+   "kind": "transaction",
+   "value": 0.684,
+   "hit_rate": 0.415,
+   "bits": 1.5,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "*28B-NU-MA-RE",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.949,
+   "hit_rate": 0.898,
+   "bits": 5.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "SI-PI-KI",
+   "factor": "usage",
+   "kind": "person",
+   "value": 0.909,
+   "hit_rate": 0.898,
+   "bits": 5.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "DU-RE-ZA-SE",
+   "factor": "usage",
+   "kind": "place",
+   "value": 0.835,
+   "hit_rate": 0.688,
+   "bits": 3.14,
+   "assumed": false,
+   "note": "share of 2,000 fits; hit rate from Linear B"
+  },
+  {
+   "word": "ZU-SU",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "DI-DI-ZA-KE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KU-PA₃-NU",
+   "factor": "list",
+   "kind": "person",
+   "value": "3+ votes, unanimous",
+   "hit_rate": 0.781,
+   "bits": 3.83,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "I-RU-JA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "DU-JA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "DA-RE",
+   "factor": "list",
+   "kind": "person",
+   "value": "3+ votes, unanimous",
+   "hit_rate": 0.781,
+   "bits": 3.83,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "TE-TU",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "JE-DI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "PA₃-KA-RA-TI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "TE-*301",
+   "factor": "list",
+   "kind": "person",
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.89,
+   "bits": 5.02,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "QA-*310-I",
+   "factor": "list",
+   "kind": "person",
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.89,
+   "bits": 5.02,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KI-RE-TA-NA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, mixed",
+   "hit_rate": 0.269,
+   "bits": 0.56,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "SU-PU₂-*188",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "PA₃-*188",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KA-PA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "U-TI",
+   "factor": "list",
+   "kind": "person",
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.89,
+   "bits": 5.02,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "TA-RI-NA",
+   "factor": "list",
+   "kind": "person",
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.89,
+   "bits": 5.02,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "*312-TA",
+   "factor": "list",
+   "kind": "person",
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.89,
+   "bits": 5.02,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "JA-*21F",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "SA-RA₂",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, mixed",
+   "hit_rate": 0.269,
+   "bits": 0.56,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "VIR+KA-VIN",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-RU-DA-RA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "RU-MA-TA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "DI-JA-I",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "SA-*323-MI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KI-TA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-RE-DA-I",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KA-DU-MA-NE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "TI-DU-NI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "SI-RA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-RU",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "TU-SU-PU₂",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KU-NI-SU",
+   "factor": "list",
+   "kind": "person",
+   "value": "3+ votes, unanimous",
+   "hit_rate": 0.781,
+   "bits": 3.83,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "SA-RU",
+   "factor": "list",
+   "kind": "person",
+   "value": "3+ votes, unanimous",
+   "hit_rate": 0.781,
+   "bits": 3.83,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "QA-RA₂-WA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "DA-ME",
+   "factor": "list",
+   "kind": "person",
+   "value": "3+ votes, mixed",
+   "hit_rate": 0.722,
+   "bits": 3.38,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "MI-NU-TE",
+   "factor": "list",
+   "kind": "person",
+   "value": "3+ votes, unanimous",
+   "hit_rate": 0.781,
+   "bits": 3.83,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "PI-TA-KE-SI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "JA-RE-MI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "DI-KI-SE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "QE-SU-PU",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-TU",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "RE-ZA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KI-KI-NA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KU-PA₃-PA₃",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KA-JU",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "SA-MA-RO",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "DA-TA-RE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "GRA-PA₃",
+   "factor": "list",
+   "kind": "place",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "DI-RI-NA",
+   "factor": "list",
+   "kind": "place",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KI-DI-NI",
+   "factor": "list",
+   "kind": "place",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "I-GRA+PA",
+   "factor": "list",
+   "kind": "place",
+   "value": "3+ votes, unanimous",
+   "hit_rate": 0.781,
+   "bits": 3.83,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "VIR+[?]-I",
+   "factor": "list",
+   "kind": "place",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "DE-JU-KU",
+   "factor": "list",
+   "kind": "place",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "O-TI",
+   "factor": "list",
+   "kind": "place",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "*406-VS",
+   "factor": "list",
+   "kind": "place",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "QE-RA₂-U",
+   "factor": "list",
+   "kind": "person",
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.89,
+   "bits": 5.02,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KA-NU-TI",
+   "factor": "list",
+   "kind": "place",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "NA-TI",
+   "factor": "list",
+   "kind": "place",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "MA-DI",
+   "factor": "list",
+   "kind": "place",
+   "value": "2 votes, mixed",
+   "hit_rate": 0.947,
+   "bits": 6.16,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "TA-TI",
+   "factor": "list",
+   "kind": "place",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "DI-RE-DI-NA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "RO-KE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KA-RI-*310-I",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "RI-TA-MA-NU-WI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "NA-*21F-NE-MI-NA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "SE-KU-TU",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KA-PO-RU",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "RI-SU-MA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "NU-WI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "DU-PA₃-NA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KU-RU-MA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "*306-TU-JA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-I",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-RI-SU",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, mixed",
+   "hit_rate": 0.269,
+   "bits": 0.56,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "*306-KI-TA₂",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-RA-JU-U-DE-ZA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "NA-KI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "E-KA",
+   "factor": "list",
+   "kind": "place",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "JA-TO-JA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "JA-PA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "TU-ME-SE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "QE-SI-ZU-E",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "*28B-NU-MA-RE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "SI-PI-KI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "E-*82",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KA-DI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-TA-RE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-RI-NI-TA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "TA-I-NU-MA-PA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "MA-KA-I-SE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-KU-MI-NA",
+   "factor": "list",
+   "kind": "person",
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.89,
+   "bits": 5.02,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-TA-NA-TE",
+   "factor": "list",
+   "kind": "person",
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.89,
+   "bits": 5.02,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-MI-DA-U",
+   "factor": "list",
+   "kind": "person",
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.89,
+   "bits": 5.02,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-DU-KU-MI-NA",
+   "factor": "list",
+   "kind": "person",
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.89,
+   "bits": 5.02,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "DU-RE-ZA-SE",
+   "factor": "list",
+   "kind": "person",
+   "value": "3+ votes, unanimous",
+   "hit_rate": 0.781,
+   "bits": 3.83,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "WA-*362",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "U-*49",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "MA-ZA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "MA-KI-DE-TE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "SA-MA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-DE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "A-MI-TA",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "RA₂-RO-RE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KA-KU-NE-TE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "ME-KI-DI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "*21F-*118",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "PU-NI-KA-*363",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KU-PI",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "TU-MI-TI-ZA-SE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "PA-NU-QE",
+   "factor": "list",
+   "kind": "person",
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.605,
+   "bits": 2.62,
+   "assumed": false,
+   "note": "labelled neighbours in the same lists"
+  },
+  {
+   "word": "KU-RO",
+   "factor": "arithmetic",
+   "kind": "transaction",
+   "value": "4 of 12 sums",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "equals the sum of the entries above"
+  },
+  {
+   "word": "SU-KI-RI-TA",
+   "factor": "derivation",
+   "kind": "place",
+   "value": "SU-KI-RI-TE-I-JA",
+   "hit_rate": 0.645,
+   "bits": 2.86,
+   "assumed": false,
+   "note": "base of an X / X-JA pair"
+  },
+  {
+   "word": "A-TA-I-*301-WA-JA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "11 uses, all on offering objects",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "rate among labelled offering-only words (9)"
+  },
+  {
+   "word": "JA-SA-SA-RA-ME",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "7 uses, all on offering objects",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "rate among labelled offering-only words (9)"
+  },
+  {
+   "word": "U-NA-KA-NA-SI",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "4 uses, all on offering objects",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "rate among labelled offering-only words (9)"
+  },
+  {
+   "word": "I-PI-NA-MA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "6 uses, all on offering objects",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "rate among labelled offering-only words (9)"
+  },
+  {
+   "word": "SI-RU-TE",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "7 uses, all on offering objects",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "rate among labelled offering-only words (9)"
+  },
+  {
+   "word": "I-JA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "2 uses, all on offering objects",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "rate among labelled offering-only words (9)"
+  },
+  {
+   "word": "I-PI-NA-MI-NA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "2 uses, all on offering objects",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "rate among labelled offering-only words (9)"
+  },
+  {
+   "word": "JA-JA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "2 uses, all on offering objects",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "rate among labelled offering-only words (9)"
+  },
+  {
+   "word": "I-DA-MA-TE",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "2 uses, all on offering objects",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "rate among labelled offering-only words (9)"
+  },
+  {
+   "word": "DA-I-PI-TA",
+   "factor": "bench",
+   "kind": "person",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "personal name (matches a Linear B name) (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "DI-DE-RU",
+   "factor": "bench",
+   "kind": "person",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "personal name (matches a Linear B name) (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "KI-DA-RO",
+   "factor": "bench",
+   "kind": "person",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "personal name (matches a Linear B name) (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "KU-PA₃-NU",
+   "factor": "bench",
+   "kind": "person",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "personal name (matches a Linear B name) (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "KU-PA₃-NA-TU",
+   "factor": "bench",
+   "kind": "person",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "personal name (matches a Linear B name) (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "PA-RA-NE",
+   "factor": "bench",
+   "kind": "person",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "personal name (matches a Linear B name) (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "PA-JA-RE",
+   "factor": "bench",
+   "kind": "person",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "personal name (matches a Linear B name) (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "QA-QA-RU",
+   "factor": "bench",
+   "kind": "person",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "personal name (matches a Linear B name) (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "TA-NA-TI",
+   "factor": "bench",
+   "kind": "person",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "personal name (matches a Linear B name) (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "WA-DU-NI-MI",
+   "factor": "bench",
+   "kind": "person",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "personal name (matches a Linear B name) (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "KU-RO",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "total (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "PO-TO-KU-RO",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "grand total (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "DA-I",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "possibly a total (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "KI-RA",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "possible transaction term (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "KI-RO",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "does not fit",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "possible transaction term (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "QE-DE-MI-NU",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "possible transaction term (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "A-KA-RU",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "word that heads a record (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "KI-RI-TA₂",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "word that heads a record (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "TI-TI-KU",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "word that heads a record (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "JE-DI",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "word that heads a record (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "U-*34-SI",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "word that heads a record (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "U-MI-NA-SI",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "word that heads a record (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "I-DA",
+   "factor": "bench",
+   "kind": "place",
+   "value": "does not fit",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "names Ida (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "PA-I-TO",
+   "factor": "bench",
+   "kind": "place",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "names Phaistos (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "A-TA-I-*301-WA-JA",
+   "factor": "bench",
+   "kind": "religious",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "word of the libation formula (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "I-PI-NA-MA",
+   "factor": "bench",
+   "kind": "religious",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "word of the libation formula (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "I-PI-NA-MI-NA",
+   "factor": "bench",
+   "kind": "religious",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "word of the libation formula (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "JA-SA-SA-RA-ME",
+   "factor": "bench",
+   "kind": "religious",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "word of the libation formula (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "SI-RU-TE",
+   "factor": "bench",
+   "kind": "religious",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "word of the libation formula (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "U-NA-KA-NA-SI",
+   "factor": "bench",
+   "kind": "religious",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "word of the libation formula (Younger, Linear A Lexicon (online, 2008-2022))"
+  },
+  {
+   "word": "KU-RO",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "'all' (Semitic kull) (Gordon 1957, 1966)"
+  },
+  {
+   "word": "KA-PA",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "does not fit",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "'all', a total (Gordon 1957; Pope 1958)"
+  },
+  {
+   "word": "KU-NI-SU",
+   "factor": "bench",
+   "kind": "other",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "emmer (Akkadian kunasu) (Gordon 1966; Pope)"
+  },
+  {
+   "word": "MU-RU",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "does not fit",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "issued (Akkadian) (Gordon 1957)"
+  },
+  {
+   "word": "KI-RO",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "does not fit",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "withheld, owed (Gordon 1957)"
+  },
+  {
+   "word": "DA-ME",
+   "factor": "bench",
+   "kind": "other",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "kinds of grain (Akkadian/West Semitic) (S. Davis 1959)"
+  },
+  {
+   "word": "QE-RA₂-U",
+   "factor": "bench",
+   "kind": "other",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "kinds of grain (Akkadian/West Semitic) (S. Davis 1959)"
+  },
+  {
+   "word": "A-DU",
+   "factor": "bench",
+   "kind": "other",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "bakers (Pope 1958)"
+  },
+  {
+   "word": "A-DU",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "does not fit",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "assessment (Younger 2024; Salgarella 2025)"
+  },
+  {
+   "word": "DI-NA-U",
+   "factor": "bench",
+   "kind": "other",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "a rank (decurion) (Uchitel 2007)"
+  },
+  {
+   "word": "SA-RA₂",
+   "factor": "bench",
+   "kind": "other",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "a class of people receiving rations (Schrijver 2014)"
+  },
+  {
+   "word": "KI-RO",
+   "factor": "bench",
+   "kind": "person",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "supervisor (Facchetti 1999)"
+  },
+  {
+   "word": "A-SI-JA-KA",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "a heading word (Salgarella 2025)"
+  },
+  {
+   "word": "KU-RA",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "does not fit",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "total (variant of KU-RO?) (Younger 2024; Salgarella 2025)"
+  },
+  {
+   "word": "U-MI-NA-SI",
+   "factor": "bench",
+   "kind": "transaction",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "owed (Younger 2024; Salgarella 2025)"
+  },
+  {
+   "word": "I-PI-NA-MA",
+   "factor": "bench",
+   "kind": "religious",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "formula slots (head noun, qualifier, verb, object) (Thomas 2020)"
+  },
+  {
+   "word": "SI-RU-TE",
+   "factor": "bench",
+   "kind": "religious",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "formula slots (head noun, qualifier, verb, object) (Thomas 2020)"
+  },
+  {
+   "word": "U-NA-KA-NA-SI",
+   "factor": "bench",
+   "kind": "religious",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "formula slots (head noun, qualifier, verb, object) (Thomas 2020)"
+  },
+  {
+   "word": "JA-SA-SA-RA-ME",
+   "factor": "bench",
+   "kind": "religious",
+   "value": "fits",
+   "hit_rate": null,
+   "bits": null,
+   "assumed": false,
+   "note": "formula slots (head noun, qualifier, verb, object) (Thomas 2020)"
+  }
+ ]
+}
