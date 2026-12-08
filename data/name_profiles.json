@@ -1,0 +1,123 @@
+{
+ "draws": 1000,
+ "sizes": {
+  "Linear A persons": 246,
+  "Linear B persons, Pylos": 123,
+  "Linear B persons, Knossos": 87,
+  "Hittite-archive names": 2137
+ },
+ "distances": {
+  "Linear A persons | Linear B persons, Pylos": {
+   "size": 123,
+   "median": 0.7563,
+   "q05": 0.6466,
+   "q95": 0.8836
+  },
+  "Linear A persons | Linear B persons, Knossos": {
+   "size": 87,
+   "median": 0.6787,
+   "q05": 0.5642,
+   "q95": 0.8009
+  },
+  "Linear A persons | Hittite-archive names": {
+   "size": 246,
+   "median": 0.2958,
+   "q05": 0.2347,
+   "q95": 0.3604
+  },
+  "Linear B persons, Pylos | Linear B persons, Knossos": {
+   "size": 87,
+   "median": 0.1889,
+   "q05": 0.1274,
+   "q95": 0.2753
+  },
+  "Linear B persons, Pylos | Hittite-archive names": {
+   "size": 123,
+   "median": 0.7676,
+   "q05": 0.6672,
+   "q95": 0.872
+  },
+  "Linear B persons, Knossos | Hittite-archive names": {
+   "size": 87,
+   "median": 0.8188,
+   "q05": 0.7149,
+   "q95": 0.9349
+  },
+  "Linear A persons | itself (split halves)": {
+   "size": 123,
+   "median": 0.0348
+  },
+  "Linear B persons, Pylos | itself (split halves)": {
+   "size": 61,
+   "median": 0.0613
+  },
+  "Linear B persons, Knossos | itself (split halves)": {
+   "size": 43,
+   "median": 0.0819
+  },
+  "Hittite-archive names | itself (split halves)": {
+   "size": 1068,
+   "median": 0.004
+  },
+  "vowels": {
+   "Linear A persons": [
+    0.383,
+    0.147,
+    0.241,
+    0.031,
+    0.199
+   ],
+   "Linear B persons, Pylos": [
+    0.275,
+    0.183,
+    0.138,
+    0.305,
+    0.099
+   ],
+   "Linear B persons, Knossos": [
+    0.331,
+    0.12,
+    0.145,
+    0.306,
+    0.098
+   ],
+   "Hittite-archive names": [
+    0.507,
+    0.03,
+    0.264,
+    0.0,
+    0.199
+   ]
+  },
+  "final_vowel": {
+   "Linear A persons": [
+    0.316,
+    0.207,
+    0.243,
+    0.018,
+    0.215
+   ],
+   "Linear B persons, Pylos": [
+    0.203,
+    0.06,
+    0.052,
+    0.562,
+    0.124
+   ],
+   "Linear B persons, Knossos": [
+    0.207,
+    0.039,
+    0.017,
+    0.676,
+    0.061
+   ],
+   "Hittite-archive names": [
+    0.508,
+    0.015,
+    0.339,
+    0.001,
+    0.136
+   ]
+  }
+ }
+}
