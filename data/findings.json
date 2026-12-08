@@ -1081,5 +1081,34 @@
   "data": [
    "alternations"
   ]
+ },
+ {
+  "id": "nodulemarks",
+  "area": "Seals and administration",
+  "status": "open",
+  "title": "Nodule marks are a shared code, not the sealer's signature, with a few seal-specific exceptions",
+  "claim": "On Haghia Triada nodules, the four commonest incised marks (KU, KA, SI, RO) appear on the busiest seals in the same proportions, so they classify the transaction rather than name the person sealing. A few marks stay with one seal: sign 301 on seal 1 (5 of 6), ZE on seal 110 (5 of 6), KU on seal 117 (5 of 6).",
+  "numbers": [
+   {
+    "label": "Distinct marks per seal, summed over 43 seals (137 marked impressions)",
+    "observed": 80,
+    "control": "95.9 with marks shuffled (p 0.0002): marks are somewhat tied to seals"
+   },
+   {
+    "label": "KU/KA/SI/RO proportions across the six seals using them most",
+    "observed": "χ² 6.1",
+    "control": "p 0.99 for difference: the same mix on every seal"
+   },
+   {
+    "label": "Mark vs seal kind (ring, hard stone, soft stone…)",
+    "observed": "MI 0.23",
+    "control": "0.17 shuffled (p 0.04)"
+   }
+  ],
+  "detail": "Seals 11, 28, 70 and 101, which account for most nodules, each carry four to seven different marks. The tie between mark and seal comes from a handful of small seals with one recurring mark, which may be marks of particular offices or commodities handled by one person.",
+  "caveat": "Marks as recorded in DBAS-HTC; illegible marks and uninscribed nodules are not counted. Seal numbers follow DBAS.",
+  "data": [
+   "nodule_marks"
+  ]
  }
 ]

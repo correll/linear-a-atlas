@@ -470,6 +470,12 @@
 "finding": "siteeconomy"
 },
 {
+"id": "E_marks",
+"type": "evidence",
+"title": "Nodule marks KU/KA/SI/RO shared evenly by the busiest seals",
+"finding": "nodulemarks"
+},
+{
 "id": "E_dr",
 "type": "evidence",
 "title": "D~R alternation 5.7× in Linear A vs 2.6× in Linear B",
@@ -816,6 +822,12 @@
 {
 "source": "E_dr",
 "target": "H32",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_marks",
+"target": "H9",
 "rel": "supports",
 "w": 1
 },
