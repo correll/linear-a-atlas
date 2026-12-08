@@ -214,6 +214,10 @@ U-*34-SI, KU-NI-SU (usage only). This would fit the pre-Greek -s(s)- of Cretan p
 Tylissos; Linear B ko-no-so, a-mi-ni-so, tu-ri-so), but it rests on 8 words. Test again when roles3 can label more.
 For comparison, Cretan place names in Knossos Linear B (pa-i-to, ku-ta-to, da-*22-to, ru-ki-to, ra-su-to, tu-ri-so, a-mi-ni-so, ko-no-so, ku-do-ni-ja, su-ri-mo, se-to-i-ja, u-ta-no, ri-jo-no) end in -to 5 times and -so 3 times of 13; in Linear A the T-final words are the next most place-like (4 of 13). Both fit pre-Greek -ss-/-tt- toponyms, but S and T were not chosen in advance.
 
+### Final e
+
+Word + e-sign pairs (31): -ME (6: SA-RA-ME, MA-RU-ME, I-JA-PA-ME, JA-SA-SA-RA-ME, A-SA-SA-RA-ME, A-RA-TU-ME), -RE (5: DU-RA-RE, A-DU-RE, A-TA-RE, PA-JA-RE, TE-JA-RE), -TE (6, incl. SI-RU-TE, A-DI-KI-TE-TE), -SE (4), -NE (3), -DE (2), -QE (2). -ME and -TE favour offering objects, -RE, -SE and -NE clay; too few pairs per sign to test genre.
+
 ## Corrections and lessons (found by checking our own work)
 
 - 8 Dec: a run piped into `head` stopped before writing its JSON (lexicon_cv.json kept an older 20-split result while the finding quoted the 100-split run). Re-run without a pipe; data and text now agree. Rule: never pipe a script that writes data into `head`.
