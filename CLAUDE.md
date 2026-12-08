@@ -105,3 +105,4 @@ Status: [ ] not started · [~] in progress · [x] first pass done
 - Caution learned: entry-level permutations overstate tests where entries cluster on tablets (fractions by hand p .0003 → .04 when whole tablets are shuffled). Prefer tablet-level shuffles.
 - Correction: loanwords KU-NI-SU 3/3 → 2/2 tablets (faces of HT 86 counted twice). roles2 document counts also count faces separately; re-run with faces merged is pending (would change word_roles2.json and dependent tests).
 - roles2 faces trial (/tmp/roles2_faces.py): no role changes, 6 single-tablet words drop (PA-RA-NE → Knossos check 3/3), 125 words. Not adopted. Note roles2.py writes anchors/word_roles2.json relative to cwd (run from /home/claude/work).
+- End of offline stretch (7 Dec, ~21:00). Mac repo ahead of origin by ~210 commits: owner to git push. Start next session from notes/2026-12-07-offline-tests.md ('Corrections and lessons', 'Next steps').
