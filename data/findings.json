@@ -635,33 +635,6 @@
   ]
  },
  {
-  "id": "loanwords",
-  "area": "Script and language",
-  "status": "open",
-  "title": "Commodity loanwords: KU-NI-SU sits with grain, the others are too rare",
-  "claim": "Words proposed as borrowed names of goods should sit on documents recording those goods. KU-NI-SU, compared with Akkadian kunāšu 'emmer', is on grain documents 3 times out of 3. SA-SA-ME (sesame), KU-PA (cyperus, Linear B ku-pa-ro) and KU-MI-NA-QE (cumin) occur too rarely to test.",
-  "numbers": [
-   {
-    "label": "KU-NI-SU on grain documents",
-    "observed": "3 of 3",
-    "control": "29% of documents with goods record grain (p 0.024)"
-   },
-   {
-    "label": "KU-PA on cyperus documents",
-    "observed": "2 of 4",
-    "control": "base 21% (p 0.20)"
-   },
-   {
-    "label": "All four together",
-    "observed": "Fisher p 0.086"
-   }
-  ],
-  "detail": "A word naming a kind of grain and a word naming someone who receives grain both end up on grain tablets, so this test cannot separate the loanword reading from the recipient reading of KU-NI-SU (see 'Grain-linked words are recipients'). What would: KU-NI-SU replacing the grain sign in an entry, or standing next to a different grain sign each time.",
-  "data": [
-   "loanword_tests"
-  ]
- },
- {
   "id": "formulaslots",
   "area": "Script and language",
   "status": "open",
@@ -1783,6 +1756,41 @@
   "data": [
    "word_roles2"
   ],
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "loanwords",
+  "area": "Script and language",
+  "status": "open",
+  "title": "Commodity loanwords: KU-NI-SU sits with grain, the others are too rare",
+  "claim": "Words proposed as borrowed names of goods should sit on documents recording those goods. KU-NI-SU, compared with Akkadian kunāšu 'emmer', is on grain documents 3 times out of 3. SA-SA-ME (sesame), KU-PA (cyperus, Linear B ku-pa-ro) and KU-MI-NA-QE (cumin) occur too rarely to test.",
+  "numbers": [
+   {
+    "label": "KU-NI-SU on grain documents (faces of one tablet counted separately)",
+    "observed": "3 of 3",
+    "control": "29% of documents with goods record grain (p 0.024)",
+    "kind": "exploratory"
+   },
+   {
+    "label": "KU-NI-SU on grain tablets, faces merged (HT 86, HT 95; HT 10 records no goods)",
+    "observed": "2 of 2",
+    "control": "29% base rate (p 0.08)"
+   },
+   {
+    "label": "KU-PA on cyperus documents",
+    "observed": "2 of 4",
+    "control": "base 21% (p 0.20)"
+   },
+   {
+    "label": "All four together",
+    "observed": "Fisher p 0.086"
+   }
+  ],
+  "detail": "A word naming a kind of grain and a word naming someone who receives grain both end up on grain tablets, so this test cannot separate the loanword reading from the recipient reading of KU-NI-SU (see 'Grain-linked words are recipients'). What would: KU-NI-SU replacing the grain sign in an entry, or standing next to a different grain sign each time.",
+  "data": [
+   "loanword_tests"
+  ],
+  "caveat": "Correction (7 Dec 2026): the first count took HT 86a and 86b as two documents; counted by tablet the KU-NI-SU result is 2 of 2 (p 0.08).",
   "updated": "2026-12-07"
  }
 ]
