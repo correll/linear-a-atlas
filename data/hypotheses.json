@@ -204,6 +204,13 @@
 "origin": "this project"
 },
 {
+"id": "H32",
+"type": "hypothesis",
+"title": "Linear A D was a fricative close to l/r",
+"text": "D in Linear A stood for a dental fricative heard near l or r, hence Greek d/l alternations in Cretan words (Dikte/Diktynna, labyrinth).",
+"origin": "Davis 2026"
+},
+{
 "id": "H24",
 "type": "hypothesis",
 "title": "The Egyptian 'Keftiu' spell is Minoan",
@@ -461,6 +468,12 @@
 "type": "evidence",
 "title": "Each archive records different goods (χ² 145 vs 32)",
 "finding": "siteeconomy"
+},
+{
+"id": "E_dr",
+"type": "evidence",
+"title": "D~R alternation 5.7× in Linear A vs 2.6× in Linear B",
+"finding": "alternations"
 },
 {
 "id": "T1",
@@ -799,6 +812,24 @@
 "target": "H21",
 "rel": "supports",
 "w": 2
+},
+{
+"source": "E_dr",
+"target": "H32",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "H32",
+"target": "H1",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H8",
+"target": "H32",
+"rel": "requires",
+"w": 1
 },
 {
 "source": "E_rings",

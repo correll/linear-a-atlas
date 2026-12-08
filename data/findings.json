@@ -1052,5 +1052,34 @@
   "data": [
    "site_economy"
   ]
+ },
+ {
+  "id": "alternations",
+  "area": "Script and language",
+  "status": "open",
+  "title": "D and R alternate in Linear A more than in Linear B; PU₂ and PU do not",
+  "claim": "Davis proposes that Linear A D was a dental fricative close to l/r, and PU₂ a bilabial fricative. Word pairs differing only in one consonant show D~R alternation 5.7 times the relabelled expectation in Linear A against 2.6 times in Knossos Linear B. PU₂~PU pairs occur once, below expectation.",
+  "numbers": [
+   {
+    "label": "D~R word pairs, Linear A (768 words)",
+    "observed": 14,
+    "control": "2.4 expected with consonants relabelled (p 0.03)"
+   },
+   {
+    "label": "D~R word pairs, Knossos Linear B (1,442 words)",
+    "observed": 5,
+    "control": "1.9 expected (p 0.14)"
+   },
+   {
+    "label": "PU₂~PU word pairs, Linear A",
+    "observed": 1,
+    "control": "2.7 expected"
+   }
+  ],
+  "detail": "A pair is two words of equal length identical except for the consonant of one syllable (same vowel). Many consonant pairs are enriched in both scripts (K~S, K~T, R~T), because related forms and names share frames; D~R ranks fifth in Linear A and is not among the enriched pairs in Linear B, which is the direction Davis's hypothesis predicts.",
+  "caveat": "With dozens of consonant pairs tested, p 0.03 does not survive correction; read this as weak support. The null (random relabelling of consonants) keeps each consonant's frequency but not its position preferences.",
+  "data": [
+   "alternations"
+  ]
  }
 ]

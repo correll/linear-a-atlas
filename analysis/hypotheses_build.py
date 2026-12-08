@@ -30,6 +30,7 @@ H = [  # id, title, text, origin
  ("H29", "KU-NI-SU is a Semitic loan for emmer", "KU-NI-SU names a kind of grain, borrowed from Akkadian kunāšu.", "Gordon; Best"),
  ("H30", "Minoan put the verb first (VSO)", "The default Minoan word order was verb–subject–object.", "Davis 2026"),
  ("H31", "Allotments followed fixed ration scales", "Goods given together were measured out in set proportions, as in Linear B ration lists.", "this project"),
+ ("H32", "Linear A D was a fricative close to l/r", "D in Linear A stood for a dental fricative heard near l or r, hence Greek d/l alternations in Cretan words (Dikte/Diktynna, labyrinth).", "Davis 2026"),
  ("H24", "The Egyptian 'Keftiu' spell is Minoan", "The Keftiu incantation in an Egyptian papyrus preserves Linear A words.", "proposed"),
 ]
 E = [  # id, title, finding id, status
@@ -75,6 +76,7 @@ E = [  # id, title, finding id, status
  ("E_ration", "Grain:oil ≈3:1, figs:wine ≈4:5 across tablets (p ≤0.001)", "rations"),
  ("E_rings", "6 of 7 cross-site seals are rings (base 31%, p 0.004)", "rings"),
  ("E_econ", "Each archive records different goods (χ² 145 vs 32)", "siteeconomy"),
+ ("E_dr", "D~R alternation 5.7× in Linear A vs 2.6× in Linear B", "alternations"),
 ]
 L = [  # from, to, relation, weight
  ("E_topo", "H1", "supports", 2), ("E_ab", "H1", "supports", 2), ("E_init", "H1", "supports", 2),
@@ -92,7 +94,7 @@ L = [  # from, to, relation, weight
  ("E_knpy", "H25", "supports", 2), ("E_knpy", "H1", "supports", 1), ("E_knpy", "H5", "undermines", 1),
  ("E_geo", "H27", "undermines", 2), ("E_lyk", "H26", "supports", 1), ("E_lyk", "H1", "supports", 1), ("E_kfn", "H24", "undermines", 1),
  ("H26", "H1", "requires", 1),
- ("E_slot", "H30", "undermines", 1), ("E_lmB", "H3", "undermines", 1), ("E_econ", "H21", "supports", 2), ("E_rings", "H20", "supports", 1), ("E_rings", "H9", "supports", 1), ("E_ration", "H31", "supports", 2), ("E_ration", "H13", "supports", 1), ("E_ration", "H14", "supports", 1), ("H31", "H11", "requires", 1), ("H30", "H7", "requires", 1), ("E_loan", "H29", "supports", 1), ("E_loan", "H15", "supports", 1), ("H29", "H15", "contradicts", 1), ("H29", "H1", "requires", 1),
+ ("E_slot", "H30", "undermines", 1), ("E_lmB", "H3", "undermines", 1), ("E_econ", "H21", "supports", 2), ("E_dr", "H32", "supports", 1), ("H32", "H1", "requires", 1), ("H8", "H32", "requires", 1), ("E_rings", "H20", "supports", 1), ("E_rings", "H9", "supports", 1), ("E_ration", "H31", "supports", 2), ("E_ration", "H13", "supports", 1), ("E_ration", "H14", "supports", 1), ("H31", "H11", "requires", 1), ("H30", "H7", "requires", 1), ("E_loan", "H29", "supports", 1), ("E_loan", "H15", "supports", 1), ("H29", "H15", "contradicts", 1), ("H29", "H1", "requires", 1),
  ("E_discD", "H17", "supports", 1), ("E_chD", "H28", "undermines", 1), ("H28", "H2", "requires", 1), ("E_discD", "H1", "supports", 1),
  ("E_onelang", "H2", "supports", 2), ("E_onelang", "H3", "undermines", 1),
  ("E_roles2", "H15", "supports", 1), ("E_roles2", "H25", "supports", 1), ("E_roles2", "H11", "supports", 1),
