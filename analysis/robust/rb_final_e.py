@@ -20,6 +20,12 @@ for name, V in (("Linear A", vocab("lineara")), ("Linear B Knossos", vocab("damo
     for _ in range(N):
         s = byv(pairs(pseudo(V)))
         for v in "AEIOU": sims[v].append(s[v])
+    S = {v: np.array(sims[v], float) for v in "AEIOU"}; E = {v: S[v].mean() for v in "AEIOU"}
+    rest = ("A", "I", "U")
+    d_obs = obs["E"] / E["E"] - sum(obs[v] for v in rest) / sum(E[v] for v in rest)
+    d_null = S["E"] / E["E"] - sum(S[v] for v in rest) / sum(E[v] for v in rest)
+    p_e = float(((d_null >= d_obs).sum() + 1) / (N + 1))
+    res.setdefault("e_vs_a_i_u", {})[name] = dict(difference=round(float(d_obs), 2), p=p_e); print(name, "e minus a/i/u ratio", round(float(d_obs), 2), "p", round(p_e, 4))
     res[name] = {v: dict(pairs=obs[v], expected=round(float(np.mean(sims[v])), 2), ratio=round(obs[v] / max(np.mean(sims[v]), 0.05), 2),
                          p=float(((np.array(sims[v]) >= obs[v]).sum() + 1) / (N + 1))) for v in "AEIOU"}
     print(name, {v: (r["pairs"], r["expected"], r["ratio"], round(r["p"], 4)) for v, r in res[name].items()})

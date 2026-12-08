@@ -767,7 +767,7 @@
   {
    "check": "is final e an ending? (added signs by vowel)",
    "verdict": "holds",
-   "detail": "words that are another word plus one final sign, by the vowel of that sign, against pseudo-vocabularies (10,000): A 39 vs 20.47 (1.91×), E 31 vs 11.42 (2.71×), I 20 vs 11.26 (1.78×), O 4 vs 2.85 (1.4×), U 17 vs 9.05 (1.88×); Knossos e 5.78×, o 2.7×",
+   "detail": "words that are another word plus one final sign: e 31 vs 11.4 expected (2.7×), a 1.9×, i 1.8×, u 1.9×, o 1.4×; e beyond a, i and u together p 0.0036 (10,000 pseudo-vocabularies); Knossos e beyond a/i/u p 0.0001",
    "script": "analysis/robust/rb_final_e.py",
    "date": "2026-12-07"
   }
