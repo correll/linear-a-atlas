@@ -1,0 +1,333 @@
+{
+ "labels": {
+  "transaction": 9,
+  "place": 10,
+  "person": 18,
+  "religious": 5
+ },
+ "accuracy": 0.714,
+ "shuffled": 0.261,
+ "majority": 0.429,
+ "p": 0.0005,
+ "labelled": {
+  "KU-RO": "transaction",
+  "PO-TO-KU-RO": "transaction",
+  "KU-RA": "transaction",
+  "DA-I": "transaction",
+  "KI-RO": "transaction",
+  "U-MI-NA-SI": "transaction",
+  "A-DU": "transaction",
+  "KA-I-RO": "transaction",
+  "KI-RA": "transaction",
+  "PA-I-TO": "place",
+  "SU-KI-RI-TA": "place",
+  "TU-RU-SA": "place",
+  "A-DI-KI-TE": "place",
+  "A-DI-KI-TE-TE": "place",
+  "I-DA": "place",
+  "SE-TO-I-JA": "place",
+  "PA-SE-JA": "place",
+  "KU-PA-RI": "place",
+  "RI-RU-MA": "place",
+  "DI-DE-RU": "person",
+  "PA-JA-RE": "person",
+  "A-TA-I-*301-WA-JA": "religious",
+  "JA-SA-SA-RA-ME": "religious",
+  "U-NA-KA-NA-SI": "religious",
+  "I-PI-NA-MA": "religious",
+  "SI-RU-TE": "religious",
+  "DA-I-PI-TA": "person",
+  "I-TA-JA": "person",
+  "PA-RA-NE": "person",
+  "A-KA-TA": "person",
+  "A-RA-NA-RE": "person",
+  "A-TA-NA": "person",
+  "A-TI-RU": "person",
+  "KA-SA-RU": "person",
+  "KA-TA-RE": "person",
+  "QA-QA-RU": "person",
+  "SI-KI-RA": "person",
+  "TA-NA-TE": "person",
+  "TA-NA-TI": "person",
+  "KU-NI-TE": "person",
+  "KU-RU-KU": "person",
+  "QA-TI-JU": "person"
+ },
+ "predictions": {
+  "*28B-NU-MA-RE": {
+   "kind": "person",
+   "margin": 1.34,
+   "uses": 3
+  },
+  "SA-RU": {
+   "kind": "person",
+   "margin": 1.21,
+   "uses": 6
+  },
+  "*304+PA-CYP+D": {
+   "kind": "transaction",
+   "margin": 1.19,
+   "uses": 3
+  },
+  "*324-DI-RA": {
+   "kind": "person",
+   "margin": 1.0,
+   "uses": 3
+  },
+  "SI-PI-KI": {
+   "kind": "person",
+   "margin": 1.0,
+   "uses": 3
+  },
+  "DA-RI-DA": {
+   "kind": "person",
+   "margin": 0.95,
+   "uses": 4
+  },
+  "*409-VS": {
+   "kind": "transaction",
+   "margin": 0.93,
+   "uses": 5
+  },
+  "DU-RE-ZA-SE": {
+   "kind": "place",
+   "margin": 0.9,
+   "uses": 3
+  },
+  "QA-*310-I": {
+   "kind": "person",
+   "margin": 0.89,
+   "uses": 4
+  },
+  "PA-TA-NE": {
+   "kind": "person",
+   "margin": 0.87,
+   "uses": 3
+  },
+  "KI-RE-TA-NA": {
+   "kind": "place",
+   "margin": 0.82,
+   "uses": 4
+  },
+  "KU-PA₃-NU": {
+   "kind": "person",
+   "margin": 0.77,
+   "uses": 8
+  },
+  "QE-RA₂-U": {
+   "kind": "transaction",
+   "margin": 0.68,
+   "uses": 3
+  },
+  "RE-ZA": {
+   "kind": "transaction",
+   "margin": 0.64,
+   "uses": 3
+  },
+  "MA-DI": {
+   "kind": "transaction",
+   "margin": 0.63,
+   "uses": 6
+  },
+  "DA-KA": {
+   "kind": "transaction",
+   "margin": 0.63,
+   "uses": 5
+  },
+  "I-RA₂": {
+   "kind": "transaction",
+   "margin": 0.63,
+   "uses": 8
+  },
+  "SI-KA": {
+   "kind": "transaction",
+   "margin": 0.63,
+   "uses": 6
+  },
+  "*86-RO": {
+   "kind": "transaction",
+   "margin": 0.63,
+   "uses": 4
+  },
+  "*411-VS": {
+   "kind": "transaction",
+   "margin": 0.63,
+   "uses": 15
+  },
+  "*408-VS": {
+   "kind": "transaction",
+   "margin": 0.63,
+   "uses": 4
+  },
+  "*21F-TU-NE": {
+   "kind": "person",
+   "margin": 0.62,
+   "uses": 3
+  },
+  "U-*34-SI": {
+   "kind": "place",
+   "margin": 0.61,
+   "uses": 3
+  },
+  "PA-DE": {
+   "kind": "person",
+   "margin": 0.6,
+   "uses": 3
+  },
+  "DA-QE-RA": {
+   "kind": "person",
+   "margin": 0.58,
+   "uses": 3
+  },
+  "TE-TU": {
+   "kind": "person",
+   "margin": 0.58,
+   "uses": 3
+  },
+  "A-RA": {
+   "kind": "transaction",
+   "margin": 0.58,
+   "uses": 3
+  },
+  "SA-MA": {
+   "kind": "transaction",
+   "margin": 0.56,
+   "uses": 4
+  },
+  "MI-NU-TE": {
+   "kind": "transaction",
+   "margin": 0.56,
+   "uses": 4
+  },
+  "KU-PA": {
+   "kind": "transaction",
+   "margin": 0.53,
+   "uses": 4
+  },
+  "TE-RI": {
+   "kind": "transaction",
+   "margin": 0.52,
+   "uses": 3
+  },
+  "*306-TU": {
+   "kind": "person",
+   "margin": 0.51,
+   "uses": 4
+  },
+  "U-*325-ZA": {
+   "kind": "person",
+   "margin": 0.5,
+   "uses": 3
+  },
+  "DA-SI-*118": {
+   "kind": "person",
+   "margin": 0.5,
+   "uses": 4
+  },
+  "KU-NI-SU": {
+   "kind": "place",
+   "margin": 0.47,
+   "uses": 5
+  },
+  "JA-SA": {
+   "kind": "transaction",
+   "margin": 0.46,
+   "uses": 4
+  },
+  "A-RI": {
+   "kind": "transaction",
+   "margin": 0.43,
+   "uses": 3
+  },
+  "A-JA": {
+   "kind": "transaction",
+   "margin": 0.42,
+   "uses": 3
+  },
+  "*21F-*118": {
+   "kind": "person",
+   "margin": 0.39,
+   "uses": 3
+  },
+  "MA-RU-ME": {
+   "kind": "person",
+   "margin": 0.38,
+   "uses": 3
+  },
+  "KA-PA": {
+   "kind": "transaction",
+   "margin": 0.37,
+   "uses": 6
+  },
+  "JE-DI": {
+   "kind": "place",
+   "margin": 0.37,
+   "uses": 4
+  },
+  "TA-I-AROM": {
+   "kind": "person",
+   "margin": 0.37,
+   "uses": 3
+  },
+  "DA-RE": {
+   "kind": "person",
+   "margin": 0.36,
+   "uses": 7
+  },
+  "KA-KU-PA": {
+   "kind": "place",
+   "margin": 0.32,
+   "uses": 3
+  },
+  "A-MA": {
+   "kind": "transaction",
+   "margin": 0.32,
+   "uses": 3
+  },
+  "PA₃-NI-NA": {
+   "kind": "transaction",
+   "margin": 0.29,
+   "uses": 3
+  },
+  "A-SE": {
+   "kind": "place",
+   "margin": 0.29,
+   "uses": 4
+  },
+  "*188-DU": {
+   "kind": "transaction",
+   "margin": 0.22,
+   "uses": 3
+  },
+  "SA-RA₂": {
+   "kind": "place",
+   "margin": 0.18,
+   "uses": 20
+  },
+  "A-KA-RU": {
+   "kind": "person",
+   "margin": 0.12,
+   "uses": 3
+  },
+  "I-GRA+PA": {
+   "kind": "person",
+   "margin": 0.11,
+   "uses": 3
+  },
+  "DA-ME": {
+   "kind": "transaction",
+   "margin": 0.1,
+   "uses": 4
+  },
+  "SA-RO": {
+   "kind": "transaction",
+   "margin": 0.06,
+   "uses": 4
+  },
+  "DI-NA-U": {
+   "kind": "person",
+   "margin": 0.02,
+   "uses": 6
+  }
+ }
+}

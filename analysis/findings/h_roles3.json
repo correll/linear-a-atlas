@@ -1,0 +1,18 @@
+[
+ {
+  "id": "roles3",
+  "area": "Administration",
+  "status": "holds",
+  "added": "2026-12-08",
+  "title": "How a word is used predicts what kind of word it is, judged against outside evidence",
+  "claim": "Forty-two Linear A words have a kind known from outside the Linear A corpus: persons (the word, or its Greek -o/-a form, is a name in Knossos Linear B), places (names of places in the literature or Linear B), transaction terms and libation-formula words (published readings). Describing each word only by how Linear A uses it — what follows it, where it stands on a document, how often its number is 1, how many sites, how often on offering objects, its length — and classifying each in turn from the others, 71% come out right, against 26% with the labels shuffled and 43% by always guessing 'person'.",
+  "numbers": [
+   {"label": "Leave-one-out accuracy, 4 kinds, 42 words", "observed": "71%", "control": "26% with labels shuffled (p 0.0005); 43% by always guessing the commonest kind"},
+   {"label": "Without the -RE/-RU ending as a feature", "observed": "67%", "control": "26% shuffled (p 0.0005): the result does not rest on the ending that helped find the persons"},
+   {"label": "Labelled words", "observed": "18 persons, 10 places, 9 transaction terms, 5 formula words"}
+  ],
+  "detail": "Words predicted as persons with a clear margin include *28B-NU-MA-RE, SA-RU, SI-PI-KI, DA-RI-DA, QA-*310-I, PA-TA-NE, KU-PA₃-NU and PA-DE; KI-RE-TA-NA and DU-RE-ZA-SE come out as places. Predictions for all words used three or more times are in roles3.json; they are leads, not labels. This replaces judgement-based rules with a model checked against evidence that does not come from Linear A usage.",
+  "caveat": "Small labelled set; persons dominate. Labels carry their own uncertainty (a Linear B match can be chance; see 'Knossos Linear B writes Minoan names with a Greek -o'). Nearest-centroid on standardised features, chosen before looking at results; no tuning.",
+  "data": ["roles3"]
+ }
+]
