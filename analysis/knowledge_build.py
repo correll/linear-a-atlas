@@ -206,6 +206,22 @@ for d in derived:
     fact(d["s"], d["p"], d["o"], "derived", "derived", rule=d["rule"], note=d.get("note", ""), score=d.get("score"),
          lit_o=d.get("literal", False), refs=d.get("refs", ()), works=d.get("works", ()))
 
+# R18: competing published readings of the same thing -----------------------------------------------
+comp = collections.defaultdict(list)
+for f in FACTS:
+    if f["layer"] == "literature" and f["p"] in ("means", "value") and f["literal"]:
+        comp[(f["s"], f["p"])].append(f)
+comptab = []
+for (s, p), L in comp.items():
+    vals = {}
+    for f in L: vals.setdefault(f["o"], []).extend(f["refs"])
+    if len(vals) > 1:
+        txt = " | ".join(f"{o} ({', '.join(dict.fromkeys(r))})" for o, r in vals.items())
+        fact(s, "competing_readings", txt, "derived", "derived", rule="R18", lit_o=True, note=f"{len(vals)} different published readings")
+        comptab.append(dict(about=s, label=E.get(s, {}).get("label", s), readings=[dict(reading=o, refs=list(dict.fromkeys(r))) for o, r in vals.items()]))
+tables["competing"] = comptab
+rules_meta.append(dict(id="R18", title="Competing readings", text="Where published works give different meanings or values for the same word or sign, the alternatives are listed side by side."))
+
 # R17: lines of evidence that converge on one kind of word --------------------------------------
 def kinds(f):
     p, o = f["p"], str(f["o"]).lower()

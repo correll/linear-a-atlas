@@ -20,6 +20,8 @@ V08 = "W2010486532"   # Valério 2008, Diktaian Master
 SD59 = "W2098500371"  # S. Davis 1959, New Light on Linear A
 G75 = "W2170104863"   # Gordon 1975
 P71 = "W2312703423"   # Packard 1971
+C21 = "W3083124647"   # Corazza, Ferrara, Montecchi, Tamburini, Valério 2021 (J. Archaeol. Sci.)
+U07 = "W2146255036"   # Uchitel 2007, Kadmos 45
 
 FACTS = [
     # ---- transaction vocabulary -------------------------------------------------------------
@@ -150,6 +152,29 @@ FACTS = [
     ("g:Accounting", "measures", "Linear B units are usually assumed: 96 litres dry, 28.8 litres liquid", "proposed", ["Schoep 2002"], [S14], "An assumption, not a finding."),
     ("w:SA-RA₂", "means", "a class of people receiving rations (100 of them on HT 94)", "proposed", ["Schrijver 2014"], [S14], "Their rations stand in a fixed ratio, 3 : 2 for *303 and figs."),
     ("g:Accounting", "ration_ratio", "*303 and figs are given in the ratio 3 : 2 to different groups", "proposed", ["Schrijver 2014"], [S14], "HT 94."),
+    # ---- fraction values, Corazza et al. 2021 (optimal system; J, E, F 'relatively consensual') ---------
+    ("frac:J", "value", "1/2", "accepted", ["Corazza et al. 2021"], [C21], ""),
+    ("frac:E", "value", "1/4", "accepted", ["Corazza et al. 2021"], [C21], ""),
+    ("frac:F", "value", "1/8", "accepted", ["Corazza et al. 2021"], [C21], ""),
+    ("frac:B", "value", "1/5", "proposed", ["Corazza et al. 2021"], [C21], "Or B = 1/6 with D = 1/5 in a near-equal solution."),
+    ("frac:D", "value", "1/6", "proposed", ["Corazza et al. 2021"], [C21], "Against Schrijver's 1/5."),
+    ("frac:K", "value", "1/10", "proposed", ["Corazza et al. 2021"], [C21], ""),
+    ("frac:L2", "value", "1/20", "proposed", ["Corazza et al. 2021", "Schrijver 2014"], [C21, S14], ""),
+    ("frac:L3", "value", "1/30", "proposed", ["Corazza et al. 2021", "Schrijver 2014"], [C21, S14], ""),
+    ("frac:L4", "value", "1/40", "proposed", ["Corazza et al. 2021", "Schrijver 2014"], [C21, S14], ""),
+    ("frac:L6", "value", "1/60", "proposed", ["Corazza et al. 2021", "Schrijver 2014"], [C21, S14], ""),
+    ("frac:H", "value", "1/16 (tentative)", "proposed", ["Corazza et al. 2021"], [C21], "Against Schrijver's 1/3."),
+    ("frac:A", "value", "1/24 (tentative)", "proposed", ["Corazza et al. 2021"], [C21], ""),
+    ("g:Accounting", "fraction_base", "fractions mix halving (1/2, 1/4, 1/8) with a base of 60 (1/20, 1/30, 1/60)", "proposed", ["Corazza et al. 2021"], [C21], ""),
+    # ---- personnel lists, Uchitel 2007 --------------------------------------------------------------
+    ("w:MA-I-MI", "means", "grown-ups, an age group (Anatolian participle of 'grow')", "proposed", ["Finkelberg 1990", "Uchitel 2007"], [U07], "HT 89, beside *305."),
+    ("c:*86", "means", "ship; in personnel lists a group of sailors", "proposed", ["Uchitel 2007"], [U07], ""),
+    ("c:*305", "means", "double bow; marks an age group", "proposed", ["Uchitel 2007"], [U07], ""),
+    ("c:*318", "means", "table; with *306 perhaps female cooks", "proposed", ["Uchitel 2007"], [U07], ""),
+    ("c:*306", "means", "marks female gender", "proposed", ["Uchitel 2007"], [U07], ""),
+    ("c:*317", "means", "double axe; with QE the age of people, with KI the age of animals", "proposed", ["Uchitel 2007"], [U07], ""),
+    ("c:VIR", "means", "man, person; with *313a–c, KA and others, kinds of personnel", "accepted", ["Uchitel 2007", "standard"], [U07], ""),
+    ("g:Accounting", "personnel_lists", "six totalled personnel lists at Haghia Triada (HT 27a ×2, 89, 94a, 100, 127b)", "accepted", ["Uchitel 2007"], [U07], ""),
 ]
 
 # What this project's findings add (layer 'measured'). Last field: how it sits with the literature.
