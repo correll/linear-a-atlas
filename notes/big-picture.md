@@ -18,6 +18,48 @@ Last review: 8 Dec 2026, small hours. Numbers come from `data/findings.json` (64
 | Word kinds | persons, places, transaction terms and formula words can be told apart from usage (71% vs 26%, Linear B control 46% vs 25%) | roles3 |
 | Lexicon | roles are stable across documents (68% vs 35% held-out); goods are not (+0.15 vs Linear B +0.50) | goodslexicon |
 
+### All hypotheses
+
+<!-- AUTO -->
+Generated from the data files: 64 findings (28 hold, 27 open, 7 against, 2 corrections); 130 p-values in the ledger, 75 survive Benjamini–Hochberg at 5%.
+
+| Hypothesis | Support : against (weighted links) |
+|---|---|
+| H1 Linear B sound values (mostly) hold for Linear A | 12 : 1 |
+| H4 The language is not Greek | 6 : 0 |
+| H9 Seals stood for offices with fixed procedures | 6 : 0 |
+| H25 Knossos Linear B preserves Minoan names | 6 : 0 |
+| H21 Conventions are set by the settlement | 7 : 2 |
+| H2 One language across Minoan Crete | 5 : 1 |
+| H19 Prefixes A- and I- are grammar | 4 : 0 |
+| H11 KU-RO means 'total' | 4 : 0 |
+| H15 Grain-linked words are recipients | 6 : 2 |
+| H7 The libation formula is a fixed liturgy | 3 : 0 |
+| H13 Fraction signs are measures | 3 : 0 |
+| H14 SA-RA₂ is a store or allocation | 3 : 0 |
+| H8 A-DI-KI-TE names Dikte | 2 : 0 |
+| H12 KI-RO marks a shortfall | 2 : 0 |
+| H16 Scribes specialised by goods | 2 : 0 |
+| H20 Seals trace chains of handling between sites | 2 : 0 |
+| H29 KU-NI-SU is a Semitic loan for emmer | 2 : 0 |
+| H31 Allotments followed fixed ration scales | 2 : 0 |
+| H34 Minoan had three basic vowels, a, i and u | 2 : 0 |
+| H10 Roundels are receipts naming people | 1 : 0 |
+| H26 RI-KA-TA is Lyktos | 1 : 0 |
+| H32 Linear A D was a fricative close to l/r | 1 : 0 |
+| H33 The P, J and Z series had other values in Linear A | 1 : 0 |
+| H22 Regional spelling or dialects | 1 : 1 |
+| H6 Related to an Anatolian language | 0 : 0 |
+| H28 Cretan Hieroglyphic writes the Linear A language | 1 : 2 |
+| H30 Minoan put the verb first (VSO) | 0 : 1 |
+| H17 The Phaistos Disc is in the Linear A language | 1 : 3 |
+| H24 The Egyptian 'Keftiu' spell is Minoan | 0 : 2 |
+| H27 Look-alikes of Greek place names reveal Linear A words | 0 : 3 |
+| H3 Words meant different things at different sites | 1 : 6 |
+| H5 Mycenaeans reused the shapes only | 0 : 7 |
+| H23 Inflects like Greek | 0 : 7 |
+<!-- /AUTO -->
+
 ## 2. What a vocabulary guess can and cannot be checked against
 
 Checkable on every document: a word's place (heads, closes, entry with a quantity), arithmetic for totals,
