@@ -117,6 +117,21 @@ Searched the 113 local full texts for each candidate result. What turned up:
 - Ligatures by site: Salgarella (2020) tabulates VIN ligatures by site; the all-commodity comparison against words seems new.
 - Not checked yet: works not in the local set (Hallager 1996, The Minoan Roundel; Weingarten on Haghia Triada sealings; Schoep 2002 on administration). These are the most likely to overlap with the seal and nodule results.
 
+## Evening: the knowledge graph
+
+Asked to organise everything known about grammar and vocabulary into one graph, with rules that make new statements. Built `data/knowledge.json` (2376 statements: 360 from published work, 1222 measured here, 794 derived; 1088 things linked), and a Knowledge page.
+
+- Literature layer (`analysis/knowledge_seed.py`): paraphrased claims with sources, from the local texts: transaction words (Salgarella 2025 summarising Schoep, Younger), affixes (Duhoux 1978/1997, Valério 2007, Younger 2015), names across scripts (Steele and Meissner 2017), Davis 2026 (phonology, VSO, cluster spelling, a conjectural reading of the libation formula), Thomas 2020, Schrijver 2014 and Corazza et al. 2021 (fraction values), Uchitel 2007 (personnel signs), Tomas 2014, Neumann (KI-KI-NA, NI).
+- Measured layer: word roles, contexts, Linear B parallels, quantities after words, words that share tablets (seven communities; the libation formula comes out by itself as one), words written by one hand, signs and series (values, company, position, alternations), goods (counting, sites, ration ratios, goods recorded together), and every finding restated as a grammar statement with how it sits with the literature.
+- Rules R1–R18: affix stripping, compounds, stem families, meaning carried through derivation, variants, commodity terms, names from Linear B, local variants, affix readings, disagreements, sign-value checks, sound hypothesis + alternation, name by ending, published multi-sign affixes (TA-NA-, -U-TI-NU), ligatures as kinds, converging evidence, competing readings.
+- Distilled outputs: a lexicon (one line per word), converging evidence (26 word-kind convergences), disagreements and competing readings (KI-RO, J, H, D, A-SA-SA-RA-ME, JA-).
+
+New findings from this work:
+- affixinventory: prefix and suffix signs are enriched to the same degree in Linear A (2.2× / 2.3×); Greek is suffix-heavy (Knossos 2.2× / 3.4×, Pylos 2.6× / 5.6×; 18–19 suffix signs stand out against 1 in Linear A, also in size-matched Knossos draws). I- and -ME stand out on lineara.xyz; A-, SI-, KA- on SigLA. -TI and -SE are enriched on both.
+- nameendings: persons in 'word 1' lists end in -RE/-RU 17% vs 6% (p 0.0013), -U 26% vs 13.5%, -A less; Knossos control finds Greek -o (67% vs 50%).
+- Exploratory: a-i inside words commoner than at Knossos (p 0.05); e-u (Greek -eus) almost absent (1 word vs 62).
+- Tensions now listed in the graph: SA-RA₂ (store bundle here vs a class of people, Schrijver), H = 1/3 (Schrijver) vs 1/16 (Corazza) and our HT 123 caveat, VSO (Davis) vs our formula-slot result, A- as prefix vs our Greek-level count, vowel harmony (Younger 2015) vs no vowel agreement here, Pope 1960 on countermarks.
+
 ## Corrections and lessons (found by checking our own work)
 
 - The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.
