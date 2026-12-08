@@ -225,6 +225,7 @@ PROJECT = [
     ("w:KU-NI-SU", "goes_with", "grain (2 of 2 tablets)", "loanwords", "agrees: 'emmer' (Pope, Gordon)"),
     ("w:A-DI-KI-TE-TE", "found_at", "Palaikastro, where Diktaian Zeus was later worshipped", "dikte", "agrees: Valério 2008, Davis 2026"),
     ("g:Minoan", "vowel_position", "e and o are three times as common in the last syllable as in the first, and 1.5 times in the next-to-last; in Greek 1.3–1.7 and 1.0", "vowelposition", "agrees: Davis 2026 hyp. 19 (a, i, u primary; e, o late, at word ends)"),
+    ("g:Minoan", "final_alternation", "words that differ only in the last sign keep its consonant more than chance (SA-RA / SA-RO / SA-RU / SA-RI), at 1.3× against Greek 2.2×; not at word starts", "kober", "Kober's method; fits stems with changing final vowels"),
     ("g:Minoan", "name_endings", "persons in lists end in -RE/-RU and -U more often, and in -A less often, than other words; at Haghia Triada only (1 of 19 elsewhere)", "nameendings", "agrees: Salgarella 2025 (-RU, -RE = Greek -os)"),
     ("m:-RE", "marks", "personal names more often than other words (13 of 76 persons end in -RE/-RU, 6% of others)", "nameendings", "agrees: Salgarella 2025"),
     ("m:-RU", "marks", "personal names more often than other words", "nameendings", "agrees: Salgarella 2025"),

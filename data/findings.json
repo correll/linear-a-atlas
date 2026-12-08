@@ -519,19 +519,43 @@
  {
   "id": "kober",
   "area": "Script and language",
-  "status": "against",
-  "title": "Kober-style sound alternations are not convincing",
-  "claim": "Pairs of words differing in one sign share a vowel or consonant only a little more than chance once sign frequency is controlled.",
+  "status": "open",
+  "title": "Kober-style alternations: only at word ends, and weaker than in Greek",
+  "claim": "Taken over all positions, pairs of words that differ in one sign share a vowel or consonant only a little more than chance. Split by position, the picture changes: where two words differ only in their last sign, the two signs share a consonant more often than chance (SA-RA / SA-RO / SA-RU / SA-RI, KI-RA / KI-RO / KI-RU, A-RA / A-RE / A-RI / A-RU, TI-NA / TI-NI), the pattern Alice Kober used on Linear B. At the start of words there is no such effect. Greek Linear B at the same vocabulary size shows the same final-position effect about twice as strongly.",
   "numbers": [
    {
-    "label": "Shared vowel / consonant",
+    "label": "Shared vowel / consonant, all positions (frequency-matched null)",
     "observed": "497 / 154",
     "control": "469 / 140 expected; p = 0.06 / 0.07"
+   },
+   {
+    "label": "Final-sign pairs sharing a consonant, Linear A (1,182 pairs)",
+    "observed": "106",
+    "control": "83 expected (1.28×; p 0.0025)"
+   },
+   {
+    "label": "Initial-sign pairs sharing a consonant",
+    "observed": "66 of 948",
+    "control": "65 expected (p 0.47)"
+   },
+   {
+    "label": "Final-sign pairs sharing a consonant, Knossos tablets drawn to Linear A's size (3 draws)",
+    "observed": "38–45",
+    "control": "16–19 expected (about 2.2×; p ≤ 0.002)",
+    "kind": "control"
+   },
+   {
+    "label": "Commonest consonant-keeping swaps in Linear A",
+    "observed": "R: -A/-E 7, -A/-U 6, -A/-O 5; P: -A/-I 7; N, T: -A/-I 4",
+    "control": "R-series words alternate on every vowel"
    }
   ],
   "data": [
    "kober3"
-  ]
+  ],
+  "detail": "Shared vowels do not rise above chance at any position. The final-position effect fits words that keep a stem and change a final vowel, or a final syllable, which could be inflection, derivation or spelling. That it is weaker than in Greek fits the other results that Linear A has no small set of favourite endings.",
+  "caveat": "Many pairs are two-sign words, where 'stem' is a single sign; special signs (PA₃, RA₂, TA₂) are counted with the consonant Linear B gives them. Frequency-matched null: values permuted only among signs of similar frequency. Knossos comparison uses whole tablets, not random words.",
+  "updated": "2026-12-07"
  },
  {
   "id": "keftiu",

@@ -42,7 +42,7 @@ E = [  # id, title, finding id, status
  ("E_fin", "Word endings do not match Linear B (ρ 0.14)", "signpos"),
  ("E_o", "o-syllables rare: 9% of words vs 65% in Linear B", "phonotactics"),
  ("E_kn", "Linear A closer to Knossos names than Pylos", "phonotactics"),
- ("E_kober", "Kober-style alternations only marginal", "kober"),
+ ("E_kober", "Kober-style alternations only at word ends (1.3× vs Greek 2.2×)", "kober"),
  ("E_morph", "I- prefix pairs 4× chance, not in Greek; A- excess also in Greek", "morph"),
  ("E_locA", "75% of repeated words at one site (26% at random)", "locality"),
  ("E_locB", "Linear B shows the same: 74% vs 31%", "locality"),
@@ -100,7 +100,7 @@ E = [  # id, title, finding id, status
 L = [  # from, to, relation, weight
  ("E_topo", "H1", "supports", 2), ("E_ab", "H1", "supports", 2), ("E_init", "H1", "supports", 2),
  ("E_topo", "H5", "undermines", 2), ("E_ab", "H5", "undermines", 2), ("E_init", "H5", "undermines", 1),
- ("E_fin", "H4", "supports", 1), ("E_o", "H4", "supports", 1), ("E_fin", "H23", "undermines", 1), ("E_kober", "H23", "undermines", 1),
+ ("E_fin", "H4", "supports", 1), ("E_o", "H4", "supports", 1), ("E_fin", "H23", "undermines", 1), ("E_kober", "H23", "undermines", 1), ("E_kober", "H1", "supports", 1),
  ("E_kn", "H2", "supports", 1), ("E_morph", "H19", "supports", 2),
  ("E_locA", "H3", "supports", 1), ("E_locB", "H3", "undermines", 2), ("E_dep", "H3", "undermines", 1),
  ("E_locA", "H21", "supports", 1), ("E_dep", "H21", "supports", 1), ("E_size", "H21", "supports", 2),

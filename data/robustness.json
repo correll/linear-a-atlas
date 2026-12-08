@@ -661,5 +661,21 @@
    "script": "analysis/robust (inline)",
    "date": "2026-12-07"
   }
+ ],
+ "kober": [
+  {
+   "check": "split by position",
+   "verdict": "weakens",
+   "detail": "the 'against' verdict holds for word starts (66 vs 65 expected) but not for word ends: final-sign pairs share a consonant 106 times against 83 (p 0.0025); finding restated as open",
+   "script": "analysis/robust/rb_kober_position.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B positive control",
+   "verdict": "holds",
+   "detail": "Knossos tablets of Linear A's vocabulary size show the final-position effect at about 2.2× chance (p ≤ 0.002), so the test detects a known system",
+   "script": "analysis/robust/rb_kober_position.py",
+   "date": "2026-12-07"
+  }
  ]
 }
