@@ -32,3 +32,15 @@ a = sum(f[0] in ('I', 'JA', 'U') for f in RB); c = sum(f[0] in ('I', 'JA', 'U') 
 out['linear_b_control'] = dict(religious=[a, len(RB)], other=[c, len(AB)], p=fisher_exact([[a, len(RB) - a], [c, len(AB) - c]], alternative='greater')[1])
 print(out['linear_b_control'])
 json.dump(out, open('/home/claude/linear-a-atlas/data/votive_initials.json', 'w'), indent=1)
+# contrast: last signs (families by last three signs), offering objects vs administrative clay
+VE = collections.defaultdict(set)
+for o in O:
+    for w in (o.get('words') or '').split():
+        s = w.split('-')
+        if '-' in w and '*' not in w and len(s) >= 3: VE[o.get('group')].add(tuple(s[-3:]))
+RE_, AE = VE['Religious / votive'], VE['Administrative clay']
+cR = collections.Counter(f[-1] for f in RE_); cA = collections.Counter(f[-1] for f in AE)
+ends = sorted(((fisher_exact([[cR[s], len(RE_) - cR[s]], [cA[s], len(AE) - cA[s]]])[1], s, cR[s], cA[s]) for s in set(cR) | set(cA) if cR[s] + cA[s] >= 5))
+out['endings_contrast'] = [dict(sign=s, votive=a, admin=c, p=p) for p, s, a, c in ends[:8]]
+print(out['endings_contrast'][:3])
+json.dump(out, open('/home/claude/linear-a-atlas/data/votive_initials.json', 'w'), indent=1)
