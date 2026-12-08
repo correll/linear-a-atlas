@@ -640,7 +640,7 @@
     "observed": 131
    },
    {
-    "label": "Classed as names of people or places",
+    "label": "Classed as local entry words (names, or classes of people or goods)",
     "observed": 40
    },
    {
@@ -659,10 +659,11 @@
    }
   ],
   "detail": "Names: site-bound and followed by a number (PA-I-TO, KI-DA-RO, PA-RA-NE, DA-I-PI-TA, SA-RU, DI-DE-RU, TA-NA-TI). Headings: first word, no number (I-RA₂, KA-PA, SI-KA, A-SI-JA-KA). Formula words: on offering objects. KU-RO comes out as the summary term. A further 31 words sit right before a commodity sign (SA-RA₂, A-DU, KU-NI-SU, DA-ME, KI-RE-TA-NA): in Linear B that slot holds the recipient, so position alone cannot say whether they name a recipient or a kind of goods; they are labelled as such rather than forced into a class. Misses: KI-RO and PO-TO-KU-RO, which occur at Haghia Triada only and look like names to the rules.",
-  "caveat": "Rules are simple and Haghia Triada dominates. Clay fabric and sign-shape (hand) data would add independent evidence; they are not in the corpus yet.",
+  "caveat": "Rules are simple and Haghia Triada dominates. Clay fabric and sign-shape (hand) data would add independent evidence; they are not in the corpus yet. Checked on Linear B, the 'followed by a number' rule picks common words (classes of people or goods) as often as names, so that class is now labelled 'local entry word' (see 'Checked on Linear B, followed by a number does not mean name').",
   "data": [
    "word_roles2"
-  ]
+  ],
+  "updated": "2026-12-07"
  },
  {
   "id": "loanwords",
@@ -1324,7 +1325,7 @@
     "control": "4 common words (de-do-me-na 'given', qe-te-o 'to be paid', ri-ta 'linen', a-re-po-zo-o 'unguent boilers')"
    }
   ],
-  "detail": "So the 40 Linear A words labelled 'name (person or place)' are better read as 'entry words': names, or categories of people and goods. Headings are the safer source of Minoan names and places.",
+  "detail": "So the 40 Linear A words the rules had labelled names are now labelled 'local entry word (name, or class of people or goods)'. Headings are the safer source of Minoan names and places.",
   "caveat": "Classification of the Linear B words by hand from standard Mycenaean readings; 11 words left unclear. Linear B lists may be organised differently from Linear A ones.",
   "data": [
    "roles_lb"

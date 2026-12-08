@@ -1,12 +1,27 @@
 [
- {"id": "roleslb", "area": "Administration", "status": "holds", "added": "2026-12-07",
+ {
+  "id": "roleslb",
+  "area": "Administration",
+  "status": "holds",
+  "added": "2026-12-07",
   "title": "Checked on Linear B, 'followed by a number' does not mean 'name'",
   "claim": "The Linear A role rules call a word a name when it is usually followed directly by a number. Run on Knossos and Pylos Linear B, where meanings are known, the same rule picks out more common words than names: classes of people and things (ko-wo 'boys', ko-wa 'girls', me-zo-e 'larger', a-ko-so-ne 'axles') as often as personal names. Words that head a document are reliable: in Linear B they are almost all place names, ethnics or personal names.",
   "numbers": [
-   {"label": "Linear B words usually followed by a number (3+ documents)", "observed": "7 names of 19 classified", "control": "12 common words; site spread does not separate them"},
-   {"label": "Linear B words usually heading a document", "observed": "38 names of 42 classified", "control": "4 common words (de-do-me-na 'given', qe-te-o 'to be paid', ri-ta 'linen', a-re-po-zo-o 'unguent boilers')"}
+   {
+    "label": "Linear B words usually followed by a number (3+ documents)",
+    "observed": "7 names of 19 classified",
+    "control": "12 common words; site spread does not separate them"
+   },
+   {
+    "label": "Linear B words usually heading a document",
+    "observed": "38 names of 42 classified",
+    "control": "4 common words (de-do-me-na 'given', qe-te-o 'to be paid', ri-ta 'linen', a-re-po-zo-o 'unguent boilers')"
+   }
   ],
-  "detail": "So the 40 Linear A words labelled 'name (person or place)' are better read as 'entry words': names, or categories of people and goods. Headings are the safer source of Minoan names and places.",
+  "detail": "So the 40 Linear A words the rules had labelled names are now labelled 'local entry word (name, or class of people or goods)'. Headings are the safer source of Minoan names and places.",
   "caveat": "Classification of the Linear B words by hand from standard Mycenaean readings; 11 words left unclear. Linear B lists may be organised differently from Linear A ones.",
-  "data": ["roles_lb"]}
+  "data": [
+   "roles_lb"
+  ]
+ }
 ]

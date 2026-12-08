@@ -87,7 +87,7 @@ def role(r):
     if r["first"] >= 0.6 and r["then_number"] < 0.5:
         return "heading / title"
     if r["then_number"] >= 0.5 and (r["p_site"] < 0.1 or r["sites"] == 1):
-        return "name (person or place)"
+        return "local entry word (name, or class of people or goods)"
     if r["then_number"] >= 0.5:
         return "entry word, widespread"
     return "unclear"

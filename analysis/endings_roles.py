@@ -4,7 +4,7 @@ Mutual information of final sign x role vs roles shuffled across words."""
 import json, math, random, collections
 import numpy as np
 R = json.load(open('/home/claude/linear-a-atlas/data/word_roles2.json'))['roles']
-keep = {'name (person or place)': 'name', 'before a commodity sign (recipient or kind of goods)': 'before goods', 'heading / title': 'heading', 'formula / religious': 'formula', 'entry word, widespread': 'entry'}
+keep = {'local entry word (name, or class of people or goods)': 'name', 'before a commodity sign (recipient or kind of goods)': 'before goods', 'heading / title': 'heading', 'formula / religious': 'formula', 'entry word, widespread': 'entry'}
 rows = [(r['word'].split('-')[-1], keep[r['role']]) for r in R if r['role'] in keep and '-' in r['word']]
 def mi(p):
     n = len(p); a = collections.Counter(x for x, _ in p); b = collections.Counter(y for _, y in p); j = collections.Counter(p)
