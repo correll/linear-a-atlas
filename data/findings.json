@@ -260,13 +260,25 @@
     "label": "KU-RO totals that balance, simple suffix sums",
     "observed": "9 of 25",
     "control": "1.15 at random"
+   },
+   {
+    "label": "Totals that balance on texts with no damage",
+    "observed": "7 of 14",
+    "control": "3 of 13 on damaged texts (p 0.15)"
+   },
+   {
+    "label": "Clean-text failures off by less than one unit",
+    "observed": "2 of 7",
+    "control": "HT 9a (31 vs 31¾), HT 13 (131 vs 130½)"
    }
   ],
-  "detail": "HT 118: KI 10 + 4 + 1 = 15. On HT 102, SA-RA₂ grain 976 + 33 + 33 + 10 + 3 + 5 = KU-RO 1060.",
+  "detail": "HT 118: KI 10 + 4 + 1 = 15. On HT 102, SA-RA₂ grain 976 + 33 + 33 + 10 + 3 + 5 = KU-RO 1060. Of the failures on undamaged texts, two miss by a fraction (a misread fraction value or a scribal slip) and three give a total well above everything on the face (HT 110a: 100 vs 21; HT 122a: 31 vs 22; HT 123+124b: 20 vs 29), which points to totals carried over from another face or document rather than to KU-RO meaning something other than 'total'.",
   "caveat": "Fraction values follow Corazza et al. (2021); several unbalanced totals sit on broken tablets.",
   "data": [
-   "audit"
-  ]
+   "audit",
+   "kuro_damage"
+  ],
+  "updated": "2026-12-07"
  },
  {
   "id": "quantities",
