@@ -1145,6 +1145,13 @@
    "detail": "re-running analysis/kober3.py (with out/words.json from analyze.py): shared consonant 154 vs 139.5 (p 0.074), vowel 497 vs 469 (p 0.061), as quoted for all positions",
    "script": "analysis/kober3.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "are the consonant-keeping pairs related words?",
+   "verdict": "weakens",
+   "detail": "word-end pairs that keep the consonant share a site in 40 of 106 cases (38%), pairs that change it in 340 of 1076 (32%; p 0.12); same kind of text 67% vs 59% (p 0.06)",
+   "script": "analysis/robust/rb_kober_related.py",
+   "date": "2026-12-07"
   }
  ],
  "wordnet": [
