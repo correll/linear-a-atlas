@@ -122,7 +122,7 @@ T = [  # future observations that would decide things
  ("T4", "Libation formula in west Crete with east-Cretan spellings", "Would separate dialect from local workshop habits.", ["H22", "H7", "H2"]),
  ("T5", "A Haghia Triada seal on a nodule found elsewhere, with its mark", "Would show the seal offices worked between sites.", ["H9", "H20"]),
  ("T6", "Seal 142's names on a tablet listing people", "Would confirm the roundel words are names.", ["H10", "H15"]),
- ("T7", "A transaction term (like KU-RO) used in a different role at another site", "Linear B shows that changing company alone is not diagnostic; a changed role would be.", ["H3", "H21"]),
+ ("T7", "A word whose meaning visibly differs between sites (e.g. the same word totalling different goods)", "Linear B shows that neither changed company nor changed slot is diagnostic; only a contradiction in what the word counts would be.", ["H3", "H21"]),
  ("T9", "RI-KA-TA on a tablet from Lyktos or next to a place-name list", "Would turn the Egyptian match into an anchor.", ["H26"]),
  ("T10", "A new tablet archive outside Haghia Triada", "Each 50 tablets add about 8 classifiable words; the main route to more tests.", ["H2", "H3", "H15", "H21", "H26"]),
  ("T11", "The GORILA supplement and the missing Khania roundels and nodules", "Would complete the sealing documents the seal tests rely on.", ["H9", "H10", "H20"]),

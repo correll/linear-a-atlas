@@ -805,30 +805,6 @@
   ]
  },
  {
-  "id": "localmeaning",
-  "area": "Places and people",
-  "status": "open",
-  "title": "A word keeping different company at different sites does not prove local meaning",
-  "claim": "The obvious test of locally different meanings is a word that goes with different goods at different sites. Linear A has only 4 words with enough cross-site entries to test, and they show no excess. Linear B, where one language is certain, shows the pattern strongly: so the pattern cannot tell local meaning from local names and local book-keeping.",
-  "numbers": [
-   {
-    "label": "Linear A words at 2+ sites with 3+ commodity entries",
-    "observed": 4,
-    "control": "divergence 1.00 vs 0.91 shuffled (p 0.15)"
-   },
-   {
-    "label": "Linear B words (Knossos, Pylos, Thebes, Mycenae), same test",
-    "observed": 46,
-    "control": "divergence 0.88 vs 0.67 shuffled (p < 0.001)"
-   }
-  ],
-  "detail": "Divergence is the mean difference between a word's commodity-sign profiles at two sites (total variation distance, 0 to 1), compared with the same entries reshuffled between sites. Linear B words such as personal names recur at Knossos and Pylos for different people with different goods; the same would happen in Linear A. A diagnostic test needs a word whose role is clear (a transaction term such as KU-RO) changing role between sites, not just its company.",
-  "caveat": "This removes one line of support for local meaning (and the 'future find' that relied on it); it does not refute local meaning.",
-  "data": [
-   "local_meaning"
-  ]
- },
- {
   "id": "discdavis",
   "area": "Phaistos Disc",
   "status": "holds",
@@ -1382,5 +1358,36 @@
   "data": [
    "scribe_fractions"
   ]
+ },
+ {
+  "id": "localmeaning",
+  "area": "Places and people",
+  "status": "open",
+  "title": "A word keeping different company at different sites does not prove local meaning",
+  "claim": "The obvious test of locally different meanings is a word that goes with different goods at different sites. Linear A has only 4 words with enough cross-site entries to test, and they show no excess. Linear B, where one language is certain, shows the pattern strongly: so the pattern cannot tell local meaning from local names and local book-keeping.",
+  "numbers": [
+   {
+    "label": "Linear A words at 2+ sites with 3+ commodity entries",
+    "observed": 4,
+    "control": "divergence 1.00 vs 0.91 shuffled (p 0.15)"
+   },
+   {
+    "label": "Linear B words (Knossos, Pylos, Thebes, Mycenae), same test",
+    "observed": 46,
+    "control": "divergence 0.88 vs 0.67 shuffled (p < 0.001)"
+   },
+   {
+    "label": "Same word, different slot at another site (what follows it, whether it heads the text)",
+    "observed": "Linear A: only 2 testable word-site pairs",
+    "control": "Linear B: 85 pairs, slot differs well beyond chance (distance 0.63 vs 0.42, p 0.0005), with the same meaning"
+   }
+  ],
+  "detail": "Divergence is the mean difference between a word's commodity-sign profiles at two sites (total variation distance, 0 to 1), compared with the same entries reshuffled between sites. Linear B words such as personal names recur at Knossos and Pylos for different people with different goods; the same would happen in Linear A. A diagnostic test needs a word whose role is clear (a transaction term such as KU-RO) changing role between sites, not just its company. Even a change of slot is not diagnostic: in Linear B the same word often sits in a different place in the entry at Knossos and at Pylos (different tablet formats), without any change of meaning.",
+  "caveat": "This removes one line of support for local meaning (and the 'future find' that relied on it); it does not refute local meaning.",
+  "data": [
+   "local_meaning",
+   "role_shift"
+  ],
+  "updated": "2026-12-07"
  }
 ]
