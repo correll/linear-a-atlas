@@ -1,0 +1,55 @@
+"""Plan P3: one run per language hypothesis with meaning-constrained matching (co/language_test.py). Glossed word
+lists of candidate languages (ancient-scripts-datasets, Nacryos 2026, CC BY-SA 4.0: Wiktionary, eDiAna, Palaeolexicon;
+kept outside the repository in ~/Downloads/linear-a-lexicons): Hittite, Luwian, Hurrian, Urartian, Ugaritic,
+Proto-Semitic, Etruscan, Lycian, Elamite; Greek = Dodson's lexicon. For each list:
+  control  Linear B terms with their fine semantic fields: only Greek should stand out;
+  test     Linear A terms (kind at 80%+ in the evidence store) with coarse fields.
+Score = form-matched terms whose matched word has a gloss in the term's field; null = fields shuffled among the terms
+(10,000). Lists differ greatly in size, so each row also gives the number of glossed entries.
+Writes data/language_hyp.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
+import json, csv, sys, collections, os, re
+sys.path.insert(0, ROOT + "/analysis/co")
+import language_test as LT
+LEX = os.path.expanduser(os.environ.get("ATLAS_LEX", "~/mnt/Downloads/linear-a-lexicons"))
+NAMES = {"hit": "Hittite", "xlw": "Luwian", "xhu": "Hurrian", "xur": "Urartian", "uga": "Ugaritic", "sem-pro": "Proto-Semitic", "ett": "Etruscan", "xlc": "Lycian", "elx": "Elamite"}
+def tsv_index(code):
+    I = collections.defaultdict(list); n = 0; p = os.path.join(LEX, f"lexicon_{code}.tsv")
+    if not os.path.exists(p) or os.path.getsize(p) < 1000: return None, 0
+    for r in csv.DictReader(open(p, encoding="utf-8"), delimiter="\t"):
+        gl = (r.get("Concept_ID") or "").replace("_", " "); sca = r.get("SCA") or ""
+        if gl in ("", "-", "(unknown)") or sca in ("", "-"): continue
+        n += 1
+        for k in LT.key_list(LT.render(sca)): I[k].append((r["Word"], gl))
+    return I, n
+def hebrew_index():
+    """Strong's Hebrew dictionary (1894, public domain; JSON by Open Scriptures, CC BY-SA): 8,674 lemmas with
+    transliteration and glosses. Biblical Hebrew stands in for West Semitic as later Greek stands in for Mycenaean."""
+    import unicodedata
+    p = os.path.join(LEX, "strongs_hebrew.js")
+    if not os.path.exists(p): return None, 0
+    s = open(p, encoding="utf-8").read(); s = s[s.index("{", s.index("var strongsHebrewDictionary")):s.rindex("}") + 1]
+    D = json.loads(s); I = collections.defaultdict(list)
+    for e in D.values():
+        x = "".join(c for c in unicodedata.normalize("NFD", (e.get("xlit") or "").lower()) if unicodedata.category(c) != "Mn")
+        for a, b in (("ch", "k"), ("sh", "s"), ("ts", "s"), ("th", "t"), ("ph", "p"), ("kh", "k"), ("y", "j")): x = x.replace(a, b)
+        sca = "".join(c for c in x.upper() if c.isalpha() and c.isascii() and c != "H")
+        gl = (e.get("strongs_def") or "") + "; " + (e.get("kjv_def") or "")
+        for k in LT.key_list(LT.render(sca)): I[k].append((e.get("xlit"), gl))
+    return I, len(D)
+if __name__ == "__main__":
+    FINE = dict(LT.KEYS); TB = {w: f for f, s in LT.FIELD.items() for w in s.split()}
+    COARSE = {"LA transaction": "|".join(FINE[k] for k in ("total, so much", "owed, not delivered", "delivery, payment, allocation")),
+              "LA religious": "|".join(FINE[k] for k in ("deity, cult", "delivery, payment, allocation")),
+              "LA place": r"\b(city|town|village|mountain|place|land|river)\b"}
+    led = json.load(open(ROOT + "/data/evidence.json"))["ledger"]
+    TA = {w: "LA " + x["kind"] for w, x in led.items() if x["posterior"] >= .8 and x["kind"] in ("transaction", "religious", "place")}
+    lists = [("Greek (Dodson)", LT.greek_index(), 5408), ("Hebrew (Strong)",) + hebrew_index()] + [(NAMES[c],) + tsv_index(c) for c in NAMES]
+    out = {"linear_a_terms": len(TA), "linear_b_terms": len(TB), "languages": {}}
+    for name, I, n in lists:
+        if I is None: out["languages"][name] = "list not available"; print(name, "not available"); continue
+        LT.KEYS.clear(); LT.KEYS.update(FINE); b = LT.run(TB, I)
+        LT.KEYS.clear(); LT.KEYS.update(COARSE); a = LT.run(TA, I)
+        out["languages"][name] = dict(glossed_entries=n, linear_b=b, linear_a=a)
+        print(f"{name:16s} entries {n:5d} | LB fits {b['meaning_fits']:2d}/{b['with_a_form_match']:3d} shuffled {b['shuffled_mean']:5.2f} p {b['p']:.4f} | LA fits {a['meaning_fits']}/{a['with_a_form_match']} shuffled {a['shuffled_mean']:.2f} p {a['p']:.3f} {a['examples'][:4]}")
+    json.dump(out, open(ROOT + "/data/language_hyp.json", "w"), indent=1, ensure_ascii=False)

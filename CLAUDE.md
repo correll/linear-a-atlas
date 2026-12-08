@@ -111,9 +111,12 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       B with half the gold held out. Emotions and abstractions enter only with their measured (near-zero) rate.
 - [~] **P3 Language priors as hypotheses.** (8 Dec, `co/language_test.py`: meaning-constrained matching finds Greek in
       Linear B, 24 fitting matches vs 10.6 shuffled, p 0.0001, with a New Testament lexicon; power 36% / 74% / 97% at
-      20 / 40 / 80 terms. Linear A vs Greek: 1 vs 1.3. Next: bring the glossed Hittite, Luwian, Hurrian, Ugaritic and
-      Proto-Semitic lists to the Mac (browser download from GitHub: Nacryos/ancient-scripts-datasets), run each
-      hypothesis; raise the number of Linear A terms with a field.) Run the solver once per language hypothesis, with that language's
+      20 / 40 / 80 terms. Linear A vs Greek: 1 vs 1.3. Step 23, `co/language_hyp.py`: lexicons in `~/Downloads/linear-a-lexicons/` (fetch through the
+      built-in browser from cdn.jsdelivr.net/gh/<owner>/<repo>@<commit>/…, raw.githubusercontent blocks fetch);
+      control ok (Linear B: Greek 24 vs 10.6, Hebrew 11 vs 7.9 n.s.); Linear A: Greek 4 vs 4.6, Hebrew 2 vs 2.8.
+      Blockers: (a) candidate lists of 139–503 glossed words are useless — get large glossaries (ORACC Akkadian,
+      eDiAna Luwian [xlw.tsv download pending], a Hittite glossary, Hurrian); (b) only ~15 Linear A terms have a
+      field; 40+ needed.) Run the solver once per language hypothesis, with that language's
       lexicon as a prior on concept choices, and compare total evidence against the same lexicon shuffled.
       Power first: how big a Bayes factor does blind Linear B give for Greek at Linear A's size?
 - [ ] **P4 Linear A runs.** Full solve; lexicon with marginals and bit ledger; per-artifact scores and the

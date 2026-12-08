@@ -54,3 +54,4 @@
 - 8 Dec: P2 first cut (co/concept_prior.py): fields and token shares; top-25 words are terms 23/25 in Linear B. name_vs_group: slot features do not separate names from titles.
 - 8 Dec: frequency prior gated and added to the evidence store (6+ tablets counts against 'person'). Evidence store: 129 words at 80%+.
 - 8 Dec: steps 21–22: offering_classes; language_test (meaning-constrained matching works on Linear B with Dodson's lexicon, bundled in pyaegean at data/bundled/greek/dodson.json). Never print a whole bundled lexicon to the tool output.
+- 8 Dec: step 23 language hypotheses (co/language_hyp.py). Lexicons outside the repo in ~/Downloads/linear-a-lexicons (asd TSVs, Strong's Hebrew). Browser fetch works from cdn.jsdelivr.net with a commit hash; downloads can take minutes to land.

@@ -42,6 +42,7 @@ def keys_of(word):
 def run(terms, I, n=10000, seed=1):
     """terms: {word: field}. Returns matches with a fitting gloss, against fields shuffled."""
     W = [w for w in terms if any(k in I for k in keys_of(w))]
+    if not W: return dict(terms=len(terms), with_a_form_match=0, meaning_fits=0, shuffled_mean=0.0, p=1.0, examples=[])
     cand = {w: [gl for k in keys_of(w) for _, gl in I.get(k, [])] for w in W}
     hit = lambda w, f: any(re.search(KEYS[f], gl, re.I) for gl in cand[w])
     H = np.array([[hit(w, f) for f in KEYS] for w in W]); F = list(KEYS); fi = np.array([F.index(terms[w]) for w in W])
