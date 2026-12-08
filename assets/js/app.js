@@ -914,6 +914,7 @@
     site_fractions: 'Entries with and without fractions per site.',
     ligatures_sites: 'How many sites use each commodity ligature, compared with words of similar frequency.',
     position_entropy: 'How varied the first, middle and last signs of words are: Linear A, Linear B (Knossos, Pylos), Cypriot.',
+    suffix_lb: 'Word + final-sign pairs against position-shuffled vocabularies, Linear A vs Knossos and Pylos Linear B.',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',
