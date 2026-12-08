@@ -214,6 +214,29 @@ def run(E, FACTS, voc):
                     f"carries the published affix {a} ({genre}); " + ("a candidate verb, as in the libation formula" if "offering" in genre else "outside offering texts, so perhaps a different element"), literal=False)
     meta.append(dict(id="R15", title="Find published multi-sign affixes elsewhere", text="Affixes of two or more signs proposed in print (TA-NA-, -U-TI-NU) are looked for in every word; in offering texts the word becomes a candidate verb, elsewhere the match is flagged as possibly a different element."))
 
+    # R20: what the Linear B series say about shared words -------------------------------------------
+    SER = {"A": "personnel lists", "B": "personnel lists", "C": "livestock", "D": "sheep records (shepherds and places)",
+           "E": "grain and land records", "Fp": "oil offerings to deities", "Fs": "offerings", "Fr": "perfumed oil", "F": "foodstuffs",
+           "G": "spices", "J": "bronze", "K": "vessels", "L": "textiles", "M": "hides and dues", "N": "flax", "O": "wool",
+           "R": "weapons", "S": "chariots", "T": "furniture and vessels", "U": "miscellaneous", "V": "lists of persons or things", "W": "labels", "X": "unclassified"}
+    def domain(ser):
+        for k in (ser[:2], ser[:1]):
+            if k in SER: return SER[k]
+        return None
+    for x in json.load(open(ROOT + "linear_b_parallels.json")):
+        if x["kind"] != "same word in Linear B": continue
+        sers = re.findall(r"\b(KN|PY|TH|MY|TI|KH)\s+([A-Z][a-z]?)", x["linear_b"])
+        doms = collections.Counter(domain(s) for _, s in sers if domain(s))
+        if not doms: continue
+        top = ", ".join(f"{d} ({n})" for d, n in doms.most_common(3))
+        people = sum(n for d, n in doms.items() if d.startswith(("personnel", "sheep", "lists of persons")))
+        add("R20", "w:" + x["word"], "linear_b_context", top, "Linear B series of the same word: " + ", ".join(f"{a} {s}" for a, s in sers[:8]), literal=True)
+        if people >= max(1, sum(doms.values()) / 2) and ("w:" + x["word"]) not in places:
+            add("R20", "w:" + x["word"], "probably", "personal name (Linear B lists it among people)", "most of its Linear B occurrences are in personnel or sheep lists, where names stand", literal=True)
+        if any(d.startswith(("oil offerings", "offerings")) for d in doms):
+            add("R20", "w:" + x["word"], "may_be", "a deity, sanctuary or offering term (Linear B offering tablets)", "found on Linear B offering tablets (Fp, Fs)", literal=True)
+    meta.append(dict(id="R20", title="Read shared words by their Linear B series", text="A Linear A word that Linear B also writes takes a hint from the Linear B tablet series it appears in: personnel and sheep lists suggest a name, offering tablets a deity or sanctuary word."))
+
     # R11: conflicts between layers ---------------------------------------------------------------
     conf = []
     for s, L in by_s.items():
