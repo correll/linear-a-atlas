@@ -54,7 +54,8 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 - KU-RO audit split by damage: 7 of 14 totals balance on undamaged texts; two misses are by a fraction, two
   totals exceed everything on the face (carried totals).
 - Within one tablet, HT 123+124a gives *308 at about a quarter of the olives to every recipient.
-- Scribes differ in how often they write fractions, beyond goods and amount size (p 0.0003).
+- Scribes differ in how often they write fractions (p 0.0003 shuffling entries, but only p 0.04 shuffling whole
+  tablets, the fairer test).
 - Nodule marks: KU/KA/SI/RO recur across many seals (a shared code), but each seal uses its own mix
   (χ² 51, p 7×10⁻⁶; replicated on the DBAS nodule catalogue). **Correction:** an earlier version today said
   the mix was the same on every seal; it had used the DBAS per-seal 'marks' field, which is not a nodule count.
@@ -82,8 +83,8 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 - **Ligatures travel, words stay home.** Commodity ligatures (OLE+KI, GRA+PA, CYP+E…) on 3+ documents are
   shared between sites 58% of the time against 31% for words; Linear B ligatures are not more shared than its
   words (36% vs 34%). One notation for goods across Crete.
-- **Fractions are a matter of hands, not sites.** Hands at Haghia Triada differ in fraction use beyond goods
-  and amount size (p 0.0003); sites do not (p 0.20).
+- **Fractions: hands, not sites.** Hands at Haghia Triada differ in fraction use (p 0.04 at tablet level);
+  sites do not (p 0.20).
 - **Hieroglyphic and the Disc fail the company test** with Davis's values (see above); the Disc's earlier
   pair test passed, so the two Disc tests now disagree.
 - **Seal CMS II.6 11**: marks and full words share one deposit; GORILA assigns each mark to essentially one
