@@ -229,7 +229,8 @@ than readings; the map's 'Word → place' layer links DI-KI-TE to the Diktaian Z
 
 ## Tried and dropped
 
-Night of 8 Dec (scripts in `analysis/dropped/`): suffixed forms vs their base, where each stands on the document (only 6 Linear A pairs with both forms used twice; in Linear B suffixed forms keep the base's role, so the test measures relatedness, not case); classifier-first vs classifier-second in two-word list entries (18 Linear A entries on 7 tablets; Linear B itself is mixed, p 0.13–0.40); blind goods-loan test (kept in vocabbench as exploratory: no power even inside Greek).
+Night of 8 Dec (scripts in `analysis/dropped/`): suffixed forms vs their base, where each stands on the document (only 6 Linear A pairs with both forms used twice; in Linear B suffixed forms keep the base's role, so the test measures relatedness, not case); classifier-first vs classifier-second in two-word list entries (18 Linear A entries on 7 tablets; Linear B itself is mixed, p 0.13–0.40); blind goods-loan test (kept in vocabbench as exploratory: no power even inside Greek); fraction values from KU-RO totals (glyph text, contested signs tried at 16 values each): only 17 undamaged totals with 2+ entries, 4 with fractions, none with the contested H, D or B, so the totals cannot choose between Schrijver 2014 and Corazza et al. 2021.
+roles3 per kind: recall person 72%, place 50%, religious 100%, transaction 78%; leaving any one kind out keeps the result (68–82% vs 33–36%, p ≤ 0.001), so the offering-object kind does not carry it.
 LB to-so totals as calibration (almost all damaged); MM→LM IB vocabulary continuity (21 word types);
 east/west and votive/admin company comparisons (too small); acrophony of abbreviations and of ligature
 components (not separable from frequency); affixed-word share votive vs admin (34% vs 34%); writing density

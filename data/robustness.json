@@ -1461,6 +1461,13 @@
    "detail": "Linear B 46% vs 25% shuffled (p 0.004, 10,000 shuffles; 168 of 200 matched subsets significant); Linear A on the same features 64%",
    "script": "analysis/roles3_lb.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "which kinds carry it (confusion matrix; each kind left out)",
+   "verdict": "holds",
+   "detail": "recall person 72%, place 50%, religious 100%, transaction 78%; without person: 71% vs 33% (p 0.0011); without place: 81% vs 36% (p 0.0001); without religious: 68% vs 34% (p 0.0005); without transaction: 82% vs 35% (p 0.0001)",
+   "script": "analysis/robust/rb_roles3_classes.py",
+   "date": "2026-12-07"
   }
  ],
  "goodslexicon": [
