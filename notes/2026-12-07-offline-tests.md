@@ -52,8 +52,10 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
   totals exceed everything on the face (carried totals).
 - Within one tablet, HT 123+124a gives *308 at about a quarter of the olives to every recipient.
 - Scribes differ in how often they write fractions, beyond goods and amount size (p 0.0003).
-- Nodule marks: KU/KA/SI/RO occur in the same mix on every busy seal (a shared code); KU, KA, SI, TE are
-  also tablet abbreviations, ZE and RO are not. The ring CMS II.6 11 also carries the words I-RA₂, SI-KA,
+- Nodule marks: KU/KA/SI/RO recur across many seals (a shared code), but each seal uses its own mix
+  (χ² 51, p 7×10⁻⁶; replicated on the DBAS nodule catalogue). **Correction:** an earlier version today said
+  the mix was the same on every seal; it had used the DBAS per-seal 'marks' field, which is not a nodule count.
+  KU, KA, SI, TE are also tablet abbreviations, ZE and RO are not. The ring CMS II.6 11 also carries the words I-RA₂, SI-KA,
   DA-KA — frequent words the literature hardly mentions.
 
 ## Places and religion
