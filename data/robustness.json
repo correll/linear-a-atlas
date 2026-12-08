@@ -212,6 +212,20 @@
    "detail": "Replication on the SigLA transcription (40 shared signs): initial ρ 0.60, final ρ 0.20 (initial p 0.00005; final p 0.22)",
    "script": "*_sigla.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "without the pure vowel signs",
+   "verdict": "holds",
+   "detail": "leaving out A, E, I, O, U (which start words in any syllabary): word-initial rates still correlate, ρ 0.67 (p 0.0002)",
+   "script": "inline",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "frequent signs only",
+   "verdict": "holds",
+   "detail": "signs with 20+ words in both scripts: ρ 0.63 (p 0.0002)",
+   "script": "inline",
+   "date": "2026-12-07"
   }
  ],
  "locality": [
@@ -598,6 +612,13 @@
    "verdict": "holds",
    "detail": "no word changes role; 125 words; Knossos check 3 of 3 (chance 0.026); Hogan cross-check 47 of 64",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "other random seeds",
+   "verdict": "holds",
+   "detail": "re-running with two other seeds for the random-document nulls changes the role of 0 and 0 of 125 words",
+   "script": "analysis/roles2.py (seed varied)",
    "date": "2026-12-07"
   }
  ],
