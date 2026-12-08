@@ -242,6 +242,6 @@ PROJECT = [
     ("g:Minoan", "greek_adaptation", "Knossos Linear B writes Minoan names with a Greek -o in place of a final vowel 8 times more than chance (13 vs 1.6); 7 of the 13 end in -RE/-RU", "greekadaptation", "agrees: Salgarella 2025 (-RU, -RE = Greek -os)"),
     ("m:-RE", "becomes_in_greek", "-RO (Knossos Linear B renders -RE/-RU names as -ro)", "greekadaptation", ""),
     ("g:Hieroglyphic", "word_structure", "Cretan Hieroglyphic words are built like Linear A words (same length mix, same sign-position contrast); Phaistos Disc words are not", "chdiscstructure", "genre-sensitive: Linear A offering texts differ from Linear A accounts"),
-    ("g:Accounting", "goods_words", "words are not tied to one kind of goods across documents as in Linear B (held-out +0.15 vs +0.50 at equal size): goods are written with signs, words name people, places and transactions", "goodslexicon", "agrees: grain words are recipients"),
+    ("g:Accounting", "goods_words", "words keep their place in a document across tablets (68% held-out vs 35%) but not their goods (+0.15 vs Linear B +0.50 at equal size): goods are written with signs, words name people, places and transactions", "goodslexicon", "agrees: grain words are recipients"),
     ("g:Minoan", "word_kinds", "persons, places, transaction terms and formula words can be told apart from usage alone (71% vs 26% shuffled, 42 outside-labelled words)", "roles3", ""),
 ]
