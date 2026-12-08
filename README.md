@@ -12,7 +12,8 @@ control, including the ones that failed.
 |---|---|
 | Objects | All 1,721 inscribed objects, with drawing/photo (linked from lineara.xyz), Linear A glyphs, reading, SigLA's reading, findspot, scribe, museum number, size, seal, and links to connected objects |
 | Map | Findspots, shared words between sites, and seals that stamped clay at more than one site |
-| Findings | Each test with the observed number and its control |
+| Findings | Each test with the observed number and its control; 'Recent' shows what was added or updated last |
+| Hypotheses | What rests on what, and which future finds would change most |
 | Data & methods | Every data file, sources and licences |
 
 ## Headline results
@@ -22,6 +23,9 @@ control, including the ones that failed.
 - At Haghia Triada each seal goes with one of two sets of written marks (*301/ZE or KA/KU/SI/RO/TE), confirmed on an independent seal catalogue; whether a nodule was written on at all depended on the seal.
 - Tablet format is set by the site, not by the scribe.
 - The libation formula keeps a fixed word order everywhere; east Crete spells it differently.
+- Signs that Linear B gives the same consonant keep the same company inside Linear A words (21% vs 7% by chance; 35% vs 8% on the SigLA transcription), which the "shapes only" view cannot explain. Vowels do not group as they do in Greek, and the P, J and Z series look doubtful.
+- Linear A has no small set of favourite word endings, unlike Greek in either Linear B or the Cypriot syllabary; the I- prefix is specific to Linear A, while the A- excess also appears in Greek.
+- Methods are checked on Linear B where meanings are known: 'followed by a number' picks common words as often as names there, so the Linear A label is now 'local entry word'.
 
 See the Findings page for numbers, controls, caveats and the negative results.
 
@@ -31,7 +35,8 @@ See the Findings page for numbers, controls, caveats and the negative results.
 index.html            single-page site (no build step)
 assets/css, js, img   styles, app code (d3 v7 from cdnjs), motifs
 data/                 JSON data behind every number (CC BY-NC-SA 4.0, see DATA_LICENSE.md)
-analysis/             Python scripts that produced the data
+analysis/             Python scripts that produced the data (index in analysis/README.md)
+notes/                dated working notes on test sessions
 ```
 
 The analysis scripts were written in a working environment and read local copies of the sources
