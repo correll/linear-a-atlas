@@ -627,19 +627,11 @@
    "survives_bh": false
   },
   {
-   "finding": "scribegoods",
-   "status": "holds",
-   "label": "Guessing a tablet's hand from its words, goods, ligatures, fractions and width (nearest neighbour, 89 tablets, 15 hands)",
-   "p": 0.04,
-   "bh_threshold": 0.03185,
-   "survives_bh": false
-  },
-  {
    "finding": "formulaslots",
    "status": "open",
    "label": "Only slot whose variant follows region: I-PI-NA-MA / I-PI-NA-MI-NA",
    "p": 0.04,
-   "bh_threshold": 0.03226,
+   "bh_threshold": 0.03185,
    "survives_bh": false
   },
   {
@@ -647,7 +639,7 @@
    "status": "open",
    "label": "Same, shuffling whole tablets between hands (faces merged, 60 tablets)",
    "p": 0.04,
-   "bh_threshold": 0.03266,
+   "bh_threshold": 0.03226,
    "survives_bh": false
   },
   {
@@ -655,7 +647,7 @@
    "status": "holds",
    "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
    "p": 0.04,
-   "bh_threshold": 0.03306,
+   "bh_threshold": 0.03266,
    "survives_bh": false
   },
   {
@@ -663,6 +655,14 @@
    "status": "open",
    "label": "Frequency-matched random values",
    "p": 0.043,
+   "bh_threshold": 0.03306,
+   "survives_bh": false
+  },
+  {
+   "finding": "scribegoods",
+   "status": "holds",
+   "label": "Guessing a tablet's hand from its words, goods, ligatures, fractions and width (nearest neighbour, 89 tablets, 15 hands)",
+   "p": 0.045,
    "bh_threshold": 0.03347,
    "survives_bh": false
   },

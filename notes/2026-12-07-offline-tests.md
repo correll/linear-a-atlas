@@ -185,6 +185,20 @@ Direction 4 (power), new: about 60 persons (some 11 list tablets) outside Haghia
 
 Knowledge graph: the Knossos ivory sceptre (KN Zg 57/58) as document entities from the preliminary publication; three new future finds in the hypothesis graph (T15 the KN Zg 58 fraction sequence, T16 personnel lists outside Haghia Triada, T17 the KN Zg 57 reading).
 
+### 10,000 permutations (owner's request, 8 Dec)
+
+Every permutation test feeding the p-value ledger that ran with fewer than 10,000 draws was re-run at 10,000 (ledger: `data/perm10k.json`, 50 entries; helper `analysis/robust/setp.py` edits the finding and logs old → new p). No result crossed p 0.05 in either direction. Floors dropped (0.0005 → 0.0001) for roles3, greekadaptation, knossosnames, values, ligaturesites, vowelposition, signcompany (SigLA), siteeconomy, nodulemarks, onelanguage (SigLA), localmeaning. Changes worth noting:
+- **alternations corrected**: the relabelling null gave every consonant pair the same expectation, so frequent consonants looked enriched (R~T and K~T as much as D~R). With each consonant's frequency kept (`analysis/robust/rb_alternations_freq.py`), D~R is 14 vs 9.1 (1.5×, p 0.07), 26th of 190 pairs; Knossos 5 vs 3.9. Davis's D~R is a weak lead at best.
+- **affixinventory**: at 10,000 the A- prefix also passes correction (p 0.004, q 0.04), beside I- and -ME; Pylos now shows one prefix (E-).
+- **rations** re-counted once per tablet with faces merged (`rb_rations_pertablet.py`): grain:oil 15 tablets p 0.001, figs:wine 10 p 0.001 (re-paired 0.06), cyperus:figs 0.006, *304:oil 0.010.
+- **votiveinitials** A-/JA- stems p 0.013 → 0.004; **morph** I- 0.005 → 0.0003, A- 0.01 → 0.004; **suffixpairs** -ME 0.005 → 0.0001; **kober** 0.0025 → 0.0015.
+- roles3 vectorised (10,000 leave-one-out runs in under a second); kNN check now counts neighbours tied at the 5th distance (identical usage profiles are common; tie-breaking had moved accuracy between 60% and 67%).
+
+### Vocabulary test bench (direction 4 → toward a lexicon)
+
+**vocabbench** (open): `analysis/vocab_bench.py` scores any word → meaning list by where the words stand on every document (total closes a list; person in a numbered list on clay; goods word beside its goods sign; place name within 30 km; formula word on an offering object), against the same meanings given to the 30 words closest in frequency (10,000 draws). Accepted readings 0.90 vs 0.50; 16 meanings from outside Linear A 0.68 vs 0.36 (p 0.0001); Semitic etymologies (Gordon 1975, S. Davis 1959) 0.48 vs 0.16 but chosen to fit known contexts; I-DA, TU-RU-SA, RI-RU-MA not near the proposed places; U-TI and SA-SA-ME lack their goods signs; libation glosses untestable beyond findspot. Single words almost never pass alone.
+Tried: blind goods-loan test (`analysis/loan_goods.py`): Linear B words tied to one kind of goods vs their Linear A consonant look-alikes, 13% vs 11% (p 0.27); the same test inside Greek (Knossos → Pylos) has only 4 exact pairs (p 0.08), so it lacks power rather than showing absence.
+
 ## Corrections and lessons (found by checking our own work)
 
 - The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.

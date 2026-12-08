@@ -488,5 +488,15 @@
   "script": "analysis/kn_py3.py",
   "note": "",
   "date": "2026-12-07"
+ },
+ {
+  "finding": "scribegoods",
+  "label": "Guessing a tablet's hand",
+  "old_p": 0.04,
+  "new_p": 0.0447,
+  "nperm": 10000,
+  "script": "analysis/scribe_attrib.py",
+  "note": "",
+  "date": "2026-12-07"
  }
 ]
