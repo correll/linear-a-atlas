@@ -19,7 +19,8 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 - **Some series are suspect.** R, N and W hang together in both scripts; P (the tightest series in Linear B)
   and Z are among the loosest in Linear A (new lead hypothesis H33).
 - **As a predictor** the method gets a held-out sign's consonant right 23% of the time (3× chance) and places
-  RA₂ with R, QA with K and TA₂ with J, as their Linear B values rya, kʷa, tya predict.
+  RA₂ with R, QA with K and TA₂ with J, as their Linear B values rya, kʷa, tya predict (on SigLA only
+  RA₂ and *306→Q repeat).
 - **One language.** Company structure correlates between Haghia Triada and the rest of Crete (r 0.47) as
   much as between Knossos and Pylos (r 0.44–0.58), and hardly between Linear A and Linear B (r 0.08).
 - **Hieroglyphic and the Disc** read with Davis's values do not show Linear A's company structure
