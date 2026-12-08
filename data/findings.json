@@ -1401,5 +1401,35 @@
   ],
   "added": "2026-12-07",
   "updated": "2026-12-07"
+ },
+ {
+  "id": "signvalues",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-07",
+  "title": "Predicting a sign's consonant from its company: right one time in four",
+  "claim": "Voting among a sign's three closest signs by company (see 'Signs that Linear B gives the same consonant keep the same company') recovers the Linear B consonant of a held-out Linear A sign 23% of the time, three times chance. Applied to the special signs, it puts RA₂ with R, QA with K and TA₂ with J, which matches their Linear B values rya, kʷa and tya. For signs without an agreed value it suggests: *301 near ZU/DU/SE, *118 near RU/NE/PU, *21F and *306 near QE/QA.",
+  "numbers": [
+   {
+    "label": "Held-out Linear A signs whose consonant is predicted correctly (3 neighbours)",
+    "observed": "23% of 47",
+    "control": "7% with labels shuffled among signs of similar frequency (p 0.002)"
+   },
+   {
+    "label": "Same predictor on Linear B at the same size",
+    "observed": "30% of 53",
+    "control": "8% (p 0.001)"
+   },
+   {
+    "label": "Special signs placed in line with their Linear B values",
+    "observed": "RA₂→R, QA→K, TA₂→J",
+    "control": "PA₃ and PU₂ not placed with P"
+   }
+  ],
+  "detail": "At one in four, a single prediction is a lead to check against names and alternations, not a reading. The predictions for undeciphered signs are listed in the data file with their nearest neighbours.",
+  "caveat": "Signs with at least 10 occurrences. The vote is weighted by similarity; with 5 neighbours the Linear A accuracy is 26%, with 1 neighbour 21%.",
+  "data": [
+   "sign_value_knn"
+  ]
  }
 ]
