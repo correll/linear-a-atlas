@@ -671,7 +671,7 @@
     compound_of: 'may be a compound with', same_stem_as: 'same stem as', same_ending_part_as: 'same ending part as', related_meaning: 'may mean', shares_function_with: 'shares its function with',
     term_for: 'may name a kind of, or recipient of', heading_for: 'heads lists of', receives_or_gives: 'gives or receives', probably: 'is probably a', local_variant_of: 'may be a local form of',
     affix_reading: 'affix reading', conflict: 'disagreement', productive_prefix: 'stands out as a prefix', productive_suffix: 'stands out as a suffix', allomorph_of: 'is a form of',
-    alternates_with: 'alternates with', is: 'is', doubt: 'doubted:', in_series: 'belongs to', position: 'position in words', value_support: 'its Linear B value is', company_predicts: 'its company predicts', value_check: 'value check', keeps_company: 'its signs keep company', sound: 'may sound as', explains: 'explains', listed_with_one_unit: 'is listed with one unit:', marks: 'marks', name_endings: 'name endings', also_used_as: 'is also used as', adjective_order: 'adjective order', alternative_order: 'other word order', word_order: 'word order', used_as: 'is used as', function: 'function', heads: 'heads', opens: 'opens', found_at: 'is found at' };
+    alternates_with: 'alternates with', is: 'is', doubt: 'doubted:', in_series: 'belongs to', position: 'position in words', value_support: 'its Linear B value is', company_predicts: 'its company predicts', value_check: 'value check', keeps_company: 'its signs keep company', sound: 'may sound as', explains: 'explains', listed_with_one_unit: 'is listed with one unit:', marks: 'marks', name_endings: 'name endings', also_used_as: 'is also used as', in_linear_b_as: 'in Linear B it is a', adjective_order: 'adjective order', alternative_order: 'other word order', word_order: 'word order', used_as: 'is used as', function: 'function', heads: 'heads', opens: 'opens', found_at: 'is found at' };
   const KINV = { derived_from: 'is the base of', has_prefix: 'is the prefix of', has_suffix: 'is the suffix of', contains: 'is contained in', names_place: 'is named by', variant_of: 'has the variant',
     discussed_in: 'discusses', in_series: 'includes', only_at: 'is the only site of', in_group: 'includes', compound_of: 'is part of the compound', goes_with: 'goes with', stands_before_sign: 'stands after',
     parallels: 'is matched in Linear A by', same_as_linear_b: 'is the Linear A word', root_in_linear_b: 'shares a root with', allomorph_of: 'has the form', alternates_with: 'alternates with',
@@ -732,11 +732,12 @@
     const links = [];
     if (e.type === 'word') links.push(el('a', { href: '#/words/' + encodeURIComponent(e.label), text: 'Word page' }));
     if (e.type === 'finding') links.push(el('a', { href: '#/findings', onclick: () => setTimeout(() => { const x = $('#f-' + e.label); if (x) x.scrollIntoView({ behavior: 'smooth' }); }, 60), text: 'Read the finding' }));
-    card.replaceChildren(el('div', { class: 'kicker', text: e.type }), el('h3', { class: e.type === 'word' || e.type === 'affix' ? 'mono' : null, text: klabel(id) }),
+    if (e.type === 'sign') meta.push(`${e.uses} uses in words` + (e.examples && e.examples.length ? '; e.g. ' + e.examples.join(', ') : ''));
+    card.replaceChildren(...[el('div', { class: 'kicker', text: e.type }), el('h3', { class: e.type === 'word' || e.type === 'affix' ? 'mono' : null, text: klabel(id) }),
       ...meta.map((m) => el('p', { class: 'muted small', text: m })), links.length ? el('p', { class: 'small' }, ...links) : null,
       el('p', { class: 'small muted', text: `${all.length} statements: ${['literature', 'measured', 'derived'].map((l) => all.filter((f) => f.layer === l).length + ' ' + l).join(', ')}.` }),
       el('ul', { class: 'kg-facts' }, ...all.slice(0, 120).map((f) => kgFactLine(f, id))),
-      all.length > 120 ? el('p', { class: 'muted small', text: `…and ${all.length - 120} more.` }) : null);
+      all.length > 120 ? el('p', { class: 'muted small', text: `…and ${all.length - 120} more.` }) : null].filter(Boolean));
     drawKgGraph(id, all);
     if (window.innerWidth < 760) card.scrollIntoView({ behavior: 'smooth' });
   }

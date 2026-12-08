@@ -83,6 +83,9 @@ for x in J("linear_b_parallels"):
     elif x["kind"] == "same root in Linear B" and x["n"] >= 2:
         fact("w:" + x["word"], "root_in_linear_b", "lb:" + x["word"].lower() + "-…", "measured", "measured",
              note=f"{x['n']} Linear B documents")
+for x in J("ab_matches"):     # tested Linear A / Linear B matches of 3+ signs (finding 'knossosnames')
+    fact("w:" + x["word"], "in_linear_b_as", x["linear_b_use"], "measured", "measured", finding="knossosnames",
+         note=f"{x['linear_b_series']}; {x['linear_b_n']} Linear B and {x['linear_a_n']} Linear A documents", lit_o=True)
 for x in J("toponym_hits"):
     fact("w:" + x["word"], "names_place", "pl:" + x["linear_b_place"], "measured", "measured", finding="toponyms",
          note=f"found {x['km']} km from the place ({x['doc']})")

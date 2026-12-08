@@ -168,7 +168,7 @@ def run(E, FACTS, voc):
     for f in FACTS:
         if f["p"] == "same_as_linear_b" and f["s"] not in places:
             r = role.get(f["s"], "")
-            if "local entry" in r or "entry word" in r:
+            if "local entry" in r or "entry word" in r or any(g["p"] == "in_linear_b_as" and g["s"] == f["s"] and "name" in g["o"] for g in FACTS):
                 add("R8", f["s"], "probably", "personal name", f"the same word is in Linear B ({f['note'][:40]}…) and here it is an entry word followed by numbers; words shared with Knossos Linear B are mostly names (finding 'anchors')", literal=True)
     meta.append(dict(id="R8", title="Shared with Linear B and an entry word", text="A word also written in Linear B that is followed by numbers in Linear A is most likely a personal name, since the words shared with Knossos are mostly names."))
 
