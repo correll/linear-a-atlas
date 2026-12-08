@@ -619,12 +619,13 @@
     const LK = D.links.map((l) => ({ ...l, s: byId.get(l.source), t: byId.get(l.target) }));
     const off = new Set();
     const STC = { 'well supported': '#2a5b8a', supported: '#5a86b0', open: '#c8892f', undermined: '#a33a2b', 'at risk': '#7b4a7a', 'switched off': '#8b7f6e' };
-    function compute(offSet) {
+    function compute(offSet, extra) {
       const st = new Map();
       N.filter((n) => n.type === 'hypothesis').forEach((h) => {
         if (offSet.has(h.id)) { st.set(h.id, 'switched off'); return; }
         let s = 0;
         LK.filter((l) => l.target === h.id && l.s.type === 'evidence' && !offSet.has(l.source)).forEach((l) => { s += l.rel === 'supports' ? l.w : l.rel === 'undermines' ? -l.w : 0; });
+        if (extra && extra.has(h.id)) s += extra.get(h.id);
         h.score = s;
         st.set(h.id, s >= 3 ? 'well supported' : s >= 1 ? 'supported' : s === 0 ? 'open' : 'undermined');
       });
@@ -648,6 +649,14 @@
     }).sort((a, b) => b.c - a.c);
     $('#hy-load').replaceChildren(el('thead', {}, el('tr', {}, el('th', { text: 'If this were false' }), el('th', { class: 'n', text: 'Hypotheses affected' }))),
       el('tbody', {}, ...loadRank.filter((x) => x.c > 0).slice(0, 12).map((x) => el('tr', { class: 'click', onclick: () => select(x.n.id) }, el('td', { text: x.n.title }), el('td', { class: 'n', text: x.c })))));
+    // value of a future find: how many hypotheses change status if it comes out for (+2) or against (-2) what it tests
+    const futures = N.filter((n) => n.type === 'future').map((n) => {
+      const tested = LK.filter((l) => l.source === n.id && l.rel === 'would test').map((l) => l.target);
+      const diff = (d) => { const s2 = compute(new Set(), new Map(tested.map((h) => [h, d]))); let c = 0; s2.forEach((v, k) => { if (v !== base.get(k)) c += 1; }); return c; };
+      return { n, up: diff(2), down: diff(-2), k: tested.length };
+    }).sort((a, b) => (b.up + b.down) - (a.up + a.down));
+    if ($('#hy-voi')) $('#hy-voi').replaceChildren(el('thead', {}, el('tr', {}, el('th', { text: 'Future find' }), el('th', { class: 'n', text: 'Changes if it confirms' }), el('th', { class: 'n', text: 'if it refutes' }))),
+      el('tbody', {}, ...futures.map((x) => el('tr', { class: 'click', onclick: () => select(x.n.id) }, el('td', { text: x.n.title }), el('td', { class: 'n', text: x.up }), el('td', { class: 'n', text: x.down })))));
     // layout: three columns
     const box = $('#hy-graph'), W = Math.max(980, box.clientWidth || 1200);
     const colW = [W * 0.31, W * 0.31, W * 0.27], gx = [10, W * 0.355, W * 0.715], rowH = 30;

@@ -217,6 +217,7 @@
         <div class="card" id="hy-info"><p class="muted" style="margin:0">Tap a node to see what it rests on and what rests on it.</p></div>
         <div class="card"><h3>Most load-bearing</h3><p class="muted small">How many hypotheses change status if this one observation or hypothesis turned out false.</p><div class="tablewrap"><table class="t" id="hy-load"></table></div></div>
       </div>
+      <div class="card" style="margin-top:16px"><h3>What to look for next</h3><p class="muted small">For each future find: how many hypotheses would change status if it came out for, or against, what it tests (counted on this graph, including knock-on effects).</p><div class="tablewrap"><table class="t" id="hy-voi"></table></div></div>
       <p class="muted small" style="margin-top:14px">How status is worked out: each observation adds its weight (1 or 2) to the hypotheses it supports and subtracts it from those it undermines. A hypothesis scoring 3 or more is well supported, 1-2 supported, 0 open, below 0 undermined. A hypothesis that requires one that is undermined or switched off is at risk. Weights are judgement calls, set out in <a href="data/hypotheses.json">hypotheses.json</a>.</p>
     </div>
   </section>
