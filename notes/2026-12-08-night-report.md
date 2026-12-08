@@ -13,7 +13,7 @@ For the owner, in the order it matters. Details and numbers are in the findings 
 - **One upgrade.** Prefixes standing out as much as suffixes (unlike Greek) now holds: A- stands out on both
   transcriptions.
 - **KI-RO** (lists of persons with one unit each) now holds: the within-tablet comparison (entries after vs before KI-RO) survives leaving out any tablet.
-- **Vowel positions refined**: the word-final excess is e alone (+0.19, both transcriptions); o is rare in every position. Greek Linear B's late vowel is o; Cypriot Greek gets a late e from writing final consonants with -e, so a spelling device is one possible cause.
+- **Vowel positions refined**: the word-final excess is e alone (+0.19, both transcriptions); o is rare in every position. Greek Linear B's late vowel is o; Cypriot Greek gets a late e from writing final consonants with -e, so a spelling device is one possible cause; but e-signs are also the likeliest to be added to whole words (2.7× chance vs 1.8–1.9× for a, i, u; p 0.004), which points to an ending.
 - **Rations** re-counted once per tablet with faces merged; still hold (grain:oil p 0.001).
 - New filter **Strongest** on the Findings page: holds, survives the correction across all findings, 3+
   robustness checks, none weakening (8 findings).
