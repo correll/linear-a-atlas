@@ -54,16 +54,28 @@
     "observed": "Linear B, leave-one-out: 72% right (68 words)",
     "control": "34% by always guessing the commonest kind; Linear A: 4 of 6 checkable words right. 111 Linear A entry words, mostly used once, get a kind this way: 98 persons, 13 places",
     "kind": "exploratory"
+   },
+   {
+    "label": "Step 6: one combined score (usage fit + list fit), improved by local search over all 953 word types (leave-one-out on 42 labelled words)",
+    "observed": "74% with usage alone; 67% once the list term is added (weights 0.5–2)",
+    "control": "31–33% shuffled (p 0.0001); scrambled corpus 45% (usage; word length and ending survive scrambling) and 31% (with lists, p 0.26)"
+   },
+   {
+    "label": "What the combined score assigns",
+    "observed": "393 words with evidence (2+ uses or list mates): 322 persons, 37 places, 33 transaction terms, 1 formula word",
+    "control": "560 words stay open, 129 of them used once on offering objects",
+    "kind": "exploratory"
    }
   ],
-  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings).",
+  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings).",
   "caveat": "Exploratory design: two feature sets were tried (the second adds 'closes a list of 3+' and 'in a list of 3+'); both are reported here and the second is the one in the script. Knossos and Pylos archives hold different series, which itself makes transfer hard; Linear A's outside labels are few (22 words with 2+ uses).",
   "data": [
    "meaning_search",
    "meaning_search_semi",
    "total_words",
    "kind_ensemble",
-   "list_homogeneity"
+   "list_homogeneity",
+   "combined_kinds"
   ]
  }
 ]

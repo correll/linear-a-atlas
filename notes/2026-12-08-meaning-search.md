@@ -27,6 +27,8 @@ whether it makes sense, and improve the mapping by local search; word kinds make
 
 - Step 5 (`analysis/list_homogeneity.py`): lists are one kind of word (Linear B 79% of entry pairs vs 27%; Linear A 71% vs 51%, p 0.05). Spreading kinds along lists is 72% right in Linear B (leave-one-out, vs 34%); in Linear A it gives 111 mostly once-used words a kind (98 persons, 13 places). This reaches the 84% of word types used only once, which usage profiles cannot.
 
+- Step 6 (`analysis/combined_kinds.py`): usage fit + list fit, local search over all 953 types. On the 42 labelled (mostly frequent) words the list term costs accuracy (74% → 67%); scrambled corpus 45% / 31%. Result: 393 words get a kind (322 persons, 37 places, 33 transaction, 1 formula); 560 stay open, 129 of them once-used words on offering objects. Use usage for frequent words and lists for once-used ones.
+
 ## What this means for the proposal
 
 The score is everything. Usage profiles and kind sequences are too weak a score, even in Greek; Greek document
