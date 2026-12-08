@@ -391,6 +391,13 @@
    "detail": "last − middle entropy in 214-word samples: Haghia Triada -0.09, other sites +0.01, against Knossos -0.93 and Pylos -0.89 at the same size",
    "script": "analysis/robust/rb_sitesplit_words.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "split-half replication",
+   "verdict": "holds",
+   "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
+   "script": "analysis/robust/rb_splithalf.py",
+   "date": "2026-12-07"
   }
  ],
  "suffixpairs": [
@@ -461,6 +468,13 @@
    "verdict": "holds",
    "detail": "Haghia Triada words 3.0×, other sites 3.1×, offering texts 3.8×",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "split-half replication",
+   "verdict": "holds",
+   "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
+   "script": "analysis/robust/rb_splithalf.py",
    "date": "2026-12-07"
   }
  ],
@@ -611,6 +625,13 @@
    "detail": "the same procedure on Knossos recovers Greek -o (67% vs 50%, p 0.0014)",
    "script": "see finding",
    "date": "2026-12-07"
+  },
+  {
+   "check": "split-half replication",
+   "verdict": "holds",
+   "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
+   "script": "analysis/robust/rb_splithalf.py",
+   "date": "2026-12-07"
   }
  ],
  "roles2": [
@@ -731,6 +752,13 @@
    "verdict": "holds",
    "detail": "SigLA (508 words): final-sign pairs share a consonant 57 times against 43.5 (p 0.020); initial 32 against 33.3 (p 0.61)",
    "script": "analysis/robust/rb_kober_sigla.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "split-half replication",
+   "verdict": "holds",
+   "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
+   "script": "analysis/robust/rb_splithalf.py",
    "date": "2026-12-07"
   }
  ],
