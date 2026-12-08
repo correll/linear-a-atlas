@@ -24,3 +24,16 @@ G = {
               "a-ja-me-na a-ja-me-no me-zo me-wi-jo-e me-wi-jo e-re-pa-te-jo re-u-ko-nu-ka wa-na-ka-te-ro e-re-u-te-ra "
               "a-ra-ro-mo-te-me-na te-mi-dwe-ta o-da-twe-ta wi-ri-ni-jo wi-ri-ne-o a-ra-ru-wo-a"}
 GOLD = {w: k for k, L in G.items() for w in L.split()}
+# 8 Dec (plan P0): words with 6+ uses that were not yet covered, standard readings only; doubtful ones left out
+_ADD = {
+ "place": "ma-ro-pi *56-ko-we ra-ja ti-mi-to a-ke-e wa-no-jo da-we-u-pi",
+ "person": "a-ta-o pe-ri-qo-te-jo wa-na-ta-jo",
+ "title": "ke-ro-si-ja qa-si-re-wi-ja ke-ki-de mo-ro-qa me-ri-te-wo",
+ "goods": "tu-na-no po-ni-ki-jo di-pa ko-ru-to ko-u-ra a-ni-ja o-pi-i-ja-pi",
+ "transaction": "o-no o-na a-ko-ra a-ta-ra-si-jo",
+ "function": "pe-i pe-re wo-ze-qe o-ka",
+ "religious": "po-ti-ni-ja-we-jo",
+ "qualifier": "me-no we-te-i-we-te-i pa-ko-we po-ni-ki-ja we-ka-ta a-ro2-a a-no-wo-to ku-te-se-jo ke-ra-ja-pi",
+}
+for _k, _s in _ADD.items():
+    for _w in _s.split(): GOLD.setdefault(_w, _k)

@@ -82,10 +82,10 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
 
 ### 3. Phases (tick with date; a phase ends with a finding, a notes entry and a big-picture review)
 - [ ] **P0 Foundations.**
-  - [ ] Evidence store: one table `data/evidence.json` — (word, factor, value, log LR, source finding) — built
+  - [x] (8 Dec, `analysis/co/evidence.py`: 268 rows for 191 words; 61 words at 80%+ with a flat prior; hit rates are posteriors, so do not multiply them by a prior — P2 must measure likelihood ratios) Evidence store: one table `data/evidence.json` — (word, factor, value, log LR, source finding) — built
         from the existing outputs (roles3, kind_ensemble, list_calibration, total_words, proposals_verdicts,
         word_network, derivation_pairs, prosopography, knowledge facts, geo tests).
-  - [ ] Larger Linear B gold: from 191 to 800+ words with kind, class and concept (standard Mycenaean readings;
+  - [~] (8 Dec: hand key 191 → 231, now complete for words with 6+ uses bar ~25 doubtful ones; `lb_gold_series.py` adds 216 rare words (185 shepherds, 31 places) from the Knossos sheep-tablet format, 26 of 30 agree with the hand key. Caveat: format-derived labels are circular for slot-based factors — use them for sound, affix, list and site factors. Next: Pylos An/Jn/Cn formats, Knossos As/V personnel lists) Larger Linear B gold: from 191 to 800+ words with kind, class and concept (standard Mycenaean readings;
         pyaegean's Greek lexicon and the Linear B–Greek cognate list help), split Knossos/Pylos.
   - [ ] Factor interface: `analysis/co/factors.py` (each factor: applies(word), log LR table, Linear B fit),
         `analysis/co/solve.py` (annealing with restarts, exact for small sub-problems), `analysis/co/gates.py`.
