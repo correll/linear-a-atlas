@@ -110,7 +110,7 @@ for w, x in J("role_cv")["word_roles"].items():   # role stable across documents
 for w, k in J("list_homogeneity")["Linear A words given a kind by their list"]["words"].items():   # kind from list neighbours (meaningsearch, step 5)
     fact("w:" + w, "list_suggests", k, "derived", "model", finding="meaningsearch", lit_o=True, note="commonest kind of the outside-labelled entries on the same documents (Linear B check: 72% right)")
 for w, site in J("formula_slot2")["slot2"].items():
-    fact("w:" + w, "fills", "the formula's variable second slot (place, deity or dedicant) at " + site, "measured", "measured", finding="meaningsearch", lit_o=True, note="the word after A-TA-I-*301-WA-JA or a variant; fixed formula words recur at 3-5 sites")
+    fact("w:" + w, "fills", "the formula's variable second slot (place, deity or dedicant) at " + site, "measured", "measured", finding="meaningsearch", lit_o=True, note="the word after A-TA-I-*301-WA-JA or a variant; fixed formula words recur at 3-5 sites. Known: Facchetti 1999, Thomas 2020, Davis 2014/2026")
 for x in J("toponym_hits"):
     fact("w:" + x["word"], "names_place", "pl:" + x["linear_b_place"], "measured", "measured", finding="toponyms",
          note=f"found {x['km']} km from the place ({x['doc']})")
