@@ -555,6 +555,12 @@
         el('tbody', {}, ...SC2.rows.map((r) => el('tr', { class: 'click', onclick: () => { location.hash = '#/findings'; setTimeout(() => { const e = $('#f-' + r.finding); if (e) e.scrollIntoView({ behavior: 'smooth' }); }, 300); } },
           el('td', {}, el('div', { text: r.measure }), el('div', { class: 'muted small', text: r.unit })), el('td', { class: 'n', text: String(r.linear_a) }), el('td', { class: 'n', text: String(r.linear_b) }), el('td', { class: 'n', text: String(r.cypriot) })))));
     }).catch(() => {});
+    load('value_support').then((VS) => {
+      const head = (t) => el('thead', {}, el('tr', {}, ...[t, 'Company', 'Start of word', 'Anchor words', 'Score'].map((x, i) => el('th', { class: i ? 'n' : null, text: x }))));
+      const body = (rows) => el('tbody', {}, ...rows.map((r) => el('tr', {}, el('td', { class: 'mono', text: r.sign }), el('td', { class: 'n', text: [r.company_main, r.company_sigla].filter((v) => v != null).join(' / ') }), el('td', { class: 'n', text: r.initial_rank_gap ?? '—' }), el('td', { class: 'n', text: r.anchor_words }), el('td', { class: 'n', text: r.combined }))));
+      if ($('#st-vbest')) $('#st-vbest').replaceChildren(head('Best supported'), body(VS.rows.slice(0, 10)));
+      if ($('#st-vworst')) $('#st-vworst').replaceChildren(head('Least supported'), body(VS.rows.slice(-10).reverse()));
+    }).catch(() => {});
     // sign company heatmaps
     load('company_matrix').then((CM) => {
       const keys = Object.keys(CM).filter((k) => CM[k].signs);
@@ -926,6 +932,7 @@
     structure_compare: 'Seven structural measures, Linear A vs Greek in Linear B and the Cypriot syllabary (assembled from the individual tests).',
     scribe_attrib: 'How well a tablet\'s hand can be guessed from its content and size (leave-one-out).',
     scribe_commodity_faces: 'Hand vs goods with and without merging the faces of one tablet.',
+    value_support: 'Per-sign support for the Linear B value in Linear A: sign company, word-initial rate and anchor words.',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',
