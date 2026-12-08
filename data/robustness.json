@@ -473,6 +473,13 @@
    "detail": "the controls stored in data/sign_neighbors.json had no saved script; analysis/sign_neighbors_controls.py now rebuilds them: Linear A numbers reproduce exactly (consonant 28.8%, without vowel signs 21.3%, frequency-stratified 21.3% vs 7.2%, p 0.004) and Linear B (70 signs, 38.6%); Linear B cut to Linear A's size gives consonant mean 31%, lowest 24% (stored: mean 29%, lowest 20%); vowel mean 38%, lowest 26% (stored 41%, 30%)",
    "script": "analysis/sign_neighbors_controls.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "series cohesion code rebuilt",
+   "verdict": "holds",
+   "detail": "analysis/series_cohesion.py rebuilds the cohesion table: Linear A values reproduce exactly (P 0.68, R 0.18, D 0.27, Z 0.88); the Linear B samples give P 0.17 and R 0.26 (first run 0.13 and 0.19)",
+   "script": "analysis/series_cohesion.py",
+   "date": "2026-12-07"
   }
  ],
  "endingspread": [
