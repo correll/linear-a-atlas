@@ -37,7 +37,7 @@
    "measure": "I- + word pairs",
    "finding": "morph",
    "unit": "× chance",
-   "linear_a": 4.2,
+   "linear_a": 4.0,
    "linear_b": "0.5",
    "cypriot": "—"
   },
@@ -72,6 +72,46 @@
    "linear_a": 0.37,
    "linear_b": "0.15 / 0.08",
    "cypriot": 0.21
+  },
+  {
+   "measure": "Signs added in front vs at the end of whole words",
+   "finding": "affixinventory",
+   "unit": "prefix pairs / suffix pairs, × chance",
+   "linear_a": "2.2 / 2.3",
+   "linear_b": "2.2 / 3.4 and 2.6 / 5.6",
+   "cypriot": "—"
+  },
+  {
+   "measure": "E and O in the last syllable against the first",
+   "finding": "vowelposition",
+   "unit": "× (share of e/o signs)",
+   "linear_a": 3.12,
+   "linear_b": "1.72 / 1.31",
+   "cypriot": "—"
+  },
+  {
+   "measure": "Words differing only in the last sign keep its consonant",
+   "finding": "kober",
+   "unit": "× chance (frequency-matched)",
+   "linear_a": "1.28",
+   "linear_b": "about 2.2 (Knossos at Linear A size)",
+   "cypriot": "—"
+  },
+  {
+   "measure": "Persons in lists: typical ending enriched",
+   "finding": "nameendings",
+   "unit": "persons vs other words",
+   "linear_a": "-RE/-RU 17% vs 6%",
+   "linear_b": "-o 67% vs 50% (Knossos)",
+   "cypriot": "—"
+  },
+  {
+   "measure": "e-u written inside words (Greek -eus)",
+   "finding": "",
+   "unit": "words",
+   "linear_a": 1,
+   "linear_b": "62 (Knossos)",
+   "cypriot": "—"
   }
  ]
 }

@@ -24,6 +24,17 @@ rows = [
       linear_b=f"{round(100*D('votive_initials')['linear_b_control']['religious'][0]/D('votive_initials')['linear_b_control']['religious'][1])}% vs {round(100*D('votive_initials')['linear_b_control']['other'][0]/D('votive_initials')['linear_b_control']['other'][1])}%", cypriot='—'),
  dict(measure='Two-sign words', finding='endingspread', unit='share of word types', linear_a=pe['word_length']['Linear A']['two_sign_share'],
       linear_b=f"{pe['word_length']['Linear B Knossos']['two_sign_share']} / {pe['word_length']['Linear B Pylos']['two_sign_share']}", cypriot=pe['word_length']['Cypriot (Greek)']['two_sign_share']),
+ dict(measure='Signs added in front vs at the end of whole words', finding='affixinventory', unit='prefix pairs / suffix pairs, × chance',
+      linear_a='2.2 / 2.3', linear_b='2.2 / 3.4 and 2.6 / 5.6', cypriot='—'),
+ dict(measure='E and O in the last syllable against the first', finding='vowelposition', unit='× (share of e/o signs)',
+      linear_a=next(r['ratios_bootstrap']['Linear A']['last_vs_first'] for r in D('vowel_position') if 'ratios_bootstrap' in r),
+      linear_b=' / '.join(str(next(r['ratios_bootstrap'][k]['last_vs_first'] for r in D('vowel_position') if 'ratios_bootstrap' in r)) for k in ('Linear B Knossos', 'Linear B Pylos')), cypriot='—'),
+ dict(measure='Words differing only in the last sign keep its consonant', finding='kober', unit='× chance (frequency-matched)',
+      linear_a='1.28', linear_b='about 2.2 (Knossos at Linear A size)', cypriot='—'),
+ dict(measure='Persons in lists: typical ending enriched', finding='nameendings', unit='persons vs other words',
+      linear_a='-RE/-RU 17% vs 6%', linear_b='-o 67% vs 50% (Knossos)', cypriot='—'),
+ dict(measure='e-u written inside words (Greek -eus)', finding='', unit='words',
+      linear_a=D('vowel_sequences')['tests_vs_knossos']['E-U']['linear_a_words'], linear_b=f"{D('vowel_sequences')['tests_vs_knossos']['E-U']['knossos_words']} (Knossos)", cypriot='—'),
 ]
 json.dump(dict(note='Linear B values are Knossos / Pylos where two are given. See each finding for samples and controls.', rows=rows), open('data/structure_compare.json', 'w'), ensure_ascii=False, indent=1)
 for r in rows: print(r)
