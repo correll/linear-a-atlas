@@ -51,7 +51,9 @@ Status: [ ] not started · [~] in progress · [x] first pass done
 
 7. [~] **Linear B / Greek as a test bed for every method.** Run each Linear A method on Linear B (and the
    Cypriot syllabary) where answers are known, before trusting it on Linear A. Done: role rules, prefixes,
-   suffixes, endings, sign company, vowel agreement, scribe sharing, slot shifts, ligature spread.
+   suffixes, endings, sign company, vowel agreement, scribe sharing, slot shifts, ligature spread; 8 Dec: word
+   kinds (roles3_lb), vocabulary bench, goods and role lexicons, Greek -o adaptation (Pylos), final-e endings,
+   endings vs role (Greek case endings undetectable at Linear A's size), vowel positions (Knossos, Cypriot).
    Output: `data/structure_compare.json` (Statistics page table).
 
 ## Data and pipeline
