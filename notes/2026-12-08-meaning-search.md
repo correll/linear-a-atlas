@@ -48,6 +48,8 @@ whether it makes sense, and improve the mapping by local search; word kinds make
 
 - Step 14 (`analysis/kind_calibration.py`): calibration of the kind ensemble's confidence. Leave-one-out: Linear A ≥0.9 → 13/13 right, 0.7–0.9 → 73%, 0.5–0.7 → 62%, <0.5 → 40%; Linear B at Linear A's size: 90%, 69%, 42%, 29%; shuffled labels: one ≥0.9 call in 420. Shares ≥0.9 are honest; lower ones overstate. Knowledge graph: new fact `kind_calibrated` for the 34 words with ≥70% (note gives the Linear B hit rate). Not added to the convergence rule (same evidence as `usage_suggests`).
 
+- Step 15 (`analysis/list_calibration.py`): list-spread kinds by evidence strength. Linear B with 42 known neighbours: 1 vote 61% (mixed 27%), 2 votes 89–95%, 3+ 72–78%. Linear A: 89 of 111 words on 1 vote, 18 on 2+. `list_suggests` facts now carry the matching Linear B hit rate.
+
 ## What this means for the proposal
 
 The score is everything. Usage profiles and kind sequences are too weak a score, even in Greek; Greek document

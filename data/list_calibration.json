@@ -1,0 +1,966 @@
+{
+ "Linear B, all gold words as neighbours": {
+  "1 vote, mixed": {
+   "words": 3,
+   "accuracy": 0.333
+  },
+  "1 vote, unanimous": {
+   "words": 20,
+   "accuracy": 0.55
+  },
+  "2 votes, mixed": {
+   "words": 1,
+   "accuracy": 0.0
+  },
+  "2 votes, unanimous": {
+   "words": 7,
+   "accuracy": 1.0
+  },
+  "3+ votes, mixed": {
+   "words": 19,
+   "accuracy": 0.842
+  },
+  "3+ votes, unanimous": {
+   "words": 18,
+   "accuracy": 0.778
+  }
+ },
+ "Linear B, 42 known neighbours (30 draws)": {
+  "1 vote, mixed": {
+   "words": 26,
+   "accuracy": 0.269
+  },
+  "1 vote, unanimous": {
+   "words": 334,
+   "accuracy": 0.605
+  },
+  "2 votes, mixed": {
+   "words": 19,
+   "accuracy": 0.947
+  },
+  "2 votes, unanimous": {
+   "words": 155,
+   "accuracy": 0.89
+  },
+  "3+ votes, mixed": {
+   "words": 54,
+   "accuracy": 0.722
+  },
+  "3+ votes, unanimous": {
+   "words": 155,
+   "accuracy": 0.781
+  }
+ },
+ "Linear A labelled words (leave-one-out)": {
+  "1 vote, unanimous": {
+   "words": 6,
+   "accuracy": 0.667
+  }
+ },
+ "Linear A words given a kind by their list": {
+  "count": 111,
+  "by_evidence": {
+   "1 vote, unanimous": 89,
+   "3+ votes, unanimous": 7,
+   "2 votes, unanimous": 10,
+   "1 vote, mixed": 3,
+   "3+ votes, mixed": 1,
+   "2 votes, mixed": 1
+  },
+  "words": {
+   "ZU-SU": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "DI-DI-ZA-KE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KU-PA₃-NU": {
+    "kind": "person",
+    "evidence": "3+ votes, unanimous",
+    "votes": {
+     "person": 3
+    },
+    "linear_b_hit_rate": 0.781
+   },
+   "I-RU-JA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "DU-JA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "DA-RE": {
+    "kind": "person",
+    "evidence": "3+ votes, unanimous",
+    "votes": {
+     "person": 4
+    },
+    "linear_b_hit_rate": 0.781
+   },
+   "TE-TU": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "JE-DI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "PA₃-KA-RA-TI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "TE-*301": {
+    "kind": "person",
+    "evidence": "2 votes, unanimous",
+    "votes": {
+     "person": 2
+    },
+    "linear_b_hit_rate": 0.89
+   },
+   "QA-*310-I": {
+    "kind": "person",
+    "evidence": "2 votes, unanimous",
+    "votes": {
+     "person": 2
+    },
+    "linear_b_hit_rate": 0.89
+   },
+   "KI-RE-TA-NA": {
+    "kind": "person",
+    "evidence": "1 vote, mixed",
+    "votes": {
+     "person": 1,
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.269
+   },
+   "SU-PU₂-*188": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "PA₃-*188": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KA-PA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "U-TI": {
+    "kind": "person",
+    "evidence": "2 votes, unanimous",
+    "votes": {
+     "person": 2
+    },
+    "linear_b_hit_rate": 0.89
+   },
+   "TA-RI-NA": {
+    "kind": "person",
+    "evidence": "2 votes, unanimous",
+    "votes": {
+     "person": 2
+    },
+    "linear_b_hit_rate": 0.89
+   },
+   "*312-TA": {
+    "kind": "person",
+    "evidence": "2 votes, unanimous",
+    "votes": {
+     "person": 2
+    },
+    "linear_b_hit_rate": 0.89
+   },
+   "JA-*21F": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "SA-RA₂": {
+    "kind": "person",
+    "evidence": "1 vote, mixed",
+    "votes": {
+     "person": 1,
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.269
+   },
+   "VIR+KA-VIN": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "A-RU-DA-RA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "RU-MA-TA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "DI-JA-I": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "SA-*323-MI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KI-TA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "A-RE-DA-I": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KA-DU-MA-NE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "TI-DU-NI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "SI-RA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "A-RU": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "TU-SU-PU₂": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KU-NI-SU": {
+    "kind": "person",
+    "evidence": "3+ votes, unanimous",
+    "votes": {
+     "person": 3
+    },
+    "linear_b_hit_rate": 0.781
+   },
+   "SA-RU": {
+    "kind": "person",
+    "evidence": "3+ votes, unanimous",
+    "votes": {
+     "person": 3
+    },
+    "linear_b_hit_rate": 0.781
+   },
+   "QA-RA₂-WA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "DA-ME": {
+    "kind": "person",
+    "evidence": "3+ votes, mixed",
+    "votes": {
+     "person": 3,
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.722
+   },
+   "MI-NU-TE": {
+    "kind": "person",
+    "evidence": "3+ votes, unanimous",
+    "votes": {
+     "person": 3
+    },
+    "linear_b_hit_rate": 0.781
+   },
+   "PI-TA-KE-SI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "JA-RE-MI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "DI-KI-SE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "QE-SU-PU": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "A-TU": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "RE-ZA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KI-KI-NA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KU-PA₃-PA₃": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KA-JU": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "SA-MA-RO": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "DA-TA-RE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "GRA-PA₃": {
+    "kind": "place",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "DI-RI-NA": {
+    "kind": "place",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KI-DI-NI": {
+    "kind": "place",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "I-GRA+PA": {
+    "kind": "place",
+    "evidence": "3+ votes, unanimous",
+    "votes": {
+     "place": 3
+    },
+    "linear_b_hit_rate": 0.781
+   },
+   "VIR+[?]-I": {
+    "kind": "place",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "DE-JU-KU": {
+    "kind": "place",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "O-TI": {
+    "kind": "place",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "*406-VS": {
+    "kind": "place",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "QE-RA₂-U": {
+    "kind": "person",
+    "evidence": "2 votes, unanimous",
+    "votes": {
+     "person": 2
+    },
+    "linear_b_hit_rate": 0.89
+   },
+   "KA-NU-TI": {
+    "kind": "place",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "NA-TI": {
+    "kind": "place",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "MA-DI": {
+    "kind": "place",
+    "evidence": "2 votes, mixed",
+    "votes": {
+     "place": 2,
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.947
+   },
+   "TA-TI": {
+    "kind": "place",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "DI-RE-DI-NA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "RO-KE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KA-RI-*310-I": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "RI-TA-MA-NU-WI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "NA-*21F-NE-MI-NA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "SE-KU-TU": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KA-PO-RU": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "RI-SU-MA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "NU-WI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "DU-PA₃-NA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KU-RU-MA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "*306-TU-JA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "A-I": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "A-RI-SU": {
+    "kind": "person",
+    "evidence": "1 vote, mixed",
+    "votes": {
+     "person": 1,
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.269
+   },
+   "*306-KI-TA₂": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "A-RA-JU-U-DE-ZA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "NA-KI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "E-KA": {
+    "kind": "place",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "place": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "JA-TO-JA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "JA-PA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "TU-ME-SE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "QE-SI-ZU-E": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "*28B-NU-MA-RE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "SI-PI-KI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "E-*82": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KA-DI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "A-TA-RE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "A-RI-NI-TA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "TA-I-NU-MA-PA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "MA-KA-I-SE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "A-KU-MI-NA": {
+    "kind": "person",
+    "evidence": "2 votes, unanimous",
+    "votes": {
+     "person": 2
+    },
+    "linear_b_hit_rate": 0.89
+   },
+   "A-TA-NA-TE": {
+    "kind": "person",
+    "evidence": "2 votes, unanimous",
+    "votes": {
+     "person": 2
+    },
+    "linear_b_hit_rate": 0.89
+   },
+   "A-MI-DA-U": {
+    "kind": "person",
+    "evidence": "2 votes, unanimous",
+    "votes": {
+     "person": 2
+    },
+    "linear_b_hit_rate": 0.89
+   },
+   "A-DU-KU-MI-NA": {
+    "kind": "person",
+    "evidence": "2 votes, unanimous",
+    "votes": {
+     "person": 2
+    },
+    "linear_b_hit_rate": 0.89
+   },
+   "DU-RE-ZA-SE": {
+    "kind": "person",
+    "evidence": "3+ votes, unanimous",
+    "votes": {
+     "person": 3
+    },
+    "linear_b_hit_rate": 0.781
+   },
+   "WA-*362": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "U-*49": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "MA-ZA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "MA-KI-DE-TE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "SA-MA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "A-DE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "A-MI-TA": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "RA₂-RO-RE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KA-KU-NE-TE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "ME-KI-DI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "*21F-*118": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "PU-NI-KA-*363": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "KU-PI": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "TU-MI-TI-ZA-SE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   },
+   "PA-NU-QE": {
+    "kind": "person",
+    "evidence": "1 vote, unanimous",
+    "votes": {
+     "person": 1
+    },
+    "linear_b_hit_rate": 0.605
+   }
+  }
+ }
+}

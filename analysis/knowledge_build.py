@@ -117,8 +117,10 @@ RLAB = {"head": "heads its document", "close": "closes a numbered list", "entry"
 for w, x in J("role_cv")["word_roles"].items():   # role stable across documents (cross-validated as a class: finding goodslexicon)
     if x["share"] >= 0.7:
         fact("w:" + w, "usually", RLAB[x["role"]], "measured", "measured", finding="goodslexicon", lit_o=True, note=f"{round(100 * x['share'])}% of {x['uses']} uses on {x['documents']} documents")
-for w, k in J("list_homogeneity")["Linear A words given a kind by their list"]["words"].items():   # kind from list neighbours (meaningsearch, step 5)
-    fact("w:" + w, "list_suggests", k, "derived", "model", finding="meaningsearch", lit_o=True, note="commonest kind of the outside-labelled entries on the same documents (Linear B check: 72% right)")
+for w, x in J("list_calibration")["Linear A words given a kind by their list"]["words"].items():   # kind from list neighbours (meaningsearch, steps 5 and 15)
+    hr = x["linear_b_hit_rate"]
+    fact("w:" + w, "list_suggests", x["kind"], "derived", "model", finding="meaningsearch", lit_o=True, score=hr,
+         note=f"commonest kind of the outside-labelled entries on the same documents ({x['evidence']}); Linear B words with evidence this strong: {round(100 * hr)}% right" if hr is not None else "commonest kind of the outside-labelled entries on the same documents")
 for w, site in J("formula_slot2")["slot2"].items():
     fact("w:" + w, "fills", "the formula's variable second slot (place, deity or dedicant) at " + site, "measured", "measured", finding="meaningsearch", lit_o=True, note="the word after A-TA-I-*301-WA-JA or a variant; fixed formula words recur at 3-5 sites. Known: Facchetti 1999, Thomas 2020, Davis 2014/2026")
 for x in J("toponym_hits"):
