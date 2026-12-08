@@ -212,6 +212,7 @@ are places 5 of 8 times against 15% for other words (one-sided Fisher p 0.008; S
 final-consonant series, so about p 0.1 after correction). The words: TU-RU-SA (labelled), A-SE, DU-RE-ZA-SE,
 U-*34-SI, KU-NI-SU (usage only). This would fit the pre-Greek -s(s)- of Cretan place names (Knossos, Amnisos,
 Tylissos; Linear B ko-no-so, a-mi-ni-so, tu-ri-so), but it rests on 8 words. Test again when roles3 can label more.
+For comparison, Cretan place names in Knossos Linear B (pa-i-to, ku-ta-to, da-*22-to, ru-ki-to, ra-su-to, tu-ri-so, a-mi-ni-so, ko-no-so, ku-do-ni-ja, su-ri-mo, se-to-i-ja, u-ta-no, ri-jo-no) end in -to 5 times and -so 3 times of 13; in Linear A the T-final words are the next most place-like (4 of 13). Both fit pre-Greek -ss-/-tt- toponyms, but S and T were not chosen in advance.
 
 ## Corrections and lessons (found by checking our own work)
 
