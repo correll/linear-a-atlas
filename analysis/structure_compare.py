@@ -35,6 +35,8 @@ rows = [
       linear_a='-RE/-RU 17% vs 6%', linear_b='-o 67% vs 50% (Knossos)', cypriot='—'),
  dict(measure='e-u written inside words (Greek -eus)', finding='', unit='words',
       linear_a=D('vowel_sequences')['tests_vs_knossos']['E-U']['linear_a_words'], linear_b=f"{D('vowel_sequences')['tests_vs_knossos']['E-U']['knossos_words']} (Knossos)", cypriot='—'),
+ dict(measure='Word kind (person, place, transaction, religious) predicted from usage', finding='roles3', unit='leave-one-out accuracy (shuffled ≈ 25%)',
+      linear_a=f"{round(100*D('roles3')['accuracy'])}% (64% on shared features)", linear_b=f"{round(100*D('roles3_lb')['full']['accuracy'])}% (Knossos + Pylos)", cypriot='—'),
 ]
 json.dump(dict(note='Linear B values are Knossos / Pylos where two are given. See each finding for samples and controls.', rows=rows), open('data/structure_compare.json', 'w'), ensure_ascii=False, indent=1)
 for r in rows: print(r)

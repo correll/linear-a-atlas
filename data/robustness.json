@@ -1447,6 +1447,13 @@
    "detail": "72% vs 24% shuffled (p 0.001)",
    "script": "analysis/robust/rb_roles3.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B positive control at Linear A's size and mix",
+   "verdict": "holds",
+   "detail": "Linear B 46% vs 25% shuffled (p 0.007; 73 of 100 matched subsets significant); Linear A on the same features 64%",
+   "script": "analysis/roles3_lb.py",
+   "date": "2026-12-07"
   }
  ]
 }

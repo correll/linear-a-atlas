@@ -2099,10 +2099,20 @@
    {
     "label": "Labelled words",
     "observed": "18 persons, 10 places, 9 transaction terms, 5 formula words"
+   },
+   {
+    "label": "Linear B control (Knossos + Pylos, 59 words of known kind)",
+    "observed": "46% (size-matched subsets: 46%, range 33–58%)",
+    "control": "25% shuffled (p 0.007); 73 of 100 matched subsets significant"
+   },
+   {
+    "label": "Linear A with only features Linear B also has (no offering-object share, no ending)",
+    "observed": "64%",
+    "control": "25% shuffled (p 0.0005)"
    }
   ],
   "detail": "Words predicted as persons with a clear margin include *28B-NU-MA-RE, SA-RU, SI-PI-KI, DA-RI-DA, QA-*310-I, PA-TA-NE, KU-PA₃-NU and PA-DE; KI-RE-TA-NA and DU-RE-ZA-SE come out as places. Predictions for all words used three or more times are in roles3.json; they are leads, not labels. This replaces judgement-based rules with a model checked against evidence that does not come from Linear A usage.",
-  "caveat": "Small labelled set; persons dominate. Labels carry their own uncertainty (a Linear B match can be chance; see 'Knossos Linear B writes Minoan names with a Greek -o'). Nearest-centroid on standardised features, chosen before looking at results; no tuning.",
+  "caveat": "Small labelled set; persons dominate. Labels carry their own uncertainty (a Linear B match can be chance; see 'Knossos Linear B writes Minoan names with a Greek -o'). Nearest-centroid on standardised features, chosen before looking at results; no tuning. The method works on Linear B, where kinds are known, but less well than on Linear A; the Linear A labels may be easier cases (transaction terms such as KU-RO are unusually distinctive) — the accuracy is an upper bound on what usage alone tells.",
   "data": [
    "roles3"
   ]
