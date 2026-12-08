@@ -539,6 +539,11 @@
     "control": "65 expected (p 0.47)"
    },
    {
+    "label": "Replication on SigLA (508 words): final-sign pairs sharing a consonant",
+    "observed": "57",
+    "control": "43.5 expected (p 0.020); initial 32 vs 33.3"
+   },
+   {
     "label": "Final-sign pairs sharing a consonant, Knossos tablets drawn to Linear A's size (3 draws)",
     "observed": "38–45",
     "control": "16–19 expected (about 2.2×; p ≤ 0.002)",
@@ -555,7 +560,8 @@
   ],
   "detail": "Shared vowels do not rise above chance at any position. The final-position effect fits words that keep a stem and change a final vowel, or a final syllable, which could be inflection, derivation or spelling. That it is weaker than in Greek fits the other results that Linear A has no small set of favourite endings.",
   "caveat": "Many pairs are two-sign words, where 'stem' is a single sign; special signs (PA₃, RA₂, TA₂) are counted with the consonant Linear B gives them. Frequency-matched null: values permuted only among signs of similar frequency. Knossos comparison uses whole tablets, not random words.",
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "sigla_replication": "yes"
  },
  {
   "id": "keftiu",

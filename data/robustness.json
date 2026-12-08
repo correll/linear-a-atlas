@@ -676,6 +676,13 @@
    "detail": "Knossos tablets of Linear A's vocabulary size show the final-position effect at about 2.2× chance (p ≤ 0.002), so the test detects a known system",
    "script": "analysis/robust/rb_kober_position.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "SigLA (508 words): final-sign pairs share a consonant 57 times against 43.5 (p 0.020); initial 32 against 33.3 (p 0.61)",
+   "script": "analysis/robust/rb_kober_sigla.py",
+   "date": "2026-12-07"
   }
  ]
 }
