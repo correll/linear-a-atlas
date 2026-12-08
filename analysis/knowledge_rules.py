@@ -152,7 +152,7 @@ def run(E, FACTS, voc):
     # R7: commodity terms ------------------------------------------------------------------------
     role = {f["s"]: f["o"] for f in FACTS if f["p"] == "role"}
     for f in FACTS:
-        if f["p"] == "goes_with" and f["s"].startswith("w:"):
+        if f["p"] == "goes_with" and f["s"].startswith("w:") and not f["literal"]:
             r = role.get(f["s"], "")
             c = f["o"][2:]
             if "before a commodity" in r:

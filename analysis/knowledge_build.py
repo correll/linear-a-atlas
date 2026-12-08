@@ -233,6 +233,31 @@ convtab.sort(key=lambda r: (-r["lines"], r["word"]))
 tables["convergence"] = convtab
 rules_meta.append(dict(id="R17", title="Converging lines of evidence", text="Counts the separate statements that point to the same kind of word (person, place, transaction term, goods term, religious word). Two or more lines make a convergence; a word with convergences on two kinds is ambiguous and worth a closer look."))
 
+# lexicon: one line per word, distilled from all layers ---------------------------------------------
+lex = []
+byw = collections.defaultdict(list)
+for f in FACTS:
+    if f["s"].startswith("w:"): byw[f["s"]].append(f)
+SKIP = {"discussed_in", "only_at", "same_stem_as", "same_ending_part_as", "shares_tablets_with"}
+for w, L in byw.items():
+    L2 = [f for f in L if f["p"] not in SKIP]
+    if not L2: continue
+    K = conv.get(w, {})
+    kind_scores = sorted(((len(set(v)), k) for k, v in K.items()), reverse=True)
+    kind = kind_scores[0][1] if kind_scores else ""
+    if len(kind_scores) > 1 and kind_scores[1][0] == kind_scores[0][0]: kind = kind + " / " + kind_scores[1][1]
+    gl = [f"{f['o']} ({', '.join(f['refs'][:2])}{', contested' if f['status'] == 'contested' else ''})" for f in L2 if f["layer"] == "literature" and f["p"] in ("means", "names_place", "function")]
+    gl = [g.replace("pl:", "place: ") for g in gl]
+    cand = sorted({f["o"] for f in L2 if f["p"] in ("related_meaning", "term_for", "heading_for", "receives_or_gives", "probably")})
+    aff = sorted({f["o"][2:] for f in L2 if f["p"] in ("has_prefix", "has_suffix")})
+    role = next((f["o"] for f in L2 if f["p"] == "role"), "")
+    grp = next((f["o"] for f in L2 if f["p"] == "in_group"), "")
+    e = E.get(w, {})
+    lex.append(dict(word=w[2:], docs=e.get("n_docs", 0), kind=kind, evidence=kind_scores[0][0] if kind_scores else 0,
+                    glosses=gl, candidates=cand, affixes=aff, role=role, group=grp, statements=len(L)))
+lex.sort(key=lambda r: (-(len(r["glosses"]) > 0), -r["evidence"], -r["docs"], r["word"]))
+tables["lexicon"] = lex
+
 # label sources for works cited by facts
 for f in FACTS:
     for wid in f["works"]:

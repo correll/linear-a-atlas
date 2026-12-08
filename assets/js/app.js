@@ -661,7 +661,7 @@
 
   /* ---------- HYPOTHESES ---------- */
   /* ---------- knowledge graph ---------- */
-  let KG = null, KGIDX = null, KGSTATE = { tab: 'grammar', rule: 'all' };
+  let KG = null, KGIDX = null, KGSTATE = { tab: 'lexicon', rule: 'all', lq: '' };
   const KTYPE_COL = { word: '#a33a2b', affix: '#2a5b8a', place: '#6b7738', commodity: '#c8892f', 'Linear B': '#7b4a7a', grammar: '#1c3b57', finding: '#3f8a8a', source: '#5a6e9c', group: '#d06a3a', site: '#9c7a2e', sign: '#b04b6a', series: '#4c7a3d', fraction: '#9c7a2e' };
   const KLAY_COL = { literature: '#2a5b8a', measured: '#6b7738', derived: '#c8892f' };
   const KPRED = { means: 'means', names_place: 'names the place', derived_from: 'is built on', has_prefix: 'has the prefix', has_suffix: 'has the suffix', contains: 'contains',
@@ -770,7 +770,7 @@
     $('#kg-legend').replaceChildren('Lines: ', ...['literature', 'measured', 'derived'].flatMap((l) => [el('b', { class: 'kl-' + l, text: l }), ' ']), '· Dots: ',
       ...types.flatMap((t) => [el('span', { style: `color:${KTYPE_COL[t]};font-weight:700`, text: t }), ' ']), N.length > 41 ? '· showing the first 40 links' : '');
   }
-  const KTABS = [['grammar', 'Grammar'], ['derived', 'Derived statements'], ['affixes', 'Affixes'], ['families', 'Word families'], ['groups', 'Word groups'], ['quantities', 'Quantities'], ['convergence', 'Converging evidence'], ['tensions', 'Disagreements']];
+  const KTABS = [['lexicon', 'Lexicon'], ['grammar', 'Grammar'], ['derived', 'Derived statements'], ['affixes', 'Affixes'], ['families', 'Word families'], ['groups', 'Word groups'], ['quantities', 'Quantities'], ['convergence', 'Converging evidence'], ['tensions', 'Disagreements']];
   function drawKgTabs() { $('#kg-tabs').replaceChildren(...KTABS.map(([k, t]) => el('button', { class: 'chip', type: 'button', 'aria-pressed': String(KGSTATE.tab === k), text: t, onclick: () => { KGSTATE.tab = k; drawKgTabs(); drawKgTab(); } }))); }
   const kgLink = (id, text) => el('a', { href: '#/knowledge/' + encodeURIComponent(id), class: id.startsWith('w:') || id.startsWith('m:') ? 'mono' : null, text: text || klabel(id) });
   function kgTable(cols, rows) {
@@ -780,7 +780,13 @@
   function drawKgTab() {
     const box = $('#kg-tab'), T = KG.tables, F = KG.facts;
     const factRow = (f) => [el('span', { class: 'pill lay-' + f.layer, text: f.layer }), kgLink(f.s), kpred(f.p), f.literal ? f.o : kgLink(f.o), [(f.refs || []).join(', '), f.finding ? 'finding ' + f.finding : '', f.rule ? 'rule ' + f.rule : '', f.note || ''].filter(Boolean).join(' · ')];
-    if (KGSTATE.tab === 'grammar') {
+    if (KGSTATE.tab === 'lexicon') {
+      const R = T.lexicon;
+      box.replaceChildren(el('p', { class: 'muted small', text: `One line per word with anything known about it (${R.length} words): published readings, the kind of word the evidence converges on, candidate meanings made by the rules, affixes, role on the tablets and word group. Words with published readings first, then by weight of evidence.` }),
+        kgTable([['Word'], ['Inscr.', 1], ['Published readings'], ['Kind (lines)'], ['Candidates (derived)'], ['Affixes'], ['Role'], ['Group']],
+          R.slice(0, 400).map((r) => [kgLink('w:' + r.word, r.word), r.docs, r.glosses.join('; '), r.kind ? `${r.kind} (${r.evidence})` : '', r.candidates.join('; '), r.affixes.join(' '), r.role, r.group ? kgLink(r.group, r.group.replace('grp:', 'group ')) : ''])),
+        R.length > 400 ? el('p', { class: 'muted small', text: 'Showing 400; search above for the rest.' }) : null);
+    } else if (KGSTATE.tab === 'grammar') {
       const R = F.filter((f) => (f.s.startsWith('g:') || f.s.startsWith('m:') || f.s.startsWith('frac:') || f.s.startsWith('ser:') || (f.s.startsWith('sg:') && f.p !== 'in_series')) && f.p !== 'discussed_in');
       const order = { literature: 0, measured: 1, derived: 2 };
       R.sort((a, b) => a.s.localeCompare(b.s) || order[a.layer] - order[b.layer]);
