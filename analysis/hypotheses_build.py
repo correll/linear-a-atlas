@@ -42,7 +42,7 @@ E = [  # id, title, finding id, status
  ("E_o", "o-syllables rare: 9% of words vs 65% in Linear B", "phonotactics"),
  ("E_kn", "Linear A closer to Knossos names than Pylos", "phonotactics"),
  ("E_kober", "Kober-style alternations only marginal", "kober"),
- ("E_morph", "A- and I- prefix pairs far above chance", "morph"),
+ ("E_morph", "I- prefix pairs 4× chance, not in Greek; A- excess also in Greek", "morph"),
  ("E_locA", "75% of repeated words at one site (26% at random)", "locality"),
  ("E_locB", "Linear B shows the same: 74% vs 31%", "locality"),
  ("E_dep", "Haghia Triada deposits share vocabulary freely", "locality"),
