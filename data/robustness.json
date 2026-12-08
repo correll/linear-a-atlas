@@ -1,0 +1,57 @@
+{
+ "quantities": [
+  {
+   "check": "tablet level",
+   "verdict": "holds",
+   "detail": "tablets with any fraction: people 2 of 26, goods 103 of 211 (Fisher p 3.4e-05); faces merged",
+   "script": "analysis/robust/rb_quantities.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "site split",
+   "verdict": "holds",
+   "detail": "outside Haghia Triada: people tablets with fractions 1 of 8, goods 50 of 92; at Haghia Triada people 1 of 18",
+   "script": "analysis/robust/rb_quantities.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "accounts": [
+  {
+   "check": "independent parse from the original glyphs",
+   "verdict": "holds",
+   "detail": "rebuilding every KU-RO total from the Unicode glyph stream (not lineara.xyz's numbers) gives 10 balanced of 26, as before",
+   "script": "analysis/glyph_totals.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "fraction value system",
+   "verdict": "holds",
+   "detail": "10 totals balance with the older values (Bennett) and 10 with Corazza et al. 2021; only HT 123+124 involves the disputed signs, so no total depends on the choice",
+   "script": "analysis/glyph_totals.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "formula": [
+  {
+   "check": "current data",
+   "verdict": "weakens",
+   "detail": "with today's formula table, canonical spellings are 3 of 14 in the east against 35 of 56 elsewhere (p 0.0075; the finding quoted 3 of 12 vs 35 of 47, p 0.0024)",
+   "script": "analysis/robust (inline)",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "which sites make 'east'",
+   "verdict": "weakens",
+   "detail": "13 of the 14 eastern occurrences are from Palaikastro; without it, east Crete has one occurrence, so the result is about Palaikastro, not the east",
+   "script": "analysis/robust (inline)",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "inscription level",
+   "verdict": "weakens",
+   "detail": "counting each inscription once (canonical only if all its formula words are): 1 of 9 Palaikastro/east vs 13 of 32 elsewhere, p 0.13",
+   "script": "analysis/robust (inline)",
+   "date": "2026-12-07"
+  }
+ ]
+}

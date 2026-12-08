@@ -476,7 +476,7 @@
     } else if (WSTATE.tab === 'formula') {
       const R = await load('formula');
       T.append(head([['Inscription'], ['Site'], ['Region'], ['Standard form'], ['Form here'], ['Signs differing', 1]]), el('tbody', {}, ...R.map((r) => el('tr', {}, el('td', {}, el('button', { class: 'wordlink', type: 'button', text: r.id, onclick: () => openObject(r.id) })), el('td', { text: r.site }), el('td', { text: r.region }), el('td', { class: 'mono', text: r.canon }), el('td', { class: 'mono', text: r.form }), el('td', { class: 'n', text: r.dist })))));
-      box.replaceChildren(el('p', { class: 'muted small', text: 'Every occurrence of a libation-formula word, with how far its spelling is from the standard form. East Crete (Palaikastro) departs from the standard far more often (Fisher p = 0.0024).' }), el('div', { class: 'tablewrap' }, T));
+      box.replaceChildren(el('p', { class: 'muted small', text: 'Every occurrence of a libation-formula word, with how far its spelling is from the standard form. Palaikastro departs from the standard more often (word by word p = 0.0075; one inscription at a time p = 0.13).' }), el('div', { class: 'tablewrap' }, T));
     }
   }
   async function showWord(w) {

@@ -267,8 +267,8 @@
   "id": "formula",
   "area": "Religion",
   "status": "holds",
-  "title": "The libation formula has a fixed order, and east Crete spells it differently",
-  "claim": "Wherever the words of the religious formula occur together, they come in the same order; Palaikastro and east Crete use variant spellings.",
+  "title": "The libation formula has a fixed order, and Palaikastro spells it differently",
+  "claim": "Wherever the words of the religious formula occur together, they come in the same order; Palaikastro uses variant spellings.",
   "numbers": [
    {
     "label": "Ordered word pairs consistent with one sequence",
@@ -276,15 +276,21 @@
     "control": "about 1.6 in 10 billion by chance"
    },
    {
-    "label": "Canonical spellings, east vs central and west",
-    "observed": "3 of 12",
-    "control": "35 of 47; Fisher p = 0.0024"
+    "label": "Canonical spellings, Palaikastro and Zakros (east) vs central and west, word by word",
+    "observed": "3 of 14",
+    "control": "35 of 56; Fisher p 0.0075"
+   },
+   {
+    "label": "Counting each inscription once",
+    "observed": "1 of 9 eastern inscriptions fully canonical",
+    "control": "13 of 32 elsewhere; p 0.13"
    }
   ],
-  "caveat": "Builds on Davis (2013) on the formula's structure and Valério (2008) on A-DI-KI-TE (Dikte).",
+  "caveat": "Builds on Davis (2013) on the formula's structure and Valério (2008) on A-DI-KI-TE (Dikte). Robustness (7 Dec): 13 of the 14 eastern occurrences come from Palaikastro, so this is a Palaikastro habit as far as the data go; word by word p 0.0075, but one inscription at a time p 0.13.",
   "data": [
    "formula"
-  ]
+  ],
+  "updated": "2026-12-07"
  },
  {
   "id": "accounts",

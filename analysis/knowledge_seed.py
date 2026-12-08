@@ -213,7 +213,7 @@ PROJECT = [
     ("g:Minoan", "spelling_variants", "last-sign variants of a word spread across sites, unlike Linear B", "spellvariants", ""),
     ("g:Minoan", "endings_and_role", "a word's last sign says little about its role on the tablets", "endingsroles", "tension: -TE/-TI as case endings (Valério 2007) would predict more"),
     ("g:Minoan", "word_order", "the libation formula alone cannot yet settle verb-first order", "formulaslots", "tension: VSO (Davis 2013, Thomas 2020)"),
-    ("g:Libation formula", "order", "fixed order of words; east Crete spells it differently", "formula", "agrees: Davis 2014"),
+    ("g:Libation formula", "order", "fixed order of words; Palaikastro spells it differently (by word p 0.0075, by inscription p 0.13)", "formula", "agrees: Davis 2014"),
     ("g:Accounting", "counting", "people are counted in whole numbers; goods are measured with fractions", "quantities", ""),
     ("g:Accounting", "totals", "KU-RO totals add up commodity by commodity", "accounts", "agrees: KU-RO 'total'"),
     ("g:Accounting", "grain_words", "words tied to grain are recipients, not kinds of grain", "recipients", ""),
