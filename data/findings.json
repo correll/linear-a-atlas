@@ -2094,12 +2094,12 @@
    {
     "label": "Leave-one-out accuracy, 4 kinds, 42 words",
     "observed": "71%",
-    "control": "26% with labels shuffled (p 0.0005); 43% by always guessing the commonest kind"
+    "control": "26% with labels shuffled (p < 0.0001: none of 10,000 shuffles reached 71%); 43% by always guessing the commonest kind"
    },
    {
     "label": "Without the -RE/-RU ending as a feature",
     "observed": "67%",
-    "control": "26% shuffled (p 0.0005): the result does not rest on the ending that helped find the persons"
+    "control": "26% shuffled (p < 0.0001, 10,000 shuffles): the result does not rest on the ending that helped find the persons"
    },
    {
     "label": "Labelled words",
@@ -2107,13 +2107,13 @@
    },
    {
     "label": "Linear B control (Knossos + Pylos, 59 words of known kind)",
-    "observed": "46% (size-matched subsets: 46%, range 33–58%)",
-    "control": "25% shuffled (p 0.007); 73 of 100 matched subsets significant"
+    "observed": "46% (size-matched subsets: 47%, range 33–60%)",
+    "control": "25% shuffled (p 0.004, 10,000 shuffles); 168 of 200 matched subsets significant"
    },
    {
     "label": "Linear A with only features Linear B also has (no offering-object share, no ending)",
     "observed": "64%",
-    "control": "25% shuffled (p 0.0005)"
+    "control": "25% shuffled (p < 0.0001, 10,000 shuffles)"
    }
   ],
   "detail": "Words predicted as persons with a clear margin include *28B-NU-MA-RE, SA-RU, SI-PI-KI, DA-RI-DA, QA-*310-I, PA-TA-NE, KU-PA₃-NU and PA-DE; KI-RE-TA-NA and DU-RE-ZA-SE come out as places. Predictions for all words used three or more times are in roles3.json; they are leads, not labels. This replaces judgement-based rules with a model checked against evidence that does not come from Linear A usage.",

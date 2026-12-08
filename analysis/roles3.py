@@ -42,18 +42,18 @@ print(collections.Counter(k for _, k in X))
 M = np.array([feat(w) for w, _ in X]); Y = [k for _, k in X]
 M = (M - M.mean(0)) / (M.std(0) + 1e-9)
 def loo(Y):
-    hit = 0
-    for i in range(len(Y)):
-        cents = {}
-        for k in set(Y):
-            idx = [j for j in range(len(Y)) if j != i and Y[j] == k]
-            if idx: cents[k] = M[idx].mean(0)
-        pred = min(cents, key=lambda k: np.linalg.norm(M[i] - cents[k])); hit += pred == Y[i]
-    return hit / len(Y)
+    """leave-one-out nearest centroid, vectorised (same result as the loop version)"""
+    ks = sorted(set(Y)); y = np.array([ks.index(k) for k in Y]); n = len(Y)
+    S = np.array([M[y == c].sum(0) for c in range(len(ks))]); N = np.array([(y == c).sum() for c in range(len(ks))], float)
+    C = S[None, :, :].repeat(n, 0); Nn = N[None, :].repeat(n, 0)
+    C[np.arange(n), y] -= M; Nn[np.arange(n), y] -= 1
+    ok = Nn > 0; C = C / np.where(ok, Nn, 1)[:, :, None]
+    D = np.linalg.norm(C - M[:, None, :], axis=2); D[~ok] = np.inf
+    return float((D.argmin(1) == y).mean())
 acc = loo(Y); null = []
-for _ in range(2000):
+for _ in range(10000):
     y = Y[:]; rng.shuffle(y); null.append(loo(y))
-p = (sum(x >= acc for x in null) + 1) / 2001
+p = (sum(x >= acc for x in null) + 1) / 10001
 base = max(collections.Counter(Y).values()) / len(Y)
 print("accuracy", round(acc, 3), "shuffled", round(float(np.mean(null)), 3), "majority", round(base, 3), "p", p)
 # predictions for unlabelled words with 3+ occurrences

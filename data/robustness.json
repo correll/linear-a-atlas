@@ -1430,28 +1430,28 @@
   {
    "check": "without the ending feature",
    "verdict": "holds",
-   "detail": "67% vs 26% shuffled (p 0.0005)",
-   "script": "analysis/roles3.py (feature removed)",
+   "detail": "67% vs 26% shuffled (p < 0.0001, 10,000 shuffles)",
+   "script": "analysis/robust/rb_roles3.py",
    "date": "2026-12-07"
   },
   {
    "check": "another classifier (5 nearest neighbours)",
    "verdict": "holds",
-   "detail": "67% vs 33% shuffled (p 0.001)",
+   "detail": "64% vs 31% shuffled (p 0.0003, 3,000 shuffles); neighbours tied at the 5th distance all counted, since identical usage profiles are common — a tie-break by label gave 67%, by order 60%",
    "script": "analysis/robust/rb_roles3.py",
    "date": "2026-12-07"
   },
   {
    "check": "drop persons known only from the Greek adaptation (29 words left)",
    "verdict": "holds",
-   "detail": "72% vs 24% shuffled (p 0.001)",
+   "detail": "72% vs 25% shuffled (p < 0.0001, 10,000 shuffles)",
    "script": "analysis/robust/rb_roles3.py",
    "date": "2026-12-07"
   },
   {
    "check": "Linear B positive control at Linear A's size and mix",
    "verdict": "holds",
-   "detail": "Linear B 46% vs 25% shuffled (p 0.007; 73 of 100 matched subsets significant); Linear A on the same features 64%",
+   "detail": "Linear B 46% vs 25% shuffled (p 0.004, 10,000 shuffles; 168 of 200 matched subsets significant); Linear A on the same features 64%",
    "script": "analysis/roles3_lb.py",
    "date": "2026-12-07"
   }
