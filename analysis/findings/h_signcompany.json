@@ -34,32 +34,17 @@
     "control": "24% (p 0.35); Linear B cut to Linear A's size gives 30–51%"
    },
    {
-    "label": "Same vowel in Linear A if E=I and O=U (a three-vowel system)",
-    "observed": "32%",
-    "control": "33% shuffled (p 0.61); no merger of vowels (E=I, O=U, E=A, O=A) brings out grouping"
-   },
-   {
     "label": "P series cohesion (mean rank of same-consonant signs, 0 = closest)",
     "observed": "0.68 in Linear A (0.61 on SigLA)",
     "control": "0.13 in Linear B cut to the same size; R series 0.18 vs 0.19"
    },
    {
-    "label": "Vowel series cohesion (mean rank of same-vowel signs; 0.5 = chance)",
-    "observed": "Linear A: I 0.30, E 0.45, A 0.48, U 0.53, O 0.78",
-    "control": "Linear B at the same size: I 0.28, A 0.39, E 0.38, U 0.38, O 0.43"
-   },
-   {
     "label": "Third script as control: Cypriot syllabary (Greek, 425 words); same consonant / same vowel",
     "observed": "17% / 37% (chance 9% / 20%)",
     "control": "Linear B cut to 425 words: 19% / 39%; Linear A cut to 425 words: 15% / 23% (chance 7% / 25%)"
-   },
-   {
-    "label": "Clustering all signs at once (agreement with Linear B labels, adjusted Rand index)",
-    "observed": "Linear A: consonant 0.05 (p 0.05), vowel −0.03",
-    "control": "Linear B: consonant −0.01, vowel 0.20 (p 0.001); Cypriot: vowel 0.08 (p 0.009). Greek's main structure is the vowel; Linear A's is not"
    }
   ],
-  "detail": "In Linear B much of the vowel grouping comes from Greek endings (-o/-a/-e forms of one word in the same contexts). Its absence in Linear A, even when Linear B is cut down to the same number of words, fits the other signs that Linear A endings do not behave like Greek inflection. Greek written in a different syllabary (Cypriot) shows the same vowel grouping as Linear B, so it comes from the language, not the script. Only the I-signs keep together in Linear A as they do in Linear B. Merging vowels to test a smaller Minoan vowel system does not help either. Series differ. R, N and W signs keep close company with each other in both scripts. The P series is the most coherent in Linear B but one of the least in Linear A, and the J series also loosens; ZA and ZU are among each other's least similar signs. Those are the Linear B values most worth doubting for Linear A (series fit per sign in the data file). RA₂ (Linear B rya) is closest to RA, as its value predicts; PU₂ is not close to PU. Profiles for undeciphered signs are in the data file (e.g. *301 is closest to ZU, DU, SE; *118 to RU, NE, PU), but these are weak leads.",
+  "detail": "In Linear B much of the vowel grouping comes from Greek endings (-o/-a/-e forms of one word in the same contexts). Its absence in Linear A, even when Linear B is cut down to the same number of words, fits the other signs that Linear A endings do not behave like Greek inflection. Greek written in a different syllabary (Cypriot) shows the same vowel grouping as Linear B, so it comes from the language, not the script. Only the I-signs keep together in Linear A as they do in Linear B. Merging vowels to test a smaller Minoan vowel system does not help either. Series differ. R, N and W signs keep close company with each other in both scripts. The P series is the most coherent in Linear B but one of the least in Linear A, and the J series also loosens; ZA and ZU are among each other's least similar signs. Those are the Linear B values most worth doubting for Linear A (series fit per sign in the data file). RA₂ (Linear B rya) is closest to RA, as its value predicts; PU₂ is not close to PU. Profiles for undeciphered signs are in the data file (e.g. *301 is closest to ZU, DU, SE; *118 to RU, NE, PU), but these are weak leads. Further checks: treating E=I and O=U as one vowel (a three-vowel system) still gives no vowel grouping (32% vs 33%); per vowel, only I keeps together (I 0.30, E 0.45, A 0.48, U 0.53, O 0.78, where 0.5 is chance; Linear B 0.28–0.43); clustering all signs at once, Greek groups by vowel (adjusted Rand 0.20 in Linear B, 0.08 in Cypriot) while Linear A groups by neither vowel (−0.03) nor clearly by consonant (0.05).",
   "caveat": "Signs with at least 12 occurrences; Hellinger similarity of context counts. A consonant series could also share contexts for graphic or scribal reasons, but context here is the neighbouring signs, not the shapes. The result holds with right-hand neighbours alone (17% vs 6%, p 0.011) and without word position (p 0.027); left-hand neighbours alone give 15% vs 7% (p 0.055). In the main transcription the effect leans on the R series (and N and W); in SigLA it survives without them.",
   "data": [
    "company_cypriot",
