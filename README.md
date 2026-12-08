@@ -25,15 +25,17 @@ decide most. Every permutation test uses 10,000 draws; old and new p-values are 
 
 ## Headline results
 
-- Linear B sound values carry over: 11 Linear A words occur letter for letter in Linear B, against 0.7 on average with shuffled values (6 at most in 10,000 shuffles).
-- Vocabulary is local to sites, but Greek Linear B is local in the same way (75% vs 74% of repeated words at one site), so locality is no evidence of locally different meanings.
-- At Haghia Triada each seal goes with one of two sets of written marks (*301/ZE or KA/KU/SI/RO/TE), confirmed on an independent seal catalogue; whether a nodule was written on at all depended on the seal.
-- Tablet format is set by the site, not by the scribe.
-- The libation formula keeps a fixed word order everywhere; east Crete spells it differently.
-- Signs that Linear B gives the same consonant keep the same company inside Linear A words (21% vs 7% by chance; 35% vs 8% on the SigLA transcription), which the "shapes only" view cannot easily explain (open: the effect leans on the R series and is not clear in either half of the corpus split by site). Vowels do not group as they do in Greek, and the P, J and Z series look doubtful.
-- Linear A has no small set of favourite word endings, unlike Greek in either Linear B or the Cypriot syllabary; the I- prefix is specific to Linear A, while the A- excess also appears in Greek.
-- Offering texts favour words beginning with I- or JA- (a third of word families against a tenth on tablets; not so in Greek offering texts), while their endings look like the tablets': the religious register is marked at the front of words.
-- Methods are checked on Linear B where meanings are known: 'followed by a number' picks common words as often as names there, so the Linear A label is now 'local entry word'.
+The Findings page has a 'Strongest' filter: results that hold, survive the correction across all findings and
+pass three or more robustness checks. Among them and the other main results:
+
+- Linear B sound values carry over: 11 Linear A words occur letter for letter in Linear B, against 0.7 on average with shuffled values (6 at most in 10,000 shuffles). Knossos Linear B kept Minoan names and writes them with a Greek -o (13 against 1.6 by chance).
+- The language is not Greek-like in its morphology: prefixes stand out as much as suffixes (A- on both transcriptions), word-final e behaves as an ending, o is rare in every position.
+- A word's kind (person, place, transaction term, formula word) can be predicted from how it is used: 71% against 26% by chance, judged against outside labels (Linear B control 46% vs 25%). A word's place in the document is stable across tablets; its goods are not, so goods meanings cannot be learned from this corpus.
+- Accounting: KU-RO totals, KI-RO lists of persons with one unit each, goods allotted in fixed proportions (grain : oil about 3 : 1).
+- Vocabulary is local to sites, but Greek Linear B is local in the same way, so locality is no evidence of locally different meanings.
+- At Haghia Triada each seal goes with one of two sets of written marks; whether a nodule was written on depended on the seal.
+- A vocabulary test bench scores any proposed set of word meanings on every document; published meanings from outside Linear A pass as a group, single words rarely can.
+- Corrections: the D~R alternation is no more than consonant frequency predicts; several results were restated or set back to 'open' by the robustness checks.
 
 See the Findings page for numbers, controls, caveats and the negative results.
 
