@@ -1134,170 +1134,6 @@
   ]
  },
  {
-  "id": "localmeaning",
-  "area": "Places and people",
-  "status": "open",
-  "title": "A word keeping different company at different sites does not prove local meaning",
-  "claim": "The obvious test of locally different meanings is a word that goes with different goods at different sites. Linear A has only 4 words with enough cross-site entries to test, and they show no excess. Linear B, where one language is certain, shows the pattern strongly: so the pattern cannot tell local meaning from local names and local book-keeping.",
-  "numbers": [
-   {
-    "label": "Linear A words at 2+ sites with 3+ commodity entries",
-    "observed": 4,
-    "control": "divergence 1.00 vs 0.91 shuffled (p 0.15)"
-   },
-   {
-    "label": "Linear B words (Knossos, Pylos, Thebes, Mycenae), same test",
-    "observed": 46,
-    "control": "divergence 0.88 vs 0.67 shuffled (p < 0.001)"
-   },
-   {
-    "label": "Same word, different slot at another site (what follows it, whether it heads the text)",
-    "observed": "Linear A: only 2 testable word-site pairs",
-    "control": "Linear B: 85 pairs, slot differs well beyond chance (distance 0.63 vs 0.42, p 0.0005), with the same meaning"
-   }
-  ],
-  "detail": "Divergence is the mean difference between a word's commodity-sign profiles at two sites (total variation distance, 0 to 1), compared with the same entries reshuffled between sites. Linear B words such as personal names recur at Knossos and Pylos for different people with different goods; the same would happen in Linear A. A diagnostic test needs a word whose role is clear (a transaction term such as KU-RO) changing role between sites, not just its company. Even a change of slot is not diagnostic: in Linear B the same word often sits in a different place in the entry at Knossos and at Pylos (different tablet formats), without any change of meaning.",
-  "caveat": "This removes one line of support for local meaning (and the 'future find' that relied on it); it does not refute local meaning.",
-  "data": [
-   "local_meaning",
-   "role_shift"
-  ],
-  "updated": "2026-12-07"
- },
- {
-  "id": "signcompany",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-07",
-  "title": "Signs that Linear B gives the same consonant keep the same company in Linear A",
-  "claim": "Profile each Linear A sign by the signs that come before and after it inside words and by where it stands in the word. A sign's closest match in this profile shares its Linear B consonant (RO with RE, SU with SI, KU with KI, NU with NA, TE with TI) four times as often as chance. If the Mycenaeans had kept only the shapes, the Linear B consonant labels would be arbitrary for Linear A and this could not happen. Vowels do not group this way in Linear A, though they do in Linear B.",
-  "numbers": [
-   {
-    "label": "Closest-profile sign has the same consonant, Linear A (47 syllabic signs, pure vowels left out)",
-    "observed": "21%",
-    "control": "7% with labels shuffled among signs of similar frequency (p 0.004)"
-   },
-   {
-    "label": "Same consonant, Linear B (65 signs)",
-    "observed": "39%",
-    "control": "5% (p 0.001)"
-   },
-   {
-    "label": "Same vowel, Linear A",
-    "observed": "28%",
-    "control": "24% (p 0.35); Linear B cut to Linear A's size gives 30–51%"
-   },
-   {
-    "label": "Same vowel in Linear A if E=I and O=U (a three-vowel system)",
-    "observed": "32%",
-    "control": "33% shuffled (p 0.61); no merger of vowels (E=I, O=U, E=A, O=A) brings out grouping"
-   },
-   {
-    "label": "P series cohesion (mean rank of same-consonant signs, 0 = closest)",
-    "observed": "0.68 in Linear A",
-    "control": "0.13 in Linear B cut to the same size; R series 0.18 vs 0.19"
-   },
-   {
-    "label": "Vowel series cohesion (mean rank of same-vowel signs; 0.5 = chance)",
-    "observed": "Linear A: I 0.30, E 0.45, A 0.48, U 0.53, O 0.78",
-    "control": "Linear B at the same size: I 0.28, A 0.39, E 0.38, U 0.38, O 0.43"
-   },
-   {
-    "label": "Third script as control: Cypriot syllabary (Greek, 425 words); same consonant / same vowel",
-    "observed": "17% / 37% (chance 9% / 20%)",
-    "control": "Linear B cut to 425 words: 19% / 39%; Linear A cut to 425 words: 15% / 23% (chance 7% / 25%)"
-   }
-  ],
-  "detail": "In Linear B much of the vowel grouping comes from Greek endings (-o/-a/-e forms of one word in the same contexts). Its absence in Linear A, even when Linear B is cut down to the same number of words, fits the other signs that Linear A endings do not behave like Greek inflection. Greek written in a different syllabary (Cypriot) shows the same vowel grouping as Linear B, so it comes from the language, not the script. Only the I-signs keep together in Linear A as they do in Linear B. Merging vowels to test a smaller Minoan vowel system does not help either. Series differ. R, N and W signs keep close company with each other in both scripts. The P series is the most coherent in Linear B but one of the least in Linear A, and the J series also loosens; ZA and ZU are among each other's least similar signs. Those are the Linear B values most worth doubting for Linear A (series fit per sign in the data file). RA₂ (Linear B rya) is closest to RA, as its value predicts; PU₂ is not close to PU. Profiles for undeciphered signs are in the data file (e.g. *301 is closest to ZU, DU, SE; *118 to RU, NE, PU), but these are weak leads.",
-  "caveat": "Signs with at least 12 occurrences; Hellinger similarity of context counts. A consonant series could also share contexts for graphic or scribal reasons, but context here is the neighbouring signs, not the shapes. The result holds with right-hand neighbours alone (17% vs 6%, p 0.011) and without word position (p 0.027); left-hand neighbours alone give 15% vs 7% (p 0.055).",
-  "data": [
-   "company_cypriot",
-   "sign_neighbors",
-   "vowel_merge"
-  ]
- },
- {
-  "id": "signvalues",
-  "area": "Script and language",
-  "status": "open",
-  "added": "2026-12-07",
-  "title": "Predicting a sign's consonant from its company: right one time in four",
-  "claim": "Voting among a sign's three closest signs by company (see 'Signs that Linear B gives the same consonant keep the same company') recovers the Linear B consonant of a held-out Linear A sign 23% of the time, three times chance. Applied to the special signs, it puts RA₂ with R, QA with K and TA₂ with J, which matches their Linear B values rya, kʷa and tya. For signs without an agreed value it suggests: *301 near ZU/DU/SE, *118 near RU/NE/PU, *21F and *306 near QE/QA.",
-  "numbers": [
-   {
-    "label": "Held-out Linear A signs whose consonant is predicted correctly (3 neighbours)",
-    "observed": "23% of 47",
-    "control": "7% with labels shuffled among signs of similar frequency (p 0.002)"
-   },
-   {
-    "label": "Same predictor on Linear B at the same size",
-    "observed": "30% of 53",
-    "control": "8% (p 0.001)"
-   },
-   {
-    "label": "Special signs placed in line with their Linear B values",
-    "observed": "RA₂→R, QA→K, TA₂→J",
-    "control": "PA₃ and PU₂ not placed with P"
-   }
-  ],
-  "detail": "At one in four, a single prediction is a lead to check against names and alternations, not a reading. The predictions for undeciphered signs are listed in the data file with their nearest neighbours.",
-  "caveat": "Signs with at least 10 occurrences. The vote is weighted by similarity; with 5 neighbours the Linear A accuracy is 26%, with 1 neighbour 21%.",
-  "data": [
-   "sign_value_knn"
-  ]
- },
- {
-  "id": "chdavis",
-  "area": "Script and language",
-  "status": "against",
-  "title": "Cretan Hieroglyphic: Davis's sign matches do no better than frequency alone",
-  "claim": "Davis matched 21 Hieroglyphic signs to Linear A signs by shape and found that Hieroglyphic sign pairs then occur in Linear A more than chance. On the complete index of Hieroglyphic sign groups the result repeats against his control, but any mapping that pairs frequent signs with frequent signs does as well.",
-  "numbers": [
-   {
-    "label": "Hieroglyphic pairs found in Linear A words",
-    "observed": "35 of 76",
-    "control": "Davis: 32 of 60 on his text"
-   },
-   {
-    "label": "Values shuffled among the 21 signs (Davis's control)",
-    "observed": "24.9",
-    "control": "p 0.034"
-   },
-   {
-    "label": "Frequency-matched random values",
-    "observed": "35.1",
-    "control": "p 0.56"
-   },
-   {
-    "label": "Hieroglyphic groups scrambled (hit rate)",
-    "observed": "43.9%",
-    "control": "real 46.1%, p 0.30"
-   },
-   {
-    "label": "Same test against Linear B",
-    "observed": "44 of 76",
-    "control": "frequency-matched 42.0, p 0.35"
-   },
-   {
-    "label": "Sign-company check: CH signs that Davis gives the same consonant (R, M, T series; 8 pairs) share neighbouring signs",
-    "observed": "+0.046 similarity",
-    "control": "p 0.15 with labels shuffled"
-   },
-   {
-    "label": "Sign-company structure of Hieroglyphic sign groups read with Davis's values vs Linear A (15 mapped signs)",
-    "observed": "r 0.06 (p 0.36)",
-    "control": "Linear A samples of the same size vs the rest of Linear A: r 0.40–0.69; values shuffled: −0.28 to 0.06"
-   }
-  ],
-  "detail": "Sequences: 364 distinct Hieroglyphic sign groups transcribed by number in Civitillo's index (appendix to Cretan Hieroglyphic, CUP 2024). Mapping from Davis 2026, Table 9.2. The Disc test survives the frequency-matched control (p 0.043); this one does not. So the claim that Hieroglyphic writes the Linear A language is not supported by sign-pair statistics once frequency is controlled. If Hieroglyphic wrote the Linear A language with these values, its mapped signs should keep the same company as in Linear A; they do not, any more than with shuffled values.",
-  "caveat": "Seal inscriptions are formulaic and short. The index was parsed automatically from the PDF; a few misread numbers are possible.",
-  "data": [
-   "ch_company",
-   "ch_davis"
-  ],
-  "updated": "2026-12-07"
- },
- {
   "id": "discdavis",
   "area": "Phaistos Disc",
   "status": "holds",
@@ -1451,6 +1287,174 @@
    "nodule_marks"
   ],
   "added": "2026-12-07",
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "localmeaning",
+  "area": "Places and people",
+  "status": "open",
+  "title": "A word keeping different company at different sites does not prove local meaning",
+  "claim": "The obvious test of locally different meanings is a word that goes with different goods at different sites. Linear A has only 4 words with enough cross-site entries to test, and they show no excess. Linear B, where one language is certain, shows the pattern strongly: so the pattern cannot tell local meaning from local names and local book-keeping.",
+  "numbers": [
+   {
+    "label": "Linear A words at 2+ sites with 3+ commodity entries",
+    "observed": 4,
+    "control": "divergence 1.00 vs 0.91 shuffled (p 0.15)"
+   },
+   {
+    "label": "Linear B words (Knossos, Pylos, Thebes, Mycenae), same test",
+    "observed": 46,
+    "control": "divergence 0.88 vs 0.67 shuffled (p < 0.001)",
+    "kind": "control"
+   },
+   {
+    "label": "Same word, different slot at another site (what follows it, whether it heads the text)",
+    "observed": "Linear A: only 2 testable word-site pairs",
+    "control": "Linear B: 85 pairs, slot differs well beyond chance (distance 0.63 vs 0.42, p 0.0005), with the same meaning"
+   }
+  ],
+  "detail": "Divergence is the mean difference between a word's commodity-sign profiles at two sites (total variation distance, 0 to 1), compared with the same entries reshuffled between sites. Linear B words such as personal names recur at Knossos and Pylos for different people with different goods; the same would happen in Linear A. A diagnostic test needs a word whose role is clear (a transaction term such as KU-RO) changing role between sites, not just its company. Even a change of slot is not diagnostic: in Linear B the same word often sits in a different place in the entry at Knossos and at Pylos (different tablet formats), without any change of meaning.",
+  "caveat": "This removes one line of support for local meaning (and the 'future find' that relied on it); it does not refute local meaning.",
+  "data": [
+   "local_meaning",
+   "role_shift"
+  ],
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "signcompany",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-07",
+  "title": "Signs that Linear B gives the same consonant keep the same company in Linear A",
+  "claim": "Profile each Linear A sign by the signs that come before and after it inside words and by where it stands in the word. A sign's closest match in this profile shares its Linear B consonant (RO with RE, SU with SI, KU with KI, NU with NA, TE with TI) four times as often as chance. If the Mycenaeans had kept only the shapes, the Linear B consonant labels would be arbitrary for Linear A and this could not happen. Vowels do not group this way in Linear A, though they do in Linear B.",
+  "numbers": [
+   {
+    "label": "Closest-profile sign has the same consonant, Linear A (47 syllabic signs, pure vowels left out)",
+    "observed": "21%",
+    "control": "7% with labels shuffled among signs of similar frequency (p 0.004)"
+   },
+   {
+    "label": "Same consonant, Linear B (65 signs)",
+    "observed": "39%",
+    "control": "5% (p 0.001)",
+    "kind": "control"
+   },
+   {
+    "label": "Same vowel, Linear A",
+    "observed": "28%",
+    "control": "24% (p 0.35); Linear B cut to Linear A's size gives 30–51%"
+   },
+   {
+    "label": "Same vowel in Linear A if E=I and O=U (a three-vowel system)",
+    "observed": "32%",
+    "control": "33% shuffled (p 0.61); no merger of vowels (E=I, O=U, E=A, O=A) brings out grouping"
+   },
+   {
+    "label": "P series cohesion (mean rank of same-consonant signs, 0 = closest)",
+    "observed": "0.68 in Linear A",
+    "control": "0.13 in Linear B cut to the same size; R series 0.18 vs 0.19"
+   },
+   {
+    "label": "Vowel series cohesion (mean rank of same-vowel signs; 0.5 = chance)",
+    "observed": "Linear A: I 0.30, E 0.45, A 0.48, U 0.53, O 0.78",
+    "control": "Linear B at the same size: I 0.28, A 0.39, E 0.38, U 0.38, O 0.43"
+   },
+   {
+    "label": "Third script as control: Cypriot syllabary (Greek, 425 words); same consonant / same vowel",
+    "observed": "17% / 37% (chance 9% / 20%)",
+    "control": "Linear B cut to 425 words: 19% / 39%; Linear A cut to 425 words: 15% / 23% (chance 7% / 25%)"
+   }
+  ],
+  "detail": "In Linear B much of the vowel grouping comes from Greek endings (-o/-a/-e forms of one word in the same contexts). Its absence in Linear A, even when Linear B is cut down to the same number of words, fits the other signs that Linear A endings do not behave like Greek inflection. Greek written in a different syllabary (Cypriot) shows the same vowel grouping as Linear B, so it comes from the language, not the script. Only the I-signs keep together in Linear A as they do in Linear B. Merging vowels to test a smaller Minoan vowel system does not help either. Series differ. R, N and W signs keep close company with each other in both scripts. The P series is the most coherent in Linear B but one of the least in Linear A, and the J series also loosens; ZA and ZU are among each other's least similar signs. Those are the Linear B values most worth doubting for Linear A (series fit per sign in the data file). RA₂ (Linear B rya) is closest to RA, as its value predicts; PU₂ is not close to PU. Profiles for undeciphered signs are in the data file (e.g. *301 is closest to ZU, DU, SE; *118 to RU, NE, PU), but these are weak leads.",
+  "caveat": "Signs with at least 12 occurrences; Hellinger similarity of context counts. A consonant series could also share contexts for graphic or scribal reasons, but context here is the neighbouring signs, not the shapes. The result holds with right-hand neighbours alone (17% vs 6%, p 0.011) and without word position (p 0.027); left-hand neighbours alone give 15% vs 7% (p 0.055).",
+  "data": [
+   "company_cypriot",
+   "sign_neighbors",
+   "vowel_merge"
+  ]
+ },
+ {
+  "id": "signvalues",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-07",
+  "title": "Predicting a sign's consonant from its company: right one time in four",
+  "claim": "Voting among a sign's three closest signs by company (see 'Signs that Linear B gives the same consonant keep the same company') recovers the Linear B consonant of a held-out Linear A sign 23% of the time, three times chance. Applied to the special signs, it puts RA₂ with R, QA with K and TA₂ with J, which matches their Linear B values rya, kʷa and tya. For signs without an agreed value it suggests: *301 near ZU/DU/SE, *118 near RU/NE/PU, *21F and *306 near QE/QA.",
+  "numbers": [
+   {
+    "label": "Held-out Linear A signs whose consonant is predicted correctly (3 neighbours)",
+    "observed": "23% of 47",
+    "control": "7% with labels shuffled among signs of similar frequency (p 0.002)"
+   },
+   {
+    "label": "Same predictor on Linear B at the same size",
+    "observed": "30% of 53",
+    "control": "8% (p 0.001)",
+    "kind": "control"
+   },
+   {
+    "label": "Special signs placed in line with their Linear B values",
+    "observed": "RA₂→R, QA→K, TA₂→J",
+    "control": "PA₃ and PU₂ not placed with P"
+   }
+  ],
+  "detail": "At one in four, a single prediction is a lead to check against names and alternations, not a reading. The predictions for undeciphered signs are listed in the data file with their nearest neighbours.",
+  "caveat": "Signs with at least 10 occurrences. The vote is weighted by similarity; with 5 neighbours the Linear A accuracy is 26%, with 1 neighbour 21%.",
+  "data": [
+   "sign_value_knn"
+  ]
+ },
+ {
+  "id": "chdavis",
+  "area": "Script and language",
+  "status": "against",
+  "title": "Cretan Hieroglyphic: Davis's sign matches do no better than frequency alone",
+  "claim": "Davis matched 21 Hieroglyphic signs to Linear A signs by shape and found that Hieroglyphic sign pairs then occur in Linear A more than chance. On the complete index of Hieroglyphic sign groups the result repeats against his control, but any mapping that pairs frequent signs with frequent signs does as well.",
+  "numbers": [
+   {
+    "label": "Hieroglyphic pairs found in Linear A words",
+    "observed": "35 of 76",
+    "control": "Davis: 32 of 60 on his text"
+   },
+   {
+    "label": "Values shuffled among the 21 signs (Davis's control)",
+    "observed": "24.9",
+    "control": "p 0.034"
+   },
+   {
+    "label": "Frequency-matched random values",
+    "observed": "35.1",
+    "control": "p 0.56"
+   },
+   {
+    "label": "Hieroglyphic groups scrambled (hit rate)",
+    "observed": "43.9%",
+    "control": "real 46.1%, p 0.30"
+   },
+   {
+    "label": "Same test against Linear B",
+    "observed": "44 of 76",
+    "control": "frequency-matched 42.0, p 0.35",
+    "kind": "control"
+   },
+   {
+    "label": "Sign-company check: CH signs that Davis gives the same consonant (R, M, T series; 8 pairs) share neighbouring signs",
+    "observed": "+0.046 similarity",
+    "control": "p 0.15 with labels shuffled"
+   },
+   {
+    "label": "Sign-company structure of Hieroglyphic sign groups read with Davis's values vs Linear A (15 mapped signs)",
+    "observed": "r 0.06 (p 0.36)",
+    "control": "Linear A samples of the same size vs the rest of Linear A: r 0.40–0.69; values shuffled: −0.28 to 0.06"
+   }
+  ],
+  "detail": "Sequences: 364 distinct Hieroglyphic sign groups transcribed by number in Civitillo's index (appendix to Cretan Hieroglyphic, CUP 2024). Mapping from Davis 2026, Table 9.2. The Disc test survives the frequency-matched control (p 0.043); this one does not. So the claim that Hieroglyphic writes the Linear A language is not supported by sign-pair statistics once frequency is controlled. If Hieroglyphic wrote the Linear A language with these values, its mapped signs should keep the same company as in Linear A; they do not, any more than with shuffled values.",
+  "caveat": "Seal inscriptions are formulaic and short. The index was parsed automatically from the PDF; a few misread numbers are possible.",
+  "data": [
+   "ch_company",
+   "ch_davis"
+  ],
   "updated": "2026-12-07"
  }
 ]
