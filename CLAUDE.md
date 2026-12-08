@@ -66,7 +66,7 @@ Owner's three standing tasks, worked on independently:
   - [x] (8 Dec: `vocab_bench.py` + `proposals_verdicts.py`; 'heading' category added; transaction rule counts the whole heading) Map each gloss to a testable prediction (kind, slot, arithmetic, place, goods) and run `vocab_bench.py`
         per author and per proposal, with the meanings-shuffled and frequency-matched nulls (10,000 draws).
   - [ ] Add missing well-known items: single-sign words (TE, KU …) and KU-DO-NI; meaning_check facts for all.
-  - [~] Re-examine the bench misses: KI-RO stands inside lists after an entry's quantity (a sub-amount the rules do not encode) — needs a rule fixed in advance and tested on Linear B (o-pe-ro); SU-KI-RI-TA now fits once places are scored by site.
+  - [~] Re-examine the bench misses: KI-RO stands inside lists after an entry's quantity (a sub-amount the rules do not encode) — needs a rule fixed in advance and tested on Linear B (o-pe-ro); SU-KI-RI-TA has one use (Phaistos, within 30 km of Sybrita): too rare to judge; I-DA's 5 uses are all farther than 30 km from Mount Ida.
 - [ ] **B. Turn the list of kinds into a network (relations after 'kind'; test each on Linear B first).**
   - [ ] Belongs-to: heading → entries → total on each document (persons/goods under a place, office or person).
   - [ ] Derivation: X / X-JA (place → 'of that place') pairs, checked against geography; Linear B -i-jo/-i-ja control.
