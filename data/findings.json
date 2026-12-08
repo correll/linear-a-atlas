@@ -2334,13 +2334,19 @@
     "label": "Step 2: Linear A's own outside labels, plus Linear B prototypes, plus local search (leave-one-out, 42 words)",
     "observed": "67% labels only; 62% with Linear B prototypes; 60% after local search",
     "control": "27–28% with predictions shuffled (p 0.0001 each): Greek priors and the kind-sequence search do not help, they cost a little"
+   },
+   {
+    "label": "Step 3: words followed by the sum of the entries before them (162 checkable positions on undamaged documents)",
+    "observed": "KU-RO 4 of 12 (p 0.002); no other word more than once",
+    "control": "any entry equals the running sum 4.9% of the time; DU-PA₃-NA, A-I and *86-SI-*118-KA match once each (HT 115b, HT 140), as chance allows: arithmetic finds no second 'total'"
    }
   ],
   "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings).",
   "caveat": "Exploratory design: two feature sets were tried (the second adds 'closes a list of 3+' and 'in a list of 3+'); both are reported here and the second is the one in the script. Knossos and Pylos archives hold different series, which itself makes transfer hard; Linear A's outside labels are few (22 words with 2+ uses).",
   "data": [
    "meaning_search",
-   "meaning_search_semi"
+   "meaning_search_semi",
+   "total_words"
   ]
  }
 ]
