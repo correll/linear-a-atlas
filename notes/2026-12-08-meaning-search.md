@@ -1,0 +1,37 @@
+# Meaning search (owner's proposal, 8 Dec morning)
+
+Proposal: map a subset W of possible (English) concepts onto the Linear A vocabulary V, score the whole corpus for
+whether it makes sense, and improve the mapping by local search; word kinds make this tractable.
+
+## Plan
+
+1. Blind calibration on Greek: the same pipeline on Linear B with meanings hidden, at Linear A's size.
+2. Kinds first (person, place, title, goods, transaction, function, qualifier, religious), then meanings within a
+   kind only where a hard check exists (arithmetic, goods signs, geography, findspot, quantities).
+3. Every score against controls: answers shuffled; scrambled corpora.
+
+## Results so far (finding `meaningsearch`, open)
+
+- Gold kinds for 191 frequent Knossos/Pylos words: `analysis/lb_gold.py`.
+- Step 1 (`analysis/meaning_search.py`): usage profiles + kind-to-kind transitions as the score. Pylos → Knossos at
+  Linear A's size: 21% → 28% after local search (shuffled 18%); Knossos → Pylos 15% → 16% (12%). Weak even within
+  Greek. Linear B kinds carried to Linear A: 41–55% on 22 outside-labelled words (shuffled 11–18%): persons and
+  places transfer, totals and formula words do not.
+- Step 2 (`analysis/meaning_search_semi.py`): Linear A's own labels 67% (leave-one-out); adding Linear B
+  prototypes 62%; adding local search on Greek transitions 60%. Greek priors cost a little: Linear A accounts are
+  bare lists (finding `docframe`), Greek documents are not.
+- Step 3 (`analysis/total_words.py`): arithmetic as the check for 'total': only KU-RO (4 of 12 checkable, p 0.002);
+  no second total word.
+
+## What this means for the proposal
+
+The score is everything. Usage profiles and kind sequences are too weak a score, even in Greek; Greek document
+structure misleads on Linear A. The usable signal is in hard checks, and each check covers few words: arithmetic
+(totals: KU-RO), goods signs (but goods words are not learnable here), geography (places), findspot (formula
+words), quantities (persons). Next steps:
+
+- A combined score over all hard checks with Linear A's outside labels as anchors, and an ensemble of searches to
+  show which words get a stable kind and which stay open (the deliverable is per-word uncertainty).
+- A scrambled-corpus control for every score.
+- Concept inventory per genre (accounts vs offering texts) from Linear B and Near Eastern archives, for the
+  meanings step; emotions and abstract words are not expected in either genre.
