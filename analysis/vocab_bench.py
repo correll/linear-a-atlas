@@ -83,7 +83,7 @@ def hit(cat, x):
     if cat.startswith("goods:"): return bool(set(cat[6:].split("|")) & x["logos"])
     if cat.startswith("place:"):
         ds = [km(x["site"], tuple(map(float, c.split(",")))) for c in cat[6:].split(";")]
-        return None if ds[0] is None else min(ds) <= 30
+        return None if ds[0] is None else min(ds) <= float(os.environ.get('BENCH_KM', 30))
     raise ValueError(cat)
 def fit(word, cat):
     v = [hit(cat, x) for x in occ.get(word, [])]; v = [a for a in v if a is not None]
@@ -164,7 +164,7 @@ if CORPUS == "damos":   # Linear B control: standard Mycenaean readings (stable 
            "Linear B: places only": pick(lambda e: e["cat"].startswith("place:"))}
 # ---------------------------------------------------------------- scoring against frequency-matched words
 LEXW = sorted((w for w in freq if "-" in w), key=lambda w: freq[w])
-def bin_of(w, k=30):
+def bin_of(w, k=int(os.environ.get('BENCH_K', 30))):
     """the k words closest in frequency (ties broken at random once), so very frequent words get a real comparison set"""
     i = min(range(len(LEXW)), key=lambda j: (abs(math.log(freq[LEXW[j]]) - math.log(freq[w])), j))
     lo = max(0, min(i - k // 2, len(LEXW) - k)); return LEXW[lo:lo + k]
@@ -196,4 +196,4 @@ for name, lex in LEX.items():
 for name, r in res.items():
     for e in r["entries"]: print("   ", name[:20], e["word"], e["cat"][:22], e["fit"], e["bin_mean"], e["rank_p"], e["basis"])
 json.dump(dict(nperm=NPERM, categories=sorted({e["cat"].split(":")[0] for e in ALL}), vocabularies=res),
-          open(ROOT + ("data/vocab_bench.json" if CORPUS == "lineara" else "data/vocab_bench_lb.json"), "w"), indent=1, ensure_ascii=False)
+          open(os.environ.get("BENCH_OUT") or ROOT + ("data/vocab_bench.json" if CORPUS == "lineara" else "data/vocab_bench_lb.json"), "w"), indent=1, ensure_ascii=False)

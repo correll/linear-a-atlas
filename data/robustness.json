@@ -1485,5 +1485,28 @@
    "script": "analysis/robust/rb_goodslexicon.py",
    "date": "2026-12-07"
   }
+ ],
+ "vocabbench": [
+  {
+   "check": "comparison set of 15 or 50 words instead of 30",
+   "verdict": "holds",
+   "detail": "meanings from outside Linear A: 0.69 vs 0.37 (50 words) and 0.37 (15), p 0.0001; meanings shuffled p 0.001 and 0.0006; accepted readings p 0.0008 and 0.0001",
+   "script": "analysis/vocab_bench.py (BENCH_K)",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "place radius 20 km or 50 km instead of 30",
+   "verdict": "holds",
+   "detail": "outside meanings 0.62 vs 0.31 (20 km) and 0.81 vs 0.51 (50 km), p 0.0001 both; meanings shuffled p 0.0007 both. At 50 km I-DA (Palaikastro and Zakros are 75–110 km from Ida) still fails",
+   "script": "analysis/vocab_bench.py (BENCH_KM)",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "Linear B positive control",
+   "verdict": "holds",
+   "detail": "38 Linear B words of known meaning: 0.45 vs 0.21 similar words, 0.25 meanings shuffled (p 0.0001 both)",
+   "script": "analysis/vocab_bench.py (BENCH_CORPUS=damos)",
+   "date": "2026-12-07"
+  }
  ]
 }
