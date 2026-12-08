@@ -9,6 +9,7 @@ Most files in `data/` are written by a script in `analysis/` (see `analysis/READ
 | word_glosses.json | `analysis/glosses.py` (reads the local full texts, which are not public) |
 | formula_slots.json | `analysis/formula_slots.py` (rebuilt 7 Dec 2026; the first version's code was not saved; numbers reproduce) |
 | affix_kn_subsets.json | `analysis/affix_kn_subsets.py` |
+| company_matrix.json | `analysis/company_matrix.py`, then `analysis/series_cohesion.py` adds the cohesion table (rebuilt 7 Dec 2026) |
 | sign_neighbors.json | `analysis/sign_neighbors.py`, then `analysis/sign_neighbors_controls.py` adds the controls (rebuilt 7 Dec 2026) |
 | anchors_map.json | hand-curated table of word-to-place anchors (accepted / candidate / weak / rejected), from the anchor tests; no generating script |
 | linear_b_parallels.json | the Linear B parallels listed by lineara.xyz for each word, as collected when the corpus was built; no generating script in this repository |

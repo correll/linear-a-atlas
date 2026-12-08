@@ -13,6 +13,13 @@
    "detail": "outside Haghia Triada: people tablets with fractions 1 of 8, goods 50 of 92; at Haghia Triada people 1 of 18",
    "script": "analysis/robust/rb_quantities.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/stats_more.py reproduces the per-commodity table (grain 155 entries, 15% with fractions; oil 129, 28%)",
+   "script": "analysis/stats_more.py",
+   "date": "2026-12-07"
   }
  ],
  "accounts": [
@@ -260,6 +267,13 @@
    "verdict": "holds",
    "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
    "script": "analysis/robust/rb_splithalf2.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/stats_more.py gives initial ρ 0.675 (p 0.0002) and final ρ 0.141 (p 0.17), against 0.676 and 0.14 committed",
+   "script": "analysis/stats_more.py",
    "date": "2026-12-07"
   }
  ],
@@ -1056,6 +1070,13 @@
    "detail": "counting each tablet once, 90 word pairs still share tablets beyond chance (hypergeometric, 5% false discovery rate); they fall into seven groups, one of them the libation formula (knowledge graph)",
    "script": "see finding",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/stats_more.py gives the same 33 words and 66 significant pairs (561 documents now, 559 before)",
+   "script": "analysis/stats_more.py",
+   "date": "2026-12-07"
   }
  ],
  "localmeaning": [
@@ -1184,6 +1205,13 @@
    "verdict": "n/a",
    "detail": "associations that follow from how data were coded (scribe and mark on nodules) are flagged on the Statistics page; the rest are descriptive",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/stats_more.py rebuilds the association matrix with the same variables; cell values move only through permutation noise",
+   "script": "analysis/stats_more.py",
    "date": "2026-12-07"
   }
  ],
