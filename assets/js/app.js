@@ -28,7 +28,7 @@
   const objects = async () => { if (!OBJ.length) { OBJ = await load('objects'); OBJMAP = new Map(OBJ.map((o) => [o.id, o])); } return OBJ; };
 
   /* ---------- router ---------- */
-  const pages = ['home', 'atlas', 'meaning', 'words', 'seals', 'stats', 'hypotheses', 'findings', 'literature', 'data'];
+  const pages = ['home', 'atlas', 'meaning', 'words', 'knowledge', 'seals', 'stats', 'hypotheses', 'findings', 'literature', 'data'];
   const rendered = {};
   function route() {
     const h = location.hash.replace(/^#\/?/, '');
@@ -36,9 +36,10 @@
     const page = pages.includes(p) ? p : 'home';
     pages.forEach((x) => $('#page-' + x).classList.toggle('on', x === page));
     $$('[data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === page));
-    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData })[page](); }
+    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, knowledge: renderKnowledge, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData })[page](); }
     if (page === 'atlas' && id) openObject(decodeURIComponent(id));
     else if (page === 'words' && id) showWord(decodeURIComponent(id));
+    else if (page === 'knowledge' && id) { const go = () => showEntity(decodeURIComponent(id)); if (KG) go(); else load('knowledge').then(() => setTimeout(go, 50)); }
     else { closePanel(true); window.scrollTo({ top: 0 }); }
   }
   window.addEventListener('hashchange', route);
@@ -659,6 +660,169 @@
   }
 
   /* ---------- HYPOTHESES ---------- */
+  /* ---------- knowledge graph ---------- */
+  let KG = null, KGIDX = null, KGSTATE = { tab: 'grammar', rule: 'all' };
+  const KTYPE_COL = { word: '#a33a2b', affix: '#2a5b8a', place: '#6b7738', commodity: '#c8892f', 'Linear B': '#7b4a7a', grammar: '#1c3b57', finding: '#3f8a8a', source: '#5a6e9c', group: '#d06a3a', site: '#9c7a2e' };
+  const KLAY_COL = { literature: '#2a5b8a', measured: '#6b7738', derived: '#c8892f' };
+  const KPRED = { means: 'means', names_place: 'names the place', derived_from: 'is built on', has_prefix: 'has the prefix', has_suffix: 'has the suffix', contains: 'contains',
+    parallels: 'matches Linear B', same_as_linear_b: 'is also written in Linear B', root_in_linear_b: 'shares a root with Linear B', role: 'role on the tablets', goes_with: 'goes with',
+    found_on: 'is found on', found_at_kind_of_site: 'is found at', followed_by: 'is followed by', variant_of: 'is a variant of', discussed_in: 'is discussed in', only_at: 'is found only at',
+    quantities: 'numbers after it', stands_before_sign: 'stands before the sign', written_only_by: 'is written only by', shares_tablets_with: 'shares tablets with', in_group: 'belongs to',
+    compound_of: 'may be a compound with', same_stem_as: 'same stem as', same_ending_part_as: 'same ending part as', related_meaning: 'may mean', shares_function_with: 'shares its function with',
+    term_for: 'may name a kind of, or recipient of', heading_for: 'heads lists of', receives_or_gives: 'gives or receives', probably: 'is probably a', local_variant_of: 'may be a local form of',
+    affix_reading: 'affix reading', conflict: 'disagreement', productive_prefix: 'stands out as a prefix', productive_suffix: 'stands out as a suffix', allomorph_of: 'is a form of',
+    alternates_with: 'alternates with', is: 'is', doubt: 'doubted:', used_as: 'is used as', function: 'function', heads: 'heads', opens: 'opens', found_at: 'is found at' };
+  const KINV = { derived_from: 'is the base of', has_prefix: 'is the prefix of', has_suffix: 'is the suffix of', contains: 'is contained in', names_place: 'is named by', variant_of: 'has the variant',
+    discussed_in: 'discusses', only_at: 'is the only site of', in_group: 'includes', compound_of: 'is part of the compound', goes_with: 'goes with', stands_before_sign: 'stands after',
+    parallels: 'is matched in Linear A by', same_as_linear_b: 'is the Linear A word', root_in_linear_b: 'shares a root with', allomorph_of: 'has the form', alternates_with: 'alternates with',
+    shares_tablets_with: 'shares tablets with', same_stem_as: 'same stem as', same_ending_part_as: 'same ending part as', local_variant_of: 'may have the local form', shares_function_with: 'lends its function to' };
+  const kpred = (p) => KPRED[p] || p.replace(/_/g, ' ');
+  const klabel = (id) => { const e = KG && KG.entities[id]; if (!e) return id.split(':').slice(1).join(':'); return e.type === 'finding' ? e.title : e.label; };
+  async function renderKnowledge() {
+    KG = await load('knowledge');
+    KGIDX = { out: new Map(), in: new Map() };
+    for (const f of KG.facts) {
+      if (!KGIDX.out.has(f.s)) KGIDX.out.set(f.s, []); KGIDX.out.get(f.s).push(f);
+      if (!f.literal) { if (!KGIDX.in.has(f.o)) KGIDX.in.set(f.o, []); KGIDX.in.get(f.o).push(f); }
+    }
+    const C = KG.counts;
+    $('#kg-counts').replaceChildren(...[[C.facts, 'statements'], [C.by_layer.literature, 'from published work'], [C.by_layer.measured, 'measured here'], [C.by_layer.derived, 'derived by rules'], [C.entities, 'things linked']]
+      .map(([n, t]) => el('div', { class: 'stat' }, el('b', { text: fmt(n) }), el('span', { text: t }))));
+    const ents = Object.values(KG.entities);
+    const hits = (q) => {
+      q = q.trim().toUpperCase(); if (!q) return [];
+      const sc = (e) => { const L = (e.type === 'finding' ? e.title : e.label).toUpperCase(); return L === q ? 0 : L.startsWith(q) ? 1 : L.includes(q) ? 2 : 9; };
+      return ents.map((e) => [sc(e), e]).filter(([s]) => s < 9).sort((a, b) => a[0] - b[0] || (b[1].degree || 0) - (a[1].degree || 0)).slice(0, 14).map(([, e]) => e);
+    };
+    const drawHits = (L) => $('#kg-hits').replaceChildren(...L.map((e) => el('button', { class: 'chip', type: 'button', text: (e.type === 'finding' ? e.title : e.label) + ' · ' + e.type, onclick: () => { location.hash = '#/knowledge/' + encodeURIComponent(e.id); } })));
+    $('#kg-q').addEventListener('input', debounce((e) => drawHits(hits(e.target.value)), 150));
+    drawHits(['g:Minoan', 'm:I-', 'm:-TI', 'w:KI-RO', 'w:KU-RO', 'w:SA-RA₂', 'grp:5'].map((i) => KG.entities[i]).filter(Boolean));
+    drawKgTabs(); drawKgTab();
+  }
+  function kgFactLine(f, me) {
+    const outgoing = f.s === me;
+    const other = outgoing ? f.o : f.s;
+    const pred = outgoing ? kpred(f.p) : (KINV[f.p] || '← ' + kpred(f.p));
+    const obj = f.literal && outgoing ? el('span', { text: f.o }) : el('a', { href: '#/knowledge/' + encodeURIComponent(other), text: klabel(other) });
+    const src = [];
+    if (f.refs && f.refs.length) src.push(f.refs.join(', '));
+    if (f.status && f.layer === 'literature' && f.status !== 'mention') src.push(f.status);
+    if (f.finding) src.push(el('a', { href: '#/findings', onclick: () => setTimeout(() => { const e = $('#f-' + f.finding); if (e) e.scrollIntoView({ behavior: 'smooth' }); }, 60), text: 'finding: ' + f.finding }));
+    if (f.rule) src.push('rule ' + f.rule);
+    if (f.note) src.push(f.note);
+    const srcEl = el('span', { class: 'src' }); src.forEach((s, i) => { if (i) srcEl.append(' · '); srcEl.append(s); });
+    return el('li', {}, el('span', { class: 'pill lay-' + f.layer, text: f.layer }), el('span', { class: 'kg-pred', text: pred + ' ' }), obj, srcEl);
+  }
+  function showEntity(id) {
+    if (!KG) return;
+    const e = KG.entities[id];
+    const card = $('#kg-card');
+    if (!e) { card.replaceChildren(el('p', { class: 'muted', text: 'Not in the graph: ' + id })); return; }
+    const out = KGIDX.out.get(id) || [], inc = KGIDX.in.get(id) || [];
+    const order = { literature: 0, measured: 1, derived: 2 };
+    const late = (f) => (f.p === 'discussed_in' ? 2 : ['same_stem_as', 'same_ending_part_as', 'shares_tablets_with', 'in_group'].includes(f.p) ? 1 : 0);
+    const all = [...out, ...inc].sort((a, b) => late(a) - late(b) || order[a.layer] - order[b.layer] || a.p.localeCompare(b.p));
+    const meta = [];
+    if (e.type === 'word') {
+      meta.push(`${e.n_docs || 0} inscriptions` + (e.sites ? ': ' + e.sites : ''));
+      if (e.groups) meta.push(e.groups);
+    }
+    if (e.type === 'group') meta.push(`Words: ${e.words.join(', ')}. Most often on ${e.tablets.join(', ')}. Goods on those documents: ${e.goods.join(', ') || 'none'}.`);
+    if (e.type === 'source' && e.title) meta.push(e.title);
+    const links = [];
+    if (e.type === 'word') links.push(el('a', { href: '#/words/' + encodeURIComponent(e.label), text: 'Word page' }));
+    if (e.type === 'finding') links.push(el('a', { href: '#/findings', onclick: () => setTimeout(() => { const x = $('#f-' + e.label); if (x) x.scrollIntoView({ behavior: 'smooth' }); }, 60), text: 'Read the finding' }));
+    card.replaceChildren(el('div', { class: 'kicker', text: e.type }), el('h3', { class: e.type === 'word' || e.type === 'affix' ? 'mono' : null, text: klabel(id) }),
+      ...meta.map((m) => el('p', { class: 'muted small', text: m })), links.length ? el('p', { class: 'small' }, ...links) : null,
+      el('p', { class: 'small muted', text: `${all.length} statements: ${['literature', 'measured', 'derived'].map((l) => all.filter((f) => f.layer === l).length + ' ' + l).join(', ')}.` }),
+      el('ul', { class: 'kg-facts' }, ...all.slice(0, 120).map((f) => kgFactLine(f, id))),
+      all.length > 120 ? el('p', { class: 'muted small', text: `…and ${all.length - 120} more.` }) : null);
+    drawKgGraph(id, all);
+    if (window.innerWidth < 760) card.scrollIntoView({ behavior: 'smooth' });
+  }
+  function drawKgGraph(id, facts) {
+    const box = $('#kg-graph'); box.replaceChildren();
+    const W = 600, H = 420;
+    const nodes = new Map([[id, { id, fx: W / 2, fy: H / 2 }]]); const links = [];
+    for (const f of facts) {
+      if (f.literal) continue;
+      const other = f.s === id ? f.o : f.s;
+      if (!nodes.has(other)) { if (nodes.size > 40) continue; nodes.set(other, { id: other }); }
+      links.push({ source: id, target: other, layer: f.layer, p: f.p });
+    }
+    const N = [...nodes.values()];
+    if (N.length === 1) { box.append(el('p', { class: 'muted small', style: 'padding:20px', text: 'Everything said about ' + klabel(id) + ' is a statement in words (left), with no further links to draw.' })); $('#kg-legend').replaceChildren(); return; }
+    const svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'What ' + klabel(id) + ' is linked to');
+    const L = svg.append('g').selectAll('line').data(links).join('line').attr('stroke', (d) => KLAY_COL[d.layer]).attr('stroke-width', 1.6).attr('opacity', 0.7);
+    const G = svg.append('g').selectAll('g').data(N).join('g').attr('class', 'kg-node').on('click', (ev, d) => { if (d.id !== id) location.hash = '#/knowledge/' + encodeURIComponent(d.id); });
+    G.append('circle').attr('r', (d) => (d.id === id ? 11 : 7)).attr('fill', (d) => KTYPE_COL[(KG.entities[d.id] || {}).type] || '#8b7f6e').attr('stroke', '#fbf6ea').attr('stroke-width', 2);
+    G.append('text').text((d) => { const t = klabel(d.id); return t.length > 22 ? t.slice(0, 21) + '…' : t; }).attr('x', 10).attr('y', 4).attr('font-size', (d) => (d.id === id ? 17 : 13)).attr('font-weight', (d) => (d.id === id ? 700 : 400)).attr('fill', '#2a231c');
+    G.append('title').text((d) => klabel(d.id) + ' (' + ((KG.entities[d.id] || {}).type || '') + ')');
+    const sim = d3.forceSimulation(N).force('l', d3.forceLink(links).id((d) => d.id).distance((d) => 120 + (links.length > 12 ? 40 : 0)).strength(0.4)).force('c', d3.forceManyBody().strength(-320))
+      .force('x', d3.forceX(W / 2).strength(0.05)).force('y', d3.forceY(H / 2).strength(0.08)).force('col', d3.forceCollide(18));
+    sim.on('tick', () => {
+      N.forEach((d) => { d.x = Math.max(12, Math.min(W - 90, d.x)); d.y = Math.max(12, Math.min(H - 12, d.y)); });
+      L.attr('x1', (d) => d.source.x).attr('y1', (d) => d.source.y).attr('x2', (d) => d.target.x).attr('y2', (d) => d.target.y);
+      G.attr('transform', (d) => `translate(${d.x},${d.y})`);
+    });
+    const types = [...new Set(N.map((d) => (KG.entities[d.id] || {}).type).filter(Boolean))];
+    $('#kg-legend').replaceChildren('Lines: ', ...['literature', 'measured', 'derived'].flatMap((l) => [el('b', { class: 'kl-' + l, text: l }), ' ']), '· Dots: ',
+      ...types.flatMap((t) => [el('span', { style: `color:${KTYPE_COL[t]};font-weight:700`, text: t }), ' ']), N.length > 41 ? '· showing the first 40 links' : '');
+  }
+  const KTABS = [['grammar', 'Grammar'], ['derived', 'Derived statements'], ['affixes', 'Affixes'], ['families', 'Word families'], ['groups', 'Word groups'], ['quantities', 'Quantities'], ['tensions', 'Disagreements']];
+  function drawKgTabs() { $('#kg-tabs').replaceChildren(...KTABS.map(([k, t]) => el('button', { class: 'chip', type: 'button', 'aria-pressed': String(KGSTATE.tab === k), text: t, onclick: () => { KGSTATE.tab = k; drawKgTabs(); drawKgTab(); } }))); }
+  const kgLink = (id, text) => el('a', { href: '#/knowledge/' + encodeURIComponent(id), class: id.startsWith('w:') || id.startsWith('m:') ? 'mono' : null, text: text || klabel(id) });
+  function kgTable(cols, rows) {
+    return el('div', { class: 'tablewrap' }, el('table', { class: 't' }, el('thead', {}, el('tr', {}, ...cols.map(([h, n]) => el('th', { class: n ? 'n' : null, text: h })))),
+      el('tbody', {}, ...rows.map((r) => el('tr', {}, ...r.map((c, i) => el('td', { class: cols[i][1] ? 'n' : null }, c ?? '')))))));
+  }
+  function drawKgTab() {
+    const box = $('#kg-tab'), T = KG.tables, F = KG.facts;
+    const factRow = (f) => [el('span', { class: 'pill lay-' + f.layer, text: f.layer }), kgLink(f.s), kpred(f.p), f.literal ? f.o : kgLink(f.o), [(f.refs || []).join(', '), f.finding ? 'finding ' + f.finding : '', f.rule ? 'rule ' + f.rule : '', f.note || ''].filter(Boolean).join(' · ')];
+    if (KGSTATE.tab === 'grammar') {
+      const R = F.filter((f) => (f.s.startsWith('g:') || f.s.startsWith('m:')) && f.p !== 'discussed_in');
+      const order = { literature: 0, measured: 1, derived: 2 };
+      R.sort((a, b) => a.s.localeCompare(b.s) || order[a.layer] - order[b.layer]);
+      box.replaceChildren(el('p', { class: 'muted small', text: 'Everything said about the language as a whole (sounds, word order, affixation, accounting conventions) and about each prefix and suffix, published and measured side by side.' }),
+        kgTable([['Layer'], ['About'], ['Says'], ['What'], ['Source']], R.map(factRow)));
+    } else if (KGSTATE.tab === 'derived') {
+      const rules = KG.rules;
+      const chips = el('div', { class: 'filters' }, ...[['all', 'All rules'], ...rules.map((r) => [r.id, r.id + ' ' + r.title])].map(([k, t]) => el('button', { class: 'chip', type: 'button', 'aria-pressed': String(KGSTATE.rule === k), text: t, onclick: () => { KGSTATE.rule = k; drawKgTab(); } })));
+      const R = F.filter((f) => f.layer === 'derived' && (KGSTATE.rule === 'all' || f.rule === KGSTATE.rule));
+      const rd = rules.find((r) => r.id === KGSTATE.rule);
+      box.replaceChildren(chips, el('p', { class: 'muted small', text: rd ? rd.text : 'Statements made by rules from the published and measured layers. Each names its rule and what it rests on. Pick a rule to read how it works.' }),
+        el('p', { class: 'muted small', text: `${R.length} statements${R.length > 500 ? ', showing 500' : ''}.` }), kgTable([['Layer'], ['About'], ['Says'], ['What'], ['Rests on']], R.slice(0, 500).map(factRow)));
+    } else if (KGSTATE.tab === 'affixes') {
+      const pr = F.filter((f) => f.p.startsWith('productive_'));
+      const affRow = (r) => [kgLink('m:' + (r.affix.startsWith('-') ? r.affix : r.affix), r.affix), r.pairs, r.expected, r.ratio, r.examples.slice(0, 4).join('; ')];
+      box.replaceChildren(el('h3', { text: 'Signs that stand out as affixes (tested)' }), el('p', { class: 'muted small', text: 'From the finding "Prefix signs stand out in Linear A as much as suffix signs": pairs against vocabularies reshuffled position by position, with the SigLA transcription as a second reading.' }),
+        kgTable([['Affix'], ['Kind'], ['Result']], pr.map((f) => [kgLink(f.s), f.p.replace('productive_', ''), f.o])),
+        el('h3', { style: 'margin-top:20px', text: 'Every first sign that strips to a known word (rule R1)' }), el('p', { class: 'muted small', text: 'Expected = words starting with that sign × the overall rate at which a word minus its first sign is itself a word. A rough screen; the tested table above is the one to rely on.' }),
+        kgTable([['Prefix'], ['Pairs', 1], ['Expected', 1], ['Ratio', 1], ['Examples (base → word)']], T.prefixes.map(affRow)),
+        el('h3', { style: 'margin-top:20px', text: 'Every last sign that strips to a known word (rule R2)' }),
+        kgTable([['Suffix'], ['Pairs', 1], ['Expected', 1], ['Ratio', 1], ['Examples (base → word)']], T.suffixes.map(affRow)));
+    } else if (KGSTATE.tab === 'families') {
+      box.replaceChildren(el('h3', { text: 'Stem families: words that differ only in the last sign' }),
+        kgTable([['Stem'], ['Words'], ['Endings'], ['Sites']], T.stem_families.map((r) => [el('span', { class: 'mono', text: r.stem + '-' }), el('span', {}, ...r.words.flatMap((w, i) => [i ? ', ' : '', kgLink('w:' + w, w)])), r.endings.map((x) => '-' + x).join(' '), r.sites.join(', ')])),
+        el('h3', { style: 'margin-top:20px', text: 'Which endings swap, and which first signs swap' }),
+        el('div', { class: 'grid2' }, kgTable([['Endings'], ['Pairs', 1]], T.ending_pairs.map((r) => [r.pair, r.n])), kgTable([['First signs'], ['Pairs', 1]], T.initial_pairs.map((r) => [r.pair, r.n]))),
+        el('h3', { style: 'margin-top:20px', text: 'Same stem at different sites (rule R9)' }), el('p', { class: 'muted small', text: 'Each form is found at one site only. Candidates for local forms of one word.' }),
+        kgTable([['Word'], ['Site'], ['Word'], ['Site']], T.local_variants.map((r) => [kgLink('w:' + r.a, r.a), r.site_a, kgLink('w:' + r.b, r.b), r.site_b])));
+    } else if (KGSTATE.tab === 'groups') {
+      box.replaceChildren(el('p', { class: 'muted small', text: 'Words that share tablets more often than chance (hypergeometric test, two faces of a tablet counted once, corrected for all pairs), split into communities. Group 5 is the libation formula, found without being told; the others are recurring lists.' }),
+        kgTable([['Group'], ['Words'], ['Most often on'], ['Goods on those documents'], ['Sites']], T.groups.map((g) => [kgLink(g.id, g.id.replace('grp:', '')), el('span', {}, ...g.words.flatMap((w, i) => [i ? ', ' : '', kgLink('w:' + w, w)])), g.tablets.join(', '), g.goods.join(', '), g.sites.join(', ')])),
+        el('h3', { style: 'margin-top:20px', text: 'Pairs behind the groups' }),
+        kgTable([['Word'], ['Word'], ['Together', 1], ['Tablets', 1], ['Tablets', 1], ['p', 1]], T.cooccurrence.map((r) => [kgLink('w:' + r.a, r.a), kgLink('w:' + r.b, r.b), r.together, r.n_a, r.n_b, d3.format('.1e')(r.p)])));
+    } else if (KGSTATE.tab === 'quantities') {
+      box.replaceChildren(el('p', { class: 'muted small', text: 'For every word followed by a number three or more times: the numbers. Words counted almost only in ones are likely persons or single items; large numbers point to goods or totals.' }),
+        kgTable([['Word'], ['Numbers', 1], ['Median', 1], ['Min', 1], ['Max', 1], ['Share of 1s', 1], ['With fractions', 1]], T.quantities.map((r) => [kgLink('w:' + r.word, r.word), r.n, r.median, r.min, r.max, Math.round(r.ones * 100) + '%', r.fractions || ''])));
+    } else if (KGSTATE.tab === 'tensions') {
+      const R = F.filter((f) => f.p === 'conflict' || (f.layer === 'measured' && /tension/.test(f.note || '')) || (f.layer === 'literature' && f.status === 'contested'));
+      box.replaceChildren(el('p', { class: 'muted small', text: 'Where published readings and this project\'s counts pull apart, and readings that are argued against in print. These are the places where a new text or a new test would teach the most.' }),
+        kgTable([['Layer'], ['About'], ['Says'], ['What'], ['Source']], R.map(factRow)));
+    }
+  }
+
   async function renderHypotheses() {
     const [D, F] = await Promise.all([load('hypotheses'), load('findings')]);
     const N = D.nodes.map((n) => ({ ...n })), byId = new Map(N.map((n) => [n.id, n]));
@@ -893,6 +1057,8 @@
     word_network: 'Pairs of words found on the same documents beyond chance.',
     quantities: 'Recorded quantities by commodity.', commodity_pairs: 'Goods recorded together on tablets, observed vs expected.', scribe_commodity: 'Scribes and the goods they recorded, with a within-site control.',
     hypotheses: 'Hypotheses, observations, future finds, and the links between them.',
+    knowledge: 'Knowledge graph of grammar and vocabulary: entities and subject-predicate-object statements from published work (paraphrased, with sources), this project\'s measurements and findings, and rules that derive new statements; plus the tables behind each rule.',
+    affix_inventory: 'Every sign tested as a prefix and as a suffix against reshuffled vocabularies, Linear A and Linear B (Knossos, Pylos).', affix_inventory_sigla: 'The affix test on the SigLA transcription.', affix_kn_subsets: 'The affix test on Knossos tablets drawn to Linear A\'s vocabulary size.',
     word_roles2: 'Each repeated word scored on site, goods, scribe, position and object type, with its likely role.', anchor_tests: 'Minoan words kept by other cultures (Egyptian, Greek place names, pre-Greek words) tested against Linear A.', anchor_knossos: 'Linear A words in Knossos, Pylos, Thebes and Mycenae Linear B against shuffled values.', geo_tests: 'Distance tests: shared vocabulary and sanctuary continuity.',
     power: 'Regional sign-pattern divergence with controls, and corpus-growth projections by find type.',
     disc_davis: 'Replication of Davis (2026) Phaistos Disc test with his 14 homomorphs and three controls.',

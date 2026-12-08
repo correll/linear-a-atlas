@@ -21,6 +21,7 @@
       <a href="#/atlas" data-nav="atlas">Objects</a>
       <a href="#/meaning" data-nav="meaning">Meaning map</a>
       <a href="#/words" data-nav="words">Words</a>
+      <a href="#/knowledge" data-nav="knowledge">Knowledge</a>
       <a href="#/seals" data-nav="seals">Seals</a>
       <a href="#/stats" data-nav="stats">Statistics</a>
       <a href="#/hypotheses" data-nav="hypotheses">Hypotheses</a>
@@ -130,6 +131,23 @@
       <div id="wordinfo" class="card" style="margin-bottom:18px"><p class="muted" style="margin:0">Tap a word in any table to see everything about it.</p></div>
       <div class="tabs" id="wtabs"></div>
       <div id="wtab"></div>
+    </div>
+  </section>
+
+  <!-- KNOWLEDGE -->
+  <section class="page" id="page-knowledge">
+    <div class="wrap">
+      <div class="kicker">Knowledge graph</div>
+      <h2>What is known about the language, and what follows</h2>
+      <p class="lede">Grammar and vocabulary as linked statements. Each one says where it comes from: <b class="kl-literature">published work</b> (in our words, with the source), <b class="kl-measured">this project's counts and findings</b>, or <b class="kl-derived">derived</b> by an explicit rule from the other two. Derived statements are leads to test, not results.</p>
+      <div class="stats" id="kg-counts"></div>
+      <div class="maptools"><input type="search" id="kg-q" class="mapsearch" placeholder="Find a word, affix or topic (e.g. KI-RO, I-, -TI, Minoan)" autocomplete="off" spellcheck="false" aria-label="Find in the knowledge graph"><div id="kg-hits" class="kg-hits"></div></div>
+      <div class="grid2 kg-main">
+        <div class="card" id="kg-card"><p class="muted" style="margin:0">Pick something to see everything said about it.</p></div>
+        <div class="card kg-graphcard"><div class="chart" id="kg-graph" aria-label="Neighbourhood graph"></div><p class="muted small" id="kg-legend" style="margin:6px 0 0"></p></div>
+      </div>
+      <div class="tabs" id="kg-tabs" style="margin-top:18px"></div>
+      <div id="kg-tab"></div>
     </div>
   </section>
 

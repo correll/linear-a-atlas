@@ -30,7 +30,7 @@ FACTS = [
     ("w:DA-I", "means", "total", "proposed", ["Younger 2024"], [S25], ""),
     ("w:KI-RO", "means", "deficit, owed", "accepted", ["Schoep 2002", "Younger 2003", "Younger 2024"], [S25, Y03, N63], ""),
     ("w:KI-RO", "means", "supervisor", "proposed", ["Facchetti 1999"], [F99], "Offered alongside a second sense."),
-    ("w:KI-RO", "means", "(owed) fits HT 123 but not most other uses", "contested", ["Hooker 1975"], [H75], "Doubt about the standard reading."),
+    ("w:KI-RO", "doubt", "the reading 'owed' fits HT 123 but not most other uses", "contested", ["Hooker 1975"], [H75], "Doubt about the standard reading."),
     ("w:U-MI-NA-SI", "means", "owed", "proposed", ["Younger 2024"], [S25], ""),
     ("w:A-DU", "means", "assessment", "proposed", ["Younger 2024"], [S25], ""),
     ("w:A-DU", "used_as", "prefix (A-DU-KU-MI-NA, A-DU-RE-ZA)", "proposed", ["Younger 2024"], [S25], ""),
