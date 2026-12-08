@@ -1,8 +1,8 @@
 {
  "summary": {
   "word_types": 995,
-  "with_evidence": 267,
-  "rows": 427,
+  "with_evidence": 284,
+  "rows": 450,
   "by_factor": {
    "anchor": 55,
    "usage": 55,
@@ -11,16 +11,19 @@
    "derivation": 1,
    "findspot": 9,
    "unit list": 86,
+   "logogram": 17,
+   "vessel name": 6,
    "frequency": 15,
    "bench": 49
   },
-  "posterior_80": 118,
-  "posterior_90": 105,
+  "posterior_80": 139,
+  "posterior_90": 122,
   "two_or_more_factors": 71,
-  "conflicts": 25,
+  "conflicts": 30,
   "kinds_at_80": {
-   "transaction": 10,
+   "transaction": 9,
    "person": 93,
+   "other": 22,
    "place": 10,
    "religious": 5
   }
@@ -819,13 +822,15 @@
   },
   "VIR+KA-VIN": {
    "uses": 1,
-   "kind": "person",
-   "posterior": 0.63,
-   "bits": 2.77,
+   "kind": "other",
+   "posterior": 0.886,
+   "bits": 4.95,
    "factors": [
-    "list"
+    "logogram"
    ],
-   "conflicts": []
+   "conflicts": [
+    "person"
+   ]
   },
   "A-RU-DA-RA": {
    "uses": 1,
@@ -914,6 +919,86 @@
    "bits": 2.77,
    "factors": [
     "list"
+   ],
+   "conflicts": []
+  },
+  "*410-VS": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.95,
+   "bits": 6.25,
+   "factors": [
+    "logogram"
+   ],
+   "conflicts": []
+  },
+  "*815-QA-PA₃": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "vessel name"
+   ],
+   "conflicts": []
+  },
+  "*415-VS-SU-PU": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "vessel name"
+   ],
+   "conflicts": []
+  },
+  "*416-VS-KA-RO-PA₃": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "vessel name"
+   ],
+   "conflicts": []
+  },
+  "*815-SU-PA₃-RA": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "vessel name"
+   ],
+   "conflicts": []
+  },
+  "*815-PA-TA-QE": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "vessel name"
+   ],
+   "conflicts": []
+  },
+  "*307+*387-GRA+QE": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.95,
+   "bits": 6.25,
+   "factors": [
+    "logogram"
+   ],
+   "conflicts": []
+  },
+  "*403-VS": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.95,
+   "bits": 6.25,
+   "factors": [
+    "logogram"
    ],
    "conflicts": []
   },
@@ -1308,13 +1393,15 @@
   },
   "*406-VS": {
    "uses": 1,
-   "kind": "place",
-   "posterior": 0.63,
-   "bits": 2.77,
+   "kind": "other",
+   "posterior": 0.886,
+   "bits": 4.95,
    "factors": [
-    "list"
+    "logogram"
    ],
-   "conflicts": []
+   "conflicts": [
+    "place"
+   ]
   },
   "PA-SE-JA": {
    "uses": 3,
@@ -1960,13 +2047,35 @@
     "person"
    ]
   },
+  "SI+SE-RA+KA": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.95,
+   "bits": 6.25,
+   "factors": [
+    "logogram"
+   ],
+   "conflicts": []
+  },
   "*304+PA-CYP+D": {
    "uses": 3,
-   "kind": "transaction",
-   "posterior": 0.898,
-   "bits": 5.14,
+   "kind": "other",
+   "posterior": 0.665,
+   "bits": 2.99,
    "factors": [
-    "usage"
+    "logogram"
+   ],
+   "conflicts": [
+    "transaction"
+   ]
+  },
+  "CYP+D-*304+PA": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.95,
+   "bits": 6.25,
+   "factors": [
+    "logogram"
    ],
    "conflicts": []
   },
@@ -2094,35 +2203,60 @@
    ],
    "conflicts": []
   },
+  "*417-VS": {
+   "uses": 2,
+   "kind": "other",
+   "posterior": 0.95,
+   "bits": 6.25,
+   "factors": [
+    "logogram"
+   ],
+   "conflicts": []
+  },
   "*411-VS": {
    "uses": 15,
-   "kind": "transaction",
-   "posterior": 0.708,
-   "bits": 3.28,
+   "kind": "other",
+   "posterior": 0.869,
+   "bits": 4.73,
    "factors": [
-    "usage"
+    "logogram"
    ],
    "conflicts": [
-    "person"
+    "person",
+    "transaction"
    ]
   },
   "*409-VS": {
    "uses": 5,
-   "kind": "transaction",
-   "posterior": 0.688,
-   "bits": 3.14,
+   "kind": "other",
+   "posterior": 0.865,
+   "bits": 4.68,
    "factors": [
-    "usage"
+    "logogram"
    ],
-   "conflicts": []
+   "conflicts": [
+    "transaction"
+   ]
   },
   "*408-VS": {
    "uses": 4,
-   "kind": "transaction",
-   "posterior": 0.688,
-   "bits": 3.14,
+   "kind": "other",
+   "posterior": 0.865,
+   "bits": 4.68,
    "factors": [
-    "usage"
+    "logogram"
+   ],
+   "conflicts": [
+    "transaction"
+   ]
+  },
+  "*810-PI-KA": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.9,
+   "bits": 5.17,
+   "factors": [
+    "vessel name"
    ],
    "conflicts": []
   },
@@ -2176,6 +2310,26 @@
    ],
    "conflicts": []
   },
+  "*404-VS": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.95,
+   "bits": 6.25,
+   "factors": [
+    "logogram"
+   ],
+   "conflicts": []
+  },
+  "*405-VS-*906": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.95,
+   "bits": 6.25,
+   "factors": [
+    "logogram"
+   ],
+   "conflicts": []
+  },
   "I-DA": {
    "uses": 5,
    "kind": "place",
@@ -2203,6 +2357,16 @@
    "bits": 2.77,
    "factors": [
     "list"
+   ],
+   "conflicts": []
+  },
+  "*412-VS-VIN": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.95,
+   "bits": 6.25,
+   "factors": [
+    "logogram"
    ],
    "conflicts": []
   },
@@ -2427,6 +2591,16 @@
    ],
    "conflicts": []
   },
+  "VIN-VIN": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.95,
+   "bits": 6.25,
+   "factors": [
+    "logogram"
+   ],
+   "conflicts": []
+  },
   "SE-TO-I-JA": {
    "uses": 1,
    "kind": "place",
@@ -2434,6 +2608,16 @@
    "bits": 5.17,
    "factors": [
     "anchor"
+   ],
+   "conflicts": []
+  },
+  "*806-VIN": {
+   "uses": 1,
+   "kind": "other",
+   "posterior": 0.95,
+   "bits": 6.25,
+   "factors": [
+    "logogram"
    ],
    "conflicts": []
   },
@@ -6477,6 +6661,236 @@
    "bits": 3.34,
    "assumed": false,
    "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
+  },
+  {
+   "word": "VIR+KA-VIN",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*410-VS",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*815-QA-PA₃",
+   "factor": "vessel name",
+   "kind": "other",
+   "value": "vessel sign with its name written out",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "read as vessel names since Gordon 1957"
+  },
+  {
+   "word": "*415-VS-SU-PU",
+   "factor": "vessel name",
+   "kind": "other",
+   "value": "vessel sign with its name written out",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "read as vessel names since Gordon 1957"
+  },
+  {
+   "word": "*416-VS-KA-RO-PA₃",
+   "factor": "vessel name",
+   "kind": "other",
+   "value": "vessel sign with its name written out",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "read as vessel names since Gordon 1957"
+  },
+  {
+   "word": "*815-SU-PA₃-RA",
+   "factor": "vessel name",
+   "kind": "other",
+   "value": "vessel sign with its name written out",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "read as vessel names since Gordon 1957"
+  },
+  {
+   "word": "*815-PA-TA-QE",
+   "factor": "vessel name",
+   "kind": "other",
+   "value": "vessel sign with its name written out",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "read as vessel names since Gordon 1957"
+  },
+  {
+   "word": "*307+*387-GRA+QE",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*403-VS",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*406-VS",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "SI+SE-RA+KA",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*304+PA-CYP+D",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "CYP+D-*304+PA",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*417-VS",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*411-VS",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*409-VS",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*408-VS",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*810-PI-KA",
+   "factor": "vessel name",
+   "kind": "other",
+   "value": "vessel sign with its name written out",
+   "hit_rate": 0.9,
+   "bits": 5.17,
+   "assumed": true,
+   "note": "read as vessel names since Gordon 1957"
+  },
+  {
+   "word": "*404-VS",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*405-VS-*906",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*412-VS-VIN",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "VIN-VIN",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "*806-VIN",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
   },
   {
    "word": "KU-RO",

@@ -10,6 +10,7 @@ Factors so far (all from existing, controlled outputs):
   findspot   every use on an offering object: religious/formula word (rate from Linear A's own labelled words)
   unit list  the word stands in a run of 3+ entries with 1 each: person or title 72% on Linear B (co/unit_lists.py);
              replaces the cruder 'median quantity 1' factor of step 16
+  logogram / vessel name  sign groups that are goods or vessel signs, alone or with their name (co/tokens.py); kind 'other'
   frequency  on 6+ tablets: a person only 14% of the time on Linear B (counts against 'person')
   bench      a published meaning that fits / does not fit its prediction: recorded, no bits yet (needs calibration)
 Prior: flat over the five kinds. The hit rates are accuracies measured under Linear B's own mix of kinds, so they
@@ -61,6 +62,12 @@ UL = J("unit_lists")   # step 25: the 'quantity 1' signal lives in unit lists (r
 _ul = UL["Linear B"]["in_unit_lists"]; _rate = (_ul["kinds"].get("person", 0) + _ul["kinds"].get("title", 0)) / _ul["words"]
 for w in UL["Linear A words in unit lists"]:
     add(w, "unit list", "person", _rate, "in a run of 3+ entries with 1 each", "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons")
+from tokens import sign_class   # goods and vessel signs tokenised as words (co/tokens.py)
+import re as _re
+for w in n:
+    sc = sign_class(w)
+    if sc == "sign": add(w, "logogram", "other", .95, "goods or vessel sign", "not a word: a logogram or ligature", True)
+    elif sc == "sign with name" and _re.match(r"^\*[48]\d\d[A-Z]*-", w): add(w, "vessel name", "other", .90, "vessel sign with its name written out", "read as vessel names since Gordon 1957", True)
 FP = J("frequency_prior")   # words on 6+ tablets are seldom personal names (co/frequency_prior.py): Linear B 8-14% of labelled words, Linear A anchors 1 of 8
 for w, x in FP["Linear A words on 4+ tablets"].items():
     if x["tablets"] >= 6: add(w, "frequency", "person", FP["Linear B"]["6-9"]["person_share_of_labelled"], f"on {x['tablets']} tablets", "a low rate counts against 'person'")

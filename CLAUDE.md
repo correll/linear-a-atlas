@@ -26,7 +26,7 @@ Corpus: 995 word types, 1,381 tokens; 835 types (84%) occur once; 114 artifacts 
 What already constrains the problem:
 - Sound values: Linear B values mostly hold (12 : 1). Language: not Greek (7 : 0); no candidate language can be
   identified at this size (word matching, vocabulary profiles and name profiles all fail or tie; steps 11–13).
-- Kinds: 118 types have a kind at 80%+ (93 of them 'person', which includes recipient designations), 105 at 90%+, 267 have some evidence (evidence store, steps 16–25; 55 anchors in `co/anchors.py`). Goods words are
+- Kinds: 139 types have a kind at 80%+ (93 of them 'person', which includes recipient designations), 122 at 90%+, 284 have some evidence (evidence store, steps 16–26; 55 anchors in `co/anchors.py`). Goods words are
   not learnable (goods are written with signs). Meanings are not local.
 - Published proposals: 120 from 14 sources; as a set they fit (0.80 vs 0.35), 39 fit singly, 7 do not.
 - Network: 1,787 links; names stay at their site; derivation pairs mark places in Linear B but Linear A has one.
@@ -120,7 +120,9 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       lexicon as a prior on concept choices, and compare total evidence against the same lexicon shuffled.
       Power first: how big a Bayes factor does blind Linear B give for Greek at Linear A's size?
 - [~] **P4 Linear A runs.** (8 Dec baseline, `co/artifact_coverage.py`: 104 artifacts of 4+ words, mean share of words
-      with a kind at 80%+ = 24%, 34 artifacts with none, harsh global mean 0.035. Raise these numbers.) Full solve; lexicon with marginals and bit ledger; per-artifact scores and the
+      with a kind at 80%+ = 25%, 33 artifacts with none, harsh global mean 0.036.
+      Dark artifacts are mostly outside Haghia Triada (25 of 48 there, 8 of 56 at HT): no anchors at those sites.
+      Token hygiene in `co/tokens.py` (goods/vessel signs tokenised as words). Raise these numbers.) Full solve; lexicon with marginals and bit ledger; per-artifact scores and the
       gibberish list; comparison with every published proposal (which the optimiser prefers, and why).
 - [ ] **P5 What would help most.** Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
       a personnel list outside Haghia Triada, a bilingual, an undeciphered sign's value), the expected gain in

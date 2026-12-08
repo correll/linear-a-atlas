@@ -57,3 +57,4 @@
 - 8 Dec: step 23 language hypotheses (co/language_hyp.py). Lexicons outside the repo in ~/Downloads/linear-a-lexicons (asd TSVs, Strong's Hebrew). Browser fetch works from cdn.jsdelivr.net with a commit hash; downloads can take minutes to land.
 - 8 Dec: step 24: wide language run (no language supported); artifact_coverage baseline (mean 0.243, none read 36 of 104).
 - 8 Dec: step 25 unit_lists replaces the median-quantity factor in the evidence store.
+- 8 Dec: step 26: co/tokens.py (sign groups tokenised as words); dark artifacts are mostly non-HT (no anchors).
