@@ -216,7 +216,7 @@ PROJECT = [
     ("g:Minoan", "reduplication", "repeated syllables (QA-QA-RU, KU-PA₃-PA₃) fall short of chance less than in Linear B (0.81× against 0.47–0.49×)", "vowelagree", "new"),
     ("m:I-", "is", "a real prefix: I- + word pairs well above chance", "morph", "agrees: Duhoux 1997"),
     ("m:A-", "is", "A- + word pairs no more frequent than Greek shows by accident", "morph", "tension: Duhoux 1978, Davis 2026 list a- as a prefix"),
-    ("g:Minoan", "alternation", "D and R swap in otherwise identical words more than chance", "alternations", "agrees with Linear B spelling d/r of Minoan names"),
+    ("g:Minoan", "alternation", "D and R swap in otherwise identical words about as often as their frequency predicts (1.5×, p 0.07): a weak lead only", "alternations", "tension: Davis 2026 (D a fricative near l/r)"),
     ("g:Minoan", "unity", "sign patterns differ across Crete no more than within one language", "onelanguage", "agrees: Davis 2026 (one language across Crete)"),
     ("g:Minoan", "religious_register", "offering texts favour words that begin with I-, JA- or U-", "votiveinitials", "builds on Duhoux 1997, Facchetti 1999, Thomas 2020"),
     ("g:Minoan", "spelling_variants", "last-sign variants of a word spread across sites, unlike Linear B", "spellvariants", ""),

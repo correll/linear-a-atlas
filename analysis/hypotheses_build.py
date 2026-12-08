@@ -97,7 +97,7 @@ E = [  # id, title, finding id, status
  ("E_econ", "Each archive records different goods (χ² 145 vs 32)", "siteeconomy"),
  ("E_kirol", "KI-RO lists: names with 1 each, KU-RO = count", "kiro"),
  ("E_marks", "Marks shared across seals, but each seal has its own mix (p 7e-6)", "nodulemarks"),
- ("E_dr", "D~R alternation 5.7× in Linear A vs 2.6× in Linear B", "alternations"),
+ ("E_dr", "D~R alternation only 1.5× once consonant frequency is kept (p 0.07; Linear B 1.3×)", "alternations"),
 ]
 L = [  # from, to, relation, weight
  ("E_topo", "H1", "supports", 2), ("E_ab", "H1", "supports", 2), ("E_init", "H1", "supports", 2),
