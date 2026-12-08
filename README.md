@@ -25,6 +25,7 @@ control, including the ones that failed.
 - The libation formula keeps a fixed word order everywhere; east Crete spells it differently.
 - Signs that Linear B gives the same consonant keep the same company inside Linear A words (21% vs 7% by chance; 35% vs 8% on the SigLA transcription), which the "shapes only" view cannot explain. Vowels do not group as they do in Greek, and the P, J and Z series look doubtful.
 - Linear A has no small set of favourite word endings, unlike Greek in either Linear B or the Cypriot syllabary; the I- prefix is specific to Linear A, while the A- excess also appears in Greek.
+- Offering texts favour words beginning with I- or JA- (a third of word families against a tenth on tablets; not so in Greek offering texts), while their endings look like the tablets': the religious register is marked at the front of words.
 - Methods are checked on Linear B where meanings are known: 'followed by a number' picks common words as often as names there, so the Linear A label is now 'local entry word'.
 
 See the Findings page for numbers, controls, caveats and the negative results.
