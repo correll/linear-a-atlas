@@ -911,6 +911,7 @@
     sign_value_knn: 'Consonant predicted from sign company (leave-one-out accuracy, and predictions for undeciphered signs).',
     ch_company: 'Cretan Hieroglyphic sign groups read with Davis\'s values: sign-company correlation with Linear A, with controls.',
     disc_company: 'Phaistos Disc read with Davis\'s values: sign-company correlation with Linear A, with controls.',
+    site_fractions: 'Entries with and without fractions per site.',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',
