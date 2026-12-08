@@ -1462,5 +1462,35 @@
    "sign_neighbors",
    "vowel_merge"
   ]
+ },
+ {
+  "id": "ligaturesites",
+  "area": "Was meaning local?",
+  "status": "open",
+  "added": "2026-12-07",
+  "title": "Commodity ligatures travel; words stay home",
+  "claim": "Ligatured commodity signs that mark a kind of goods (OLE+KI, OLE+TA, GRA+PA, CYP+E and others) turn up at two or more sites about twice as often as words with the same number of documents. The notation for goods was shared across Crete, while the words on the same tablets (names, headings) were mostly local.",
+  "numbers": [
+   {
+    "label": "Ligatures on 3+ administrative documents found at 2+ sites",
+    "observed": "14 of 24",
+    "control": "words on 3+ documents: 11 of 35 (Fisher p 0.037)"
+   },
+   {
+    "label": "Same, documents 3–4 only",
+    "observed": "ligatures 7 of 14",
+    "control": "words 6 of 25"
+   },
+   {
+    "label": "Both against documents drawn at random",
+    "observed": "58% and 31%",
+    "control": "95% expected: both are local, words far more so (p 0.0005 each)"
+   }
+  ],
+  "detail": "Shared ligatures include OLE+KI, OLE+MI, OLE+NE, OLE+RI, OLE+TA, OLE+TU, OLE+U, GRA+PA, GRA+F, CYP+E, *304+PA, MI+JA+RU and MI+JA+I.",
+  "caveat": "Haghia Triada supplies most documents; only ligatures and words without damage marks counted.",
+  "data": [
+   "ligatures_sites"
+  ]
  }
 ]
