@@ -1452,6 +1452,13 @@
    "detail": "Linear A words from non-tablet documents (287 types, samples of 287): last − middle +0.02, two-sign 33%, against Hieroglyphic +0.04 and 39%: the short-text genre of Linear A also matches Hieroglyphic",
    "script": "inline",
    "date": "2026-12-07"
+  },
+  {
+   "check": "10,000 subsamples of Linear A and Knossos at each script's size",
+   "verdict": "holds",
+   "detail": "Disc: last minus middle -1.44 — Linear A samples of its size reach that low in 0.02% of 10,000 draws, Knossos in 6%; two-sign words 6% — Linear A that low in 0.00%. Hieroglyphic: last minus middle 0.07 (Linear A as high in 3.8% of draws, Knossos in 0%), two-sign 39% (Linear A mean 38%)",
+   "script": "analysis/robust/rb_chdisc_10k.py",
+   "date": "2026-12-07"
   }
  ],
  "roles3": [
