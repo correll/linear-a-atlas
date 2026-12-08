@@ -275,6 +275,8 @@ def kinds(f):
         out.append("goods term")
     if (p == "role" and "formula" in o) or (p == "found_on" and "religious" in o) or (p == "function" and "libation" in o) or (p == "in_group" and f["o"] == "grp:5"):
         out.append("religious")
+    if p == "adapted_in_linear_b_as": out.append("person")
+    if p == "usage_suggests": out.append({"transaction": "transaction term"}.get(f["o"], f["o"]))
     return out
 conv = collections.defaultdict(lambda: collections.defaultdict(list))
 for f in FACTS:

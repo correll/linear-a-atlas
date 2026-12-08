@@ -177,6 +177,14 @@ End of the night: 180 checks on 57 findings (142 hold, 27 weaken, 11 not possibl
 Direction 1 (anchors), new: **greekadaptation** (holds). Linear A words of 3+ signs with the final vowel changed to -o are Knossos Linear B words 13 times against 1.6 expected (SigLA 11 vs 1.3; Pylos 2 vs 1.1; -a 4 vs 0.5; -e 0). 7 of 13 Linear A forms end in -RE/-RU (8% base). Linear B forms sit in As/B/Dc/De/Dv personnel and shepherd lists. New candidate pairs: A-RA-NA-RE/a-ra-na-ro, A-TI-RU/a-ti-ro, KA-SA-RU/ka-sa-ro, KA-TA-RE/ka-ta-ro, QA-QA-RU/qa-qa-ro, SI-KI-RA/si-ki-ro, TA-NA-TE and TA-NA-TI/ta-na-to, A-KA-TA/a-ka-to, A-TA-NA/a-ta-no. Lead: KU-PA-RI (Petras) / ku-pa-ro 'cyperus'.
 Tried (exploratory, `analysis/greek_derivation.py`): Linear A words with one extra sign in Linear B. No overall excess at Knossos (111 vs 120 expected); -ro, -to, -no and -ko stand out there (-ko 7 vs 1.2, p 0.0005, among about 30 signs), nothing at Pylos. Mostly two-sign stems, so left as a lead.
 
+Direction 5 (joint model), new: **chdiscstructure** (open). Value-free word structure (length mix, how much the first and last sign positions differ): Cretan Hieroglyphic words look like Linear A words of the same genre; the Phaistos Disc does not. Genre matters: Linear A offering texts differ from Linear A accounts as much as Hieroglyphic does.
+
+Direction 3 (word roles), new: **roles3** (holds). 42 Linear A words whose kind is known from outside Linear A usage (persons via Knossos Linear B names and Greek adaptations, places, published transaction terms, formula words). Nearest-centroid on usage features, leave-one-out: 71% vs 26% shuffled (p 0.0005), 67% without the -RE/-RU feature, 64% on features Linear B also has, 67% with 5-nearest-neighbours, 72% without the adaptation-only persons. Linear B positive control (59 words of known kind, Knossos + Pylos): 46% vs 25% (p 0.007; 73 of 100 size-matched subsets significant). Predictions for frequent unlabelled words go into the knowledge graph as `usage_suggests` and count as a line of evidence in R17 (convergences 30 → 40).
+
+Direction 4 (power), new: about 60 persons (some 11 list tablets) outside Haghia Triada would test the -RE/-RU name ending with 80% power; today's 1 of 19 is not yet evidence against it (p 0.14).
+
+Knowledge graph: the Knossos ivory sceptre (KN Zg 57/58) as document entities from the preliminary publication; three new future finds in the hypothesis graph (T15 the KN Zg 58 fraction sequence, T16 personnel lists outside Haghia Triada, T17 the KN Zg 57 reading).
+
 ## Corrections and lessons (found by checking our own work)
 
 - The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.
