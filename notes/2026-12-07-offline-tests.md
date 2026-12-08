@@ -55,6 +55,19 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 - D~R alternation is enriched in Linear A (5.7×) but not Linear B (2.6×), as Davis's fricative D predicts;
   weak (p 0.03, does not survive correction), and the company predictor does not place D with R.
 
+## Later in the session
+
+- **Ligatures travel, words stay home.** Commodity ligatures (OLE+KI, GRA+PA, CYP+E…) on 3+ documents are
+  shared between sites 58% of the time against 31% for words; Linear B ligatures are not more shared than its
+  words (36% vs 34%). One notation for goods across Crete.
+- **Fractions are a matter of hands, not sites.** Hands at Haghia Triada differ in fraction use beyond goods
+  and amount size (p 0.0003); sites do not (p 0.20).
+- **Hieroglyphic and the Disc fail the company test** with Davis's values (see above); the Disc's earlier
+  pair test passed, so the two Disc tests now disagree.
+- **Seal CMS II.6 11**: marks and full words share one deposit; GORILA assigns each mark to essentially one
+  hand, but single-sign hands cannot be compared across signs, so this does not show who a mark names.
+- The p-value ledger now skips numbers marked as comparison runs (`"kind": "control"`).
+
 ## Site changes
 
 Hypotheses page ranks future finds by how many statuses they would flip; findings carry added/updated dates
