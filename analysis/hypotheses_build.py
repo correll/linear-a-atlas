@@ -12,7 +12,7 @@ H = [  # id, title, text, origin
  ("H3", "Words meant different things at different sites", "Meaning was local: the same written word could mean different things in different places.", "your hypothesis"),
  ("H21", "Conventions are set by the settlement", "Vocabulary, names and tablet formats were set by each community, not by each office or scribe.", "this project"),
  ("H7", "The libation formula is a fixed liturgy", "The religious formula on offering tables was recited in a fixed order.", "Davis 2013"),
- ("H8", "A-DI-KI-TE is Mount Dikte", "The formula names Dikte, as Valério argued.", "Valério 2008"),
+ ("H8", "A-DI-KI-TE names Dikte", "The formula names Dikte (the mountain, or the cult later known as that of Diktaian Zeus), as Valério argued.", "Valério 2008"),
  ("H11", "KU-RO means 'total'", "KU-RO introduces the sum of the entries above it.", "standard view"),
  ("H12", "KI-RO marks a shortfall", "KI-RO introduces amounts owed or missing.", "standard view"),
  ("H13", "Fraction signs are measures", "Fraction signs subdivide units of capacity or weight, not counts.", "Bennett; Corazza et al. 2021"),
