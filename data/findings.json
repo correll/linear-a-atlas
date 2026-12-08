@@ -1015,32 +1015,6 @@
   "updated": "2026-12-07"
  },
  {
-  "id": "scribefractions",
-  "area": "Accounting",
-  "status": "holds",
-  "added": "2026-12-07",
-  "title": "Some scribes write fractions far more than others, whatever the goods",
-  "claim": "At Haghia Triada the share of entries carrying a fraction differs between hands much more than the goods and the size of the amounts explain. Scribe 10 writes a fraction in all 7 entries and Scribe 1 in half of theirs, while Scribe 9 does so in 3 of 30 and Scribes 4 and 7 never. Either hands handled different kinds of transaction (small measured issues against bulk receipts) or they were trained to measure differently. Sites, by contrast, do not differ once goods and amounts are accounted for, so this is a habit or job of individual hands, not a local convention.",
-  "numbers": [
-   {
-    "label": "Hand × fraction use, 290 entries by 19 hands (χ²)",
-    "observed": 68.4,
-    "control": "35.0 with hands shuffled among entries of the same commodity and size class (p 0.0003)"
-   },
-   {
-    "label": "Sites × fraction use, 781 tablet entries at 8 sites (χ²)",
-    "observed": 42.1,
-    "control": "36.3 with sites shuffled within commodity and size class (p 0.20): the raw differences (Khania 44%, Zakros 10%) come from what they recorded"
-   }
-  ],
-  "detail": "Size classes: whole part under 5, 5–19, 20 and over, so that small amounts (which need fractions more) are compared with small amounts.",
-  "caveat": "Hand attributions are GORILA's; fractions as read in the corpus (including the uncertain sign written ≈).",
-  "data": [
-   "scribe_fractions",
-   "site_fractions"
-  ]
- },
- {
   "id": "discdavis",
   "area": "Phaistos Disc",
   "status": "open",
@@ -1777,5 +1751,37 @@
   "data": [
    "ligatures_sites"
   ]
+ },
+ {
+  "id": "scribefractions",
+  "area": "Accounting",
+  "status": "open",
+  "added": "2026-12-07",
+  "title": "Some scribes write fractions more than others",
+  "claim": "At Haghia Triada the share of entries carrying a fraction differs between hands more than chance. Scribe 10 writes a fraction in all 7 entries and Scribe 1 in half of theirs, while Scribe 9 does so in 3 of 30 and Scribes 4 and 7 never. Either hands handled different kinds of transaction (small measured issues against bulk receipts) or they were trained to measure differently. Sites, by contrast, do not differ once goods and amounts are accounted for. The effect is clear when entries are shuffled one by one but much weaker when whole tablets are shuffled, which is the fairer test because entries on one tablet are not independent.",
+  "numbers": [
+   {
+    "label": "Hand × fraction use, 290 entries by 19 hands (χ²)",
+    "observed": 68.4,
+    "control": "35.0 with hands shuffled among entries of the same commodity and size class (p 0.0003)"
+   },
+   {
+    "label": "Same, shuffling whole tablets between hands (faces merged, 60 tablets)",
+    "observed": "χ² 68.4",
+    "control": "46.9 (p 0.04): the fairer test, entries on one tablet hang together"
+   },
+   {
+    "label": "Sites × fraction use, 781 tablet entries at 8 sites (χ²)",
+    "observed": 42.1,
+    "control": "36.3 with sites shuffled within commodity and size class (p 0.20): the raw differences (Khania 44%, Zakros 10%) come from what they recorded"
+   }
+  ],
+  "detail": "Size classes: whole part under 5, 5–19, 20 and over, so that small amounts (which need fractions more) are compared with small amounts.",
+  "caveat": "Hand attributions are GORILA's; fractions as read in the corpus (including the uncertain sign written ≈).",
+  "data": [
+   "scribe_fractions",
+   "site_fractions"
+  ],
+  "updated": "2026-12-07"
  }
 ]
