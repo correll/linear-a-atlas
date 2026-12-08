@@ -861,6 +861,7 @@
     site_economy: 'Goods recorded and quantity scale by site.',
     pvalues: 'Every p-value stated in the findings, with Benjamini–Hochberg correction.',
     ration_tablets: 'Pairs of goods given to several recipients on one tablet: how constant is the proportion?',
+    kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',
     alternations: 'Consonant alternations between near-identical words, Linear A vs Linear B.',
     papers: 'Papers linked to sites.', literature: 'About 600 works with access status, kind of publication, topics, cited inscriptions and words, and an auto-generated profile.', lit_objects: 'For each inscription, the works that cite it.', lit_words: 'For each Linear A word, the works that discuss it.', lit_stats: 'Counts behind the Literature page.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',

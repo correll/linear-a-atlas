@@ -470,6 +470,12 @@
 "finding": "siteeconomy"
 },
 {
+"id": "E_kiro",
+"type": "evidence",
+"title": "KI-RO lists: names with 1 each, KU-RO = count",
+"finding": "kiro"
+},
+{
 "id": "E_marks",
 "type": "evidence",
 "title": "KU/KA/SI/RO marks in the same mix on every busy seal",
@@ -828,6 +834,18 @@
 {
 "source": "E_marks",
 "target": "H9",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_kiro",
+"target": "H12",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_kiro",
+"target": "H11",
 "rel": "supports",
 "w": 1
 },
