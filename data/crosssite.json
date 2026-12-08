@@ -1,0 +1,565 @@
+{
+ "Linear B hand key: persons": {
+  "cross_site": "10 of 76",
+  "one_site": "19 of 155",
+  "share_cross": 0.132,
+  "share_one": 0.123,
+  "p": 0.6626599719455248,
+  "kinds_cross": {
+   "person": 10,
+   "place": 3,
+   "title": 17,
+   "goods": 12,
+   "transaction": 8,
+   "function": 7,
+   "religious": 7,
+   "qualifier": 12
+  },
+  "kinds_one": {
+   "person": 19,
+   "place": 52,
+   "title": 16,
+   "goods": 19,
+   "transaction": 11,
+   "function": 10,
+   "religious": 5,
+   "qualifier": 23
+  }
+ },
+ "Linear B hand key: persons or places": {
+  "cross_site": "13 of 76",
+  "one_site": "71 of 155",
+  "share_cross": 0.171,
+  "share_one": 0.458,
+  "p": 1.0755007695186608e-05,
+  "kinds_cross": {
+   "person": 10,
+   "place": 3,
+   "title": 17,
+   "goods": 12,
+   "transaction": 8,
+   "function": 7,
+   "religious": 7,
+   "qualifier": 12
+  },
+  "kinds_one": {
+   "person": 19,
+   "place": 52,
+   "title": 16,
+   "goods": 19,
+   "transaction": 11,
+   "function": 10,
+   "religious": 5,
+   "qualifier": 23
+  }
+ },
+ "Linear B hand + format key: persons": {
+  "cross_site": "18 of 85",
+  "one_site": "190 of 332",
+  "share_cross": 0.212,
+  "share_one": 0.572,
+  "p": 1.3472248810687627e-09,
+  "kinds_cross": {
+   "place": 4,
+   "person": 18,
+   "goods": 12,
+   "title": 17,
+   "transaction": 8,
+   "function": 7,
+   "religious": 7,
+   "qualifier": 12
+  },
+  "kinds_one": {
+   "place": 58,
+   "person": 190,
+   "title": 16,
+   "goods": 19,
+   "transaction": 11,
+   "function": 10,
+   "religious": 5,
+   "qualifier": 23
+  }
+ },
+ "Linear A cross-site words": {
+  "*21F-*118": {
+   "sites": [
+    "Khania",
+    "Zakros"
+   ],
+   "kind": "person",
+   "posterior": 0.813
+  },
+  "*306-TA-JE": {
+   "sites": [
+    "Arkhalkhori",
+    "Fourni"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "*409-VS": {
+   "sites": [
+    "Khania",
+    "Zominthos"
+   ],
+   "kind": "transaction",
+   "posterior": 0.688
+  },
+  "A-DU": {
+   "sites": [
+    "Haghia Triada",
+    "Khania",
+    "Tylissos"
+   ],
+   "kind": "transaction",
+   "posterior": 0.9
+  },
+  "A-JA": {
+   "sites": [
+    "Malia",
+    "Petras",
+    "Syme"
+   ],
+   "kind": "transaction",
+   "posterior": 0.415
+  },
+  "A-MA": {
+   "sites": [
+    "Haghios Stehanos",
+    "Malia",
+    "Zakros"
+   ],
+   "kind": "transaction",
+   "posterior": 0.415
+  },
+  "A-MI": {
+   "sites": [
+    "Khania",
+    "Phaistos"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "A-NE": {
+   "sites": [
+    "Palaikastro",
+    "Thera"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "A-PA": {
+   "sites": [
+    "Arkhalkhori",
+    "Knossos"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "A-RA": {
+   "sites": [
+    "Arkhalkhori",
+    "Haghia Triada",
+    "Khania"
+   ],
+   "kind": "transaction",
+   "posterior": 0.688
+  },
+  "A-RI": {
+   "sites": [
+    "Haghia Triada",
+    "Phaistos"
+   ],
+   "kind": "transaction",
+   "posterior": 0.415
+  },
+  "A-RI-NI-TA": {
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ],
+   "kind": "person",
+   "posterior": 0.605
+  },
+  "A-SE": {
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ],
+   "kind": "place",
+   "posterior": 0.415
+  },
+  "A-TA-I-*301-WA-JA": {
+   "sites": [
+    "Iouktas",
+    "Kophinas",
+    "Palaikastro",
+    "Syme",
+    "Troullos"
+   ],
+   "kind": "religious",
+   "posterior": 0.978
+  },
+  "DA-I": {
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "kind": "transaction",
+   "posterior": 0.9
+  },
+  "DA-RE": {
+   "sites": [
+    "Haghia Triada",
+    "Khania",
+    "Palaikastro"
+   ],
+   "kind": "person",
+   "posterior": 0.969
+  },
+  "DI-NA": {
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "DI-NA-U": {
+   "sites": [
+    "Haghia Triada",
+    "Knossos"
+   ],
+   "kind": "person",
+   "posterior": 0.415
+  },
+  "I-DA": {
+   "sites": [
+    "Nerokurou",
+    "Palaikastro",
+    "Zakros"
+   ],
+   "kind": "place",
+   "posterior": 0.9
+  },
+  "I-JA": {
+   "sites": [
+    "Crete",
+    "Knossos"
+   ],
+   "kind": "religious",
+   "posterior": 0.556
+  },
+  "I-PI-NA-MA": {
+   "sites": [
+    "Apodoulou",
+    "Iouktas",
+    "Kophinas",
+    "Troullos",
+    "Vrysinas"
+   ],
+   "kind": "religious",
+   "posterior": 0.978
+  },
+  "I-SI": {
+   "sites": [
+    "Khania",
+    "Pyrgos"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "I-TI": {
+   "sites": [
+    "Haghia Triada",
+    "Iouktas"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "JA-JA": {
+   "sites": [
+    "Palaikastro",
+    "Syme"
+   ],
+   "kind": "religious",
+   "posterior": 0.556
+  },
+  "JA-SA": {
+   "sites": [
+    "Iouktas",
+    "Malia",
+    "Phaistos",
+    "Samothrace"
+   ],
+   "kind": "transaction",
+   "posterior": 0.415
+  },
+  "JA-SA-SA-RA-ME": {
+   "sites": [
+    "Iouktas",
+    "Palaikastro",
+    "Platanos",
+    "Psykhro",
+    "Troullos"
+   ],
+   "kind": "religious",
+   "posterior": 0.978
+  },
+  "JA-SI": {
+   "sites": [
+    "Knossos",
+    "Petras"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "KI-RA": {
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ],
+   "kind": "transaction",
+   "posterior": 0.9
+  },
+  "KU-PA": {
+   "sites": [
+    "Haghia Triada",
+    "Khania",
+    "Zakros"
+   ],
+   "kind": "transaction",
+   "posterior": 0.688
+  },
+  "KU-PA₃-NU": {
+   "sites": [
+    "Haghia Triada",
+    "Phaistos"
+   ],
+   "kind": "person",
+   "posterior": 0.969
+  },
+  "KU-RA": {
+   "sites": [
+    "Arkhalkhori",
+    "Zakros"
+   ],
+   "kind": "transaction",
+   "posterior": 0.9
+  },
+  "KU-RO": {
+   "sites": [
+    "Haghia Triada",
+    "Phaistos",
+    "Zakros"
+   ],
+   "kind": "transaction",
+   "posterior": 0.999
+  },
+  "MA-DI": {
+   "sites": [
+    "Haghia Triada",
+    "Phaistos"
+   ],
+   "kind": "place",
+   "posterior": 0.858
+  },
+  "MA-KA-I-TA": {
+   "sites": [
+    "Palaikastro",
+    "Zakros"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "NU-RO": {
+   "sites": [
+    "",
+    "Kamilari"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "NU-TI": {
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "PA-JA-RE": {
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ],
+   "kind": "person",
+   "posterior": 0.9
+  },
+  "PA-RA": {
+   "sites": [
+    "Haghia Triada",
+    "Phaistos"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "PI-SA": {
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "QA-NU-MA": {
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "RE-JA": {
+   "sites": [
+    "Palaikastro",
+    "Traostalos"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "RE-TI": {
+   "sites": [
+    "Malia",
+    "Milos"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "RE-ZA": {
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "kind": "transaction",
+   "posterior": 0.491
+  },
+  "RU-DI": {
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "SA-MA": {
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ],
+   "kind": "transaction",
+   "posterior": 0.491
+  },
+  "SA-RA": {
+   "sites": [
+    "Haghia Triada",
+    "Samothrace"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "SA-SA-RA-ME": {
+   "sites": [
+    "Knossos",
+    "Palaikastro"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "SA-VIN": {
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "SI-CYP": {
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "SI-RU": {
+   "sites": [
+    "Haghia Triada",
+    "Palaikastro"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "SI-RU-TE": {
+   "sites": [
+    "Iouktas",
+    "Kophinas",
+    "Syme",
+    "Troullos",
+    "Vrysinas"
+   ],
+   "kind": "religious",
+   "posterior": 0.978
+  },
+  "SI-TE": {
+   "sites": [
+    "Miletos",
+    "Zakros"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "SI-TU": {
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "TE-RI": {
+   "sites": [
+    "Arkhalkhori",
+    "Haghia Triada",
+    "Phaistos"
+   ],
+   "kind": "transaction",
+   "posterior": 0.688
+  },
+  "TI-TI-KU": {
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ],
+   "kind": null,
+   "posterior": null
+  },
+  "U-*49": {
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ],
+   "kind": "person",
+   "posterior": 0.605
+  },
+  "U-NA-KA-NA-SI": {
+   "sites": [
+    "Iouktas",
+    "Kophinas",
+    "Palaikastro"
+   ],
+   "kind": "religious",
+   "posterior": 0.978
+  }
+ }
+}
