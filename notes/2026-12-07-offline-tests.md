@@ -14,7 +14,8 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
   time against 7% chance (p 0.004, frequency-stratified). This is hard to reconcile with "the Mycenaeans
   kept only the shapes" (owner's H-a / H5). Caveat: in the main transcription it leans on the R, N and W series
   (without R: p 0.05; without R and N: p 0.10); on SigLA it survives without all three (24% vs 10%, p 0.03). Split by site, neither half shows it
-  clearly (Haghia Triada 13.5% vs 9.5%, p 0.30; other sites 5% vs 7%): a reason for caution.
+  clearly (Haghia Triada 13.5% vs 9.5%, p 0.30; other sites 5% vs 7%), and words of 3+ signs alone give
+  17% vs 9% (p 0.11). Status set to open and its weight in the hypothesis graph lowered to 1.
 - **Vowels do not.** In Linear B and in Cypriot, same-vowel signs also group (from Greek endings); in Linear A
   they do not, even at equal sample size and with merged vowel systems. Only the I-signs keep together.
 - **Some series are suspect.** R, N and W hang together in both scripts; P (the tightest series in Linear B)
