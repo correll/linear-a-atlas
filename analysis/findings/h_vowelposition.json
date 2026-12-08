@@ -1,0 +1,21 @@
+[
+ {
+  "id": "vowelposition",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-07",
+  "title": "E and O sit at the ends of Linear A words far more than in Greek",
+  "claim": "In words of three or more signs, signs with the vowels e or o are three times as common in the last syllable as in the first, and half as common again in the next-to-last. In Greek Linear B, e and o are spread through the word: the last syllable has 1.3–1.7 times the first, and the next-to-last the same as the first. This is what Davis (2026) predicts if Minoan had three basic vowels (a, i, u) and e and o arose late, mostly where endings were added.",
+  "numbers": [
+   {"label": "E/O share by position, Linear A (490 words): first, middle, next-to-last, last", "observed": "9.6%, 12.7%, 14.5%, 30%", "control": "signs shuffled within each word: no slope (p 0.0005)"},
+   {"label": "Last syllable against first, Linear A", "observed": "3.1× (95% interval 2.3–4.4)", "control": "Knossos 1.7× (1.6–1.9); Pylos 1.3× (1.2–1.4)"},
+   {"label": "Next-to-last against first, Linear A", "observed": "1.5× (1.1–2.2)", "control": "Knossos 1.0× (0.9–1.1); Pylos 1.0× (1.0–1.1)"},
+   {"label": "Replication on SigLA (321 words)", "observed": "last 4.0× (2.7–6.1); next-to-last 2.2× (1.5–3.6)", "control": "first syllable 7.8% e/o"},
+   {"label": "E/O share overall", "observed": "about 15% of Linear A signs", "control": "40–50% in Linear B", "kind": "control"}
+  ],
+  "detail": "Linear A word starts are dominated by a, i and u; e and o gather in the endings (-TE, -RE, -ME, -SE, -RO). Greek also has more e/o at the end (its -o, -e endings), but nothing like the Linear A contrast, and Greek's next-to-last syllable is no different from its first.",
+  "caveat": "Bootstrap intervals over words; the within-word shuffle tests the slope, the Linear B comparison tests its size. Assumes Linear B vowel values for Linear A signs (see 'Linear B sound values work on Linear A'). Endings carry e/o partly because a few suffixes do, which is the mechanism Davis proposes rather than an alternative to it. Prior work: Davis (2026, hyp. 19) states the pattern; this finding measures it against Greek and on two transcriptions.",
+  "data": ["vowel_position"],
+  "sigla_replication": "yes"
+ }
+]
