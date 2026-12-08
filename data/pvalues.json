@@ -491,19 +491,11 @@
    "survives_bh": true
   },
   {
-   "finding": "nameendings",
-   "status": "open",
-   "label": "Persons ending in any -U sign",
-   "p": 0.004,
-   "bh_threshold": 0.02053,
-   "survives_bh": true
-  },
-  {
    "finding": "rings",
    "status": "open",
    "label": "Cross-site seals from Haghia Triada that are rings",
    "p": 0.004,
-   "bh_threshold": 0.02086,
+   "bh_threshold": 0.02053,
    "survives_bh": true
   },
   {
@@ -511,7 +503,7 @@
    "status": "holds",
    "label": "Stems found with both A- and JA- in front (-SA-SA-RA, -SA-SA-RA-ME, -WA-PI)",
    "p": 0.004,
-   "bh_threshold": 0.02119,
+   "bh_threshold": 0.02086,
    "survives_bh": true
   },
   {
@@ -519,7 +511,7 @@
    "status": "holds",
    "label": "Signs that stand out (corrected q < 0.05), Linear A",
    "p": 0.004,
-   "bh_threshold": 0.02152,
+   "bh_threshold": 0.02119,
    "survives_bh": true
   },
   {
@@ -527,7 +519,7 @@
    "status": "holds",
    "label": "Words that are another word plus one final sign, by the vowel of that sign",
    "p": 0.004,
-   "bh_threshold": 0.02185,
+   "bh_threshold": 0.02152,
    "survives_bh": true
   },
   {
@@ -535,13 +527,21 @@
    "status": "holds",
    "label": "Linear B control (Knossos + Pylos, 59 words of known kind)",
    "p": 0.004,
-   "bh_threshold": 0.02219,
+   "bh_threshold": 0.02185,
    "survives_bh": true
   },
   {
    "finding": "roles3",
    "status": "holds",
    "label": "Quantities after the outside-labelled words (what the model partly learns from)",
+   "p": 0.004,
+   "bh_threshold": 0.02219,
+   "survives_bh": true
+  },
+  {
+   "finding": "nameendings",
+   "status": "open",
+   "label": "Persons ending in any -U sign",
    "p": 0.004,
    "bh_threshold": 0.02252,
    "survives_bh": true

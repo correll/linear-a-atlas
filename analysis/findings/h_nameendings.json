@@ -42,12 +42,19 @@
     "label": "Outside Haghia Triada: 1 of 19 persons ends -RE/-RU",
     "observed": "chance of so few if the Haghia Triada rate held there: p 0.14",
     "control": "about 60 persons (some 11 list tablets) would be needed for 80% power"
+   },
+   {
+    "label": "Check 8 Dec: persons chosen only by their list neighbours (not by their ending or a Linear B match), share ending RE/RU",
+    "observed": "8 of 98 (8%); only at Haghia Triada 4 of 62, elsewhere 3 of 30",
+    "control": "other words 6% (p 0.2379; 10,000 relabellings p 0.245). Power: if 17% of persons ended so and 60% of list calls were right, 13% expected; chance of 8 or fewer 0.12",
+    "kind": "control"
    }
   ],
   "detail": "The -RE/-RU persons: A-RU, DA-RE, DA-TA-RE, JA-MI-DA-RE, KA-PO-RU, KE-KI-RU, MA-RU, MI-RU-TA-RA-RE, NA-DA-RE, SA-RU, SI-DA-RE, TA₂-TA-RE, TE-JA-RE. PA-JA-RE and DI-DE-RU, the two words behind the published observation (Linear B pa-ja-ro, di-de-ro), are left out of the count. -A is the commonest ending of Linear A words overall and is rarer among persons, as -a is among Greek men's names.",
-  "caveat": "Outside Haghia Triada only three lists qualify (PK 1, ZA 10, ZA 14) and they show no -RE/-RU excess, so this may be a Haghia Triada naming habit rather than a Minoan one (compare 'Words meant different things at different sites'). A run of 'word 1' entries can list things as well as people (vessels, single animals); most runs are at Haghia Triada and HT 117a alone gives 15 words. Not replicated on SigLA, whose transcription carries no numbers. Prior work: Salgarella (2025), from the names Steele and Meissner (2017) matched across the two scripts.",
+  "caveat": "Outside Haghia Triada only three lists qualify (PK 1, ZA 10, ZA 14) and they show no -RE/-RU excess, so this may be a Haghia Triada naming habit rather than a Minoan one (compare 'Words meant different things at different sites'). A run of 'word 1' entries can list things as well as people (vessels, single animals); most runs are at Haghia Triada and HT 117a alone gives 15 words. Not replicated on SigLA, whose transcription carries no numbers. Prior work: Salgarella (2025), from the names Steele and Meissner (2017) matched across the two scripts. Persons chosen independently of their endings (list neighbours only) show no clear excess (8% vs 6%), though the test is weak (chance of so few under the original rate about 0.1); the excess may belong to the single-unit lists (mostly KI-RO lists at Haghia Triada) rather than to names in general.",
   "data": [
-   "name_endings"
+   "name_endings",
+   "nameendings_lists.json"
   ],
   "updated": "2026-12-07"
  }
