@@ -29,6 +29,17 @@ def run():
             if j < len(toks) and toks[j].kind.value == "numeral" and toks[j].text.isdigit():
                 qty[w].append(int(toks[j].text))
                 if j + 1 < len(toks) and toks[j + 1].kind.value == "logogram" and toks[j + 1].text in FRAC: frac[w] += 1
+    # words listed with one unit each (finding 'nameendings')
+    for d in docs:
+        toks = [t for t in d.tokens if t.kind.value != "separator"]; seq = []
+        for i, t in enumerate(toks[:-1]):
+            nx = toks[i + 1]
+            if t.kind.value == "word" and "-" in t.text and nx.kind.value == "numeral" and nx.text == "1" \
+               and not (i + 2 < len(toks) and toks[i + 2].kind.value == "logogram" and len(toks[i + 2].text) <= 2):
+                seq.append(t.text)
+        if len(seq) >= 3:
+            for w in dict.fromkeys(seq):
+                add("w:" + w, "listed_with_one_unit", "probably a person", f"on {d.id}, in a run of {len(seq)} entries of one unit each", score=len(seq))
     # quantities
     tq = []
     for w, L in qty.items():

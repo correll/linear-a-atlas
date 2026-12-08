@@ -190,6 +190,15 @@ def run(E, FACTS, voc):
             add("R10", d["s"], "affix_reading", affix_mean[d["o"]], f"{d['o'][2:]} is read as '{affix_mean[d['o']]}' in the literature", literal=True)
     meta.append(dict(id="R10", title="Apply published affix readings", text="Where a published reading exists for an affix (I- 'to/at', -TE/-TI 'from/of', -JA adjectival), every word found to carry that affix gets the reading as a candidate."))
 
+    # R14: person-like by ending ------------------------------------------------------------------
+    listed = {f["s"] for f in FACTS if f["p"] == "listed_with_one_unit"}
+    for f in FACTS:
+        if f["p"] == "role" and ("local entry" in f["o"] or "entry word" in f["o"]) and f["s"] not in listed:
+            last = f["s"][2:].split("-")[-1]
+            if last in ("RE", "RU"):
+                add("R14", f["s"], "probably", "personal name (by its ending)", f"entry word followed by numbers and ending in -{last}, the ending persons in lists favour (finding 'nameendings')", literal=True)
+    meta.append(dict(id="R14", title="Name by ending", text="An entry word followed by numbers that ends in -RE or -RU, the endings that persons in single-unit lists favour, is flagged as a probable personal name."))
+
     # R11: conflicts between layers ---------------------------------------------------------------
     conf = []
     for s, L in by_s.items():

@@ -30,6 +30,16 @@ control, including the ones that failed.
 
 See the Findings page for numbers, controls, caveats and the negative results.
 
+## Knowledge graph
+
+`data/knowledge.json` (built by `analysis/knowledge_build.py`) links what is known about Linear A grammar and vocabulary as subject–predicate–object statements, each with its source:
+
+- **literature**: published claims, paraphrased, with references and the local texts that state them (`analysis/knowledge_seed.py`);
+- **measured**: this project's counts and findings (word roles, contexts, quantities, co-occurrence groups, sign values, affix tests, `analysis/knowledge_measure.py`, `analysis/knowledge_signs.py`);
+- **derived**: statements made by explicit rules from the other two (`analysis/knowledge_rules.py`: affix stripping, compounds, stem families, meaning carried through derivation, variants, commodity terms, names, local variants, sign-value checks, disagreements).
+
+Derived statements are leads for testing, not results. The site's Knowledge page searches the graph, shows every statement about a word, affix, sign or topic, and lists the tables behind each rule.
+
 ## Layout
 
 ```

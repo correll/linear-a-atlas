@@ -148,5 +148,8 @@ PROJECT = [
     ("w:SA-RA₂", "opens", "two fixed bundles of goods", "sara", ""),
     ("w:KU-NI-SU", "goes_with", "grain (2 of 2 tablets)", "loanwords", "agrees: 'emmer' (Pope, Gordon)"),
     ("w:A-DI-KI-TE-TE", "found_at", "Palaikastro, where Diktaian Zeus was later worshipped", "dikte", "agrees: Valério 2008, Davis 2026"),
+    ("g:Minoan", "name_endings", "persons in lists end in -RE/-RU and -U more often, and in -A less often, than other words", "nameendings", "agrees: Salgarella 2025 (-RU, -RE = Greek -os)"),
+    ("m:-RE", "marks", "personal names more often than other words (13 of 76 persons end in -RE/-RU, 6% of others)", "nameendings", "agrees: Salgarella 2025"),
+    ("m:-RU", "marks", "personal names more often than other words", "nameendings", "agrees: Salgarella 2025"),
     ("g:Seals", "nodule_marks", "seals share one set of marks but each uses it in its own mix", "nodulemarks", "tension: Pope 1960 (no partiality)"),
 ]

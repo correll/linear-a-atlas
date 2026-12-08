@@ -1,0 +1,20 @@
+[
+ {
+  "id": "nameendings",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-07",
+  "title": "Persons in Linear A lists end in -U and -RE more often; in Linear B they end in -o",
+  "claim": "Words listed one after another with one unit each (runs of three or more 'word 1' entries) are most likely persons. In Linear A they end in -RE or -RU three times as often as the rest of the vocabulary, end in any -U sign twice as often, and end in -A less often. The same procedure on Knossos Linear B finds the Greek masculine ending -o (-os) enriched among persons, so the method recovers a known name ending. This puts numbers on the observation that Minoan -RU and -RE come out as Greek -o in names written in both scripts.",
+  "numbers": [
+   {"label": "Persons ending in -RE or -RU, Linear A (76 words from 14 tablets)", "observed": "13 of 76 (17%)", "control": "41 of 689 other words (6%); Fisher p 0.0013"},
+   {"label": "Persons ending in any -U sign", "observed": "20 of 76 (26%)", "control": "93 of 689 (13.5%); p 0.004"},
+   {"label": "Persons ending in any -A sign", "observed": "19 of 76 (25%)", "control": "260 of 689 (38%); fewer, p 0.018"},
+   {"label": "Leaving out each tablet in turn, -RE/-RU share among persons", "observed": "14.5–18.8%", "control": "against 6% in the rest"},
+   {"label": "Same procedure, Knossos Linear B: persons ending in -o", "observed": "58 of 86 (67%)", "control": "652 of 1,294 (50%); p 0.0014; -a not enriched (22% vs 26%)", "kind": "control"}
+  ],
+  "detail": "The -RE/-RU persons: A-RU, DA-RE, DA-TA-RE, JA-MI-DA-RE, KA-PO-RU, KE-KI-RU, MA-RU, MI-RU-TA-RA-RE, NA-DA-RE, SA-RU, SI-DA-RE, TA₂-TA-RE, TE-JA-RE. PA-JA-RE and DI-DE-RU, the two words behind the published observation (Linear B pa-ja-ro, di-de-ro), are left out of the count. -A is the commonest ending of Linear A words overall and is rarer among persons, as -a is among Greek men's names.",
+  "caveat": "A run of 'word 1' entries can list things as well as people (vessels, single animals); most runs are at Haghia Triada and HT 117a alone gives 15 words. Not replicated on SigLA, whose transcription carries no numbers. Prior work: Salgarella (2025), from the names Steele and Meissner (2017) matched across the two scripts.",
+  "data": ["name_endings"]
+ }
+]
