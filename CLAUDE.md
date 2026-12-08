@@ -42,17 +42,17 @@ Status: [ ] not started · [~] in progress · [x] first pass done
 5. [x] **Joint Linear A / Cretan Hieroglyphic / Phaistos Disc model.** Davis: same language. Test with a
    controlled sign-homomorph model; remember our result that Disc "fits" alone are not diagnostic.
 
-7. [~] **Linear B / Greek as a test bed for every method.** Run each Linear A method on Linear B (and the
-   Cypriot syllabary) where answers are known, before trusting it on Linear A. Done: role rules, prefixes,
-   suffixes, endings, sign company, vowel agreement, scribe sharing, slot shifts, ligature spread.
-   Output: `data/structure_compare.json` (Statistics page table).
-
 6. [~] **Grow the corpus from the literature.** Databases (GORILA-based: lineara.xyz, SigLA, pyaegean)
    miss documents published later or only cited in papers (e.g. PO Zg 1, THE Zb 14, SY Zb 9, PK Za 2,
    HT We 1019–1021, the 2024 Knossos ivory sceptre with ~119 signs). Scan every full text for cited IDs not in
    the corpus (`/home/claude/lit/missing_scan.py`), then take readings from the publishing papers
    (Kadmos, Ariadne, SMEA, BSA, AURA) and add them with source and status. Output: `data/missing_docs.json`,
    later `data/objects_added.json`.
+
+7. [~] **Linear B / Greek as a test bed for every method.** Run each Linear A method on Linear B (and the
+   Cypriot syllabary) where answers are known, before trusting it on Linear A. Done: role rules, prefixes,
+   suffixes, endings, sign company, vowel agreement, scribe sharing, slot shifts, ligature spread.
+   Output: `data/structure_compare.json` (Statistics page table).
 
 ## Data and pipeline
 - Corpora: `pyaegean` (`aegean.load('lineara'|'damos'|'sigla')`), lineara.xyz repo clone
