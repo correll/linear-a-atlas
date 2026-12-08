@@ -1,0 +1,19 @@
+[
+ {
+  "id": "meaningsearch",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-08",
+  "title": "Assigning meanings by search: usage alone recovers word kinds only weakly, even in Greek",
+  "claim": "The owner's proposal — give Linear A words meanings, score the whole corpus, improve the score by local search — was first tested blind on Greek. Word-kind prototypes were learned on one Linear B archive (Pylos) and words of the other (Knossos, cut to Linear A's number of documents) were assigned the nearest kind, then improved by local search on how kinds follow each other on documents. Of 8 kinds, 21% came out right at first and 28% after search, against 18% with the answers shuffled; the other direction (Knossos → Pylos) gave 15% and 16% against 12%. Linear B kinds carried over to Linear A did better on the 22 Linear A words with outside labels (41–50%, against 11–14%; persons and places right, totals and formula words not).",
+  "numbers": [
+   {"label": "Pylos → Knossos, 8 kinds, 20 draws of Linear A's document count (76 scored words)", "observed": "21% nearest prototype; 28% after local search", "control": "18% with answers shuffled; 14 of 20 draws p < 0.05 after search", "kind": "control"},
+   {"label": "Knossos → Pylos (125 scored words)", "observed": "15%; 16% after search", "control": "12% shuffled; 0 of 20 draws p < 0.05 (coarse 5 kinds: 24% vs 20%)", "kind": "control"},
+   {"label": "Linear B → Linear A, 22 words with outside labels (≥2 uses)", "observed": "50% nearest prototype; 41% after search (coarse kinds 55%)", "control": "11–18% with predictions shuffled (p 0.0002, 10,000 draws)"},
+   {"label": "Which Linear A words transfer", "observed": "persons (DI-DE-RU, DA-I-PI-TA, PA-RA-NE) and places (I-DA, PA-SE-JA) come out right", "control": "totals (KU-RO, KU-RA, DA-I) come out as qualifiers or places: Greek to-so heads lines, Minoan KU-RO closes lists"}
+  ],
+  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings).",
+  "caveat": "Exploratory design: two feature sets were tried (the second adds 'closes a list of 3+' and 'in a list of 3+'); both are reported here and the second is the one in the script. Knossos and Pylos archives hold different series, which itself makes transfer hard; Linear A's outside labels are few (22 words with 2+ uses).",
+  "data": ["meaning_search"]
+ }
+]

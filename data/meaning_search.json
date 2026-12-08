@@ -1,0 +1,108 @@
+{
+ "kinds": [
+  "function",
+  "goods",
+  "person",
+  "place",
+  "qualifier",
+  "religious",
+  "title",
+  "transaction"
+ ],
+ "Pylos -> Knossos": {
+  "draws": 20,
+  "words": 76.0,
+  "nearest_prototype": 0.208,
+  "after_search": 0.281,
+  "shuffled": 0.1785,
+  "significant_after_search": 14,
+  "coarse_after_search": 0.28800000000000003,
+  "coarse_shuffled": 0.2225,
+  "coarse_significant": 9
+ },
+ "Knossos -> Pylos": {
+  "draws": 20,
+  "words": 125.0,
+  "nearest_prototype": 0.152,
+  "after_search": 0.16,
+  "shuffled": 0.124,
+  "significant_after_search": 0,
+  "coarse_after_search": 0.24,
+  "coarse_shuffled": 0.204,
+  "coarse_significant": 0
+ },
+ "Linear B -> Linear A": {
+  "nearest_prototype": {
+   "words": 22,
+   "accuracy": 0.5,
+   "shuffled": 0.137,
+   "p": 9.999000099990002e-05
+  },
+  "after_search": {
+   "words": 22,
+   "accuracy": 0.409,
+   "shuffled": 0.109,
+   "p": 0.00019998000199980003
+  },
+  "coarse_after_search": {
+   "words": 22,
+   "accuracy": 0.545,
+   "shuffled": 0.183,
+   "p": 9.999000099990002e-05
+  },
+  "predicted": {
+   "place": 51,
+   "goods": 8,
+   "person": 39,
+   "religious": 7,
+   "function": 5,
+   "qualifier": 11,
+   "title": 32,
+   "transaction": 6
+  },
+  "labelled_predictions": {
+   "KU-RO": "qualifier",
+   "PO-TO-KU-RO": "place",
+   "KU-RA": "qualifier",
+   "DA-I": "qualifier",
+   "KI-RO": "title",
+   "U-MI-NA-SI": "transaction",
+   "A-DU": "place",
+   "KA-I-RO": null,
+   "KI-RA": "title",
+   "PA-I-TO": "qualifier",
+   "SU-KI-RI-TA": null,
+   "TU-RU-SA": null,
+   "A-DI-KI-TE": null,
+   "A-DI-KI-TE-TE": null,
+   "I-DA": "place",
+   "SE-TO-I-JA": null,
+   "PA-SE-JA": "place",
+   "KU-PA-RI": null,
+   "RI-RU-MA": null,
+   "DI-DE-RU": "person",
+   "PA-JA-RE": "title",
+   "A-TA-I-*301-WA-JA": "qualifier",
+   "JA-SA-SA-RA-ME": "religious",
+   "U-NA-KA-NA-SI": "religious",
+   "I-PI-NA-MA": "religious",
+   "SI-RU-TE": "title",
+   "DA-I-PI-TA": "person",
+   "I-TA-JA": null,
+   "PA-RA-NE": "person",
+   "A-KA-TA": null,
+   "A-RA-NA-RE": null,
+   "A-TA-NA": null,
+   "A-TI-RU": null,
+   "KA-SA-RU": null,
+   "KA-TA-RE": null,
+   "QA-QA-RU": "title",
+   "SI-KI-RA": null,
+   "TA-NA-TE": null,
+   "TA-NA-TI": "title",
+   "KU-NI-TE": null,
+   "KU-RU-KU": null,
+   "QA-TI-JU": null
+  }
+ }
+}
