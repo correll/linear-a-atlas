@@ -109,7 +109,11 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       vessels and jewellery) from Linear B, Ugaritic/Akkadian accounts and votive texts, and Aegean archaeology:
       concept, kind, expected rank and share of tokens, typical slot, typical quantity. Test the prior on Linear
       B with half the gold held out. Emotions and abstractions enter only with their measured (near-zero) rate.
-- [ ] **P3 Language priors as hypotheses.** Run the solver once per language hypothesis, with that language's
+- [~] **P3 Language priors as hypotheses.** (8 Dec, `co/language_test.py`: meaning-constrained matching finds Greek in
+      Linear B, 24 fitting matches vs 10.6 shuffled, p 0.0001, with a New Testament lexicon; power 36% / 74% / 97% at
+      20 / 40 / 80 terms. Linear A vs Greek: 1 vs 1.3. Next: bring the glossed Hittite, Luwian, Hurrian, Ugaritic and
+      Proto-Semitic lists to the Mac (browser download from GitHub: Nacryos/ancient-scripts-datasets), run each
+      hypothesis; raise the number of Linear A terms with a field.) Run the solver once per language hypothesis, with that language's
       lexicon as a prior on concept choices, and compare total evidence against the same lexicon shuffled.
       Power first: how big a Bayes factor does blind Linear B give for Greek at Linear A's size?
 - [ ] **P4 Linear A runs.** Full solve; lexicon with marginals and bit ledger; per-artifact scores and the
