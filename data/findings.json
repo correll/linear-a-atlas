@@ -156,7 +156,13 @@
    "locality"
   ],
   "sigla_replication": "yes",
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Tests the owner's hypothesis H-b (local meanings).",
+   "ours": "Linear B as control.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "tabletsize",
@@ -216,7 +222,13 @@
    "assoc_matrix"
   ],
   "caveat": "On nodules, GORILA's hands are assigned to one-sign marks sign by sign, so links between scribe and mark, and through the mark between scribe and seal, partly hold by construction.",
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "unpublished",
+   "prior": "",
+   "ours": "Association of all object attributes against shuffles.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "sealmarks",
@@ -452,7 +464,13 @@
    "scribe_commodity_faces",
    "scribe_vocab_lb"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Scribal hands at Haghia Triada are those of GORILA and Schoep; a scribe-commodity association was not found in print.",
+   "ours": "The within-site test.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "wordnet",
@@ -471,7 +489,13 @@
   "caveat": "Groups of words that always appear together are candidates for fixed lists (people, places, offerings); what they are is open.",
   "data": [
    "word_network"
-  ]
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Some of the fixed lists (e.g. the SA-RA2 bundles, the HT 86/95 lists) are discussed in the literature.",
+   "ours": "The co-occurrence test.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "goods",
@@ -494,7 +518,13 @@
   "caveat": "Hypergeometric test over tablets, Benjamini-Hochberg at 5%. No commodity pair is significantly avoided. Counting each tablet once (faces merged) keeps the pairs: oil with olives 12 vs 4.5 expected, cyperus with figs 22 vs 14.8, wine with figs 17 vs 10.7 (hypergeometric p 0.0001, 0.008, 0.01).",
   "data": [
    "commodity_pairs"
-  ]
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Commodity bundles are described in Schoep (2002).",
+   "ours": "The co-occurrence test against shuffles.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "sara",
@@ -664,7 +694,13 @@
    "keftiu"
   ],
   "caveat": " Power (8 Dec): with 4 words and 1.5 matches expected, only all 4 matching would reach p < 0.05, so the test cannot rule out a real link; status changed from 'against' to 'open'.",
-  "updated": "2026-12-08"
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Tests published readings of the 'Keftiu' spell in the London Medical Papyrus (from Evans onwards; e.g. Haider 2001; Akulov 2017).",
+   "ours": "The random-skeleton control.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "disc",
@@ -685,7 +721,13 @@
    }
   ],
   "caveat": "That test placed Davis's 15 values on randomly chosen Disc signs, because his sign-by-sign table was not available to us. With his actual table the Disc does beat its controls, modestly: see the next finding.",
-  "data": []
+  "data": [],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Tests published sign mappings of the Phaistos Disc.",
+   "ours": "Scrambled-Disc control.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "ht123",
@@ -741,7 +783,13 @@
   "caveat": "Only 12 sites have eight or more distinct words; most of the corpus is Haghia Triada.",
   "data": [
    "geo_tests"
-  ]
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "",
+   "ours": "Shared vocabulary against distance.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "sacredlandscape",
@@ -763,7 +811,13 @@
   "detail": "Continuity matters because later cult names (Dikte, Diktynna, Eileithyia) are used as anchors. Kato Syme, where Linear A offering tables were found, is itself a Greek sanctuary of Hermes and Aphrodite; Psykhro and Iouktas lie close to later cult caves. A fuller sanctuary list (cult caves, peak sanctuaries) is needed.",
   "data": [
    "geo_tests"
-  ]
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Related: Prent (2005) on continuity of Cretan sanctuaries.",
+   "ours": "The distance test against Pleiades; too few sanctuaries to decide.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "formulaslots",
@@ -794,7 +848,13 @@
   "data": [
    "formula_slots",
    "formula"
-  ]
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Tests Davis's reading of the formula as verb-first (Davis 2013; 2026).",
+   "ours": "The variability test of the putative verb.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "coverage",
@@ -826,7 +886,13 @@
   "caveat": "Much of the roundel gap is uninscribed roundels (e.g. MA Wc 12–14 and several Knossos pieces), which an inscription corpus leaves out by design but which the seal analyses need. Some listed IDs may sit in the corpus under another number.",
   "data": [
    "missing_docs"
-  ]
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Uses Del Freo's report on new texts 2016-2021.",
+   "ours": "Audit of the online corpus.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "siteeconomy",
@@ -928,7 +994,13 @@
    "local_meaning",
    "role_shift"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Tests H-b.",
+   "ours": "Linear B shows the pattern with one language.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "chdavis",
@@ -980,53 +1052,13 @@
    "ch_company",
    "ch_davis"
   ],
-  "updated": "2026-12-07"
- },
- {
-  "id": "discdavis",
-  "area": "Phaistos Disc",
-  "status": "open",
-  "title": "With Davis's sign matches, Disc sign pairs fit Linear A better than chance, but the Disc's overall sign pattern does not",
-  "claim": "Davis matched 14 Disc signs to Linear A signs by shape alone. With those values, 16 of the 23 distinct sign pairs inside Disc words occur inside Linear A words. That beats three controls: values shuffled among the 14 signs, frequency-matched random values, and a Disc with its signs scrambled.",
-  "numbers": [
-   {
-    "label": "Disc pairs found in Linear A words",
-    "observed": "16 of 23",
-    "control": "Davis reports 17 of 23 with Younger's transcription"
-   },
-   {
-    "label": "Values shuffled among the 14 signs",
-    "observed": "10.9 of 23",
-    "control": "p 0.027"
-   },
-   {
-    "label": "Frequency-matched random values",
-    "observed": "11.7 of 23",
-    "control": "p 0.043"
-   },
-   {
-    "label": "Disc scrambled, same values (hit rate)",
-    "observed": "49%",
-    "control": "real Disc 70%, p 0.004"
-   },
-   {
-    "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
-    "observed": 4,
-    "control": "1.6 with permuted values, 1.9 with a scrambled Disc (p 0.10–0.12): not significant"
-   },
-   {
-    "label": "Second test: sign-company structure of the Disc read with Davis's values vs Linear A (13 mapped signs, 106 tokens)",
-    "observed": "r −0.16 (p 0.89)",
-    "control": "Linear A samples of 61 words vs the rest: r 0.39–0.67; values shuffled: −0.15 to 0.23"
-   }
-  ],
-  "detail": "Mapping (Evans number → Linear A): 19 DA, 31 KU, 34 PI, 12 QE, 45 RA₂, 22 SA, 35 TE, 25 *86, 08 I, 16 KI, 29 MA, 23 NA, 36 NI, 07 TI (Davis 2026, Table 8.2). Counting every pair occurrence rather than distinct pairs gives 30 of 42 against 17.8–20.7 expected, the same picture. This supports a link between the Disc's script and Linear A's sign sequences; it does not give a reading of the Disc. A second, global test disagrees: under Davis's values the Disc's signs do not keep the same company as in Linear A, while 61-word samples of Linear A itself already do. The pair test rewards a handful of attested sign pairs; the company test asks whether the whole pattern fits. With 106 mapped tokens both are fragile.",
-  "caveat": "Modest effect from 23 pairs. The homomorphs were chosen by a researcher who knew the text; a blind re-matching of shapes by others would make the test stronger.",
-  "data": [
-   "disc_company",
-   "disc_davis"
-  ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Tests Davis's published result (Cretan Hieroglyphic and Linear A, Cambridge 2024, ch. 8) that Hieroglyphic sign pairs occur in Linear A beyond chance.",
+   "ours": "The frequency-matched control, under which any mapping does as well.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "knossosnames",
@@ -1096,7 +1128,13 @@
   "data": [
    "anchor_tests"
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Tests published look-alike identifications of Linear A words with later Cretan place names.",
+   "ours": "The distance test.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "lyktos",
@@ -1124,7 +1162,13 @@
   "caveat": "One tablet, no commodity sign, and Egyptian group writing is uncertain about vowels. A candidate anchor, not a reading. Of the 105 papers read in full, only Davis 2026 mentions the Egyptian ri-ka-ta, and none links it to HT 146.",
   "data": [
    "anchor_tests"
-  ]
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "The Kom el-Hetan list of Aegean places (Amenhotep III) and its reading of Lyktos are published (Egyptological literature).",
+   "ours": "The link to RI-KA-TA on HT 146 was not found in print.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "keftiunames",
@@ -1144,7 +1188,13 @@
    "anchor_tests"
   ],
   "caveat": " Power (8 Dec): random names find a look-alike 5 times in 7, so even 7 of 7 would give p 0.09; status changed from 'against' to 'open'.",
-  "updated": "2026-12-08"
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Tests the 'names of Keftiu' board BM EA 5647 (Peet 1927). Dautais (Journal of Ancient Egyptian Interconnections) redates it to Amenhotep II and reads the names as Hellenised Cretans, which fits our negative result.",
+   "ours": "The random-name control.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "spellvariants",
@@ -1182,7 +1232,13 @@
   ],
   "added": "2026-12-07",
   "updated": "2026-12-07",
-  "sigla_replication": "yes"
+  "sigla_replication": "yes",
+  "publication": {
+   "status": "unpublished",
+   "prior": "",
+   "ours": "Site clustering of final-sign variants, Linear A against Linear B.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "onelanguage",
@@ -1232,9 +1288,9 @@
   "updated": "2026-12-07",
   "sigla_replication": "yes",
   "publication": {
-   "status": "unpublished",
-   "prior": "Related: Davis's syllabotactic comparisons (Linear A with the Phaistos Disc and with Cretan Hieroglyphic); Firth (Minos 39, 2016) reports regional variation in free vowels, which sits in some tension with our result.",
-   "ours": "The regional comparison against Knossos-Pylos variation was not found in print.",
+   "status": "partly published",
+   "prior": "Davis presented a syllabotactic analysis of whether Linear A encodes the same language across Crete (talk, Texas, March 2022; with his Cretan Hieroglyphic study, Cambridge 2024, ch. 8); Firth (Minos 39, 2016) reports regional variation in free vowels, in some tension with our result.",
+   "ours": "Our regional comparison, scaled against the Knossos-Pylos difference in Linear B, is unpublished.",
    "checked": "2026-12-08"
   }
  },
@@ -1274,7 +1330,13 @@
   "detail": "Yields come from held-out real documents added back to an 80% sample, repeated 300 times. An archive deposit like Haghia Triada's is worth three to ten times more, document for document, than offering tables or graffiti. Projections beyond the observed range are rough: growth must slow eventually.",
   "data": [
    "power"
-  ]
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "",
+   "ours": "Growth of testable words with corpus size.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "signvalues",
@@ -1311,7 +1373,13 @@
   "data": [
    "sign_value_knn"
   ],
-  "sigla_replication": "partly"
+  "sigla_replication": "partly",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Sign statistics go back to Packard (1974).",
+   "ours": "Recovering consonants from company.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "scribefractions",
@@ -1344,7 +1412,13 @@
    "scribe_fractions",
    "site_fractions"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Hands as in GORILA.",
+   "ours": "Fraction use by hand.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "loanwords",
@@ -1379,7 +1453,13 @@
    "loanword_tests"
   ],
   "caveat": "Correction (7 Dec 2026): the first count took HT 86a and 86b as two documents; counted by tablet the KU-NI-SU result is 2 of 2 (p 0.08).",
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "partly published",
+   "prior": "KU-NI-SU as Akkadian kunasu 'emmer', SA-SA-ME as 'sesame', KU-MI-NA-QE as 'cumin' are published proposals (Gordon; Younger's lexicon).",
+   "ours": "The check that they sit on documents with the matching goods.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "rations",
@@ -1733,7 +1813,13 @@
   "data": [
    "endings_roles"
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "unpublished",
+   "prior": "",
+   "ours": "Endings against roles, with Greek at the same size.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "nodulemarks",
@@ -1811,7 +1897,13 @@
    "seals",
    "seal_links"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "partly published",
+   "prior": "Identical impressions at several sites come mostly from gold signet rings (the 'replica rings' debate: Betts; Weingarten; Krzyszkowska 2005; Montecchi; Goren and Panagiotopoulos).",
+   "ours": "The share of rings at Haghia Triada, their nodule class and the rarity of written marks on them are our counts.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "votiveinitials",
@@ -2024,7 +2116,13 @@
   ],
   "added": "2026-12-07",
   "updated": "2026-12-08",
-  "sigla_replication": "yes"
+  "sigla_replication": "yes",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Tests Davis's (2026) proposals for the sounds of D and PU2.",
+   "ours": "The consonant-relabelling null.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "signcompany",
@@ -2367,7 +2465,13 @@
   "caveat": "Place calls by the models are noisy (about 60-70% right on Linear B); the power calculation takes that into account but assumes the Linear B rate carries over.",
   "data": [
    "splaces_test.json"
-  ]
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Tests a lead of our own (pre-registered).",
+   "ours": "Rejected.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "nameendings",
@@ -2566,7 +2670,13 @@
    "derivation_pairs.json",
    "prosopography.json",
    "frames.json"
-  ]
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "",
+   "ours": "Account-structure network and its Linear B checks.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "meaningsearch",
@@ -3017,6 +3127,58 @@
    "status": "partly published",
    "prior": "Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro, DI-DE-RU / di-de-ro); eight of our fourteen pairs are already listed (Gordon 1966; Younger's Linear A Lexicon; KA-SA-RU, discussed by Gordon in Antiquity, 'Notes on Minoan Linear A', is paired with ka-sa-ro in later compilations); Salgarella (2025) on -RU and -RE as Greek -os; Steele and Meissner (2017).",
    "ours": "The shuffle test (13 against 1.6), the -RE/-RU excess and six candidate pairs (A-TI-RU, KA-TA-RE, TA-NA-TE, A-KA-TA, A-TA-NA, QA-TI-JU) are unpublished.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "discdavis",
+  "area": "Phaistos Disc",
+  "status": "open",
+  "title": "With Davis's sign matches, Disc sign pairs fit Linear A better than chance, but the Disc's overall sign pattern does not",
+  "claim": "Davis matched 14 Disc signs to Linear A signs by shape alone. With those values, 16 of the 23 distinct sign pairs inside Disc words occur inside Linear A words. That beats three controls: values shuffled among the 14 signs, frequency-matched random values, and a Disc with its signs scrambled.",
+  "numbers": [
+   {
+    "label": "Disc pairs found in Linear A words",
+    "observed": "16 of 23",
+    "control": "Davis reports 17 of 23 with Younger's transcription"
+   },
+   {
+    "label": "Values shuffled among the 14 signs",
+    "observed": "10.9 of 23",
+    "control": "p 0.027"
+   },
+   {
+    "label": "Frequency-matched random values",
+    "observed": "11.7 of 23",
+    "control": "p 0.043"
+   },
+   {
+    "label": "Disc scrambled, same values (hit rate)",
+    "observed": "49%",
+    "control": "real Disc 70%, p 0.004"
+   },
+   {
+    "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
+    "observed": 4,
+    "control": "1.6 with permuted values, 1.9 with a scrambled Disc (p 0.10–0.12): not significant"
+   },
+   {
+    "label": "Second test: sign-company structure of the Disc read with Davis's values vs Linear A (13 mapped signs, 106 tokens)",
+    "observed": "r −0.16 (p 0.89)",
+    "control": "Linear A samples of 61 words vs the rest: r 0.39–0.67; values shuffled: −0.15 to 0.23"
+   }
+  ],
+  "detail": "Mapping (Evans number → Linear A): 19 DA, 31 KU, 34 PI, 12 QE, 45 RA₂, 22 SA, 35 TE, 25 *86, 08 I, 16 KI, 29 MA, 23 NA, 36 NI, 07 TI (Davis 2026, Table 8.2). Counting every pair occurrence rather than distinct pairs gives 30 of 42 against 17.8–20.7 expected, the same picture. This supports a link between the Disc's script and Linear A's sign sequences; it does not give a reading of the Disc. A second, global test disagrees: under Davis's values the Disc's signs do not keep the same company as in Linear A, while 61-word samples of Linear A itself already do. The pair test rewards a handful of attested sign pairs; the company test asks whether the whole pattern fits. With 106 mapped tokens both are fragile.",
+  "caveat": "Modest effect from 23 pairs. The homomorphs were chosen by a researcher who knew the text; a blind re-matching of shapes by others would make the test stronger. Davis (Annual of the British School at Athens, online 2 Dec 2026) now gives values for all Disc signs and reports 108 of 115 adjacent pairs attested in Linear A; that mapping has not yet been run through these controls.",
+  "data": [
+   "disc_company",
+   "disc_davis"
+  ],
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "partly published",
+   "prior": "Davis (Oxford Journal of Archaeology, 2018) found Disc sign pairs, under his shape-based values, behave like Linear A's; Davis (Annual of the British School at Athens, online 2 Dec 2026) assigns experimental values to all Disc signs and reports 108 of 115 pairs attested in Linear A.",
+   "ours": "Our controls (shuffled and frequency-matched values, scrambled Disc) and the global company test, which disagrees; the 2026 full mapping is not yet tested here.",
    "checked": "2026-12-08"
   }
  }

@@ -491,19 +491,11 @@
    "survives_bh": true
   },
   {
-   "finding": "discdavis",
-   "status": "open",
-   "label": "Disc scrambled, same values (hit rate)",
-   "p": 0.004,
-   "bh_threshold": 0.02039,
-   "survives_bh": true
-  },
-  {
    "finding": "rings",
    "status": "open",
    "label": "Cross-site seals from Haghia Triada that are rings",
    "p": 0.004,
-   "bh_threshold": 0.02072,
+   "bh_threshold": 0.02039,
    "survives_bh": true
   },
   {
@@ -511,7 +503,7 @@
    "status": "holds",
    "label": "Stems found with both A- and JA- in front (-SA-SA-RA, -SA-SA-RA-ME, -WA-PI)",
    "p": 0.004,
-   "bh_threshold": 0.02105,
+   "bh_threshold": 0.02072,
    "survives_bh": true
   },
   {
@@ -519,7 +511,7 @@
    "status": "holds",
    "label": "Signs that stand out (corrected q < 0.05), Linear A",
    "p": 0.004,
-   "bh_threshold": 0.02138,
+   "bh_threshold": 0.02105,
    "survives_bh": true
   },
   {
@@ -527,7 +519,7 @@
    "status": "holds",
    "label": "Words that are another word plus one final sign, by the vowel of that sign",
    "p": 0.004,
-   "bh_threshold": 0.02171,
+   "bh_threshold": 0.02138,
    "survives_bh": true
   },
   {
@@ -535,7 +527,7 @@
    "status": "holds",
    "label": "Linear B control (Knossos + Pylos, 59 words of known kind)",
    "p": 0.004,
-   "bh_threshold": 0.02204,
+   "bh_threshold": 0.02171,
    "survives_bh": true
   },
   {
@@ -543,13 +535,21 @@
    "status": "holds",
    "label": "Quantities after the outside-labelled words (what the model partly learns from)",
    "p": 0.004,
-   "bh_threshold": 0.02237,
+   "bh_threshold": 0.02204,
    "survives_bh": true
   },
   {
    "finding": "nameendings",
    "status": "open",
    "label": "Persons ending in any -U sign",
+   "p": 0.004,
+   "bh_threshold": 0.02237,
+   "survives_bh": true
+  },
+  {
+   "finding": "discdavis",
+   "status": "open",
+   "label": "Disc scrambled, same values (hit rate)",
    "p": 0.004,
    "bh_threshold": 0.0227,
    "survives_bh": true
@@ -931,17 +931,17 @@
    "survives_bh": false
   },
   {
-   "finding": "discdavis",
-   "status": "open",
-   "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
+   "finding": "vowelposition",
+   "status": "holds",
+   "label": "Last minus first syllable, e and o separately (485 words of 3+ signs)",
    "p": 0.1,
    "bh_threshold": 0.03849,
    "survives_bh": false
   },
   {
-   "finding": "vowelposition",
-   "status": "holds",
-   "label": "Last minus first syllable, e and o separately (485 words of 3+ signs)",
+   "finding": "discdavis",
+   "status": "open",
+   "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
    "p": 0.1,
    "bh_threshold": 0.03882,
    "survives_bh": false

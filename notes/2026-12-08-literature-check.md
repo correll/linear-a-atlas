@@ -1,6 +1,6 @@
 # Literature check of the strongest findings (8 Dec 2026)
 
-Each finding that holds with a strong test, or carries the project's method, was checked against the literature list
+All 66 research findings (the two data-correction entries excepted) were checked against the literature list
 (`data/literature.json`), the papers on hand and web searches. Labels: **published** (the finding is in print; ours
 replicates or quantifies it), **partly published** (the observation is in print; our test or extension is not),
 **unpublished** (not found in print; not proven new). Sources are named, not quoted. Machine-readable:
@@ -17,12 +17,11 @@ replicates or quantifies it), **partly published** (the observation is in print;
   secondary; his phonology chapter's count of five vowels fits that. The attribution stands.
 - KA-SA-RU / ka-sa-ro: KA-SA-RU is discussed by Gordon (Antiquity, 'Notes on Minoan Linear A'); the pairing with
   ka-sa-ro was found only in later compilations. Primary source for the pairing still unconfirmed.
-- Not yet checked (lower priority, mostly tests of others' proposals or exploratory): locality, matrix, scribegoods,
-  wordnet, goods, keftiu, keftiunames, disc, chdavis, discdavis, placenamesgeo, vocabdistance, sacredlandscape,
-  formulaslots, coverage, localmeaning, lyktos, spellvariants, power, signvalues, scribefractions, loanwords,
-  endingsroles, rings, alternations, splaces, network.
+- New since the check began: Davis, Annual of the British School at Athens (online 2 Dec 2026), full Phaistos Disc
+  mapping, 108 of 115 pairs in Linear A. Our Disc findings predate it; to be tested.
+- Corrections and data notes (ht123, datafixes) carry no publication label.
 
-## Published
+## Published (7)
 - **Linear B sound values work on Linear A** (`values`). Prior: Reading Linear A with Linear B values goes back to Furumark (1956); Packard (1974) tested it statistically and Raison (1978) found the result stronger once context is used; Steele and Meissner (2017) argue it is legitimate as an approximation. Ours: The count of Cretan place names against shuffled sign values is our replication.
 - **Totals add up commodity by commodity** (`accounts`). Prior: Bennett (1950) on fractional quantities and Minoan bookkeeping; Corazza, Ferrara, Montecchi, Tamburini and Valério (2021) on fraction values with the totals. Ours: Summing per commodity column, and the single section rule of step 35 (9 of 32 exact, chance 0.7), are our quantifications.
 - **People are counted whole; goods are measured** (`quantities`). Prior: Fraction signs belong to measured commodities (Bennett 1950; Corazza et al. 2021; Montecchi 2021). Ours: The people-versus-goods count is ours.
@@ -31,7 +30,7 @@ replicates or quantifies it), **partly published** (the observation is in print;
 - **Prefix I- is real; A- pairs are no more than Greek shows** (`morph`). Prior: Duhoux (1997) on i-; Owens (1999) and Thomas (2020) on ja-/a-. Ours: The Linear B control (no I- excess; A- excess as large in Greek) is ours.
 - **Kober-style alternations: only at word ends, and weaker than in Greek** (`kober`). Prior: Linear A has almost nothing like Kober's inflectional trios (Davis 2026, introduction). Ours: The measured comparison with Greek is ours.
 
-## Partly published
+## Partly published (24)
 - **Knossos Linear B kept Minoan names; Pylos matches are Greek words** (`knossosnames`). Prior: Linear A / Linear B name pairs were listed by Gordon (1966) and in Younger's online Linear A Lexicon; Steele and Meissner (2017) discuss them; Firth (1993; Minos 39, 2016) analysed the non-Greek names of Knossos statistically. Ours: The rate against shuffled sign values and the Knossos-versus-Pylos contrast are unpublished.
 - **Knossos Linear B writes Minoan names with a Greek -o: thirteen pairs, eight times chance** (`greekadaptation`). Prior: Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro, DI-DE-RU / di-de-ro); eight of our fourteen pairs are already listed (Gordon 1966; Younger's Linear A Lexicon; KA-SA-RU, discussed by Gordon in Antiquity, 'Notes on Minoan Linear A', is paired with ka-sa-ro in later compilations); Salgarella (2025) on -RU and -RE as Greek -os; Steele and Meissner (2017). Ours: The shuffle test (13 against 1.6), the -RE/-RU excess and six candidate pairs (A-TI-RU, KA-TA-RE, TA-NA-TE, A-KA-TA, A-TA-NA, QA-TI-JU) are unpublished.
 - **KI-RO heads lists of people with one unit each** (`kiro`). Prior: KI-RO as 'owed, deficit' since the 1950s (Nagy 1963; Hooker 1975; Younger); Davis and Valério studied the 1-lists of HT 85 and HT 117 (names and designations of people). Ours: The count of 1-entries after KI-RO against a control (p 1e-7) is unpublished.
@@ -41,6 +40,7 @@ replicates or quantifies it), **partly published** (the observation is in print;
 - **Religious texts favour words that begin with I- or JA-** (`votiveinitials`). Prior: Prefixes in formula words: Duhoux (1997, i- 'to/in'), Facchetti (1999, (j)a-), Owens (1999), Thomas (Kadmos 2020). Ours: The comparison of word families on offering objects with administrative tablets is unpublished.
 - **Prefix signs stand out in Linear A as much as suffix signs; in Greek, suffixes dominate** (`affixinventory`). Prior: Duhoux (1978) on Minoan prefixes; Davis (2026, Undeciphered Aegean Scripts) on Minoan morphology. Ours: The every-sign affix test against reshuffled vocabularies is unpublished.
 - **E sits at the ends of Linear A words far more than in Greek; O is rare everywhere** (`vowelposition`). Prior: The rarity of o-series signs in Linear A is long known (Packard 1974; later discussions of the o-series gap in Minos). Davis (2026, hyp. 19) takes a, i and u as the primary vowels and e and o as secondary, mostly near word ends; his phonology chapter counts five vowels in all, which fits. Ours: The measured position profile of e and o against Greek, on two transcriptions, is unpublished as far as found.
+- **Sign patterns differ across Crete no more than within one language** (`onelanguage`). Prior: Davis presented a syllabotactic analysis of whether Linear A encodes the same language across Crete (talk, Texas, March 2022; with his Cretan Hieroglyphic study, Cambridge 2024, ch. 8); Firth (Minos 39, 2016) reports regional variation in free vowels, in some tension with our result. Ours: Our regional comparison, scaled against the Knossos-Pylos difference in Linear B, is unpublished.
 - **Tablet format is set by the place, not the scribe** (`tabletsize`). Prior: Tomas (2011; 2012; 2017) on Linear A tablet making: Haghia Triada tablets were shaped without regard to text length. Ours: The scribe-versus-site test is unpublished.
 - **Without any sign values, Cretan Hieroglyphic words are built like Linear A words; the Phaistos Disc's are not** (`chdiscstructure`). Prior: Davis compared Linear A with the Phaistos Disc and with Cretan Hieroglyphic by syllabotactics, using sign values (chapter 'Investigations into the language(s) behind Cretan Hieroglyphic and Linear A'). Ours: The comparison without any sign values is unpublished.
 - **Linear A sounds most like the names at Knossos** (`phonotactics`). Prior: Firth (1993; Minos 39, 2016) compared the sounds of Linear A words with Greek and non-Greek names in Knossos Linear B. Ours: Our comparison of whole sound profiles across many name sets is unpublished.
@@ -50,11 +50,14 @@ replicates or quantifies it), **partly published** (the observation is in print;
 - **Grain-linked words are recipients, not kinds of grain** (`recipients`). Prior: Best (1984-85) argued that KU-NI-SU is not 'wheat'. Ours: The recipient pattern for the five words is our test.
 - **Commodity ligatures travel; words stay home** (`ligaturesites`). Prior: Salgarella (2020) tabulates the wine ligatures by site. Ours: The extension to all commodity ligatures, set against words.
 - **Persons in Linear A lists end in -U and -RE more often; in Linear B they end in -o** (`nameendings`). Prior: Salgarella (2025), from the names Steele and Meissner (2017) matched across the scripts. Ours: The count over all list persons, leaving out the two published pairs.
+- **With Davis's sign matches, Disc sign pairs fit Linear A better than chance, but the Disc's overall sign pattern does not** (`discdavis`). Prior: Davis (Oxford Journal of Archaeology, 2018) found Disc sign pairs, under his shape-based values, behave like Linear A's; Davis (Annual of the British School at Athens, online 2 Dec 2026) assigns experimental values to all Disc signs and reports 108 of 115 pairs attested in Linear A. Ours: Our controls (shuffled and frequency-matched values, scrambled Disc) and the global company test, which disagrees; the 2026 full mapping is not yet tested here.
+- **Rings are the seals that cross between sites, and they seldom carry writing** (`rings`). Prior: Identical impressions at several sites come mostly from gold signet rings (the 'replica rings' debate: Betts; Weingarten; Krzyszkowska 2005; Montecchi; Goren and Panagiotopoulos). Ours: The share of rings at Haghia Triada, their nodule class and the rarity of written marks on them are our counts.
+- **RI-KA-TA: Lyktos as the Egyptians wrote it?** (`lyktos`). Prior: The Kom el-Hetan list of Aegean places (Amenhotep III) and its reading of Lyktos are published (Egyptological literature). Ours: The link to RI-KA-TA on HT 146 was not found in print.
+- **Commodity loanwords: KU-NI-SU sits with grain, the others are too rare** (`loanwords`). Prior: KU-NI-SU as Akkadian kunasu 'emmer', SA-SA-ME as 'sesame', KU-MI-NA-QE as 'cumin' are published proposals (Gordon; Younger's lexicon). Ours: The check that they sit on documents with the matching goods.
 - **The DI-KI-TE word belongs to Palaikastro, where Greeks later worshipped Diktaian Zeus** (`dikte`). Prior: Valério (2008) on A-DI-KI-TE / Dikte. Ours: The site-concentration test is ours.
 
-## Unpublished
+## Unpublished (35)
 - **Word beginnings behave like Linear B; word endings do not** (`signpos`). Prior: Sign frequencies by word position were tabulated for Linear B (Ktistopoulos, Minos) and for Linear A (Packard 1974). Ours: The comparison of initial and final positions between the two scripts was not found in print.
-- **Sign patterns differ across Crete no more than within one language** (`onelanguage`). Prior: Related: Davis's syllabotactic comparisons (Linear A with the Phaistos Disc and with Cretan Hieroglyphic); Firth (Minos 39, 2016) reports regional variation in free vowels, which sits in some tension with our result. Ours: The regional comparison against Knossos-Pylos variation was not found in print.
 - **How a word is used predicts what kind of word it is, judged against outside evidence** (`roles3`). Prior: Related: Davis and Valério on names and designations in HT 85 and 117. Ours: Learning word kinds from usage, checked against outside labels and Linear B.
 - **Assigning meanings by search: usage alone recovers word kinds only weakly, even in Greek** (`meaningsearch`). Prior: Related: cognate-matching methods of Luo, Cao and Barzilay (2019) and Luo et al. (2021); ancient-scripts-datasets (Nacryos 2026). Ours: The evidence store, its Linear B calibration and gates, meaning-constrained language matching, the per-artifact score and the KU-RO constraint solve.
 - **A test bench for proposed vocabularies: meanings can be tested in groups, rarely one word at a time** (`vocabbench`). Prior: The proposals tested are published (120 from 14 sources). Ours: Testing published meanings in groups against where words stand.
@@ -66,3 +69,26 @@ replicates or quantifies it), **partly published** (the observation is in print;
 - **Linear A words keep their place in a document but not their goods: a role lexicon can be learned, a goods lexicon cannot** (`goodslexicon`). Ours: Role lexicon learnable, goods lexicon not.
 - **Fusing place, goods, position and object type sorts words into roles** (`roles2`). Ours: Sorting words into roles from place, goods, position and object type.
 - **Checked on Linear B, 'followed by a number' does not mean 'name'** (`roleslb`). Ours: Linear B check that 'followed by a number' does not mean 'name'.
+- **Cretan Hieroglyphic: Davis's sign matches do no better than frequency alone** (`chdavis`). Prior: Tests Davis's published result (Cretan Hieroglyphic and Linear A, Cambridge 2024, ch. 8) that Hieroglyphic sign pairs occur in Linear A beyond chance. Ours: The frequency-matched control, under which any mapping does as well.
+- **Readings of the Phaistos Disc that 'fit' are not diagnostic** (`disc`). Prior: Tests published sign mappings of the Phaistos Disc. Ours: Scrambled-Disc control.
+- **The Egyptian 'Keftiu' spell: too few words to decide** (`keftiu`). Prior: Tests published readings of the 'Keftiu' spell in the London Medical Papyrus (from Evans onwards; e.g. Haider 2001; Akulov 2017). Ours: The random-skeleton control.
+- **The Egyptian 'names of Keftiu': look-alike matching cannot test them** (`keftiunames`). Prior: Tests the 'names of Keftiu' board BM EA 5647 (Peet 1927). Dautais (Journal of Ancient Egyptian Interconnections) redates it to Amenhotep II and reads the names as Hellenised Cretans, which fits our negative result. Ours: The random-name control.
+- **Word order: the libation formula cannot settle 'verb first' yet** (`formulaslots`). Prior: Tests Davis's reading of the formula as verb-first (Davis 2013; 2026). Ours: The variability test of the putative verb.
+- **D and R alternate in Linear A only about as often as their frequency predicts; PU₂ and PU do not** (`alternations`). Prior: Tests Davis's (2026) proposals for the sounds of D and PU2. Ours: The consonant-relabelling null.
+- **Look-alikes of later Cretan place names are not found near those places** (`placenamesgeo`). Prior: Tests published look-alike identifications of Linear A words with later Cretan place names. Ours: The distance test.
+- **Do Linear A offering sites become Greek sanctuaries?** (`sacredlandscape`). Prior: Related: Prent (2005) on continuity of Cretan sanctuaries. Ours: The distance test against Pleiades; too few sanctuaries to decide.
+- **Scribes lean towards particular goods** (`scribegoods`). Prior: Scribal hands at Haghia Triada are those of GORILA and Schoep; a scribe-commodity association was not found in print. Ours: The within-site test.
+- **Some scribes write fractions more than others** (`scribefractions`). Prior: Hands as in GORILA. Ours: Fraction use by hand.
+- **Vocabulary is local, but so is Linear B's** (`locality`). Prior: Tests the owner's hypothesis H-b (local meanings). Ours: Linear B as control.
+- **A word keeping different company at different sites does not prove local meaning** (`localmeaning`). Prior: Tests H-b. Ours: Linear B shows the pattern with one language.
+- **Shared vocabulary does not fall off with distance** (`vocabdistance`). Ours: Shared vocabulary against distance.
+- **Words differing in their last sign stay together in Linear B, not in Linear A** (`spellvariants`). Ours: Site clustering of final-sign variants, Linear A against Linear B.
+- **Predicting a sign's consonant from its company: right one time in four** (`signvalues`). Prior: Sign statistics go back to Packard (1974). Ours: Recovering consonants from company.
+- **Word endings say little about a word's role — but at this size they say little in Greek either** (`endingsroles`). Ours: Endings against roles, with Greek at the same size.
+- **Pre-registered test: Linear A place names do not end in S- or T-series signs more than other words** (`splaces`). Prior: Tests a lead of our own (pre-registered). Ours: Rejected.
+- **From kinds to a network: account structure gives 1,787 links between Linear A words, but only derivation carries meaning, and Linear A has almost no derivation pairs** (`network`). Ours: Account-structure network and its Linear B checks.
+- **What goes with what: all object attributes** (`matrix`). Ours: Association of all object attributes against shuffles.
+- **Words that keep company** (`wordnet`). Prior: Some of the fixed lists (e.g. the SA-RA2 bundles, the HT 86/95 lists) are discussed in the literature. Ours: The co-occurrence test.
+- **Which goods are recorded together** (`goods`). Prior: Commodity bundles are described in Schoep (2002). Ours: The co-occurrence test against shuffles.
+- **Where new texts would help most** (`power`). Ours: Growth of testable words with corpus size.
+- **The online corpus misses mostly sealing documents** (`coverage`). Prior: Uses Del Freo's report on new texts 2016-2021. Ours: Audit of the online corpus.
