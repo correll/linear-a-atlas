@@ -52,3 +52,4 @@
 - 8 Dec: joint kind solver (co/solve.py): Linear B gate passed at coupling 0.2 (80%+ beliefs 90% right), strong coupling overconfident; Linear A leave-one-out 30–41% vs 52% majority → not used; new gate G5; '100+ → place' withdrawn.
 - 8 Dec: co/anchors.py (55 anchors: roles3 labels + 13 Linear B name matches from Younger); blind check 9/9 rows 'person'; list_calibration, evidence and solve now use them. Evidence store 129 words at 80%+. Solver still fails G5 (62% vs 65%).
 - 8 Dec: P2 first cut (co/concept_prior.py): fields and token shares; top-25 words are terms 23/25 in Linear B. name_vs_group: slot features do not separate names from titles.
+- 8 Dec: frequency prior gated and added to the evidence store (6+ tablets counts against 'person'). Evidence store: 129 words at 80%+.

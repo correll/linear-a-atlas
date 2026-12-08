@@ -2,7 +2,7 @@
  "summary": {
   "word_types": 995,
   "with_evidence": 312,
-  "rows": 461,
+  "rows": 476,
   "by_factor": {
    "anchor": 55,
    "usage": 55,
@@ -11,12 +11,13 @@
    "derivation": 1,
    "findspot": 9,
    "quantity": 135,
+   "frequency": 15,
    "bench": 49
   },
   "posterior_80": 129,
   "posterior_90": 79,
-  "two_or_more_factors": 80,
-  "conflicts": 16,
+  "two_or_more_factors": 81,
+  "conflicts": 26,
   "kinds_at_80": {
    "transaction": 10,
    "person": 104,
@@ -56,12 +57,14 @@
   "KI-RO": {
    "uses": 16,
    "kind": "transaction",
-   "posterior": 0.9,
-   "bits": 5.17,
+   "posterior": 0.908,
+   "bits": 5.31,
    "factors": [
     "anchor"
    ],
-   "conflicts": []
+   "conflicts": [
+    "person"
+   ]
   },
   "ZU-SU": {
    "uses": 1,
@@ -86,10 +89,11 @@
   "KU-PA₃-NU": {
    "uses": 8,
    "kind": "person",
-   "posterior": 0.997,
-   "bits": 10.37,
+   "posterior": 0.995,
+   "bits": 9.73,
    "factors": [
     "anchor",
+    "frequency",
     "quantity",
     "usage"
    ],
@@ -171,8 +175,8 @@
   "MA-DI": {
    "uses": 6,
    "kind": "transaction",
-   "posterior": 0.457,
-   "bits": 1.75,
+   "posterior": 0.531,
+   "bits": 2.18,
    "factors": [
     "usage"
    ],
@@ -193,9 +197,10 @@
   "KA-PA": {
    "uses": 6,
    "kind": "person",
-   "posterior": 0.538,
-   "bits": 2.22,
+   "posterior": 0.428,
+   "bits": 1.58,
    "factors": [
+    "frequency",
     "list"
    ],
    "conflicts": [
@@ -322,9 +327,10 @@
   "DA-RE": {
    "uses": 7,
    "kind": "person",
-   "posterior": 0.943,
-   "bits": 6.05,
+   "posterior": 0.914,
+   "bits": 5.4,
    "factors": [
+    "frequency",
     "list",
     "usage"
    ],
@@ -517,12 +523,14 @@
    "uses": 37,
    "kind": "transaction",
    "posterior": 0.999,
-   "bits": 11.42,
+   "bits": 11.55,
    "factors": [
     "anchor",
     "arithmetic"
    ],
-   "conflicts": []
+   "conflicts": [
+    "person"
+   ]
   },
   "KU-NI-SU": {
    "uses": 5,
@@ -724,8 +732,8 @@
   "SA-RA₂": {
    "uses": 20,
    "kind": "place",
-   "posterior": 0.334,
-   "bits": 1.0,
+   "posterior": 0.376,
+   "bits": 1.27,
    "factors": [
     "usage"
    ],
@@ -1152,12 +1160,14 @@
   "A-DU": {
    "uses": 10,
    "kind": "transaction",
-   "posterior": 0.9,
-   "bits": 5.17,
+   "posterior": 0.908,
+   "bits": 5.31,
    "factors": [
     "anchor"
    ],
-   "conflicts": []
+   "conflicts": [
+    "person"
+   ]
   },
   "KI-RE-TA₂": {
    "uses": 2,
@@ -2200,22 +2210,26 @@
   "I-RA₂": {
    "uses": 8,
    "kind": "transaction",
-   "posterior": 0.688,
-   "bits": 3.14,
+   "posterior": 0.708,
+   "bits": 3.28,
    "factors": [
     "usage"
    ],
-   "conflicts": []
+   "conflicts": [
+    "person"
+   ]
   },
   "SI-KA": {
    "uses": 6,
    "kind": "transaction",
-   "posterior": 0.688,
-   "bits": 3.14,
+   "posterior": 0.708,
+   "bits": 3.28,
    "factors": [
     "usage"
    ],
-   "conflicts": []
+   "conflicts": [
+    "person"
+   ]
   },
   "*304+PA-CYP+D": {
    "uses": 3,
@@ -2240,24 +2254,28 @@
   "A-TA-I-*301-WA-JA": {
    "uses": 11,
    "kind": "religious",
-   "posterior": 0.978,
-   "bits": 7.49,
+   "posterior": 0.98,
+   "bits": 7.63,
    "factors": [
     "anchor",
     "findspot"
    ],
-   "conflicts": []
+   "conflicts": [
+    "person"
+   ]
   },
   "JA-SA-SA-RA-ME": {
    "uses": 7,
    "kind": "religious",
-   "posterior": 0.978,
-   "bits": 7.49,
+   "posterior": 0.98,
+   "bits": 7.63,
    "factors": [
     "anchor",
     "findspot"
    ],
-   "conflicts": []
+   "conflicts": [
+    "person"
+   ]
   },
   "U-NA-KA-NA-SI": {
    "uses": 4,
@@ -2273,24 +2291,28 @@
   "I-PI-NA-MA": {
    "uses": 6,
    "kind": "religious",
-   "posterior": 0.978,
-   "bits": 7.49,
+   "posterior": 0.98,
+   "bits": 7.63,
    "factors": [
     "anchor",
     "findspot"
    ],
-   "conflicts": []
+   "conflicts": [
+    "person"
+   ]
   },
   "SI-RU-TE": {
    "uses": 7,
    "kind": "religious",
-   "posterior": 0.978,
-   "bits": 7.49,
+   "posterior": 0.98,
+   "bits": 7.63,
    "factors": [
     "anchor",
     "findspot"
    ],
-   "conflicts": []
+   "conflicts": [
+    "person"
+   ]
   },
   "JA-SA": {
    "uses": 4,
@@ -2397,12 +2419,14 @@
   "*411-VS": {
    "uses": 15,
    "kind": "transaction",
-   "posterior": 0.688,
-   "bits": 3.14,
+   "posterior": 0.708,
+   "bits": 3.28,
    "factors": [
     "usage"
    ],
-   "conflicts": []
+   "conflicts": [
+    "person"
+   ]
   },
   "*409-VS": {
    "uses": 5,
@@ -7398,6 +7422,156 @@
    "bits": 2.06,
    "assumed": false,
    "note": "Linear B words with quantity 1 are persons this often"
+  },
+  {
+   "word": "KU-RO",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 29 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "SA-RA₂",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 19 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "*411-VS",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 15 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "KI-RO",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 11 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "A-TA-I-*301-WA-JA",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 11 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "A-DU",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 10 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "I-RA₂",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 8 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "KU-PA₃-NU",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 7 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "JA-SA-SA-RA-ME",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 7 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "SI-RU-TE",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 7 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "MA-DI",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 6 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "KA-PA",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 6 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "DA-RE",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 6 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "SI-KA",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 6 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
+  },
+  {
+   "word": "I-PI-NA-MA",
+   "factor": "frequency",
+   "kind": "person",
+   "value": "on 6 tablets",
+   "hit_rate": 0.138,
+   "bits": -0.64,
+   "assumed": false,
+   "note": "a low rate counts against 'person'"
   },
   {
    "word": "DA-I-PI-TA",

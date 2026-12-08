@@ -1,0 +1,642 @@
+{
+ "Linear B": {
+  "6-9": {
+   "words": 77,
+   "person": 9,
+   "place": 16,
+   "term": 40,
+   "unlabelled": 12,
+   "person_share_of_labelled": 0.138,
+   "person_share_if_all_unlabelled_were_persons": 0.273
+  },
+  "10-19": {
+   "words": 49,
+   "person": 4,
+   "place": 12,
+   "term": 29,
+   "unlabelled": 4,
+   "person_share_of_labelled": 0.089,
+   "person_share_if_all_unlabelled_were_persons": 0.163
+  },
+  "20+": {
+   "words": 37,
+   "person": 3,
+   "place": 13,
+   "term": 21,
+   "unlabelled": 0,
+   "person_share_of_labelled": 0.081,
+   "person_share_if_all_unlabelled_were_persons": 0.081
+  }
+ },
+ "Linear A anchors": {
+  "1": {
+   "transaction": 1,
+   "place": 7,
+   "person": 22
+  },
+  "2-3": {
+   "transaction": 5,
+   "place": 2,
+   "person": 6
+  },
+  "4-5": {
+   "place": 1,
+   "person": 2,
+   "religious": 1
+  },
+  "6-9": {
+   "religious": 3,
+   "person": 1
+  },
+  "10-19": {
+   "transaction": 2,
+   "religious": 1
+  },
+  "20+": {
+   "transaction": 1
+  }
+ },
+ "Linear A words on 4+ tablets": {
+  "KU-RO": {
+   "tablets": 29,
+   "uses": 37,
+   "kind": "transaction",
+   "posterior": 0.999,
+   "anchor": "roles3 label",
+   "headings": {
+    "A-DU": 2,
+    "KA-PA": 2,
+    "MA-DI": 2,
+    "KI-TA-I": 2,
+    "SA-RO": 1,
+    "WA-JA-PI": 1
+   },
+   "quantities": [
+    "31",
+    "24",
+    "10",
+    "180",
+    "130",
+    "16",
+    "52",
+    "335",
+    "100",
+    "43",
+    "402",
+    "20",
+    "66",
+    "6",
+    "87",
+    "110",
+    "5",
+    "97",
+    "1060",
+    "95",
+    "129",
+    "100",
+    "100",
+    "10",
+    "30",
+    "160",
+    "31",
+    "65",
+    "93",
+    "25",
+    "20",
+    "156",
+    "291",
+    "1",
+    "78"
+   ],
+   "goods_sign_after": 0.19
+  },
+  "SA-RA₂": {
+   "tablets": 19,
+   "uses": 20,
+   "kind": "place",
+   "posterior": 0.334,
+   "anchor": null,
+   "headings": {
+    "KA-PA": 3,
+    "A-SI-JA-KA": 2,
+    "KI-RI-TA₂": 2,
+    "PA-SE": 1,
+    "DA-JU-TE": 1,
+    "I-KU-RI-NA": 1
+   },
+   "quantities": [
+    "10",
+    "1",
+    "20",
+    "14",
+    "¹⁄₂",
+    "20",
+    "20",
+    "5",
+    "4",
+    "5",
+    "41",
+    "976",
+    "235",
+    "10",
+    "5",
+    "2"
+   ],
+   "goods_sign_after": 0.9
+  },
+  "*411-VS": {
+   "tablets": 15,
+   "uses": 15,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "anchor": null,
+   "headings": {},
+   "quantities": [],
+   "goods_sign_after": 0.0
+  },
+  "KI-RO": {
+   "tablets": 11,
+   "uses": 16,
+   "kind": "transaction",
+   "posterior": 0.9,
+   "anchor": "roles3 label",
+   "headings": {
+    "KI-TA-I": 5,
+    "QE-RA₂-U": 1,
+    "U-*34-SI": 1,
+    "SA-RA₂": 1,
+    "DA-JU-TE": 1,
+    "KA-KI": 1
+   },
+   "quantities": [
+    "197",
+    "400",
+    "8",
+    "37",
+    "1",
+    "³⁄₄",
+    "³⁄₄",
+    "6",
+    "5"
+   ],
+   "goods_sign_after": 0.06
+  },
+  "A-TA-I-*301-WA-JA": {
+   "tablets": 11,
+   "uses": 11,
+   "kind": "religious",
+   "posterior": 0.978,
+   "anchor": "roles3 label",
+   "headings": {},
+   "quantities": [],
+   "goods_sign_after": 0.09
+  },
+  "A-DU": {
+   "tablets": 10,
+   "uses": 10,
+   "kind": "transaction",
+   "posterior": 0.9,
+   "anchor": "roles3 label",
+   "headings": {
+    "A-KA-RU": 1,
+    "ZA-*321": 1
+   },
+   "quantities": [
+    "20",
+    "680"
+   ],
+   "goods_sign_after": 0.6
+  },
+  "I-RA₂": {
+   "tablets": 8,
+   "uses": 8,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "anchor": null,
+   "headings": {},
+   "quantities": [],
+   "goods_sign_after": 0.0
+  },
+  "KU-PA₃-NU": {
+   "tablets": 7,
+   "uses": 8,
+   "kind": "person",
+   "posterior": 0.997,
+   "anchor": "Linear B name match (Younger's lexicon)",
+   "headings": {
+    "RA-RI": 2,
+    "QE-RA₂-U": 1,
+    "DI-NA": 1,
+    "RA₂-DU": 1,
+    "A-DU": 1,
+    "MA-KA-RI-TE": 1
+   },
+   "quantities": [
+    "109",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "goods_sign_after": 0.0
+  },
+  "JA-SA-SA-RA-ME": {
+   "tablets": 7,
+   "uses": 7,
+   "kind": "religious",
+   "posterior": 0.978,
+   "anchor": "roles3 label",
+   "headings": {
+    "A-TA-I-*301-WA-JA": 2,
+    "TA-NA-I-*301-U-TI-NU": 1,
+    "WI-TE-JA-MU": 1,
+    "RE-I-KE": 1
+   },
+   "quantities": [],
+   "goods_sign_after": 0.0
+  },
+  "SI-RU-TE": {
+   "tablets": 7,
+   "uses": 7,
+   "kind": "religious",
+   "posterior": 0.978,
+   "anchor": "roles3 label",
+   "headings": {
+    "A-TA-I-*301-WA-JA": 4,
+    "I-PI-NA-MA": 2
+   },
+   "quantities": [],
+   "goods_sign_after": 0.0
+  },
+  "MA-DI": {
+   "tablets": 6,
+   "uses": 6,
+   "kind": "transaction",
+   "posterior": 0.457,
+   "anchor": null,
+   "headings": {
+    "DI-NA": 1,
+    "KI-KI-RA-JA": 1,
+    "KA-RU": 1
+   },
+   "quantities": [
+    "2",
+    "4",
+    "1",
+    "5",
+    "15",
+    "1"
+   ],
+   "goods_sign_after": 0.17
+  },
+  "KA-PA": {
+   "tablets": 6,
+   "uses": 6,
+   "kind": "person",
+   "posterior": 0.538,
+   "anchor": null,
+   "headings": {
+    "SU-PU₂-*188": 1,
+    "U-*34-SI": 1
+   },
+   "quantities": [
+    "¹⁄₂",
+    "62",
+    "¹⁄₂"
+   ],
+   "goods_sign_after": 0.17
+  },
+  "DA-RE": {
+   "tablets": 6,
+   "uses": 7,
+   "kind": "person",
+   "posterior": 0.943,
+   "anchor": null,
+   "headings": {
+    "QE-TI": 1,
+    "KU-NI-SU": 1,
+    "U-TI": 1,
+    "A-DU": 1,
+    "JE-DI": 1
+   },
+   "quantities": [
+    "1",
+    "16",
+    "2",
+    "4",
+    "2",
+    "72"
+   ],
+   "goods_sign_after": 0.14
+  },
+  "SI-KA": {
+   "tablets": 6,
+   "uses": 6,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "anchor": null,
+   "headings": {},
+   "quantities": [],
+   "goods_sign_after": 0.0
+  },
+  "I-PI-NA-MA": {
+   "tablets": 6,
+   "uses": 6,
+   "kind": "religious",
+   "posterior": 0.978,
+   "anchor": "roles3 label",
+   "headings": {
+    "A-TA-I-*301-WA-JA": 3,
+    "NA-SI": 1
+   },
+   "quantities": [],
+   "goods_sign_after": 0.0
+  },
+  "DA-KA": {
+   "tablets": 5,
+   "uses": 5,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "anchor": null,
+   "headings": {},
+   "quantities": [],
+   "goods_sign_after": 0.0
+  },
+  "*409-VS": {
+   "tablets": 5,
+   "uses": 5,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "anchor": null,
+   "headings": {},
+   "quantities": [
+    "217"
+   ],
+   "goods_sign_after": 0.0
+  },
+  "I-DA": {
+   "tablets": 5,
+   "uses": 5,
+   "kind": "place",
+   "posterior": 0.9,
+   "anchor": "roles3 label",
+   "headings": {},
+   "quantities": [
+    "2"
+   ],
+   "goods_sign_after": 0.4
+  },
+  "KI-RE-TA-NA": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "place",
+   "posterior": 0.609,
+   "anchor": null,
+   "headings": {
+    "A-KA-RU": 1,
+    "JE-DI": 1,
+    "DA-QE-RA": 1
+   },
+   "quantities": [
+    "54",
+    "¹⁄₂",
+    "1",
+    "60"
+   ],
+   "goods_sign_after": 0.75
+  },
+  "SA-MA": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.628,
+   "anchor": null,
+   "headings": {
+    "WA-DU-NI-MI": 1,
+    "KU-NI-SU": 1,
+    "WA-*362": 1
+   },
+   "quantities": [
+    "35",
+    "4",
+    "4",
+    "5"
+   ],
+   "goods_sign_after": 0.25
+  },
+  "TA-NA-TI": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.974,
+   "anchor": "roles3 label",
+   "headings": {
+    "QE-TI": 1,
+    "U-TI": 1,
+    "RA₂-DU": 1
+   },
+   "quantities": [
+    "1",
+    "9",
+    "1",
+    "³⁄₄"
+   ],
+   "goods_sign_after": 0.0
+  },
+  "JE-DI": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.538,
+   "anchor": null,
+   "headings": {
+    "U-*34-SI": 1
+   },
+   "quantities": [
+    "10",
+    "1"
+   ],
+   "goods_sign_after": 0.75
+  },
+  "PA-JA-RE": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.974,
+   "anchor": "roles3 label",
+   "headings": {
+    "SU-PU₂-*188": 1,
+    "RU-MA-TA": 1,
+    "A-DU": 1,
+    "WA-*362": 1
+   },
+   "quantities": [
+    "1",
+    "2",
+    "1",
+    "1"
+   ],
+   "goods_sign_after": 0.0
+  },
+  "SA-RO": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "transaction",
+   "posterior": 0.415,
+   "anchor": null,
+   "headings": {
+    "RA-󽇫-TI": 1,
+    "RA-*164-TI": 1
+   },
+   "quantities": [
+    "10",
+    "5",
+    "8"
+   ],
+   "goods_sign_after": 0.5
+  },
+  "DI-NA-U": {
+   "tablets": 4,
+   "uses": 6,
+   "kind": "person",
+   "posterior": 0.415,
+   "anchor": null,
+   "headings": {
+    "SA-RO": 1,
+    "WA-JA-PI": 1,
+    "KA-KU-PA": 1
+   },
+   "quantities": [
+    "4",
+    "4",
+    "¹⁄₈",
+    "1",
+    "17"
+   ],
+   "goods_sign_after": 0.17
+  },
+  "DA-RI-DA": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.978,
+   "anchor": null,
+   "headings": {
+    "KU-NI-SU": 1,
+    "A-DU": 1,
+    "PA₃-NI-NA": 1,
+    "RA-RI": 1
+   },
+   "quantities": [
+    "8",
+    "12",
+    "1"
+   ],
+   "goods_sign_after": 0.0
+  },
+  "DA-SI-*118": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "person",
+   "posterior": 0.978,
+   "anchor": null,
+   "headings": {
+    "KA-U-DE-TA": 1,
+    "A-DU": 1,
+    "SI+SE-NI": 1,
+    "RA-RI": 1
+   },
+   "quantities": [
+    "19",
+    "24",
+    "2",
+    "2"
+   ],
+   "goods_sign_after": 0.0
+  },
+  "A-SE": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "place",
+   "posterior": 0.415,
+   "anchor": null,
+   "headings": {
+    "PA₃-NI-NA": 1,
+    "DI-DI-KA-SE": 1
+   },
+   "quantities": [
+    "≈ ¹⁄₆",
+    "5"
+   ],
+   "goods_sign_after": 0.5
+  },
+  "SA-RU": {
+   "tablets": 4,
+   "uses": 6,
+   "kind": "person",
+   "posterior": 0.985,
+   "anchor": null,
+   "headings": {
+    "A-KA-RU": 2,
+    "KI-RO": 1,
+    "DA-DU-MA-TA": 1,
+    "A-DU": 1,
+    "KI-TA-I": 1
+   },
+   "quantities": [
+    "20",
+    "20",
+    "1",
+    "20",
+    "10",
+    "16"
+   ],
+   "goods_sign_after": 0.17
+  },
+  "U-NA-KA-NA-SI": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "religious",
+   "posterior": 0.978,
+   "anchor": "roles3 label",
+   "headings": {
+    "A-TA-I-*301-WA-JA": 2,
+    "JA-SA-SA-RA-ME": 2
+   },
+   "quantities": [],
+   "goods_sign_after": 0.0
+  },
+  "JA-SA": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "transaction",
+   "posterior": 0.415,
+   "anchor": null,
+   "headings": {},
+   "quantities": [],
+   "goods_sign_after": 0.25
+  },
+  "*86-RO": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "anchor": null,
+   "headings": {},
+   "quantities": [],
+   "goods_sign_after": 0.0
+  },
+  "*408-VS": {
+   "tablets": 4,
+   "uses": 4,
+   "kind": "transaction",
+   "posterior": 0.688,
+   "anchor": null,
+   "headings": {},
+   "quantities": [],
+   "goods_sign_after": 0.0
+  }
+ }
+}
