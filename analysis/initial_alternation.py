@@ -14,8 +14,8 @@ def alt(V):
         for a, b in itertools.combinations(sorted(firsts), 2): c[(a, b)] += 1
     return c
 obs = alt(VA); sims = collections.defaultdict(list)
-for _ in range(300):
+for _ in range(10000):
     s = alt(pseudo(VA))
     for k in set(s) | set(obs): sims[k].append(s.get(k, 0))
-rows = sorted((round(float(((np.array(sims[k] + [0] * (300 - len(sims[k]))) >= v).sum() + 1) / 301), 4), k, v, round(float(np.mean(sims[k] + [0] * (300 - len(sims[k])))), 2)) for k, v in obs.items())
+rows = sorted((round(float(((np.array(sims[k] + [0] * (300 - len(sims[k]))) >= v).sum() + 1) / 10001), 4), k, v, round(float(np.mean(sims[k] + [0] * (300 - len(sims[k])))), 2)) for k, v in obs.items())
 for r in rows[:12]: print(r)

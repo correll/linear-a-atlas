@@ -22,13 +22,13 @@ for merge in (False, True):
     docs = build(merge); obs = mi(docs); bysite = collections.defaultdict(list)
     for i, d in enumerate(docs): bysite[d['site']].append(i)
     nl = []
-    for _ in range(3000):
+    for _ in range(10000):
         g = [d['goods'] for d in docs]
         for s, idx in bysite.items():
             v = [g[i] for i in idx]; rng.shuffle(v)
             for i, x in zip(idx, v): g[i] = x
         nl.append(mi([dict(hand=d['hand'], goods=x) for d, x in zip(docs, g)]))
     nl = np.array(nl); key = 'faces merged' if merge else 'faces separate'
-    out[key] = dict(documents=len(docs), mi=round(obs, 3), null=round(float(nl.mean()), 3), p=round(float(((nl >= obs).sum() + 1) / 3001), 4))
+    out[key] = dict(documents=len(docs), mi=round(obs, 3), null=round(float(nl.mean()), 3), p=round(float(((nl >= obs).sum() + 1) / 10001), 4))
     print(key, out[key])
 json.dump(out, open('/home/claude/linear-a-atlas/data/scribe_commodity_faces.json', 'w'), indent=1)

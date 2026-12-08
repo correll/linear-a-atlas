@@ -18,9 +18,9 @@ for names_only in (False, True):
         same = np.array([lab[i] == lab[j] for i, j in pairs])
         return share[same].mean() - share[~same].mean()
     obs = stat(labels); null = []
-    for _ in range(3000):
+    for _ in range(10000):
         l = labels[:]; rng.shuffle(l); null.append(stat(l))
     null = np.array(null)
     print("names only" if names_only else "all words", len(T), "tablets", len(set(labels)), "scribes",
           "same-hand pairs sharing a word minus different-hand:", round(float(obs), 4), "null", round(float(null.mean()), 4),
-          "p", round(float(((null >= obs).sum() + 1) / 3001), 4))
+          "p", round(float(((null >= obs).sum() + 1) / 10001), 4))

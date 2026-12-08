@@ -14,9 +14,9 @@ for w in dict.fromkeys(r["canon"] for r in R):
     if len(rows) < 5: continue
     forms = collections.Counter(r["form"] for r in rows)
     P = [(r["form"], r["region"]) for r in rows]; o = mi(P); regs = [y for _, y in P]; null = []
-    for _ in range(5000):
+    for _ in range(10000):
         rng.shuffle(regs); null.append(mi([(x, y) for (x, _), y in zip(P, regs)]))
     out.append(dict(word=w, n=len(rows), forms=len(forms), variant_share=round(1 - forms[w] / len(rows), 2), mi_form_region=round(o, 3),
-                    null_mean=round(sum(null) / len(null), 3), p=round((sum(x >= o for x in null) + 1) / 5001, 4), variants=dict(forms.most_common(6))))
+                    null_mean=round(sum(null) / len(null), 3), p=round((sum(x >= o for x in null) + 1) / 10001, 4), variants=dict(forms.most_common(6))))
     print(out[-1])
 json.dump(out, open("/home/claude/linear-a-atlas/data/formula_slots.json", "w"), indent=1, ensure_ascii=False)

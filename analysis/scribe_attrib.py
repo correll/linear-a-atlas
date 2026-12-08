@@ -32,10 +32,10 @@ def acc(labels):
     return hit / len(lab)
 truth = {k: T[k]['hand'] for k in lab}; obs = acc(truth)
 rng = random.Random(3); null = []
-for _ in range(500):
+for _ in range(10000):
     v = list(truth.values()); rng.shuffle(v); null.append(acc(dict(zip(lab, v))))
 null = np.array(null)
-print('tablets', len(lab), 'hands', len({truth[k] for k in lab}), 'LOO accuracy', round(obs, 3), 'chance', round(float(null.mean()), 3), 'p', ((null >= obs).sum() + 1) / 501)
+print('tablets', len(lab), 'hands', len({truth[k] for k in lab}), 'LOO accuracy', round(obs, 3), 'chance', round(float(null.mean()), 3), 'p', ((null >= obs).sum() + 1) / 10001)
 # which features carry it? words only
-json.dump(dict(tablets=len(lab), hands=len({truth[k] for k in lab}), loo_accuracy=round(obs, 3), chance=round(float(null.mean()), 3), p=round(float(((null >= obs).sum() + 1) / 501), 4),
+json.dump(dict(tablets=len(lab), hands=len({truth[k] for k in lab}), loo_accuracy=round(obs, 3), chance=round(float(null.mean()), 3), p=round(float(((null >= obs).sum() + 1) / 10001), 4),
                note='Faces of one tablet are not matched with each other; allowing that gives 31%, an artefact.'), open('/home/claude/linear-a-atlas/data/scribe_attrib.json', 'w'), indent=1)

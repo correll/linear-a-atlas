@@ -85,9 +85,17 @@
   {
    "finding": "knossosnames",
    "status": "holds",
-   "label": "Replication on the SigLA transcription (321 word types of 3+ signs)",
+   "label": "Linear A words (3+ signs) in Knossos Linear B",
    "p": 0.0001,
    "bh_threshold": 0.00458,
+   "survives_bh": true
+  },
+  {
+   "finding": "knossosnames",
+   "status": "holds",
+   "label": "Replication on the SigLA transcription (321 word types of 3+ signs)",
+   "p": 0.0001,
+   "bh_threshold": 0.005,
    "survives_bh": true
   },
   {
@@ -95,7 +103,7 @@
    "status": "open",
    "label": "Same, Linear A (70 pairs)",
    "p": 0.0001,
-   "bh_threshold": 0.005,
+   "bh_threshold": 0.00542,
    "survives_bh": true
   },
   {
@@ -103,7 +111,7 @@
    "status": "holds",
    "label": "Sign-company correlation, Haghia Triada vs rest, on the SigLA transcription (382 words each)",
    "p": 0.0001,
-   "bh_threshold": 0.00542,
+   "bh_threshold": 0.00583,
    "survives_bh": true
   },
   {
@@ -111,7 +119,7 @@
    "status": "open",
    "label": "Pairs with added -ME, Linear A",
    "p": 0.0001,
-   "bh_threshold": 0.00583,
+   "bh_threshold": 0.00625,
    "survives_bh": true
   },
   {
@@ -119,7 +127,7 @@
    "status": "open",
    "label": "Both against documents drawn at random",
    "p": 0.0001,
-   "bh_threshold": 0.00625,
+   "bh_threshold": 0.00667,
    "survives_bh": true
   },
   {
@@ -127,7 +135,7 @@
    "status": "open",
    "label": "Distinct marks per seal, summed over 28 seals (773 marked nodules)",
    "p": 0.0001,
-   "bh_threshold": 0.00667,
+   "bh_threshold": 0.00708,
    "survives_bh": true
   },
   {
@@ -135,7 +143,7 @@
    "status": "open",
    "label": "Signs that stand out (corrected q < 0.05), Linear A",
    "p": 0.0001,
-   "bh_threshold": 0.00708,
+   "bh_threshold": 0.0075,
    "survives_bh": true
   },
   {
@@ -143,7 +151,7 @@
    "status": "open",
    "label": "Same test on the independent SigLA transcription (1,004 words, 40 signs)",
    "p": 0.0001,
-   "bh_threshold": 0.0075,
+   "bh_threshold": 0.00792,
    "survives_bh": true
   },
   {
@@ -151,7 +159,7 @@
    "status": "holds",
    "label": "E/O share by position, Linear A (490 words): first, middle, next-to-last, last",
    "p": 0.0001,
-   "bh_threshold": 0.00792,
+   "bh_threshold": 0.00833,
    "survives_bh": true
   },
   {
@@ -159,7 +167,7 @@
    "status": "holds",
    "label": "Linear A words (3+ signs) whose -o form is a Knossos word",
    "p": 0.0001,
-   "bh_threshold": 0.00833,
+   "bh_threshold": 0.00875,
    "survives_bh": true
   },
   {
@@ -167,7 +175,7 @@
    "status": "holds",
    "label": "Words of 2+ signs (short stems included)",
    "p": 0.0001,
-   "bh_threshold": 0.00875,
+   "bh_threshold": 0.00917,
    "survives_bh": true
   },
   {
@@ -175,7 +183,7 @@
    "status": "holds",
    "label": "Leave-one-out accuracy, 4 kinds, 42 words",
    "p": 0.0001,
-   "bh_threshold": 0.00917,
+   "bh_threshold": 0.00958,
    "survives_bh": true
   },
   {
@@ -183,7 +191,7 @@
    "status": "holds",
    "label": "Without the -RE/-RU ending as a feature",
    "p": 0.0001,
-   "bh_threshold": 0.00958,
+   "bh_threshold": 0.01,
    "survives_bh": true
   },
   {
@@ -191,14 +199,6 @@
    "status": "holds",
    "label": "Linear A with only features Linear B also has (no offering-object share, no ending)",
    "p": 0.0001,
-   "bh_threshold": 0.01,
-   "survives_bh": true
-  },
-  {
-   "finding": "knossosnames",
-   "status": "holds",
-   "label": "Linear A words (3+ signs) in Knossos Linear B",
-   "p": 0.0002,
    "bh_threshold": 0.01042,
    "survives_bh": true
   },
@@ -371,11 +371,19 @@
    "survives_bh": true
   },
   {
+   "finding": "votiveinitials",
+   "status": "holds",
+   "label": "Stems found with both A- and JA- in front (-SA-SA-RA, -SA-SA-RA-ME, -WA-PI)",
+   "p": 0.004,
+   "bh_threshold": 0.01958,
+   "survives_bh": true
+  },
+  {
    "finding": "affixinventory",
    "status": "open",
    "label": "Signs that stand out (corrected q < 0.05), Linear A",
    "p": 0.004,
-   "bh_threshold": 0.01958,
+   "bh_threshold": 0.02,
    "survives_bh": true
   },
   {
@@ -383,7 +391,7 @@
    "status": "holds",
    "label": "Linear B control (Knossos + Pylos, 59 words of known kind)",
    "p": 0.004,
-   "bh_threshold": 0.02,
+   "bh_threshold": 0.02042,
    "survives_bh": true
   },
   {
@@ -391,7 +399,7 @@
    "status": "open",
    "label": "Rings on nodule class Wb (DBAS-HTC coding)",
    "p": 0.005,
-   "bh_threshold": 0.02042,
+   "bh_threshold": 0.02083,
    "survives_bh": true
   },
   {
@@ -399,7 +407,7 @@
    "status": "holds",
    "label": "Scribe-commodity association (mutual information), 101 tablets, 23 scribes",
    "p": 0.006,
-   "bh_threshold": 0.02083,
+   "bh_threshold": 0.02125,
    "survives_bh": true
   },
   {
@@ -407,7 +415,7 @@
    "status": "holds",
    "label": "Cyperus : figs, 11 tablets (faces merged)",
    "p": 0.006,
-   "bh_threshold": 0.02125,
+   "bh_threshold": 0.02167,
    "survives_bh": true
   },
   {
@@ -415,7 +423,15 @@
    "status": "holds",
    "label": "Canonical spellings, Palaikastro and Zakros (east) vs central and west, word by word",
    "p": 0.0075,
-   "bh_threshold": 0.02167,
+   "bh_threshold": 0.02208,
+   "survives_bh": true
+  },
+  {
+   "finding": "scribegoods",
+   "status": "holds",
+   "label": "Haghia Triada tablet pairs by the same hand that share a word, minus pairs by different hands (two faces of one tablet not counted as a pair)",
+   "p": 0.01,
+   "bh_threshold": 0.0225,
    "survives_bh": true
   },
   {
@@ -423,7 +439,7 @@
    "status": "holds",
    "label": "*304 : oil, 9 tablets (faces merged)",
    "p": 0.01,
-   "bh_threshold": 0.02208,
+   "bh_threshold": 0.02292,
    "survives_bh": true
   },
   {
@@ -431,7 +447,7 @@
    "status": "holds",
    "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
    "p": 0.01,
-   "bh_threshold": 0.0225,
+   "bh_threshold": 0.02333,
    "survives_bh": true
   },
   {
@@ -439,15 +455,7 @@
    "status": "open",
    "label": "KA- and SI- as prefixes on lineara.xyz",
    "p": 0.011,
-   "bh_threshold": 0.02292,
-   "survives_bh": true
-  },
-  {
-   "finding": "scribegoods",
-   "status": "holds",
-   "label": "Same association with the faces of each tablet merged (88 tablets)",
-   "p": 0.012,
-   "bh_threshold": 0.02333,
+   "bh_threshold": 0.02375,
    "survives_bh": true
   },
   {
@@ -455,29 +463,21 @@
    "status": "holds",
    "label": "Median cyperus entry: Haghia Triada vs Khania",
    "p": 0.012,
-   "bh_threshold": 0.02375,
+   "bh_threshold": 0.02417,
    "survives_bh": true
   },
   {
    "finding": "scribegoods",
    "status": "holds",
-   "label": "Haghia Triada tablet pairs by the same hand that share a word, minus pairs by different hands (two faces of one tablet not counted as a pair)",
+   "label": "Same association with the faces of each tablet merged (88 tablets)",
    "p": 0.013,
-   "bh_threshold": 0.02417,
+   "bh_threshold": 0.02458,
    "survives_bh": true
   },
   {
    "finding": "morph",
    "status": "holds",
    "label": "A- pairs, same test",
-   "p": 0.013,
-   "bh_threshold": 0.02458,
-   "survives_bh": true
-  },
-  {
-   "finding": "votiveinitials",
-   "status": "holds",
-   "label": "Stems found with both A- and JA- in front (-SA-SA-RA, -SA-SA-RA-ME, -WA-PI)",
    "p": 0.013,
    "bh_threshold": 0.025,
    "survives_bh": true
@@ -555,18 +555,18 @@
    "survives_bh": true
   },
   {
-   "finding": "discdavis",
-   "status": "open",
-   "label": "Values shuffled among the 14 signs",
-   "p": 0.027,
+   "finding": "scribegoods",
+   "status": "holds",
+   "label": "Haghia Triada tablet pairs by the same hand that share a word, minus pairs by different hands (two faces of one tablet not counted as a pair)",
+   "p": 0.022,
    "bh_threshold": 0.02917,
    "survives_bh": true
   },
   {
-   "finding": "formulaslots",
+   "finding": "discdavis",
    "status": "open",
-   "label": "Only slot whose variant follows region: I-PI-NA-MA / I-PI-NA-MI-NA",
-   "p": 0.03,
+   "label": "Values shuffled among the 14 signs",
+   "p": 0.027,
    "bh_threshold": 0.02958,
    "survives_bh": true
   },
@@ -579,19 +579,11 @@
    "survives_bh": true
   },
   {
-   "finding": "scribegoods",
-   "status": "holds",
-   "label": "Haghia Triada tablet pairs by the same hand that share a word, minus pairs by different hands (two faces of one tablet not counted as a pair)",
-   "p": 0.034,
-   "bh_threshold": 0.03042,
-   "survives_bh": false
-  },
-  {
    "finding": "chdavis",
    "status": "against",
    "label": "Values shuffled among the 21 signs (Davis's control)",
    "p": 0.034,
-   "bh_threshold": 0.03083,
+   "bh_threshold": 0.03042,
    "survives_bh": false
   },
   {
@@ -599,13 +591,21 @@
    "status": "open",
    "label": "Ligatures on 3+ administrative documents found at 2+ sites",
    "p": 0.037,
-   "bh_threshold": 0.03125,
+   "bh_threshold": 0.03083,
    "survives_bh": false
   },
   {
    "finding": "scribegoods",
    "status": "holds",
    "label": "Guessing a tablet's hand from its words, goods, ligatures, fractions and width (nearest neighbour, 89 tablets, 15 hands)",
+   "p": 0.04,
+   "bh_threshold": 0.03125,
+   "survives_bh": false
+  },
+  {
+   "finding": "formulaslots",
+   "status": "open",
+   "label": "Only slot whose variant follows region: I-PI-NA-MA / I-PI-NA-MI-NA",
    "p": 0.04,
    "bh_threshold": 0.03167,
    "survives_bh": false
@@ -683,18 +683,18 @@
    "survives_bh": false
   },
   {
-   "finding": "alternations",
+   "finding": "spellvariants",
    "status": "open",
-   "label": "D~R word pairs, Linear A (768 words)",
+   "label": "Variant pairs differing inside the word, Linear A (95 pairs)",
    "p": 0.07,
    "bh_threshold": 0.03583,
    "survives_bh": false
   },
   {
-   "finding": "spellvariants",
+   "finding": "alternations",
    "status": "open",
-   "label": "Variant pairs differing inside the word, Linear A (95 pairs)",
-   "p": 0.08,
+   "label": "D~R word pairs, Linear A (768 words)",
+   "p": 0.07,
    "bh_threshold": 0.03625,
    "survives_bh": false
   },

@@ -398,5 +398,95 @@
   "script": "analysis/role_shift.py",
   "note": "",
   "date": "2026-12-07"
+ },
+ {
+  "finding": "scribegoods",
+  "label": "Haghia Triada tablet pairs by the same hand",
+  "old_p": 0.034,
+  "new_p": 0.0222,
+  "nperm": 10000,
+  "script": "analysis/robust/rb_scribe_vocab_faces.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "scribegoods",
+  "label": "Same association with the faces",
+  "old_p": 0.012,
+  "new_p": 0.0131,
+  "nperm": 10000,
+  "script": "analysis/scribe_commodity_faces.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "scribegoods",
+  "label": "Scribe-commodity association",
+  "old_p": 0.006,
+  "new_p": 0.006,
+  "nperm": 10000,
+  "script": "analysis/scribe_commodity_faces.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "scribefractions",
+  "label": "Same, shuffling whole tablets",
+  "old_p": 0.04,
+  "new_p": 0.0406,
+  "nperm": 10000,
+  "script": "analysis/scribe_fractions_tablets.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "spellvariants",
+  "label": "Variant pairs differing inside",
+  "old_p": 0.08,
+  "new_p": 0.0726,
+  "nperm": 10000,
+  "script": "analysis/variants.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "votiveinitials",
+  "label": "Stems found with both A- and JA-",
+  "old_p": 0.013,
+  "new_p": 0.0037,
+  "nperm": 10000,
+  "script": "analysis/initial_alternation.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "formulaslots",
+  "label": "Only slot whose variant follows region",
+  "old_p": 0.03,
+  "new_p": 0.0362,
+  "nperm": 10000,
+  "script": "analysis/formula_slots.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "knossosnames",
+  "label": "Linear A words (3+ signs) in Knossos",
+  "old_p": 0.0002,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/kn_py3.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "knossosnames",
+  "label": "Knossos excess over Pylos",
+  "old_p": 0.003,
+  "new_p": 0.0027,
+  "nperm": 10000,
+  "script": "analysis/kn_py3.py",
+  "note": "",
+  "date": "2026-12-07"
  }
 ]

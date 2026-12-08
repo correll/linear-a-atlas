@@ -212,14 +212,14 @@
   {
    "check": "frequency-matched shuffle",
    "verdict": "holds",
-   "detail": "values shuffled only among signs of similar frequency (bins of 6): 11 Linear A words of 3+ signs in any Linear B against 1.52 on average, 9 at most (p 0.0005)",
+   "detail": "values shuffled only among signs of similar frequency (bins of 6): 11 Linear A words of 3+ signs in any Linear B against 1.53 on average, 10 at most (p 0.0001)",
    "script": "analysis/robust/rb_values.py",
    "date": "2026-12-07"
   },
   {
    "check": "4+ signs only",
    "verdict": "holds",
-   "detail": "words of 4+ signs: 3 in any Linear B against 0.02 with frequency-matched shuffles (p 0.0005)",
+   "detail": "words of 4+ signs: 3 in any Linear B against 0.02 with frequency-matched shuffles (p 0.0001)",
    "script": "analysis/robust/rb_values.py",
    "date": "2026-12-07"
   }
@@ -367,20 +367,6 @@
    "date": "2026-12-07"
   },
   {
-   "check": "frequency-matched shuffle",
-   "verdict": "holds",
-   "detail": "values shuffled only among signs of similar frequency (bins of 6): 7 Linear A words of 3+ signs in Knossos against 0.75 on average, 5 at most (p 0.0005)",
-   "script": "analysis/robust/rb_values.py",
-   "date": "2026-12-07"
-  },
-  {
-   "check": "4+ signs only",
-   "verdict": "holds",
-   "detail": "words of 4+ signs: 3 in Knossos against 0.01 with frequency-matched shuffles (p 0.0005)",
-   "script": "analysis/robust/rb_values.py",
-   "date": "2026-12-07"
-  },
-  {
    "check": "re-run",
    "verdict": "holds",
    "detail": "re-running analysis/kn_py3.py reproduces data/anchor_knossos.json exactly (Knossos 7 vs 0.34, Pylos 4, excess 2.2, p 0.0032)",
@@ -392,6 +378,20 @@
    "verdict": "holds",
    "detail": "re-running knossos_sigla: SigLA 6 in Knossos, 1 in Pylos, 0.31 shuffled (p 0.0005), as quoted",
    "script": "",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "frequency-matched shuffle",
+   "verdict": "holds",
+   "detail": "values shuffled only among signs of similar frequency (bins of 6): 7 Linear A words of 3+ signs in Knossos against 0.75 on average, 6 at most (p 0.0001)",
+   "script": "analysis/robust/rb_values.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "4+ signs only",
+   "verdict": "holds",
+   "detail": "words of 4+ signs: 3 in Knossos against 0.01 with frequency-matched shuffles (p 0.0001)",
+   "script": "analysis/robust/rb_values.py",
    "date": "2026-12-07"
   }
  ],
@@ -859,17 +859,17 @@
    "date": "2026-12-07"
   },
   {
-   "check": "same number of documents",
-   "verdict": "weakens",
-   "detail": "comparing ligatures with words on the same number of tablets (faces merged; strata 3, 4, 5–6, 7+): pooled odds ratio 2.6 for being at 2+ sites (Mantel-Haenszel p 0.121)",
-   "script": "analysis/robust/rb_ligatures.py",
-   "date": "2026-12-07"
-  },
-  {
    "check": "re-run",
    "verdict": "holds",
    "detail": "re-running analysis/ligatures_sites.py reproduces the committed data files (key order aside)",
    "script": "",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "same number of documents",
+   "verdict": "weakens",
+   "detail": "comparing ligatures with words on the same number of tablets (faces merged; strata 3, 4, 5–6, 7+): pooled odds ratio 2.6 for being at 2+ sites (Mantel-Haenszel p 0.121)",
+   "script": "analysis/robust/rb_ligatures.py",
    "date": "2026-12-07"
   }
  ],

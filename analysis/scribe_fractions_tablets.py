@@ -25,6 +25,6 @@ def chi(hmap):
     tab = np.array([[sum(x for b in keep if hmap[b] == h for x in T[b]), sum(1 - x for b in keep if hmap[b] == h for x in T[b])] for h in hs], float)
     ex = tab.sum(1, keepdims=True) * tab.sum(0) / tab.sum(); return float(((tab - ex) ** 2 / np.where(ex > 0, ex, 1)).sum())
 obs = chi(hand); rng = random.Random(1); hl = [hand[b] for b in keep]; nl = []
-for _ in range(3000):
+for _ in range(10000):
     rng.shuffle(hl); nl.append(chi(dict(zip(keep, hl))))
-nl = np.array(nl); print('tablets', len(keep), 'chi', round(obs, 1), 'null', round(float(nl.mean()), 1), 'p', ((nl >= obs).sum() + 1) / 3001)
+nl = np.array(nl); print('tablets', len(keep), 'chi', round(obs, 1), 'null', round(float(nl.mean()), 1), 'p', ((nl >= obs).sum() + 1) / 10001)

@@ -28,7 +28,7 @@ c = collections.Counter(e[0] for e in E); E = [e for e in E if c[e[0]] >= 5]
 obs = chi(E); bycom = collections.defaultdict(list)
 for k, e in enumerate(E): bycom[e[1]].append(k)
 null = []
-for _ in range(3000):
+for _ in range(10000):
     hs = [e[0] for e in E]
     for com, ks in bycom.items():
         v = [hs[k] for k in ks]; rng.shuffle(v)
@@ -36,6 +36,6 @@ for _ in range(3000):
     null.append(chi([(h, e[1], e[2]) for h, e in zip(hs, E)]))
 null = np.array(null)
 per = {h: [sum(1 for e in E if e[0] == h and e[2]), sum(1 for e in E if e[0] == h)] for h in sorted({e[0] for e in E})}
-res = dict(entries=len(E), hands=len(per), chi2=round(obs, 1), null_mean=round(float(null.mean()), 1), p=round(float(((null >= obs).sum() + 1) / 3001), 4), per_hand=per)
+res = dict(entries=len(E), hands=len(per), chi2=round(obs, 1), null_mean=round(float(null.mean()), 1), p=round(float(((null >= obs).sum() + 1) / 10001), 4), per_hand=per)
 print(json.dumps(res, indent=0))
 json.dump(res, open('/home/claude/linear-a-atlas/data/scribe_fractions.json', 'w'), indent=1)

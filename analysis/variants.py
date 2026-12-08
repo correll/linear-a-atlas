@@ -27,7 +27,7 @@ def run(S, name, where='any'):
     bylen = collections.defaultdict(list)
     for w in W: bylen[(len(w), min(len(S[w]), 3))].append(w)
     sims = []
-    for _ in range(1000):
+    for _ in range(10000):
         x = []
         for a, b in pairs:
             ra = rng.choice(bylen[(len(a), min(len(S[a]), 3))]); rb = rng.choice(bylen[(len(b), min(len(S[b]), 3))])
@@ -35,7 +35,7 @@ def run(S, name, where='any'):
         sims.append(np.mean(x))
     sims = np.array(sims)
     r = dict(corpus=name, differing_sign=where, words=n, variant_pairs=len(pairs), cross_site_share=round(float(obs), 3), random_share=round(float(sims.mean()), 3),
-             p_more=round(float(((sims >= obs).sum() + 1) / 1001), 4), p_less=round(float(((sims <= obs).sum() + 1) / 1001), 4))
+             p_more=round(float(((sims >= obs).sum() + 1) / 10001), 4), p_less=round(float(((sims <= obs).sum() + 1) / 10001), 4))
     print(r); return r
 la = [d for d in aegean.load('lineara')]
 def lasite(i):

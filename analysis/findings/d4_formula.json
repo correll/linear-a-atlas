@@ -1,13 +1,33 @@
 [
- {"id": "formulaslots", "area": "Script and language", "status": "open",
+ {
+  "id": "formulaslots",
+  "area": "Script and language",
+  "status": "open",
   "title": "Word order: the libation formula cannot settle 'verb first' yet",
   "claim": "Davis reads the offering formula as verb–subject–object, with A-TA-I-*301-WA-JA as the verb. If that word were an inflected verb, its endings should vary with who gives; instead it is the most fixed word in the formula, and none of its variants follow the region.",
   "numbers": [
-   {"label": "A-TA-I-*301-WA-JA: inscriptions with the standard form", "observed": "11 of 15", "control": "variants not tied to region (p 0.15)"},
-   {"label": "JA-SA-SA-RA-ME: standard form", "observed": "7 of 14"},
-   {"label": "U-NA-KA-NA-SI: standard form", "observed": "4 of 12"},
-   {"label": "Only slot whose variant follows region: I-PI-NA-MA / I-PI-NA-MI-NA", "observed": "p 0.03"}
+   {
+    "label": "A-TA-I-*301-WA-JA: inscriptions with the standard form",
+    "observed": "11 of 15",
+    "control": "variants not tied to region (p 0.15)"
+   },
+   {
+    "label": "JA-SA-SA-RA-ME: standard form",
+    "observed": "7 of 14"
+   },
+   {
+    "label": "U-NA-KA-NA-SI: standard form",
+    "observed": "4 of 12"
+   },
+   {
+    "label": "Only slot whose variant follows region: I-PI-NA-MA / I-PI-NA-MI-NA",
+    "observed": "p 0.04 (10,000 shuffles)"
+   }
   ],
   "detail": "A fixed first word fits a set liturgical phrase ('he/she gives', always in one person) as well as a non-verb. A test of word order needs connected prose outside the formula, or Linear A administrative sentences with a verb-like word in a fixed slot; neither exists in quantity. The 2024 Knossos ivory ring is the longest single text and could help once its reading is in the corpus.",
-  "data": ["formula_slots", "formula"]}
+  "data": [
+   "formula_slots",
+   "formula"
+  ]
+ }
 ]

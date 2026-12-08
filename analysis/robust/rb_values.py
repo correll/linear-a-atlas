@@ -28,8 +28,8 @@ for minlen in (3, 4):
     ident = {s: s for s in syll}
     for label, V, fid in (("any Linear B", LB, "values"), ("Knossos", KN, "knossosnames")):
         obs = count(LA, ident, V)
-        null = np.array([count(LA, strat(), V) for _ in range(2000)])
-        p = (int((null >= obs).sum()) + 1) / 2001
+        null = np.array([count(LA, strat(), V) for _ in range(10000)])
+        p = (int((null >= obs).sum()) + 1) / 10001
         print(minlen, label, obs, round(null.mean(), 2), null.max(), p)
         if minlen == 3:
             record(fid, "frequency-matched shuffle", "holds" if p < 0.01 else "weakens",

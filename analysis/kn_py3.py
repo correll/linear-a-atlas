@@ -21,7 +21,7 @@ def ov(m):
     return c
 obs = ov({s: s for s in syll})
 null = []
-for _ in range(5000):
+for _ in range(10000):
     p = syll[:]; rng.shuffle(p); null.append(ov(dict(zip(syll, p))))
 res = {}
 for k in voc:
