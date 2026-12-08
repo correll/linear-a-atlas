@@ -58,3 +58,4 @@
 - 8 Dec: step 24: wide language run (no language supported); artifact_coverage baseline (mean 0.243, none read 36 of 104).
 - 8 Dec: step 25 unit_lists replaces the median-quantity factor in the evidence store.
 - 8 Dec: step 26: co/tokens.py (sign groups tokenised as words); dark artifacts are mostly non-HT (no anchors).
+- 8 Dec: step 27 voi_anchors (P5 first cut). No new anchors available outside Haghia Triada from ab_matches (4 leftover matches are Pylos words on votive objects).

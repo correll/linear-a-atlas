@@ -124,7 +124,9 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       Dark artifacts are mostly outside Haghia Triada (25 of 48 there, 8 of 56 at HT): no anchors at those sites.
       Token hygiene in `co/tokens.py` (goods/vessel signs tokenised as words). Raise these numbers.) Full solve; lexicon with marginals and bit ledger; per-artifact scores and the
       gibberish list; comparison with every published proposal (which the optimiser prefers, and why).
-- [ ] **P5 What would help most.** Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
+- [~] **P5 What would help most.** (8 Dec, `co/voi_anchors.py`: per site, what one new anchor reaches — Zakros 21 words,
+      Palaikastro 12 of 13, Tylissos 8 of 17; Khania needs five. Still to do: value of a KN Zg 57/58 reading, of a
+      sign value, of a bilingual; feed `data/power.json` and the future-finds list.) Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
       a personnel list outside Haghia Triada, a bilingual, an undeciphered sign's value), the expected gain in
       settled words. Feeds "where to dig" (`data/power.json`) and the hypothesis graph's future finds.
 - [ ] **P6 Site.** Lexicon page: every word with its distribution, its evidence in bits and its artifacts; an
