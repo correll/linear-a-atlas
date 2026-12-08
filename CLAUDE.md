@@ -104,8 +104,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
 - [~] **P2 Concept inventory and cultural priors.** (8 Dec, `co/concept_prior.py` → `data/concept_prior.json`: 15 fields
       from the Linear B hand key with token shares, overall and in farm-goods documents; 23 of the 25 commonest
       words there are terms, not names; frequency prior gated and admitted for words on 6+ tablets (`co/frequency_prior.py`:
-      Linear B persons 8–14%, Linear A anchors 1 of 8); still to do: Near Eastern accounts,
-      offering-text genre, archaeology of goods per site, concept-level glosses.) Build W per genre (accounts, offering texts, inscribed
+      Linear B persons 8–14%, Linear A anchors 1 of 8); offering texts sorted by spread (`co/offering_classes.py`: 5 core words, 144 of 154 types on one object only);
+      still to do: Near Eastern accounts, archaeology of goods per site, concept-level glosses.) Build W per genre (accounts, offering texts, inscribed
       vessels and jewellery) from Linear B, Ugaritic/Akkadian accounts and votive texts, and Aegean archaeology:
       concept, kind, expected rank and share of tokens, typical slot, typical quantity. Test the prior on Linear
       B with half the gold held out. Emotions and abstractions enter only with their measured (near-zero) rate.
