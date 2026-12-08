@@ -54,6 +54,24 @@ def akkadian_index():
         sca = "".join(c for c in x.upper() if c.isalpha() and c.isascii()); n += 1
         for k in LT.key_list(LT.render(sca)): I[k].append((w, gl))
     return I, n
+def kaikki_index(lang):
+    """Wiktionary entries extracted by kaikki.org (CC BY-SA), reduced in the browser to word, romanization, part of
+    speech and gloss: larger than the asd lists for Hittite (515) and Ugaritic (1,108)."""
+    import unicodedata
+    p = os.path.join(LEX, f"kaikki_{lang}.tsv")
+    if not os.path.exists(p): return None, 0
+    I = collections.defaultdict(list); n = 0
+    for r in csv.DictReader(open(p, encoding="utf-8"), delimiter="\t"):
+        rom = (r.get("romanization") or r.get("word") or "").lower(); gl = r.get("gloss") or ""
+        if not rom or not gl or (r.get("pos") or "") in ("name", "character", "symbol"): continue
+        x = rom
+        for a, b in (("š", "s"), ("ṣ", "s"), ("ṯ", "s"), ("ś", "s"), ("ṭ", "t"), ("ḫ", "k"), ("ḥ", "k"), ("ġ", "g"), ("ẓ", "s"), ("ḏ", "d"), ("q", "k"), ("y", "j"), ("h", "k")): x = x.replace(a, b)
+        x = "".join(c for c in unicodedata.normalize("NFD", x) if unicodedata.category(c) != "Mn")
+        sca = "".join(c for c in x.upper() if c.isalpha() and c.isascii())
+        if len(sca) < 2: continue
+        n += 1
+        for k in LT.key_list(LT.render(sca)): I[k].append((rom, gl))
+    return I, n
 if __name__ == "__main__":
     FINE = dict(LT.KEYS); TB = {w: f for f, s in LT.FIELD.items() for w in s.split()}
     COARSE = {"LA transaction": "|".join(FINE[k] for k in ("total, so much", "owed, not delivered", "delivery, payment, allocation")),
@@ -69,7 +87,7 @@ if __name__ == "__main__":
         if k == "transaction" and "-" in w: WIDE.setdefault(w, "LA transaction")
     for w, x in led.items():
         if x["kind"] == "place" and x["posterior"] >= .5: WIDE.setdefault(w, "LA place")
-    lists = [("Greek (Dodson)", LT.greek_index(), 5408), ("Hebrew (Strong)",) + hebrew_index(), ("Akkadian (Oracc)",) + akkadian_index()] + [(NAMES[c],) + tsv_index(c) for c in NAMES]
+    lists = [("Greek (Dodson)", LT.greek_index(), 5408), ("Hebrew (Strong)",) + hebrew_index(), ("Akkadian (Oracc)",) + akkadian_index(), ("Hittite (Wiktionary)",) + kaikki_index("Hittite"), ("Ugaritic (Wiktionary)",) + kaikki_index("Ugaritic")] + [(NAMES[c],) + tsv_index(c) for c in NAMES]
     out = {"linear_a_terms": len(TA), "linear_b_terms": len(TB), "languages": {}}
     for name, I, n in lists:
         if I is None: out["languages"][name] = "list not available"; print(name, "not available"); continue
