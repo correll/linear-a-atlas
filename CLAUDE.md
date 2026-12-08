@@ -98,6 +98,9 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
 - [ ] **P1 Kinds and classes as a joint problem.** Re-derive kinds with all S, G, P factors at once (target: from
       65 to 150+ types at 80%+, calibrated). Add classes: person / recipient group / title; place / ethnic;
       total / deficit / heading term; formula verb / deity / dedicant; goods qualifier. Each class needs G1.
+      (8 Dec, `co/name_vs_group.py`: name vs designation is NOT separable by goods-sign-after, quantity size, tablet
+      count or position — Linear B 50–62% leave-one-out; Linear A 'goods sign follows' 5 of 9 designations, 26 of 31
+      names. Needs another kind of evidence: morphology, or headings that name a group.)
 - [ ] **P2 Concept inventory and cultural priors.** Build W per genre (accounts, offering texts, inscribed
       vessels and jewellery) from Linear B, Ugaritic/Akkadian accounts and votive texts, and Aegean archaeology:
       concept, kind, expected rank and share of tokens, typical slot, typical quantity. Test the prior on Linear
