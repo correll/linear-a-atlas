@@ -909,6 +909,7 @@
     role_shift: 'Does a word sit in a different slot at another site? Linear A vs Linear B.',
     company_cypriot: 'Sign-company test on the Cypriot syllabary (Greek) and on Linear A and B cut to the same size.',
     sign_value_knn: 'Consonant predicted from sign company (leave-one-out accuracy, and predictions for undeciphered signs).',
+    ch_company: 'Cretan Hieroglyphic sign groups read with Davis\'s values: sign-company correlation with Linear A, with controls.',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',

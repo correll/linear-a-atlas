@@ -35,11 +35,17 @@
     "label": "Sign-company check: CH signs that Davis gives the same consonant (R, M, T series; 8 pairs) share neighbouring signs",
     "observed": "+0.046 similarity",
     "control": "p 0.15 with labels shuffled"
+   },
+   {
+    "label": "Sign-company structure of Hieroglyphic sign groups read with Davis's values vs Linear A (15 mapped signs)",
+    "observed": "r 0.06 (p 0.36)",
+    "control": "Linear A samples of the same size vs the rest of Linear A: r 0.40–0.69; values shuffled: −0.28 to 0.06"
    }
   ],
-  "detail": "Sequences: 364 distinct Hieroglyphic sign groups transcribed by number in Civitillo's index (appendix to Cretan Hieroglyphic, CUP 2024). Mapping from Davis 2026, Table 9.2. The Disc test survives the frequency-matched control (p 0.043); this one does not. So the claim that Hieroglyphic writes the Linear A language is not supported by sign-pair statistics once frequency is controlled.",
+  "detail": "Sequences: 364 distinct Hieroglyphic sign groups transcribed by number in Civitillo's index (appendix to Cretan Hieroglyphic, CUP 2024). Mapping from Davis 2026, Table 9.2. The Disc test survives the frequency-matched control (p 0.043); this one does not. So the claim that Hieroglyphic writes the Linear A language is not supported by sign-pair statistics once frequency is controlled. If Hieroglyphic wrote the Linear A language with these values, its mapped signs should keep the same company as in Linear A; they do not, any more than with shuffled values.",
   "caveat": "Seal inscriptions are formulaic and short. The index was parsed automatically from the PDF; a few misread numbers are possible.",
   "data": [
+   "ch_company",
    "ch_davis"
   ],
   "updated": "2026-12-07"

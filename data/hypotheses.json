@@ -339,6 +339,12 @@
 "finding": "scribefractions"
 },
 {
+"id": "E_chcomp",
+"type": "evidence",
+"title": "CH with Davis values: sign company unlike Linear A (r .06 vs .40–.69)",
+"finding": "chdavis"
+},
+{
 "id": "E_var",
 "type": "evidence",
 "title": "Last-sign variants cluster by site in LB, not LA",
@@ -794,6 +800,12 @@
 "source": "E_onelang",
 "target": "H4",
 "rel": "supports",
+"w": 1
+},
+{
+"source": "E_chcomp",
+"target": "H28",
+"rel": "undermines",
 "w": 1
 },
 {
