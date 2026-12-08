@@ -239,4 +239,8 @@ PROJECT = [
     ("m:-RE", "marks", "personal names more often than other words (13 of 76 persons end in -RE/-RU, 6% of others)", "nameendings", "agrees: Salgarella 2025"),
     ("m:-RU", "marks", "personal names more often than other words", "nameendings", "agrees: Salgarella 2025"),
     ("g:Seals", "nodule_marks", "seals share one set of marks but each uses it in its own mix", "nodulemarks", "tension: Pope 1960 (no partiality)"),
+    ("g:Minoan", "greek_adaptation", "Knossos Linear B writes Minoan names with a Greek -o in place of a final vowel 8 times more than chance (13 vs 1.6); 7 of the 13 end in -RE/-RU", "greekadaptation", "agrees: Salgarella 2025 (-RU, -RE = Greek -os)"),
+    ("m:-RE", "becomes_in_greek", "-RO (Knossos Linear B renders -RE/-RU names as -ro)", "greekadaptation", ""),
+    ("g:Hieroglyphic", "word_structure", "Cretan Hieroglyphic words are built like Linear A words (same length mix, same sign-position contrast); Phaistos Disc words are not", "chdiscstructure", "genre-sensitive: Linear A offering texts differ from Linear A accounts"),
+    ("g:Minoan", "word_kinds", "persons, places, transaction terms and formula words can be told apart from usage alone (71% vs 26% shuffled, 42 outside-labelled words)", "roles3", ""),
 ]

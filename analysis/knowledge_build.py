@@ -90,6 +90,10 @@ for x in J("ab_matches"):     # tested Linear A / Linear B matches of 3+ signs (
 for x in J("greek_adaptation_3plus")["KN -o"]["pairs"] + J("greek_adaptation_3plus")["KN -a"]["pairs"]:
     fact("w:" + x[0], "adapted_in_linear_b_as", "lb:" + x[1].lower(), "measured", "measured", finding="greekadaptation",
          note="same stem with the final vowel changed (Greek adaptation of a Minoan word)")
+for w, x in J("roles3")["predictions"].items():   # usage-based kind, from a model checked against outside labels
+    if x["margin"] >= 0.5:
+        fact("w:" + w, "usage_suggests", x["kind"], "derived", "model", finding="roles3", lit_o=True,
+             note=f"nearest-centroid on usage; margin {x['margin']}, {x['uses']} uses", score=x["margin"])
 for x in J("toponym_hits"):
     fact("w:" + x["word"], "names_place", "pl:" + x["linear_b_place"], "measured", "measured", finding="toponyms",
          note=f"found {x['km']} km from the place ({x['doc']})")
