@@ -42,13 +42,20 @@
     "label": "Words with an o-syllable",
     "observed": "9%",
     "control": "about 65% in Linear B"
+   },
+   {
+    "label": "Replication on the SigLA transcription (705 words)",
+    "observed": "0.395 to Knossos",
+    "control": "0.455 to Pylos; Knossos closer in 300 of 300 samples"
    }
   ],
   "detail": "Leaving o-syllables out, Linear A is still 0.37 from Knossos and 0.44 from Pylos, against 0.23 between the two Linear B sites.",
   "caveat": "Jensen-Shannon distance between sign distributions of equal-sized word lists. Fits Minoan names surviving in the Knossos tablets; does not identify the language.",
   "data": [
    "phonotactics"
-  ]
+  ],
+  "sigla_replication": "yes",
+  "updated": "2026-12-07"
  },
  {
   "id": "signpos",
