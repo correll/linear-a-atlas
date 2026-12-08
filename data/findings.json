@@ -1431,7 +1431,7 @@
  {
   "id": "kiro",
   "area": "Accounting",
-  "status": "open",
+  "status": "holds",
   "title": "KI-RO heads lists of people with one unit each",
   "claim": "On three Haghia Triada tablets (HT 88, 94b, 117a) KI-RO opens a list of names, each with 1, closed by a KU-RO equal to the number of names (6, 5, 10). That fits KI-RO as 'owing' or 'outstanding', like Linear B o-pe-ro ('owed, in deficit'). Elsewhere (HT 1, HT 123+124a) KI-RO is a quantity column, so the word has a second use.",
   "numbers": [
@@ -1446,6 +1446,11 @@
     "control": "6 of 58 others (p 0.20)"
    },
    {
+    "label": "Within the same 7 tablets: entries of exactly 1 after KI-RO vs before it",
+    "observed": "25 of 38",
+    "control": "4 of 25 before KI-RO (Fisher p 0.0001); with any one tablet left out p ≤ 0.009"
+   },
+   {
     "label": "KU-RO closing a KI-RO list equals the number of names",
     "observed": "3 of 3",
     "control": ""
@@ -1457,13 +1462,13 @@
     "kind": "exploratory"
    }
   ],
-  "detail": "The entry-level count is driven by four tablets; per tablet the difference is not significant, so this is suggestive. HT 1 gives KI-RO 197 before four named amounts (70, 52, 109, 105) that do not sum to it. One name, KU-PA₃-NU, sits in three of the KI-RO lists: a person or unit that was regularly in arrears, or the official who kept such lists. This is a lead picked after looking at the lists. For a structural reading of the same tablets, The Worlds of Linear A (AURA Supplement 15, 2026) classes HT 1 and HT 88 as single-commodity transfer lists between entities, with KI-RO opening the list.",
+  "detail": "Counted per tablet (all entries 1) the difference is not significant, but the stronger design compares entries after and before KI-RO on the same tablets, which takes out tablet-to-tablet differences: it holds with any one tablet left out. Status raised to 'holds' on 8 Dec on that basis. HT 1 gives KI-RO 197 before four named amounts (70, 52, 109, 105) that do not sum to it. One name, KU-PA₃-NU, sits in three of the KI-RO lists: a person or unit that was regularly in arrears, or the official who kept such lists. This is a lead picked after looking at the lists. For a structural reading of the same tablets, The Worlds of Linear A (AURA Supplement 15, 2026) classes HT 1 and HT 88 as single-commodity transfer lists between entities, with KI-RO opening the list.",
   "caveat": "Readings from lineara.xyz via pyaegean; only whole-number entries counted. Prior work: KI-RO has been read as 'deficit, owed' since the 1950s (e.g. Nagy 1963; Younger 2003 'owed'); Hooker (1975) noted that this sense fits HT 123 but not most other uses, and Facchetti (1999) floated 'supervisor'. The name lists here are a further case where 'owed' fits.",
   "data": [
    "kiro"
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
  },
  {
   "id": "ligaturesites",
