@@ -124,6 +124,13 @@ for kind in ("prefix", "suffix"):
             fact(m, "productive_" + kind, f"on SigLA only: {r['pairs']} pairs vs {r['expected']} expected (q {r['q']})", "measured", "measured",
                  finding="affixinventory", lit_o=True, score=r["p"])
 
+# vowel sequences inside words (exploratory, analysis/vowel_sequences.py)
+VS = J("vowel_sequences")["tests_vs_knossos"]
+fact("g:Minoan", "diphthong_ai", f"a vowel sign I after an A-syllable (a-i) in {VS['A-I']['linear_a_words']} of 782 words, more than Knossos Linear B ({VS['A-I']['knossos_words']} of 1,382)",
+     "measured", "measured", lit_o=True, note=f"exploratory, p {VS['A-I']['p_two_sided']}; fits Davis 2026 hyp. 19 (ai, au in Minoan; e and o from them)")
+fact("g:Minoan", "no_eu", f"e-u inside words in {VS['E-U']['linear_a_words']} Linear A word against {VS['E-U']['knossos_words']} at Knossos, where it spells Greek -eus",
+     "measured", "measured", lit_o=True, note=f"exploratory, p {VS['E-U']['p_two_sided'] or '< 0.0001'}; one more Greek trait Linear A lacks")
+
 # findings that discuss a word
 wordset = {w["word"] for w in words}
 tok = re.compile(r"\b[A-Z*0-9₂₃]+(?:-[A-Z*0-9₂₃]+)+\b")

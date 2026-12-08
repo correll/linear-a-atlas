@@ -1,0 +1,142 @@
+{
+ "Linear A": {
+  "vocab": 782,
+  "per_1000_words": {
+   "A-I": 35.8,
+   "A-U": 14.1,
+   "E-I": 9.0,
+   "A-A": 7.7,
+   "A-O": 3.8,
+   "I-E": 3.8,
+   "E-A": 3.8,
+   "O-A": 3.8,
+   "U-E": 2.6,
+   "O-I": 2.6,
+   "A-E": 2.6,
+   "I-I": 2.6
+  },
+  "counts": {
+   "A-I": 28,
+   "A-U": 11,
+   "E-I": 7,
+   "A-A": 6,
+   "A-O": 3,
+   "I-E": 3,
+   "E-A": 3,
+   "O-A": 3,
+   "U-E": 2,
+   "O-I": 2,
+   "A-E": 2,
+   "I-I": 2
+  }
+ },
+ "Linear B Knossos": {
+  "vocab": 1382,
+  "per_1000_words": {
+   "E-U": 44.9,
+   "A-I": 21.0,
+   "E-O": 12.3,
+   "A-O": 10.9,
+   "O-I": 10.9,
+   "A-U": 9.4,
+   "O-E": 7.2,
+   "E-A": 7.2,
+   "O-U": 7.2,
+   "A-E": 6.5,
+   "E-I": 6.5,
+   "O-A": 5.8
+  },
+  "counts": {
+   "E-U": 62,
+   "A-I": 29,
+   "E-O": 17,
+   "A-O": 15,
+   "O-I": 15,
+   "A-U": 13,
+   "O-E": 10,
+   "E-A": 10,
+   "O-U": 10,
+   "A-E": 9,
+   "E-I": 9,
+   "O-A": 8
+  }
+ },
+ "Linear B Pylos": {
+  "vocab": 1702,
+  "per_1000_words": {
+   "E-U": 83.4,
+   "A-O": 38.2,
+   "E-E": 20.6,
+   "O-U": 15.9,
+   "E-I": 15.3,
+   "A-I": 14.1,
+   "O-I": 12.9,
+   "E-O": 12.3,
+   "A-E": 12.3,
+   "O-E": 10.0,
+   "A-U": 8.2,
+   "O-O": 7.6
+  },
+  "counts": {
+   "E-U": 142,
+   "A-O": 65,
+   "E-E": 35,
+   "O-U": 27,
+   "E-I": 26,
+   "A-I": 24,
+   "O-I": 22,
+   "E-O": 21,
+   "A-E": 21,
+   "O-E": 17,
+   "A-U": 14,
+   "O-O": 13
+  }
+ },
+ "tests_vs_knossos": {
+  "A-I": {
+   "linear_a_words": 28,
+   "knossos_words": 29,
+   "p_two_sided": 0.0495,
+   "examples": [
+    "A-I",
+    "A-RE-DA-I",
+    "A-SA-SU-MA-I-SE",
+    "DA-I",
+    "DA-I-PI-TA",
+    "DI-JA-I",
+    "DU-MA-I-NA",
+    "I-DA-PA₃-I-SA-RI",
+    "I-NA-I-DA",
+    "I-NA-TA-I-ZU-DI-SI-KA",
+    "JA-I-NWA-ZA",
+    "JA-U-PA-MA-I-DA"
+   ]
+  },
+  "A-U": {
+   "linear_a_words": 11,
+   "knossos_words": 13,
+   "p_two_sided": 0.3929,
+   "examples": [
+    "A-MI-DA-U",
+    "A-RA-U-DA",
+    "DI-NA-U",
+    "JA-MA-U-TI",
+    "JA-SA-U-NA-KA-NA-SI",
+    "JA-U-PA-MA-I-DA",
+    "KA-U-DE-TA",
+    "KA-U-ZU-NI",
+    "QE-RA₂-U",
+    "RI-DA-U",
+    "TA-U"
+   ]
+  },
+  "E-U": {
+   "linear_a_words": 1,
+   "knossos_words": 62,
+   "p_two_sided": 0.0,
+   "examples": [
+    "TA-NA-RA-TE-U-TI-NU"
+   ]
+  }
+ }
+}
