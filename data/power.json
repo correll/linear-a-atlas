@@ -213,5 +213,57 @@
     147
    ]
   }
+ },
+ "new_findings": {
+  "nameendings_outside_HT": {
+   "note": "Persons needed outside Haghia Triada to detect -RE/-RU at the Haghia Triada rate with 80% power (one-sided, p < 0.05). Today: 19 persons, 1 with -RE/-RU.",
+   "curve": [
+    {
+     "persons": 10,
+     "tablets": 2,
+     "power": 0.247
+    },
+    {
+     "persons": 20,
+     "tablets": 4,
+     "power": 0.463
+    },
+    {
+     "persons": 30,
+     "tablets": 6,
+     "power": 0.605
+    },
+    {
+     "persons": 40,
+     "tablets": 7,
+     "power": 0.6915
+    },
+    {
+     "persons": 60,
+     "tablets": 11,
+     "power": 0.839
+    },
+    {
+     "persons": 80,
+     "tablets": 15,
+     "power": 0.9
+    },
+    {
+     "persons": 100,
+     "tablets": 19,
+     "power": 0.935
+    },
+    {
+     "persons": 150,
+     "tablets": 28,
+     "power": 0.9895
+    }
+   ],
+   "needed": {
+    "persons": 60,
+    "tablets": 11,
+    "power": 0.839
+   }
+  }
  }
 }
