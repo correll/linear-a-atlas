@@ -345,9 +345,14 @@
     "control": "0.484 on average, shuffling goods within each site; p = 0.006"
    },
    {
-    "label": "Haghia Triada tablet pairs by the same hand that share a word, minus pairs by different hands",
-    "observed": "+8.5 points",
-    "control": "0 with hands shuffled over the same 92 tablets (p 0.013); names alone +6.3 (p 0.15)"
+    "label": "Same association with the faces of each tablet merged (88 tablets)",
+    "observed": "MI 0.555",
+    "control": "0.492 shuffling goods within site (p 0.012)"
+   },
+   {
+    "label": "Haghia Triada tablet pairs by the same hand that share a word, minus pairs by different hands (two faces of one tablet not counted as a pair)",
+    "observed": "+6.6 points",
+    "control": "0 with hands shuffled (p 0.034); +8.5 (p 0.013) if faces of one tablet are counted as pairs"
    },
    {
     "label": "Same comparison on Knossos Linear B, hands sampled to match Haghia Triada's counts",
@@ -364,6 +369,7 @@
   "caveat": "Small numbers per scribe. Scribe attributions are GORILA's.",
   "data": [
    "scribe_commodity",
+   "scribe_commodity_faces",
    "scribe_vocab_lb"
   ],
   "updated": "2026-12-07"
