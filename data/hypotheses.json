@@ -363,6 +363,12 @@
 "finding": "ligaturesites"
 },
 {
+"id": "E_endent",
+"type": "evidence",
+"title": "LA word endings as varied as word middles; Greek has a few dominant endings",
+"finding": "endingspread"
+},
+{
 "id": "E_var",
 "type": "evidence",
 "title": "Last-sign variants cluster by site in LB, not LA",
@@ -841,6 +847,18 @@
 {
 "source": "E_lig",
 "target": "H2",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_endent",
+"target": "H23",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "E_endent",
+"target": "H4",
 "rel": "supports",
 "w": 1
 },

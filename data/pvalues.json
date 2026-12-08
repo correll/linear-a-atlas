@@ -123,17 +123,17 @@
    "survives_bh": true
   },
   {
-   "finding": "discdavis",
+   "finding": "signcompany",
    "status": "holds",
-   "label": "Disc scrambled, same values (hit rate)",
+   "label": "Closest-profile sign has the same consonant, Linear A (47 syllabic signs, pure vowels left out)",
    "p": 0.004,
    "bh_threshold": 0.01159,
    "survives_bh": true
   },
   {
-   "finding": "signcompany",
-   "status": "holds",
-   "label": "Closest-profile sign has the same consonant, Linear A (47 syllabic signs, pure vowels left out)",
+   "finding": "discdavis",
+   "status": "open",
+   "label": "Disc scrambled, same values (hit rate)",
    "p": 0.004,
    "bh_threshold": 0.01232,
    "survives_bh": true
@@ -244,7 +244,7 @@
   },
   {
    "finding": "discdavis",
-   "status": "holds",
+   "status": "open",
    "label": "Values shuffled among the 14 signs",
    "p": 0.027,
    "bh_threshold": 0.02246,
@@ -316,7 +316,7 @@
   },
   {
    "finding": "discdavis",
-   "status": "holds",
+   "status": "open",
    "label": "Frequency-matched random values",
    "p": 0.043,
    "bh_threshold": 0.02899,
@@ -364,7 +364,7 @@
   },
   {
    "finding": "discdavis",
-   "status": "holds",
+   "status": "open",
    "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
    "p": 0.1,
    "bh_threshold": 0.03333,
@@ -540,7 +540,7 @@
   },
   {
    "finding": "discdavis",
-   "status": "holds",
+   "status": "open",
    "label": "Second test: sign-company structure of the Disc read with Davis's values vs Linear A (13 mapped signs, 106 tokens)",
    "p": 0.89,
    "bh_threshold": 0.04928,

@@ -1,0 +1,27 @@
+"""How concentrated are word endings? Entropy of the first, middle and last sign of words (word types, 3+ signs),
+Linear A vs Linear B Knossos and Pylos, and Cypriot (Greek), each from samples of the same number of words of text."""
+import json, random, collections, math, re
+import numpy as np
+import aegean
+def words(c, keep=lambda i: True):
+    W = []
+    for d in aegean.load(c):
+        if not keep(d.id): continue
+        for w in d.words:
+            s = [x.upper().strip('[]?') for x in (w.signs or w.text.split('-'))]
+            if len(s) >= 3 and all(s) and all(re.match(r'^[A-Z]+[₂₃]?$', x) for x in s): W.append(tuple(s))
+    return W
+def H(c):
+    n = sum(c.values()); return -sum(v / n * math.log2(v / n) for v in c.values())
+def ent(W):
+    T = sorted(set(W))
+    return dict(first=H(collections.Counter(w[0] for w in T)), middle=H(collections.Counter(x for w in T for x in w[1:-1])), last=H(collections.Counter(w[-1] for w in T)), types=len(T),
+                top5_last_share=sum(v for _, v in collections.Counter(w[-1] for w in T).most_common(5)) / len(T))
+C = {'Linear A': words('lineara'), 'Linear B Knossos': words('damos', lambda i: i.startswith('KN')), 'Linear B Pylos': words('damos', lambda i: i.startswith('PY')), 'Cypriot (Greek)': words('cypriot')}
+n = min(len(v) for v in C.values()); print({k: len(v) for k, v in C.items()}, 'sample', n)
+res = {}
+for k, W in C.items():
+    runs = [ent(random.Random(i).sample(W, n)) for i in range(20)]
+    res[k] = {m: round(float(np.mean([r[m] for r in runs])), 3) for m in runs[0]}
+    print(k, res[k])
+json.dump(dict(sample_words=n, results=res), open('/home/claude/linear-a-atlas/data/position_entropy.json', 'w'), indent=1)

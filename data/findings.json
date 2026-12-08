@@ -1498,5 +1498,30 @@
    "disc_davis"
   ],
   "updated": "2026-12-07"
+ },
+ {
+  "id": "endingspread",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-07",
+  "title": "Linear A has no small set of favourite word endings; Greek does, in either script",
+  "claim": "In Greek, a handful of endings covers a large share of words, so the last sign of a word is much less varied than its middle signs. This holds in Linear B at Knossos and at Pylos and in the Cypriot syllabary. In Linear A the last sign is as varied as the middle ones: there is no compact set of inflectional endings of the Greek kind.",
+  "numbers": [
+   {
+    "label": "Entropy of last sign minus middle signs (bits; 291-word samples)",
+    "observed": "Linear A −0.02 ± 0.06",
+    "control": "Linear B Knossos −1.02 ± 0.10, Pylos −0.87 ± 0.10, Cypriot −0.83"
+   },
+   {
+    "label": "Share of word types ending in the 5 commonest final signs",
+    "observed": "Linear A 30%",
+    "control": "Knossos 50%, Pylos 41%, Cypriot 46%"
+   }
+  ],
+  "detail": "Word types of three or more signs, sampled to the size of the Cypriot corpus, 20–50 samples each. This sits with 'Word endings vs Linear B' (endings do not line up with Greek), 'Words differing in their last sign stay together in Linear B, not in Linear A' and the missing vowel grouping in 'Signs that Linear B gives the same consonant keep the same company'.",
+  "caveat": "Linear A word lists mix names, headings and formula words; a language with case endings mostly on common nouns could still look like this if tablets list mainly names. Linear B tablets also list many names, and still show the effect.",
+  "data": [
+   "position_entropy"
+  ]
  }
 ]
