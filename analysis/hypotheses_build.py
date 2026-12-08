@@ -117,7 +117,7 @@ L = [  # from, to, relation, weight
 T = [  # future observations that would decide things
  ("T1", "A bilingual text (Linear A with Egyptian, Akkadian or Greek)", "Would fix sound values and meanings at once.", ["H1", "H5", "H2", "H4", "H6", "H8", "H17"]),
  ("T2", "A long Linear A text (200+ signs, connected prose)", "Would show grammar: inflection, prefixes, word order.", ["H19", "H23", "H6", "H4"]),
- ("T3", "A tablet whose KU-RO fails on a complete, clean text", "One clear counter-example would weaken 'total'.", ["H11", "H12", "H14", "H15"]),
+ ("T3", "A KU-RO that fails on a complete one-face tablet", "Five clean tablets already fail, but their totals may run over from another face or document; one that cannot would weaken 'total'.", ["H11", "H12", "H14", "H15"]),
  ("T4", "Libation formula in west Crete with east-Cretan spellings", "Would separate dialect from local workshop habits.", ["H22", "H7", "H2"]),
  ("T5", "A Haghia Triada seal on a nodule found elsewhere, with its mark", "Would show the seal offices worked between sites.", ["H9", "H20"]),
  ("T6", "Seal 142's names on a tablet listing people", "Would confirm the roundel words are names.", ["H10", "H15"]),
@@ -126,6 +126,7 @@ T = [  # future observations that would decide things
  ("T10", "A new tablet archive outside Haghia Triada", "Each 50 tablets add about 8 classifiable words; the main route to more tests.", ["H2", "H3", "H15", "H21", "H26"]),
  ("T11", "The GORILA supplement and the missing Khania roundels and nodules", "Would complete the sealing documents the seal tests rely on.", ["H9", "H10", "H20"]),
  ("T12", "Connected Linear A prose with a recurring verb-like word", "The only way to test word order beyond one formula.", ["H30", "H19"]),
+ ("T13", "More text with P-, J- and Z-series signs in names also known from Egyptian or Greek", "Would show whether those Linear B values hold for Linear A.", ["H33", "H1", "H32"]),
  ("T8", "A second object printed with Phaistos-Disc stamps", "More text is the only way to test any Disc reading.", ["H17"]),
 ]
 nodes = [{"id": i, "type": "hypothesis", "title": t, "text": x, "origin": o} for i, t, x, o in H]
