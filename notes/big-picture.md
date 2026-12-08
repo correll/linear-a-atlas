@@ -20,7 +20,7 @@ Every permutation test uses 10,000 draws (`data/perm10k.json`).
 ### All hypotheses
 
 <!-- AUTO -->
-Generated from the data files: 64 findings (29 hold, 26 open, 7 against, 2 corrections); 142 p-values in the ledger, 87 survive Benjamini–Hochberg at 5%.
+Generated from the data files: 64 findings (29 hold, 28 open, 5 against, 2 corrections); 142 p-values in the ledger, 87 survive Benjamini–Hochberg at 5%.
 
 | Hypothesis | Support : against (weighted links) |
 |---|---|
@@ -49,11 +49,11 @@ Generated from the data files: 64 findings (29 hold, 26 open, 7 against, 2 corre
 | H33 The P, J and Z series had other values in Linear A | 1 : 0 |
 | H22 Regional spelling or dialects | 1 : 1 |
 | H6 Related to an Anatolian language | 1 : 1 |
+| H24 The Egyptian 'Keftiu' spell is Minoan | 0 : 0 |
 | H28 Cretan Hieroglyphic writes the Linear A language | 1 : 2 |
 | H30 Minoan put the verb first (VSO) | 0 : 1 |
 | H17 The Phaistos Disc is in the Linear A language | 1 : 3 |
-| H24 The Egyptian 'Keftiu' spell is Minoan | 0 : 2 |
-| H27 Look-alikes of Greek place names reveal Linear A words | 0 : 3 |
+| H27 Look-alikes of Greek place names reveal Linear A words | 0 : 2 |
 | H3 Words meant different things at different sites | 1 : 6 |
 | H5 Mycenaeans reused the shapes only | 0 : 7 |
 | H23 Inflects like Greek | 0 : 7 |

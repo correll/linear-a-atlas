@@ -492,7 +492,7 @@
 {
 "id": "E_keftiu",
 "type": "evidence",
-"title": "Keftiu spell matches no more than random",
+"title": "Keftiu spell: 2 of 4 words match (1.5 at random); too few words to decide",
 "finding": "keftiu"
 },
 {
@@ -516,7 +516,7 @@
 {
 "id": "E_kfn",
 "type": "evidence",
-"title": "'Names of Keftiu' match no better than random",
+"title": "'Names of Keftiu': random names match as often, so look-alikes cannot test them",
 "finding": "keftiunames"
 },
 {
@@ -1131,7 +1131,7 @@
 "source": "E_geo",
 "target": "H27",
 "rel": "undermines",
-"w": 2
+"w": 1
 },
 {
 "source": "E_lyk",
@@ -1143,12 +1143,6 @@
 "source": "E_lyk",
 "target": "H1",
 "rel": "supports",
-"w": 1
-},
-{
-"source": "E_kfn",
-"target": "H24",
-"rel": "undermines",
 "w": 1
 },
 {
@@ -1371,12 +1365,6 @@
 "source": "H27",
 "target": "H1",
 "rel": "requires",
-"w": 1
-},
-{
-"source": "E_keftiu",
-"target": "H24",
-"rel": "undermines",
 "w": 1
 },
 {

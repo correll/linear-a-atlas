@@ -566,8 +566,8 @@
  {
   "id": "keftiu",
   "area": "Script and language",
-  "status": "against",
-  "title": "The Egyptian 'Keftiu' spell does not match",
+  "status": "open",
+  "title": "The Egyptian 'Keftiu' spell: too few words to decide",
   "claim": "The consonant skeleton of the Keftiu incantation finds no more Linear A words than random skeletons do.",
   "numbers": [
    {
@@ -578,7 +578,9 @@
   ],
   "data": [
    "keftiu"
-  ]
+  ],
+  "caveat": " Power (8 Dec): with 4 words and 1.5 matches expected, only all 4 matching would reach p < 0.05, so the test cannot rule out a real link; status changed from 'against' to 'open'.",
+  "updated": "2026-12-08"
  },
  {
   "id": "disc",
@@ -988,10 +990,11 @@
    }
   ],
   "detail": "Pairs need three matching consonants (P/B, T/D, K/G/Q, R/L merged; s, nasals and liquids before a consonant may drop, as in Linear B spelling). More words match than with scrambled consonant classes (86 vs 44), but that only shows both languages favour the same consonants. The map test is the one that would separate names from coincidences, and it finds nothing.",
-  "caveat": "Administrative centres record other places, so a true name can be written far away. The test would still show an excess if names were common; it does not.",
+  "caveat": "Administrative centres record other places, so a true name can be written far away. The test would still show an excess if names were common; it does not. Power (8 Dec): about 18–41 of the 164 look-alikes would have to be genuine and lie near their places for the test to detect them, so it rules out many genuine look-alikes, not a few.",
   "data": [
    "anchor_tests"
-  ]
+  ],
+  "updated": "2026-12-08"
  },
  {
   "id": "lyktos",
@@ -1024,8 +1027,8 @@
  {
   "id": "keftiunames",
   "area": "Script and language",
-  "status": "against",
-  "title": "The Egyptian 'names of Keftiu' match no better than random",
+  "status": "open",
+  "title": "The Egyptian 'names of Keftiu': look-alike matching cannot test them",
   "claim": "The seven foreign names on the writing board 'To make names of Keftiu' (BM 5647) find Linear A look-alikes as often as random names built from the same consonants.",
   "numbers": [
    {
@@ -1037,7 +1040,9 @@
   "detail": "The names are short (two or three consonants), so look-alikes are guaranteed. Like the Keftiu spell, the list cannot anchor anything until there is a longer or bilingual text.",
   "data": [
    "anchor_tests"
-  ]
+  ],
+  "caveat": " Power (8 Dec): random names find a look-alike 5 times in 7, so even 7 of 7 would give p 0.09; status changed from 'against' to 'open'.",
+  "updated": "2026-12-08"
  },
  {
   "id": "spellvariants",
