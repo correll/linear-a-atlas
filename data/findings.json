@@ -629,45 +629,6 @@
   ]
  },
  {
-  "id": "chdavis",
-  "area": "Script and language",
-  "status": "against",
-  "title": "Cretan Hieroglyphic: Davis's sign matches do no better than frequency alone",
-  "claim": "Davis matched 21 Hieroglyphic signs to Linear A signs by shape and found that Hieroglyphic sign pairs then occur in Linear A more than chance. On the complete index of Hieroglyphic sign groups the result repeats against his control, but any mapping that pairs frequent signs with frequent signs does as well.",
-  "numbers": [
-   {
-    "label": "Hieroglyphic pairs found in Linear A words",
-    "observed": "35 of 76",
-    "control": "Davis: 32 of 60 on his text"
-   },
-   {
-    "label": "Values shuffled among the 21 signs (Davis's control)",
-    "observed": "24.9",
-    "control": "p 0.034"
-   },
-   {
-    "label": "Frequency-matched random values",
-    "observed": "35.1",
-    "control": "p 0.56"
-   },
-   {
-    "label": "Hieroglyphic groups scrambled (hit rate)",
-    "observed": "43.9%",
-    "control": "real 46.1%, p 0.30"
-   },
-   {
-    "label": "Same test against Linear B",
-    "observed": "44 of 76",
-    "control": "frequency-matched 42.0, p 0.35"
-   }
-  ],
-  "detail": "Sequences: 364 distinct Hieroglyphic sign groups transcribed by number in Civitillo's index (appendix to Cretan Hieroglyphic, CUP 2024). Mapping from Davis 2026, Table 9.2. The Disc test survives the frequency-matched control (p 0.043); this one does not. So the claim that Hieroglyphic writes the Linear A language is not supported by sign-pair statistics once frequency is controlled.",
-  "caveat": "Seal inscriptions are formulaic and short. The index was parsed automatically from the PDF; a few misread numbers are possible.",
-  "data": [
-   "ch_davis"
-  ]
- },
- {
   "id": "roles2",
   "area": "Administration",
   "status": "holds",
@@ -1293,5 +1254,50 @@
    "sign_neighbors",
    "vowel_merge"
   ]
+ },
+ {
+  "id": "chdavis",
+  "area": "Script and language",
+  "status": "against",
+  "title": "Cretan Hieroglyphic: Davis's sign matches do no better than frequency alone",
+  "claim": "Davis matched 21 Hieroglyphic signs to Linear A signs by shape and found that Hieroglyphic sign pairs then occur in Linear A more than chance. On the complete index of Hieroglyphic sign groups the result repeats against his control, but any mapping that pairs frequent signs with frequent signs does as well.",
+  "numbers": [
+   {
+    "label": "Hieroglyphic pairs found in Linear A words",
+    "observed": "35 of 76",
+    "control": "Davis: 32 of 60 on his text"
+   },
+   {
+    "label": "Values shuffled among the 21 signs (Davis's control)",
+    "observed": "24.9",
+    "control": "p 0.034"
+   },
+   {
+    "label": "Frequency-matched random values",
+    "observed": "35.1",
+    "control": "p 0.56"
+   },
+   {
+    "label": "Hieroglyphic groups scrambled (hit rate)",
+    "observed": "43.9%",
+    "control": "real 46.1%, p 0.30"
+   },
+   {
+    "label": "Same test against Linear B",
+    "observed": "44 of 76",
+    "control": "frequency-matched 42.0, p 0.35"
+   },
+   {
+    "label": "Sign-company check: CH signs that Davis gives the same consonant (R, M, T series; 8 pairs) share neighbouring signs",
+    "observed": "+0.046 similarity",
+    "control": "p 0.15 with labels shuffled"
+   }
+  ],
+  "detail": "Sequences: 364 distinct Hieroglyphic sign groups transcribed by number in Civitillo's index (appendix to Cretan Hieroglyphic, CUP 2024). Mapping from Davis 2026, Table 9.2. The Disc test survives the frequency-matched control (p 0.043); this one does not. So the claim that Hieroglyphic writes the Linear A language is not supported by sign-pair statistics once frequency is controlled.",
+  "caveat": "Seal inscriptions are formulaic and short. The index was parsed automatically from the PDF; a few misread numbers are possible.",
+  "data": [
+   "ch_davis"
+  ],
+  "updated": "2026-12-07"
  }
 ]
