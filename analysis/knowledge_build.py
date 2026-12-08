@@ -105,6 +105,9 @@ for w, x in J("kind_ensemble")["lexicon"].items():   # kind with a calibrated co
         fact("w:" + w, "kind_calibrated", x["kind"], "derived", "model", finding="meaningsearch", lit_o=True,
              note=f"{round(100 * x['share'])}% of 2,000 bootstrap fits; fits this sure were right {round(100 * _calp(x['share']))}% of the time on Linear B at Linear A's size",
              score=_calp(x["share"]))
+for _r in J("proposals"):   # published proposals collected systematically (owner's to-do A; analysis/proposals.py)
+    fact("w:" + _r["word"], "proposed_as", _r["gloss"], "literature", "proposed", refs=[_r["source"]], lit_o=True,
+         note=f"prediction tested by the bench: {_r['cat'].split(':')[0]}; basis {_r['basis']}")
 _seen = set()
 for _v in J("vocab_bench")["vocabularies"].values():   # published meanings checked against where the word stands
     for e in _v["entries"]:

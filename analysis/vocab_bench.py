@@ -65,6 +65,7 @@ for d in aegean.load(CORPUS):
         nx = toks[i + 1].kind.value if i + 1 < len(toks) else "end"
         occ[toks[i].text].append(dict(
             doc=d.id, num=qty(i), logo=nx == "logogram", first=i == words[0],
+            head=not qty(i) and (not numbered or i < numbered[0]),   # in the heading: before the first numbered entry, no quantity
             last_num=bool(numbered) and i in numbered[-2:], arith=arith(i) if i in numbered else None, first_num=bool(numbered) and i == numbered[0],
             list3=len(numbered) >= 3, admin=o.get("group") == "Administrative clay" or "tablet" in kind.lower(), votive=o.get("group") == "Religious / votive" and "tablet" not in kind.lower(),
             logos=logos, site=SITES.get(site) or LBSITE.get(site), sanctuary=site in SANCT))
@@ -77,10 +78,11 @@ def km(a, b):
 def hit(cat, x):
     if cat == "total":   # the sum checks out where it can be checked (undamaged text, 2+ entries before); else it closes the list
         return x["arith"] if x["arith"] is not None else (x["num"] and x["last_num"])
-    if cat == "transaction": return x["first"] or (x["num"] and (x["first_num"] or x["last_num"]))
+    if cat == "transaction": return x["first"] or x["head"] or (x["num"] and (x["first_num"] or x["last_num"]))   # 8 Dec: whole heading, not only its first word
     if cat == "person": return x["num"] and x["list3"] and x["admin"]
     if cat == "recipient": return x["num"] or x["logo"]
     if cat == "formula": return x["votive"] or x["sanctuary"]
+    if cat == "heading": return x["first"] or x["head"]
     if cat.startswith("goods:"): return bool(set(cat[6:].split("|")) & x["logos"])
     if cat.startswith("place:"):
         ds = [km(x["site"], tuple(map(float, c.split(",")))) for c in cat[6:].split(";")]
@@ -130,7 +132,9 @@ SEMITIC = [  # Gordon 1975 (W2170104863) and S. Davis 1959 (W2098500371); Akkadi
     dict(word="SA-SA-ME", cat="goods:SA|*415", gloss="sesame (Akkadian šamaššammū)", source="S. Davis 1959", status="proposed", basis="context-chosen"),
     dict(word="A-RA-NA-RE", cat="person", gloss="personal name", source="Gordon 1975", status="proposed", basis="external"),
 ]
-ALL = [e for e in from_knowledge() + SEMITIC if e["word"] in occ]
+PROP = [dict(e, status="accepted" if e["word"] in ("KU-RO", "PO-TO-KU-RO") and e["cat"] == "total" else "proposed")
+        for e in json.load(open(ROOT + "data/proposals.json")) if e["cat"] != "untestable"]   # analysis/proposals.py (owner's to-do A)
+ALL = [e for e in from_knowledge() + SEMITIC + PROP if e["word"] in occ]
 def pick(pred):
     seen, out = set(), []
     for e in ALL:
@@ -145,6 +149,14 @@ LEX = {
     "Proposed place names (Valério, Davis, others)": pick(lambda e: e["cat"].startswith("place:") and e["status"] != "accepted"),
     "Semitic etymologies (Gordon 1975; S. Davis 1959)": pick(lambda e: e["source"].startswith(("Gordon", "S. Davis", "Pope;"))),
     "Everything published, external basis only": pick(lambda e: e["basis"] == "external"),
+    "Younger's lexicon: names matched to Linear B": pick(lambda e: e["source"].startswith("Younger, Linear A Lexicon") and e["cat"] == "person"),
+    "Younger's lexicon: transaction terms and totals": pick(lambda e: e["source"].startswith("Younger, Linear A Lexicon") and e["cat"] in ("total", "transaction")),
+    "Younger's lexicon: heading words": pick(lambda e: e["cat"] == "heading"),
+    "Younger's lexicon: formula words": pick(lambda e: e["source"].startswith("Younger, Linear A Lexicon") and e["cat"] == "formula"),
+    "Younger's lexicon: places with a known location": pick(lambda e: e["source"].startswith("Younger, Linear A Lexicon") and e["cat"].startswith("place:")),
+    "Gordon (Semitic, 1957-1975)": pick(lambda e: e["source"].startswith("Gordon")),
+    "Groups and ranks of people (Pope, Uchitel, Finkelberg, Schrijver)": pick(lambda e: e["cat"] == "recipient"),
+    "All published proposals (every source, one row per word and prediction)": pick(lambda e: e.get("status") == "proposed"),
 }
 
 if CORPUS == "damos":   # Linear B control: standard Mycenaean readings (stable knowledge), same prediction rules

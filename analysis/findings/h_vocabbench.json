@@ -54,14 +54,28 @@
     "observed": "50 pairs; 13% of their Linear A documents carry those goods",
     "control": "11% for random Linear A words (p 0.27); inside Greek, Knossos → Pylos gives only 4 exact pairs (p 0.08): too little shared vocabulary for this test to work",
     "kind": "exploratory"
+   },
+   {
+    "label": "8 Dec: all published proposals collected systematically (120 rows, 107 words; Younger's lexicon, Gordon, S. Davis, Pope, Uchitel, Finkelberg, Schrijver, Facchetti, Valério, Davis, Salgarella, Thomas, Neumann), 10,000 draws",
+    "observed": "95 testable words fit 0.8 against 0.351 for frequency-matched words (p 0.0001); meanings shuffled 0.427 (p 0.0001)",
+    "control": "Linear B known meanings 0.48 vs 0.25 (p 0.0001; meanings shuffled 0.29)",
+    "kind": "control"
+   },
+   {
+    "label": "8 Dec: verdict per published proposal",
+    "observed": "too rare to judge: 52; fits: 42; untestable: 12; not in the corpus: 7; does not fit: 7",
+    "control": "Does not fit: KI-RO as a heading/total-type transaction term (it mostly stands inside lists after an entry's quantity, a sub-amount the rule does not encode), A-DU 'assessment', KU-RA 'total', KA-PA 'all', MU-RU 'issued', I-DA 'Ida'. Formula words are judged by findspot, which is how they were identified, so their fit is not evidence",
+    "kind": "control"
    }
   ],
-  "detail": "The bench (analysis/vocab_bench.py, data/vocab_bench.json) takes any list of word → meaning and scores it on every Linear A document. Every entry carries its basis: 'internal' (inferred from Linear A usage — the bench then only checks consistency), 'context-chosen' (an outside etymology picked because it fits a known context), 'findspot' (formula words, defined by where they are found) or 'external' (outside evidence, where a good fit is real support). It is a filter: it can show that a proposed meaning does not fit, and that a set of independent proposals fits better than chance; it cannot show that a meaning is right. Next: more published vocabularies (Luwian, Greek and other proposals), finer predictions (arithmetic for totals, formula slots), and the same bench on Linear B with known meanings.",
+  "detail": "The bench (analysis/vocab_bench.py, data/vocab_bench.json) takes any list of word → meaning and scores it on every Linear A document. Every entry carries its basis: 'internal' (inferred from Linear A usage — the bench then only checks consistency), 'context-chosen' (an outside etymology picked because it fits a known context), 'findspot' (formula words, defined by where they are found) or 'external' (outside evidence, where a good fit is real support). It is a filter: it can show that a proposed meaning does not fit, and that a set of independent proposals fits better than chance; it cannot show that a meaning is right. Next: more published vocabularies (Luwian, Greek and other proposals), finer predictions (arithmetic for totals, formula slots), and the same bench on Linear B with known meanings. 8 Dec: the bench now carries every published proposal we could collect (data/proposals.json, verdicts in data/proposals_verdicts.json). Taken together they fit far better than chance and better than with their meanings swapped, mostly because the names matched to Linear B, the heading and transaction words and the formula words sit where their kind predicts. Most single proposals (about 40%) concern words used once and cannot be judged. The 'transaction' rule now counts the whole heading (words before the first numbered entry), not only the first word.",
   "caveat": "Small and uneven: many proposed words occur once. The rules are coarse: on Linear B they miss genitive owners (we-da-ne-wo) and to-so written before goods signs until a 'quantity' was allowed to be a goods sign plus a number; KI-RO 'deficit' introduces sub-lists. Linear B to-so mostly heads a line or stands before other words and damaged numbers, so the 'total' rule (written for Linear A accounts) misses it. Place coordinates are approximate; Dikte is allowed both the Psychro cave and the Palaikastro temple of Diktaian Zeus. The frequency-matched null keeps each word's number of uses but not its site or genre.",
   "data": [
    "vocab_bench",
    "vocab_bench_lb",
-   "loan_goods"
+   "loan_goods",
+   "proposals.json",
+   "proposals_verdicts.json"
   ],
   "updated": "2026-12-08"
  }

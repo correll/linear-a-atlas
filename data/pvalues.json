@@ -251,27 +251,11 @@
    "survives_bh": true
   },
   {
-   "finding": "vocabbench",
-   "status": "open",
-   "label": "Meanings proposed from outside Linear A (16 words)",
-   "p": 0.0001,
-   "bh_threshold": 0.0106,
-   "survives_bh": true
-  },
-  {
-   "finding": "vocabbench",
-   "status": "open",
-   "label": "Proposed place names (5 words)",
-   "p": 0.0001,
-   "bh_threshold": 0.01093,
-   "survives_bh": true
-  },
-  {
    "finding": "meaningsearch",
    "status": "open",
    "label": "Step 2: Linear A's own outside labels, plus Linear B prototypes, plus local search (leave-one-out, 42 words)",
    "p": 0.0001,
-   "bh_threshold": 0.01126,
+   "bh_threshold": 0.0106,
    "survives_bh": true
   },
   {
@@ -279,13 +263,29 @@
    "status": "open",
    "label": "Step 5: are lists one kind of word? Pairs of labelled entries on the same document",
    "p": 0.0001,
-   "bh_threshold": 0.01159,
+   "bh_threshold": 0.01093,
    "survives_bh": true
   },
   {
    "finding": "meaningsearch",
    "status": "open",
    "label": "Step 6: one combined score (usage fit + list fit), improved by local search over all 953 word types (leave-one-out on 42 labelled words)",
+   "p": 0.0001,
+   "bh_threshold": 0.01126,
+   "survives_bh": true
+  },
+  {
+   "finding": "vocabbench",
+   "status": "open",
+   "label": "Meanings proposed from outside Linear A (16 words)",
+   "p": 0.0001,
+   "bh_threshold": 0.01159,
+   "survives_bh": true
+  },
+  {
+   "finding": "vocabbench",
+   "status": "open",
+   "label": "Proposed place names (5 words)",
    "p": 0.0001,
    "bh_threshold": 0.01192,
    "survives_bh": true
