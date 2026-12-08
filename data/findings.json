@@ -1598,6 +1598,11 @@
     "control": "8% (p 0.0003)"
    },
    {
+    "label": "Leaving out the R series, then R and N, then R, N and W",
+    "observed": "main corpus 19%, 16%, 17% (p 0.05, 0.10, 0.14)",
+    "control": "SigLA 31%, 29%, 24% (p 0.0003, 0.004, 0.03) against 8–10% chance"
+   },
+   {
     "label": "Same consonant, Linear B (65 signs)",
     "observed": "39%",
     "control": "5% (p 0.001)",
@@ -1635,7 +1640,7 @@
    }
   ],
   "detail": "In Linear B much of the vowel grouping comes from Greek endings (-o/-a/-e forms of one word in the same contexts). Its absence in Linear A, even when Linear B is cut down to the same number of words, fits the other signs that Linear A endings do not behave like Greek inflection. Greek written in a different syllabary (Cypriot) shows the same vowel grouping as Linear B, so it comes from the language, not the script. Only the I-signs keep together in Linear A as they do in Linear B. Merging vowels to test a smaller Minoan vowel system does not help either. Series differ. R, N and W signs keep close company with each other in both scripts. The P series is the most coherent in Linear B but one of the least in Linear A, and the J series also loosens; ZA and ZU are among each other's least similar signs. Those are the Linear B values most worth doubting for Linear A (series fit per sign in the data file). RA₂ (Linear B rya) is closest to RA, as its value predicts; PU₂ is not close to PU. Profiles for undeciphered signs are in the data file (e.g. *301 is closest to ZU, DU, SE; *118 to RU, NE, PU), but these are weak leads.",
-  "caveat": "Signs with at least 12 occurrences; Hellinger similarity of context counts. A consonant series could also share contexts for graphic or scribal reasons, but context here is the neighbouring signs, not the shapes. The result holds with right-hand neighbours alone (17% vs 6%, p 0.011) and without word position (p 0.027); left-hand neighbours alone give 15% vs 7% (p 0.055).",
+  "caveat": "Signs with at least 12 occurrences; Hellinger similarity of context counts. A consonant series could also share contexts for graphic or scribal reasons, but context here is the neighbouring signs, not the shapes. The result holds with right-hand neighbours alone (17% vs 6%, p 0.011) and without word position (p 0.027); left-hand neighbours alone give 15% vs 7% (p 0.055). In the main transcription the effect leans on the R series (and N and W); in SigLA it survives without them.",
   "data": [
    "company_cypriot",
    "sign_neighbors",
