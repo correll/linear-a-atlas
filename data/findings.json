@@ -417,8 +417,8 @@
   "id": "morph",
   "area": "Script and language",
   "status": "holds",
-  "title": "Prefixes A- and I- are real",
-  "claim": "Pairs like SA-RA₂ / A-SA-RA₂ and TA-JA / I-TA-JA occur far more often than chance.",
+  "title": "Prefix I- is real; A- pairs are no more than Greek shows",
+  "claim": "Pairs like TA-JA / I-TA-JA occur far more often than chance, and Greek Linear B has no such I- pattern. Pairs like SA-RA₂ / A-SA-RA₂ are also frequent, but Linear B shows an A- excess of about the same size.",
   "numbers": [
    {
     "label": "Word pairs differing by an A- prefix",
@@ -1114,52 +1114,6 @@
   ]
  },
  {
-  "id": "discdavis",
-  "area": "Phaistos Disc",
-  "status": "holds",
-  "title": "With Davis's own sign matches, the Disc reads more like Linear A than chance",
-  "claim": "Davis matched 14 Disc signs to Linear A signs by shape alone. With those values, 16 of the 23 distinct sign pairs inside Disc words occur inside Linear A words. That beats three controls: values shuffled among the 14 signs, frequency-matched random values, and a Disc with its signs scrambled.",
-  "numbers": [
-   {
-    "label": "Disc pairs found in Linear A words",
-    "observed": "16 of 23",
-    "control": "Davis reports 17 of 23 with Younger's transcription"
-   },
-   {
-    "label": "Values shuffled among the 14 signs",
-    "observed": "10.9 of 23",
-    "control": "p 0.027"
-   },
-   {
-    "label": "Frequency-matched random values",
-    "observed": "11.7 of 23",
-    "control": "p 0.043"
-   },
-   {
-    "label": "Disc scrambled, same values (hit rate)",
-    "observed": "49%",
-    "control": "real Disc 70%, p 0.004"
-   },
-   {
-    "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
-    "observed": 4,
-    "control": "1.6 with permuted values, 1.9 with a scrambled Disc (p 0.10–0.12): not significant"
-   },
-   {
-    "label": "Second test: sign-company structure of the Disc read with Davis's values vs Linear A (13 mapped signs, 106 tokens)",
-    "observed": "r −0.16 (p 0.89)",
-    "control": "Linear A samples of 61 words vs the rest: r 0.39–0.67; values shuffled: −0.15 to 0.23"
-   }
-  ],
-  "detail": "Mapping (Evans number → Linear A): 19 DA, 31 KU, 34 PI, 12 QE, 45 RA₂, 22 SA, 35 TE, 25 *86, 08 I, 16 KI, 29 MA, 23 NA, 36 NI, 07 TI (Davis 2026, Table 8.2). Counting every pair occurrence rather than distinct pairs gives 30 of 42 against 17.8–20.7 expected, the same picture. This supports a link between the Disc's script and Linear A's sign sequences; it does not give a reading of the Disc. A second, global test disagrees: under Davis's values the Disc's signs do not keep the same company as in Linear A, while 61-word samples of Linear A itself already do. The pair test rewards a handful of attested sign pairs; the company test asks whether the whole pattern fits. With 106 mapped tokens both are fragile.",
-  "caveat": "Modest effect from 23 pairs. The homomorphs were chosen by a researcher who knew the text; a blind re-matching of shapes by others would make the test stronger.",
-  "data": [
-   "disc_company",
-   "disc_davis"
-  ],
-  "updated": "2026-12-07"
- },
- {
   "id": "alternations",
   "area": "Script and language",
   "status": "open",
@@ -1498,5 +1452,51 @@
   "data": [
    "ligatures_sites"
   ]
+ },
+ {
+  "id": "discdavis",
+  "area": "Phaistos Disc",
+  "status": "open",
+  "title": "With Davis's sign matches, Disc sign pairs fit Linear A better than chance, but the Disc's overall sign pattern does not",
+  "claim": "Davis matched 14 Disc signs to Linear A signs by shape alone. With those values, 16 of the 23 distinct sign pairs inside Disc words occur inside Linear A words. That beats three controls: values shuffled among the 14 signs, frequency-matched random values, and a Disc with its signs scrambled.",
+  "numbers": [
+   {
+    "label": "Disc pairs found in Linear A words",
+    "observed": "16 of 23",
+    "control": "Davis reports 17 of 23 with Younger's transcription"
+   },
+   {
+    "label": "Values shuffled among the 14 signs",
+    "observed": "10.9 of 23",
+    "control": "p 0.027"
+   },
+   {
+    "label": "Frequency-matched random values",
+    "observed": "11.7 of 23",
+    "control": "p 0.043"
+   },
+   {
+    "label": "Disc scrambled, same values (hit rate)",
+    "observed": "49%",
+    "control": "real Disc 70%, p 0.004"
+   },
+   {
+    "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
+    "observed": 4,
+    "control": "1.6 with permuted values, 1.9 with a scrambled Disc (p 0.10–0.12): not significant"
+   },
+   {
+    "label": "Second test: sign-company structure of the Disc read with Davis's values vs Linear A (13 mapped signs, 106 tokens)",
+    "observed": "r −0.16 (p 0.89)",
+    "control": "Linear A samples of 61 words vs the rest: r 0.39–0.67; values shuffled: −0.15 to 0.23"
+   }
+  ],
+  "detail": "Mapping (Evans number → Linear A): 19 DA, 31 KU, 34 PI, 12 QE, 45 RA₂, 22 SA, 35 TE, 25 *86, 08 I, 16 KI, 29 MA, 23 NA, 36 NI, 07 TI (Davis 2026, Table 8.2). Counting every pair occurrence rather than distinct pairs gives 30 of 42 against 17.8–20.7 expected, the same picture. This supports a link between the Disc's script and Linear A's sign sequences; it does not give a reading of the Disc. A second, global test disagrees: under Davis's values the Disc's signs do not keep the same company as in Linear A, while 61-word samples of Linear A itself already do. The pair test rewards a handful of attested sign pairs; the company test asks whether the whole pattern fits. With 106 mapped tokens both are fragile.",
+  "caveat": "Modest effect from 23 pairs. The homomorphs were chosen by a researcher who knew the text; a blind re-matching of shapes by others would make the test stronger.",
+  "data": [
+   "disc_company",
+   "disc_davis"
+  ],
+  "updated": "2026-12-07"
  }
 ]
