@@ -65,6 +65,12 @@
     "observed": "393 words with evidence (2+ uses or list mates): 322 persons, 37 places, 33 transaction terms, 1 formula word",
     "control": "560 words stay open, 129 of them used once on offering objects",
     "kind": "exploratory"
+   },
+   {
+    "label": "Step 7, offering texts: the word right after the formula's first word (A-TA-I-*301-WA-JA)",
+    "observed": "13 different words in 14 inscriptions, each used once at one sanctuary (JA-DI-KI-TU at Iouktas, A-DI-KI-TE(-TE) at Palaikastro, TU-RU-SA at Kophinas, I-DA-MI at Syme…)",
+    "control": "the fixed formula words recur at 3–5 sites each: the second slot is the variable one — place, deity or dedicant",
+    "kind": "exploratory"
    }
   ],
   "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings).",
@@ -75,7 +81,8 @@
    "total_words",
    "kind_ensemble",
    "list_homogeneity",
-   "combined_kinds"
+   "combined_kinds",
+   "formula_slot2"
   ]
  }
 ]

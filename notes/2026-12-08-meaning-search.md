@@ -29,6 +29,8 @@ whether it makes sense, and improve the mapping by local search; word kinds make
 
 - Step 6 (`analysis/combined_kinds.py`): usage fit + list fit, local search over all 953 types. On the 42 labelled (mostly frequent) words the list term costs accuracy (74% → 67%); scrambled corpus 45% / 31%. Result: 393 words get a kind (322 persons, 37 places, 33 transaction, 1 formula); 560 stay open, 129 of them once-used words on offering objects. Use usage for frequent words and lists for once-used ones.
 
+- Step 7 (offering texts): the word after A-TA-I-*301-WA-JA is a different word at every sanctuary (13 words in 14 inscriptions, used once each), while the fixed formula words recur at 3–5 sites: the second slot is the variable one (place, deity or dedicant). JA-DI-KI-TU at Iouktas joins A-DI-KI-TE(-TE) at Palaikastro as a Dikte-like word.
+
 ## What this means for the proposal
 
 The score is everything. Usage profiles and kind sequences are too weak a score, even in Greek; Greek document
