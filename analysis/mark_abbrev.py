@@ -14,7 +14,7 @@ for d in aegean.load('lineara'):
     for i, t in enumerate(toks):
         if t.kind.value in ('word', 'unknown', 'logogram') and '-' not in t.text and '+' not in t.text and t.text.isalpha() and t.text.isupper() and t.text not in LOGO and t.text != 'DI':
             if i + 1 < len(toks) and toks[i + 1].kind.value == 'numeral': single[t.text] += 1
-marks = json.load(open('data/nodule_marks.json'))['marks']
+marks = {k: v for k, v in json.load(open('data/nodule_marks.json'))['marks'].items() if v >= 3}  # marks on 3+ nodules
 top = [s for s, _ in single.most_common(8)]
 k = len([m for m in marks if m in top])
 print(top, k, hypergeom.sf(k - 1, 60, len(marks), 8))

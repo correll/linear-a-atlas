@@ -1,6 +1,6 @@
 {
  "n": 82,
- "survive": 41,
+ "survive": 42,
  "rows": [
   {
    "finding": "kiro",
@@ -323,11 +323,19 @@
    "survives_bh": true
   },
   {
+   "finding": "nodulemarks",
+   "status": "holds",
+   "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
+   "p": 0.02,
+   "bh_threshold": 0.025,
+   "survives_bh": true
+  },
+  {
    "finding": "loanwords",
    "status": "open",
    "label": "KU-NI-SU on grain documents",
    "p": 0.024,
-   "bh_threshold": 0.025,
+   "bh_threshold": 0.02561,
    "survives_bh": true
   },
   {
@@ -335,7 +343,7 @@
    "status": "open",
    "label": "Values shuffled among the 14 signs",
    "p": 0.027,
-   "bh_threshold": 0.02561,
+   "bh_threshold": 0.02622,
    "survives_bh": false
   },
   {
@@ -343,7 +351,7 @@
    "status": "open",
    "label": "Only slot whose variant follows region: I-PI-NA-MA / I-PI-NA-MI-NA",
    "p": 0.03,
-   "bh_threshold": 0.02622,
+   "bh_threshold": 0.02683,
    "survives_bh": false
   },
   {
@@ -351,21 +359,13 @@
    "status": "holds",
    "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
    "p": 0.03,
-   "bh_threshold": 0.02683,
+   "bh_threshold": 0.02744,
    "survives_bh": false
   },
   {
    "finding": "alternations",
    "status": "open",
    "label": "D~R word pairs, Linear A (768 words)",
-   "p": 0.03,
-   "bh_threshold": 0.02744,
-   "survives_bh": false
-  },
-  {
-   "finding": "nodulemarks",
-   "status": "holds",
-   "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
    "p": 0.03,
    "bh_threshold": 0.02805,
    "survives_bh": false
