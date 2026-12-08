@@ -1249,42 +1249,6 @@
   "sigla_replication": "partly"
  },
  {
-  "id": "rings",
-  "area": "Seals and administration",
-  "status": "holds",
-  "title": "Rings are the seals that cross between sites, and they seldom carry writing",
-  "claim": "At Haghia Triada 31% of seals are rings (mostly metal). Of the seals known to have stamped clay both there and at other sites, 6 of 7 are rings. Rings also sit on a different class of nodule than stone seals, and their nodules rarely carry a written mark.",
-  "numbers": [
-   {
-    "label": "Cross-site seals from Haghia Triada that are rings",
-    "observed": "6 of 7",
-    "control": "31% base rate (binomial p 0.004)"
-   },
-   {
-    "label": "Rings on nodule class Wb (DBAS-HTC coding)",
-    "observed": "27 of 47 rings",
-    "control": "39 of 107 other seals; seal kind × nodule class p 0.005"
-   },
-   {
-    "label": "Seals with a written mark on their nodules",
-    "observed": "21% of rings",
-    "control": "31% of other seals"
-   },
-   {
-    "label": "Ring seals whose nodules mostly carry the KU/KA/SI/RO/TE/I mark set (rather than *301/ZE)",
-    "observed": "7 of 9",
-    "control": "stone seals 10 of 21 (Fisher p 0.23): a lead, too few seals to test"
-   }
-  ],
-  "detail": "Seal kinds and nodule classes from the Florence DBAS-HTC catalogue (154 seals). The cross-site set (Knossos, Sklavokambos, Gournia, Zakros, Thera) comes from Montecchi's study of 'replica rings' and Hallager. This fits seal chains of provenance at the top of the administration: ring holders, not ordinary seal users, sealed what moved between centres.",
-  "caveat": "The cross-site list was compiled by scholars studying rings, so rings are over-searched; a systematic match of all Haghia Triada seals against other sites' sealings (CMS) would remove that bias.",
-  "data": [
-   "seals",
-   "seal_links"
-  ],
-  "updated": "2026-12-07"
- },
- {
   "id": "signcompany",
   "area": "Script and language",
   "status": "open",
@@ -1735,42 +1699,6 @@
   ]
  },
  {
-  "id": "nodulemarks",
-  "area": "Seals and administration",
-  "status": "holds",
-  "title": "Seals share one set of nodule marks but each uses it in its own mix",
-  "claim": "This refines 'Each seal goes with one set of written marks'. Counted nodule by nodule, the marks KU, KA, SI and RO recur on many seals, so they are a shared code, but each busy seal uses them in its own proportions, and some seals use one mark almost only: CMS II.6 117 has KU on 37 of 38 nodules, CMS II.6 110 has *301 on 120 of 136. Marks are tied to the seal (the office) more than a common code alone would give.",
-  "numbers": [
-   {
-    "label": "Distinct marks per seal, summed over 28 seals (773 marked nodules)",
-    "observed": 75,
-    "control": "140 with marks shuffled among nodules (p 0.0002)"
-   },
-   {
-    "label": "KU/KA/SI/RO proportions across the six busy seals that mix them",
-    "observed": "χ² 51.4, Cramér's V 0.21",
-    "control": "p 7×10⁻⁶: the mix differs from seal to seal"
-   },
-   {
-    "label": "Same on the independent DBAS-HTC nodule catalogue",
-    "observed": "χ² 54.0, V 0.21",
-    "control": "p 3×10⁻⁶"
-   },
-   {
-    "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
-    "observed": "4 (KU, KA, SI, TE)",
-    "control": "about 1.3 expected if the 10 signs used as marks on 3+ nodules were drawn from ~60 syllabic signs (p 0.02); ZE and RO occur once each on tablets"
-   }
-  ],
-  "detail": "Busy seals: CMS II.6 11 (KA 58, SI 50, KU 42, RO 31, I 20, *301 15, TA 11, ZE 7), CMS II.6 101 (KU 31, KA 27, RO 21, SI 15), CMS II.6 28 (KA 27, RO 14, KU 8). An earlier version of this finding counted the marks recorded in the DBAS-HTC catalogue's mark field and concluded that busy seals used the same mix; those numbers are far below the nodule counts in the corpus (e.g. KA 4 vs 58 on CMS II.6 11), so that field is not a count of nodules, and the conclusion is withdrawn. Part of the code is shared with the tablets: KU, KA, SI and TE are also standard one-sign abbreviations in tablet entries, while ZE and RO, frequent as marks, are almost absent there. The ring CMS II.6 11 (two men walking; 253 nodules) also carries full words I-RA₂ (7), SI-KA (5) and DA-KA (5), written by at least three different hands; the marks I and SI could abbreviate the first two (a lead, not a test). All come from one deposit (Portico 11 and Room 13). GORILA gives each mark on this seal essentially one hand (I: 17 of 18 to Wa Scribe 63; SI: 39 of 39 to Scribe 68; KU: 34 of 35 to Scribe 84), but hands on one-sign marks can only be told apart within the same sign. Hallager (1996) notes for Khania roundels that one seal (his seal 13) was pressed on roundels written by at least three different hands, so seal and scribe were separate roles.",
-  "caveat": "Seal attributions are Younger's (CMS numbers) as given in lineara.xyz, checked against the DBAS-HTC nodule catalogue (Jasink & Valinoti); one-sign readings only; illegible marks left out. Nodules were often sealed in batches, so nodule counts are not independent and the p-values overstate the evidence; the size of the differences (KU 37 of 38 on one seal, *301 120 of 136 on another) does not depend on that. Prior work: Pope (1960) found 'no exclusive partiality' of any countermark for any seal at Haghia Triada and argued the marks could not be abbreviations; this finding agrees there is no exclusive tie but measures a strong partiality, and the abbreviation-overlap test bears on his second point. Hallager (2018) reports a Khania roundel seal that goes with AB 61 on ten roundels, a parallel case.",
-  "data": [
-   "nodule_marks"
-  ],
-  "added": "2026-12-07",
-  "updated": "2026-12-07"
- },
- {
   "id": "roles2",
   "area": "Administration",
   "status": "holds",
@@ -1975,5 +1903,77 @@
    "vowel_position"
   ],
   "sigla_replication": "yes"
+ },
+ {
+  "id": "nodulemarks",
+  "area": "Seals and administration",
+  "status": "open",
+  "title": "Seals share one set of nodule marks but each uses it in its own mix",
+  "claim": "This refines 'Each seal goes with one set of written marks'. Counted nodule by nodule, the marks KU, KA, SI and RO recur on many seals, so they are a shared code, but each busy seal uses them in its own proportions, and some seals use one mark almost only: CMS II.6 117 has KU on 37 of 38 nodules, CMS II.6 110 has *301 on 120 of 136. Marks are tied to the seal (the office) more than a common code alone would give.",
+  "numbers": [
+   {
+    "label": "Distinct marks per seal, summed over 28 seals (773 marked nodules)",
+    "observed": 75,
+    "control": "140 with marks shuffled among nodules (p 0.0002)"
+   },
+   {
+    "label": "KU/KA/SI/RO proportions across the six busy seals that mix them",
+    "observed": "χ² 51.4, Cramér's V 0.21",
+    "control": "p 7×10⁻⁶: the mix differs from seal to seal"
+   },
+   {
+    "label": "Same on the independent DBAS-HTC nodule catalogue",
+    "observed": "χ² 54.0, V 0.21",
+    "control": "p 3×10⁻⁶"
+   },
+   {
+    "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
+    "observed": "4 (KU, KA, SI, TE)",
+    "control": "about 1.3 expected if the 10 signs used as marks on 3+ nodules were drawn from ~60 syllabic signs (p 0.02); ZE and RO occur once each on tablets"
+   }
+  ],
+  "detail": "Busy seals: CMS II.6 11 (KA 58, SI 50, KU 42, RO 31, I 20, *301 15, TA 11, ZE 7), CMS II.6 101 (KU 31, KA 27, RO 21, SI 15), CMS II.6 28 (KA 27, RO 14, KU 8). An earlier version of this finding counted the marks recorded in the DBAS-HTC catalogue's mark field and concluded that busy seals used the same mix; those numbers are far below the nodule counts in the corpus (e.g. KA 4 vs 58 on CMS II.6 11), so that field is not a count of nodules, and the conclusion is withdrawn. Part of the code is shared with the tablets: KU, KA, SI and TE are also standard one-sign abbreviations in tablet entries, while ZE and RO, frequent as marks, are almost absent there. The ring CMS II.6 11 (two men walking; 253 nodules) also carries full words I-RA₂ (7), SI-KA (5) and DA-KA (5), written by at least three different hands; the marks I and SI could abbreviate the first two (a lead, not a test). All come from one deposit (Portico 11 and Room 13). GORILA gives each mark on this seal essentially one hand (I: 17 of 18 to Wa Scribe 63; SI: 39 of 39 to Scribe 68; KU: 34 of 35 to Scribe 84), but hands on one-sign marks can only be told apart within the same sign. Hallager (1996) notes for Khania roundels that one seal (his seal 13) was pressed on roundels written by at least three different hands, so seal and scribe were separate roles.",
+  "caveat": "Seal attributions are Younger's (CMS numbers) as given in lineara.xyz, checked against the DBAS-HTC nodule catalogue (Jasink & Valinoti); one-sign readings only; illegible marks left out. Nodules were often sealed in batches, so nodule counts are not independent and the p-values overstate the evidence; the size of the differences (KU 37 of 38 on one seal, *301 120 of 136 on another) does not depend on that. Prior work: Pope (1960) found 'no exclusive partiality' of any countermark for any seal at Haghia Triada and argued the marks could not be abbreviations; this finding agrees there is no exclusive tie but measures a strong partiality, and the abbreviation-overlap test bears on his second point. Hallager (2018) reports a Khania roundel seal that goes with AB 61 on ten roundels, a parallel case. Robustness (7 Dec): if nodules were sealed in batches of more than three identical ones, the KU/KA/SI/RO mix difference between seals would no longer be significant; the *301/ZE versus KA/KU/SI/RO/TE split survives batches of up to 20. Status set to open.",
+  "data": [
+   "nodule_marks"
+  ],
+  "added": "2026-12-07",
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "rings",
+  "area": "Seals and administration",
+  "status": "open",
+  "title": "Rings are the seals that cross between sites, and they seldom carry writing",
+  "claim": "At Haghia Triada 31% of seals are rings (mostly metal). Of the seals known to have stamped clay both there and at other sites, 6 of 7 are rings. Rings also sit on a different class of nodule than stone seals, and their nodules rarely carry a written mark.",
+  "numbers": [
+   {
+    "label": "Cross-site seals from Haghia Triada that are rings",
+    "observed": "6 of 7",
+    "control": "31% base rate (binomial p 0.004)"
+   },
+   {
+    "label": "Rings on nodule class Wb (DBAS-HTC coding)",
+    "observed": "27 of 47 rings",
+    "control": "39 of 107 other seals; seal kind × nodule class p 0.005"
+   },
+   {
+    "label": "Seals with a written mark on their nodules",
+    "observed": "21% of rings",
+    "control": "31% of other seals"
+   },
+   {
+    "label": "Ring seals whose nodules mostly carry the KU/KA/SI/RO/TE/I mark set (rather than *301/ZE)",
+    "observed": "7 of 9",
+    "control": "stone seals 10 of 21 (Fisher p 0.23): a lead, too few seals to test"
+   }
+  ],
+  "detail": "Seal kinds and nodule classes from the Florence DBAS-HTC catalogue (154 seals). The cross-site set (Knossos, Sklavokambos, Gournia, Zakros, Thera) comes from Montecchi's study of 'replica rings' and Hallager. This fits seal chains of provenance at the top of the administration: ring holders, not ordinary seal users, sealed what moved between centres.",
+  "caveat": "The cross-site list was compiled by scholars studying rings, so rings are over-searched; a systematic match of all Haghia Triada seals against other sites' sealings (CMS) would remove that bias. Robustness (7 Dec): if rings were twice as likely as stone seals to be traced across sites, 6 of 7 would no longer be significant (p 0.047); status set to open until all seals are matched.",
+  "data": [
+   "seals",
+   "seal_links"
+  ],
+  "updated": "2026-12-07"
  }
 ]
