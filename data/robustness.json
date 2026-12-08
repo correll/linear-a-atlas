@@ -53,5 +53,62 @@
    "script": "analysis/robust (inline)",
    "date": "2026-12-07"
   }
+ ],
+ "sealmarks": [
+  {
+   "check": "batches collapsed",
+   "verdict": "n/a",
+   "detail": "tried collapsing runs of consecutive catalogue numbers as sealing batches, but GORILA numbers the nodules by seal and inscription, so the runs reflect the editors' order, not batches; no find-context detail exists to define batches (858 of 885 nodules share one findspot)",
+   "script": "analysis/robust/rb_seals.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "batch-size sensitivity",
+   "verdict": "holds",
+   "detail": "15 seals with 5+ nodules of either class; the seal x class association stays significant if every nodule stood for a batch of up to 20 identical ones (chi-square p 0.00089 at that size); only 5 of 15 seals use both classes",
+   "script": "analysis/robust/rb_seals_sensitivity.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "nodulemarks": [
+  {
+   "check": "batches collapsed",
+   "verdict": "n/a",
+   "detail": "tried collapsing runs of consecutive catalogue numbers as sealing batches, but GORILA numbers the nodules by seal and inscription, so the runs reflect the editors' order, not batches; no find-context detail exists to define batches (858 of 885 nodules share one findspot)",
+   "script": "analysis/robust/rb_seals.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "batch-size sensitivity",
+   "verdict": "weakens",
+   "detail": "KU/KA/SI/RO mix across 7 seals stays significant if each nodule stood for a batch of up to 3 identical ones (p 0.00035); beyond that it is lost",
+   "script": "analysis/robust/rb_seals_sensitivity.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "sealpractice": [
+  {
+   "check": "batch-size sensitivity",
+   "verdict": "holds",
+   "detail": "25 seals; the seal x written table stays significant if each nodule stood for a batch of up to 20 (p 0.00018); the never-written seals have 75 nodules between them",
+   "script": "analysis/robust/rb_sealpractice.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "rings": [
+  {
+   "check": "S1 and S1b may be one ring",
+   "verdict": "holds",
+   "detail": "counting the two Knossos combat-scene rings as one gives 5 of 6 rings (binomial p 0.013)",
+   "script": "inline",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "ascertainment bias",
+   "verdict": "weakens",
+   "detail": "if scholars were twice as likely to trace a ring across sites as a stone seal, 6 of 7 would no longer be significant (p 0.047 at 2×, 0.084 at 2.5×); the bias is real (the list comes from ring studies), so the result is a lead until all seals are matched",
+   "script": "inline",
+   "date": "2026-12-07"
+  }
  ]
 }
