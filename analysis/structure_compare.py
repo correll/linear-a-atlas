@@ -17,6 +17,8 @@ rows = [
       linear_b=next((str(x['ratio']) for x in pl[1]['A_I'] if x['prefix'] == 'I'), '—'), cypriot='—'),
  dict(measure='Neighbouring signs share a vowel', finding='vowelagree', unit='× reshuffled', linear_a=vh['Linear A']['ratio'],
       linear_b=f"{vh['Linear B Knossos']['ratio']} / {vh['Linear B Pylos']['ratio']}", cypriot=vh['Cypriot (Greek)']['ratio']),
+ dict(measure='Adjacent identical signs (SA-SA, DI-DI…)', finding='vowelagree', unit='× reshuffled', linear_a=D('vowel_harmony')['reduplication']['Linear A']['ratio'],
+      linear_b=f"{D('vowel_harmony')['reduplication']['Linear B Knossos']['ratio']} / {D('vowel_harmony')['reduplication']['Linear B Pylos']['ratio']}", cypriot=D('vowel_harmony')['reduplication']['Cypriot (Greek)']['ratio']),
  dict(measure='Two-sign words', finding='endingspread', unit='share of word types', linear_a=pe['word_length']['Linear A']['two_sign_share'],
       linear_b=f"{pe['word_length']['Linear B Knossos']['two_sign_share']} / {pe['word_length']['Linear B Pylos']['two_sign_share']}", cypriot=pe['word_length']['Cypriot (Greek)']['two_sign_share']),
 ]

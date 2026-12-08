@@ -1360,44 +1360,6 @@
   "sigla_replication": "partly"
  },
  {
-  "id": "vowelagree",
-  "area": "Script and language",
-  "status": "open",
-  "added": "2026-12-07",
-  "title": "Neighbouring syllables share a vowel in Linear B, not in Linear A",
-  "claim": "In Linear B, two neighbouring signs in a word share their vowel a quarter to a third more often than when signs are reshuffled. Linear B spelling produces this: a consonant cluster is written with an empty vowel copied from the next syllable (ko-no-so for Knōssos). Linear A shows no such agreement. Either Minoan words had few consonant clusters, or the copy-vowel spelling rule was a Mycenaean addition rather than something inherited with the script.",
-  "numbers": [
-   {
-    "label": "Adjacent signs with the same vowel, Linear A (328-word samples)",
-    "observed": "0.98× shuffled",
-    "control": "27.5% vs 27.9%"
-   },
-   {
-    "label": "Same on the SigLA transcription",
-    "observed": "0.93× shuffled",
-    "control": "24.9% vs 26.6%"
-   },
-   {
-    "label": "Same, Linear B Knossos and Pylos",
-    "observed": "1.23× and 1.31×",
-    "control": "26.7% vs 21.7%; 29.1% vs 22.3%",
-    "kind": "control"
-   },
-   {
-    "label": "Same, Cypriot syllabary (Greek, other spelling rules)",
-    "observed": "1.05×",
-    "control": "24.0% vs 22.8%",
-    "kind": "control"
-   }
-  ],
-  "detail": "Word types without damage, sampled to the size of the Cypriot corpus; signs reshuffled within first, middle and last positions so that position effects are kept. The Cypriot syllabary follows its own rules for writing clusters and shows a smaller effect.",
-  "caveat": "A language with vowel harmony would push Linear A the other way; a language that avoids repeating vowels could hide a small copy-vowel effect. The test rests on the Linear B vowel values holding for Linear A, which 'Signs that Linear B gives the same consonant keep the same company' supports for consonants but not clearly for vowels.",
-  "data": [
-   "vowel_harmony"
-  ],
-  "sigla_replication": "yes"
- },
- {
   "id": "onelanguage",
   "area": "Script and language",
   "status": "holds",
@@ -1699,6 +1661,50 @@
   "caveat": "Linear A word lists mix names, headings and formula words. Greek personal names alone (Linear B words before the man/woman signs) show the same concentrated endings as Greek words in general, so a list made mostly of names would not hide them. Leaving out every damaged or uncertain word gives the same numbers (Linear A −0.02, Knossos −1.10, Pylos −0.87). Haghia Triada alone (−0.10) and all other sites together (+0.01) give the same picture, against −0.93 for Knossos at the same 200-word size.",
   "data": [
    "position_entropy"
+  ],
+  "sigla_replication": "yes"
+ },
+ {
+  "id": "vowelagree",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-07",
+  "title": "Neighbouring syllables share a vowel in Linear B, not in Linear A",
+  "claim": "In Linear B, two neighbouring signs in a word share their vowel a quarter to a third more often than when signs are reshuffled. Linear B spelling produces this: a consonant cluster is written with an empty vowel copied from the next syllable (ko-no-so for Knōssos). Linear A shows no such agreement. Either Minoan words had few consonant clusters, or the copy-vowel spelling rule was a Mycenaean addition rather than something inherited with the script.",
+  "numbers": [
+   {
+    "label": "Adjacent signs with the same vowel, Linear A (328-word samples)",
+    "observed": "0.98× shuffled",
+    "control": "27.5% vs 27.9%"
+   },
+   {
+    "label": "Same on the SigLA transcription",
+    "observed": "0.93× shuffled",
+    "control": "24.9% vs 26.6%"
+   },
+   {
+    "label": "Same, Linear B Knossos and Pylos",
+    "observed": "1.23× and 1.31×",
+    "control": "26.7% vs 21.7%; 29.1% vs 22.3%",
+    "kind": "control"
+   },
+   {
+    "label": "Same, Cypriot syllabary (Greek, other spelling rules)",
+    "observed": "1.05×",
+    "control": "24.0% vs 22.8%",
+    "kind": "control"
+   },
+   {
+    "label": "Adjacent identical signs (SA-SA, DI-DI, TE-TE…)",
+    "observed": "Linear A 2.0% of pairs, 0.81× reshuffled",
+    "control": "Knossos 0.47×, Pylos 0.49×, Cypriot 0.08×: Greek avoids repeating a syllable, Linear A much less so",
+    "kind": "control"
+   }
+  ],
+  "detail": "Word types without damage, sampled to the size of the Cypriot corpus; signs reshuffled within first, middle and last positions so that position effects are kept. The Cypriot syllabary follows its own rules for writing clusters and shows a smaller effect.",
+  "caveat": "A language with vowel harmony would push Linear A the other way; a language that avoids repeating vowels could hide a small copy-vowel effect. The test rests on the Linear B vowel values holding for Linear A, which 'Signs that Linear B gives the same consonant keep the same company' supports for consonants but not clearly for vowels.",
+  "data": [
+   "vowel_harmony"
   ],
   "sigla_replication": "yes"
  }

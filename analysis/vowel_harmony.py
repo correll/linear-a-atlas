@@ -40,3 +40,16 @@ for k, W in C.items():
     res[k] = dict(same_vowel=round(float(np.mean(obs)), 3), shuffled=round(float(np.mean(nul)), 3), ratio=round(float(np.mean(obs) / np.mean(nul)), 2))
     print(k, res[k])
 json.dump(dict(sample_words=n, results=res), open('/home/claude/linear-a-atlas/data/vowel_harmony.json', 'w'), indent=1)
+# adjacent identical signs (reduplication), same samples and controls
+def rep(W):
+    n = a = 0
+    for w in W:
+        for x, y in zip(w, w[1:]): n += 1; a += x == y
+    return a / n
+red = {}
+for k, W in C.items():
+    o = rep(W); nl = np.mean([rep(shuffled(W, rng)) for _ in range(100)])
+    red[k] = dict(share=round(o, 4), shuffled=round(float(nl), 4), ratio=round(float(o / nl), 2))
+print('reduplication', red)
+d = json.load(open('/home/claude/linear-a-atlas/data/vowel_harmony.json')); d['reduplication'] = red
+json.dump(d, open('/home/claude/linear-a-atlas/data/vowel_harmony.json', 'w'), indent=1)
