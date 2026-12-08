@@ -59,25 +59,25 @@
    "survives_bh": true
   },
   {
-   "finding": "rations",
-   "status": "holds",
-   "label": "Figs : wine, 11 tablets",
-   "p": 0.0002,
-   "bh_threshold": 0.00444,
-   "survives_bh": true
-  },
-  {
    "finding": "knossosnames",
    "status": "holds",
    "label": "Linear A words (3+ signs) in Knossos Linear B",
    "p": 0.0002,
-   "bh_threshold": 0.005,
+   "bh_threshold": 0.00444,
    "survives_bh": true
   },
   {
    "finding": "nodulemarks",
    "status": "holds",
    "label": "Distinct marks per seal, summed over 28 seals (773 marked nodules)",
+   "p": 0.0002,
+   "bh_threshold": 0.005,
+   "survives_bh": true
+  },
+  {
+   "finding": "rations",
+   "status": "holds",
+   "label": "Figs : wine, 11 tablets",
    "p": 0.0002,
    "bh_threshold": 0.00556,
    "survives_bh": true
@@ -243,25 +243,25 @@
    "survives_bh": true
   },
   {
-   "finding": "rations",
-   "status": "holds",
-   "label": "Cyperus : figs, 11 tablets",
-   "p": 0.005,
-   "bh_threshold": 0.01722,
-   "survives_bh": true
-  },
-  {
    "finding": "suffixpairs",
    "status": "open",
    "label": "Pairs with added -ME, Linear A",
    "p": 0.005,
-   "bh_threshold": 0.01778,
+   "bh_threshold": 0.01722,
    "survives_bh": true
   },
   {
    "finding": "rings",
    "status": "holds",
    "label": "Rings on nodule class Wb (DBAS-HTC coding)",
+   "p": 0.005,
+   "bh_threshold": 0.01778,
+   "survives_bh": true
+  },
+  {
+   "finding": "rations",
+   "status": "holds",
+   "label": "Cyperus : figs, 11 tablets",
    "p": 0.005,
    "bh_threshold": 0.01833,
    "survives_bh": true
@@ -379,17 +379,17 @@
    "survives_bh": false
   },
   {
-   "finding": "rations",
-   "status": "holds",
-   "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
+   "finding": "alternations",
+   "status": "open",
+   "label": "D~R word pairs, Linear A (768 words)",
    "p": 0.03,
    "bh_threshold": 0.02667,
    "survives_bh": false
   },
   {
-   "finding": "alternations",
-   "status": "open",
-   "label": "D~R word pairs, Linear A (768 words)",
+   "finding": "rations",
+   "status": "holds",
+   "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
    "p": 0.03,
    "bh_threshold": 0.02722,
    "survives_bh": false
