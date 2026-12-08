@@ -31,6 +31,11 @@
     "label": "Sign-company structure, Haghia Triada vs rest of Crete (677 words each): correlation",
     "observed": "r 0.47",
     "control": "Knossos vs Pylos Linear B at the same size: r 0.44–0.58; Linear A vs Linear B: r 0.02–0.14"
+   },
+   {
+    "label": "Sign-company correlation, Haghia Triada vs rest, on the SigLA transcription (382 words each)",
+    "observed": "r 0.42",
+    "control": "p 0.002; same range as Knossos vs Pylos"
    }
   ],
   "detail": "Divergence is the Jensen-Shannon distance between sign-pair distributions (with word starts and ends), divided by its mean over 1,000 random splits of the same documents. Haghia Triada stands out most, but by about as much as genre alone moves the numbers. This supports Davis's statistically argued view that Linear A writes one language across Crete. A second, independent measure agrees: which signs keep similar company inside words is as consistent between Haghia Triada and the rest of Crete as between Knossos and Pylos, and almost unrelated between Linear A and Linear B.",
@@ -39,7 +44,8 @@
    "company_regions",
    "power"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "sigla_replication": "yes"
  },
  {
   "id": "power",
