@@ -100,6 +100,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
 - [ ] **P1 Kinds and classes as a joint problem.** Re-derive kinds with all S, G, P factors at once (target: from
       65 to 150+ types at 80%+, calibrated). Add classes: person / recipient group / title; place / ethnic;
       total / deficit / heading term; formula verb / deity / dedicant; goods qualifier. Each class needs G1.
+      (`co/transaction_fields.py`: accounting terms by position — KU-RO total; KI-RO and five rarer in-list amount words;
+      heading terms U-MI-NA-SI, MA-KA-RI-TE; the usage model's ~70% 'transaction' words on sealings are wrong.)
       (8 Dec, `co/name_vs_group.py`: name vs designation is NOT separable by goods-sign-after, quantity size, tablet
       count or position — Linear B 50–62% leave-one-out; Linear A 'goods sign follows' 5 of 9 designations, 26 of 31
       names. Needs another kind of evidence: morphology, or headings that name a group.
@@ -129,8 +131,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       Token hygiene in `co/tokens.py` (goods/vessel signs tokenised as words). Raise these numbers.) Full solve; lexicon with marginals and bit ledger; per-artifact scores and the
       gibberish list; comparison with every published proposal (which the optimiser prefers, and why).
 - [~] **P5 What would help most.** (8 Dec, `co/voi_anchors.py`: per site, what one new anchor reaches — Zakros 21 words,
-      Palaikastro 12 of 13, Tylissos 8 of 17; Khania needs five. Still to do: value of a KN Zg 57/58 reading, of a
-      sign value, of a bilingual; feed `data/power.json` and the future-finds list.) Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
+      Palaikastro 12 of 13, Tylissos 8 of 17; Khania needs five. `co/voi_signs.py`: *301 22 word types, *118 17, *21F 13, *306 11; 52 signs
+      touch 182 types. Still to do: value of a KN Zg 57/58 reading, of a bilingual; feed `data/power.json` and the future-finds list.) Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
       a personnel list outside Haghia Triada, a bilingual, an undeciphered sign's value), the expected gain in
       settled words. Feeds "where to dig" (`data/power.json`) and the hypothesis graph's future finds.
 - [~] **P6 Site.** (8 Dec: evidence-store kinds shown on each word page as 'is probably a …' with probability, factors and bits, via
