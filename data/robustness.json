@@ -364,6 +364,13 @@
    "detail": "D~R pairs exceed relabelled consonants in both random halves 20 times of 20 (ratio per half median 4.7×, range 2.2–9.5×)",
    "script": "analysis/robust/rb_dr_splithalf.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "more relabellings",
+   "verdict": "weakens",
+   "detail": "with 3,000 random relabellings of the consonants: D~R 14 pairs against 2.8 on average (95th percentile 12, maximum 16), p 0.0283",
+   "script": "analysis/robust/rb_dr_moreperms.py",
+   "date": "2026-12-07"
   }
  ],
  "signvalues": [
