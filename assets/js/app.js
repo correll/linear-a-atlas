@@ -96,7 +96,8 @@
     const row = (k, v, cls) => { if (v == null || v === '' || (Array.isArray(v) && !v.length)) return; dl.append(el('dt', { text: k }), el('dd', { class: cls || null }, v)); };
     if (o.provisional) row('Status', [el('span', { class: 'flag', text: 'From the literature, not in GORILA or SigLA. ' }), o.source || '', ' ', safeUrl(o.source_url) ? el('a', { href: o.source_url, target: '_blank', rel: 'noopener', text: 'source' }) : '']);
     if (o.note) row('Note', o.note);
-    row('Reading', o.reading, 'mono');
+    row('Reading', o.words || o.reading, 'mono');
+    if (o.reading && o.reading !== o.words) row('With glosses', [el('span', { class: 'mono', text: o.reading }), el('span', { class: 'muted small', text: '  (lineara.xyz line; logograms in English and some interpretive glosses, e.g. "gives", which are not readings)' })]);
     if (o.sigla_reading) row('SigLA reads', o.reading_differs ? [el('span', { class: 'mono', text: o.sigla_reading }), el('span', { class: 'flag', text: '  differs' })] : el('span', { class: 'mono', text: o.sigla_reading }));
     const wl = (o.words || '').split(' ').filter((w) => w.includes('-'));
     if (wl.length) row('Words', wl.map((w, i) => [i ? ', ' : '', el('button', { class: 'wordlink', type: 'button', text: w, onclick: () => { location.hash = '#/words/' + encodeURIComponent(w); } })]).flat());
