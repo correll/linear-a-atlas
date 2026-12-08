@@ -6,6 +6,13 @@ Every known Linear A inscription in one place, each linked to its findspot, obje
 measurements, images and publications, together with a set of statistical tests, each run against a
 control, including the ones that failed.
 
+
+## Where it stands
+
+A standing summary, revised as results come in, is in [`notes/big-picture.md`](notes/big-picture.md): which
+hypotheses the evidence carries, what a proposed vocabulary can be checked against, and which future finds would
+decide most. Every permutation test uses 10,000 draws; old and new p-values are logged in `data/perm10k.json`.
+
 ## What is here
 
 | Page | What it shows |

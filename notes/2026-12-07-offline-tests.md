@@ -229,6 +229,7 @@ than readings; the map's 'Word → place' layer links DI-KI-TE to the Diktaian Z
 
 ## Tried and dropped
 
+Night of 8 Dec (scripts in `analysis/dropped/`): suffixed forms vs their base, where each stands on the document (only 6 Linear A pairs with both forms used twice; in Linear B suffixed forms keep the base's role, so the test measures relatedness, not case); classifier-first vs classifier-second in two-word list entries (18 Linear A entries on 7 tablets; Linear B itself is mixed, p 0.13–0.40); blind goods-loan test (kept in vocabbench as exploratory: no power even inside Greek).
 LB to-so totals as calibration (almost all damaged); MM→LM IB vocabulary continuity (21 word types);
 east/west and votive/admin company comparisons (too small); acrophony of abbreviations and of ligature
 components (not separable from frequency); affixed-word share votive vs admin (34% vs 34%); writing density
