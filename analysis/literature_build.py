@@ -101,7 +101,13 @@ def inscriptions(text):
 
 # ---------- Linear A words ----------
 cand = [x["word"] for x in words if x["n_docs"] >= 2 and x["word"].count("-") >= 1 and "*" not in x["word"]]
-WORD_RE = {wd: re.compile(r"(?<![A-Za-z\-])" + re.escape(wd).replace("\\-", "[-–]") + r"(?![A-Za-z\-])", re.I) for wd in cand}
+def _pat(wd):
+    p = re.escape(wd).replace("\\-", "[-–]")
+    for sub, d in (("₂", "2"), ("₃", "3")):
+        p = p.replace(sub, f"(?:{sub}|{d}|<sub>{d}</sub>)")
+    # no letter, digit, subscript or hyphen on either side, so SA-RA does not match inside SA-RA2
+    return re.compile(r"(?<![A-Za-z0-9₀-₉\-])" + p + r"(?![A-Za-z0-9₀-₉\-])", re.I)
+WORD_RE = {wd: _pat(wd) for wd in cand}
 def la_words(text):
     c = collections.Counter()
     for wd, r in WORD_RE.items():
@@ -196,7 +202,11 @@ for o, v in lit_obj.items():
 attention = [{"site": s, "documents": site_docs[s], "paper_mentions": site_att[s],
               "per_document": round(site_att[s] / site_docs[s], 2)} for s in site_docs if s and site_docs[s] >= 5]
 attention.sort(key=lambda x: -x["per_document"])
-stats = {"n_works": len(lit), "fulltext": sum(r["fulltext"] for r in lit), "access": acc_c, "kind": kind_c,
+# frequent words the literature rarely discusses (4+ documents), fewest works per document first
+wdocs = {x["word"]: x["n_docs"] for x in words}
+quiet = sorted(([w, n, len(lit_word.get(w, []))] for w, n in wdocs.items() if n >= 4 and "-" in w and "*" not in w),
+               key=lambda r: (r[2] / r[1], -r[1]))[:15]
+stats = {"n_works": len(lit), "quiet_words": quiet, "fulltext": sum(r["fulltext"] for r in lit), "access": acc_c, "kind": kind_c,
          "decades": sorted(dec.items()), "top_objects": top_obj, "top_words": top_word,
          "objects_cited": len(lit_obj), "attention_by_site": attention,
          "topics": collections.Counter(t for r in lit for t in r["topics"]).most_common()}
