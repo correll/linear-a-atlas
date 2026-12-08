@@ -145,4 +145,7 @@ match).
 4. Review older findings for comparison runs still counted in the p-value ledger (today's and the obvious
    Linear B ones are marked `"kind": "control"`).
 5. Run the new language tests on the Knossos sceptre text (KN Zg 57/58) once its reading is entered.
-6. Re-check older pairwise and permutation tests (before today) for the faces and entry-clustering issues.
+6. Re-check older pairwise and permutation tests for the faces and entry-clustering issues. Done so far:
+   tablet size (holds), scribe and goods (holds, smaller), KU-NI-SU loan (2 of 2, p 0.08), word roles (6 words
+   drop; not yet adopted), seal practice and nodule marks (batch caveat). Still to do: rations by entry,
+   commodity pairs, deposits.
