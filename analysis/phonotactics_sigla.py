@@ -19,5 +19,5 @@ KN, PY = lb('KN'), lb('PY')
 def dist(A, B):
     ca = collections.Counter(x for w in A for x in w); cb = collections.Counter(x for w in B for x in w); ks = sorted(set(ca) | set(cb))
     return jensenshannon([ca[k] for k in ks], [cb[k] for k in ks])
-rng = random.Random(1); dk = np.array([dist(LA, rng.sample(KN, len(LA))) for _ in range(300)]); dp = np.array([dist(LA, rng.sample(PY, len(LA))) for _ in range(300)])
+rng = random.Random(1); dk = np.array([dist(LA, rng.sample(KN, len(LA))) for _ in range(10000)]); dp = np.array([dist(LA, rng.sample(PY, len(LA))) for _ in range(10000)])
 print(len(LA), round(float(dk.mean()), 3), round(float(dp.mean()), 3), (dk < dp).mean())

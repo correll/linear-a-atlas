@@ -32,7 +32,7 @@ res = []
 for k, name in [(1, "signs"), (2, "sign pairs")]:
     n = min(len(LA), len(KN), len(PY))
     vals = collections.defaultdict(list)
-    for _ in range(300):
+    for _ in range(10000):
         la, kn, py = random.sample(LA, n), random.sample(KN, n), random.sample(PY, n)
         A, K, P = dist(la, k), dist(kn, k), dist(py, k)
         vals["A-KN"].append(js(A, K)); vals["A-PY"].append(js(A, P)); vals["KN-PY"].append(js(K, P))
