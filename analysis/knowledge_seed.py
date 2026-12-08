@@ -24,6 +24,7 @@ C21 = "W3083124647"   # Corazza, Ferrara, Montecchi, Tamburini, Valério 2021 (J
 U07 = "W2146255036"   # Uchitel 2007, Kadmos 45
 Y15 = "W645155654"    # Younger 2015, Pyrgos and Gournia roundels: suffixes, prefixes
 T14 = "W2329393875"   # Tomas 2014, Minoan Potnia in written sources
+K24 = "WARI1841"      # Kanta, Nakassis, Palaima & Perna 2024 (Ariadne Suppl. 5), the Knossos ivory sceptre
 
 FACTS = [
     # ---- transaction vocabulary -------------------------------------------------------------
@@ -193,6 +194,14 @@ FACTS = [
     ("w:A-SA-SA-RA-ME", "means", "a goddess name like Hittite Ishhara or Asherah", "contested", ["Owens 1996"], [T14], "Rests on sound likeness only."),
     ("m:JA-", "means", "a glide written after a word ending in a vowel", "proposed", ["Pope & Goold 1955"], [T14], ""),
     ("m:-ME", "means", "a suffix or possessive pronoun", "proposed", ["Georgiev 1983"], [T14], "In JA-SA-SA-RA-ME."),
+    # ---- the Knossos ivory sceptre (preliminary publication, Kanta et al. 2024) -------------------------
+    ("doc:KN Zg 57", "is", "an ivory ring from the cult centre of Knossos (Anetaki plot), about 119 signs on four faces: the longest Linear A inscription", "accepted", ["Kanta et al. 2024"], [K24], "Full reading not yet published."),
+    ("doc:KN Zg 57", "contains", "no numerals; signs set in framed panels (metopes) instead of word dividers; read left to right", "accepted", ["Kanta et al. 2024"], [K24], ""),
+    ("doc:KN Zg 57", "records", "12 animals, at least ten vases (some with a syllabic sign in ligature), textiles, hides, olives: the elements of a ritual feast", "proposed", ["Kanta et al. 2024"], [K24], ""),
+    ("doc:KN Zg 57", "has_few_parallels", "few of its sign groups occur elsewhere in Linear A", "accepted", ["Kanta et al. 2024"], [K24], ""),
+    ("doc:KN Zg 58", "is", "an ivory handle found with the ring: an accounting text with numerals and fractions, by a different hand", "accepted", ["Kanta et al. 2024"], [K24], ""),
+    ("doc:KN Zg 58", "fractions", "six fraction signs in sequence, giving their relative order, which differs from all values proposed so far", "proposed", ["Kanta et al. 2024"], [K24], "Bears on the fraction debate (Corazza et al. 2021, Schrijver 2014)."),
+    ("doc:KN Zg 58", "contains", "two signs otherwise known only from Cretan Hieroglyphic (*180, *181)", "accepted", ["Kanta et al. 2024"], [K24], ""),
 ]
 
 # What this project's findings add (layer 'measured'). Last field: how it sits with the literature.
