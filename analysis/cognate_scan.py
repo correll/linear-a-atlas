@@ -91,6 +91,16 @@ def greek_lex(exclude=frozenset()):
             w = "".join(c for c in unicodedata.normalize("NFD", w) if unicodedata.category(c) != "Mn")
             rows.append((w, "".join(GREEK.get(c, "") for c in w), "-"))
     return rows
+IPA = {"ɛ": "E", "ɔ": "O", "y": "U", "θ": "T", "ð": "D", "ɡ": "G", "ŋ": "N", "ɸ": "P", "β": "B", "ɣ": "G", "x": "K", "ʝ": "J", "ç": "K",
+       "c": "K", "ɟ": "G", "ɲ": "N", "ʍ": "W", "f": "P", "v": "W", "h": "", "ʰ": "", "ː": ""}
+def greek_ind():
+    """Independent Ancient Greek list (2,000 words in IPA, phonetic-prior validation set of ancient-scripts-datasets),
+    not drawn from Linear B"""
+    rows = []
+    for w in sorted(set(open("/home/claude/dl/lex/asd/data/validation_phonetic_prior/osc/known_grc.txt").read().split())):
+        s = "".join(c for c in unicodedata.normalize("NFD", w.lower()) if unicodedata.category(c) != "Mn")
+        rows.append((w, "".join(IPA.get(c, GREEK.get(c, c.upper() if c.isascii() and c.isalpha() else "")) for c in s), "-"))
+    return rows
 def index(rows):
     I = collections.defaultdict(list)
     for w, sca, gl in rows:
@@ -119,6 +129,7 @@ if __name__ == "__main__":
     res = {}
     if os.environ.get("SCAN_GREEK_ONLY"): LANGS.clear()
     langs = [(c, n, lex(c)) for c, n in LANGS.items() if os.path.exists(LEXDIR + c + ".tsv")] + [("grc", "Greek (Mycenaean-attested forms)", greek_lex())]
+    langs.append(("grc-ind", "Greek, independent list (2,000 words)", greek_ind()))
     if CORP != "lineara": langs.append(("grc-ho", "Greek, held out (forms of the sampled words removed)", greek_lex(frozenset(V))))
     for code, name, rows in langs:
         I = index(rows); obs = count(V, I); null = np.array([count(p, I) for p in P])

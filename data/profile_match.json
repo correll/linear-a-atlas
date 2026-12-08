@@ -1,0 +1,357 @@
+{
+ "draws": 1000,
+ "merge_o_u": false,
+ "feature_set": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "features": "vowels, consonant class, final vowel, length, vowel-initial",
+ "results": {
+  "Linear A": {
+   "words": 758,
+   "distance": {
+    "Hittite": 0.2182,
+    "Luwian": 0.4883,
+    "Hurrian": 0.2642,
+    "Urartian": 0.3221,
+    "Hattic": 0.3789,
+    "Ugaritic": 0.6028,
+    "Phoenician": 0.5051,
+    "Eblaite": 0.7352,
+    "Proto-Semitic": 0.8476,
+    "Etruscan": 0.2595,
+    "Lycian": 0.1963,
+    "Lydian": 0.3229,
+    "Elamite": 0.282,
+    "Greek, independent list": 0.3934,
+    "Greek, Linear-B-derived list": 0.4678
+   },
+   "order": [
+    "Lycian",
+    "Hittite",
+    "Etruscan",
+    "Hurrian",
+    "Elamite",
+    "Urartian",
+    "Lydian",
+    "Hattic",
+    "Greek, independent list",
+    "Greek, Linear-B-derived list",
+    "Luwian",
+    "Phoenician",
+    "Ugaritic",
+    "Eblaite",
+    "Proto-Semitic"
+   ],
+   "closest_share": {
+    "Lycian": 0.904,
+    "Hittite": 0.096,
+    "Etruscan": 0.0,
+    "Hurrian": 0.0,
+    "Elamite": 0.0,
+    "Urartian": 0.0,
+    "Lydian": 0.0,
+    "Hattic": 0.0,
+    "Greek, independent list": 0.0,
+    "Greek, Linear-B-derived list": 0.0,
+    "Luwian": 0.0,
+    "Phoenician": 0.0,
+    "Ugaritic": 0.0,
+    "Eblaite": 0.0,
+    "Proto-Semitic": 0.0
+   },
+   "median_rank": {
+    "Lycian": 1.0,
+    "Hittite": 2.0,
+    "Etruscan": 3.0,
+    "Hurrian": 4.0,
+    "Elamite": 5.0,
+    "Urartian": 6.0,
+    "Lydian": 7.0,
+    "Hattic": 8.0,
+    "Greek, independent list": 9.0,
+    "Greek, Linear-B-derived list": 10.0,
+    "Luwian": 11.0,
+    "Phoenician": 12.0,
+    "Ugaritic": 13.0,
+    "Eblaite": 14.0,
+    "Proto-Semitic": 15.0
+   }
+  },
+  "Linear B, all sites": {
+   "words": 758,
+   "distance": {
+    "Hittite": 0.8085,
+    "Luwian": 0.9204,
+    "Hurrian": 0.8324,
+    "Urartian": 0.8654,
+    "Hattic": 1.0661,
+    "Ugaritic": 1.2264,
+    "Phoenician": 0.885,
+    "Eblaite": 1.1612,
+    "Proto-Semitic": 1.4762,
+    "Etruscan": 0.7426,
+    "Lycian": 0.6448,
+    "Lydian": 0.6842,
+    "Elamite": 1.0007,
+    "Greek, independent list": 0.1166,
+    "Greek, Linear-B-derived list": 0.0952
+   },
+   "order": [
+    "Greek, Linear-B-derived list",
+    "Greek, independent list",
+    "Lycian",
+    "Lydian",
+    "Etruscan",
+    "Hittite",
+    "Hurrian",
+    "Urartian",
+    "Phoenician",
+    "Luwian",
+    "Elamite",
+    "Hattic",
+    "Eblaite",
+    "Ugaritic",
+    "Proto-Semitic"
+   ],
+   "closest_share": {
+    "Greek, Linear-B-derived list": 0.999,
+    "Greek, independent list": 0.001,
+    "Lycian": 0.0,
+    "Lydian": 0.0,
+    "Etruscan": 0.0,
+    "Hittite": 0.0,
+    "Hurrian": 0.0,
+    "Urartian": 0.0,
+    "Phoenician": 0.0,
+    "Luwian": 0.0,
+    "Elamite": 0.0,
+    "Hattic": 0.0,
+    "Eblaite": 0.0,
+    "Ugaritic": 0.0,
+    "Proto-Semitic": 0.0
+   },
+   "median_rank": {
+    "Greek, Linear-B-derived list": 1.0,
+    "Greek, independent list": 2.0,
+    "Lycian": 3.0,
+    "Lydian": 4.0,
+    "Etruscan": 5.0,
+    "Hittite": 6.0,
+    "Hurrian": 7.0,
+    "Urartian": 8.0,
+    "Phoenician": 9.0,
+    "Luwian": 10.0,
+    "Elamite": 11.0,
+    "Hattic": 12.0,
+    "Eblaite": 13.0,
+    "Ugaritic": 14.0,
+    "Proto-Semitic": 15.0
+   }
+  },
+  "Linear B, Knossos": {
+   "words": 758,
+   "distance": {
+    "Hittite": 0.7646,
+    "Luwian": 0.961,
+    "Hurrian": 0.818,
+    "Urartian": 0.8774,
+    "Hattic": 1.0117,
+    "Ugaritic": 1.141,
+    "Phoenician": 0.8337,
+    "Eblaite": 1.1154,
+    "Proto-Semitic": 1.3989,
+    "Etruscan": 0.7259,
+    "Lycian": 0.6469,
+    "Lydian": 0.6306,
+    "Elamite": 0.9469,
+    "Greek, independent list": 0.1724,
+    "Greek, Linear-B-derived list": 0.1477
+   },
+   "order": [
+    "Greek, Linear-B-derived list",
+    "Greek, independent list",
+    "Lydian",
+    "Lycian",
+    "Etruscan",
+    "Hittite",
+    "Hurrian",
+    "Phoenician",
+    "Urartian",
+    "Elamite",
+    "Luwian",
+    "Hattic",
+    "Eblaite",
+    "Ugaritic",
+    "Proto-Semitic"
+   ],
+   "closest_share": {
+    "Greek, Linear-B-derived list": 1.0,
+    "Greek, independent list": 0.0,
+    "Lydian": 0.0,
+    "Lycian": 0.0,
+    "Etruscan": 0.0,
+    "Hittite": 0.0,
+    "Hurrian": 0.0,
+    "Phoenician": 0.0,
+    "Urartian": 0.0,
+    "Elamite": 0.0,
+    "Luwian": 0.0,
+    "Hattic": 0.0,
+    "Eblaite": 0.0,
+    "Ugaritic": 0.0,
+    "Proto-Semitic": 0.0
+   },
+   "median_rank": {
+    "Greek, Linear-B-derived list": 1.0,
+    "Greek, independent list": 2.0,
+    "Lydian": 3.0,
+    "Lycian": 4.0,
+    "Etruscan": 5.0,
+    "Hittite": 6.0,
+    "Hurrian": 7.0,
+    "Phoenician": 8.0,
+    "Urartian": 9.0,
+    "Elamite": 11.0,
+    "Luwian": 10.0,
+    "Hattic": 12.0,
+    "Eblaite": 13.0,
+    "Ugaritic": 14.0,
+    "Proto-Semitic": 15.0
+   }
+  },
+  "lexicon_vowels": {
+   "Hittite": [
+    0.491,
+    0.092,
+    0.238,
+    0.001,
+    0.179
+   ],
+   "Luwian": [
+    0.559,
+    0.002,
+    0.327,
+    0.001,
+    0.111
+   ],
+   "Hurrian": [
+    0.336,
+    0.13,
+    0.363,
+    0.019,
+    0.153
+   ],
+   "Urartian": [
+    0.269,
+    0.118,
+    0.39,
+    0.0,
+    0.223
+   ],
+   "Hattic": [
+    0.396,
+    0.103,
+    0.24,
+    0.001,
+    0.259
+   ],
+   "Ugaritic": [
+    0.433,
+    0.012,
+    0.127,
+    0.006,
+    0.422
+   ],
+   "Phoenician": [
+    0.623,
+    0.109,
+    0.109,
+    0.074,
+    0.086
+   ],
+   "Eblaite": [
+    0.409,
+    0.017,
+    0.133,
+    0.0,
+    0.441
+   ],
+   "Proto-Semitic": [
+    0.759,
+    0.001,
+    0.171,
+    0.001,
+    0.069
+   ],
+   "Etruscan": [
+    0.415,
+    0.21,
+    0.192,
+    0.013,
+    0.17
+   ],
+   "Lycian": [
+    0.339,
+    0.316,
+    0.251,
+    0.001,
+    0.092
+   ],
+   "Lydian": [
+    0.451,
+    0.128,
+    0.263,
+    0.092,
+    0.066
+   ],
+   "Elamite": [
+    0.386,
+    0.077,
+    0.312,
+    0.001,
+    0.225
+   ],
+   "Greek, independent list": [
+    0.231,
+    0.259,
+    0.208,
+    0.218,
+    0.084
+   ],
+   "Greek, Linear-B-derived list": [
+    0.238,
+    0.224,
+    0.207,
+    0.247,
+    0.084
+   ]
+  },
+  "corpus_vowels": {
+   "Linear A": [
+    0.411,
+    0.141,
+    0.249,
+    0.03,
+    0.169
+   ],
+   "Linear B, all sites": [
+    0.273,
+    0.228,
+    0.152,
+    0.27,
+    0.077
+   ],
+   "Linear B, Knossos": [
+    0.298,
+    0.185,
+    0.162,
+    0.271,
+    0.085
+   ]
+  }
+ }
+}
