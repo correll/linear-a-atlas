@@ -1622,49 +1622,6 @@
   "sigla_replication": "yes"
  },
  {
-  "id": "endingspread",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-07",
-  "title": "Linear A has no small set of favourite word endings; Greek does, in either script",
-  "claim": "In Greek, a handful of endings covers a large share of words, so the last sign of a word is much less varied than its middle signs. This holds in Linear B at Knossos and at Pylos and in the Cypriot syllabary. In Linear A the last sign is as varied as the middle ones: there is no compact set of inflectional endings of the Greek kind.",
-  "numbers": [
-   {
-    "label": "Entropy of last sign minus middle signs (bits; 291-word samples)",
-    "observed": "Linear A −0.02 ± 0.06",
-    "control": "Linear B Knossos −1.02 ± 0.10, Pylos −0.87 ± 0.10, Cypriot −0.83"
-   },
-   {
-    "label": "Same on the SigLA transcription",
-    "observed": "−0.02 bits; top-5 endings 29%",
-    "control": "unchanged"
-   },
-   {
-    "label": "Share of word types ending in the 5 commonest final signs",
-    "observed": "Linear A 30%",
-    "control": "Knossos 50%, Pylos 41%, Cypriot 46%"
-   },
-   {
-    "label": "Linear B words written just before VIR or MUL (people, mostly names; 324 types)",
-    "observed": "last − middle −1.05 bits; top-5 endings 51%",
-    "control": "so Greek names show the concentrated endings too",
-    "kind": "control"
-   },
-   {
-    "label": "Two-sign words among word types (no damage)",
-    "observed": "Linear A 37%; mean 3.05 signs",
-    "control": "Knossos 15%, Pylos 8%, Cypriot 21%; means 3.44–4.06",
-    "kind": "control"
-   }
-  ],
-  "detail": "Word types of three or more signs, sampled to the size of the Cypriot corpus, 20–50 samples each. This sits with 'Word beginnings behave like Linear B; word endings do not', 'Words differing in their last sign stay together in Linear B, not in Linear A' and the missing vowel grouping in 'Signs that Linear B gives the same consonant keep the same company'. Linear A words are also shorter, with many more two-sign words, as expected if there is no ending syllable on most words (two-sign words could also be abbreviations). Two-sign words also reappear differently inside longer words: in Greek they turn up as the start of a longer word more than as its end (enrichment over chance 1.46× vs 1.13× at Knossos, 1.55× vs 1.28× at Pylos, 1.82× vs 1.54× in Cypriot), as stems do before endings; in Linear A slightly more as the end (1.32× vs 1.54×), as words would behind prefixes. Descriptive only.",
-  "caveat": "Linear A word lists mix names, headings and formula words. Greek personal names alone (Linear B words before the man/woman signs) show the same concentrated endings as Greek words in general, so a list made mostly of names would not hide them. Leaving out every damaged or uncertain word gives the same numbers (Linear A −0.02, Knossos −1.10, Pylos −0.87). Haghia Triada alone (−0.10) and all other sites together (+0.01) give the same picture, against −0.93 for Knossos at the same 200-word size.",
-  "data": [
-   "position_entropy"
-  ],
-  "sigla_replication": "yes"
- },
- {
   "id": "vowelagree",
   "area": "Script and language",
   "status": "open",
@@ -1696,7 +1653,7 @@
    },
    {
     "label": "Adjacent identical signs (SA-SA, DI-DI, TE-TE…)",
-    "observed": "Linear A 2.0% of pairs, 0.81× reshuffled",
+    "observed": "Linear A 2.0% of pairs, 0.81× reshuffled; SigLA 0.72×",
     "control": "Knossos 0.47×, Pylos 0.49×, Cypriot 0.08×: Greek avoids repeating a syllable, Linear A much less so",
     "kind": "control"
    }
@@ -1705,6 +1662,49 @@
   "caveat": "A language with vowel harmony would push Linear A the other way; a language that avoids repeating vowels could hide a small copy-vowel effect. The test rests on the Linear B vowel values holding for Linear A, which 'Signs that Linear B gives the same consonant keep the same company' supports for consonants but not clearly for vowels.",
   "data": [
    "vowel_harmony"
+  ],
+  "sigla_replication": "yes"
+ },
+ {
+  "id": "endingspread",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-07",
+  "title": "Linear A has no small set of favourite word endings; Greek does, in either script",
+  "claim": "In Greek, a handful of endings covers a large share of words, so the last sign of a word is much less varied than its middle signs. This holds in Linear B at Knossos and at Pylos and in the Cypriot syllabary. In Linear A the last sign is as varied as the middle ones: there is no compact set of inflectional endings of the Greek kind.",
+  "numbers": [
+   {
+    "label": "Entropy of last sign minus middle signs (bits; 291-word samples)",
+    "observed": "Linear A −0.02 ± 0.06",
+    "control": "Linear B Knossos −1.02 ± 0.10, Pylos −0.87 ± 0.10, Cypriot −0.83"
+   },
+   {
+    "label": "Same on the SigLA transcription",
+    "observed": "−0.02 bits; top-5 endings 29%",
+    "control": "unchanged"
+   },
+   {
+    "label": "Share of word types ending in the 5 commonest final signs",
+    "observed": "Linear A 30%",
+    "control": "Knossos 50%, Pylos 41%, Cypriot 46%"
+   },
+   {
+    "label": "Linear B words written just before VIR or MUL (people, mostly names; 324 types)",
+    "observed": "last − middle −1.05 bits; top-5 endings 51%",
+    "control": "so Greek names show the concentrated endings too",
+    "kind": "control"
+   },
+   {
+    "label": "Two-sign words among word types (no damage)",
+    "observed": "Linear A 37% (SigLA 37%); mean 3.05 signs",
+    "control": "Knossos 15%, Pylos 8%, Cypriot 21%; means 3.44–4.06",
+    "kind": "control"
+   }
+  ],
+  "detail": "Word types of three or more signs, sampled to the size of the Cypriot corpus, 20–50 samples each. This sits with 'Word beginnings behave like Linear B; word endings do not', 'Words differing in their last sign stay together in Linear B, not in Linear A' and the missing vowel grouping in 'Signs that Linear B gives the same consonant keep the same company'. Linear A words are also shorter, with many more two-sign words, as expected if there is no ending syllable on most words (two-sign words could also be abbreviations). Two-sign words also reappear differently inside longer words: in Greek they turn up as the start of a longer word more than as its end (enrichment over chance 1.46× vs 1.13× at Knossos, 1.55× vs 1.28× at Pylos, 1.82× vs 1.54× in Cypriot), as stems do before endings; in Linear A slightly more as the end (1.32× vs 1.54×), as words would behind prefixes. Descriptive only.",
+  "caveat": "Linear A word lists mix names, headings and formula words. Greek personal names alone (Linear B words before the man/woman signs) show the same concentrated endings as Greek words in general, so a list made mostly of names would not hide them. Leaving out every damaged or uncertain word gives the same numbers (Linear A −0.02, Knossos −1.10, Pylos −0.87). Haghia Triada alone (−0.10) and all other sites together (+0.01) give the same picture, against −0.93 for Knossos at the same 200-word size.",
+  "data": [
+   "position_entropy"
   ],
   "sigla_replication": "yes"
  }
