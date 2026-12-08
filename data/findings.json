@@ -1485,9 +1485,15 @@
     "label": "Both against documents drawn at random",
     "observed": "58% and 31%",
     "control": "95% expected: both are local, words far more so (p 0.0005 each)"
+   },
+   {
+    "label": "Linear B (Knossos, Pylos, Thebes, Mycenae, Tiryns): ligatures vs words on 3+ documents at 2+ sites",
+    "observed": "8 of 22 (36%) vs 215 of 633 (34%)",
+    "control": "no difference (p 0.49)",
+    "kind": "control"
    }
   ],
-  "detail": "Shared ligatures include OLE+KI, OLE+MI, OLE+NE, OLE+RI, OLE+TA, OLE+TU, OLE+U, GRA+PA, GRA+F, CYP+E, *304+PA, MI+JA+RU and MI+JA+I.",
+  "detail": "Shared ligatures include OLE+KI, OLE+MI, OLE+NE, OLE+RI, OLE+TA, OLE+TU, OLE+U, GRA+PA, GRA+F, CYP+E, *304+PA, MI+JA+RU and MI+JA+I. Linear B shows no such gap: there, Greek common words cross sites as often as ligatures do. In Linear A the vocabulary on the tablets is unusually local compared with the shared notation for goods.",
   "caveat": "Haghia Triada supplies most documents; only ligatures and words without damage marks counted.",
   "data": [
    "ligatures_sites"
