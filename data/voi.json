@@ -1,0 +1,66 @@
+{
+ "linear_a_lists": 148,
+ "linear_b_lists": 361,
+ "draws": 200,
+ "baseline": {
+  "key_words_present": 77.9,
+  "anchors": 25.6,
+  "settled": 8.3,
+  "right": 7.3,
+  "accuracy": 0.878
+ },
+ "gains": {
+  "+10 anchors, random": {
+   "more_settled": 1.27,
+   "interval": [
+    -4.0,
+    5.0
+   ],
+   "more_right": 0.9,
+   "interval_right": [
+    -3.0,
+    6.0
+   ],
+   "accuracy_of_gain": 0.705
+  },
+  "+10 anchors, best placed": {
+   "more_settled": 0.28,
+   "interval": [
+    -4.0,
+    4.1
+   ],
+   "more_right": 0.06,
+   "interval_right": [
+    -5.0,
+    3.1
+   ],
+   "accuracy_of_gain": 0.214
+  },
+  "+50 tablets": {
+   "more_settled": 1.45,
+   "interval": [
+    -1.0,
+    7.0
+   ],
+   "more_right": 1.36,
+   "interval_right": [
+    -1.0,
+    7.0
+   ],
+   "accuracy_of_gain": 0.934
+  },
+  "+1 unit list": {
+   "more_settled": 0.2,
+   "interval": [
+    0.0,
+    2.0
+   ],
+   "more_right": 0.2,
+   "interval_right": [
+    0.0,
+    2.0
+   ],
+   "accuracy_of_gain": 1.0
+  }
+ }
+}

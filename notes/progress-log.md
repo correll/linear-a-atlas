@@ -65,3 +65,4 @@
 - 8 Dec: steps 31–34: voi_signs, transaction_fields, sealing_words, sign_variants, readings (on lexicon.html); report notes/2026-12-08-constraint-optimisation.md.
 - 8 Dec: step 35 totals_solve: KU-RO sums under one rule 9/32 exact, 13 near (chance 0.7, p 0.0001); failures are damage and known mismatches, not sectioning; totals fix only the 1/2 sign.
 - 8 Dec: step 36 goods_fields (negative): goods-sign ties do not predict a goods meaning on Linear B (24% vs 22%); not a factor. ZA 15 lead not verified against the literature (search found nothing); not claimed.
+- 8 Dec: step 37 voi: on LB at LA size, +10 anchors = +1.3 settled key words (71% right), +50 tablets = +1.5 (93%), +1 unit list = +0.2; best-placed anchors no better (vote splitting).

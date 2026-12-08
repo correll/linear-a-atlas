@@ -133,7 +133,7 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       gibberish list; comparison with every published proposal (which the optimiser prefers, and why).
 - [~] **P5 What would help most.** (8 Dec, `co/voi_anchors.py`: per site, what one new anchor reaches — Zakros 21 words,
       Palaikastro 12 of 13, Tylissos 8 of 17; Khania needs five. `co/voi_signs.py`: *301 22 word types, *118 17, *21F 13, *306 11; 52 signs
-      touch 182 types; `co/sign_variants.py`: variants cannot fix a value (calibration 6 of 44). Still to do: value of a KN Zg 57/58 reading, of a bilingual; feed `data/power.json` and the future-finds list.) Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
+      touch 182 types; `co/sign_variants.py`: variants cannot fix a value (calibration 6 of 44). `co/voi.py` → `data/voi.json` (step 37): on LB at LA size ten anchors ≈ fifty tablets ≈ +1.3–1.5 settled key words; tablets more reliable (93% vs 71%); new anchors can split votes — the combination rule should be checked for that. Still to do: value of a KN Zg 57/58 reading, of a bilingual; feed `data/power.json` and the future-finds list.) Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
       a personnel list outside Haghia Triada, a bilingual, an undeciphered sign's value), the expected gain in
       settled words. Feeds "where to dig" (`data/power.json`) and the hypothesis graph's future finds.
 - [~] **P6 Site.** (8 Dec: evidence-store kinds shown on each word page as 'is probably a …' with probability, factors and bits, via
