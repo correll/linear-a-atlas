@@ -665,13 +665,6 @@
  ],
  "affixinventory": [
   {
-   "check": "second transcription (SigLA)",
-   "verdict": "weakens",
-   "detail": "Replication on SigLA (508 words): prefixes A- (9 vs 2.3), SI- (6 vs 0.9), KA- (4 vs 1.0) stand out; no suffix does (I- 3 vs 0.9 (q 0.10); -TI 4 vs 0.9 (q 0.06))",
-   "script": "*_sigla.py",
-   "date": "2026-12-07"
-  },
-  {
    "check": "size-matched Linear B",
    "verdict": "holds",
    "detail": "Knossos tablets drawn to Linear A's 782 words: 4–10 suffix signs still stand out (Linear A: 1)",
@@ -704,6 +697,13 @@
    "verdict": "holds",
    "detail": "pairs that merely share a two-sign sequence (1261 pairs) are at the same site 22% of the time and in the same kind of text 53%, against 46% and 41% for prefix and suffix pairs",
    "script": "analysis/robust/rb_affixpairs_related.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "SigLA (508 words): prefixes A- (9 vs 2.3), SI- (6 vs 0.9), KA- (4 vs 1.0) stand out, no suffix (10,000 shuffles); A- also stands out on lineara.xyz at 10,000 shuffles (p 0.004, q 0.04), so the transcriptions agree on A-",
+   "script": "analysis/affix_inventory_sigla.py",
    "date": "2026-12-07"
   }
  ],

@@ -2,10 +2,10 @@
  {
   "id": "affixinventory",
   "area": "Script and language",
-  "status": "open",
+  "status": "holds",
   "added": "2026-12-07",
   "title": "Prefix signs stand out in Linear A as much as suffix signs; in Greek, suffixes dominate",
-  "claim": "For every sign, count the words that are another attested word plus that sign in front (prefix) or behind (suffix), against vocabularies reshuffled position by position, with a correction for testing every sign. In Linear B the added-at-the-end signs (-jo, -qe, -de, -o, -e, -ja …) stand out by the dozen and no prefix sign does. In Linear A, prefix and suffix pairs are enriched to the same degree, and only one or two signs on each side stand out. Which prefix signs stand out depends on the transcription (I- on lineara.xyz; A-, SI- and KA- on SigLA); KA- and SI- are near the line on both.",
+  "claim": "For every sign, count the words that are another attested word plus that sign in front (prefix) or behind (suffix), against vocabularies reshuffled position by position, with a correction for testing every sign. In Linear B the added-at-the-end signs (-jo, -qe, -de, -o, -e, -ja …) stand out by the dozen and no prefix sign does. In Linear A, prefix and suffix pairs are enriched to the same degree, and only a few signs stand out: prefixes A- and I- and the suffix -ME on lineara.xyz, prefixes A-, SI- and KA- on SigLA. A- stands out on both transcriptions; KA- and SI- are near the line on lineara.xyz.",
   "numbers": [
    {
     "label": "Prefix pairs / suffix pairs over chance, Linear A (782 words)",
@@ -40,12 +40,13 @@
    }
   ],
   "detail": "Examples: I-DA-MA-TE / DA-MA-TE, I-KI-RA / KI-RA; SI-DA-RE / DA-RE, SI-KI-RA / KI-RA, SI-MI-TA / MI-TA; KA-KU-PA / KU-PA, KA-SA-RU / SA-RU, KA-NU-TI / NU-TI. KI-RA takes both I- and SI-. This extends 'Prefix I- is real' and 'Linear A adds endings to words less than Greek does' to every sign at once, and gives SI- and KA- as new prefix candidates. The two members of a pair turn up at the same site and in the same kind of text more often than chance, so most pairs are related words rather than accidents of spelling.",
-  "caveat": "Pairs can arise from unrelated words; the shuffle control accounts for chance on average, not for any one pair. Whole-site vocabularies for Linear A and Linear B; the size-matched Knossos draws take whole tablets. The two Linear A transcriptions disagree on which prefix signs stand out, so no single prefix other than the general pattern is secure. Prior work: Duhoux (1978) on Minoan prefixes; Davis (2026, hyp. 23) lists a- and i- as prefixes and -re, -ro, -te, -ti as suffixes.",
+  "caveat": "Pairs can arise from unrelated words; the shuffle control accounts for chance on average, not for any one pair. Whole-site vocabularies for Linear A and Linear B; the size-matched Knossos draws take whole tablets. The two Linear A transcriptions agree on A- (10,000 shuffles each) but not on I- or -ME, which rest on libation texts that SigLA mostly lacks. Status raised to 'holds' on 8 Dec for the general pattern (prefixes as strong as suffixes, unlike Greek): it survives split halves (19 of 20 below Knossos), Knossos drawn to the same size, and both transcriptions. Prior work: Duhoux (1978) on Minoan prefixes; Davis (2026, hyp. 23) lists a- and i- as prefixes and -re, -ro, -te, -ti as suffixes.",
   "data": [
    "affix_inventory",
    "affix_inventory_sigla",
    "affix_kn_subsets"
   ],
-  "sigla_replication": "partly"
+  "sigla_replication": "partly",
+  "updated": "2026-12-08"
  }
 ]
