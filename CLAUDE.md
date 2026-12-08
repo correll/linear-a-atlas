@@ -72,7 +72,7 @@ Owner's three standing tasks, worked on independently:
   - [x] (8 Dec: works on Linear B, 20 of 31 bases are places; Linear A has 1 pair) Derivation: X / X-JA (place → 'of that place') pairs, checked against geography; Linear B -i-jo/-i-ja control.
   - [ ] Finer classes inside a kind: words that substitute in the same slot (co-hyponyms), Linear B check.
   - [ ] Opposites and variants: KU-RO vs KI-RO; spelling variants. (8 Dec: a 'sub-amount' rule — after a quantity and followed by one — does not single out KI-RO, 0.44 vs 0.30 for similar words; Linear B o-pe-ro 0.16 vs 0.00.)
-  - [ ] Argument frames for transaction words (what stands before and after A-DU, U-MI-NA-SI, KI-RO …).
+  - [x] (8 Dec, `frames.py`: frames do not identify meaning classes even inside Linear B, 36% vs 24%, p 0.27; descriptive frames kept) Argument frames for transaction words (what stands before and after A-DU, U-MI-NA-SI, KI-RO …).
   - [~] (8 Dec: `prosopography.py`; names stay at their site, 8 cross sites) Same person across documents (prosopography); link to seals (H-c) still to do.
   - [ ] Output `data/word_network.json`; site view; relations as knowledge facts with a Linear B hit rate.
 - [ ] **C. Housekeeping.** findings.json must be refreshed (`findings_add.py`) after every finding edit; word-kind

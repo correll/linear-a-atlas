@@ -1,0 +1,526 @@
+{
+ "features": [
+  "prev:start",
+  "prev:qty",
+  "prev:word",
+  "prev:goods",
+  "next:qty",
+  "next:goods",
+  "next:word",
+  "next:end",
+  "pos:heading",
+  "pos:list",
+  "pos:after_last"
+ ],
+ "linear_b": {
+  "words": {
+   "a-pu-do-si": {
+    "meaning": "given",
+    "uses": 16,
+    "nearest": "o-pe-ro",
+    "frame": [
+     0.0,
+     0.12,
+     0.88,
+     0.0,
+     0.0,
+     0.44,
+     0.5,
+     0.06,
+     0.69,
+     0.31,
+     0.0
+    ]
+   },
+   "de-do-me-na": {
+    "meaning": "given",
+    "uses": 3,
+    "nearest": "to-sa",
+    "frame": [
+     0.33,
+     0.0,
+     0.67,
+     0.0,
+     0.0,
+     0.33,
+     0.67,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "do-so-mo": {
+    "meaning": "given",
+    "uses": 58,
+    "nearest": "a-pu-do-si",
+    "frame": [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.66,
+     0.34,
+     0.0,
+     0.83,
+     0.03,
+     0.14
+    ]
+   },
+   "e-ke": {
+    "meaning": "possession",
+    "uses": 143,
+    "nearest": "pa-ro",
+    "frame": [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.01,
+     0.99,
+     0.0,
+     0.52,
+     0.3,
+     0.17
+    ]
+   },
+   "ke-ke-me-na": {
+    "meaning": "possession",
+    "uses": 75,
+    "nearest": "to-so",
+    "frame": [
+     0.03,
+     0.0,
+     0.97,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.84,
+     0.0,
+     0.16
+    ]
+   },
+   "ki-ti-me-na": {
+    "meaning": "possession",
+    "uses": 19,
+    "nearest": "a-pu-do-si",
+    "frame": [
+     0.05,
+     0.0,
+     0.95,
+     0.0,
+     0.0,
+     0.26,
+     0.74,
+     0.0,
+     0.47,
+     0.53,
+     0.0
+    ]
+   },
+   "o-pe-ro": {
+    "meaning": "owed",
+    "uses": 32,
+    "nearest": "a-pu-do-si",
+    "frame": [
+     0.06,
+     0.22,
+     0.72,
+     0.0,
+     0.0,
+     0.59,
+     0.41,
+     0.0,
+     0.56,
+     0.38,
+     0.06
+    ]
+   },
+   "o-u-di-do-si": {
+    "meaning": "given",
+    "uses": 11,
+    "nearest": "o-pe-ro",
+    "frame": [
+     0.09,
+     0.0,
+     0.91,
+     0.0,
+     0.0,
+     0.82,
+     0.09,
+     0.09,
+     0.0,
+     0.82,
+     0.18
+    ]
+   },
+   "pa-ro": {
+    "meaning": "possession",
+    "uses": 215,
+    "nearest": "e-ke",
+    "frame": [
+     0.07,
+     0.05,
+     0.8,
+     0.08,
+     0.0,
+     0.01,
+     0.99,
+     0.0,
+     0.58,
+     0.31,
+     0.12
+    ]
+   },
+   "to-sa": {
+    "meaning": "total",
+    "uses": 22,
+    "nearest": "to-so",
+    "frame": [
+     0.32,
+     0.14,
+     0.55,
+     0.0,
+     0.0,
+     0.32,
+     0.68,
+     0.0,
+     0.64,
+     0.36,
+     0.0
+    ]
+   },
+   "to-so": {
+    "meaning": "total",
+    "uses": 84,
+    "nearest": "pa-ro",
+    "frame": [
+     0.13,
+     0.1,
+     0.77,
+     0.0,
+     0.0,
+     0.14,
+     0.86,
+     0.0,
+     0.65,
+     0.15,
+     0.19
+    ]
+   }
+  },
+  "nearest_same_class": 0.364,
+  "shuffled": 0.236,
+  "p": 0.26607339266073393
+ },
+ "linear_a": {
+  "KU-RO": {
+   "uses": 37,
+   "frame": [
+    0.03,
+    0.81,
+    0.11,
+    0.05,
+    0.78,
+    0.19,
+    0.03,
+    0.0,
+    0.03,
+    0.95,
+    0.03
+   ],
+   "nearest_linear_b": "o-pe-ro",
+   "its_meaning": "owed",
+   "distance": 1.5
+  },
+  "PO-TO-KU-RO": {
+   "uses": 2,
+   "frame": [
+    0.0,
+    0.5,
+    0.0,
+    0.5,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "nearest_linear_b": "o-pe-ro",
+   "its_meaning": "owed",
+   "distance": 1.75
+  },
+  "KI-RO": {
+   "uses": 16,
+   "frame": [
+    0.12,
+    0.69,
+    0.12,
+    0.06,
+    0.5,
+    0.06,
+    0.38,
+    0.06,
+    0.25,
+    0.75,
+    0.0
+   ],
+   "nearest_linear_b": "to-sa",
+   "its_meaning": "total",
+   "distance": 1.11
+  },
+  "KU-RA": {
+   "uses": 2,
+   "frame": [
+    0.0,
+    0.5,
+    0.5,
+    0.0,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "nearest_linear_b": "o-u-di-do-si",
+   "its_meaning": "given",
+   "distance": 0.93
+  },
+  "DA-I": {
+   "uses": 2,
+   "frame": [
+    0.0,
+    0.5,
+    0.5,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "nearest_linear_b": "o-u-di-do-si",
+   "its_meaning": "given",
+   "distance": 1.48
+  },
+  "KA-PA": {
+   "uses": 6,
+   "frame": [
+    0.67,
+    0.33,
+    0.0,
+    0.0,
+    0.33,
+    0.17,
+    0.5,
+    0.0,
+    0.5,
+    0.5,
+    0.0
+   ],
+   "nearest_linear_b": "to-sa",
+   "its_meaning": "total",
+   "distance": 0.81
+  },
+  "A-DU": {
+   "uses": 10,
+   "frame": [
+    0.7,
+    0.2,
+    0.0,
+    0.1,
+    0.0,
+    0.6,
+    0.4,
+    0.0,
+    0.6,
+    0.4,
+    0.0
+   ],
+   "nearest_linear_b": "to-sa",
+   "its_meaning": "total",
+   "distance": 0.79
+  },
+  "KI-RA": {
+   "uses": 2,
+   "frame": [
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    0.5,
+    0.0,
+    0.5,
+    0.5,
+    0.0
+   ],
+   "nearest_linear_b": "to-sa",
+   "its_meaning": "total",
+   "distance": 0.94
+  },
+  "U-MI-NA-SI": {
+   "uses": 2,
+   "frame": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "nearest_linear_b": "ke-ke-me-na",
+   "its_meaning": "possession",
+   "distance": 0.23
+  },
+  "SA-RA₂": {
+   "uses": 20,
+   "frame": [
+    0.1,
+    0.5,
+    0.35,
+    0.05,
+    0.05,
+    0.9,
+    0.0,
+    0.05,
+    0.2,
+    0.8,
+    0.0
+   ],
+   "nearest_linear_b": "o-u-di-do-si",
+   "its_meaning": "given",
+   "distance": 0.81
+  },
+  "TE": {
+   "uses": 58,
+   "frame": [
+    0.55,
+    0.03,
+    0.29,
+    0.12,
+    0.16,
+    0.21,
+    0.14,
+    0.5,
+    0.91,
+    0.02,
+    0.07
+   ],
+   "nearest_linear_b": "de-do-me-na",
+   "its_meaning": "given",
+   "distance": 0.89
+  },
+  "A-KA-RU": {
+   "uses": 3,
+   "frame": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.33,
+    0.67,
+    0.0,
+    0.67,
+    0.33,
+    0.0
+   ],
+   "nearest_linear_b": "to-sa",
+   "its_meaning": "total",
+   "distance": 0.89
+  },
+  "QE-RA₂-U": {
+   "uses": 3,
+   "frame": [
+    0.33,
+    0.67,
+    0.0,
+    0.0,
+    0.67,
+    0.0,
+    0.33,
+    0.0,
+    0.33,
+    0.67,
+    0.0
+   ],
+   "nearest_linear_b": "to-sa",
+   "its_meaning": "total",
+   "distance": 1.2
+  },
+  "U-*34-SI": {
+   "uses": 3,
+   "frame": [
+    0.67,
+    0.33,
+    0.0,
+    0.0,
+    0.0,
+    0.33,
+    0.67,
+    0.0,
+    0.67,
+    0.33,
+    0.0
+   ],
+   "nearest_linear_b": "to-sa",
+   "its_meaning": "total",
+   "distance": 0.68
+  },
+  "JE-DI": {
+   "uses": 4,
+   "frame": [
+    0.75,
+    0.25,
+    0.0,
+    0.0,
+    0.0,
+    0.75,
+    0.25,
+    0.0,
+    0.5,
+    0.5,
+    0.0
+   ],
+   "nearest_linear_b": "to-sa",
+   "its_meaning": "total",
+   "distance": 0.95
+  },
+  "A-SI-JA-KA": {
+   "uses": 2,
+   "frame": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "nearest_linear_b": "de-do-me-na",
+   "its_meaning": "given",
+   "distance": 1.05
+  }
+ }
+}
