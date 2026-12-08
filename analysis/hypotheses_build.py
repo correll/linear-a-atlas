@@ -76,7 +76,7 @@ E = [  # id, title, finding id, status
  ("E_ration", "Grain:oil ≈3:1, figs:wine ≈4:5 across tablets (p ≤0.001)", "rations"),
  ("E_rings", "6 of 7 cross-site seals are rings (base 31%, p 0.004)", "rings"),
  ("E_econ", "Each archive records different goods (χ² 145 vs 32)", "siteeconomy"),
- ("E_marks", "Nodule marks KU/KA/SI/RO shared evenly by the busiest seals", "nodulemarks"),
+ ("E_marks", "KU/KA/SI/RO marks in the same mix on every busy seal", "nodulemarks"),
  ("E_dr", "D~R alternation 5.7× in Linear A vs 2.6× in Linear B", "alternations"),
 ]
 L = [  # from, to, relation, weight
