@@ -20,13 +20,19 @@
     "label": "Knossos excess over Pylos, scaled by vocabulary",
     "observed": 2.2,
     "control": "0.0 with shuffled values (p 0.003)"
+   },
+   {
+    "label": "Replication on the SigLA transcription (321 word types of 3+ signs)",
+    "observed": "6 in Knossos Linear B, 1 in Pylos",
+    "control": "0.31 with shuffled sign values (p 0.0005); adds A-TI-KA"
    }
   ],
   "detail": "Knossos: PA-I-TO (Phaistos), SE-TO-I-JA, SU-KI-RI-TA (Sybrita), DA-I-PI-TA, KI-DA-RO, PA-RA-NE, I-TA-JA: places on the sheep and land tablets and personal names. Thebes and Mycenae: none. This is the first source of anchors: Minoan names that a Greek-writing office copied down.",
   "caveat": "Seven words. Shared names show that the sign values and names carried over, not what the words mean in Minoan.",
   "data": [
    "anchor_knossos"
-  ]
+  ],
+  "updated": "2026-12-07"
  },
  {
   "id": "placenamesgeo",
