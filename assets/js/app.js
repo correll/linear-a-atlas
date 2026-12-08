@@ -729,6 +729,12 @@
       $('#findings').replaceChildren(...F.filter((f) => cur === 'All' || f.area === cur).map(findingCard));
     };
     draw();
+    const PV = await load('pvalues').catch(() => null);
+    if (PV) {
+      $('#pv-sum').textContent = `${PV.n} p-values are stated in the findings above; ${PV.survive} stay below the Benjamini–Hochberg threshold for a 5% false-discovery rate across all of them. Tests on the 'against' side are meant to come out large.`;
+      $('#pvtable').replaceChildren(el('thead', {}, el('tr', {}, ...['Finding', 'Test', 'p', 'BH threshold', 'Survives'].map((x, i) => el('th', { class: i > 1 ? 'n' : null, text: x })))),
+        el('tbody', {}, ...PV.rows.map((r) => el('tr', {}, el('td', {}, el('a', { href: '#/findings', onclick: () => setTimeout(() => { const e = $('#f-' + r.finding); if (e) e.scrollIntoView({ behavior: 'smooth' }); }, 50), text: r.finding })), el('td', { text: r.label }), el('td', { class: 'n', text: r.p }), el('td', { class: 'n', text: r.bh_threshold }), el('td', { class: 'n', text: r.survives_bh ? 'yes' : '—' })))));
+    }
     const R = await load('linb_control');
     $('#linbtable').replaceChildren(el('thead', {}, el('tr', {}, ...['Script', 'Level', 'Scope', 'Tablets', 'Repeated words', 'In one place %', 'If random %'].map((h, i) => el('th', { class: i > 2 ? 'n' : null, text: h })))),
       el('tbody', {}, ...R.map((r) => el('tr', {}, el('td', { text: r.script }), el('td', { text: r.level }), el('td', { text: r.scope }), el('td', { class: 'n', text: fmt(r.docs) }), el('td', { class: 'n', text: fmt(r.repeated) }), el('td', { class: 'n', text: r.observed_pct }), el('td', { class: 'n', text: r.random_pct })))));
@@ -844,6 +850,7 @@
     ration_ratios: 'Ratios between goods given to the same entry, with shuffled controls.',
     ration_ratios_lb: 'The same ration-ratio test on Linear B (units converted).', disc_words: 'Phaistos Disc words read with Davis values against Linear A words, with controls.',
     site_economy: 'Goods recorded and quantity scale by site.',
+    pvalues: 'Every p-value stated in the findings, with Benjamini–Hochberg correction.',
     papers: 'Papers linked to sites.', literature: 'About 600 works with access status, kind of publication, topics, cited inscriptions and words, and an auto-generated profile.', lit_objects: 'For each inscription, the works that cite it.', lit_words: 'For each Linear A word, the works that discuss it.', lit_stats: 'Counts behind the Literature page.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',
   };
   async function renderData() {

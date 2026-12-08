@@ -1,0 +1,334 @@
+{
+ "n": 41,
+ "survive": 17,
+ "rows": [
+  {
+   "finding": "knossosnames",
+   "status": "holds",
+   "label": "Linear A words (3+ signs) in Knossos Linear B",
+   "p": 0.0002,
+   "bh_threshold": 0.00122,
+   "survives_bh": true
+  },
+  {
+   "finding": "rations",
+   "status": "holds",
+   "label": "Figs : wine, 11 tablets",
+   "p": 0.0002,
+   "bh_threshold": 0.00244,
+   "survives_bh": true
+  },
+  {
+   "finding": "siteeconomy",
+   "status": "holds",
+   "label": "Commodity mix differs between 5 sites (266 entries)",
+   "p": 0.0003,
+   "bh_threshold": 0.00366,
+   "survives_bh": true
+  },
+  {
+   "finding": "localmeaning",
+   "status": "open",
+   "label": "Linear B words (Knossos, Pylos, Thebes, Mycenae), same test",
+   "p": 0.001,
+   "bh_threshold": 0.00488,
+   "survives_bh": true
+  },
+  {
+   "finding": "rations",
+   "status": "holds",
+   "label": "Grain : oil, 17 tablets",
+   "p": 0.001,
+   "bh_threshold": 0.0061,
+   "survives_bh": true
+  },
+  {
+   "finding": "formula",
+   "status": "holds",
+   "label": "Canonical spellings, east vs central and west",
+   "p": 0.0024,
+   "bh_threshold": 0.00732,
+   "survives_bh": true
+  },
+  {
+   "finding": "knossosnames",
+   "status": "holds",
+   "label": "Knossos excess over Pylos, scaled by vocabulary",
+   "p": 0.003,
+   "bh_threshold": 0.00854,
+   "survives_bh": true
+  },
+  {
+   "finding": "discdavis",
+   "status": "holds",
+   "label": "Disc scrambled, same values (hit rate)",
+   "p": 0.004,
+   "bh_threshold": 0.00976,
+   "survives_bh": true
+  },
+  {
+   "finding": "rings",
+   "status": "holds",
+   "label": "Cross-site seals from Haghia Triada that are rings",
+   "p": 0.004,
+   "bh_threshold": 0.01098,
+   "survives_bh": true
+  },
+  {
+   "finding": "rings",
+   "status": "holds",
+   "label": "Rings on nodule class Wb (DBAS-HTC coding)",
+   "p": 0.005,
+   "bh_threshold": 0.0122,
+   "survives_bh": true
+  },
+  {
+   "finding": "rations",
+   "status": "holds",
+   "label": "Cyperus : figs, 11 tablets",
+   "p": 0.005,
+   "bh_threshold": 0.01341,
+   "survives_bh": true
+  },
+  {
+   "finding": "scribegoods",
+   "status": "holds",
+   "label": "Scribe-commodity association (mutual information), 101 tablets, 23 scribes",
+   "p": 0.006,
+   "bh_threshold": 0.01463,
+   "survives_bh": true
+  },
+  {
+   "finding": "rations",
+   "status": "holds",
+   "label": "*304 : oil, 9 tablets",
+   "p": 0.009,
+   "bh_threshold": 0.01585,
+   "survives_bh": true
+  },
+  {
+   "finding": "rations",
+   "status": "holds",
+   "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
+   "p": 0.01,
+   "bh_threshold": 0.01707,
+   "survives_bh": true
+  },
+  {
+   "finding": "siteeconomy",
+   "status": "holds",
+   "label": "Median cyperus entry: Haghia Triada vs Khania",
+   "p": 0.012,
+   "bh_threshold": 0.01829,
+   "survives_bh": true
+  },
+  {
+   "finding": "scribegoods",
+   "status": "holds",
+   "label": "Haghia Triada tablet pairs by the same hand that share a word, minus pairs by different hands",
+   "p": 0.013,
+   "bh_threshold": 0.01951,
+   "survives_bh": true
+  },
+  {
+   "finding": "siteeconomy",
+   "status": "holds",
+   "label": "Median people entry: Haghia Triada vs Khania",
+   "p": 0.018,
+   "bh_threshold": 0.02073,
+   "survives_bh": true
+  },
+  {
+   "finding": "loanwords",
+   "status": "open",
+   "label": "KU-NI-SU on grain documents",
+   "p": 0.024,
+   "bh_threshold": 0.02195,
+   "survives_bh": false
+  },
+  {
+   "finding": "discdavis",
+   "status": "holds",
+   "label": "Values shuffled among the 14 signs",
+   "p": 0.027,
+   "bh_threshold": 0.02317,
+   "survives_bh": false
+  },
+  {
+   "finding": "formulaslots",
+   "status": "open",
+   "label": "Only slot whose variant follows region: I-PI-NA-MA / I-PI-NA-MI-NA",
+   "p": 0.03,
+   "bh_threshold": 0.02439,
+   "survives_bh": false
+  },
+  {
+   "finding": "rations",
+   "status": "holds",
+   "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
+   "p": 0.03,
+   "bh_threshold": 0.02561,
+   "survives_bh": false
+  },
+  {
+   "finding": "chdavis",
+   "status": "against",
+   "label": "Values shuffled among the 21 signs (Davis's control)",
+   "p": 0.034,
+   "bh_threshold": 0.02683,
+   "survives_bh": false
+  },
+  {
+   "finding": "discdavis",
+   "status": "holds",
+   "label": "Frequency-matched random values",
+   "p": 0.043,
+   "bh_threshold": 0.02805,
+   "survives_bh": false
+  },
+  {
+   "finding": "kober",
+   "status": "against",
+   "label": "Shared vowel / consonant",
+   "p": 0.06,
+   "bh_threshold": 0.02927,
+   "survives_bh": false
+  },
+  {
+   "finding": "loanwords",
+   "status": "open",
+   "label": "All four together",
+   "p": 0.086,
+   "bh_threshold": 0.03049,
+   "survives_bh": false
+  },
+  {
+   "finding": "discdavis",
+   "status": "holds",
+   "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
+   "p": 0.1,
+   "bh_threshold": 0.03171,
+   "survives_bh": false
+  },
+  {
+   "finding": "scribegoods",
+   "status": "holds",
+   "label": "Haghia Triada tablet pairs by the same hand that share a word, minus pairs by different hands",
+   "p": 0.15,
+   "bh_threshold": 0.03293,
+   "survives_bh": false
+  },
+  {
+   "finding": "formulaslots",
+   "status": "open",
+   "label": "A-TA-I-*301-WA-JA: inscriptions with the standard form",
+   "p": 0.15,
+   "bh_threshold": 0.03415,
+   "survives_bh": false
+  },
+  {
+   "finding": "localmeaning",
+   "status": "open",
+   "label": "Linear A words at 2+ sites with 3+ commodity entries",
+   "p": 0.15,
+   "bh_threshold": 0.03537,
+   "survives_bh": false
+  },
+  {
+   "finding": "signpos",
+   "status": "holds",
+   "label": "Correlation of word-final rates",
+   "p": 0.17,
+   "bh_threshold": 0.03659,
+   "survives_bh": false
+  },
+  {
+   "finding": "tabletsize",
+   "status": "holds",
+   "label": "Spread within scribes (size)",
+   "p": 0.18,
+   "bh_threshold": 0.0378,
+   "survives_bh": false
+  },
+  {
+   "finding": "loanwords",
+   "status": "open",
+   "label": "KU-PA on cyperus documents",
+   "p": 0.2,
+   "bh_threshold": 0.03902,
+   "survives_bh": false
+  },
+  {
+   "finding": "vocabdistance",
+   "status": "against",
+   "label": "Correlation of distance with shared words (12 sites, 66 pairs)",
+   "p": 0.21,
+   "bh_threshold": 0.04024,
+   "survives_bh": false
+  },
+  {
+   "finding": "placenamesgeo",
+   "status": "against",
+   "label": "Look-alike pairs within 25 km of the namesake",
+   "p": 0.22,
+   "bh_threshold": 0.04146,
+   "survives_bh": false
+  },
+  {
+   "finding": "onelanguage",
+   "status": "holds",
+   "label": "East vs west Crete (excess over random splits)",
+   "p": 0.25,
+   "bh_threshold": 0.04268,
+   "survives_bh": false
+  },
+  {
+   "finding": "chdavis",
+   "status": "against",
+   "label": "Hieroglyphic groups scrambled (hit rate)",
+   "p": 0.3,
+   "bh_threshold": 0.0439,
+   "survives_bh": false
+  },
+  {
+   "finding": "chdavis",
+   "status": "against",
+   "label": "Same test against Linear B",
+   "p": 0.35,
+   "bh_threshold": 0.04512,
+   "survives_bh": false
+  },
+  {
+   "finding": "keftiu",
+   "status": "against",
+   "label": "Spell words with a Linear A match",
+   "p": 0.45,
+   "bh_threshold": 0.04634,
+   "survives_bh": false
+  },
+  {
+   "finding": "chdavis",
+   "status": "against",
+   "label": "Frequency-matched random values",
+   "p": 0.56,
+   "bh_threshold": 0.04756,
+   "survives_bh": false
+  },
+  {
+   "finding": "sacredlandscape",
+   "status": "open",
+   "label": "Administrative-only sites",
+   "p": 0.71,
+   "bh_threshold": 0.04878,
+   "survives_bh": false
+  },
+  {
+   "finding": "keftiunames",
+   "status": "against",
+   "label": "Names with a Linear A look-alike",
+   "p": 1.0,
+   "bh_threshold": 0.05,
+   "survives_bh": false
+  }
+ ]
+}

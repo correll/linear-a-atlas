@@ -81,3 +81,4 @@ Status: [ ] not started · [~] in progress · [x] first pass done
 - D4 word order: formula_slots.json; first slot most fixed (11/15), can't test VSO. Library: 105 full texts (Valério 2016 thesis first 150 pp).
 - Hallager 'The use of seals on the Minoan roundel' (CMS Beiheft) read: 171 roundels (1996) vs 150 in corpus; gap mostly uninscribed. Text in lit/texts_Hallager_CH07.txt (not in OpenAlex list). Browser downloads DO arrive in ~/Downloads, just delayed by minutes.
 - OCR route works: browser download (arrives in ~/Downloads after ~1–3 min) → device_stage_files → /home/claude/lit/ocr.sh (tesseract). Done for 5 Younger KU scans. Library 111 full texts; Kadmos complete except W2007851869 (404).
+- Run analysis/pvalues_build.py after changing findings (BH ledger on Findings page).
