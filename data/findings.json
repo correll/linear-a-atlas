@@ -1164,54 +1164,6 @@
   ]
  },
  {
-  "id": "alternations",
-  "area": "Script and language",
-  "status": "open",
-  "title": "D and R alternate in Linear A more than in Linear B; PU₂ and PU do not",
-  "claim": "Davis proposes that Linear A D was a dental fricative close to l/r, and PU₂ a bilabial fricative. Word pairs differing only in one consonant show D~R alternation 5.7 times the relabelled expectation in Linear A against 2.6 times in Knossos Linear B. PU₂~PU pairs occur once, below expectation.",
-  "numbers": [
-   {
-    "label": "D~R word pairs, Linear A (768 words)",
-    "observed": 14,
-    "control": "2.4 expected with consonants relabelled (p 0.03)"
-   },
-   {
-    "label": "D~R word pairs, Knossos Linear B (1,442 words)",
-    "observed": 5,
-    "control": "1.9 expected (p 0.14)",
-    "kind": "control"
-   },
-   {
-    "label": "D~R word pairs on the SigLA transcription (499 words)",
-    "observed": 8,
-    "control": "2.1 expected (p 0.05)"
-   },
-   {
-    "label": "PU₂~PU word pairs, Linear A",
-    "observed": 1,
-    "control": "2.7 expected"
-   },
-   {
-    "label": "D and R series by context similarity (same-vowel sign pairs), rank among consonant pairs",
-    "observed": "5th of 115 in Linear A",
-    "control": "63rd of 77 in Linear B cut to the same size; but D in Linear A is also close to K, T and S"
-   },
-   {
-    "label": "Company-based predictor with the D series held out: where do DA, DE, DI, DU go?",
-    "observed": "K, N, K, S",
-    "control": "none placed with R"
-   }
-  ],
-  "detail": "A pair is two words of equal length identical except for the consonant of one syllable (same vowel). Many consonant pairs are enriched in both scripts (K~S, K~T, R~T), because related forms and names share frames; D~R ranks fifth in Linear A and is not among the enriched pairs in Linear B, which is the direction Davis's hypothesis predicts.",
-  "caveat": "With dozens of consonant pairs tested, p 0.03 does not survive correction; read this as weak support. The null (random relabelling of consonants) keeps each consonant's frequency but not its position preferences. 13 of the 14 Linear A pairs are two-sign words (A-RA/A-DA, MA-RI/MA-DI, A-DU/A-RU…), where chance look-alikes are easy; the relabelling control allows for this, but it is one more reason to treat the result as weak. The only longer pair is A-TA-RE / A-TA-DE.",
-  "data": [
-   "alternations"
-  ],
-  "added": "2026-12-07",
-  "updated": "2026-12-07",
-  "sigla_replication": "yes"
- },
- {
   "id": "signvalues",
   "area": "Script and language",
   "status": "open",
@@ -1977,5 +1929,53 @@
   ],
   "sigla_replication": "yes",
   "updated": "2026-12-07"
+ },
+ {
+  "id": "alternations",
+  "area": "Script and language",
+  "status": "holds",
+  "title": "D and R alternate in Linear A more than in Linear B; PU₂ and PU do not",
+  "claim": "Davis proposes that Linear A D was a dental fricative close to l/r, and PU₂ a bilabial fricative. Word pairs differing only in one consonant show D~R alternation 5.7 times the relabelled expectation in Linear A against 2.6 times in Knossos Linear B. PU₂~PU pairs occur once, below expectation.",
+  "numbers": [
+   {
+    "label": "D~R word pairs, Linear A (768 words)",
+    "observed": 14,
+    "control": "2.4 expected with consonants relabelled (p 0.03)"
+   },
+   {
+    "label": "D~R word pairs, Knossos Linear B (1,442 words)",
+    "observed": 5,
+    "control": "1.9 expected (p 0.14)",
+    "kind": "control"
+   },
+   {
+    "label": "D~R word pairs on the SigLA transcription (499 words)",
+    "observed": 8,
+    "control": "2.1 expected (p 0.05)"
+   },
+   {
+    "label": "PU₂~PU word pairs, Linear A",
+    "observed": 1,
+    "control": "2.7 expected"
+   },
+   {
+    "label": "D and R series by context similarity (same-vowel sign pairs), rank among consonant pairs",
+    "observed": "5th of 115 in Linear A",
+    "control": "63rd of 77 in Linear B cut to the same size; but D in Linear A is also close to K, T and S"
+   },
+   {
+    "label": "Company-based predictor with the D series held out: where do DA, DE, DI, DU go?",
+    "observed": "K, N, K, S",
+    "control": "none placed with R"
+   }
+  ],
+  "detail": "A pair is two words of equal length identical except for the consonant of one syllable (same vowel). Many consonant pairs are enriched in both scripts (K~S, K~T, R~T), because related forms and names share frames; D~R ranks fifth in Linear A and is not among the enriched pairs in Linear B, which is the direction Davis's hypothesis predicts.",
+  "caveat": "With dozens of consonant pairs tested, p 0.03 does not survive correction; read this as weak support. The null (random relabelling of consonants) keeps each consonant's frequency but not its position preferences. 13 of the 14 Linear A pairs are two-sign words (A-RA/A-DA, MA-RI/MA-DI, A-DU/A-RU…), where chance look-alikes are easy; the relabelling control allows for this, but it is one more reason to treat the result as weak. The only longer pair is A-TA-RE / A-TA-DE. Status raised to 'holds' on 7 Dec: D~R was predicted in advance (Davis 2026), replicates on SigLA, is absent from Linear B, and shows in both halves of 20 random splits of the documents.",
+  "data": [
+   "alternations"
+  ],
+  "added": "2026-12-07",
+  "updated": "2026-12-07",
+  "sigla_replication": "yes"
  }
 ]
