@@ -73,7 +73,7 @@ Owner's three standing tasks, worked on independently:
   - [ ] Finer classes inside a kind: words that substitute in the same slot (co-hyponyms), Linear B check.
   - [ ] Opposites and variants: KU-RO vs KI-RO; spelling variants. (8 Dec: a 'sub-amount' rule — after a quantity and followed by one — does not single out KI-RO, 0.44 vs 0.30 for similar words; Linear B o-pe-ro 0.16 vs 0.00.)
   - [x] (8 Dec, `frames.py`: frames do not identify meaning classes even inside Linear B, 36% vs 24%, p 0.27; descriptive frames kept) Argument frames for transaction words (what stands before and after A-DU, U-MI-NA-SI, KI-RO …).
-  - [~] (8 Dec: `prosopography.py`; names stay at their site, 8 cross sites) Same person across documents (prosopography); link to seals (H-c) still to do.
+  - [~] (8 Dec: `prosopography.py`; names stay at their site, 8 cross sites) Same person across documents (prosopography); seals link checked: HT–Zakros is the top pair for both names (4) and rings (3), but expected by archive size.
   - [ ] Output `data/word_network.json`; site view; relations as knowledge facts with a Linear B hit rate.
 - [ ] **C. Housekeeping.** findings.json must be refreshed (`findings_add.py`) after every finding edit; word-kind
       models use the -RE/-RU ending, so ending tests must not reuse those kinds; graph lacks single-sign words.
