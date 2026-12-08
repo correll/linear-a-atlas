@@ -1,3 +1,4 @@
+import sys; sys.path.insert(0, '/home/claude/linear-a-atlas/analysis'); from support import support  # Zakros tablets fix
 import json, collections, aegean
 W = {w['word'] for w in json.load(open('out/words.json'))}
 PRE = ['A', 'I', 'JA', 'U']
@@ -20,7 +21,7 @@ for k, v in sorted(fams.items(), key=lambda kv: -len(kv[1]))[:20]: print(' ', k,
 docs = list(aegean.load('lineara'))
 pos = collections.defaultdict(collections.Counter)
 for d in docs:
-    if d.meta.support not in ('Tablet', 'Lames (short thin tablet)'): continue
+    if support(d) not in ('Tablet', 'Lames (short thin tablet)'): continue
     t = d.tokens; first = next((x.text for x in t if x.kind.value == 'word'), None)
     for i, x in enumerate(t):
         if x.kind.value != 'word' or len(x.signs) < 2: continue
@@ -32,7 +33,7 @@ for k, v in pos.items():
 # objects: -JA words on religious vs administrative
 obj = collections.defaultdict(collections.Counter)
 for d in docs:
-    grp = 'religious' if d.meta.support in ('Stone vessel', 'Metal object', 'Stone object') else 'tablets' if d.meta.support in ('Tablet', 'Lames (short thin tablet)') else 'other'
+    grp = 'religious' if support(d) in ('Stone vessel', 'Metal object', 'Stone object') else 'tablets' if support(d) in ('Tablet', 'Lames (short thin tablet)') else 'other'
     for x in d.words:
         if len(x.signs) >= 2: obj[grp]['-JA' if x.signs[-1] == 'JA' else 'other'] += 1
 for g, v in obj.items(): print(g, dict(v), '%.0f%% end in -JA' % (100 * v['-JA'] / sum(v.values())))

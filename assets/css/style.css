@@ -272,3 +272,11 @@ nav.main a { padding: 7px 8px; font-size: .92rem; }
 .kg-pred { font-weight: 700; }
 .kg-node { cursor: pointer; }
 @media (max-width: 760px) { .kg-graphcard .chart { min-height: 300px; } }
+
+/* robustness checks */
+details.robust { margin: 10px 0 4px; font-size: .92rem; }
+details.robust summary { cursor: pointer; font-weight: 600; color: var(--deep); }
+details.robust ul { margin: 6px 0 0; padding-left: 18px; }
+details.robust li { margin: 4px 0; }
+.rv { font: 700 .66rem/1 var(--sans); text-transform: uppercase; letter-spacing: .06em; padding: 3px 6px; border-radius: 999px; color: #fff; }
+.rv-holds { background: var(--blue); } .rv-weakens { background: var(--ochre); } .rv-fails { background: var(--red); } .rv-na { background: var(--muted); }

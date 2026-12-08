@@ -587,11 +587,18 @@
   "status": "correction",
   "title": "Data problems found and fixed",
   "claim": "Zakros tablets ZA 1-33 were labelled stone vessels; fraction values followed the older Bennett scheme and rare fractions were dropped; Younger's commentary gives the wrong CMS number for 52 Haghia Triada nodules (right Levi number, wrong CMS); SigLA and GORILA readings differ on 150 objects.",
-  "numbers": [],
+  "numbers": [
+   {
+    "label": "Zakros tablets (ZA 1–33) labelled 'Stone vessel' in pyaegean's metadata",
+    "observed": "44 documents",
+    "control": "fixed in analysis/support.py (object types from objects.json); scripts that filtered on the label (roles, genre, parse) re-run: role accuracy unchanged at 78%, SA-RA₂ still the commonest recipient on every commodity"
+   }
+  ],
   "data": [
    "audit",
    "reading_diffs"
-  ]
+  ],
+  "updated": "2026-12-07"
  },
  {
   "id": "vocabdistance",

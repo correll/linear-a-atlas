@@ -1,5 +1,6 @@
 """Genre side-by-side: Linear B Knossos Fp oil-offering lists (to deities) vs Linear A commodity lists.
 Signature of an offering list: a few recipients recur on most tablets, with small fractional amounts."""
+import sys; sys.path.insert(0, '/home/claude/linear-a-atlas/analysis'); from support import support  # Zakros tablets fix
 import json, collections, aegean, re
 # KN Fp(1) 1, 5, 6, 7, 13, 14, 15, 16, 18, 48 and Fp(2) 354, 363 (LiBER); recipients only, month names removed
 FP = {
@@ -27,7 +28,7 @@ def profile(lists):
 print('Linear B KN Fp offerings:', profile(FP))
 
 # Linear A: recipients = word immediately before a numeral or a commodity sign, grouped by the commodity on the tablet
-docs=[d for d in aegean.load('lineara') if d.meta.support in ('Tablet','Lames (short thin tablet)')]
+docs=[d for d in aegean.load('lineara') if support(d) in ('Tablet','Lames (short thin tablet)')]
 COM=('OLE','VIN','GRA','CYP','NI','OLIV','VIR','FIC','CAP','OVIS')
 by=collections.defaultdict(dict)
 for d in docs:

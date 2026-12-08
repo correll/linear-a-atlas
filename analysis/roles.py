@@ -1,5 +1,6 @@
 """Assign Linear A words to roles from how they are used, seeded with known cases; leave-one-out validation
 and a scrambled-feature control."""
+import sys; sys.path.insert(0, '/home/claude/linear-a-atlas/analysis'); from support import support  # Zakros tablets fix
 import aegean, collections, math, random, json, statistics
 docs=list(aegean.load('lineara'))
 REL=('Stone vessel','Metal object','Stone object'); SEAL=('Nodule','Roundel','Sealing')
@@ -16,8 +17,8 @@ for d in docs:
         f['num1']+= bool(nx and nx.text=='1')
         f['logo']+= bool(nx and nx.kind.value=='logogram')
         f['vir']+= has_vir
-        f['rel']+= d.meta.support in REL
-        f['seal']+= d.meta.support in SEAL
+        f['rel']+= support(d) in REL
+        f['seal']+= support(d) in SEAL
         f['big']+= bool(nx and nx.kind.value=='numeral' and nx.text.isdigit() and int(nx.text)>=10)
         f['sep']+= bool(nx and nx.kind.value=='separator')
 KEYS=['first','num','num1','logo','vir','rel','seal','big','sep']

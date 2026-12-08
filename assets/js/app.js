@@ -954,8 +954,10 @@
   }
 
   /* ---------- FINDINGS ---------- */
+  let ROB = {};
   async function renderFindings() {
     const F = await load('findings');
+    ROB = await load('robustness').catch(() => ({}));
     const areas = ['All', ...(F.some((f) => f.added || f.updated) ? ['Recent'] : []), ...new Set(F.map((f) => f.area))];
     let cur = 'All';
     const draw = () => {
@@ -976,6 +978,14 @@
     $('#localitytable').replaceChildren(el('thead', {}, el('tr', {}, ...['Objects', 'With words', 'Repeated words', 'At one site %', 'If random %'].map((h, i) => el('th', { class: i ? 'n' : null, text: h })))),
       el('tbody', {}, ...LO.map((r) => el('tr', {}, el('td', { text: r.group }), el('td', { class: 'n', text: r.docs_with_words }), el('td', { class: 'n', text: r.repeated_words }), el('td', { class: 'n', text: Math.round(r.observed_single_site * 100) }), el('td', { class: 'n', text: Math.round(r.expected_if_random * 100) })))));
   }
+  function robustBlock(id) {
+    const L = ROB[id];
+    if (!L || !L.length) return '';
+    const c = (v) => L.filter((x) => x.verdict === v).length;
+    const sum = [['holds', 'holds'], ['weakens', 'weakens'], ['fails', 'fails'], ['n/a', 'not possible']].filter(([v]) => c(v)).map(([v, t]) => `${c(v)} ${t}`).join(', ');
+    return el('details', { class: 'robust' }, el('summary', { text: `Robustness checks: ${sum}` }),
+      el('ul', {}, ...L.map((x) => el('li', {}, el('span', { class: 'rv rv-' + x.verdict.replace('/', ''), text: x.verdict }), el('b', { text: ' ' + x.check + ': ' }), x.detail))));
+  }
   function findingCard(f) {
     return el('article', { class: 'finding ' + f.status, id: 'f-' + f.id },
       el('div', { class: 'head' }, el('span', { class: 'pill ' + f.status, text: STATUS[f.status] }), el('span', { class: 'area', text: f.area }), f.added ? el('span', { class: 'area', text: 'added ' + f.added }) : f.updated ? el('span', { class: 'area', text: 'updated ' + f.updated }) : '', f.sigla_replication ? el('span', { class: 'area', title: 'Re-run on the independent SigLA transcription', text: f.sigla_replication === 'yes' ? 'replicated on SigLA' : 'partly replicated on SigLA' }) : ''),
@@ -983,6 +993,7 @@
       f.numbers && f.numbers.length ? el('div', { class: 'nums' }, ...f.numbers.map((n) => el('div', { class: 'num' }, el('div', { class: 'v' + (String(n.observed).length > 16 ? ' long' : ''), text: typeof n.observed === 'number' ? fmt(n.observed) : n.observed }), el('div', { class: 'l', text: n.label + (n.kind === 'control' ? ' (comparison run)' : n.kind === 'exploratory' ? ' (lead, found after looking)' : '') }), n.control ? el('div', { class: 'c', text: 'Control: ' + n.control }) : ''))) : '',
       f.detail ? el('p', { text: f.detail }) : '',
       f.caveat ? el('p', { class: 'cav', text: f.caveat }) : '',
+      robustBlock(f.id),
       f.data && f.data.length ? el('div', { class: 'files' }, 'Data: ', ...f.data.map((d) => el('a', { href: DATA + d + '.json', text: d + '.json' }))) : '');
   }
 
@@ -1072,6 +1083,7 @@
     word_network: 'Pairs of words found on the same documents beyond chance.',
     quantities: 'Recorded quantities by commodity.', commodity_pairs: 'Goods recorded together on tablets, observed vs expected.', scribe_commodity: 'Scribes and the goods they recorded, with a within-site control.',
     hypotheses: 'Hypotheses, observations, future finds, and the links between them.',
+    robustness: 'Robustness checks run on each finding (another transcription, tablet-level counts, site splits, batch-size sensitivity, other controls), with a verdict per check.',
     knowledge: 'Knowledge graph of grammar and vocabulary: entities and subject-predicate-object statements from published work (paraphrased, with sources), this project\'s measurements and findings, and rules that derive new statements; plus the tables behind each rule.',
     affix_inventory: 'Every sign tested as a prefix and as a suffix against reshuffled vocabularies, Linear A and Linear B (Knossos, Pylos).', affix_inventory_sigla: 'The affix test on the SigLA transcription.', affix_kn_subsets: 'The affix test on Knossos tablets drawn to Linear A\'s vocabulary size.', coronal_position: 'Share of n/r/s/t syllables by position, and of signs added to whole words, Linear A against Linear B (exploratory).', vowel_position: 'Share of e/o-vowel signs by position in the word, Linear A (two transcriptions) and Linear B, with bootstrap intervals.', name_endings: 'Endings of persons in single-unit lists against the rest of the vocabulary, Linear A and Knossos Linear B.', vowel_sequences: 'Vowel signs written after another syllable inside words (a-i, a-u, e-u), Linear A against Linear B.',
     word_roles2: 'Each repeated word scored on site, goods, scribe, position and object type, with its likely role.', anchor_tests: 'Minoan words kept by other cultures (Egyptian, Greek place names, pre-Greek words) tested against Linear A.', anchor_knossos: 'Linear A words in Knossos, Pylos, Thebes and Mycenae Linear B against shuffled values.', geo_tests: 'Distance tests: shared vocabulary and sanctuary continuity.',

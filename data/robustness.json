@@ -110,5 +110,190 @@
    "script": "inline",
    "date": "2026-12-07"
   }
+ ],
+ "siteeconomy": [
+  {
+   "check": "whole tablets shuffled",
+   "verdict": "holds",
+   "detail": "118 tablets at 3 sites with 3+ tablets; commodity mix χ² 174 against 48 on average when whole tablets (faces merged) are moved between sites (p 0.0004)",
+   "script": "analysis/robust/rb_siteeconomy.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "recipients": [
+  {
+   "check": "Zakros tablets labelled correctly",
+   "verdict": "holds",
+   "detail": "pyaegean calls the Zakros tablets stone vessels, so roles.py counted them as religious; with the label fixed, leave-one-out accuracy stays 78% (scrambled 24%) and the five words keep their role",
+   "script": "analysis/roles.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "sara": [
+  {
+   "check": "Zakros tablets labelled correctly",
+   "verdict": "holds",
+   "detail": "with the Zakros tablets counted as tablets, SA-RA₂ is still the commonest entry on oil (10 tablets), figs (11), wine (8) and grain (10) lists",
+   "script": "analysis/genre.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "faces merged, against random order",
+   "verdict": "holds",
+   "detail": "11 tablets (faces merged, one SA-RA₂ list each): 40 of 43 ordered pairs fit one of the two sequences, 26.5 expected if each tablet's goods were in random order (p 0.0002)",
+   "script": "analysis/robust/rb_sara.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "order learned from the other tablets",
+   "verdict": "holds",
+   "detail": "with each pair's order learned from the other tablets only, 29 of 39 pairs on the held-out tablet follow it (binomial p 0.0017); the order is not read off the tablet being scored",
+   "script": "analysis/robust/rb_sara.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "values": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "Replication on the SigLA transcription (321 word types of 3+ signs): 7 (0.59 on average, 5 at most, over 2,000 shuffles (p 0.0005))",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "phonotactics": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "Replication on the SigLA transcription (705 words): 0.395 to Knossos (0.455 to Pylos; Knossos closer in 300 of 300 samples)",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "signpos": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "Replication on the SigLA transcription (40 shared signs): initial ρ 0.60, final ρ 0.20 (initial p 0.00005; final p 0.22)",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "locality": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "Replication on the SigLA transcription (80 repeated words): 81% at one site (24% with documents drawn at random)",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "morph": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "weakens",
+   "detail": "Replication on the SigLA transcription (508 word types; fewer words than the main corpus): A- 9 vs 2.4; I- 3 vs 0.9 (p 0.005 and 0.05: both still above chance, I- on few pairs)",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "knossosnames": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "Replication on the SigLA transcription (321 word types of 3+ signs): 6 in Knossos Linear B, 1 in Pylos (0.31 with shuffled sign values (p 0.0005); adds A-TI-KA)",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "spellvariants": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "Same on the SigLA transcription (66 pairs): 61% (63% random; about 46% expected with Linear B's clustering)",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "onelanguage": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "Sign-company correlation, Haghia Triada vs rest, on the SigLA transcription (382 words each): r 0.42 (p 0.002; same range as Knossos vs Pylos)",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "alternations": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "D~R word pairs on the SigLA transcription (499 words): 8 (2.1 expected (p 0.05))",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "signvalues": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "weakens",
+   "detail": "Same predictions on the SigLA transcription: RA₂→R and *306→Q (near QE) repeat (QA→S, TA₂→Z, *118→J change; *301, *21F, PA₃, PU₂ too rare in SigLA)",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "signcompany": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "Same test on the independent SigLA transcription (1,004 words, 40 signs): 35% (8% (p 0.0003))",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "endingspread": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "Same on the SigLA transcription: −0.02 bits; top-5 endings 29% (unchanged)",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "suffixpairs": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "weakens",
+   "detail": "Replication on the SigLA transcription (508 words; few religious texts): 56 pairs vs 51 expected (1.1×) (-TI (4 vs 0.7) and -SE (3 vs 0.8) enriched again; -ME cannot be tested, as SigLA holds few libation texts)",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "vowelagree": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "Same on the SigLA transcription: 0.93× shuffled (24.9% vs 26.6%)",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "affixinventory": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "weakens",
+   "detail": "Replication on SigLA (508 words): prefixes A- (9 vs 2.3), SI- (6 vs 0.9), KA- (4 vs 1.0) stand out; no suffix does (I- 3 vs 0.9 (q 0.10); -TI 4 vs 0.9 (q 0.06))",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
+ ],
+ "vowelposition": [
+  {
+   "check": "second transcription (SigLA)",
+   "verdict": "holds",
+   "detail": "Replication on SigLA (321 words): last 4.0× (2.7–6.1); next-to-last 2.2× (1.5–3.6) (first syllable 7.8% e/o)",
+   "script": "*_sigla.py",
+   "date": "2026-12-07"
+  }
  ]
 }
