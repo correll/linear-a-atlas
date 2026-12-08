@@ -906,6 +906,7 @@
     company_matrix: 'Sign-company similarity matrices (row z-scores) for the Stats page heatmaps.',
     scribe_fractions: 'Entries with and without fractions per Haghia Triada hand.',
     role_shift: 'Does a word sit in a different slot at another site? Linear A vs Linear B.',
+    company_cypriot: 'Sign-company test on the Cypriot syllabary (Greek) and on Linear A and B cut to the same size.',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',
