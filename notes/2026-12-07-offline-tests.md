@@ -199,6 +199,12 @@ Every permutation test feeding the p-value ledger that ran with fewer than 10,00
 **vocabbench** (open): `analysis/vocab_bench.py` scores any word → meaning list by where the words stand on every document (total closes a list; person in a numbered list on clay; goods word beside its goods sign; place name within 30 km; formula word on an offering object), against the same meanings given to the 30 words closest in frequency (10,000 draws). Accepted readings 0.90 vs 0.50; 16 meanings from outside Linear A 0.68 vs 0.36 (p 0.0001); Semitic etymologies (Gordon 1975, S. Davis 1959) 0.48 vs 0.16 but chosen to fit known contexts; I-DA, TU-RU-SA, RI-RU-MA not near the proposed places; U-TI and SA-SA-ME lack their goods signs; libation glosses untestable beyond findspot. Single words almost never pass alone.
 Tried: blind goods-loan test (`analysis/loan_goods.py`): Linear B words tied to one kind of goods vs their Linear A consonant look-alikes, 13% vs 11% (p 0.27); the same test inside Greek (Knossos → Pylos) has only 4 exact pairs (p 0.08), so it lacks power rather than showing absence.
 
+### Can a lexicon be learned at all? (cross-validation, 8 Dec)
+
+- **goodslexicon** (holds): guessing each word's goods from half the documents and checking on the other half works for Linear B at Linear A's size (held-out +0.50, 88 of 100 splits) but barely for Linear A (+0.15, 23 of 100; only ~10 words guessable). A word's *place* in the document (heads, closes a list, entry with a quantity) is the opposite: 68% right on held-out uses vs 35% shuffled, 100 of 100 splits, steadier than Linear B (63% vs 50%). Linear A words are defined by role, not by goods: goods are written with signs. Consequence for systematic vocabulary work: guess roles and kinds (person, place, transaction, formula), check arithmetic and places; goods meanings cannot be learned from this corpus.
+- Bench v2: meanings-shuffled null (do the specific meanings matter?), a quantity may be a goods sign plus a number, totals checked by arithmetic where the text allows (KU-RO matches the sum above it in 57% of checkable cases vs 15% for similar words), Linear B control with 38 known words (0.45 vs 0.21 and 0.25, p 0.0001 both). The Linear B run exposed rule limits (to-so heads lines; genitive owners).
+- Knowledge graph: 37 words with a stable role (`usually`), bench verdicts as `meaning_check` facts.
+
 ## Corrections and lessons (found by checking our own work)
 
 - The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.
