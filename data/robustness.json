@@ -337,6 +337,13 @@
    "detail": "words of 4+ signs: 3 in Knossos against 0.01 with frequency-matched shuffles (p 0.0005)",
    "script": "analysis/robust/rb_values.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/kn_py3.py reproduces data/anchor_knossos.json exactly (Knossos 7 vs 0.34, Pylos 4, excess 2.2, p 0.0032)",
+   "script": "analysis/kn_py3.py",
+   "date": "2026-12-07"
   }
  ],
  "spellvariants": [
