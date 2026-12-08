@@ -23,7 +23,7 @@ control, including the ones that failed.
 - At Haghia Triada each seal goes with one of two sets of written marks (*301/ZE or KA/KU/SI/RO/TE), confirmed on an independent seal catalogue; whether a nodule was written on at all depended on the seal.
 - Tablet format is set by the site, not by the scribe.
 - The libation formula keeps a fixed word order everywhere; east Crete spells it differently.
-- Signs that Linear B gives the same consonant keep the same company inside Linear A words (21% vs 7% by chance; 35% vs 8% on the SigLA transcription), which the "shapes only" view cannot explain. Vowels do not group as they do in Greek, and the P, J and Z series look doubtful.
+- Signs that Linear B gives the same consonant keep the same company inside Linear A words (21% vs 7% by chance; 35% vs 8% on the SigLA transcription), which the "shapes only" view cannot easily explain (open: the effect leans on the R series and is not clear in either half of the corpus split by site). Vowels do not group as they do in Greek, and the P, J and Z series look doubtful.
 - Linear A has no small set of favourite word endings, unlike Greek in either Linear B or the Cypriot syllabary; the I- prefix is specific to Linear A, while the A- excess also appears in Greek.
 - Offering texts favour words beginning with I- or JA- (a third of word families against a tenth on tablets; not so in Greek offering texts), while their endings look like the tablets': the religious register is marked at the front of words.
 - Methods are checked on Linear B where meanings are known: 'followed by a number' picks common words as often as names there, so the Linear A label is now 'local entry word'.

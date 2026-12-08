@@ -8,7 +8,7 @@ The site (GitHub Pages, repo `correll/linear-a-atlas`) is the public face; `data
 ## Owner's working hypotheses (test, don't assume)
 - H-a: Linear A and Linear B are unrelated beyond reused sign shapes. (Under pressure: Linear B sound
   values work on Linear A in our own tests; signs with the same LB consonant keep the same company in LA
-  (p .004; SigLA p .0003). The *languages* differ: endings, vowels, I- prefix, no copy-vowel spelling.)
+  (p .004; SigLA p .0003; but leans on R/N/W and is unclear in site halves, so status open). The *languages* differ: endings, vowels, I- prefix, no copy-vowel spelling.)
 - H-b: Words carry locally different meanings.
 - H-c: Seal series are chains of provenance.
 
