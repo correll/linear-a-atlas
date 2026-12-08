@@ -135,6 +135,7 @@ T = [  # future observations that would decide things
  ("T11", "The GORILA supplement and the missing Khania roundels and nodules", "Would complete the sealing documents the seal tests rely on.", ["H9", "H10", "H20"]),
  ("T12", "Connected Linear A prose with a recurring verb-like word", "The only way to test word order beyond one formula.", ["H30", "H19"]),
  ("T13", "More text with P-, J- and Z-series signs in names also known from Egyptian or Greek", "Would show whether those Linear B values hold for Linear A.", ["H33", "H1", "H32"]),
+ ("T14", "Offering texts from a region with none so far (e.g. west Crete beyond Apodoulou)", "Would show whether the I-/JA- formula words and DI-KI-TE are pan-Cretan or regional.", ["H7", "H19", "H8", "H22"]),
  ("T8", "A second object printed with Phaistos-Disc stamps", "More text is the only way to test any Disc reading.", ["H17"]),
 ]
 nodes = [{"id": i, "type": "hypothesis", "title": t, "text": x, "origin": o} for i, t, x, o in H]
