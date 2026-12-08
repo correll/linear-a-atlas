@@ -42,7 +42,7 @@ Status: [ ] not started · [~] in progress · [x] first pass done
 5. [x] **Joint Linear A / Cretan Hieroglyphic / Phaistos Disc model.** Davis: same language. Test with a
    controlled sign-homomorph model; remember our result that Disc "fits" alone are not diagnostic.
 
-6. [~] **Grow the corpus from the literature.** Databases (GORILA-based: lineara.xyz, SigLA, pyaegean)
+6. [x] **Grow the corpus from the literature.** (8 Dec: the missing documents hold no sign groups except KN Zg 57/58, readings forthcoming, and PO Zg 1; see `data/missing_docs.json`.) Databases (GORILA-based: lineara.xyz, SigLA, pyaegean)
    miss documents published later or only cited in papers (e.g. PO Zg 1, THE Zb 14, SY Zb 9, PK Za 2,
    HT We 1019–1021, the 2024 Knossos ivory sceptre with ~119 signs). Scan every full text for cited IDs not in
    the corpus (`/home/claude/lit/missing_scan.py`), then take readings from the publishing papers
