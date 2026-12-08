@@ -94,6 +94,15 @@ for w, x in J("roles3")["predictions"].items():   # usage-based kind, from a mod
     if x["margin"] >= 0.5:
         fact("w:" + w, "usage_suggests", x["kind"], "derived", "model", finding="roles3", lit_o=True,
              note=f"nearest-centroid on usage; margin {x['margin']}, {x['uses']} uses", score=x["margin"])
+_seen = set()
+for _v in J("vocab_bench")["vocabularies"].values():   # published meanings checked against where the word stands
+    for e in _v["entries"]:
+        k = (e["word"], e["gloss"])
+        if k in _seen: continue
+        _seen.add(k)
+        verdict = "fits" if e["fit"] > e["bin_mean"] else "does not fit"
+        fact("w:" + e["word"], "meaning_check", f"'{e['gloss'][:60]}' {verdict} its prediction ({e['cat'].split(':')[0]}): {e['fit']:.2f} vs {e['bin_mean']:.2f} for words of similar frequency",
+             "measured", "measured", finding="vocabbench", lit_o=True, note=f"basis: {e['basis']}; source: {e['source']}; {e['uses']} uses")
 for x in J("toponym_hits"):
     fact("w:" + x["word"], "names_place", "pl:" + x["linear_b_place"], "measured", "measured", finding="toponyms",
          note=f"found {x['km']} km from the place ({x['doc']})")
