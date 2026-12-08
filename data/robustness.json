@@ -91,6 +91,13 @@
    "detail": "KU/KA/SI/RO mix across 7 seals stays significant if each nodule stood for a batch of up to 3 identical ones (p 0.00035); beyond that it is lost",
    "script": "analysis/robust/rb_seals_sensitivity.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/nodule_marks_corpus.py reproduces the committed data files (key order aside)",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "sealpractice": [
@@ -131,6 +138,13 @@
    "verdict": "weakens",
    "detail": "cyperus: Haghia Triada median of tablet medians 5 (10 tablets), Khania 2 (16), p 0.006; figs: Haghia Triada median of tablet medians 5.5 (24 tablets), Khania 2 (9), p 0.081; people: Haghia Triada median of tablet medians 8 (18 tablets), Khania 35 (4), p 0.307",
    "script": "analysis/robust/rb_sitescale.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/site_economy.py reproduces data/site_economy.json exactly",
+   "script": "analysis/site_economy.py",
    "date": "2026-12-07"
   }
  ],
@@ -263,6 +277,13 @@
    "detail": "Linear B vocabulary is just as local (74% at one site vs 31% random), which is why the finding argues against local meaning from locality alone",
    "script": "see finding",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/genre_spread.py reproduces the committed data files (key order aside)",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "morph": [
@@ -371,6 +392,13 @@
    "detail": "with 3,000 random relabellings of the consonants: D~R 14 pairs against 2.8 on average (95th percentile 12, maximum 16), p 0.0283",
    "script": "analysis/robust/rb_dr_moreperms.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/alternations.py reproduces the committed data files (key order aside)",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "signvalues": [
@@ -379,6 +407,13 @@
    "verdict": "weakens",
    "detail": "Same predictions on the SigLA transcription: RA₂→R and *306→Q (near QE) repeat (QA→S, TA₂→Z, *118→J change; *301, *21F, PA₃, PU₂ too rare in SigLA)",
    "script": "*_sigla.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/value_support.py reproduces the committed data files (key order aside)",
+   "script": "",
    "date": "2026-12-07"
   }
  ],
@@ -402,6 +437,13 @@
    "verdict": "holds",
    "detail": "the method finds consonants in Cypriot Greek too (17% vs 9% chance), so it is not tuned to Linear B",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/vowel_merge.py reproduces the committed data files (key order aside)",
+   "script": "",
    "date": "2026-12-07"
   }
  ],
@@ -433,6 +475,13 @@
    "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
    "script": "analysis/robust/rb_splithalf.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/position_entropy.py reproduces the committed data files (key order aside)",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "suffixpairs": [
@@ -448,6 +497,13 @@
    "verdict": "holds",
    "detail": "prefix pairs (82): same site 46% vs 28% for matched random pairs (p 0.0005), same kind of text 71% vs 58% (p 0.0095); suffix pairs (111): same site 41% vs 29% for matched random pairs (p 0.0060), same kind of text 75% vs 57% (p 0.0005)",
    "script": "analysis/robust/rb_affixpairs_related.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run (other hash seed)",
+   "verdict": "holds",
+   "detail": "re-running the script gives 111 pairs vs 61.0 expected (finding: 111 vs 61) and -ME 6 vs 0.58 (p 0.005); permutation numbers move in the second decimal only",
+   "script": "analysis/suffix_lb.py",
    "date": "2026-12-07"
   }
  ],
@@ -478,6 +534,13 @@
    "verdict": "holds",
    "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
    "script": "analysis/robust/rb_splithalf2.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/vowel_harmony.py reproduces the committed data files (key order aside)",
+   "script": "",
    "date": "2026-12-07"
   }
  ],
@@ -592,6 +655,13 @@
    "detail": "Knossos hands sampled to Haghia Triada's counts share words +20 points (5–95% +6 to +41); Haghia Triada sits at the low end: weaker specialisation, not none",
    "script": "see finding",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/scribe_commodity_faces.py reproduces the committed data files (key order aside)",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "scribefractions": [
@@ -601,6 +671,13 @@
    "detail": "with whole tablets moved between hands (faces merged): χ² 68 vs 47 (p 0.04); the entry-level p 0.0003 overstated it; sites show no difference once goods and size are held (p 0.20)",
    "script": "see finding",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/scribe_fractions.py, analysis/site_fractions.py reproduces the committed data files (key order aside)",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "loanwords": [
@@ -609,6 +686,13 @@
    "verdict": "weakens",
    "detail": "KU-NI-SU on grain tablets 2 of 2 (p 0.08) rather than 3 of 3 documents (p 0.024)",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/loanwords.py reproduces the committed data files (key order aside)",
+   "script": "",
    "date": "2026-12-07"
   }
  ],
@@ -633,6 +717,13 @@
    "detail": "comparing ligatures with words on the same number of tablets (faces merged; strata 3, 4, 5–6, 7+): pooled odds ratio 2.6 for being at 2+ sites (Mantel-Haenszel p 0.121)",
    "script": "analysis/robust/rb_ligatures.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/ligatures_sites.py reproduces the committed data files (key order aside)",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "kiro": [
@@ -655,6 +746,13 @@
    "verdict": "holds",
    "detail": "with any one KI-RO tablet left out the after/before contrast stays at p ≤ 0.0089 (worst case without HT117a: 15 of 28 vs 4 of 25)",
    "script": "analysis/robust/rb_kiro.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/kiro.py reproduces the committed data files (key order aside)",
+   "script": "",
    "date": "2026-12-07"
   }
  ],
@@ -700,6 +798,13 @@
    "detail": "documents split at random into two halves 20 times (tablet faces kept together): the effect points the same way in both halves 20 times of 20 (direction, not significance, in each half)",
    "script": "analysis/robust/rb_splithalf2.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/votive_initials.py reproduces the committed data files (key order aside)",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "nameendings": [
@@ -737,6 +842,13 @@
    "detail": "within word lengths (2, 3, 4+ signs): pooled odds ratio 3.1 for a person to end in -RE/-RU (Mantel-Haenszel p 0.0006)",
    "script": "analysis/robust/rb_nameendings_length.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/name_endings.py reproduces the committed data files (key order aside)",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "roles2": [
@@ -762,6 +874,13 @@
    "detail": "in Linear B 38 of 42 heading words are names, but 'followed by a number' picks common words as often as names (7 of 19), so that class was relabelled",
    "script": "see finding",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/roles_lb.py reproduces the committed data files (key order aside)",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "rations": [
@@ -777,6 +896,13 @@
    "verdict": "holds",
    "detail": "grain:figs 1.9:1 in Linear A and 2.2:1 in Linear B entries, both steadier than shuffled (p 0.03, 0.01)",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/ratios.py, analysis/ratios_tablet.py, analysis/ratios_lb.py reproduces the committed data files (key order aside)",
+   "script": "",
    "date": "2026-12-07"
   }
  ],
@@ -809,6 +935,13 @@
    "verdict": "holds",
    "detail": "if one more non-Palaikastro text carried the word (3 of 5 vs 2 of 21) the contrast stays at p 0.03",
    "script": "inline",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/dikte.py reproduces the committed data files (key order aside)",
+   "script": "",
    "date": "2026-12-07"
   }
  ],
@@ -882,6 +1015,13 @@
    "verdict": "holds",
    "detail": "the same divergence test finds Linear B words keeping different company at different sites (46 words, p < 0.001), so the test has power where data allow; Linear A has only 4 testable words",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run",
+   "verdict": "holds",
+   "detail": "re-running analysis/role_shift.py, analysis/localmeaning.py reproduces the committed data files (key order aside)",
+   "script": "",
    "date": "2026-12-07"
   }
  ],

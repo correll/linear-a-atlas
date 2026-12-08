@@ -44,8 +44,9 @@ def run(V, name, n=200):
     for r in rows[:6]: print('   ', r)
     print('    A/I:', [r for r in rows if r['prefix'] in ('A','I')])
     return dict(corpus=name, vocab=len(V), pairs=tot, expected=round(float(te), 1), top=rows)
-VA = vocab('lineara'); VB = vocab('damos')
-# whole-site vocabularies: random subsamples of a vocabulary break up families of related words
-res = [run(VA, 'Linear A', 200), run(vocab('damos', 'KN'), 'Linear B Knossos', 60), run(vocab('damos', 'PY'), 'Linear B Pylos', 60)]
-for r in res: r['A_I'] = [x for x in r.pop('top') if x['prefix'] in ('A', 'I')]
-json.dump(res, open('/home/claude/linear-a-atlas/data/prefix_lb.json', 'w'), indent=1, ensure_ascii=False)
+if __name__ == '__main__':
+    VA = vocab('lineara'); VB = vocab('damos')
+    # whole-site vocabularies: random subsamples of a vocabulary break up families of related words
+    res = [run(VA, 'Linear A', 200), run(vocab('damos', 'KN'), 'Linear B Knossos', 60), run(vocab('damos', 'PY'), 'Linear B Pylos', 60)]
+    for r in res: r['A_I'] = [x for x in r.pop('top') if x['prefix'] in ('A', 'I')]
+    json.dump(res, open('/home/claude/linear-a-atlas/data/prefix_lb.json', 'w'), indent=1, ensure_ascii=False)
