@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lexicon – Linear A Atlas</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+ body{margin:0} main{max-width:1100px;margin:0 auto;padding:16px}
+ table{border-collapse:collapse;width:100%;font-size:14px} th,td{padding:4px 8px;border-bottom:1px solid #8884;text-align:left;vertical-align:top}
+ th{cursor:pointer;position:sticky;top:0;background:Canvas} td.num{text-align:right;font-variant-numeric:tabular-nums}
+ .bar{display:inline-block;height:8px;background:#b5651d;vertical-align:middle;border-radius:2px} .mono{font-family:ui-monospace,Menlo,monospace}
+ .ctl{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:10px 0} .small{font-size:13px;opacity:.8}
+</style></head><body><main>
+<p><a href="index.html">← Linear A Atlas</a></p>
+<h1>Lexicon: what kind of word, and how sure</h1>
+<p>Every Linear A word for which there is evidence of its kind. The probability combines pieces of evidence whose
+reliability was measured on Linear B, where the answers are known; run blind on Linear B, words given 90% or more were
+right 92% of the time. “Person” means an entry that receives a quantity in a list: a personal name or a recipient
+designation. Meanings beyond the kind are known for very few words; see the word page for published proposals.</p>
+<p id="sum" class="small"></p>
+<div class="ctl"><label>Filter <input id="q" placeholder="word or kind"></label>
+<label>At least <select id="min"><option value="0">any</option><option value="0.7">70%</option><option value="0.8">80%</option><option value="0.9" selected>90%</option></select></label>
+<span id="n" class="small"></span></div>
+<table><thead><tr><th data-k="word">Word</th><th data-k="kind">Kind</th><th data-k="posterior">Probability</th><th data-k="bits">Evidence (bits)</th><th data-k="uses">Uses</th><th>From</th><th>Conflicts</th></tr></thead><tbody id="tb"></tbody></table>
+<h2>Artifacts: how much of each is read</h2>
+<p class="small">Artifacts with four or more words; share of their words with a kind at 80% or better.</p>
+<table><thead><tr><th>Artifact</th><th>Site</th><th>Words</th><th>Read</th><th>Guessed</th><th>Dark</th></tr></thead><tbody id="ta"></tbody></table>
+</main><script>
+const KL={person:'person (name or recipient)',place:'place',transaction:'transaction term',religious:'offering-formula word',other:'goods or vessel sign / name'};
+let rows=[],key='posterior',dir=-1;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function draw(){const q=document.getElementById('q').value.toLowerCase(),m=+document.getElementById('min').value;
+ const R=rows.filter(r=>r.posterior>=m&&(!q||r.word.toLowerCase().includes(q)||KL[r.kind].includes(q))).sort((a,b)=>(a[key]>b[key]?1:a[key]<b[key]?-1:0)*dir);
+ document.getElementById('n').textContent=R.length+' words';
+ document.getElementById('tb').innerHTML=R.map(r=>`<tr><td class="mono"><a href="index.html#/words/${encodeURIComponent(r.word)}">${esc(r.word)}</a></td><td>${KL[r.kind]||r.kind}</td><td><span class="bar" style="width:${Math.round(r.posterior*60)}px"></span> ${Math.round(r.posterior*100)}%</td><td class="num">${r.bits}</td><td class="num">${r.uses}</td><td>${esc(r.factors.join(', '))}</td><td>${esc(r.conflicts.join(', '))}</td></tr>`).join('');}
+fetch('data/evidence.json').then(r=>r.json()).then(d=>{rows=Object.entries(d.ledger).map(([w,x])=>({word:w,...x}));const s=d.summary;
+ document.getElementById('sum').textContent=`${s.word_types} word types in the corpus; ${s.with_evidence} with evidence; ${s.posterior_80} with a kind at 80%+; ${s.posterior_90} at 90%+.`;draw();});
+fetch('data/artifact_coverage.json').then(r=>r.json()).then(d=>{document.getElementById('ta').innerHTML=d.rows.sort((a,b)=>b.read-a.read||b.words-a.words).map(x=>`<tr><td class="mono"><a href="index.html#/atlas/${encodeURIComponent(x.artifact)}">${esc(x.artifact)}</a></td><td>${esc(x.site||'')}</td><td class="num">${x.words}</td><td><span class="bar" style="width:${Math.round(x.read*80)}px"></span> ${Math.round(x.read*100)}%</td><td class="num">${Math.round(x.guessed*100)}%</td><td class="num">${Math.round(x.dark*100)}%</td></tr>`).join('');});
+document.getElementById('q').oninput=draw;document.getElementById('min').onchange=draw;
+document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;dir=key===k?-dir:(k==='word'||k==='kind'?1:-1);key=k;draw();});
+</script></body></html>
