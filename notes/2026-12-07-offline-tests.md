@@ -30,7 +30,9 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 
 - The rule "followed by a number ⇒ name" picks common words (ko-wo 'boys', me-zo-e 'larger') as often as
   names in Linear B; headings are almost all names. The Linear A label is now "local entry word".
-- Same-hand vocabulary sharing at Knossos: +20 points (Haghia Triada +8.5).
+- Same-hand vocabulary sharing at Knossos: +20 points (Haghia Triada +6.6 once the two faces of one tablet
+  are not counted as a pair; +8.5 before). Faces of one tablet also inflated a content-based hand classifier
+  (31% → 15%, chance 8%): check for this in any pairwise test.
 - Prefix pairs: an A- excess appears in Greek too; the I- excess is specific to Linear A.
 - Words differing in their last sign co-occur by site in Linear B (inflected forms), not in Linear A.
 - Words change their slot between Knossos and Pylos without changing meaning, so a changed slot cannot show a
