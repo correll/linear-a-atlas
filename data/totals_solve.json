@@ -1,0 +1,1212 @@
+{
+ "summary": {
+  "totals_checked": 32,
+  "undamaged": {
+   "totals": 21,
+   "best_rule_exact": 7,
+   "best_rule_near": 11,
+   "any_rule_exact": 8,
+   "any_rule_near": 11
+  },
+  "best_single_rule": {
+   "scope": "since KI-RO if present",
+   "filter": "all numbers",
+   "exact": 9,
+   "near": 13
+  },
+  "any_rule_exact": 11,
+  "any_rule_near": 15,
+  "permutations": 10000,
+  "null_best_rule_mean": 0.73,
+  "p_best_rule": 9.999000099990002e-05,
+  "null_any_rule_mean": 0.81,
+  "p_any_rule": 9.999000099990002e-05
+ },
+ "rules": [
+  {
+   "scope": "since last word without a quantity",
+   "filter": "all numbers",
+   "exact": 7,
+   "near": 12,
+   "checked": 32
+  },
+  {
+   "scope": "since last word without a quantity",
+   "filter": "not second quantities (sign after a number)",
+   "exact": 6,
+   "near": 9,
+   "checked": 28
+  },
+  {
+   "scope": "since last word without a quantity",
+   "filter": "only numbers straight after a word",
+   "exact": 4,
+   "near": 7,
+   "checked": 21
+  },
+  {
+   "scope": "since last word without a quantity",
+   "filter": "same goods sign as the total",
+   "exact": 6,
+   "near": 8,
+   "checked": 24
+  },
+  {
+   "scope": "since previous KU-RO on this face",
+   "filter": "all numbers",
+   "exact": 8,
+   "near": 12,
+   "checked": 26
+  },
+  {
+   "scope": "since previous KU-RO on this face",
+   "filter": "not second quantities (sign after a number)",
+   "exact": 7,
+   "near": 9,
+   "checked": 24
+  },
+  {
+   "scope": "since previous KU-RO on this face",
+   "filter": "only numbers straight after a word",
+   "exact": 5,
+   "near": 8,
+   "checked": 19
+  },
+  {
+   "scope": "since previous KU-RO on this face",
+   "filter": "same goods sign as the total",
+   "exact": 7,
+   "near": 9,
+   "checked": 22
+  },
+  {
+   "scope": "since previous KU-RO, earlier faces included",
+   "filter": "all numbers",
+   "exact": 6,
+   "near": 10,
+   "checked": 30
+  },
+  {
+   "scope": "since previous KU-RO, earlier faces included",
+   "filter": "not second quantities (sign after a number)",
+   "exact": 6,
+   "near": 8,
+   "checked": 28
+  },
+  {
+   "scope": "since previous KU-RO, earlier faces included",
+   "filter": "only numbers straight after a word",
+   "exact": 4,
+   "near": 7,
+   "checked": 23
+  },
+  {
+   "scope": "since previous KU-RO, earlier faces included",
+   "filter": "same goods sign as the total",
+   "exact": 6,
+   "near": 8,
+   "checked": 24
+  },
+  {
+   "scope": "everything above",
+   "filter": "all numbers",
+   "exact": 4,
+   "near": 8,
+   "checked": 32
+  },
+  {
+   "scope": "everything above",
+   "filter": "not second quantities (sign after a number)",
+   "exact": 5,
+   "near": 7,
+   "checked": 31
+  },
+  {
+   "scope": "everything above",
+   "filter": "only numbers straight after a word",
+   "exact": 3,
+   "near": 6,
+   "checked": 25
+  },
+  {
+   "scope": "everything above",
+   "filter": "same goods sign as the total",
+   "exact": 5,
+   "near": 7,
+   "checked": 27
+  },
+  {
+   "scope": "since KI-RO if present",
+   "filter": "all numbers",
+   "exact": 9,
+   "near": 13,
+   "checked": 25
+  },
+  {
+   "scope": "since KI-RO if present",
+   "filter": "not second quantities (sign after a number)",
+   "exact": 7,
+   "near": 9,
+   "checked": 23
+  },
+  {
+   "scope": "since KI-RO if present",
+   "filter": "only numbers straight after a word",
+   "exact": 6,
+   "near": 9,
+   "checked": 19
+  },
+  {
+   "scope": "since KI-RO if present",
+   "filter": "same goods sign as the total",
+   "exact": 7,
+   "near": 9,
+   "checked": 21
+  }
+ ],
+ "fractions": {
+  "³⁄₄": {
+   "transliterated": 0.75,
+   "totals_touching": 5,
+   "by_value": [
+    {
+     "value": 0.5,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.3333,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.25,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.2,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.1667,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.125,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.1,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0833,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0625,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.05,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0417,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.6667,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.75,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.375,
+     "best_rule": 9,
+     "any_rule": 11
+    }
+   ],
+   "best_values": [
+    0.5,
+    0.3333,
+    0.25,
+    0.2,
+    0.1667,
+    0.125,
+    0.1,
+    0.0833,
+    0.0625,
+    0.05,
+    0.0417,
+    0.6667,
+    0.75,
+    0.375
+   ],
+   "transliterated_is_best": true,
+   "decides": false
+  },
+  "¹⁄₂": {
+   "transliterated": 0.5,
+   "totals_touching": 9,
+   "by_value": [
+    {
+     "value": 0.5,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.3333,
+     "best_rule": 8,
+     "any_rule": 10
+    },
+    {
+     "value": 0.25,
+     "best_rule": 8,
+     "any_rule": 10
+    },
+    {
+     "value": 0.2,
+     "best_rule": 8,
+     "any_rule": 10
+    },
+    {
+     "value": 0.1667,
+     "best_rule": 8,
+     "any_rule": 10
+    },
+    {
+     "value": 0.125,
+     "best_rule": 8,
+     "any_rule": 10
+    },
+    {
+     "value": 0.1,
+     "best_rule": 8,
+     "any_rule": 10
+    },
+    {
+     "value": 0.0833,
+     "best_rule": 8,
+     "any_rule": 10
+    },
+    {
+     "value": 0.0625,
+     "best_rule": 8,
+     "any_rule": 10
+    },
+    {
+     "value": 0.05,
+     "best_rule": 8,
+     "any_rule": 10
+    },
+    {
+     "value": 0.0417,
+     "best_rule": 8,
+     "any_rule": 10
+    },
+    {
+     "value": 0.6667,
+     "best_rule": 8,
+     "any_rule": 10
+    },
+    {
+     "value": 0.75,
+     "best_rule": 8,
+     "any_rule": 10
+    },
+    {
+     "value": 0.375,
+     "best_rule": 8,
+     "any_rule": 10
+    }
+   ],
+   "best_values": [
+    0.5
+   ],
+   "transliterated_is_best": true,
+   "decides": true
+  },
+  "¹⁄₄": {
+   "transliterated": 0.25,
+   "totals_touching": 5,
+   "by_value": [
+    {
+     "value": 0.5,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.3333,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.25,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.2,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.1667,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.125,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.1,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0833,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0625,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.05,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0417,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.6667,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.75,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.375,
+     "best_rule": 9,
+     "any_rule": 11
+    }
+   ],
+   "best_values": [
+    0.5,
+    0.3333,
+    0.25,
+    0.2,
+    0.1667,
+    0.125,
+    0.1,
+    0.0833,
+    0.0625,
+    0.05,
+    0.0417,
+    0.6667,
+    0.75,
+    0.375
+   ],
+   "transliterated_is_best": true,
+   "decides": false
+  },
+  "¹⁄₅": {
+   "transliterated": 0.2,
+   "totals_touching": 1,
+   "by_value": [
+    {
+     "value": 0.5,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.3333,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.25,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.2,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.1667,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.125,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.1,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0833,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0625,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.05,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0417,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.6667,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.75,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.375,
+     "best_rule": 9,
+     "any_rule": 11
+    }
+   ],
+   "best_values": [
+    0.5,
+    0.3333,
+    0.25,
+    0.2,
+    0.1667,
+    0.125,
+    0.1,
+    0.0833,
+    0.0625,
+    0.05,
+    0.0417,
+    0.6667,
+    0.75,
+    0.375
+   ],
+   "transliterated_is_best": true,
+   "decides": false
+  },
+  "≈ ¹⁄₆": {
+   "transliterated": 0.1667,
+   "totals_touching": 4,
+   "by_value": [
+    {
+     "value": 0.5,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.3333,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.25,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.2,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.1667,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.125,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.1,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0833,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0625,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.05,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0417,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.6667,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.75,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.375,
+     "best_rule": 9,
+     "any_rule": 11
+    }
+   ],
+   "best_values": [
+    0.5,
+    0.3333,
+    0.25,
+    0.2,
+    0.1667,
+    0.125,
+    0.1,
+    0.0833,
+    0.0625,
+    0.05,
+    0.0417,
+    0.6667,
+    0.75,
+    0.375
+   ],
+   "transliterated_is_best": true,
+   "decides": false
+  },
+  "13/20": {
+   "transliterated": 0.65,
+   "totals_touching": 1,
+   "by_value": [
+    {
+     "value": 0.5,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.3333,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.25,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.2,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.1667,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.125,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.1,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0833,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0625,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.05,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0417,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.6667,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.75,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.375,
+     "best_rule": 9,
+     "any_rule": 11
+    }
+   ],
+   "best_values": [
+    0.5,
+    0.3333,
+    0.25,
+    0.2,
+    0.1667,
+    0.125,
+    0.1,
+    0.0833,
+    0.0625,
+    0.05,
+    0.0417,
+    0.6667,
+    0.75,
+    0.375
+   ],
+   "transliterated_is_best": false,
+   "decides": false
+  },
+  "³⁄₈": {
+   "transliterated": 0.375,
+   "totals_touching": 1,
+   "by_value": [
+    {
+     "value": 0.5,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.3333,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.25,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.2,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.1667,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.125,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.1,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0833,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0625,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.05,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.0417,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.6667,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.75,
+     "best_rule": 9,
+     "any_rule": 11
+    },
+    {
+     "value": 0.375,
+     "best_rule": 9,
+     "any_rule": 11
+    }
+   ],
+   "best_values": [
+    0.5,
+    0.3333,
+    0.25,
+    0.2,
+    0.1667,
+    0.125,
+    0.1,
+    0.0833,
+    0.0625,
+    0.05,
+    0.0417,
+    0.6667,
+    0.75,
+    0.375
+   ],
+   "transliterated_is_best": true,
+   "decides": false
+  }
+ },
+ "totals": [
+  {
+   "artifact": "HT9",
+   "doc": "HT9a",
+   "damaged": false,
+   "total": 31.75,
+   "goods": null,
+   "best_rule_sum": 31.0,
+   "best_rule": "near",
+   "any_rule": [],
+   "difference": -0.75
+  },
+  {
+   "artifact": "HT9",
+   "doc": "HT9b",
+   "damaged": false,
+   "total": 24.0,
+   "goods": null,
+   "best_rule_sum": 24.0,
+   "best_rule": "agrees",
+   "any_rule": [
+    "since last word without a quantity / all numbers",
+    "since last word without a quantity / not second quantities (sign after a number)",
+    "since last word without a quantity / only numbers straight after a word"
+   ],
+   "difference": 0.0
+  },
+  {
+   "artifact": "HT11",
+   "doc": "HT11a",
+   "damaged": false,
+   "total": 10.0,
+   "goods": null,
+   "best_rule_sum": 6.0,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": -4.0
+  },
+  {
+   "artifact": "HT11",
+   "doc": "HT11b",
+   "damaged": false,
+   "total": 180.0,
+   "goods": null,
+   "best_rule_sum": 180.0,
+   "best_rule": "agrees",
+   "any_rule": [
+    "since last word without a quantity / all numbers",
+    "since previous KU-RO on this face / all numbers",
+    "since KI-RO if present / all numbers"
+   ],
+   "difference": 0.0
+  },
+  {
+   "artifact": "HT13",
+   "doc": "HT13",
+   "damaged": false,
+   "total": 130.5,
+   "goods": null,
+   "best_rule_sum": 131.0,
+   "best_rule": "near",
+   "any_rule": [],
+   "difference": 0.5
+  },
+  {
+   "artifact": "HT25",
+   "doc": "HT25b",
+   "damaged": true,
+   "total": 16.0,
+   "goods": null,
+   "best_rule_sum": null,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": null
+  },
+  {
+   "artifact": "HT25",
+   "doc": "HT25b",
+   "damaged": true,
+   "total": 52.0,
+   "goods": null,
+   "best_rule_sum": 52.0,
+   "best_rule": "agrees",
+   "any_rule": [
+    "since last word without a quantity / all numbers",
+    "since previous KU-RO on this face / all numbers",
+    "since previous KU-RO, earlier faces included / all numbers"
+   ],
+   "difference": 0.0
+  },
+  {
+   "artifact": "HT27",
+   "doc": "HT27a",
+   "damaged": false,
+   "total": 335.0,
+   "goods": null,
+   "best_rule_sum": 322.0,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": -13.0
+  },
+  {
+   "artifact": "HT39",
+   "doc": "HT39",
+   "damaged": false,
+   "total": 100.0,
+   "goods": "*414+A",
+   "best_rule_sum": 28.0,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": -72.0
+  },
+  {
+   "artifact": "HT85",
+   "doc": "HT85a",
+   "damaged": false,
+   "total": 66.0,
+   "goods": null,
+   "best_rule_sum": 66.0,
+   "best_rule": "agrees",
+   "any_rule": [
+    "since last word without a quantity / all numbers",
+    "since last word without a quantity / not second quantities (sign after a number)",
+    "since last word without a quantity / only numbers straight after a word"
+   ],
+   "difference": 0.0
+  },
+  {
+   "artifact": "HT88",
+   "doc": "HT88",
+   "damaged": false,
+   "total": 6.0,
+   "goods": null,
+   "best_rule_sum": 6.0,
+   "best_rule": "agrees",
+   "any_rule": [
+    "since KI-RO if present / all numbers",
+    "since KI-RO if present / not second quantities (sign after a number)",
+    "since KI-RO if present / only numbers straight after a word"
+   ],
+   "difference": 0.0
+  },
+  {
+   "artifact": "HT89",
+   "doc": "HT89",
+   "damaged": false,
+   "total": 87.0,
+   "goods": null,
+   "best_rule_sum": 87.0,
+   "best_rule": "agrees",
+   "any_rule": [
+    "since last word without a quantity / all numbers",
+    "since previous KU-RO on this face / all numbers",
+    "since previous KU-RO, earlier faces included / all numbers"
+   ],
+   "difference": 0.0
+  },
+  {
+   "artifact": "HT94",
+   "doc": "HT94a",
+   "damaged": false,
+   "total": 110.0,
+   "goods": null,
+   "best_rule_sum": 111.0,
+   "best_rule": "near",
+   "any_rule": [],
+   "difference": 1.0
+  },
+  {
+   "artifact": "HT94",
+   "doc": "HT94b",
+   "damaged": true,
+   "total": 5.0,
+   "goods": null,
+   "best_rule_sum": 5.0,
+   "best_rule": "agrees",
+   "any_rule": [
+    "since previous KU-RO on this face / all numbers",
+    "since previous KU-RO on this face / not second quantities (sign after a number)",
+    "since previous KU-RO on this face / only numbers straight after a word"
+   ],
+   "difference": 0.0
+  },
+  {
+   "artifact": "HT100",
+   "doc": "HT100",
+   "damaged": true,
+   "total": 97.0,
+   "goods": null,
+   "best_rule_sum": 93.0,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": -4.0
+  },
+  {
+   "artifact": "HT102",
+   "doc": "HT102",
+   "damaged": false,
+   "total": 1060.0,
+   "goods": null,
+   "best_rule_sum": 1070.0,
+   "best_rule": "near",
+   "any_rule": [
+    "since last word without a quantity / not second quantities (sign after a number)",
+    "since last word without a quantity / same goods sign as the total",
+    "since previous KU-RO on this face / not second quantities (sign after a number)"
+   ],
+   "difference": 10.0
+  },
+  {
+   "artifact": "HT104",
+   "doc": "HT104",
+   "damaged": false,
+   "total": 95.0,
+   "goods": null,
+   "best_rule_sum": 95.0,
+   "best_rule": "agrees",
+   "any_rule": [
+    "since last word without a quantity / all numbers",
+    "since last word without a quantity / not second quantities (sign after a number)",
+    "since last word without a quantity / only numbers straight after a word"
+   ],
+   "difference": 0.0
+  },
+  {
+   "artifact": "HT109",
+   "doc": "HT109",
+   "damaged": true,
+   "total": 129.0,
+   "goods": null,
+   "best_rule_sum": 8.0,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": -121.0
+  },
+  {
+   "artifact": "HT110",
+   "doc": "HT110a",
+   "damaged": false,
+   "total": 100.0,
+   "goods": null,
+   "best_rule_sum": 21.0,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": -79.0
+  },
+  {
+   "artifact": "HT116",
+   "doc": "HT116b",
+   "damaged": false,
+   "total": 100.0,
+   "goods": "GRA",
+   "best_rule_sum": null,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": null
+  },
+  {
+   "artifact": "HT117",
+   "doc": "HT117a",
+   "damaged": false,
+   "total": 10.0,
+   "goods": null,
+   "best_rule_sum": 10.0,
+   "best_rule": "agrees",
+   "any_rule": [
+    "since last word without a quantity / all numbers",
+    "since last word without a quantity / not second quantities (sign after a number)",
+    "since last word without a quantity / only numbers straight after a word"
+   ],
+   "difference": 0.0
+  },
+  {
+   "artifact": "HT118",
+   "doc": "HT118",
+   "damaged": false,
+   "total": 30.0,
+   "goods": null,
+   "best_rule_sum": 50.0,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": 20.0
+  },
+  {
+   "artifact": "HT119",
+   "doc": "HT119",
+   "damaged": false,
+   "total": 160.0,
+   "goods": null,
+   "best_rule_sum": 158.0,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": -2.0
+  },
+  {
+   "artifact": "HT122",
+   "doc": "HT122a",
+   "damaged": false,
+   "total": 31.0,
+   "goods": null,
+   "best_rule_sum": 22.0,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": -9.0
+  },
+  {
+   "artifact": "HT122",
+   "doc": "HT122b",
+   "damaged": false,
+   "total": 65.0,
+   "goods": null,
+   "best_rule_sum": 15.0,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": -50.0
+  },
+  {
+   "artifact": "HT123",
+   "doc": "HT123+124a",
+   "damaged": true,
+   "total": 93.5,
+   "goods": "OLIV",
+   "best_rule_sum": null,
+   "best_rule": "no",
+   "any_rule": [
+    "since last word without a quantity / not second quantities (sign after a number)",
+    "since last word without a quantity / same goods sign as the total",
+    "since previous KU-RO on this face / not second quantities (sign after a number)"
+   ],
+   "difference": null
+  },
+  {
+   "artifact": "HT123",
+   "doc": "HT123+124a",
+   "damaged": true,
+   "total": 25.166666666666668,
+   "goods": null,
+   "best_rule_sum": null,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": null
+  },
+  {
+   "artifact": "HT123",
+   "doc": "HT123+124b",
+   "damaged": true,
+   "total": 20.0,
+   "goods": null,
+   "best_rule_sum": 28.942,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": 8.942
+  },
+  {
+   "artifact": "HT127",
+   "doc": "HT127b",
+   "damaged": true,
+   "total": 156.0,
+   "goods": "*307",
+   "best_rule_sum": null,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": null
+  },
+  {
+   "artifact": "HT127",
+   "doc": "HT127b",
+   "damaged": true,
+   "total": 291.0,
+   "goods": null,
+   "best_rule_sum": null,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": null
+  },
+  {
+   "artifact": "PH(?)31",
+   "doc": "PH(?)31a",
+   "damaged": true,
+   "total": 1.0,
+   "goods": "CAPm+KU",
+   "best_rule_sum": 5.0,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": 4.0
+  },
+  {
+   "artifact": "ZA15",
+   "doc": "ZA15b",
+   "damaged": false,
+   "total": 78.0,
+   "goods": "VIN",
+   "best_rule_sum": null,
+   "best_rule": "no",
+   "any_rule": [],
+   "difference": null
+  }
+ ]
+}

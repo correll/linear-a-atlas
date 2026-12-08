@@ -63,3 +63,4 @@
 - 8 Dec: step 29 ending_classes.
 - 8 Dec: step 30 gate_cross_archive; lexicon.html added (standalone, reads data/evidence.json and artifact_coverage.json).
 - 8 Dec: steps 31–34: voi_signs, transaction_fields, sealing_words, sign_variants, readings (on lexicon.html); report notes/2026-12-08-constraint-optimisation.md.
+- 8 Dec: step 35 totals_solve: KU-RO sums under one rule 9/32 exact, 13 near (chance 0.7, p 0.0001); failures are damage and known mismatches, not sectioning; totals fix only the 1/2 sign.
