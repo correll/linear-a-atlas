@@ -3,21 +3,21 @@
   "corpus": "Linear A",
   "vocab": 782,
   "pairs": 82,
-  "expected": 57.2,
+  "expected": 57.1,
   "A_I": [
    {
     "prefix": "I",
     "pairs": 8,
-    "expected": 2.0,
-    "ratio": 4.0,
+    "expected": 2.04,
+    "ratio": 3.9,
     "p": 0.005
    },
    {
     "prefix": "A",
     "pairs": 11,
-    "expected": 4.88,
+    "expected": 4.79,
     "ratio": 2.3,
-    "p": 0.005
+    "p": 0.01
    }
   ]
  },
@@ -25,21 +25,21 @@
   "corpus": "Linear B Knossos",
   "vocab": 1382,
   "pairs": 85,
-  "expected": 69.3,
+  "expected": 68.9,
   "A_I": [
    {
     "prefix": "A",
     "pairs": 8,
-    "expected": 5.65,
-    "ratio": 1.4,
-    "p": 0.1967
+    "expected": 5.32,
+    "ratio": 1.5,
+    "p": 0.2295
    },
    {
     "prefix": "I",
     "pairs": 1,
-    "expected": 1.83,
+    "expected": 2.15,
     "ratio": 0.5,
-    "p": 0.8033
+    "p": 0.8852
    }
   ]
  },
@@ -47,14 +47,14 @@
   "corpus": "Linear B Pylos",
   "vocab": 1702,
   "pairs": 81,
-  "expected": 59.4,
+  "expected": 60.4,
   "A_I": [
    {
     "prefix": "A",
     "pairs": 10,
-    "expected": 4.65,
+    "expected": 4.47,
     "ratio": 2.2,
-    "p": 0.0328
+    "p": 0.0164
    }
   ]
  }

@@ -131,6 +131,13 @@ fact("g:Minoan", "diphthong_ai", f"a vowel sign I after an A-syllable (a-i) in {
 fact("g:Minoan", "no_eu", f"e-u inside words in {VS['E-U']['linear_a_words']} Linear A word against {VS['E-U']['knossos_words']} at Knossos, where it spells Greek -eus",
      "measured", "measured", lit_o=True, note=f"exploratory, p {VS['E-U']['p_two_sided'] or '< 0.0001'}; one more Greek trait Linear A lacks")
 
+CP = {r["corpus"]: r for r in J("coronal_position")}
+a, k = CP["Linear A"], CP["Linear B Knossos"]
+fact("g:Minoan", "coronals_at_end", f"n, r, s, t syllables: {round(a['coronal']['initial']*100)}% of first, {round(a['coronal']['final']*100)}% of last syllables (Knossos {round(k['coronal']['initial']*100)}% and {round(k['coronal']['final']*100)}%)",
+     "measured", "measured", lit_o=True, note="exploratory (analysis/coronal_position.py); final-heavy as in Greek, so not by itself a mark of Minoan suffixes; bears on Davis 2026 hyp. 22")
+fact("g:Minoan", "added_signs", f"signs added to a whole word are n/r/s/t or e/o {round(a['added_signs']['coronal_or_eo']*100)}% of the time, as often as final signs in general ({round(a['added_signs']['all_final']*100)}%, p {a['added_signs']['p']})",
+     "measured", "measured", lit_o=True, note="exploratory; tension: Davis 2026 hyp. 22 expects suffixes to favour these sounds")
+
 # findings that discuss a word
 wordset = {w["word"] for w in words}
 tok = re.compile(r"\b[A-Z*0-9₂₃]+(?:-[A-Z*0-9₂₃]+)+\b")
