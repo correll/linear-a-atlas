@@ -375,6 +375,12 @@
 "finding": "votiveinitials"
 },
 {
+"id": "E_gspread",
+"type": "evidence",
+"title": "Religious words shared across sites (0.73× random) unlike LB offering lists (0.22×)",
+"finding": "locality"
+},
+{
 "id": "E_var",
 "type": "evidence",
 "title": "Last-sign variants cluster by site in LB, not LA",
@@ -859,6 +865,12 @@
 {
 "source": "E_vinit",
 "target": "H19",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_gspread",
+"target": "H7",
 "rel": "supports",
 "w": 1
 },
