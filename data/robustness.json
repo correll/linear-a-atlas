@@ -279,6 +279,13 @@
    "detail": "I- pairs are not a Greek pattern (Knossos 1 vs 2.1), but Greek shows a similar A- excess, so A- is not shown to be special",
    "script": "see finding",
    "date": "2026-12-07"
+  },
+  {
+   "check": "are the pairs related words?",
+   "verdict": "holds",
+   "detail": "prefix pairs (82): same site 46% vs 28% for matched random pairs (p 0.0005), same kind of text 71% vs 58% (p 0.0095); suffix pairs (111): same site 41% vs 29% for matched random pairs (p 0.0060), same kind of text 75% vs 57% (p 0.0005)",
+   "script": "analysis/robust/rb_affixpairs_related.py",
+   "date": "2026-12-07"
   }
  ],
  "knossosnames": [
@@ -428,6 +435,13 @@
    "detail": "Replication on the SigLA transcription (508 words; few religious texts): 56 pairs vs 51 expected (1.1×) (-TI (4 vs 0.7) and -SE (3 vs 0.8) enriched again; -ME cannot be tested, as SigLA holds few libation texts)",
    "script": "*_sigla.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "are the pairs related words?",
+   "verdict": "holds",
+   "detail": "prefix pairs (82): same site 46% vs 28% for matched random pairs (p 0.0005), same kind of text 71% vs 58% (p 0.0095); suffix pairs (111): same site 41% vs 29% for matched random pairs (p 0.0060), same kind of text 75% vs 57% (p 0.0005)",
+   "script": "analysis/robust/rb_affixpairs_related.py",
+   "date": "2026-12-07"
   }
  ],
  "vowelagree": [
@@ -481,6 +495,20 @@
    "detail": "suffix excess divided by prefix excess in 20 random halves: median 1.09 (range 0.75–1.58); below Knossos's 1.5 in 19 of 20 halves",
    "script": "analysis/robust/rb_affix_splithalf.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "are the pairs related words?",
+   "verdict": "holds",
+   "detail": "prefix pairs (82): same site 46% vs 28% for matched random pairs (p 0.0005), same kind of text 71% vs 58% (p 0.0095); suffix pairs (111): same site 41% vs 29% for matched random pairs (p 0.0060), same kind of text 75% vs 57% (p 0.0005)",
+   "script": "analysis/robust/rb_affixpairs_related.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "string-overlap control",
+   "verdict": "holds",
+   "detail": "pairs that merely share a two-sign sequence (1261 pairs) are at the same site 22% of the time and in the same kind of text 53%, against 46% and 41% for prefix and suffix pairs",
+   "script": "analysis/robust/rb_affixpairs_related.py",
+   "date": "2026-12-07"
   }
  ],
  "vowelposition": [
@@ -516,6 +544,13 @@
    "check": "within word lengths",
    "verdict": "holds",
    "detail": "last/first e-o ratio by length — Linear A: 3 signs 2.4× (286 words), 4 signs 3.9× (135 words), 5+ signs 7.3× (69 words); Knossos: 3 signs 2.0× (534 words), 4 signs 1.7× (482 words), 5+ signs 1.2× (159 words)",
+   "script": "inline",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "length gradient",
+   "verdict": "holds",
+   "detail": "log ratio (5+ signs) minus (3 signs): 95% bootstrap interval 0.15 to 2.85; below zero in 0.9% of resamples",
    "script": "inline",
    "date": "2026-12-07"
   }
