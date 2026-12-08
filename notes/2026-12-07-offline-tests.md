@@ -67,6 +67,14 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 - **Seal CMS II.6 11**: marks and full words share one deposit; GORILA assigns each mark to essentially one
   hand, but single-sign hands cannot be compared across signs, so this does not show who a mark names.
 - The p-value ledger now skips numbers marked as comparison runs (`"kind": "control"`).
+- **Endings.** Linear A word endings are as varied as word middles (last − middle entropy −0.02 bits); in
+  Greek, in both Linear B and the Cypriot syllabary, endings are concentrated (−0.83 to −1.10), and Greek
+  names alone show it too. Word + final-sign pairs: Linear A 1.8× chance, Greek 2.4–4.2×; Linear A's most
+  enriched added sign is -ME (6 vs 0.6).
+- **No copy-vowel spelling.** Neighbouring signs share a vowel 1.23–1.31× chance in Linear B (the empty vowel
+  of a cluster copies the next one), 0.98× in Linear A.
+- **Replication on SigLA.** The sign-company result is stronger on the independent SigLA transcription (35%
+  vs 8%); the ending result is unchanged.
 
 ## Site changes
 
