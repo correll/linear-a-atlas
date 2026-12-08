@@ -12,7 +12,8 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 
 - **Linear B consonants group in Linear A.** A sign's closest match shares its Linear B consonant 21% of the
   time against 7% chance (p 0.004, frequency-stratified). This is hard to reconcile with "the Mycenaeans
-  kept only the shapes" (owner's H-a / H5).
+  kept only the shapes" (owner's H-a / H5). Caveat: in the main transcription it leans on the R, N and W series
+  (without R: p 0.05; without R and N: p 0.10); on SigLA it survives without all three (24% vs 10%, p 0.03).
 - **Vowels do not.** In Linear B and in Cypriot, same-vowel signs also group (from Greek endings); in Linear A
   they do not, even at equal sample size and with merged vowel systems. Only the I-signs keep together.
 - **Some series are suspect.** R, N and W hang together in both scripts; P (the tightest series in Linear B)
