@@ -19,7 +19,7 @@ def ref(p):
     r=L.get(p); 
     return dict(id=p, ref=((r['authors'][0].split()[-1] if r and r['authors'] else '?')+' '+str(r.get('year','') if r else '')).strip(), url=r.get('url') if r else None)
 out=dict(del_freo_2016_2021=dict(listed=len(DF),in_corpus=sum(x[1] for x in DF),missing=[x[0] for x in DF if not x[1]]),
- placeholders=[dict(id=k,note="in the corpus without a full reading; editio princeps Kanta, Nakassis, Palaima & Perna, Ariadne Suppl. 5") for k in ('KNZg57a','KNZg57b','KNZg58')],
+ placeholders=[dict(id=k,note="in the corpus without a full reading. The overview by Kanta, Nakassis, Palaima & Perna (Ariadne Suppl. 5, 2024, 27-43; read 8 Dec) gives no transliteration; the readings await the final publication (Kanta ed., Anetaki II, forthcoming). From the overview: the ring (Zg 57, about 119 signs, no numerals) is mostly logograms in framed panels (12 animals, vases with a syllabogram in ligature, textiles, hides, grain/olive signs) with about 15 sign groups that have few parallels elsewhere; the handle (Zg 58) is an account with numerals and a run of six different fraction signs, ordered differently from the values proposed so far") for k in ('KNZg57a','KNZg57b','KNZg58')],
  cited_but_missing=[dict(id=r['id'],cited_by=[ref(p) for p in r['papers']],mentions=r['mentions']) for r in cands])
 NOTES={'KH Wc 2126':'Hallager & Andreadaki-Vlazaki 2018 (Kadmos 57): possible wedge-shaped roundel from an LM IIIC floor, seal device unclear, no inscription.',
  'PS Za 1':'Libation-table fragment from the Psychro (Diktaian) cave, first published by Evans 1897; its text matters for the DI-KI-TE finding.',

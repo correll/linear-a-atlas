@@ -75,7 +75,7 @@ only for totals, persons and places, and only as groups. Published meanings from
 
 1. A bilingual (T1) — fixes values and meanings at once.
 2. Personnel lists outside Haghia Triada: about 60 persons (some 11 tablets) would test the -RE/-RU name ending.
-3. The KN Zg 57/58 readings: the longest non-accounting text and a sequence of six fraction signs.
+3. The KN Zg 57/58 readings (final publication forthcoming; the 2024 overview gives none): the ring is a ritual inventory, mostly logograms in panels with about 15 sign groups, not prose; the handle's run of six fraction signs would test the fraction values (H13).
 4. More offering texts from west Crete: is the formula pan-Cretan?
 
 ## 4. Next steps without new data

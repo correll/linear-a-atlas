@@ -148,7 +148,7 @@ T = [  # future observations that would decide things
  ("T14", "More offering texts from west Crete (one so far, at Nerokourou near Khania)", "Would show whether the I-/JA- formula words and DI-KI-TE are pan-Cretan or regional.", ["H7", "H19", "H8", "H22"]),
  ("T15", "Full publication of the Knossos ivory handle KN Zg 58 (six fraction signs in sequence)", "Its fraction order would decide between the proposed value systems (Schrijver 2014; Corazza et al. 2021).", ["H13", "H31"]),
  ("T16", "Personnel lists outside Haghia Triada (Khania, Zakros, Phaistos) with many names", "Would show whether names ending -RE/-RU are a Cretan pattern or a Haghia Triada habit (about 60 persons, some 11 list tablets, for 80% power), and test the Greek -o adaptations.", ["H25", "H3", "H22"]),
- ("T17", "The full reading of the Knossos ivory ring KN Zg 57 (about 119 signs, no numerals)", "A long non-accounting text: word order, verb forms and the formula's structure could be tested outside libation tables.", ["H30", "H7", "H34"]),
+ ("T17", "The full readings of the Knossos ivory ring and handle KN Zg 57-58 (about 119 signs on the ring, no numerals; six fraction signs in a row on the handle)", "The 2024 overview shows the ring is mostly logograms in panels (animals, vessels, textiles, hides, crops) with about 15 sign groups, a ritual inventory rather than prose, so it tests vocabulary for offerings more than word order; the handle's fraction run would test the proposed fraction values.", ["H13", "H7", "H34"]),
  ("T8", "A second object printed with Phaistos-Disc stamps", "More text is the only way to test any Disc reading.", ["H17"]),
 ]
 nodes = [{"id": i, "type": "hypothesis", "title": t, "text": x, "origin": o} for i, t, x, o in H]
