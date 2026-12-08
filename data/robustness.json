@@ -463,7 +463,7 @@
   {
    "check": "control code rebuilt",
    "verdict": "holds",
-   "detail": "the controls stored in data/sign_neighbors.json had no saved script; analysis/sign_neighbors_controls.py now rebuilds them: Linear A numbers reproduce exactly (consonant 28.8%, without vowel signs 21.3%, frequency-stratified 21.3% vs 7.2%, p 0.004) and Linear B (70 signs, 38.6%); Linear B cut to Linear A's size gives consonant 24–31% (stored 20–29%), vowel 26–38% (stored 30–41%)",
+   "detail": "the controls stored in data/sign_neighbors.json had no saved script; analysis/sign_neighbors_controls.py now rebuilds them: Linear A numbers reproduce exactly (consonant 28.8%, without vowel signs 21.3%, frequency-stratified 21.3% vs 7.2%, p 0.004) and Linear B (70 signs, 38.6%); Linear B cut to Linear A's size gives consonant mean 31%, lowest 24% (stored: mean 29%, lowest 20%); vowel mean 38%, lowest 26% (stored 41%, 30%)",
    "script": "analysis/sign_neighbors_controls.py",
    "date": "2026-12-07"
   }
@@ -986,6 +986,13 @@
    "verdict": "weakens",
    "detail": "the variants of each formula word number 3–8 inscriptions; the 'most fixed word' ranking could change with one new text",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "code rebuilt and re-run",
+   "verdict": "holds",
+   "detail": "the slot table had no saved script; analysis/formula_slots.py rebuilds it from data/formula.json with the same numbers (A-TA-I-*301-WA-JA 11 of 15 standard, form vs region p 0.15; I-PI-NA-MA p 0.036 vs 0.030 before)",
+   "script": "analysis/formula_slots.py",
    "date": "2026-12-07"
   }
  ],
