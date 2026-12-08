@@ -19,6 +19,9 @@ rows = [
       linear_b=f"{vh['Linear B Knossos']['ratio']} / {vh['Linear B Pylos']['ratio']}", cypriot=vh['Cypriot (Greek)']['ratio']),
  dict(measure='Adjacent identical signs (SA-SA, DI-DI…)', finding='vowelagree', unit='× reshuffled', linear_a=D('vowel_harmony')['reduplication']['Linear A']['ratio'],
       linear_b=f"{D('vowel_harmony')['reduplication']['Linear B Knossos']['ratio']} / {D('vowel_harmony')['reduplication']['Linear B Pylos']['ratio']}", cypriot=D('vowel_harmony')['reduplication']['Cypriot (Greek)']['ratio']),
+ dict(measure='Religious texts: word families beginning I-, JA- or U-', finding='votiveinitials', unit='offering texts vs other documents',
+      linear_a=f"{round(100*D('votive_initials')['I_JA_U']['votive']/D('votive_initials')['votive_families'])}% vs {round(100*D('votive_initials')['I_JA_U']['admin']/D('votive_initials')['admin_families'])}%",
+      linear_b=f"{round(100*D('votive_initials')['linear_b_control']['religious'][0]/D('votive_initials')['linear_b_control']['religious'][1])}% vs {round(100*D('votive_initials')['linear_b_control']['other'][0]/D('votive_initials')['linear_b_control']['other'][1])}%", cypriot='—'),
  dict(measure='Two-sign words', finding='endingspread', unit='share of word types', linear_a=pe['word_length']['Linear A']['two_sign_share'],
       linear_b=f"{pe['word_length']['Linear B Knossos']['two_sign_share']} / {pe['word_length']['Linear B Pylos']['two_sign_share']}", cypriot=pe['word_length']['Cypriot (Greek)']['two_sign_share']),
 ]
