@@ -1,13 +1,33 @@
 [
- {"id": "endingsroles", "area": "Script and language", "status": "open", "added": "2026-12-07",
+ {
+  "id": "endingsroles",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-07",
   "title": "Word endings say little about a word's role",
-  "claim": "If Minoan marked case or word class with endings, the last sign of a word should go with its role on the tablets (name, heading, word before a commodity, formula word). The association is weak: just above chance for the full final sign and for its vowel, and not significant once religious formula words are left out.",
+  "claim": "If Minoan marked case or word class with endings, the last sign of a word should go with its role on the tablets (name, heading, word before a commodity, formula word). The association is weak: at the edge of chance for the full final sign, and not significant for its vowel once religious formula words are left out.",
   "numbers": [
-   {"label": "Final sign vs role, 120 words", "observed": "MI 0.79", "control": "0.71 with roles shuffled (p 0.034)"},
-   {"label": "Final vowel vs role, administrative words only (104)", "observed": "MI 0.12", "control": "0.08 shuffled (p 0.054)"},
-   {"label": "Headings ending in -A", "observed": "12 of 17", "control": "28 of 87 other administrative words (post hoc)"}
+   {
+    "label": "Final sign vs role, 116 words",
+    "observed": "MI 0.79",
+    "control": "0.72 with roles shuffled (p 0.054)"
+   },
+   {
+    "label": "Final vowel vs role, administrative words only (96)",
+    "observed": "MI 0.10",
+    "control": "0.07 shuffled (p 0.15)"
+   },
+   {
+    "label": "Headings ending in -A",
+    "observed": "11 of 16",
+    "control": "27 of 80 other administrative words (post hoc)"
+   }
   ],
-  "detail": "The clearest pattern is that headings mostly end in -A (KA-PA, SA-RA₂ and similar), and names often end in -U. With 120 classified words these are leads, not results.",
-  "caveat": "Roles come from the finding 'Fusing place, goods, position and object type sorts words into roles' and are themselves uncertain; MI with sparse cells is noisy, which the shuffle control accounts for.",
-  "data": ["endings_roles"]}
+  "detail": "The clearest pattern is that headings mostly end in -A (KA-PA, SI-KA and similar), and names often end in -U. With 116 classified words these are leads, not results.",
+  "caveat": "Roles come from the finding 'Fusing place, goods, position and object type sorts words into roles' and are themselves uncertain; MI with sparse cells is noisy, which the shuffle control accounts for. Re-run on 7 Dec 2026 after the roles were recounted with the two faces of a tablet as one document: before, 120 words gave p 0.034 for the final sign and p 0.054 for the vowel; the change shows how fragile the result is.",
+  "data": [
+   "endings_roles"
+  ],
+  "updated": "2026-12-07"
+ }
 ]

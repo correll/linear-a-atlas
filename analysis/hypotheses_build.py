@@ -79,7 +79,7 @@ E = [  # id, title, finding id, status
  ("E_lyk", "RI-KA-TA = Egyptian ri-ka-ta (chance 0.006)", "lyktos"),
  ("E_kfn", "'Names of Keftiu' match no better than random", "keftiunames"),
  ("E_decay", "Shared words do not fall off with distance", "vocabdistance"),
- ("E_roles2", "Fused-evidence roles recover 4 of 4 Knossos names", "roles2"),
+ ("E_roles2", "Fused-evidence roles recover 3 of 3 Knossos names", "roles2"),
  ("E_onelang", "Regional sign patterns vary like one language (1.0–1.8× vs 3.1× for LA–LB)", "onelanguage"),
  ("E_discD", "Davis's 14 Disc homomorphs beat 3 controls (p 0.004–0.04)", "discdavis"),
  ("E_chD", "Hieroglyphic homomorphs: no better than frequency (p 0.56)", "chdavis"),

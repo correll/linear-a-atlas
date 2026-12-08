@@ -733,36 +733,6 @@
   ]
  },
  {
-  "id": "endingsroles",
-  "area": "Script and language",
-  "status": "open",
-  "added": "2026-12-07",
-  "title": "Word endings say little about a word's role",
-  "claim": "If Minoan marked case or word class with endings, the last sign of a word should go with its role on the tablets (name, heading, word before a commodity, formula word). The association is weak: just above chance for the full final sign and for its vowel, and not significant once religious formula words are left out.",
-  "numbers": [
-   {
-    "label": "Final sign vs role, 120 words",
-    "observed": "MI 0.79",
-    "control": "0.71 with roles shuffled (p 0.034)"
-   },
-   {
-    "label": "Final vowel vs role, administrative words only (104)",
-    "observed": "MI 0.12",
-    "control": "0.08 shuffled (p 0.054)"
-   },
-   {
-    "label": "Headings ending in -A",
-    "observed": "12 of 17",
-    "control": "28 of 87 other administrative words (post hoc)"
-   }
-  ],
-  "detail": "The clearest pattern is that headings mostly end in -A (KA-PA, SA-RA₂ and similar), and names often end in -U. With 120 classified words these are leads, not results.",
-  "caveat": "Roles come from the finding 'Fusing place, goods, position and object type sorts words into roles' and are themselves uncertain; MI with sparse cells is noisy, which the shuffle control accounts for.",
-  "data": [
-   "endings_roles"
-  ]
- },
- {
   "id": "roleslb",
   "area": "Administration",
   "status": "holds",
@@ -1394,43 +1364,6 @@
   "updated": "2026-12-07"
  },
  {
-  "id": "roles2",
-  "area": "Administration",
-  "status": "holds",
-  "title": "Fusing place, goods, position and object type sorts words into roles",
-  "claim": "Each repeated word is scored on how tied it is to one site, to one kind of goods, to the first or last line, to numbers or commodity signs, and to offering objects, each against random documents of the same kind. The four Linear A words that Knossos Linear B also uses as names all come out as names.",
-  "numbers": [
-   {
-    "label": "Words with two or more documents classified",
-    "observed": 131
-   },
-   {
-    "label": "Classed as local entry words (names, or classes of people or goods)",
-    "observed": 40
-   },
-   {
-    "label": "Knossos Linear B names classed as names",
-    "observed": "4 of 4",
-    "control": "chance 0.009 at the 31% base rate"
-   },
-   {
-    "label": "Libation-formula words classed as formula",
-    "observed": "3 of 3"
-   },
-   {
-    "label": "Words Hogan's transaction network calls recipients that we class as names or the recipient slot",
-    "observed": "49 of 66",
-    "control": "none called goods terms; independent hand annotation of 129 tablets (lineara.xyz)"
-   }
-  ],
-  "detail": "Names: site-bound and followed by a number (PA-I-TO, KI-DA-RO, PA-RA-NE, DA-I-PI-TA, SA-RU, DI-DE-RU, TA-NA-TI). Headings: first word, no number (I-RA₂, KA-PA, SI-KA, A-SI-JA-KA). Formula words: on offering objects. KU-RO comes out as the summary term. A further 31 words sit right before a commodity sign (SA-RA₂, A-DU, KU-NI-SU, DA-ME, KI-RE-TA-NA): in Linear B that slot holds the recipient, so position alone cannot say whether they name a recipient or a kind of goods; they are labelled as such rather than forced into a class. Misses: KI-RO and PO-TO-KU-RO, which occur at Haghia Triada only and look like names to the rules.",
-  "caveat": "Rules are simple and Haghia Triada dominates. Clay fabric and sign-shape (hand) data would add independent evidence; they are not in the corpus yet. Checked on Linear B, the 'followed by a number' rule picks common words (classes of people or goods) as often as names, so that class is now labelled 'local entry word' (see 'Checked on Linear B, followed by a number does not mean name'). Document counts treat the two faces of one tablet as two documents (e.g. KU-NI-SU, DA-ME and DI-DE-RU appear on both faces of HT 86 and HT 95), which inflates counts for a few words. A trial re-run with faces merged changes no word's role but drops 6 words that occur on a single tablet (among them PA-RA-NE, so the Knossos check becomes 3 of 3), leaving 125 classified words; not yet adopted.",
-  "data": [
-   "word_roles2"
-  ],
-  "updated": "2026-12-07"
- },
- {
   "id": "rations",
   "area": "Administration",
   "status": "holds",
@@ -1792,6 +1725,74 @@
    "nodule_marks"
   ],
   "added": "2026-12-07",
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "roles2",
+  "area": "Administration",
+  "status": "holds",
+  "title": "Fusing place, goods, position and object type sorts words into roles",
+  "claim": "Each repeated word is scored on how tied it is to one site, to one kind of goods, to the first or last line, to numbers or commodity signs, and to offering objects, each against random documents of the same kind. The three Linear A words (on two or more tablets) that Knossos Linear B also uses as names all come out as names.",
+  "numbers": [
+   {
+    "label": "Words on two or more tablets classified",
+    "observed": 125
+   },
+   {
+    "label": "Classed as local entry words (names, or classes of people or goods)",
+    "observed": 37
+   },
+   {
+    "label": "Knossos Linear B names classed as names",
+    "observed": "3 of 3",
+    "control": "chance 0.026 at the 30% base rate"
+   },
+   {
+    "label": "Libation-formula words classed as formula",
+    "observed": "3 of 3"
+   },
+   {
+    "label": "Words Hogan's transaction network calls recipients that we class as names or the recipient slot",
+    "observed": "47 of 64",
+    "control": "none called goods terms; independent hand annotation of 129 tablets (lineara.xyz)"
+   }
+  ],
+  "detail": "Names: site-bound and followed by a number (PA-I-TO, KI-DA-RO, DA-I-PI-TA, SA-RU, DI-DE-RU, TA-NA-TI). Headings: first word, no number (I-RA₂, KA-PA, SI-KA, DA-KA). Formula words: on offering objects. KU-RO comes out as the summary term. A further 31 words sit right before a commodity sign (SA-RA₂, A-DU, KU-NI-SU, DA-ME, KI-RE-TA-NA): in Linear B that slot holds the recipient, so position alone cannot say whether they name a recipient or a kind of goods; they are labelled as such rather than forced into a class. Misses: KI-RO and PO-TO-KU-RO, which occur at Haghia Triada only and look like names to the rules.",
+  "caveat": "Rules are simple and Haghia Triada dominates. Clay fabric and sign-shape (hand) data would add independent evidence; they are not in the corpus yet. Checked on Linear B, the 'followed by a number' rule picks common words (classes of people or goods) as often as names, so that class is now labelled 'local entry word' (see 'Checked on Linear B, followed by a number does not mean name'). The two faces of one tablet count as one document (since 7 Dec 2026). Before that they counted as two, which gave 131 words and a 4 of 4 Knossos check; merging changed no word's role but dropped 6 words found on one tablet only (A-PA-RA-NE, A-SI-JA-KA, AU-SI-RE, PA-RA-NE, QE-DE-MI-NU, QE-PU).",
+  "data": [
+   "word_roles2"
+  ],
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "endingsroles",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-07",
+  "title": "Word endings say little about a word's role",
+  "claim": "If Minoan marked case or word class with endings, the last sign of a word should go with its role on the tablets (name, heading, word before a commodity, formula word). The association is weak: at the edge of chance for the full final sign, and not significant for its vowel once religious formula words are left out.",
+  "numbers": [
+   {
+    "label": "Final sign vs role, 116 words",
+    "observed": "MI 0.79",
+    "control": "0.72 with roles shuffled (p 0.054)"
+   },
+   {
+    "label": "Final vowel vs role, administrative words only (96)",
+    "observed": "MI 0.10",
+    "control": "0.07 shuffled (p 0.15)"
+   },
+   {
+    "label": "Headings ending in -A",
+    "observed": "11 of 16",
+    "control": "27 of 80 other administrative words (post hoc)"
+   }
+  ],
+  "detail": "The clearest pattern is that headings mostly end in -A (KA-PA, SI-KA and similar), and names often end in -U. With 116 classified words these are leads, not results.",
+  "caveat": "Roles come from the finding 'Fusing place, goods, position and object type sorts words into roles' and are themselves uncertain; MI with sparse cells is noisy, which the shuffle control accounts for. Re-run on 7 Dec 2026 after the roles were recounted with the two faces of a tablet as one document: before, 120 words gave p 0.034 for the final sign and p 0.054 for the vowel; the change shows how fragile the result is.",
+  "data": [
+   "endings_roles"
+  ],
   "updated": "2026-12-07"
  }
 ]

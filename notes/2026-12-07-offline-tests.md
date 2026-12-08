@@ -127,7 +127,7 @@ Searched the 113 local full texts for each candidate result. What turned up:
 - Random subsamples of a vocabulary break word families; use whole-site vocabularies.
 - Older finding corrected the same way: KU-NI-SU on grain is 2 of 2 tablets (p 0.08), not 3 of 3 documents
   (p 0.024); the word-role counts also treat faces as documents (a trial re-run changes no role, drops 6 single-tablet
-  words incl. PA-RA-NE; not yet adopted).
+  words incl. PA-RA-NE; adopted: 125 words, Knossos check 3 of 3, Hogan 47 of 64; endings-vs-roles weakens to p 0.054).
 - The sign-company result leans on the R series and on two-sign words and is unclear in each half of the
   corpus: now 'open', weight lowered.
 
@@ -158,5 +158,5 @@ match).
 5. Run the new language tests on the Knossos sceptre text (KN Zg 57/58) once its reading is entered.
 6. Re-check older pairwise and permutation tests for the faces and entry-clustering issues. Done so far:
    tablet size (holds), scribe and goods (holds, smaller), KU-NI-SU loan (2 of 2, p 0.08), word roles (6 words
-   drop; not yet adopted), seal practice and nodule marks (batch caveat). Rations hold with one ratio per tablet; commodity pairs hold with faces merged;
+   drop; adopted), seal practice and nodule marks (batch caveat). Rations hold with one ratio per tablet; commodity pairs hold with faces merged;
    deposits need no change (faces could only have created the grouping that was not found).

@@ -3,7 +3,9 @@ object type and position in the text. Every factor is scored against random docu
 """
 import json, random, collections
 import numpy as np
-import aegean
+import aegean, re
+# the faces of one tablet (HT 86a, HT 86b) count as one document
+base = lambda k: re.sub(r"[a-e]$", "", k.split("+")[0])
 rng = random.Random(9)
 O = {o["id"]: o for o in json.load(open("/home/claude/linear-a-atlas/data/objects.json"))}
 docs = list(aegean.load("lineara"))
@@ -19,10 +21,14 @@ for d in docs:
         nxt = toks[i + 1].kind if i + 1 < len(toks) else "end"
         first = not any(x.kind == "word" for x in toks[:i])
         last = not any(x.kind == "word" for x in toks[i + 1:])
-        occ[t.text].append(dict(doc=d.id, next=nxt, first=first, last=last))
+        occ[t.text].append(dict(doc=base(d.id), next=nxt, first=first, last=last))
         words_here.append(t.text)
-    doc_info[d.id] = dict(site=d.meta.site or "?", group=o.get("group", "Other"), scribe=d.meta.scribe or None,
-                          goods=tuple(sorted(o.get("commodities") or [])), n_words=len(set(words_here)))
+    k = base(d.id)
+    prev = doc_info.get(k)
+    goods = set(o.get("commodities") or []) | (set(prev["goods"]) if prev else set())
+    doc_info[k] = dict(site=d.meta.site or "?", group=o.get("group", "Other"),
+                       scribe=d.meta.scribe or (prev["scribe"] if prev else None),
+                       goods=tuple(sorted(goods)), n_words=len(set(words_here)) + (prev["n_words"] if prev else 0))
 by_group = collections.defaultdict(list)
 for i, v in doc_info.items():
     if v["n_words"]:

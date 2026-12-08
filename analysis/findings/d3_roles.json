@@ -4,20 +4,20 @@
   "area": "Administration",
   "status": "holds",
   "title": "Fusing place, goods, position and object type sorts words into roles",
-  "claim": "Each repeated word is scored on how tied it is to one site, to one kind of goods, to the first or last line, to numbers or commodity signs, and to offering objects, each against random documents of the same kind. The four Linear A words that Knossos Linear B also uses as names all come out as names.",
+  "claim": "Each repeated word is scored on how tied it is to one site, to one kind of goods, to the first or last line, to numbers or commodity signs, and to offering objects, each against random documents of the same kind. The three Linear A words (on two or more tablets) that Knossos Linear B also uses as names all come out as names.",
   "numbers": [
    {
-    "label": "Words with two or more documents classified",
-    "observed": 131
+    "label": "Words on two or more tablets classified",
+    "observed": 125
    },
    {
     "label": "Classed as local entry words (names, or classes of people or goods)",
-    "observed": 40
+    "observed": 37
    },
    {
     "label": "Knossos Linear B names classed as names",
-    "observed": "4 of 4",
-    "control": "chance 0.009 at the 31% base rate"
+    "observed": "3 of 3",
+    "control": "chance 0.026 at the 30% base rate"
    },
    {
     "label": "Libation-formula words classed as formula",
@@ -25,12 +25,12 @@
    },
    {
     "label": "Words Hogan's transaction network calls recipients that we class as names or the recipient slot",
-    "observed": "49 of 66",
+    "observed": "47 of 64",
     "control": "none called goods terms; independent hand annotation of 129 tablets (lineara.xyz)"
    }
   ],
-  "detail": "Names: site-bound and followed by a number (PA-I-TO, KI-DA-RO, PA-RA-NE, DA-I-PI-TA, SA-RU, DI-DE-RU, TA-NA-TI). Headings: first word, no number (I-RA₂, KA-PA, SI-KA, A-SI-JA-KA). Formula words: on offering objects. KU-RO comes out as the summary term. A further 31 words sit right before a commodity sign (SA-RA₂, A-DU, KU-NI-SU, DA-ME, KI-RE-TA-NA): in Linear B that slot holds the recipient, so position alone cannot say whether they name a recipient or a kind of goods; they are labelled as such rather than forced into a class. Misses: KI-RO and PO-TO-KU-RO, which occur at Haghia Triada only and look like names to the rules.",
-  "caveat": "Rules are simple and Haghia Triada dominates. Clay fabric and sign-shape (hand) data would add independent evidence; they are not in the corpus yet. Checked on Linear B, the 'followed by a number' rule picks common words (classes of people or goods) as often as names, so that class is now labelled 'local entry word' (see 'Checked on Linear B, followed by a number does not mean name'). Document counts treat the two faces of one tablet as two documents (e.g. KU-NI-SU, DA-ME and DI-DE-RU appear on both faces of HT 86 and HT 95), which inflates counts for a few words. A trial re-run with faces merged changes no word's role but drops 6 words that occur on a single tablet (among them PA-RA-NE, so the Knossos check becomes 3 of 3), leaving 125 classified words; not yet adopted.",
+  "detail": "Names: site-bound and followed by a number (PA-I-TO, KI-DA-RO, DA-I-PI-TA, SA-RU, DI-DE-RU, TA-NA-TI). Headings: first word, no number (I-RA₂, KA-PA, SI-KA, DA-KA). Formula words: on offering objects. KU-RO comes out as the summary term. A further 31 words sit right before a commodity sign (SA-RA₂, A-DU, KU-NI-SU, DA-ME, KI-RE-TA-NA): in Linear B that slot holds the recipient, so position alone cannot say whether they name a recipient or a kind of goods; they are labelled as such rather than forced into a class. Misses: KI-RO and PO-TO-KU-RO, which occur at Haghia Triada only and look like names to the rules.",
+  "caveat": "Rules are simple and Haghia Triada dominates. Clay fabric and sign-shape (hand) data would add independent evidence; they are not in the corpus yet. Checked on Linear B, the 'followed by a number' rule picks common words (classes of people or goods) as often as names, so that class is now labelled 'local entry word' (see 'Checked on Linear B, followed by a number does not mean name'). The two faces of one tablet count as one document (since 7 Dec 2026). Before that they counted as two, which gave 131 words and a 4 of 4 Knossos check; merging changed no word's role but dropped 6 words found on one tablet only (A-PA-RA-NE, A-SI-JA-KA, AU-SI-RE, PA-RA-NE, QE-DE-MI-NU, QE-PU).",
   "data": [
    "word_roles2"
   ],

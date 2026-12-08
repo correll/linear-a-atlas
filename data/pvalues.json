@@ -67,17 +67,17 @@
    "survives_bh": true
   },
   {
-   "finding": "nodulemarks",
+   "finding": "rations",
    "status": "holds",
-   "label": "Distinct marks per seal, summed over 28 seals (773 marked nodules)",
+   "label": "Figs : wine, 11 tablets",
    "p": 0.0002,
    "bh_threshold": 0.005,
    "survives_bh": true
   },
   {
-   "finding": "rations",
+   "finding": "nodulemarks",
    "status": "holds",
-   "label": "Figs : wine, 11 tablets",
+   "label": "Distinct marks per seal, summed over 28 seals (773 marked nodules)",
    "p": 0.0002,
    "bh_threshold": 0.00556,
    "survives_bh": true
@@ -243,25 +243,25 @@
    "survives_bh": true
   },
   {
-   "finding": "suffixpairs",
-   "status": "open",
-   "label": "Pairs with added -ME, Linear A",
-   "p": 0.005,
-   "bh_threshold": 0.01722,
-   "survives_bh": true
-  },
-  {
    "finding": "rings",
    "status": "holds",
    "label": "Rings on nodule class Wb (DBAS-HTC coding)",
    "p": 0.005,
-   "bh_threshold": 0.01778,
+   "bh_threshold": 0.01722,
    "survives_bh": true
   },
   {
    "finding": "rations",
    "status": "holds",
    "label": "Cyperus : figs, 11 tablets",
+   "p": 0.005,
+   "bh_threshold": 0.01778,
+   "survives_bh": true
+  },
+  {
+   "finding": "suffixpairs",
+   "status": "open",
+   "label": "Pairs with added -ME, Linear A",
    "p": 0.005,
    "bh_threshold": 0.01833,
    "survives_bh": true
@@ -403,19 +403,11 @@
    "survives_bh": false
   },
   {
-   "finding": "endingsroles",
-   "status": "open",
-   "label": "Final sign vs role, 120 words",
-   "p": 0.034,
-   "bh_threshold": 0.02833,
-   "survives_bh": false
-  },
-  {
    "finding": "chdavis",
    "status": "against",
    "label": "Values shuffled among the 21 signs (Davis's control)",
    "p": 0.034,
-   "bh_threshold": 0.02889,
+   "bh_threshold": 0.02833,
    "survives_bh": false
   },
   {
@@ -423,7 +415,7 @@
    "status": "open",
    "label": "Ligatures on 3+ administrative documents found at 2+ sites",
    "p": 0.037,
-   "bh_threshold": 0.02944,
+   "bh_threshold": 0.02889,
    "survives_bh": false
   },
   {
@@ -431,7 +423,7 @@
    "status": "holds",
    "label": "Guessing a tablet's hand from its words, goods, ligatures, fractions and width (nearest neighbour, 89 tablets, 15 hands)",
    "p": 0.04,
-   "bh_threshold": 0.03,
+   "bh_threshold": 0.02944,
    "survives_bh": false
   },
   {
@@ -439,7 +431,7 @@
    "status": "open",
    "label": "Same, shuffling whole tablets between hands (faces merged, 60 tablets)",
    "p": 0.04,
-   "bh_threshold": 0.03056,
+   "bh_threshold": 0.03,
    "survives_bh": false
   },
   {
@@ -447,7 +439,7 @@
    "status": "open",
    "label": "Frequency-matched random values",
    "p": 0.043,
-   "bh_threshold": 0.03111,
+   "bh_threshold": 0.03056,
    "survives_bh": false
   },
   {
@@ -455,7 +447,7 @@
    "status": "open",
    "label": "D~R word pairs on the SigLA transcription (499 words)",
    "p": 0.05,
-   "bh_threshold": 0.03167,
+   "bh_threshold": 0.03111,
    "survives_bh": false
   },
   {
@@ -463,15 +455,15 @@
    "status": "open",
    "label": "Leaving out the R series, then R and N, then R, N and W",
    "p": 0.05,
-   "bh_threshold": 0.03222,
+   "bh_threshold": 0.03167,
    "survives_bh": false
   },
   {
    "finding": "endingsroles",
    "status": "open",
-   "label": "Final vowel vs role, administrative words only (104)",
+   "label": "Final sign vs role, 116 words",
    "p": 0.054,
-   "bh_threshold": 0.03278,
+   "bh_threshold": 0.03222,
    "survives_bh": false
   },
   {
@@ -479,7 +471,7 @@
    "status": "against",
    "label": "Shared vowel / consonant",
    "p": 0.06,
-   "bh_threshold": 0.03333,
+   "bh_threshold": 0.03278,
    "survives_bh": false
   },
   {
@@ -487,7 +479,7 @@
    "status": "holds",
    "label": "Hogan's transaction type of a tablet vs its scribe (65 Haghia Triada tablets, 10 types)",
    "p": 0.07,
-   "bh_threshold": 0.03389,
+   "bh_threshold": 0.03333,
    "survives_bh": false
   },
   {
@@ -495,7 +487,7 @@
    "status": "open",
    "label": "Variant pairs differing inside the word, Linear A (95 pairs)",
    "p": 0.08,
-   "bh_threshold": 0.03444,
+   "bh_threshold": 0.03389,
    "survives_bh": false
   },
   {
@@ -503,7 +495,7 @@
    "status": "open",
    "label": "KU-NI-SU on grain tablets, faces merged (HT 86, HT 95; HT 10 records no goods)",
    "p": 0.08,
-   "bh_threshold": 0.035,
+   "bh_threshold": 0.03444,
    "survives_bh": false
   },
   {
@@ -511,7 +503,7 @@
    "status": "open",
    "label": "All four together",
    "p": 0.086,
-   "bh_threshold": 0.03556,
+   "bh_threshold": 0.035,
    "survives_bh": false
   },
   {
@@ -519,7 +511,7 @@
    "status": "open",
    "label": "Whole Disc words matching a Linear A word (unmapped signs as wildcards)",
    "p": 0.1,
-   "bh_threshold": 0.03611,
+   "bh_threshold": 0.03556,
    "survives_bh": false
   },
   {
@@ -527,7 +519,7 @@
    "status": "holds",
    "label": "HT 123+124a: olives and *308 to four recipients (31/8¼, 31½/8¾, 16/4, 15/4¼)",
    "p": 0.12,
-   "bh_threshold": 0.03667,
+   "bh_threshold": 0.03611,
    "survives_bh": false
   },
   {
@@ -535,7 +527,7 @@
    "status": "holds",
    "label": "Totals that balance on texts with no damage",
    "p": 0.15,
-   "bh_threshold": 0.03722,
+   "bh_threshold": 0.03667,
    "survives_bh": false
   },
   {
@@ -543,7 +535,7 @@
    "status": "open",
    "label": "A-TA-I-*301-WA-JA: inscriptions with the standard form",
    "p": 0.15,
-   "bh_threshold": 0.03778,
+   "bh_threshold": 0.03722,
    "survives_bh": false
   },
   {
@@ -551,13 +543,21 @@
    "status": "open",
    "label": "Linear A words at 2+ sites with 3+ commodity entries",
    "p": 0.15,
-   "bh_threshold": 0.03833,
+   "bh_threshold": 0.03778,
    "survives_bh": false
   },
   {
    "finding": "chdavis",
    "status": "against",
    "label": "Sign-company check: CH signs that Davis gives the same consonant (R, M, T series; 8 pairs) share neighbouring signs",
+   "p": 0.15,
+   "bh_threshold": 0.03833,
+   "survives_bh": false
+  },
+  {
+   "finding": "endingsroles",
+   "status": "open",
+   "label": "Final vowel vs role, administrative words only (96)",
    "p": 0.15,
    "bh_threshold": 0.03889,
    "survives_bh": false
@@ -579,25 +579,25 @@
    "survives_bh": false
   },
   {
-   "finding": "kiro",
-   "status": "open",
-   "label": "Same counted per tablet (all entries 1)",
-   "p": 0.2,
-   "bh_threshold": 0.04056,
-   "survives_bh": false
-  },
-  {
    "finding": "scribefractions",
    "status": "open",
    "label": "Sites × fraction use, 781 tablet entries at 8 sites (χ²)",
    "p": 0.2,
-   "bh_threshold": 0.04111,
+   "bh_threshold": 0.04056,
    "survives_bh": false
   },
   {
    "finding": "loanwords",
    "status": "open",
    "label": "KU-PA on cyperus documents",
+   "p": 0.2,
+   "bh_threshold": 0.04111,
+   "survives_bh": false
+  },
+  {
+   "finding": "kiro",
+   "status": "open",
+   "label": "Same counted per tablet (all entries 1)",
    "p": 0.2,
    "bh_threshold": 0.04167,
    "survives_bh": false

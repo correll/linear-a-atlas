@@ -73,7 +73,7 @@ Status: [ ] not started · [~] in progress · [x] first pass done
   Next: Eteocretan texts (Gordon 1975 text in lit/texts), Hesychius Cretan glosses with commodity contexts.
 - D2 (first pass): vocabulary sharing shows no distance decay (Mantel p 0.21); sacred-landscape test
   inconclusive (Pleiades too sparse). Next: fuller sanctuary list, geolocated transaction network.
-- D3 (first pass): rule-based fusion of site/goods/position/object type; 4/4 Knossos names recovered (chance 0.009). Next: add clay fabric and sign-shape hands when available.
+- D3 (first pass): rule-based fusion of site/goods/position/object type; 4/4 Knossos names recovered (chance 0.009); with faces merged (7 Dec) 3/3, chance 0.026. Next: add clay fabric and sign-shape hands when available.
 - D4 (first pass): regional sign-pattern divergence ≤ genre/KN-PY levels (one language); 49 classifiable words, ~3× at 2× corpus; tablets 8.5 words/50 docs vs graffiti 0.8. Word-order test beyond the formula not done (too little connected text).
 - D5 (first pass): Davis's Table 8.2 Disc homomorphs beat permuted (p .027), frequency-matched (p .043) and scrambled-Disc (p .004) controls; earlier 'disc' finding caveated. Cretan Hieroglyphic part waits for a CH corpus (CHIC); Davis Table 9.2 mapping is recorded in the D5 notes.
 - D5 CH: Davis Table 9.2 on Civitillo's CH index: passes permuted-value control (p .034) but not frequency-matched (p .56) or scrambled (p .30). Disc survives frequency control (p .043).
@@ -104,5 +104,5 @@ Status: [ ] not started · [~] in progress · [x] first pass done
 - Signs over/under-used in offering texts (JA, *301, I, WA up; KU, RO, RI down) mostly reflect the formula and KU-RO; not recorded. Religious I-/JA- words rarely have a bare form attested (I- 3/15, JA- 1/15). Rings use the KU/KA/SI/RO set more (7/9 vs stones 10/21, p .23; lead).
 - Caution learned: entry-level permutations overstate tests where entries cluster on tablets (fractions by hand p .0003 → .04 when whole tablets are shuffled). Prefer tablet-level shuffles.
 - Correction: loanwords KU-NI-SU 3/3 → 2/2 tablets (faces of HT 86 counted twice). roles2 document counts also count faces separately; re-run with faces merged is pending (would change word_roles2.json and dependent tests).
-- roles2 faces trial (/tmp/roles2_faces.py): no role changes, 6 single-tablet words drop (PA-RA-NE → Knossos check 3/3), 125 words. Not adopted. Note roles2.py writes anchors/word_roles2.json relative to cwd (run from /home/claude/work).
+- roles2 faces trial (/tmp/roles2_faces.py): no role changes, 6 single-tablet words drop (PA-RA-NE → Knossos check 3/3), 125 words. Adopted 7 Dec (roles2.py merges faces; endingsroles re-run: final sign p 0.034 → 0.054, vowel p 0.15). Note roles2.py writes anchors/word_roles2.json relative to cwd (run from /home/claude/work).
 - End of offline stretch (7 Dec, ~21:00). Mac repo ahead of origin by ~210 commits: owner to git push. Start next session from notes/2026-12-07-offline-tests.md ('Corrections and lessons', 'Next steps').
