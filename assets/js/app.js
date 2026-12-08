@@ -869,6 +869,7 @@
     roles_lb: 'The Linear A position rules run on Linear B, with the picked words sorted by hand into names and common words.',
     scribe_vocab_lb: 'Same-hand vs different-hand word sharing: Haghia Triada vs Knossos Linear B hands sampled to match.',
     prefix_lb: 'Prefix pairs (w and X-w) against position-shuffled vocabularies, Linear A vs Knossos and Pylos Linear B.',
+    company_regions: 'Correlation of sign-company structure between regions (Linear A) and between Knossos and Pylos (Linear B).',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',

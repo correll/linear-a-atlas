@@ -576,79 +576,6 @@
   ]
  },
  {
-  "id": "onelanguage",
-  "area": "Script and language",
-  "status": "holds",
-  "title": "Sign patterns differ across Crete no more than within one language",
-  "claim": "How signs follow one another inside words is compared between regions, each against random regroupings of the same documents. Linear A regions differ about as much as Knossos and Pylos Linear B do, which share one language, and far less than Linear A differs from Linear B.",
-  "numbers": [
-   {
-    "label": "East vs west Crete (excess over random splits)",
-    "observed": "1.04×",
-    "control": "p 0.25"
-   },
-   {
-    "label": "Haghia Triada tablets vs tablets elsewhere",
-    "observed": "1.78×"
-   },
-   {
-    "label": "Same language: Knossos vs Pylos Linear B",
-    "observed": "1.49×"
-   },
-   {
-    "label": "Same sites, different genre: tablets vs offering texts",
-    "observed": "1.70×"
-   },
-   {
-    "label": "Different script and language: Linear A vs Linear B",
-    "observed": "3.12×"
-   }
-  ],
-  "detail": "Divergence is the Jensen-Shannon distance between sign-pair distributions (with word starts and ends), divided by its mean over 1,000 random splits of the same documents. Haghia Triada stands out most, but by about as much as genre alone moves the numbers. This supports Davis's statistically argued view that Linear A writes one language across Crete.",
-  "caveat": "Small regions (the west has 80 words). Names dominate the tablets, so this measures spelling habits of names as much as the language.",
-  "data": [
-   "power"
-  ]
- },
- {
-  "id": "power",
-  "area": "Script and language",
-  "status": "open",
-  "title": "Where new texts would help most",
-  "claim": "Only 49 words occur on three or more documents, the minimum for the role tests. Subsampling the corpus shows that number grows faster than the corpus: doubling the texts would roughly triple it. Per document, tablets from archives add the most.",
-  "numbers": [
-   {
-    "label": "Words on 3+ documents now",
-    "observed": 49
-   },
-   {
-    "label": "Projected at 2× the corpus",
-    "observed": "about 150",
-    "control": "power-law fit, exponent 1.5"
-   },
-   {
-    "label": "New classifiable words per 50 new tablets",
-    "observed": 8.5
-   },
-   {
-    "label": "per 50 new sealings",
-    "observed": 4.1
-   },
-   {
-    "label": "per 50 new offering objects",
-    "observed": 2.4
-   },
-   {
-    "label": "per 50 new graffiti and pottery texts",
-    "observed": 0.8
-   }
-  ],
-  "detail": "Yields come from held-out real documents added back to an 80% sample, repeated 300 times. An archive deposit like Haghia Triada's is worth three to ten times more, document for document, than offering tables or graffiti. Projections beyond the observed range are rough: growth must slow eventually.",
-  "data": [
-   "power"
-  ]
- },
- {
   "id": "roles2",
   "area": "Administration",
   "status": "holds",
@@ -1349,6 +1276,86 @@
   "caveat": "Classification of the Linear B words by hand from standard Mycenaean readings; 11 words left unclear. Linear B lists may be organised differently from Linear A ones.",
   "data": [
    "roles_lb"
+  ]
+ },
+ {
+  "id": "onelanguage",
+  "area": "Script and language",
+  "status": "holds",
+  "title": "Sign patterns differ across Crete no more than within one language",
+  "claim": "How signs follow one another inside words is compared between regions, each against random regroupings of the same documents. Linear A regions differ about as much as Knossos and Pylos Linear B do, which share one language, and far less than Linear A differs from Linear B.",
+  "numbers": [
+   {
+    "label": "East vs west Crete (excess over random splits)",
+    "observed": "1.04×",
+    "control": "p 0.25"
+   },
+   {
+    "label": "Haghia Triada tablets vs tablets elsewhere",
+    "observed": "1.78×"
+   },
+   {
+    "label": "Same language: Knossos vs Pylos Linear B",
+    "observed": "1.49×"
+   },
+   {
+    "label": "Same sites, different genre: tablets vs offering texts",
+    "observed": "1.70×"
+   },
+   {
+    "label": "Different script and language: Linear A vs Linear B",
+    "observed": "3.12×"
+   },
+   {
+    "label": "Sign-company structure, Haghia Triada vs rest of Crete (677 words each): correlation",
+    "observed": "r 0.47",
+    "control": "Knossos vs Pylos Linear B at the same size: r 0.44–0.58; Linear A vs Linear B: r 0.02–0.14"
+   }
+  ],
+  "detail": "Divergence is the Jensen-Shannon distance between sign-pair distributions (with word starts and ends), divided by its mean over 1,000 random splits of the same documents. Haghia Triada stands out most, but by about as much as genre alone moves the numbers. This supports Davis's statistically argued view that Linear A writes one language across Crete. A second, independent measure agrees: which signs keep similar company inside words is as consistent between Haghia Triada and the rest of Crete as between Knossos and Pylos, and almost unrelated between Linear A and Linear B.",
+  "caveat": "Small regions (the west has 80 words). Names dominate the tablets, so this measures spelling habits of names as much as the language.",
+  "data": [
+   "company_regions",
+   "power"
+  ],
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "power",
+  "area": "Script and language",
+  "status": "open",
+  "title": "Where new texts would help most",
+  "claim": "Only 49 words occur on three or more documents, the minimum for the role tests. Subsampling the corpus shows that number grows faster than the corpus: doubling the texts would roughly triple it. Per document, tablets from archives add the most.",
+  "numbers": [
+   {
+    "label": "Words on 3+ documents now",
+    "observed": 49
+   },
+   {
+    "label": "Projected at 2× the corpus",
+    "observed": "about 150",
+    "control": "power-law fit, exponent 1.5"
+   },
+   {
+    "label": "New classifiable words per 50 new tablets",
+    "observed": 8.5
+   },
+   {
+    "label": "per 50 new sealings",
+    "observed": 4.1
+   },
+   {
+    "label": "per 50 new offering objects",
+    "observed": 2.4
+   },
+   {
+    "label": "per 50 new graffiti and pottery texts",
+    "observed": 0.8
+   }
+  ],
+  "detail": "Yields come from held-out real documents added back to an 80% sample, repeated 300 times. An archive deposit like Haghia Triada's is worth three to ten times more, document for document, than offering tables or graffiti. Projections beyond the observed range are rough: growth must slow eventually.",
+  "data": [
+   "power"
   ]
  }
 ]
