@@ -346,6 +346,13 @@
    "detail": "Same on the SigLA transcription (66 pairs): 61% (63% random; about 46% expected with Linear B's clustering)",
    "script": "*_sigla.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run (other hash seed)",
+   "verdict": "holds",
+   "detail": "re-running analysis/variants.py moves the random shares in the third decimal (0.708 → 0.709) and p from 0.30 to 0.33; conclusion unchanged",
+   "script": "analysis/variants.py",
+   "date": "2026-12-07"
   }
  ],
  "onelanguage": [
@@ -415,6 +422,13 @@
    "detail": "re-running analysis/value_support.py reproduces the committed data files (key order aside)",
    "script": "",
    "date": "2026-12-07"
+  },
+  {
+   "check": "re-run sign_value_knn",
+   "verdict": "holds",
+   "detail": "re-running sign_value_knn reproduces the committed data files",
+   "script": "",
+   "date": "2026-12-07"
   }
  ],
  "signcompany": [
@@ -442,8 +456,8 @@
   {
    "check": "re-run",
    "verdict": "holds",
-   "detail": "re-running analysis/vowel_merge.py reproduces the committed data files (key order aside)",
-   "script": "",
+   "detail": "analysis/sign_neighbors.py reproduces the main numbers exactly (consonant match 28.8% vs 5.4%, p 0.0005); the committed file also carries control results added by later scripts, which a lone re-run drops",
+   "script": "analysis/sign_neighbors.py",
    "date": "2026-12-07"
   }
  ],
@@ -660,6 +674,13 @@
    "check": "re-run",
    "verdict": "holds",
    "detail": "re-running analysis/scribe_commodity_faces.py reproduces the committed data files (key order aside)",
+   "script": "",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "re-run scribe_attrib",
+   "verdict": "holds",
+   "detail": "re-running scribe_attrib, scribe_vocab_lb reproduces the committed data files",
    "script": "",
    "date": "2026-12-07"
   }
