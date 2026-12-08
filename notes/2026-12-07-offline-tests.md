@@ -76,7 +76,10 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
   names alone show it too. Word + final-sign pairs: Linear A 1.8× chance, Greek 2.4–4.2×; Linear A's most
   enriched added sign is -ME (6 vs 0.6).
 - **No copy-vowel spelling.** Neighbouring signs share a vowel 1.23–1.31× chance in Linear B (the empty vowel
-  of a cluster copies the next one), 0.98× in Linear A.
+  of a cluster copies the next one), 0.98× in Linear A. Greek also avoids two identical signs in a row
+  (0.47–0.49× chance; Cypriot 0.08×); Linear A much less (0.81×: SA-SA, DI-DI, TE-TE).
+- **Two-sign words** are 37% of Linear A word types (Greek 8–21%) and reappear inside longer words more as
+  ends than as starts (Greek the reverse), as they would behind prefixes.
 - **Replication on SigLA** (independent transcription, `analysis/*_sigla.py`): sign company stronger (35% vs
   8%); endings unchanged; Knossos names 6 vs 0.31 (p 0.0005, adds A-TI-KA); word-initial rates ρ 0.60 (final
   0.20); prefixes A- 9 vs 2.4 and I- 3 vs 0.9 (I- rests on few pairs); P series still loose (0.61); D~R 8 vs 2.1
