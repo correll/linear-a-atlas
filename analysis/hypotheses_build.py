@@ -94,7 +94,7 @@ L = [  # from, to, relation, weight
  ("E_locA", "H3", "supports", 1), ("E_locB", "H3", "undermines", 2), ("E_dep", "H3", "undermines", 1),
  ("E_locA", "H21", "supports", 1), ("E_dep", "H21", "supports", 1), ("E_size", "H21", "supports", 2),
  ("E_order", "H7", "supports", 2), ("E_east", "H22", "supports", 2), ("E_order", "H2", "supports", 1),
- ("E_kuro", "H11", "supports", 2), ("E_kiro", "H12", "supports", 1), ("E_var", "H23", "undermines", 1), ("E_dikte", "H8", "supports", 1), ("E_comp", "H1", "supports", 2), ("E_comp", "H5", "undermines", 2), ("E_comp", "H23", "undermines", 1), ("E_comp", "H33", "supports", 1), ("E_lbrole", "H15", "undermines", 1), ("E_frac", "H16", "supports", 1), ("E_quant", "H13", "supports", 2),
+ ("E_kuro", "H11", "supports", 2), ("E_kiro", "H12", "supports", 1), ("E_var", "H23", "undermines", 1), ("E_dikte", "H8", "supports", 1), ("E_comp", "H1", "supports", 2), ("E_comp", "H5", "undermines", 2), ("E_comp", "H23", "undermines", 1), ("E_comp", "H33", "supports", 1), ("E_lbrole", "H15", "undermines", 1), ("E_frac", "H16", "supports", 1), ("E_onelang", "H4", "supports", 1), ("E_quant", "H13", "supports", 2),
  ("E_sara", "H14", "supports", 2), ("E_roles", "H15", "supports", 2), ("E_net", "H15", "supports", 1),
  ("E_scribe", "H16", "supports", 1), ("E_sealmark", "H9", "supports", 2), ("E_practice", "H9", "supports", 2),
  ("E_142", "H10", "supports", 1), ("E_cross", "H20", "supports", 1),
