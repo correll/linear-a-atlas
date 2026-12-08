@@ -26,7 +26,7 @@ Corpus: 995 word types, 1,381 tokens; 835 types (84%) occur once; 114 artifacts 
 What already constrains the problem:
 - Sound values: Linear B values mostly hold (12 : 1). Language: not Greek (7 : 0); no candidate language can be
   identified at this size (word matching, vocabulary profiles and name profiles all fail or tie; steps 11–13).
-- Kinds: 65 types have a kind at 80%+ checked confidence, 23 at ~70%, 86 at ~60% (steps 14–15). Goods words are
+- Kinds: 87 types have a kind at 80%+ (evidence store, step 16; 61 before the quantity factor), 303 have some evidence. Goods words are
   not learnable (goods are written with signs). Meanings are not local.
 - Published proposals: 120 from 14 sources; as a set they fit (0.80 vs 0.35), 39 fit singly, 7 do not.
 - Network: 1,787 links; names stay at their site; derivation pairs mark places in Linear B but Linear A has one.
@@ -58,7 +58,7 @@ fix (*301, *118, the P/J/Z series); a language hypothesis L (isolate, Anatolian,
 `score(assignment) = Σ_factors log LR`. Families, with what we already know about each:
 | Family | Factors | State |
 |---|---|---|
-| S statistical | slot/usage kind model; list homogeneity; quantity size (1 = person, large = goods, fractions = measures); role stability; affix families (I-/A-/JA-, final e, -JA); rank–frequency match to the concept prior | usage and lists calibrated; the rest to build |
+| S statistical | slot/usage kind model; list homogeneity; quantity size (1 = person, large = goods, fractions = measures); role stability; affix families (I-/A-/JA-, final e, -JA); rank–frequency match to the concept prior | usage, lists and quantity size calibrated (quantity 1 → person 51%, with list agreement 85%; 100+ → place 73%); the rest to build |
 | G graph | siblings in a list share a class; same stem → related meaning; variants → same meaning; same hand, seal or tablet series → same domain; derivation X / X-JA → place | lists 79% vs 27% on Linear B; derivation works; heading→entry and frames carry nothing (dropped) |
 | P place | named place within 30 km of the findspot; site-bound unit entries are persons; words crossing sites are terms, not names; the formula's slot 2 is sanctuary-specific | place rule and "names stay home" measured; cross-site factor calibrated 8 Dec (`co/crosssite.py`): Linear B words at both Knossos and Pylos are places 3 of 76 against 52 of 155 at one site; persons no different in the hand key (13% vs 12%). But Knossos and Pylos are 300 km apart, Linear A sites share an island, so use only as a weak factor against 'place' |
 | C cultural | concept inventory per genre with prior frequencies; goods known at the site from archaeology and logograms; later Cretan cult names; Egyptian and Near Eastern mentions of Keftiu/Kaptara goods | to build (phase 2) |

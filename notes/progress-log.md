@@ -48,3 +48,4 @@
 
 - 8 Dec (late morning): CLAUDE.md reorganised around the constraint-optimisation plan (P0–P6). P0 started: evidence store (`analysis/co/evidence.py` → `data/evidence.json`); Linear B key extended (lb_gold.py 231 words; lb_gold_series.py 216 rare words from the Knossos D-series format). Lesson: calibrated hit rates already contain the prior; a 55% person prior on top gave 149 'confident' words instead of 61.
 - 8 Dec: cross-site factor (co/crosssite.py): in Linear B, words at both Knossos and Pylos are almost never places (3/76 vs 52/155, p 1e-5) but as often persons as one-site words in the hand key. Of Linear A's 57 cross-site types, 15 are transaction terms, 7 formula words, 7 persons, 3 places, 25 without evidence.
+- 8 Dec: quantity factor (co/quantity.py) and combination gate (co/combine_check.py); evidence store now 303 words, 87 at 80%+. Scripts under analysis/co/ must guard their main code (`if __name__`) because they import each other.

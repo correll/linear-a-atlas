@@ -8,6 +8,7 @@ Factors so far (all from existing, controlled outputs):
   arithmetic followed by the sum of the entries above it (total_words; KU-RO only), hit rate assumed 0.95 (flagged)
   derivation base of an X / X-JA pair: place 20 of 31 on Linear B
   findspot   every use on an offering object: religious/formula word (rate from Linear A's own labelled words)
+  quantity   median quantity after the word: 1 -> person (51% on Linear B), 100+ -> place (73%)
   bench      a published meaning that fits / does not fit its prediction: recorded, no bits yet (needs calibration)
 Prior: flat over the five kinds. The hit rates are accuracies measured under Linear B's own mix of kinds, so they
 already contain a prior; with a flat prior a word with one factor gets exactly that factor's hit rate (a first run
@@ -52,6 +53,11 @@ for p in D["Linear A"]: add(p["base"], "derivation", "place", lb["places_among_b
 rl = [w for w, k in lab.items() if n[w] and vot[w] == n[w]]; rate = sum(lab[w] == "religious" for w in rl) / max(len(rl), 1)
 for w in n:
     if vot[w] == n[w] and n[w] >= 2: add(w, "findspot", "religious", rate, f"{n[w]} uses, all on offering objects", f"rate among labelled offering-only words ({len(rl)})")
+QF = J("quantity_factor")   # size of the quantity after the word, shares from Linear B (co/quantity.py)
+for w, x in QF["Linear A words"].items():
+    c = x["quantity_class"]
+    if c == "one": add(w, "quantity", "person", QF["Linear B"]["one"]["person_share"], f"median quantity 1 over {x['uses_with_quantity']} uses", "Linear B words with quantity 1 are persons this often")
+    if c == "100+": add(w, "quantity", "place", QF["Linear B"]["100+"]["place_share"], f"median quantity {x['median']}", "Linear B words with 100+ are places this often (Linear A's own labelled words: 0 of 3)")
 for r in J("proposals_verdicts")["rows"]:
     if r["verdict"] in ("fits", "fits better than 95% of similar words", "does not fit"):
         add(r["word"], "bench", {"total": "transaction", "heading": "transaction", "formula": "religious", "recipient": "other"}.get(r["cat"].split(":")[0], r["cat"].split(":")[0] if r["cat"].split(":")[0] in KINDS else "other"),
