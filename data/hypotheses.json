@@ -369,6 +369,12 @@
 "finding": "endingspread"
 },
 {
+"id": "E_vinit",
+"type": "evidence",
+"title": "Offering texts favour I-/JA- words (33% vs 11% of families)",
+"finding": "votiveinitials"
+},
+{
 "id": "E_var",
 "type": "evidence",
 "title": "Last-sign variants cluster by site in LB, not LA",
@@ -847,6 +853,12 @@
 {
 "source": "E_lig",
 "target": "H2",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_vinit",
+"target": "H19",
 "rel": "supports",
 "w": 1
 },

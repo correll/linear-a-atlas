@@ -933,6 +933,7 @@
     scribe_attrib: 'How well a tablet\'s hand can be guessed from its content and size (leave-one-out).',
     scribe_commodity_faces: 'Hand vs goods with and without merging the faces of one tablet.',
     value_support: 'Per-sign support for the Linear B value in Linear A: sign company, word-initial rate and anchor words.',
+    votive_initials: 'Word families beginning with I-, JA-, U- or A- on offering objects vs administrative clay.',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them, counted nodule by nodule in the corpus.',
