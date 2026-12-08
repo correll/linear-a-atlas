@@ -12,6 +12,8 @@ For the owner, in the order it matters. Details and numbers are in the findings 
   consonant's frequency kept, D~R is 1.5× (p 0.07), 26th of 190 pairs. Davis's D~R is a weak lead at best.
 - **One upgrade.** Prefixes standing out as much as suffixes (unlike Greek) now holds: A- stands out on both
   transcriptions.
+- **KI-RO** (lists of persons with one unit each) now holds: the within-tablet comparison (entries after vs before KI-RO) survives leaving out any tablet.
+- **Vowel positions refined**: the word-final excess is e alone (+0.19, both transcriptions); o is rare in every position. Greek Linear B's late vowel is o; Cypriot Greek gets a late e from writing final consonants with -e, so a spelling device is one possible cause.
 - **Rations** re-counted once per tablet with faces merged; still hold (grain:oil p 0.001).
 - New filter **Strongest** on the Findings page: holds, survives the correction across all findings, 3+
   robustness checks, none weakening (8 findings).
