@@ -501,7 +501,7 @@
     "control": "p 0.005 and 0.05: both still above chance, I- on few pairs"
    }
   ],
-  "caveat": "Known since Duhoux; this is a count against a control.",
+  "caveat": "Known since Duhoux (1997: i- as 'to/in'); Owens (1999) and Thomas (Kadmos 2020) discuss the ja-/a- alternation. This finding adds a count against a Greek control.",
   "data": [
    "morph",
    "prefix_lb"
@@ -1199,43 +1199,6 @@
   "sigla_replication": "yes"
  },
  {
-  "id": "kiro",
-  "area": "Accounting",
-  "status": "open",
-  "title": "KI-RO heads lists of people with one unit each",
-  "claim": "On three Haghia Triada tablets (HT 88, 94b, 117a) KI-RO opens a list of names, each with 1, closed by a KU-RO equal to the number of names (6, 5, 10). That fits KI-RO as 'owing' or 'outstanding', like Linear B o-pe-ro ('owed, in deficit'). Elsewhere (HT 1, HT 123+124a) KI-RO is a quantity column, so the word has a second use.",
-  "numbers": [
-   {
-    "label": "Entries of exactly 1 after KI-RO, Haghia Triada",
-    "observed": "23 of 31",
-    "control": "108 of 413 elsewhere (Fisher p 1×10⁻⁷)"
-   },
-   {
-    "label": "Same counted per tablet (all entries 1)",
-    "observed": "2 of 7 KI-RO tablets",
-    "control": "6 of 58 others (p 0.20)"
-   },
-   {
-    "label": "KU-RO closing a KI-RO list equals the number of names",
-    "observed": "3 of 3",
-    "control": ""
-   },
-   {
-    "label": "KU-PA₃-NU on Haghia Triada documents that have KI-RO",
-    "observed": "3 of its 6 (HT 1, 88, 117a)",
-    "control": "0.33 expected among 12 KI-RO documents of 217 (p 0.002; picked after looking, about 30 candidate words)",
-    "kind": "exploratory"
-   }
-  ],
-  "detail": "The entry-level count is driven by four tablets; per tablet the difference is not significant, so this is suggestive. HT 1 gives KI-RO 197 before four named amounts (70, 52, 109, 105) that do not sum to it. One name, KU-PA₃-NU, sits in three of the KI-RO lists: a person or unit that was regularly in arrears, or the official who kept such lists. This is a lead picked after looking at the lists. For a structural reading of the same tablets, The Worlds of Linear A (AURA Supplement 15, 2026) classes HT 1 and HT 88 as single-commodity transfer lists between entities, with KI-RO opening the list.",
-  "caveat": "Readings from lineara.xyz via pyaegean; only whole-number entries counted.",
-  "data": [
-   "kiro"
-  ],
-  "added": "2026-12-07",
-  "updated": "2026-12-07"
- },
- {
   "id": "signvalues",
   "area": "Script and language",
   "status": "open",
@@ -1363,42 +1326,6 @@
   "sigla_replication": "yes"
  },
  {
-  "id": "ligaturesites",
-  "area": "Was meaning local?",
-  "status": "open",
-  "added": "2026-12-07",
-  "title": "Commodity ligatures travel; words stay home",
-  "claim": "Ligatured commodity signs that mark a kind of goods (OLE+KI, OLE+TA, GRA+PA, CYP+E and others) turn up at two or more sites about twice as often as words with the same number of documents. The notation for goods was shared across Crete, while the words on the same tablets (names, headings) were mostly local.",
-  "numbers": [
-   {
-    "label": "Ligatures on 3+ administrative documents found at 2+ sites",
-    "observed": "14 of 24",
-    "control": "words on 3+ documents: 11 of 35 (Fisher p 0.037)"
-   },
-   {
-    "label": "Same, documents 3–4 only",
-    "observed": "ligatures 7 of 14",
-    "control": "words 6 of 25"
-   },
-   {
-    "label": "Both against documents drawn at random",
-    "observed": "58% and 31%",
-    "control": "95% expected: both are local, words far more so (p 0.0005 each)"
-   },
-   {
-    "label": "Linear B (Knossos, Pylos, Thebes, Mycenae, Tiryns): ligatures vs words on 3+ documents at 2+ sites",
-    "observed": "8 of 22 (36%) vs 215 of 633 (34%)",
-    "control": "no difference (p 0.49)",
-    "kind": "control"
-   }
-  ],
-  "detail": "Shared ligatures include OLE+KI, OLE+MI, OLE+NE, OLE+RI, OLE+TA, OLE+TU, OLE+U, GRA+PA, GRA+F, CYP+E, *304+PA, MI+JA+RU and MI+JA+I. Linear B words on 3+ documents are about as local (34% at 2+ sites) as Linear A's (31%), in line with 'Vocabulary is local, but so is Linear B's'. What stands out is the Linear A ligatures: 58% shared, against 36% for Linear B ligatures.",
-  "caveat": "Haghia Triada supplies most documents; only ligatures and words without damage marks counted. With the faces of one tablet merged into one document: 14 of 21 ligatures vs 11 of 29 words (p 0.04).",
-  "data": [
-   "ligatures_sites"
-  ]
- },
- {
   "id": "scribefractions",
   "area": "Accounting",
   "status": "open",
@@ -1429,42 +1356,6 @@
    "scribe_fractions",
    "site_fractions"
   ],
-  "updated": "2026-12-07"
- },
- {
-  "id": "nodulemarks",
-  "area": "Seals and administration",
-  "status": "holds",
-  "title": "Seals share one set of nodule marks but each uses it in its own mix",
-  "claim": "This refines 'Each seal goes with one set of written marks'. Counted nodule by nodule, the marks KU, KA, SI and RO recur on many seals, so they are a shared code, but each busy seal uses them in its own proportions, and some seals use one mark almost only: CMS II.6 117 has KU on 37 of 38 nodules, CMS II.6 110 has *301 on 120 of 136. Marks are tied to the seal (the office) more than a common code alone would give.",
-  "numbers": [
-   {
-    "label": "Distinct marks per seal, summed over 28 seals (773 marked nodules)",
-    "observed": 75,
-    "control": "140 with marks shuffled among nodules (p 0.0002)"
-   },
-   {
-    "label": "KU/KA/SI/RO proportions across the six busy seals that mix them",
-    "observed": "χ² 51.4, Cramér's V 0.21",
-    "control": "p 7×10⁻⁶: the mix differs from seal to seal"
-   },
-   {
-    "label": "Same on the independent DBAS-HTC nodule catalogue",
-    "observed": "χ² 54.0, V 0.21",
-    "control": "p 3×10⁻⁶"
-   },
-   {
-    "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
-    "observed": "4 (KU, KA, SI, TE)",
-    "control": "about 1.3 expected if the 10 signs used as marks on 3+ nodules were drawn from ~60 syllabic signs (p 0.02); ZE and RO occur once each on tablets"
-   }
-  ],
-  "detail": "Busy seals: CMS II.6 11 (KA 58, SI 50, KU 42, RO 31, I 20, *301 15, TA 11, ZE 7), CMS II.6 101 (KU 31, KA 27, RO 21, SI 15), CMS II.6 28 (KA 27, RO 14, KU 8). An earlier version of this finding counted the marks recorded in the DBAS-HTC catalogue's mark field and concluded that busy seals used the same mix; those numbers are far below the nodule counts in the corpus (e.g. KA 4 vs 58 on CMS II.6 11), so that field is not a count of nodules, and the conclusion is withdrawn. Part of the code is shared with the tablets: KU, KA, SI and TE are also standard one-sign abbreviations in tablet entries, while ZE and RO, frequent as marks, are almost absent there. The ring CMS II.6 11 (two men walking; 253 nodules) also carries full words I-RA₂ (7), SI-KA (5) and DA-KA (5), written by at least three different hands; the marks I and SI could abbreviate the first two (a lead, not a test). All come from one deposit (Portico 11 and Room 13). GORILA gives each mark on this seal essentially one hand (I: 17 of 18 to Wa Scribe 63; SI: 39 of 39 to Scribe 68; KU: 34 of 35 to Scribe 84), but hands on one-sign marks can only be told apart within the same sign. Hallager (1996) notes for Khania roundels that one seal (his seal 13) was pressed on roundels written by at least three different hands, so seal and scribe were separate roles.",
-  "caveat": "Seal attributions are Younger's (CMS numbers) as given in lineara.xyz, checked against the DBAS-HTC nodule catalogue (Jasink & Valinoti); one-sign readings only; illegible marks left out. Nodules were often sealed in batches, so nodule counts are not independent and the p-values overstate the evidence; the size of the differences (KU 37 of 38 on one seal, *301 120 of 136 on another) does not depend on that.",
-  "data": [
-   "nodule_marks"
-  ],
-  "added": "2026-12-07",
   "updated": "2026-12-07"
  },
  {
@@ -1620,57 +1511,6 @@
   "added": "2026-12-07"
  },
  {
-  "id": "votiveinitials",
-  "area": "Religion",
-  "status": "open",
-  "added": "2026-12-07",
-  "title": "Religious texts favour words that begin with I- or JA-",
-  "claim": "Counting word families (first three signs) so that spelling variants of one formula word count once, a third of the families on offering objects begin with I-, JA- or U-, against a tenth on administrative tablets. I- (I-DA-MA-TE, I-PI-NA-MA, I-NA-JA-RE-TA…) and JA- (JA-SA-SA-RA-ME, JA-DI-KI-TU, JA-KI-SI-KI-NU…) each stand out; A- does not. Together with the I- prefix pairs (see 'Prefix I- is real') and the A-/JA- alternations this may point to prefixes of the religious register; but most of these religious words have no bare form attested anywhere (I-: 3 of 15; JA-: 1 of 15), so for most of them the I- or JA- cannot yet be shown to be detachable.",
-  "numbers": [
-   {
-    "label": "Word families beginning with I-, JA- or U-",
-    "observed": "28 of 86 on offering objects (33%)",
-    "control": "37 of 337 on administrative clay (11%); Fisher p 4×10⁻⁶"
-   },
-   {
-    "label": "I- alone / JA- alone",
-    "observed": "13 and 11 of 86",
-    "control": "17 and 11 of 337 (p 0.003 and 0.001)"
-   },
-   {
-    "label": "A-",
-    "observed": "13 of 86",
-    "control": "43 of 337 (p 0.34)"
-   },
-   {
-    "label": "Mean length of word types (signs), offering objects vs administrative clay",
-    "observed": "3.63 vs 2.85",
-    "control": "Mann-Whitney p 4×10⁻⁸; Linear B religious series vs other tablets 3.71 vs 3.64 (p 0.61)"
-   },
-   {
-    "label": "Stems found with both A- and JA- in front (-SA-SA-RA, -SA-SA-RA-ME, -WA-PI)",
-    "observed": 3,
-    "control": "0.36 expected in position-shuffled vocabularies (p 0.013), among the most enriched pairs of alternating first signs"
-   },
-   {
-    "label": "Linear B religious series (KN Fp, Fs, Gg; PY Fr, Tn, Un) vs all other Knossos and Pylos tablets",
-    "observed": "I-/JA-/U- families 5% vs 4%",
-    "control": "no difference (p 0.20): offering texts in Greek do not favour these beginnings",
-    "kind": "control"
-   },
-   {
-    "label": "Religious I-/JA- words whose bare form (without the first sign) is attested",
-    "observed": "I-: 3 of 15 (I-DA-DA, I-DA-MA-TE, I-JA-PA); JA-: 1 of 15 (JA-SA-SA-RA-ME)",
-    "control": "descriptive"
-   }
-  ],
-  "detail": "JA-SA-SA-RA-ME and A-SA-SA-RA-ME, JA-DI-KI-TU and A-DI-KI-TE show JA- and A- alternating on the same formula words: two forms of one prefix, or two prefixes in one slot. The ends of words, by contrast, hardly differ between offering objects and tablets (word families by last three signs; the most different ending, -TE, is 11 of 88 against 19 of 338, p 0.03 before any correction for the ~20 endings compared): what marks the religious register is how words begin. Inscribed pottery and graffiti sit in between (8 of 40 families, 20%), and words on sealing documents never begin this way (0 of 20).",
-  "caveat": "Religious texts are few and formulaic; the family key (first three signs) is rough, and some I-/JA- words may be names or places (I-DA is probably Mount Ida). Leaving out any one sanctuary (Iouktas, Palaikastro, Syme or Knossos) keeps the share at 29–36% (p ≤ 0.0001). Leaving out the libation-formula words themselves (SA-SA-RA, U-NA-KA-NA, I-PI-NA-MA, SI-RU-TE, DI-KI-TE, A-TA-I-*301 families) leaves 24 of 78 (31%) against 11% (p 3×10⁻⁵): the pattern is not just the formula. With families defined by the first two signs only (the strictest grouping) it is still 25% against 12% (p 0.005). Facchetti (1999) already separated a prefix (j)a- in formula words such as ja-di-ki-tu; what is new here is the count across all offering texts and the Linear B control.",
-  "data": [
-   "votive_initials"
-  ]
- },
- {
   "id": "endingspread",
   "area": "Script and language",
   "status": "holds",
@@ -1793,5 +1633,165 @@
    "vowel_harmony"
   ],
   "sigla_replication": "yes"
+ },
+ {
+  "id": "votiveinitials",
+  "area": "Religion",
+  "status": "open",
+  "added": "2026-12-07",
+  "title": "Religious texts favour words that begin with I- or JA-",
+  "claim": "Counting word families (first three signs) so that spelling variants of one formula word count once, a third of the families on offering objects begin with I-, JA- or U-, against a tenth on administrative tablets. I- (I-DA-MA-TE, I-PI-NA-MA, I-NA-JA-RE-TA…) and JA- (JA-SA-SA-RA-ME, JA-DI-KI-TU, JA-KI-SI-KI-NU…) each stand out; A- does not. Together with the I- prefix pairs (see 'Prefix I- is real') and the A-/JA- alternations this may point to prefixes of the religious register; but most of these religious words have no bare form attested anywhere (I-: 3 of 15; JA-: 1 of 15), so for most of them the I- or JA- cannot yet be shown to be detachable.",
+  "numbers": [
+   {
+    "label": "Word families beginning with I-, JA- or U-",
+    "observed": "28 of 86 on offering objects (33%)",
+    "control": "37 of 337 on administrative clay (11%); Fisher p 4×10⁻⁶"
+   },
+   {
+    "label": "I- alone / JA- alone",
+    "observed": "13 and 11 of 86",
+    "control": "17 and 11 of 337 (p 0.003 and 0.001)"
+   },
+   {
+    "label": "A-",
+    "observed": "13 of 86",
+    "control": "43 of 337 (p 0.34)"
+   },
+   {
+    "label": "Mean length of word types (signs), offering objects vs administrative clay",
+    "observed": "3.63 vs 2.85",
+    "control": "Mann-Whitney p 4×10⁻⁸; Linear B religious series vs other tablets 3.71 vs 3.64 (p 0.61)"
+   },
+   {
+    "label": "Stems found with both A- and JA- in front (-SA-SA-RA, -SA-SA-RA-ME, -WA-PI)",
+    "observed": 3,
+    "control": "0.36 expected in position-shuffled vocabularies (p 0.013), among the most enriched pairs of alternating first signs"
+   },
+   {
+    "label": "Linear B religious series (KN Fp, Fs, Gg; PY Fr, Tn, Un) vs all other Knossos and Pylos tablets",
+    "observed": "I-/JA-/U- families 5% vs 4%",
+    "control": "no difference (p 0.20): offering texts in Greek do not favour these beginnings",
+    "kind": "control"
+   },
+   {
+    "label": "Religious I-/JA- words whose bare form (without the first sign) is attested",
+    "observed": "I-: 3 of 15 (I-DA-DA, I-DA-MA-TE, I-JA-PA); JA-: 1 of 15 (JA-SA-SA-RA-ME)",
+    "control": "descriptive"
+   }
+  ],
+  "detail": "JA-SA-SA-RA-ME and A-SA-SA-RA-ME, JA-DI-KI-TU and A-DI-KI-TE show JA- and A- alternating on the same formula words: two forms of one prefix, or two prefixes in one slot. The ends of words, by contrast, hardly differ between offering objects and tablets (word families by last three signs; the most different ending, -TE, is 11 of 88 against 19 of 338, p 0.03 before any correction for the ~20 endings compared): what marks the religious register is how words begin. Inscribed pottery and graffiti sit in between (8 of 40 families, 20%), and words on sealing documents never begin this way (0 of 20).",
+  "caveat": "Religious texts are few and formulaic; the family key (first three signs) is rough, and some I-/JA- words may be names or places (I-DA is probably Mount Ida). Leaving out any one sanctuary (Iouktas, Palaikastro, Syme or Knossos) keeps the share at 29–36% (p ≤ 0.0001). Leaving out the libation-formula words themselves (SA-SA-RA, U-NA-KA-NA, I-PI-NA-MA, SI-RU-TE, DI-KI-TE, A-TA-I-*301 families) leaves 24 of 78 (31%) against 11% (p 3×10⁻⁵): the pattern is not just the formula. With families defined by the first two signs only (the strictest grouping) it is still 25% against 12% (p 0.005). Facchetti (1999) already separated a prefix (j)a- in formula words such as ja-di-ki-tu; Duhoux (1997) read i- as a prefix meaning 'to/in' (I-DA-MA-TE beside DA-MA-TE); Owens (1999) took the ja-/a- alternation as a sign of a laryngeal; Thomas (Kadmos 2020) argues from the formula's syntax that ja-sa-sa-ra-me is not i- + a-sa-sa-ra-me and that a verb-first language would be heavily prefixing. What is new here is the count across all offering texts against the tablets, and the Linear B control; the count does not decide between these readings.",
+  "data": [
+   "votive_initials"
+  ]
+ },
+ {
+  "id": "kiro",
+  "area": "Accounting",
+  "status": "open",
+  "title": "KI-RO heads lists of people with one unit each",
+  "claim": "On three Haghia Triada tablets (HT 88, 94b, 117a) KI-RO opens a list of names, each with 1, closed by a KU-RO equal to the number of names (6, 5, 10). That fits KI-RO as 'owing' or 'outstanding', like Linear B o-pe-ro ('owed, in deficit'). Elsewhere (HT 1, HT 123+124a) KI-RO is a quantity column, so the word has a second use.",
+  "numbers": [
+   {
+    "label": "Entries of exactly 1 after KI-RO, Haghia Triada",
+    "observed": "23 of 31",
+    "control": "108 of 413 elsewhere (Fisher p 1×10⁻⁷)"
+   },
+   {
+    "label": "Same counted per tablet (all entries 1)",
+    "observed": "2 of 7 KI-RO tablets",
+    "control": "6 of 58 others (p 0.20)"
+   },
+   {
+    "label": "KU-RO closing a KI-RO list equals the number of names",
+    "observed": "3 of 3",
+    "control": ""
+   },
+   {
+    "label": "KU-PA₃-NU on Haghia Triada documents that have KI-RO",
+    "observed": "3 of its 6 (HT 1, 88, 117a)",
+    "control": "0.33 expected among 12 KI-RO documents of 217 (p 0.002; picked after looking, about 30 candidate words)",
+    "kind": "exploratory"
+   }
+  ],
+  "detail": "The entry-level count is driven by four tablets; per tablet the difference is not significant, so this is suggestive. HT 1 gives KI-RO 197 before four named amounts (70, 52, 109, 105) that do not sum to it. One name, KU-PA₃-NU, sits in three of the KI-RO lists: a person or unit that was regularly in arrears, or the official who kept such lists. This is a lead picked after looking at the lists. For a structural reading of the same tablets, The Worlds of Linear A (AURA Supplement 15, 2026) classes HT 1 and HT 88 as single-commodity transfer lists between entities, with KI-RO opening the list.",
+  "caveat": "Readings from lineara.xyz via pyaegean; only whole-number entries counted. Prior work: KI-RO has been read as 'deficit, owed' since the 1950s (e.g. Nagy 1963; Younger 2003 'owed'); Hooker (1975) noted that this sense fits HT 123 but not most other uses, and Facchetti (1999) floated 'supervisor'. The name lists here are a further case where 'owed' fits.",
+  "data": [
+   "kiro"
+  ],
+  "added": "2026-12-07",
+  "updated": "2026-12-07"
+ },
+ {
+  "id": "ligaturesites",
+  "area": "Was meaning local?",
+  "status": "open",
+  "added": "2026-12-07",
+  "title": "Commodity ligatures travel; words stay home",
+  "claim": "Ligatured commodity signs that mark a kind of goods (OLE+KI, OLE+TA, GRA+PA, CYP+E and others) turn up at two or more sites about twice as often as words with the same number of documents. The notation for goods was shared across Crete, while the words on the same tablets (names, headings) were mostly local.",
+  "numbers": [
+   {
+    "label": "Ligatures on 3+ administrative documents found at 2+ sites",
+    "observed": "14 of 24",
+    "control": "words on 3+ documents: 11 of 35 (Fisher p 0.037)"
+   },
+   {
+    "label": "Same, documents 3–4 only",
+    "observed": "ligatures 7 of 14",
+    "control": "words 6 of 25"
+   },
+   {
+    "label": "Both against documents drawn at random",
+    "observed": "58% and 31%",
+    "control": "95% expected: both are local, words far more so (p 0.0005 each)"
+   },
+   {
+    "label": "Linear B (Knossos, Pylos, Thebes, Mycenae, Tiryns): ligatures vs words on 3+ documents at 2+ sites",
+    "observed": "8 of 22 (36%) vs 215 of 633 (34%)",
+    "control": "no difference (p 0.49)",
+    "kind": "control"
+   }
+  ],
+  "detail": "Shared ligatures include OLE+KI, OLE+MI, OLE+NE, OLE+RI, OLE+TA, OLE+TU, OLE+U, GRA+PA, GRA+F, CYP+E, *304+PA, MI+JA+RU and MI+JA+I. Linear B words on 3+ documents are about as local (34% at 2+ sites) as Linear A's (31%), in line with 'Vocabulary is local, but so is Linear B's'. What stands out is the Linear A ligatures: 58% shared, against 36% for Linear B ligatures.",
+  "caveat": "Haghia Triada supplies most documents; only ligatures and words without damage marks counted. With the faces of one tablet merged into one document: 14 of 21 ligatures vs 11 of 29 words (p 0.04). Prior work: Salgarella (2020) tabulates the wine (VIN) ligatures by site; this finding extends the comparison to all commodity ligatures and sets them against words.",
+  "data": [
+   "ligatures_sites"
+  ]
+ },
+ {
+  "id": "nodulemarks",
+  "area": "Seals and administration",
+  "status": "holds",
+  "title": "Seals share one set of nodule marks but each uses it in its own mix",
+  "claim": "This refines 'Each seal goes with one set of written marks'. Counted nodule by nodule, the marks KU, KA, SI and RO recur on many seals, so they are a shared code, but each busy seal uses them in its own proportions, and some seals use one mark almost only: CMS II.6 117 has KU on 37 of 38 nodules, CMS II.6 110 has *301 on 120 of 136. Marks are tied to the seal (the office) more than a common code alone would give.",
+  "numbers": [
+   {
+    "label": "Distinct marks per seal, summed over 28 seals (773 marked nodules)",
+    "observed": 75,
+    "control": "140 with marks shuffled among nodules (p 0.0002)"
+   },
+   {
+    "label": "KU/KA/SI/RO proportions across the six busy seals that mix them",
+    "observed": "χ² 51.4, Cramér's V 0.21",
+    "control": "p 7×10⁻⁶: the mix differs from seal to seal"
+   },
+   {
+    "label": "Same on the independent DBAS-HTC nodule catalogue",
+    "observed": "χ² 54.0, V 0.21",
+    "control": "p 3×10⁻⁶"
+   },
+   {
+    "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
+    "observed": "4 (KU, KA, SI, TE)",
+    "control": "about 1.3 expected if the 10 signs used as marks on 3+ nodules were drawn from ~60 syllabic signs (p 0.02); ZE and RO occur once each on tablets"
+   }
+  ],
+  "detail": "Busy seals: CMS II.6 11 (KA 58, SI 50, KU 42, RO 31, I 20, *301 15, TA 11, ZE 7), CMS II.6 101 (KU 31, KA 27, RO 21, SI 15), CMS II.6 28 (KA 27, RO 14, KU 8). An earlier version of this finding counted the marks recorded in the DBAS-HTC catalogue's mark field and concluded that busy seals used the same mix; those numbers are far below the nodule counts in the corpus (e.g. KA 4 vs 58 on CMS II.6 11), so that field is not a count of nodules, and the conclusion is withdrawn. Part of the code is shared with the tablets: KU, KA, SI and TE are also standard one-sign abbreviations in tablet entries, while ZE and RO, frequent as marks, are almost absent there. The ring CMS II.6 11 (two men walking; 253 nodules) also carries full words I-RA₂ (7), SI-KA (5) and DA-KA (5), written by at least three different hands; the marks I and SI could abbreviate the first two (a lead, not a test). All come from one deposit (Portico 11 and Room 13). GORILA gives each mark on this seal essentially one hand (I: 17 of 18 to Wa Scribe 63; SI: 39 of 39 to Scribe 68; KU: 34 of 35 to Scribe 84), but hands on one-sign marks can only be told apart within the same sign. Hallager (1996) notes for Khania roundels that one seal (his seal 13) was pressed on roundels written by at least three different hands, so seal and scribe were separate roles.",
+  "caveat": "Seal attributions are Younger's (CMS numbers) as given in lineara.xyz, checked against the DBAS-HTC nodule catalogue (Jasink & Valinoti); one-sign readings only; illegible marks left out. Nodules were often sealed in batches, so nodule counts are not independent and the p-values overstate the evidence; the size of the differences (KU 37 of 38 on one seal, *301 120 of 136 on another) does not depend on that. Prior work: Pope (1960) found 'no exclusive partiality' of any countermark for any seal at Haghia Triada and argued the marks could not be abbreviations; this finding agrees there is no exclusive tie but measures a strong partiality, and the abbreviation-overlap test bears on his second point. Hallager (2018) reports a Khania roundel seal that goes with AB 61 on ten roundels, a parallel case.",
+  "data": [
+   "nodule_marks"
+  ],
+  "added": "2026-12-07",
+  "updated": "2026-12-07"
  }
 ]

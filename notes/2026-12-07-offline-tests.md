@@ -106,6 +106,17 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
   7 vs 0.59; closer to Knossos than Pylos (0.395 vs 0.455); 81% of repeated words at one site (24% random);
   Haghia Triada vs rest company r 0.42. Findings carry a 'replicated on SigLA' badge.
 
+## Prior-work check (local texts only)
+
+Searched the 113 local full texts for each candidate result. What turned up:
+
+- Linear A against Greek (endings, suffix pairs, vowel agreement): no earlier corpus-wide statistics found. Related ideas: Duhoux (1978) that Minoan used many prefixes; Davis (2026, ch. 2) on affixation as a test of Indo-European; Woodard (1997) on cluster spelling, which Davis (2026, sect. 5.4) looks for in six Linear A words. Davis's syllabotactic chapters test sign pairs inside words, not endings or vowel agreement. Looks new as a measurement.
+- I-/JA-/U- in offering texts: Duhoux (1997) i- as 'to/in'; Owens (1999) ja-/a- as a laryngeal; Facchetti (1999) a (j)a- prefix; Thomas (Kadmos 2020) argues ja-sa-sa-ra-me is not i- + a-. None counts initials across all offering texts against the tablets. The count is new; the reading of it is not settled.
+- Nodule marks by seal: Pope (1960) said no mark is tied to one seal and the marks are not abbreviations. Our result agrees on the first point but measures a strong partiality, and the abbreviation test (4 of 8, p 0.02) speaks against the second. Worth writing up as a direct reply to Pope. Hallager (2018) gives a Khania parallel.
+- KI-RO: 'owed' is an old reading (Nagy 1963, Younger 2003); Hooker (1975) doubted it outside HT 123. The name lists add support; modest.
+- Ligatures by site: Salgarella (2020) tabulates VIN ligatures by site; the all-commodity comparison against words seems new.
+- Not checked yet: works not in the local set (Hallager 1996, The Minoan Roundel; Weingarten on Haghia Triada sealings; Schoep 2002 on administration). These are the most likely to overlap with the seal and nodule results.
+
 ## Corrections and lessons (found by checking our own work)
 
 - The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.
