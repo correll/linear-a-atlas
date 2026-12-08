@@ -856,36 +856,6 @@
   "updated": "2026-12-07"
  },
  {
-  "id": "kiro",
-  "area": "Accounting",
-  "status": "open",
-  "title": "KI-RO heads lists of people with one unit each",
-  "claim": "On three Haghia Triada tablets (HT 88, 94b, 117a) KI-RO opens a list of names, each with 1, closed by a KU-RO equal to the number of names (6, 5, 10). That fits KI-RO as 'owing' or 'outstanding', like Linear B o-pe-ro lists of persons in deficit. Elsewhere (HT 1, HT 123+124a) KI-RO is a quantity column, so the word has a second use.",
-  "numbers": [
-   {
-    "label": "Entries of exactly 1 after KI-RO, Haghia Triada",
-    "observed": "23 of 31",
-    "control": "108 of 413 elsewhere (Fisher p 1×10⁻⁷)"
-   },
-   {
-    "label": "Same counted per tablet (all entries 1)",
-    "observed": "2 of 7 KI-RO tablets",
-    "control": "6 of 58 others (p 0.20)"
-   },
-   {
-    "label": "KU-RO closing a KI-RO list equals the number of names",
-    "observed": "3 of 3",
-    "control": ""
-   }
-  ],
-  "detail": "The entry-level count is driven by four tablets; per tablet the difference is not significant, so this is suggestive. HT 1 gives KI-RO 197 before four named amounts (70, 52, 109, 105) that do not sum to it.",
-  "caveat": "Readings from lineara.xyz via pyaegean; only whole-number entries counted.",
-  "data": [
-   "kiro"
-  ],
-  "added": "2026-12-07"
- },
- {
   "id": "dikte",
   "area": "Religion",
   "status": "open",
@@ -1692,5 +1662,41 @@
   "data": [
    "power"
   ]
+ },
+ {
+  "id": "kiro",
+  "area": "Accounting",
+  "status": "open",
+  "title": "KI-RO heads lists of people with one unit each",
+  "claim": "On three Haghia Triada tablets (HT 88, 94b, 117a) KI-RO opens a list of names, each with 1, closed by a KU-RO equal to the number of names (6, 5, 10). That fits KI-RO as 'owing' or 'outstanding', like Linear B o-pe-ro lists of persons in deficit. Elsewhere (HT 1, HT 123+124a) KI-RO is a quantity column, so the word has a second use.",
+  "numbers": [
+   {
+    "label": "Entries of exactly 1 after KI-RO, Haghia Triada",
+    "observed": "23 of 31",
+    "control": "108 of 413 elsewhere (Fisher p 1×10⁻⁷)"
+   },
+   {
+    "label": "Same counted per tablet (all entries 1)",
+    "observed": "2 of 7 KI-RO tablets",
+    "control": "6 of 58 others (p 0.20)"
+   },
+   {
+    "label": "KU-RO closing a KI-RO list equals the number of names",
+    "observed": "3 of 3",
+    "control": ""
+   },
+   {
+    "label": "KU-PA₃-NU on Haghia Triada documents that have KI-RO",
+    "observed": "3 of its 6 (HT 1, 88, 117a)",
+    "control": "0.33 expected among 12 KI-RO documents of 217 (p 0.002; picked after looking, about 30 candidate words)"
+   }
+  ],
+  "detail": "The entry-level count is driven by four tablets; per tablet the difference is not significant, so this is suggestive. HT 1 gives KI-RO 197 before four named amounts (70, 52, 109, 105) that do not sum to it. One name, KU-PA₃-NU, sits in three of the KI-RO lists: a person or unit that was regularly in arrears, or the official who kept such lists. This is a lead picked after looking at the lists.",
+  "caveat": "Readings from lineara.xyz via pyaegean; only whole-number entries counted.",
+  "data": [
+   "kiro"
+  ],
+  "added": "2026-12-07",
+  "updated": "2026-12-07"
  }
 ]
