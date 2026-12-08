@@ -345,6 +345,12 @@
 "finding": "chdavis"
 },
 {
+"id": "E_disccomp",
+"type": "evidence",
+"title": "Disc with Davis values: sign company unlike Linear A (r −.16 vs .39–.67)",
+"finding": "discdavis"
+},
+{
 "id": "E_var",
 "type": "evidence",
 "title": "Last-sign variants cluster by site in LB, not LA",
@@ -805,6 +811,12 @@
 {
 "source": "E_chcomp",
 "target": "H28",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "E_disccomp",
+"target": "H17",
 "rel": "undermines",
 "w": 1
 },
