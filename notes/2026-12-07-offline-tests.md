@@ -170,6 +170,8 @@ Later in the night (reproducibility and more checks; now 175 checks: 140 hold, 2
 - New results from the checks: in Linear A the e/o-at-the-end ratio grows with word length (2.4×, 3.9×, 7.3× for 3, 4, 5+ signs; Greek falls 2.0, 1.7, 1.2), which fits endings bringing e and o; affix pairs (word and word-plus-one-sign) are related words (same site 41–46% vs 28–29% for matched random pairs; 22% for pairs that only share two signs).
 - Status changes: raised to holds: votive initials, vowel agreement, Kober word ends. D~R stays open (p 0.03 with 3,000 relabellings; fails the ledger correction). Ligatures vs words matched on document count: p 0.12 (weakens). Vocabulary distance: power 99% for a strong gradient (5× more sharing at 20 km than 100 km), 69% for 2.2×, so only a gentle gradient could have been missed.
 
+End of the night: 180 checks on 57 findings (142 hold, 27 weaken, 11 not possible). Findings now: 24 hold, 26 open, 7 against, 2 corrections. Last additions: rations re-paired within the same entries (grain:oil p 0.0002, cyperus:figs 0.018, *304:oil 0.016, figs:wine 0.052); tablet size within one site (no scribe grouping at Haghia Triada or Khania); e/o at word ends not traceable to visible suffixes (32% vs 29%); consonant-keeping word-end pairs only weakly more related than others (38% vs 32% same site, p 0.12); the 'Linear A against Greek' table gained five rows.
+
 ## Corrections and lessons (found by checking our own work)
 
 - The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.
