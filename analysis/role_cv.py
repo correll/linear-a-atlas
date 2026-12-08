@@ -45,4 +45,10 @@ for s in range(SPLITS):
     if r: rr.append(r)
 out["Linear B, same number of documents"] = summ(rr); out["documents"] = len(LA)
 for k, v in out.items(): print(k, v)
+# per-word role profile over all documents, for the knowledge graph (words on 3+ documents)
+prof = collections.defaultdict(collections.Counter); nd = collections.defaultdict(set)
+for k, v in LA.items():
+    for w, r in v: prof[w][r] += 1; nd[w].add(k)
+out["word_roles"] = {w: dict(documents=len(nd[w]), uses=sum(c.values()), role=c.most_common(1)[0][0], share=round(c.most_common(1)[0][1] / sum(c.values()), 2))
+                     for w, c in prof.items() if len(nd[w]) >= 3}
 json.dump(out, open("/home/claude/linear-a-atlas/data/role_cv.json", "w"), indent=1)

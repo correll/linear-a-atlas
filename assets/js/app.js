@@ -664,7 +664,7 @@
   let KG = null, KGIDX = null, KGSTATE = { tab: 'lexicon', rule: 'all', lq: '' };
   const KTYPE_COL = { word: '#a33a2b', affix: '#2a5b8a', place: '#6b7738', commodity: '#c8892f', 'Linear B': '#7b4a7a', grammar: '#1c3b57', finding: '#3f8a8a', source: '#5a6e9c', group: '#d06a3a', site: '#9c7a2e', sign: '#b04b6a', series: '#4c7a3d', fraction: '#9c7a2e', document: '#3f8a8a' };
   const KLAY_COL = { literature: '#2a5b8a', measured: '#6b7738', derived: '#c8892f' };
-  const KPRED = { meaning_check: 'meaning checked:', usage_suggests: 'by its usage looks like a', means: 'means', names_place: 'names the place', derived_from: 'is built on', has_prefix: 'has the prefix', has_suffix: 'has the suffix', contains: 'contains',
+  const KPRED = { usually: 'usually', meaning_check: 'meaning checked:', usage_suggests: 'by its usage looks like a', means: 'means', names_place: 'names the place', derived_from: 'is built on', has_prefix: 'has the prefix', has_suffix: 'has the suffix', contains: 'contains',
     parallels: 'matches Linear B', same_as_linear_b: 'is also written in Linear B', root_in_linear_b: 'shares a root with Linear B', role: 'role on the tablets', goes_with: 'goes with',
     found_on: 'is found on', found_at_kind_of_site: 'is found at', followed_by: 'is followed by', variant_of: 'is a variant of', discussed_in: 'is discussed in', only_at: 'is found only at',
     quantities: 'numbers after it', stands_before_sign: 'stands before the sign', written_only_by: 'is written only by', shares_tablets_with: 'shares tablets with', in_group: 'belongs to',

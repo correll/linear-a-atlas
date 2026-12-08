@@ -103,6 +103,10 @@ for _v in J("vocab_bench")["vocabularies"].values():   # published meanings chec
         verdict = "fits" if e["fit"] > e["bin_mean"] else "does not fit"
         fact("w:" + e["word"], "meaning_check", f"'{e['gloss'][:60]}' {verdict} its prediction ({e['cat'].split(':')[0]}): {e['fit']:.2f} vs {e['bin_mean']:.2f} for words of similar frequency",
              "measured", "measured", finding="vocabbench", lit_o=True, note=f"basis: {e['basis']}; source: {e['source']}; {e['uses']} uses")
+RLAB = {"head": "heads its document", "close": "closes a numbered list", "entry": "is an entry followed by a quantity", "other": "stands inside a line without a quantity"}
+for w, x in J("role_cv")["word_roles"].items():   # role stable across documents (cross-validated as a class: finding goodslexicon)
+    if x["share"] >= 0.7:
+        fact("w:" + w, "usually", RLAB[x["role"]], "measured", "measured", finding="goodslexicon", lit_o=True, note=f"{round(100 * x['share'])}% of {x['uses']} uses on {x['documents']} documents")
 for x in J("toponym_hits"):
     fact("w:" + x["word"], "names_place", "pl:" + x["linear_b_place"], "measured", "measured", finding="toponyms",
          note=f"found {x['km']} km from the place ({x['doc']})")
