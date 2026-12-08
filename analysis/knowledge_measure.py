@@ -40,6 +40,15 @@ def run():
         if len(seq) >= 3:
             for w in dict.fromkeys(seq):
                 add("w:" + w, "listed_with_one_unit", "probably a person", f"on {d.id}, in a run of {len(seq)} entries of one unit each", score=len(seq))
+    # word pairs that recur in the same order (next word, skipping numbers and signs) on 2+ tablets
+    order = collections.defaultdict(set)
+    for d in docs:
+        W = [t.text for t in d.tokens if t.kind.value == "word" and "-" in t.text]
+        for a, b in zip(W, W[1:]):
+            if a != b: order[(a, b)].add(base(d.id))
+    for (a, b), T in order.items():
+        if len(T) >= 2:
+            add("w:" + a, "next_word_is", "w:" + b, f"in this order on {len(T)} tablets: {', '.join(sorted(T))}", score=len(T), literal=False)
     # quantities
     tq = []
     for w, L in qty.items():
