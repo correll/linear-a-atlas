@@ -14,7 +14,7 @@ Every permutation test uses 10,000 draws (`data/perm10k.json`).
 | Owner's H-b (words meant different things at different sites) | against (1 : 6) | Linear B shows the same locality; the cross-site tests are not able to tell local meaning |
 | Owner's H-c (seal series are chains of provenance) | some support (seals as offices 6 : 0; chains 2 : 0) | rings cross sites; marks per seal |
 | Accounting | KU-RO total, KI-RO lists of persons with one unit each (holds), fractions as measures, fixed ration scales, grain words are recipients | arithmetic, ratios, held-out tests |
-| Word kinds | persons, places, transaction terms and formula words can be told apart from usage (71% vs 26%, Linear B control 46% vs 25%) | roles3 |
+| Word kinds | persons, places, transaction terms and formula words can be told apart from usage (71% vs 26%, Linear B control 46% vs 25%); with confidences checked on Linear B (8 Dec): of 953 word types, 65 have a kind at 80%+ (42 outside labels, 6 usage fits at 90%+, 17 list-spread with 2+ neighbours), 23 at about 70%, 86 at about 60%, the rest open | roles3, meaningsearch steps 14–15 |
 | Lexicon | roles are stable across documents (68% vs 35% held-out); goods are not (+0.15 vs Linear B +0.50) | goodslexicon |
 
 ### All hypotheses
