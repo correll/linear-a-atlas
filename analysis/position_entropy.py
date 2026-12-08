@@ -25,3 +25,16 @@ for k, W in C.items():
     res[k] = {m: round(float(np.mean([r[m] for r in runs])), 3) for m in runs[0]}
     print(k, res[k])
 json.dump(dict(sample_words=n, results=res), open('/home/claude/linear-a-atlas/data/position_entropy.json', 'w'), indent=1)
+# control: Linear B words written just before VIR or MUL (people, mostly personal names)
+N = []
+for d in aegean.load('damos'):
+    if d.id[:2] not in ('KN', 'PY'): continue
+    toks = [t for t in d.tokens if t.kind.value != 'separator']
+    for i, t in enumerate(toks[:-1]):
+        if t.kind.value == 'word' and toks[i + 1].kind.value == 'logogram' and toks[i + 1].text.split('+')[0] in ('VIR', 'MUL'):
+            s = [x.upper().strip('[]?') for x in t.text.split('-')]
+            if len(s) >= 3 and all(re.match(r'^[A-Z]+[₂₃]?$', x) for x in s): N.append(tuple(s))
+T = sorted(set(N)); runs = [ent(random.Random(i).sample(T, min(255, len(T)))) for i in range(30)]
+res['Linear B words before VIR/MUL'] = {m: round(float(np.mean([r[m] for r in runs])), 3) for m in runs[0]}
+print('names control', res['Linear B words before VIR/MUL'])
+json.dump(dict(sample_words=n, results=res), open('/home/claude/linear-a-atlas/data/position_entropy.json', 'w'), indent=1)
