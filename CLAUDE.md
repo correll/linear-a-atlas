@@ -76,7 +76,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
 ### 2. Gates (nothing reaches Linear A without them)
 - G1 admission: on Linear B gold, the true assignment scores at least as high as anything the search finds with
   that factor added (the step-10 test, `analysis/truth_test.py`). A factor that fails is dropped or re-specified.
-- G2 blind Linear B: the whole pipeline run on Linear B with the words made opaque, at Linear A's size and with
+- G2 (first pass 8 Dec, `co/gate_blind_lb.py`: store's combination blind on Linear B — 90%+ right 92%, 80–90% right 73%,
+  70–80% right 85%; quote the 90%+ count) blind Linear B: the whole pipeline run on Linear B with the words made opaque, at Linear A's size and with
   a Knossos-only (name-heavy) variant; report accuracy per level (kind, class, concept) and calibration.
 - G3 second test bed, so factors are not tuned to Greek: the Cypriot syllabary (in pyaegean) and one non-Greek
   account archive (Ugaritic or Akkadian administrative texts with glosses, from open data).

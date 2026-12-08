@@ -59,3 +59,4 @@
 - 8 Dec: step 25 unit_lists replaces the median-quantity factor in the evidence store.
 - 8 Dec: step 26: co/tokens.py (sign groups tokenised as words); dark artifacts are mostly non-HT (no anchors).
 - 8 Dec: step 27 voi_anchors (P5 first cut). No new anchors available outside Haghia Triada from ab_matches (4 leftover matches are Pylos words on votive objects).
+- 8 Dec: step 28 gate_blind_lb (G2 first pass): store honest at 90%+.
