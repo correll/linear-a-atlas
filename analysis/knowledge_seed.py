@@ -22,6 +22,8 @@ G75 = "W2170104863"   # Gordon 1975
 P71 = "W2312703423"   # Packard 1971
 C21 = "W3083124647"   # Corazza, Ferrara, Montecchi, Tamburini, Valério 2021 (J. Archaeol. Sci.)
 U07 = "W2146255036"   # Uchitel 2007, Kadmos 45
+Y15 = "W645155654"    # Younger 2015, Pyrgos and Gournia roundels: suffixes, prefixes
+T14 = "W2329393875"   # Tomas 2014, Minoan Potnia in written sources
 
 FACTS = [
     # ---- transaction vocabulary -------------------------------------------------------------
@@ -175,6 +177,22 @@ FACTS = [
     ("c:*317", "means", "double axe; with QE the age of people, with KI the age of animals", "proposed", ["Uchitel 2007"], [U07], ""),
     ("c:VIR", "means", "man, person; with *313a–c, KA and others, kinds of personnel", "accepted", ["Uchitel 2007", "standard"], [U07], ""),
     ("g:Accounting", "personnel_lists", "six totalled personnel lists at Haghia Triada (HT 27a ×2, 89, 94a, 100, 127b)", "accepted", ["Uchitel 2007"], [U07], ""),
+    # ---- Younger 2015 (roundels: suffixes and prefixes) -----------------------------------------------
+    ("m:-I-SE", "is", "a suffix written I-S plus a vowel that echoes the base word (sounding /-is/); perhaps 'to' or a place word", "proposed", ["Younger 2015"], [Y15], "U-TA-I-SE / U-TA-I-SI; MA-KA-I-SE / MA-KA-I-TA."),
+    ("m:-I-SI", "allomorph_of", "m:-I-SE", "proposed", ["Younger 2015"], [Y15], "Vowel chosen to match the base word."),
+    ("w:MA-KA-I-SE", "variant_of", "w:MA-KA-I-TA", "proposed", ["Younger 2015"], [Y15], "Perhaps 'upper' and 'lower' place."),
+    ("w:U-TA-I-SE", "variant_of", "w:U-TA-I-SI", "proposed", ["Younger 2015"], [Y15], ""),
+    ("w:A-SA-SU-MA-I-SE", "derived_from", "w:SU-MA", "proposed", ["Younger 2015"], [Y15], "Prefixed and suffixed; GO Wc 1."),
+    ("w:JA-SU-MA-TU", "derived_from", "w:SU-MA", "proposed", ["Younger 2015"], [Y15], "'to the one from SU-MA' (I- + A- + -TU)."),
+    ("m:-TU", "means", "from", "proposed", ["Valério 2007", "Younger 2015"], [Y15], ""),
+    ("m:A-", "means", "from (with a suffix)", "proposed", ["Valério 2007", "Younger 2015"], [Y15], ""),
+    ("g:Minoan", "vowel_harmony", "suffix vowels echo the vowel of the base word", "proposed", ["Younger 2015"], [Y15], ""),
+    # ---- Tomas 2014 (A/JA-SA-SA-RA) ---------------------------------------------------------------
+    ("w:JA-SA-SA-RA-ME", "is", "the commonest word of the corpus, only on ritual objects, never on tablets", "accepted", ["Schoep 1994", "Tomas 2014"], [T14], ""),
+    ("w:A-SA-SA-RA-ME", "means", "a goddess (Mother Goddess)", "proposed", ["Evans 1921"], [T14], ""),
+    ("w:A-SA-SA-RA-ME", "means", "a goddess name like Hittite Ishhara or Asherah", "contested", ["Owens 1996"], [T14], "Rests on sound likeness only."),
+    ("m:JA-", "means", "a glide written after a word ending in a vowel", "proposed", ["Pope & Goold 1955"], [T14], ""),
+    ("m:-ME", "means", "a suffix or possessive pronoun", "proposed", ["Georgiev 1983"], [T14], "In JA-SA-SA-RA-ME."),
 ]
 
 # What this project's findings add (layer 'measured'). Last field: how it sits with the literature.
@@ -185,7 +203,7 @@ PROJECT = [
     ("g:Minoan", "word_endings", "no small set of favourite word endings, unlike Greek in either script", "endingspread", "agrees: Duhoux 1978, Davis 2026 (not strongly suffixing)"),
     ("g:Minoan", "suffixation", "adds an ending to an existing word less often than Greek does", "suffixpairs", "agrees: Duhoux 1978, Davis 2026"),
     ("m:-ME", "is", "the ending most often added to an existing word", "suffixpairs", "new"),
-    ("g:Minoan", "vowel_agreement", "neighbouring syllables share a vowel no more than chance; in Linear B they do (copy vowels)", "vowelagree", "bears on Davis 2026 cluster spelling: no sign of Greek-style copy vowels"),
+    ("g:Minoan", "vowel_agreement", "neighbouring syllables share a vowel no more than chance; in Linear B they do (copy vowels)", "vowelagree", "bears on Davis 2026 cluster spelling: no sign of Greek-style copy vowels; tension: Younger 2015 (suffix vowels echo the base)"),
     ("g:Minoan", "reduplication", "repeated syllables (QA-QA-RU, KU-PA₃-PA₃) fall short of chance less than in Linear B (0.81× against 0.47–0.49×)", "vowelagree", "new"),
     ("m:I-", "is", "a real prefix: I- + word pairs well above chance", "morph", "agrees: Duhoux 1997"),
     ("m:A-", "is", "A- + word pairs no more frequent than Greek shows by accident", "morph", "tension: Duhoux 1978, Davis 2026 list a- as a prefix"),
