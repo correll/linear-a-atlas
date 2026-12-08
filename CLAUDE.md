@@ -128,7 +128,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
 - [~] **P4 Linear A runs.** (8 Dec baseline, `co/artifact_coverage.py`: 104 artifacts of 4+ words, mean share of words
       with a kind at 80%+ = 25%, 33 artifacts with none, harsh global mean 0.036.
       Dark artifacts are mostly outside Haghia Triada (25 of 48 there, 8 of 56 at HT): no anchors at those sites.
-      Token hygiene in `co/tokens.py` (goods/vessel signs tokenised as words). Raise these numbers.) Full solve; lexicon with marginals and bit ledger; per-artifact scores and the
+      Token hygiene in `co/tokens.py` (goods/vessel signs tokenised as words). Raise these numbers.
+      `co/readings.py` → `data/readings.json`: a kind-and-position reading of each artifact with its KU-RO check, on lexicon.html.) Full solve; lexicon with marginals and bit ledger; per-artifact scores and the
       gibberish list; comparison with every published proposal (which the optimiser prefers, and why).
 - [~] **P5 What would help most.** (8 Dec, `co/voi_anchors.py`: per site, what one new anchor reaches — Zakros 21 words,
       Palaikastro 12 of 13, Tylissos 8 of 17; Khania needs five. `co/voi_signs.py`: *301 22 word types, *118 17, *21F 13, *306 11; 52 signs

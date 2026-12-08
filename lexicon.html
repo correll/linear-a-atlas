@@ -21,8 +21,8 @@ designation. Meanings beyond the kind are known for very few words; see the word
 <span id="n" class="small"></span></div>
 <table><thead><tr><th data-k="word">Word</th><th data-k="kind">Kind</th><th data-k="posterior">Probability</th><th data-k="bits">Evidence (bits)</th><th data-k="uses">Uses</th><th>From</th><th>Conflicts</th></tr></thead><tbody id="tb"></tbody></table>
 <h2>Artifacts: how much of each is read</h2>
-<p class="small">Artifacts with four or more words; share of their words with a kind at 80% or better.</p>
-<table><thead><tr><th>Artifact</th><th>Site</th><th>Words</th><th>Read</th><th>Guessed</th><th>Dark</th></tr></thead><tbody id="ta"></tbody></table>
+<p class="small">Artifacts with four or more words; share of their words with a kind at 80% or better, and a reading that shows each word by its kind or position. Where KU-RO closes a section, its number is checked against the sum of the entries above it.</p>
+<table><thead><tr><th>Artifact</th><th>Site</th><th>Words</th><th>Read</th><th>Reading (kinds and positions only; ‹…› = goods sign; ? = 50–80%)</th></tr></thead><tbody id="ta"></tbody></table>
 </main><script>
 const KL={person:'person (name or recipient)',place:'place',transaction:'transaction term',religious:'offering-formula word',other:'goods or vessel sign / name'};
 let rows=[],key='posterior',dir=-1;
@@ -33,7 +33,7 @@ function draw(){const q=document.getElementById('q').value.toLowerCase(),m=+docu
  document.getElementById('tb').innerHTML=R.map(r=>`<tr><td class="mono"><a href="index.html#/words/${encodeURIComponent(r.word)}">${esc(r.word)}</a></td><td>${KL[r.kind]||r.kind}</td><td><span class="bar" style="width:${Math.round(r.posterior*60)}px"></span> ${Math.round(r.posterior*100)}%</td><td class="num">${r.bits}</td><td class="num">${r.uses}</td><td>${esc(r.factors.join(', '))}</td><td>${esc(r.conflicts.join(', '))}</td></tr>`).join('');}
 fetch('data/evidence.json').then(r=>r.json()).then(d=>{rows=Object.entries(d.ledger).map(([w,x])=>({word:w,...x}));const s=d.summary;
  document.getElementById('sum').textContent=`${s.word_types} word types in the corpus; ${s.with_evidence} with evidence; ${s.posterior_80} with a kind at 80%+; ${s.posterior_90} at 90%+.`;draw();});
-fetch('data/artifact_coverage.json').then(r=>r.json()).then(d=>{document.getElementById('ta').innerHTML=d.rows.sort((a,b)=>b.read-a.read||b.words-a.words).map(x=>`<tr><td class="mono"><a href="index.html#/atlas/${encodeURIComponent(x.artifact)}">${esc(x.artifact)}</a></td><td>${esc(x.site||'')}</td><td class="num">${x.words}</td><td><span class="bar" style="width:${Math.round(x.read*80)}px"></span> ${Math.round(x.read*100)}%</td><td class="num">${Math.round(x.guessed*100)}%</td><td class="num">${Math.round(x.dark*100)}%</td></tr>`).join('');});
+fetch('data/readings.json').then(r=>r.json()).then(d=>{document.getElementById('ta').innerHTML=Object.entries(d).sort((a,b)=>b[1].read-a[1].read||b[1].words-a[1].words).map(([k,x])=>`<tr><td class="mono"><a href="index.html#/atlas/${encodeURIComponent(k)}">${esc(k)}</a></td><td>${esc(x.site||'')}</td><td class="num">${x.words}</td><td><span class="bar" style="width:${Math.round(x.read*60)}px"></span> ${Math.round(x.read*100)}%</td><td class="small">${esc(x.gloss)}${x.sums.length?'<br><b>'+x.sums.map(c=>'total '+c.total+(c.agrees?' = sum above':' ≠ sum above ('+c.sum_above+')')).join('; ')+'</b>':''}</td></tr>`).join('');});
 document.getElementById('q').oninput=draw;document.getElementById('min').onchange=draw;
 document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;dir=key===k?-dir:(k==='word'||k==='kind'?1:-1);key=k;draw();});
 </script></body></html>

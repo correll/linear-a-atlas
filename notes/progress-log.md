@@ -62,3 +62,4 @@
 - 8 Dec: step 28 gate_blind_lb (G2 first pass): store honest at 90%+.
 - 8 Dec: step 29 ending_classes.
 - 8 Dec: step 30 gate_cross_archive; lexicon.html added (standalone, reads data/evidence.json and artifact_coverage.json).
+- 8 Dec: steps 31–34: voi_signs, transaction_fields, sealing_words, sign_variants, readings (on lexicon.html); report notes/2026-12-08-constraint-optimisation.md.
