@@ -30,6 +30,9 @@ What already constrains the problem:
   not learnable (goods are written with signs). Meanings are not local.
 - Published proposals: 120 from 14 sources; as a set they fit (0.80 vs 0.35), 39 fit singly, 7 do not.
 - Network: 1,787 links; names stay at their site; derivation pairs mark places in Linear B but Linear A has one.
+- Accounts: KU-RO is a sum line under one rule (9 of 32 exact, chance 0.7; step 35). Per-artifact score: 104 artifacts,
+  25% of words read, 33 dark, harsh mean 0.036 (unchanged since the baseline; the limit is anchors outside Haghia Triada).
+- Test beds: Knossos ↔ Pylos only; Thebes, Mycenae, Tiryns and Khania are too small or damaged for a keyed check.
 Lessons that shape the design (each cost us a wrong turn):
 1. **A score can be gamed.** On Linear B, kinds found by search beat the true kinds on usage-based scores, even on
    held-out documents (step 10). No factor enters the objective until the true Linear B reading is its optimum.

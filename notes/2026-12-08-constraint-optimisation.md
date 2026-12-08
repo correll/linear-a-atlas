@@ -42,10 +42,30 @@ Plan: `CLAUDE.md`. Every number below is in a data file named in the `meaningsea
 - Sealing words are not the sealer's name: one seal writes several words.
 - The dark artifacts are dark for lack of anchors outside Haghia Triada, not for lack of method.
 
+## Evening (steps 35–38)
+- **KU-RO totals as constraints** (step 35): one plain rule (a total covers everything since the previous total, or
+  since KI-RO) makes 9 of 32 totals agree exactly and 13 within 1%, against 0.7 by chance (totals permuted among
+  tablets, 10,000 times). Letting every tablet choose its own rule adds only two. The failures are damage and small
+  mismatches already known from the editions; the totals fix the value of the 1/2 sign and nothing else about
+  fractions, so they cannot test the fraction values of Corazza et al. (2021).
+- **Goods signs do not give meanings** (step 36): on Linear B a word tied to one goods sign is a goods word 24% of
+  the time, against 22% for words in general. Not a shortcut to the forty terms with a field that the language test
+  needs.
+- **Value of new evidence, measured** (step 37, Linear B at Linear A's size): ten newly identified words settle about
+  1.3 more words (71% of them right); fifty more ordinary tablets about 1.5 (93% right). New anchors can also split
+  unanimous list votes.
+- **List rule re-checked** (step 38): independent votes and adjacent-only neighbours both do worse than the current
+  rule in both directions (Knossos→Pylos, Pylos→Knossos), so the current rule stays.
+- **Thebes is not a usable test bed**: only 24 of its lists parse as entry-plus-quantity, with 2 words in our key.
+  An independent Linear B check needs a hand key for Thebes, and some Thebes word identities are disputed.
+- Per-artifact score unchanged: 104 artifacts, 25% of words read, 33 dark, harsh mean 0.036.
+
 ## What would help most
 1. One or two identified names at Zakros or Palaikastro (a new Linear B text from east Crete would do): 21 words at
    Zakros, 12 of 13 on PK 1.
 2. A value for sign *301 (22 word types, the formula's first word) or *118 (17).
 3. The readings of KN Zg 57/58: a ritual inventory with about 15 sign groups beside goods signs — words with a field.
 4. Larger glossed lexicons for Luwian, Hittite and Hurrian, to run the language test properly.
-5. A Linear B answer key for Thebes, as an independent test bed.
+5. A Linear B answer key for Thebes, as an independent test bed (its lists are few and damaged, so this would be a
+   modest check at best).
+6. More tablets of any kind: at Linear A's size fifty ordinary tablets are worth about ten identified words (step 37).
