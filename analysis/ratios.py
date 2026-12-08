@@ -42,7 +42,7 @@ for (a, b), L in pairs.items():
     if len(L) < 5: continue
     lr = np.array([math.log(x / y) for _, x, y in L]); sd = float(lr.std())
     null = []
-    for _ in range(4000):
+    for _ in range(10000):
         xs = rng.sample(pool[a], len(L)) if len(pool[a]) >= len(L) else [rng.choice(pool[a]) for _ in L]
         ys = rng.sample(pool[b], len(L)) if len(pool[b]) >= len(L) else [rng.choice(pool[b]) for _ in L]
         null.append(float(np.std([math.log(x / y) for x, y in zip(xs, ys)])))

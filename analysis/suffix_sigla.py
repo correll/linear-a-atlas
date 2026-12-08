@@ -8,5 +8,5 @@ for o in O:
     for w in (o.get('sigla_reading') or '').split():
         s = tuple(x.upper() for x in w.split('-'))
         if len(s) >= 2 and all(re.match(r'^[A-Z]+[₂₃]?$', x) for x in s): V.add(s)
-r = run(V, 'SigLA', 200)
+r = run(V, 'SigLA', 10000)
 print([(x['added_sign'], x['pairs'], x['expected'], x['p']) for x in sorted(r['top'], key=lambda x: x['p'])[:8]])

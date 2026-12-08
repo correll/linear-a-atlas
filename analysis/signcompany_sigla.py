@@ -17,10 +17,10 @@ nb = {s: max((t for t in known if t != s), key=lambda t: S[idx[s], idx[t]]) for 
 o = np.mean([lab[s] == lab[nb[s]] for s in known])
 order = sorted(known, key=lambda s: cnt[s]); strata = [order[i:i+8] for i in range(0, len(order), 8)]
 rng = random.Random(3); nl = []
-for _ in range(3000):
+for _ in range(10000):
     l = {}
     for st in strata:
         v = [lab[s] for s in st]; rng.shuffle(v); l.update(zip(st, v))
     nl.append(np.mean([l[s] == l[nb[s]] for s in known]))
 nl = np.array(nl)
-print('SigLA words', len(W), 'signs', len(known), 'same consonant', round(float(o), 3), 'null', round(float(nl.mean()), 3), 'p', ((nl >= o).sum() + 1) / 3001)
+print('SigLA words', len(W), 'signs', len(known), 'same consonant', round(float(o), 3), 'null', round(float(nl.mean()), 3), 'p', ((nl >= o).sum() + 1) / 10001)

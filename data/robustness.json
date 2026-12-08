@@ -457,13 +457,6 @@
    "date": "2026-12-07"
   },
   {
-   "check": "more relabellings",
-   "verdict": "weakens",
-   "detail": "with 3,000 random relabellings of the consonants: D~R 14 pairs against 2.8 on average (95th percentile 12, maximum 16), p 0.0283",
-   "script": "analysis/robust/rb_dr_moreperms.py",
-   "date": "2026-12-07"
-  },
-  {
    "check": "re-run",
    "verdict": "holds",
    "detail": "re-running analysis/alternations.py reproduces the committed data files (key order aside)",
@@ -475,6 +468,20 @@
    "verdict": "holds",
    "detail": "re-running alternations_sigla: SigLA D~R 8 vs 2.06 (p 0.05), as quoted",
    "script": "",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "consonant frequencies kept (10,000 draws)",
+   "verdict": "weakens",
+   "detail": "D~R 14 vs 9.1 expected (1.5×, p 0.07), 26th of 190 consonant pairs; Knossos Linear B 5 vs 3.9 (p 0.36). The relabelling null had given every pair the same expectation, so frequent consonants looked enriched",
+   "script": "analysis/robust/rb_alternations_freq.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "more relabellings",
+   "verdict": "holds",
+   "detail": "10,000 relabellings: D~R 14 vs 2.9 (p 0.03); SigLA 8 vs 2.0 (p 0.06)",
+   "script": "analysis/alternations.py",
    "date": "2026-12-07"
   }
  ],
@@ -1032,13 +1039,6 @@
  ],
  "rations": [
   {
-   "check": "one ratio per tablet",
-   "verdict": "holds",
-   "detail": "the median ratio of each tablet, so a tablet counts once: grain:oil p 0.0002 (17 tablets), figs:wine p 0.0002 (11 tablets)",
-   "script": "see finding",
-   "date": "2026-12-07"
-  },
-  {
    "check": "Linear B comparison",
    "verdict": "holds",
    "detail": "grain:figs 1.9:1 in Linear A and 2.2:1 in Linear B entries, both steadier than shuffled (p 0.03, 0.01)",
@@ -1057,6 +1057,13 @@
    "verdict": "holds",
    "detail": "GRA:OLE 22 entries, spread 0.98 vs 1.76 re-paired (p 0.0002); NI:VIN 11 entries, spread 0.70 vs 0.98 re-paired (p 0.0518); CYP:NI 11 entries, spread 0.89 vs 1.42 re-paired (p 0.0180); *304:OLE 10 entries, spread 0.71 vs 1.26 re-paired (p 0.0160). Keeping exactly these entries' amounts and only re-pairing them is the stricter null: big entries get big amounts of both goods anyway",
    "script": "analysis/robust/rb_rations_repair.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "one ratio per tablet",
+   "verdict": "holds",
+   "detail": "faces merged, 10,000 draws: grain:oil 15 tablets p 0.001 (re-paired 0.002), figs:wine 10 p 0.001 (re-paired 0.06), cyperus:figs 11 p 0.006 (0.016), *304:oil 9 p 0.010 (0.015); grain:figs 8 p 0.04 (re-paired 0.20)",
+   "script": "analysis/robust/rb_rations_pertablet.py",
    "date": "2026-12-07"
   }
  ],

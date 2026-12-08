@@ -30,10 +30,10 @@ def compare(W1, W2, name, mincount=8, n=None):
     signs = sorted(s for s in set(c1) & set(c2) if c1[s] >= mincount and c2[s] >= mincount)
     A = simmat(W1, signs); B = simmat(W2, signs); iu = np.triu_indices(len(signs), 1)
     r = np.corrcoef(A[iu], B[iu])[0, 1]; null = []
-    for _ in range(500):
+    for _ in range(10000):
         p = rng.sample(range(len(signs)), len(signs)); Bp = B[np.ix_(p, p)]; null.append(np.corrcoef(A[iu], Bp[iu])[0, 1])
     null = np.array(null)
-    out = dict(comparison=name, words_each=n, signs=len(signs), r=round(float(r), 3), null_mean=round(float(null.mean()), 3), p=round(float(((null >= r).sum() + 1) / 501), 4))
+    out = dict(comparison=name, words_each=n, signs=len(signs), r=round(float(r), 3), null_mean=round(float(null.mean()), 3), p=round(float(((null >= r).sum() + 1) / 10001), 4))
     print(out); return out
 HT = words('lineara', lambda i: O.get(i, '') == 'Haghia Triada'); RE = words('lineara', lambda i: O.get(i, '') not in ('Haghia Triada', ''))
 KN = words('damos', lambda i: i.startswith('KN')); PY = words('damos', lambda i: i.startswith('PY'))

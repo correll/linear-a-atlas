@@ -7,24 +7,24 @@
   "claim": "When one entry receives several goods, their quantities keep steady ratios from tablet to tablet: about 3 grain to 1 oil, 4 figs to 5 wine, 2 cyperus to 1 figs, 1 *304 to 1 oil. Shuffling each commodity's quantities between entries gives ratios twice as scattered. Allotments followed a scale, as Linear B rations do.",
   "numbers": [
    {
-    "label": "Grain : oil, 17 tablets",
+    "label": "Grain : oil, 15 tablets (faces merged, one ratio per tablet)",
     "observed": "≈ 3 : 1",
-    "control": "spread 0.99 vs 2.14 shuffled (p 0.001)"
+    "control": "spread 1.03 vs 2.13 from corpus amounts (p 0.001, 10,000 draws); 1.78 with the tablets' own amounts re-paired (p 0.002)"
    },
    {
-    "label": "Figs : wine, 11 tablets",
+    "label": "Figs : wine, 10 tablets (faces merged)",
     "observed": "≈ 4 : 5",
-    "control": "spread 0.70 vs 2.01 (p 0.0002)"
+    "control": "spread 0.72 vs 1.99 (p 0.001, 10,000 draws); re-paired p 0.06"
    },
    {
-    "label": "Cyperus : figs, 11 tablets",
+    "label": "Cyperus : figs, 11 tablets (faces merged)",
     "observed": "≈ 2 : 1",
-    "control": "p 0.005"
+    "control": "p 0.006 (10,000 draws); re-paired p 0.016"
    },
    {
-    "label": "*304 : oil, 9 tablets",
+    "label": "*304 : oil, 9 tablets (faces merged)",
     "observed": "≈ 1 : 1",
-    "control": "p 0.009"
+    "control": "p 0.010 (10,000 draws); re-paired p 0.015"
    },
    {
     "label": "Pairs tested",
@@ -34,17 +34,17 @@
    {
     "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
     "observed": "1.9 : 1 vs 2.2 : 1",
-    "control": "both steadier than shuffled (p 0.03, p 0.01)"
+    "control": "both steadier than shuffled (p 0.04 per tablet with faces merged, p 0.01; 10,000 draws)"
    },
    {
     "label": "HT 123+124a: olives and *308 to four recipients (31/8¼, 31½/8¾, 16/4, 15/4¼)",
     "observed": "ratio 3.7:1, spread 0.05",
-    "control": "spread from corpus quantities: p 0.0007; re-paired within the tablet: p 0.12 (only 4 entries)"
+    "control": "spread from corpus quantities: p 0.0002 (10,000 draws); re-paired within the tablet: p 0.12 (only 4 entries)"
    },
    {
     "label": "KH 7a: people and cyperus on three lines",
     "observed": "about 1 unit of cyperus per 18 people, spread 0.22",
-    "control": "p 0.017 from corpus quantities"
+    "control": "p 0.016 from corpus quantities (10,000 draws)"
    }
   ],
   "detail": "Entries are a word followed by commodity signs and numbers (fractions added). Spread is the standard deviation of the log ratio, averaged per tablet so that one long tablet cannot dominate; the control draws each commodity's quantity at random from all its recorded quantities. The steady pairs come from Haghia Triada and also Arkhalkhori, Zakros and Khania. Pairs with olives (OLIV) or QA₂ show no fixed proportion. Running the same parse on Linear B (measures converted to whole units) also finds steady pairs. Grain to figs comes out about 2 : 1 in both scripts; grain to oil and figs to wine do not match (Linear B 1.2 : 1 and 0.4 : 1), and Linear B has too few entries to say more. Within single tablets the clearest case is HT 123+124a, where every recipient gets *308 at about a quarter of its olive amount; the column totals (olives 93½, *308 25) match the lines.",

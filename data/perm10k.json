@@ -118,5 +118,205 @@
   "script": "analysis/vowel_position.py",
   "note": "",
   "date": "2026-12-07"
+ },
+ {
+  "finding": "morph",
+  "label": "I- pairs against",
+  "old_p": 0.005,
+  "new_p": 0.0003,
+  "nperm": 10000,
+  "script": "analysis/prefix_lb.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "morph",
+  "label": "A- pairs, same test",
+  "old_p": 0.01,
+  "new_p": 0.0039,
+  "nperm": 10000,
+  "script": "analysis/prefix_lb.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "morph",
+  "label": "Replication on the SigLA",
+  "old_p": 0.005,
+  "new_p": 0.0003,
+  "nperm": 10000,
+  "script": "analysis/prefix_sigla.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "suffixpairs",
+  "label": "Pairs with added -ME",
+  "old_p": 0.005,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/suffix_lb.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "rations",
+  "label": "Grain : oil, 15 tablets (faces merged, one ratio per tablet)",
+  "old_p": 0.001,
+  "new_p": 0.0011,
+  "nperm": 10000,
+  "script": "analysis/robust/rb_rations_pertablet.py",
+  "note": "faces merged; was 1 ratio per face",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "rations",
+  "label": "Figs : wine, 10 tablets (faces merged)",
+  "old_p": 0.0002,
+  "new_p": 0.0012,
+  "nperm": 10000,
+  "script": "analysis/robust/rb_rations_pertablet.py",
+  "note": "faces merged; was 1 ratio per face",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "rations",
+  "label": "Cyperus : figs, 11 tablets (faces merged)",
+  "old_p": 0.005,
+  "new_p": 0.0055,
+  "nperm": 10000,
+  "script": "analysis/robust/rb_rations_pertablet.py",
+  "note": "faces merged; was 1 ratio per face",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "rations",
+  "label": "*304 : oil, 9 tablets (faces merged)",
+  "old_p": 0.009,
+  "new_p": 0.0098,
+  "nperm": 10000,
+  "script": "analysis/robust/rb_rations_pertablet.py",
+  "note": "faces merged; was 1 ratio per face",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "rations",
+  "label": "Grain : figs, Linear A",
+  "old_p": 0.03,
+  "new_p": 0.037,
+  "nperm": 10000,
+  "script": "analysis/robust/rb_rations_pertablet.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "rations",
+  "label": "HT 123+124a",
+  "old_p": 0.0007,
+  "new_p": 0.0002,
+  "nperm": 10000,
+  "script": "analysis/ratios_tablet.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "rations",
+  "label": "KH 7a",
+  "old_p": 0.017,
+  "new_p": 0.016,
+  "nperm": 10000,
+  "script": "analysis/ratios_tablet.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "signcompany",
+  "label": "Same test on the independent SigLA",
+  "old_p": 0.0003,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/signcompany_sigla.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "signcompany",
+  "label": "Leaving out the R series",
+  "old_p": 0.0003,
+  "new_p": 0.0004,
+  "nperm": 10000,
+  "script": "analysis/signcompany_dropseries.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "signcompany",
+  "label": "Closest-profile sign",
+  "old_p": 0.004,
+  "new_p": 0.0033,
+  "nperm": 10000,
+  "script": "analysis/sign_neighbors_controls.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "siteeconomy",
+  "label": "Commodity mix differs",
+  "old_p": 0.0003,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/site_economy.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "nodulemarks",
+  "label": "Distinct marks per seal",
+  "old_p": 0.0002,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/nodule_marks_corpus.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "onelanguage",
+  "label": "Sign-company correlation, Haghia Triada vs rest, on the SigLA",
+  "old_p": 0.002,
+  "new_p": 0.0001,
+  "nperm": 10000,
+  "script": "analysis/company_regions_sigla.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "alternations",
+  "label": "D~R word pairs, Linear A (768 words)",
+  "old_p": 0.03,
+  "new_p": 0.032,
+  "nperm": 10000,
+  "script": "analysis/alternations.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "alternations",
+  "label": "D~R word pairs, Linear A, consonant frequencies kept",
+  "old_p": null,
+  "new_p": 0.067,
+  "nperm": 10000,
+  "script": "analysis/robust/rb_alternations_freq.py",
+  "note": "new, stricter null",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "alternations",
+  "label": "D~R word pairs on the SigLA transcription (499 words)",
+  "old_p": 0.05,
+  "new_p": 0.061,
+  "nperm": 10000,
+  "script": "analysis/alternations_sigla.py",
+  "note": "",
+  "date": "2026-12-07"
  }
 ]

@@ -19,13 +19,13 @@ def distinct(R):
     for s, m in R: d[s].add(m)
     return sum(len(v) for v in d.values())
 obs = distinct(R); rng = random.Random(1); ms = [m for _, m in R]; nl = []
-for _ in range(5000):
+for _ in range(10000):
     rng.shuffle(ms); nl.append(distinct([(s, m) for (s, _), m in zip(R, ms)]))
 nl = np.array(nl)
 busy = [s for s in seals if sum(per[s][m] for m in ('KU', 'KA', 'SI', 'RO')) >= 10 and max(per[s][m] for m in ('KU', 'KA', 'SI', 'RO')) < 0.9 * sum(per[s][m] for m in ('KU', 'KA', 'SI', 'RO'))]
 T = np.array([[per[s][m] for m in ('KU', 'KA', 'SI', 'RO')] for s in busy]); chi, p, _, _ = chi2_contingency(T)
 out = dict(nodules=len(R), seals=len(seals), marks=dict(collections.Counter(ms).most_common()),
-           distinct_marks_per_seal=dict(observed=obs, expected=round(float(nl.mean()), 1), p_fewer=round(float(((nl <= obs).sum() + 1) / 5001), 4)),
+           distinct_marks_per_seal=dict(observed=obs, expected=round(float(nl.mean()), 1), p_fewer=round(float(((nl <= obs).sum() + 1) / 10001), 5)),
            kukasiro_homogeneity=dict(seals=busy, table=T.tolist(), chi2=round(float(chi), 1), p=float(p), cramers_v=round(float(np.sqrt(chi / (T.sum() * (min(T.shape) - 1)))), 3)),
            busy_seals={s: dict(per[s].most_common()) for s in seals if sum(per[s].values()) >= 10})
 print(json.dumps({k: v for k, v in out.items() if k != 'busy_seals'}, indent=0))

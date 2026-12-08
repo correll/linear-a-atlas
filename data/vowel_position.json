@@ -9,8 +9,8 @@
    "last": 0.3
   },
   "late_minus_early": 0.111,
-  "null_mean": 0.003,
-  "p_late": 0.0005
+  "null_mean": 0.002,
+  "p_late": 0.0001
  },
  {
   "corpus": "Linear A (SigLA)",
@@ -23,7 +23,7 @@
   },
   "late_minus_early": 0.136,
   "null_mean": 0.004,
-  "p_late": 0.0005
+  "p_late": 0.0001
  },
  {
   "corpus": "Linear B Knossos",
@@ -35,8 +35,8 @@
    "last": 0.666
   },
   "late_minus_early": 0.163,
-  "null_mean": 0.0,
-  "p_late": 0.002
+  "null_mean": 0.001,
+  "p_late": 0.0001
  },
  {
   "corpus": "Linear B Pylos",
@@ -49,44 +49,44 @@
   },
   "late_minus_early": 0.116,
   "null_mean": 0.001,
-  "p_late": 0.002
+  "p_late": 0.0001
  },
  {
   "ratios_bootstrap": {
    "Linear A": {
     "last_vs_first": 3.12,
     "last_ci": [
-     2.31,
-     4.35
+     2.37,
+     4.37
     ],
     "penult_vs_first": 1.51,
     "penult_ci": [
      1.07,
-     2.18
+     2.22
     ]
    },
    "Linear A (SigLA)": {
     "last_vs_first": 3.96,
     "last_ci": [
-     2.69,
-     6.14
+     2.71,
+     6.3
     ],
     "penult_vs_first": 2.21,
     "penult_ci": [
-     1.47,
-     3.55
+     1.41,
+     3.7
     ]
    },
    "Linear B Knossos": {
     "last_vs_first": 1.72,
     "last_ci": [
-     1.57,
+     1.58,
      1.87
     ],
     "penult_vs_first": 1.02,
     "penult_ci": [
      0.93,
-     1.13
+     1.12
     ]
    },
    "Linear B Pylos": {

@@ -36,7 +36,7 @@ def loo(known, idx, S, lab):
         best = max((t for t in known if t != s), key=lambda t: S[idx[s], idx[t]])
         hv += lab[s][1] == lab[best][1]; hc += lab[s][0] == lab[best][0]
     return hv / len(known), hc / len(known)
-def test(W, novowel, n=1000, strat=False, seed=2):
+def test(W, novowel, n=10000, strat=False, seed=2):
     signs, idx, S, cnt = model(W)
     known = [s for s in signs if split(s) and not (novowel and split(s)[0] == "")]
     lab = {s: split(s) for s in known}; ov, oc = loo(known, idx, S, lab)

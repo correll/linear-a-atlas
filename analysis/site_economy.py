@@ -20,7 +20,7 @@ def stat(labels):
     ct = collections.Counter(zip(labels, [r[1] for r in R])); S = collections.Counter(labels); F = collections.Counter(r[1] for r in R); n = len(R)
     return sum((ct[(s, f)] - S[s] * F[f] / n) ** 2 / (S[s] * F[f] / n) for s in S for f in F)
 lab = [r[0] for r in R]; obs = stat(lab); null = []
-for _ in range(3000):
+for _ in range(10000):
     rng.shuffle(lab); null.append(stat(lab))
 lab = [r[0] for r in R]
 mix = {s: dict(collections.Counter(r[1] for r in R if r[0] == s).most_common()) for s in sites}
@@ -32,7 +32,7 @@ for f in sorted({r[1] for r in R}):
         H, p = kruskal(*groups.values())
         scale[f] = dict(p=round(float(p), 4), medians={s: round(float(np.median(v)), 2) for s, v in groups.items()}, n={s: len(v) for s, v in groups.items()})
 out = dict(sites=sites, entries=len(R), mix_stat=round(obs, 1), mix_null_mean=round(float(np.mean(null)), 1),
-           mix_p=round(float((np.sum(np.array(null) >= obs) + 1) / 3001), 4), mix=mix, scale=scale)
+           mix_p=round(float((np.sum(np.array(null) >= obs) + 1) / 10001), 4), mix=mix, scale=scale)
 print(json.dumps({k: out[k] for k in ("sites", "entries", "mix_stat", "mix_null_mean", "mix_p")}))
 for s in sites: print(s, mix[s])
 for f, v in scale.items(): print(f, v)

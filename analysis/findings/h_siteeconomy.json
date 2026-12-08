@@ -1,14 +1,35 @@
 [
- {"id": "siteeconomy", "area": "Administration", "status": "holds",
+ {
+  "id": "siteeconomy",
+  "area": "Administration",
+  "status": "holds",
   "title": "Each archive kept books on different goods, at different scales",
   "claim": "The mix of goods recorded differs sharply between sites, far beyond what shuffling entries between sites produces. Khania's tablets are mostly cyperus, Tylissos's oil, Zakros's grain, wine and olives; Haghia Triada records everything. Where the same goods appear at two sites, Haghia Triada's entries are larger.",
   "numbers": [
-   {"label": "Commodity mix differs between 5 sites (266 entries)", "observed": "χ² 145", "control": "32 with site labels shuffled (p 0.0003)"},
-   {"label": "Khania entries that are cyperus", "observed": "22 of 36"},
-   {"label": "Median cyperus entry: Haghia Triada vs Khania", "observed": "5 vs 0.9", "control": "Kruskal–Wallis p 0.012"},
-   {"label": "Median people entry: Haghia Triada vs Khania", "observed": "42 vs 4", "control": "p 0.018"}
+   {
+    "label": "Commodity mix differs between 5 sites (266 entries)",
+    "observed": "χ² 145",
+    "control": "32 with site labels shuffled (p 0.0001, 10,000 shuffles)"
+   },
+   {
+    "label": "Khania entries that are cyperus",
+    "observed": "22 of 36"
+   },
+   {
+    "label": "Median cyperus entry: Haghia Triada vs Khania",
+    "observed": "5 vs 0.9",
+    "control": "Kruskal–Wallis p 0.012"
+   },
+   {
+    "label": "Median people entry: Haghia Triada vs Khania",
+    "observed": "42 vs 4",
+    "control": "p 0.018"
+   }
   ],
   "detail": "This fits the earlier results that tablet format is set by the place and that vocabulary is local: each administration ran its own business. It also bears on the Khania roundels: a cyperus-heavy archive with many sealed receipts.",
   "caveat": "Each site's tablets come from one or two deposits and one moment (mostly LM IB destruction), so this is a snapshot of what each archive happened to be handling, not a whole economy.",
-  "data": ["site_economy"]}
+  "data": [
+   "site_economy"
+  ]
+ }
 ]

@@ -38,14 +38,14 @@ for name, docs in (("Linear A", aegean.load("lineara")), ("Linear B (Knossos)", 
     cons = sorted({c for w in W for c, _ in w})
     obs = alternations(W)
     sims = collections.defaultdict(list)
-    for _ in range(300):
+    for _ in range(10000):
         a = alternations(relabel(W, cons))
         for k in set(obs) | set(a): sims[k].append(a.get(k, 0))
     rows = []
     for k, v in obs.items():
         s = np.array(sims[k] + [0] * (300 - len(sims[k])))
         rows.append(dict(pair="~".join(x or "Ø" for x in k), observed=v, expected=round(float(s.mean()), 2),
-                         ratio=round(v / max(s.mean(), 0.05), 2), p=round(float(((s >= v).sum() + 1) / 301), 4)))
+                         ratio=round(v / max(s.mean(), 0.05), 2), p=round(float(((s >= v).sum() + 1) / 10001), 5)))
     rows.sort(key=lambda r: (r["p"], -r["ratio"]))
     out[name] = dict(words=len(W), pairs=rows[:40])
     print(name, len(W))

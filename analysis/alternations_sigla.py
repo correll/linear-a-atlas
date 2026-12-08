@@ -10,5 +10,5 @@ for o in O:
         s = [x.upper() for x in w.split('-')]
         if len(s) >= 2 and all(split(x) for x in s): W.add(tuple(split(x) for x in s))
 cons = sorted({c for w in W for c, _ in w}); obs = alternations(W).get(('D', 'R'), 0)
-sims = np.array([alternations(relabel(W, cons)).get(('D', 'R'), 0) for _ in range(300)])
-print('SigLA words', len(W), 'D~R', obs, 'expected', round(float(sims.mean()), 2), 'p', ((sims >= obs).sum() + 1) / 301)
+sims = np.array([alternations(relabel(W, cons)).get(('D', 'R'), 0) for _ in range(10000)])
+print('SigLA words', len(W), 'D~R', obs, 'expected', round(float(sims.mean()), 2), 'p', ((sims >= obs).sum() + 1) / 10001)

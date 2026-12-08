@@ -14,9 +14,9 @@ for name, W in (('main', words('lineara')), ('SigLA', WS)):
         o = np.mean([lab[s] == lab[nb[s]] for s in known])
         order = sorted(known, key=lambda s: cnt[s]); strata = [order[i:i+8] for i in range(0, len(order), 8)]
         rng = random.Random(2); nl = []
-        for _ in range(3000):
+        for _ in range(10000):
             l = {}
             for st in strata:
                 v = [lab[s] for s in st]; rng.shuffle(v); l.update(zip(st, v))
             nl.append(np.mean([l[s] == l[nb[s]] for s in known]))
-        nl = np.array(nl); print(name, 'without', drop, len(known), round(float(o), 3), round(float(nl.mean()), 3), ((nl >= o).sum() + 1) / 3001)
+        nl = np.array(nl); print(name, 'without', drop, len(known), round(float(o), 3), round(float(nl.mean()), 3), ((nl >= o).sum() + 1) / 10001)

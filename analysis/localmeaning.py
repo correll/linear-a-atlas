@@ -35,7 +35,7 @@ def divergence(pairs):
             A, B = by[sites[a]], by[sites[b]]; na, nb = sum(A.values()), sum(B.values())
             tv.append(0.5 * sum(abs(A[k] / na - B[k] / nb) for k in keys))
     return float(np.mean(tv))
-def test(occ, n=2000):
+def test(occ, n=10000):
     words = [w for w, p in occ.items() if len({s for s, _ in p}) >= 2 and len(p) >= 3]
     obs = [divergence(occ[w]) for w in words]
     sims = np.zeros((n, len(words)))
@@ -54,7 +54,7 @@ la = list(aegean.load("lineara"))
 occ_la = occurrences(la, lambda d: d.meta.site, lambda w: "*" not in w)
 lb = list(aegean.load("damos"))
 occ_lb = occurrences(lb, lambda d: d.id.split()[0] if d.id.split()[0] in ("KN", "PY", "TH", "MY") else None, lambda w: True)
-out = dict(linear_a=test(occ_la), linear_b=test(occ_lb, n=500))
+out = dict(linear_a=test(occ_la), linear_b=test(occ_lb, n=10000))
 for k in ("linear_a", "linear_b"):
     print(k, {x: out[k][x] for x in ("words", "mean_divergence", "null_mean", "p")})
 for r in out["linear_a"]["per_word"][:12]: print(r["word"], r["occurrences"], r["sites"], r["divergence"], r["null"], r["p"], r["profile"])

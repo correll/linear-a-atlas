@@ -44,9 +44,9 @@ for a, b in [("GRA", "OLE"), ("NI", "VIN"), ("GRA", "NI"), ("OLE", "VIN"), ("GRA
     if len(L) < 4:
         res.append(dict(pair=f"{a}:{b}", entries=len(L))); continue
     lr = np.array([math.log(x / y) for _, _, x, y in L]); sd = float(lr.std())
-    null = [float(np.std([math.log(rng.choice(pool[a]) / rng.choice(pool[b])) for _ in L])) for _ in range(3000)]
+    null = [float(np.std([math.log(rng.choice(pool[a]) / rng.choice(pool[b])) for _ in L])) for _ in range(10000)]
     res.append(dict(pair=f"{a}:{b}", entries=len(L), sites=dict(collections.Counter(s for _, s, _, _ in L)),
                     ratio_median=round(float(np.exp(np.median(lr))), 2), sd=round(sd, 2), null_sd=round(float(np.mean(null)), 2),
-                    p=round(float((np.sum(np.array(null) <= sd) + 1) / 3001), 4), examples=[(i, round(x, 2), round(y, 2)) for i, _, x, y in L[:5]]))
+                    p=round(float((np.sum(np.array(null) <= sd) + 1) / 10001), 4), examples=[(i, round(x, 2), round(y, 2)) for i, _, x, y in L[:5]]))
 for r in res: print(r)
 json.dump(res, open("/home/claude/linear-a-atlas/data/ration_ratios_lb.json", "w"), indent=1)
