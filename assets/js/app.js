@@ -788,7 +788,7 @@
     return el('article', { class: 'finding ' + f.status, id: 'f-' + f.id },
       el('div', { class: 'head' }, el('span', { class: 'pill ' + f.status, text: STATUS[f.status] }), el('span', { class: 'area', text: f.area }), f.added ? el('span', { class: 'area', text: 'added ' + f.added }) : f.updated ? el('span', { class: 'area', text: 'updated ' + f.updated }) : ''),
       el('h3', { text: f.title }), el('p', { text: f.claim }),
-      f.numbers && f.numbers.length ? el('div', { class: 'nums' }, ...f.numbers.map((n) => el('div', { class: 'num' }, el('div', { class: 'v' + (String(n.observed).length > 16 ? ' long' : ''), text: typeof n.observed === 'number' ? fmt(n.observed) : n.observed }), el('div', { class: 'l', text: n.label }), n.control ? el('div', { class: 'c', text: 'Control: ' + n.control }) : ''))) : '',
+      f.numbers && f.numbers.length ? el('div', { class: 'nums' }, ...f.numbers.map((n) => el('div', { class: 'num' }, el('div', { class: 'v' + (String(n.observed).length > 16 ? ' long' : ''), text: typeof n.observed === 'number' ? fmt(n.observed) : n.observed }), el('div', { class: 'l', text: n.label + (n.kind === 'control' ? ' (comparison run)' : '') }), n.control ? el('div', { class: 'c', text: 'Control: ' + n.control }) : ''))) : '',
       f.detail ? el('p', { text: f.detail }) : '',
       f.caveat ? el('p', { class: 'cav', text: f.caveat }) : '',
       f.data && f.data.length ? el('div', { class: 'files' }, 'Data: ', ...f.data.map((d) => el('a', { href: DATA + d + '.json', text: d + '.json' }))) : '');
