@@ -12,9 +12,11 @@
  "vocabularies": {
   "Accepted readings (positive control)": {
    "words": 7,
-   "score": 0.895,
-   "null_mean": 0.501,
-   "p": 0.0015,
+   "score": 0.907,
+   "null_mean": 0.549,
+   "p": 0.0024,
+   "meanings_shuffled_mean": 0.721,
+   "p_meanings_shuffled": 0.0215,
    "entries": [
     {
      "word": "KU-RO",
@@ -23,9 +25,9 @@
      "source": "Schoep 2002, Younger 2024, Davis 2026",
      "status": "accepted",
      "basis": "internal",
-     "fit": 0.703,
-     "bin_mean": 0.14,
-     "rank_p": 0.0645,
+     "fit": 0.784,
+     "bin_mean": 0.236,
+     "rank_p": 0.0968,
      "uses": 37
     },
     {
@@ -36,7 +38,7 @@
      "status": "accepted",
      "basis": "internal",
      "fit": 1.0,
-     "bin_mean": 0.233,
+     "bin_mean": 0.25,
      "rank_p": 0.1613,
      "uses": 2
     },
@@ -48,8 +50,8 @@
      "status": "accepted",
      "basis": "internal",
      "fit": 0.562,
-     "bin_mean": 0.641,
-     "rank_p": 0.5806,
+     "bin_mean": 0.703,
+     "rank_p": 0.7097,
      "uses": 16
     },
     {
@@ -84,8 +86,8 @@
      "status": "accepted",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.428,
-     "rank_p": 0.3226,
+     "bin_mean": 0.461,
+     "rank_p": 0.3548,
      "uses": 3
     },
     {
@@ -96,17 +98,19 @@
      "status": "accepted",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.444,
-     "rank_p": 0.2581,
+     "bin_mean": 0.564,
+     "rank_p": 0.3548,
      "uses": 4
     }
    ]
   },
   "Transaction terms (Younger 2024 and others)": {
    "words": 7,
-   "score": 0.715,
-   "null_mean": 0.451,
-   "p": 0.0223,
+   "score": 0.726,
+   "null_mean": 0.472,
+   "p": 0.0329,
+   "meanings_shuffled_mean": 0.695,
+   "p_meanings_shuffled": 0.45975,
    "entries": [
     {
      "word": "KU-RA",
@@ -116,8 +120,8 @@
      "status": "proposed",
      "basis": "internal",
      "fit": 0.5,
-     "bin_mean": 0.233,
-     "rank_p": 0.3548,
+     "bin_mean": 0.25,
+     "rank_p": 0.3871,
      "uses": 2
     },
     {
@@ -128,7 +132,7 @@
      "status": "proposed",
      "basis": "internal",
      "fit": 1.0,
-     "bin_mean": 0.233,
+     "bin_mean": 0.25,
      "rank_p": 0.1613,
      "uses": 2
     },
@@ -152,8 +156,8 @@
      "status": "proposed",
      "basis": "internal",
      "fit": 0.8,
-     "bin_mean": 0.641,
-     "rank_p": 0.4516,
+     "bin_mean": 0.703,
+     "rank_p": 0.5484,
      "uses": 10
     },
     {
@@ -164,8 +168,8 @@
      "status": "proposed",
      "basis": "internal",
      "fit": 1.0,
-     "bin_mean": 0.533,
-     "rank_p": 0.5484,
+     "bin_mean": 0.5,
+     "rank_p": 0.5161,
      "uses": 1
     },
     {
@@ -187,9 +191,9 @@
      "source": "Gordon 1975",
      "status": "proposed",
      "basis": "context-chosen",
-     "fit": 0.703,
-     "bin_mean": 0.14,
-     "rank_p": 0.0645,
+     "fit": 0.784,
+     "bin_mean": 0.236,
+     "rank_p": 0.0968,
      "uses": 37
     }
    ]
@@ -197,8 +201,10 @@
   "Libation-formula glosses (Davis 2026, Thomas 2020, others)": {
    "words": 11,
    "score": 1.0,
-   "null_mean": 0.083,
+   "null_mean": 0.081,
    "p": 0.0001,
+   "meanings_shuffled_mean": null,
+   "p_meanings_shuffled": null,
    "entries": [
     {
      "word": "A-TA-I-*301-WA-JA",
@@ -337,8 +343,10 @@
   "Goods and loanwords (Gordon, Neumann, Facchetti)": {
    "words": 6,
    "score": 0.447,
-   "null_mean": 0.087,
-   "p": 0.0013,
+   "null_mean": 0.088,
+   "p": 0.0007,
+   "meanings_shuffled_mean": 0.214,
+   "p_meanings_shuffled": 0.06259,
    "entries": [
     {
      "word": "KU-NI-SU",
@@ -417,8 +425,10 @@
   "Groups of people (Schrijver 2014; Finkelberg, Uchitel)": {
    "words": 2,
    "score": 0.975,
-   "null_mean": 0.692,
-   "p": 0.26827,
+   "null_mean": 0.693,
+   "p": 0.27067,
+   "meanings_shuffled_mean": null,
+   "p_meanings_shuffled": null,
    "entries": [
     {
      "word": "SA-RA₂",
@@ -451,6 +461,8 @@
    "score": 0.4,
    "null_mean": 0.136,
    "p": 0.0001,
+   "meanings_shuffled_mean": 0.261,
+   "p_meanings_shuffled": 0.23068,
    "entries": [
     {
      "word": "TU-RU-SA",
@@ -516,9 +528,11 @@
   },
   "Semitic etymologies (Gordon 1975; S. Davis 1959)": {
    "words": 7,
-   "score": 0.484,
-   "null_mean": 0.161,
-   "p": 0.0004,
+   "score": 0.495,
+   "null_mean": 0.176,
+   "p": 0.0007,
+   "meanings_shuffled_mean": 0.346,
+   "p_meanings_shuffled": 0.06469,
    "entries": [
     {
      "word": "KU-RO",
@@ -527,9 +541,9 @@
      "source": "Gordon 1975",
      "status": "proposed",
      "basis": "context-chosen",
-     "fit": 0.703,
-     "bin_mean": 0.14,
-     "rank_p": 0.0645,
+     "fit": 0.784,
+     "bin_mean": 0.236,
+     "rank_p": 0.0968,
      "uses": 37
     },
     {
@@ -608,9 +622,11 @@
   },
   "Everything published, external basis only": {
    "words": 16,
-   "score": 0.683,
-   "null_mean": 0.361,
+   "score": 0.687,
+   "null_mean": 0.376,
    "p": 0.0001,
+   "meanings_shuffled_mean": 0.434,
+   "p_meanings_shuffled": 0.0006,
    "entries": [
     {
      "word": "KI-RO",
@@ -619,9 +635,9 @@
      "source": "Facchetti 1999",
      "status": "proposed",
      "basis": "external",
-     "fit": 0.375,
-     "bin_mean": 0.244,
-     "rank_p": 0.3871,
+     "fit": 0.438,
+     "bin_mean": 0.332,
+     "rank_p": 0.4516,
      "uses": 16
     },
     {
@@ -740,8 +756,8 @@
      "status": "accepted",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.428,
-     "rank_p": 0.3226,
+     "bin_mean": 0.461,
+     "rank_p": 0.3548,
      "uses": 3
     },
     {
@@ -752,8 +768,8 @@
      "status": "accepted",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.444,
-     "rank_p": 0.2581,
+     "bin_mean": 0.564,
+     "rank_p": 0.3548,
      "uses": 4
     },
     {

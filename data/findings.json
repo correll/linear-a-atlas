@@ -2128,33 +2128,39 @@
   "status": "open",
   "added": "2026-12-08",
   "title": "A test bench for proposed vocabularies: meanings can be tested in groups, rarely one word at a time",
-  "claim": "Each proposed meaning predicts where its word should stand: a 'total' closes a list, a person stands in a list with a number, a goods word on documents with that goods sign, a place name near the place, a formula word on an offering object. Scoring 48 published meanings this way against the same meanings given to words of similar frequency (10,000 draws): the accepted readings fit 0.90 against 0.50; the 16 meanings proposed from outside Linear A (other languages, later names) fit 0.68 against 0.36 (p 0.0001). No single word passes on its own, except rare words in rare contexts.",
+  "claim": "Each proposed meaning predicts where its word should stand: a 'total' closes a list, a person stands in a list with a quantity, a goods word on documents with that goods sign, a place name near the place, a formula word on an offering object. Scoring 48 published meanings this way, with two nulls (the same meanings given to words of similar frequency; the meanings shuffled among the proposed words), 10,000 draws each: the 16 meanings proposed from outside Linear A fit 0.69, against 0.38 for similar words (p 0.0001) and 0.43 with meanings shuffled (p 0.0006). The same rules on Linear B, where meanings are known, give 0.45 against 0.21 and 0.25 (p 0.0001 both). Single words rarely pass on their own.",
   "numbers": [
    {
-    "label": "Accepted readings (KU-RO, PO-TO-KU-RO, KI-RO, PA-I-TO, SU-KI-RI-TA, DI-DE-RU, PA-JA-RE)",
-    "observed": "fit 0.90",
-    "control": "0.50 for words of similar frequency (p 0.002, 10,000 draws)",
+    "label": "Linear B, 38 words of known meaning (Knossos + Pylos), same rules",
+    "observed": "fit 0.45",
+    "control": "0.21 for words of similar frequency, 0.25 with meanings shuffled (p 0.0001 both, 10,000 draws): the bench works where the answer is known",
+    "kind": "control"
+   },
+   {
+    "label": "Accepted Linear A readings (KU-RO, PO-TO-KU-RO, KI-RO, PA-I-TO, SU-KI-RI-TA, DI-DE-RU, PA-JA-RE)",
+    "observed": "fit 0.91",
+    "control": "0.55 similar words (p 0.002); 0.72 meanings shuffled (p 0.02)",
     "kind": "control"
    },
    {
     "label": "Meanings proposed from outside Linear A (16 words)",
-    "observed": "fit 0.68",
-    "control": "0.36 (p 0.0001, 10,000 draws)"
+    "observed": "fit 0.69",
+    "control": "0.38 similar words (p 0.0001); 0.43 meanings shuffled (p 0.0006)"
    },
    {
     "label": "Semitic etymologies (Gordon 1975; S. Davis 1959; 7 words)",
-    "observed": "fit 0.48",
-    "control": "0.16 (p 0.0004); but the etymologies were chosen to fit contexts already known (wheat words beside the wheat sign), so this checks consistency, not the language"
+    "observed": "fit 0.50",
+    "control": "0.18 similar words (p 0.0007); 0.35 meanings shuffled (p 0.06). The etymologies were chosen to fit contexts already known (wheat words beside the wheat sign), so this checks consistency, not the language"
    },
    {
     "label": "Transaction terms (Younger 2024 and others; 7 words)",
-    "observed": "fit 0.72",
-    "control": "0.45 (p 0.02)"
+    "observed": "fit 0.73",
+    "control": "0.47 similar words (p 0.03); shuffling 'total' and 'owed' among them changes nothing (p 0.46): the rules cannot tell the two apart"
    },
    {
     "label": "Proposed place names (5 words)",
     "observed": "fit 0.40",
-    "control": "0.14 (p 0.0001), carried by A-DI-KI-TE(-TE) at Palaikastro; I-DA (5 uses, Palaikastro, Zakros, Nerokourou), TU-RU-SA (Kophinas) and RI-RU-MA (Haghia Triada) are not found near the places proposed"
+    "control": "0.14 (p 0.0001), carried by A-DI-KI-TE(-TE) at Palaikastro; I-DA (5 uses: Palaikastro, Zakros, Nerokourou), TU-RU-SA (Kophinas) and RI-RU-MA (Haghia Triada) are not found near the places proposed. In Linear B the place rule fails for Phaistos and Kydonia, recorded at Knossos: archives name distant places"
    },
    {
     "label": "Glosses that fail their own prediction",
@@ -2174,10 +2180,12 @@
    }
   ],
   "detail": "The bench (analysis/vocab_bench.py, data/vocab_bench.json) takes any list of word → meaning and scores it on every Linear A document. Every entry carries its basis: 'internal' (inferred from Linear A usage — the bench then only checks consistency), 'context-chosen' (an outside etymology picked because it fits a known context), 'findspot' (formula words, defined by where they are found) or 'external' (outside evidence, where a good fit is real support). It is a filter: it can show that a proposed meaning does not fit, and that a set of independent proposals fits better than chance; it cannot show that a meaning is right. Next: more published vocabularies (Luwian, Greek and other proposals), finer predictions (arithmetic for totals, formula slots), and the same bench on Linear B with known meanings.",
-  "caveat": "Small and uneven: many proposed words occur once. The prediction rules are coarse (KI-RO 'deficit' introduces sub-lists and scores below average under the 'head or foot of a list' rule). Place coordinates are approximate; Dikte is allowed both the Psychro cave and the Palaikastro temple of Diktaian Zeus. The frequency-matched null keeps each word's number of uses but not its site or genre.",
+  "caveat": "Small and uneven: many proposed words occur once. The rules are coarse: on Linear B they miss genitive owners (we-da-ne-wo) and to-so written before goods signs until a 'quantity' was allowed to be a goods sign plus a number; KI-RO 'deficit' introduces sub-lists. Place coordinates are approximate; Dikte is allowed both the Psychro cave and the Palaikastro temple of Diktaian Zeus. The frequency-matched null keeps each word's number of uses but not its site or genre.",
   "data": [
    "vocab_bench",
+   "vocab_bench_lb",
    "loan_goods"
-  ]
+  ],
+  "updated": "2026-12-08"
  }
 ]

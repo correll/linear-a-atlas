@@ -28,21 +28,29 @@ SANCT = {s["site"] for s in SJ if "sanctuary" in str(s.get("site_type"))}
 sys.path.insert(0, ROOT + "analysis"); from support import support
 
 # ---------------------------------------------------------------- occurrences
+import os
+CORPUS = os.environ.get("BENCH_CORPUS", "lineara")      # 'damos' = Linear B control (Knossos + Pylos)
+LBSITE = {"KN": (35.298, 25.163), "PY": (37.028, 21.695)}
 occ = collections.defaultdict(list)
-for d in aegean.load("lineara"):
-    o = O.get(d.id, {}); toks = [t for t in d.tokens if t.kind.value != "separator"]
-    numbered = [i for i, t in enumerate(toks[:-1]) if t.kind.value == "word" and toks[i + 1].kind.value == "numeral"]
+for d in aegean.load(CORPUS):
+    if CORPUS == "damos" and d.id[:2] not in LBSITE: continue
+    o = O.get(d.id, {}) if CORPUS == "lineara" else {"group": "Administrative clay", "site": d.id[:2]}
+    toks = [t for t in d.tokens if t.kind.value != "separator"]
+    def qty(i):   # a quantity follows: a number, or a goods sign and then a number (Linear B writes 'to-so GRA 10')
+        k = toks[i + 1].kind.value if i + 1 < len(toks) else "end"
+        return k == "numeral" or (k == "logogram" and i + 2 < len(toks) and toks[i + 2].kind.value == "numeral")
+    numbered = [i for i, t in enumerate(toks[:-1]) if t.kind.value == "word" and qty(i)]
     words = [i for i, t in enumerate(toks) if t.kind.value == "word"]
-    logos = {re.split(r"[+\s]", t.text)[0] for t in toks if t.kind.value == "logogram"}
-    kind = str(support(d) or "")
+    logos = {re.split(r"[+\s:;\[]", t.text)[0] for t in toks if t.kind.value == "logogram"}
+    kind = str(support(d) or "") if CORPUS == "lineara" else "tablet"
     site = o.get("site") or d.meta.site
     for i in words:
         nx = toks[i + 1].kind.value if i + 1 < len(toks) else "end"
         occ[toks[i].text].append(dict(
-            doc=d.id, num=nx == "numeral", logo=nx == "logogram", first=i == words[0],
+            doc=d.id, num=qty(i), logo=nx == "logogram", first=i == words[0],
             last_num=bool(numbered) and i in numbered[-2:], first_num=bool(numbered) and i == numbered[0],
             list3=len(numbered) >= 3, admin=o.get("group") == "Administrative clay" or "tablet" in kind.lower(), votive=o.get("group") == "Religious / votive" and "tablet" not in kind.lower(),
-            logos=logos, site=SITES.get(site), sanctuary=site in SANCT))
+            logos=logos, site=SITES.get(site) or LBSITE.get(site), sanctuary=site in SANCT))
 freq = {w: len(v) for w, v in occ.items()}
 def km(a, b):
     if a is None or b is None: return None
@@ -121,6 +129,22 @@ LEX = {
     "Everything published, external basis only": pick(lambda e: e["basis"] == "external"),
 }
 
+if CORPUS == "damos":   # Linear B control: standard Mycenaean readings (stable knowledge), same prediction rules
+    def L(cat, words, gloss): return [dict(word=w, cat=cat, gloss=gloss, source="standard Mycenaean reading", status="accepted", basis="known") for w in words.split()]
+    pl = lambda name, ll: "place:%s,%s" % ll
+    LBLEX = (L("total", "to-so to-sa", "so many (total)") + L("transaction", "o-pe-ro a-pu-do-si o-u-di-do-si de-do-me-na", "deficit / delivery / given")
+             + L("person", "we-da-ne-wo a-ko-so-ta a-pi-me-de-o a-ke-o-jo o-na-se-u a-ka-ma-wo pa-qo-si-jo re-u-ka-ta u-ta-jo we-we-si-jo a-pi-qo-ta ko-ma-we-to di-wi-je-we", "personal name")
+             + L("recipient", "ko-wo ko-wa do-e-ro do-e-ra", "children, slaves")
+             + L("goods:OLE", "e-ra3-wo e-ra-wo", "olive oil") + L("goods:VIN", "wo-no", "wine") + L("goods:GRA|HORD", "si-to pe-mo", "grain, seed")
+             + L("goods:CYP", "ku-pa-ro", "cyperus") + L("goods:SA", "sa-sa-ma", "sesame") + L("goods:KO", "ko-ri-ja-do-no", "coriander") + L("goods:ME", "me-ri", "honey")
+             + [dict(word=w, cat="place:%s,%s" % c, gloss=g, source="standard", status="accepted", basis="known") for w, c, g in (
+                 ("a-mi-ni-so", (35.326, 25.211), "Amnisos"), ("ko-no-so", (35.298, 25.163), "Knossos"), ("tu-ri-so", (35.299, 25.019), "Tylissos"),
+                 ("pa-i-to", (35.051, 24.814), "Phaistos"), ("ku-do-ni-ja", (35.517, 24.018), "Kydonia"), ("ru-ki-to", (35.20, 25.36), "Lyktos"),
+                 ("pu-ro", (37.028, 21.695), "Pylos"))])
+    ALL = [e for e in LBLEX if e["word"] in occ]
+    LEX = {"Linear B: known meanings (positive control)": pick(lambda e: True),
+           "Linear B: without places": pick(lambda e: not e["cat"].startswith("place:")),
+           "Linear B: places only": pick(lambda e: e["cat"].startswith("place:"))}
 # ---------------------------------------------------------------- scoring against frequency-matched words
 LEXW = sorted((w for w in freq if "-" in w), key=lambda w: freq[w])
 def bin_of(w, k=30):
@@ -134,17 +158,25 @@ def score(lex):
     pools = [[fit(w, e["cat"]) for w in bin_of(e["word"])] for e, _ in items]
     pools = [[x for x in p if x is not None] for p in pools]
     for i in range(NPERM): null[i] = np.mean([rng.choice(p) for p in pools])
+    cats = [e["cat"] for e, _ in items]; nm = []
+    if len(set(cats)) > 1:
+        for i in range(NPERM):
+            c2 = cats[:]; rng.shuffle(c2); v = [fit(e["word"], c) for (e, _), c in zip(items, c2)]; v = [x for x in v if x is not None]
+            nm.append(np.mean(v) if v else 0.0)
+    nm = np.array(nm)
     per = []
     for (e, f), p in zip(items, pools):
         per.append(dict(e, fit=round(f, 3), bin_mean=round(float(np.mean(p)), 3), rank_p=round((sum(x >= f for x in p) + 1) / (len(p) + 1), 4),
                         uses=freq[e["word"]]))
     return dict(words=len(items), score=round(obs, 3), null_mean=round(float(null.mean()), 3),
-                p=round(float(((null >= obs).sum() + 1) / (NPERM + 1)), 5), entries=per)
+                p=round(float(((null >= obs).sum() + 1) / (NPERM + 1)), 5),
+                meanings_shuffled_mean=round(float(nm.mean()), 3) if len(nm) else None,
+                p_meanings_shuffled=round(float(((nm >= obs).sum() + 1) / (len(nm) + 1)), 5) if len(nm) else None, entries=per)
 res = {}
 for name, lex in LEX.items():
     r = score(lex)
-    if r: res[name] = r; print(f"{name}: {r['words']} words, fit {r['score']} vs {r['null_mean']} (p {r['p']})")
+    if r: res[name] = r; print(f"{name}: {r['words']} words, fit {r['score']} vs {r['null_mean']} (p {r['p']}); meanings shuffled {r['meanings_shuffled_mean']} (p {r['p_meanings_shuffled']})")
 for name, r in res.items():
     for e in r["entries"]: print("   ", name[:20], e["word"], e["cat"][:22], e["fit"], e["bin_mean"], e["rank_p"], e["basis"])
 json.dump(dict(nperm=NPERM, categories=sorted({e["cat"].split(":")[0] for e in ALL}), vocabularies=res),
-          open(ROOT + "data/vocab_bench.json", "w"), indent=1, ensure_ascii=False)
+          open(ROOT + ("data/vocab_bench.json" if CORPUS == "lineara" else "data/vocab_bench_lb.json"), "w"), indent=1, ensure_ascii=False)
