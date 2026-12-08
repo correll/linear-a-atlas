@@ -78,7 +78,9 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 - **Replication on SigLA** (independent transcription, `analysis/*_sigla.py`): sign company stronger (35% vs
   8%); endings unchanged; Knossos names 6 vs 0.31 (p 0.0005, adds A-TI-KA); word-initial rates ρ 0.60 (final
   0.20); prefixes A- 9 vs 2.4 and I- 3 vs 0.9 (I- rests on few pairs); P series still loose (0.61); D~R 8 vs 2.1
-  (p 0.05); last-sign variants not site-bound (61% vs 63%).
+  (p 0.05); last-sign variants not site-bound (61% vs 63%); vowel agreement 0.93×; Linear A words in Linear B
+  7 vs 0.59; closer to Knossos than Pylos (0.395 vs 0.455); 81% of repeated words at one site (24% random);
+  Haghia Triada vs rest company r 0.42. Findings carry a 'replicated on SigLA' badge.
 
 ## Site changes
 
