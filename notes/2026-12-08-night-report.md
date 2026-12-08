@@ -22,6 +22,7 @@ For the owner, in the order it matters. Details and numbers are in the findings 
 
 - Word endings vs role: the same test on Greek (which marks case) finds the link in only 18–28% of samples of Linear A's size, so the Linear A null result says nothing about case marking.
 - Keftiu spell (4 words) and 'names of Keftiu' (random names match 5 in 7) cannot decide anything: set from 'against' to 'open'; their links in the hypothesis graph removed.
+- Name endings beyond the lists: words predicted as persons from usage alone (model without the ending feature) do not show the -RE/-RU excess (2 of 21 vs 2 of 34; any -U leans the same way, p 0.06). Weak check (55 words), but the -RE/-RU pattern remains a Haghia Triada list feature so far.
 - Place-name look-alikes: the test would need 18–41 of 164 look-alikes to be genuine to detect them; it rules out many, not a few.
 
 ## New results
