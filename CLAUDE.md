@@ -79,7 +79,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
 - G2 (first pass 8 Dec, `co/gate_blind_lb.py`: store's combination blind on Linear B — 90%+ right 92%, 80–90% right 73%,
   70–80% right 85%; quote the 90%+ count) blind Linear B: the whole pipeline run on Linear B with the words made opaque, at Linear A's size and with
   a Knossos-only (name-heavy) variant; report accuracy per level (kind, class, concept) and calibration.
-- G3 second test bed, so factors are not tuned to Greek: the Cypriot syllabary (in pyaegean) and one non-Greek
+- G3 (8 Dec, `co/gate_cross_archive.py`: rates agree between Knossos and Pylos taken apart — unit lists 71/77%, list
+  neighbours 81/81%, frequent persons 7/10%; no corpus outside them is usable yet: needs a key for Thebes) second test bed, so factors are not tuned to Greek: the Cypriot syllabary (in pyaegean) and one non-Greek
   account archive (Ugaritic or Akkadian administrative texts with glosses, from open data).
 - G4 scrambled-corpus and shuffled-lexicon controls for every Linear A run.
 - G5 transfer (added 8 Dec after step 17): a factor or solver that passes on Linear B must also beat the commonest
