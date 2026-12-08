@@ -142,6 +142,9 @@ T = [  # future observations that would decide things
  ("T12", "Connected Linear A prose with a recurring verb-like word", "The only way to test word order beyond one formula.", ["H30", "H19"]),
  ("T13", "More text with P-, J- and Z-series signs in names also known from Egyptian or Greek", "Would show whether those Linear B values hold for Linear A.", ["H33", "H1", "H32"]),
  ("T14", "More offering texts from west Crete (one so far, at Nerokourou near Khania)", "Would show whether the I-/JA- formula words and DI-KI-TE are pan-Cretan or regional.", ["H7", "H19", "H8", "H22"]),
+ ("T15", "Full publication of the Knossos ivory handle KN Zg 58 (six fraction signs in sequence)", "Its fraction order would decide between the proposed value systems (Schrijver 2014; Corazza et al. 2021).", ["H13", "H31"]),
+ ("T16", "Personnel lists outside Haghia Triada (Khania, Zakros, Phaistos) with many names", "Would show whether names ending -RE/-RU are a Cretan pattern or a Haghia Triada habit, and test the Greek -o adaptations.", ["H25", "H3", "H22"]),
+ ("T17", "The full reading of the Knossos ivory ring KN Zg 57 (about 119 signs, no numerals)", "A long non-accounting text: word order, verb forms and the formula's structure could be tested outside libation tables.", ["H30", "H7", "H34"]),
  ("T8", "A second object printed with Phaistos-Disc stamps", "More text is the only way to test any Disc reading.", ["H17"]),
 ]
 nodes = [{"id": i, "type": "hypothesis", "title": t, "text": x, "origin": o} for i, t, x, o in H]
