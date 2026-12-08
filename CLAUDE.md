@@ -70,11 +70,11 @@ Owner's three standing tasks, worked on independently:
 - [ ] **B. Turn the list of kinds into a network (relations after 'kind'; test each on Linear B first).**
   - [x] (8 Dec, finding `network`: 1,787 links; heading kind NOT predictable from entry kinds on Linear B) Belongs-to: heading → entries → total on each document (persons/goods under a place, office or person).
   - [x] (8 Dec: works on Linear B, 20 of 31 bases are places; Linear A has 1 pair) Derivation: X / X-JA (place → 'of that place') pairs, checked against geography; Linear B -i-jo/-i-ja control.
-  - [ ] Finer classes inside a kind: words that substitute in the same slot (co-hyponyms), Linear B check.
-  - [ ] Opposites and variants: KU-RO vs KI-RO; spelling variants. (8 Dec: a 'sub-amount' rule — after a quantity and followed by one — does not single out KI-RO, 0.44 vs 0.30 for similar words; Linear B o-pe-ro 0.16 vs 0.00.)
+  - [~] Finer classes inside a kind: the recurring sibling sets are the fixed lists of finding `wordnet`; goods-based classes are not learnable (finding `goodslexicon`). Open: heading-defined groups of persons once more lists are read.
+  - [~] Opposites and variants: KU-RO vs KI-RO is covered by finding `kiro`; spelling variants by `spellvariants`/`variants`. (8 Dec: a 'sub-amount' rule — after a quantity and followed by one — does not single out KI-RO, 0.44 vs 0.30 for similar words; Linear B o-pe-ro 0.16 vs 0.00.)
   - [x] (8 Dec, `frames.py`: frames do not identify meaning classes even inside Linear B, 36% vs 24%, p 0.27; descriptive frames kept) Argument frames for transaction words (what stands before and after A-DU, U-MI-NA-SI, KI-RO …).
   - [~] (8 Dec: `prosopography.py`; names stay at their site, 8 cross sites) Same person across documents (prosopography); seals link checked: HT–Zakros is the top pair for both names (4) and rings (3), but expected by archive size.
-  - [ ] Output `data/word_network.json`; site view; relations as knowledge facts with a Linear B hit rate.
+  - [~] Output `data/word_network.json` (done); site view and relation facts still to do — only derivation has a Linear B hit rate worth showing.
 - [ ] **C. Housekeeping.** findings.json must be refreshed (`findings_add.py`) after every finding edit; word-kind
       models use the -RE/-RU ending, so ending tests must not reuse those kinds; graph lacks single-sign words.
 
