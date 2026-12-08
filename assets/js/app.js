@@ -331,6 +331,13 @@
     const imgs = OBJ.filter((o) => o.drawing || o.photo).length, sealed = OBJ.filter((o) => o.seal).length, F = await load('findings');
     $('#stats').replaceChildren(...[[fmt(OBJ.length), 'inscribed objects'], [sites.length, 'findspots on the map'], [fmt(imgs), 'with drawing or photo'], [fmt(sealed), 'with an identified seal'], [F.length, 'tested findings']].map(([v, l]) => el('div', { class: 'stat' }, el('b', { text: v }), el('span', { text: l }))));
   }
+  async function siteGoods(site) {
+    const E = await load('site_economy').catch(() => null);
+    const m = E && E.mix[site];
+    if (!m) return '';
+    const tot = d3.sum(Object.values(m));
+    return el('p', { class: 'small' }, el('b', { text: 'Goods in its accounts: ' }), Object.entries(m).map(([k, v]) => `${k} ${Math.round((v / tot) * 100)}%`).join(', '), ` (${tot} entries). `, el('a', { href: '#/findings', text: 'How sites differ' }));
+  }
   async function siteInfo(s) {
     const P = await load('papers');
     const box = $('#siteinfo');
@@ -340,6 +347,7 @@
       el('p', {}, el('b', { text: (s.site_type || '').replace(/^./, (c) => c.toUpperCase()) }), s.profile ? ' — ' + s.profile : '', ' ', safeUrl(s.profile_source) ? el('a', { href: s.profile_source, target: '_blank', rel: 'noopener', text: 'source' }) : ''),
       el('p', {}, `${s.n} inscribed objects: `, d3.rollups(s.objs, (v) => v.length, (o) => o.object).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(', '), '. ',
         el('a', { href: '#/atlas', onclick: () => { atlasPreset = { site: s.site }; }, text: 'List them' })),
+      await siteGoods(s.site),
       papers.length ? el('div', {}, el('p', { class: 'small muted', style: 'margin:0 0 4px;font-weight:700', text: 'Papers on this site' }), el('ul', {}, ...papers.map((p) => el('li', {}, safeUrl(p.url) ? el('a', { href: p.url, target: '_blank', rel: 'noopener', text: p.paper }) : p.paper, p.topic ? ` (${p.topic})` : '')))) : '');
   }
 
@@ -835,6 +843,7 @@
     local_meaning: 'Cross-site commodity profiles of shared words, Linear A and Linear B, against shuffles.',
     ration_ratios: 'Ratios between goods given to the same entry, with shuffled controls.',
     ration_ratios_lb: 'The same ration-ratio test on Linear B (units converted).', disc_words: 'Phaistos Disc words read with Davis values against Linear A words, with controls.',
+    site_economy: 'Goods recorded and quantity scale by site.',
     papers: 'Papers linked to sites.', literature: 'About 600 works with access status, kind of publication, topics, cited inscriptions and words, and an auto-generated profile.', lit_objects: 'For each inscription, the works that cite it.', lit_words: 'For each Linear A word, the works that discuss it.', lit_stats: 'Counts behind the Literature page.', audit: 'Corpus audit: unbalanced totals, labels, rare signs.', reading_diffs: 'Where SigLA and the GORILA-based reading differ.', coastline: 'Natural Earth coastline, clipped.',
   };
   async function renderData() {

@@ -1,0 +1,134 @@
+{
+ "sites": [
+  "Haghia Triada",
+  "Khania",
+  "Tylissos",
+  "Zakros",
+  "Arkhalkhori"
+ ],
+ "entries": 266,
+ "mix_stat": 145.4,
+ "mix_null_mean": 32.5,
+ "mix_p": 0.0003,
+ "mix": {
+  "Haghia Triada": {
+   "grain": 50,
+   "oil": 42,
+   "figs": 27,
+   "wine": 18,
+   "*304": 16,
+   "cyperus": 13,
+   "people": 13,
+   "olives": 12,
+   "goats": 1
+  },
+  "Khania": {
+   "cyperus": 22,
+   "figs": 5,
+   "people": 5,
+   "*304": 1,
+   "grain": 1,
+   "wine": 1,
+   "oil": 1
+  },
+  "Tylissos": {
+   "oil": 8,
+   "people": 1,
+   "olives": 1
+  },
+  "Zakros": {
+   "grain": 8,
+   "wine": 5,
+   "olives": 4,
+   "figs": 2,
+   "*304": 1
+  },
+  "Arkhalkhori": {
+   "grain": 5,
+   "olives": 1,
+   "oil": 1,
+   "wine": 1
+  }
+ },
+ "scale": {
+  "cyperus": {
+   "p": 0.0123,
+   "medians": {
+    "Haghia Triada": 5.0,
+    "Khania": 0.88
+   },
+   "n": {
+    "Haghia Triada": 13,
+    "Khania": 22
+   }
+  },
+  "figs": {
+   "p": 0.039,
+   "medians": {
+    "Haghia Triada": 5.0,
+    "Khania": 1.0
+   },
+   "n": {
+    "Haghia Triada": 27,
+    "Khania": 5
+   }
+  },
+  "grain": {
+   "p": 0.0932,
+   "medians": {
+    "Haghia Triada": 20.0,
+    "Zakros": 12.0,
+    "Arkhalkhori": 6.0
+   },
+   "n": {
+    "Haghia Triada": 50,
+    "Zakros": 8,
+    "Arkhalkhori": 5
+   }
+  },
+  "oil": {
+   "p": 0.0782,
+   "medians": {
+    "Haghia Triada": 6.0,
+    "Tylissos": 14.0
+   },
+   "n": {
+    "Haghia Triada": 42,
+    "Tylissos": 8
+   }
+  },
+  "olives": {
+   "p": 0.5437,
+   "medians": {
+    "Haghia Triada": 14.5,
+    "Zakros": 13.5
+   },
+   "n": {
+    "Haghia Triada": 12,
+    "Zakros": 4
+   }
+  },
+  "people": {
+   "p": 0.0179,
+   "medians": {
+    "Haghia Triada": 42.0,
+    "Khania": 4.0
+   },
+   "n": {
+    "Haghia Triada": 13,
+    "Khania": 5
+   }
+  },
+  "wine": {
+   "p": 0.9106,
+   "medians": {
+    "Haghia Triada": 3.62,
+    "Zakros": 3.0
+   },
+   "n": {
+    "Haghia Triada": 18,
+    "Zakros": 5
+   }
+  }
+ }
+}

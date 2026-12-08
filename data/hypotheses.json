@@ -457,6 +457,12 @@
 "finding": "rings"
 },
 {
+"id": "E_econ",
+"type": "evidence",
+"title": "Each archive records different goods (χ² 145 vs 32)",
+"finding": "siteeconomy"
+},
+{
 "id": "T1",
 "type": "future",
 "title": "A bilingual text (Linear A with Egyptian, Akkadian or Greek)",
@@ -787,6 +793,12 @@
 "target": "H3",
 "rel": "undermines",
 "w": 1
+},
+{
+"source": "E_econ",
+"target": "H21",
+"rel": "supports",
+"w": 2
 },
 {
 "source": "E_rings",
