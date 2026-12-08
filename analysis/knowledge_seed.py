@@ -119,6 +119,27 @@ FACTS = [
     ("g:Minoan", "affiliation", "Greek", "contested", ["Georgiev 1963", "Nagy 1963"], [S25, N63], ""),
     ("g:Accounting", "fractions", "J = 1/2, E = 1/4 and other fraction signs", "accepted", ["Bennett", "Schrijver 2014"], [S14], "Exact values of the smaller ones debated."),
     ("g:Accounting", "countermarks", "marks on Haghia Triada nodules are not tied to one seal and are not abbreviations", "contested", ["Pope 1960"], [P60], "See finding 'nodulemarks'."),
+    # ---- Davis 2026, sect. 5.1: a conjectural reading of the libation formula (offered "for illustration") ----
+    ("w:A-TA-I-*301-WA-JA", "means", "gives (verb; conjectural)", "proposed", ["Davis 2026"], [D26], "Verb slot of a VSO clause; illustration only."),
+    ("w:A-TA-I-*301-WA-E", "means", "give (plural subject; conjectural)", "proposed", ["Davis 2026"], [D26], "PK Za 11, two dedicants."),
+    ("w:A-TA-I-*301-WA-E", "variant_of", "w:A-TA-I-*301-WA-JA", "proposed", ["Davis 2026"], [D26], ""),
+    ("w:TA-NA-I-*301-U-TI-NU", "means", "gives (conjectural)", "proposed", ["Davis 2026"], [D26], "IO Za 6."),
+    ("w:TA-NA-I-*301-U-TI-NU", "has_prefix", "m:TA-NA-", "proposed", ["Davis 2026", "Thomas 2020"], [D26, T20], ""),
+    ("w:TA-NA-I-*301-U-TI-NU", "has_suffix", "m:-U-TI-NU", "proposed", ["Davis 2026"], [D26], "Verb built as TA-NA- + two-sign root + -U-TI-NU."),
+    ("m:-U-TI-NU", "is", "verbal suffix (with TA-NA- prefix)", "proposed", ["Davis 2026"], [D26], "From IO Za 2 and IO Za 6."),
+    ("w:JA-SA-SA-RA-ME", "means", "(an) offering (object; conjectural)", "proposed", ["Davis 2026"], [D26], ""),
+    ("w:U-NA-KA-NA-SI", "means", "requesting, praying for (conjectural)", "proposed", ["Davis 2026"], [D26], "Opens a dependent clause."),
+    ("w:I-PI-NA-MA", "means", "(a) favour (conjectural)", "proposed", ["Davis 2026"], [D26], ""),
+    ("w:SI-RU-TE", "means", "divine (adjective after its noun; conjectural)", "proposed", ["Davis 2026"], [D26], ""),
+    ("w:I-DA-A", "means", "'this thing' (an object standing in for the offering word; conjectural)", "proposed", ["Davis 2026"], [D26], ""),
+    ("w:I-NA-JA-PA-QA", "means", "having requested (conjectural)", "proposed", ["Davis 2026"], [D26], "PK Za 12."),
+    ("w:A-DI-KI-TE-TE-DU-PU₂-RE", "means", "(to the) Diktaian lord", "proposed", ["Valério 2008", "Davis 2026"], [V08, D26], ""),
+    ("w:A-DI-KI-TE-TE-DU-PU₂-RE", "contains", "w:A-DI-KI-TE-TE", "proposed", ["Valério 2008"], [V08], ""),
+    ("g:Minoan", "adjective_order", "adjectives follow their nouns (SI-RU-TE after I-PI-NA-MA)", "proposed", ["Davis 2026"], [D26], "Conjectural."),
+    ("g:Minoan", "alternative_order", "VOS on some vessels (the commonest alternative in VSO languages)", "proposed", ["Davis 2026"], [D26], ""),
+    # ---- figs ------------------------------------------------------------------------------------------
+    ("w:KI-KI-NA", "means", "sycamore figs", "proposed", ["Neumann 1960"], [S25, N63], "Cf. a Greek gloss for the sycamore fruit; HT 88."),
+    ("w:KI-KI-NA", "goes_with", "c:FIC", "accepted", ["Neumann 1960"], [N63], "Follows the fig sign on HT 88."),
 ]
 
 # What this project's findings add (layer 'measured'). Last field: how it sits with the literature.

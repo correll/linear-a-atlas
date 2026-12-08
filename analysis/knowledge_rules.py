@@ -199,6 +199,21 @@ def run(E, FACTS, voc):
                 add("R14", f["s"], "probably", "personal name (by its ending)", f"entry word followed by numbers and ending in -{last}, the ending persons in lists favour (finding 'nameendings')", literal=True)
     meta.append(dict(id="R14", title="Name by ending", text="An entry word followed by numbers that ends in -RE or -RU, the endings that persons in single-unit lists favour, is flagged as a probable personal name."))
 
+    # R15: published multi-sign affixes found in other words ------------------------------------------
+    litaff = {x for f in FACTS if f["layer"] == "literature" for x in (f["s"], f["o"]) if isinstance(x, str) and x.startswith("m:") and x.count("-") >= 2}
+    allv = corpus()
+    for m in sorted(litaff):
+        a = m[2:]
+        for w, v in allv.items():
+            if w == a.strip("-"): continue
+            hit = (a.endswith("-") and w.startswith(a) and len(v["signs"]) >= a.count("-") + 1) or \
+                  (a.startswith("-") and w.endswith(a) and len(v["signs"]) >= a.count("-") + 1)
+            if hit:
+                genre = "offering text" if "Religious" in v["groups"] else v["groups"].split(" (")[0]
+                add("R15", "w:" + w, "has_prefix" if a.endswith("-") else "has_suffix", m,
+                    f"carries the published affix {a} ({genre}); " + ("a candidate verb, as in the libation formula" if "offering" in genre else "outside offering texts, so perhaps a different element"), literal=False)
+    meta.append(dict(id="R15", title="Find published multi-sign affixes elsewhere", text="Affixes of two or more signs proposed in print (TA-NA-, -U-TI-NU) are looked for in every word; in offering texts the word becomes a candidate verb, elsewhere the match is flagged as possibly a different element."))
+
     # R11: conflicts between layers ---------------------------------------------------------------
     conf = []
     for s, L in by_s.items():

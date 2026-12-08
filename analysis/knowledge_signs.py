@@ -74,6 +74,9 @@ def run():
     for s, p, o, h in davis:
         if s in ents:
             F(s, p, o, "literature", "proposed", f"Davis 2026, appendix A, hyp. {h}", refs=["Davis 2026"], works=[D26])
+    if "sg:NI" in ents:
+        F("sg:NI", "also_used_as", "the logogram for figs, perhaps short for the Minoan word behind Greek nikuleon (a fig)", "literature", "proposed",
+          "acrophony", refs=["Neumann 1958", "Salgarella 2025"], works=["W4413366030"])
     F("ser:D", "explains", "the D~R swap measured here fits Davis's θ/ð, written d or r in Linear B", "derived", "derived", rule="R13",
       note="literature (Davis 2026 hyp. 6–7) + measured (finding 'alternations', D~R 14 vs 2.4)")
     return ents, facts
