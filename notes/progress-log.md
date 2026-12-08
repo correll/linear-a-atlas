@@ -72,3 +72,4 @@
 - 8 Dec: Davis BSA 2026 Disc claim tested without his values: free values fitted by search give 87% real vs 85% relabelled (p 0.28, 1,000 runs; 1,000 scrambled at 78% but not like-for-like); none of 2,000 fits reached his 108/115.
 - 8 Dec: disc_heldout (held-out, calibrated Disc test): Disc 0.43, LA 0.42, Greek 0.33, relabelled 0.37.
 - 8 Dec: step 39 Hittite HPM lexicon (11,779 forms): no Linear A signal; LB control null as expected.
+- 8 Dec: step 40 (negative): more LA terms with a field not obtainable from current texts; language test stays underpowered.

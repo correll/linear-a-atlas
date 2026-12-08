@@ -35,6 +35,8 @@ What already constrains the problem:
 - Test beds: Knossos ↔ Pylos only; Thebes, Mycenae, Tiryns and Khania are too small or damaged for a keyed check.
 - Step 39: large Hittite lexicon (HPM glossed texts, Zenodo 14266302, 11,779 forms, in ~/Downloads/linear-a-lexicons):
   Linear A no Hittite signal (1/11 vs 1.4; wide 6/58 vs 7.0); LB control correctly null. Bottleneck now = LA terms.
+- Step 40: no route found to ~40 Linear A terms with a field (Greek-ending matches 8 two-sign words vs 3.8 chance;
+  qualifiers are ligatures; formula words already counted). Language identification by meaning is blocked until new texts.
 - Davis's full Disc mapping (BSA, online 2 Dec 2026: 108/115): his values not accessible; our control
   (`analysis/disc_fit_all.py`, `disc_fit_relabel.py`) shows search-fitted free values give 87% on the real Disc and
   85% (max 92%) on relabelled Discs (p 0.28). If his values become available, run them through these controls. Held-out version
