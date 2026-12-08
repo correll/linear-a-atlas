@@ -78,7 +78,8 @@
   "data": [
    "sign_position"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "sigla_replication": "yes"
  },
  {
   "id": "locality",
@@ -458,7 +459,8 @@
    "prefix_lb"
   ],
   "detail": "A stricter null (signs reshuffled among words of the same length, position by position) and a Linear B control separate the two: the I- excess is specific to Linear A, while an A- excess of about the same size appears in Greek too, so A- pairs alone say less than they seemed to.",
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "sigla_replication": "partly"
  },
  {
   "id": "kober",
@@ -1315,7 +1317,8 @@
   "data": [
    "anchor_knossos"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "sigla_replication": "yes"
  },
  {
   "id": "placenamesgeo",
@@ -1435,7 +1438,8 @@
    "alternations"
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "sigla_replication": "yes"
  },
  {
   "id": "spellvariants",
@@ -1472,7 +1476,8 @@
    "spelling_variants"
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-07"
+  "updated": "2026-12-07",
+  "sigla_replication": "yes"
  },
  {
   "id": "signcompany",
@@ -1540,7 +1545,8 @@
    "company_cypriot",
    "sign_neighbors",
    "vowel_merge"
-  ]
+  ],
+  "sigla_replication": "yes"
  },
  {
   "id": "endingspread",
@@ -1582,7 +1588,8 @@
   "caveat": "Linear A word lists mix names, headings and formula words. Greek personal names alone (Linear B words before the man/woman signs) show the same concentrated endings as Greek words in general, so a list made mostly of names would not hide them. Leaving out every damaged or uncertain word gives the same numbers (Linear A −0.02, Knossos −1.10, Pylos −0.87). Haghia Triada alone (−0.10) and all other sites together (+0.01) give the same picture, against −0.93 for Knossos at the same 200-word size.",
   "data": [
    "position_entropy"
-  ]
+  ],
+  "sigla_replication": "yes"
  },
  {
   "id": "signvalues",
@@ -1618,7 +1625,8 @@
   "caveat": "Signs with at least 10 occurrences. The vote is weighted by similarity; with 5 neighbours the Linear A accuracy is 26%, with 1 neighbour 21%.",
   "data": [
    "sign_value_knn"
-  ]
+  ],
+  "sigla_replication": "partly"
  },
  {
   "id": "vowelagree",
@@ -1655,6 +1663,7 @@
   "caveat": "A language with vowel harmony would push Linear A the other way; a language that avoids repeating vowels could hide a small copy-vowel effect. The test rests on the Linear B vowel values holding for Linear A, which 'Signs that Linear B gives the same consonant keep the same company' supports for consonants but not clearly for vowels.",
   "data": [
    "vowel_harmony"
-  ]
+  ],
+  "sigla_replication": "yes"
  }
 ]
