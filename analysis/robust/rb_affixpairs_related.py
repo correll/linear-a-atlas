@@ -2,13 +2,14 @@
 the two forms should turn up in the same kind of text (offering vs administrative) and at the same sites more often
 than random pairs of words with the same document counts. Linear A vs Knossos/Pylos (site not testable for Linear
 B, so text kind only for both)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, json, re, random, collections
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 import numpy as np
 rng = random.Random(7)
 SY = re.compile(r"^[A-Z]{0,2}[AEIOU][₂₃]?$")
-W = {w["word"]: w for w in json.load(open("/home/claude/linear-a-atlas/data/words.json"))}
+W = {w["word"]: w for w in json.load(open(ROOT + "/data/words.json"))}
 def sites(w): return {s.strip() for s, _ in re.findall(r"([^;(]+?) \((\d+)\)", W[w]["sites"])}
 def kind(w): return "R" if "Religious" in W[w]["groups"] else "A" if "Administrative" in W[w]["groups"] else "O"
 V = [w for w in W if "-" in w and all(SY.match(s) for s in w.split("-"))]

@@ -1,12 +1,13 @@
 """Power of the vocabulary-distance test ('Shared vocabulary does not fall off with distance'): on the real 12 sites
 (distances and vocabulary sizes), simulate shared-word counts with a planted distance decay exp(-d/L), scaled to the
 observed mean sharing, and run the same Spearman + Mantel test. Power = share of simulations with Mantel p < 0.05."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, math, random, itertools, collections, json
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 import numpy as np, aegean
 rng = random.Random(4); nrng = np.random.default_rng(4)
-S = {s["site"]: s for s in json.load(open("/home/claude/linear-a-atlas/data/sites.json")) if s.get("lat")}
+S = {s["site"]: s for s in json.load(open(ROOT + "/data/sites.json")) if s.get("lat")}
 def km(a, b):
     la1, lo1, la2, lo2 = map(math.radians, (a[0], a[1], b[0], b[1]))
     h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2

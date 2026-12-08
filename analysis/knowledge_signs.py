@@ -1,8 +1,9 @@
 """Sign layer of the knowledge graph: syllabic signs (sg:), consonant series (ser:), and what is known or
 measured about their sound values. Used by knowledge_build.py."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections
 
-ROOT = "/home/claude/linear-a-atlas/data/"
+ROOT = ROOT + "/data/"
 J = lambda n: json.load(open(ROOT + n + ".json"))
 D26 = "W7138899230"
 

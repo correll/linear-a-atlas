@@ -3,6 +3,7 @@
 word of 2+ signs, replace the vowel of its last sign by -o and look for the result in Knossos and Pylos Linear B.
 Exact matches are excluded (they are counted in 'Knossos Linear B kept Minoan names'). Control: Linear A sign values
 shuffled among signs (10,000 draws), and the same search with -a and -e instead of -o."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import collections, random, json, re
 import numpy as np, aegean
 rng = random.Random(21)
@@ -42,4 +43,4 @@ for site in ("KN", "PY"):
         res[f"{site} -{v.lower()}"] = dict(observed=len(obs), shuffled_mean=round(float(null.mean()), 2), p=round(float(((null >= len(obs)).sum() + 1) / 10001), 5),
                                            pairs=sorted(obs))
         print(site, v, len(obs), round(null.mean(), 2), res[f"{site} -{v.lower()}"]["p"], sorted(obs)[:20])
-json.dump(res, open(f"/home/claude/linear-a-atlas/data/greek_adaptation{'' if MINLEN == 2 else '_3plus'}.json", "w"), indent=1, ensure_ascii=False)
+json.dump(res, open(ROOT + f"/data/greek_adaptation{'' if MINLEN == 2 else '_3plus'}.json", "w"), indent=1, ensure_ascii=False)

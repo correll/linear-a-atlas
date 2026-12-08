@@ -1,6 +1,7 @@
 """Does Linear A's sign-context structure fit a smaller vowel system? Score vowel agreement of each sign's
 closest-context sign under different mergers of the Linear B vowels, against frequency-stratified shuffles.
 Same on Linear B (cut to Linear A size) as a control."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, re, collections
 import numpy as np
 import aegean
@@ -50,4 +51,4 @@ out['Linear B (5 subsamples, mean)'] = {k: {m: round(float(np.mean([test(*s, v, 
 for c, r in out.items():
     print(c)
     for k, v in r.items(): print('   ', k, v)
-json.dump(out, open('/home/claude/linear-a-atlas/data/vowel_merge.json', 'w'), indent=1)
+json.dump(out, open(ROOT + '/data/vowel_merge.json', 'w'), indent=1)

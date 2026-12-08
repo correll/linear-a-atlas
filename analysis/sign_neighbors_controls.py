@@ -4,6 +4,7 @@ Rebuilt on 7 Dec 2026: the committed file carried these results, but the code th
 (labels permuted only among signs of similar frequency, bins of 6), vowel signs left out; (3) Linear B (all sites) cut to Linear
 A's number of words, 20 runs; (4) series fit: for each sign, the mean rank of its same-consonant siblings among all
 signs by company (0 = closest)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections, random
 import numpy as np
 import aegean
@@ -82,5 +83,5 @@ for s in known:
     ranks = [order.index(t) / (len(order) - 1) for t in sib]
     fit.append(dict(sign=s, count=cnt[s], siblings=sib, mean_rank=round(float(np.mean(ranks)), 3), closest=order[:3]))
 out["series_fit"] = sorted(fit, key=lambda r: r["mean_rank"])
-P = "/home/claude/linear-a-atlas/data/sign_neighbors.json"
+P = ROOT + "/data/sign_neighbors.json"
 D = json.load(open(P)); D.update(out); json.dump(D, open(P, "w"), indent=1, ensure_ascii=False)

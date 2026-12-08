@@ -1,5 +1,6 @@
 """How concentrated are word endings? Entropy of the first, middle and last sign of words (word types, 3+ signs),
 Linear A vs Linear B Knossos and Pylos, and Cypriot (Greek), each from samples of the same number of words of text."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, math, re
 import numpy as np
 import aegean
@@ -24,7 +25,7 @@ for k, W in C.items():
     runs = [ent(random.Random(i).sample(W, n)) for i in range(20)]
     res[k] = {m: round(float(np.mean([r[m] for r in runs])), 3) for m in runs[0]}
     print(k, res[k])
-json.dump(dict(sample_words=n, results=res), open('/home/claude/linear-a-atlas/data/position_entropy.json', 'w'), indent=1)
+json.dump(dict(sample_words=n, results=res), open(ROOT + '/data/position_entropy.json', 'w'), indent=1)
 # control: Linear B words written just before VIR or MUL (people, mostly personal names)
 N = []
 for d in aegean.load('damos'):
@@ -37,7 +38,7 @@ for d in aegean.load('damos'):
 T = sorted(set(N)); runs = [ent(random.Random(i).sample(T, min(255, len(T)))) for i in range(30)]
 res['Linear B words before VIR/MUL'] = {m: round(float(np.mean([r[m] for r in runs])), 3) for m in runs[0]}
 print('names control', res['Linear B words before VIR/MUL'])
-json.dump(dict(sample_words=n, results=res), open('/home/claude/linear-a-atlas/data/position_entropy.json', 'w'), indent=1)
+json.dump(dict(sample_words=n, results=res), open(ROOT + '/data/position_entropy.json', 'w'), indent=1)
 # word length of undamaged word types (2+ signs)
 def wlen(c, keep=lambda i: True):
     W = set()
@@ -51,4 +52,4 @@ def wlen(c, keep=lambda i: True):
     L = [len(w) for w in W]; return dict(types=len(L), mean=round(float(np.mean(L)), 2), two_sign_share=round(L.count(2) / len(L), 2))
 res['word_length'] = {'Linear A': wlen('lineara'), 'Linear B Knossos': wlen('damos', lambda i: i.startswith('KN')), 'Linear B Pylos': wlen('damos', lambda i: i.startswith('PY')), 'Cypriot (Greek)': wlen('cypriot')}
 print(res['word_length'])
-json.dump(dict(sample_words=n, results=res), open('/home/claude/linear-a-atlas/data/position_entropy.json', 'w'), indent=1)
+json.dump(dict(sample_words=n, results=res), open(ROOT + '/data/position_entropy.json', 'w'), indent=1)

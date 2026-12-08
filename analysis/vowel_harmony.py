@@ -1,6 +1,7 @@
 """Vowel agreement between neighbouring syllables: share of adjacent sign pairs inside words with the same
 (Linear B) vowel, against the same words with signs reshuffled within position classes (first/middle/last)
 across the corpus. Linear A vs Linear B (Knossos, Pylos) and Cypriot, word types, equal-size samples."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, re, collections
 import numpy as np
 import aegean
@@ -39,7 +40,7 @@ for k, W in C.items():
         S = random.Random(i).sample(W, n); obs.append(agree(S)); nul.append(np.mean([agree(shuffled(S, rng)) for _ in range(50)]))
     res[k] = dict(same_vowel=round(float(np.mean(obs)), 3), shuffled=round(float(np.mean(nul)), 3), ratio=round(float(np.mean(obs) / np.mean(nul)), 2))
     print(k, res[k])
-json.dump(dict(sample_words=n, results=res), open('/home/claude/linear-a-atlas/data/vowel_harmony.json', 'w'), indent=1)
+json.dump(dict(sample_words=n, results=res), open(ROOT + '/data/vowel_harmony.json', 'w'), indent=1)
 # adjacent identical signs (reduplication), same samples and controls
 def rep(W):
     n = a = 0
@@ -51,5 +52,5 @@ for k, W in C.items():
     o = rep(W); nl = np.mean([rep(shuffled(W, rng)) for _ in range(100)])
     red[k] = dict(share=round(o, 4), shuffled=round(float(nl), 4), ratio=round(float(o / nl), 2))
 print('reduplication', red)
-d = json.load(open('/home/claude/linear-a-atlas/data/vowel_harmony.json')); d['reduplication'] = red
-json.dump(d, open('/home/claude/linear-a-atlas/data/vowel_harmony.json', 'w'), indent=1)
+d = json.load(open(ROOT + '/data/vowel_harmony.json')); d['reduplication'] = red
+json.dump(d, open(ROOT + '/data/vowel_harmony.json', 'w'), indent=1)

@@ -1,10 +1,11 @@
 """'Each archive kept books on different goods': shuffle whole tablets (faces merged) between sites rather than
 single entries, since entries on one tablet are not independent."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, re, collections, random
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 import numpy as np, aegean
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis"); from support import support
+sys.path.insert(0, ROOT + "/analysis"); from support import support
 rng = random.Random(8)
 base = lambda k: re.sub(r"[a-e]$", "", k.split("+")[0])
 def famof(t):

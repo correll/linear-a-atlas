@@ -3,9 +3,10 @@
 subsets of the features; each unlabelled word (3+ uses) gets the share of fits that give each kind. Control: the
 same on a scrambled corpus (word tokens shuffled among word slots across all documents), where stable kinds should
 not appear. Writes data/kind_ensemble.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections
 import numpy as np
-src = open("/home/claude/linear-a-atlas/analysis/roles3.py").read(); pre = src[:src.index("acc = loo(Y)")]
+src = open(ROOT + "/analysis/roles3.py").read(); pre = src[:src.index("acc = loo(Y)")]
 def run(scramble=False, seed=1, B=2000):
     g = {"__name__": "x"}
     code = pre
@@ -46,4 +47,4 @@ out = dict(words=len(U), stable_90=int((best >= 0.9).sum()), stable_70=int((best
 print({k: v for k, v in out.items() if k != "lexicon"})
 top = sorted(out["lexicon"].items(), key=lambda x: -x[1]["share"])
 print([ (w, x["kind"], x["share"]) for w, x in top[:30]])
-json.dump(out, open("/home/claude/linear-a-atlas/data/kind_ensemble.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/kind_ensemble.json", "w"), indent=1, ensure_ascii=False)

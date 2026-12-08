@@ -4,9 +4,10 @@ after KU-RO, with fraction signs given values. Agreed values (J 1/2, E 1/4, F 1/
 fixed; each contested sign (A, B, D, H, K, L, W, X, Y, DD) is tried at every candidate value with the others at
 Corazza et al. 2021's values, counting totals that balance (within 1/100). Proposals compared: Corazza et al. 2021
 (B 1/5, D 1/6, H 1/16, K 1/10, A 1/24) and Schrijver 2014 (D 1/5, H 1/3). Writes data/fraction_totals.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, unicodedata, re, itertools
 from fractions import Fraction as Fr
-O = json.load(open("/home/claude/linear-a-atlas/data/objects.json"))
+O = json.load(open(ROOT + "/data/objects.json"))
 NUMS = {"ONE": 1, "TWO": 2, "THREE": 3, "FOUR": 4, "FIVE": 5, "SIX": 6, "SEVEN": 7, "EIGHT": 8, "NINE": 9}
 MULT = {"": 1, "TEN": 10, "TWENTY": 20, "THIRTY": 30, "FORTY": 40, "FIFTY": 50, "SIXTY": 60, "SEVENTY": 70, "EIGHTY": 80, "NINETY": 90}
 def aegean_value(name):
@@ -69,4 +70,4 @@ for L, r in out["per_sign"].items():
     print(L, len(r["documents"]), "best", [v for v, n in r["by_value"].items() if n == best], best, "Corazza", r["corazza"], r["by_value"][r["corazza"]], "Schrijver", r["schrijver"], r["by_value"][r["schrijver"]], r["documents"])
 out["balanced_with_corazza"] = [c["id"] for c in cases if balances(c, COR)]
 out["cases_detail"] = [dict(id=c["id"], entries=[(i, f) for i, f in c["entries"]], total=c["total"]) for c in cases]
-json.dump(out, open("/home/claude/linear-a-atlas/data/fraction_totals.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/fraction_totals.json", "w"), indent=1, ensure_ascii=False)

@@ -3,9 +3,10 @@
 Each rule reads the entity/fact lists built so far and returns derived facts with a rule id and a note
 saying exactly what they rest on. Derived facts are leads; the tables give the counts behind each rule.
 """
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, re
 
-ROOT = "/home/claude/linear-a-atlas/data/"
+ROOT = ROOT + "/data/"
 
 def corpus():
     W = json.load(open(ROOT + "words.json"))

@@ -1,9 +1,10 @@
 """Do word endings go with a word's role? If Minoan marked case or word class with endings,
 the final sign should be associated with role (name / heading / before commodity / formula).
 Mutual information of final sign x role vs roles shuffled across words."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, math, random, collections
 import numpy as np
-R = json.load(open('/home/claude/linear-a-atlas/data/word_roles2.json'))['roles']
+R = json.load(open(ROOT + '/data/word_roles2.json'))['roles']
 keep = {'local entry word (name, or class of people or goods)': 'name', 'before a commodity sign (recipient or kind of goods)': 'before goods', 'heading / title': 'heading', 'formula / religious': 'formula', 'entry word, widespread': 'entry'}
 rows = [(r['word'].split('-')[-1], keep[r['role']]) for r in R if r['role'] in keep and '-' in r['word']]
 def mi(p):
@@ -24,4 +25,4 @@ for _ in range(10000):
     rng.shuffle(ys); n2.append(mi([(x, y) for (x, _), y in zip(r2, ys)]))
 n2 = np.array(n2); res['without_formula'] = dict(words=len(r2), mi=round(o2, 3), null_mean=round(float(n2.mean()), 3), p=round(float(((n2 >= o2).sum() + 1) / 10001), 4))
 print(res['without_formula'])
-json.dump(res, open('/home/claude/linear-a-atlas/data/endings_roles.json', 'w'), indent=1, ensure_ascii=False)
+json.dump(res, open(ROOT + '/data/endings_roles.json', 'w'), indent=1, ensure_ascii=False)

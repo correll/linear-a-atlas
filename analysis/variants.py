@@ -1,5 +1,6 @@
 """Regional spelling (H22): are near-identical words (one sign different) attested at different sites
 more often than random word pairs of similar frequency? Same test on Linear B (KN, PY, TH, MY...) as control."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, itertools
 import numpy as np
 import aegean
@@ -40,7 +41,7 @@ def run(S, name, where='any'):
 la = [d for d in aegean.load('lineara')]
 def lasite(i):
     import re; m = re.match(r'([A-Z]+?)(W|Z|I|K|S|T|P|H|X|U|L|N|F|R|A|O|D|C)?[a-z]', i); return re.match(r'[A-Z]{2,4}?(?=[A-Z][a-z])', i).group(0) if re.match(r'[A-Z]{2,4}?(?=[A-Z][a-z])', i) else i[:2]
-O = {o['id']: o['site'] for o in json.load(open('/home/claude/linear-a-atlas/data/objects.json'))}
+O = {o['id']: o['site'] for o in json.load(open(ROOT + '/data/objects.json'))}
 SA = table(la, lambda i: O.get(i, i[:2])); SB = table(list(aegean.load('damos')), lambda i: i.split()[0])
 res = [run(S, n, w) for S, n in ((SA, 'Linear A'), (SB, 'Linear B')) for w in ('final', 'internal')]
-json.dump(res, open('/home/claude/linear-a-atlas/data/spelling_variants.json', 'w'), indent=1)
+json.dump(res, open(ROOT + '/data/spelling_variants.json', 'w'), indent=1)

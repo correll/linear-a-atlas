@@ -2,6 +2,7 @@
 (e.g. DA-x / RA-x). Davis's phonology predicts D~R (a dental fricative written d, heard near l/r) and
 PU₂~PU / P~W alternations. Observed counts per consonant pair are compared with random relabelling of
 consonants (same syllable inventory and words), and with Linear B as a control."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, random, collections, itertools
 import numpy as np
 import aegean
@@ -52,4 +53,4 @@ for name, docs in (("Linear A", aegean.load("lineara")), ("Linear B (Knossos)", 
     for r in rows[:15]: print("  ", r)
     for want in ("D~R", "P~P2", "P2~W", "R~T", "D~T"):
         print("   check", want, [r for r in rows if r["pair"] == want])
-json.dump(out, open("/home/claude/linear-a-atlas/data/alternations.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/alternations.json", "w"), indent=1)

@@ -3,10 +3,11 @@ attested word plus one final sign, counted by that sign's vowel, against pseudo-
 position by position within word length; 10,000 draws). If e were a spelling device for final consonants
 it should not mark added endings more than other vowels; if it is an ending vowel, e-signs should be added
 more. Linear A vs Knossos and Pylos Linear B."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections, random, sys
 import numpy as np
-src = open("/home/claude/linear-a-atlas/analysis/suffix_lb.py").read(); exec(src[:src.index("def run(")])
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust"); from record import record
+src = open(ROOT + "/analysis/suffix_lb.py").read(); exec(src[:src.index("def run(")])
+sys.path.insert(0, ROOT + "/analysis/robust"); from record import record
 SY = re.compile(r"^([A-Z]*?)([AEIOU])[₂₃]?$"); N = 10000
 def byv(c):
     out = collections.Counter()
@@ -29,7 +30,7 @@ for name, V in (("Linear A", vocab("lineara")), ("Linear B Knossos", vocab("damo
     res[name] = {v: dict(pairs=obs[v], expected=round(float(np.mean(sims[v])), 2), ratio=round(obs[v] / max(np.mean(sims[v]), 0.05), 2),
                          p=float(((np.array(sims[v]) >= obs[v]).sum() + 1) / (N + 1))) for v in "AEIOU"}
     print(name, {v: (r["pairs"], r["expected"], r["ratio"], round(r["p"], 4)) for v, r in res[name].items()})
-json.dump(res, open("/home/claude/linear-a-atlas/data/final_vowel_suffixes.json", "w"), indent=1)
+json.dump(res, open(ROOT + "/data/final_vowel_suffixes.json", "w"), indent=1)
 a = res["Linear A"]
 record("vowelposition", "is final e an ending? (added signs by vowel)", "holds" if a["E"]["ratio"] > max(a[v]["ratio"] for v in "AIU") else "weakens",
        "words that are another word plus one final sign, by the vowel of that sign, against pseudo-vocabularies (10,000): " +

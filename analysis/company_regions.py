@@ -1,11 +1,12 @@
 """One language? Sign-company similarity matrices built separately from Haghia Triada words and from all other
 Linear A words; correlation of the two matrices (over signs common to both) vs Linear B Knossos vs Pylos, with
 equal-size word samples. Null: correlation after permuting sign labels in one matrix (Mantel)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import random, collections, json
 import numpy as np
 import aegean
 rng = random.Random(11)
-O = {o['id']: o['site'] for o in json.load(open('/home/claude/linear-a-atlas/data/objects.json'))}
+O = {o['id']: o['site'] for o in json.load(open(ROOT + '/data/objects.json'))}
 def words(c, keep):
     W = []
     for d in aegean.load(c):
@@ -44,4 +45,4 @@ res.append(dict(comparison=kp[0]['comparison'] + ' (5 draws)', words_each=len(RE
 la = [compare(HT + RE, KN + PY, 'Linear A vs Linear B, %d words each' % len(RE), n=len(RE)) for _ in range(5)]
 res.append(dict(comparison=la[0]['comparison'] + ' (5 draws)', words_each=len(RE), r=round(float(np.mean([x['r'] for x in la])), 3), r_range=[min(x['r'] for x in la), max(x['r'] for x in la)], signs=la[0]['signs']))
 print(res)
-json.dump(res, open('/home/claude/linear-a-atlas/data/company_regions.json', 'w'), indent=1)
+json.dump(res, open(ROOT + '/data/company_regions.json', 'w'), indent=1)

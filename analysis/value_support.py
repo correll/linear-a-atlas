@@ -4,11 +4,12 @@
 (2) position: how far its word-initial rate in Linear A is from Linear B's (difference of ranks among shared signs);
 (3) anchors: how many Linear A words found letter for letter in Linear B contain it.
 Descriptive: a sign with good company, matching position and anchor words is the safest value to read with."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections
 import numpy as np
 import aegean
-exec(open('/home/claude/linear-a-atlas/analysis/sign_value_knn.py').read().split("WA = words")[0])
-O = json.load(open('/home/claude/linear-a-atlas/data/objects.json'))
+exec(open(ROOT + '/analysis/sign_value_knn.py').read().split("WA = words")[0])
+O = json.load(open(ROOT + '/data/objects.json'))
 WS = [[x.upper() for x in w.split('-')] for o in O for w in (o.get('sigla_reading') or '').split()]
 WS = [s for s in WS if len(s) >= 2 and all(re.match(r'^[A-Z]+[₂₃]?$', x) or x.startswith('*') for x in s)]
 WA = words('lineara')
@@ -48,5 +49,5 @@ def score(r):
     return c + p - 0.1 * min(r['anchor_words'], 3)
 for r in rows: r['combined'] = round(float(score(r)), 2)
 rows.sort(key=lambda r: r['combined'])
-json.dump(dict(note=__doc__.split('\n\n')[0] if False else 'Lower combined = better supported. company: 0 closest, 0.5 chance; initial_rank_gap: 0 same, 1 opposite; anchor_words: count in Linear A words also found in Linear B.', rows=rows), open('/home/claude/linear-a-atlas/data/value_support.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(dict(note=__doc__.split('\n\n')[0] if False else 'Lower combined = better supported. company: 0 closest, 0.5 chance; initial_rank_gap: 0 same, 1 opposite; anchor_words: count in Linear A words also found in Linear B.', rows=rows), open(ROOT + '/data/value_support.json', 'w'), ensure_ascii=False, indent=1)
 print('best', [(r['sign'], r['combined']) for r in rows[:12]]); print('worst', [(r['sign'], r['combined']) for r in rows[-12:]])

@@ -1,12 +1,13 @@
 """Robustness for goodslexicon: (1) one site each (Haghia Triada vs Knossos); (2) guess threshold 40% and 70%;
 (3) role lexicon without the 10 commonest words (KU-RO and other list words could carry the role result).
 50 splits each, 10,000 draws per split."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, sys
 import numpy as np
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust"); from record import record
-G = open("/home/claude/linear-a-atlas/analysis/lexicon_cv.py").read(); G = G[:G.index("out = {}")]
+sys.path.insert(0, ROOT + "/analysis/robust"); from record import record
+G = open(ROOT + "/analysis/lexicon_cv.py").read(); G = G[:G.index("out = {}")]
 ns = {}; exec(G, ns)
-O = {o["id"]: o.get("site") for o in json.load(open("/home/claude/linear-a-atlas/data/objects.json"))}
+O = {o["id"]: o.get("site") for o in json.load(open(ROOT + "/data/objects.json"))}
 def many(D, seed, k=50):
     R = [r for r in (ns["run"](D, random.Random(seed + i)) for i in range(k)) if r]
     return dict(splits=len(R), median_excess=round(float(np.median([r["excess"] for r in R])), 3), significant=sum(r["p"] < 0.05 for r in R), median_words=float(np.median([r["words"] for r in R])))
@@ -27,7 +28,7 @@ for thr in (0.4, 0.7):
 record("goodslexicon", "guess threshold 40% and 70%", "holds" if all(v[3] > 2 * v[0] for v in res.values()) else "weakens",
        "; ".join(f"{int(t * 100)}%: Linear A {v[0]:+.2f} ({v[1]} of {v[2]} splits), Linear B {v[3]:+.2f} ({v[4]} of {v[5]})" for t, v in res.items()), "analysis/robust/rb_goodslexicon.py")
 # role lexicon without the 10 commonest words
-R = open("/home/claude/linear-a-atlas/analysis/role_cv.py").read(); R = R[:R.index("LA = load(")]
+R = open(ROOT + "/analysis/role_cv.py").read(); R = R[:R.index("LA = load(")]
 nr = {}; exec(R, nr)
 LA = nr["load"]("lineara", lambda i: True)
 cnt = collections.Counter(w for v in LA.values() for w, _ in v); top = {w for w, _ in cnt.most_common(10)}

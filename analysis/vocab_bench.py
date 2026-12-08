@@ -16,9 +16,10 @@ the meanings, 10,000 draws. A vocabulary that does no better than its shuffles c
 Every entry is marked 'internal' (the meaning was inferred from Linear A usage, e.g. arithmetic or position: the
 bench then only checks consistency) or 'external' (from comparison with another language or later evidence: a
 good fit is then real evidence). Writes data/vocab_bench.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, math, random, collections, re, sys
 import numpy as np, aegean
-ROOT = "/home/claude/linear-a-atlas/"
+ROOT = ROOT + "/"
 NPERM = int(sys.argv[1]) if len(sys.argv) > 1 else 10000
 rng = random.Random(2026)
 O = {o["id"]: o for o in json.load(open(ROOT + "data/objects.json"))}

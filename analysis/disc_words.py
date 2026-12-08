@@ -1,6 +1,7 @@
 """Phaistos Disc words read with Davis's 14 homomorph values: how many match whole Linear A words?
 Unmapped Disc signs are wildcards; a match needs the same length and at least two mapped signs.
 Controls: values permuted among the 14 signs; Disc signs scrambled across the text."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, re
 import numpy as np
 import aegean
@@ -34,4 +35,4 @@ n1, n2 = np.array(n1), np.array(n2)
 out = dict(matches=len(real), detail=real, permuted_values=dict(mean=round(float(n1.mean()), 2), p=round(float(((n1 >= len(real)).sum() + 1) / 5001), 4)),
            scrambled_disc=dict(mean=round(float(n2.mean()), 2), p=round(float(((n2 >= len(real)).sum() + 1) / 5001), 4)))
 print(json.dumps(out, indent=1, ensure_ascii=False))
-json.dump(out, open("/home/claude/linear-a-atlas/data/disc_words.json", "w"), ensure_ascii=False, indent=1)
+json.dump(out, open(ROOT + "/data/disc_words.json", "w"), ensure_ascii=False, indent=1)

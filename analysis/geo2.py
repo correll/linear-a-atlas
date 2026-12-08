@@ -4,11 +4,12 @@
 (2) Distance decay of vocabulary: do nearby sites share more words than distant ones, beyond corpus size?
     Compared with the same test on seal sharing.
 """
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, math, random, collections, itertools
 import numpy as np
 import aegean
 rng = random.Random(4)
-S = {s["site"]: s for s in json.load(open("/home/claude/linear-a-atlas/data/sites.json")) if s.get("lat")}
+S = {s["site"]: s for s in json.load(open(ROOT + "/data/sites.json")) if s.get("lat")}
 def km(a, b):
     la1, lo1 = map(math.radians, a); la2, lo2 = map(math.radians, b)
     h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2

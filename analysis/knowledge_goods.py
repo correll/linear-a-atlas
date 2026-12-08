@@ -1,7 +1,8 @@
 """Goods layer of the knowledge graph: commodity signs (c:GRA …), the goods they stand for (c:grain …),
 how each is counted, which sites recorded it, fixed ration ratios, and goods recorded together."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json
-ROOT = "/home/claude/linear-a-atlas/data/"
+ROOT = ROOT + "/data/"
 J = lambda n: json.load(open(ROOT + n + ".json"))
 LOGO = {"GRA": "grain", "VIN": "wine", "OLE": "oil", "OLIV": "olives", "FIC": "figs", "NI": "figs", "CYP": "cyperus",
         "VIR": "people", "TELA": "cloth", "OVIS": "livestock", "CAP": "livestock", "SUS": "livestock", "BOS": "livestock"}

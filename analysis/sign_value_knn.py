@@ -1,6 +1,7 @@
 """How well does a sign's company predict its consonant? k-nearest-neighbour vote over context profiles,
 leave-one-out on signs with Linear B values (accuracy vs frequency-stratified shuffles), then the same
 predictor applied to signs without an agreed value. Linear B run as a calibration."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, re, collections
 import numpy as np
 import aegean
@@ -58,4 +59,4 @@ for u in undeciphered:
     c, nb = vote(u, kn, S, idx, lab, 3)
     pred[u] = dict(count=cnt[u], predicted_consonant=c or 'vowel', neighbours=nb, linear_b_value=u if split(u) else None)
     print(u, cnt[u], c, nb)
-json.dump(dict(linear_a=ra, linear_b=rb, predictions=pred), open('/home/claude/linear-a-atlas/data/sign_value_knn.json', 'w'), indent=1, ensure_ascii=False)
+json.dump(dict(linear_a=ra, linear_b=rb, predictions=pred), open(ROOT + '/data/sign_value_knn.json', 'w'), indent=1, ensure_ascii=False)

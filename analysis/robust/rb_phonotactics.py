@@ -1,8 +1,9 @@
 """'Linear A sounds most like the names at Knossos': Jensen-Shannon distance between sign distributions of equal-size
 word lists. Robustness: (a) drop from Knossos and Pylos every word also written in Linear A; (b) compare with
 Knossos person-name lists only vs Pylos person-name lists only (words before VIR/MUL)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, io, contextlib, random, collections, math, re
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis"); sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 with contextlib.redirect_stdout(io.StringIO()):
     from prefix_lb import vocab

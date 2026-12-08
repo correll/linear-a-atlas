@@ -1,8 +1,9 @@
 """Commodity loanwords as anchors: does each proposed word sit on documents recording the commodity its
 proposed meaning predicts, more than documents in general do?"""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, math
 from scipy.stats import hypergeom, combine_pvalues
-O = json.load(open("/home/claude/linear-a-atlas/data/objects.json"))
+O = json.load(open(ROOT + "/data/objects.json"))
 docs = [o for o in O if o.get("commodities")]
 C = [  # word, predicted commodity family, proposal
  ("KU-NI-SU", "grain", "Akkadian kunāšu 'emmer' (Gordon; Best)"),
@@ -21,4 +22,4 @@ for w, fam, prop in C:
 comb = combine_pvalues(ps, method="fisher")
 out = dict(rows=rows, fisher_combined_p=round(float(comb.pvalue), 4), commodity_docs=len(docs))
 print(json.dumps(out, indent=1, ensure_ascii=False))
-json.dump(out, open("/home/claude/linear-a-atlas/data/loanword_tests.json", "w"), ensure_ascii=False, indent=1)
+json.dump(out, open(ROOT + "/data/loanword_tests.json", "w"), ensure_ascii=False, indent=1)

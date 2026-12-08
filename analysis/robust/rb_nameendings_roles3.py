@@ -1,11 +1,12 @@
 """nameendings beyond the labelled lists: train the word-kind model WITHOUT the -RE/-RU feature on the outside
 labels, predict the kind of every unlabelled word used 3+ times, and ask whether the predicted persons end in
 -RE/-RU (or any -U) more often than the other predicted words, at Haghia Triada and elsewhere."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, sys, collections, re
 import numpy as np
 from scipy.stats import fisher_exact
-src = open("/home/claude/linear-a-atlas/analysis/roles3.py").read(); exec(src[:src.index("acc = loo(Y)")])
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust"); from record import record
+src = open(ROOT + "/analysis/roles3.py").read(); exec(src[:src.index("acc = loo(Y)")])
+sys.path.insert(0, ROOT + "/analysis/robust"); from record import record
 cols = [0, 1, 2, 3, 4, 5, 6, 7]       # all features except the ending
 F0 = np.array([feat(w) for w, _ in X])[:, cols]; mu, sd = F0.mean(0), F0.std(0) + 1e-9
 Ms = (F0 - mu) / sd; cents = {k: Ms[[j for j in range(len(Y)) if Y[j] == k]].mean(0) for k in set(Y)}
@@ -28,7 +29,7 @@ for scope, keep in (("all", lambda w: True), ("Haghia Triada", lambda w: site_of
         a, b = sum(map(f, P)), sum(map(f, Q))
         r[name] = dict(persons=f"{a} of {len(P)}", others=f"{b} of {len(Q)}", p=round(float(fisher_exact([[a, len(P) - a], [b, len(Q) - b]], alternative="greater")[1]), 4) if P and Q else None)
     out[scope] = r; print(scope, r)
-json.dump(out, open("/home/claude/linear-a-atlas/data/nameendings_roles3.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/nameendings_roles3.json", "w"), indent=1)
 a = out["all"]; o = out["other sites"]
 record("nameendings", "predicted persons beyond the lists (kind model without the ending feature)", "holds" if a["-RE/-RU"]["p"] is not None and a["-RE/-RU"]["p"] < 0.05 else "weakens",
        f"words predicted as persons from usage alone (no ending feature): -RE/-RU {a['-RE/-RU']['persons']} vs {a['-RE/-RU']['others']} other words (p {a['-RE/-RU']['p']}); any -U {a['any -U']['persons']} vs {a['any -U']['others']} (p {a['any -U']['p']}); outside Haghia Triada -RE/-RU {o['-RE/-RU']['persons']} vs {o['-RE/-RU']['others']} (p {o['-RE/-RU']['p']})",

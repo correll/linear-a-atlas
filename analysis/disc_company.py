@@ -1,5 +1,6 @@
 """H17: does the Phaistos Disc, read with Davis's 14 homomorph values (Table 8.2), keep the same sign company as
 Linear A? Same Mantel test as for Hieroglyphic, with Linear A samples of the Disc's size as the ceiling."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections
 import numpy as np
 import aegean
@@ -44,4 +45,4 @@ for i in range(5):
     v = list(DAVIS.values()); random.Random(50 + i).shuffle(v)
     res['Disc with values shuffled (5 draws)'].append(mantel(read(dict(zip(DAVIS, v))), WA, signs, 500))
 print({k: v for k, v in res.items() if k != 'signs'})
-json.dump(res, open('/home/claude/linear-a-atlas/data/disc_company.json', 'w'), indent=1)
+json.dump(res, open(ROOT + '/data/disc_company.json', 'w'), indent=1)

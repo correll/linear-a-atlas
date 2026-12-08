@@ -3,6 +3,7 @@ an entry followed by a quantity, or other. For random half-splits of the documen
 training documents gets its commonest role; the guess is scored on its held-out occurrences. Null: guesses
 shuffled among the guessed words (10,000 draws per split). Linear A vs Linear B (Knossos + Pylos) cut to the same
 number of documents. Writes data/role_cv.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections, random
 import numpy as np, aegean
 N = 10000; SPLITS = 100; ROLES = ["head", "close", "entry", "other"]
@@ -51,4 +52,4 @@ for k, v in LA.items():
     for w, r in v: prof[w][r] += 1; nd[w].add(k)
 out["word_roles"] = {w: dict(documents=len(nd[w]), uses=sum(c.values()), role=c.most_common(1)[0][0], share=round(c.most_common(1)[0][1] / sum(c.values()), 2))
                      for w, c in prof.items() if len(nd[w]) >= 3}
-json.dump(out, open("/home/claude/linear-a-atlas/data/role_cv.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/role_cv.json", "w"), indent=1)

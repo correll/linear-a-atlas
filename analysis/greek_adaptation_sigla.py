@@ -1,10 +1,11 @@
 """SigLA replication of analysis/greek_adaptation.py (words of 3+ signs, Knossos and Pylos, -o / -a / -e)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, random, sys
 import numpy as np, aegean
 rng = random.Random(22)
 SY = re.compile(r"^([A-Z]*?)([AEIOU])$")
 LA = set()
-for o in json.load(open("/home/claude/linear-a-atlas/data/objects.json")):
+for o in json.load(open(ROOT + "/data/objects.json")):
     for w in (o.get("sigla_reading") or "").split():
         s = [x.upper() for x in w.split("-")]
         if len(s) >= 3 and all(SY.match(x) for x in s): LA.add(tuple(s))
@@ -31,4 +32,4 @@ for site in ("KN", "PY"):
         null = np.array(null)
         res[f"{site} -{v.lower()}"] = dict(observed=len(obs), shuffled_mean=round(float(null.mean()), 2), p=round(float(((null >= len(obs)).sum() + 1) / 10001), 5), pairs=sorted(obs))
         print(site, v, len(obs), round(null.mean(), 2), res[f"{site} -{v.lower()}"]["p"], sorted(obs))
-json.dump(res, open("/home/claude/linear-a-atlas/data/greek_adaptation_sigla.json", "w"), indent=1, ensure_ascii=False)
+json.dump(res, open(ROOT + "/data/greek_adaptation_sigla.json", "w"), indent=1, ensure_ascii=False)

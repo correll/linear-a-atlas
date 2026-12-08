@@ -3,6 +3,7 @@ followed by the sum of the numbered entries before them? For every word followed
 document with 2+ numbered entries before it, test whether the number equals the sum of those entries (since the
 previous match, within 1/2). Per word: matches out of checkable cases. Null: the same check at every other numbered
 position on the same documents (how often an entry equals the running sum by chance). Writes data/total_words.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, re
 import numpy as np, aegean
 from scipy.stats import binomtest
@@ -41,4 +42,4 @@ for w, (m, n) in per.items():
 rows.sort(key=lambda r: r["p"])
 print("base rate", round(p0, 4), base)
 for r in rows[:20]: print(r)
-json.dump(dict(base_rate=p0, checks=base, words=rows), open("/home/claude/linear-a-atlas/data/total_words.json", "w"), indent=1, ensure_ascii=False)
+json.dump(dict(base_rate=p0, checks=base, words=rows), open(ROOT + "/data/total_words.json", "w"), indent=1, ensure_ascii=False)

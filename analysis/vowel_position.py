@@ -2,9 +2,10 @@
 two syllables of a word. Test: share of e/o-vowel signs at each position of words of 3+ signs, Linear A against
 Linear B (Knossos, Pylos), whose Greek has e and o everywhere. Also on SigLA. Permutation: shuffle signs within
 each word (keeps each word's vowels, breaks their order)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, io, contextlib, json, re, random
 import numpy as np
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis")
+sys.path.insert(0, ROOT + "/analysis")
 with contextlib.redirect_stdout(io.StringIO()):
     from prefix_lb import vocab
 rng = random.Random(5)
@@ -33,14 +34,14 @@ def test(V, name, n=10000):
     r = dict(corpus=name, words=len(W), e_o_share_by_position=obs, late_minus_early=round(o, 3), null_mean=round(float(null.mean()), 3),
              p_late=round(float(((null >= o).sum() + 1) / (n + 1)), 5))
     print(r); return r
-O = json.load(open("/home/claude/linear-a-atlas/data/objects.json"))
+O = json.load(open(ROOT + "/data/objects.json"))
 VS = set()
 for ob in O:
     for w in (ob.get("sigla_reading") or "").split():
         s = tuple(x.upper() for x in w.split("-"))
         if len(s) >= 2 and all(re.match(r"^[A-Z]+[₂₃]?$", x) for x in s): VS.add(s)
 res = [test(vocab("lineara"), "Linear A"), test(VS, "Linear A (SigLA)"), test(vocab("damos", "KN"), "Linear B Knossos", 10000), test(vocab("damos", "PY"), "Linear B Pylos", 10000)]
-json.dump(res, open("/home/claude/linear-a-atlas/data/vowel_position.json", "w"), indent=1, ensure_ascii=False)
+json.dump(res, open(ROOT + "/data/vowel_position.json", "w"), indent=1, ensure_ascii=False)
 
 # ratios against the first syllable, with bootstrap intervals over words
 def ratios(V):
@@ -56,4 +57,4 @@ for name, V in (("Linear A", vocab("lineara")), ("Linear A (SigLA)", VS), ("Line
                       penult_vs_first=round(b, 2), penult_ci=[round(float(np.percentile(R2, 2.5)), 2), round(float(np.percentile(R2, 97.5)), 2)])
     print(name, boot[name])
 res.append(dict(ratios_bootstrap=boot))
-json.dump(res, open("/home/claude/linear-a-atlas/data/vowel_position.json", "w"), indent=1, ensure_ascii=False)
+json.dump(res, open(ROOT + "/data/vowel_position.json", "w"), indent=1, ensure_ascii=False)

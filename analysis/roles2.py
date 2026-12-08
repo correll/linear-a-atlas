@@ -1,13 +1,14 @@
 """Direction 3: what kind of word is each Linear A word? Evidence fused from place, goods, scribe,
 object type and position in the text. Every factor is scored against random documents of the same kind.
 """
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections
 import numpy as np
 import aegean, re
 # the faces of one tablet (HT 86a, HT 86b) count as one document
 base = lambda k: re.sub(r"[a-e]$", "", k.split("+")[0])
 rng = random.Random(9)
-O = {o["id"]: o for o in json.load(open("/home/claude/linear-a-atlas/data/objects.json"))}
+O = {o["id"]: o for o in json.load(open(ROOT + "/data/objects.json"))}
 docs = list(aegean.load("lineara"))
 occ = collections.defaultdict(list)    # word -> [(doc, position_info)]
 doc_info = {}

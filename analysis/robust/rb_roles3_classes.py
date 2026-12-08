@@ -1,9 +1,10 @@
 """roles3: which kinds carry the accuracy? Leave-one-out confusion matrix, and the test repeated without each kind in
 turn (3 kinds left), 10,000 label shuffles each."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, sys, collections
 import numpy as np
-src = open("/home/claude/linear-a-atlas/analysis/roles3.py").read(); exec(src[:src.index("acc = loo(Y)")])
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust"); from record import record
+src = open(ROOT + "/analysis/roles3.py").read(); exec(src[:src.index("acc = loo(Y)")])
+sys.path.insert(0, ROOT + "/analysis/robust"); from record import record
 rng = random.Random(12); M0, Y0 = M.copy(), Y[:]
 def predict(Mx, Yx):
     ks = sorted(set(Yx)); y = np.array([ks.index(k) for k in Yx]); n = len(Yx)

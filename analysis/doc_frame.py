@@ -3,9 +3,10 @@ quantity), an entry (followed by a quantity), a total (KU-RO / PO-TO-KU-RO in Li
 or 'inside, no quantity' (between entries, not followed by a quantity: sub-headings, qualifiers, titles).
 Shares per script and the commonest 'inside' words. Linear B (Knossos + Pylos) documents with 2+ entries; per-document shares with a
 10,000-draw bootstrap over documents. Writes data/doc_frame.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections, random
 import numpy as np, aegean
-O = {o["id"]: o for o in json.load(open("/home/claude/linear-a-atlas/data/objects.json"))}
+O = {o["id"]: o for o in json.load(open(ROOT + "/data/objects.json"))}
 TOT = {"KU-RO", "PO-TO-KU-RO", "to-so", "to-sa"}
 def frame(docs):
     c = collections.Counter(); inside = collections.Counter(); n = 0
@@ -40,4 +41,4 @@ res = dict(per_document_inside_share=dict(linear_a_mean=round(float(pa.mean()), 
            difference_ci95=[round(float(np.percentile(diff, 2.5)), 3), round(float(np.percentile(diff, 97.5)), 3)]))
 print(res)
 json.dump(dict(linear_a=dict(documents=nA, shares=sA, inside_words=iA.most_common(40)), linear_b=dict(documents=nB, shares=sB, inside_words=iB.most_common(40)), **res),
-          open("/home/claude/linear-a-atlas/data/doc_frame.json", "w"), indent=1, ensure_ascii=False)
+          open(ROOT + "/data/doc_frame.json", "w"), indent=1, ensure_ascii=False)

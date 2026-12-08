@@ -65,10 +65,12 @@ Status: [ ] not started · [~] in progress · [x] first pass done
   trigger a download (lands in `~/Downloads`), then `device_stage_files` into the container.
   The owner's browser has institutional access to Cambridge Core and De Gruyter (throttle: ≤1 request
   per few seconds; HTTP 202 means slow down).
-- Sync (owner, 8 Dec: no bundles): commit in the cloud repo → send the changed files and write them with
-  `device_commit_files` straight into `~/Downloads/linear-a-atlas/<path>` → commit there with `device_bash`
-  (same message) → owner runs `git push`. The two repos then hold the same trees; check with
-  `git rev-parse HEAD^{tree}` on both sides.
+- Working copy (owner, 8 Dec): work directly in `~/Downloads/linear-a-atlas` on the Mac through `device_bash`
+  (`~/mnt/Downloads/linear-a-atlas` in that shell); no bundles, no file cards. Python env: `~/venv` (uv; pyaegean
+  0.80.0, numpy 2.5.3, scipy, networkx, pandas) — recreate with `uv venv -p 3.12 ~/venv` + `uv pip install` if the
+  session is new. Scripts read the repository root from `ATLAS_ROOT` (default `/home/claude/linear-a-atlas`), so run
+  `export ATLAS_ROOT=$PWD` first. device_bash calls stop after 45 s: run long jobs with nohup and poll. Commit
+  there; the owner runs `git push`.
 - Site check: local server on port 8765 + Playwright (d3 from `/tmp/d3pkg`).
 
 ## Progress log

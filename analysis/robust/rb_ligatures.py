@@ -1,12 +1,13 @@
 """'Commodity ligatures travel; words stay home': compare ligatures with words found on the same number of documents
 (strata 3, 4, 5-6, 7+ documents; faces merged), Cochran-Mantel-Haenszel."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, json, collections, re
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 import numpy as np, aegean
 from statsmodels.stats.contingency_tables import StratifiedTable
 base = lambda k: re.sub(r"[a-e]$", "", k.split("+")[0])
-O = {o['id']: o for o in json.load(open('/home/claude/linear-a-atlas/data/objects.json'))}
+O = {o['id']: o for o in json.load(open(ROOT + '/data/objects.json'))}
 lig = collections.defaultdict(set); wrd = collections.defaultdict(set); site = {}
 for d in aegean.load('lineara'):
     o = O.get(d.id, {}); s = o.get('site')

@@ -1,10 +1,11 @@
 """Replication of 'Linear A sounds most like the names at Knossos' on the SigLA transcription:
 Jensen-Shannon distance between sign distributions of SigLA Linear A words and equal-sized Knossos / Pylos samples."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, random, collections
 import numpy as np
 import aegean
 from scipy.spatial.distance import jensenshannon
-O = json.load(open('/home/claude/linear-a-atlas/data/objects.json'))
+O = json.load(open(ROOT + '/data/objects.json'))
 LA = [[x.upper() for x in w.split('-')] for o in O for w in (o.get('sigla_reading') or '').split()]
 LA = [s for s in LA if len(s) >= 2 and all(re.match(r'^[A-Z]+[₂₃]?$', x) for x in s)]
 def lb(p):

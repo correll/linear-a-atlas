@@ -11,6 +11,7 @@ it is r, n, m or s (as Linear B spelling does). Linear A words are read with Lin
 Match = same consonant skeleton (3+ consonants), or same skeleton of 2 consonants and same vowels.
 Null: pseudo-Linear-A vocabularies (signs shuffled position by position within word length), 1,000 draws per
 language; excess = real matches / mean pseudo matches. Writes data/cognate_scan.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import csv, re, json, random, collections, sys, os, unicodedata
 import numpy as np, aegean
 LEXDIR = "/home/claude/dl/lex/asd/data/training/lexicons/"
@@ -137,4 +138,4 @@ if __name__ == "__main__":
         res[name] = dict(entries=len(rows), keys=len(I), matches=obs, pseudo_mean=round(float(null.mean()), 2), excess=round(obs / max(null.mean(), 0.1), 2),
                          p=float(((null >= obs).sum() + 1) / (N + 1)), examples=hits[:40])
         print(f"{name:32s} {len(rows):5d} entries  {obs:4d} matches  pseudo {null.mean():6.1f}  excess {res[name]['excess']:.2f}  p {res[name]['p']:.4f}")
-    json.dump(dict(la_words=len(V), draws=N, languages=res), open("/home/claude/linear-a-atlas/data/cognate_scan%s%s.json" % ("" if CORP == "lineara" else "_lb", "_strict" if STRICT else "") + (("_x" + os.environ["SCAN_SIZE"]) if os.environ.get("SCAN_SIZE", "1") != "1" else ""), "w"), indent=1, ensure_ascii=False)
+    json.dump(dict(la_words=len(V), draws=N, languages=res), open(ROOT + "/data/cognate_scan%s%s.json" % ("" if CORP == "lineara" else "_lb", "_strict" if STRICT else "") + (("_x" + os.environ["SCAN_SIZE"]) if os.environ.get("SCAN_SIZE", "1") != "1" else ""), "w"), indent=1, ensure_ascii=False)

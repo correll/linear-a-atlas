@@ -1,10 +1,11 @@
 """Conservative version of the fraction-by-hand test: hands shuffled between whole tablets (faces merged),
 so that entries of one tablet stay together."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, re
 import numpy as np
 import aegean
 FR = set("¹⁄₂ ¹⁄₄ ¹⁄₈ ³⁄₄ ¹⁄₃ ²⁄₃ ¹⁄₅ ¹⁄₆ ¹⁄₁₆ ³⁄₈ ≈".split())
-O = {o['id']: o for o in json.load(open('/home/claude/linear-a-atlas/data/objects.json'))}
+O = {o['id']: o for o in json.load(open(ROOT + '/data/objects.json'))}
 base = lambda k: re.sub(r'[a-e]$', '', k.split('+')[0])
 T = collections.defaultdict(list); hand = {}
 for d in aegean.load('lineara'):

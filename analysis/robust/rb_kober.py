@@ -2,8 +2,9 @@
 (known values) at Linear A's vocabulary size. Pairs of same-length words that differ in one sign; score = pairs
 whose two differing signs share a consonant / share a vowel; null = values permuted among signs of similar
 frequency (bins of 6)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, io, contextlib, random, collections, re
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis"); sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 with contextlib.redirect_stdout(io.StringIO()):
     from prefix_lb import vocab

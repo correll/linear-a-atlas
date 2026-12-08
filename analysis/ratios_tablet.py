@@ -1,6 +1,7 @@
 """Within one tablet, are two goods given in the same proportion to every recipient?
 For each tablet where 3+ entries carry the same pair of commodities: spread of log-ratios, against
 (a) the same quantities re-paired at random within the tablet, (b) quantities drawn from the whole corpus."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, math, random, collections, sys
 import numpy as np
 sys.argv = ["x"]; exec(open("/home/claude/work/anchors/ratios.py").read().split("pairs = collections")[0])
@@ -31,4 +32,4 @@ out.sort(key=lambda r: r["p_corpus"])
 for r in out: print(r["tablet"], r["pair"], len(r["entries"]), r["ratio"], r["sd"], r["p_repair"], r["p_corpus"], r["entries"])
 from scipy.stats import combine_pvalues
 print("Fisher combined, corpus null:", combine_pvalues([r["p_corpus"] for r in out]).pvalue, "repair null:", combine_pvalues([r["p_repair"] for r in out]).pvalue, len(out))
-json.dump(out, open("/home/claude/linear-a-atlas/data/ration_tablets.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/ration_tablets.json", "w"), indent=1)

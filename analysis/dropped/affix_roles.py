@@ -3,9 +3,10 @@
 variation distance between the two role profiles). Null: the longer form replaced by a random word with a similar
 number of uses (10,000 draws). In Greek (Linear B), endings mark case (-de 'to', -jo 'of'), so suffixed forms should
 move; Linear B is cut to Linear A's number of documents (20 draws). Writes data/affix_roles.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, random, sys
 import numpy as np
-src = open("/home/claude/linear-a-atlas/analysis/role_cv.py").read(); exec(src[:src.index("def run(")])
+src = open(ROOT + "/analysis/role_cv.py").read(); exec(src[:src.index("def run(")])
 ROLES = ["head", "close", "entry", "other"]
 def profiles(D):
     P = collections.defaultdict(collections.Counter)
@@ -37,4 +38,4 @@ out["Linear B, same number of documents (20 draws, 2,000 each)"] = dict(draws=le
     more_than_random=sum(r["p_more"] < 0.05 for r in R), less_than_random=sum(r["p_less"] < 0.05 for r in R))
 out["Linear B, all Knossos + Pylos"] = test(LB, rng)
 for k, v in list(out.items())[1:]: print(k, {a: b for a, b in v.items() if a != "examples"})
-json.dump(out, open("/home/claude/linear-a-atlas/data/affix_roles.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/affix_roles.json", "w"), indent=1, ensure_ascii=False)

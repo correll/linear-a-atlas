@@ -11,9 +11,10 @@ level of word kinds. Steps:
 Blind runs: Pylos -> Knossos and Knossos -> Pylos, targets cut to Linear A's number of documents (20 draws each).
 Then Linear B -> Linear A, scored on the 42 Linear A words with outside labels (roles3).
 Writes data/meaning_search.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, math, random, collections, re, sys
 import numpy as np, aegean
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis"); from lb_gold import GOLD
+sys.path.insert(0, ROOT + "/analysis"); from lb_gold import GOLD
 KINDS = sorted(set(GOLD.values()))
 FR = {"¹⁄₂": .5, "¹⁄₄": .25, "¹⁄₃": 1 / 3, "¹⁄₈": .125, "³⁄₄": .75}
 def docs_of(corpus, keep=lambda i: True):
@@ -130,9 +131,9 @@ for name, ref, tgt in (("Pylos -> Knossos", PY, KN), ("Knossos -> Pylos", KN, PY
 # Linear B -> Linear A, judged on outside labels
 mu, var, T = learn(KN + PY, GOLD)
 a, b = assign(LA_DOCS, mu, var, T)
-LAB = json.load(open("/home/claude/linear-a-atlas/data/roles3.json"))["labelled"]
+LAB = json.load(open(ROOT + "/data/roles3.json"))["labelled"]
 out["Linear B -> Linear A"] = dict(nearest_prototype=score(a, LAB, rng), after_search=score(b, LAB, rng), coarse_after_search=score(coarse(b), LAB, rng),
                                    predicted=collections.Counter(b.values()), labelled_predictions={w: b.get(w) for w in LAB})
 print("LB -> LA", out["Linear B -> Linear A"]["nearest_prototype"], out["Linear B -> Linear A"]["after_search"], out["Linear B -> Linear A"]["predicted"])
 print({w: (LAB[w], b.get(w)) for w in LAB if w in b})
-json.dump(out, open("/home/claude/linear-a-atlas/data/meaning_search.json", "w"), indent=1, ensure_ascii=False, default=dict)
+json.dump(out, open(ROOT + "/data/meaning_search.json", "w"), indent=1, ensure_ascii=False, default=dict)

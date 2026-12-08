@@ -1,8 +1,9 @@
 """Which first signs alternate on the same stem (A-X and JA-X both attested)? Counts per pair of first signs,
 against position-shuffled pseudo-vocabularies (pseudo() from prefix_lb.py)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import collections, itertools
 import numpy as np
-src = open('/home/claude/linear-a-atlas/analysis/prefix_lb.py').read()
+src = open(ROOT + '/analysis/prefix_lb.py').read()
 exec(src.split("if __name__")[0])
 VA = vocab('lineara')
 def alt(V):

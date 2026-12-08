@@ -5,6 +5,7 @@ sign. Look-alikes: the same signs (exact), or the same consonants with any vowel
 chosen by hand. Null: each Linear A look-alike replaced by a random Linear A word on the same number of
 documents (10,000 draws). A control with the categories shuffled among the Linear B words checks that the
 goods themselves matter, not just the look-alikes being list words. Writes data/loan_goods.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections, random, sys
 import numpy as np, aegean
 rng = random.Random(77); N = int(sys.argv[1]) if len(sys.argv) > 1 else 10000
@@ -97,4 +98,4 @@ for kind in ("exact", "skeleton"):
     ctrl[kind] = dict(pairs=len(P), mean_share=round(obs, 3), random_word_mean=round(float(nl.mean()), 3), p=round(float(((nl >= obs).sum() + 1) / (N + 1)), 5))
     print("KN->PY", kind, ctrl[kind])
 json.dump(dict(control_knossos_to_pylos=ctrl, linear_b_words=len(pred), categories=dict(collections.Counter(pred.values())), results=res),
-          open("/home/claude/linear-a-atlas/data/loan_goods.json", "w"), indent=1, ensure_ascii=False)
+          open(ROOT + "/data/loan_goods.json", "w"), indent=1, ensure_ascii=False)

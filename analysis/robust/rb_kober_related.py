@@ -1,12 +1,13 @@
 """Are the Kober word-end pairs related words? Pairs of words that differ only in the last sign: those that keep the
 consonant (SA-RA / SA-RO) vs those that change it (SA-RA / SA-TI). If the consonant-keeping swaps are forms of one
 word, they should share sites and kinds of text more often."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, json, re, collections
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 from scipy.stats import fisher_exact
 SY = re.compile(r"^[A-Z]{0,2}[AEIOU][₂₃]?$")
-W = {w["word"]: w for w in json.load(open("/home/claude/linear-a-atlas/data/words.json"))}
+W = {w["word"]: w for w in json.load(open(ROOT + "/data/words.json"))}
 def sites(w): return {s.strip() for s, _ in re.findall(r"([^;(]+?) \((\d+)\)", W[w]["sites"])}
 def kind(w): return "R" if "Religious" in W[w]["groups"] else "A" if "Administrative" in W[w]["groups"] else "O"
 cons = lambda s: re.match(r"^([A-Z]*?)[AEIOU]$", s.rstrip("₂₃")).group(1) or "Ø"

@@ -2,8 +2,9 @@
 Value-free measures on word types: (1) entropy of the last sign minus middle signs (Greek: endings concentrated);
 (2) prefix-pair and suffix-pair excess over position-shuffled vocabularies; (3) share of two-sign words.
 Each measure on equal-size random samples of word types from Linear A, Knossos and Pylos Linear B and Cypriot."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, io, contextlib, json, re, random, collections, math
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis")
+sys.path.insert(0, ROOT + "/analysis")
 import numpy as np, aegean
 with contextlib.redirect_stdout(io.StringIO()):
     from prefix_lb import pseudo
@@ -48,4 +49,4 @@ for size_name, size in (("CH size", len(CH)), ("Disc size", len(DISC))):
         out[size_name][name] = dict(types=size, last_minus_middle=round(float(np.mean(sp)), 2), two_sign=round(float(np.mean(two)), 2),
                                     prefix_excess=round(float(np.nanmean([a for a, b in af])), 2), suffix_excess=round(float(np.nanmean([b for a, b in af])), 2))
         print(size_name, name, out[size_name][name])
-json.dump(out, open("/home/claude/linear-a-atlas/data/structure_ch_disc.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/structure_ch_disc.json", "w"), indent=1, ensure_ascii=False)

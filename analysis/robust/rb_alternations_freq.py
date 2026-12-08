@@ -2,9 +2,10 @@
 produce many 'excess' pairs. Frequency-matched check: for each pair, expected count = the pair count after
 shuffling the consonant of every syllable among all syllables of the vocabulary (keeps each consonant's frequency
 and each word's vowels), 10,000 draws. Where does D~R stand, in Linear A and in Knossos Linear B?"""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, sys
 import numpy as np, aegean
-src = open("/home/claude/linear-a-atlas/analysis/alternations.py").read()
+src = open(ROOT + "/analysis/alternations.py").read()
 exec(src[:src.index("out = {}")])
 rng = random.Random(44); N = 10000
 def shuffle_cons(W):
@@ -24,4 +25,4 @@ for name, docs in (("Linear A", aegean.load("lineara")), ("Linear B Knossos", [d
     dr = next((r for r in rows if r["pair"] == "D~R"), None); rank = [r["pair"] for r in rows].index("D~R") + 1 if dr else None
     res[name] = dict(words=len(W), pairs_tested=len(rows), D_R=dr, D_R_rank=rank, top=rows[:12])
     print(name, len(W), "D~R", dr, "rank", rank, "of", len(rows)); [print("  ", r) for r in rows[:8]]
-json.dump(res, open("/home/claude/linear-a-atlas/data/alternations_freq.json", "w"), indent=1, ensure_ascii=False)
+json.dump(res, open(ROOT + "/data/alternations_freq.json", "w"), indent=1, ensure_ascii=False)

@@ -2,9 +2,10 @@
 a word used once can take the kind of the known words beside it. Linear B test with gold kinds: for documents with
 2+ gold-labelled entry words (followed by a quantity), the share of entry pairs of the same kind, against kinds
 shuffled among all labelled entries (10,000). Then Linear A with the outside labels. Writes data/list_homogeneity.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, random, itertools, sys
 import numpy as np, aegean
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis"); from lb_gold import GOLD
+sys.path.insert(0, ROOT + "/analysis"); from lb_gold import GOLD
 def entries(corpus, keep, gold):
     D = []
     for d in aegean.load(corpus):
@@ -25,11 +26,11 @@ def test(D, n=10000, seed=1):
         rng.shuffle(flat); it = iter(flat); S = [[next(it) for _ in E] for E in D]
         nl[i] = np.mean([a == b for E in S for a, b in itertools.combinations(E, 2)])
     return dict(documents=len(D), pairs=len(pairs), same_kind=round(obs, 3), shuffled=round(float(nl.mean()), 3), p=float(((nl >= obs).sum() + 1) / (n + 1)))
-LAB = json.load(open("/home/claude/linear-a-atlas/data/roles3.json"))["labelled"]
+LAB = json.load(open(ROOT + "/data/roles3.json"))["labelled"]
 out = {"Linear B (Knossos + Pylos), gold kinds": test(entries("damos", lambda i: i[:2] in ("KN", "PY"), GOLD)),
        "Linear A, outside labels": test(entries("lineara", lambda i: True, LAB))}
 for k, v in out.items(): print(k, v)
-json.dump(out, open("/home/claude/linear-a-atlas/data/list_homogeneity.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/list_homogeneity.json", "w"), indent=1)
 # ---- propagation: a word takes the commonest kind of the labelled entry words on its documents
 def propagate(corpus, keep, known):
     near = collections.defaultdict(collections.Counter)
@@ -60,4 +61,4 @@ out["propagation, Linear A (leave-one-out)"] = dict(words=len(SA), accuracy=roun
 cand = {w: c.most_common(1)[0][0] for w, c in nearA.items() if w not in LAB and w not in ("KU-RO", "PO-TO-KU-RO", "KI-RO")}
 out["Linear A words given a kind by their list"] = dict(count=len(cand), kinds=dict(collections.Counter(cand.values())), words=cand)
 print(len(cand), collections.Counter(cand.values()))
-json.dump(out, open("/home/claude/linear-a-atlas/data/list_homogeneity.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/list_homogeneity.json", "w"), indent=1, ensure_ascii=False)

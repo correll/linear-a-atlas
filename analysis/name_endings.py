@@ -2,6 +2,7 @@
 most likely persons. Do their endings differ from the rest of the vocabulary? Salgarella (2025) notes that
 Linear A names in -RU / -RE come out in Linear B as -o (Greek -os). Linear B Knossos run the same way as a
 check that the method finds Greek name endings."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import aegean, collections, re, json, random
 from scipy.stats import fisher_exact
 SYL = re.compile(r"^[A-Z]{0,2}[AEIOU][₂₃]?$")
@@ -51,4 +52,4 @@ res.append(test(nA, tA, VA, {s for s in {x.split('-')[-1] for x in VA} if s.rstr
 nB, tB = lists("damos", "KN"); VB = vocab("damos", "KN")
 res.append(test(nB, tB, VB, {s for s in {x.split('-')[-1] for x in VB} if s.endswith("O")}, "Linear B Knossos: any final -O (Greek -os)"))
 res.append(test(nB, tB, VB, {s for s in {x.split('-')[-1] for x in VB} if s.endswith("A")}, "Linear B Knossos: any final -A"))
-json.dump(res, open("/home/claude/linear-a-atlas/data/name_endings.json", "w"), indent=1, ensure_ascii=False)
+json.dump(res, open(ROOT + "/data/name_endings.json", "w"), indent=1, ensure_ascii=False)

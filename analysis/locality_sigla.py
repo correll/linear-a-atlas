@@ -1,8 +1,9 @@
 """Replication of vocabulary locality on the SigLA transcription: share of repeated words found at one site only,
 against the same number of documents drawn at random."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, random, collections
 import numpy as np
-O = [o for o in json.load(open('/home/claude/linear-a-atlas/data/objects.json')) if o.get('sigla_reading')]
+O = [o for o in json.load(open(ROOT + '/data/objects.json')) if o.get('sigla_reading')]
 occ = collections.defaultdict(set)
 for o in O:
     for w in o['sigla_reading'].split():

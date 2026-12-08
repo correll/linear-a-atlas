@@ -1,10 +1,11 @@
 """Split-half replication of the D~R alternation (finding 'alternations'): documents split at random into halves
 20 times (faces together); in each half count D~R pairs against consonant relabelling (100 draws)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, re, random, collections
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 import numpy as np, aegean
-src = open("/home/claude/linear-a-atlas/analysis/alternations.py").read().split("out = {}")[0]
+src = open(ROOT + "/analysis/alternations.py").read().split("out = {}")[0]
 exec(src)
 base = lambda k: re.sub(r"[a-e]$", "", k.split("+")[0])
 G = collections.defaultdict(list)

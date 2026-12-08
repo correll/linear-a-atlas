@@ -1,11 +1,12 @@
 """Shared notation, local names? Share of commodity ligatures (e.g. OLE+KI, GRA+PA) used at two or more sites,
 against the share of words with the same number of occurrences; null: occurrences reassigned to documents at
 random (keeps each site's size)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, random
 import numpy as np
 import aegean
 rng = random.Random(4)
-O = {o['id']: o for o in json.load(open('/home/claude/linear-a-atlas/data/objects.json'))}
+O = {o['id']: o for o in json.load(open(ROOT + '/data/objects.json'))}
 lig = collections.defaultdict(list); wrd = collections.defaultdict(list); docsite = {}
 for d in aegean.load('lineara'):
     o = O.get(d.id, {}); s = o.get('site')
@@ -27,4 +28,4 @@ res = dict(ligatures=len(L), ligatures_multi_site=round(float(lo), 3), ligatures
            p_words_fewer=round(float(((nw <= wo).sum() + 1) / 10001), 4), p_ligatures_fewer=round(float(((nl <= lo).sum() + 1) / 10001), 4),
            multi_site_ligatures=sorted(x for x, v in L.items() if len({docsite[i] for i in v}) >= 2))
 print(res)
-json.dump(res, open('/home/claude/linear-a-atlas/data/ligatures_sites.json', 'w'), indent=1)
+json.dump(res, open(ROOT + '/data/ligatures_sites.json', 'w'), indent=1)

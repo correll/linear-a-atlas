@@ -1,9 +1,10 @@
 """Replication of 'Word beginnings behave like Linear B; word endings do not' on the SigLA transcription:
 Spearman correlation of each shared sign's word-initial and word-final rates, SigLA Linear A vs Knossos Linear B."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections
 import aegean
 from scipy.stats import spearmanr
-O = json.load(open('/home/claude/linear-a-atlas/data/objects.json'))
+O = json.load(open(ROOT + '/data/objects.json'))
 LA = [[x.upper() for x in w.split('-')] for o in O for w in (o.get('sigla_reading') or '').split()]
 LA = [s for s in LA if len(s) >= 2 and all(re.match(r'^[A-Z]+[₂₃]?$', x) for x in s)]
 LB = []

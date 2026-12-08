@@ -5,9 +5,10 @@ model learned on training documents (categorical, smoothed). Assignments compare
 gold kinds; kinds found by search (each word moved to the kind that best predicts its training occurrences,
 started from gold); gold kinds shuffled among words. 10 random half-splits of Knossos + Pylos documents.
 If search kinds beat gold on held-out documents too, usage alone cannot single out the true reading."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, math, sys
 import numpy as np, aegean
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis"); from lb_gold import GOLD
+sys.path.insert(0, ROOT + "/analysis"); from lb_gold import GOLD
 KINDS = sorted(set(GOLD.values()))
 GOODS = {"GRA": "grain", "HORD": "grain", "VIN": "wine", "OLE": "oil", "NI": "figs", "OLIV": "olives", "CYP": "cyperus",
          "VIR": "people", "MUL": "people", "OVIS": "animals", "CAP": "animals", "SUS": "animals", "BOS": "animals",
@@ -70,7 +71,7 @@ for s in range(10):
 summ = {k: round(float(np.mean([r[k] for r in res])), 3) for k in res[0]}
 summ["search beats gold on held-out documents"] = f"{sum(r['search'] > r['gold'] for r in res)} of {len(res)}"
 print(summ)
-json.dump(dict(splits=res, summary=summ), open("/home/claude/linear-a-atlas/data/truth_test.json", "w"), indent=1)
+json.dump(dict(splits=res, summary=summ), open(ROOT + "/data/truth_test.json", "w"), indent=1)
 # ---- how many fixed anchors does the search need? Fix a share of words at their true kind, start the rest from the
 # commonest kind, search on all documents, measure recovery of the free words (10 draws per share)
 def search_free(occ, kind, free, sweeps=10):
@@ -98,4 +99,4 @@ for share in (0.1, 0.25, 0.5, 0.75, 0.9):
     curve[share] = dict(free_words=len(free), recovery=round(float(np.mean(accs)), 3), commonest_kind=round(float(np.mean(base)), 3))
     print("anchors", share, curve[share])
 summ["anchor curve"] = curve
-json.dump(dict(splits=res, summary=summ), open("/home/claude/linear-a-atlas/data/truth_test.json", "w"), indent=1)
+json.dump(dict(splits=res, summary=summ), open(ROOT + "/data/truth_test.json", "w"), indent=1)

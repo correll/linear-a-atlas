@@ -1,7 +1,8 @@
 """Replication of the Haghia Triada vs rest-of-Crete sign-company correlation on the SigLA transcription."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re
-exec(open('/home/claude/linear-a-atlas/analysis/company_regions.py').read().split("HT = words")[0])
-OB = json.load(open('/home/claude/linear-a-atlas/data/objects.json'))
+exec(open(ROOT + '/analysis/company_regions.py').read().split("HT = words")[0])
+OB = json.load(open(ROOT + '/data/objects.json'))
 def sw(keep):
     W = []
     for o in OB:

@@ -1,12 +1,13 @@
 """Sensitivity of the seal/mark association ('sealmarks', 'nodulemarks') to batch sealing: shrink every count in the
 seal x mark-class table by a factor b (as if nodules came in batches of b identical ones) and find the batch size at
 which the association stops being significant (chi-square p > 0.05)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, json, re, collections
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 from scipy.stats import chi2_contingency
 import numpy as np
-O = json.load(open("/home/claude/linear-a-atlas/data/objects.json"))
+O = json.load(open(ROOT + "/data/objects.json"))
 A, B = {"*301", "ZE"}, {"KA", "KU", "SI", "RO", "TE"}
 T = collections.defaultdict(lambda: [0, 0])
 allmarks = collections.defaultdict(collections.Counter)

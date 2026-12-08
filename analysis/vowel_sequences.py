@@ -1,9 +1,10 @@
 """Vowel signs written after another syllable inside a word (a-i, a-u, e-u …): how often in Linear A and
 in Linear B (Knossos, Pylos). In Greek, e-u is the -eus ending; a-i and a-u spell diphthongs.
 Exploratory: compares whole-site vocabularies, no correction."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, io, contextlib, json, collections
 from scipy.stats import fisher_exact
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis")
+sys.path.insert(0, ROOT + "/analysis")
 with contextlib.redirect_stdout(io.StringIO()):
     from prefix_lb import vocab
 V = {"Linear A": vocab("lineara"), "Linear B Knossos": vocab("damos", "KN"), "Linear B Pylos": vocab("damos", "PY")}
@@ -25,5 +26,5 @@ for k in ("A-I", "A-U", "E-U"):
     p = fisher_exact([[a, len(V["Linear A"]) - a], [b, len(V["Linear B Knossos"]) - b]])[1]
     tests[k] = dict(linear_a_words=a, knossos_words=b, p_two_sided=round(p, 4), examples=sorted(wA[k])[:12])
 out["tests_vs_knossos"] = tests
-json.dump(out, open("/home/claude/linear-a-atlas/data/vowel_sequences.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/vowel_sequences.json", "w"), indent=1, ensure_ascii=False)
 print(json.dumps(tests, ensure_ascii=False)[:600])

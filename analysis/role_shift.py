@@ -1,11 +1,12 @@
 """T7 / H3: do words change their slot (what follows them, first word or not) between sites more in Linear A
 than in Linear B? For words at 2+ sites with 2+ occurrences at each, total-variation distance between the
 slot distributions at the two sites; compared with the same words' occurrences reshuffled between sites."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, itertools
 import numpy as np
 import aegean
 rng = random.Random(13)
-O = {o['id']: o['site'] for o in json.load(open('/home/claude/linear-a-atlas/data/objects.json'))}
+O = {o['id']: o['site'] for o in json.load(open(ROOT + '/data/objects.json'))}
 def occ(corpus, sitef):
     D = collections.defaultdict(lambda: collections.defaultdict(list))
     for d in aegean.load(corpus):
@@ -39,4 +40,4 @@ def run(D, name):
              examples=sorted([(w, round(tv(a, b), 2)) for w, a, b in rows], key=lambda x: -x[1])[:10])
     print(r); return r
 res = [run(occ('lineara', lambda i: O.get(i)), 'Linear A'), run(occ('damos', lambda i: i.split()[0] if i.split()[0] in ('KN', 'PY', 'TH', 'MY', 'TI') else None), 'Linear B')]
-json.dump(res, open('/home/claude/linear-a-atlas/data/role_shift.json', 'w'), indent=1)
+json.dump(res, open(ROOT + '/data/role_shift.json', 'w'), indent=1)

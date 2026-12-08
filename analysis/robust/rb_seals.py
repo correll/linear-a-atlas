@@ -2,11 +2,12 @@
 batches, so runs of nodules with consecutive catalogue numbers, the same seal and the same mark are collapsed into one
 batch before testing. Statistic: mutual information seal x mark over seals with 3+ batches; null: marks shuffled
 among batches."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, json, re, collections, math, random
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 rng = random.Random(3)
-O = json.load(open("/home/claude/linear-a-atlas/data/objects.json"))
+O = json.load(open(ROOT + "/data/objects.json"))
 SYL = re.compile(r"^(\*?\d+|[A-Z]{1,2}[₂₃]?)$")
 rows = []
 for o in O:

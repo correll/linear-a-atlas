@@ -1,10 +1,11 @@
 """Global check for the sign-company finding: cluster all syllabic signs by company (average linkage, as many
 clusters as label classes) and compare with Linear B consonant / vowel labels (adjusted Rand index), against
 frequency-stratified label shuffles. Linear A, Linear B (Knossos, Linear A size) and Cypriot."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import random, numpy as np
 from sklearn.cluster import AgglomerativeClustering
 from sklearn.metrics import adjusted_rand_score as ARI
-exec(open('/home/claude/linear-a-atlas/analysis/sign_value_knn.py').read().split("WA = words")[0])
+exec(open(ROOT + '/analysis/sign_value_knn.py').read().split("WA = words")[0])
 def test(W, name, part=0, reps=1000):
     signs, idx, S, cnt = profile(W, minc=10)
     known = [s for s in signs if split(s) and split(s)[0] != '']

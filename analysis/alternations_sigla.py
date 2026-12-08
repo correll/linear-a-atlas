@@ -1,9 +1,10 @@
 """Replication of the D~R alternation count (alternations.py) on the SigLA transcription."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, random, collections
 import numpy as np
-src = open('/home/claude/linear-a-atlas/analysis/alternations.py').read()
+src = open(ROOT + '/analysis/alternations.py').read()
 exec(src.split("out = {}")[0])
-O = json.load(open('/home/claude/linear-a-atlas/data/objects.json'))
+O = json.load(open(ROOT + '/data/objects.json'))
 W = set()
 for o in O:
     for w in (o.get('sigla_reading') or '').split():

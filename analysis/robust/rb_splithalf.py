@@ -5,8 +5,9 @@ the effect in the stated direction.
 - endingspread: entropy(last) - entropy(middle) > -0.4 bits (Greek is about -0.9)
 - kober (final): final-sign pairs share a consonant more often than with values permuted in frequency bins
 - nameendings: persons in 'word 1' lists end in -RE/-RU more often than other words"""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, random, re, collections, math
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 import numpy as np, aegean
 base = lambda k: re.sub(r"[a-e]$", "", k.split("+")[0])

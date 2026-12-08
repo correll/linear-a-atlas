@@ -7,15 +7,16 @@ Three layers of facts, all as subject-predicate-object triples with provenance:
 Entities: w: words, m: affixes, pl: places, c: commodities, lb: Linear B words, g: grammar topics,
 s: sites, f: findings, src: literature.
 """
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections, sys, hashlib
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis")
+sys.path.insert(0, ROOT + "/analysis")
 import knowledge_seed as SEED
 import knowledge_rules as RULES
 import knowledge_measure as MEAS
 import knowledge_signs as SIGNS
 import knowledge_goods as GOODS
 
-ROOT = "/home/claude/linear-a-atlas/data/"
+ROOT = ROOT + "/data/"
 J = lambda n: json.load(open(ROOT + n + ".json"))
 words = J("words"); roles = {r["word"]: r for r in J("word_roles2")["roles"]}
 lit = {r["id"]: r for r in J("literature")}

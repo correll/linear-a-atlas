@@ -1,11 +1,12 @@
 """Stricter null for 'Goods were allotted in fixed proportions': re-pair the two commodities only among the entries
 that carry both (so the marginal amounts of exactly these entries are kept), instead of drawing from every entry
 of each commodity."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, math, random
 import numpy as np
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
-src = open("/home/claude/linear-a-atlas/analysis/ratios.py").read().split("# quantities by commodity")[0]
+src = open(ROOT + "/analysis/ratios.py").read().split("# quantities by commodity")[0]
 exec(src)
 rng = random.Random(5); out = []
 for key in (("GRA", "OLE"), ("NI", "VIN"), ("CYP", "NI"), ("*304", "OLE")):

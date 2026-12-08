@@ -1,8 +1,9 @@
 """SigLA replication of the final-position Kober result."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, sys
-src = open("/home/claude/linear-a-atlas/analysis/robust/rb_kober_position.py").read().split("VA=vocab('lineara')")[0]
+src = open(ROOT + "/analysis/robust/rb_kober_position.py").read().split("VA=vocab('lineara')")[0]
 exec(src)
-O = json.load(open("/home/claude/linear-a-atlas/data/objects.json"))
+O = json.load(open(ROOT + "/data/objects.json"))
 VS = set()
 for o in O:
     for w in (o.get("sigla_reading") or "").split():

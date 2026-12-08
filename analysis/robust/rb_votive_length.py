@@ -1,11 +1,12 @@
 """'Religious texts favour words that begin with I- or JA-': offering-text words are longer, so compare within word
 lengths (Cochran-Mantel-Haenszel over length strata), word types from data/words.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, json, collections
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 import numpy as np
 from statsmodels.stats.contingency_tables import StratifiedTable
-W = json.load(open("/home/claude/linear-a-atlas/data/words.json"))
+W = json.load(open(ROOT + "/data/words.json"))
 tabs = collections.defaultdict(lambda: np.zeros((2, 2)))
 for w in W:
     s = w["word"].split("-")

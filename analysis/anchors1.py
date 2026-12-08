@@ -10,13 +10,14 @@ C. Egyptian evidence: Kom el-Hetan Cretan toponyms and the BM 5647 'names of Kef
 D. Pre-Greek words tied to Crete (Hesychius 'Cretan' glosses, cult names) – listed, matched, and
    checked against what the Linear A word goes with.
 """
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, random, math, collections, unicodedata
 import numpy as np
 import aegean
 
 rng = random.Random(11)
 OUT = {}
-SITES = {s["site"]: s for s in json.load(open("/home/claude/linear-a-atlas/data/sites.json"))}
+SITES = {s["site"]: s for s in json.load(open(ROOT + "/data/sites.json"))}
 
 def km(a, b):
     la1, lo1 = map(math.radians, a); la2, lo2 = map(math.radians, b)

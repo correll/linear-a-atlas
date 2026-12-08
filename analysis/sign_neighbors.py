@@ -1,6 +1,7 @@
 """Can a sign's company predict its sound? Each syllabic sign gets a context profile (which signs precede and follow
 it inside words, and its position in the word). Leave-one-out on signs with Linear B values: does the most similar
 sign share the vowel or the consonant more than chance? If yes, apply to undeciphered signs (*301, *118, ...)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections, random, math
 import numpy as np
 import aegean
@@ -54,4 +55,4 @@ for u in unknown:
                    vowel_vote=collections.Counter(lab[t][1] for t in nb).most_common(2))
     print(u, cnt[u], pred[u]['nearest'], pred[u]['vowel_vote'])
 res['unknown'] = pred
-json.dump(res, open('/home/claude/linear-a-atlas/data/sign_neighbors.json', 'w'), indent=1, ensure_ascii=False)
+json.dump(res, open(ROOT + '/data/sign_neighbors.json', 'w'), indent=1, ensure_ascii=False)

@@ -2,6 +2,7 @@
 Same rules as analysis/roles2.py (without the site test): words on 3+ documents, classified by what follows
 them. The 'before a number' and 'heading' groups are then sorted by hand into names (persons, places,
 ethnics) and common words, using standard Mycenaean readings."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections
 import aegean
 occ = collections.defaultdict(list)
@@ -31,4 +32,4 @@ HAND['heading']['name'] = [w for w in heads if w not in HAND['heading']['common'
 out = dict(rows=rows, counts=collections.Counter(r['slot'] for r in rows), hand=HAND,
            summary={k: {c: len(v) for c, v in d.items()} for k, d in HAND.items()})
 print(out['counts'], out['summary'])
-json.dump(out, open('/home/claude/linear-a-atlas/data/roles_lb.json', 'w'), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + '/data/roles_lb.json', 'w'), indent=1, ensure_ascii=False)

@@ -1,9 +1,10 @@
 """Do religious words travel more than administrative ones? For word families (last three signs) on 2+
 documents of a genre, the share found at 2+ sites, against the same numbers of documents drawn at random
 from that genre (each genre has its own spread of findspots)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, random
 import numpy as np
-O = json.load(open('/home/claude/linear-a-atlas/data/objects.json'))
+O = json.load(open(ROOT + '/data/objects.json'))
 rng = random.Random(6); out = {}
 for g in ('Religious / votive', 'Administrative clay'):
     docs = {o['id']: o['site'] for o in O if o.get('group') == g and o.get('words')}
@@ -19,7 +20,7 @@ for g in ('Religious / votive', 'Administrative clay'):
     out[g] = dict(families=len(fam), multi_site=round(float(obs), 3), random=round(float(nl.mean()), 3), ratio=round(float(obs / nl.mean()), 2),
                   p_fewer=round(float(((nl <= obs).sum() + 1) / 2001), 4))
     print(g, out[g])
-json.dump(out, open('/home/claude/linear-a-atlas/data/genre_spread.json', 'w'), indent=1)
+json.dump(out, open(ROOT + '/data/genre_spread.json', 'w'), indent=1)
 # Linear B control: religious series (KN Fp, Fs, Gg; PY Fr, Tn, Un; TH Of, Fq, Av) vs all other tablets
 import re, aegean
 dg = {'rel': {}, 'adm': {}}; occ2 = {'rel': collections.defaultdict(set), 'adm': collections.defaultdict(set)}
@@ -38,4 +39,4 @@ for g in ('rel', 'adm'):
     nl = np.mean([np.mean([len({dg[g][i] for i in rng.sample(ids, len(v))}) >= 2 for v in fam]) for _ in range(200)])
     out['Linear B ' + g] = dict(families=len(fam), multi_site=round(float(obs), 3), random=round(float(nl), 3), ratio=round(float(obs / nl), 2))
     print('Linear B', g, out['Linear B ' + g])
-json.dump(out, open('/home/claude/linear-a-atlas/data/genre_spread.json', 'w'), indent=1)
+json.dump(out, open(ROOT + '/data/genre_spread.json', 'w'), indent=1)

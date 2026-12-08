@@ -1,10 +1,11 @@
 """Do Haghia Triada scribes write about different people/places? Shared words between tablets of the same
 hand vs different hands, against scribe labels shuffled among the same tablets."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, itertools, collections
 import numpy as np
 rng = random.Random(2)
-O = [o for o in json.load(open("/home/claude/linear-a-atlas/data/objects.json")) if o.get("site") == "Haghia Triada" and o.get("scribe") and o.get("group") == "Administrative clay"]
-R = {r["word"]: r["role"] for r in json.load(open("/home/claude/linear-a-atlas/data/word_roles2.json"))["roles"]}
+O = [o for o in json.load(open(ROOT + "/data/objects.json")) if o.get("site") == "Haghia Triada" and o.get("scribe") and o.get("group") == "Administrative clay"]
+R = {r["word"]: r["role"] for r in json.load(open(ROOT + "/data/word_roles2.json"))["roles"]}
 def ws(o, names_only=False):
     w = {x for x in (o.get("words") or "").split() if "-" in x and "*" not in x}
     return {x for x in w if R.get(x, "").startswith("local entry word")} if names_only else w

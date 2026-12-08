@@ -3,11 +3,12 @@ with an outside label (left out in turn), kinds are scored by (a) nearest centro
 words for person, place, transaction and religious, and (b) Linear B prototypes for the kinds Linear A has no labels
 for (title, goods, qualifier, function). Then local search on kind sequences (Linear B transitions, coarse kinds).
 Leave-one-out accuracy against predictions shuffled (10,000). Compared with roles3 (Linear A labels only)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, sys, collections
 import numpy as np
-src = open("/home/claude/linear-a-atlas/analysis/meaning_search.py").read(); exec(src[:src.index("rng = random.Random(8)")])
+src = open(ROOT + "/analysis/meaning_search.py").read(); exec(src[:src.index("rng = random.Random(8)")])
 COARSE = {"person": "person", "title": "person", "place": "place", "goods": "goods", "transaction": "transaction", "function": "other", "qualifier": "other", "religious": "religious"}
-LAB = json.load(open("/home/claude/linear-a-atlas/data/roles3.json"))["labelled"]
+LAB = json.load(open(ROOT + "/data/roles3.json"))["labelled"]
 LA = docs_of("lineara"); occ, seqs = profiles(LA)
 W = sorted(w for w, L in occ.items() if len(L) >= 1); X = np.array([feats(occ[w], w) for w in W]); X = (X - X.mean(0)) / (X.std(0) + 1e-9)
 idx = {w: i for i, w in enumerate(W)}
@@ -59,4 +60,4 @@ for name, kw in (("Linear A labels only", dict(use_lb=False, search=False)), ("+
     for i in range(10000): rng.shuffle(P); nl[i] = np.mean([a == b for a, b in zip(P, G)])
     res[name] = dict(words=len(L), accuracy=round(acc, 3), shuffled=round(float(nl.mean()), 3), p=float(((nl >= acc).sum() + 1) / 10001), wrong={w: (LAB[w], pred[w]) for w in L if pred[w] != LAB[w]})
     print(name, {k: v for k, v in res[name].items() if k != "wrong"}); print("   wrong:", res[name]["wrong"])
-json.dump(res, open("/home/claude/linear-a-atlas/data/meaning_search_semi.json", "w"), indent=1, ensure_ascii=False)
+json.dump(res, open(ROOT + "/data/meaning_search_semi.json", "w"), indent=1, ensure_ascii=False)

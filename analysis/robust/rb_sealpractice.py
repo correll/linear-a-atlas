@@ -1,10 +1,11 @@
 """Batch-size sensitivity for 'Whether a nodule was written on depended on the seal' (seal x inscribed table)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, json
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 import numpy as np
 from scipy.stats import chi2_contingency
-S = [r for r in json.load(open("/home/claude/linear-a-atlas/data/seal_practice.json")) if r["nodules"] >= 5]
+S = [r for r in json.load(open(ROOT + "/data/seal_practice.json")) if r["nodules"] >= 5]
 M = np.array([[r["inscribed"], r["nodules"] - r["inscribed"]] for r in S], float)
 res = {}
 for b in (1, 2, 5, 10, 20, 40):

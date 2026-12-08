@@ -1,6 +1,7 @@
 """Economic profile of each site: which goods its documents record and at what scale.
 (1) commodity mix by site vs shuffled site labels (chi-square-like statistic, permutation);
 (2) quantity scale per commodity by site (Kruskal–Wallis), largest vs smallest."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, random, collections, math
 import numpy as np
 from scipy.stats import kruskal
@@ -36,4 +37,4 @@ out = dict(sites=sites, entries=len(R), mix_stat=round(obs, 1), mix_null_mean=ro
 print(json.dumps({k: out[k] for k in ("sites", "entries", "mix_stat", "mix_null_mean", "mix_p")}))
 for s in sites: print(s, mix[s])
 for f, v in scale.items(): print(f, v)
-json.dump(out, open("/home/claude/linear-a-atlas/data/site_economy.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/site_economy.json", "w"), indent=1)

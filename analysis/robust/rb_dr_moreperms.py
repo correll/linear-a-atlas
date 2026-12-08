@@ -1,9 +1,10 @@
 """D~R alternation with 3,000 consonant relabellings (the finding used 300)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 import numpy as np, aegean
-exec(open("/home/claude/linear-a-atlas/analysis/alternations.py").read().split("out = {}")[0])
+exec(open(ROOT + "/analysis/alternations.py").read().split("out = {}")[0])
 W = words(aegean.load("lineara")); cons = sorted({c for w in W for c, _ in w})
 o = alternations(W).get(("D", "R"), 0)
 null = np.array([alternations(relabel(W, cons)).get(("D", "R"), 0) for _ in range(3000)])

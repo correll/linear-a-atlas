@@ -1,5 +1,6 @@
 """Do Linear B entries keep the same proportions between goods as Linear A? Same entry parsing,
 with Linear B measures converted to whole units (dry: T=1/10, V=1/60, Z=1/240; liquid: S=1/3, V=1/18, Z=1/72)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections, math, random
 import numpy as np
 import aegean
@@ -49,4 +50,4 @@ for a, b in [("GRA", "OLE"), ("NI", "VIN"), ("GRA", "NI"), ("OLE", "VIN"), ("GRA
                     ratio_median=round(float(np.exp(np.median(lr))), 2), sd=round(sd, 2), null_sd=round(float(np.mean(null)), 2),
                     p=round(float((np.sum(np.array(null) <= sd) + 1) / 10001), 4), examples=[(i, round(x, 2), round(y, 2)) for i, _, x, y in L[:5]]))
 for r in res: print(r)
-json.dump(res, open("/home/claude/linear-a-atlas/data/ration_ratios_lb.json", "w"), indent=1)
+json.dump(res, open(ROOT + "/data/ration_ratios_lb.json", "w"), indent=1)

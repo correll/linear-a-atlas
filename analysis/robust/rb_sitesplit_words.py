@@ -2,8 +2,9 @@
 - endingspread: entropy of last sign minus middle signs (word types, 3+ signs), equal-size samples
 - vowelagree: share of adjacent signs within a word with the same vowel, against signs shuffled within words
 Linear B Knossos and Pylos at the same sample size for comparison."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, random, collections, math, re
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust")
+sys.path.insert(0, ROOT + "/analysis/robust")
 from record import record
 import numpy as np, aegean
 def words(c, keep):

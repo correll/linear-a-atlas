@@ -1,12 +1,13 @@
 """Do scribes differ in how often they write fractions, beyond what their goods explain?
 Entries (commodity sign + quantity) on Haghia Triada tablets with a known hand. Statistic: chi-square of
 hand x (fraction / whole) ; null: hands shuffled among entries of the same commodity and size class (whole part <5, 5-19, 20+)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, re
 import numpy as np
 import aegean
 rng = random.Random(21)
 FR = set("¹⁄₂ ¹⁄₄ ¹⁄₈ ³⁄₄ ¹⁄₃ ²⁄₃ ¹⁄₅ ¹⁄₆ ¹⁄₁₆ ³⁄₈ ≈".split())
-O = {o['id']: o for o in json.load(open('/home/claude/linear-a-atlas/data/objects.json'))}
+O = {o['id']: o for o in json.load(open(ROOT + '/data/objects.json'))}
 E = []
 for d in aegean.load('lineara'):
     o = O.get(d.id, {}); h = o.get('scribe')
@@ -38,4 +39,4 @@ null = np.array(null)
 per = {h: [sum(1 for e in E if e[0] == h and e[2]), sum(1 for e in E if e[0] == h)] for h in sorted({e[0] for e in E})}
 res = dict(entries=len(E), hands=len(per), chi2=round(obs, 1), null_mean=round(float(null.mean()), 1), p=round(float(((null >= obs).sum() + 1) / 10001), 4), per_hand=per)
 print(json.dumps(res, indent=0))
-json.dump(res, open('/home/claude/linear-a-atlas/data/scribe_fractions.json', 'w'), indent=1)
+json.dump(res, open(ROOT + '/data/scribe_fractions.json', 'w'), indent=1)

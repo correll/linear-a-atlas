@@ -1,5 +1,6 @@
 """Suffix pairs (w and w-X both attested) in Linear A vs Linear B, each against pseudo-vocabularies made by
 shuffling signs among words of the same length position by position (keeps positional sign frequencies)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import random, collections, json
 import numpy as np
 import aegean
@@ -47,4 +48,4 @@ def run(V, name, n=200):
 VA = vocab('lineara'); VB = vocab('damos')
 res = [run(VA, 'Linear A', 10000), run(vocab('damos', 'KN'), 'Linear B Knossos', 10000), run(vocab('damos', 'PY'), 'Linear B Pylos', 10000)]
 for r in res: r['top'] = sorted(r['top'], key=lambda x: x['p'])[:12]
-json.dump(res, open('/home/claude/linear-a-atlas/data/suffix_lb.json', 'w'), indent=1, ensure_ascii=False)
+json.dump(res, open(ROOT + '/data/suffix_lb.json', 'w'), indent=1, ensure_ascii=False)

@@ -1,6 +1,7 @@
 """Do goods given to the same entry stand in fixed proportions (ration scales)?
 For each pair of commodities recorded together within one entry (word + goods + numbers), compare the
 spread of log-ratios with the spread when each commodity's quantities are shuffled across entries."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, random, collections, math
 import numpy as np
 import aegean
@@ -52,4 +53,4 @@ for (a, b), L in pairs.items():
                     examples=[(i, x, y) for i, x, y in L[:6]]))
 res.sort(key=lambda r: r["p"])
 for r in res: print(r["pair"], r["entries"], r["ratio_median"], r["sd_log_ratio"], r["null_sd"], r["p"], r["examples"][:3])
-json.dump(dict(entries=len(entries), multi_commodity_entries=len(multi), pairs=res), open("/home/claude/linear-a-atlas/data/ration_ratios.json", "w"), indent=1)
+json.dump(dict(entries=len(entries), multi_commodity_entries=len(multi), pairs=res), open(ROOT + "/data/ration_ratios.json", "w"), indent=1)

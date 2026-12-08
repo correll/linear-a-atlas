@@ -1,9 +1,10 @@
 """Replication of 'Linear A names in Knossos Linear B' on the SigLA transcription: Linear A word types
 (3+ signs) found letter for letter in Knossos / Pylos Linear B, against shuffled sign values."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, random
 import numpy as np
 import aegean
-O = json.load(open('/home/claude/linear-a-atlas/data/objects.json'))
+O = json.load(open(ROOT + '/data/objects.json'))
 LA = set()
 for o in O:
     for w in (o.get('sigla_reading') or '').split():

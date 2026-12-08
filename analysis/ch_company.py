@@ -1,6 +1,7 @@
 """H28: does Cretan Hieroglyphic, read with Davis's (2026, Table 9.2) CH->Linear A homomorph values, show the same
 sign-company structure as Linear A? Correlation of similarity matrices over the mapped signs (Mantel, labels
 permuted), with Linear A cut to the CH size as a ceiling and Linear B as a different-language comparison."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import re, json, random, collections
 import numpy as np
 import aegean
@@ -62,4 +63,4 @@ for i in range(5):
     CH2 = [[m2.get(x, 'ch' + x) for x in s] for s in seqs]
     res['CH with values shuffled among the mapped signs vs Linear A (5 draws)'].append(mantel(CH2, WA, signs, 500))
 print(json.dumps(res, indent=0))
-json.dump(res, open('/home/claude/linear-a-atlas/data/ch_company.json', 'w'), indent=1)
+json.dump(res, open(ROOT + '/data/ch_company.json', 'w'), indent=1)

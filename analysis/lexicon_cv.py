@@ -4,6 +4,7 @@ gets the goods category most over-represented on its training documents (share >
 its held-out documents (share carrying that goods sign, minus that sign's base rate there). Null: the same guesses
 reassigned at random among the guessed words (10,000 draws per split). Linear B (Knossos + Pylos) is the positive
 control, run on random tablet subsets of Linear A's size. Writes data/lexicon_cv.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections, random, sys
 import numpy as np, aegean
 CAT = {"grain": {"GRA", "HORD", "FAR"}, "oil": {"OLE"}, "wine": {"VIN"}, "figs": {"NI"}, "olives": {"OLIV"},
@@ -57,4 +58,4 @@ out["Linear B (Knossos + Pylos), subsets of Linear A's size"] = dict(documents=l
     median_excess=float(np.median([r["excess"] for r in rr])), median_p=float(np.median([r["p"] for r in rr])), significant=sum(r["p"] < 0.05 for r in rr), runs=rr)
 print("Linear B", {k: v for k, v in out["Linear B (Knossos + Pylos), subsets of Linear A's size"].items() if k != "runs"})
 for r in R[:3]: print(r["examples"])
-json.dump(out, open("/home/claude/linear-a-atlas/data/lexicon_cv.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/lexicon_cv.json", "w"), indent=1, ensure_ascii=False)

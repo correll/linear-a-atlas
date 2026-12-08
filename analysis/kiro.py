@@ -1,5 +1,6 @@
 """After KI-RO, are the entries unit entries (1 each) - like a list of persons owing one unit -
 more than other entries on the same kind of documents?"""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, random
 import aegean
 from scipy.stats import fisher_exact
@@ -24,4 +25,4 @@ odds, p = fisher_exact([[a1, len(after) - a1], [o1, len(other) - o1]], alternati
 res = dict(after_kiro=len(after), after_kiro_ones=a1, other=len(other), other_ones=o1, odds=round(odds, 2), p=p, tablets=per)
 print(json.dumps(res, indent=1))
 # KU-RO after KI-RO equals count of persons?
-json.dump(res, open("/home/claude/linear-a-atlas/data/kiro.json", "w"), indent=1)
+json.dump(res, open(ROOT + "/data/kiro.json", "w"), indent=1)

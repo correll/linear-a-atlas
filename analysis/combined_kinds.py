@@ -5,9 +5,10 @@ kinds of the words in the same lists). Labelled words are fixed; all other words
 nothing changes. Evaluation: each labelled word is hidden in turn (leave-one-out), against kinds shuffled among the
 labelled words (10,000); and the whole procedure on a scrambled corpus (word tokens shuffled among word slots).
 Kinds: person, place, transaction, religious (the kinds with outside labels). Writes data/combined_kinds.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, sys
 import numpy as np
-src = open("/home/claude/linear-a-atlas/analysis/roles3.py").read(); PRE = src[:src.index("X = [(w, k) for w, k in lab.items()")]
+src = open(ROOT + "/analysis/roles3.py").read(); PRE = src[:src.index("X = [(w, k) for w, k in lab.items()")]
 K = ["person", "place", "transaction", "religious"]
 def build(scramble=False, seed=7):
     g = {"__name__": "x"}
@@ -74,4 +75,4 @@ out["kinds, words with evidence (2+ uses or list mates)"] = dict(collections.Cou
 out["words used once on offering objects, kind left open"] = sum(1 for w in lex if lex[w] == "unknown" and w in VOT)
 out["lexicon"] = lex
 print(out["kinds, all words (lam 1)"]); print(out["kinds, words with evidence (2+ uses or list mates)"])
-json.dump(out, open("/home/claude/linear-a-atlas/data/combined_kinds.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/combined_kinds.json", "w"), indent=1, ensure_ascii=False)

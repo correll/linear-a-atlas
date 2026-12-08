@@ -1,8 +1,9 @@
 """Kober-style minimal pairs by position in the word (initial / medial / final), Linear A and Knossos tablets drawn to
 Linear A's vocabulary size; then the final-sign pairs that keep their consonant. Numbers quoted in the 'kober' finding."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys,io,contextlib,random,collections,re
-sys.path.insert(0,'/home/claude/linear-a-atlas/analysis'); sys.path.insert(0,'/home/claude/linear-a-atlas/analysis/robust')
-exec(open('/home/claude/linear-a-atlas/analysis/robust/rb_kober.py').read().split('A = run(')[0])
+sys.path.insert(0,ROOT + '/analysis'); sys.path.insert(0,ROOT + '/analysis/robust')
+exec(open(ROOT + '/analysis/robust/rb_kober.py').read().split('A = run(')[0])
 import aegean
 def run_pos(V,pos,n=10000):
     V={w for w in V if all(cv(s) for s in w)}

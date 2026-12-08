@@ -1,5 +1,6 @@
 """Method check on a third syllabary: Cypriot (Greek). Leave-one-out closest-context sign: same consonant /
 same vowel rates against frequency-stratified shuffles; Linear A and Linear B cut to the Cypriot size."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, re, collections
 import numpy as np
 import aegean
@@ -44,4 +45,4 @@ for name, W in (('Linear A', WA), ('Linear B Knossos', WB)):
     runs = [test(random.Random(i).sample(W, len(WC)), rng, reps=500) for i in range(5)]
     res[name + ', 5 samples of %d words' % len(WC)] = {k: {m: round(float(np.mean([r[k][m] for r in runs])), 3) for m in ('observed', 'null', 'p')} for k in ('consonant', 'vowel')}
 for k, v in res.items(): print(k, v)
-json.dump(res, open('/home/claude/linear-a-atlas/data/company_cypriot.json', 'w'), indent=1)
+json.dump(res, open(ROOT + '/data/company_cypriot.json', 'w'), indent=1)

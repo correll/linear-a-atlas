@@ -3,13 +3,14 @@ recovering nothing). Add an anchor the search cannot game: the usage fit of each
 profiles learned on the reference archive) and the kinds' expected frequencies. Objective = global slot-fit score
 + beta x mean usage log-likelihood + gamma x (minus the distance between the assigned kind mix and the reference
 mix). Blind Greek test (Pylos -> Knossos at full size), start from the usage model's nearest kinds."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, sys, math
 import numpy as np
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis")
+sys.path.insert(0, ROOT + "/analysis")
 import doc_score as DS
 from lb_gold import GOLD
-src = open("/home/claude/linear-a-atlas/analysis/meaning_search.py").read(); exec(src[:src.index("rng = random.Random(8)")])
-exec(open("/home/claude/linear-a-atlas/analysis/score_search.py").read().split("out = {}")[0].split("from lb_gold import GOLD")[1])
+src = open(ROOT + "/analysis/meaning_search.py").read(); exec(src[:src.index("rng = random.Random(8)")])
+exec(open(ROOT + "/analysis/score_search.py").read().split("out = {}")[0].split("from lb_gold import GOLD")[1])
 PYd = DS.docs("damos", lambda i: i[:2] == "PY"); KNd = DS.docs("damos", lambda i: i[:2] == "KN")
 P, Ps = DS.learn_slots(PYd, GOLD)
 mu, var, T = learn(docs_of("damos", lambda i: i[:2] == "PY"), GOLD)
@@ -49,4 +50,4 @@ for beta, gamma in ((0, 0), (0.5, 0), (1, 0), (1, 1), (2, 1)):
     print(beta, gamma, res[f"beta {beta}, gamma {gamma}"])
 res["slot score of the gold kinds"] = round(gscore([doc_s(d, {w: GOLD[w] for w in words}, P, Ps) for d in docs]), 3)
 print(res["slot score of the gold kinds"])
-json.dump(res, open("/home/claude/linear-a-atlas/data/score_search_prior.json", "w"), indent=1)
+json.dump(res, open(ROOT + "/data/score_search_prior.json", "w"), indent=1)

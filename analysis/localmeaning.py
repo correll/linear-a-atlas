@@ -1,6 +1,7 @@
 """H-b (local meaning): words found at two or more sites — do they keep company with different goods at
 different sites more than sampling noise allows? Calibrated on Linear B (Knossos vs Pylos vs Thebes),
 where one language and one administration make a single meaning the null."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, math
 import numpy as np
 import aegean
@@ -58,4 +59,4 @@ out = dict(linear_a=test(occ_la), linear_b=test(occ_lb, n=10000))
 for k in ("linear_a", "linear_b"):
     print(k, {x: out[k][x] for x in ("words", "mean_divergence", "null_mean", "p")})
 for r in out["linear_a"]["per_word"][:12]: print(r["word"], r["occurrences"], r["sites"], r["divergence"], r["null"], r["p"], r["profile"])
-json.dump(out, open("/home/claude/linear-a-atlas/data/local_meaning.json", "w"), ensure_ascii=False, indent=1)
+json.dump(out, open(ROOT + "/data/local_meaning.json", "w"), ensure_ascii=False, indent=1)

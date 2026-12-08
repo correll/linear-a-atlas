@@ -2,6 +2,7 @@
 Mycenaean readings. Same features (minus offering objects, which Linear B lacks), same nearest-centroid
 leave-one-out, then subsets of Linear A's size and mix (16 persons where 18, 10 places, 9 transaction, 5 religious).
 Writes data/roles3_lb.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, random
 import numpy as np, aegean
 rng = random.Random(7)
@@ -54,4 +55,4 @@ acc = [s[0] for s in subs]; nul = [s[1] for s in subs]; sig = sum(s[2] < 0.05 fo
 print("matched: mean acc", np.mean(acc), "range", min(acc), max(acc), "shuffled", np.mean(nul), "p<0.05 in", sig, "of 200")
 json.dump(dict(labels=dict(collections.Counter(k for _, k in X)), full=dict(accuracy=full[0], shuffled=full[1], p=full[2]),
                matched=dict(mean_accuracy=float(np.mean(acc)), min=min(acc), max=max(acc), shuffled=float(np.mean(nul)), significant_of_200=sig)),
-          open("/home/claude/linear-a-atlas/data/roles3_lb.json", "w"), indent=1)
+          open(ROOT + "/data/roles3_lb.json", "w"), indent=1)

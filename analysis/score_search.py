@@ -5,9 +5,10 @@ Blind Greek test: slot fit learned from Pylos gold kinds; Knossos words start fr
 commonest kind) and the search runs; recovery is checked against Knossos gold. Linear A: each outside-labelled word
 is hidden in turn (slot fit re-learned without it), the search runs from the usage model's kinds, and the hidden
 word's final kind is compared with its label. Writes data/score_search.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, sys, math
 import numpy as np
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis")
+sys.path.insert(0, ROOT + "/analysis")
 import doc_score as DS
 from lb_gold import GOLD
 MINW = 4
@@ -69,8 +70,8 @@ for start in ("random kinds", "commonest kind"):
         after_search=round(float(np.mean([a[1] for a in accs])), 3), score_after=round(float(np.mean([a[2] for a in accs])), 3), score_of_gold_kinds=round(gg, 3))
     print(start, out[f"Pylos -> Knossos, start from {start}"])
 # ---- Linear A, leave one labelled word out
-LAB = json.load(open("/home/claude/linear-a-atlas/data/roles3.json"))["labelled"]
-lex = json.load(open("/home/claude/linear-a-atlas/data/combined_kinds.json"))["lexicon"]
+LAB = json.load(open(ROOT + "/data/roles3.json"))["labelled"]
+lex = json.load(open(ROOT + "/data/combined_kinds.json"))["lexicon"]
 DA = DS.docs("lineara"); docsA, whereA = prepare(DA, MINW)
 base = {w: k for w, k in lex.items() if k != "unknown"}
 hits, n, rows = 0, 0, {}
@@ -87,4 +88,4 @@ for _ in range(10000): rng.shuffle(Pp); nl.append(np.mean([a == b for a, b in zi
 out["Linear A, leave-one-out (labelled words in documents of 4+ words)"] = dict(words=n, accuracy=round(acc, 3), shuffled=round(float(np.mean(nl)), 3),
     p=float((sum(x >= acc for x in nl) + 1) / 10001), predictions=rows)
 print(out["Linear A, leave-one-out (labelled words in documents of 4+ words)"])
-json.dump(out, open("/home/claude/linear-a-atlas/data/score_search.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/score_search.json", "w"), indent=1, ensure_ascii=False)

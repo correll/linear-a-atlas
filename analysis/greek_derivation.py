@@ -1,6 +1,7 @@
 """Direction 1, second step: Linear A words (2+ signs) that occur in Knossos Linear B with one extra sign added at the
 end (Greek suffixes and enclitics: -jo, -ja adjectives, -u, -de 'to', -qe 'and', -o ...). Counts per added sign against
 Linear A sign values shuffled (2,000 draws); exact matches left out."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import collections, random, json, re
 import numpy as np, aegean
 rng = random.Random(23)
@@ -41,4 +42,4 @@ for site, V in (("Knossos", KN), ("Pylos", PY)):
     tot = sum(obs.values()); texp = sum(np.mean(v) for v in null.values())
     res[site] = dict(total=tot, expected=round(float(texp), 1), rows=rows)
     print(site, tot, round(texp, 1)); [print("  ", r) for r in rows[:8]]
-json.dump(res, open("/home/claude/linear-a-atlas/data/greek_derivation.json", "w"), indent=1, ensure_ascii=False)
+json.dump(res, open(ROOT + "/data/greek_derivation.json", "w"), indent=1, ensure_ascii=False)

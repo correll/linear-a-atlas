@@ -1,8 +1,9 @@
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections, random, sys
 import numpy as np
-src = open("/home/claude/linear-a-atlas/analysis/suffix_lb.py").read(); exec(src[:src.index("def run(")])
+src = open(ROOT + "/analysis/suffix_lb.py").read(); exec(src[:src.index("def run(")])
 SY = re.compile(r"^([A-Z]*?)([AEIOU])[₂₃]?$"); N = 10000
-O = json.load(open("/home/claude/linear-a-atlas/data/objects.json"))
+O = json.load(open(ROOT + "/data/objects.json"))
 V = set()
 for o in O:
     for w in (o.get("sigla_reading") or "").split():

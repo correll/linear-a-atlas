@@ -1,8 +1,9 @@
 """Leave-series-out check for the sign-company finding, on the main corpus (pyaegean) and on SigLA."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, random
 import numpy as np
-exec(open('/home/claude/linear-a-atlas/analysis/sign_value_knn.py').read().split("WA = words")[0])
-O = json.load(open('/home/claude/linear-a-atlas/data/objects.json'))
+exec(open(ROOT + '/analysis/sign_value_knn.py').read().split("WA = words")[0])
+O = json.load(open(ROOT + '/data/objects.json'))
 WS = [[x.upper() for x in w.split('-')] for o in O for w in (o.get('sigla_reading') or '').split()]
 WS = [s for s in WS if len(s) >= 2 and all(re.match(r'^[A-Z]+[₂₃]?$', x) or x.startswith('*') for x in s)]
 for name, W in (('main', words('lineara')), ('SigLA', WS)):

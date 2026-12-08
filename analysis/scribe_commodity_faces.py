@@ -1,9 +1,10 @@
 """Re-check of 'Scribes lean towards particular goods' with the faces of one tablet merged into one document
 (faces share hand and often goods, so counting them separately inflates the association).
 MI between hand and commodity over (tablet, commodity) pairs; goods sets shuffled among tablets of the same site."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, random, math, re
 import numpy as np
-O = [o for o in json.load(open('/home/claude/linear-a-atlas/data/objects.json')) if o.get('object') == 'Tablet' and o.get('scribe') and o.get('commodities')]
+O = [o for o in json.load(open(ROOT + '/data/objects.json')) if o.get('object') == 'Tablet' and o.get('scribe') and o.get('commodities')]
 base = lambda k: re.sub(r'[a-e]$', '', k.split('+')[0])
 def build(merge):
     D = {}
@@ -31,4 +32,4 @@ for merge in (False, True):
     nl = np.array(nl); key = 'faces merged' if merge else 'faces separate'
     out[key] = dict(documents=len(docs), mi=round(obs, 3), null=round(float(nl.mean()), 3), p=round(float(((nl >= obs).sum() + 1) / 10001), 4))
     print(key, out[key])
-json.dump(out, open('/home/claude/linear-a-atlas/data/scribe_commodity_faces.json', 'w'), indent=1)
+json.dump(out, open(ROOT + '/data/scribe_commodity_faces.json', 'w'), indent=1)

@@ -1,7 +1,8 @@
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json,re
-O=[o['id'] for o in json.load(open('/home/claude/linear-a-atlas/data/objects.json'))]
+O=[o['id'] for o in json.load(open(ROOT + '/data/objects.json'))]
 OU={o.upper() for o in O}
-L={r['id']:r for r in json.load(open('/home/claude/linear-a-atlas/data/literature.json'))}
+L={r['id']:r for r in json.load(open(ROOT + '/data/literature.json'))}
 R=json.load(open('missing_candidates.json'))
 def present(i):
     k=re.sub(r'\W','',i).upper()
@@ -25,5 +26,5 @@ NOTES={'KH Wc 2126':'Hallager & Andreadaki-Vlazaki 2018 (Kadmos 57): possible we
  'THE Zb 14':"Del Freo's 2016-2021 survey says the Akrotiri lamp graffito was numbered Zb 15 by its editors (Tzachili & Karnava 2016) but is better classed Zb 14, with a doubtful reading AB 09-A 332. The corpus's THE Zb 15 reads RE-SA 2 on a clay vessel: check whether these are the same object."}
 for c in out['cited_but_missing']:
     if c['id'] in NOTES: c['note']=NOTES[c['id']]
-json.dump(out,open('/home/claude/linear-a-atlas/data/missing_docs.json','w'),ensure_ascii=False,indent=1)
+json.dump(out,open(ROOT + '/data/missing_docs.json','w'),ensure_ascii=False,indent=1)
 print(len(cands),[c['id'] for c in cands])

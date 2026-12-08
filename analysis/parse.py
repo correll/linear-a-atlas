@@ -1,4 +1,5 @@
-import sys; sys.path.insert(0, '/home/claude/linear-a-atlas/analysis'); from support import support  # Zakros tablets fix
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
+import sys; sys.path.insert(0, ROOT + '/analysis'); from support import support  # Zakros tablets fix
 import json, collections, aegean
 W = {w['word'] for w in json.load(open('out/words.json'))}
 PRE = ['A', 'I', 'JA', 'U']

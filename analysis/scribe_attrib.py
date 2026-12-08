@@ -1,10 +1,11 @@
 """Multi-modal scribe attribution (faces of the same tablet are never matched with each other) at Haghia Triada: can a tablet's hand be guessed from its words, its goods
 and its size? Leave-one-out nearest-neighbour accuracy over hands with 3+ tablets, against hands shuffled.
 Too weak to suggest hands for unattributed tablets."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, random, math
 import numpy as np
 import aegean
-O = {o['id']: o for o in json.load(open('/home/claude/linear-a-atlas/data/objects.json'))}
+O = {o['id']: o for o in json.load(open(ROOT + '/data/objects.json'))}
 T = {}
 for d in aegean.load('lineara'):
     o = O.get(d.id, {})
@@ -38,4 +39,4 @@ null = np.array(null)
 print('tablets', len(lab), 'hands', len({truth[k] for k in lab}), 'LOO accuracy', round(obs, 3), 'chance', round(float(null.mean()), 3), 'p', ((null >= obs).sum() + 1) / 10001)
 # which features carry it? words only
 json.dump(dict(tablets=len(lab), hands=len({truth[k] for k in lab}), loo_accuracy=round(obs, 3), chance=round(float(null.mean()), 3), p=round(float(((null >= obs).sum() + 1) / 10001), 4),
-               note='Faces of one tablet are not matched with each other; allowing that gives 31%, an artefact.'), open('/home/claude/linear-a-atlas/data/scribe_attrib.json', 'w'), indent=1)
+               note='Faces of one tablet are not matched with each other; allowing that gives 31%, an artefact.'), open(ROOT + '/data/scribe_attrib.json', 'w'), indent=1)

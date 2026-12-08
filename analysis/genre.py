@@ -1,6 +1,7 @@
 """Genre side-by-side: Linear B Knossos Fp oil-offering lists (to deities) vs Linear A commodity lists.
 Signature of an offering list: a few recipients recur on most tablets, with small fractional amounts."""
-import sys; sys.path.insert(0, '/home/claude/linear-a-atlas/analysis'); from support import support  # Zakros tablets fix
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
+import sys; sys.path.insert(0, ROOT + '/analysis'); from support import support  # Zakros tablets fix
 import json, collections, aegean, re
 # KN Fp(1) 1, 5, 6, 7, 13, 14, 15, 16, 18, 48 and Fp(2) 354, 363 (LiBER); recipients only, month names removed
 FP = {

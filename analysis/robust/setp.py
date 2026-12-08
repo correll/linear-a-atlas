@@ -1,8 +1,9 @@
 """Change text in one 'numbers' row of a finding (data/findings.json and its source file in analysis/findings/),
 and log the p-value change in data/perm10k.json. Usage: setp(fid, label_prefix, old_text, new_text, old_p, new_p, nperm, script)"""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, glob, sys
-sys.path.insert(0, "/home/claude/linear-a-atlas/analysis/robust"); from perm10k import log
-ROOT = "/home/claude/linear-a-atlas/"
+sys.path.insert(0, ROOT + "/analysis/robust"); from perm10k import log
+ROOT = ROOT + "/"
 def _apply(F, fid, lab, old, new):
     n_hit = 0
     for f in F:

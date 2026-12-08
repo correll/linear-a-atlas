@@ -1,10 +1,11 @@
 """Replication of the sign-company test on the SigLA transcription (objects.json 'sigla_reading'):
 does a sign's closest-context sign share its Linear B consonant more than frequency-stratified shuffles?"""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, random, sys
 import numpy as np
 sys.argv = ['x']
-exec(open('/home/claude/linear-a-atlas/analysis/sign_value_knn.py').read().split("WA = words")[0])
-O = json.load(open('/home/claude/linear-a-atlas/data/objects.json'))
+exec(open(ROOT + '/analysis/sign_value_knn.py').read().split("WA = words")[0])
+O = json.load(open(ROOT + '/data/objects.json'))
 W = []
 for o in O:
     for w in (o.get('sigla_reading') or '').split():

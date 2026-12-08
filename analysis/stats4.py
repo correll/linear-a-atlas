@@ -5,11 +5,12 @@
 (b) Power: how the evidence grows with the corpus. Subsample documents, count words seen 3+ times
     (the ones we can classify), extrapolate, and measure which kinds of find add most per document.
 """
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, random, collections, math
 import numpy as np
 import aegean
 rng = random.Random(21)
-O = {o["id"]: o for o in json.load(open("/home/claude/linear-a-atlas/data/objects.json"))}
+O = {o["id"]: o for o in json.load(open(ROOT + "/data/objects.json"))}
 EAST = {"Zakros", "Palaikastro", "Petras", "Sitia", "Mokhilos", "Pseira", "Gournia", "Prassa", "Psykhro"}
 WEST = {"Khania", "Armenoi", "Apodoulou", "Sybrita (Thronos Kefala)", "Kythera", "Kardamoutsa", "Vrysinas", "Nerokurou"}
 def region(site, rgn):

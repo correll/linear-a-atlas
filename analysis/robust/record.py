@@ -1,7 +1,8 @@
 """Record one robustness check for a finding in data/robustness.json.
 verdict: holds | weakens | fails | n/a ; detail: one plain sentence with the numbers."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, os, datetime
-P = "/home/claude/linear-a-atlas/data/robustness.json"
+P = ROOT + "/data/robustness.json"
 def record(fid, check, verdict, detail, script=""):
     R = json.load(open(P)) if os.path.exists(P) else {}
     L = R.setdefault(fid, [])

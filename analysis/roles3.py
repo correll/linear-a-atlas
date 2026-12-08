@@ -5,10 +5,11 @@ or matched to Linear B place names; transaction terms and religious words = publ
 the Linear A corpus): share followed by a number / by a commodity sign, share of first and last position, share of
 '1' among its numbers, number of sites, share on offering objects, word length, final -RE/-RU. Leave-one-out
 nearest-centroid classification against labels shuffled (5,000 draws). Writes data/roles3.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections, random, math
 import numpy as np, aegean
 rng = random.Random(3)
-K = json.load(open("/home/claude/linear-a-atlas/data/knowledge.json"))
+K = json.load(open(ROOT + "/data/knowledge.json"))
 F = K["facts"]
 lab = {}
 for f in F:
@@ -20,7 +21,7 @@ for f in F:
     if f["layer"] == "literature" and f["p"] == "means" and any(k in str(f["o"]) for k in ("total", "deficit", "owed", "balance", "assessment")): lab[s[2:]] = "transaction"
     if f["layer"] == "literature" and f["p"] == "function" and "libation" in str(f["o"]): lab[s[2:]] = "religious"
 # features from the corpus
-docs = list(aegean.load("lineara")); O = {o["id"]: o for o in json.load(open("/home/claude/linear-a-atlas/data/objects.json"))}
+docs = list(aegean.load("lineara")); O = {o["id"]: o for o in json.load(open(ROOT + "/data/objects.json"))}
 st = collections.defaultdict(lambda: dict(n=0, num=0, log=0, first=0, last=0, ones=0, nums=0, sites=set(), vot=0))
 for d in docs:
     toks = [t for t in d.tokens if t.kind.value != "separator"]
@@ -66,5 +67,5 @@ for w, s in st.items():
     d = sorted((float(np.linalg.norm(v - c)), k) for k, c in cents.items())
     pred[w] = dict(kind=d[0][1], margin=round(d[1][0] - d[0][0], 2), uses=s["n"])
 json.dump(dict(labels=dict(collections.Counter(Y)), accuracy=round(acc, 3), shuffled=round(float(np.mean(null)), 3), majority=round(base, 3), p=round(p, 4),
-               labelled=dict(X), predictions=dict(sorted(pred.items(), key=lambda x: -x[1]["margin"]))), open("/home/claude/linear-a-atlas/data/roles3.json", "w"), indent=1, ensure_ascii=False)
+               labelled=dict(X), predictions=dict(sorted(pred.items(), key=lambda x: -x[1]["margin"]))), open(ROOT + "/data/roles3.json", "w"), indent=1, ensure_ascii=False)
 print(sorted(pred.items(), key=lambda x: -x[1]["margin"])[:25])

@@ -2,9 +2,10 @@
 faces merged), at 10,000 draws. Two nulls: (1) corpus — each tablet's amounts drawn from all entries of each
 commodity; (2) re-pairing — the tablets' own amounts kept, the second commodity's amounts shuffled among tablets.
 Writes data/ration_pertablet.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, math, random, re, json, collections
 import numpy as np
-src = open("/home/claude/linear-a-atlas/analysis/ratios.py").read().split("# quantities by commodity")[0]
+src = open(ROOT + "/analysis/ratios.py").read().split("# quantities by commodity")[0]
 exec(src)
 pool = collections.defaultdict(list)
 for _i, _e in entries:
@@ -31,4 +32,4 @@ for key in (("GRA", "OLE"), ("NI", "VIN"), ("CYP", "NI"), ("*304", "OLE"), ("GRA
              corpus_null=round(float(n1.mean()), 2), p_corpus=round(float(((n1 <= sd).sum() + 1) / (N + 1)), 5),
              repair_null=round(float(n2.mean()), 2), p_repair=round(float(((n2 <= sd).sum() + 1) / (N + 1)), 5))
     out.append(r); print(r)
-json.dump(out, open("/home/claude/linear-a-atlas/data/ration_pertablet.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/ration_pertablet.json", "w"), indent=1)

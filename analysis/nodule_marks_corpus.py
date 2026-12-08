@@ -2,10 +2,11 @@
 seal from Younger/CMS). Replaces the earlier count on the DBAS 'marks' field, whose numbers are not nodule
 counts. Tests: (1) distinct marks per seal vs marks shuffled among nodules; (2) whether busy seals using the
 KU/KA/SI/RO set use them in the same proportions (chi-square)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, random
 import numpy as np
 from scipy.stats import chi2_contingency
-O = [o for o in json.load(open('/home/claude/linear-a-atlas/data/objects.json')) if o['object'] == 'Nodule' and o.get('seal') and o['site'] == 'Haghia Triada']
+O = [o for o in json.load(open(ROOT + '/data/objects.json')) if o['object'] == 'Nodule' and o.get('seal') and o['site'] == 'Haghia Triada']
 rows = []
 for o in O:
     r = (o.get('words') or o.get('reading') or '').strip()
@@ -29,7 +30,7 @@ out = dict(nodules=len(R), seals=len(seals), marks=dict(collections.Counter(ms).
            kukasiro_homogeneity=dict(seals=busy, table=T.tolist(), chi2=round(float(chi), 1), p=float(p), cramers_v=round(float(np.sqrt(chi / (T.sum() * (min(T.shape) - 1)))), 3)),
            busy_seals={s: dict(per[s].most_common()) for s in seals if sum(per[s].values()) >= 10})
 print(json.dumps({k: v for k, v in out.items() if k != 'busy_seals'}, indent=0))
-json.dump(out, open('/home/claude/linear-a-atlas/data/nodule_marks.json', 'w'), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + '/data/nodule_marks.json', 'w'), indent=1, ensure_ascii=False)
 # replication on the DBAS-HTC nodule-level catalogue (ht_catB: range of nodules, sign, count, CMS seal)
 dper = collections.defaultdict(collections.Counter)
 for line in open('/home/claude/dl/dbas/ht_catB.txt'):
@@ -42,4 +43,4 @@ dbusy = [s for s, c in dper.items() if sum(c[m] for m in M) >= 10 and max(c[m] f
 DT = np.array([[dper[s][m] for m in M] for s in dbusy]); dchi, dp, _, _ = chi2_contingency(DT)
 print('DBAS', dbusy, round(float(dchi), 1), dp)
 out['kukasiro_homogeneity_dbas'] = dict(seals=dbusy, table=DT.tolist(), chi2=round(float(dchi), 1), p=float(dp))
-json.dump(out, open('/home/claude/linear-a-atlas/data/nodule_marks.json', 'w'), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + '/data/nodule_marks.json', 'w'), indent=1, ensure_ascii=False)

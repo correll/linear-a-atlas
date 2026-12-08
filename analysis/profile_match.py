@@ -7,6 +7,7 @@ pure vowel or not. Distance = sum of Jensen-Shannon divergences.
 Positive control: Linear B words (all sites, and Knossos alone) at Linear A's vocabulary size, 1,000 resamples each:
 how often is a Greek list the closest? Two Greek lists: the independent 2,000-word Ancient Greek list, and the
 Linear-B-derived list (biased toward the archives' vocabulary). Writes data/profile_match.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import sys, os, random, collections, json
 import numpy as np
 sys.argv = sys.argv[:1] + sys.argv[1:]
@@ -61,4 +62,4 @@ if __name__ == "__main__":
     res["lexicon_vowels"] = {k: [round(x, 3) for x in LP[k][0]] for k in names}
     res["corpus_vowels"] = {lab: [round(x, 3) for x in profile(vocab_syl(pool))[0]] for lab, pool in pools.items()}
     json.dump(dict(draws=N, merge_o_u=MERGE_OU, feature_set=FEATS, features="vowels, consonant class, final vowel, length, vowel-initial", results=res),
-              open("/home/claude/linear-a-atlas/data/profile_match%s.json" % (("_ou" if MERGE_OU else "") + ("" if FEATS == [0, 1, 2, 3, 4] else "_f" + "".join(map(str, FEATS)))), "w"), indent=1, ensure_ascii=False)
+              open(ROOT + "/data/profile_match%s.json" % (("_ou" if MERGE_OU else "") + ("" if FEATS == [0, 1, 2, 3, 4] else "_f" + "".join(map(str, FEATS)))), "w"), indent=1, ensure_ascii=False)

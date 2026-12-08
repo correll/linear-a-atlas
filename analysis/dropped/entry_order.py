@@ -4,6 +4,7 @@ the other word varies (a name). Count, for two-word entries, whether the recurri
 Linear A (all documents) vs Linear B (Knossos + Pylos), where Greek puts most qualifiers after the name
 ('X ka-ke-u' smith, 'ko-wo me-zo-e' older boys). Null for the share: entries' word order flipped at random
 (10,000 draws) is 50%; the test is binomial plus a tablet-level check. Writes data/entry_order.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, re, collections, random
 import numpy as np, aegean
 from scipy.stats import binomtest
@@ -38,4 +39,4 @@ for k, v in out.items(): print(k, v)
 ex = entries("lineara", lambda i: True)
 out["linear_a_examples"] = [(i, E) for i, E in ex][:25]
 print(out["linear_a_examples"][:12])
-json.dump(out, open("/home/claude/linear-a-atlas/data/entry_order.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/entry_order.json", "w"), indent=1, ensure_ascii=False)

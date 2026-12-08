@@ -1,6 +1,7 @@
 """Assign Linear A words to roles from how they are used, seeded with known cases; leave-one-out validation
 and a scrambled-feature control."""
-import sys; sys.path.insert(0, '/home/claude/linear-a-atlas/analysis'); from support import support  # Zakros tablets fix
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
+import sys; sys.path.insert(0, ROOT + '/analysis'); from support import support  # Zakros tablets fix
 import aegean, collections, math, random, json, statistics
 docs=list(aegean.load('lineara'))
 REL=('Stone vessel','Metal object','Stone object'); SEAL=('Nodule','Roundel','Sealing')
