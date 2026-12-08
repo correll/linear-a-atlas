@@ -68,8 +68,8 @@ Owner's three standing tasks, worked on independently:
   - [ ] Add missing well-known items: single-sign words (TE, KU …) and KU-DO-NI; meaning_check facts for all.
   - [~] Re-examine the bench misses: KI-RO stands inside lists after an entry's quantity (a sub-amount the rules do not encode) — needs a rule fixed in advance and tested on Linear B (o-pe-ro); SU-KI-RI-TA has one use (Phaistos, within 30 km of Sybrita): too rare to judge; I-DA's 5 uses are all farther than 30 km from Mount Ida.
 - [ ] **B. Turn the list of kinds into a network (relations after 'kind'; test each on Linear B first).**
-  - [ ] Belongs-to: heading → entries → total on each document (persons/goods under a place, office or person).
-  - [ ] Derivation: X / X-JA (place → 'of that place') pairs, checked against geography; Linear B -i-jo/-i-ja control.
+  - [x] (8 Dec, finding `network`: 1,787 links; heading kind NOT predictable from entry kinds on Linear B) Belongs-to: heading → entries → total on each document (persons/goods under a place, office or person).
+  - [x] (8 Dec: works on Linear B, 20 of 31 bases are places; Linear A has 1 pair) Derivation: X / X-JA (place → 'of that place') pairs, checked against geography; Linear B -i-jo/-i-ja control.
   - [ ] Finer classes inside a kind: words that substitute in the same slot (co-hyponyms), Linear B check.
   - [ ] Opposites and variants: KU-RO vs KI-RO; spelling variants.
   - [ ] Argument frames for transaction words (what stands before and after A-DU, U-MI-NA-SI, KI-RO …).
@@ -91,7 +91,7 @@ Owner's three standing tasks, worked on independently:
   (`~/mnt/Downloads/linear-a-atlas` in that shell); no bundles, no file cards. Python env: `~/venv` (uv; pyaegean
   0.80.0, numpy 2.5.3, scipy, networkx, pandas) — recreate with `uv venv -p 3.12 ~/venv` + `uv pip install` if the
   session is new. Scripts read the repository root from `ATLAS_ROOT` (default `/home/claude/linear-a-atlas`), so run
-  `export ATLAS_ROOT=$PWD` first. device_bash calls stop after 45 s: run long jobs with nohup and poll. Commit
+  `export ATLAS_ROOT=$PWD` first. device_bash calls stop after 45 s and background jobs die when the call ends: vectorise, or split long jobs into chunks that save partial results. Commit
   there; the owner runs `git push`.
 - Site check: local server on port 8765 + Playwright (d3 from `/tmp/d3pkg`).
 

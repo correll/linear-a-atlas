@@ -2528,5 +2528,39 @@
    "proposals_verdicts.json"
   ],
   "updated": "2026-12-08"
+ },
+ {
+  "id": "network",
+  "area": "Words and meanings",
+  "status": "open",
+  "added": "2026-12-08",
+  "title": "From kinds to a network: account structure gives 1,787 links between Linear A words, but only derivation carries meaning, and Linear A has almost no derivation pairs",
+  "claim": "Every account was read as heading → entries → total, giving 1787 links among 547 Linear A words (412 heading→entry, 1277 entry–entry on one document, 98 total→entry). Two kinds of inference from these links were tested on Linear B first. A heading word's kind cannot be told from the kinds of the entries under it (12% against 14% with kinds shuffled, 50 heading words). Derivation pairs (X / X-JA with the last vowel changed, as ko-no-so / ko-no-si-jo) do mark places: 20 of 31 Linear B base words are places against 28 of 160 other words. Linear A has one such pair with a base of 3+ signs (SU-KI-RI-TA / SU-KI-RI-TE-I-JA).",
+  "numbers": [
+   {
+    "label": "Linear B: heading kind from the kinds of its entries (leave-one-out, 10,000 shuffles)",
+    "observed": "12% right",
+    "control": "14% shuffled (p 0.62); commonest kind 30%",
+    "kind": "control"
+   },
+   {
+    "label": "Linear B: base words of X / X-JA, X-JO pairs (3+ signs) that are places",
+    "observed": "20 of 31",
+    "control": "28 of 160 other gold words (p < 0.0001); 20 of 48 places have such a pair",
+    "kind": "control"
+   },
+   {
+    "label": "Linear A: derivation pairs with a base of 3+ signs",
+    "observed": "1 (SU-KI-RI-TA / SU-KI-RI-TE-I-JA)",
+    "control": "Linear B at full size: 201 pairs",
+    "kind": "count"
+   }
+  ],
+  "detail": "The network is useful as a map (who stands with whom, which totals cover which entries; data/word_network.json), but the links themselves do not yet say what words mean. Recurring links (the same pair on 2+ documents) are almost all the fixed lists already known (finding 'wordnet', e.g. KU-NI-SU, SA-RU, DA-ME, DI-DE-RU, MI-NU-TE on HT 86 and 95). The one Linear B-tested inference that works, derivation, finds a place only where Linear A writes an adjective from it, which it almost never does in the surviving texts.",
+  "caveat": "Faces of one tablet are counted as separate documents in the edge list. Entry kinds for Linear A come from outside labels and list spreading only (not from the ending-based models).",
+  "data": [
+   "word_network.json",
+   "derivation_pairs.json"
+  ]
  }
 ]
