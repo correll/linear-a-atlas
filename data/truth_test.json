@@ -1,0 +1,98 @@
+{
+ "splits": [
+  {
+   "gold": -3.725,
+   "search": -3.199,
+   "shuffled": -4.103,
+   "search_moved": 0.757
+  },
+  {
+   "gold": -3.87,
+   "search": -3.53,
+   "shuffled": -4.309,
+   "search_moved": 0.737
+  },
+  {
+   "gold": -3.691,
+   "search": -3.174,
+   "shuffled": -4.034,
+   "search_moved": 0.677
+  },
+  {
+   "gold": -3.802,
+   "search": -3.511,
+   "shuffled": -4.241,
+   "search_moved": 0.695
+  },
+  {
+   "gold": -3.558,
+   "search": -3.187,
+   "shuffled": -3.773,
+   "search_moved": 0.702
+  },
+  {
+   "gold": -3.597,
+   "search": -3.062,
+   "shuffled": -3.935,
+   "search_moved": 0.723
+  },
+  {
+   "gold": -3.492,
+   "search": -2.995,
+   "shuffled": -3.906,
+   "search_moved": 0.717
+  },
+  {
+   "gold": -3.672,
+   "search": -3.29,
+   "shuffled": -3.995,
+   "search_moved": 0.718
+  },
+  {
+   "gold": -3.407,
+   "search": -2.972,
+   "shuffled": -3.85,
+   "search_moved": 0.731
+  },
+  {
+   "gold": -3.532,
+   "search": -3.04,
+   "shuffled": -3.804,
+   "search_moved": 0.721
+  }
+ ],
+ "summary": {
+  "gold": -3.635,
+  "search": -3.196,
+  "shuffled": -3.995,
+  "search_moved": 0.718,
+  "search beats gold on held-out documents": "10 of 10",
+  "anchor curve": {
+   "0.1": {
+    "free_words": 172,
+    "recovery": 0.198,
+    "commonest_kind": 0.248
+   },
+   "0.25": {
+    "free_words": 144,
+    "recovery": 0.219,
+    "commonest_kind": 0.24
+   },
+   "0.5": {
+    "free_words": 96,
+    "recovery": 0.264,
+    "commonest_kind": 0.241
+   },
+   "0.75": {
+    "free_words": 48,
+    "recovery": 0.296,
+    "commonest_kind": 0.263
+   },
+   "0.9": {
+    "free_words": 20,
+    "recovery": 0.31,
+    "commonest_kind": 0.29
+   }
+  }
+ }
+}

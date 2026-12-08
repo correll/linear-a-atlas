@@ -2382,9 +2382,19 @@
     "label": "Step 9: local search on that score, blind on Greek (Pylos slot fit, Knossos words)",
     "observed": "the search raises the score to 0.57 — above the true kinds' 0.38 — while recovering 14% of kinds (chance level)",
     "control": "anchored by each word's usage fit and the expected kind mix: 21% → 24%, score 0.50: the score can be gamed, and the true reading is not its optimum"
+   },
+   {
+    "label": "Step 10, acceptance test on Linear B: do the true kinds predict held-out documents better than kinds found by search? (10 half-splits; slot, next token, goods sign and number size)",
+    "observed": "search kinds -3.196, true kinds -3.635 (log-likelihood per occurrence); search wins 10 of 10",
+    "control": "shuffled kinds -3.995; the search moves 72% of words away from their true kind: usage classes predict usage better than meanings do"
+   },
+   {
+    "label": "How many words must be fixed (anchors) before the search recovers the rest? Linear B, 8 kinds",
+    "observed": "10% anchors: 20%; 50%: 26%; 90%: 31% of free words right",
+    "control": "guessing the commonest kind: 25%, 24%, 29%: usage-based search does not recover kinds even with most words anchored"
    }
   ],
-  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Steps 8–9 built the per-artifact score the owner asked for and showed its central danger: free search makes every artifact 'make sense' better than the true reading does. A usable score must rank the true Greek reading above everything the search finds; that is now the acceptance test for any new score. Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings).",
+  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Steps 8–9 built the per-artifact score the owner asked for and showed its central danger: free search makes every artifact 'make sense' better than the true reading does. A usable score must rank the true Greek reading above everything the search finds; that is now the acceptance test for any new score. Step 10 settles it for usage-based scores: on Greek, kinds chosen by search predict even held-out documents better than the true kinds, and anchoring 90% of words does not let the search recover the rest. 'Making sense' measured by usage cannot single out the true reading; the score needs evidence that only true meanings carry (names found in other archives, places on the map, goods signs, arithmetic, cognates). Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings).",
   "caveat": "Exploratory design: two feature sets were tried (the second adds 'closes a list of 3+' and 'in a list of 3+'); both are reported here and the second is the one in the script. Knossos and Pylos archives hold different series, which itself makes transfer hard; Linear A's outside labels are few (22 words with 2+ uses).",
   "data": [
    "meaning_search",
@@ -2396,7 +2406,8 @@
    "formula_slot2",
    "doc_score_min4",
    "score_search",
-   "score_search_prior"
+   "score_search_prior",
+   "truth_test"
   ]
  }
 ]
