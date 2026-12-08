@@ -1,0 +1,253 @@
+{
+ "linear_b": {
+  "documents": 2201,
+  "keyed_words_3plus": 216,
+  "base_rate_goods_word": 0.222,
+  "tied_words": 280,
+  "tied_in_key": 123,
+  "tied_goods_words": 30,
+  "precision": 0.244,
+  "fields_of_tied": {
+   "deity, cult": 7,
+   "time": 1,
+   "place name or ethnic": 19,
+   "personal name": 17,
+   "age or status group": 3,
+   "occupation": 11,
+   "owed, not delivered": 3,
+   "commodity, material": 9,
+   "land holding": 13,
+   "delivery, payment, allocation": 3,
+   "quality, size, age (adjective)": 12,
+   "official, rank, community": 6,
+   "function word (from, has, and, not ...)": 8,
+   "equipment, vessel, furniture": 9,
+   "total, so much": 2
+  },
+  "null_mean_goods": 0.89,
+  "p": 9.999000099990002e-05,
+  "permutations": 10000,
+  "at_linear_a_size": {
+   "mean_tied_in_key": 112.2,
+   "mean_goods": 26.5
+  },
+  "examples": [
+   {
+    "word": "ko-wa",
+    "sign": "MUL",
+    "field": "age or status group"
+   },
+   {
+    "word": "o-na-to",
+    "sign": "GRA",
+    "field": "land holding"
+   },
+   {
+    "word": "ko-to-na",
+    "sign": "GRA",
+    "field": "land holding"
+   },
+   {
+    "word": "to-so-de",
+    "sign": "GRA",
+    "field": "total, so much"
+   },
+   {
+    "word": "pe-mo",
+    "sign": "GRA",
+    "field": "land holding"
+   },
+   {
+    "word": "e-ke-qe",
+    "sign": "GRA",
+    "field": "function word (from, has, and, not ...)"
+   },
+   {
+    "word": "ku-ta-to",
+    "sign": "OVIS",
+    "field": "place name or ethnic"
+   },
+   {
+    "word": "e-ke",
+    "sign": "GRA",
+    "field": "function word (from, has, and, not ...)"
+   },
+   {
+    "word": "do-e-ro",
+    "sign": "GRA",
+    "field": "age or status group"
+   },
+   {
+    "word": "ke-ke-me-na",
+    "sign": "GRA",
+    "field": "land holding"
+   },
+   {
+    "word": "da-mo",
+    "sign": "GRA",
+    "field": "official, rank, community"
+   },
+   {
+    "word": "e-ko-so",
+    "sign": "OVIS",
+    "field": "place name or ethnic"
+   },
+   {
+    "word": "ka-ke-we",
+    "sign": "M",
+    "field": "occupation"
+   },
+   {
+    "word": "do-e-ra",
+    "sign": "GRA",
+    "field": "age or status group"
+   },
+   {
+    "word": "te-o-jo",
+    "sign": "GRA",
+    "field": "deity, cult"
+   },
+   {
+    "word": "ru-ki-to",
+    "sign": "OVIS",
+    "field": "place name or ethnic"
+   },
+   {
+    "word": "ri-jo-no",
+    "sign": "OVIS",
+    "field": "place name or ethnic"
+   },
+   {
+    "word": "pa-we-a",
+    "sign": "TELA",
+    "field": "commodity, material"
+   },
+   {
+    "word": "ra-to",
+    "sign": "OVIS",
+    "field": "place name or ethnic"
+   },
+   {
+    "word": "*56-ko-we",
+    "sign": "OVIS",
+    "field": "place name or ethnic"
+   },
+   {
+    "word": "we-we-si-jo",
+    "sign": "OVIS",
+    "field": "personal name"
+   },
+   {
+    "word": "u-ta-jo",
+    "sign": "OVIS",
+    "field": "personal name"
+   },
+   {
+    "word": "u-ta-jo-jo",
+    "sign": "OVIS",
+    "field": "personal name"
+   },
+   {
+    "word": "su-ri-mo",
+    "sign": "OVIS",
+    "field": "place name or ethnic"
+   },
+   {
+    "word": "ta-ra-si-ja",
+    "sign": "M",
+    "field": "delivery, payment, allocation"
+   }
+  ]
+ },
+ "linear_a": {
+  "documents": 553,
+  "tied_words_3plus": [
+   {
+    "word": "MA-DI",
+    "sign": "DI",
+    "share": 0.67,
+    "documents": 6,
+    "kind": "person",
+    "posterior": 0.804
+   },
+   {
+    "word": "KU-NI-SU",
+    "sign": "GRA",
+    "share": 0.6,
+    "documents": 5,
+    "kind": "person",
+    "posterior": 0.562
+   },
+   {
+    "word": "QA-*310-I",
+    "sign": "PA",
+    "share": 0.75,
+    "documents": 4,
+    "kind": "person",
+    "posterior": 0.999
+   },
+   {
+    "word": "SA-RO",
+    "sign": "TE",
+    "share": 1.0,
+    "documents": 4,
+    "kind": "transaction",
+    "posterior": 0.415
+   },
+   {
+    "word": "DA-ME",
+    "sign": "GRA",
+    "share": 0.75,
+    "documents": 4,
+    "kind": "person",
+    "posterior": 0.618
+   },
+   {
+    "word": "A-KA-RU",
+    "sign": "GRA",
+    "share": 0.67,
+    "documents": 3,
+    "kind": "person",
+    "posterior": 0.415
+   },
+   {
+    "word": "*324-DI-RA",
+    "sign": "PA",
+    "share": 0.67,
+    "documents": 3,
+    "kind": "person",
+    "posterior": 0.999
+   },
+   {
+    "word": "PA-DE",
+    "sign": "PA",
+    "share": 0.67,
+    "documents": 3,
+    "kind": "person",
+    "posterior": 0.998
+   },
+   {
+    "word": "DI-DE-RU",
+    "sign": "GRA",
+    "share": 0.67,
+    "documents": 3,
+    "kind": "person",
+    "posterior": 0.9
+   },
+   {
+    "word": "QA-QA-RU",
+    "sign": "VIR",
+    "share": 0.67,
+    "documents": 3,
+    "kind": "person",
+    "posterior": 0.9
+   }
+  ],
+  "tied_words_2plus": 31,
+  "kinds_2plus": {
+   "open": 21,
+   "person": 9,
+   "transaction": 1
+  }
+ }
+}
