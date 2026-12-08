@@ -43,7 +43,7 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 ## Administration and seals
 
 - KI-RO heads lists of names with 1 each, closed by a KU-RO equal to the count (HT 88, 94b, 117a): fits
-  'owing', like Linear B o-pe-ro. Entry-level p 1×10⁻⁷, tablet-level p 0.20.
+  'owing', like Linear B o-pe-ro ('owed, in deficit'). Entry-level p 1×10⁻⁷, tablet-level p 0.20.
 - KU-RO audit split by damage: 7 of 14 totals balance on undamaged texts; two misses are by a fraction, two
   totals exceed everything on the face (carried totals).
 - Within one tablet, HT 123+124a gives *308 at about a quarter of the olives to every recipient.
