@@ -1,0 +1,184 @@
+"""Knowledge graph of Linear A grammar and vocabulary -> data/knowledge.json
+
+Three layers of facts, all as subject-predicate-object triples with provenance:
+  literature  what published work says (analysis/knowledge_seed.py, paraphrased, with sources)
+  measured    what this project's data and findings show (corpus, roles, contexts, parallels, findings)
+  derived     new facts produced by explicit rules from the two layers above (analysis/knowledge_rules.py)
+Entities: w: words, m: affixes, pl: places, c: commodities, lb: Linear B words, g: grammar topics,
+s: sites, f: findings, src: literature.
+"""
+import json, re, collections, sys, hashlib
+sys.path.insert(0, "/home/claude/linear-a-atlas/analysis")
+import knowledge_seed as SEED
+import knowledge_rules as RULES
+import knowledge_measure as MEAS
+
+ROOT = "/home/claude/linear-a-atlas/data/"
+J = lambda n: json.load(open(ROOT + n + ".json"))
+words = J("words"); roles = {r["word"]: r for r in J("word_roles2")["roles"]}
+lit = {r["id"]: r for r in J("literature")}
+findings = J("findings")
+
+E = {}          # id -> entity
+FACTS = []
+def ent(i, **kw):
+    if i not in E:
+        typ = {"w": "word", "m": "affix", "pl": "place", "c": "commodity", "lb": "Linear B", "g": "grammar",
+               "s": "site", "f": "finding", "src": "source", "grp": "group"}[i.split(":")[0]]
+        E[i] = dict(id=i, type=typ, label=i.split(":", 1)[1])
+    E[i].update({k: v for k, v in kw.items() if v is not None})
+    return i
+def fact(s, p, o, layer, status, refs=(), works=(), finding=None, rule=None, note="", score=None, lit_o=False):
+    """o is an entity id unless lit_o (then it is a literal string)"""
+    ent(s)
+    if not lit_o: ent(o)
+    fid = hashlib.md5(f"{s}|{p}|{o}|{layer}|{rule}|{finding}|{','.join(refs)}".encode()).hexdigest()[:10]
+    FACTS.append(dict(id=fid, s=s, p=p, o=o, literal=lit_o, layer=layer, status=status, refs=list(refs),
+                      works=[w for w in works if w], finding=finding, rule=rule, note=note, score=score))
+
+# ---- words from the corpus -----------------------------------------------------------------------
+for w in words:
+    sites = re.findall(r"([^;(]+?) \((\d+)\)", w["sites"])
+    ent("w:" + w["word"], n_docs=w["n_docs"], n_sites=w["n_sites"], sites=w["sites"], groups=w["groups"],
+        docs=w["docs"].split(), signs=w["word"].split("-"))
+    if w["n_sites"] == 1 and w["n_docs"] >= 3:
+        s = sites[0][0].strip()
+        fact("w:" + w["word"], "only_at", "s:" + s, "measured", "measured", note=f"{w['n_docs']} documents, all at {s}")
+
+# ---- literature layer --------------------------------------------------------------------------
+for s, p, o, status, refs, works, note in SEED.FACTS:
+    is_lit = not re.match(r"^(w|m|pl|c|lb|g):", o)
+    fact(s, p, o, "literature", status, refs, works, note=note, lit_o=is_lit)
+
+for s, p, o, fid, rel in SEED.PROJECT:
+    st = next((f["status"] for f in findings if f["id"] == fid), "")
+    fact(s, p, o, "measured", "measured", finding=fid, note=(rel + "; " if rel else "") + f"finding status: {st}", lit_o=True)
+
+# ---- measured layer ----------------------------------------------------------------------------
+ROLE_SHORT = {"local entry word (name, or class of people or goods)": "local entry word (name, or class of people or goods)",
+              "before a commodity sign (recipient or kind of goods)": "word before a commodity sign (recipient or kind of goods)",
+              "heading / title": "heading", "formula / religious": "religious formula word",
+              "summary term (total, balance)": "summary term (total, balance)", "entry word, widespread": "entry word found at several sites"}
+for w, r in roles.items():
+    if r["role"] in ROLE_SHORT:
+        ent("w:" + w, first=r["first"], last=r["last"], then_number=r["then_number"], then_logogram=r["then_logogram"])
+        fact("w:" + w, "role", ROLE_SHORT[r["role"]], "measured", "measured", finding="roles2", lit_o=True,
+             note=f"{r['docs']} tablets; followed by a number {int(r['then_number']*100)}% of the time; first word {int(r['first']*100)}%")
+for c in J("word_context"):
+    kind, val = c["context"].split(": ", 1)
+    if c["q"] > 0.05: continue
+    if kind == "commodity":
+        fact("w:" + c["word"], "goes_with", "c:" + val, "measured", "measured", finding="goods",
+             note=f"{c['k']} of {c['n']} documents ({c['share_pct']}% vs {c['base_pct']}% base), q {c['q']:.1g}", score=c["q"])
+    elif kind in ("object", "site type"):
+        fact("w:" + c["word"], "found_on" if kind == "object" else "found_at_kind_of_site", val, "measured", "measured",
+             note=f"{c['k']} of {c['n']} documents, q {c['q']:.1g}", lit_o=True, score=c["q"])
+    elif kind == "next":
+        fact("w:" + c["word"], "followed_by", val, "measured", "measured", note=f"{c['k']} of {c['n']}, q {c['q']:.1g}", lit_o=True, score=c["q"])
+for x in J("linear_b_parallels"):
+    if x["kind"] == "same word in Linear B":
+        fact("w:" + x["word"], "same_as_linear_b", "lb:" + x["word"].lower(), "measured", "measured",
+             note=f"{x['n']} Linear B documents: {x['linear_b'][:80]}")
+    elif x["kind"] == "same root in Linear B" and x["n"] >= 2:
+        fact("w:" + x["word"], "root_in_linear_b", "lb:" + x["word"].lower() + "-…", "measured", "measured",
+             note=f"{x['n']} Linear B documents")
+for x in J("toponym_hits"):
+    fact("w:" + x["word"], "names_place", "pl:" + x["linear_b_place"], "measured", "measured", finding="toponyms",
+         note=f"found {x['km']} km from the place ({x['doc']})")
+for m in J("morph"):
+    for ex in m["examples"]:
+        a, b = [t.strip() for t in ex.split("/")]
+        if m["kind"] == "prefix":
+            fact("w:" + b, "has_prefix", "m:" + m["sign"] + "-", "measured", "measured", finding="morph", note=f"beside {a}")
+            fact("w:" + b, "derived_from", "w:" + a, "measured", "measured", finding="morph", note=f"prefix {m['sign']}-")
+        else:
+            fact("w:" + b, "has_suffix", "m:-" + m["sign"], "measured", "measured", finding="morph", note=f"beside {a}")
+            fact("w:" + b, "derived_from", "w:" + a, "measured", "measured", finding="morph", note=f"suffix -{m['sign']}")
+canon = collections.defaultdict(collections.Counter)
+for r in J("formula"):
+    if r["form"] != r["canon"]: canon[r["canon"]][r["form"]] += 1
+for cw, forms in canon.items():
+    for fw, n in forms.items():
+        if fw and "[" not in fw:
+            fact("w:" + fw, "variant_of", "w:" + cw, "measured", "measured", finding="formula", note=f"same slot of the libation formula ({n}×)")
+
+# findings that discuss a word
+wordset = {w["word"] for w in words}
+tok = re.compile(r"\b[A-Z*0-9₂₃]+(?:-[A-Z*0-9₂₃]+)+\b")
+for f in findings:
+    ent("f:" + f["id"], title=f["title"], status=f["status"])
+    text = " ".join(str(f.get(k, "")) for k in ("claim", "detail")) + " " + " ".join(str(n.get("label", "")) for n in f.get("numbers", []))
+    for w in sorted(set(tok.findall(text)) & wordset):
+        fact("w:" + w, "discussed_in", "f:" + f["id"], "measured", "measured", finding=f["id"])
+
+# literature that discusses a word (top works by mentions)
+for w, L in J("lit_words").items():
+    for wid, n in L[:3]:
+        if wid in lit and n >= 2:
+            r = lit[wid]
+            ent("src:" + wid, label=f"{(r.get('authors') or ['?'])[0].split()[-1]} {r.get('year')}", title=r.get("title"))
+            fact("w:" + w, "discussed_in", "src:" + wid, "literature", "mention", works=[wid], note=f"{n} mentions")
+
+mfacts, mtables = MEAS.run()
+for d in mfacts:
+    if not d["literal"] and d["o"].startswith("c:"): ent(d["o"])
+    fact(d["s"], d["p"], d["o"], "measured", "measured", note=d["note"], score=d["score"], lit_o=d["literal"])
+
+# word groups: communities in the graph of words that share tablets more than chance
+import networkx as nx, math
+G = nx.Graph()
+for r in mtables["cooccurrence"]: G.add_edge(r["a"], r["b"], weight=-math.log10(max(r["p"], 1e-30)))
+OBJ = {o["id"]: o for o in J("objects")}
+basek = lambda k: re.sub(r"[a-e]$", "", k.split("+")[0])
+groups = []
+for gi, c in enumerate(sorted(nx.community.louvain_communities(G, weight="weight", seed=1), key=lambda c: (-len(c), sorted(c)))):
+    if len(c) < 3: continue
+    docs = sorted({d for w in c for d in E.get("w:" + w, {}).get("docs", [])})
+    tabs = collections.Counter(basek(d) for w in c for d in E.get("w:" + w, {}).get("docs", []))
+    goods = collections.Counter(g for d in docs for g in (OBJ.get(d, {}).get("commodities") or []))
+    sites = collections.Counter(OBJ.get(d, {}).get("site", "?") for d in docs)
+    gid = f"grp:{gi+1}"
+    top = [t for t, n in tabs.most_common(4)]
+    ent(gid, label=f"Group {gi+1}: " + ", ".join(sorted(c)[:3]) + ("…" if len(c) > 3 else ""), words=sorted(c), tablets=top,
+        goods=[g for g, n in goods.most_common(4)], sites=[s for s, n in sites.most_common(3)])
+    groups.append(dict(id=gid, words=sorted(c), tablets=top, goods=[g for g, n in goods.most_common(4)], sites=[s for s, n in sites.most_common(3)]))
+    for w in c:
+        fact("w:" + w, "in_group", gid, "measured", "measured", note=f"shares tablets with others in the group (most often {', '.join(top[:3])})")
+mtables["groups"] = groups
+
+# ---- derived layer ----------------------------------------------------------------------------
+corpus = RULES.corpus()
+derived, rules_meta, tables = RULES.run(E, FACTS, corpus)
+tables.update(mtables)
+for d in derived:
+    fact(d["s"], d["p"], d["o"], "derived", "derived", rule=d["rule"], note=d.get("note", ""), score=d.get("score"),
+         lit_o=d.get("literal", False), refs=d.get("refs", ()), works=d.get("works", ()))
+
+# label sources for works cited by facts
+for f in FACTS:
+    for wid in f["works"]:
+        if wid in lit and "src:" + wid not in E:
+            r = lit[wid]; ent("src:" + wid, label=f"{(r.get('authors') or ['?'])[0].split()[-1]} {r.get('year')}", title=r.get("title"))
+
+# keep only entities that take part in a fact, plus words with 2+ documents
+used = {f["s"] for f in FACTS} | {f["o"] for f in FACTS if not f["literal"]}
+ents = {k: v for k, v in E.items() if k in used or (v["type"] == "word" and v.get("n_docs", 0) >= 2)}
+# de-duplicate facts by id
+seen = set(); FF = []
+for f in FACTS:
+    if f["id"] in seen: continue
+    seen.add(f["id"]); FF.append({k: v for k, v in f.items() if v not in (None, "", [], False) or k in ("s", "p", "o")})
+deg = collections.Counter()
+for f in FF:
+    deg[f["s"]] += 1
+    if not f.get("literal"): deg[f["o"]] += 1
+for k in ents: ents[k]["degree"] = deg[k]
+out = dict(note="Knowledge graph of Linear A grammar and vocabulary. layer: literature (published claims, paraphrased), "
+                "measured (this project's data and findings), derived (made by the rules listed). status: accepted / proposed / "
+                "contested for literature; measured; derived. Derived facts are leads for testing, not results.",
+           counts=dict(entities=len(ents), facts=len(FF), by_layer=collections.Counter(f["layer"] for f in FF),
+                       by_type=collections.Counter(v["type"] for v in ents.values())),
+           rules=rules_meta, tables=tables, entities=ents, facts=FF)
+json.dump(out, open(ROOT + "knowledge.json", "w"), ensure_ascii=False, separators=(",", ":"))
+print(json.dumps(out["counts"], ensure_ascii=False))
+for r in rules_meta: print(r["id"], r["n"], r["title"])

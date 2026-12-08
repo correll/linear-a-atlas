@@ -1,0 +1,152 @@
+"""What the literature already says about Linear A grammar and vocabulary, as triples.
+
+Each fact: (subject, predicate, object, status, refs, works, note)
+  subject/object ids: w:WORD  m:PREFIX-  m:-SUFFIX  pl:Place  g:feature  lb:linear-b-word  c:COMMODITY
+  status: accepted (standard in handbooks), proposed (one author or a few), contested (argued against in print)
+  refs: short citations as the source gives them; works: OpenAlex ids of the local texts that state the
+  fact (directly or citing the original). Wording is ours (paraphrase), never a quotation.
+"""
+S25 = "W4413366030"   # Salgarella 2025, Writing in Bronze Age Crete (Cambridge Elements)
+D26 = "W7138899230"   # Davis 2026, The Undeciphered Aegean Scripts
+T20 = "W3172850040"   # Thomas 2020, Kadmos 59
+F99 = "W2046316751"   # Facchetti 1999, Non-onomastic elements in Linear A
+H75 = "W2316780695"   # Hooker 1975
+N63 = "W1517841093"   # Nagy 1963
+Y03 = "W1608725009"   # Younger 2003
+S14 = "W2561791224"   # Schrijver 2014, Fractions and food rations
+P60 = "W2060719915"   # Pope 1960
+S26 = "W7215199355"   # Salgarella (ed.) 2026, AURA Suppl. 15
+V08 = "W2010486532"   # Valério 2008, Diktaian Master
+SD59 = "W2098500371"  # S. Davis 1959, New Light on Linear A
+G75 = "W2170104863"   # Gordon 1975
+P71 = "W2312703423"   # Packard 1971
+
+FACTS = [
+    # ---- transaction vocabulary -------------------------------------------------------------
+    ("w:KU-RO", "means", "total (sum of the entries above)", "accepted", ["Schoep 2002", "Younger 2024", "Davis 2026"], [S25, D26, F99], "Comes at the end of a list and is followed by the sum of the entries."),
+    ("w:PO-TO-KU-RO", "means", "grand total", "accepted", ["Schoep 2002", "Younger 2024"], [S25], ""),
+    ("w:PO-TO-KU-RO", "contains", "w:KU-RO", "accepted", ["Younger 2024"], [S25], ""),
+    ("w:KU-RA", "means", "total (variant of KU-RO?)", "proposed", ["Younger 2024"], [S25], "Zakros."),
+    ("w:DA-I", "means", "total", "proposed", ["Younger 2024"], [S25], ""),
+    ("w:KI-RO", "means", "deficit, owed", "accepted", ["Schoep 2002", "Younger 2003", "Younger 2024"], [S25, Y03, N63], ""),
+    ("w:KI-RO", "means", "supervisor", "proposed", ["Facchetti 1999"], [F99], "Offered alongside a second sense."),
+    ("w:KI-RO", "means", "(owed) fits HT 123 but not most other uses", "contested", ["Hooker 1975"], [H75], "Doubt about the standard reading."),
+    ("w:U-MI-NA-SI", "means", "owed", "proposed", ["Younger 2024"], [S25], ""),
+    ("w:A-DU", "means", "assessment", "proposed", ["Younger 2024"], [S25], ""),
+    ("w:A-DU", "used_as", "prefix (A-DU-KU-MI-NA, A-DU-RE-ZA)", "proposed", ["Younger 2024"], [S25], ""),
+    ("w:A-DU-KU-MI-NA", "contains", "w:A-DU", "proposed", ["Younger 2024"], [S25], ""),
+    ("w:KA-I-RO", "means", "balance", "proposed", ["Younger 2024"], [S25], "Zakros."),
+    ("w:KI-RA", "means", "balance", "proposed", ["Younger 2024"], [S25], ""),
+    ("w:KU-RO", "parallels", "lb:to-so", "accepted", ["Nagy 1963"], [N63], "Linear B uses to-so / to-sa for totals."),
+    ("w:KI-RO", "parallels", "lb:o-pe-ro", "accepted", ["Nagy 1963"], [N63], "Linear B o-pe-ro 'owed'."),
+    ("w:KU-NI-SU", "means", "emmer wheat (Semitic loan)", "proposed", ["Pope", "Gordon 1966"], [SD59, G75], "Akkadian kunāšu; stands before the wheat sign."),
+    ("w:SA-SA-ME", "means", "sesame", "proposed", ["Facchetti 1999"], [F99], "Cf. Linear B sa-sa-ma."),
+    ("w:SA-SA-ME", "parallels", "lb:sa-sa-ma", "proposed", ["Facchetti 1999"], [F99], ""),
+    # ---- places --------------------------------------------------------------------------------
+    ("w:PA-I-TO", "names_place", "pl:Phaistos", "accepted", ["standard"], [S25, D26], "Linear B pa-i-to."),
+    ("w:SU-KI-RI-TA", "names_place", "pl:Sybrita", "accepted", ["standard"], [S25, D26], "Linear B su-ki-ri-ta."),
+    ("w:TU-RU-SA", "names_place", "pl:Tylissos", "proposed", ["Valério 2007"], [S25], "Linear B tu-ri-so."),
+    ("w:A-DI-KI-TE", "names_place", "pl:Dikte", "proposed", ["Valério 2008", "Davis 2026"], [V08, D26], ""),
+    ("w:A-DI-KI-TE-TE", "names_place", "pl:Dikte", "proposed", ["Davis 2026", "Salgarella 2026"], [D26, S26], ""),
+    ("w:I-DA", "names_place", "pl:Ida", "proposed", ["traditional"], [T20], "Thomas (2020) warns this may read later knowledge back."),
+    ("w:SE-TO-I-JA", "names_place", "pl:Setoija", "accepted", ["standard"], [F99, T20], "Linear B se-to-i-ja, a Knossos place."),
+    ("w:PA-SE-JA", "names_place", "pl:Paseja", "proposed", ["Duhoux 1997"], [S25], "Linear A only."),
+    ("w:KU-PA-RI", "names_place", "pl:Kupari", "proposed", ["Salgarella 2025"], [S25], ""),
+    ("w:RI-RU-MA", "names_place", "pl:Riruma", "proposed", ["Valério 2007"], [S25], ""),
+    # ---- names shared with Linear B ------------------------------------------------------------
+    ("w:DI-DE-RU", "parallels", "lb:di-de-ro", "accepted", ["Steele & Meissner 2017"], [S25], "Same man's name; Greek adds -os."),
+    ("w:PA-JA-RE", "parallels", "lb:pa-ja-ro", "accepted", ["Steele & Meissner 2017"], [S25], ""),
+    ("w:DI-DE-RU", "function", "personal name", "accepted", ["Steele & Meissner 2017"], [S25], ""),
+    ("w:PA-JA-RE", "function", "personal name", "accepted", ["Steele & Meissner 2017"], [S25], ""),
+    # ---- derivation --------------------------------------------------------------------------
+    ("w:A-TU-RI-SI-TI", "derived_from", "w:TU-RU-SA", "proposed", ["Valério 2007"], [S25], "'from Tylissos' with prefix A- and suffix -TI."),
+    ("w:A-TU-RI-SI-TI", "has_suffix", "m:-TI", "proposed", ["Valério 2007"], [S25], ""),
+    ("w:A-TU-RI-SI-TI", "has_prefix", "m:A-", "proposed", ["Valério 2007"], [S25], ""),
+    ("w:RI-RU-MA-TI", "derived_from", "w:RI-RU-MA", "proposed", ["Valério 2007"], [S25], "'from Riruma'."),
+    ("w:RI-RU-MA-TI", "has_suffix", "m:-TI", "proposed", ["Valério 2007"], [S25], ""),
+    ("w:I-PA-SA-JA", "derived_from", "w:PA-SE-JA", "proposed", ["Duhoux 1997"], [S25], "'to/at Paseja'."),
+    ("w:I-PA-SA-JA", "has_prefix", "m:I-", "proposed", ["Duhoux 1997"], [S25], ""),
+    ("w:I-DA-MA-TE", "derived_from", "w:DA-MA-TE", "proposed", ["Duhoux 1997"], [T20], ""),
+    ("w:I-DA-MA-TE", "has_prefix", "m:I-", "proposed", ["Duhoux 1997"], [T20], ""),
+    ("w:JA-SA-SA-RA-ME", "variant_of", "w:A-SA-SA-RA-ME", "accepted", ["standard"], [T20, F99], "Same slot in the libation formula."),
+    ("w:JA-SA-SA-RA-ME", "has_prefix", "m:I-", "contested", ["Duhoux 1997", "Thomas 2020"], [S25, T20], "Read as i- + a-sa-sa-ra-me by some; Thomas argues against."),
+    ("w:SU-KI-RI-TE-I-JA", "derived_from", "w:SU-KI-RI-TA", "accepted", ["Younger 2024", "Salgarella 2025"], [S25, D26], "Adjective 'of Sybrita', cf. Linear B su-ki-ri-ta-jo."),
+    ("w:SU-KI-RI-TE-I-JA", "has_suffix", "m:-JA", "accepted", ["Younger 2024"], [S25], ""),
+    ("w:PA-SA-RI-JA", "derived_from", "w:PA-SE-JA", "proposed", ["Salgarella 2025"], [S25], "Possibly."),
+    ("w:KU-PA₃-RI-JA", "derived_from", "w:KU-PA-RI", "proposed", ["Salgarella 2025"], [S25], "Possibly."),
+    # ---- morphemes ----------------------------------------------------------------------------
+    ("m:-TE", "means", "from / of (ablative or genitive), or adjective of origin", "proposed", ["Valério 2007", "Davis 2026"], [S25, D26, T20], ""),
+    ("m:-TI", "means", "from / of", "proposed", ["Valério 2007"], [S25], "Treated with -TE as one suffix."),
+    ("m:-TI", "allomorph_of", "m:-TE", "proposed", ["Valério 2007"], [S25], ""),
+    ("m:I-", "means", "to / at / in", "proposed", ["Duhoux 1997"], [S25, T20], ""),
+    ("m:JA-", "allomorph_of", "m:I-", "contested", ["Duhoux 1997", "Thomas 2020"], [S25, T20], ""),
+    ("m:JA-", "alternates_with", "m:A-", "accepted", ["Owens 1999", "Facchetti 1999"], [T20, F99], "ja-/a- in the same slot."),
+    ("m:JA-", "means", "trace of a laryngeal, not a prefix", "proposed", ["Owens 1999"], [T20], ""),
+    ("m:A-", "is", "prefix of unknown function", "accepted", ["Duhoux 1978", "Davis 2026", "Salgarella 2025"], [S25, D26], ""),
+    ("m:-JA", "means", "forms adjectives (ethnic, of a place)", "proposed", ["Younger 2024"], [S25], ""),
+    ("m:-RE", "is", "suffix", "proposed", ["Davis 2026"], [D26], ""),
+    ("m:-RO", "is", "suffix", "proposed", ["Davis 2026"], [D26], ""),
+    ("m:-RU", "parallels", "lb:-o (Greek -os)", "proposed", ["Salgarella 2025"], [S25], "Names in -RU / -RE come out as -o in Linear B."),
+    ("m:-RE", "parallels", "lb:-o (Greek -os)", "proposed", ["Salgarella 2025"], [S25], ""),
+    ("m:TA-NA-", "is", "verbal prefix (perhaps plural subject)", "proposed", ["Thomas 2020"], [T20], "On IO Za 6, PS Za 2, PR Za 1."),
+    # ---- libation formula ---------------------------------------------------------------------
+    ("w:A-TA-I-*301-WA-JA", "function", "libation formula, slot 1 (verb?)", "proposed", ["Davis 2014", "Thomas 2020"], [T20, S25], ""),
+    ("w:JA-SA-SA-RA-ME", "function", "libation formula, slot 3 (object; deity name?)", "proposed", ["Palmer 1958", "Thomas 2020"], [T20], ""),
+    ("w:A-SA-SA-RA-ME", "means", "sacred boon, homage", "proposed", ["Facchetti 1999"], [F99], ""),
+    ("w:U-NA-KA-NA-SI", "function", "libation formula, slot 4; goes with oil (OLE on SY Za 2)", "proposed", ["Thomas 2020"], [T20], ""),
+    ("w:I-PI-NA-MA", "function", "libation formula, slot 5; head noun of the object", "proposed", ["Thomas 2020"], [T20], ""),
+    ("w:SI-RU-TE", "function", "libation formula, slot 6; qualifier", "proposed", ["Thomas 2020"], [T20], ""),
+    ("w:I-PI-NA-MA", "means", "divine favour (with SI-RU-TE)", "proposed", ["Salgarella 2026"], [S26], ""),
+    ("w:DA-MA-TE", "means", "Demeter?", "proposed", ["Davis 2026"], [D26], ""),
+    # ---- grammar and phonology ----------------------------------------------------------------
+    ("g:Minoan", "word_order", "VSO (verb first)", "proposed", ["Davis 2013", "Davis 2014", "Davis 2026"], [S25, D26, T20], "From the libation formula."),
+    ("g:Minoan", "affixation", "uses many prefixes; not strongly suffixing", "proposed", ["Duhoux 1978", "Davis 2026"], [D26, S25], "Argues against Indo-European."),
+    ("g:Minoan", "verb", "polysynthetic (assumed)", "proposed", ["Thomas 2020"], [T20], ""),
+    ("g:Minoan", "vowels", "three primary vowels a, i, u; e and o secondary, mostly in the last two syllables", "proposed", ["Davis 2026"], [D26], ""),
+    ("g:Minoan", "stops", "no phonemic voicing or aspiration", "proposed", ["Davis 2026"], [D26], ""),
+    ("g:Minoan", "d-series", "a dental fricative (θ/ð)", "proposed", ["Davis 2026"], [D26], ""),
+    ("g:Minoan", "z-series", "an affricate (tʃ)", "proposed", ["Davis 2026"], [D26], ""),
+    ("g:Minoan", "r-series", "both l and r", "accepted", ["standard"], [D26], "As in Linear B."),
+    ("g:Minoan", "suffix_consonants", "n, r, s, t and the vowels e, o mark suffixes", "proposed", ["Davis 2026"], [D26], ""),
+    ("g:Minoan", "cluster_spelling", "word-internal clusters spelled differently in central and eastern Crete", "proposed", ["Davis 2026"], [D26], ""),
+    ("g:Minoan", "unity", "one language across Crete", "proposed", ["Davis 2026"], [D26], "Syllabotactic test."),
+    ("g:Minoan", "not", "Greek", "accepted", ["Davis 2026", "standard"], [D26], ""),
+    ("g:Minoan", "affiliation", "Semitic", "contested", ["Gordon 1966", "Best 1972"], [S25], ""),
+    ("g:Minoan", "affiliation", "Anatolian (Luwian)", "contested", ["Palmer 1958", "Finkelberg 1990", "Brown 1990"], [S25], ""),
+    ("g:Minoan", "affiliation", "Hurrian", "contested", ["Monti 2002", "van Soesbergen 2017"], [S25], ""),
+    ("g:Minoan", "affiliation", "Etruscan / Tyrsenian", "contested", ["Facchetti 2001"], [S25], ""),
+    ("g:Minoan", "affiliation", "Hattic", "contested", ["Schrijver 2018"], [S25], ""),
+    ("g:Minoan", "affiliation", "Greek", "contested", ["Georgiev 1963", "Nagy 1963"], [S25, N63], ""),
+    ("g:Accounting", "fractions", "J = 1/2, E = 1/4 and other fraction signs", "accepted", ["Bennett", "Schrijver 2014"], [S14], "Exact values of the smaller ones debated."),
+    ("g:Accounting", "countermarks", "marks on Haghia Triada nodules are not tied to one seal and are not abbreviations", "contested", ["Pope 1960"], [P60], "See finding 'nodulemarks'."),
+]
+
+# What this project's findings add (layer 'measured'). Last field: how it sits with the literature.
+PROJECT = [
+    ("g:Minoan", "sound_values", "Linear B sound values mostly work for Linear A", "values", "agrees: standard view"),
+    ("g:Minoan", "phonotactics", "sign patterns closest to the Minoan names kept at Knossos", "phonotactics", ""),
+    ("g:Minoan", "word_beginnings", "word-initial signs behave as in Linear B; word-final signs do not", "signpos", ""),
+    ("g:Minoan", "word_endings", "no small set of favourite word endings, unlike Greek in either script", "endingspread", "agrees: Duhoux 1978, Davis 2026 (not strongly suffixing)"),
+    ("g:Minoan", "suffixation", "adds an ending to an existing word less often than Greek does", "suffixpairs", "agrees: Duhoux 1978, Davis 2026"),
+    ("m:-ME", "is", "the ending most often added to an existing word", "suffixpairs", "new"),
+    ("g:Minoan", "vowel_agreement", "neighbouring syllables share a vowel no more than chance; in Linear B they do (copy vowels)", "vowelagree", "bears on Davis 2026 cluster spelling: no sign of Greek-style copy vowels"),
+    ("g:Minoan", "reduplication", "repeated syllables (QA-QA-RU, KU-PA₃-PA₃) fall short of chance less than in Linear B (0.81× against 0.47–0.49×)", "vowelagree", "new"),
+    ("m:I-", "is", "a real prefix: I- + word pairs well above chance", "morph", "agrees: Duhoux 1997"),
+    ("m:A-", "is", "A- + word pairs no more frequent than Greek shows by accident", "morph", "tension: Duhoux 1978, Davis 2026 list a- as a prefix"),
+    ("g:Minoan", "alternation", "D and R swap in otherwise identical words more than chance", "alternations", "agrees with Linear B spelling d/r of Minoan names"),
+    ("g:Minoan", "unity", "sign patterns differ across Crete no more than within one language", "onelanguage", "agrees: Davis 2026 (one language across Crete)"),
+    ("g:Minoan", "religious_register", "offering texts favour words that begin with I-, JA- or U-", "votiveinitials", "builds on Duhoux 1997, Facchetti 1999, Thomas 2020"),
+    ("g:Minoan", "spelling_variants", "last-sign variants of a word spread across sites, unlike Linear B", "spellvariants", ""),
+    ("g:Minoan", "endings_and_role", "a word's last sign says little about its role on the tablets", "endingsroles", "tension: -TE/-TI as case endings (Valério 2007) would predict more"),
+    ("g:Minoan", "word_order", "the libation formula alone cannot yet settle verb-first order", "formulaslots", "tension: VSO (Davis 2013, Thomas 2020)"),
+    ("g:Libation formula", "order", "fixed order of words; east Crete spells it differently", "formula", "agrees: Davis 2014"),
+    ("g:Accounting", "counting", "people are counted in whole numbers; goods are measured with fractions", "quantities", ""),
+    ("g:Accounting", "totals", "KU-RO totals add up commodity by commodity", "accounts", "agrees: KU-RO 'total'"),
+    ("g:Accounting", "grain_words", "words tied to grain are recipients, not kinds of grain", "recipients", ""),
+    ("g:Accounting", "rations", "goods were allotted in fixed proportions", "rations", ""),
+    ("w:KI-RO", "heads", "lists of persons with one unit each, closed by a KU-RO equal to their number", "kiro", "agrees: 'owed' (Younger); answers Hooker 1975's doubt"),
+    ("w:SA-RA₂", "opens", "two fixed bundles of goods", "sara", ""),
+    ("w:KU-NI-SU", "goes_with", "grain (2 of 2 tablets)", "loanwords", "agrees: 'emmer' (Pope, Gordon)"),
+    ("w:A-DI-KI-TE-TE", "found_at", "Palaikastro, where Diktaian Zeus was later worshipped", "dikte", "agrees: Valério 2008, Davis 2026"),
+    ("g:Seals", "nodule_marks", "seals share one set of marks but each uses it in its own mix", "nodulemarks", "tension: Pope 1960 (no partiality)"),
+]
