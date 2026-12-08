@@ -172,6 +172,11 @@ Later in the night (reproducibility and more checks; now 175 checks: 140 hold, 2
 
 End of the night: 180 checks on 57 findings (142 hold, 27 weaken, 11 not possible). Findings now: 24 hold, 26 open, 7 against, 2 corrections. Last additions: rations re-paired within the same entries (grain:oil p 0.0002, cyperus:figs 0.018, *304:oil 0.016, figs:wine 0.052); tablet size within one site (no scribe grouping at Haghia Triada or Khania); e/o at word ends not traceable to visible suffixes (32% vs 29%); consonant-keeping word-end pairs only weakly more related than others (38% vs 32% same site, p 0.12); the 'Linear A against Greek' table gained five rows.
 
+## Second night: the five directions again
+
+Direction 1 (anchors), new: **greekadaptation** (holds). Linear A words of 3+ signs with the final vowel changed to -o are Knossos Linear B words 13 times against 1.6 expected (SigLA 11 vs 1.3; Pylos 2 vs 1.1; -a 4 vs 0.5; -e 0). 7 of 13 Linear A forms end in -RE/-RU (8% base). Linear B forms sit in As/B/Dc/De/Dv personnel and shepherd lists. New candidate pairs: A-RA-NA-RE/a-ra-na-ro, A-TI-RU/a-ti-ro, KA-SA-RU/ka-sa-ro, KA-TA-RE/ka-ta-ro, QA-QA-RU/qa-qa-ro, SI-KI-RA/si-ki-ro, TA-NA-TE and TA-NA-TI/ta-na-to, A-KA-TA/a-ka-to, A-TA-NA/a-ta-no. Lead: KU-PA-RI (Petras) / ku-pa-ro 'cyperus'.
+Tried (exploratory, `analysis/greek_derivation.py`): Linear A words with one extra sign in Linear B. No overall excess at Knossos (111 vs 120 expected); -ro, -to, -no and -ko stand out there (-ko 7 vs 1.2, p 0.0005, among about 30 signs), nothing at Pylos. Mostly two-sign stems, so left as a lead.
+
 ## Corrections and lessons (found by checking our own work)
 
 - The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.
