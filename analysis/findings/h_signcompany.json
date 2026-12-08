@@ -31,9 +31,14 @@
     "label": "P series cohesion (mean rank of same-consonant signs, 0 = closest)",
     "observed": "0.68 in Linear A",
     "control": "0.13 in Linear B cut to the same size; R series 0.18 vs 0.19"
+   },
+   {
+    "label": "Vowel series cohesion (mean rank of same-vowel signs; 0.5 = chance)",
+    "observed": "Linear A: I 0.30, E 0.45, A 0.48, U 0.53, O 0.78",
+    "control": "Linear B at the same size: I 0.28, A 0.39, E 0.38, U 0.38, O 0.43"
    }
   ],
-  "detail": "In Linear B much of the vowel grouping comes from Greek endings (-o/-a/-e forms of one word in the same contexts). Its absence in Linear A, even when Linear B is cut down to the same number of words, fits the other signs that Linear A endings do not behave like Greek inflection. Merging vowels to test a smaller Minoan vowel system does not help either. Series differ. R, N and W signs keep close company with each other in both scripts. The P series is the most coherent in Linear B but one of the least in Linear A, and the J series also loosens; ZA and ZU are among each other's least similar signs. Those are the Linear B values most worth doubting for Linear A (series fit per sign in the data file). RA₂ (Linear B rya) is closest to RA, as its value predicts; PU₂ is not close to PU. Profiles for undeciphered signs are in the data file (e.g. *301 is closest to ZU, DU, SE; *118 to RU, NE, PU), but these are weak leads.",
+  "detail": "In Linear B much of the vowel grouping comes from Greek endings (-o/-a/-e forms of one word in the same contexts). Its absence in Linear A, even when Linear B is cut down to the same number of words, fits the other signs that Linear A endings do not behave like Greek inflection. Only the I-signs keep together in Linear A as they do in Linear B. Merging vowels to test a smaller Minoan vowel system does not help either. Series differ. R, N and W signs keep close company with each other in both scripts. The P series is the most coherent in Linear B but one of the least in Linear A, and the J series also loosens; ZA and ZU are among each other's least similar signs. Those are the Linear B values most worth doubting for Linear A (series fit per sign in the data file). RA₂ (Linear B rya) is closest to RA, as its value predicts; PU₂ is not close to PU. Profiles for undeciphered signs are in the data file (e.g. *301 is closest to ZU, DU, SE; *118 to RU, NE, PU), but these are weak leads.",
   "caveat": "Signs with at least 12 occurrences; Hellinger similarity of context counts. A consonant series could also share contexts for graphic or scribal reasons, but context here is the neighbouring signs, not the shapes.",
   "data": [
    "sign_neighbors",
