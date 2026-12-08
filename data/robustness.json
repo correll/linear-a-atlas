@@ -159,6 +159,20 @@
    "detail": "Replication on the SigLA transcription (321 word types of 3+ signs): 7 (0.59 on average, 5 at most, over 2,000 shuffles (p 0.0005))",
    "script": "*_sigla.py",
    "date": "2026-12-07"
+  },
+  {
+   "check": "frequency-matched shuffle",
+   "verdict": "holds",
+   "detail": "values shuffled only among signs of similar frequency (bins of 6): 11 Linear A words of 3+ signs in any Linear B against 1.52 on average, 9 at most (p 0.0005)",
+   "script": "analysis/robust/rb_values.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "4+ signs only",
+   "verdict": "holds",
+   "detail": "words of 4+ signs: 3 in any Linear B against 0.02 with frequency-matched shuffles (p 0.0005)",
+   "script": "analysis/robust/rb_values.py",
+   "date": "2026-12-07"
   }
  ],
  "phonotactics": [
@@ -224,6 +238,20 @@
    "verdict": "holds",
    "detail": "Pylos matches are 4, all ordinary Greek words; Knossos excess over Pylos scaled by vocabulary 2.2 (p 0.003)",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "frequency-matched shuffle",
+   "verdict": "holds",
+   "detail": "values shuffled only among signs of similar frequency (bins of 6): 7 Linear A words of 3+ signs in Knossos against 0.75 on average, 5 at most (p 0.0005)",
+   "script": "analysis/robust/rb_values.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "4+ signs only",
+   "verdict": "holds",
+   "detail": "words of 4+ signs: 3 in Knossos against 0.01 with frequency-matched shuffles (p 0.0005)",
+   "script": "analysis/robust/rb_values.py",
    "date": "2026-12-07"
   }
  ],
@@ -314,6 +342,13 @@
    "detail": "Greek names written before VIR or MUL also show concentrated endings (last − middle −1.05 bits), so the Linear A result is not because Linear A tablets list names",
    "script": "see finding",
    "date": "2026-12-07"
+  },
+  {
+   "check": "site split",
+   "verdict": "holds",
+   "detail": "last − middle entropy in 214-word samples: Haghia Triada -0.09, other sites +0.01, against Knossos -0.93 and Pylos -0.89 at the same size",
+   "script": "analysis/robust/rb_sitesplit_words.py",
+   "date": "2026-12-07"
   }
  ],
  "suffixpairs": [
@@ -338,6 +373,13 @@
    "verdict": "holds",
    "detail": "Knossos 1.23×, Pylos 1.31× shared vowels; Linear A 0.98×",
    "script": "see finding",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "site split",
+   "verdict": "holds",
+   "detail": "same-vowel neighbours against shuffled words: Haghia Triada 1.02×, other sites 1.03×, Knossos 1.18×, Pylos 1.12× (214-word samples)",
+   "script": "analysis/robust/rb_sitesplit_words.py",
    "date": "2026-12-07"
   }
  ],
