@@ -36,7 +36,8 @@ whether it makes sense, and improve the mapping by local search; word kinds make
 
 - Step 10 (`analysis/truth_test.py`): on Linear B the kinds a search finds predict *held-out* documents better than the true kinds (10 of 10 splits; −3.20 vs −3.64 per occurrence; shuffled −4.00); the search moves 72% of words off their true kind. With 10–90% of words fixed at their true kind, the rest are recovered at 20–31%, no better than guessing the commonest kind (24–29%). Usage-based 'sense' scores reward usage classes, not meanings.
 
-## What this means for the proposal
+- Step 11 (`analysis/cognate_scan.py`, owner's go-ahead to download word lists): Linear A words read with Linear B values matched to 14 public lists (ancient-scripts-datasets: Wiktionary, eDiAna, Palaeolexicon; Greek from the Linear B–Greek list of Luo et al. 2019), each word reduced to what the syllabary can write. Strict match on Linear B: Greek 5.0× chance when the Greek list contains the tested words, **1.38× (p 0.11) when they are held out**. Linear A: Greek 1.51×, Hattic 1.46×, Hurrian 1.29×, others ≤1.24×. The method cannot identify even Greek honestly at this size, so the Linear A numbers say nothing either way. Loose (consonant-only) matching gives excess for every language on both scripts: real words resemble real words. Lists stay outside the repo (CC BY-SA sources); only counts and short examples are in data/.
+
 
 The score is everything. Usage profiles and kind sequences are too weak a score, even in Greek; Greek document
 structure misleads on Linear A. The usable signal is in hard checks, and each check covers few words: arithmetic
