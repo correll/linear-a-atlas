@@ -1448,60 +1448,6 @@
   "sigla_replication": "partly"
  },
  {
-  "id": "signcompany",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-07",
-  "title": "Signs that Linear B gives the same consonant keep the same company in Linear A",
-  "claim": "Profile each Linear A sign by the signs that come before and after it inside words and by where it stands in the word. A sign's closest match in this profile shares its Linear B consonant (RO with RE, SU with SI, KU with KI, NU with NA, TE with TI) three times as often as chance. If the Mycenaeans had kept only the shapes, the Linear B consonant labels would be arbitrary for Linear A and this could not happen. Vowels do not group this way in Linear A, though they do in Linear B.",
-  "numbers": [
-   {
-    "label": "Closest-profile sign has the same consonant, Linear A (47 syllabic signs, pure vowels left out)",
-    "observed": "21%",
-    "control": "7% with labels shuffled among signs of similar frequency (p 0.004)"
-   },
-   {
-    "label": "Same test on the independent SigLA transcription (1,004 words, 40 signs)",
-    "observed": "35%",
-    "control": "8% (p 0.0003)"
-   },
-   {
-    "label": "Leaving out the R series, then R and N, then R, N and W",
-    "observed": "main corpus 19%, 16%, 17% (p 0.05, 0.10, 0.14)",
-    "control": "SigLA 31%, 29%, 24% (p 0.0003, 0.004, 0.03) against 8–10% chance"
-   },
-   {
-    "label": "Same consonant, Linear B (65 signs)",
-    "observed": "39%",
-    "control": "5% (p 0.001)",
-    "kind": "control"
-   },
-   {
-    "label": "Same vowel, Linear A",
-    "observed": "28%",
-    "control": "24% (p 0.35); Linear B cut to Linear A's size gives 30–51%"
-   },
-   {
-    "label": "P series cohesion (mean rank of same-consonant signs, 0 = closest)",
-    "observed": "0.68 in Linear A (0.61 on SigLA)",
-    "control": "0.13 in Linear B cut to the same size; R series 0.18 vs 0.19"
-   },
-   {
-    "label": "Third script as control: Cypriot syllabary (Greek, 425 words); same consonant / same vowel",
-    "observed": "17% / 37% (chance 9% / 20%)",
-    "control": "Linear B cut to 425 words: 19% / 39%; Linear A cut to 425 words: 15% / 23% (chance 7% / 25%)"
-   }
-  ],
-  "detail": "In Linear B much of the vowel grouping comes from Greek endings (-o/-a/-e forms of one word in the same contexts). Its absence in Linear A, even when Linear B is cut down to the same number of words, fits the other signs that Linear A endings do not behave like Greek inflection. Greek written in a different syllabary (Cypriot) shows the same vowel grouping as Linear B, so it comes from the language, not the script. Only the I-signs keep together in Linear A as they do in Linear B. Merging vowels to test a smaller Minoan vowel system does not help either. Series differ. R, N and W signs keep close company with each other in both scripts. The P series is the most coherent in Linear B but one of the least in Linear A, and the J series also loosens; ZA and ZU are among each other's least similar signs. Those are the Linear B values most worth doubting for Linear A (series fit per sign in the data file). RA₂ (Linear B rya) is closest to RA, as its value predicts; PU₂ is not close to PU. Profiles for undeciphered signs are in the data file (e.g. *301 is closest to ZU, DU, SE; *118 to RU, NE, PU), but these are weak leads. Further checks: treating E=I and O=U as one vowel (a three-vowel system) still gives no vowel grouping (32% vs 33%); per vowel, only I keeps together (I 0.30, E 0.45, A 0.48, U 0.53, O 0.78, where 0.5 is chance; Linear B 0.28–0.43); clustering all signs at once, Greek groups by vowel (adjusted Rand 0.20 in Linear B, 0.08 in Cypriot) while Linear A groups by neither vowel (−0.03) nor clearly by consonant (0.05).",
-  "caveat": "Signs with at least 12 occurrences; Hellinger similarity of context counts. A consonant series could also share contexts for graphic or scribal reasons, but context here is the neighbouring signs, not the shapes. The result holds with right-hand neighbours alone (17% vs 6%, p 0.011) and without word position (p 0.027); left-hand neighbours alone give 15% vs 7% (p 0.055). In the main transcription the effect leans on the R series (and N and W); in SigLA it survives without them.",
-  "data": [
-   "company_cypriot",
-   "sign_neighbors",
-   "vowel_merge"
-  ],
-  "sigla_replication": "yes"
- },
- {
   "id": "alternations",
   "area": "Script and language",
   "status": "open",
@@ -1708,5 +1654,59 @@
   ],
   "added": "2026-12-07",
   "updated": "2026-12-07"
+ },
+ {
+  "id": "signcompany",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-07",
+  "title": "Signs that Linear B gives the same consonant keep the same company in Linear A",
+  "claim": "Profile each Linear A sign by the signs that come before and after it inside words and by where it stands in the word. A sign's closest match in this profile shares its Linear B consonant (RO with RE, SU with SI, KU with KI, NU with NA, TE with TI) three times as often as chance. If the Mycenaeans had kept only the shapes, the Linear B consonant labels would be arbitrary for Linear A and this could not happen. Vowels do not group this way in Linear A, though they do in Linear B.",
+  "numbers": [
+   {
+    "label": "Closest-profile sign has the same consonant, Linear A (47 syllabic signs, pure vowels left out)",
+    "observed": "21%",
+    "control": "7% with labels shuffled among signs of similar frequency (p 0.004)"
+   },
+   {
+    "label": "Same test on the independent SigLA transcription (1,004 words, 40 signs)",
+    "observed": "35%",
+    "control": "8% (p 0.0003)"
+   },
+   {
+    "label": "Leaving out the R series, then R and N, then R, N and W",
+    "observed": "main corpus 19%, 16%, 17% (p 0.05, 0.10, 0.14)",
+    "control": "SigLA 31%, 29%, 24% (p 0.0003, 0.004, 0.03) against 8–10% chance"
+   },
+   {
+    "label": "Same consonant, Linear B (65 signs)",
+    "observed": "39%",
+    "control": "5% (p 0.001)",
+    "kind": "control"
+   },
+   {
+    "label": "Same vowel, Linear A",
+    "observed": "28%",
+    "control": "24% (p 0.35); Linear B cut to Linear A's size gives 30–51%"
+   },
+   {
+    "label": "P series cohesion (mean rank of same-consonant signs, 0 = closest)",
+    "observed": "0.68 in Linear A (0.61 on SigLA)",
+    "control": "0.13 in Linear B cut to the same size; R series 0.18 vs 0.19"
+   },
+   {
+    "label": "Third script as control: Cypriot syllabary (Greek, 425 words); same consonant / same vowel",
+    "observed": "17% / 37% (chance 9% / 20%)",
+    "control": "Linear B cut to 425 words: 19% / 39%; Linear A cut to 425 words: 15% / 23% (chance 7% / 25%)"
+   }
+  ],
+  "detail": "In Linear B much of the vowel grouping comes from Greek endings (-o/-a/-e forms of one word in the same contexts). Its absence in Linear A, even when Linear B is cut down to the same number of words, fits the other signs that Linear A endings do not behave like Greek inflection. Greek written in a different syllabary (Cypriot) shows the same vowel grouping as Linear B, so it comes from the language, not the script. Only the I-signs keep together in Linear A as they do in Linear B. Merging vowels to test a smaller Minoan vowel system does not help either. Series differ. R, N and W signs keep close company with each other in both scripts. The P series is the most coherent in Linear B but one of the least in Linear A, and the J series also loosens; ZA and ZU are among each other's least similar signs. Those are the Linear B values most worth doubting for Linear A (series fit per sign in the data file). RA₂ (Linear B rya) is closest to RA, as its value predicts; PU₂ is not close to PU. Profiles for undeciphered signs are in the data file (e.g. *301 is closest to ZU, DU, SE; *118 to RU, NE, PU), but these are weak leads. Further checks: treating E=I and O=U as one vowel (a three-vowel system) still gives no vowel grouping (32% vs 33%); per vowel, only I keeps together (I 0.30, E 0.45, A 0.48, U 0.53, O 0.78, where 0.5 is chance; Linear B 0.28–0.43); clustering all signs at once, Greek groups by vowel (adjusted Rand 0.20 in Linear B, 0.08 in Cypriot) while Linear A groups by neither vowel (−0.03) nor clearly by consonant (0.05).",
+  "caveat": "Signs with at least 12 occurrences; Hellinger similarity of context counts. A consonant series could also share contexts for graphic or scribal reasons, but context here is the neighbouring signs, not the shapes. The result holds with right-hand neighbours alone (17% vs 6%, p 0.011) and without word position (p 0.027); left-hand neighbours alone give 15% vs 7% (p 0.055). In the main transcription the effect leans on the R series (and N and W); in SigLA it survives without them. Positional and frequency statistics of Linear A signs go back to Packard (1974); the test here asks a narrower question (do Linear B consonant labels group by company?) and runs the same test on Greek in two scripts.",
+  "data": [
+   "company_cypriot",
+   "sign_neighbors",
+   "vowel_merge"
+  ],
+  "sigla_replication": "yes"
  }
 ]
