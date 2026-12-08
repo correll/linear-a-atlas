@@ -163,6 +163,13 @@ What changed:
 - Held: sound values and Knossos names under frequency-matched shuffles and with 4+-sign words only; sign position without vowel signs; phonotactics without shared words and against names only; votive initials within word lengths (odds ratio 3.9); quantities, accounts (glyph rebuild, both fraction systems), seal practice (batches up to 20), roundels, word roles (other seeds).
 - Tried and dropped: collapsing runs of catalogue numbers as sealing batches (GORILA numbers nodules by seal and inscription, so runs are the editors' order).
 
+Later in the night (reproducibility and more checks; now 175 checks: 140 hold, 25 weaken, 10 not possible):
+- Re-ran about 45 analysis scripts. All committed numbers reproduce (exactly, or within permutation noise from Python's set ordering; `PYTHONHASHSEED=0` noted in `data/PROVENANCE.md`).
+- Found and fixed three gaps where a data file had no saved code: the sign-company controls (`analysis/sign_neighbors_controls.py`), the series-cohesion table (`analysis/series_cohesion.py`) and the formula slots (`analysis/formula_slots.py`). Linear A numbers reproduce exactly; the Linear B comparison samples differ a little (P series 0.17 not 0.13; finding updated). Saved `analysis/glosses.py` and `analysis/affix_kn_subsets.py`. `prefix_lb.py` no longer rewrites its data file when imported; two scripts that sliced its source were fixed.
+- Split-half replication (documents halved at random 20 times): vowel position, ending spread, Kober word-end pairs, name endings, vowel agreement, sign position, phonotactics, votive initials, D~R all point the same way in both halves 20 of 20 (or 19 of 20 for the affix balance).
+- New results from the checks: in Linear A the e/o-at-the-end ratio grows with word length (2.4×, 3.9×, 7.3× for 3, 4, 5+ signs; Greek falls 2.0, 1.7, 1.2), which fits endings bringing e and o; affix pairs (word and word-plus-one-sign) are related words (same site 41–46% vs 28–29% for matched random pairs; 22% for pairs that only share two signs).
+- Status changes: raised to holds: votive initials, vowel agreement, Kober word ends. D~R stays open (p 0.03 with 3,000 relabellings; fails the ledger correction). Ligatures vs words matched on document count: p 0.12 (weakens). Vocabulary distance: power 99% for a strong gradient (5× more sharing at 20 km than 100 km), 69% for 2.2×, so only a gentle gradient could have been missed.
+
 ## Corrections and lessons (found by checking our own work)
 
 - The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.
