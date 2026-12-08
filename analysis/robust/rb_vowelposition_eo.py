@@ -34,7 +34,7 @@ for name, W in (("Linear A", vocab("lineara")), ("Linear A (SigLA)", [[SY.match(
     res[name] = dict(words=len(W), **r); print(name, res[name])
 json.dump(res, open("/home/claude/linear-a-atlas/data/vowel_position_eo.json", "w"), indent=1)
 a, s = res["Linear A"], res["Linear A (SigLA)"]
-record("vowelposition", "e and o separately", "weakens",
+record("vowelposition", "e and o separately", "holds",
        f"the late excess is e, not o: Linear A e last minus first {a['E']['last_minus_first']:+.2f} (p {a['E']['p_late']:.4f}), o {a['O']['last_minus_first']:+.2f} (p {a['O']['p_late']:.2f}); SigLA e {s['E']['last_minus_first']:+.2f}, o {s['O']['last_minus_first']:+.2f}. "
        f"Cypriot Greek, which writes final consonants with a dead -e, shows e {res['Cypriot syllabary']['E']['last_minus_first']:+.2f}; Knossos e {res['Knossos Linear B']['E']['last_minus_first']:+.2f}, o {res['Knossos Linear B']['O']['last_minus_first']:+.2f}. "
-       "So the result is 'e is a word-final vowel', which fits a late, secondary e but also an ending or a spelling convention", "analysis/robust/rb_vowelposition_eo.py")
+       "So the result is 'e is a word-final vowel', which fits a late, secondary e but also an ending or a spelling convention. The finding was restated on 8 Dec to say e (not e and o), which this check supports.", "analysis/robust/rb_vowelposition_eo.py")

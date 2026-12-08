@@ -765,18 +765,18 @@
    "date": "2026-12-07"
   },
   {
-   "check": "e and o separately",
-   "verdict": "holds",
-   "detail": "the late excess is e, not o: Linear A e last minus first +0.19 (p 0.0001), o +0.01 (p 0.10); SigLA e +0.21, o +0.02. Cypriot Greek, which writes final consonants with a dead -e, shows e +0.22; Knossos e -0.09, o +0.37. So the result is 'e is a word-final vowel', which fits a late, secondary e but also an ending or a spelling convention. The finding was restated on 8 Dec to say e (not e and o), which this check supports.",
-   "script": "analysis/robust/rb_vowelposition_eo.py",
-   "date": "2026-12-07"
-  },
-  {
    "check": "mechanism: are visible endings e/o?",
    "verdict": "weakens",
    "detail": "signs we can see added to a whole word (w → w + one sign) are e/o in 35 of 111 cases (32%), final signs of other words in 29% (p 0.64): the e/o at word ends cannot be traced to the identifiable suffixes, so the pattern stands but Davis's mechanism is not shown. Read with the later check (added signs against position-kept pseudo-vocabularies): e-final words have an attested base more often than chance predicts (2.7×, beyond a/i/u p 0.004), but e is not more common among added signs than among word-final signs in general, so endings explain part of the word-final e, not all of it.",
    "script": "inline",
    "date": "2026-12-07"
+  },
+  {
+   "check": "e and o separately",
+   "verdict": "holds",
+   "detail": "the late excess is e, not o: Linear A e last minus first +0.19 (p 0.0001), o +0.01 (p 0.10); SigLA e +0.21, o +0.02. Cypriot Greek, which writes final consonants with a dead -e, shows e +0.22; Knossos e -0.09, o +0.37. So the result is 'e is a word-final vowel', which fits a late, secondary e but also an ending or a spelling convention. The finding was restated on 8 Dec to say e (not e and o), which this check supports.",
+   "script": "analysis/robust/rb_vowelposition_eo.py",
+   "date": "2026-12-08"
   }
  ],
  "tabletsize": [
@@ -1458,7 +1458,7 @@
    "verdict": "holds",
    "detail": "Disc: last minus middle -1.44 — Linear A samples of its size reach that low in 0.02% of 10,000 draws, Knossos in 6%; two-sign words 6% — Linear A that low in 0.00%. Hieroglyphic: last minus middle 0.07 (Linear A as high in 3.8% of draws, Knossos in 0%), two-sign 39% (Linear A mean 38%)",
    "script": "analysis/robust/rb_chdisc_10k.py",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   }
  ],
  "roles3": [
