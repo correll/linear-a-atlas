@@ -21,7 +21,7 @@ Last review: 8 Dec 2026, small hours. Numbers come from `data/findings.json` (64
 ### All hypotheses
 
 <!-- AUTO -->
-Generated from the data files: 64 findings (28 hold, 27 open, 7 against, 2 corrections); 130 p-values in the ledger, 75 survive Benjamini–Hochberg at 5%.
+Generated from the data files: 64 findings (28 hold, 27 open, 7 against, 2 corrections); 133 p-values in the ledger, 78 survive Benjamini–Hochberg at 5%.
 
 | Hypothesis | Support : against (weighted links) |
 |---|---|
@@ -49,7 +49,7 @@ Generated from the data files: 64 findings (28 hold, 27 open, 7 against, 2 corre
 | H32 Linear A D was a fricative close to l/r | 1 : 0 |
 | H33 The P, J and Z series had other values in Linear A | 1 : 0 |
 | H22 Regional spelling or dialects | 1 : 1 |
-| H6 Related to an Anatolian language | 0 : 0 |
+| H6 Related to an Anatolian language | 1 : 1 |
 | H28 Cretan Hieroglyphic writes the Linear A language | 1 : 2 |
 | H30 Minoan put the verb first (VSO) | 0 : 1 |
 | H17 The Phaistos Disc is in the Linear A language | 1 : 3 |
