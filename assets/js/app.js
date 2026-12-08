@@ -865,6 +865,7 @@
     kuro_damage: 'Every checkable KU-RO total, whether it balances, and whether the text is damaged.',
     endings_roles: 'Final sign of a word vs its role on the tablets.',
     sign_neighbors: 'Each sign\'s closest match by the company it keeps inside words; tests whether Linear B consonant and vowel labels group in Linear A.',
+    vowel_merge: 'Vowel grouping of sign contexts under merged-vowel schemes (e.g. a three-vowel system), Linear A vs Linear B.',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',
