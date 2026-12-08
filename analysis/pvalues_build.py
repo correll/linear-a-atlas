@@ -4,7 +4,7 @@ F = json.load(open("data/findings.json"))
 rows = []
 for f in F:
     for n in f.get("numbers", []):
-        if n.get("kind") == "control":  # comparison runs (e.g. on Linear B), not claims
+        if n.get("kind") in ("control", "exploratory"):  # comparison runs and post-hoc leads are not corrected claims
             continue
         txt = f"{n.get('observed', '')} {n.get('control', '')}"
         SUP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻", "0123456789-")
