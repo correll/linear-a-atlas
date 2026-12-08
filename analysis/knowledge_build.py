@@ -199,6 +199,40 @@ for d in derived:
     fact(d["s"], d["p"], d["o"], "derived", "derived", rule=d["rule"], note=d.get("note", ""), score=d.get("score"),
          lit_o=d.get("literal", False), refs=d.get("refs", ()), works=d.get("works", ()))
 
+# R17: lines of evidence that converge on one kind of word --------------------------------------
+def kinds(f):
+    p, o = f["p"], str(f["o"]).lower()
+    out = []
+    if p in ("listed_with_one_unit",) or (p == "quantities" and "ones" in o) or (p == "probably" and "personal name" in o) \
+       or (p == "in_linear_b_as" and any(k in o for k in ("name", "man", "woman"))) or (p == "function" and "personal name" in o):
+        out.append("person")
+    if p == "names_place" or (p == "in_linear_b_as" and "place" in o):
+        out.append("place")
+    if (p == "means" and any(k in o for k in ("total", "deficit", "owed", "balance", "assessment"))) or (p == "role" and "summary" in o):
+        out.append("transaction term")
+    if p in ("term_for", "heading_for") or (p == "role" and "before a commodity" in o) or p == "stands_before_sign" or (p == "means" and any(k in o for k in ("wheat", "fig", "sesame"))):
+        out.append("goods term")
+    if (p == "role" and "formula" in o) or (p == "found_on" and "religious" in o) or (p == "function" and "libation" in o) or (p == "in_group" and f["o"] == "grp:5"):
+        out.append("religious")
+    return out
+conv = collections.defaultdict(lambda: collections.defaultdict(list))
+for f in FACTS:
+    if f["s"].startswith("w:"):
+        for k in kinds(f):
+            conv[f["s"]][k].append(f"{f['layer']}: {f['p'].replace('_', ' ')}" + (f" ({', '.join(f['refs'])})" if f.get("refs") else ""))
+convtab = []
+for w, K in conv.items():
+    for k, L in K.items():
+        lines = sorted(set(L)); layers = {x.split(":")[0] for x in lines}
+        if len(lines) >= 2:
+            others = [o for o in K if o != k and len(set(K[o])) >= 2]
+            fact(w, "converges_on", k, "derived", "derived", rule="R17", lit_o=True, score=len(lines),
+                 note=f"{len(lines)} lines of evidence from {len(layers)} layer(s): " + "; ".join(lines) + (f". Also points to: {', '.join(others)}" if others else ""))
+            convtab.append(dict(word=w[2:], kind=k, lines=len(lines), layers=sorted(layers), evidence=lines, also=others))
+convtab.sort(key=lambda r: (-r["lines"], r["word"]))
+tables["convergence"] = convtab
+rules_meta.append(dict(id="R17", title="Converging lines of evidence", text="Counts the separate statements that point to the same kind of word (person, place, transaction term, goods term, religious word). Two or more lines make a convergence; a word with convergences on two kinds is ambiguous and worth a closer look."))
+
 # label sources for works cited by facts
 for f in FACTS:
     for wid in f["works"]:
