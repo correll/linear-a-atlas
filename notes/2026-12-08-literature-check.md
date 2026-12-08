@@ -3,7 +3,8 @@
 All 66 research findings (the two data-correction entries excepted) were checked against the literature list
 (`data/literature.json`), the papers on hand and web searches. Labels: **published** (the finding is in print; ours
 replicates or quantifies it), **partly published** (the observation is in print; our test or extension is not),
-**unpublished** (not found in print; not proven new). Sources are named, not quoted. Machine-readable:
+**unpublished** (not found in print; not proven new). Sources are named, not quoted. Every 'unpublished' label rests on at least one search (8 Dec); own-method
+findings were searched as groups (vocabulary by site, network analyses, spelling variants, word classification). Machine-readable:
 `data/publication_status.json`; shown on each finding card on the site.
 
 ## Correction made
@@ -30,7 +31,7 @@ replicates or quantifies it), **partly published** (the observation is in print;
 - **Prefix I- is real; A- pairs are no more than Greek shows** (`morph`). Prior: Duhoux (1997) on i-; Owens (1999) and Thomas (2020) on ja-/a-. Ours: The Linear B control (no I- excess; A- excess as large in Greek) is ours.
 - **Kober-style alternations: only at word ends, and weaker than in Greek** (`kober`). Prior: Linear A has almost nothing like Kober's inflectional trios (Davis 2026, introduction). Ours: The measured comparison with Greek is ours.
 
-## Partly published (24)
+## Partly published (26)
 - **Knossos Linear B kept Minoan names; Pylos matches are Greek words** (`knossosnames`). Prior: Linear A / Linear B name pairs were listed by Gordon (1966) and in Younger's online Linear A Lexicon; Steele and Meissner (2017) discuss them; Firth (1993; Minos 39, 2016) analysed the non-Greek names of Knossos statistically. Ours: The rate against shuffled sign values and the Knossos-versus-Pylos contrast are unpublished.
 - **Knossos Linear B writes Minoan names with a Greek -o: thirteen pairs, eight times chance** (`greekadaptation`). Prior: Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro, DI-DE-RU / di-de-ro); eight of our fourteen pairs are already listed (Gordon 1966; Younger's Linear A Lexicon; KA-SA-RU, discussed by Gordon in Antiquity, 'Notes on Minoan Linear A', is paired with ka-sa-ro in later compilations); Salgarella (2025) on -RU and -RE as Greek -os; Steele and Meissner (2017). Ours: The shuffle test (13 against 1.6), the -RE/-RU excess and six candidate pairs (A-TI-RU, KA-TA-RE, TA-NA-TE, A-KA-TA, A-TA-NA, QA-TI-JU) are unpublished.
 - **KI-RO heads lists of people with one unit each** (`kiro`). Prior: KI-RO as 'owed, deficit' since the 1950s (Nagy 1963; Hooker 1975; Younger); Davis and Valério studied the 1-lists of HT 85 and HT 117 (names and designations of people). Ours: The count of 1-entries after KI-RO against a control (p 1e-7) is unpublished.
@@ -54,9 +55,11 @@ replicates or quantifies it), **partly published** (the observation is in print;
 - **Rings are the seals that cross between sites, and they seldom carry writing** (`rings`). Prior: Identical impressions at several sites come mostly from gold signet rings (the 'replica rings' debate: Betts; Weingarten; Krzyszkowska 2005; Montecchi; Goren and Panagiotopoulos). Ours: The share of rings at Haghia Triada, their nodule class and the rarity of written marks on them are our counts.
 - **RI-KA-TA: Lyktos as the Egyptians wrote it?** (`lyktos`). Prior: The Kom el-Hetan list of Aegean places (Amenhotep III) and its reading of Lyktos are published (Egyptological literature). Ours: The link to RI-KA-TA on HT 146 was not found in print.
 - **Commodity loanwords: KU-NI-SU sits with grain, the others are too rare** (`loanwords`). Prior: KU-NI-SU as Akkadian kunasu 'emmer', SA-SA-ME as 'sesame', KU-MI-NA-QE as 'cumin' are published proposals (Gordon; Younger's lexicon). Ours: The check that they sit on documents with the matching goods.
+- **From kinds to a network: account structure gives 1,787 links between Linear A words, but only derivation carries meaning, and Linear A has almost no derivation pairs** (`network`). Prior: Hogan (2025, in Salgarella and Petrakis eds, The Wor(l)ds of Linear A, ch. 4) built a network of Linear A tablets at lineara.xyz/network: entities (persons, places, centres) linked by proposed movements of goods. Ours: Our network links words by account structure (heading, entries, total) and tests its inferences on Linear B first.
+- **Words that keep company** (`wordnet`). Prior: Hogan (2025) network of Linear A transactions; some fixed lists (the SA-RA2 bundles, HT 86/95) are discussed in the literature. Ours: The co-occurrence test against shuffles.
 - **The DI-KI-TE word belongs to Palaikastro, where Greeks later worshipped Diktaian Zeus** (`dikte`). Prior: Valério (2008) on A-DI-KI-TE / Dikte. Ours: The site-concentration test is ours.
 
-## Unpublished (35)
+## Unpublished (33)
 - **Word beginnings behave like Linear B; word endings do not** (`signpos`). Prior: Sign frequencies by word position were tabulated for Linear B (Ktistopoulos, Minos) and for Linear A (Packard 1974). Ours: The comparison of initial and final positions between the two scripts was not found in print.
 - **How a word is used predicts what kind of word it is, judged against outside evidence** (`roles3`). Prior: Related: Davis and Valério on names and designations in HT 85 and 117. Ours: Learning word kinds from usage, checked against outside labels and Linear B.
 - **Assigning meanings by search: usage alone recovers word kinds only weakly, even in Greek** (`meaningsearch`). Prior: Related: cognate-matching methods of Luo, Cao and Barzilay (2019) and Luo et al. (2021); ancient-scripts-datasets (Nacryos 2026). Ours: The evidence store, its Linear B calibration and gates, meaning-constrained language matching, the per-artifact score and the KU-RO constraint solve.
@@ -79,16 +82,14 @@ replicates or quantifies it), **partly published** (the observation is in print;
 - **Do Linear A offering sites become Greek sanctuaries?** (`sacredlandscape`). Prior: Related: Prent (2005) on continuity of Cretan sanctuaries. Ours: The distance test against Pleiades; too few sanctuaries to decide.
 - **Scribes lean towards particular goods** (`scribegoods`). Prior: Scribal hands at Haghia Triada are those of GORILA and Schoep; a scribe-commodity association was not found in print. Ours: The within-site test.
 - **Some scribes write fractions more than others** (`scribefractions`). Prior: Hands as in GORILA. Ours: Fraction use by hand.
-- **Vocabulary is local, but so is Linear B's** (`locality`). Prior: Tests the owner's hypothesis H-b (local meanings). Ours: Linear B as control.
+- **Vocabulary is local, but so is Linear B's** (`locality`). Prior: Tests the owner's hypothesis H-b (local meanings); related: Tomas (2001) on vocabulary differences within Haghia Triada. Ours: Linear B as control.
 - **A word keeping different company at different sites does not prove local meaning** (`localmeaning`). Prior: Tests H-b. Ours: Linear B shows the pattern with one language.
-- **Shared vocabulary does not fall off with distance** (`vocabdistance`). Ours: Shared vocabulary against distance.
-- **Words differing in their last sign stay together in Linear B, not in Linear A** (`spellvariants`). Ours: Site clustering of final-sign variants, Linear A against Linear B.
+- **Shared vocabulary does not fall off with distance** (`vocabdistance`). Prior: Related: Tomas (2001, The Administration of Haghia Triada) compares vocabulary between buildings within Haghia Triada. Ours: Shared vocabulary against distance across Crete.
+- **Words differing in their last sign stay together in Linear B, not in Linear A** (`spellvariants`). Prior: Searched (8 Dec): spelling variation is studied within Linear B (e.g. Duhoux on Pylos scribes); no Linear A site-clustering test found. Ours: Site clustering of final-sign variants, Linear A against Linear B.
 - **Predicting a sign's consonant from its company: right one time in four** (`signvalues`). Prior: Sign statistics go back to Packard (1974). Ours: Recovering consonants from company.
 - **Word endings say little about a word's role — but at this size they say little in Greek either** (`endingsroles`). Ours: Endings against roles, with Greek at the same size.
 - **Pre-registered test: Linear A place names do not end in S- or T-series signs more than other words** (`splaces`). Prior: Tests a lead of our own (pre-registered). Ours: Rejected.
-- **From kinds to a network: account structure gives 1,787 links between Linear A words, but only derivation carries meaning, and Linear A has almost no derivation pairs** (`network`). Ours: Account-structure network and its Linear B checks.
 - **What goes with what: all object attributes** (`matrix`). Ours: Association of all object attributes against shuffles.
-- **Words that keep company** (`wordnet`). Prior: Some of the fixed lists (e.g. the SA-RA2 bundles, the HT 86/95 lists) are discussed in the literature. Ours: The co-occurrence test.
 - **Which goods are recorded together** (`goods`). Prior: Commodity bundles are described in Schoep (2002). Ours: The co-occurrence test against shuffles.
 - **Where new texts would help most** (`power`). Ours: Growth of testable words with corpus size.
 - **The online corpus misses mostly sealing documents** (`coverage`). Prior: Uses Del Freo's report on new texts 2016-2021. Ours: Audit of the online corpus.

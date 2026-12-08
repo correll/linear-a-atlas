@@ -36,7 +36,7 @@ What already constrains the problem:
 - To do: run Davis's full Phaistos Disc mapping (BSA, online 2 Dec 2026: 108 of 115 pairs in Linear A) through our
   controls (shuffled/frequency-matched values, scrambled Disc, global company test).
 - Literature check (8 Dec, `analysis/publication_status.py`, `notes/2026-12-08-literature-check.md`): all 66 research findings
-  labelled: 7 published results we replicate, 24 partly published (our test is new), 35 unpublished (incl. tests of
+  labelled: 7 published results we replicate, 26 partly published (our test is new), 33 unpublished (incl. tests of
   others' published claims). Every new
   finding gets a label there before it is called new.
 Lessons that shape the design (each cost us a wrong turn):
