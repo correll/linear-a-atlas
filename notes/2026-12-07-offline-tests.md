@@ -60,6 +60,9 @@ and the Cypriot syllabary (Greek, a different script) serve as controls.
 
 ## Places and religion
 
+- **Religious words begin with I- and JA-.** A third of word families on offering objects begin with I-, JA- or
+  U- against a tenth on tablets (p 4×10⁻⁶); A- does not differ; Greek offering texts show no such effect.
+
 - The DI-KI-TE word is at home in Palaikastro (3 of 5 formula texts vs 1 of 21 elsewhere, p 0.014), the site
   of the Greek sanctuary of Diktaian Zeus.
 - D~R alternation is enriched in Linear A (5.7×) but not Linear B (2.6×), as Davis's fricative D predicts;
