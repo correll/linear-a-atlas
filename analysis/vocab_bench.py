@@ -10,7 +10,7 @@ predictions that can be checked on every document where the word occurs, without
   formula     - (libation-formula words, verbs of giving, divine names) on an offering object
 
 A word's fit is the share of its occurrences that meet the prediction. A vocabulary's score is the mean fit of
-its words. Null: each word is replaced by a random word of similar frequency (same log2-frequency bin), keeping
+its words. Null: each word is replaced by a random one of the 30 words closest to it in frequency, keeping
 the meanings, 10,000 draws. A vocabulary that does no better than its shuffles carries no checkable signal.
 
 Every entry is marked 'internal' (the meaning was inferred from Linear A usage, e.g. arithmetic or position: the
@@ -51,7 +51,7 @@ def km(a, b):
 
 def hit(cat, x):
     if cat == "total": return x["num"] and x["last_num"]
-    if cat == "transaction": return x["num"] and (x["first_num"] or x["last_num"] or x["first"])
+    if cat == "transaction": return x["first"] or (x["num"] and (x["first_num"] or x["last_num"]))
     if cat == "person": return x["num"] and x["list3"] and x["admin"]
     if cat == "recipient": return x["num"] or x["logo"]
     if cat == "formula": return x["votive"] or x["sanctuary"]
@@ -95,8 +95,21 @@ def from_knowledge():
             basis = "findspot" if cat == "formula" else "internal" if internal else "external"
             out.append(dict(word=w, cat=cat, gloss=o, source=refs, status=f["status"], basis=basis))
     return out
-ALL = [e for e in from_knowledge() if e["word"] in occ]
-def pick(pred): return [e for e in ALL if pred(e)]
+SEMITIC = [  # Gordon 1975 (W2170104863) and S. Davis 1959 (W2098500371); Akkadian/West Semitic etymologies, paraphrased
+    dict(word="KU-RO", cat="total", gloss="'all' (Semitic kull)", source="Gordon 1975", status="proposed", basis="context-chosen"),
+    dict(word="KU-NI-SU", cat="goods:GRA", gloss="emmer (Akkadian kunāšu)", source="Pope; Gordon 1975; S. Davis 1959", status="proposed", basis="context-chosen"),
+    dict(word="DA-ME", cat="goods:GRA", gloss="a kind of wheat (Akkadian dāmu 'dark')", source="S. Davis 1959", status="proposed", basis="context-chosen"),
+    dict(word="U-TI", cat="goods:GRA", gloss="grain (Akkadian uttetu)", source="S. Davis 1959", status="proposed", basis="context-chosen"),
+    dict(word="QE-RA₂-U", cat="goods:GRA", gloss="parched grain (Hebrew qālî)", source="S. Davis 1959", status="proposed", basis="context-chosen"),
+    dict(word="SA-SA-ME", cat="goods:SA|*415", gloss="sesame (Akkadian šamaššammū)", source="S. Davis 1959", status="proposed", basis="context-chosen"),
+    dict(word="A-RA-NA-RE", cat="person", gloss="personal name", source="Gordon 1975", status="proposed", basis="external"),
+]
+ALL = [e for e in from_knowledge() + SEMITIC if e["word"] in occ]
+def pick(pred):
+    seen, out = set(), []
+    for e in ALL:
+        if pred(e) and (e["word"], e["cat"]) not in seen: seen.add((e["word"], e["cat"])); out.append(e)
+    return out
 LEX = {
     "Accepted readings (positive control)": pick(lambda e: e["status"] == "accepted"),
     "Transaction terms (Younger 2024 and others)": pick(lambda e: e["cat"] in ("total", "transaction") and e["status"] != "accepted"),
@@ -104,14 +117,16 @@ LEX = {
     "Goods and loanwords (Gordon, Neumann, Facchetti)": pick(lambda e: e["cat"].startswith("goods:")),
     "Groups of people (Schrijver 2014; Finkelberg, Uchitel)": pick(lambda e: e["cat"] == "recipient"),
     "Proposed place names (Valério, Davis, others)": pick(lambda e: e["cat"].startswith("place:") and e["status"] != "accepted"),
+    "Semitic etymologies (Gordon 1975; S. Davis 1959)": pick(lambda e: e["source"].startswith(("Gordon", "S. Davis", "Pope;"))),
     "Everything published, external basis only": pick(lambda e: e["basis"] == "external"),
 }
 
 # ---------------------------------------------------------------- scoring against frequency-matched words
-bins = collections.defaultdict(list)
-for w, n in freq.items():
-    if "-" in w: bins[int(math.log2(n))].append(w)
-def bin_of(w): return bins[int(math.log2(freq[w]))]
+LEXW = sorted((w for w in freq if "-" in w), key=lambda w: freq[w])
+def bin_of(w, k=30):
+    """the k words closest in frequency (ties broken at random once), so very frequent words get a real comparison set"""
+    i = min(range(len(LEXW)), key=lambda j: (abs(math.log(freq[LEXW[j]]) - math.log(freq[w])), j))
+    lo = max(0, min(i - k // 2, len(LEXW) - k)); return LEXW[lo:lo + k]
 def score(lex):
     items = [(e, fit(e["word"], e["cat"])) for e in lex]; items = [(e, f) for e, f in items if f is not None]
     if not items: return None

@@ -1,5 +1,5 @@
 {
- "nperm": 2000,
+ "nperm": 10000,
  "categories": [
   "formula",
   "goods",
@@ -12,9 +12,9 @@
  "vocabularies": {
   "Accepted readings (positive control)": {
    "words": 7,
-   "score": 0.868,
-   "null_mean": 0.42,
-   "p": 0.0005,
+   "score": 0.895,
+   "null_mean": 0.501,
+   "p": 0.0015,
    "entries": [
     {
      "word": "KU-RO",
@@ -24,8 +24,8 @@
      "status": "accepted",
      "basis": "internal",
      "fit": 0.703,
-     "bin_mean": 0.703,
-     "rank_p": 1.0,
+     "bin_mean": 0.14,
+     "rank_p": 0.0645,
      "uses": 37
     },
     {
@@ -36,8 +36,8 @@
      "status": "accepted",
      "basis": "internal",
      "fit": 1.0,
-     "bin_mean": 0.212,
-     "rank_p": 0.0656,
+     "bin_mean": 0.233,
+     "rank_p": 0.1613,
      "uses": 2
     },
     {
@@ -47,9 +47,9 @@
      "source": "Schoep 2002, Younger 2003, Younger 2024",
      "status": "accepted",
      "basis": "internal",
-     "fit": 0.375,
-     "bin_mean": 0.188,
-     "rank_p": 0.6667,
+     "fit": 0.562,
+     "bin_mean": 0.641,
+     "rank_p": 0.5806,
      "uses": 16
     },
     {
@@ -60,8 +60,8 @@
      "status": "accepted",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.671,
-     "rank_p": 0.5902,
+     "bin_mean": 0.621,
+     "rank_p": 0.6,
      "uses": 2
     },
     {
@@ -72,8 +72,8 @@
      "status": "accepted",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.478,
-     "rank_p": 0.4789,
+     "bin_mean": 1.0,
+     "rank_p": 1.0,
      "uses": 1
     },
     {
@@ -84,8 +84,8 @@
      "status": "accepted",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.344,
-     "rank_p": 0.2131,
+     "bin_mean": 0.428,
+     "rank_p": 0.3226,
      "uses": 3
     },
     {
@@ -96,17 +96,17 @@
      "status": "accepted",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.364,
-     "rank_p": 0.1875,
+     "bin_mean": 0.444,
+     "rank_p": 0.2581,
      "uses": 4
     }
    ]
   },
   "Transaction terms (Younger 2024 and others)": {
-   "words": 6,
-   "score": 0.5,
-   "null_mean": 0.211,
-   "p": 0.02199,
+   "words": 7,
+   "score": 0.715,
+   "null_mean": 0.451,
+   "p": 0.0223,
    "entries": [
     {
      "word": "KU-RA",
@@ -116,8 +116,8 @@
      "status": "proposed",
      "basis": "internal",
      "fit": 0.5,
-     "bin_mean": 0.212,
-     "rank_p": 0.3115,
+     "bin_mean": 0.233,
+     "rank_p": 0.3548,
      "uses": 2
     },
     {
@@ -128,8 +128,8 @@
      "status": "proposed",
      "basis": "internal",
      "fit": 1.0,
-     "bin_mean": 0.212,
-     "rank_p": 0.0656,
+     "bin_mean": 0.233,
+     "rank_p": 0.1613,
      "uses": 2
     },
     {
@@ -140,7 +140,7 @@
      "status": "proposed",
      "basis": "internal",
      "fit": 0.0,
-     "bin_mean": 0.27,
+     "bin_mean": 0.683,
      "rank_p": 1.0,
      "uses": 2
     },
@@ -151,9 +151,9 @@
      "source": "Younger 2024",
      "status": "proposed",
      "basis": "internal",
-     "fit": 0.0,
-     "bin_mean": 0.075,
-     "rank_p": 1.0,
+     "fit": 0.8,
+     "bin_mean": 0.641,
+     "rank_p": 0.4516,
      "uses": 10
     },
     {
@@ -164,8 +164,8 @@
      "status": "proposed",
      "basis": "internal",
      "fit": 1.0,
-     "bin_mean": 0.248,
-     "rank_p": 0.2488,
+     "bin_mean": 0.533,
+     "rank_p": 0.5484,
      "uses": 1
     },
     {
@@ -175,18 +175,30 @@
      "source": "Younger 2024",
      "status": "proposed",
      "basis": "internal",
-     "fit": 0.5,
-     "bin_mean": 0.27,
-     "rank_p": 0.3689,
+     "fit": 1.0,
+     "bin_mean": 0.683,
+     "rank_p": 0.5484,
      "uses": 2
+    },
+    {
+     "word": "KU-RO",
+     "cat": "total",
+     "gloss": "'all' (Semitic kull)",
+     "source": "Gordon 1975",
+     "status": "proposed",
+     "basis": "context-chosen",
+     "fit": 0.703,
+     "bin_mean": 0.14,
+     "rank_p": 0.0645,
+     "uses": 37
     }
    ]
   },
   "Libation-formula glosses (Davis 2026, Thomas 2020, others)": {
-   "words": 19,
+   "words": 11,
    "score": 1.0,
-   "null_mean": 0.181,
-   "p": 0.0005,
+   "null_mean": 0.083,
+   "p": 0.0001,
    "entries": [
     {
      "word": "A-TA-I-*301-WA-JA",
@@ -196,8 +208,8 @@
      "status": "proposed",
      "basis": "findspot",
      "fit": 1.0,
-     "bin_mean": 0.2,
-     "rank_p": 0.3333,
+     "bin_mean": 0.203,
+     "rank_p": 0.1935,
      "uses": 11
     },
     {
@@ -208,8 +220,8 @@
      "status": "proposed",
      "basis": "findspot",
      "fit": 1.0,
-     "bin_mean": 0.165,
-     "rank_p": 0.1562,
+     "bin_mean": 0.203,
+     "rank_p": 0.1935,
      "uses": 7
     },
     {
@@ -220,8 +232,8 @@
      "status": "proposed",
      "basis": "findspot",
      "fit": 1.0,
-     "bin_mean": 0.195,
-     "rank_p": 0.1962,
+     "bin_mean": 0.0,
+     "rank_p": 0.0323,
      "uses": 1
     },
     {
@@ -232,8 +244,8 @@
      "status": "proposed",
      "basis": "findspot",
      "fit": 1.0,
-     "bin_mean": 0.165,
-     "rank_p": 0.1562,
+     "bin_mean": 0.086,
+     "rank_p": 0.0645,
      "uses": 4
     },
     {
@@ -244,8 +256,8 @@
      "status": "proposed",
      "basis": "findspot",
      "fit": 1.0,
-     "bin_mean": 0.165,
-     "rank_p": 0.1562,
+     "bin_mean": 0.203,
+     "rank_p": 0.1935,
      "uses": 6
     },
     {
@@ -256,21 +268,9 @@
      "status": "proposed",
      "basis": "findspot",
      "fit": 1.0,
-     "bin_mean": 0.165,
-     "rank_p": 0.1562,
+     "bin_mean": 0.203,
+     "rank_p": 0.1935,
      "uses": 7
-    },
-    {
-     "word": "I-PI-NA-MA",
-     "cat": "formula",
-     "gloss": "divine favour (with SI-RU-TE)",
-     "source": "Salgarella 2026",
-     "status": "proposed",
-     "basis": "findspot",
-     "fit": 1.0,
-     "bin_mean": 0.165,
-     "rank_p": 0.1562,
-     "uses": 6
     },
     {
      "word": "DA-MA-TE",
@@ -280,21 +280,9 @@
      "status": "proposed",
      "basis": "findspot",
      "fit": 1.0,
-     "bin_mean": 0.195,
-     "rank_p": 0.1962,
+     "bin_mean": 0.0,
+     "rank_p": 0.0323,
      "uses": 1
-    },
-    {
-     "word": "A-TA-I-*301-WA-JA",
-     "cat": "formula",
-     "gloss": "gives (verb; conjectural)",
-     "source": "Davis 2026",
-     "status": "proposed",
-     "basis": "findspot",
-     "fit": 1.0,
-     "bin_mean": 0.2,
-     "rank_p": 0.3333,
-     "uses": 11
     },
     {
      "word": "A-TA-I-*301-WA-E",
@@ -304,8 +292,8 @@
      "status": "proposed",
      "basis": "findspot",
      "fit": 1.0,
-     "bin_mean": 0.195,
-     "rank_p": 0.1962,
+     "bin_mean": 0.0,
+     "rank_p": 0.0323,
      "uses": 1
     },
     {
@@ -316,57 +304,9 @@
      "status": "proposed",
      "basis": "findspot",
      "fit": 1.0,
-     "bin_mean": 0.195,
-     "rank_p": 0.1962,
+     "bin_mean": 0.0,
+     "rank_p": 0.0323,
      "uses": 1
-    },
-    {
-     "word": "JA-SA-SA-RA-ME",
-     "cat": "formula",
-     "gloss": "(an) offering (object; conjectural)",
-     "source": "Davis 2026",
-     "status": "proposed",
-     "basis": "findspot",
-     "fit": 1.0,
-     "bin_mean": 0.165,
-     "rank_p": 0.1562,
-     "uses": 7
-    },
-    {
-     "word": "U-NA-KA-NA-SI",
-     "cat": "formula",
-     "gloss": "requesting, praying for (conjectural)",
-     "source": "Davis 2026",
-     "status": "proposed",
-     "basis": "findspot",
-     "fit": 1.0,
-     "bin_mean": 0.165,
-     "rank_p": 0.1562,
-     "uses": 4
-    },
-    {
-     "word": "I-PI-NA-MA",
-     "cat": "formula",
-     "gloss": "(a) favour (conjectural)",
-     "source": "Davis 2026",
-     "status": "proposed",
-     "basis": "findspot",
-     "fit": 1.0,
-     "bin_mean": 0.165,
-     "rank_p": 0.1562,
-     "uses": 6
-    },
-    {
-     "word": "SI-RU-TE",
-     "cat": "formula",
-     "gloss": "divine (adjective after its noun; conjectural)",
-     "source": "Davis 2026",
-     "status": "proposed",
-     "basis": "findspot",
-     "fit": 1.0,
-     "bin_mean": 0.165,
-     "rank_p": 0.1562,
-     "uses": 7
     },
     {
      "word": "I-DA-A",
@@ -376,8 +316,8 @@
      "status": "proposed",
      "basis": "findspot",
      "fit": 1.0,
-     "bin_mean": 0.195,
-     "rank_p": 0.1962,
+     "bin_mean": 0.0,
+     "rank_p": 0.0323,
      "uses": 1
     },
     {
@@ -388,41 +328,17 @@
      "status": "proposed",
      "basis": "findspot",
      "fit": 1.0,
-     "bin_mean": 0.195,
-     "rank_p": 0.1962,
-     "uses": 1
-    },
-    {
-     "word": "A-SA-SA-RA-ME",
-     "cat": "formula",
-     "gloss": "a goddess (Mother Goddess)",
-     "source": "Evans 1921",
-     "status": "proposed",
-     "basis": "findspot",
-     "fit": 1.0,
-     "bin_mean": 0.195,
-     "rank_p": 0.1962,
-     "uses": 1
-    },
-    {
-     "word": "A-SA-SA-RA-ME",
-     "cat": "formula",
-     "gloss": "a goddess name like Hittite Ishhara or Asherah",
-     "source": "Owens 1996",
-     "status": "contested",
-     "basis": "findspot",
-     "fit": 1.0,
-     "bin_mean": 0.195,
-     "rank_p": 0.1962,
+     "bin_mean": 0.0,
+     "rank_p": 0.0323,
      "uses": 1
     }
    ]
   },
   "Goods and loanwords (Gordon, Neumann, Facchetti)": {
-   "words": 3,
-   "score": 0.533,
-   "null_mean": 0.072,
-   "p": 0.0075,
+   "words": 6,
+   "score": 0.447,
+   "null_mean": 0.087,
+   "p": 0.0013,
    "entries": [
     {
      "word": "KU-NI-SU",
@@ -432,8 +348,8 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.6,
-     "bin_mean": 0.125,
-     "rank_p": 0.0938,
+     "bin_mean": 0.112,
+     "rank_p": 0.0968,
      "uses": 5
     },
     {
@@ -444,7 +360,7 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.0,
-     "bin_mean": 0.004,
+     "bin_mean": 0.0,
      "rank_p": 1.0,
      "uses": 1
     },
@@ -456,17 +372,53 @@
      "status": "proposed",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.095,
-     "rank_p": 0.0957,
+     "bin_mean": 0.2,
+     "rank_p": 0.2258,
      "uses": 1
+    },
+    {
+     "word": "DA-ME",
+     "cat": "goods:GRA",
+     "gloss": "a kind of wheat (Akkadian dāmu 'dark')",
+     "source": "S. Davis 1959",
+     "status": "proposed",
+     "basis": "context-chosen",
+     "fit": 0.75,
+     "bin_mean": 0.097,
+     "rank_p": 0.0645,
+     "uses": 4
+    },
+    {
+     "word": "U-TI",
+     "cat": "goods:GRA",
+     "gloss": "grain (Akkadian uttetu)",
+     "source": "S. Davis 1959",
+     "status": "proposed",
+     "basis": "context-chosen",
+     "fit": 0.0,
+     "bin_mean": 0.0,
+     "rank_p": 1.0,
+     "uses": 1
+    },
+    {
+     "word": "QE-RA₂-U",
+     "cat": "goods:GRA",
+     "gloss": "parched grain (Hebrew qālî)",
+     "source": "S. Davis 1959",
+     "status": "proposed",
+     "basis": "context-chosen",
+     "fit": 0.333,
+     "bin_mean": 0.111,
+     "rank_p": 0.2258,
+     "uses": 3
     }
    ]
   },
   "Groups of people (Schrijver 2014; Finkelberg, Uchitel)": {
    "words": 2,
    "score": 0.975,
-   "null_mean": 0.672,
-   "p": 0.28386,
+   "null_mean": 0.692,
+   "p": 0.26827,
    "entries": [
     {
      "word": "SA-RA₂",
@@ -476,8 +428,8 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.95,
-     "bin_mean": 0.756,
-     "rank_p": 0.6667,
+     "bin_mean": 0.484,
+     "rank_p": 0.3226,
      "uses": 20
     },
     {
@@ -488,8 +440,8 @@
      "status": "proposed",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.578,
-     "rank_p": 0.5789,
+     "bin_mean": 0.9,
+     "rank_p": 0.9032,
      "uses": 1
     }
    ]
@@ -497,8 +449,8 @@
   "Proposed place names (Valério, Davis, others)": {
    "words": 5,
    "score": 0.4,
-   "null_mean": 0.302,
-   "p": 0.41079,
+   "null_mean": 0.136,
+   "p": 0.0001,
    "entries": [
     {
      "word": "TU-RU-SA",
@@ -508,7 +460,7 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.0,
-     "bin_mean": 0.158,
+     "bin_mean": 0.0,
      "rank_p": 1.0,
      "uses": 1
     },
@@ -520,8 +472,8 @@
      "status": "proposed",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.353,
-     "rank_p": 0.3534,
+     "bin_mean": 0.0,
+     "rank_p": 0.0323,
      "uses": 1
     },
     {
@@ -532,8 +484,8 @@
      "status": "proposed",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.353,
-     "rank_p": 0.3534,
+     "bin_mean": 0.0,
+     "rank_p": 0.0323,
      "uses": 1
     },
     {
@@ -544,7 +496,7 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.0,
-     "bin_mean": 0.681,
+     "bin_mean": 0.679,
      "rank_p": 1.0,
      "uses": 5
     },
@@ -556,17 +508,109 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.0,
-     "bin_mean": 0.002,
+     "bin_mean": 0.0,
      "rank_p": 1.0,
      "uses": 1
     }
    ]
   },
+  "Semitic etymologies (Gordon 1975; S. Davis 1959)": {
+   "words": 7,
+   "score": 0.484,
+   "null_mean": 0.161,
+   "p": 0.0004,
+   "entries": [
+    {
+     "word": "KU-RO",
+     "cat": "total",
+     "gloss": "'all' (Semitic kull)",
+     "source": "Gordon 1975",
+     "status": "proposed",
+     "basis": "context-chosen",
+     "fit": 0.703,
+     "bin_mean": 0.14,
+     "rank_p": 0.0645,
+     "uses": 37
+    },
+    {
+     "word": "KU-NI-SU",
+     "cat": "goods:GRA",
+     "gloss": "emmer (Akkadian kunāšu)",
+     "source": "Pope; Gordon 1975; S. Davis 1959",
+     "status": "proposed",
+     "basis": "context-chosen",
+     "fit": 0.6,
+     "bin_mean": 0.112,
+     "rank_p": 0.0968,
+     "uses": 5
+    },
+    {
+     "word": "DA-ME",
+     "cat": "goods:GRA",
+     "gloss": "a kind of wheat (Akkadian dāmu 'dark')",
+     "source": "S. Davis 1959",
+     "status": "proposed",
+     "basis": "context-chosen",
+     "fit": 0.75,
+     "bin_mean": 0.097,
+     "rank_p": 0.0645,
+     "uses": 4
+    },
+    {
+     "word": "U-TI",
+     "cat": "goods:GRA",
+     "gloss": "grain (Akkadian uttetu)",
+     "source": "S. Davis 1959",
+     "status": "proposed",
+     "basis": "context-chosen",
+     "fit": 0.0,
+     "bin_mean": 0.0,
+     "rank_p": 1.0,
+     "uses": 1
+    },
+    {
+     "word": "QE-RA₂-U",
+     "cat": "goods:GRA",
+     "gloss": "parched grain (Hebrew qālî)",
+     "source": "S. Davis 1959",
+     "status": "proposed",
+     "basis": "context-chosen",
+     "fit": 0.333,
+     "bin_mean": 0.111,
+     "rank_p": 0.2258,
+     "uses": 3
+    },
+    {
+     "word": "SA-SA-ME",
+     "cat": "goods:SA|*415",
+     "gloss": "sesame (Akkadian šamaššammū)",
+     "source": "S. Davis 1959",
+     "status": "proposed",
+     "basis": "context-chosen",
+     "fit": 0.0,
+     "bin_mean": 0.0,
+     "rank_p": 1.0,
+     "uses": 1
+    },
+    {
+     "word": "A-RA-NA-RE",
+     "cat": "person",
+     "gloss": "personal name",
+     "source": "Gordon 1975",
+     "status": "proposed",
+     "basis": "external",
+     "fit": 1.0,
+     "bin_mean": 0.667,
+     "rank_p": 0.6774,
+     "uses": 1
+    }
+   ]
+  },
   "Everything published, external basis only": {
-   "words": 15,
-   "score": 0.662,
-   "null_mean": 0.343,
-   "p": 0.002,
+   "words": 16,
+   "score": 0.683,
+   "null_mean": 0.361,
+   "p": 0.0001,
    "entries": [
     {
      "word": "KI-RO",
@@ -576,8 +620,8 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.375,
-     "bin_mean": 0.212,
-     "rank_p": 0.6667,
+     "bin_mean": 0.244,
+     "rank_p": 0.3871,
      "uses": 16
     },
     {
@@ -588,8 +632,8 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.6,
-     "bin_mean": 0.125,
-     "rank_p": 0.0938,
+     "bin_mean": 0.112,
+     "rank_p": 0.0968,
      "uses": 5
     },
     {
@@ -600,7 +644,7 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.0,
-     "bin_mean": 0.004,
+     "bin_mean": 0.0,
      "rank_p": 1.0,
      "uses": 1
     },
@@ -612,8 +656,8 @@
      "status": "accepted",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.671,
-     "rank_p": 0.5902,
+     "bin_mean": 0.621,
+     "rank_p": 0.6,
      "uses": 2
     },
     {
@@ -624,8 +668,8 @@
      "status": "accepted",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.478,
-     "rank_p": 0.4789,
+     "bin_mean": 1.0,
+     "rank_p": 1.0,
      "uses": 1
     },
     {
@@ -636,7 +680,7 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.0,
-     "bin_mean": 0.158,
+     "bin_mean": 0.0,
      "rank_p": 1.0,
      "uses": 1
     },
@@ -648,8 +692,8 @@
      "status": "proposed",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.353,
-     "rank_p": 0.3534,
+     "bin_mean": 0.0,
+     "rank_p": 0.0323,
      "uses": 1
     },
     {
@@ -660,8 +704,8 @@
      "status": "proposed",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.353,
-     "rank_p": 0.3534,
+     "bin_mean": 0.0,
+     "rank_p": 0.0323,
      "uses": 1
     },
     {
@@ -672,7 +716,7 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.0,
-     "bin_mean": 0.681,
+     "bin_mean": 0.679,
      "rank_p": 1.0,
      "uses": 5
     },
@@ -684,7 +728,7 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.0,
-     "bin_mean": 0.002,
+     "bin_mean": 0.0,
      "rank_p": 1.0,
      "uses": 1
     },
@@ -696,8 +740,8 @@
      "status": "accepted",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.344,
-     "rank_p": 0.2131,
+     "bin_mean": 0.428,
+     "rank_p": 0.3226,
      "uses": 3
     },
     {
@@ -708,8 +752,8 @@
      "status": "accepted",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.364,
-     "rank_p": 0.1875,
+     "bin_mean": 0.444,
+     "rank_p": 0.2581,
      "uses": 4
     },
     {
@@ -720,8 +764,8 @@
      "status": "proposed",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.095,
-     "rank_p": 0.0957,
+     "bin_mean": 0.2,
+     "rank_p": 0.2258,
      "uses": 1
     },
     {
@@ -732,8 +776,8 @@
      "status": "proposed",
      "basis": "external",
      "fit": 0.95,
-     "bin_mean": 0.756,
-     "rank_p": 0.6667,
+     "bin_mean": 0.484,
+     "rank_p": 0.3226,
      "uses": 20
     },
     {
@@ -744,8 +788,20 @@
      "status": "proposed",
      "basis": "external",
      "fit": 1.0,
-     "bin_mean": 0.578,
-     "rank_p": 0.5789,
+     "bin_mean": 0.9,
+     "rank_p": 0.9032,
+     "uses": 1
+    },
+    {
+     "word": "A-RA-NA-RE",
+     "cat": "person",
+     "gloss": "personal name",
+     "source": "Gordon 1975",
+     "status": "proposed",
+     "basis": "external",
+     "fit": 1.0,
+     "bin_mean": 0.667,
+     "rank_p": 0.6774,
      "uses": 1
     }
    ]

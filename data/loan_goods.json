@@ -1,0 +1,165 @@
+{
+ "control_knossos_to_pylos": {
+  "exact": {
+   "pairs": 4,
+   "mean_share": 0.5,
+   "random_word_mean": 0.142,
+   "p": 0.08469
+  },
+  "skeleton": {
+   "pairs": 10,
+   "mean_share": 0.2,
+   "random_word_mean": 0.149,
+   "p": 0.41366
+  }
+ },
+ "linear_b_words": 163,
+ "categories": {
+  "oil": 16,
+  "grain": 99,
+  "people": 48
+ },
+ "results": {
+  "exact": {
+   "pairs": 1,
+   "mean_share": 0.0,
+   "random_word_mean": 0.097,
+   "p_random_word": 1.0,
+   "category_shuffled_mean": 0.0,
+   "p_category_shuffled": 1.0,
+   "hits": []
+  },
+  "skeleton": {
+   "pairs": 49,
+   "mean_share": 0.134,
+   "random_word_mean": 0.112,
+   "p_random_word": 0.27027,
+   "category_shuffled_mean": 0.133,
+   "p_category_shuffled": 0.50025,
+   "hits": [
+    [
+     "E-KE",
+     "I-KA",
+     "grain",
+     1.0,
+     2
+    ],
+    [
+     "E-KE",
+     "E-KA",
+     "grain",
+     1.0,
+     1
+    ],
+    [
+     "A-MA",
+     "E-MI",
+     "grain",
+     1.0,
+     1
+    ],
+    [
+     "A-MA",
+     "I-MA",
+     "grain",
+     1.0,
+     1
+    ],
+    [
+     "MI-RA",
+     "MA-RI",
+     "grain",
+     1.0,
+     1
+    ],
+    [
+     "DA-MO",
+     "DA-ME",
+     "grain",
+     0.75,
+     4
+    ],
+    [
+     "PA-RO",
+     "PA-RA",
+     "grain",
+     0.5,
+     2
+    ],
+    [
+     "RI-ZO",
+     "RE-ZA",
+     "people",
+     0.33,
+     3
+    ]
+   ]
+  },
+  "all": {
+   "pairs": 50,
+   "mean_share": 0.132,
+   "random_word_mean": 0.113,
+   "p_random_word": 0.30787,
+   "category_shuffled_mean": 0.131,
+   "p_category_shuffled": 0.50415,
+   "hits": [
+    [
+     "E-KE",
+     "I-KA",
+     "grain",
+     1.0,
+     2
+    ],
+    [
+     "E-KE",
+     "E-KA",
+     "grain",
+     1.0,
+     1
+    ],
+    [
+     "A-MA",
+     "E-MI",
+     "grain",
+     1.0,
+     1
+    ],
+    [
+     "A-MA",
+     "I-MA",
+     "grain",
+     1.0,
+     1
+    ],
+    [
+     "MI-RA",
+     "MA-RI",
+     "grain",
+     1.0,
+     1
+    ],
+    [
+     "DA-MO",
+     "DA-ME",
+     "grain",
+     0.75,
+     4
+    ],
+    [
+     "PA-RO",
+     "PA-RA",
+     "grain",
+     0.5,
+     2
+    ],
+    [
+     "RI-ZO",
+     "RE-ZA",
+     "people",
+     0.33,
+     3
+    ]
+   ]
+  }
+ }
+}
