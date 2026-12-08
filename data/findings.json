@@ -150,7 +150,7 @@
    {
     "label": "Spread within scribes (size)",
     "observed": 0.95,
-    "control": "1 = no grouping; p = 0.18"
+    "control": "1 = no grouping; p = 0.18 (10,000 shuffles)"
    },
    {
     "label": "Spread within sites (size and thickness)",
@@ -640,7 +640,7 @@
    {
     "label": "Correlation of distance with shared words (12 sites, 66 pairs)",
     "observed": -0.1,
-    "control": "0.00 with sites shuffled on the map (Mantel p 0.21)"
+    "control": "0.00 with sites shuffled on the map (Mantel p 0.20, 10,000 permutations)"
    },
    {
     "label": "Share of words in common, pairs within 30 km",
@@ -671,7 +671,7 @@
    {
     "label": "Administrative-only sites",
     "observed": "9.3 km",
-    "control": "p 0.71 with site labels shuffled"
+    "control": "p 0.71 with site labels shuffled (10,000)"
    }
   ],
   "detail": "Continuity matters because later cult names (Dikte, Diktynna, Eileithyia) are used as anchors. Kato Syme, where Linear A offering tables were found, is itself a Greek sanctuary of Hermes and Aphrodite; Psykhro and Iouktas lie close to later cult caves. A fuller sanctuary list (cult caves, peak sanctuaries) is needed.",

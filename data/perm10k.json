@@ -508,5 +508,35 @@
   "script": "analysis/stats_more.py",
   "note": "",
   "date": "2026-12-07"
+ },
+ {
+  "finding": "vocabdistance",
+  "label": "Correlation of distance",
+  "old_p": 0.21,
+  "new_p": 0.2031,
+  "nperm": 10000,
+  "script": "analysis/geo2.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "sacredlandscape",
+  "label": "Administrative-only sites",
+  "old_p": 0.71,
+  "new_p": 0.7062,
+  "nperm": 10000,
+  "script": "analysis/geo2.py",
+  "note": "",
+  "date": "2026-12-07"
+ },
+ {
+  "finding": "tabletsize",
+  "label": "Spread within scribes (size)",
+  "old_p": 0.18,
+  "new_p": 0.1757,
+  "nperm": 10000,
+  "script": "analysis/size_measured.py",
+  "note": "",
+  "date": "2026-12-07"
  }
 ]

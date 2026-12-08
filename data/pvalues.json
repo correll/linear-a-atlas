@@ -875,11 +875,19 @@
    "survives_bh": false
   },
   {
+   "finding": "vocabdistance",
+   "status": "against",
+   "label": "Correlation of distance with shared words (12 sites, 66 pairs)",
+   "p": 0.2,
+   "bh_threshold": 0.04231,
+   "survives_bh": false
+  },
+  {
    "finding": "scribefractions",
    "status": "open",
    "label": "Sites × fraction use, 781 tablet entries at 8 sites (χ²)",
    "p": 0.2,
-   "bh_threshold": 0.04231,
+   "bh_threshold": 0.04269,
    "survives_bh": false
   },
   {
@@ -887,7 +895,7 @@
    "status": "open",
    "label": "KU-PA on cyperus documents",
    "p": 0.2,
-   "bh_threshold": 0.04269,
+   "bh_threshold": 0.04308,
    "survives_bh": false
   },
   {
@@ -895,14 +903,6 @@
    "status": "open",
    "label": "Same counted per tablet (all entries 1)",
    "p": 0.2,
-   "bh_threshold": 0.04308,
-   "survives_bh": false
-  },
-  {
-   "finding": "vocabdistance",
-   "status": "against",
-   "label": "Correlation of distance with shared words (12 sites, 66 pairs)",
-   "p": 0.21,
    "bh_threshold": 0.04346,
    "survives_bh": false
   },
