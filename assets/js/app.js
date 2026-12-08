@@ -924,6 +924,7 @@
     suffix_lb: 'Word + final-sign pairs against position-shuffled vocabularies, Linear A vs Knossos and Pylos Linear B.',
     vowel_harmony: 'Share of neighbouring signs with the same vowel vs reshuffled words: Linear A, Linear B, Cypriot.',
     structure_compare: 'Seven structural measures, Linear A vs Greek in Linear B and the Cypriot syllabary (assembled from the individual tests).',
+    scribe_attrib: 'How well a tablet\'s hand can be guessed from its content and size (leave-one-out).',
     dikte: 'Libation-formula texts by site: where does the DI-KI-TE word occur?',
     kiro: 'Entries following KI-RO on Haghia Triada tablets.',
     nodule_marks: 'Incised marks on Haghia Triada nodules vs the seal that impressed them.',
