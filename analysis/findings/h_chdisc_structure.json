@@ -1,0 +1,20 @@
+[
+ {
+  "id": "chdiscstructure",
+  "area": "Phaistos Disc",
+  "status": "open",
+  "added": "2026-12-08",
+  "title": "Without any sign values, Cretan Hieroglyphic words are built like Linear A words; the Phaistos Disc's are not",
+  "claim": "Three measures need no sound values at all: how concentrated word endings are, how often a word recurs with one sign added in front or at the end, and how many words are only two signs long. On all three, the sign groups of Cretan Hieroglyphic (Civitillo's index, 364 distinct groups) match Linear A and differ from Greek Linear B. The Phaistos Disc differs from Linear A: its words are long, and both their first and their last sign are dominated by one sign each (the plumed head 02 starts 14 words, sign 46 ends 13), so its endings are more concentrated than Greek's.",
+  "numbers": [
+   {"label": "Last-sign entropy minus middle-sign entropy, 364 word types", "observed": "Hieroglyphic +0.07 bits", "control": "Linear A −0.08; Knossos −1.05; Pylos −0.92"},
+   {"label": "Two-sign words among word types", "observed": "Hieroglyphic 39%", "control": "Linear A 39%; Knossos 15%; Pylos 8%"},
+   {"label": "Suffix pairs / prefix pairs over chance", "observed": "Hieroglyphic 1.7× / 1.9×", "control": "Linear A 2.2× / 1.9×; Knossos 3.8× / 1.4×; Pylos 4.0× / 2.2×"},
+   {"label": "Phaistos Disc, last minus middle (49 words of 3+ signs)", "observed": "−1.45 bits", "control": "Linear A at the same size −0.46 (5th percentile −0.88); Knossos −1.05; Hieroglyphic −0.16"},
+   {"label": "Phaistos Disc, two-sign words", "observed": "6%", "control": "Linear A 40% and Hieroglyphic 40% at the same size; Knossos 14%"}
+  ],
+  "detail": "This is a structural test: it asks whether the words of each script are built the same way, which a shared language would produce, not whether particular signs match. It agrees with Davis (2026) that Hieroglyphic and Linear A write one language and disagrees for the Disc, as did our sign-company test of Davis's Disc values ('With Davis's sign matches, Disc sign pairs fit Linear A better than chance, but the Disc's overall sign pattern does not').",
+  "caveat": "Hieroglyphic groups come mostly from seals, short and formulaic (the 'Archanes formula' recurs); a short-word, formulaic genre could look like Linear A for that reason alone. The Disc is one text of 61 words; its dominant first and last signs could be a feature of its content (a refrain, a determinative) rather than of the language. Reading direction does not matter here, since both ends of Disc words are concentrated. Non-Greek languages other than Minoan could share Linear A's profile, so a match is consistency, not proof.",
+  "data": ["structure_ch_disc"]
+ }
+]

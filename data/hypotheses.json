@@ -400,6 +400,12 @@
 "finding": "greekadaptation"
 },
 {
+"id": "E_chstruct",
+"type": "evidence",
+"title": "Hieroglyphic words built like Linear A (endings, two-sign words, affixes); Disc words not",
+"finding": "chdiscstructure"
+},
+{
 "id": "E_vinit",
 "type": "evidence",
 "title": "Offering texts favour I-/JA- words (33% vs 11% of families)",
@@ -958,6 +964,18 @@
 "target": "H25",
 "rel": "supports",
 "w": 2
+},
+{
+"source": "E_chstruct",
+"target": "H28",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_chstruct",
+"target": "H17",
+"rel": "undermines",
+"w": 1
 },
 {
 "source": "E_adapt",
