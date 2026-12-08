@@ -119,7 +119,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       field; 40+ needed.) Run the solver once per language hypothesis, with that language's
       lexicon as a prior on concept choices, and compare total evidence against the same lexicon shuffled.
       Power first: how big a Bayes factor does blind Linear B give for Greek at Linear A's size?
-- [ ] **P4 Linear A runs.** Full solve; lexicon with marginals and bit ledger; per-artifact scores and the
+- [~] **P4 Linear A runs.** (8 Dec baseline, `co/artifact_coverage.py`: 104 artifacts of 4+ words, mean share of words
+      with a kind at 80%+ = 24%, 36 artifacts with none, harsh global mean 0.033. Raise these numbers.) Full solve; lexicon with marginals and bit ledger; per-artifact scores and the
       gibberish list; comparison with every published proposal (which the optimiser prefers, and why).
 - [ ] **P5 What would help most.** Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
       a personnel list outside Haghia Triada, a bilingual, an undeciphered sign's value), the expected gain in

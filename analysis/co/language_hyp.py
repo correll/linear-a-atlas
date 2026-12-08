@@ -61,12 +61,21 @@ if __name__ == "__main__":
               "LA place": r"\b(city|town|village|mountain|place|land|river)\b"}
     led = json.load(open(ROOT + "/data/evidence.json"))["ledger"]
     TA = {w: "LA " + x["kind"] for w, x in led.items() if x["posterior"] >= .8 and x["kind"] in ("transaction", "religious", "place")}
+    # wide term set (fixed in advance, 8 Dec): adds every word found only on offering objects (field: religious) and
+    # every word the combined kind model calls a transaction term (field: transaction); noisier but four times larger
+    WIDE = dict(TA)
+    for w, x in json.load(open(ROOT + "/data/offering_classes.json"))["words"].items(): WIDE.setdefault(w, "LA religious")
+    for w, k in json.load(open(ROOT + "/data/combined_kinds.json"))["lexicon"].items():
+        if k == "transaction" and "-" in w: WIDE.setdefault(w, "LA transaction")
+    for w, x in led.items():
+        if x["kind"] == "place" and x["posterior"] >= .5: WIDE.setdefault(w, "LA place")
     lists = [("Greek (Dodson)", LT.greek_index(), 5408), ("Hebrew (Strong)",) + hebrew_index(), ("Akkadian (Oracc)",) + akkadian_index()] + [(NAMES[c],) + tsv_index(c) for c in NAMES]
     out = {"linear_a_terms": len(TA), "linear_b_terms": len(TB), "languages": {}}
     for name, I, n in lists:
         if I is None: out["languages"][name] = "list not available"; print(name, "not available"); continue
         LT.KEYS.clear(); LT.KEYS.update(FINE); b = LT.run(TB, I)
-        LT.KEYS.clear(); LT.KEYS.update(COARSE); a = LT.run(TA, I)
-        out["languages"][name] = dict(glossed_entries=n, linear_b=b, linear_a=a)
+        LT.KEYS.clear(); LT.KEYS.update(COARSE); a = LT.run(TA, I); wd = LT.run(WIDE, I)
+        out["languages"][name] = dict(glossed_entries=n, linear_b=b, linear_a=a, linear_a_wide=wd)
+        print(f"   wide: {wd['terms']} terms, fits {wd['meaning_fits']}/{wd['with_a_form_match']} shuffled {wd['shuffled_mean']:.2f} p {wd['p']:.3f}")
         print(f"{name:16s} entries {n:5d} | LB fits {b['meaning_fits']:2d}/{b['with_a_form_match']:3d} shuffled {b['shuffled_mean']:5.2f} p {b['p']:.4f} | LA fits {a['meaning_fits']}/{a['with_a_form_match']} shuffled {a['shuffled_mean']:.2f} p {a['p']:.3f} {a['examples'][:4]}")
     json.dump(out, open(ROOT + "/data/language_hyp.json", "w"), indent=1, ensure_ascii=False)
