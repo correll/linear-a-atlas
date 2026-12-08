@@ -1,0 +1,46 @@
+{
+ "disc": {
+  "words": 61,
+  "types": 53,
+  "signs": 45,
+  "max_score": 49.25
+ },
+ "Linear B (Mycenaean Greek)": {
+  "vocabulary_types": 3410,
+  "equal_effort": {
+   "restarts": 8,
+   "real_best": 11.0,
+   "scrambled_best_mean": 10.84,
+   "scrambled_best_max": 12.75,
+   "scrambled_at_least_real": 15,
+   "scrambled_runs": 30
+  },
+  "generation": {
+   "starts": 300,
+   "best_score": 13.25,
+   "distinct_readings_within_2_of_best": 843
+  }
+ },
+ "Linear A": {
+  "vocabulary_types": 798,
+  "equal_effort": {
+   "restarts": 8,
+   "real_best": 7.25,
+   "scrambled_best_mean": 7.3,
+   "scrambled_best_max": 9.25,
+   "scrambled_at_least_real": 18,
+   "scrambled_runs": 30
+  },
+  "generation": {
+   "starts": 300,
+   "best_score": 7.75,
+   "distinct_readings_within_2_of_best": 154
+  }
+ },
+ "positive_control": {
+  "texts": 10,
+  "note": "Disc-shaped texts of real Linear B words (random words of the right lengths; each syllable is one sign, so the true reading obeys the one-to-one rule; it uses more distinct signs than the Disc)",
+  "true_score_mean": 48.45,
+  "found_mean": 10.35
+ }
+}

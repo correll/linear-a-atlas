@@ -1,0 +1,36 @@
+[
+ {
+  "id": "discreadings",
+  "area": "Script and language",
+  "status": "against",
+  "added": "2026-12-08",
+  "title": "Generated readings of the Phaistos Disc: thousands fit its structure, and none fits better than readings of a scrambled Disc",
+  "claim": "Following the owner's proposal, readings of the Disc were generated from vocabularies of the time: every word form of the Linear B tablets (Mycenaean Greek) and of Linear A. Each reading keeps the Disc's exact structure (61 words, 45 signs, each sign always the same syllable). From 300 starts, 843 distinct Greek-vocabulary readings and 154 Linear-A-vocabulary readings come within two words of the best, and more starts give more: the number is effectively unbounded. But scrambled Discs get readings that are just as good, and a ranking that combines the project's findings does not single out the real Disc.",
+  "numbers": [
+   {
+    "label": "Best number of the Disc's distinct words (3+ signs) that become attested words, equal search effort",
+    "observed": "Greek vocabulary 11 (scrambled Discs 10.8 on average, 15 of 30 reach the real Disc); Linear A vocabulary 7.3 (scrambled 7.3, 18 of 30 reach it)",
+    "control": "30 scrambled Discs (signs shuffled over the text, word lengths kept), 8 starts each"
+   },
+   {
+    "label": "Positive control: Disc-shaped texts made of real Linear B words, signs relabelled",
+    "observed": "true reading scores 48.5; the search finds readings of 10.4",
+    "control": "The search cannot find a true reading even when one exists, so this method of generating readings has no power at the Disc's size; nothing it finds can be trusted, and its failure to find a reading is not evidence against any language",
+    "kind": "control"
+   },
+   {
+    "label": "Ranking with the project's findings (vocabulary fit, tablet co-occurrence, Davis's shape matches, Linear A sign pairs, Linear A vowel profile, words attested near Phaistos)",
+    "observed": "Real-Disc readings are over-represented among the top 100 (48% against 30% of the pool, Greek; 39% against 8%, Linear A), but only through the vocabulary score, which reflects the longer search used for the real Disc; on every other component the top real readings equal or trail the scrambled ones, and no reading has neighbouring words that share a tablet",
+    "control": "2,000 Greek and 1,680 Linear A readings of 10 scrambled Discs ranked in the same pool",
+    "kind": "control"
+   }
+  ],
+  "detail": "The generated readings are kept (data/disc_readings_list.tsv; ranked: data/disc_ranked_top.tsv) as a demonstration of how many readings the Disc admits, not as candidates. A usable generator needs more power: a solver that places whole vocabulary words into the Disc's word slots with constraint propagation (longest words first), checked first on the positive control.",
+  "caveat": "Vocabularies are word forms as attested (Linear B is mostly names; Linear A meanings unknown). The Disc's reading direction and word division follow the standard transcription. The positive control's texts use more distinct signs than the Disc.",
+  "data": [
+   "disc_readings",
+   "disc_ranked",
+   "disc_text"
+  ]
+ }
+]

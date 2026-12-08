@@ -72,6 +72,7 @@ S = {
  "goods": ("unpublished", "Commodity bundles are described in Schoep (2002).", "The co-occurrence test against shuffles."),
  "power": ("unpublished", "", "Growth of testable words with corpus size."),
  "coverage": ("unpublished", "Uses Del Freo's report on new texts 2016-2021.", "Audit of the online corpus."),
+ "discreadings": ("unpublished", "Many published Disc decipherments propose single readings in a chosen language; none we know of counts how many structure-preserving readings a period vocabulary admits, against scrambled Discs.", "Generation of readings from period vocabularies with controls; positive control shows the generator lacks power."),
  "dikte": ("partly published", "Valério (2008) on A-DI-KI-TE / Dikte.", "The site-concentration test is ours."),
 }
 if __name__ == "__main__":
