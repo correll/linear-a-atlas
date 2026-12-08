@@ -216,6 +216,8 @@ For comparison, Cretan place names in Knossos Linear B (pa-i-to, ku-ta-to, da-*2
 
 ## Corrections and lessons (found by checking our own work)
 
+- 8 Dec: a run piped into `head` stopped before writing its JSON (lexicon_cv.json kept an older 20-split result while the finding quoted the 100-split run). Re-run without a pipe; data and text now agree. Rule: never pipe a script that writes data into `head`.
+
 - The DBAS per-seal 'marks' field is not a nodule count; the nodule-marks finding was rebuilt and reversed.
 - The two faces of one tablet are separate objects; in pairwise tests they inflate results (hand classifier
   31% → 15%; same-hand word sharing +8.5 → +6.6).
