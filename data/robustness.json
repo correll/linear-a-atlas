@@ -1024,6 +1024,13 @@
    "detail": "re-running analysis/name_endings.py reproduces the committed data files (key order aside)",
    "script": "",
    "date": "2026-12-07"
+  },
+  {
+   "check": "predicted persons beyond the lists (kind model without the ending feature)",
+   "verdict": "weakens",
+   "detail": "words predicted as persons from usage alone (no ending feature): -RE/-RU 2 of 21 vs 2 of 34 other words (p 0.4956); any -U 6 of 21 vs 3 of 34 (p 0.0625); outside Haghia Triada -RE/-RU 1 of 3 vs 0 of 10 (p 0.2308). Only 55 frequent words get a prediction (the name lists are mostly words used once), so this is a weak check; any -U leans the same way (p 0.06)",
+   "script": "analysis/robust/rb_nameendings_roles3.py",
+   "date": "2026-12-08"
   }
  ],
  "roles2": [
