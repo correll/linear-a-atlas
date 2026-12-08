@@ -100,6 +100,7 @@ E = [  # id, title, finding id, status
  ("E_goodslex", "Goods vocabulary not learnable from Linear A (held-out +0.15) as from Linear B (+0.50)", "goodslexicon"),
  ("E_frame", "Linear A accounts are bare lists (7% in-list words vs Linear B 26%)", "docframe"),
  ("E_bench", "Published meanings from outside Linear A fit where their words stand (0.68 vs 0.36); Semitic etymologies fit only as chosen", "vocabbench"),
+ ("E_names", "Linear A names sound unlike Greek names (profile distance 0.75) and like non-Greek names in cuneiform spelling (0.25–0.33), with no single language closest; word-list matching cannot identify even Greek at this size", "meaningsearch"),
  ("E_dr", "D~R alternation only 1.5× once consonant frequency is kept (p 0.07; Linear B 1.3×)", "alternations"),
 ]
 L = [  # from, to, relation, weight
@@ -118,7 +119,7 @@ L = [  # from, to, relation, weight
  ("E_knpy", "H25", "supports", 2), ("E_knpy", "H1", "supports", 1), ("E_knpy", "H5", "undermines", 1),
  ("E_geo", "H27", "undermines", 1), ("E_lyk", "H26", "supports", 1), ("E_lyk", "H1", "supports", 1),
  ("H26", "H1", "requires", 1),
- ("E_slot", "H30", "undermines", 1), ("E_lmB", "H3", "undermines", 1), ("E_econ", "H21", "supports", 2), ("E_dr", "H32", "supports", 1), ("E_bench", "H29", "supports", 1), ("E_goodslex", "H15", "supports", 1), ("E_bench", "H8", "supports", 1), ("E_bench", "H27", "undermines", 1), ("E_marks", "H9", "supports", 1), ("E_kirol", "H12", "supports", 1), ("E_kirol", "H11", "supports", 1), ("H32", "H1", "requires", 1), ("E_rings", "H20", "supports", 1), ("E_rings", "H9", "supports", 1), ("E_ration", "H31", "supports", 2), ("E_ration", "H13", "supports", 1), ("E_ration", "H14", "supports", 1), ("H31", "H11", "requires", 1), ("H30", "H7", "requires", 1), ("E_loan", "H29", "supports", 1), ("E_loan", "H15", "supports", 1), ("H29", "H15", "contradicts", 1), ("H29", "H1", "requires", 1),
+ ("E_slot", "H30", "undermines", 1), ("E_names", "H4", "supports", 1), ("E_lmB", "H3", "undermines", 1), ("E_econ", "H21", "supports", 2), ("E_dr", "H32", "supports", 1), ("E_bench", "H29", "supports", 1), ("E_goodslex", "H15", "supports", 1), ("E_bench", "H8", "supports", 1), ("E_bench", "H27", "undermines", 1), ("E_marks", "H9", "supports", 1), ("E_kirol", "H12", "supports", 1), ("E_kirol", "H11", "supports", 1), ("H32", "H1", "requires", 1), ("E_rings", "H20", "supports", 1), ("E_rings", "H9", "supports", 1), ("E_ration", "H31", "supports", 2), ("E_ration", "H13", "supports", 1), ("E_ration", "H14", "supports", 1), ("H31", "H11", "requires", 1), ("H30", "H7", "requires", 1), ("E_loan", "H29", "supports", 1), ("E_loan", "H15", "supports", 1), ("H29", "H15", "contradicts", 1), ("H29", "H1", "requires", 1),
  ("E_discD", "H17", "supports", 1), ("E_chD", "H28", "undermines", 1), ("H28", "H2", "requires", 1), ("E_discD", "H1", "supports", 1),
  ("E_onelang", "H2", "supports", 2), ("E_onelang", "H3", "undermines", 1),
  ("E_roles2", "H15", "supports", 1), ("E_roles2", "H25", "supports", 1), ("E_roles2", "H11", "supports", 1),

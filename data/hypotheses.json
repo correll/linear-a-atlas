@@ -616,6 +616,12 @@
 "finding": "vocabbench"
 },
 {
+"id": "E_names",
+"type": "evidence",
+"title": "Linear A names sound unlike Greek names (profile distance 0.75) and like non-Greek names in cuneiform spelling (0.25–0.33), with no single language closest; word-list matching cannot identify even Greek at this size",
+"finding": "meaningsearch"
+},
+{
 "id": "E_dr",
 "type": "evidence",
 "title": "D~R alternation only 1.5× once consonant frequency is kept (p 0.07; Linear B 1.3×)",
@@ -1161,6 +1167,12 @@
 "source": "E_slot",
 "target": "H30",
 "rel": "undermines",
+"w": 1
+},
+{
+"source": "E_names",
+"target": "H4",
+"rel": "supports",
 "w": 1
 },
 {

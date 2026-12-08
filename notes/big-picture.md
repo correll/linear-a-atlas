@@ -9,7 +9,7 @@ Every permutation test uses 10,000 draws (`data/perm10k.json`).
 | Layer | State | Main evidence |
 |---|---|---|
 | Sound values | Linear B values mostly work for Linear A (support 12 : 1) | Knossos names, Greek -o adaptations, sign company, held-out sign values |
-| Language | not Greek (6 : 0); one language across Crete (5 : 1); does not inflect like Greek (0 : 7) | affix inventory (prefixes as strong as suffixes), word-final e as an ending and o rare, Kober test only at word ends |
+| Language | not Greek (7 : 0); no candidate language identifiable at this size (word matching, vocabulary and name sound profiles all fail or tie, 8 Dec); one language across Crete (5 : 1); does not inflect like Greek (0 : 7) | affix inventory (prefixes as strong as suffixes), word-final e as an ending and o rare, Kober test only at word ends |
 | Owner's H-a (Mycenaeans reused the shapes only) | strongly against (0 : 7) | values carry over; the same names are written at Knossos |
 | Owner's H-b (words meant different things at different sites) | against (1 : 6) | Linear B shows the same locality; the cross-site tests are not able to tell local meaning |
 | Owner's H-c (seal series are chains of provenance) | some support (seals as offices 6 : 0; chains 2 : 0) | rings cross sites; marks per seal |
@@ -20,12 +20,12 @@ Every permutation test uses 10,000 draws (`data/perm10k.json`).
 ### All hypotheses
 
 <!-- AUTO -->
-Generated from the data files: 65 findings (30 hold, 28 open, 5 against, 2 corrections); 142 p-values in the ledger, 87 survive Benjamini–Hochberg at 5%.
+Generated from the data files: 66 findings (30 hold, 29 open, 5 against, 2 corrections); 151 p-values in the ledger, 94 survive Benjamini–Hochberg at 5%.
 
 | Hypothesis | Support : against (weighted links) |
 |---|---|
 | H1 Linear B sound values (mostly) hold for Linear A | 12 : 1 |
-| H4 The language is not Greek | 6 : 0 |
+| H4 The language is not Greek | 7 : 0 |
 | H9 Seals stood for offices with fixed procedures | 6 : 0 |
 | H25 Knossos Linear B preserves Minoan names | 6 : 0 |
 | H21 Conventions are set by the settlement | 7 : 2 |
