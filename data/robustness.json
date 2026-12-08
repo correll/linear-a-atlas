@@ -1433,6 +1433,20 @@
    "detail": "67% vs 26% shuffled (p 0.0005)",
    "script": "analysis/roles3.py (feature removed)",
    "date": "2026-12-07"
+  },
+  {
+   "check": "another classifier (5 nearest neighbours)",
+   "verdict": "holds",
+   "detail": "67% vs 33% shuffled (p 0.001)",
+   "script": "analysis/robust/rb_roles3.py",
+   "date": "2026-12-07"
+  },
+  {
+   "check": "drop persons known only from the Greek adaptation (29 words left)",
+   "verdict": "holds",
+   "detail": "72% vs 24% shuffled (p 0.001)",
+   "script": "analysis/robust/rb_roles3.py",
+   "date": "2026-12-07"
   }
  ]
 }
