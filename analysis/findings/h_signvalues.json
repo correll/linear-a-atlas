@@ -22,9 +22,14 @@
     "label": "Special signs placed in line with their Linear B values",
     "observed": "RA₂→R, QA→K, TA₂→J",
     "control": "PA₃ and PU₂ not placed with P"
+   },
+   {
+    "label": "Same predictions on the SigLA transcription",
+    "observed": "RA₂→R and *306→Q (near QE) repeat",
+    "control": "QA→S, TA₂→Z, *118→J change; *301, *21F, PA₃, PU₂ too rare in SigLA"
    }
   ],
-  "detail": "At one in four, a single prediction is a lead to check against names and alternations, not a reading. The predictions for undeciphered signs are listed in the data file with their nearest neighbours.",
+  "detail": "At one in four, a single prediction is a lead to check against names and alternations, not a reading; only RA₂ and *306 come out the same on both transcriptions. The predictions for undeciphered signs are listed in the data file with their nearest neighbours.",
   "caveat": "Signs with at least 10 occurrences. The vote is weighted by similarity; with 5 neighbours the Linear A accuracy is 26%, with 1 neighbour 21%.",
   "data": [
    "sign_value_knn"
