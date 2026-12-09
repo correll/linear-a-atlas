@@ -27,7 +27,7 @@ Evidence channels (each alone is what the field does now):
   for co-occurrence, heading/entry/total roles, shared seals and rings, shared people.
 Plan P7 (gates as before; every step logged as a finding with controls):
 - [ ] N1 Graph: build `data/network_graph.json` (nodes and typed edges above) from existing data.
-- [ ] N2 Single channels: site-to-site affinity from each channel alone (S words, S names, S conventions, C seals,
+- [~] N2 Single channels (9 Dec: analysis/net/site_channels.py; HT–Zakros stands out in words p 0.009, signs p 0.0002, 3 shared rings, 134 km apart; Linear B: no archive pair shares more words than chance): site-to-site affinity from each channel alone (S words, S names, S conventions, C seals,
       C goods, G distance), each against site-label permutations; the distance-decay curve per channel.
 - [ ] N3 Known answer: the same pipeline on Linear B (Knossos-era Crete as one state; mainland palaces as separate
       states: KN, KH, PY, TH, MY, TI) — does the joint model recover the known political structure, and does it beat
@@ -39,6 +39,15 @@ Plan P7 (gates as before; every step logged as a finding with controls):
       documents were found, which persons and goods go with them, and distance decay; validate leave-one-out on the
       anchored places; produce a map of Minoan toponyms with uncertainty.
 - [ ] N6 Paper: the integrated finding as the headline; the grammar profile and the Knossos names as supporting results.
+Linguistic payoff (owner, 23:42): the integrated method must also give a **linguistic** result beyond the prefix
+statistic. Targets, each needing geography or archaeology or network evidence that text statistics alone cannot give:
+- L1 place-name grammar: which words are toponyms (located on the map), and how Minoan derives words from them
+  (A-DI-KI-TE → A-DI-KI-TE-TE, SU-KI-RI-TA → SU-KI-RI-TE-I-JA, I-DA → I-DA-MA-TE): a derived form should travel
+  away from its place (ethnic/adjective "of X") while the bare name stays near it; calibrate on Linear B ethnics
+  (ko-no-si-jo, ku-do-ni-jo, pa-i-ti-jo) and toponyms with known locations (Bennet).
+- L2 meanings fixed by place: terms whose use tracks what a site produced (site archaeology × goods × network),
+  and personal names that move between archives with the rings (HT–Zakros: A-RI-NI-TA, PA-JA-RE, SA-MA, U-*49).
+- L3 toponymic suffixes against pre-Greek place names (-s(s)os, -nthos, -mnos, -ra) located on the map.
 Success = a claim about Minoan political geography or toponymy that (i) beats each single channel on known answers,
 (ii) survives the permutation and robustness controls, (iii) is new against the archaeological literature.
 
