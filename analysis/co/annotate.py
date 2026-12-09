@@ -109,6 +109,9 @@ if __name__ == "__main__":
                 notes.append(dict(text="SigLA (Salgarella and Castellan) reads differently: our " + (", ".join(sg["ours_not_in_sigla"]) or "—") + "; SigLA " + (", ".join(sg["sigla_not_in_ours"]) or "—") + " (sign notation normalised; many differences are ligatures or word division).", finding=None))
             else: notes.append(dict(text="SigLA (Salgarella and Castellan) reads the same words (allowing for word division and unread signs).", finding=None))
         if range_note(d.id): notes.append(dict(text="Younger's edition: " + range_note(d.id), finding=None))
+        if not ed and sg is None and ek not in EDN and not HAND.get(d.id) and not range_note(d.id) and ek.replace("r", "").replace("v", "") not in EDN:
+            notes.append(dict(text="Not cross-checked: no entry or commentary found for this object in Younger's edition (the copy read) or in SigLA. Our reading rests on our corpus alone.", finding=None))
+        if ek not in EDN and re.sub(r"[rv]$", "", d.id) in EDN: ek = re.sub(r"[rv]$", "", d.id)
         if ek in EDN: notes.append(dict(text="Younger's commentary (summarised): " + EDN[ek], finding=None))
         if d.id in NUMC:
             nc = NUMC[d.id]; notes.append(dict(text=f"Numbers: the transliteration has {nc['reading_only'] or 'nothing'} where the sign string has {nc['glyphs_only'] or 'nothing'}; one of the two fields of our corpus is wrong." + ((" Younger's edition has " + str(ed["numbers_edition"]["glyph_values_in_edition"]) + ", as the sign string: the transliteration is wrong.") if ed and ed.get("numbers_edition", {}).get("glyph_values_in_edition") and not ed["numbers_edition"]["reading_values_in_edition"] else ""), finding=None))
