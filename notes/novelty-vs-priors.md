@@ -1,7 +1,7 @@
 # Our findings against the priors
 
 Which of our findings repeat a published claim, which test one, and which have no published counterpart in the
-library read so far (data/priors.json). Built 9 Dec 2026 from data/findings.json; rebuild after the priors grow.
+library read so far (data/priors.json). Rebuild after the priors grow (snippet in the progress log, 9 Dec 2026).
 'No prior found' is not proof of novelty: the library is still being read (Davis 2026 ch. 4 text is missing).
 
 ## Repeats a published claim (23)
@@ -30,7 +30,7 @@ library read so far (data/priors.json). Built 9 Dec 2026 from data/findings.json
 - **chdiscstructure** (open): Without any sign values, Cretan Hieroglyphic words are built like Linear A words; the Phaistos Disc's are not — priors: ch-same, syllabotactic
 - **nameendings** (open): Persons in Linear A lists end in -U and -RE more often; in Linear B they end in -o — priors: greeknames-o, a-feminine
 
-## Tests a published claim (29)
+## Tests a published claim (30)
 
 - **discreadings** (against): Generated readings of the Phaistos Disc: thousands fit its structure, and none fits better than readings of a scrambled Disc — priors: disc-same
 - **placenamesgeo** (against): Look-alikes of later Cretan place names are not found near those places — priors: placenames
@@ -59,6 +59,7 @@ library read so far (data/priors.json). Built 9 Dec 2026 from data/findings.json
 - **lorenames** (open): Lore in Linear A: a few divine names beyond chance, a fixed offering formula, and 28 words of other connected text — priors: second-formula, potnia
 - **lyktos** (open): RI-KA-TA: Lyktos as the Egyptians wrote it? — priors: placenames
 - **roundels** (open): Roundels: one seal for names, other seals for goods — priors: roundels, roundel-rim-seals
+- **sarate** (open): SA-RA₂ and TE never share a Haghia Triada tablet, more than chance allows even within deposits; but different scribes write them — priors: sara2, te-incoming
 - **scribefractions** (open): Some scribes write fractions more than others — priors: fractions, metrology
 - **vocabbench** (open): A test bench for proposed vocabularies: meanings can be tested in groups, rarely one word at a time — priors: othermatches
 
