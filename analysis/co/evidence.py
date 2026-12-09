@@ -87,7 +87,7 @@ for w, x in PC.items():
 # anchor row (those rates were measured on entry words and already contain this)
 ES = J("entry_slot"); _has = {r["word"] for r in rows if r["factor"] in ("list", "unit list", "anchor")}
 for w in ES["linear_a_words"]:
-    if w in n and w not in _has: rows.append(dict(word=w, factor="entry slot", kind="name", value="entry in a list of 5+", hit_rate=ES["rate_used"], bits=None, assumed=False, coarse_only=True, note="weak: the only evidence at sites without anchors (co/entry_slot.py)"))
+    if w in n and w not in _has: rows.append(dict(word=w, factor="entry slot", kind="name", value="entry in a list of " + ("6 or more" if ES["linear_a_longest_list"][w] >= 6 else "5"), hit_rate=ES["rates"]["6+" if ES["linear_a_longest_list"][w] >= 6 else "5"], bits=None, assumed=False, coarse_only=True, note="weak: the only evidence at sites without anchors (co/entry_slot.py)"))
 led = {}
 K1 = len(KINDS) - 1
 for w in n:

@@ -29,6 +29,21 @@ if __name__ == "__main__":
         out["Linear B (hand key)"][f"lists of {m}+ entries"] = dict(key_words=len(W), person_title_or_place=round(sum(GOLD[w] in NAME for w in W) / len(W), 3))
     AN = {w: k for w, (k, s) in anchors().items()}; E5, site = entrywords("lineara", lambda i: True, 5); W = [w for w in E5 if w in AN]
     out["Linear A anchors in lists of 5+"] = dict(words=len(W), person_or_place=sum(AN[w] in ("person", "place") for w in W), others=sorted(w for w in W if AN[w] not in ("person", "place")))
+    # step 47: by the longest list a word stands in (not 'at least'): exactly 5 is much weaker than 6 and more
+    def longest(corpus, keep):
+        M = collections.Counter()
+        for m in range(2, 40):
+            E, _ = entrywords(corpus, keep, m)
+            if not E: break
+            for w in E: M[w] = m          # lists of m+ entries contain w -> its longest list has at least m entries
+        return M
+    MB = longest("damos", keep); by = {}
+    for name, lo, hi in (("2", 2, 2), ("3-4", 3, 4), ("5", 5, 5), ("6+", 6, 99)):
+        W = [w for w in MB if w in GOLD and lo <= MB[w] <= hi]; k = sum(GOLD[w] in NAME for w in W)
+        by[name] = dict(key_words=len(W), person_title_or_place=round(k / len(W), 3))
+    out["Linear B by longest list"] = by; MA = longest("lineara", lambda i: True)
+    out["rates"] = {"5": by["5"]["person_title_or_place"], "6+": by["6+"]["person_title_or_place"]}
+    out["linear_a_longest_list"] = {w: MA[w] for w in E5 if AN.get(w) != "transaction"}
     rate = out["Linear B (hand key)"]["lists of 5+ entries"]["person_title_or_place"]
     out["rate_used"] = rate; out["linear_a_words"] = sorted(w for w in E5 if AN.get(w) != "transaction")
     out["by_site"] = {s: len(v) for s, v in sorted(site.items(), key=lambda x: -len(x[1]))}

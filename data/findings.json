@@ -2860,6 +2860,61 @@
   }
  },
  {
+  "id": "lorenames",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-08",
+  "title": "Lore in Linear A: a few divine names beyond chance, a fixed offering formula, and 28 words of other connected text",
+  "claim": "Linear B holds no stories, only accounts; but its offering records name gods and shrines, and later Greek keeps the names of Cretan myth. A list of 74 such names (Linear B cult names; myth names in Linear B spelling) was searched for among Linear A words: the same word, the same but for the last vowel, the name plus one sign, or the name behind a formula prefix (A-, JA-, I-). Fourteen Linear A words match, against 3.6 with shuffled sign values and 5.7 when the list is replaced by random Linear B words. On non-administrative objects (stone vessels, pins, cups, graffiti) 5 match, against about 1.",
+  "numbers": [
+   {
+    "label": "Linear A words matching a cult or myth name",
+    "observed": 14,
+    "control": "3.6 with Linear A sign values shuffled (p 0.0005, 2,000 shuffles); 5.7 with random Linear B words of the same lengths in place of the names (p 0.005, 2,000 draws)"
+   },
+   {
+    "label": "Of these, on non-administrative objects",
+    "observed": 5,
+    "control": "0.9 (shuffled values, p 0.002) and 1.1 (random Linear B words, p 0.005)"
+   },
+   {
+    "label": "Matches of three or more signs",
+    "observed": "5: DA-MA-TE (Kythera stone vessel), I-DA-MA-TE (two gold and silver axes, Arkalochori), A-TA-NA (Zakros), A-TA-NA-TE (Zakros), A-TA-NA-JE (Thera)",
+    "control": "0.13 (shuffled values) and 1.0 (random Linear B words, p 0.001). They are forms of two names only: da-ma-te (Demeter in the standard list; the Linear B reading is itself disputed) and a-ta-na (as in Linear B a-ta-na-po-ti-ni-ja)"
+   },
+   {
+    "label": "Short matches (two signs), not evidence singly",
+    "observed": "PA-DE (three Haghia Triada tablets; pa-de receives offerings at Knossos), A-RE, MI-NE and MI-NA (cf. Minos), TA-RA (cf. Talos), RA-TE, A-RA, A-RI, A-RU",
+    "control": "two-sign words match by chance at about the rate seen; PA-DE is the one with a Knossos cult counterpart, but in Linear A it stands in lists of persons",
+    "kind": "exploratory"
+   },
+   {
+    "label": "Step 46: how much Linear A text exists outside the accounts",
+    "observed": "154 inscribed objects other than tablets, nodules and roundels carry at least one whole word; only 23 carry three or more. In all 271 words (227 different): 71 are the offering formula (on 42 objects), 8 are known cult or place names, 13 also occur in the accounts, 179 are other words",
+    "control": "Of the 172 other word types, 165 occur once; none is repeated at its own site and 7 short ones occur at two sites. So outside the formula there is no recurring cult vocabulary to work with: the remaining words behave like names of dedicants or places",
+    "kind": "count"
+   },
+   {
+    "label": "Texts of three or more words without the formula — the only candidates for connected text",
+    "observed": "Six, 28 words in all: the silver pin KN Zf 31 (9 words), the two ink-written cups KN Zc 6 and Zc 7 (3 and 5), the gold pin CR(?) Zf 1 (5), the stone vessels IO Za 11 and ZA Zb 34 (3 each)",
+    "control": "Their words are long (4.1 signs on average, against 2.9 in the accounts) and almost all unique. Twenty-eight words cannot carry a narrative test; this is the whole body of possible non-formulaic lore in Linear A",
+    "kind": "count"
+   }
+  ],
+  "detail": "With the place layer added (Ida, Dikte, Phaistos, Sybrita, Setoia: already known matches, so left out of the test) 20 words match. No name of the myths proper (Minos, Ariadne, Pasiphae, Daidalos, Ikaros, Europa, Rhadamanthys, Britomartis, Diktynna, Velchanos) is found in a form of three or more signs. What the non-administrative texts hold is the fixed offering formula and a few divine or place names (Ida, Dikte, da-ma-te, a-ta-na), not narrative. Step 46 profiled every non-administrative text (notes/non-administrative-texts.md). The offering formula accounts for a quarter of the words; the word after its first word is different at every sanctuary (finding 'formulaslots'); almost every other word occurs once. Stories of the kind later Greek tells about Crete, if the Minoans wrote them, were not written on what has survived.",
+  "caveat": "The cult list is the standard list of Linear B theonyms; the myth spellings are ours, by the usual Linear B spelling rules, and approximate. Three of the five long matches are forms of one stem. All of these resemblances have been noted before (DA-MA-TE and I-DA-MA-TE: Duhoux, Owens, Davis; A-TA-NA: Younger; PA-DE: Younger); what is new is the test against two controls.",
+  "data": [
+   "lore_names",
+   "nonadmin_profile"
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "The individual resemblances are published: DA-MA-TE and I-DA-MA-TE (Duhoux 1997; Owens; Davis 2026), A-TA-NA and PA-DE (Younger's lexicon and commentary).",
+   "ours": "The test of a whole cult-and-myth name list against shuffled sign values and against random Linear B words, split by administrative and other objects.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
   "id": "meaningsearch",
   "area": "Script and language",
   "status": "open",
@@ -3239,6 +3294,12 @@
     "observed": "Linear B: places are 21% of names; 41% of names that stand in a heading and recur, 3% of names on a single tablet, 5% of names never in a heading. Linear A anchors: 24% places, and no feature moves it (single tablet 24%, heading 30%, recurring 33%, on 3 to 10 words)",
     "control": "None of the features passes the transfer gate on Linear A's own anchors, so the 109 'name' words stay undivided. Linear A's place anchors come from matching later place names and are mostly single uses, which may be why. Nine recurring heading words (KA-PA, SA-RA₂, DA-ME, KI-RE-TA-NA, MI-NU-TE, JE-DI, SA-MA, KU-NI-SU, RE-ZA) are the likeliest places or institutions, at Linear B's 41%: a lead, not an entry",
     "kind": "count"
+   },
+   {
+    "label": "Step 47: the entry-slot evidence by the longest list a word stands in",
+    "observed": "Linear B hand key: words whose longest list has exactly 5 entries are a person, title or place 57% of the time (14 words); 6 or more, 83% (53 words; lower 80% bound 78%). The earlier single rate of 78% for '5 or more' hid this. Applied to Linear A: 44 words in lists of 6+ move to 'name (person or place)' at 83%; 22 words in lists of exactly 5 fall to 57%",
+    "control": "Dictionary now: 311 words settled at 80%+ on kind or class (was 267), 39 probable (was 83). Artifacts: 47% of words read (was 42%), 25 with none read (was 28). The 83% rests on 53 Linear B words, so these 44 are the least secure of the settled entries. Linear A anchors in lists of 6+: 22 of 28 are persons or places, the other 6 the known accounting words",
+    "kind": "count"
    }
   ],
   "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Steps 8–9 built the per-artifact score the owner asked for and showed its central danger: free search makes every artifact 'make sense' better than the true reading does. A usable score must rank the true Greek reading above everything the search finds; that is now the acceptance test for any new score. Step 10 settles it for usage-based scores: on Greek, kinds chosen by search predict even held-out documents better than the true kinds, and anchoring 90% of words does not let the search recover the rest. 'Making sense' measured by usage cannot single out the true reading; the score needs evidence that only true meanings carry (names found in other archives, places on the map, goods signs, arithmetic, cognates). Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings). Step 11 tried cognate matching (Luo, Cao & Barzilay 2019; Luo et al. 2021 used neural versions): Linear A words read with Linear B values were matched to 14 public word lists of candidate languages. Calibrated on Linear B, the method only finds Greek when the Greek list is built from the very words tested; with those held out, Greek's excess falls to 1.30 on Knossos words (p 0.16) and 2.15 on words from all sites (p 0.0004); Knossos Linear B is rich in Minoan names, as is Linear A. At Linear A's size and with lists of a few hundred to two thousand words, matching by written form has no power to identify a language, so the Linear A results (nothing above 1.5×) neither support nor exclude any candidate. Larger lists (a full Greek, Akkadian or Hittite dictionary) would add chance matches as fast as true ones unless meanings are checked too: next, match only where the gloss fits the word's kind and slot. Prior work: the ancient-scripts-datasets repository (Nacryos 2026) ran a reimplementation of Luo et al.'s phonetic-prior model on Linear A against 18 languages (Phrygian ranked first, Hittite last); its own validation run on known languages ranks Latin last of five for Oscan, so that ranking carries no weight either. Step 12 pooled the evidence instead: whole sound profiles of the vocabularies. This works on Linear B (an independent Greek list is closer than any other language by a wide margin, even for name-heavy Knossos). On Linear A it gives no stable answer: Anatolian lists (Lycian, Hittite) are closest on all features, Hurrian on sounds alone, and Greek moves from 9th to 3rd once o and u are merged — the scarcity of o is most of what separates Linear A from Greek. Lists compiled as stems or citation forms distort length and endings, so the next comparison should use material compiled the same way in every language: personal names, which are also Linear A's largest word class. Step 13 compared personal names. Linear A names sit closest to the Hittite-archive names on vowels (a- and i-rich, almost no o) and closest to Knossos Linear B names on consonants and length — the latter fits finding that Knossos Linear B keeps Minoan names. Whether the vowel closeness is Anatolian or just 'non-Greek written in cuneiform' needs names of other languages in the same transcription (Akkadian, Aramaic, Hurrian, Urartian, Elamite): the Neo-Assyrian prosopography network data (Jauhiainen & Alstola 2022) labels each name's language. Step 13b answered that: against nine languages in one cuneiform transcription, Linear A names sit about equally close to Egyptian, Iranian, Anatolian, West Semitic, Elamite and Aramaic names (0.25–0.32), far from Akkadian and Phoenician, and farthest from Greek. The Hittite-archive closeness is therefore not specifically Anatolian; name profiles separate Greek from non-Greek and little else at Linear A's size. Step 14 checked whether the confidence attached to each kind can be believed: on Linear B at Linear A's size, words given 90%+ were right 90% of the time and words given 70–90% about 70%; lower shares overstate. The site now shows a calibrated 'is probably a …' for the 34 Linear A words with 70%+ agreement, with the Linear B hit rate for that level. Step 15 did the same for kinds spread along lists: one labelled neighbour gives about 60% on Linear B, two or more about 80%; each list-spread Linear A word now carries the rate for its evidence. Step 16 began the constraint-optimisation plan (CLAUDE.md): an evidence store with one row per word and factor (data/evidence.json), a larger Linear B key, and a new factor — a word whose quantity is 1 is a person about half the time on Linear B, and four times in five when its list neighbours agree. That raises the Linear A words with a kind at 80%+ from 61 to 87. Step 17: passing beliefs along lists helps a little on Linear B when the coupling is weak and makes the solver overconfident when it is strong; on Linear A's own labelled words it does worse than guessing the commonest kind, because the quantity pattern of each kind differs between the scripts. Consequences: a new gate (a factor must also beat the commonest kind on Linear A's own labels, leave-one-out), the '100+ means place' half of the quantity factor is withdrawn, and the per-word evidence store stays the result of record. Step 18 added anchors from published Linear B name matches; they agreed with what the evidence store already said (9 of 9 rows) and, used as anchors, lift the words with a kind at 80%+ to 129. Step 19 began the concept inventory: 15 semantic fields with their Linear B frequencies. Its first use is a warning: very frequent words are almost never personal names in Linear B, so Linear A's frequent 'persons' need a second look (designation, recipient group or term) before the frequency prior is admitted as a factor (it must pass the transfer gate first). Step 22: unlike form matching alone (steps 11–13), matching that also requires the meaning to fit does identify Greek in Linear B, even with a lexicon of Greek a thousand years younger. This is the usable form of the language prior. For Linear A it needs two things we do not yet have: glossed lexicons of the candidate languages on the working machine, and more Linear A words with a field finer than 'transaction' or 'religious' (40 terms give 74% power, 15 give under a third). Step 23 ran the language hypotheses. The method separates Greek from Hebrew for Linear B, as it should. For Linear A nothing shows, and the bottleneck is now explicit: lexicons of a few hundred glossed words are useless (large Akkadian, Hittite and Luwian glossaries are needed), and Linear A has about 15 terms with a field where 40 or more are needed. Step 35 treated the totals as constraints: one plain rule (a total covers everything since the previous total, or since KI-RO) explains the totals about as well as any per-tablet choice of rule, far above chance. KU-RO as a sum line is solid; the totals hold no further information about sections or about fraction values other than 1/2. Step 39 removed the lexicon bottleneck for Hittite: a lexicon of 11,779 attested forms finds nothing for Linear A, while correctly finding nothing Greek-like in Linear B. Steps 41-43 grew the dictionary without new texts: a second round of list votes, the coarser but safer class 'name (person or place)', groups told from individuals by counts of people, and a weak entry-slot rate for sites without anchors. KU-PA-RI (Petras) was rechecked: it is counted with 50 men and grain, so the published reading as a place (or the men of a place) stands and 'cyperus' does not fit.",
@@ -3293,61 +3354,6 @@
    "status": "unpublished",
    "prior": "Related: cognate-matching methods of Luo, Cao and Barzilay (2019) and Luo et al. (2021); ancient-scripts-datasets (Nacryos 2026).",
    "ours": "The evidence store, its Linear B calibration and gates, meaning-constrained language matching, the per-artifact score and the KU-RO constraint solve.",
-   "checked": "2026-12-08"
-  }
- },
- {
-  "id": "lorenames",
-  "area": "Script and language",
-  "status": "open",
-  "added": "2026-12-08",
-  "title": "Lore in Linear A: a few divine names beyond chance, a fixed offering formula, and 28 words of other connected text",
-  "claim": "Linear B holds no stories, only accounts; but its offering records name gods and shrines, and later Greek keeps the names of Cretan myth. A list of 74 such names (Linear B cult names; myth names in Linear B spelling) was searched for among Linear A words: the same word, the same but for the last vowel, the name plus one sign, or the name behind a formula prefix (A-, JA-, I-). Fourteen Linear A words match, against 3.6 with shuffled sign values and 5.7 when the list is replaced by random Linear B words. On non-administrative objects (stone vessels, pins, cups, graffiti) 5 match, against about 1.",
-  "numbers": [
-   {
-    "label": "Linear A words matching a cult or myth name",
-    "observed": 14,
-    "control": "3.6 with Linear A sign values shuffled (p 0.0005, 2,000 shuffles); 5.7 with random Linear B words of the same lengths in place of the names (p 0.005, 2,000 draws)"
-   },
-   {
-    "label": "Of these, on non-administrative objects",
-    "observed": 5,
-    "control": "0.9 (shuffled values, p 0.002) and 1.1 (random Linear B words, p 0.005)"
-   },
-   {
-    "label": "Matches of three or more signs",
-    "observed": "5: DA-MA-TE (Kythera stone vessel), I-DA-MA-TE (two gold and silver axes, Arkalochori), A-TA-NA (Zakros), A-TA-NA-TE (Zakros), A-TA-NA-JE (Thera)",
-    "control": "0.13 (shuffled values) and 1.0 (random Linear B words, p 0.001). They are forms of two names only: da-ma-te (Demeter in the standard list; the Linear B reading is itself disputed) and a-ta-na (as in Linear B a-ta-na-po-ti-ni-ja)"
-   },
-   {
-    "label": "Short matches (two signs), not evidence singly",
-    "observed": "PA-DE (three Haghia Triada tablets; pa-de receives offerings at Knossos), A-RE, MI-NE and MI-NA (cf. Minos), TA-RA (cf. Talos), RA-TE, A-RA, A-RI, A-RU",
-    "control": "two-sign words match by chance at about the rate seen; PA-DE is the one with a Knossos cult counterpart, but in Linear A it stands in lists of persons",
-    "kind": "exploratory"
-   },
-   {
-    "label": "Step 46: how much Linear A text exists outside the accounts",
-    "observed": "154 inscribed objects other than tablets, nodules and roundels carry at least one whole word; only 23 carry three or more. In all 271 words (227 different): 71 are the offering formula (on 42 objects), 8 are known cult or place names, 13 also occur in the accounts, 179 are other words",
-    "control": "Of the 172 other word types, 165 occur once; none is repeated at its own site and 7 short ones occur at two sites. So outside the formula there is no recurring cult vocabulary to work with: the remaining words behave like names of dedicants or places",
-    "kind": "count"
-   },
-   {
-    "label": "Texts of three or more words without the formula — the only candidates for connected text",
-    "observed": "Six, 28 words in all: the silver pin KN Zf 31 (9 words), the two ink-written cups KN Zc 6 and Zc 7 (3 and 5), the gold pin CR(?) Zf 1 (5), the stone vessels IO Za 11 and ZA Zb 34 (3 each)",
-    "control": "Their words are long (4.1 signs on average, against 2.9 in the accounts) and almost all unique. Twenty-eight words cannot carry a narrative test; this is the whole body of possible non-formulaic lore in Linear A",
-    "kind": "count"
-   }
-  ],
-  "detail": "With the place layer added (Ida, Dikte, Phaistos, Sybrita, Setoia: already known matches, so left out of the test) 20 words match. No name of the myths proper (Minos, Ariadne, Pasiphae, Daidalos, Ikaros, Europa, Rhadamanthys, Britomartis, Diktynna, Velchanos) is found in a form of three or more signs. What the non-administrative texts hold is the fixed offering formula and a few divine or place names (Ida, Dikte, da-ma-te, a-ta-na), not narrative. Step 46 profiled every non-administrative text (notes/non-administrative-texts.md). The offering formula accounts for a quarter of the words; the word after its first word is different at every sanctuary (finding 'formulaslots'); almost every other word occurs once. Stories of the kind later Greek tells about Crete, if the Minoans wrote them, were not written on what has survived.",
-  "caveat": "The cult list is the standard list of Linear B theonyms; the myth spellings are ours, by the usual Linear B spelling rules, and approximate. Three of the five long matches are forms of one stem. All of these resemblances have been noted before (DA-MA-TE and I-DA-MA-TE: Duhoux, Owens, Davis; A-TA-NA: Younger; PA-DE: Younger); what is new is the test against two controls.",
-  "data": [
-   "lore_names",
-   "nonadmin_profile"
-  ],
-  "publication": {
-   "status": "partly published",
-   "prior": "The individual resemblances are published: DA-MA-TE and I-DA-MA-TE (Duhoux 1997; Owens; Davis 2026), A-TA-NA and PA-DE (Younger's lexicon and commentary).",
-   "ours": "The test of a whole cult-and-myth name list against shuffled sign values and against random Linear B words, split by administrative and other objects.",
    "checked": "2026-12-08"
   }
  }

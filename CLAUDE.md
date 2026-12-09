@@ -26,8 +26,9 @@ Corpus: 995 word types, 1,381 tokens; 835 types (84%) occur once; 114 artifacts 
 What already constrains the problem:
 - Sound values: Linear B values mostly hold (12 : 1). Language: not Greek (7 : 0); no candidate language can be
   identified at this size (word matching, vocabulary profiles and name profiles all fail or tie; steps 11–13).
-- Dictionary (9 Dec UTC, steps 41-43): 359 types with an entry; 158 with a fine kind at 80%+, 109 more with the class
-  'name (person or place)' at 80%+, 83 probable; 21 groups (counted with 2+ people). Artifacts: 42% of words read, 28 dark.
+- Dictionary (9 Dec UTC, steps 41-47): 359 types with an entry; 158 with a fine kind at 80%+, 153 more with the class
+  'name (person or place)' at 80%+ (44 of them only from standing in a list of 6+ entries, 83%), 39 probable; 21 groups.
+  Artifacts: 47% of words read, 25 dark.
   Ledger fields: kind/posterior (fine), name_class, label/label_p (what is shown), entry (group/individual).
 - Dictionary document: `co/dictionary_build.py` → `data/dictionary.json`, `notes/dictionary.md` (rebuild after evidence.py).
   Dark artifacts: `co/dark_artifacts.py` → `notes/dark-artifacts.md` (28: 10 short lists, 6 non-accounts, 6 heading-like,

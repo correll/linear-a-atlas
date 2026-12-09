@@ -80,3 +80,4 @@
 - 9 Dec: step 45 lore_names: cult/myth names in Linear A 14 vs 3.6/5.7; strict 5 vs 0.13/1.0 (da-ma-te, a-ta-na forms).
 - 9 Dec: step 46 nonadmin_profile: non-formula connected text = 6 texts, 28 words; notes/non-administrative-texts.md.
 - 9 Dec: dictionary_build (notes/dictionary.md, 359 entries), dark_artifacts (28 classified), six non-formula texts: no shared stems.
+- 9 Dec: step 47 entry slot by longest list (5: 57%, 6+: 83%); settled 267 -> 311, read 42 -> 47%, dark 28 -> 25.

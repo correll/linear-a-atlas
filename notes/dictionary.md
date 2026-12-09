@@ -1,6 +1,6 @@
 # A Linear A dictionary, as far as the evidence goes
 
-359 of 995 word types have an entry. 158 have a kind at 80% or better; 109 more are known to be a name (person or place); 83 are probable (50–80%).
+359 of 995 word types have an entry. 158 have a kind at 80% or better; 153 more are known to be a name (person or place); 39 are probable (50–80%).
 Entries say what kind of word it is, not what it means, except where a meaning is given in quotation marks. Probabilities are calibrated on Linear B. Built by `analysis/co/dictionary_build.py`; do not edit by hand.
 
 ## Settled (80% or better)
@@ -15,8 +15,8 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **PA-DE** — a person (name or designation), 100%. cf. pa-de (cult (Knossos); same). 3× at Haghia Triada. amounts 1, 3, 5. evidence: usage: 0.811; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
 - **PA-TA-NE** — a person (name or designation), 100%. 3× at Haghia Triada. amounts 1, 1. see also PA-TA-DA. evidence: usage: 0.88; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
 - **TE-TU** — a person (name or designation), 100%. one individual. 3× at Haghia Triada. amounts 1, 1, 56. evidence: usage: 0.794; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **U-*325-ZA** — a name (person or place), 100%. perhaps person (69%). a group of people, not one person. 3× at Haghia Triada. amounts 4, 6, 14. evidence: usage: 0.705; people count: counted with 6 people; entry slot: entry in a list of 6 or more.
 - **KU-RO** — an accounting word, 100%. “total”. in accounts: total. 37× at Haghia Triada, Phaistos, Zakros. with *414+A, KU, GRA, OLIV, *307. amounts 1, 5, 6, 10, 10, 16. published: total (Younger): fits; 'all' (Semitic kull) (Gordon 1957): fits. evidence: anchor: roles3 label; arithmetic: 4 of 12 sums; unit list: in a run of 3+ entries with 1 each.
-- **U-*325-ZA** — a name (person or place), 100%. perhaps person (69%). a group of people, not one person. 3× at Haghia Triada. amounts 4, 6, 14. evidence: usage: 0.705; people count: counted with 6 people; entry slot: entry in a list of 5+.
 - ***306-TU** — a person (name or designation), 99%. 4× at Haghia Triada. amounts 1, 2, 8, 10. evidence: usage: 0.772; list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **DA-RE** — a person (name or designation), 99%. a group of people, not one person. 7× at Haghia Triada, Palaikastro, Khania. with GRA. amounts 1, 2, 2, 4, 16, 72. evidence: usage: 0.717; list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **DU-RE-ZA-SE** — a name (person or place), 99%. perhaps place (46%). 3× at Zakros. with *131B, MI. amounts 2, 4, 5. evidence: usage: 0.835; list: 3+ votes, unanimous.
@@ -37,7 +37,10 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **SU-KI-RI-TA** — a place, 98%. “Sybrita”. cf. su-ki-ri-ta (place; same). 1× at Phaistos. Linear B: su-ki-ri-ta (Knossos 5). published: names Sybrita (Younger): too rare to judge. evidence: anchor: roles3 label; derivation: SU-KI-RI-TE-I-JA.
 - ***28B-NU-MA-RE** — a person (name or designation), 98%. 3× at Zakros. amounts 6, 13, 20. evidence: usage: 0.949; list: 1 vote, unanimous.
 - **A-RI-SU** — a name (person or place), 98%. perhaps person (40%). 1× at Haghia Triada. amounts 4. see also A-RI-PA. evidence: list: 1 vote, mixed.
+- **KU-ZU-NI** — a name (person or place), 98%. a group of people, not one person. 2× at Haghia Triada. amounts 5, 18. evidence: people count: counted with 5 people; entry slot: entry in a list of 6 or more.
+- **PA₃-NI** — a name (person or place), 98%. a group of people, not one person. 2× at Haghia Triada. with GRA+PA. amounts 12, 33. evidence: people count: counted with 12 people; entry slot: entry in a list of 6 or more.
 - **SI-PI-KI** — a person (name or designation), 98%. 3× at Zakros. amounts 1, 2, 5. evidence: usage: 0.909; list: 1 vote, unanimous.
+- **TE-KE** — a name (person or place), 98%. a group of people, not one person. 1× at Haghia Triada. amounts 3. evidence: people count: counted with 3 people; entry slot: entry in a list of 6 or more.
 - **A-DU-KU-MI-NA** — a person (name or designation), 98%. 1× at Zakros. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
 - **A-KU-MI-NA** — a person (name or designation), 98%. 1× at Zakros. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
 - **A-MI-DA-U** — a person (name or designation), 98%. 1× at Zakros. amounts 1. see also A-MI-DA-O. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
@@ -58,9 +61,6 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **QE-KA** — a person (name or designation), 98%. 2× at Haghia Triada. amounts 1, 8. evidence: list: 2 votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
 - **RE-DI-SE** — a person (name or designation), 98%. 1× at Haghia Triada. amounts 1. evidence: list: 2 votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
 - **U-*49** — a person (name or designation), 98%. 2× at Haghia Triada, Zakros. amounts 1, 6. evidence: list: 2 votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **KU-ZU-NI** — a name (person or place), 98%. a group of people, not one person. 2× at Haghia Triada. amounts 5, 18. evidence: people count: counted with 5 people; entry slot: entry in a list of 5+.
-- **PA₃-NI** — a name (person or place), 98%. a group of people, not one person. 2× at Haghia Triada. with GRA+PA. amounts 12, 33. evidence: people count: counted with 12 people; entry slot: entry in a list of 5+.
-- **TE-KE** — a name (person or place), 98%. a group of people, not one person. 1× at Haghia Triada. amounts 3. evidence: people count: counted with 3 people; entry slot: entry in a list of 5+.
 - **U-NA-KA-NA-SI** — a word of the offering formula, 98%. in accounts: no account (stands on documents without quantities). formula word. 4× at Iouktas, Kophinas, Palaikastro. published: word of the libation formula (Younger): fits; formula slots (head noun, qualifier, verb, object) (Thomas 2020): fits. evidence: anchor: roles3 label; findspot: 4 uses, all on offering objects.
 - **I-GRA+PA** — a name (person or place), 97%. perhaps place (56%). 3× at Haghia Triada. amounts 5, 20, 26. evidence: usage: 0.544; list: 3+ votes, unanimous.
 - **KU-NI-SU** — a name (person or place), 97%. perhaps person (56%). 5× at Haghia Triada. with GRA+K+L. amounts 10, 10, 20, 20. published: emmer (Akkadian kunasu) (Gordon 1966; Pope): fits. see also KU-NI-TE. evidence: usage: 0.595; list: 3+ votes, unanimous.
@@ -101,14 +101,15 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **QE-SU-PU** — a person (name or designation), 94%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **KI-KI-NA** — a name (person or place), 94%. perhaps person (65%). 1× at Haghia Triada. amounts 7. published: figs (Younger): too rare to judge; sycamore figs (Neumann 1960): too rare to judge. evidence: list: 3+ votes, unanimous.
 - **MI-NU-TE** — a name (person or place), 92%. perhaps person (56%). 4× at Haghia Triada. with CYP. amounts 6, 10, 10, 20. evidence: usage: 0.654; list: 3+ votes, unanimous.
+- **TA-I-AROM** — a name (person or place), 91%. perhaps person (42%). 3× at Haghia Triada. amounts 2, 2, 10. evidence: usage: 0.641; entry slot: entry in a list of 6 or more.
 - **A-DU** — an accounting word, 91%. in accounts: unclassed. 10× at Haghia Triada, Khania, Tylissos. with *307+*387, VIR+KA, GRA, TE, ZA. amounts 20, 680. published: bakers (Pope 1958): fits; assessment (Younger 2024; Salgarella 2025): does not fit. evidence: anchor: roles3 label; frequency: on 10 tablets.
 - **KI-RO** — an accounting word, 91%. “owed, outstanding (stands before amounts still due)”. in accounts: in-list amount. 16× at Haghia Triada. with CYP. amounts 1, 5, 6, 8, 37, 197. published: possible transaction term (Younger): does not fit; withheld, owed (Gordon 1957): does not fit. evidence: anchor: roles3 label; frequency: on 11 tablets.
-- ***415-VS-SU-PU** — a goods or vessel sign, or its name, 90%. 1× at Haghia Triada. amounts 10. evidence: vessel name: vessel sign with its name written out; entry slot: entry in a list of 5+.
-- ***416-VS-KA-RO-PA₃** — a goods or vessel sign, or its name, 90%. 1× at Haghia Triada. amounts 10. evidence: vessel name: vessel sign with its name written out; entry slot: entry in a list of 5+.
+- ***415-VS-SU-PU** — a goods or vessel sign, or its name, 90%. 1× at Haghia Triada. amounts 10. evidence: vessel name: vessel sign with its name written out; entry slot: entry in a list of 6 or more.
+- ***416-VS-KA-RO-PA₃** — a goods or vessel sign, or its name, 90%. 1× at Haghia Triada. amounts 10. evidence: vessel name: vessel sign with its name written out; entry slot: entry in a list of 6 or more.
 - ***810-PI-KA** — a goods or vessel sign, or its name, 90%. 1× at Khania. evidence: vessel name: vessel sign with its name written out.
-- ***815-PA-TA-QE** — a goods or vessel sign, or its name, 90%. 1× at Haghia Triada. amounts 3000. evidence: vessel name: vessel sign with its name written out; entry slot: entry in a list of 5+.
-- ***815-QA-PA₃** — a goods or vessel sign, or its name, 90%. 1× at Haghia Triada. amounts 10. evidence: vessel name: vessel sign with its name written out; entry slot: entry in a list of 5+.
-- ***815-SU-PA₃-RA** — a goods or vessel sign, or its name, 90%. 1× at Haghia Triada. amounts 300. evidence: vessel name: vessel sign with its name written out; entry slot: entry in a list of 5+.
+- ***815-PA-TA-QE** — a goods or vessel sign, or its name, 90%. 1× at Haghia Triada. amounts 3000. evidence: vessel name: vessel sign with its name written out; entry slot: entry in a list of 6 or more.
+- ***815-QA-PA₃** — a goods or vessel sign, or its name, 90%. 1× at Haghia Triada. amounts 10. evidence: vessel name: vessel sign with its name written out; entry slot: entry in a list of 6 or more.
+- ***815-SU-PA₃-RA** — a goods or vessel sign, or its name, 90%. 1× at Haghia Triada. amounts 300. evidence: vessel name: vessel sign with its name written out; entry slot: entry in a list of 6 or more.
 - **A-DI-KI-TE** — a place, 90%. “Dikte (the mountain)”. 1× at Palaikastro. with SI. published: names Dikte (Younger): too rare to judge. evidence: anchor: roles3 label.
 - **A-DI-KI-TE-TE** — a place, 90%. “Dikte (a form of)”. 1× at Palaikastro. with RE. evidence: anchor: roles3 label.
 - **A-KA-TA** — a person (name or designation), 90%. 1× at Knossos. Linear B: a-ka-to (Knossos). see also A-KA-RU. evidence: anchor: roles3 label.
@@ -172,7 +173,6 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **ZU-JU-PU₂** — a name (person or place), 89%. perhaps person (72%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
 - ***406-VS** — a goods or vessel sign, or its name, 89%. 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous; logogram: goods or vessel sign.
 - **VIR+KA-VIN** — a goods or vessel sign, or its name, 89%. 1× at Haghia Triada. amounts 6. evidence: list: 1 vote, unanimous; logogram: goods or vessel sign.
-- **TA-I-AROM** — a name (person or place), 88%. perhaps person (42%). 3× at Haghia Triada. amounts 2, 2, 10. evidence: usage: 0.641; entry slot: entry in a list of 5+.
 - **DI-NA-U** — a person (name or designation), 88%. 6× at Haghia Triada, Knossos. with VIN. amounts 1, 4, 4, 17. published: place name, location unknown (Younger): untestable; a rank (decurion) (Uchitel 2007): fits. evidence: usage: 0.503; unit list: in a run of 3+ entries with 1 each.
 - ***411-VS** — a goods or vessel sign, or its name, 87%. in accounts: no account (stands on documents without quantities). 15× at Khania. evidence: usage: 0.777; logogram: goods or vessel sign; frequency: on 15 tablets.
 - ***408-VS** — a goods or vessel sign, or its name, 86%. in accounts: no account (stands on documents without quantities). 4× at Khania. evidence: usage: 0.777; logogram: goods or vessel sign.
@@ -244,6 +244,50 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **U-TI** — a person (name or designation), 84%. 1× at Haghia Triada. amounts 1. published: kinds of grain (Akkadian/West Semitic) (S. Davis 1959): too rare to judge. evidence: list: 3+ votes, unanimous (second round).
 - **ZU-SU** — a person (name or designation), 84%. 1× at Haghia Triada. amounts 70. evidence: list: 3+ votes, unanimous (second round).
 - **TE-*301** — a person (name or designation), 83%. 2× at Haghia Triada. amounts 2. evidence: list: 2 votes, unanimous.
+- ***188-*308** — a name (person or place), 83%. 1× at Haghia Triada. amounts 11. evidence: entry slot: entry in a list of 6 or more.
+- ***21F-TU** — a name (person or place), 83%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 6 or more.
+- ***305-RU** — a name (person or place), 83%. 1× at Haghia Triada. amounts 2. evidence: entry slot: entry in a list of 6 or more.
+- ***309-DA-PU** — a name (person or place), 83%. 1× at Tylissos. amounts 10. evidence: entry slot: entry in a list of 6 or more.
+- ***309-JU-KI** — a name (person or place), 83%. 1× at Tylissos. amounts 100. evidence: entry slot: entry in a list of 6 or more.
+- ***309-RI-JU** — a name (person or place), 83%. 1× at Tylissos. with *309. amounts 6. evidence: entry slot: entry in a list of 6 or more.
+- ***309-RI-WA-JU** — a name (person or place), 83%. 1× at Tylissos. amounts 160. evidence: entry slot: entry in a list of 6 or more.
+- ***309B-*34-PU-PI** — a name (person or place), 83%. 1× at Tylissos. amounts 500. evidence: entry slot: entry in a list of 6 or more.
+- ***309B-KI-PU** — a name (person or place), 83%. 1× at Tylissos. amounts 50. evidence: entry slot: entry in a list of 6 or more.
+- ***309B-RI-JU** — a name (person or place), 83%. 1× at Tylissos. amounts 250. evidence: entry slot: entry in a list of 6 or more.
+- ***309C-DA-JU** — a name (person or place), 83%. 1× at Tylissos. amounts 17. evidence: entry slot: entry in a list of 6 or more.
+- ***309C-RU-KA** — a name (person or place), 83%. 1× at Tylissos. amounts 30. evidence: entry slot: entry in a list of 6 or more.
+- ***363-KE-MA-SE** — a name (person or place), 83%. 1× at Zakros. amounts 5. evidence: entry slot: entry in a list of 6 or more.
+- **A-*325-ZA** — a name (person or place), 83%. 1× at Petras. evidence: entry slot: entry in a list of 6 or more.
+- **A-RI-PA** — a name (person or place), 83%. 1× at Petras. see also A-RI-SU. evidence: entry slot: entry in a list of 6 or more.
+- **A-SI** — a name (person or place), 83%. 1× at Haghia Triada. amounts 3. evidence: entry slot: entry in a list of 6 or more.
+- **DA-TU** — a name (person or place), 83%. 1× at Haghia Triada. with OLIV. amounts 15. evidence: entry slot: entry in a list of 6 or more.
+- **DE-ME-TE** — a name (person or place), 83%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 6 or more.
+- **DU-MA-I-NA** — a name (person or place), 83%. 1× at Haghia Triada. evidence: entry slot: entry in a list of 6 or more.
+- **I-DU-NE-SI** — a name (person or place), 83%. 1× at Haghia Triada. amounts 5. evidence: entry slot: entry in a list of 6 or more.
+- **I-KA** — a name (person or place), 83%. 2× at Haghia Triada. with *326. amounts 5. evidence: entry slot: entry in a list of 6 or more.
+- **I-TI-NI-SA** — a name (person or place), 83%. 1× at Zakros. amounts 10. evidence: entry slot: entry in a list of 6 or more.
+- **JA-SA-MU** — a name (person or place), 83%. 1× at Zakros. amounts 5. evidence: entry slot: entry in a list of 6 or more.
+- **KA-QA** — a name (person or place), 83%. 1× at Palaikastro. amounts 2. evidence: entry slot: entry in a list of 6 or more.
+- **KI-DE-MA-*323-NA** — a name (person or place), 83%. 1× at Haghia Triada. with *815. amounts 400. evidence: entry slot: entry in a list of 6 or more.
+- **KI-TA-I** — a name (person or place), 83%. 1× at Haghia Triada. with OLIV. amounts 31. evidence: entry slot: entry in a list of 6 or more.
+- **MA-ZU** — a name (person or place), 83%. 1× at Haghia Triada. amounts 3. evidence: entry slot: entry in a list of 6 or more.
+- **MI-ZA-SE** — a name (person or place), 83%. 1× at Zakros. amounts 3. evidence: entry slot: entry in a list of 6 or more.
+- **NE-TI** — a name (person or place), 83%. 1× at Palaikastro. amounts 1. evidence: entry slot: entry in a list of 6 or more.
+- **PI-SA** — a name (person or place), 83%. 2× at Haghia Triada, Khania. with CYP+D. amounts 4. evidence: entry slot: entry in a list of 6 or more.
+- **PU-VIN** — a name (person or place), 83%. 2× at Haghia Triada. with TE, OLIV. amounts 31. evidence: entry slot: entry in a list of 6 or more.
+- **QA-QA-DA** — a name (person or place), 83%. 1× at Petras. see also QA-QA-RU. evidence: entry slot: entry in a list of 6 or more.
+- **QE-PU** — a name (person or place), 83%. 2× at Haghia Triada. amounts 2, 2. evidence: entry slot: entry in a list of 6 or more.
+- **RU-MA-TA-SE** — a name (person or place), 83%. 1× at Zakros. amounts 3. evidence: entry slot: entry in a list of 6 or more.
+- **RU-PI-*305-MI** — a name (person or place), 83%. 1× at Petras. amounts 1. evidence: entry slot: entry in a list of 6 or more.
+- **SA-JA-MA** — a name (person or place), 83%. 1× at Haghia Triada. amounts 30. evidence: entry slot: entry in a list of 6 or more.
+- **SA-MI-DA-E** — a name (person or place), 83%. 2× at Zakros. amounts 4. evidence: entry slot: entry in a list of 6 or more.
+- **SI-DU** — a name (person or place), 83%. 1× at Haghia Triada. evidence: entry slot: entry in a list of 6 or more.
+- **SI-TE-TU** — a name (person or place), 83%. 1× at Zakros. amounts 1. evidence: entry slot: entry in a list of 6 or more.
+- **SI-TU** — a name (person or place), 83%. 2× at Haghia Triada, Zakros. amounts 6. evidence: entry slot: entry in a list of 6 or more.
+- **TE-AROM** — a name (person or place), 83%. 1× at Zakros. amounts 12. evidence: entry slot: entry in a list of 6 or more.
+- **TO-*49-RE** — a name (person or place), 83%. 1× at Petras. amounts 1. evidence: entry slot: entry in a list of 6 or more.
+- **TO-ME** — a name (person or place), 83%. 1× at Petras. evidence: entry slot: entry in a list of 6 or more.
+- **TU-PA-DI-DA** — a name (person or place), 83%. 1× at Haghia Triada. evidence: entry slot: entry in a list of 6 or more.
 - ***21F-*118** — a person (name or designation), 83%. 3× at Khania, Zakros. with NI. amounts 1, 10. evidence: usage: 0.662; list: 1 vote, unanimous.
 - **A-DE** — a person (name or designation), 82%. 1× at Zakros. amounts 4. evidence: list: 2 votes, unanimous (second round).
 - **A-MI-TA** — a person (name or designation), 82%. 1× at Zakros. amounts 3. evidence: list: 2 votes, unanimous (second round).
@@ -275,75 +319,9 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 
 ## Probable (50–80%)
 
-- ***188-*308** — a name (person or place), 78%. 1× at Haghia Triada. amounts 11. evidence: entry slot: entry in a list of 5+.
-- ***21F-TU** — a name (person or place), 78%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5+.
-- ***305-RU** — a name (person or place), 78%. 1× at Haghia Triada. amounts 2. evidence: entry slot: entry in a list of 5+.
-- ***309-DA-PU** — a name (person or place), 78%. 1× at Tylissos. amounts 10. evidence: entry slot: entry in a list of 5+.
-- ***309-JU-KI** — a name (person or place), 78%. 1× at Tylissos. amounts 100. evidence: entry slot: entry in a list of 5+.
-- ***309-RI-JU** — a name (person or place), 78%. 1× at Tylissos. with *309. amounts 6. evidence: entry slot: entry in a list of 5+.
-- ***309-RI-WA-JU** — a name (person or place), 78%. 1× at Tylissos. amounts 160. evidence: entry slot: entry in a list of 5+.
-- ***309B-*34-PU-PI** — a name (person or place), 78%. 1× at Tylissos. amounts 500. evidence: entry slot: entry in a list of 5+.
-- ***309B-KI-PU** — a name (person or place), 78%. 1× at Tylissos. amounts 50. evidence: entry slot: entry in a list of 5+.
-- ***309B-RI-JU** — a name (person or place), 78%. 1× at Tylissos. amounts 250. evidence: entry slot: entry in a list of 5+.
-- ***309C-DA-JU** — a name (person or place), 78%. 1× at Tylissos. amounts 17. evidence: entry slot: entry in a list of 5+.
-- ***309C-RU-KA** — a name (person or place), 78%. 1× at Tylissos. amounts 30. evidence: entry slot: entry in a list of 5+.
-- ***322-RI** — a name (person or place), 78%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5+.
-- ***363-KE-MA-SE** — a name (person or place), 78%. 1× at Zakros. amounts 5. evidence: entry slot: entry in a list of 5+.
-- **A-*325-ZA** — a name (person or place), 78%. 1× at Petras. evidence: entry slot: entry in a list of 5+.
-- **A-DA** — a name (person or place), 78%. 1× at Tylissos. with OLE+U. amounts 21. evidence: entry slot: entry in a list of 5+.
-- **A-KU-TU-*361** — a name (person or place), 78%. 1× at Tylissos. with KI. amounts 5. evidence: entry slot: entry in a list of 5+.
-- **A-RI-PA** — a name (person or place), 78%. 1× at Petras. see also A-RI-SU. evidence: entry slot: entry in a list of 5+.
-- **A-RU-RA** — a name (person or place), 78%. 1× at Haghia Triada. amounts 3. evidence: entry slot: entry in a list of 5+.
-- **A-SI** — a name (person or place), 78%. 1× at Haghia Triada. amounts 3. evidence: entry slot: entry in a list of 5+.
-- **A-SU-JA** — a name (person or place), 78%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5+.
-- **DA-KU-NA** — a name (person or place), 78%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5+.
-- **DA-KU-SE-NE** — a name (person or place), 78%. 2× at Haghia Triada. amounts 1, 6. evidence: entry slot: entry in a list of 5+.
-- **DA-TU** — a name (person or place), 78%. 1× at Haghia Triada. with OLIV. amounts 15. evidence: entry slot: entry in a list of 5+.
-- **DE-ME-TE** — a name (person or place), 78%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5+.
-- **DU-MA-I-NA** — a name (person or place), 78%. 1× at Haghia Triada. evidence: entry slot: entry in a list of 5+.
-- **I-DU-NE-SI** — a name (person or place), 78%. 1× at Haghia Triada. amounts 5. evidence: entry slot: entry in a list of 5+.
-- **I-KA** — a name (person or place), 78%. 2× at Haghia Triada. with *326. amounts 5. evidence: entry slot: entry in a list of 5+.
-- **I-TI-NI-SA** — a name (person or place), 78%. 1× at Zakros. amounts 10. evidence: entry slot: entry in a list of 5+.
-- **JA-SA-MU** — a name (person or place), 78%. 1× at Zakros. amounts 5. evidence: entry slot: entry in a list of 5+.
-- **KA-PA-QE** — a name (person or place), 78%. 1× at Haghia Triada. amounts 5. evidence: entry slot: entry in a list of 5+.
-- **KA-QA** — a name (person or place), 78%. 1× at Palaikastro. amounts 2. evidence: entry slot: entry in a list of 5+.
-- **KA-RO-NA** — a name (person or place), 78%. 1× at Haghia Triada. amounts 2. evidence: entry slot: entry in a list of 5+.
-- **KI-DE-MA-*323-NA** — a name (person or place), 78%. 1× at Haghia Triada. with *815. amounts 400. evidence: entry slot: entry in a list of 5+.
-- **KI-TA-I** — a name (person or place), 78%. 1× at Haghia Triada. with OLIV. amounts 31. evidence: entry slot: entry in a list of 5+.
-- **KO-A-DU-WA** — a name (person or place), 78%. 1× at Tylissos. with OLE. amounts 7. evidence: entry slot: entry in a list of 5+.
-- **KU-PA-JA** — a name (person or place), 78%. 1× at Haghia Triada. with GRA. amounts 16. see also KU-PA-RI. evidence: entry slot: entry in a list of 5+.
-- **MA-*321** — a name (person or place), 78%. 1× at Haghia Triada. amounts 10. evidence: entry slot: entry in a list of 5+.
-- **MA-ZU** — a name (person or place), 78%. 1× at Haghia Triada. amounts 3. evidence: entry slot: entry in a list of 5+.
-- **MI-ZA-SE** — a name (person or place), 78%. 1× at Zakros. amounts 3. evidence: entry slot: entry in a list of 5+.
-- **NE-KI** — a name (person or place), 78%. 1× at Tylissos. amounts 5. evidence: entry slot: entry in a list of 5+.
-- **NE-TI** — a name (person or place), 78%. 1× at Palaikastro. amounts 1. evidence: entry slot: entry in a list of 5+.
-- **O-RA₂-DI-NE** — a name (person or place), 78%. 1× at Haghia Triada. amounts 2. evidence: entry slot: entry in a list of 5+.
-- **PI-*34-TE** — a name (person or place), 78%. 1× at Haghia Triada. with GRA. amounts 5. evidence: entry slot: entry in a list of 5+.
-- **PI-SA** — a name (person or place), 78%. 2× at Haghia Triada, Khania. with CYP+D. amounts 4. evidence: entry slot: entry in a list of 5+.
-- **PI-TA-JA** — a name (person or place), 78%. 1× at Haghia Triada. amounts 24. see also PI-TA-RA. evidence: entry slot: entry in a list of 5+.
-- **PU-RA₂** — a name (person or place), 78%. 2× at Haghia Triada. with NI, GRA. amounts 6, 40. evidence: entry slot: entry in a list of 5+.
-- **PU-VIN** — a name (person or place), 78%. 2× at Haghia Triada. with TE, OLIV. amounts 31. evidence: entry slot: entry in a list of 5+.
-- **QA-NU-MA** — a name (person or place), 78%. 2× at Haghia Triada, Khania. with GRA. amounts 20. evidence: entry slot: entry in a list of 5+.
-- **QA-QA-DA** — a name (person or place), 78%. 1× at Petras. see also QA-QA-RU. evidence: entry slot: entry in a list of 5+.
-- **QE-PI-TA** — a name (person or place), 78%. 1× at Haghia Triada. amounts 22. evidence: entry slot: entry in a list of 5+.
-- **QE-PU** — a name (person or place), 78%. 2× at Haghia Triada. amounts 2, 2. evidence: entry slot: entry in a list of 5+.
-- **RU-MA-TA-SE** — a name (person or place), 78%. 1× at Zakros. amounts 3. evidence: entry slot: entry in a list of 5+.
-- **RU-PI-*305-MI** — a name (person or place), 78%. 1× at Petras. amounts 1. evidence: entry slot: entry in a list of 5+.
-- **SA-JA-MA** — a name (person or place), 78%. 1× at Haghia Triada. amounts 30. evidence: entry slot: entry in a list of 5+.
-- **SA-MI-DA-E** — a name (person or place), 78%. 2× at Zakros. amounts 4. evidence: entry slot: entry in a list of 5+.
-- **SI-DU** — a name (person or place), 78%. 1× at Haghia Triada. evidence: entry slot: entry in a list of 5+.
-- **SI-KI-NE** — a name (person or place), 78%. 1× at Haghia Triada. with GRA. amounts 12. see also SI-KI-RA. evidence: entry slot: entry in a list of 5+.
-- **SI-TE-TU** — a name (person or place), 78%. 1× at Zakros. amounts 1. evidence: entry slot: entry in a list of 5+.
-- **SI-TU** — a name (person or place), 78%. 2× at Haghia Triada, Zakros. amounts 6. evidence: entry slot: entry in a list of 5+.
-- **TE-AROM** — a name (person or place), 78%. 1× at Zakros. amounts 12. evidence: entry slot: entry in a list of 5+.
-- **TO-*49-RE** — a name (person or place), 78%. 1× at Petras. amounts 1. evidence: entry slot: entry in a list of 5+.
-- **TO-ME** — a name (person or place), 78%. 1× at Petras. evidence: entry slot: entry in a list of 5+.
-- **TU-PA-DI-DA** — a name (person or place), 78%. 1× at Haghia Triada. evidence: entry slot: entry in a list of 5+.
-- **U-TA₂** — a name (person or place), 78%. 1× at Haghia Triada. with NI. amounts 40. evidence: entry slot: entry in a list of 5+.
-- **ZA-*321** — a name (person or place), 78%. 1× at Tylissos. with OLE+KI. amounts 15. evidence: entry slot: entry in a list of 5+.
+- ***188-DU** — a name (person or place), 78%. perhaps transaction (42%). 3× at Haghia Triada. amounts 10. evidence: usage: 0.583; entry slot: entry in a list of 6 or more.
 - **QE-RA₂-U** — a name (person or place), 76%. perhaps person (63%). 3× at Haghia Triada. amounts 7, 10. published: kinds of grain (Akkadian/West Semitic) (S. Davis 1959): fits. see also QE-RA₂-JA. evidence: usage: 0.75; list: 2 votes, unanimous.
 - **TE-RI** — a name (person or place), 73%. perhaps person (46%). 3× at Haghia Triada, Phaistos, Arkhalkhori. with OLE+MI, *21M. amounts 1. evidence: usage: 0.787; unit list: in a run of 3+ entries with 1 each.
-- ***188-DU** — a name (person or place), 72%. perhaps transaction (42%). 3× at Haghia Triada. amounts 10. evidence: usage: 0.583; entry slot: entry in a list of 5+.
 - **I-RA₂** — an accounting word, 71%. in accounts: no account (stands on documents without quantities). 8× at Haghia Triada. evidence: usage: 0.777; frequency: on 8 tablets.
 - **SI-KA** — an accounting word, 71%. in accounts: no account (stands on documents without quantities). 6× at Haghia Triada. evidence: usage: 0.777; frequency: on 6 tablets.
 - ***21F-TU-NE** — a name (person or place), 69%. perhaps person (69%). 3× at Haghia Triada. amounts 1. evidence: usage: 0.752.
@@ -354,6 +332,28 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **KU-PA** — an accounting word, 69%. 4× at Haghia Triada, Khania, Zakros. with GRA+PA. amounts 1, 1, 2, 3. evidence: usage: 0.776.
 - **U-*34-SI** — a name (person or place), 69%. perhaps place (69%). 3× at Haghia Triada. with GRA. published: word that heads a record (Younger): fits. evidence: usage: 0.73.
 - ***304+PA-CYP+D** — a goods or vessel sign, or its name, 66%. 3× at Haghia Triada. amounts 3. evidence: usage: 0.929; logogram: goods or vessel sign.
+- ***322-RI** — a name (person or place), 57%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5.
+- **A-DA** — a name (person or place), 57%. 1× at Tylissos. with OLE+U. amounts 21. evidence: entry slot: entry in a list of 5.
+- **A-KU-TU-*361** — a name (person or place), 57%. 1× at Tylissos. with KI. amounts 5. evidence: entry slot: entry in a list of 5.
+- **A-RU-RA** — a name (person or place), 57%. 1× at Haghia Triada. amounts 3. evidence: entry slot: entry in a list of 5.
+- **A-SU-JA** — a name (person or place), 57%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5.
+- **DA-KU-NA** — a name (person or place), 57%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5.
+- **DA-KU-SE-NE** — a name (person or place), 57%. 2× at Haghia Triada. amounts 1, 6. evidence: entry slot: entry in a list of 5.
+- **KA-PA-QE** — a name (person or place), 57%. 1× at Haghia Triada. amounts 5. evidence: entry slot: entry in a list of 5.
+- **KA-RO-NA** — a name (person or place), 57%. 1× at Haghia Triada. amounts 2. evidence: entry slot: entry in a list of 5.
+- **KO-A-DU-WA** — a name (person or place), 57%. 1× at Tylissos. with OLE. amounts 7. evidence: entry slot: entry in a list of 5.
+- **KU-PA-JA** — a name (person or place), 57%. 1× at Haghia Triada. with GRA. amounts 16. see also KU-PA-RI. evidence: entry slot: entry in a list of 5.
+- **MA-*321** — a name (person or place), 57%. 1× at Haghia Triada. amounts 10. evidence: entry slot: entry in a list of 5.
+- **NE-KI** — a name (person or place), 57%. 1× at Tylissos. amounts 5. evidence: entry slot: entry in a list of 5.
+- **O-RA₂-DI-NE** — a name (person or place), 57%. 1× at Haghia Triada. amounts 2. evidence: entry slot: entry in a list of 5.
+- **PI-*34-TE** — a name (person or place), 57%. 1× at Haghia Triada. with GRA. amounts 5. evidence: entry slot: entry in a list of 5.
+- **PI-TA-JA** — a name (person or place), 57%. 1× at Haghia Triada. amounts 24. see also PI-TA-RA. evidence: entry slot: entry in a list of 5.
+- **PU-RA₂** — a name (person or place), 57%. 2× at Haghia Triada. with NI, GRA. amounts 6, 40. evidence: entry slot: entry in a list of 5.
+- **QA-NU-MA** — a name (person or place), 57%. 2× at Haghia Triada, Khania. with GRA. amounts 20. evidence: entry slot: entry in a list of 5.
+- **QE-PI-TA** — a name (person or place), 57%. 1× at Haghia Triada. amounts 22. evidence: entry slot: entry in a list of 5.
+- **SI-KI-NE** — a name (person or place), 57%. 1× at Haghia Triada. with GRA. amounts 12. see also SI-KI-RA. evidence: entry slot: entry in a list of 5.
+- **U-TA₂** — a name (person or place), 57%. 1× at Haghia Triada. with NI. amounts 40. evidence: entry slot: entry in a list of 5.
+- **ZA-*321** — a name (person or place), 57%. 1× at Tylissos. with OLE+KI. amounts 15. evidence: entry slot: entry in a list of 5.
 - **I-DA-MA-TE** — a word of the offering formula, 56%. in accounts: no account (stands on documents without quantities). formula word. cf. da-ma-te (cult; prefix + name). 2× at Arkhalkhori. evidence: findspot: 2 uses, all on offering objects.
 - **I-JA** — a word of the offering formula, 56%. in accounts: no account (stands on documents without quantities). 2× at Knossos, Crete. evidence: findspot: 2 uses, all on offering objects.
 - **I-PI-NA-MI-NA** — a word of the offering formula, 56%. in accounts: no account (stands on documents without quantities). variant of I-PI-NA-MA. 2× at Palaikastro. with SI. published: word of the libation formula (Younger): fits. evidence: findspot: 2 uses, all on offering objects.
