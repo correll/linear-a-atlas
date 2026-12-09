@@ -1308,7 +1308,37 @@
           ...CTX.filter((c) => c.word === w).map((c) => el('p', { class: 'small' }, `Goes with ${c.context}: ${c.k} of ${c.n} (usual ${c.base_pct}%).`)),
           ...AB.filter((a) => a.word === w).map((a) => el('p', { class: 'small' }, el('b', { text: 'Also in Linear B: ' }), `${a.linear_b_series} — ${a.linear_b_use}`)),
           ...PAR.filter((a) => a.word === w).slice(0, 8).map((a) => el('p', { class: 'small' }, el('b', { text: a.kind + ' in Linear B: ' }), el('span', { class: 'mono', text: a.linear_b }))),
-          await wordRole(w), await wordGloss(w), await wordLit(w))));
+          await wordRole(w), await wordGloss(w), await wordLit(w))),
+      el('div', { class: 'card', style: 'margin-top:16px' }, el('h3', { text: 'Its neighbours in the accounts' }),
+        el('p', { class: 'small muted', text: 'Words linked to it by the structure of the documents: a heading and the entries under it, entries of the same list, a total and what it sums. Colour as in the lexicon; tap a word to go to it.' }),
+        await wordNet(w, LEX)));
+  }
+  async function wordNet(w, LEX) {
+    const NET = await load('word_network');
+    const E = NET.edges.filter((e) => e.a === w || e.b === w);
+    if (!E.length) return el('p', { class: 'muted', text: 'Not linked to other words by list structure.' });
+    const COL = { green: '#5bbf6a', lightgreen: '#b5e08a', yellow: '#f4e06a', orange: '#f5b066', red: '#ee7f76' };
+    const LX = new Map(LEX.map((r) => [r.word, r]));
+    const agg = new Map();
+    E.forEach((e) => { const o = e.a === w ? e.b : e.a; const rel = e.rel === 'sibling' ? 'same list' : e.a === w ? (e.rel === 'heads' ? 'heads it' : 'totals it') : (e.rel === 'heads' ? 'its heading' : 'its total');
+      const k = o + '|' + rel; agg.set(k, { o, rel, n: (agg.get(k)?.n || 0) + e.documents.length }); });
+    const L = [...agg.values()].sort((a, b) => b.n - a.n).slice(0, 40);
+    const N = [{ id: w, me: true }, ...[...new Set(L.map((l) => l.o))].map((id) => ({ id }))];
+    const W = 900, H = 420, box = el('div', { class: 'chart' });
+    const svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Neighbouring words');
+    const links = L.map((l) => ({ source: w, target: l.o, rel: l.rel, n: l.n }));
+    const RC = { 'same list': '#b9a47c', 'heads it': '#2a5b8a', 'its heading': '#2a5b8a', 'totals it': '#a33a2b', 'its total': '#a33a2b' };
+    const sim = d3.forceSimulation(N).force('link', d3.forceLink(links).id((d) => d.id).distance(150)).force('charge', d3.forceManyBody().strength(-260)).force('center', d3.forceCenter(W / 2, H / 2)).force('collide', d3.forceCollide(38)).stop();
+    for (let i = 0; i < 300; i++) sim.tick();
+    N.forEach((d) => { d.x = Math.max(50, Math.min(W - 50, d.x)); d.y = Math.max(20, Math.min(H - 20, d.y)); });
+    svg.append('g').selectAll('line').data(links).join('line').attr('x1', (l) => l.source.x).attr('y1', (l) => l.source.y).attr('x2', (l) => l.target.x).attr('y2', (l) => l.target.y)
+      .attr('stroke', (l) => RC[l.rel]).attr('stroke-width', (l) => 1 + Math.sqrt(l.n)).attr('stroke-opacity', 0.7).append('title').text((l) => `${l.target.id}: ${l.rel} (${l.n} document${l.n === 1 ? '' : 's'})`);
+    const g = svg.append('g').selectAll('g').data(N).join('g').attr('transform', (d) => `translate(${d.x},${d.y})`).style('cursor', (d) => (d.me ? null : 'pointer'))
+      .on('click', (ev, d) => { if (!d.me) location.hash = '#/word/' + encodeURIComponent(d.id); });
+    g.append('rect').attr('x', -44).attr('y', -13).attr('width', 88).attr('height', 26).attr('rx', 6).attr('fill', (d) => COL[(LX.get(d.id) || {}).colour] || '#ddd').attr('stroke', (d) => (d.me ? '#2a231c' : 'none')).attr('stroke-width', 2);
+    g.append('text').attr('text-anchor', 'middle').attr('dy', 4).attr('font-family', 'IBM Plex Mono, monospace').attr('font-size', 10.5).attr('font-weight', 600).text((d) => (d.id.length > 13 ? d.id.slice(0, 12) + '…' : d.id));
+    g.append('title').text((d) => `${d.id}: ${(LX.get(d.id) || {}).gloss || ''}`);
+    return el('div', {}, box, el('p', { class: 'small muted legendline' }, el('span', {}, el('i', { class: 'sw', style: 'background:#2a5b8a' }), 'heading – entry'), el('span', {}, el('i', { class: 'sw', style: 'background:#a33a2b' }), 'total – entry'), el('span', {}, el('i', { class: 'sw', style: 'background:#b9a47c' }), 'same list')));
   }
 
   route();

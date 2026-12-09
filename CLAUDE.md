@@ -180,7 +180,7 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
 - [~] **P6 Site.** (8 Dec: evidence-store kinds shown on each word page as 'is probably a …' with probability, factors and bits, via
       (9 Dec: annotations page with filters and per-token evidence; site panel shows the archaeological context.)
       knowledge facts; `lexicon.html` (standalone page, linked in the nav): sortable lexicon from data/evidence.json and the per-artifact
-      table from data/artifact_coverage.json; network view still to do.) Lexicon page: every word with its distribution, its evidence in bits and its artifacts; an
+      table from data/artifact_coverage.json; network view: 9 Dec, each word page draws its neighbours in the accounts from data/word_network.json.) Lexicon page: every word with its distribution, its evidence in bits and its artifacts; an
       artifact page with the reading and its sense score; the network as a view.
 Measures of success: types with a calibrated kind at 80%+ (now 65); types with a class; concepts at 70%+ beyond
 the handful accepted today; share of 4+ word artifacts above chance; an honest Bayes factor per language.
