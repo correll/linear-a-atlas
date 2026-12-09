@@ -1,0 +1,35 @@
+{
+ "drawings": 122,
+ "objects": 111,
+ "signs_with_pairs": 26,
+ "pairs": 274,
+ "hand": {
+  "label": "same published hand",
+  "same_pairs": 75,
+  "different_pairs": 12,
+  "different_minus_same": -0.129,
+  "p": 0.4703
+ },
+ "seal": {
+  "label": "same seal",
+  "same_pairs": 137,
+  "different_pairs": 64,
+  "different_minus_same": 0.0085,
+  "p": 0.6222
+ },
+ "objects_with_hand_and_seal": 34,
+ "seal_among_objects_with_a_hand": {
+  "label": "same seal, objects with a hand",
+  "same_pairs": 47,
+  "different_pairs": 21,
+  "different_minus_same": 0.0447,
+  "p": 0.3088
+ },
+ "hand_among_objects_with_a_seal": {
+  "label": "same hand, objects with a seal",
+  "same_pairs": 56,
+  "different_pairs": 12,
+  "different_minus_same": -0.0865,
+  "p": 0.4758
+ }
+}

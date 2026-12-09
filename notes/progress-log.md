@@ -428,3 +428,5 @@
 - 00:15Z P4 dark artifacts: 87% of word tokens on the 25 dark artifacts are found on that artifact only (half-read artifacts: 52%; all: 61%). Distributional evidence cannot reach them; recorded as a ceiling in CLAUDE.md.
 
 - 00:25Z Second Mycenaean seal control: our Linear B corpus has KN Ws (21 sealings, hands 103/124) and PY Wr (20), but no seal identifications; Thebes Wu stays the only Mycenaean deposit with seal + hand. Big picture regenerated (101 findings: 47 hold, 37 open, 14 against).
+
+- 00:40Z Khania drawings test (`net/khania_drawings.py`, 2,000 shuffles): does a seal predict how a sign is drawn, independently of the published hands? Inconclusive: same-hand pairs are not drawn more alike either (p 0.47; only 12 different-hand pairs of the same sign, because Khania hands mostly write one sign each), so single-sign 24x24 tracings have no power here. Not a finding; the scribeseal Khania result rests on GORILA's hands.
