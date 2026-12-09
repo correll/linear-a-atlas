@@ -426,3 +426,5 @@
 - 00:05Z N5 one more try (seals as the geographic channel): only 5 of 886 sealed objects carry a word of kind place (PA-SE-JA on HT Wc 3001/3002, seal 142; KA-KU-PA on HT Wc 3015/3016, seals 11 and 21; KN Zf 13). No inscribed document shares a seal across sites in SigLA. Too thin; N5 parked.
 
 - 00:15Z P4 dark artifacts: 87% of word tokens on the 25 dark artifacts are found on that artifact only (half-read artifacts: 52%; all: 61%). Distributional evidence cannot reach them; recorded as a ceiling in CLAUDE.md.
+
+- 00:25Z Second Mycenaean seal control: our Linear B corpus has KN Ws (21 sealings, hands 103/124) and PY Wr (20), but no seal identifications; Thebes Wu stays the only Mycenaean deposit with seal + hand. Big picture regenerated (101 findings: 47 hold, 37 open, 14 against).
