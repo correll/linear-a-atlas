@@ -37,7 +37,7 @@ if __name__ == "__main__":
     led = J("evidence")["ledger"]; O = {o["id"]: o for o in J("objects")}; R = J("readings"); FORM = {x["form"]: x["canon"] for x in J("formula")}
     for x in J("formula_slots"):
         for v in x.get("variants", {}): FORM.setdefault(v, x["word"])
-    EDC = J("edition_check"); NUMC = J("numeral_check")
+    EDC = J("edition_check"); NUMC = J("numeral_check"); SPREAD = J("word_spread")["words"]
     from edition_notes import Y as EDN, range_note
     SEALN = collections.Counter(v["seal"].split(" =")[0] for v in EDC.values() if v.get("seal"))
     LIT = J("literature_readings"); LV = {"secure": 4, "perhaps": 3, "pair": 3, "proposed": 1}
@@ -78,6 +78,8 @@ if __name__ == "__main__":
             if e:
                 tk["p"] = e["label_p"]; tk["ev"] = [dict(f=f, finding=FACTOR_FINDING.get(f, "meaningsearch")) for f in e["factors"]]
                 if e.get("entry") == "group": tk["g"] += "; a group of people"
+            if x in SPREAD:
+                sp = SPREAD[x]; tk["spread"] = f"{'Crete-wide' if sp['n_sites'] >= 3 else 'two sites' if sp['n_sites'] == 2 else 'one site only'}: {', '.join(sp['sites'])} ({sp['n_docs']} documents)"
             if x in FORM: tk["ev"] = tk.get("ev", []) + [dict(f="offering formula" + ("" if FORM[x] == x else f" (variant of {FORM[x]})"), finding="formula")]
             if x in props:
                 tk["lit"] = props[x]

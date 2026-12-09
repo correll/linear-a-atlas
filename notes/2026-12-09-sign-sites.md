@@ -25,3 +25,19 @@ Haghia Triada 14, Malia 1, ...); widely shared: GRA+PA (*574, 4 sites), OLE+KI (
 Credit: the observation is Salgarella's (as cited by the owner; exact reference to be located); our part is the
 frequency-controlled test and the Linear B control. Compare our earlier 'ligatures travel, words stay home'
 (2026-12-07-offline-tests), which counted only signs on 3+ documents.
+
+## Next step: Crete-wide and local words (analysis/word_spread.py → data/word_spread.json)
+
+149 words occur on 2+ documents. Against a shuffle of documents between sites every kind is less widespread than
+chance (39% at 2+ sites vs 88%): archives keep their own topics. Compared with each other (labels permuted among
+words with the same number of documents, 10,000 times):
+
+- Offering-formula words are Crete-wide: A-TA-I-*301-WA-JA, JA-SA-SA-RA-ME, I-PI-NA-MA, SI-RU-TE at 5 sites each,
+  U-NA-KA-NA-SI at 3. Transaction terms (KU-RO, A-DU) reach 3 sites; I-DA too.
+- Personal names stay home: 22-24% at 2+ sites. Transaction + religious words are more widespread than person and
+  name words (difference 0.54 in the share at 2+ sites, p = 0.017).
+- Words written only with signs shared with Linear B are somewhat more widespread than words that use Linear A-only
+  signs (42% vs 25% at 2+ sites; stratified p = 0.08, not significant).
+
+So the vocabulary splits like the signs: a Crete-wide layer (religious formula, accounting terms, some places) and
+local layers (people). The annotations now show, for each word, the sites it is attested at.
