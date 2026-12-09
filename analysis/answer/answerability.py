@@ -211,5 +211,9 @@ for q in Q:
         out["questions"][q][str(f)] = dict(power=round(sum(o for o, _ in res) / R, 2), example=res[0][1])
         print(q, f, out["questions"][q][str(f)], flush=True)
     OUTF = os.environ.get("OUTF") or ROOT + "/data/answerability.json"; old = json.load(open(OUTF)) if os.path.exists(OUTF) else {}
-    for qq, v in out["questions"].items(): old.setdefault("questions", {}).setdefault(qq, {}).update(v); old.update({k: v for k, v in out.items() if k != "questions"})
+    for qq, v in out["questions"].items():
+        old.setdefault("questions", {}).setdefault(qq, {}).update({k: dict(x, draws=R) for k, x in v.items()})
+    old["linear_a_word_tokens"] = LA_TOK
+    old["sizes"] = sorted(set(old.get("sizes", [])) | set(SIZES))  # union, so a one-size re-run does not relabel the file
+    old.setdefault("draws", R)
     json.dump(old, open(OUTF, "w"), indent=1)

@@ -277,3 +277,5 @@
   hands across faces; unattributed tablets have the same goods mix — attribution did not select by commodity.
 - 08:14Z: Linear B side with plain numeric hands only (no classes/composites): Knossos 0.76, Pylos 0.55 vs HT 0.06 —
   the Mycenaean departmentalisation does not come from grouped hand labels.
+
+- 08:40Z verification re-run (PYTHONHASHSEED=0): affix_matched, grammar_matched, specialisation (DRAWS=1000, byte-identical on two runs), channel_ablation, answerability departments@1×. check_v3 24/24. Moved: only the KH/ZA "content words" ratio block in specialisation (sampling noise, largest 0.07 on a p5; not cited), ablation all-vs-best p 0.015→0.012 (not cited), one affix float repr. No κ or paper number moved. Fixed answerability.py merge, which overwrote the top-level sizes/draws on single-size re-runs; corrected sizes metadata to [0.125…4].
