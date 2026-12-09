@@ -187,5 +187,5 @@ for q in Q:
         out["questions"][q][str(f)] = dict(power=round(sum(o for o, _ in res) / R, 2), example=res[0][1])
         print(q, f, out["questions"][q][str(f)], flush=True)
     OUTF = ROOT + "/data/answerability.json"; old = json.load(open(OUTF)) if os.path.exists(OUTF) else {}
-    old.setdefault("questions", {}).update(out["questions"]); old.update({k: v for k, v in out.items() if k != "questions"})
+    for qq, v in out["questions"].items(): old.setdefault("questions", {}).setdefault(qq, {}).update(v); old.update({k: v for k, v in out.items() if k != "questions"})
     json.dump(old, open(OUTF, "w"), indent=1)

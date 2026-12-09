@@ -1,8 +1,10 @@
 {
  "linear_a_word_tokens": 1381,
- "draws": 15,
+ "draws": 50,
  "sizes": [
-  4.0
+  0.5,
+  1.0,
+  2.0
  ],
  "questions": {
   "grammar": {
@@ -109,6 +111,40 @@
      "sites": 25,
      "auc": 0.632,
      "p": 0.005
+    }
+   },
+   "0.5": {
+    "power": 0.0,
+    "example": {
+     "sites": 7,
+     "auc": 0.542,
+     "p": 0.552
+    }
+   },
+   "1.0": {
+    "power": 0.3,
+    "example": {
+     "sites": 8,
+     "auc": 0.688,
+     "p": 0.124
+    }
+   },
+   "2.0": {
+    "power": 0.76,
+    "example": {
+     "sites": 14,
+     "auc": 0.611,
+     "p": 0.01
+    }
+   }
+  },
+  "polity_integrated": {
+   "1.0": {
+    "power": 0.13,
+    "example": {
+     "sites": 9,
+     "auc": 0.728,
+     "p": 0.02
     }
    }
   }

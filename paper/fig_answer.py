@@ -14,9 +14,9 @@ for q, L in lab.items():
     if not L or q not in A: continue
     xs = sorted(float(s) for s in A[q]); ys = [A[q][str(x) if str(x) in A[q] else str(int(x))]["power"] for x in xs]
     ax.plot(xs, ys, marker="o", ms=3, color=col[q], label=L)
-ax.axvline(1, color="#a33a2b", lw=1, ls="--"); ax.text(1.05, 0.03, "Linear A today", color="#a33a2b", fontsize=7)
+ax.axvline(1, color="#a33a2b", lw=1, ls="--"); ax.text(1.05, 0.5, "Linear A\ntoday", color="#a33a2b", fontsize=7)
 ax.axhline(.8, color="#999", lw=.6, ls=":")
 ax.set_xscale("log", base=2); ax.set_xticks([.5, 1, 2, 4, 8]); ax.set_xticklabels(["½×", "1×", "2×", "4×", "8×"])
 ax.set_xlabel("text available (multiples of Linear A's 1,381 words)"); ax.set_ylabel("power (known answer recovered)")
-ax.set_ylim(-.02, 1.05); ax.legend(frameon=False, fontsize=6, loc="lower right")
+ax.set_ylim(-.02, 1.05); ax.legend(frameon=False, fontsize=6, loc="lower right", bbox_to_anchor=(1.0, 0.08))
 fig.tight_layout(); fig.savefig(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fig_answer.pdf")); print("ok")
