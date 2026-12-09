@@ -126,3 +126,11 @@
   (the list is too small to carry the Greek-style test), Linear A 1 of 5 form matches fits (shuffled 0.20, p 0.20),
   wide 2/24 vs 1.82 (p 0.60), fine fields 0/4. The one fit, SI-RU-TE (offering formula) ~ CLuw. šarlātta- (an offering
   of praise), is a look-alike to note, not to build on, like MA-RU ~ Akkadian malû.
+- 9 Dec (night), P1 G1 for the classes as one system (`co/class_check_lb.py` -> `data/class_check_lb.json`): the
+  cascade of `co/classes.py` run unchanged on Knossos + Pylos. 'individual' (counted with 1 person, or in a unit list)
+  is right 38% with the hand key and 54% with the series key added, against chance 13% / 24% (p < 0.0001): a real
+  lift, but it means 'likely a personal name', not 'a personal name'. 'group' (counted with 2+) is right 92% / 89%,
+  but chance among keyed words before a number is already 87% / 75% (p 0.33 / 0.07): the class adds little in Linear B,
+  where most such words are titles or places anyway. 'total' (sum match on 2+ documents) finds no total word in Linear B
+  (only ko-wa): tablets with several goods break the sum rule, so the Linear A total class rests on KU-RO's own record.
+  These rates are now attached to each class in `data/classes.json` and shown in the annotation tooltips.

@@ -1,0 +1,200 @@
+{
+ "rule": "cascade of co/classes.py: total (sum match on 2+ documents) > group (counted 2+) > individual (counted 1 or unit list)",
+ "hand key (lb_gold)": {
+  "total": {
+   "keyed": 1,
+   "right": 0,
+   "precision": 0.0,
+   "null_mean": 0.025,
+   "p": 1.0,
+   "wrong": [
+    [
+     "ko-wa",
+     "title"
+    ]
+   ]
+  },
+  "group": {
+   "keyed": 25,
+   "right": 23,
+   "precision": 0.92,
+   "null_mean": 0.869,
+   "p": 0.3293,
+   "wrong": [
+    [
+     "ko-ma-we-to",
+     "person"
+    ],
+    [
+     "we-da-ne-wo",
+     "person"
+    ]
+   ]
+  },
+  "individual": {
+   "keyed": 37,
+   "right": 14,
+   "precision": 0.378,
+   "null_mean": 0.131,
+   "p": 0.0,
+   "wrong": [
+    [
+     "*56-ko-we",
+     "place"
+    ],
+    [
+     "a-ke-ro",
+     "title"
+    ],
+    [
+     "a-mi-ni-si-ja",
+     "place"
+    ],
+    [
+     "au-de-pi",
+     "function"
+    ],
+    [
+     "da-*22-to",
+     "place"
+    ],
+    [
+     "do-e-ro",
+     "title"
+    ],
+    [
+     "e-re-ta",
+     "title"
+    ],
+    [
+     "ka-na-pe-u",
+     "title"
+    ],
+    [
+     "ko-re-te",
+     "title"
+    ],
+    [
+     "me-zo",
+     "qualifier"
+    ],
+    [
+     "mo-ro-qa",
+     "title"
+    ],
+    [
+     "pa-i-ti-ja",
+     "place"
+    ]
+   ]
+  },
+  "all classes": {
+   "keyed": 63,
+   "right": 37,
+   "accuracy": 0.587
+  }
+ },
+ "hand key + series key": {
+  "total": {
+   "keyed": 1,
+   "right": 0,
+   "precision": 0.0,
+   "null_mean": 0.019,
+   "p": 1.0,
+   "wrong": [
+    [
+     "ko-wa",
+     "title"
+    ]
+   ]
+  },
+  "group": {
+   "keyed": 26,
+   "right": 23,
+   "precision": 0.885,
+   "null_mean": 0.753,
+   "p": 0.0678,
+   "wrong": [
+    [
+     "i-se-we-ri-jo",
+     "person"
+    ],
+    [
+     "ko-ma-we-to",
+     "person"
+    ],
+    [
+     "we-da-ne-wo",
+     "person"
+    ]
+   ]
+  },
+  "individual": {
+   "keyed": 50,
+   "right": 27,
+   "precision": 0.54,
+   "null_mean": 0.244,
+   "p": 0.0,
+   "wrong": [
+    [
+     "*56-ko-we",
+     "place"
+    ],
+    [
+     "a-ke-ro",
+     "title"
+    ],
+    [
+     "a-mi-ni-si-ja",
+     "place"
+    ],
+    [
+     "au-de-pi",
+     "function"
+    ],
+    [
+     "da-*22-to",
+     "place"
+    ],
+    [
+     "do-e-ro",
+     "title"
+    ],
+    [
+     "e-re-ta",
+     "title"
+    ],
+    [
+     "ka-na-pe-u",
+     "title"
+    ],
+    [
+     "ko-re-te",
+     "title"
+    ],
+    [
+     "me-zo",
+     "qualifier"
+    ],
+    [
+     "mo-ro-qa",
+     "title"
+    ],
+    [
+     "pa-i-ti-ja",
+     "place"
+    ]
+   ]
+  },
+  "all classes": {
+   "keyed": 77,
+   "right": 50,
+   "accuracy": 0.649
+  }
+ },
+ "classified_words": {
+  "total": 1,
+  "individual": 461,
+  "group": 154
+ }
+}

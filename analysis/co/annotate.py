@@ -78,7 +78,7 @@ if __name__ == "__main__":
             if e:
                 tk["p"] = e["label_p"]; tk["ev"] = [dict(f=f, finding=FACTOR_FINDING.get(f, "meaningsearch")) for f in e["factors"]]
                 if e.get("entry") == "group": tk["g"] += "; a group of people"
-            if x in CLS: tk["cls"] = CLS[x]["cls"]; tk["cls_ev"] = CLS[x]["evidence"][0]
+            if x in CLS: tk["cls"] = CLS[x]["cls"]; tk["cls_ev"] = CLS[x]["evidence"][0] + (" | " + CLS[x]["calibration"] if CLS[x].get("calibration") else "")
             if x in SPREAD:
                 sp = SPREAD[x]; tk["spread"] = f"{'Crete-wide' if sp['n_sites'] >= 3 else 'two sites' if sp['n_sites'] == 2 else 'one site only'}: {', '.join(sp['sites'])} ({sp['n_docs']} documents)"
             if x in FORM: tk["ev"] = tk.get("ev", []) + [dict(f="offering formula" + ("" if FORM[x] == x else f" (variant of {FORM[x]})"), finding="formula")]

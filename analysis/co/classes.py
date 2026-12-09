@@ -46,5 +46,14 @@ if __name__ == "__main__":
         if e.get("entry") == "individual" and e["label"] in ("person", "name"): put(w, "individual", "counted with 1 person (co/people_counts)")
         elif e["label"] == "place" and float(e["label_p"]) >= .5:
             put(w, "place (derived form)" if re.search(r"-(JA|TI|TE)$", w) else "place name", "kind place in the evidence store" + (" with a -JA/-TI/-TE ending" if re.search(r"-(JA|TI|TE)$", w) else ""))
+    # G1 for the cascade on Linear B (co/class_check_lb.py): how often each class is right there
+    try:
+        CK = J("class_check_lb")["hand key + series key"]
+        CAL = {"individual": f"Linear B check: right {CK['individual']['precision']:.0%} (chance {CK['individual']['null_mean']:.0%}) — 'individual' means a likely personal name, not a sure one",
+               "group of people": f"Linear B check: right {CK['group']['precision']:.0%}, but chance is {CK['group']['null_mean']:.0%} — no better than the base rate",
+               "total": "Linear B check: the sum rule finds no total word there (several goods per tablet); in Linear A it rests on KU-RO's own record (4 of 12 sums, p 0.002) and the published reading"}
+        for x in C.values():
+            if x["cls"] in CAL: x["calibration"] = CAL[x["cls"]]
+    except FileNotFoundError: pass
     json.dump(C, open(ROOT + "/data/classes.json", "w"), indent=1, ensure_ascii=False)
     print(len(C), "words with a class"); print(collections.Counter(x["cls"] for x in C.values()).most_common())
