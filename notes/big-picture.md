@@ -110,7 +110,7 @@ only for totals, persons and places, and only as groups. Published meanings from
 - A document grammar (heading – entries – total) to find the words outside that frame; two-word entries are too
   few (18) to settle modifier order, so this needs a different angle.
 - The S/T-final place-name lead: tested 8 Dec on later model labels and rejected (finding `splaces`).
-- Word-final e as an ending (9 Dec, `co/e_endings.py`): -TE leans to the offering texts (0.39 vs 0.21 of types, p 0.007), -ME perhaps (p 0.015), -RE/-SE/-NE do not (-RE are names). Linear B control (`co/e_endings_lb.py`): there the leaning endings are the dative -ne and the allative -de, cases of the recipient and destination; so -TE may mark the place or recipient of an offering (lead).
+- Word-final e as an ending (9 Dec, `co/e_endings.py`): -TE leans to the offering texts (0.39 vs 0.21 of types, p 0.007), -ME perhaps (p 0.015), -RE/-SE/-NE do not (-RE are names). Linear B control (`co/e_endings_lb.py`): there the leaning endings are the dative -ne and the allative -de, cases of the recipient and destination; so -TE may mark the place or recipient of an offering; but without Dikte and the -MA-TE pair the lean drops to p 0.057, so it is a weak lead.
 - Keep every new test at 10,000 draws with a Linear B control at Linear A's size, and check the power of every
   negative result before calling it 'against' (three were downgraded to 'open' or qualified on 8 Dec).
 - Most published word meanings are libation glosses or etymologies chosen to fit known contexts; the bench can
