@@ -68,6 +68,17 @@ p("dikte", "places", "A-DI-KI-TE names Dikte ('Diktaian master').", ["Valerio 20
 p("placenames", "places", "Linear A writes place names that survive in Linear B and Greek (Phaistos, Tylissos, Sybrita, Ida, Setoija, Dikte).", ["Salgarella 2024", "many"], "accepted", ["placenamesgeo", "lyktos"], False, True)
 p("keftiu", "places", "The Egyptian 'Keftiu' spell and name lists record Minoan.", ["Vercoutter 1956"], "open", ["keftiu", "keftiunames"], False, False)
 p("*34-minoan", "script", "Linear B sign *34 is a Linear A leftover whose use shrinks over time at Knossos.", ["Pierini 2025"], "supported", [], False, True)
+# --- second pass (14:30Z): further library papers
+p("i-to-a-from", "morphology", "Prefix I- means 'to'; prefix A- and suffix -TU mean 'from'.", ["Duhoux 1997", "Valerio 2007", "Younger 2015"], "supported", ["morph", "affixes9"], False, True, "Our tests show the affixes are real, not their meanings")
+p("roundel-rim-seals", "administration", "Seals on roundel rims belong to the people responsible for delivering (and perhaps returning) the goods; the Gournia and Pyrgos roundels may both be LM IA.", ["Hallager 1996", "Younger 2015"], "supported", ["roundels", "sealcontrol"], False, True)
+p("scribe-seals", "administration", "At Haghia Triada the scribes themselves sealed the roundels; inventories were also kept on perishable material.", ["Pope 1960"], "supported", ["sealcontrol", "personslabeller"], False, True)
+p("occupations", "administration", "Complex signs on HT personnel lists mark occupations and age groups: *304+PA textile workers (fullers?), the 'table' *318 a female occupation (cooks?), the 'double bow' *305 an age group.", ["Uchitel 2007, 2017"], "supported", ["quantities"], False, True)
+p("ships", "administration", "Some HT tablets (HT 11, 26, 140) record shipments of vessels; *86 may be a ship.", ["Uchitel 2017"], "open", [], False, True)
+p("metrology", "numbers", "Minoan weights and dry and liquid measures can be reconstructed from fractions; at HT a quarter unit of wool was one fleece.", ["Was 1971-1974"], "contested", ["rations", "scribefractions"], False, True, "Superseded in part by Schrijver 2014 and Corazza et al. 2020")
+p("second-formula", "religion", "Petsophas has a second libation formula, and the 'branch' sign of the Hieroglyphic formula may mean 'holy'.", ["Davaras 1972", "Grumach 1968"], "supported", ["formula", "lorenames"], False, True)
+p("ht31-semitic", "language", "The vessel names on HT 31 have Semitic etymologies.", ["Gordon 1976"], "contested", ["loanwords"], False, True)
+p("open-syllables", "language", "The syllabary suggests a language of open syllables without complex clusters, with qu = kw.", ["Chadwick 1959"], "supported", [], False, False)
+p("potnia", "religion", "A Minoan 'mistress' (Potnia) figure can be traced in Linear A sources behind the Linear B title.", ["Tomas 2014"], "open", ["lorenames"], False, True)
 json.dump(P, open("data/priors.json", "w"), indent=1, ensure_ascii=False)
 print(len(P), "priors;", sum(x["rediscovered"] for x in P), "marked as rediscovered by this project")
 # notes/priors.md: the same list for reading, grouped by status
@@ -78,7 +89,7 @@ md = ["# Priors from the literature", "",
       "reached again; from now on they are priors to start from, and a result is new only if it goes beyond them.",
       "Texts of the sources stay outside the repository (linear-a-papers).",
       "First pass (9 Dec 2026): Davis 2026 Appendix A, Salgarella 2024/2025, the 391 strongest hypothesis sentences in 173",
-      "library texts, and data/hypotheses.json; to be extended as the rest of the library is read.", ""]
+      "library texts, data/hypotheses.json, and a second pass over 19 further Linear A papers; to be extended as the rest of the library is read.", ""]
 for st in ("accepted", "supported", "contested", "open"):
     md += [f"## {S[st]}", "", "| id | topic | claim | sources | our tests | note |", "|---|---|---|---|---|---|"]
     for x in P:

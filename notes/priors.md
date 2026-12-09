@@ -5,7 +5,7 @@ Built by `analysis/make_priors.py` (data in `data/priors.json`). Claims marked *
 reached again; from now on they are priors to start from, and a result is new only if it goes beyond them.
 Texts of the sources stay outside the repository (linear-a-papers).
 First pass (9 Dec 2026): Davis 2026 Appendix A, Salgarella 2024/2025, the 391 strongest hypothesis sentences in 173
-library texts, and data/hypotheses.json; to be extended as the rest of the library is read.
+library texts, data/hypotheses.json, and a second pass over 19 further Linear A papers; to be extended as the rest of the library is read.
 
 ## Accepted: take as given
 
@@ -51,6 +51,12 @@ library texts, and data/hypotheses.json; to be extended as the rest of the libra
 | site-signs | script | A shared core of simple signs plus site-specific subsets; complex signs are mostly local. | Salgarella 2020, 2024 | signsites (*rediscovered*) |  |
 | dikte | places | A-DI-KI-TE names Dikte ('Diktaian master'). | Valerio 2008 | dikte |  |
 | *34-minoan | script | Linear B sign *34 is a Linear A leftover whose use shrinks over time at Knossos. | Pierini 2025 |  |  |
+| i-to-a-from | morphology | Prefix I- means 'to'; prefix A- and suffix -TU mean 'from'. | Duhoux 1997; Valerio 2007; Younger 2015 | morph, affixes9 | Our tests show the affixes are real, not their meanings |
+| roundel-rim-seals | administration | Seals on roundel rims belong to the people responsible for delivering (and perhaps returning) the goods; the Gournia and Pyrgos roundels may both be LM IA. | Hallager 1996; Younger 2015 | roundels, sealcontrol |  |
+| scribe-seals | administration | At Haghia Triada the scribes themselves sealed the roundels; inventories were also kept on perishable material. | Pope 1960 | sealcontrol, personslabeller |  |
+| occupations | administration | Complex signs on HT personnel lists mark occupations and age groups: *304+PA textile workers (fullers?), the 'table' *318 a female occupation (cooks?), the 'double bow' *305 an age group. | Uchitel 2007, 2017 | quantities |  |
+| second-formula | religion | Petsophas has a second libation formula, and the 'branch' sign of the Hieroglyphic formula may mean 'holy'. | Davaras 1972; Grumach 1968 | formula, lorenames |  |
+| open-syllables | language | The syllabary suggests a language of open syllables without complex clusters, with qu = kw. | Chadwick 1959 |  | Not testable from the texts alone. |
 
 ## Contested
 
@@ -63,6 +69,8 @@ library texts, and data/hypotheses.json; to be extended as the rest of the libra
 | indoeuropean | language | Minoan is an archaic Indo-European language. | Witczak 2000; Witczak and Zawiasa 2002-3 | candidatelanguage |  |
 | othermatches | language | Look-alike matching with Uralic, Proto-Celtic, Luwian and other lexicons gives candidate glosses. | Revesz 2017; Nepal and Perono Cacciafoco 2024 | langnull9, vocabbench |  |
 | disc-same | language | The Phaistos Disc writes the language of Linear A. | Davis 2026, hyp 35 | discdavis, discreadings |  |
+| metrology | numbers | Minoan weights and dry and liquid measures can be reconstructed from fractions; at HT a quarter unit of wool was one fleece. | Was 1971-1974 | rations, scribefractions | Superseded in part by Schrijver 2014 and Corazza et al. 2020 |
+| ht31-semitic | language | The vessel names on HT 31 have Semitic etymologies. | Gordon 1976 | loanwords |  |
 
 ## Open questions
 
@@ -79,7 +87,9 @@ library texts, and data/hypotheses.json; to be extended as the rest of the libra
 | radix | script | A composite logogram in Linear A and B stands for 'root' (spice), distinct from wool. | Ferrara, Salgarella and Bellinato 2025 |  |  |
 | wine-variants | script | Variants of the wine sign carry different meanings by graphic alteration. | Salgarella 2020 (Ktema) |  |  |
 | keftiu | places | The Egyptian 'Keftiu' spell and name lists record Minoan. | Vercoutter 1956 | keftiu, keftiunames | Not testable from the texts alone. |
+| ships | administration | Some HT tablets (HT 11, 26, 140) record shipments of vessels; *86 may be a ship. | Uchitel 2017 |  |  |
+| potnia | religion | A Minoan 'mistress' (Potnia) figure can be traced in Linear A sources behind the Linear B title. | Tomas 2014 | lorenames |  |
 
 ## Testable and not yet tested by us
 
-hurrian, cm-different, u-reduction, gra-land, feast, lb-from-tablets, radix, wine-variants, *34-minoan
+hurrian, cm-different, u-reduction, gra-land, feast, lb-from-tablets, radix, wine-variants, *34-minoan, ships
