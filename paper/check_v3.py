@@ -36,11 +36,35 @@ checks = {
  "KH/ZA/Thebes in text": all(x in T for x in (f"Khania ({S['KH']['goods_kappa_one_class_per_tablet']['minoan']:.2f})", f"{abs(S['ZA']['goods_kappa_one_class_per_tablet']['minoan']):.2f}", f"Thebes ({S['KH']['goods_kappa_one_class_per_tablet']['TH']['mean']:.2f})")),
  "single offices in text": all(f"{S['HT']['goods_kappa_one_class_per_tablet'][k]['mean']:.2f}" in T for k in ("PY Room 8", "KN I3")),
  "headings in text": f"{S['headings_HT']['kappa']:.2f}" in T and f"{S['headings_HT']['LB_matched']['mean']:.2f}" in T,
- "persons by 3+ hands": S["persons_by_3plus_hands"]["HT"] == 7 and S["persons_by_3plus_hands"]["KN"]["p95"] == 0 and S["persons_by_3plus_hands"]["PY"]["p95"] <= 2,
  "affix balance in text": all(f"{v:.2f}" in T for v in (AM["Linear A, all"]["balance"], AM["Linear A, accounts and sealings"]["balance"], AM["Linear B matched to all"]["balance_mean"])),
  "without one prefix sign": f"{min(AM['Linear A, balance without one prefix sign'].values()):.2f}" in T,
  "grammar matched in text": all(f"{v:.2f}" in T for v in (GM["Linear B (Knossos) matched"]["ending_entropy"]["mean"], GM["position rho"]["final"]["pylos_vs_knossos"]["mean"], GM["position rho"]["initial"]["linear_a_vs_knossos"]["mean"])),
  "language power in text": all(f"{100*J('language_test')['power: share of random subsets reaching p < 0.05'][k]:.0f}\\%" in T for k in ("20", "40", "80")),
 }
+
+# provenance: every number in Results, Discussion, Methods, figure captions and supplement text must match a value in
+# the paper's data files (within rounding), apart from method constants listed in ALLOW
+import re as _re
+PFILES = "specialisation answerability channel_ablation affix_matched affix_inventory grammar_matched seal_control office_test desk_test litfree cypriot_profiles position_entropy sign_position vowel_position factors language_test".split()
+ALLOW = {"1,735", "500", "400", "100", "93", "10,000", "1,700", "1,381"}  # objects, draws, pseudo-vocabularies, Thebes share (own check), permutations, intro count, tokens (own check)
+_vals = set()
+def _walk(x):
+    if isinstance(x, dict): [_walk(v) for v in x.values()]
+    elif isinstance(x, list): [_walk(v) for v in x]
+    elif isinstance(x, (int, float)) and not isinstance(x, bool): _vals.add(float(x))
+for _f in PFILES:
+    if os.path.exists(os.path.join(R, _f + ".json")): _walk(J(_f))
+_body = T[T.index("\\section*{Results}"):]
+_body = _body[:_body.index("\\begin{thebibliography}")] if "\\begin{thebibliography}" in _body else _body
+def _ok(n, pct):
+    v = float(n.replace(",", "")); d = len(n.split(".")[1]) if "." in n else 0; tol = 0.5 * 10 ** -d + 1e-9
+    return any(abs(c - v) <= tol or abs(-c - v) <= tol or (pct and abs(100 * c - v) <= tol) for c in _vals)
+_unmatched = []
+for _m in _re.finditer(r"(?<![\w.{\\])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(?![\w}])", _body):
+    n = _m.group(1)
+    if n in ALLOW or ("." not in n and "," not in n and int(n) < 25) or _re.match(r"^(1[5-9]\d{2}|20\d{2})$", n): continue
+    if not _ok(n, _body[_m.end():_m.end() + 2] == "\\%"): _unmatched.append(n)
+checks["every number traceable to a data file"] = not _unmatched
 bad = [k for k, v in checks.items() if not v]
+if _unmatched: print('untraceable numbers:', _unmatched)
 print(f"{len(checks) - len(bad)} of {len(checks)} checks agree", "; mismatches: " + ", ".join(bad) if bad else "")

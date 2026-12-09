@@ -21,7 +21,6 @@ ch = S["generalist_hands"]; rows.append(("HT hands with 3+ tablets: goods divers
 st = S["HT_kappa_stability"]; rows.append(("HT kappa, leave one hand out / 80\\% subsamples", f"{r(min(st['leave_one_hand_out'].values()))}--{r(max(st['leave_one_hand_out'].values()))} / {r(st['subsample80_5_95'][0])}--{r(st['subsample80_5_95'][1])}", "--"))
 li = S["lists_mixing_goods"]; rows.append(("Lists of 3+ entries: goods classes per list", r(li["HT"]["mean_classes"]), f"Linear B matched by entries {m(li['LB_matched_by_entries']['mean_classes'])}"))
 hh = S["headings_HT"]; rows.append(("HT tablets with the same heading word: heading vs goods", r(hh["kappa"]), f"Linear B matched {m(hh['LB_matched'])}"))
-pp = S["persons_by_3plus_hands"]; rows.append(("Persons (names only) recorded by 3+ hands", str(pp["HT"]), f"KN {m(pp['KN'])}; PY {m(pp['PY'])}; PY without Hand 1 {m(pp['PY without Hand 1'])}"))
 pg = S["page_tablets_only"]; rows.append(("HT page-like tablets only (3+ entries)", r(pg["HT"]["kappa"]), f"Linear B page-like tablets matched {m(pg['LB_matched'])}"))
 iv = S["same_commodity_inventory"]; rows.append(("HT vs Linear B restricted to HT's seven commodity classes", r(iv["HT"]), f"KN {m(iv['KN'])}; PY {m(iv['PY'])}"))
 pn = S["LB_plain_numeric_hands"]; rows.append(("Linear B plain numeric hands only (no classes, no composites)", "0.06 (HT)", f"KN {m(pn['KN'])}; PY {m(pn['PY'])}"))

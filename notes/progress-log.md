@@ -308,3 +308,13 @@
   open, owner decision: abstract "Minoan scribes, unlike Mycenaean ones" and Discussion "The Minoan centres ... did not"
   are broader than the evidence (Khania office-like); scoped wording drafted in notes/paper-v3-outline.md.
   check_v3 34/34 (2 new checks).
+
+- 09:55Z Audit of Results, Methods, captions and supplement text. Provenance: every number now traced to a value in the
+  paper's 16 data files (new check_v3 check, verified to catch an injected wrong number; method constants allowed:
+  1,735 objects, 400/500 draws, 100 pseudo-vocabularies, 10,000 permutations). Literature dependence found and removed:
+  the Linear A word kinds behind "four accounting terms and seven persons" and "seven persons recorded by 3+ hands"
+  come from the dictionary with published anchors (KI-RO, A-DU, QA-QA-RU, KU-PA3-NU are published anchors; SA-RA2 is
+  'place' at 0.38, KA-PA 'person' at 0.43). The paper now reports the eleven multi-hand words without kinds and says
+  why; the names-only row is gone from Table S1 (25 rows); Discussion "for the same people" removed. Other Results
+  claims are measured (Mycenaean departments measured, Pylos district lists are the Linear B known answer).
+  check_v3 34/34.
