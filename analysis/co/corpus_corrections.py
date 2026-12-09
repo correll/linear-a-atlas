@@ -4,9 +4,15 @@ this file (idempotent). The original value is kept in 'reading_original'. Writes
 1. Commodity labels: the transliteration renders the undeciphered commodity signs *304 and *308 as 'olive oil'.
    GORILA and Younger keep them as *304 and *308 (Salgarella 2024: an unidentified commodity, perhaps a cereal).
 2. Numbers where the transliteration disagrees with the sign string and Younger's edition agrees with the sign string
-   (analysis/co/numeral_check.py, analysis/co/edition_check.py)."""
+   (analysis/co/numeral_check.py, analysis/co/edition_check.py).
+3. Signs: HT 17's RA-*164-TI carries a private-use character (U+FD1EB) for *164 in the source (found by the SigLA
+   cross-check, 9 Dec; SigLA and HT 19 have *164)."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, re
+SIGNS = {"\U000fd1eb": "*164"}
+def fix_signs(w):
+    for a, b in SIGNS.items(): w = w.replace(a, b)
+    return w
 NUMBERS = {"HT107": (84, 86), "HT127b": (291, 292), "HT131b": (451, 452), "TY2": (82, 84)}
 LABELS = ["olive oil", "olives", "grain", "figs", "wine", "cyperus", "men", "women", "sheep", "goats", "pigs", "cattle", "cloth", "wool", "spice",
           "liquid?", "talent", "vinegar", "fodder?", "double mina"]
@@ -37,13 +43,18 @@ def fix(o):
         if base in ("*304", "*308") and m.group(0) == "olive oil":
             parts.append(r[last:m.start()] + base); notes.append(f"{base} was rendered 'olive oil'"); last = m.end()
     new = "".join(parts) + r[last:]
+    if fix_signs(new) != new: notes.append("private-use character read as *164 (as SigLA and HT 19)"); new = fix_signs(new)
     if o["id"] in NUMBERS:
         a, b = NUMBERS[o["id"]]
         new2 = re.sub(rf"(?<![\d.]){a}(?![\d])", str(b), new, count=1)
         if new2 != new: notes.append(f"number {a} corrected to {b} (sign string and Younger's edition)"); new = new2
     return new, notes
 def patch_numbers(d):
-    """Correct the numeral tokens of an aegean document in place (same fixes as NUMBERS); returns the document."""
+    """Correct the numeral tokens (NUMBERS) and stray sign characters (SIGNS) of an aegean document in place."""
+    for t in d.tokens:
+        if t.kind.value == "word" and fix_signs(t.text) != t.text:
+            try: t.text = fix_signs(t.text)
+            except AttributeError: object.__setattr__(t, "text", fix_signs(t.text))
     if d.id in NUMBERS:
         a, b = NUMBERS[d.id]
         for t in d.tokens:
@@ -59,6 +70,7 @@ def apply(objs):
     log = {}
     for o in objs:
         new, notes = fix(o)
+        if o.get("words") and fix_signs(o["words"]) != o["words"]: o["words"] = fix_signs(o["words"])
         if notes:
             o.setdefault("reading_original", o.get("reading")); o["reading"] = new; o["reading_corrections"] = notes; log[o["id"]] = notes
     return log
