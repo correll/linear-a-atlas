@@ -100,3 +100,9 @@
   (KA-I-RO ~ Greek akairos, TU-RU-SA ~ thalassa). One to note, not to build on: MA-RU 'wool' ~ Akkadian mālû
   (matted hair, felt) in Oracc's glosses. Power at 27 terms is low (Linear B vs Greek: about 40%), so this is
   'no signal at this size', not a disproof.
+- 9 Dec (night), P5 value of the KN Zg 58 fraction row: 160 documents carry 485 fraction signs of 14 kinds (A 701-732).
+  Our totals cannot fix fraction values: in `totals_solve.json` every value tried for every fraction leaves the best
+  rule at 8-9 exact totals (only J = 1/2 moves the count, by one). So a published order of six fractions on one
+  object is the only direct, non-arithmetic evidence for their relative size; its value is high for the fraction
+  system (a constraint on all 160 documents) and low for the vocabulary (the ring's sign groups have few parallels).
+  When Anetaki II appears: re-run totals_solve with the order as a hard constraint and compare with Corazza et al. 2021.
