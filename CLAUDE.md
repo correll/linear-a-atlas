@@ -7,6 +7,41 @@ meaning (or "unknown"); statistical, graph, geographical, cultural and related-l
 the best assignments are searched for, and every artifact is scored on whether its reading makes sense.
 The site (GitHub Pages, repo `correll/linear-a-atlas`) is the public face; `data/*.json` is the product.
 
+## North star for the paper (owner, 9 Dec 2026, 23:36): an integrated finding
+A single-technique result (a statistic of characters) is a specialist-journal finding. The target is a finding that
+only the **combination** of statistics, geography, cultural priors and graph networks can produce, and that beats
+every single-technique baseline on a known-answer test. Working question:
+**How was Neopalatial Crete organised — one Knossos-centred administration or several regional polities — and where
+were the places its texts name?** This is a live debate in Aegean archaeology (Knossian hegemony vs independent
+palatial centres; Schoep, Hallager's Knossian replica rings, Bennet's Knossos Linear B geography), so a result
+matters outside script studies.
+Evidence channels (each alone is what the field does now):
+- **S statistics of the texts**: shared words, names, terms; accounting conventions (totals rules, fractions,
+  local signs, tablet formats); word kinds from the calibrated store.
+- **G geography**: findspot coordinates, distances, routes, distance decay; place-name anchors (PA-I-TO, SU-KI-RI-TA,
+  I-DA, A-DI-KI-TE, RI-KA-TA ...); later Cretan toponyms (Pleiades).
+- **C cultural priors**: site archaeology (data/site_context.json: palaces, villas, sanctuaries, production,
+  destruction horizons), goods per site, seal practice, Knossian 'replica' sealing rings, Egyptian and Near Eastern
+  mentions of Cretan places (Kom el-Hetan list), Linear B Crete as the later state.
+- **N networks**: a heterogeneous graph (documents, words, persons, places, sites, seals, commodities) with edges
+  for co-occurrence, heading/entry/total roles, shared seals and rings, shared people.
+Plan P7 (gates as before; every step logged as a finding with controls):
+- [ ] N1 Graph: build `data/network_graph.json` (nodes and typed edges above) from existing data.
+- [ ] N2 Single channels: site-to-site affinity from each channel alone (S words, S names, S conventions, C seals,
+      C goods, G distance), each against site-label permutations; the distance-decay curve per channel.
+- [ ] N3 Known answer: the same pipeline on Linear B (Knossos-era Crete as one state; mainland palaces as separate
+      states: KN, KH, PY, TH, MY, TI) — does the joint model recover the known political structure, and does it beat
+      every single channel? Credit Bennet for Knossos geography.
+- [ ] N4 Joint model: multilayer network / stochastic block model over sites with all channels, plus a gravity model
+      (affinity ~ size × size / distance^b) whose residuals show political boundaries; compare 'one state' vs
+      'k regional polities' by likelihood, with permutation nulls; report which channels carry the decision.
+- [ ] N5 Places: locate the place-name candidates (words of kind place, ledger) by joint inference from where their
+      documents were found, which persons and goods go with them, and distance decay; validate leave-one-out on the
+      anchored places; produce a map of Minoan toponyms with uncertainty.
+- [ ] N6 Paper: the integrated finding as the headline; the grammar profile and the Knossos names as supporting results.
+Success = a claim about Minoan political geography or toponymy that (i) beats each single channel on known answers,
+(ii) survives the permutation and robustness controls, (iii) is new against the archaeological literature.
+
 ## Standing rules (owner's instructions; they override habit)
 - Every result gets a control: shuffles (10,000 draws wherever feasible), and the same test on Linear B at Linear
   A's size. Results go into a finding file (`analysis/findings/*.json` → `findings_add.py` → `data/findings.json`)
