@@ -266,7 +266,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       from the Linear B hand key with token shares, overall and in farm-goods documents; 23 of the 25 commonest
       words there are terms, not names; frequency prior gated and admitted for words on 6+ tablets (`co/frequency_prior.py`:
       Linear B persons 8–14%, Linear A anchors 1 of 8); offering texts sorted by spread (`co/offering_classes.py`: 5 core words, 144 of 154 types on one object only);
-      still to do: Near Eastern accounts, archaeology of goods per site, concept-level glosses.) Build W per genre (accounts, offering texts, inscribed
+      still to do: Near Eastern accounts (9 Dec: Oracc's administrative corpora are refused by the shell proxy and did not load in the
+      browser pane; the ANEE Neo-Assyrian word file has no genre labels, too noisy for an accounts prior — needs Oracc access), archaeology of goods per site, concept-level glosses.) Build W per genre (accounts, offering texts, inscribed
       vessels and jewellery) from Linear B, Ugaritic/Akkadian accounts and votive texts, and Aegean archaeology:
       concept, kind, expected rank and share of tokens, typical slot, typical quantity. Test the prior on Linear
       B with half the gold held out (9 Dec, `co/concept_prior_heldout.py` → `data/concept_prior_heldout.json`: fit P(field | frequency band) on half of 583
