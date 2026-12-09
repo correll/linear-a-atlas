@@ -71,6 +71,8 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | ch-transaction | administration | Cretan Hieroglyphic already had terms for 'total paid' and 'total owed', the forerunners of Linear A KU-RO and KI-RO; KI-RO means 'owed' (HT 30, 118, 123) and on HT 1 perhaps 'balance'. | Younger (Cretan Hieroglyphic transaction terms) | kiro | No Cretan Hieroglyphic corpus in our data Not testable from the texts alone. |
 | roundel-procedure | administration | A roundel was shaped first, then each transaction certified by an impression; the scribe held it while (probably two) seal owners impressed it, so writer and sealers were different people. | Rehak and Younger 1998 (Pyrgos roundel); Hallager 1996 | scribeseal, roundels | Our scribeseal result (seals carry several hands) fits writers and sealers being different people |
 | intersite-sealing | administration | Sealed containers and documents moved between Neopalatial sites (two-hole hanging nodules, ring impressions such as the Sklavokambos bull-leaping rings); Pyrgos had its own bureaucracy. | Rehak and Younger 1998 (overview); Weingarten | rings, sealcontrol |  |
+| goi-simulator | method | Linear B cut to Linear A's size as a test bed: about 130 languages tested against Linear A with positive controls and Markov-generated fake word lists; no language matches beyond chance, the test only finds near-identical languages, lists of commodities and livestock carry little signal, and a small bilingual matters more than more tablets. | Goi 2026 (preprint, 6 Dec 2026, Zenodo) | answerability, candidatelanguage, langnull9, power (*rediscovered*) | Very close to our matched Linear B design and our language tests; must be cited and our novelty restated against it |
+| gorila-pipeline | method | Corpus records used in Linear A studies are not tied to GORILA's printed pages; errors propagate unless records are checked against the edition. | Walter-Evans 2026 (working paper, Zenodo) | corpuscorr, datafixes (*rediscovered*) | Our edition cross-check addresses the same problem |
 
 ## Contested
 
@@ -109,6 +111,7 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | vowel-harmony | morphology | Suffix vowels follow the stem by vowel harmony (U-TA-I-SE beside U-TA-I-SI). | Younger 2015 | vowelagree | Our vowelagree test finds no general vowel agreement between neighbouring Linear A syllables, against a broad harmony |
 | wool-units | numbers | Cretan Hieroglyphic records wool in units of a double mina, and Linear A MA+RU derives from a Hieroglyphic sign. | Younger (Cretan Hieroglyphic wool units) |  | Not testable from the texts alone. |
 | neopalatial-politics | archaeology | Two rival models of Neopalatial political organisation (Knossos-centred state against several polities), with change in LM IA after the Thera eruption. | Rehak and Younger 1998 (overview) | answerability, sitechannels, distancedecay | Our answerability result: polities and territory need more text than exists Not testable from the texts alone. |
+| ku-family | administration | The KU- family on HT accounts splits into closing terms (KU-RO, KI-RO, PO-TO-KU-RO), process signs and names (KU-PA3-NU). | Halloub 2026 (preprint, Zenodo) | accounts, totalentries |  |
 
 ## Testable and not yet tested by us
 
