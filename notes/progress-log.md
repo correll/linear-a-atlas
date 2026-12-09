@@ -167,8 +167,11 @@
   Linear B, does a word X with a partner X-ending mark X as a place? Only for the allative -de (pu-ro / pu-ro-de):
   bases are places 73% against 15% (p < 0.0001). Bases of -ja (17%), -jo (22%) and -te (0%) pairs are no likelier to be
   places than any keyed word (15%; p 0.63, 0.20, 1.0): Greek -jo/-ja make patronymics and adjectives of every kind,
-  not only ethnics. So a Linear A pair X / X-JA or X / X-TI is not evidence that X is a place, and the class 'place
-  (derived form)' stays limited to words already of kind place. Linear A has two -DE pairs (RA-RI / RA-RI-DE,
+  not only ethnics. This exact-suffix rule is the naive one: the ethnic pattern with the stem's last vowel changed
+  and -i- inserted (ko-no-so / ko-no-si-jo, pa-i-to / pa-i-ti-ja; `derivation_pairs.py`, bases of 3+ signs) does
+  mark places, 20 of 31 bases. So only that pattern counts as place evidence (Linear A has one: SU-KI-RI-TA /
+  SU-KI-RI-TE-I-JA); plain X / X-JA and X / X-TI pairs do not, and the class 'place (derived form)' stays limited to
+  words already of kind place. Linear A has two -DE pairs (RA-RI / RA-RI-DE,
   A-TA / A-TA-DE): too few to use.
 - 9 Dec (night), P5 value of a bilingual, from measured curves (no new run): (a) for word kinds, ten newly identified
   words anywhere are worth +1.3 settled key words on Linear B at Linear A's size (`data/voi.json`, interval -4 to +5),
