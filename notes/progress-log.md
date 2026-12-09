@@ -201,3 +201,10 @@
   from their lists: these are the open conflicts to watch. Fix made on the way: spelling variants of formula words on
   offering objects now carry the findspot row and are not overruled by the usage model (A-TA-I-*301-WA-E,
   JA-TA-I-*301-U-JA: religious, not 'name').
+- 9 Dec (night), word-final e by ending (`co/e_endings.py` -> `data/e_endings.json`): share of word types found
+  only on offering objects, against endings shuffled among types (10,000). -TE (44 types: 0.39 vs 0.21, p 0.007) and
+  -ME (14 types: 0.50 vs 0.21, p 0.015) lean to the offering texts (SI-RU-TE, A-DI-KI-TE, JA-SA-SA-RA-ME); -RE (0.20),
+  -SE (0.22) and -NE (0.30, p 0.19) do not, and -RE words are account names and persons (the -RE/-RU name pattern).
+  With seven endings tested, -TE survives a Bonferroni correction (0.05), -ME does not. Reading: the e-endings are not
+  one ending; -TE (and perhaps -ME) belongs to the language of the offering formula, -RE to personal names. Lead, not
+  finding, until a Linear B control for 'ending by genre' is run.
