@@ -33,6 +33,10 @@ def coarse(sign):
 def tab_kind(d): return re.match(r"^[A-Z]+\d", d.id) is not None   # Linear A tablet ids (no W/Z class letters)
 LA = {s: tablets("lineara", lambda d, s=s: d.id.startswith(s) and tab_kind(d), lambda d: d.meta.scribe) for s in ("HT", "KH", "ZA")}
 LB = {s: tablets("damos", lambda d, s=s: d.id.startswith(s), lambda d: d.meta.scribe.replace("?", "").strip() or None) for s in ("KN", "PY", "TH")}
+def _fs(d): return (d.meta.findspot or "").split(",")[-1].strip().split(":")[0].split(" — ")[0].split("+")[0].strip()
+# one office: hands drawn only from a single deposit (Pylos Archives Room 8; Knossos I3)
+LB["PY Room 8"] = tablets("damos", lambda d: d.id.startswith("PY") and _fs(d) == "Room 8", lambda d: d.meta.scribe.replace("?", "").strip() or None)
+LB["KN I3"] = tablets("damos", lambda d: d.id.startswith("KN") and _fs(d) == "I3", lambda d: d.meta.scribe.replace("?", "").strip() or None)
 def stat(T, which, drop=frozenset()):
     sets = [(t[1] - drop) if which == "words" else t[2] for t in T]; hands = [t[0] for t in T]
     same, diff = [], []
@@ -51,6 +55,16 @@ def matched(Tlb, prof):
         cand = [h for h, v in by.items() if len(v) >= k and h not in used]
         if not cand: return None
         h = rng.choice(cand); used.add(h); out += rng.sample(by[h], k)
+    return out
+def matched_relaxed(Tlb, prof):
+    """for a single deposit with fewer large hands: the largest available hands take the largest slots, each giving
+    min(k, its tablets) tablets"""
+    by = collections.defaultdict(list)
+    for t in Tlb: by[t[0]].append(t)
+    hs = sorted(by, key=lambda h: -len(by[h]))
+    if len(hs) < len(prof): return None
+    out = []
+    for k, h in zip(prof, hs[:len(prof)]): out += rng.sample(by[h], min(k, len(by[h])))
     return out
 def summarise(vals):
     v = np.array([x for x in vals if np.isfinite(x)]); return dict(mean=round(float(v.mean()), 3), p5=round(float(np.percentile(v, 5)), 3), p95=round(float(np.percentile(v, 95)), 3))
@@ -85,7 +99,7 @@ for la, T in LA.items():
     for lb, TB in LB.items():
         vals = []
         for _ in range(max(N // 5, 40)):
-            M = matched([t for t in TB if t[2]] , [k for k in profile([t for t in T if t[2]])])
+            M = (matched_relaxed if " " in lb else matched)([t for t in TB if t[2]] , [k for k in profile([t for t in T if t[2]])])
             if M is None: break
             vals.append(kappa_goods(M, reps=10))
         if vals: kd[lb] = dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= kg)), 4))

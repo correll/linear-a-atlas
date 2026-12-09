@@ -37,7 +37,9 @@ No literature-derived findings in the paper.
   departments (kappa 0.06 / 0.03 / -0.11 vs Knossos 0.5-0.75, Pylos 0.55-0.59, Thebes 0.94-0.99, all matched to the
   Minoan hand profile; single-commodity tablets same; ~75% attribution noise needed); HT hands share people like
   Knossos hands (+0.05 vs +0.03) but not terms (+0.06 vs +0.47) -> person-centred vs commodity-centred administration.
-  Strongest archaeological result so far; dig deeper: more Linear B controls (Mycenae, Tiryns), seal/nodule side.
+  Single-office controls (PY Room 8 0.35, KN I3 0.46) hold; seal vs mark family at HT kappa 0.76 (specialists = seal-holders).
+  Figure: paper/fig_spec.py. Polity power: only shared words carry state signal (AUC 0.64); signs and goods are
+  script/economy-wide and dilute it -> integration must be weighted by known-answer calibration, not equal.
 Candidate frame: an **answerability map** — for each question about the Minoans (language family, word classes,
 grammar type, polities, territory, dialects, archive composition), the known-answer pipeline on Linear B subsampled
 to 1x, 2x, 4x ... Linear A's size gives the text needed for 80% power; compare with what exists. General (any
