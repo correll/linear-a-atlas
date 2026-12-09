@@ -1,0 +1,112 @@
+"""P7 archaeological question with known answers: were Minoan scribes departmentalised like Mycenaean ones?
+For each archive with hand attributions (Linear A: Haghia Triada, Khania, Zakros; Linear B: Knossos, Pylos), tablets
+(faces merged) carry a set of words and a set of commodity signs. Specialisation = how much more often two tablets by
+the same hand share a word (or a commodity) than two tablets by different hands: ratio and difference. Linear B
+archives are sampled to the Minoan archive's exact hand profile (same number of hands, same tablets per hand), 500
+draws, so size and hand counts are matched. Variants: content words only (the archive's 5 commonest words removed);
+attribution noise (share of Knossos hand labels reassigned at random needed to fall to the Minoan value).
+Writes data/specialisation.json."""
+import os, sys, re, json, random, itertools, collections
+import numpy as np
+ROOT = os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
+import aegean
+rng = random.Random(8); N = int(os.environ.get("DRAWS", 500))
+def clean(w): return "-" in w and not any(c in w for c in "[]?⌞⌟̣")
+def tablets(corpus, keep, hand_of):
+    T = collections.defaultdict(lambda: [None, set(), set()])
+    for d in aegean.load(corpus):
+        if not keep(d): continue
+        h = hand_of(d)
+        if not h: continue
+        key = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); t = T[key]; t[0] = h
+        t[1] |= {x.text for x in d.tokens if x.kind.value == "word" and clean(x.text)}
+        t[2] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+    return [tuple(v) for v in T.values() if v[1] or v[2]]
+COARSE = [("grain", ("GRA", "HORD", "FAR")), ("wine", ("VIN",)), ("oil", ("OLE",)), ("olives", ("OLIV",)), ("figs", ("NI",)),
+          ("livestock", ("OVIS", "CAP", "SUS", "BOS", "EQU")), ("people", ("VIR", "MUL")), ("textiles", ("LANA", "TELA", "TUN")),
+          ("metal", ("AES", "AUR")), ("spices", ("CYP", "AROM", "CROC")), ("vessels", ("VAS",))]
+def coarse(sign):
+    s = re.sub(r"[\[\]:;].*$", "", sign.split("+")[0])
+    for k, keys in COARSE:
+        if s in keys or (k == "vessels" and "VAS" in sign): return k
+    return None
+def tab_kind(d): return re.match(r"^[A-Z]+\d", d.id) is not None   # Linear A tablet ids (no W/Z class letters)
+LA = {s: tablets("lineara", lambda d, s=s: d.id.startswith(s) and tab_kind(d), lambda d: d.meta.scribe) for s in ("HT", "KH", "ZA")}
+LB = {s: tablets("damos", lambda d, s=s: d.id.startswith(s), lambda d: d.meta.scribe.replace("?", "").strip() or None) for s in ("KN", "PY", "TH")}
+def stat(T, which, drop=frozenset()):
+    sets = [(t[1] - drop) if which == "words" else t[2] for t in T]; hands = [t[0] for t in T]
+    same, diff = [], []
+    for i, j in itertools.combinations(range(len(T)), 2):
+        if not sets[i] or not sets[j]: continue
+        (same if hands[i] == hands[j] else diff).append(bool(sets[i] & sets[j]))
+    s = np.mean(same) if same else np.nan; d = np.mean(diff) if diff else np.nan
+    return s, d
+def top(T, k=5): return frozenset(w for w, _ in collections.Counter(w for t in T for w in t[1]).most_common(k))
+def profile(T): return sorted(collections.Counter(t[0] for t in T).values(), reverse=True)
+def matched(Tlb, prof):
+    by = collections.defaultdict(list)
+    for t in Tlb: by[t[0]].append(t)
+    out = []; used = set()
+    for k in prof:
+        cand = [h for h, v in by.items() if len(v) >= k and h not in used]
+        if not cand: return None
+        h = rng.choice(cand); used.add(h); out += rng.sample(by[h], k)
+    return out
+def summarise(vals):
+    v = np.array([x for x in vals if np.isfinite(x)]); return dict(mean=round(float(v.mean()), 3), p5=round(float(np.percentile(v, 5)), 3), p95=round(float(np.percentile(v, 95)), 3))
+def kappa_goods(T, reps=50):
+    """one commodity class drawn per tablet (tablets with goods only); chance-corrected same-hand agreement
+    (P_same - P_diff) / (1 - P_diff), averaged over draws"""
+    G = [t for t in T if t[2]]; ks = []
+    for _ in range(reps):
+        pick = [rng.choice(sorted(t[2])) for t in G]; same, diff = [], []
+        for i, j in itertools.combinations(range(len(G)), 2): (same if G[i][0] == G[j][0] else diff).append(pick[i] == pick[j])
+        if same and diff and np.mean(diff) < 1: ks.append((np.mean(same) - np.mean(diff)) / (1 - np.mean(diff)))
+    return float(np.mean(ks)) if ks else np.nan
+res = {}
+for la, T in LA.items():
+    prof = [k for k in profile(T) if k >= 1]; Th = [t for t in T]
+    if len(prof) < 2: continue
+    r = dict(tablets=len(T), hands=len(prof), profile=prof)
+    for which in ("words", "content words", "goods"):
+        drop = top(T) if which == "content words" else frozenset(); w = "goods" if which == "goods" else "words"
+        s, d = stat(T, w, drop); r[which] = dict(minoan=dict(same=round(s, 3), diff=round(d, 3), excess=round(s - d, 3), ratio=round(s / d, 2) if d else None))
+        for lb, TB in LB.items():
+            ex, ra = [], []
+            for _ in range(N):
+                M = matched(TB, prof)
+                if M is None: break
+                s2, d2 = stat(M, w, top(M) if which == "content words" else frozenset()); ex.append(s2 - d2); ra.append(s2 / d2 if d2 else np.inf)
+            if ex:
+                ex = np.array(ex); r[which][lb] = dict(excess=summarise(ex), ratio=summarise([x for x in ra if np.isfinite(x)]),
+                                                        share_at_or_below_minoan=round(float((ex <= s - d).mean()), 4))
+        print(la, which, r[which], flush=True)
+    kg = kappa_goods(T); kd = {}
+    for lb, TB in LB.items():
+        vals = []
+        for _ in range(max(N // 5, 40)):
+            M = matched([t for t in TB if t[2]] , [k for k in profile([t for t in T if t[2]])])
+            if M is None: break
+            vals.append(kappa_goods(M, reps=10))
+        if vals: kd[lb] = dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= kg)), 4))
+    r["goods_kappa_one_class_per_tablet"] = dict(minoan=round(kg, 3), **kd); print(la, "kappa", r["goods_kappa_one_class_per_tablet"], flush=True)
+    res[la] = r
+# attribution noise on Knossos at Haghia Triada's profile: share of labels reassigned that brings the excess to HT's
+prof = profile(LA["HT"]); s, d = stat(LA["HT"], "words"); ht_ex = s - d; noise = {}
+for q in (0, .25, .5, .75, 1.0):
+    ex = []
+    for _ in range(max(N // 5, 50)):
+        M = matched(LB["KN"], prof); hs = [t[0] for t in M]
+        M = [(rng.choice(hs) if rng.random() < q else t[0], t[1], t[2]) for t in M]; s2, d2 = stat(M, "words"); ex.append(s2 - d2)
+    noise[str(q)] = round(float(np.mean(ex)), 3)
+kn = {}
+GT = [t for t in LA["HT"] if t[2]]; profg = profile(GT)
+for q in (0, .25, .5, .75, .9, 1.0):
+    vals = []
+    for _ in range(40):
+        M = matched([t for t in LB["KN"] if t[2]], profg); hs = [t[0] for t in M]
+        M = [(rng.choice(hs) if rng.random() < q else t[0], t[1], t[2]) for t in M]; vals.append(kappa_goods(M, reps=10))
+    kn[str(q)] = round(float(np.mean(vals)), 3)
+res["knossos_attribution_noise_vs_HT"] = dict(HT_excess=round(ht_ex, 3), knossos_excess_by_share_reassigned=noise, HT_goods_kappa=round(kappa_goods(LA["HT"]), 3), knossos_goods_kappa_by_share_reassigned=kn)
+print(res["knossos_attribution_noise_vs_HT"])
+json.dump(res, open(ROOT + "/data/specialisation.json", "w"), indent=1)

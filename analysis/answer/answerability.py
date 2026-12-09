@@ -133,6 +133,48 @@ def q_polity(docs, nperm=200):
         st = r.permutation(state); null.append(auc(st[iu[0]] == st[iu[1]]))
     p = (1 + sum(x >= ao for x in null)) / 201
     return p < .05, dict(sites=len(S), auc=round(float(ao), 3), p=round(p, 3))
+def q_polity_int(docs, nperm=200):
+    """as q_polity, but each pair's score is the mean z over three channels: shared word types, rarity-weighted shared
+    signs, cosine of commodity profiles (the integration used on Linear A, site_channels.py)"""
+    D = []
+    for d in docs:
+        sp = dep(d)
+        if not sp: continue
+        ws = {t.text for t in d.tokens if t.kind.value == "word" and "-" in t.text}
+        sg = {x for w in ws for x in w.split("-")} | {t.text for t in d.tokens if t.kind.value == "logogram"}
+        gd = collections.Counter(t.text.split("+")[0] for t in d.tokens if t.kind.value == "logogram")
+        if ws: D.append((sp, d.id.split()[1][:1] if len(d.id.split()) > 1 else "?", ws, sg, gd))
+    cnt = collections.Counter(x[0] for x in D); S = sorted(s for s, n in cnt.items() if n >= 5); D = [x for x in D if x[0] in S]
+    if len({s[:2] for s in S}) < 2 or len(S) < 4: return False, dict(sites=len(S))
+    def M_(idx, key, binary=True):
+        V = sorted({w for x in D for w in x[idx]}); ix = {w: i for i, w in enumerate(V)}; X = np.zeros((len(D), len(V)), np.float32)
+        for i, x in enumerate(D):
+            for w in x[idx]: X[i, ix[w]] = 1 if binary else x[idx][w]
+        return X
+    XW, XS, XG = M_(2, 0), M_(3, 0), M_(4, 0, False)
+    si = {s: i for i, s in enumerate(S)}; lab0 = np.array([si[x[0]] for x in D]); iu = np.triu_indices(len(S), 1)
+    def stats(lab):
+        M = np.zeros((len(S), len(D)), np.float32); M[lab, np.arange(len(D))] = 1
+        PW = (M @ XW > 0).astype(np.float32); PS = (M @ XS > 0).astype(np.float32); G = M @ XG
+        ns_ = PS.sum(0); ns_[ns_ == 0] = 1; nr = np.linalg.norm(G, axis=1); nr[nr == 0] = 1e-9
+        return np.stack([(PW @ PW.T)[iu], ((PS / ns_) @ PS.T)[iu], ((G @ G.T) / np.outer(nr, nr))[iu]])
+    o = stats(lab0); grp = collections.defaultdict(list)
+    for i, x in enumerate(D): grp[x[1]].append(i)
+    grp = [np.array(v) for v in grp.values()]; r = np.random.default_rng(rng.randrange(10 ** 9)); A = []
+    for _ in range(nperm):
+        lab = lab0.copy()
+        for g in grp: lab[g] = lab0[r.permutation(g)]
+        A.append(stats(lab))
+    A = np.array(A); Zc = (o - A.mean(0)) / (A.std(0) + 1e-9); z = np.nanmean(Zc, 0)
+    state = np.array([s[:2] for s in S])
+    def auc(sm):
+        a, b = z[sm], z[~sm]
+        return np.mean([(x > y) + .5 * (x == y) for x in a for y in b]) if len(a) and len(b) else .5
+    ao = auc(state[iu[0]] == state[iu[1]]); null = []
+    for _ in range(200):
+        st = r.permutation(state); null.append(auc(st[iu[0]] == st[iu[1]]))
+    p = (1 + sum(x >= ao for x in null)) / 201
+    return p < .05, dict(sites=len(S), auc=round(float(ao), 3), p=round(float(p), 3))
 out = dict(linear_a_word_tokens=LA_TOK, draws=R, sizes=SIZES, questions={})
 for q in Q:
     out["questions"][q] = {}
@@ -141,7 +183,7 @@ for q in Q:
         for r in range(R):
             if q == "territory": docs = sample(PYD, f * LA_TOK)
             else: docs = sample(LB, f * LA_TOK)
-            ok, info = {"grammar": q_grammar, "classes": q_classes, "territory": q_territory, "polity": q_polity}[q](docs); res.append((ok, info))
+            ok, info = {"grammar": q_grammar, "classes": q_classes, "territory": q_territory, "polity": q_polity, "polity_integrated": q_polity_int}[q](docs); res.append((ok, info))
         out["questions"][q][str(f)] = dict(power=round(sum(o for o, _ in res) / R, 2), example=res[0][1])
         print(q, f, out["questions"][q][str(f)], flush=True)
     OUTF = ROOT + "/data/answerability.json"; old = json.load(open(OUTF)) if os.path.exists(OUTF) else {}

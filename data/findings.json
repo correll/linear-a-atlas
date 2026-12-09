@@ -3808,5 +3808,49 @@
    "data/answerability.json",
    "analysis/answer/answerability.py"
   ]
+ },
+ {
+  "id": "specialisation",
+  "area": "Places and administration",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Minoan scribes were not departmentalised by commodity; Mycenaean scribes were",
+  "claim": "In Mycenaean archives each hand keeps to its own goods: two Knossos or Pylos tablets by the same hand record the same kind of commodity far more often than tablets by different hands. Measured as chance-corrected agreement (kappa) on one coarse commodity class drawn per tablet (grain, wine, oil, olives, figs, livestock, people, textiles, metal, spices, vessels; the same classes in both scripts), with Knossos and Pylos sampled to exactly the Minoan archive's hand profile (same number of hands, same tablets per hand): Haghia Triada 0.06 against Knossos 0.69 and Pylos 0.59 (no matched draw as low); Khania 0.03 against 0.50 and 0.57; Zakros -0.11 against 0.75 and 0.55 (2.5% of draws as low). To fall to Haghia Triada's value, Knossos needs about three quarters of its hand labels reassigned at random, so poor attribution of the Minoan hands cannot explain it. The same holds for place: Haghia Triada's rooms do not divide the goods either (kappa -0.01 against 0.37 for Knossos findspots matched in size; no draw as low), and its hands are less tied to rooms (0.23 against 0.76). Shared words show the same direction (Haghia Triada same-hand excess 0.08 against 0.24 at Knossos, 9% of draws as low). Minoan accounts were kept by scribes who each handled the whole range of goods, not by commodity departments.",
+  "numbers": [
+   {
+    "label": "Hand–commodity agreement, Haghia Triada (76 tablets, matched draws)",
+    "observed": "kappa 0.06",
+    "control": "Knossos 0.69 (5–95%: 0.48–0.87), Pylos 0.59 (0.34–0.84); 0 of 40 draws as low",
+    "kind": "control"
+   },
+   {
+    "label": "Khania / Zakros",
+    "observed": "kappa 0.03 / -0.11",
+    "control": "Knossos 0.50 / 0.75, Pylos 0.57 / 0.55; 0–2.5% of draws as low",
+    "kind": "control"
+   },
+   {
+    "label": "Attribution noise needed at Knossos to reach Haghia Triada's value",
+    "observed": "about 75% of hand labels reassigned",
+    "control": "Knossos kappa 0.72 → 0.41 (25%) → 0.14 (50%) → 0.06 (75%)",
+    "kind": "control"
+   },
+   {
+    "label": "Room–commodity agreement, Haghia Triada (87 tablets, 4 findspots)",
+    "observed": "kappa -0.01",
+    "control": "Knossos findspots matched: 0.37 (0.04–0.84), 0 of 100 draws as low",
+    "kind": "control"
+   },
+   {
+    "label": "Hand–room agreement, Haghia Triada",
+    "observed": "0.23",
+    "control": "Knossos matched 0.76 (0.55–0.93)",
+    "kind": "control"
+   }
+  ],
+  "sources": [
+   "data/specialisation.json",
+   "analysis/net/specialisation.py"
+  ]
  }
 ]
