@@ -56,6 +56,14 @@ No literature-derived findings in the paper.
   shuffled seals p 0.002; language question needs ~40 meaning-known words. Checker 24/24.
   08:20Z: attribution checked on both sides (HT 76/146 attributed, same goods mix unattributed; Linear B plain numeric
   hands KN 0.76 / PY 0.54); all folded into specialisation.py; Table S1 22 rows.
+  09:40Z: new controls. Thebes Wu seals (the one Linear B deposit naming seal, scribe and goods): seal->goods 0.20,
+  equal to scribes on the same nodules; HT seals at Thebes's seal profile 0.46, Thebes below 93-98% (sealcontrol).
+  'Mark family follows the seal, not the scribe' WITHDRAWN (HT nodule hands write one mark each). Office test:
+  without its largest hand Khania keeps goods by hand (0.52, p 0.02) like a Mycenaean office; HT 0.07 vs offices
+  0.54-0.56 (officetest) -> the scribal finding is Haghia Triada's; scoped title drafted, owner decides. Desk test
+  without hands: word-linked HT tablets 0.09 vs 0.44-0.62 (desktest). Grammar: endings gap 0.69 (CI low 0.40),
+  holds in accounts and formulae; prefix balance from the accounts (1.12 vs 0.39); formula words begin differently
+  (genrecheck); genre x region open (genregeo). Checker 32/32; 89 findings.
   Awaiting the owner's go on the storyline (notes/paper-v3-outline.md) and on whether the grammar counts as
   literature-derived. Names-in-Greek-dress and Hattic discussion dropped from v3 (literature-derived).
 Candidate frame: an **answerability map** — for each question about the Minoans (language family, word classes,

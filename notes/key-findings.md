@@ -3,10 +3,13 @@
 The most important results, strongest first. "New" means not found in the literature checked, not proven new.
 Each links to its finding on the site (Evidence → Findings) and its data file.
 
-0. **Minoan scribes kept no commodity departments; Mycenaean scribes did** (`specialisation`): hand–commodity kappa
-   HT 0.06, KH 0.03, ZA -0.11 against Knossos/Pylos/Thebes 0.5-0.99 matched to the same hand profile; rooms likewise;
-   the specialists were the seal-holders (seal vs mark family 0.76). With the answerability map (`answerability`)
-   this is the core of paper v3 (paper/science-v3.tex).
+0. **At Haghia Triada, Minoan scribes kept no commodity departments; Mycenaean scribes did** (`specialisation`):
+   hand–commodity kappa HT 0.06 against Knossos/Pylos 0.71/0.54 matched to the same hand profile; rooms likewise; it
+   survives without the largest hand (0.07 vs single offices 0.54-0.56, `officetest`) and without hand attributions
+   (word-linked tablets 0.09 vs 0.44-0.62, `desktest`). Khania looks like a Mycenaean office with a chief scribe;
+   Zakros is too small. Seals are tied to the marks on their nodules (0.76), and more tightly than the seals of
+   the Thebes sealings to their goods (0.46 matched vs 0.20, `sealcontrol`). With the answerability map
+   (`answerability`) this is the core of paper v3 (paper/science-v3.tex).
 1. **A grammar unlike Greek, built with prefixes.** Word beginnings use signs as Linear B does, word endings do not
    (`signpos`); prefix signs stand out as much as suffix signs, where Greek favours suffixes (`affixinventory`,
    `affixes9`: A-, I-, -TI, -TE, -JA; JA- only in the formula); no small set of favourite endings (`endingspread`);

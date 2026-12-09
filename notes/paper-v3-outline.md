@@ -1,16 +1,23 @@
 # What changed tonight (9 Dec, 00:00-02:10 local) — for the owner
 1. New core result: Minoan scribes kept no commodity departments (HT kappa 0.06 vs Knossos 0.71, Pylos 0.54, single
    Mycenaean offices 0.35/0.47); every HT hand a generalist; lists mix goods; same heading, different goods; 7 persons
-   recorded by 3+ hands (Knossos 0). Specialists were the seal-holders (seal vs mark family 0.77). KH/ZA: same
-   direction, but too few hands to separate from one Mycenaean office.
+   recorded by 3+ hands (Knossos 0). Specialists were the seal-holders (seal vs mark family 0.77), and against the
+   one Mycenaean sealing deposit that names its seals (Thebes) Minoan seals are tied to content more strongly (0.46
+   matched vs 0.20). Khania, without its largest hand, looks like a Mycenaean office (0.52); Zakros too small: the
+   scribal finding is Haghia Triada's (survives without its largest hand, 0.07 vs 0.54-0.56, and without hand
+   attributions, word-linked tablets 0.09 vs 0.44-0.62). Withdrawn: 'the mark family follows the seal, not the scribe'.
 2. Answerability map: grammar and word classes answerable at Linear A's size; departments from 1/4 of it;
    polities 2x, provinces 4x+ more text needed. Combined channels beat single ones on blind Linear B (0.41-0.44 vs 0.33).
 3. Grammar re-done with the matched design (Table S2, Fig. 3): prefix/suffix balance 0.94 vs 0.42; endings unlike
    Greek (0.15 vs 0.83), beginnings closer (0.65 vs 0.80).
+   Stress-tested 09:20Z: ending gap 0.69 (95% lower bound 0.40) over signs, any sign set, any sign left out, in
+   accounts and formulae alike; the prefix balance comes from the accounts (1.12 vs 0.39); formula words begin
+   with different signs than account words (0.24 vs 0.66, not a size or repeated-word effect).
 4. Negative and corrected: site ties (artefact of mislabelled Zakros tablets), distance decay, dialects, archive
    composition, provinces without lists — all logged as 'against'.
 5. Draft: paper/science-v3.tex/.pdf (11 pp), Tables S1/S2 and number checker generated from data; v2 untouched.
-Decisions for you: the storyline; whether the grammar counts as literature-derived.
+Decisions for you: the storyline; whether the grammar counts as literature-derived; whether to scope the title to
+Haghia Triada (wording drafted under Open).
 
 # Paper v3 outline (draft, 9 Dec 2026 night) — for the owner's decision
 

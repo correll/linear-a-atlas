@@ -10,7 +10,7 @@ checks = {
  "HT without largest hand": f'it gives {OT["HT"]["kappa_minor"]:.2f} against' in T and OT["HT"]["PY Room 8"]["share_at_or_below_minoan"] == 0 and OT["HT"]["KN I3"]["share_at_or_below_minoan"] == 0,
  "Thebes seal->goods 0.20": abs(SC["TH_goods"]["seal_all"]["kappa"] - 0.20) < 0.01 and "$\\kappa=0.20$" in T,
  "Thebes seal=scribe 0.35": round(SC["TH_goods"]["both"]["seal"], 2) == 0.35 and round(SC["TH_goods"]["both"]["scribe"], 2) == 0.35,
- "HT seals at Thebes profile 0.45": abs(SC["HT_seals_at_TH_goods_profile"]["mark"]["mean"] - 0.45) < 0.01 and "0.22--0.71" in T,
+ "HT seals at Thebes profile 0.45": f'$\\kappa={SC["HT_seals_at_TH_goods_profile"]["mark"]["mean"]:.2f}$ on average' in T and "0.22--0.71" in T,
  "Thebes below 93-98%": (lambda R: (lambda sh: round(100 * (1 - max(sh))) == 93 and round(100 * (1 - min(sh))) == 98)(
      [v["share_HT_at_or_below_TH"] for g in ("goods (species)", "goods with sex") for k, v in R[g].items() if k.startswith("HT ")]
      + [v["share_HT_at_or_below_TH"] for v in R["leave_one_seal_out"].values()]))(SC["robustness"]) and "93--98" in T,
