@@ -119,3 +119,10 @@
   what moved through an office (receipts, rations, dues), not what the place made; archaeology is not usable as a
   per-site prior for goods or for the words tied to them at this resolution. Caveat: 7 sites, presence tags, and
   Haghia Triada + Khania hold most of the documents. Single-site leads (wine at Zakros, cyperus at Khania) stay leads.
+- 9 Dec (night), Cuneiform Luwian: the owner downloaded Melchert's Cuneiform Luvian Lexicon (1993; the author's 2001
+  online version, which he allows to be reproduced free). Parsed outside the repo into 623 lemmata with a meaning (559
+  usable after normalising forms; the parse catches about half the entries, those that open a ruled block). Added as a
+  list to `co/language_hyp.py` (`cll_index`) and `co/language_fine.py`. Result null like eDiAna: Linear B control 0/14
+  (the list is too small to carry the Greek-style test), Linear A 1 of 5 form matches fits (shuffled 0.20, p 0.20),
+  wide 2/24 vs 1.82 (p 0.60), fine fields 0/4. The one fit, SI-RU-TE (offering formula) ~ CLuw. šarlātta- (an offering
+  of praise), is a look-alike to note, not to build on, like MA-RU ~ Akkadian malû.

@@ -86,12 +86,17 @@ DE_EN = [  # German gloss words -> English keywords that the field regexes (lang
  (r"Monat|\bJahr|Mond", "month year moon"),
  (r"\bvon\b|\bbei\b|\bmit\b|haben|halten|\bund\b|nicht|\bauf\b|über|\bfür\b|\bweil\b|unter|\bnach\b|\btun\b|arbeiten", "from by with have hold and not upon over for because among after do work"),
  (r"Stadt|Dorf|Berg|\bOrt\b|Fluss", "city village mountain place river")]
-def ediana_index():
+def cll_index():
+    """Melchert, Cuneiform Luvian Lexicon (1993; online version 2001, free reproduction allowed by the author): 623
+    lemmata with an English meaning parsed from the PDF in ~/Downloads/linear-a-lexicons (local cll_lemmata.tsv, same
+    line format as the eDiAna list); lemmata glossed '?' and rejected (bracketed) ones are left out."""
+    return ediana_index("cll_lemmata.tsv")
+def ediana_index(fname="ediana_lemmata_all.tsv"):
     """eDiAna (LMU Munich, remake site, read 9 Dec 2026): 3,799 lemmata of the minor Anatolian languages (Cuneiform and
     Hieroglyphic Luwian, Lycian A and B, Lydian, Palaic, Carian, ...) with their English meanings, from the lemma list
     pages (local copy ediana_lemmata_all.tsv). Lemmata glossed '(unknown)' are left out."""
     import unicodedata
-    p = os.path.join(LEX, "ediana_lemmata_all.tsv")
+    p = os.path.join(LEX, fname)
     if not os.path.exists(p): return None, 0
     I = collections.defaultdict(list); n = 0
     for line in open(p, encoding="utf-8"):
@@ -142,7 +147,7 @@ if __name__ == "__main__":
         if k == "transaction" and "-" in w: WIDE.setdefault(w, "LA transaction")
     for w, x in led.items():
         if x["kind"] == "place" and x["posterior"] >= .5: WIDE.setdefault(w, "LA place")
-    lists = [("Greek (Dodson)", LT.greek_index(), 5408), ("Hebrew (Strong)",) + hebrew_index(), ("Akkadian (Oracc)",) + akkadian_index(), ("Hittite (Wiktionary)",) + kaikki_index("Hittite"), ("Hittite (HPM glossed texts)",) + hittite_hpm_index(), ("Ugaritic (Wiktionary)",) + kaikki_index("Ugaritic"), ("Luwian, Lycian, Lydian, Palaic (eDiAna)",) + ediana_index()] + [(NAMES[c],) + tsv_index(c) for c in NAMES]
+    lists = [("Greek (Dodson)", LT.greek_index(), 5408), ("Hebrew (Strong)",) + hebrew_index(), ("Akkadian (Oracc)",) + akkadian_index(), ("Hittite (Wiktionary)",) + kaikki_index("Hittite"), ("Hittite (HPM glossed texts)",) + hittite_hpm_index(), ("Ugaritic (Wiktionary)",) + kaikki_index("Ugaritic"), ("Luwian, Lycian, Lydian, Palaic (eDiAna)",) + ediana_index(), ("Cuneiform Luwian (Melchert CLL 1993)",) + cll_index()] + [(NAMES[c],) + tsv_index(c) for c in NAMES]
     only = os.environ.get("ONLY")
     if only: lists = [x for x in lists if only.lower() in x[0].lower()]; prev = json.load(open(ROOT + "/data/language_hyp.json"))
     out = {"linear_a_terms": len(TA), "linear_b_terms": len(TB), "languages": {}}

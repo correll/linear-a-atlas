@@ -23,7 +23,7 @@ if __name__ == "__main__":
     LT.KEYS["commodity, material"] = LT.KEYS["commodity, material"].replace("|red)", "|red|fig|figs|fleece|hair)")
     lists = [("Greek (Dodson)", LT.greek_index(), 5408), ("Hebrew (Strong)",) + LH.hebrew_index(), ("Akkadian (Oracc)",) + LH.akkadian_index(),
              ("Hittite (Wiktionary)",) + LH.kaikki_index("Hittite"), ("Hittite (HPM glossed texts)",) + LH.hittite_hpm_index(), ("Ugaritic (Wiktionary)",) + LH.kaikki_index("Ugaritic"),
-             ("Luwian, Lycian, Lydian, Palaic (eDiAna)",) + LH.ediana_index()] + [(LH.NAMES[c],) + LH.tsv_index(c) for c in ("xhu", "ett", "elx", "sem-pro")]
+             ("Luwian, Lycian, Lydian, Palaic (eDiAna)",) + LH.ediana_index(), ("Cuneiform Luwian (Melchert CLL 1993)",) + LH.cll_index()] + [(LH.NAMES[c],) + LH.tsv_index(c) for c in ("xhu", "ett", "elx", "sem-pro")]
     T = {w.replace("₂", "₂"): f for w, f in TERMS.items()}
     out = dict(terms=len(T), fields=sorted(set(T.values())), languages={})
     for name, I, n in lists:
