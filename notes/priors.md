@@ -68,6 +68,9 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | kairo-balance | administration | KA-I-RO (and perhaps KI-RA) mean 'balance'; KU-RA and DA-I may be further words for 'total'. | Schoep 2002; Younger, Linear A Lexicon; Salgarella 2024 |  | Each is attested once or twice: too rare for our arithmetic tests |
 | adu-prefix | morphology | A-DU ('assessment') also occurs as a prefix (A-DU-RE-ZA, A-DU-KU-MI-NA). | Salgarella 2024; Davis 2026 | affixes9, morph |  |
 | heading-terms | administration | One-off words that open both sides of a tablet (A-SI-JA-KA on HT 28) act as headings or transaction terms by position. | Salgarella 2024 | roles2, roles3, docframe |  |
+| ch-transaction | administration | Cretan Hieroglyphic already had terms for 'total paid' and 'total owed', the forerunners of Linear A KU-RO and KI-RO; KI-RO means 'owed' (HT 30, 118, 123) and on HT 1 perhaps 'balance'. | Younger (Cretan Hieroglyphic transaction terms) | kiro | No Cretan Hieroglyphic corpus in our data Not testable from the texts alone. |
+| roundel-procedure | administration | A roundel was shaped first, then each transaction certified by an impression; the scribe held it while (probably two) seal owners impressed it, so writer and sealers were different people. | Rehak and Younger 1998 (Pyrgos roundel); Hallager 1996 | scribeseal, roundels | Our scribeseal result (seals carry several hands) fits writers and sealers being different people |
+| intersite-sealing | administration | Sealed containers and documents moved between Neopalatial sites (two-hole hanging nodules, ring impressions such as the Sklavokambos bull-leaping rings); Pyrgos had its own bureaucracy. | Rehak and Younger 1998 (overview); Weingarten | rings, sealcontrol |  |
 
 ## Contested
 
@@ -104,6 +107,8 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | potnia | religion | A Minoan 'mistress' (Potnia) figure can be traced in Linear A sources behind the Linear B title. | Tomas 2014 | lorenames |  |
 | vso-prepositions | syntax | If Minoan was VSO, some prefixes should be prepositional and genitives should follow their nouns. | Davis 2026, ch. 5 (universals 16-17) | morph | Fits the proposed meanings of I- 'to' and A- 'from' |
 | vowel-harmony | morphology | Suffix vowels follow the stem by vowel harmony (U-TA-I-SE beside U-TA-I-SI). | Younger 2015 | vowelagree | Our vowelagree test finds no general vowel agreement between neighbouring Linear A syllables, against a broad harmony |
+| wool-units | numbers | Cretan Hieroglyphic records wool in units of a double mina, and Linear A MA+RU derives from a Hieroglyphic sign. | Younger (Cretan Hieroglyphic wool units) |  | Not testable from the texts alone. |
+| neopalatial-politics | archaeology | Two rival models of Neopalatial political organisation (Knossos-centred state against several polities), with change in LM IA after the Thera eruption. | Rehak and Younger 1998 (overview) | answerability, sitechannels, distancedecay | Our answerability result: polities and territory need more text than exists Not testable from the texts alone. |
 
 ## Testable and not yet tested by us
 
