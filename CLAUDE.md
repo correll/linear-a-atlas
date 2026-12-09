@@ -112,7 +112,7 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
 - G1 admission: on Linear B gold, the true assignment scores at least as high as anything the search finds with
   that factor added (the step-10 test, `analysis/truth_test.py`). A factor that fails is dropped or re-specified.
 - G2 (first pass 8 Dec, `co/gate_blind_lb.py`: store's combination blind on Linear B — 90%+ right 92%, 80–90% right 73%,
-  70–80% right 85%; quote the 90%+ count) blind Linear B: the whole pipeline run on Linear B with the words made opaque, at Linear A's size and with
+  70–80% right 85%; quote the 90%+ count; 9 Dec Knossos-only variant: 90%+ right 92%, 70–80% 89%) blind Linear B: the whole pipeline run on Linear B with the words made opaque, at Linear A's size and with
   a Knossos-only (name-heavy) variant; report accuracy per level (kind, class, concept) and calibration.
 - G3 (8 Dec, `co/gate_cross_archive.py`: rates agree between Knossos and Pylos taken apart — unit lists 71/77%, list
   neighbours 81/81%, frequent persons 7/10%; no corpus outside them is usable yet: needs a key for Thebes; 9 Dec `co/cypriot_bed.py`: the Cypriot corpus gives a Greek (Marion, Kurion) vs non-Greek (Eteocypriot, Amathus) pair in one syllabary — form matching barely separates them, 1.23x vs 1.17x, so it stays excluded; next: sound profiles on the pair) second test bed, so factors are not tuned to Greek: the Cypriot syllabary (in pyaegean) and one non-Greek

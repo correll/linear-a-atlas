@@ -179,3 +179,7 @@
   sign values directly, which nothing internal can (`co/sign_variants.py`: variants fix 6 of 44). So its value is
   small for the dictionary of kinds and large for the language and the sound values; a votive bilingual adds little
   to the accounts, an account bilingual (Linear A with Linear B or cuneiform) would add to both.
+- 9 Dec (night), G2 Knossos-only variant (`G2_SITES=KN co/gate_blind_lb.py` -> `data/gate_blind_lb_kn.json`): the
+  evidence store run blind on the name-heavy Knossos archive alone (84 judged words per draw). Calibration holds:
+  90%+ right 92% (both archives: 92%), 70-80% right 89% (85%); the thin 80-90% bin 68% (73%). The store's top bin
+  does not depend on Pylos' Greek-heavy vocabulary.

@@ -14,7 +14,8 @@ import unit_lists as UL
 KINDS = ["person", "place", "transaction", "religious", "other"]
 def k5(k): return "person" if k in ("person", "title") else k if k in ("place", "transaction", "religious") else "other"
 if __name__ == "__main__":
-    keep = lambda i: i[:2] in ("KN", "PY"); K = {w: k5(k) for w, k in {**SERIES_GOLD, **GOLD}.items()}
+    SITES = tuple(_os.environ.get("G2_SITES", "KN,PY").split(","))   # G2_SITES=KN: the name-heavy Knossos-only variant
+    keep = lambda i: i[:2] in SITES; K = {w: k5(k) for w, k in {**SERIES_GOLD, **GOLD}.items()}
     docs = []; tabs = collections.defaultdict(set)
     for d in aegean.load("damos"):
         if not keep(d.id): continue
@@ -56,4 +57,4 @@ if __name__ == "__main__":
         m = (R[:, 0] >= lo) & (R[:, 0] < hi)
         if m.any(): out["bins"][f"{lo}-{min(hi, 1)}"] = dict(share=round(float(m.mean()), 3), mean_probability=round(float(R[m, 0].mean()), 3), accuracy=round(float(R[m, 1].mean()), 3))
     print(out)
-    json.dump(out, open(ROOT + "/data/gate_blind_lb.json", "w"), indent=1)
+    json.dump(out, open(ROOT + "/data/gate_blind_lb" + ("" if SITES == ("KN", "PY") else "_" + "_".join(SITES).lower()) + ".json", "w"), indent=1)
