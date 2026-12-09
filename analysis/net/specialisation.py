@@ -191,4 +191,11 @@ for name, ka, kb in (("names", ("person", "name"), ("person",)), ("terms", ("tra
         if v == v: vals.append(v)
     nt[name] = dict(HT=round(float(e), 3), KN=dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= e)), 4)))
 res["names_vs_terms_HT"] = nt; print("names/terms", nt)
+# where Haghia Triada does specialise: seals on nodules against the two families of written marks (sealmarks)
+NOD = [o for o in json.load(open(ROOT + "/data/objects.json")) if o.get("site") == "Haghia Triada" and o["object"] == "Nodule" and o.get("seal")]
+def mg(o):
+    m = (o.get("reading") or "").split("-")
+    return "*301/ZE" if ("*301" in m or "ZE" in m) else "KA/KU/SI/RO/TE" if any(x in m for x in ("KA", "KU", "SI", "RO", "TE")) else None
+sm = [(o["seal"], mg(o)) for o in NOD if mg(o)]
+res["HT_seal_vs_mark_family"] = dict(nodules=len(sm), seals=len({a for a, _ in sm}), kappa=round(float(kap_pairs(sm)), 3)); print("seals", res["HT_seal_vs_mark_family"])
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
