@@ -1,0 +1,17 @@
+[
+ {
+  "id": "answerability",
+  "area": "Method",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Which questions Linear A's text can answer: grammar type and word classes yes, polities and territory need two to four times more text",
+  "claim": "Each question was put to Linear B cut to a given multiple of Linear A's size (1,381 word tokens; whole documents drawn at random, 15-50 draws per size), with the answer known. Grammar type (Greek recognised as suffixing from affix-pair counts against shuffled pseudo-vocabularies) is found in 95% of draws at Linear A's size. Word classes from usage (integrated model, balanced accuracy beating every one of 20 label shuffles) in 90%. Whether deposits belong to the same state (same-state pairs sharing relatively more vocabulary than cross-state pairs, AUC against shuffled state labels) in 30% at Linear A's size, 76% at twice and 100% at four times. Recovering the two Pylian provinces from the tablets naming the 16 towns in 20% at Linear A's size and 60% at four times, and only through the palace's district lists. So Linear A's grammar profile and its word classes are within reach of its text; its political geography is not, and the nulls for site ties and borders (sitechannels, distancedecay) are what this power predicts. Identifying the language family by matching words of known meaning needs about 40 such terms (36% power at 20, 74% at 40; data/language_test.json).",
+  "numbers": [
+   {"label": "Grammar type (suffixing recognised), power at 0.5 / 1 / 2 / 4 x Linear A's text", "observed": "0.75 / 0.95 / 1.0 / 1.0", "control": "20 draws per size; 200 shuffled pseudo-vocabularies per draw", "kind": "control"},
+   {"label": "Word classes from usage", "observed": "0.35 / 0.9 / 1.0 / 1.0", "control": "beats all 20 label shuffles", "kind": "control"},
+   {"label": "Same state vs different state (Knossos and Pylos deposits)", "observed": "0 / 0.3 / 0.76 / 1.0", "control": "AUC p < 0.05 against 200 shuffles of state labels", "kind": "control"},
+   {"label": "Pylian provinces from the archive", "observed": "0 / 0.2 / 0.3 / 0.6", "control": "14 of 16 towns right", "kind": "control"}
+  ],
+  "sources": ["data/answerability.json", "analysis/answer/answerability.py"]
+ }
+]

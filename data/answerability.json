@@ -1,0 +1,116 @@
+{
+ "linear_a_word_tokens": 1381,
+ "draws": 15,
+ "sizes": [
+  4.0
+ ],
+ "questions": {
+  "grammar": {
+   "0.5": {
+    "power": 0.75,
+    "example": {
+     "prefix_sig": 0,
+     "suffix_sig": 4,
+     "vocab": 269
+    }
+   },
+   "1.0": {
+    "power": 0.95,
+    "example": {
+     "prefix_sig": 1,
+     "suffix_sig": 6,
+     "vocab": 486
+    }
+   },
+   "2.0": {
+    "power": 1.0,
+    "example": {
+     "prefix_sig": 0,
+     "suffix_sig": 8,
+     "vocab": 891
+    }
+   },
+   "4.0": {
+    "power": 1.0,
+    "example": {
+     "prefix_sig": 0,
+     "suffix_sig": 10,
+     "vocab": 1530
+    }
+   }
+  },
+  "classes": {
+   "0.5": {
+    "power": 0.35,
+    "example": {
+     "bal": 0.234,
+     "shuffled_max": 0.287,
+     "gold": 102
+    }
+   },
+   "1.0": {
+    "power": 0.9,
+    "example": {
+     "bal": 0.292,
+     "shuffled_max": 0.241,
+     "gold": 201
+    }
+   },
+   "2.0": {
+    "power": 1.0,
+    "example": {
+     "bal": 0.282,
+     "shuffled_max": 0.244,
+     "gold": 266
+    }
+   },
+   "4.0": {
+    "power": 1.0,
+    "example": {
+     "bal": 0.395,
+     "shuffled_max": 0.228,
+     "gold": 384
+    }
+   }
+  },
+  "territory": {
+   "0.5": {
+    "power": 0.0,
+    "example": {
+     "towns": 8
+    }
+   },
+   "1.0": {
+    "power": 0.2,
+    "example": {
+     "towns": 16,
+     "right_share": 0.938
+    }
+   },
+   "2.0": {
+    "power": 0.3,
+    "example": {
+     "towns": 13,
+     "right_share": 0.538
+    }
+   },
+   "4.0": {
+    "power": 0.6,
+    "example": {
+     "towns": 16,
+     "right_share": 0.938
+    }
+   }
+  },
+  "polity": {
+   "4.0": {
+    "power": 1.0,
+    "example": {
+     "sites": 25,
+     "auc": 0.632,
+     "p": 0.005
+    }
+   }
+  }
+ }
+}
