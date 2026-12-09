@@ -42,7 +42,9 @@ print("differs:", [(w, x["ours"], x["library"]["cues"]) for w, x in D.items() if
 # Valerio, Gordon, Davis, Pope and others; their category = kind).
 PV = collections.defaultdict(set)
 for r in json.load(open(ROOT + "/data/proposals_verdicts.json"))["rows"]:
-    PV[r["word"]].add({"person": "person", "place": "place", "transaction": "term", "religious": "religious"}.get(r["cat"], r["cat"]))
+    c = r["cat"].split(":")[0]   # proposal categories: person, recipient, place:<coords>, transaction, total, heading, formula, goods:<sign>
+    if c == "untestable": continue
+    PV[r["word"]].add({"recipient": "person", "transaction": "term", "total": "term", "heading": "term", "formula": "religious", "goods": "other"}.get(c, c))
 CC = collections.Counter(); KK = collections.defaultdict(collections.Counter)
 for w, x in D.items():
     ours = x["ours"]; pub = set(x.get("published", [])) | PV.get(w, set())
