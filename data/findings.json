@@ -4434,5 +4434,25 @@
    "analysis/net/root_pattern.py",
    "data/root_pattern.json"
   ]
+ },
+ {
+  "id": "sign34",
+  "area": "Script",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Linear B sign *34 clusters in the early Knossos deposits, as Pierini proposed; only one sign of its frequency clusters as much",
+  "claim": "Prior: Pierini (2025) proposes that *34 is a Linear A leftover whose use at Knossos shrinks after the Room of the Chariot Tablets (RCT) and the North Entrance Passage (NEP). On the DAMOS Knossos tablets with a findspot (1,627), RCT and NEP hold a third of the tablets (0.33), but 5 of the 6 tablets with *34 (exact binomial p = 0.018). The Linear B control: of 13 other syllabic signs seen on 3-12 tablets, only a2 is as concentrated (6 of 6); ra2 6 of 10, the rest 0-3 of 4-12. So the claim survives a same-frequency control, on very few tablets; a2's matching pattern suggests a wider early-Knossos spelling habit rather than a fact about *34 alone.",
+  "numbers": [
+   {
+    "label": "Tablets with *34 from RCT or NEP",
+    "observed": "5 of 6 (0.83)",
+    "control": "all tablets 0.33; same-frequency signs: a2 6/6, ra2 6/10, others 0-3",
+    "kind": "exact binomial p = 0.018; rank 2 of 14"
+   }
+  ],
+  "sources": [
+   "data/sign34_deposits.json",
+   "analysis/net/sign34_deposits.py"
+  ]
  }
 ]
