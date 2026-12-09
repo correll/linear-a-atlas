@@ -104,7 +104,9 @@ Evidence channels (each alone is what the field does now):
   for co-occurrence, heading/entry/total roles, shared seals and rings, shared people.
 Plan P7 (gates as before; every step logged as a finding with controls):
 - [~] N1 Graph: build `data/network_graph.json` (nodes and typed edges above) from existing data. (9 Dec: the pair
-      regressions in language_by_layer, desk_test, scribe_seal use the graph layers; no single graph file yet.)
+      regressions in language_by_layer, desk_test, scribe_seal use the graph layers; 9 Dec evening: single file built,
+      `net/network_graph.py` → `data/network_graph.json`: 3,163 nodes (1,735 documents, 989 words with kinds at 80%+, 53 sites,
+      10 findspots, 110 seals incl. Khania from SigLA, 101 hands, 165 commodities) and 7,687 typed edges.)
 - [x] N2 Single channels (9 Dec: analysis/net/site_channels.py, finding 'sitechannels', against): with Zakros tablets typed right (analysis/support.py!), no site pair shares more words/names/signs/goods than chance; HT–Zakros lead was an artefact of the mislabelled ZA tablets. Linear B archives the same. Lesson: site-level text networks are too thin; use them only as one channel.
 - [x] N3 Known answer (9 Dec, territory_py, archive_composition, answerability; against): on Linear B the joint model
       recovers Pylos's provinces only through the canonical district lists, and what an archive administered cannot be

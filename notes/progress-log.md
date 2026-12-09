@@ -436,3 +436,5 @@
 - 01:05Z Eteocretan checked (Wikipedia summary of Duhoux 1982 and Guarducci, IC III): five certain inscriptions, two partly unsegmented; well under 20 reliably divided word types. Below what the word-shape screen needs (80% recognition at 20 types). Eteocretan cannot be screened; noted in CLAUDE.md.
 
 - 01:20Z P6: Seals page gains 'Who sealed and who wrote: three deposits' (HT 0.24, Khania 0.44, Thebes 1.0) and a Khania seal table (seal, objects, GORILA hands, first signs; from SigLA). Checked in a headless browser: renders, no errors.
+
+- 01:35Z N1: `net/network_graph.py` writes the single heterogeneous graph (data/network_graph.json: documents, words with kinds, sites, findspots, seals incl. Khania, hands, commodities; contains/found_at/in_room/sealed_by/written_by/records edges). P0 gold: a Pylos Cn rule (word after pa-ro = person) tried and dropped - only 1 of 4 overlaps with the hand key agree (line breaks put places after pa-ro).
