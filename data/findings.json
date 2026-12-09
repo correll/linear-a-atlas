@@ -3960,62 +3960,6 @@
   ]
  },
  {
-  "id": "answerability",
-  "area": "Method",
-  "status": "holds",
-  "added": "2026-12-09",
-  "title": "Which questions Linear A's text can answer: grammar type and word classes yes, polities and territory need two to four times more text",
-  "claim": "Each question was put to Linear B cut to a given multiple of Linear A's size (1,381 word tokens; whole documents drawn at random, 15-50 draws per size), with the answer known. Grammar type (Greek recognised as suffixing from affix-pair counts against shuffled pseudo-vocabularies) is found in 95% of draws at Linear A's size. Word classes from usage (integrated model, balanced accuracy beating every one of 20 label shuffles) in 90%. Whether deposits belong to the same state (same-state pairs sharing relatively more vocabulary than cross-state pairs, AUC against shuffled state labels) in 30% at Linear A's size, 76% at twice and 100% at four times. Recovering the two Pylian provinces from the tablets naming the 16 towns in 20% at Linear A's size and 60% at four times, and only through the palace's district lists. Whether scribes keep to their own goods is visible from a quarter of Linear A's text, so the absence of commodity departments in Minoan archives (specialisation) is not a matter of size. So Linear A's grammar profile and its word classes are within reach of its text; its political geography is not, and the nulls for site ties and borders (sitechannels, distancedecay) are what this power predicts. Identifying the language family by matching words of known meaning needs about 40 such terms (36% power at 20, 74% at 40; data/language_test.json).",
-  "numbers": [
-   {
-    "label": "Grammar type (suffixing recognised), power at 0.5 / 1 / 2 / 4 x Linear A's text",
-    "observed": "0.75 / 0.95 / 1.0 / 1.0",
-    "control": "20 draws per size; 200 shuffled pseudo-vocabularies per draw",
-    "kind": "control"
-   },
-   {
-    "label": "Word classes from usage",
-    "observed": "0.35 / 0.9 / 1.0 / 1.0",
-    "control": "beats all 20 label shuffles",
-    "kind": "control"
-   },
-   {
-    "label": "Same state vs different state (Knossos and Pylos deposits)",
-    "observed": "0 / 0.3 / 0.76 / 1.0",
-    "control": "AUC p < 0.05 against 200 shuffles of state labels",
-    "kind": "control"
-   },
-   {
-    "label": "Pylian provinces from the archive",
-    "observed": "0 / 0.2 / 0.3 / 0.6",
-    "control": "14 of 16 towns right",
-    "kind": "control"
-   },
-   {
-    "label": "Whether scribes keep to their own goods (hand–commodity agreement above hand shuffles), at 1/8 / 1/4 / 1/2 / 1 x",
-    "observed": "power 1.0 from 1/4 of Linear A's text",
-    "control": "100 hand shuffles per draw, 20 draws",
-    "kind": "control"
-   },
-   {
-    "label": "One Linear B archive only, at Linear A's size (Knossos / Pylos)",
-    "observed": "grammar 0.85 / 1.00; word classes 1.00 / 0.60",
-    "control": "both archives together: 0.95 / 0.90 (20 draws each); polity needs two states and cannot be split. Kinds are mixed alike in the two keys (persons 69% / 65%); the Pylos draws carry fewer labelled words (about 135 against 160), and power for word classes falls with them — Linear A has 19 literature-free anchors, so its word classes lean on the Linear B tables (leave-one-out on Linear A: balanced accuracy 0.75 vs 0.50 for the best single channel, not significant, p 0.37)",
-    "kind": "robustness"
-   },
-   {
-    "label": "Same state, separate sites: is there a clean Linear B case?",
-    "observed": "no: Mycenae–Tiryns (same Argolid polity?) share no word types (z -1.7, 65 and 11 documents with words); Knossos–Khania (Khania under Knossos?) one (z -1.9, 9 Khania documents); both relations are debated and both samples tiny",
-    "control": "the polity power curve therefore rests on deposits within one palace against another state, a softer known answer",
-    "kind": "limitation"
-   }
-  ],
-  "sources": [
-   "data/answerability.json",
-   "analysis/answer/answerability.py"
-  ]
- },
- {
   "id": "officetest",
   "area": "Places and administration",
   "status": "holds",
@@ -4269,6 +4213,62 @@
   "sources": [
    "data/desk_test.json",
    "analysis/net/desk_test.py"
+  ]
+ },
+ {
+  "id": "answerability",
+  "area": "Method",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Which questions Linear A's text can answer: grammar type and word classes yes, polities and territory need two to four times more text",
+  "claim": "Each question was put to Linear B cut to a given multiple of Linear A's size (1,381 word tokens; whole documents drawn at random, 100 draws per size, 40 for same/different state (20 at four times), each question x size with its own seeded stream), with the answer known. Grammar type (Greek recognised as suffixing from affix-pair counts against shuffled pseudo-vocabularies) is found in 100% of draws at Linear A's size. Word classes from usage (integrated model, balanced accuracy beating every one of 20 label shuffles) in 79%. Whether deposits belong to the same state (same-state pairs sharing relatively more vocabulary than cross-state pairs, AUC against shuffled state labels) in 38% at Linear A's size, 75% at twice and 100% at four times. Recovering the two Pylian provinces from the tablets naming the 16 towns in 14% at Linear A's size and 62% at four times, and only through the palace's district lists. Whether scribes keep to their own goods is visible from a quarter of Linear A's text, so the absence of commodity departments in Minoan archives (specialisation) is not a matter of size. So Linear A's grammar profile is within reach of its text and its word classes nearly so; its political geography is not, and the nulls for site ties and borders (sitechannels, distancedecay) are what this power predicts. Identifying the language family by matching words of known meaning needs about 40 such terms (36% power at 20, 74% at 40; data/language_test.json). Corrected 11:10Z: the earlier map shared one random stream across questions and used 20 draws per size; values moved within that noise (grammar 0.95 -> 1.0, word classes 0.90 -> 0.79, same state 0.30/0.76 -> 0.38/0.75, provinces 0.20/0.60 -> 0.14/0.62).",
+  "numbers": [
+   {
+    "label": "Grammar type (suffixing recognised), power at 0.5 / 1 / 2 / 4 x Linear A's text",
+    "observed": "0.74 / 1 / 1 / 1",
+    "control": "100 draws per size; 200 shuffled pseudo-vocabularies per draw",
+    "kind": "control"
+   },
+   {
+    "label": "Word classes from usage",
+    "observed": "0.47 / 0.79 / 1 / 1",
+    "control": "beats all 20 label shuffles",
+    "kind": "control"
+   },
+   {
+    "label": "Same state vs different state (Knossos and Pylos deposits)",
+    "observed": "0.08 / 0.38 / 0.75 / 1",
+    "control": "AUC p < 0.05 against 200 shuffles of state labels",
+    "kind": "control"
+   },
+   {
+    "label": "Pylian provinces from the archive",
+    "observed": "0.04 / 0.14 / 0.4 / 0.62",
+    "control": "14 of 16 towns right",
+    "kind": "control"
+   },
+   {
+    "label": "Whether scribes keep to their own goods (hand–commodity agreement above hand shuffles), at 1/8 / 1/4 / 1/2 / 1 x",
+    "observed": "power 1.0 from 1/4 of Linear A's text",
+    "control": "100 hand shuffles per draw, 20 draws",
+    "kind": "control"
+   },
+   {
+    "label": "One Linear B archive only, at Linear A's size (Knossos / Pylos)",
+    "observed": "grammar 0.85 / 1.00; word classes 1.00 / 0.56",
+    "control": "both archives together: 1.00 / 0.79 (100 draws each); polity needs two states and cannot be split.",
+    "kind": "robustness"
+   },
+   {
+    "label": "Same state, separate sites: is there a clean Linear B case?",
+    "observed": "no: Mycenae–Tiryns (same Argolid polity?) share no word types (z -1.7, 65 and 11 documents with words); Knossos–Khania (Khania under Knossos?) one (z -1.9, 9 Khania documents); both relations are debated and both samples tiny",
+    "control": "the polity power curve therefore rests on deposits within one palace against another state, a softer known answer",
+    "kind": "limitation"
+   }
+  ],
+  "sources": [
+   "data/answerability.json",
+   "analysis/answer/answerability.py"
   ]
  }
 ]

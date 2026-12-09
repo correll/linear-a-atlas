@@ -1,6 +1,6 @@
 {
  "linear_a_word_tokens": 1381,
- "draws": 20,
+ "draws": "per point (see each entry)",
  "sizes": [
   0.125,
   0.25,
@@ -12,185 +12,208 @@
  "questions": {
   "grammar": {
    "0.5": {
-    "power": 0.75,
-    "example": {
-     "prefix_sig": 0,
-     "suffix_sig": 4,
-     "vocab": 269
-    }
-   },
-   "1.0": {
-    "power": 0.95,
+    "power": 0.74,
     "example": {
      "prefix_sig": 1,
-     "suffix_sig": 6,
-     "vocab": 486
-    }
+     "suffix_sig": 1,
+     "vocab": 251
+    },
+    "draws": 100
    },
-   "2.0": {
+   "1.0": {
     "power": 1.0,
     "example": {
      "prefix_sig": 0,
      "suffix_sig": 8,
-     "vocab": 891
-    }
-   },
-   "4.0": {
-    "power": 1.0,
-    "example": {
-     "prefix_sig": 0,
-     "suffix_sig": 10,
-     "vocab": 1530
-    }
-   }
-  },
-  "classes": {
-   "0.5": {
-    "power": 0.35,
-    "example": {
-     "bal": 0.234,
-     "shuffled_max": 0.287,
-     "gold": 102
-    }
-   },
-   "1.0": {
-    "power": 0.9,
-    "example": {
-     "bal": 0.292,
-     "shuffled_max": 0.241,
-     "gold": 201
-    }
+     "vocab": 530
+    },
+    "draws": 100
    },
    "2.0": {
     "power": 1.0,
     "example": {
-     "bal": 0.282,
-     "shuffled_max": 0.244,
-     "gold": 266
-    }
+     "prefix_sig": 2,
+     "suffix_sig": 10,
+     "vocab": 890
+    },
+    "draws": 100
    },
    "4.0": {
     "power": 1.0,
     "example": {
-     "bal": 0.395,
-     "shuffled_max": 0.228,
-     "gold": 384
-    }
+     "prefix_sig": 1,
+     "suffix_sig": 11,
+     "vocab": 1476
+    },
+    "draws": 100
    }
   },
   "territory": {
    "0.5": {
-    "power": 0.0,
+    "power": 0.04,
     "example": {
      "towns": 8
-    }
+    },
+    "draws": 100
    },
    "1.0": {
-    "power": 0.2,
+    "power": 0.14,
     "example": {
      "towns": 16,
      "right_share": 0.938
-    }
+    },
+    "draws": 100
    },
    "2.0": {
-    "power": 0.3,
-    "example": {
-     "towns": 13,
-     "right_share": 0.538
-    }
-   },
-   "4.0": {
-    "power": 0.6,
+    "power": 0.4,
     "example": {
      "towns": 16,
      "right_share": 0.938
-    }
+    },
+    "draws": 100
+   },
+   "4.0": {
+    "power": 0.62,
+    "example": {
+     "towns": 16,
+     "right_share": 0.938
+    },
+    "draws": 100
    }
   },
-  "polity": {
+  "classes": {
+   "0.5": {
+    "power": 0.47,
+    "example": {
+     "bal": 0.303,
+     "shuffled_max": 0.23,
+     "gold": 127
+    },
+    "draws": 100
+   },
+   "1.0": {
+    "power": 0.79,
+    "example": {
+     "bal": 0.299,
+     "shuffled_max": 0.233,
+     "gold": 182
+    },
+    "draws": 100
+   },
+   "2.0": {
+    "power": 1.0,
+    "example": {
+     "bal": 0.324,
+     "shuffled_max": 0.233,
+     "gold": 287
+    },
+    "draws": 100
+   },
    "4.0": {
     "power": 1.0,
     "example": {
-     "sites": 25,
-     "auc": 0.632,
-     "p": 0.005
-    }
+     "bal": 0.347,
+     "shuffled_max": 0.208,
+     "gold": 372
+    },
+    "draws": 100
+   }
+  },
+  "departments": {
+   "0.125": {
+    "power": 0.94,
+    "example": {
+     "tablets": 22,
+     "kappa": 0.966,
+     "p": 0.01
+    },
+    "draws": 100
+   },
+   "0.25": {
+    "power": 1.0,
+    "example": {
+     "tablets": 38,
+     "kappa": 0.923,
+     "p": 0.01
+    },
+    "draws": 100
    },
    "0.5": {
-    "power": 0.0,
+    "power": 1.0,
     "example": {
-     "sites": 7,
-     "auc": 0.542,
-     "p": 0.552
-    }
+     "tablets": 65,
+     "kappa": 0.908,
+     "p": 0.01
+    },
+    "draws": 100
    },
    "1.0": {
-    "power": 0.3,
+    "power": 1.0,
     "example": {
-     "sites": 8,
-     "auc": 0.688,
-     "p": 0.124
-    }
+     "tablets": 145,
+     "kappa": 0.905,
+     "p": 0.01
+    },
+    "draws": 100
    },
    "2.0": {
-    "power": 0.76,
+    "power": 1.0,
     "example": {
-     "sites": 14,
-     "auc": 0.611,
+     "tablets": 275,
+     "kappa": 0.884,
      "p": 0.01
-    }
+    },
+    "draws": 100
+   }
+  },
+  "polity": {
+   "0.5": {
+    "power": 0.08,
+    "example": {
+     "sites": 6,
+     "auc": 0.839,
+     "p": 0.08
+    },
+    "draws": 40
+   },
+   "1.0": {
+    "power": 0.38,
+    "example": {
+     "sites": 11,
+     "auc": 0.754,
+     "p": 0.01
+    },
+    "draws": 40
+   },
+   "2.0": {
+    "power": 0.75,
+    "example": {
+     "sites": 15,
+     "auc": 0.559,
+     "p": 0.144
+    },
+    "draws": 40
+   },
+   "4.0": {
+    "power": 1.0,
+    "example": {
+     "sites": 27,
+     "auc": 0.619,
+     "p": 0.005
+    },
+    "draws": 20,
+    "chunks": "STREAM=a,b,c,d x 5 draws"
    }
   },
   "polity_integrated": {
    "1.0": {
-    "power": 0.13,
+    "power": 0.15,
     "example": {
-     "sites": 9,
-     "auc": 0.728,
-     "p": 0.02
-    }
-   }
-  },
-  "departments": {
-   "0.25": {
-    "power": 1.0,
-    "example": {
-     "tablets": 47,
-     "kappa": 0.793,
-     "p": 0.01
-    }
-   },
-   "0.5": {
-    "power": 1.0,
-    "example": {
-     "tablets": 54,
-     "kappa": 0.855,
-     "p": 0.01
-    }
-   },
-   "1.0": {
-    "power": 1.0,
-    "example": {
-     "tablets": 155,
-     "kappa": 0.901,
-     "p": 0.01
-    }
-   },
-   "0.125": {
-    "power": 0.95,
-    "example": {
-     "tablets": 23,
-     "kappa": 0.692,
-     "p": 0.01
-    }
-   },
-   "2.0": {
-    "power": 1.0,
-    "example": {
-     "tablets": 304,
-     "kappa": 0.957,
-     "p": 0.01
-    }
+     "sites": 11,
+     "auc": 0.572,
+     "p": 0.169
+    },
+    "draws": 40
    }
   }
  },
@@ -201,5 +224,6 @@
    "80": 0.97
   },
   "note": "Linear B terms with a known field matched against a Greek dictionary; x = number of terms whose field is known (data/language_test.json)"
- }
+ },
+ "seeding": "own random stream per question x size x archive; PYTHONHASHSEED=0"
 }

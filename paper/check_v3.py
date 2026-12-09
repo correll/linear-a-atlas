@@ -29,10 +29,10 @@ checks = {
  "ring 23 hands": S["HT_seal_vs_mark_family"]["ring_CMS_II_6_11"]["scribes"] == 23,
  "771 nodules": S["HT_seal_vs_mark_family"]["nodules"] == 771,
  "11 multi-hand words": S["words_by_3plus_hands"]["HT"]["n"] == 11,
- "grammar 95%": A["grammar"]["1.0"]["power"] == 0.95,
- "classes 90%": A["classes"]["1.0"]["power"] == 0.9,
- "polity 30/76/100": (A["polity"]["1.0"]["power"], A["polity"]["2.0"]["power"], A["polity"]["4.0"]["power"]) == (0.3, 0.76, 1.0),
- "territory 20/60": (A["territory"]["1.0"]["power"], A["territory"]["4.0"]["power"]) == (0.2, 0.6),
+ "answerability numbers in text": all(f"{100*A[q][k]['power']:.0f}\\%" in T for q, k in (("grammar", "1.0"), ("classes", "1.0"), ("polity", "1.0"), ("polity", "2.0"), ("polity", "4.0"), ("territory", "1.0"), ("territory", "4.0"))),
+ "classes nearly answerable": f"nearly answerable at this size ({100*A['classes']['1.0']['power']:.0f}\\% of draws)" in T and A["classes"]["1.0"]["power"] < 0.8,
+ "per-archive ranges": (lambda K, P: f"{100*min(K['grammar']['1.0']['power'], P['grammar']['1.0']['power']):.0f}--{100*max(K['grammar']['1.0']['power'], P['grammar']['1.0']['power']):.0f}\\%" in T and f"{100*min(K['classes']['1.0']['power'], P['classes']['1.0']['power']):.0f}--{100*max(K['classes']['1.0']['power'], P['classes']['1.0']['power']):.0f}\\%" in T)(J("answerability_KN")["questions"], J("answerability_PY")["questions"]),
+ "departments from a quarter": A["departments"]["0.25"]["power"] >= 0.95 and "from a quarter of Linear A's text" in T,
  "ablation 0.41 vs 0.33": (C["linear_b_5fold"]["all"]["bal"], C["linear_b_5fold"]["N"]["bal"]) == (0.408, 0.33),
  "KH/ZA/Thebes in text": all(x in T for x in (f"Khania ({S['KH']['goods_kappa_one_class_per_tablet']['minoan']:.2f})", f"{abs(S['ZA']['goods_kappa_one_class_per_tablet']['minoan']):.2f}", f"Thebes ({S['KH']['goods_kappa_one_class_per_tablet']['TH']['mean']:.2f})")),
  "single offices in text": all(f"{S['HT']['goods_kappa_one_class_per_tablet'][k]['mean']:.2f}" in T for k in ("PY Room 8", "KN I3")),
@@ -46,7 +46,7 @@ checks = {
 # provenance: every number in Results, Discussion, Methods, figure captions and supplement text must match a value in
 # the paper's data files (within rounding), apart from method constants listed in ALLOW
 import re as _re
-PFILES = "persons_labeller persons_labeller_strict specialisation answerability channel_ablation affix_matched affix_inventory grammar_matched seal_control office_test desk_test litfree cypriot_profiles position_entropy sign_position vowel_position factors language_test".split()
+PFILES = "answerability_KN answerability_PY persons_labeller persons_labeller_strict specialisation answerability channel_ablation affix_matched affix_inventory grammar_matched seal_control office_test desk_test litfree cypriot_profiles position_entropy sign_position vowel_position factors language_test".split()
 ALLOW = {"1,735", "500", "400", "100", "93", "10,000", "1,700", "1,381"}  # objects, draws, pseudo-vocabularies, Thebes share (own check), permutations, intro count, tokens (own check)
 _vals = set()
 def _walk(x):

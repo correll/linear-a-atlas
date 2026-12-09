@@ -5,25 +5,28 @@
     "power": 0.85,
     "example": {
      "prefix_sig": 1,
-     "suffix_sig": 2,
-     "vocab": 416
-    }
+     "suffix_sig": 3,
+     "vocab": 439
+    },
+    "draws": 100
    }
   },
   "classes": {
    "1.0": {
     "power": 1.0,
     "example": {
-     "bal": 0.346,
-     "shuffled_max": 0.213,
-     "gold": 159
-    }
+     "bal": 0.395,
+     "shuffled_max": 0.236,
+     "gold": 165
+    },
+    "draws": 100
    }
   }
  },
  "linear_a_word_tokens": 1381,
- "draws": 20,
+ "draws": "per point (see each entry)",
  "sizes": [
   1.0
- ]
+ ],
+ "seeding": "own random stream per question x size x archive; PYTHONHASHSEED=0"
 }

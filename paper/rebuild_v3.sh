@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Rebuild everything behind paper/science-v3.pdf: data files, figures, tables, PDF, number check.
 # Usage (from the repository root):  bash paper/rebuild_v3.sh [all|data|quick|paper]
-#   all    every step below (about 25-40 min on a laptop; the answerability map dominates)
+#   all    every step below (about 20-30 min on a laptop)
 #   data   only the analysis steps
 #   quick  only the steps marked quick (< 1 min each) plus figures, tables, PDF and check
 #   paper  figures, tables, PDF and check from the existing data files
@@ -18,10 +18,27 @@ step() {  # step <quick|slow> <label> <command...>
   if [[ "$MODE" == "quick" && "$speed" != "quick" ]]; then echo "skip  $label"; return; fi
   local t0=$SECONDS; echo "run   $label"; "$@" > /dev/null; echo "done  $label ($((SECONDS - t0)) s)"
 }
-# ---- 1. answerability map (Fig. 1A): about 20-30 min in total; each question merges into data/answerability.json
-step slow "answerability: grammar, classes, territory, polity (0.5-4x)" env DRAWS=20 SIZES=0.5,1,2,4 Q=grammar,classes,territory,polity "$PY" analysis/answer/answerability.py
-step slow "answerability: integrated polity (1x)"                    env DRAWS=20 SIZES=1 Q=polity_integrated "$PY" analysis/answer/answerability.py
-step slow "answerability: departments (0.125-2x)"                     env DRAWS=20 SIZES=0.125,0.25,0.5,1,2 Q=departments "$PY" analysis/answer/answerability.py
+# ---- 1. answerability map (Fig. 1A): each question x size x archive has its own seeded stream, so points can be
+#      run separately and in any order; results merge into data/answerability.json (about 12 min in total)
+step slow "answerability: grammar 0.5-4x, 100 draws (~70 s)"          env DRAWS=100 SIZES=0.5,1,2,4 Q=grammar "$PY" analysis/answer/answerability.py
+step slow "answerability: word classes 0.5-4x, 100 draws (~90 s)"     env DRAWS=100 SIZES=0.5,1,2,4 Q=classes "$PY" analysis/answer/answerability.py
+step quick "answerability: territory 0.5-4x, 100 draws (~3 s)"       env DRAWS=100 SIZES=0.5,1,2,4 Q=territory "$PY" analysis/answer/answerability.py
+step quick "answerability: departments 0.125-2x, 100 draws (~45 s)"  env DRAWS=100 SIZES=0.125,0.25,0.5,1,2 Q=departments "$PY" analysis/answer/answerability.py
+step slow "answerability: polity 0.5-2x, 40 draws (~70 s)"            env DRAWS=40 SIZES=0.5,1,2 Q=polity "$PY" analysis/answer/answerability.py
+for c in a b c d; do  # polity at 4x: four independent chunks of 5 draws (~50 s each), merged below
+  step slow "answerability: polity 4x, chunk $c"                       env DRAWS=5 SIZES=4 Q=polity STREAM=$c OUTF="/tmp/polity4$c.json" "$PY" analysis/answer/answerability.py
+done
+if [[ "$MODE" == "all" || "$MODE" == "data" ]]; then "$PY" - <<'PYEOF'
+import json
+ch = [json.load(open(f"/tmp/polity4{c}.json"))["questions"]["polity"]["4.0"] for c in "abcd"]
+A = json.load(open("data/answerability.json"))
+A["questions"]["polity"]["4.0"] = dict(power=round(sum(x["power"] * x["draws"] for x in ch) / sum(x["draws"] for x in ch), 2), example=ch[0]["example"], draws=sum(x["draws"] for x in ch), chunks="STREAM=a,b,c,d x 5 draws")
+json.dump(A, open("data/answerability.json", "w"), indent=1, default=float)
+PYEOF
+fi
+step quick "answerability: integrated polity 1x, 40 draws (~10 s)"   env DRAWS=40 SIZES=1 Q=polity_integrated "$PY" analysis/answer/answerability.py
+step quick "answerability, Knossos only (~25 s)"                      env LBARCH=KN DRAWS=100 SIZES=1 Q=grammar,classes OUTF=data/answerability_KN.json "$PY" analysis/answer/answerability.py
+step quick "answerability, Pylos only (~25 s)"                        env LBARCH=PY DRAWS=100 SIZES=1 Q=grammar,classes OUTF=data/answerability_PY.json "$PY" analysis/answer/answerability.py
 step slow "language family power (Linear B vs Greek terms)"           "$PY" analysis/co/language_test.py
 # ---- 2. channels on blind Linear B (Fig. 1B)
 step slow "literature-free anchors"                                   "$PY" analysis/audit/litfree.py

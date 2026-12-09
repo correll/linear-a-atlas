@@ -4,26 +4,29 @@
    "1.0": {
     "power": 1.0,
     "example": {
-     "prefix_sig": 0,
-     "suffix_sig": 8,
-     "vocab": 504
-    }
+     "prefix_sig": 1,
+     "suffix_sig": 9,
+     "vocab": 513
+    },
+    "draws": 100
    }
   },
   "classes": {
    "1.0": {
-    "power": 0.6,
+    "power": 0.56,
     "example": {
-     "bal": 0.296,
-     "shuffled_max": 0.218,
-     "gold": 135
-    }
+     "bal": 0.207,
+     "shuffled_max": 0.273,
+     "gold": 155
+    },
+    "draws": 100
    }
   }
  },
  "linear_a_word_tokens": 1381,
- "draws": 20,
+ "draws": "per point (see each entry)",
  "sizes": [
   1.0
- ]
+ ],
+ "seeding": "own random stream per question x size x archive; PYTHONHASHSEED=0"
 }

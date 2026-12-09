@@ -203,7 +203,7 @@ out = dict(linear_a_word_tokens=LA_TOK, draws=R, sizes=SIZES, questions={})
 for q in Q:
     out["questions"][q] = {}
     for f in SIZES:
-        rng.seed(f"{q}:{f}:{os.environ.get('LBARCH', 'KN,PY')}")   # own stream per question, size and archive: results do not depend on what else runs
+        rng.seed(f"{q}:{f}:{os.environ.get('LBARCH', 'KN,PY')}" + (f":{os.environ['STREAM']}" if os.environ.get('STREAM') else ''))   # own stream per question, size and archive (STREAM=x adds an independent chunk for slow points): results do not depend on what else runs
         res = []
         for r in range(R):
             if q == "territory": docs = sample(PYD, f * LA_TOK)
