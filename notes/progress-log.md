@@ -139,3 +139,8 @@
   Kamilari, Tel Haror. Pattern worth keeping in view: outside the palace archives, Linear A turns up mostly on cult
   objects at peak and cave sanctuaries (Kophinas, Vrysinas, Kythera, Psykhro, Skoteino, Iouktas) and on traded
   objects far from Crete (Tel Haror, Miletos, Samothrace, Troy, Mycenae); about 20 one-object findspots remain.
+- 9 Dec (night), corrected numbers in the arithmetic: `co/corpus_corrections.load_lineara()` patches the numeral tokens
+  (HT 107 86, HT 127b 292, HT 131b 452, TY 2 84) for `co/readings.py`, `co/totals_solve.py` and `total_words.py`.
+  HT 127b now totals 292 = 156 + 72 + 24 + 15 + 11 + 14, but it is marked damaged so the totals score is unchanged
+  (9 of 32 exact by one rule, chance 0.7). Commodity labels: *304/*308 rendered 'olive oil' now fixed on 29 objects
+  (sign-by-sign alignment of the sign string with the transliteration), up from 13.

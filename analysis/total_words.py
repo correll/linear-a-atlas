@@ -9,7 +9,8 @@ import numpy as np, aegean
 from scipy.stats import binomtest
 FR = {"¹⁄₂": .5, "¹⁄₄": .25, "¹⁄₃": 1 / 3, "¹⁄₈": .125, "³⁄₄": .75, "¹⁄₁₆": 1 / 16, "¹⁄₅": .2, "≈ ¹⁄₆": 1 / 6, "³⁄₈": .375}
 per = collections.defaultdict(lambda: [0, 0]); base = [0, 0]; ex = collections.defaultdict(list)
-for d in aegean.load("lineara"):
+import sys as _sys; _sys.path.insert(0, ROOT + "/analysis/co"); from corpus_corrections import load_lineara
+for d in load_lineara():
     T = [t for t in d.tokens if t.kind.value != "separator"]
     if any(t.kind.value == "unknown" or "[" in t.text or "]" in t.text for t in T): continue
     E = []                                     # (index, word, value)

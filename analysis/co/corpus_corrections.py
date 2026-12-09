@@ -42,6 +42,19 @@ def fix(o):
         new2 = re.sub(rf"(?<![\d.]){a}(?![\d])", str(b), new, count=1)
         if new2 != new: notes.append(f"number {a} corrected to {b} (sign string and Younger's edition)"); new = new2
     return new, notes
+def patch_numbers(d):
+    """Correct the numeral tokens of an aegean document in place (same fixes as NUMBERS); returns the document."""
+    if d.id in NUMBERS:
+        a, b = NUMBERS[d.id]
+        for t in d.tokens:
+            if t.kind.value == "numeral" and t.text == str(a):
+                try: t.text = str(b)
+                except AttributeError: object.__setattr__(t, "text", str(b))
+                break
+    return d
+def load_lineara():
+    import aegean
+    return [patch_numbers(d) for d in aegean.load("lineara")]
 def apply(objs):
     log = {}
     for o in objs:

@@ -14,7 +14,8 @@ if __name__ == "__main__":
     J = lambda f: json.load(open(ROOT + "/data/" + f + ".json")); led = J("evidence")["ledger"]; TF = J("transaction_fields")
     POS = {w: x["position_class"] for w, x in TF.items() if x["position_class"] in ("total", "in-list amount", "heading term")}
     A = collections.defaultdict(list); site = {}
-    for d in aegean.load("lineara"):
+    from corpus_corrections import load_lineara
+    for d in load_lineara():
         a = re.sub(r"[a-e]$", "", d.id.split("+")[0]); site[a] = d.meta.site; A[a].append(d)
     out = {}
     for a, docs in A.items():

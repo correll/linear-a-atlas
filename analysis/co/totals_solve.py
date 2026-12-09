@@ -74,7 +74,8 @@ def score(rows, tot=None, f=ok):
     return max(per), per.index(max(per)), sum(any(f(s, v) for s in r["sums"]) for r, v in zip(rows, tot))
 if __name__ == "__main__":
     A = collections.defaultdict(list)
-    for d in aegean.load("lineara"): A[re.sub(r"[a-e]$", "", d.id.split("+")[0])].append(d)
+    from corpus_corrections import load_lineara
+    for d in load_lineara(): A[re.sub(r"[a-e]$", "", d.id.split("+")[0])].append(d)
     rows = [r for r in table(A) if any(s is not None for s in r["sums"])]
     best, bi, orc = score(rows); nbest, nbi, norc = score(rows, f=near); N = len(rows)
     rng = random.Random(1); tot = [r["total"] for r in rows]; nb = no = 0; mb = mo = 0; P = 10000
