@@ -44,7 +44,7 @@ def counts(V):
     return pre, suf
 def pseudo(V, r):
     bylen = collections.defaultdict(list)
-    for w in V: bylen[len(w)].append(list(w))
+    for w in sorted(V): bylen[len(w)].append(list(w))
     out = set()
     for L, ws in bylen.items():
         cols = [[w[i] for w in ws] for i in range(L)]
@@ -203,6 +203,7 @@ out = dict(linear_a_word_tokens=LA_TOK, draws=R, sizes=SIZES, questions={})
 for q in Q:
     out["questions"][q] = {}
     for f in SIZES:
+        rng.seed(f"{q}:{f}:{os.environ.get('LBARCH', 'KN,PY')}")   # own stream per question, size and archive: results do not depend on what else runs
         res = []
         for r in range(R):
             if q == "territory": docs = sample(PYD, f * LA_TOK)

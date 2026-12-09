@@ -54,7 +54,7 @@ def extract(docs, site_of, xy_of, nonadmin, ctx_of):
                     hands=(lambda hs, nd: "no hand" if not hs else "one hand" if len(hs) == 1 and nd > 1 else "single doc" if nd == 1 else "2" if len(hs) == 2 else "3+")({o["h"] for o in oc if o["h"]}, len({o["doc"] for o in oc})))
     nb = collections.defaultdict(list)
     for E in lists:
-        for w in set(E): nb[w].append([v for v in E if v != w])
+        for w in sorted(set(E)): nb[w].append([v for v in E if v != w])
     return F, nb
 def add_listnb(F, nb, labels):
     for w in F:
@@ -99,7 +99,7 @@ for name, c in COMBOS.items():
         add_listnb(FB, NBB, train); vals = {f: sorted({FB[w][f] for w in FB}) for f in fe}
         T, n = tables(FB, train, fe); P = probs(T, n, None, None, 0, vals, fe)
         prior = {kk: (n[kk] + 1) / (sum(n.values()) + 5) for kk in KINDS}
-        for w in test:
+        for w in sorted(test):
             rows.append((gold[w], post(FB[w], P, prior, fe)))
     res_lb[name] = score(rows); ROWS_LB[name] = rows
 res_lb["majority"] = round(max(collections.Counter(gold.values()).values()) / len(gold), 3); res_lb["words"] = len(gold)
@@ -179,16 +179,16 @@ for k in range(5):
     for j in range(5):
         it = set(inner[j]); tr2 = {w: train[w] for w in train if w not in it}; add_listnb(FB, NBB, tr2)
         T, pr = lb_tables(FB, tr2); cp = chan_post(FB, it, T, pr)
-        for w in it: Xtr.append(cp[w]); ytr.append(KI[train[w]])
+        for w in sorted(it): Xtr.append(cp[w]); ytr.append(KI[train[w]])
     w_, b_ = fit_stack(np.array(Xtr), np.array(ytr)); W_lb.append(w_)
     add_listnb(FB, NBB, train); T, pr = lb_tables(FB, train); cp = chan_post(FB, test, T, pr)
-    for w in test: rows.append((gold[w], stack_pred(cp[w], w_, b_)))
+    for w in sorted(test): rows.append((gold[w], stack_pred(cp[w], w_, b_)))
 res_stack_lb = score(rows); print("Linear B stacked", res_stack_lb, "weights", np.round(np.mean(W_lb, 0), 2))
 # Linear A: stacker fitted on all of Linear B (out-of-fold posteriors), channel tables shrunk toward Linear A anchors
 add_listnb(FB, NBB, gold); Xall, yall = [], []
 for j in range(5):
     it = set(folds[j]); tr2 = {w: gold[w] for w in gold if w not in it}; add_listnb(FB, NBB, tr2); T, pr = lb_tables(FB, tr2); cp = chan_post(FB, it, T, pr)
-    for w in it: Xall.append(cp[w]); yall.append(KI[gold[w]])
+    for w in sorted(it): Xall.append(cp[w]); yall.append(KI[gold[w]])
 w_all, b_all = fit_stack(np.array(Xall), np.array(yall)); add_listnb(FB, NBB, gold)
 rows = []
 for w, k in ANC.items():
