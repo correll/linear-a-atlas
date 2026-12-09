@@ -34,6 +34,25 @@ def build():
                         if ok(T[k].text): votes[T[k].text]["place"] += 1
     return {w: c.most_common(1)[0][0] for w, c in votes.items() if len(c) == 1}
 SERIES_GOLD = build()
+# Rare non-name words (added 9 Dec after the lexicon review): descriptive entries of the Linear B inventories of
+# vessels and furniture (PY Ta), chariots and wheels (KN Sd, Sf, So; PY Sa), armour (PY Sh) and swords (KN Ra):
+# every word standing in an entry slot (before a number or a logogram and number) describes the object (material,
+# handles, decoration, size), as Ventris and Chadwick and the later commentaries read these series. Two personal
+# names in the PY Ta headings and one fragment are left out. The 5 words that are also in the hand key are all
+# non-names there (qualifier, goods, function). Kind 'qualifier' (k5 -> other).
+def _rare_other():
+    import list_rules as LR
+    SER = re.compile(r"(PY Ta|KN S[dfo]|PY S[ah]|KN Ra) ")
+    out = {}
+    for E in LR.lists("damos", lambda i: bool(SER.match(i))):
+        for w in E:
+            if w not in ("*34-ke-u", "o-pi-ke-wi-ri-je-u") and not w.startswith("-"): out[w] = "qualifier"
+    return out
+try:
+    import sys as _s, os as _o; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "co"))
+    RARE_OTHER = _rare_other()
+except Exception as _e:
+    RARE_OTHER = {}
 if __name__ == "__main__":
     import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from lb_gold import GOLD
     c = collections.Counter(SERIES_GOLD.values()); both = [w for w in SERIES_GOLD if w in GOLD]
