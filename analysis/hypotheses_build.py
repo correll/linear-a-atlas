@@ -138,7 +138,7 @@ L = [  # from, to, relation, weight
  ("H5", "H1", "contradicts", 1), ("H3", "H2", "contradicts", 1), ("H3", "H21", "contradicts", 1),
 ]
 T = [  # future observations that would decide things
- ("T1", "A bilingual text (Linear A with Egyptian, Akkadian or Greek)", "Would fix sound values and meanings at once.", ["H1", "H5", "H2", "H4", "H6", "H8", "H17"]),
+ ("T1", "A bilingual text (Linear A with Egyptian, Akkadian or Greek)", "Would fix sound values and meanings at once. Measured: ten glossed words lift the language test's power from about 49% to 68%; for word kinds alone they add little (+1.3 settled words).", ["H1", "H5", "H2", "H4", "H6", "H8", "H17"]),
  ("T2", "A long Linear A text (200+ signs, connected prose)", "Would show grammar: inflection, prefixes, word order.", ["H19", "H23", "H6", "H4"]),
  ("T3", "A KU-RO that fails on a complete one-face tablet", "Five clean tablets already fail, but their totals may run over from another face or document; one that cannot would weaken 'total'.", ["H11", "H12", "H14", "H15"]),
  ("T4", "Libation formula in west Crete with east-Cretan spellings", "Would separate dialect from local workshop habits.", ["H22", "H7", "H2"]),
@@ -151,7 +151,7 @@ T = [  # future observations that would decide things
  ("T12", "Connected Linear A prose with a recurring verb-like word", "The only way to test word order beyond one formula.", ["H30", "H19"]),
  ("T13", "More text with P-, J- and Z-series signs in names also known from Egyptian or Greek", "Would show whether those Linear B values hold for Linear A.", ["H33", "H1", "H32"]),
  ("T14", "More offering texts from west Crete (one so far, at Nerokourou near Khania)", "Would show whether the I-/JA- formula words and DI-KI-TE are pan-Cretan or regional.", ["H7", "H19", "H8", "H22"]),
- ("T15", "Full publication of the Knossos ivory handle KN Zg 58 (six fraction signs in sequence)", "Its fraction order would decide between the proposed value systems (Schrijver 2014; Corazza et al. 2021).", ["H13", "H31"]),
+ ("T15", "Full publication of the Knossos ivory handle KN Zg 58 (six fraction signs in sequence)", "Its fraction order would decide between the proposed value systems (Schrijver 2014; Corazza et al. 2021); the totals themselves cannot (every value tried leaves 8-9 exact totals).", ["H13", "H31"]),
  ("T16", "Personnel lists outside Haghia Triada (Khania, Zakros, Phaistos) with many names", "Would show whether names ending -RE/-RU are a Cretan pattern or a Haghia Triada habit (about 60 persons, some 11 list tablets, for 80% power), and test the Greek -o adaptations.", ["H25", "H3", "H22"]),
  ("T17", "The full readings of the Knossos ivory ring and handle KN Zg 57-58 (about 119 signs on the ring, no numerals; six fraction signs in a row on the handle)", "The 2024 overview shows the ring is mostly logograms in panels (animals, vessels, textiles, hides, crops) with about 15 sign groups, a ritual inventory rather than prose, so it tests vocabulary for offerings more than word order; the handle's fraction run would test the proposed fraction values.", ["H13", "H7", "H34"]),
  ("T8", "A second object printed with Phaistos-Disc stamps", "More text is the only way to test any Disc reading.", ["H17"]),
