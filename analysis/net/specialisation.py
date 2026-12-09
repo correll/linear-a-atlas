@@ -368,3 +368,28 @@ for lb, TB in (("KN", LB["KN"]), ("PY", LB["PY"]), ("PY without Hand 1", [t for 
     pm[lb] = dict(summarise(v), share_at_or_above_minoan=round(float(np.mean(np.array(v) >= pm["HT"])), 4))
 res["persons_by_3plus_hands"] = pm; print("persons", pm)
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# format: page-like tablets only (3+ entries) in both scripts
+def entries_of(corpus, keep):
+    E = collections.Counter()
+    for d in aegean.load(corpus):
+        if not keep(d): continue
+        k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); toks = [t for t in d.tokens if t.kind.value != "separator"]
+        E[k] += sum(1 for i, t in enumerate(toks[:-1]) if t.kind.value == "word" and toks[i + 1].kind.value in ("numeral", "logogram"))
+    return E
+def keyed(corpus, keep, hand):
+    T = collections.defaultdict(lambda: [None, set(), set()])
+    for d in aegean.load(corpus):
+        if not keep(d) or not hand(d): continue
+        k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); t = T[k]; t[0] = hand(d)
+        t[2] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+    return {k: tuple(v) for k, v in T.items() if v[2]}
+EA = entries_of("lineara", lambda d: d.id.startswith("HT") and tab_kind(d)); EB = entries_of("damos", lambda d: d.id[:2] in ("KN", "PY"))
+HTk = keyed("lineara", lambda d: d.id.startswith("HT") and tab_kind(d), lambda d: d.meta.scribe)
+LBk = keyed("damos", lambda d: d.id[:2] in ("KN", "PY"), lambda d: d.meta.scribe.replace("?", "").strip() or None)
+HTp = [v for k, v in HTk.items() if EA[k] >= 3]; hcp = collections.Counter(t[0] for t in HTp); HTp = [t for t in HTp if hcp[t[0]] >= 2]
+LBp = [v for k, v in LBk.items() if EB[k] >= 3]
+pk = kappa_goods(HTp, 300); vals = [kappa_goods(M, 10) for M in (matched(LBp, profile(HTp)) for _ in range(100)) if M]
+res["page_tablets_only"] = dict(HT=dict(tablets=len(HTp), hands=len({t[0] for t in HTp}), kappa=round(pk, 3)), LB_pages=dict(tablets=len(LBp), hands=len({t[0] for t in LBp})),
+                                LB_matched=dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= pk)), 4)) if vals else None)
+print("pages", res["page_tablets_only"])
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)

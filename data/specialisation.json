@@ -74,24 +74,24 @@
      "p95": 0.217
     },
     "ratio": {
-     "mean": 40.212,
+     "mean": 40.183,
      "p5": 7.305,
      "p95": 98.179
     },
-    "share_at_or_below_minoan": 0.389
+    "share_at_or_below_minoan": 0.387
    },
    "PY": {
     "excess": {
      "mean": 0.135,
      "p5": 0.038,
-     "p95": 0.296
+     "p95": 0.297
     },
     "ratio": {
-     "mean": 15.324,
+     "mean": 15.286,
      "p5": 4.993,
      "p95": 33.516
     },
-    "share_at_or_below_minoan": 0.205
+    "share_at_or_below_minoan": 0.206
    }
   },
   "goods": {
@@ -254,24 +254,24 @@
      "p95": 0.061
     },
     "ratio": {
-     "mean": 4.917,
+     "mean": 4.971,
      "p5": 0.0,
-     "p95": 15.284
+     "p95": 15.355
     },
-    "share_at_or_below_minoan": 0.65
+    "share_at_or_below_minoan": 0.649
    },
    "PY": {
     "excess": {
      "mean": 0.081,
      "p5": 0.0,
-     "p95": 0.388
+     "p95": 0.389
     },
     "ratio": {
-     "mean": 11.268,
-     "p5": 0.886,
-     "p95": 42.17
+     "mean": 11.219,
+     "p5": 0.902,
+     "p95": 41.748
     },
-    "share_at_or_below_minoan": 0.061
+    "share_at_or_below_minoan": 0.059
    },
    "TH": {
     "excess": {
@@ -280,9 +280,9 @@
      "p95": 0.152
     },
     "ratio": {
-     "mean": 13.632,
-     "p5": 2.673,
-     "p95": 32.15
+     "mean": 13.668,
+     "p5": 2.67,
+     "p95": 32.158
     },
     "share_at_or_below_minoan": 0.0
    },
@@ -290,14 +290,14 @@
     "excess": {
      "mean": 0.115,
      "p5": -0.0,
-     "p95": 0.359
+     "p95": 0.361
     },
     "ratio": {
-     "mean": 11.284,
-     "p5": 0.855,
+     "mean": 11.04,
+     "p5": 0.927,
      "p95": 40.594
     },
-    "share_at_or_below_minoan": 0.056
+    "share_at_or_below_minoan": 0.055
    },
    "KN I3": {
     "excess": {
@@ -530,9 +530,9 @@
      "p95": 0.102
     },
     "ratio": {
-     "mean": 6.864,
+     "mean": 7.156,
      "p5": 0.0,
-     "p95": 20.146
+     "p95": 19.508
     },
     "share_at_or_below_minoan": 0.87
    },
@@ -543,11 +543,11 @@
      "p95": 0.214
     },
     "ratio": {
-     "mean": 6.866,
+     "mean": 6.886,
      "p5": 0.0,
-     "p95": 21.714
+     "p95": 21.845
     },
-    "share_at_or_below_minoan": 0.728
+    "share_at_or_below_minoan": 0.729
    },
    "TH": {
     "excess": {
@@ -556,22 +556,22 @@
      "p95": 0.2
     },
     "ratio": {
-     "mean": 4.295,
+     "mean": 4.421,
      "p5": 0.0,
-     "p95": 14.52
+     "p95": 16.233
     },
     "share_at_or_below_minoan": 0.808
    },
    "MY": {
     "excess": {
-     "mean": 0.126,
+     "mean": 0.129,
      "p5": 0.085,
-     "p95": 0.182
+     "p95": 0.192
     },
     "ratio": {
-     "mean": 8.497,
-     "p5": 3.307,
-     "p95": 15.091
+     "mean": 9.175,
+     "p5": 4.076,
+     "p95": 16.429
     },
     "share_at_or_below_minoan": 0.0
    },
@@ -582,11 +582,11 @@
      "p95": 0.269
     },
     "ratio": {
-     "mean": 6.151,
+     "mean": 5.99,
      "p5": 0.0,
-     "p95": 19.265
+     "p95": 17.75
     },
-    "share_at_or_below_minoan": 0.523
+    "share_at_or_below_minoan": 0.522
    },
    "KN I3": {
     "excess": {
@@ -1132,6 +1132,23 @@
    "p5": 0.0,
    "p95": 1.05,
    "share_at_or_above_minoan": 0.0
+  }
+ },
+ "page_tablets_only": {
+  "HT": {
+   "tablets": 29,
+   "hands": 9,
+   "kappa": 0.092
+  },
+  "LB_pages": {
+   "tablets": 248,
+   "hands": 52
+  },
+  "LB_matched": {
+   "mean": 0.553,
+   "p5": 0.235,
+   "p95": 0.854,
+   "share_at_or_below_minoan": 0.0
   }
  }
 }
