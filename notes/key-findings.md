@@ -15,6 +15,10 @@ Each links to its finding on the site (Evidence → Findings) and its data file.
    `affixes9`: A-, I-, -TI, -TE, -JA; JA- only in the formula); no small set of favourite endings (`endingspread`);
    no vowel harmony (`vowelagree`); e at word ends, o rare (`vowelposition`). On the Greek / Eteocypriot pair in the
    Cypriot syllabary the vowel profile separates the languages and puts Linear A with the non-Greek side (`cypriotbed`).
+   Method transfer (9 Dec, `cypriottransfer`, `spellingconvention`): on the Cypriot syllabary the word-ending test
+   tells Greek from Eteocypriot from 75 word types (94%) once the dead -e spelling of final consonants is aligned,
+   and fails as written; Linear A's endings are not piled up as a dead-vowel spelling would make them (ending
+   entropy -0.24 vs -1.96), so that convention does not explain them; Table S3 of v3.
 2. **Knossos Linear B kept Minoan names and Hellenised them.** Minoan -U answered by Greek -o in thirteen pairs, eight
    times chance; Pylos shows no such effect (`greekadaptation`, `knossosnames`). The firmest bridge between the scripts.
 3. **A calibrated dictionary of word kinds.** Usage predicts kind (`roles3`, `factors`); calibrated blind on Linear B

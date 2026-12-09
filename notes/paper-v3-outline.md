@@ -15,6 +15,9 @@
    Stress-tested 09:20Z: ending gap 0.69 (95% lower bound 0.40) over signs, any sign set, any sign left out, in
    accounts and formulae alike; the prefix balance comes from the accounts (1.12 vs 0.39); formula words begin
    with different signs than account words (0.24 vs 0.66, not a size or repeated-word effect).
+   Third script (12:20Z): the ending test separates Cypriot Greek from Eteocypriot from 75 word types once the
+   dead -e spelling is aligned (fails as written); Linear A is not a dead-vowel spelling (ending entropy -0.24 vs
+   -1.96). Table S3; Discussion cites it as the method's transfer.
 4. Negative and corrected: site ties (artefact of mislabelled Zakros tablets), distance decay, dialects, archive
    composition, provinces without lists — all logged as 'against'.
 5. Draft: paper/science-v3.tex/.pdf (11 pp), Tables S1/S2 and number checker generated from data; v2 untouched.

@@ -70,7 +70,7 @@ step quick "genre x site (~15 s)"                                     env NPERM=
 # ---- 5. paper
 if [[ "$MODE" != "data" ]]; then
   cd paper
-  for f in fig_answer fig_spec fig3_matched fig_method table_spec table_affix; do "$PY" "$f.py" > /dev/null && echo "built $f"; done
+  for f in fig_answer fig_spec fig3_matched fig_method table_spec table_affix table_transfer; do "$PY" "$f.py" > /dev/null && echo "built $f"; done
   pdflatex -interaction=nonstopmode science-v3.tex > /dev/null; pdflatex -interaction=nonstopmode science-v3.tex > /dev/null
   echo "built science-v3.pdf"; cd ..
   "$PY" paper/check_v3.py
