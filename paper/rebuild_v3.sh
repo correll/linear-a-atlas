@@ -61,6 +61,7 @@ step slow "position entropy"                                          "$PY" anal
 step slow "vowel position (~115 s)"                                       "$PY" analysis/vowel_position.py
 step slow "Cypriot profiles"                                          "$PY" analysis/co/cypriot_profiles.py
 step quick "Cypriot transfer of the grammar tests, 10,000 draws (~55 s)" env NRES=10000 NPSEUDO=100 "$PY" analysis/net/cypriot_transfer.py
+step quick "spelling convention of word ends, 10,000 draws (~10 s)"  env NRES=10000 "$PY" analysis/net/spelling_convention.py
 step slow "word-kind factors"                                         "$PY" analysis/co/factors.py
 # ---- robustness reported in the findings (not quoted in the paper)
 step quick "grammar stress tests (~15 s)"                             "$PY" analysis/net/grammar_robust.py

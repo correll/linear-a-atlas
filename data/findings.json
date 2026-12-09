@@ -4306,5 +4306,31 @@
    "data/cypriot_transfer.json",
    "analysis/net/cypriot_transfer.py"
   ]
+ },
+ {
+  "id": "spellingconvention",
+  "area": "Language",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Linear A does not look like a dead-vowel spelling of word ends, though it favours consonant+e signs at word end",
+  "claim": "The word-ending test fails on Cypriot Greek as written because Cypriot spells word-final consonants with a dead -e syllable (cypriottransfer). Can the data tell whether Linear A did the same? At 100 word types (10,000 draws), a dead-vowel spelling piles endings onto a few consonant+e signs: Cypriot Greek as written has ending entropy -1.96 bits (5-95%: -2.21 to -1.71), 53% of its final syllables are consonant+e, 3.8 times their share elsewhere. Without that convention, endings are less concentrated and C+e is not favoured: Cypriot Greek with dead -e dropped -0.89 and 0.62x, Eteocypriot -0.81 and 0.99x, Linear B Knossos -1.06 and 0.76x, Pylos -0.95 and 0.84x. Linear A's endings are not piled up at all (-0.24; -0.54 to 0.06), which rules out a Cypriot-style dead-vowel spelling as the source of its unlike-Greek endings; but consonant+e signs are 2.2 times (1.4-3.6) commoner at its word ends than elsewhere (21% of final syllables), between the two conventions. So the known alternative convention is excluded, not every possible one.",
+  "numbers": [
+   {
+    "label": "Ending entropy at 100 word types",
+    "observed": "Linear A -0.24 (-0.54 to 0.06)",
+    "control": "Cypriot Greek as written -1.96; dead -e dropped -0.89; Eteocypriot -0.81; Knossos -1.06; Pylos -0.95",
+    "kind": "matched resampling (10,000)"
+   },
+   {
+    "label": "Consonant+e at word end vs elsewhere",
+    "observed": "Linear A 2.2x (1.4-3.6); 21% of finals",
+    "control": "Cypriot Greek as written 3.8x (53%); without dead -e 0.62x; Eteocypriot 0.99x; Linear B 0.76-0.84x",
+    "kind": "matched resampling (10,000)"
+   }
+  ],
+  "sources": [
+   "data/spelling_convention.json",
+   "analysis/net/spelling_convention.py"
+  ]
  }
 ]

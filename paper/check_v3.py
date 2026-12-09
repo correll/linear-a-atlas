@@ -5,6 +5,7 @@ T = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "science-v3.te
 S, A, C = J("specialisation"), J("answerability")["questions"], J("channel_ablation"); AM = J("affix_matched"); GM = J("grammar_matched"); SC = J("seal_control"); OT = J("office_test"); DT = J("desk_test"); PL = J("persons_labeller"); PLS = J("persons_labeller_strict")
 def f2(x): return f"{x:.2f}".replace("-", "$-") if x < 0 else f"{x:.2f}"
 checks = {
+ "spelling convention": (lambda R: f"Cypriot Greek at 100 word types" in T and f"({R['Linear A']['at_m']['ending_entropy']['mean']:.2f}; 5--95".replace("(-", "($-$") in T and R["Linear A"]["at_m"]["ending_entropy"]["p5"] > R["Cypriot Greek, as written"]["at_m"]["ending_entropy"]["p95"])(J("spelling_convention")["corpora"]),
  "Cypriot transfer": (lambda R: f"$\\rho={R['full_corpus']['Greek (Marion, Kurion)']['final_dropped_dead_e']:.2f}$ against {R['full_corpus']['Eteocypriot (Amathus)']['final_dropped_dead_e']:.2f}" in T and R["size_curve"]["100"]["final_dropped_dead_e"]["power_greek_higher"] >= 0.95 and R["size_curve"]["100"]["final"]["power_greek_higher"] < 0.5)(J("cypriot_transfer")),
  "sign position rho in text": (lambda SP: f"$\\rho={SP['initial']['rho']:.2f}$ on the whole corpora" in T and f"does not ($\\rho={SP['final']['rho']:.2f}$)" in T and SP["initial"]["p"] < 0.001)(J("sign_position")["tests"]),
  "persons, same labeller": f'against {PL["KN_labelled_by_PY"]["persons"]["mean"]:.2f} at Knossos (no draw as high) and {PL["PY_labelled_by_KN"]["persons"]["mean"]:.2f} at Pylos' in T and PL["KN_labelled_by_PY"]["persons"]["share_at_or_above_HT"] == 0 and PL["PY_labelled_by_KN"]["persons"]["share_at_or_above_HT"] < 0.05,
@@ -48,7 +49,7 @@ checks = {
 # provenance: every number in Results, Discussion, Methods, figure captions and supplement text must match a value in
 # the paper's data files (within rounding), apart from method constants listed in ALLOW
 import re as _re
-PFILES = "cypriot_transfer answerability_KN answerability_PY persons_labeller persons_labeller_strict specialisation answerability channel_ablation affix_matched affix_inventory grammar_matched seal_control office_test desk_test litfree cypriot_profiles position_entropy sign_position vowel_position factors language_test".split()
+PFILES = "spelling_convention cypriot_transfer answerability_KN answerability_PY persons_labeller persons_labeller_strict specialisation answerability channel_ablation affix_matched affix_inventory grammar_matched seal_control office_test desk_test litfree cypriot_profiles position_entropy sign_position vowel_position factors language_test".split()
 ALLOW = {"1,735", "500", "400", "100", "93", "10,000", "1,700", "1,381"}  # objects, draws, pseudo-vocabularies, Thebes share (own check), permutations, intro count, tokens (own check)
 _vals = set()
 def _walk(x):

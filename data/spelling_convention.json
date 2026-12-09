@@ -1,0 +1,156 @@
+{
+ "m_word_types": 100,
+ "draws": 10000,
+ "corpora": {
+  "Cypriot Greek, as written": {
+   "word_types": 154,
+   "full": {
+    "ending_entropy": -1.926,
+    "final_ce_share": 0.532,
+    "ce_final_over_other": 3.77
+   },
+   "at_m": {
+    "ending_entropy": {
+     "mean": -1.956,
+     "p5": -2.208,
+     "p95": -1.712
+    },
+    "final_ce_share": {
+     "mean": 0.533,
+     "p5": 0.49,
+     "p95": 0.58
+    },
+    "ce_final_over_other": {
+     "mean": 3.814,
+     "p5": 3.19,
+     "p95": 4.555
+    }
+   }
+  },
+  "Cypriot Greek, dead -e dropped": {
+   "word_types": 149,
+   "full": {
+    "ending_entropy": -0.854,
+    "final_ce_share": 0.094,
+    "ce_final_over_other": 0.61
+   },
+   "at_m": {
+    "ending_entropy": {
+     "mean": -0.891,
+     "p5": -1.06,
+     "p95": -0.728
+    },
+    "final_ce_share": {
+     "mean": 0.094,
+     "p5": 0.07,
+     "p95": 0.12
+    },
+    "ce_final_over_other": {
+     "mean": 0.623,
+     "p5": 0.419,
+     "p95": 0.837
+    }
+   }
+  },
+  "Eteocypriot": {
+   "word_types": 106,
+   "full": {
+    "ending_entropy": -0.797,
+    "final_ce_share": 0.066,
+    "ce_final_over_other": 0.98
+   },
+   "at_m": {
+    "ending_entropy": {
+     "mean": -0.809,
+     "p5": -0.896,
+     "p95": -0.73
+    },
+    "final_ce_share": {
+     "mean": 0.066,
+     "p5": 0.05,
+     "p95": 0.07
+    },
+    "ce_final_over_other": {
+     "mean": 0.985,
+     "p5": 0.81,
+     "p95": 1.165
+    }
+   }
+  },
+  "Linear B KN": {
+   "word_types": 1440,
+   "full": {
+    "ending_entropy": -0.994,
+    "final_ce_share": 0.124,
+    "ce_final_over_other": 0.74
+   },
+   "at_m": {
+    "ending_entropy": {
+     "mean": -1.058,
+     "p5": -1.36,
+     "p95": -0.766
+    },
+    "final_ce_share": {
+     "mean": 0.125,
+     "p5": 0.07,
+     "p95": 0.18
+    },
+    "ce_final_over_other": {
+     "mean": 0.755,
+     "p5": 0.426,
+     "p95": 1.148
+    }
+   }
+  },
+  "Linear B PY": {
+   "word_types": 1817,
+   "full": {
+    "ending_entropy": -0.849,
+    "final_ce_share": 0.184,
+    "ce_final_over_other": 0.83
+   },
+   "at_m": {
+    "ending_entropy": {
+     "mean": -0.952,
+     "p5": -1.219,
+     "p95": -0.693
+    },
+    "final_ce_share": {
+     "mean": 0.185,
+     "p5": 0.12,
+     "p95": 0.25
+    },
+    "ce_final_over_other": {
+     "mean": 0.84,
+     "p5": 0.547,
+     "p95": 1.174
+    }
+   }
+  },
+  "Linear A": {
+   "word_types": 785,
+   "full": {
+    "ending_entropy": -0.009,
+    "final_ce_share": 0.21,
+    "ce_final_over_other": 2.19
+   },
+   "at_m": {
+    "ending_entropy": {
+     "mean": -0.236,
+     "p5": -0.543,
+     "p95": 0.061
+    },
+    "final_ce_share": {
+     "mean": 0.21,
+     "p5": 0.15,
+     "p95": 0.27
+    },
+    "ce_final_over_other": {
+     "mean": 2.297,
+     "p5": 1.375,
+     "p95": 3.563
+    }
+   }
+  }
+ }
+}
