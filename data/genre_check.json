@@ -1,0 +1,120 @@
+{
+ "vocab": {
+  "accounts": 590,
+  "formulae": 208
+ },
+ "initial": {
+  "accounts": 0.661,
+  "formulae": 0.237,
+  "formulae_top10_removed": 0.241,
+  "top10": [
+   "SI-RU-TE",
+   "JA-SA-SA-RA-ME",
+   "I-PI-NA-MA",
+   "U-NA-KA-NA-SI",
+   "JA-SA",
+   "I-DA",
+   "NU-RO",
+   "I-JA",
+   "JA-SI",
+   "SA-SA-RA-ME"
+  ],
+  "top10_share_of_formula_word_uses": 0.155,
+  "formulae_document_weighted": 0.179,
+  "accounts_document_weighted": 0.57,
+  "accounts_drawn_to_formula_size": {
+   "resamples": 10000,
+   "mean": 0.604,
+   "p5": 0.479,
+   "p95": 0.714,
+   "share_at_or_below_formulae": 0.0,
+   "share_at_or_below_formulae_top10_removed": 0.0
+  }
+ },
+ "balance": {
+  "accounts": {
+   "vocab": 590,
+   "prefix_pairs": 57,
+   "suffix_pairs": 66,
+   "prefix_enrichment": 1.92,
+   "suffix_enrichment": 1.72,
+   "balance": 1.116,
+   "linear_b": {
+    "draws": 200,
+    "mean": 0.394,
+    "p5": 0.218,
+    "p95": 0.634,
+    "share_at_or_above_linear_a": 0.0
+   }
+  },
+  "formulae": {
+   "vocab": 208,
+   "prefix_pairs": 9,
+   "suffix_pairs": 23,
+   "prefix_enrichment": 2.91,
+   "suffix_enrichment": 3.94,
+   "balance": 0.74,
+   "linear_b": {
+    "draws": 200,
+    "mean": 0.336,
+    "p5": 0.0,
+    "p95": 0.747,
+    "share_at_or_above_linear_a": 0.055
+   }
+  },
+  "accounts_drawn_to_formula_size": {
+   "draws": 200,
+   "mean": 1.328,
+   "p5": 0.538,
+   "p95": 2.658,
+   "share_at_or_above_formulae": 0.815
+  }
+ },
+ "initial_shift_by_sign": {
+  "signs": 41,
+  "more_initial_in_formulae": [
+   [
+    "TO",
+    0.26
+   ],
+   [
+    "PU2",
+    0.2
+   ],
+   [
+    "KE",
+    0.19
+   ],
+   [
+    "TU",
+    0.17
+   ],
+   [
+    "TA",
+    0.17
+   ]
+  ],
+  "less_initial_in_formulae": [
+   [
+    "WA",
+    -0.29
+   ],
+   [
+    "SA",
+    -0.4
+   ],
+   [
+    "PA",
+    -0.4
+   ],
+   [
+    "QA",
+    -0.45
+   ],
+   [
+    "KU",
+    -0.54
+   ]
+  ]
+ }
+}

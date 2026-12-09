@@ -1,0 +1,16 @@
+[
+ {
+  "id": "genrecheck",
+  "area": "Language",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Formula words begin with different signs than account words; the prefix result comes from the accounts",
+  "claim": "Which signs begin words agrees with Greek in the Linear A accounts (rho 0.66 against Knossos) but not in the formulae and other inscribed objects (0.24). This is not a small-vocabulary or repeated-word effect: account vocabularies drawn down to the formula vocabulary's 208 word types give 0.60 (5-95%: 0.48-0.71; none of 10,000 as low); removing the ten commonest formula words (15.5% of formula word uses) leaves 0.24, and weighting by documents gives 0.18. Signs such as KU, QA, PA and SA, frequent word-initials in the accounts, rarely begin formula words. The prefix/suffix balance does not come from the formulae: the accounts alone give 1.12 against 0.39 (5-95%: 0.22-0.63) for Linear B drawn to the same 590 word types (no draw as high), while the formulae give 0.74 with too few pairs to separate from Linear B at their size (5.5% of draws as high; accounts drawn to the formula size give 0.54-2.66). Caveat: Linear B has no formula genre, so the formulae are compared with administrative Greek.",
+  "numbers": [
+   {"label": "Word-initial rho vs Knossos", "observed": "formulae 0.24; accounts 0.66", "control": "accounts drawn to formula size 0.60 (0.48-0.71), 0 of 10,000 as low; top-10 formula words removed 0.24; document-weighted 0.18", "kind": "resampling"},
+   {"label": "Prefix/suffix balance, accounts", "observed": "1.12 (590 types)", "control": "Linear B matched 0.39 (0.22-0.63), 0 of 200 as high", "kind": "matched"},
+   {"label": "Prefix/suffix balance, formulae", "observed": "0.74 (208 types; 9 prefix pairs)", "control": "Linear B matched 0.34 (0.00-0.75), 5.5% as high: uninformative", "kind": "matched"}
+  ],
+  "sources": ["data/genre_check.json", "analysis/net/genre_check.py", "data/grammar_robust.json", "data/affix_matched.json"]
+ }
+]
