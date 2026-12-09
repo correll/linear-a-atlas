@@ -44,3 +44,27 @@ HAND = {
  "HT45a": dict(note="Uchitel 2006: the ship *86 and the 'table' *318 each followed by the 'double bow' *305 mark groups of personnel; the table may stand for a female occupation (perhaps cooks), the double bow for an age group.", agrees="partly", corrections="Our annotation leaves *86, *318 and *305 unread; the readings are proposals by one author."),
  "HT45b": dict(note="As side a: *318 *305 7, a group of personnel by Uchitel's reading (2006).", agrees="partly", corrections=""),
 }
+
+# ---- Second pass against Younger's online edition (Linear A Texts in phonetic transcription, 2024 version on
+# academia.edu, after GORILA), 9 Dec 2026. Younger's notes settle several of the reading differences above.
+Y = "Younger 2024 (online edition after GORILA)"
+def _set(k, note_add=None, agrees=None, corrections=None):
+    h = HAND[k]
+    if note_add: h["note"] += " " + note_add
+    if agrees is not None: h["agrees"] = agrees
+    if corrections is not None: h["corrections"] = corrections
+_set("HT27a", f"{Y} reads KU-RO 335 and the ]50 after the men's 90, as our corpus does; the surviving numbers of the list now add to 322, so KU-RO totalled numbers partly lost. Side b may be a separate section.",
+     agrees=True, corrections="None in our corpus: it follows GORILA as Younger does. Uchitel's table (KU-RO 355, no 50) is the outlier. Our sum check fails because numbers are lost, not because the corpus is wrong.")
+_set("HT127b", f"{Y}: KU 72, *301 11, KI+ME 15, then an erased 14, and KU-RO 292, which totals the section including the first KU-RO 156 and the erased entry (156 + 72 + 24 + 15 + 11 + 14 = 292).",
+     agrees="partly", corrections="Our corpus reads the final KU-RO as 291; Younger and Uchitel give 292, which the entries make. KU 72 and *301 agree with Younger (Uchitel's 82 and TI+A are his readings). Our sum check wrongly includes NE 13 from side a's last line.")
+_set("HT122b", f"{Y} reads PO-TO-KU-RO 97 and explains it as 65 + 31 + 1, so the grand total includes one entry outside the two totals. He takes the tablet as a list of places contributing groups of personnel.",
+     agrees=True, corrections="None: our corpus reads 97 as GORILA and Younger do; Gordon's 96 is the outlier.")
+_set("HT102", f"{Y} reads the total as 1060 and suggests that WI marks an entry as absent; then the other numbers make exactly 1060. Uchitel instead restores a lost 10 (1060[+10] = 1070). Both explain the gap.",
+     agrees="partly", corrections="Two published explanations for our mismatch: a restored 10 (Uchitel) or WI 10 not counted (Younger).")
+_set("HT94a", f"{Y} notes that the numbers of the first list really total 111, against KU-RO 110, as our check found; the second list (SA-RA₂ with rations) has lost lines.",
+     agrees=True, corrections="Our 111 against 110 is confirmed by Younger; a scribal difference, not a reading error. *86 as sailors remains Uchitel's proposal.")
+_set("ZA15b", f"{Y}: the entries of a.1-5 total 78½, answering to KU-RO 78; a.6 to b.1 total 17, answering to the wine sign with RA, 17. Schoep (2002) gives the total of a and b.1 as 95½.",
+     agrees=True, corrections="Our observation that the two totals together match the entries is published (Schoep 2002; Younger). Not new.")
+_set("ZA8", f"{Y}: the numbers and fractions add to almost 13 (12 59/60); there is no KU-RO on the tablet.", agrees=True)
+_set("KNZf31", f"{Y}: found in a tomb at Mavrospelio (LM IA); the back of the pin has a row of crocus flowers. DA-DU-MI-NE might also be read DA-KU-MI-NE.", agrees=True)
+_set("HT88", f"{Y} notes FIC KI-KI-NA as one of very few cases of a word following a logogram, which supports the commodity reading.")
