@@ -37,6 +37,9 @@ if __name__ == "__main__":
     led = J("evidence")["ledger"]; O = {o["id"]: o for o in J("objects")}; R = J("readings"); FORM = {x["form"]: x["canon"] for x in J("formula")}
     for x in J("formula_slots"):
         for v in x.get("variants", {}): FORM.setdefault(v, x["word"])
+    EDC = J("edition_check"); NUMC = J("numeral_check")
+    from edition_notes import Y as EDN
+    SEALN = collections.Counter(v["seal"].split(" =")[0] for v in EDC.values() if v.get("seal"))
     LIT = J("literature_readings"); LV = {"secure": 4, "perhaps": 3, "pair": 3, "proposed": 1}
     SECURE_KURO = {"HT9a", "HT9b", "HT11a", "HT11b", "HT13", "HT25a", "HT25b", "HT85a", "HT88", "HT89", "HT94a", "HT94b", "HT104", "HT117a", "HT118", "HT123+124a", "HT127b", "PH(?)31a", "ZA15b"}
     props = collections.defaultdict(list)
@@ -88,7 +91,20 @@ if __name__ == "__main__":
         if not toks: continue
         score = round(sum(scored) / (4 * len(scored)), 3) if scored else None
         colour = "grey" if score is None else COL[min(4, int(score * 5))] if score < 1 else "green"
-        notes = []; a = re.sub(r"[a-e]$", "", d.id.split("+")[0]); words = [t for t in T if t.kind.value == "word" and "-" in t.text]
+        notes = []
+        ed = EDC.get(d.id)
+        if ed:
+            meta = ", ".join(x for x in (ed["gorila"], ed["scribe"], f"Schoep 2002 type {ed['schoep_type']}" if ed["schoep_type"] else None) if x)
+            if ed["our_words_not_in_edition"]: notes.append(dict(text=f"Compared with Younger's edition ({meta}): {', '.join(ed['our_words_not_in_edition'])} not found in that form there (often a notation difference for ligatures and vessel signs; otherwise a reading difference).", finding=None))
+            elif ed["n_our_words"]: notes.append(dict(text=f"Compared with Younger's edition ({meta}): all {ed['n_our_words']} words agree.", finding=None))
+        if ed and ed.get("seal"):
+            n_same = SEALN[ed["seal"].split(" =")[0]] - 1
+            notes.append(dict(text=f"Sealed with seal {ed['seal']} (Younger's edition, after GORILA){'; the same seal marks ' + str(n_same) + ' other sealings in the edition' if n_same else ''}.", finding=None))
+        ek = (ed or {}).get("edition_id") or re.sub(r"[a-e]$", "", d.id)
+        if ek in EDN: notes.append(dict(text="Younger's commentary (summarised): " + EDN[ek], finding=None))
+        if d.id in NUMC:
+            nc = NUMC[d.id]; notes.append(dict(text=f"Numbers: the transliteration has {nc['reading_only'] or 'nothing'} where the sign string has {nc['glyphs_only'] or 'nothing'}; one of the two fields of our corpus is wrong." + ((" Younger's edition has " + str(ed["numbers_edition"]["glyph_values_in_edition"]) + ", as the sign string: the transliteration is wrong.") if ed and ed.get("numbers_edition", {}).get("glyph_values_in_edition") and not ed["numbers_edition"]["reading_values_in_edition"] else ""), finding=None))
+        a = re.sub(r"[a-e]$", "", d.id.split("+")[0]); words = [t for t in T if t.kind.value == "word" and "-" in t.text]
         ones = sum(1 for i, t in enumerate(T[:-1]) if t.kind.value == "word" and T[i + 1].kind.value == "numeral" and T[i + 1].text == "1")
         if ones >= 3: notes.append(dict(text=f"A list of {ones} entries with 1 each: individuals (persons or their designations).", finding="kiro"))
         for c in (R.get(a, {}).get("sums") or []) if d.id == a or d.id.endswith(("a", "b")) and any(t.text == "KU-RO" for t in T) else []:
@@ -107,7 +123,7 @@ if __name__ == "__main__":
         dmg = sum(1 for t in toks if t["c"] == "grey")
         cs = sorted(cited.get(d.id, []), reverse=True)
         out[d.id] = dict(site=d.meta.site, object=o.get("object"), group=o.get("group"), score=score, colour=colour, tokens=toks, notes=notes, literature=sorted(set(lit)),
-                         cited_by=dict(papers=len(cs), most_cited=[x[1] for x in cs[:4]]), unknown=sorted(set(unknown)), damaged=dmg, hand_checked=HAND.get(d.id), published=sorted({f"{t['t']}: {p['reading']} ({p['source']}; {p['strength']})" for t in toks for p in t.get('pub', [])}))
+                         cited_by=dict(papers=len(cs), most_cited=[x[1] for x in cs[:4]]), unknown=sorted(set(unknown)), damaged=dmg, hand_checked=HAND.get(d.id), edition=EDC.get(d.id), numeral_mismatch=NUMC.get(d.id), published=sorted({f"{t['t']}: {p['reading']} ({p['source']}; {p['strength']})" for t in toks for p in t.get('pub', [])}))
     json.dump(out, open(ROOT + "/data/annotations.json", "w"), ensure_ascii=False, separators=(",", ":"))
     c = collections.Counter(x["colour"] for x in out.values()); print(len(out), dict(c)); g = collections.defaultdict(collections.Counter)
     for x in out.values(): g[x["group"]][x["colour"]] += 1
