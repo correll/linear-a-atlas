@@ -81,3 +81,4 @@
 - 9 Dec: step 46 nonadmin_profile: non-formula connected text = 6 texts, 28 words; notes/non-administrative-texts.md.
 - 9 Dec: dictionary_build (notes/dictionary.md, 359 entries), dark_artifacts (28 classified), six non-formula texts: no shared stems.
 - 9 Dec: step 47 entry slot by longest list (5: 57%, 6+: 83%); settled 267 -> 311, read 42 -> 47%, dark 28 -> 25.
+- 9 Dec: annotate.py + annotations.html (1,710 objects colour-coded); HT 25 verified against Uchitel and Davis 2026: our 'two-word entry' reading withdrawn (lost numerals; 11 + 5 = KU-RO 16).

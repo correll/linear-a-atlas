@@ -30,6 +30,10 @@ What already constrains the problem:
   'name (person or place)' at 80%+ (44 of them only from standing in a list of 6+ entries, 83%), 39 probable; 21 groups.
   Artifacts: 47% of words read, 25 dark.
   Ledger fields: kind/posterior (fine), name_class, label/label_p (what is shown), entry (group/individual).
+- Annotated objects (9 Dec): `co/annotate.py` → `data/annotations.json`, page `annotations.html` (colour per token and object:
+  green meaning known → red unknown; evidence links; literature verdicts; unknowns). Hand-checked objects go in HAND in
+  annotate.py with the source named (so far HT 25a/b: Uchitel's restoration shows the 'two-word entries' are lost numerals).
+  Rebuild after evidence.py. To do: hand-check more objects against Younger's commentary and GORILA, longest first.
 - Dictionary document: `co/dictionary_build.py` → `data/dictionary.json`, `notes/dictionary.md` (rebuild after evidence.py).
   Dark artifacts: `co/dark_artifacts.py` → `notes/dark-artifacts.md` (28: 10 short lists, 6 non-accounts, 6 heading-like,
   3 without numbers, 3 long lists of probable names). The six non-formula texts share no stems.
@@ -190,7 +194,7 @@ the handful accepted today; share of 4+ word artifacts above chance; an honest B
   The cloud copy `/home/claude/linear-a-atlas` is stale after 5a07109; use it only for long computations.
 - Corpora: `aegean.load('lineara'|'damos'|'cypriot'|'sigla')`. Linear B gold kinds: `analysis/lb_gold.py`.
   Downloaded lexicons and name lists (cloud only): `/home/claude/dl/lex`, `/home/claude/dl/names`.
-- After any change: `findings_add.py <file>` → `publication_status.py` (re-attaches the literature labels) → `pvalues_build.py` → `knowledge_build.py` → `hypotheses_build.py`
+- After any change: `co/evidence.py` → `co/dictionary_build.py` → `co/annotate.py` when the dictionary changes; `findings_add.py <file>` → `publication_status.py` (re-attaches the literature labels) → `pvalues_build.py` → `knowledge_build.py` → `hypotheses_build.py`
   → `bigpicture_build.py`; `node --check assets/js/app.js`; new data files get a line in app.js FILES.
 - Downloads: the Mac's built-in browser (institutional access to Cambridge Core and De Gruyter; ≤1 request per
   few seconds); files land in `~/Downloads`. The Mac shell has no network; the cloud shell reaches GitHub only.
