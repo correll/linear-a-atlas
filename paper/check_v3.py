@@ -28,6 +28,7 @@ checks = {
  "affix balance in text": all(f"{v:.2f}" in T for v in (AM["Linear A, all"]["balance"], AM["Linear A, accounts and sealings"]["balance"], AM["Linear B matched to all"]["balance_mean"])),
  "without one prefix sign": f"{min(AM['Linear A, balance without one prefix sign'].values()):.2f}" in T,
  "grammar matched in text": all(f"{v:.2f}" in T for v in (GM["Linear B (Knossos) matched"]["ending_entropy"]["mean"], GM["position rho"]["final"]["pylos_vs_knossos"]["mean"], GM["position rho"]["initial"]["linear_a_vs_knossos"]["mean"])),
+ "language power in text": all(f"{100*J('language_test')['power: share of random subsets reaching p < 0.05'][k]:.0f}\\%" in T for k in ("20", "40", "80")),
 }
 bad = [k for k, v in checks.items() if not v]
 print(f"{len(checks) - len(bad)} of {len(checks)} checks agree", "; mismatches: " + ", ".join(bad) if bad else "")
