@@ -410,3 +410,20 @@ res["HT_seal_vs_mark_family"]["shuffled_seals"] = dict(mean=round(float(np.mean(
                                                        p=round(float((1 + sum(x >= kap_pairs(sm) for x in nulls)) / 501), 4))
 print("seal null", res["HT_seal_vs_mark_family"]["shuffled_seals"])
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# provenance of Haghia Triada hand attributions; Linear B with plain numeric hands only
+PT = collections.defaultdict(lambda: [set(), set()])
+for d in aegean.load("lineara"):
+    if d.id.startswith("HT") and tab_kind(d):
+        k = re.sub(r"[a-e]$", "", d.id.split("+")[0]); PT[k][0].add(d.meta.scribe or ""); PT[k][1] |= {coarse(t.text) for t in d.tokens if t.kind.value == "logogram"} - {None}
+att = [v for v in PT.values() if v[0] - {""}]; un = [v for v in PT.values() if not (v[0] - {""})]
+def mix(L):
+    c = collections.Counter(g for v in L for g in v[1]); n = sum(c.values()); return {k: round(x / n, 2) for k, x in c.most_common()}
+res["HT_attribution"] = dict(tablets=len(PT), attributed=len(att), uncertain=sum(any("?" in h for h in v[0]) for v in att),
+                             conflicting_faces=sum(len(v[0] - {""}) > 1 for v in att), goods_attributed=mix(att), goods_unattributed=mix(un))
+plain = {}
+for lb in ("KN", "PY"):
+    TB = [t for t in LB[lb] if t[2] and re.fullmatch(r"\d+", t[0])]
+    vals = [kappa_goods(M, 10) for M in (matched(TB, profile([t for t in LA["HT"] if t[2]])) for _ in range(150)) if M]
+    plain[lb] = dict(summarise(vals), tablets=len(TB), hands=len({t[0] for t in TB}), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= kappa_goods(LA["HT"], 400))), 4))
+res["LB_plain_numeric_hands"] = plain; print("provenance", res["HT_attribution"]["attributed"], plain)
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)

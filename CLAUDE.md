@@ -54,6 +54,8 @@ No literature-derived findings in the paper.
   07:55Z: answerability per archive (grammar 0.85-1.0, classes 0.6-1.0); Linear A word classes softened in v3 (19
   literature-free anchors); scribe result also holds on page-like tablets and HT's seven commodity classes; seals vs
   shuffled seals p 0.002; language question needs ~40 meaning-known words. Checker 24/24.
+  08:20Z: attribution checked on both sides (HT 76/146 attributed, same goods mix unattributed; Linear B plain numeric
+  hands KN 0.76 / PY 0.54); all folded into specialisation.py; Table S1 22 rows.
   Awaiting the owner's go on the storyline (notes/paper-v3-outline.md) and on whether the grammar counts as
   literature-derived. Names-in-Greek-dress and Hattic discussion dropped from v3 (literature-derived).
 Candidate frame: an **answerability map** — for each question about the Minoans (language family, word classes,
