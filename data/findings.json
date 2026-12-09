@@ -3772,6 +3772,50 @@
   ]
  },
  {
+  "id": "answerability",
+  "area": "Method",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Which questions Linear A's text can answer: grammar type and word classes yes, polities and territory need two to four times more text",
+  "claim": "Each question was put to Linear B cut to a given multiple of Linear A's size (1,381 word tokens; whole documents drawn at random, 15-50 draws per size), with the answer known. Grammar type (Greek recognised as suffixing from affix-pair counts against shuffled pseudo-vocabularies) is found in 95% of draws at Linear A's size. Word classes from usage (integrated model, balanced accuracy beating every one of 20 label shuffles) in 90%. Whether deposits belong to the same state (same-state pairs sharing relatively more vocabulary than cross-state pairs, AUC against shuffled state labels) in 30% at Linear A's size, 76% at twice and 100% at four times. Recovering the two Pylian provinces from the tablets naming the 16 towns in 20% at Linear A's size and 60% at four times, and only through the palace's district lists. Whether scribes keep to their own goods is visible from a quarter of Linear A's text, so the absence of commodity departments in Minoan archives (specialisation) is not a matter of size. So Linear A's grammar profile and its word classes are within reach of its text; its political geography is not, and the nulls for site ties and borders (sitechannels, distancedecay) are what this power predicts. Identifying the language family by matching words of known meaning needs about 40 such terms (36% power at 20, 74% at 40; data/language_test.json).",
+  "numbers": [
+   {
+    "label": "Grammar type (suffixing recognised), power at 0.5 / 1 / 2 / 4 x Linear A's text",
+    "observed": "0.75 / 0.95 / 1.0 / 1.0",
+    "control": "20 draws per size; 200 shuffled pseudo-vocabularies per draw",
+    "kind": "control"
+   },
+   {
+    "label": "Word classes from usage",
+    "observed": "0.35 / 0.9 / 1.0 / 1.0",
+    "control": "beats all 20 label shuffles",
+    "kind": "control"
+   },
+   {
+    "label": "Same state vs different state (Knossos and Pylos deposits)",
+    "observed": "0 / 0.3 / 0.76 / 1.0",
+    "control": "AUC p < 0.05 against 200 shuffles of state labels",
+    "kind": "control"
+   },
+   {
+    "label": "Pylian provinces from the archive",
+    "observed": "0 / 0.2 / 0.3 / 0.6",
+    "control": "14 of 16 towns right",
+    "kind": "control"
+   },
+   {
+    "label": "Whether scribes keep to their own goods (hand–commodity agreement above hand shuffles), at 1/8 / 1/4 / 1/2 / 1 x",
+    "observed": "power 1.0 from 1/4 of Linear A's text",
+    "control": "100 hand shuffles per draw, 20 draws",
+    "kind": "control"
+   }
+  ],
+  "sources": [
+   "data/answerability.json",
+   "analysis/answer/answerability.py"
+  ]
+ },
+ {
   "id": "specialisation",
   "area": "Places and administration",
   "status": "holds",
@@ -3874,55 +3918,17 @@
     "observed": "11: KU-RO (12 hands), SA-RA₂ (9), KI-RO (6), A-DU (5) and seven personal names (KA-PA, KU-PA₃-NU, TE-TU, JE-DI, DA-SI-*118, MA-DI, QA-QA-RU, 3-4 hands each)",
     "control": "Knossos matched 0.75 (0-3; none as many), Pylos 4.3 (1-8; 0.5% as many)",
     "kind": "control"
+   },
+   {
+    "label": "Summaries vs primary records (tablets with a total word)",
+    "observed": "Haghia Triada: tablets with KU-RO 0.44 (13 tablets), without 0.03 (39)",
+    "control": "Mycenaean summaries stay departmentalised (Knossos 0.47, 27 tablets; Pylos 0.92, 77): summary status does not produce the Minoan value — the Minoan primary lists are the unspecialised ones",
+    "kind": "control"
    }
   ],
   "sources": [
    "data/specialisation.json",
    "analysis/net/specialisation.py"
-  ]
- },
- {
-  "id": "answerability",
-  "area": "Method",
-  "status": "holds",
-  "added": "2026-12-09",
-  "title": "Which questions Linear A's text can answer: grammar type and word classes yes, polities and territory need two to four times more text",
-  "claim": "Each question was put to Linear B cut to a given multiple of Linear A's size (1,381 word tokens; whole documents drawn at random, 15-50 draws per size), with the answer known. Grammar type (Greek recognised as suffixing from affix-pair counts against shuffled pseudo-vocabularies) is found in 95% of draws at Linear A's size. Word classes from usage (integrated model, balanced accuracy beating every one of 20 label shuffles) in 90%. Whether deposits belong to the same state (same-state pairs sharing relatively more vocabulary than cross-state pairs, AUC against shuffled state labels) in 30% at Linear A's size, 76% at twice and 100% at four times. Recovering the two Pylian provinces from the tablets naming the 16 towns in 20% at Linear A's size and 60% at four times, and only through the palace's district lists. Whether scribes keep to their own goods is visible from a quarter of Linear A's text, so the absence of commodity departments in Minoan archives (specialisation) is not a matter of size. So Linear A's grammar profile and its word classes are within reach of its text; its political geography is not, and the nulls for site ties and borders (sitechannels, distancedecay) are what this power predicts. Identifying the language family by matching words of known meaning needs about 40 such terms (36% power at 20, 74% at 40; data/language_test.json).",
-  "numbers": [
-   {
-    "label": "Grammar type (suffixing recognised), power at 0.5 / 1 / 2 / 4 x Linear A's text",
-    "observed": "0.75 / 0.95 / 1.0 / 1.0",
-    "control": "20 draws per size; 200 shuffled pseudo-vocabularies per draw",
-    "kind": "control"
-   },
-   {
-    "label": "Word classes from usage",
-    "observed": "0.35 / 0.9 / 1.0 / 1.0",
-    "control": "beats all 20 label shuffles",
-    "kind": "control"
-   },
-   {
-    "label": "Same state vs different state (Knossos and Pylos deposits)",
-    "observed": "0 / 0.3 / 0.76 / 1.0",
-    "control": "AUC p < 0.05 against 200 shuffles of state labels",
-    "kind": "control"
-   },
-   {
-    "label": "Pylian provinces from the archive",
-    "observed": "0 / 0.2 / 0.3 / 0.6",
-    "control": "14 of 16 towns right",
-    "kind": "control"
-   },
-   {
-    "label": "Whether scribes keep to their own goods (hand–commodity agreement above hand shuffles), at 1/8 / 1/4 / 1/2 / 1 x",
-    "observed": "power 1.0 from 1/4 of Linear A's text",
-    "control": "100 hand shuffles per draw, 20 draws",
-    "kind": "control"
-   }
-  ],
-  "sources": [
-   "data/answerability.json",
-   "analysis/answer/answerability.py"
   ]
  }
 ]
