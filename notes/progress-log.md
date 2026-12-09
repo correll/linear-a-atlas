@@ -93,3 +93,10 @@
   (LOO on Linear A anchors = the 56% majority), but shrinking them toward Linear A's 55 anchors does (78%). The
   sites and support factors carry most (ablation: -5.5 points each); position and spread add nothing. Vessel-name
   tokens must be excluded or they come out 'person'.
+- 9 Dec (night), P3 with fine fields (`co/language_fine.py` → `data/language_fine.json`): 27 Linear A words with
+  published meanings given Linear B's fine fields (total, owed, delivery, official, age group, commodity, place),
+  fixed before the run. No language beats shuffled fields: Greek 5 vs 3.5 (p 0.19), Akkadian 4 vs 2.6 (p 0.17),
+  Hebrew 2 vs 3.6, Hittite (two lists), eDiAna Anatolian, Hurrian, Etruscan, Elamite 0. Matches are look-alikes
+  (KA-I-RO ~ Greek akairos, TU-RU-SA ~ thalassa). One to note, not to build on: MA-RU 'wool' ~ Akkadian mālû
+  (matted hair, felt) in Oracc's glosses. Power at 27 terms is low (Linear B vs Greek: about 40%), so this is
+  'no signal at this size', not a disproof.
