@@ -262,3 +262,30 @@ for lb in ("KN", "PY"):
     mh[lb] = dict(summarise(vals), share_at_or_above_minoan=round(float(np.mean(np.array(vals) >= len(ws))), 4), commonest=ex.most_common(6))
 res["words_by_3plus_hands"] = mh; print("multihand", mh)
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# summaries vs primary records; within single Haghia Triada rooms
+TOT = {"to-so", "to-sa", "to-so-de", "to-sa-de", "to-so-pa"}
+def lb_tot(pre):
+    T = collections.defaultdict(lambda: [None, set(), set(), False])
+    for d in aegean.load("damos"):
+        if not d.id.startswith(pre) or not d.meta.scribe: continue
+        k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); t = T[k]; t[0] = d.meta.scribe.replace("?", "").strip()
+        ws = {x.text for x in d.tokens if x.kind.value == "word"}; t[1] |= ws; t[2] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}; t[3] = t[3] or bool(ws & TOT)
+    return [tuple(v[:3]) for v in T.values() if v[2] and v[3]]
+HTg = [t for t in LA["HT"] if t[2]]
+summ = dict(HT_with_KU_RO=dict(kappa=round(kappa_goods([t for t in HTg if "KU-RO" in t[1]]), 3), tablets=sum("KU-RO" in t[1] for t in HTg)),
+            HT_without=dict(kappa=round(kappa_goods([t for t in HTg if "KU-RO" not in t[1]]), 3), tablets=sum("KU-RO" not in t[1] for t in HTg)))
+for lb in ("KN", "PY"):
+    S_ = lb_tot(lb); summ[lb + "_summaries"] = dict(kappa=round(kappa_goods(S_), 3), tablets=len(S_), hands=len({t[0] for t in S_}))
+res["summaries_vs_primary"] = summ; print("summaries", summ)
+RT = collections.defaultdict(lambda: [None, set(), set(), None])
+for d in aegean.load("lineara"):
+    if d.id.startswith("HT") and tab_kind(d) and d.meta.scribe:
+        k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); t = RT[k]; t[0] = d.meta.scribe; t[3] = d.meta.findspot
+        t[2] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+wr = {}
+for room in ("Villa Magazine", "Casa Room 7"):
+    G = [(a, b, c) for a, b, c, f in RT.values() if f == room and c]; hc = collections.Counter(a for a, _, _ in G); G = [g for g in G if hc[g[0]] >= 2]
+    k = kappa_goods(G); vals = [kappa_goods(M, 8) for M in (matched(LB["KN"], profile(G)) for _ in range(60)) if M]
+    wr[room] = dict(tablets=len(G), hands=len({g[0] for g in G}), kappa=round(k, 3), KN=dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= k)), 4)) if vals else None)
+res["within_room_HT"] = wr; print("within room", wr)
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
