@@ -232,3 +232,19 @@
   lists 81%. The gate cannot be decided on Linear A (no non-person anchors in lists); the list factor rests on its
   Linear B calibration (two archives held apart: 81/81%), as before. With transaction words allowed to vote, list votes
   fall to 57% (KU-RO and KI-RO stand in person lists) — which is why the store excludes them.
+
+## 9 Dec 2026, night (P7: integrated findings; owner's paper criteria)
+- Site-to-site text ties (site_channels.py): none beyond chance once the Zakros tablets are typed right
+  (analysis/support.py); Linear B archives the same. Distance decay (distance_decay.py): only through the sanctuaries.
+- Dialect geography, name-language map of the Knossos D series, cross-script name geography, archive composition,
+  Pylos provinces without the district lists: all negative or not robust (scripts kept in analysis/net/).
+- Channel ablation (channel_ablation.py): combined channels beat every single channel on Linear B (balanced accuracy
+  0.41 vs 0.33, p 0.01); equal weighting can hurt (polity: words alone better) -> weights from the known answer.
+- Answerability map (analysis/answer/answerability.py): grammar 95%, classes 90%, same state 30% (2x: 76%),
+  provinces 20% at Linear A's size.
+- Specialisation (specialisation.py, finding 'specialisation'): Minoan hands and rooms show no commodity departments
+  (HT 0.06, KH 0.03, ZA -0.11 vs Knossos/Pylos/Thebes 0.5-0.99 matched, single offices 0.35-0.46); robust to
+  single-commodity tablets, raw logograms, attribution noise (~75% needed), upper bound ~1/4 of Knossos; the
+  specialists were the seal-holders (seal vs mark family 0.76). Figure paper/fig_spec.pdf.
+- Literature-free dictionary re-run (audit/litfree.py): LOO 63% vs 53% majority.
+- notes/paper-v3-outline.md: storyline for the owner (method + answerability; person-centred administration; grammar).
