@@ -338,3 +338,20 @@ res["lists_mixing_goods"] = dict(HT=dict(tablets=len(HL), mean_classes=round(flo
                                  LB_matched_by_entries=dict(mean_classes=summarise(mv), share_one_class=summarise(ov)))
 print("lists", res["lists_mixing_goods"])
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# headings: do tablets that open with the same word record the same goods?
+def heads(corpus, keep):
+    T = {}
+    for d in aegean.load(corpus):
+        if not keep(d): continue
+        k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); ws = [t.text for t in d.tokens if t.kind.value == "word" and "-" in t.text]
+        g = {coarse(t.text) for t in d.tokens if t.kind.value == "logogram"} - {None}
+        if k not in T and ws: T[k] = [ws[0], set(ws), set(g)]
+        elif k in T: T[k][2] |= g
+    return [tuple(v) for v in T.values() if v[2]]
+HH = heads("lineara", lambda d: d.id.startswith("HT") and tab_kind(d)); hc = collections.Counter(h for h, _, _ in HH); HH = [t for t in HH if hc[t[0]] >= 2]
+hk = kappa_goods(HH, 300); LBH = heads("damos", lambda d: d.id[:2] in ("KN", "PY"))
+hv = [kappa_goods(M, 10) for M in (matched(LBH, profile(HH)) for _ in range(100)) if M]
+res["headings_HT"] = dict(tablets=len(HH), headings=len({t[0] for t in HH}), top=collections.Counter(t[0] for t in HH).most_common(5), kappa=round(hk, 3),
+                         LB_matched=dict(summarise(hv), share_at_or_below_minoan=round(float(np.mean(np.array(hv) <= hk)), 4)))
+print("headings", res["headings_HT"])
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
