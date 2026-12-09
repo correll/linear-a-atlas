@@ -134,3 +134,8 @@
   where most such words are titles or places anyway. 'total' (sum match on 2+ documents) finds no total word in Linear B
   (only ko-wa): tablets with several goods break the sum rule, so the Linear A total class rests on KU-RO's own record.
   These rates are now attached to each class in `data/classes.json` and shown in the annotation tooltips.
+- 9 Dec (night), site contexts 21 -> 33 (`site_context_data.py`): Kophinas, Vrysinas, Apodoulou, Poros (Knossos'
+  harbour), Kythera (Haghios Georgios sto Vouno, KY Za 2), Samothrace (Mikro Vouni), Mycenae, Tiryns, Troy, Skoteino,
+  Kamilari, Tel Haror. Pattern worth keeping in view: outside the palace archives, Linear A turns up mostly on cult
+  objects at peak and cave sanctuaries (Kophinas, Vrysinas, Kythera, Psykhro, Skoteino, Iouktas) and on traded
+  objects far from Crete (Tel Haror, Miletos, Samothrace, Troy, Mycenae); about 20 one-object findspots remain.
