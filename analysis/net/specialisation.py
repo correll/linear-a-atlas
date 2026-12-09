@@ -393,3 +393,12 @@ res["page_tablets_only"] = dict(HT=dict(tablets=len(HTp), hands=len({t[0] for t 
                                 LB_matched=dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= pk)), 4)) if vals else None)
 print("pages", res["page_tablets_only"])
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# same commodity inventory: Linear B restricted to the classes Haghia Triada records (and to tablets that keep any)
+HTcls = collections.Counter(g for t in LA["HT"] for g in t[2]); keep_cls = {c for c, n in HTcls.items() if n >= 3}
+def restrict(T): return [(h, w, g & keep_cls) for h, w, g in T if g & keep_cls]
+HTr = restrict(LA["HT"]); rk2 = kappa_goods(HTr, 300); inv = {}
+for lb in ("KN", "PY"):
+    TB = restrict(LB[lb]); vals = [kappa_goods(M, 10) for M in (matched(TB, profile(HTr)) for _ in range(100)) if M]
+    inv[lb] = dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= rk2)), 4)) if vals else None
+res["same_commodity_inventory"] = dict(classes=sorted(keep_cls), HT=round(rk2, 3), **inv); print("inventory", res["same_commodity_inventory"])
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)

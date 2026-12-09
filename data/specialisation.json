@@ -71,25 +71,25 @@
     "excess": {
      "mean": 0.096,
      "p5": 0.015,
-     "p95": 0.217
+     "p95": 0.216
     },
     "ratio": {
-     "mean": 40.183,
-     "p5": 7.305,
-     "p95": 98.179
+     "mean": 40.151,
+     "p5": 7.253,
+     "p95": 98.079
     },
-    "share_at_or_below_minoan": 0.387
+    "share_at_or_below_minoan": 0.391
    },
    "PY": {
     "excess": {
      "mean": 0.135,
      "p5": 0.038,
-     "p95": 0.297
+     "p95": 0.296
     },
     "ratio": {
-     "mean": 15.286,
-     "p5": 4.993,
-     "p95": 33.516
+     "mean": 15.338,
+     "p5": 4.99,
+     "p95": 33.75
     },
     "share_at_or_below_minoan": 0.206
    }
@@ -254,33 +254,33 @@
      "p95": 0.061
     },
     "ratio": {
-     "mean": 4.971,
+     "mean": 4.937,
      "p5": 0.0,
      "p95": 15.355
     },
-    "share_at_or_below_minoan": 0.649
+    "share_at_or_below_minoan": 0.65
    },
    "PY": {
     "excess": {
      "mean": 0.081,
      "p5": 0.0,
-     "p95": 0.389
+     "p95": 0.383
     },
     "ratio": {
-     "mean": 11.219,
-     "p5": 0.902,
-     "p95": 41.748
+     "mean": 11.209,
+     "p5": 0.898,
+     "p95": 41.744
     },
-    "share_at_or_below_minoan": 0.059
+    "share_at_or_below_minoan": 0.06
    },
    "TH": {
     "excess": {
      "mean": 0.08,
      "p5": 0.013,
-     "p95": 0.152
+     "p95": 0.15
     },
     "ratio": {
-     "mean": 13.668,
+     "mean": 13.643,
      "p5": 2.67,
      "p95": 32.158
     },
@@ -289,15 +289,15 @@
    "PY Room 8": {
     "excess": {
      "mean": 0.115,
-     "p5": -0.0,
-     "p95": 0.361
+     "p5": -0.001,
+     "p95": 0.355
     },
     "ratio": {
-     "mean": 11.04,
-     "p5": 0.927,
-     "p95": 40.594
+     "mean": 11.237,
+     "p5": 0.842,
+     "p95": 40.904
     },
-    "share_at_or_below_minoan": 0.055
+    "share_at_or_below_minoan": 0.057
    },
    "KN I3": {
     "excess": {
@@ -530,9 +530,9 @@
      "p95": 0.102
     },
     "ratio": {
-     "mean": 7.156,
+     "mean": 6.864,
      "p5": 0.0,
-     "p95": 19.508
+     "p95": 20.146
     },
     "share_at_or_below_minoan": 0.87
    },
@@ -543,35 +543,35 @@
      "p95": 0.214
     },
     "ratio": {
-     "mean": 6.886,
+     "mean": 6.79,
      "p5": 0.0,
-     "p95": 21.845
+     "p95": 21.186
     },
-    "share_at_or_below_minoan": 0.729
+    "share_at_or_below_minoan": 0.731
    },
    "TH": {
     "excess": {
      "mean": 0.033,
      "p5": 0.0,
-     "p95": 0.2
+     "p95": 0.204
     },
     "ratio": {
-     "mean": 4.421,
+     "mean": 4.343,
      "p5": 0.0,
-     "p95": 16.233
+     "p95": 14.827
     },
-    "share_at_or_below_minoan": 0.808
+    "share_at_or_below_minoan": 0.807
    },
    "MY": {
     "excess": {
-     "mean": 0.129,
+     "mean": 0.126,
      "p5": 0.085,
-     "p95": 0.192
+     "p95": 0.182
     },
     "ratio": {
-     "mean": 9.175,
-     "p5": 4.076,
-     "p95": 16.429
+     "mean": 8.504,
+     "p5": 3.405,
+     "p95": 15.091
     },
     "share_at_or_below_minoan": 0.0
    },
@@ -582,11 +582,11 @@
      "p95": 0.269
     },
     "ratio": {
-     "mean": 5.99,
+     "mean": 6.056,
      "p5": 0.0,
-     "p95": 17.75
+     "p95": 18.231
     },
-    "share_at_or_below_minoan": 0.522
+    "share_at_or_below_minoan": 0.52
    },
    "KN I3": {
     "excess": {
@@ -595,9 +595,9 @@
      "p95": 0.0
     },
     "ratio": {
-     "mean": 1.335,
+     "mean": 2.151,
      "p5": 0.0,
-     "p95": 4.475
+     "p95": 7.409
     },
     "share_at_or_below_minoan": 0.974
    }
@@ -1148,6 +1148,30 @@
    "mean": 0.553,
    "p5": 0.235,
    "p95": 0.854,
+   "share_at_or_below_minoan": 0.0
+  }
+ },
+ "same_commodity_inventory": {
+  "classes": [
+   "figs",
+   "grain",
+   "oil",
+   "olives",
+   "people",
+   "spices",
+   "wine"
+  ],
+  "HT": 0.063,
+  "KN": {
+   "mean": 0.774,
+   "p5": 0.464,
+   "p95": 0.944,
+   "share_at_or_below_minoan": 0.0
+  },
+  "PY": {
+   "mean": 0.603,
+   "p5": 0.337,
+   "p95": 0.867,
    "share_at_or_below_minoan": 0.0
   }
  }
