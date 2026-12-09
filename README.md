@@ -85,7 +85,8 @@ bash paper/rebuild_v3.sh quick   # quick analyses (< 1 min each), figures, table
 bash paper/rebuild_v3.sh paper   # figures, tables, PDF and check from the committed data files: seconds
 bash paper/rebuild_v3.sh all     # every analysis behind paper/science-v3.pdf: ~25-40 min
 ```
-Needs Python with pyaegean, numpy, scipy and matplotlib (set `PY=` to its interpreter) and pdflatex. Every step is
+Needs Python with pyaegean, numpy, scipy and matplotlib (set `PY=` to its interpreter) and pdflatex; the committed
+files were made with Python 3.12.16, pyaegean 0.80.0, numpy 2.5.3, scipy 1.18.1, matplotlib 3.11.2 and TeX Live 2022. Every step is
 seeded and run with `PYTHONHASHSEED=0`; the quick steps reproduce the committed data files byte for byte, and
 `paper/check_v3.py` checks every number quoted in the paper against the data files.
 

@@ -6,7 +6,8 @@
 #   quick  only the steps marked quick (< 1 min each) plus figures, tables, PDF and check
 #   paper  figures, tables, PDF and check from the existing data files
 # Runtimes are wall-clock on an Apple-silicon laptop (9 Dec 2026). Every step is seeded; PYTHONHASHSEED=0 fixes set
-# order, so a rebuild reproduces the committed data files (checked for the quick steps).
+# order, so a rebuild reproduces the committed data files (checked for the quick steps). Made with Python 3.12.16,
+# pyaegean 0.80.0, numpy 2.5.3, scipy 1.18.1, matplotlib 3.11.2, TeX Live 2022.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export ATLAS_ROOT="$PWD" PYTHONHASHSEED=0
