@@ -54,7 +54,6 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | *34-minoan | script | Linear B sign *34 is a Linear A leftover whose use shrinks over time at Knossos. | Pierini 2025 | sign34, knossostime |  |
 | i-to-a-from | morphology | Prefix I- means 'to'; prefix A- and suffix -TU mean 'from'. | Duhoux 1997; Valerio 2007; Younger 2015 | morph, affixes9 | Our tests show the affixes are real, not their meanings |
 | roundel-rim-seals | administration | Seals on roundel rims belong to the people responsible for delivering (and perhaps returning) the goods; the Gournia and Pyrgos roundels may both be LM IA. | Hallager 1996; Younger 2015 | roundels, sealcontrol |  |
-| scribe-seals | administration | At Haghia Triada the scribes themselves sealed the roundels; inventories were also kept on perishable material. | Pope 1960 | sealcontrol, personslabeller |  |
 | occupations | administration | Complex signs on HT personnel lists mark occupations and age groups: *304+PA textile workers (fullers?), the 'table' *318 a female occupation (cooks?), the 'double bow' *305 an age group. | Uchitel 2007, 2017 | quantities |  |
 | second-formula | religion | Petsophas has a second libation formula, and the 'branch' sign of the Hieroglyphic formula may mean 'holy'. | Davaras 1972; Grumach 1968 | formula, lorenames |  |
 | open-syllables | language | The syllabary suggests a language of open syllables without complex clusters, with qu = kw. | Chadwick 1959 |  | Not testable from the texts alone. |
@@ -77,6 +76,7 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | indoeuropean | language | Minoan is an archaic Indo-European language. | Witczak 2000; Witczak and Zawiasa 2002-3 | candidatelanguage |  |
 | othermatches | language | Look-alike matching with Uralic, Proto-Celtic, Luwian and other lexicons gives candidate glosses. | Revesz 2017; Nepal and Perono Cacciafoco 2024 | langnull9, vocabbench |  |
 | disc-same | language | The Phaistos Disc writes the language of Linear A. | Davis 2026, hyp 35 | discdavis, discreadings |  |
+| scribe-seals | administration | At Haghia Triada the scribes themselves sealed the roundels; inventories were also kept on perishable material. | Pope 1960 | sealcontrol, personslabeller, scribeseal | Our scribeseal test: seals at HT are written on by several hands, unlike Thebes |
 | metrology | numbers | Minoan weights and dry and liquid measures can be reconstructed from fractions; at HT a quarter unit of wool was one fleece. | Was 1971-1974 | rations, scribefractions | Superseded in part by Schrijver 2014 and Corazza et al. 2020 |
 | ht31-semitic | language | The vessel names on HT 31 have Semitic etymologies. | Gordon 1976 | loanwords |  |
 | kunisu | language | KU-NI-SU is a Semitic loanword for emmer wheat. | Gordon 1966; Best 1972 | loanwords | Ours: KU-NI-SU sits with grain; the other proposed loans are too rare to test |
