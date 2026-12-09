@@ -132,7 +132,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
         `analysis/co/solve.py` (annealing with restarts, exact for small sub-problems), `analysis/co/gates.py`.
         (8 Dec: `co/solve.py` = message passing along lists; passes G1 at weak coupling, fails G5 → not used.
         Next: learn per-kind likelihoods from Linear A's own anchors with shrinkage toward Linear B; more anchors.)
-- [ ] **P1 Kinds and classes as a joint problem.** Re-derive kinds with all S, G, P factors at once (target: from
+- [ ] **P1 Kinds and classes as a joint problem.**
+      (9 Dec, `co/classes.py` → `data/classes.json`: 164 words with a class from measured results — 82 individuals (unit lists), 21 groups (people counts), formula verb/object/fixed/variable (slot 2), total/owed/balance/assessment/heading; shown in the annotations. Classes rest on single sources; a joint class solve with G1 is still to do.) Re-derive kinds with all S, G, P factors at once (target: from
       (9 Dec: 159 types with a fine kind at 80%+, 154 more with class 'name' at 80%+ (target 150+ met for kind, uncalibrated for classes). Classes still open. Published readings now a separate layer (`co/literature_readings.py`, 50 words, secure/perhaps/pair/proposed) with conflicts flagged, e.g. KI-KI-NA, qi-tu-ne, MA-KA-RI-TE as headings.)
       65 to 150+ types at 80%+, calibrated). Add classes: person / recipient group / title; place / ethnic;
       total / deficit / heading term; formula verb / deity / dedicant; goods qualifier. Each class needs G1.

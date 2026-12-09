@@ -37,6 +37,7 @@ document.getElementById('legend').innerHTML=Object.entries(NAMES).map(([k,v])=>`
 let D={},rows=[],shown=60;
 function tipText(t){if(t.c==='num')return '';let s=`<b>${esc(t.t)}</b>: ${esc(t.g||t.n||'')}`;if(t.p)s+=` (${Math.round(t.p*100)}%)`;if(t.n&&t.g)s+=`<br>${esc(t.n)}`;
  if(t.ev)s+='<br>Evidence: '+t.ev.map(e=>esc(e.f)+' ['+esc(e.finding)+']').join('; ');
+ if(t.cls)s+='<br>Class: <b>'+esc(t.cls)+'</b> — '+esc(t.cls_ev||'');
  if(t.spread)s+='<br>Where attested: '+esc(t.spread);
  if(t.pub)s+='<br>Published: '+t.pub.map(l=>esc(l.reading)+' ('+esc(l.source)+'; '+esc(l.strength)+')').join('; ');
  if(t.conflict)s+='<br><b>Disagreement:</b> '+esc(t.conflict);
