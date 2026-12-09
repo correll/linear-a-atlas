@@ -37,7 +37,7 @@ if __name__ == "__main__":
     led = J("evidence")["ledger"]; O = {o["id"]: o for o in J("objects")}; R = J("readings"); FORM = {x["form"]: x["canon"] for x in J("formula")}
     for x in J("formula_slots"):
         for v in x.get("variants", {}): FORM.setdefault(v, x["word"])
-    EDC = J("edition_check"); NUMC = J("numeral_check"); SPREAD = J("word_spread")["words"]
+    EDC = J("edition_check"); NUMC = J("numeral_check"); SPREAD = J("word_spread")["words"]; SIG = J("sigla_check")
     from edition_notes import Y as EDN, range_note
     SEALN = collections.Counter(v["seal"].split(" =")[0] for v in EDC.values() if v.get("seal"))
     LIT = J("literature_readings"); LV = {"secure": 4, "perhaps": 3, "pair": 3, "proposed": 1}
@@ -103,6 +103,11 @@ if __name__ == "__main__":
             n_same = SEALN[ed["seal"].split(" =")[0]] - 1
             notes.append(dict(text=f"Sealed with seal {ed['seal']} (Younger's edition, after GORILA){'; the same seal marks ' + str(n_same) + ' other sealings in the edition' if n_same else ''}.", finding=None))
         ek = (ed or {}).get("edition_id") or re.sub(r"[a-e]$", "", d.id)
+        sg = SIG.get(d.id)
+        if sg is not None:
+            if sg["ours_not_in_sigla"] or sg["sigla_not_in_ours"]:
+                notes.append(dict(text="SigLA (Salgarella and Castellan) reads differently: our " + (", ".join(sg["ours_not_in_sigla"]) or "—") + "; SigLA " + (", ".join(sg["sigla_not_in_ours"]) or "—") + " (sign notation normalised; many differences are ligatures or word division).", finding=None))
+            else: notes.append(dict(text="SigLA (Salgarella and Castellan) reads the same words (allowing for word division and unread signs).", finding=None))
         if range_note(d.id): notes.append(dict(text="Younger's edition: " + range_note(d.id), finding=None))
         if ek in EDN: notes.append(dict(text="Younger's commentary (summarised): " + EDN[ek], finding=None))
         if d.id in NUMC:

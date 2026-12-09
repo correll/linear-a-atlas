@@ -396,3 +396,16 @@ Younger's edition (2024 version, now on academia.edu; local text copy outside th
 HT 27a follows GORILA in our corpus (KU-RO 335; numbers partly lost), so Uchitel's table is the outlier; HT 127b's
 final KU-RO is 292 in Younger and Uchitel, against 291 in our corpus (a corpus error); HT 94a's 111 against KU-RO 110
 is confirmed; on ZA 15 the match of the two totals with the entries is already in Schoep 2002 and Younger.
+
+### Third check: SigLA (Salgarella and Castellan), 9 Dec 2026 (analysis/co/sigla_check.py)
+
+350 objects have a SigLA reading. After normalising notation (*56 = PA₃, *79 = ZU, QI = *21F) 282 agree; 72 words
+differ only in word division and 6 only because SigLA leaves a sign unread. Real reading differences that touch our
+dictionary or the literature layer:
+- **HT 117a TE-JA-RE**: SigLA reads TE-PA₃-RE. Davis's pair te-ja-re / Linear B te-ja-ro depends on the JA.
+- **PH Wa 32 SU-KI-RI-TA** (Sybrita): SigLA reads SU-KI-RA-TA.
+- **HT 129 KI-RE-TA₂**: SigLA reads TU-RU-TA₂ (Younger links KI-RE-TA₂ with ]RE-TA₂ on HT 125b).
+- **HT 122a PA-TA-NE**: SigLA PA-RI-NE. **HT 52a DI-KA-KI**: SigLA DI-KA-TU. **HT 95b DA-ME**: SigLA DA-ZA.
+  **HT 6b DA-KI**: SigLA DU-KI. **KN Zc 7 A-KA-NU-ZA-TI**: SigLA A-KA-NU-ZE-TI.
+- Zakros *28B (Younger's Ib) is I in SigLA; Zakros *363 (Younger's SO) is *364 in SigLA.
+Each object's annotation now states whether SigLA agrees.
