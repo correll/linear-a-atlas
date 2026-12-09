@@ -82,3 +82,10 @@
 - 9 Dec: dictionary_build (notes/dictionary.md, 359 entries), dark_artifacts (28 classified), six non-formula texts: no shared stems.
 - 9 Dec: step 47 entry slot by longest list (5: 57%, 6+: 83%); settled 267 -> 311, read 42 -> 47%, dark 28 -> 25.
 - 9 Dec: annotate.py + annotations.html (1,710 objects colour-coded); HT 25 verified against Uchitel and Davis 2026: our 'two-word entry' reading withdrawn (lost numerals; 11 + 5 = KU-RO 16).
+- 9 Dec (night): P3 Luwian/Anatolian list obtained: eDiAna lemma list (3,799 lemmata, 2,337 usable with meanings;
+  read from the remake site through the built-in browser; local copy ~/Downloads/linear-a-lexicons/ediana_lemmata_all.tsv).
+  `co/language_hyp.py` (ONLY=ediana): Linear A strict 0/14 form matches fit a field (shuffled 0.14); wide set 1/58
+  vs 2.49 shuffled (p 0.98). No Anatolian signal in Linear A vocabulary at this size; Linear B control 2/38 vs 1.3
+  (n.s., as expected for Greek against Anatolian). Also downloaded: Myrtos-Pyrgos (BSA 2024 postprint), PK Za 28
+  (Del Freo, Zurbach, Knappett 2022), a Hittite-English glossary (HF ryfye181). Blocked: RILA-S1 (Torrossa, paid),
+  Melchert's Cuneiform Luvian Lexicon page (bot challenge), SMEA 2025 PDFs (403).
