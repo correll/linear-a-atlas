@@ -19,6 +19,7 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | hands-uncertain | administration | Identifying scribes' and nodule makers' hands on HT roundels is uncertain. | Montecchi 2019 | personslabeller, desktest | Why our hand-free tests exist |
 | khania-archive | archaeology | Khania kept a Linear A archive with tablets, roundels and nodules in LM IB. | Hallager 1973; Hallager and Vlasakis 1986; Hallager and Andreadaki-Vlazaki 2018 | officetest |  |
 | placenames | places | Linear A writes place names that survive in Linear B and Greek (Phaistos, Tylissos, Sybrita, Ida, Setoija, Dikte). | Salgarella 2024; many | placenamesgeo, lyktos |  |
+| no-family | language | No language or family can yet be identified behind Linear A. | Davis 2026, Epilogue; Salgarella 2024; Duhoux 1998 | candidatelanguage, langnull9 |  |
 
 ## Supported: argued with evidence, not settled
 
@@ -59,6 +60,8 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | open-syllables | language | The syllabary suggests a language of open syllables without complex clusters, with qu = kw. | Chadwick 1959 |  | Not testable from the texts alone. |
 | seal-offices | administration | Seals stood for offices with fixed procedures rather than for individuals. | Pope 1960; Hallager 1996 | sealmarks, sealpractice, sealcontrol |  |
 | grain-recipients | administration | Words listed with grain on HT tablets are recipients, not kinds of grain. | Best 1972 | recipients (*rediscovered*) |  |
+| packard-positional | morphology | Where each sign falls in words (initial, medial, final), compared with its expected share, reveals affixes; Packard (1974) did this for Linear A and Davis (2026, ch. 4) repeated it with a sign-by-sign Linear B control. | Packard 1974; Pope and Raison 1978; Davis 2026, ch. 4 | signpos, affixinventory, vowelposition, grammarrobust (*rediscovered*) | Our matched positional tests are a further refinement of this method, not a new one |
+| syllabotactic | method | Comparing which signs follow which inside words, with known-answer controls (Linear B against the Cypriot syllabary), tests whether two scripts write the same language without any sound values. | Davis 2026, Part II | onelanguage, chdiscstructure, candidatelanguage (*rediscovered*) | Our same-language and candidate-language tests belong to this family; ours add matched sizes and respelled natural languages |
 
 ## Contested
 
@@ -92,6 +95,7 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | keftiu | places | The Egyptian 'Keftiu' spell and name lists record Minoan. | Vercoutter 1956 | keftiu, keftiunames | Not testable from the texts alone. |
 | ships | administration | Some HT tablets (HT 11, 26, 140) record shipments of vessels; *86 may be a ship. | Uchitel 2017 |  |  |
 | potnia | religion | A Minoan 'mistress' (Potnia) figure can be traced in Linear A sources behind the Linear B title. | Tomas 2014 | lorenames |  |
+| vso-prepositions | syntax | If Minoan was VSO, some prefixes should be prepositional and genitives should follow their nouns. | Davis 2026, ch. 5 (universals 16-17) | morph | Fits the proposed meanings of I- 'to' and A- 'from' |
 
 ## Testable and not yet tested by us
 

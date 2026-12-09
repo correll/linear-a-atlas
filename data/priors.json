@@ -1031,5 +1031,75 @@
   "rediscovered": true,
   "testable_with_text": true,
   "note": ""
+ },
+ {
+  "id": "packard-positional",
+  "topic": "morphology",
+  "claim": "Where each sign falls in words (initial, medial, final), compared with its expected share, reveals affixes; Packard (1974) did this for Linear A and Davis (2026, ch. 4) repeated it with a sign-by-sign Linear B control.",
+  "sources": [
+   "Packard 1974",
+   "Pope and Raison 1978",
+   "Davis 2026, ch. 4"
+  ],
+  "status": "supported",
+  "ours": [
+   "signpos",
+   "affixinventory",
+   "vowelposition",
+   "grammarrobust"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": "Our matched positional tests are a further refinement of this method, not a new one"
+ },
+ {
+  "id": "vso-prepositions",
+  "topic": "syntax",
+  "claim": "If Minoan was VSO, some prefixes should be prepositional and genitives should follow their nouns.",
+  "sources": [
+   "Davis 2026, ch. 5 (universals 16-17)"
+  ],
+  "status": "open",
+  "ours": [
+   "morph"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": "Fits the proposed meanings of I- 'to' and A- 'from'"
+ },
+ {
+  "id": "syllabotactic",
+  "topic": "method",
+  "claim": "Comparing which signs follow which inside words, with known-answer controls (Linear B against the Cypriot syllabary), tests whether two scripts write the same language without any sound values.",
+  "sources": [
+   "Davis 2026, Part II"
+  ],
+  "status": "supported",
+  "ours": [
+   "onelanguage",
+   "chdiscstructure",
+   "candidatelanguage"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": "Our same-language and candidate-language tests belong to this family; ours add matched sizes and respelled natural languages"
+ },
+ {
+  "id": "no-family",
+  "topic": "language",
+  "claim": "No language or family can yet be identified behind Linear A.",
+  "sources": [
+   "Davis 2026, Epilogue",
+   "Salgarella 2024",
+   "Duhoux 1998"
+  ],
+  "status": "accepted",
+  "ours": [
+   "candidatelanguage",
+   "langnull9"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
  }
 ]

@@ -364,3 +364,5 @@
 - 14:30Z Untested prior tested: Pierini 2025 on *34 (analysis/net/sign34_deposits.py). Knossos tablets with findspot 1,627; RCT+NEP share 0.33; *34 on 5 of 6 early tablets (binomial p = 0.018); among 13 same-frequency signs only a2 (6/6) as concentrated. Finding sign34 (holds, small n); priors updated.
 
 - 14:30Z Priors: added the three literature-origin entries of data/hypotheses.json not yet listed (KU-NI-SU Semitic emmer; seals as offices; grain-listed words as recipients, which our recipients finding rediscovered). 66 priors. Browser pane still hidden.
+
+- 14:40Z Owner (09:32 local): "keep going". Priors from Davis 2026 chs. 4-6 and Epilogue: Packard 1974 and Davis ch. 4 already ran positional sign statistics with a Linear B control (so signpos, affixinventory, vowelposition, grammarrobust refine an existing method); Davis Part II's syllabotactic same-language tests are the family our onelanguage/chdiscstructure/candidatelanguage tests belong to; VSO predicts prepositional prefixes; Davis names no language family. 70 priors, 17 rediscovered. Library gap: Davis ch. 4 body (doi 10.1017/9781009562331.005) is not in the text - queue for download.
