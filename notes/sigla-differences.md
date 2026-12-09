@@ -17,3 +17,11 @@ Checked against Younger's edition (data/edition_check.json) where it covers the 
 
 So three of the eight (HT 123+124b, HT Wc 3004, PH Wc 40) are sign identifications where Younger agrees with us;
 two are word division or ligature notation; three (HT 154c, HT 154ja, GO 2r) need a look at a photograph or drawing.
+
+## The three open cases, sign by sign (9 Dec, evening)
+
+- **GO 2 (Gournia):** ours, side r: SI, KA ⅛, SI 2, DA, SI-DA-RO ¼, SE; side v: 1 ⅛, DA, RE 1, SE-SI. SigLA, side a: RO-[?] KA F, SI-TE, SI-RO-PA E, KU-SE; side b: [?] F, DA, RE, [?], SE-SI. Side v/b agrees; on side r the two readings share SI, KA, a SI-…-RO word and SE but disagree on the signs between (our numeral 2 and DA against SigLA's TE; our DA-RO against RO-PA). A damaged face; needs the photograph.
+- **HT 154c:** ours NA 2 ½; SigLA NA-MI J [?]. SigLA reads a second syllabic sign (MI) where our corpus has the numeral 2; the fraction agrees (J = ½).
+- **HT 154ja:** ours NU-TE; SigLA NU-RE. One sign differs (TE against RE).
+
+All three are flagged on their annotation pages ("SigLA reads differently"); none is used in a finding.
