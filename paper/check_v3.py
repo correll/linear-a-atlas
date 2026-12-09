@@ -5,6 +5,8 @@ T = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "science-v3.te
 S, A, C = J("specialisation"), J("answerability")["questions"], J("channel_ablation"); AM = J("affix_matched"); GM = J("grammar_matched"); SC = J("seal_control"); OT = J("office_test"); DT = J("desk_test")
 def f2(x): return f"{x:.2f}".replace("-", "$-") if x < 0 else f"{x:.2f}"
 checks = {
+ "territory needs more than 4x": A["territory"]["4.0"]["power"] < 0.8 and "territories more than four times" in T and "(political units, territories)" not in T,
+ "multi-hand words vs KN": S["words_by_3plus_hands"]["HT"]["n"] == 11 and S["words_by_3plus_hands"]["KN"]["mean"] < 1.5 and "eleven words written by three or more hands" in T,
  "desk test": (lambda r: f'({r["HT"]["kappa_link"]:.2f} against {min(r[k]["kappa_link"]["mean"] for k in ("KN","PY","PY Room 8","KN I3")):.2f}--{max(r[k]["kappa_link"]["mean"] for k in ("KN","PY","PY Room 8","KN I3")):.2f} in Mycenaean' in T and max(r[k]["kappa_link"]["share_at_or_below_HT"] for k in ("KN","PY","PY Room 8","KN I3")) < 0.02)(DT["all words"]),
  "KH minor hands": f'$\\kappa={OT["KH"]["kappa_minor"]:.2f}$, $p={OT["KH"]["kappa_minor_perm_p"]:.2f}$' in T and OT["KH"]["kappa_minor_perm_p"] < 0.05,
  "HT without largest hand": f'it gives {OT["HT"]["kappa_minor"]:.2f} against' in T and OT["HT"]["PY Room 8"]["share_at_or_below_minoan"] == 0 and OT["HT"]["KN I3"]["share_at_or_below_minoan"] == 0,

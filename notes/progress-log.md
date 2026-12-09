@@ -295,3 +295,16 @@
 - 09:32Z Genre x geography (analysis/net/genre_geo.py, 10,000 shuffles). No site has 30+ word types in both genres; at a 10-type floor: HT, Knossos, Palaikastro. Rarefied JSD of word-initial profiles: same-site cross-genre = cross-site same-genre (D -0.007), but genres separate more than shuffled within site (p 0.03). Cannot tell whether formulae vary by region: recorded open. Document-level shuffles were tried first and discarded (cells fell below 5 types).
 
 - 09:40Z Consolidation: CLAUDE.md P7 status line; outline summary, key-findings item 0 and index.html key finding rewritten (scoped to Haghia Triada, Khania office-like, Thebes seal control, withdrawn "whoever wrote them"); Table S1 now 26 rows (Thebes seals, HT/Khania without largest hand, desk test), caption names the extra data files; fits one page. Seal matched mean shown as 0.46 everywhere (0.455 rounds up; paper said 0.45). check_v3 32/32.
+
+- 09:47Z Claim audit of the v3 abstract and Discussion (each claim against a data file + control):
+  backed: seal-holders specialise (seal_control, specialisation); prefixes as well as suffixes (affix_matched); 1,381 words;
+  same people by 3+ hands (7 vs KN 0); 19 anchors (litfree); grammar and departments answerable at 1x (0.95, 1.00).
+  overstated, fixed: "territories need two to four times more text" -> territory power 0.6 at 4x, now "more than four
+  times" (abstract, Discussion, site); "flax, wool, sheep and bronze each had their scribes and rooms" (literature-derived,
+  not measured) -> replaced by the measured hand/room agreement at Knossos and Pylos; "small accounting vocabulary" ->
+  "eleven words written by three or more hands, against about one at Knossos"; "among them owners of metal signet
+  rings" (catalogue seal type + inference about owners) dropped from the Discussion.
+  interpretation, kept as framed alternatives: "a smaller, more personal administration, or authority vested in persons".
+  open, owner decision: abstract "Minoan scribes, unlike Mycenaean ones" and Discussion "The Minoan centres ... did not"
+  are broader than the evidence (Khania office-like); scoped wording drafted in notes/paper-v3-outline.md.
+  check_v3 34/34 (2 new checks).
