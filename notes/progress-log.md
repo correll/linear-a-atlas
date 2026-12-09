@@ -275,3 +275,5 @@
   (a bilingual, or new accounts whose sums fix further terms).
 - 08:07Z: HT hand provenance: 76 of 146 tablets attributed (edition hands via pyaegean), none uncertain, no conflicting
   hands across faces; unattributed tablets have the same goods mix — attribution did not select by commodity.
+- 08:14Z: Linear B side with plain numeric hands only (no classes/composites): Knossos 0.76, Pylos 0.55 vs HT 0.06 —
+  the Mycenaean departmentalisation does not come from grouped hand labels.
