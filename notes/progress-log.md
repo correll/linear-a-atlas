@@ -430,3 +430,5 @@
 - 00:25Z Second Mycenaean seal control: our Linear B corpus has KN Ws (21 sealings, hands 103/124) and PY Wr (20), but no seal identifications; Thebes Wu stays the only Mycenaean deposit with seal + hand. Big picture regenerated (101 findings: 47 hold, 37 open, 14 against).
 
 - 00:40Z Khania drawings test (`net/khania_drawings.py`, 2,000 shuffles): does a seal predict how a sign is drawn, independently of the published hands? Inconclusive: same-hand pairs are not drawn more alike either (p 0.47; only 12 different-hand pairs of the same sign, because Khania hands mostly write one sign each), so single-sign 24x24 tracings have no power here. Not a finding; the scribeseal Khania result rests on GORILA's hands.
+
+- 00:55Z P5 language side (`net/candidate_power.py`, 100 reference and 200 test draws per size): small Linear B Pylos samples land nearest to Greek (Knossos or respelled Homer) among 23 corpora in 80% of draws at 20 word types, 88% at 30, 99% at 60; Knossos alone is nearest only 36-49% (Homer and Knossos compete). An Eteocretan list of 30-60 word types would suffice for the screen; none in the library (Duhoux 1982 needed; added to for_owner.md).

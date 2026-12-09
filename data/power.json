@@ -542,5 +542,62 @@
    "kappa_mean": 0.456,
    "looks_like_thebes": 0.0291
   }
+ },
+ "language_screen_size": {
+  "note": "Share of small Linear B Pylos samples whose word-shape signature is nearest to Linear B Knossos (or to respelled Homeric Greek) among all screened corpora at the same size: how big a surviving Minoan-language corpus must be for the screen to recognise it.",
+  "rows": [
+   {
+    "word_types": 20,
+    "candidates": 23,
+    "nearest_is_knossos": 0.425,
+    "nearest_is_greek_any": 0.805
+   },
+   {
+    "word_types": 30,
+    "candidates": 23,
+    "nearest_is_knossos": 0.405,
+    "nearest_is_greek_any": 0.875
+   },
+   {
+    "word_types": 40,
+    "candidates": 23,
+    "nearest_is_knossos": 0.485,
+    "nearest_is_greek_any": 0.895
+   },
+   {
+    "word_types": 60,
+    "candidates": 23,
+    "nearest_is_knossos": 0.43,
+    "nearest_is_greek_any": 0.99
+   },
+   {
+    "word_types": 80,
+    "candidates": 23,
+    "nearest_is_knossos": 0.36,
+    "nearest_is_greek_any": 0.975
+   },
+   {
+    "word_types": 100,
+    "candidates": 23,
+    "nearest_is_knossos": 0.375,
+    "nearest_is_greek_any": 1.0
+   },
+   {
+    "word_types": 150,
+    "candidates": 21,
+    "nearest_is_knossos": 0.415,
+    "nearest_is_greek_any": 1.0
+   },
+   {
+    "word_types": 200,
+    "candidates": 21,
+    "nearest_is_knossos": 0.44,
+    "nearest_is_greek_any": 1.0
+   }
+  ],
+  "draws": {
+   "reference": 100,
+   "test": 200
+  }
  }
 }

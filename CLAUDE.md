@@ -300,6 +300,10 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       Palaikastro 12 of 13, Tylissos 8 of 17; Khania needs five. `co/voi_signs.py`: *301 22 word types, *118 17, *21F 13, *306 11; 52 signs
       touch 182 types; `co/sign_variants.py`: variants cannot fix a value (calibration 6 of 44). `co/voi.py` → `data/voi.json` (step 37): on LB at LA size ten anchors ≈ fifty tablets ≈ +1.3–1.5 settled key words; tablets more reliable (93% vs 71%); new anchors can split votes. Step 38 `co/list_rules.py`: checked — the current rule still beats independent votes and adjacent-only neighbours (KN↔PY); kept. KN Zg 58 done 9 Dec. Bilingual (9 Dec): +1.3 settled kinds per ten words (small), but ten glossed words lift the language test's power from about 49% to 68% (large) and fix sign values. Scribe-seal (9 Dec, `net/power_seal_deposit.py` → `data/power.json` scribe_seal_deposit): a new Linear A deposit with about 9–12 nodules carrying a legible seal
       and an attributed hand (3–4 seals, 3 nodules each) decides Haghia Triada's practice against Thebes's (false alarm under 3%); Thebes Wu has 29.
+      Language side (9 Dec, `net/candidate_power.py` → `data/power.json` language_screen_size): a small corpus of the same language is
+      recognised by the word-shape screen (nearest corpus is Greek, Knossos or respelled Homer) in 80% of draws at 20 word types, 88% at 30,
+      99% at 60 (Linear B Pylos as the known answer, 23 candidate corpora). So an Eteocretan word list of 30–60 types would be enough to
+      test whether Eteocretan continues Minoan; we have none in the library (Duhoux 1982 is the edition).
       Done for Khania (9 Dec, `net/scribe_seal_khania.py`; seals from SigLA document pages, `data/khania_seals.json`): 34 objects, kappa 0.44
       (roundels only 0.60), inside HT at Khania's profile (0.26-0.79), far from Thebes 1.0 — a second Linear A deposit agrees. Still to do: the future-finds list.) Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
       a personnel list outside Haghia Triada, a bilingual, an undeciphered sign's value), the expected gain in
