@@ -3301,7 +3301,7 @@
   "area": "Script and language",
   "status": "open",
   "added": "2026-12-08",
-  "title": "Names from Cretan cult and myth turn up in Linear A more often than chance, mostly as forms of two names",
+  "title": "Lore in Linear A: a few divine names beyond chance, a fixed offering formula, and 28 words of other connected text",
   "claim": "Linear B holds no stories, only accounts; but its offering records name gods and shrines, and later Greek keeps the names of Cretan myth. A list of 74 such names (Linear B cult names; myth names in Linear B spelling) was searched for among Linear A words: the same word, the same but for the last vowel, the name plus one sign, or the name behind a formula prefix (A-, JA-, I-). Fourteen Linear A words match, against 3.6 with shuffled sign values and 5.7 when the list is replaced by random Linear B words. On non-administrative objects (stone vessels, pins, cups, graffiti) 5 match, against about 1.",
   "numbers": [
    {
@@ -3324,12 +3324,25 @@
     "observed": "PA-DE (three Haghia Triada tablets; pa-de receives offerings at Knossos), A-RE, MI-NE and MI-NA (cf. Minos), TA-RA (cf. Talos), RA-TE, A-RA, A-RI, A-RU",
     "control": "two-sign words match by chance at about the rate seen; PA-DE is the one with a Knossos cult counterpart, but in Linear A it stands in lists of persons",
     "kind": "exploratory"
+   },
+   {
+    "label": "Step 46: how much Linear A text exists outside the accounts",
+    "observed": "154 inscribed objects other than tablets, nodules and roundels carry at least one whole word; only 23 carry three or more. In all 271 words (227 different): 71 are the offering formula (on 42 objects), 8 are known cult or place names, 13 also occur in the accounts, 179 are other words",
+    "control": "Of the 172 other word types, 165 occur once; none is repeated at its own site and 7 short ones occur at two sites. So outside the formula there is no recurring cult vocabulary to work with: the remaining words behave like names of dedicants or places",
+    "kind": "count"
+   },
+   {
+    "label": "Texts of three or more words without the formula — the only candidates for connected text",
+    "observed": "Six, 28 words in all: the silver pin KN Zf 31 (9 words), the two ink-written cups KN Zc 6 and Zc 7 (3 and 5), the gold pin CR(?) Zf 1 (5), the stone vessels IO Za 11 and ZA Zb 34 (3 each)",
+    "control": "Their words are long (4.1 signs on average, against 2.9 in the accounts) and almost all unique. Twenty-eight words cannot carry a narrative test; this is the whole body of possible non-formulaic lore in Linear A",
+    "kind": "count"
    }
   ],
-  "detail": "With the place layer added (Ida, Dikte, Phaistos, Sybrita, Setoia: already known matches, so left out of the test) 20 words match. No name of the myths proper (Minos, Ariadne, Pasiphae, Daidalos, Ikaros, Europa, Rhadamanthys, Britomartis, Diktynna, Velchanos) is found in a form of three or more signs. What the non-administrative texts hold is the fixed offering formula and a few divine or place names (Ida, Dikte, da-ma-te, a-ta-na), not narrative.",
+  "detail": "With the place layer added (Ida, Dikte, Phaistos, Sybrita, Setoia: already known matches, so left out of the test) 20 words match. No name of the myths proper (Minos, Ariadne, Pasiphae, Daidalos, Ikaros, Europa, Rhadamanthys, Britomartis, Diktynna, Velchanos) is found in a form of three or more signs. What the non-administrative texts hold is the fixed offering formula and a few divine or place names (Ida, Dikte, da-ma-te, a-ta-na), not narrative. Step 46 profiled every non-administrative text (notes/non-administrative-texts.md). The offering formula accounts for a quarter of the words; the word after its first word is different at every sanctuary (finding 'formulaslots'); almost every other word occurs once. Stories of the kind later Greek tells about Crete, if the Minoans wrote them, were not written on what has survived.",
   "caveat": "The cult list is the standard list of Linear B theonyms; the myth spellings are ours, by the usual Linear B spelling rules, and approximate. Three of the five long matches are forms of one stem. All of these resemblances have been noted before (DA-MA-TE and I-DA-MA-TE: Duhoux, Owens, Davis; A-TA-NA: Younger; PA-DE: Younger); what is new is the test against two controls.",
   "data": [
-   "lore_names"
+   "lore_names",
+   "nonadmin_profile"
   ],
   "publication": {
    "status": "partly published",

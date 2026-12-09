@@ -78,3 +78,4 @@
 - 9 Dec (UTC): steps 41-43: second_evidence (round-2 list votes, name class), people_counts (groups), entry_slot; dictionary 284 -> 359 entries, settled 139 -> 267 (158 fine + 109 class), artifacts read 25% -> 42%, dark 33 -> 28. KU-PA-RI stays place.
 - 9 Dec: step 44 person_or_place (negative): no feature splits 'name' into person/place on LA anchors.
 - 9 Dec: step 45 lore_names: cult/myth names in Linear A 14 vs 3.6/5.7; strict 5 vs 0.13/1.0 (da-ma-te, a-ta-na forms).
+- 9 Dec: step 46 nonadmin_profile: non-formula connected text = 6 texts, 28 words; notes/non-administrative-texts.md.
