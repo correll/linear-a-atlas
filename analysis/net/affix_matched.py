@@ -62,7 +62,8 @@ def counts_by(V):
     return p, s
 op, os_ = counts_by(VA); r = random.Random(5); PS = [counts_by(pseudo(VA, r)) for _ in range(NP)]
 drop = {}
-for x, _ in op.most_common(6):
+TOP = sorted(op.items(), key=lambda kv: (-kv[1], kv[0])); top6 = [x for x, n in TOP if n >= TOP[5][1]]   # all signs tied with the 6th
+for x in top6:
     ep = (sum(op.values()) - op[x]) / max(np.mean([sum(p.values()) - p[x] for p, _ in PS]), .5); es = os_ / max(np.mean([s for _, s in PS]), .5)
     drop[x] = round(ep / es, 3)
 res["Linear A, balance without one prefix sign"] = drop

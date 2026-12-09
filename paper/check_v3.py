@@ -38,7 +38,7 @@ checks = {
  "single offices in text": all(f"{S['HT']['goods_kappa_one_class_per_tablet'][k]['mean']:.2f}" in T for k in ("PY Room 8", "KN I3")),
  "headings in text": f"{S['headings_HT']['kappa']:.2f}" in T and f"{S['headings_HT']['LB_matched']['mean']:.2f}" in T,
  "affix balance in text": all(f"{v:.2f}" in T for v in (AM["Linear A, all"]["balance"], AM["Linear A, accounts and sealings"]["balance"], AM["Linear B matched to all"]["balance_mean"])),
- "without one prefix sign": f"{min(AM['Linear A, balance without one prefix sign'].values()):.2f}" in T,
+ "without one prefix sign": f"between {min(AM['Linear A, balance without one prefix sign'].values()):.2f} and {max(AM['Linear A, balance without one prefix sign'].values()):.2f}" in T,
  "grammar matched in text": all(f"{v:.2f}" in T for v in (GM["Linear B (Knossos) matched"]["ending_entropy"]["mean"], GM["position rho"]["final"]["pylos_vs_knossos"]["mean"], GM["position rho"]["initial"]["linear_a_vs_knossos"]["mean"])),
  "language power in text": all(f"{100*J('language_test')['power: share of random subsets reaching p < 0.05'][k]:.0f}\\%" in T for k in ("20", "40", "80")),
 }
