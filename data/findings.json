@@ -4231,5 +4231,38 @@
    "data/objects.json",
    "paper/fig_spec.py"
   ]
+ },
+ {
+  "id": "personslabeller",
+  "area": "Places and administration",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "With one person-labeller for both scripts, more Haghia Triada persons are recorded by 3+ hands than at Knossos or Pylos",
+  "claim": "The earlier count of seven persons recorded by three or more Haghia Triada hands used Linear A word kinds that lean on published anchors, and was withdrawn. Here one labeller serves both scripts: the usage model of the word-kind dictionary (quantity, position, spread, sites, length, support) trained on one Linear B archive's known kinds, with no Linear A anchors, applied to the other archive and to Linear A. Its threshold is the one that maximises held-out F1 for persons on Linear B (0.05; precision 0.69-0.70, recall 0.92-0.98). Of the eleven words written by three or more Haghia Triada hands, five or six come out as persons, against 0.23 at Knossos (no draw of 2,000 as high) and 1.55 at Pylos (4% as high), each sampled to Haghia Triada's hand profile and labelled by the model trained on the other archive. At a stricter threshold (0.3; precision 0.74-0.77, recall 0.68-0.73) two or three against 0.13 (none as high) and 0.61 (4.6%). The contrast with Knossos is firm; with Pylos, whose chief scribe records many names, it is at the 5% level.",
+  "numbers": [
+   {
+    "label": "Persons among words by 3+ hands (F1 threshold)",
+    "observed": "HT 5-6 of 11",
+    "control": "KN 0.23 (0%), PY 1.55 (4%), 2,000 matched draws",
+    "kind": "matched, same labeller"
+   },
+   {
+    "label": "Stricter threshold 0.3",
+    "observed": "HT 2-3",
+    "control": "KN 0.13 (0%), PY 0.61 (4.6%)",
+    "kind": "sensitivity"
+   },
+   {
+    "label": "Labeller on held-out Linear B",
+    "observed": "precision 0.69-0.70, recall 0.92-0.98",
+    "control": "at 0.3: 0.74-0.77 / 0.68-0.73",
+    "kind": "calibration"
+   }
+  ],
+  "sources": [
+   "data/persons_labeller.json",
+   "data/persons_labeller_strict.json",
+   "analysis/net/persons_labeller.py"
+  ]
  }
 ]

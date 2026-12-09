@@ -318,3 +318,5 @@
   why; the names-only row is gone from Table S1 (25 rows); Discussion "for the same people" removed. Other Results
   claims are measured (Mycenaean departments measured, Pylos district lists are the Linear B known answer).
   check_v3 34/34.
+
+- 10:03Z Persons with one labeller (analysis/net/persons_labeller.py, 2,000 matched draws). Usage model trained on one Linear B archive, applied to the other and to Linear A, no Linear A anchors; threshold = max held-out F1 on Linear B (0.05; precision 0.69-0.70). Persons among the 11 multi-hand HT words: 5-6 vs KN 0.23 (0%) and PY 1.55 (4%); at 0.3: 2-3 vs 0.13 / 0.61 (4.6%). Holds vs Knossos, at the 5% level vs Pylos. Sentence restored in v3 with labeller, threshold and precision stated; outline item 1 updated. (Used this symmetric labeller rather than litfree.py's Linear-A-anchored dictionary, so that both scripts get the same labeller.) check_v3 35/35.

@@ -2,9 +2,10 @@
 import json, os, re
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"); J = lambda f: json.load(open(os.path.join(R, f + ".json")))
 T = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "science-v3.tex")).read()
-S, A, C = J("specialisation"), J("answerability")["questions"], J("channel_ablation"); AM = J("affix_matched"); GM = J("grammar_matched"); SC = J("seal_control"); OT = J("office_test"); DT = J("desk_test")
+S, A, C = J("specialisation"), J("answerability")["questions"], J("channel_ablation"); AM = J("affix_matched"); GM = J("grammar_matched"); SC = J("seal_control"); OT = J("office_test"); DT = J("desk_test"); PL = J("persons_labeller"); PLS = J("persons_labeller_strict")
 def f2(x): return f"{x:.2f}".replace("-", "$-") if x < 0 else f"{x:.2f}"
 checks = {
+ "persons, same labeller": f'against {PL["KN_labelled_by_PY"]["persons"]["mean"]:.2f} at Knossos (no draw as high) and {PL["PY_labelled_by_KN"]["persons"]["mean"]:.2f} at Pylos' in T and PL["KN_labelled_by_PY"]["persons"]["share_at_or_above_HT"] == 0 and PL["PY_labelled_by_KN"]["persons"]["share_at_or_above_HT"] < 0.05,
  "territory needs more than 4x": A["territory"]["4.0"]["power"] < 0.8 and "territories more than four times" in T and "(political units, territories)" not in T,
  "multi-hand words vs KN": S["words_by_3plus_hands"]["HT"]["n"] == 11 and S["words_by_3plus_hands"]["KN"]["mean"] < 1.5 and "eleven words written by three or more hands" in T,
  "desk test": (lambda r: f'({r["HT"]["kappa_link"]:.2f} against {min(r[k]["kappa_link"]["mean"] for k in ("KN","PY","PY Room 8","KN I3")):.2f}--{max(r[k]["kappa_link"]["mean"] for k in ("KN","PY","PY Room 8","KN I3")):.2f} in Mycenaean' in T and max(r[k]["kappa_link"]["share_at_or_below_HT"] for k in ("KN","PY","PY Room 8","KN I3")) < 0.02)(DT["all words"]),
@@ -45,7 +46,7 @@ checks = {
 # provenance: every number in Results, Discussion, Methods, figure captions and supplement text must match a value in
 # the paper's data files (within rounding), apart from method constants listed in ALLOW
 import re as _re
-PFILES = "specialisation answerability channel_ablation affix_matched affix_inventory grammar_matched seal_control office_test desk_test litfree cypriot_profiles position_entropy sign_position vowel_position factors language_test".split()
+PFILES = "persons_labeller persons_labeller_strict specialisation answerability channel_ablation affix_matched affix_inventory grammar_matched seal_control office_test desk_test litfree cypriot_profiles position_entropy sign_position vowel_position factors language_test".split()
 ALLOW = {"1,735", "500", "400", "100", "93", "10,000", "1,700", "1,381"}  # objects, draws, pseudo-vocabularies, Thebes share (own check), permutations, intro count, tokens (own check)
 _vals = set()
 def _walk(x):

@@ -1,7 +1,9 @@
 # What changed tonight (9 Dec, 00:00-02:10 local) — for the owner
 1. New core result: Minoan scribes kept no commodity departments (HT kappa 0.06 vs Knossos 0.71, Pylos 0.54, single
-   Mycenaean offices 0.35/0.47); every HT hand a generalist; lists mix goods; same heading, different goods; 7 persons
-   recorded by 3+ hands (Knossos 0). Specialists were the seal-holders (seal vs mark family 0.77), and against the
+   Mycenaean offices 0.35/0.47); every HT hand a generalist; lists mix goods; same heading, different goods; 11 words
+   written by 3+ hands (Knossos 0.8, Pylos 4.2); with one person-labeller for both scripts 5-6 of them are persons
+   (Knossos 0.23, Pylos 1.55; 2-3 vs 0.13/0.61 at a stricter threshold). The earlier '7 persons' used Linear A
+   labels that lean on published anchors and was withdrawn. Specialists were the seal-holders (seal vs mark family 0.77), and against the
    one Mycenaean sealing deposit that names its seals (Thebes) Minoan seals are tied to content more strongly (0.46
    matched vs 0.20). Khania, without its largest hand, looks like a Mycenaean office (0.52); Zakros too small: the
    scribal finding is Haghia Triada's (survives without its largest hand, 0.07 vs 0.54-0.56, and without hand
