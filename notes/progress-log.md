@@ -208,3 +208,7 @@
   With seven endings tested, -TE survives a Bonferroni correction (0.05), -ME does not. Reading: the e-endings are not
   one ending; -TE (and perhaps -ME) belongs to the language of the offering formula, -RE to personal names. Lead, not
   finding, until a Linear B control for 'ending by genre' is run.
+- 9 Dec (night), G4 scrambled-corpus control for the usage factors (`co/factors.py`): every Linear A word token moved
+  to a random word slot (10 scrambles) and the model re-fitted. Leave-one-out on the anchors falls from 78.2% to
+  63.8% (majority 56.4%, shuffled anchor kinds 46.1%). What survives scrambling is word length, which belongs to the
+  word itself; the usage of words in their documents adds about 14 points.

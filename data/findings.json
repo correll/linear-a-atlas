@@ -3481,7 +3481,7 @@
   "status": "holds",
   "added": "2026-12-09",
   "title": "Six usage factors, learned on Linear B and shrunk toward Linear A's anchors, predict word kinds on Linear A (gate G5 passed)",
-  "claim": "Quantity, position, spread, sites, length and support were measured identically on both scripts. Linear B likelihoods shrunk toward Linear A's 55 anchors (m = 10, fixed in advance) give 78% leave-one-out on the anchors against 56% for the commonest kind; Linear B tables alone give 56%, shuffled anchor kinds 47%, and without religious anchors 76% vs 62%. Words given 80%+ are right 79% of the time.",
+  "claim": "Quantity, position, spread, sites, length and support were measured identically on both scripts. Linear B likelihoods shrunk toward Linear A's 55 anchors (m = 10, fixed in advance) give 78% leave-one-out on the anchors against 56% for the commonest kind; Linear B tables alone give 56%, shuffled anchor kinds 47%, and without religious anchors 76% vs 62%. Words given 80%+ are right 78% of the time. With the corpus scrambled (every word moved to a random slot) accuracy falls to 64%; the rest is carried by word length, which scrambling keeps.",
   "numbers": [
    {
     "label": "leave-one-out on Linear A anchors",
@@ -3494,6 +3494,12 @@
     "observed": "78.9% right",
     "control": "calibration",
     "kind": "gate"
+   },
+   {
+    "label": "same model on a scrambled Linear A (words moved to random slots)",
+    "observed": "63.8%",
+    "control": "real corpus 78.2%; what remains is the word's own length",
+    "kind": "control"
    }
   ],
   "detail": "Fed to the evidence store only for words with no other usage, list or anchor row: the ledger grows from 360 to 617 words. Naive Bayes overstates its confidence, so its bin rate, not its probability, is used.",

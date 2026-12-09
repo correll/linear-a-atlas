@@ -125,6 +125,21 @@ if __name__ == "__main__":
             po = posterior(FA[w], P, prior); ok += max(po, key=po.get) == k
         sc.append(ok / len(sh))
     out["G4_shuffled_anchor_kinds_accuracy"] = round(sum(sc) / len(sc), 3); print("shuffled-kind control", out["G4_shuffled_anchor_kinds_accuracy"])
+    # scrambled corpus (G4): every word token moved to a random word slot anywhere in Linear A (slot, neighbours and
+    # document kept); anchors keep their kinds but their usage is now random
+    from types import SimpleNamespace as NS
+    slots = [(di, ti) for di, d in enumerate(la_docs) for ti, t in enumerate(d.tokens) if t.kind.value == "word" and "-" in t.text]
+    scr = []
+    for s_ in range(10):
+        texts = [la_docs[di].tokens[ti].text for di, ti in slots]; random.Random(100 + s_).shuffle(texts); fill = dict(zip(slots, texts))
+        SD = [NS(id=d.id, tokens=[NS(kind=t.kind, text=fill.get((di, ti), t.text)) for ti, t in enumerate(d.tokens)]) for di, d in enumerate(la_docs)]
+        FS = extract(SD, site, lambda i: re.search(r"[A-Z]Z[a-g]", i) is not None); ancS = {w: k for w, k in anc.items() if w in FS}; ok = 0
+        for w, k in ancS.items():
+            rest = {x: y for x, y in ancS.items() if x != w}; T_la, n_la = table(FS, rest); P = probs(T_lb, n_lb, T_la, n_la, M_FIXED, values)
+            nn = collections.Counter(rest.values()); prior = {kk: (nn[kk] + 1) / (len(rest) + len(KINDS)) for kk in KINDS}
+            po = posterior(FS[w], P, prior); ok += max(po, key=po.get) == k
+        scr.append(ok / len(ancS))
+    out["G4_scrambled_corpus_accuracy"] = round(sum(scr) / len(scr), 3); print("scrambled-corpus control", out["G4_scrambled_corpus_accuracy"])
     # all Linear A words with m fixed, using every anchor
     T_la, n_la = table(FA, anc); P = probs(T_lb, n_lb, T_la, n_la, M_FIXED, values)
     nn = collections.Counter(anc.values()); prior = {k: (nn[k] + 1) / (len(anc) + len(KINDS)) for k in KINDS}
