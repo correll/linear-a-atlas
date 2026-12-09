@@ -303,7 +303,9 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       Language side (9 Dec, `net/candidate_power.py` → `data/power.json` language_screen_size): a small corpus of the same language is
       recognised by the word-shape screen (nearest corpus is Greek, Knossos or respelled Homer) in 80% of draws at 20 word types, 88% at 30,
       99% at 60 (Linear B Pylos as the known answer, 23 candidate corpora). So an Eteocretan word list of 30–60 types would be enough to
-      test whether Eteocretan continues Minoan; we have none in the library (Duhoux 1982 is the edition).
+      test whether Eteocretan continues Minoan. But the surviving corpus is five certain inscriptions (Dreros, Praisos; Duhoux 1982),
+      two of them partly without word division: well under 20 reliably divided word types (Dreros gives about eight). Below the
+      screen's size, so Eteocretan cannot be tested this way unless new texts are found.
       Done for Khania (9 Dec, `net/scribe_seal_khania.py`; seals from SigLA document pages, `data/khania_seals.json`): 34 objects, kappa 0.44
       (roundels only 0.60), inside HT at Khania's profile (0.26-0.79), far from Thebes 1.0 — a second Linear A deposit agrees. Still to do: the future-finds list.) Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
       a personnel list outside Haghia Triada, a bilingual, an undeciphered sign's value), the expected gain in
