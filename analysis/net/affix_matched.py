@@ -23,7 +23,7 @@ def counts(V):
     return p, s
 def pseudo(V, r):
     by = collections.defaultdict(list)
-    for w in V: by[len(w)].append(list(w))
+    for w in sorted(V): by[len(w)].append(list(w))
     out = set()
     for L, ws in by.items():
         cols = [[w[i] for w in ws] for i in range(L)]
