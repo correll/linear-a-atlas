@@ -158,7 +158,21 @@ for _ in range(100):
     for k in prof_rc:
         c = [h for h, v in byr.items() if len(v) >= k and h not in used]; h = rng.choice(c); used.add(h); M += rng.sample(byr[h], k)
     v2.append(kappa_goods(M, 10))
-res["rooms_HT"] = dict(hand_room=dict(minoan=round(kap_pairs(hr), 3), KN=summarise(vals)), room_commodity=dict(minoan=round(rc_k, 3), KN=dict(summarise(v2), share_at_or_below_minoan=round(float(np.mean(np.array(v2) <= rc_k)), 4))))
+def room_fs_py(fs): return fs.split(" — ")[0].split("+")[0].strip()
+RP = [[room_fs_py(t[0]), t[1], t[2]] for t in rooms("damos", "PY", False)]
+byp = collections.defaultdict(list)
+for t in RP:
+    if t[2]: byp[t[0]].append((t[0], None, t[2]))
+v3 = []
+for _ in range(100):
+    used = set(); M = []
+    for k in prof_rc:
+        c = [h for h, v in byp.items() if len(v) >= k and h not in used]
+        if not c: M = None; break
+        h = rng.choice(c); used.add(h); M += rng.sample(byp[h], k)
+    if M: v3.append(kappa_goods(M, 10))
+res["rooms_HT"] = dict(hand_room=dict(minoan=round(kap_pairs(hr), 3), KN=summarise(vals)), room_commodity=dict(minoan=round(rc_k, 3), KN=dict(summarise(v2), share_at_or_below_minoan=round(float(np.mean(np.array(v2) <= rc_k)), 4)),
+                       PY=dict(summarise(v3), share_at_or_below_minoan=round(float(np.mean(np.array(v3) <= rc_k)), 4)) if v3 else None))
 print("rooms", res["rooms_HT"])
 # names vs terms shared by same-hand tablets (Linear A kinds from the evidence store; Linear B from the key)
 sys.path.insert(0, ROOT + "/analysis"); from lb_gold import GOLD; from lb_gold_series import SERIES_GOLD
