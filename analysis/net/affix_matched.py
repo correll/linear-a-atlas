@@ -33,7 +33,7 @@ def pseudo(V, r):
 def enrich(V):
     p, s = counts(V); r = random.Random(rng.random()); P = [counts(pseudo(V, r)) for _ in range(NP)]
     ep = p / max(np.mean([x[0] for x in P]), .5); es = s / max(np.mean([x[1] for x in P]), .5)
-    return dict(vocab=len(V), prefix_pairs=p, suffix_pairs=s, prefix_enrichment=round(ep, 2), suffix_enrichment=round(es, 2), balance=round(ep / es, 3))
+    return dict(vocab=len(V), prefix_pairs=p, suffix_pairs=s, prefix_enrichment=round(ep, 2), suffix_enrichment=round(es, 2), balance=round(ep / es, 3) if es else None)
 LAd = list(aegean.load("lineara")); acc = lambda d: re.match(r"^[A-Z]+\d", d.id) is not None or "W" in d.id[2:4]
 VA = set().union(*[wt(d) for d in LAd]); VAacc = set().union(*[wt(d) for d in LAd if acc(d)])
 res = {"Linear A, all": enrich(VA), "Linear A, accounts and sealings": enrich(VAacc)}
@@ -52,3 +52,28 @@ for name, target in (("Linear B matched to all", len(VA)), ("Linear B matched to
                      share_at_or_above_linear_a=round(float((b >= la).mean()), 4))
 for k, v in res.items(): print(k, v)
 json.dump(res, open(ROOT + "/data/affix_matched.json", "w"), indent=1)
+# (a) which prefix signs carry Linear A's balance? drop one prefix sign at a time (observed and pseudo counts)
+def counts_by(V):
+    p = collections.Counter(); s = 0
+    for w in V:
+        if len(w) >= 3:
+            if w[1:] in V: p[w[0]] += 1
+            s += w[:-1] in V
+    return p, s
+op, os_ = counts_by(VA); r = random.Random(5); PS = [counts_by(pseudo(VA, r)) for _ in range(NP)]
+drop = {}
+for x, _ in op.most_common(6):
+    ep = (sum(op.values()) - op[x]) / max(np.mean([sum(p.values()) - p[x] for p, _ in PS]), .5); es = os_ / max(np.mean([s for _, s in PS]), .5)
+    drop[x] = round(ep / es, 3)
+res["Linear A, balance without one prefix sign"] = drop
+# (b) known pair in one script: Greek Cypriot vs Eteocypriot (small corpora; 90% intervals from 200 resamples of word types)
+sys.path.insert(0, ROOT + "/analysis/co"); import cypriot_bed as CB
+def cyp(keep): return {tuple(w.upper().split("-")) for w in CB.types("cypriot", keep)}
+for name, keep in (("Cypriot Greek (Marion, Kurion)", lambda d: d.meta.site in ("Marion", "Kurion")), ("Eteocypriot (Amathus)", lambda d: d.meta.site == "Amathus")):
+    V = cyp(keep); e = enrich(V); bs = []
+    for _ in range(100):
+        sub = set(rng.sample(sorted(V), int(.8 * len(V)))); b = enrich(sub)["balance"]
+        if b is not None: bs.append(b)
+    e["balance_80pct_subsamples_5_95"] = [round(float(x), 3) for x in np.percentile(bs, [5, 95])] if bs else None; res[name] = e
+for k in ("Linear A, balance without one prefix sign", "Cypriot Greek (Marion, Kurion)", "Eteocypriot (Amathus)"): print(k, res[k])
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/affix_matched.json", "w"), indent=1)

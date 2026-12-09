@@ -4,22 +4,22 @@
   "prefix_pairs": 82,
   "suffix_pairs": 111,
   "prefix_enrichment": 1.89,
-  "suffix_enrichment": 1.96,
-  "balance": 0.964
+  "suffix_enrichment": 2.03,
+  "balance": 0.935
  },
  "Linear A, accounts and sealings": {
   "vocab": 596,
   "prefix_pairs": 57,
   "suffix_pairs": 64,
-  "prefix_enrichment": 1.88,
-  "suffix_enrichment": 1.66,
-  "balance": 1.131
+  "prefix_enrichment": 1.93,
+  "suffix_enrichment": 1.68,
+  "balance": 1.15
  },
  "Linear B matched to all": {
   "draws": 200,
   "balance_mean": 0.42,
   "balance_5_95": [
-   0.281,
+   0.283,
    0.583
   ],
   "prefix_enrichment_mean": 1.59,
@@ -28,13 +28,45 @@
  },
  "Linear B matched to accounts": {
   "draws": 200,
-  "balance_mean": 0.394,
+  "balance_mean": 0.397,
   "balance_5_95": [
-   0.224,
-   0.59
+   0.23,
+   0.591
   ],
   "prefix_enrichment_mean": 1.52,
-  "suffix_enrichment_mean": 3.96,
+  "suffix_enrichment_mean": 3.94,
   "share_at_or_above_linear_a": 0.0
+ },
+ "Linear A, balance without one prefix sign": {
+  "A": 0.915,
+  "I": 0.884,
+  "SI": 0.918,
+  "KA": 0.914,
+  "KI": 0.937,
+  "PI": 0.918
+ },
+ "Cypriot Greek (Marion, Kurion)": {
+  "vocab": 154,
+  "prefix_pairs": 7,
+  "suffix_pairs": 6,
+  "prefix_enrichment": 4.49,
+  "suffix_enrichment": 11.11,
+  "balance": 0.404,
+  "balance_80pct_subsamples_5_95": [
+   0.234,
+   1.649
+  ]
+ },
+ "Eteocypriot (Amathus)": {
+  "vocab": 106,
+  "prefix_pairs": 3,
+  "suffix_pairs": 1,
+  "prefix_enrichment": 3.49,
+  "suffix_enrichment": 1.18,
+  "balance": 2.965,
+  "balance_80pct_subsamples_5_95": [
+   0.0,
+   2.899
+  ]
  }
 }

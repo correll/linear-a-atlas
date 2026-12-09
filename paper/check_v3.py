@@ -26,6 +26,7 @@ checks = {
  "headings in text": f"{S['headings_HT']['kappa']:.2f}" in T and f"{S['headings_HT']['LB_matched']['mean']:.2f}" in T,
  "persons by 3+ hands": S["persons_by_3plus_hands"]["HT"] == 7 and S["persons_by_3plus_hands"]["KN"]["p95"] == 0 and S["persons_by_3plus_hands"]["PY"]["p95"] <= 2,
  "affix balance in text": all(f"{v:.2f}" in T for v in (AM["Linear A, all"]["balance"], AM["Linear A, accounts and sealings"]["balance"], AM["Linear B matched to all"]["balance_mean"])),
+ "without one prefix sign": f"{min(AM['Linear A, balance without one prefix sign'].values()):.2f}" in T,
 }
 bad = [k for k, v in checks.items() if not v]
 print(f"{len(checks) - len(bad)} of {len(checks)} checks agree", "; mismatches: " + ", ".join(bad) if bad else "")
