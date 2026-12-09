@@ -73,6 +73,8 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | intersite-sealing | administration | Sealed containers and documents moved between Neopalatial sites (two-hole hanging nodules, ring impressions such as the Sklavokambos bull-leaping rings); Pyrgos had its own bureaucracy. | Rehak and Younger 1998 (overview); Weingarten | rings, sealcontrol |  |
 | thebes-sealer-writes | administration | At Thebes (Odos Oidipodos) the person who impressed the seal normally also inscribed the nodule, judging from handling traces; in about ten cases two or three people were involved. | Piteros, Olivier and Melena 1990 | scribeseal, sealcontrol | The Mycenaean contrast to our Haghia Triada result |
 | sealing-without-seals | administration | At LM I Khania households sealed objects with clay mostly without seal impressions; seals in LM I may authenticate rather than secure, and sealing practice changed from object sealing (MM IIB Phaistos) to documents. | Hallager 1987/2001 (Sealing without seals) | sealpractice |  |
+| tablets-autonomous | administration | Linear A tablets formed a largely self-contained record kept apart from the sealed documents; at the end of a cycle their contents were probably copied onto perishable documents with single-hole hanging nodules; roundels and flat-based nodules (mostly ring impressions, travelling clay) recorded other, perhaps wider-scale or higher-status matters. | Schoep 2001 (Ktema 26); Schoep 2002; Hallager 1996 | sealcontrol, roundels, rings |  |
+| malia-roundels | administration | Five MM III roundels from Malia show unusual inscriptions and sealing procedures, implying an administration still experimenting before LM I. | Weingarten and Hallager 1993 (BCH 117) |  |  |
 
 ## Contested
 
@@ -111,6 +113,8 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | vowel-harmony | morphology | Suffix vowels follow the stem by vowel harmony (U-TA-I-SE beside U-TA-I-SI). | Younger 2015 | vowelagree | Our vowelagree test finds no general vowel agreement between neighbouring Linear A syllables, against a broad harmony |
 | wool-units | numbers | Cretan Hieroglyphic records wool in units of a double mina, and Linear A MA+RU derives from a Hieroglyphic sign. | Younger (Cretan Hieroglyphic wool units) |  | Not testable from the texts alone. |
 | neopalatial-politics | archaeology | Two rival models of Neopalatial political organisation (Knossos-centred state against several polities), with change in LM IA after the Thera eruption. | Rehak and Younger 1998 (overview) | answerability, sitechannels, distancedecay | Our answerability result: polities and territory need more text than exists Not testable from the texts alone. |
+| la-lb-religion | administration | Linear A and Linear B administrations handled religious matters differently. | Tomas 2010 | votiveinitials, lorenames |  |
+| birth-of-administration | administration | Administration and writing on Crete arose together, with Cretan Hieroglyphic and Linear A as successive solutions. | Perna 2016 (KE-RA-ME-JA) |  | Not testable from the texts alone. |
 
 ## Unreviewed preprints (2025-26 wave, many AI-assisted): overlap to check, not known facts
 
@@ -122,4 +126,4 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 
 ## Testable and not yet tested by us
 
-hurrian, cm-different, u-reduction, gra-land, feast, lb-from-tablets, radix, wine-variants, ships, kairo-balance
+hurrian, cm-different, u-reduction, gra-land, feast, lb-from-tablets, radix, wine-variants, ships, kairo-balance, malia-roundels
