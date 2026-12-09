@@ -183,3 +183,9 @@
   evidence store run blind on the name-heavy Knossos archive alone (84 judged words per draw). Calibration holds:
   90%+ right 92% (both archives: 92%), 70-80% right 89% (85%); the thin 80-90% bin 68% (73%). The store's top bin
   does not depend on Pylos' Greek-heavy vocabulary.
+- 9 Dec (night), P0 larger Linear B key (`lb_gold_series.py`): two more tablet formats, Pylos Jn (bronzesmiths: the
+  word before AES is a person) and Knossos As (NAME / PLACE VIR 1). Series key 216 -> 326 words (295 persons, 31
+  places); 32 of 36 overlaps agree with the hand key once titles count as persons. Re-run on it: G2 90%+ right 92%
+  (Knossos alone 88%); class 'individual' with both keys 61% vs chance 30% (p < 0.0001), 'group' 89% vs 71%
+  (p 0.02); G5 still passes (78.2% vs 56.4%; 80%+ bin right 78.4%; shuffled anchors 46%; ablation: quantity,
+  sites and support carry most). Evidence ledger 617 -> 640 words; 159 fine kinds and 168 names at 80%+.

@@ -67,6 +67,21 @@ def posterior(Fw, P, prior):
     lp = {k: math.log(prior[k]) + sum(math.log(max(P[f][k][Fw[f]], 1e-6)) for f in FACTORS) for k in KINDS}
     mx = max(lp.values()); z = sum(math.exp(v - mx) for v in lp.values())
     return {k: math.exp(v - mx) / z for k, v in lp.items()}
+def ablation(FA, FB, gold, anc, values, m=M_FIXED):
+    """Leave-one-out accuracy with each factor dropped in turn (the 'support' factor may echo how some anchors were
+    labelled: formula words are on offering objects by definition)."""
+    global FACTORS
+    full = list(FACTORS); out = {}
+    for drop in [None] + full:
+        FACTORS = [f for f in full if f != drop]
+        T_lb, n_lb = table(FB, gold); ok = 0
+        for w, k in anc.items():
+            rest = {x: y for x, y in anc.items() if x != w}; T_la, n_la = table(FA, rest); P = probs(T_lb, n_lb, T_la, n_la, m, values)
+            nn = collections.Counter(rest.values()); prior = {kk: (nn[kk] + 1) / (len(rest) + len(KINDS)) for kk in KINDS}
+            po = posterior(FA[w], P, prior); ok += max(po, key=po.get) == k
+        out["all factors" if drop is None else "without " + drop] = round(ok / len(anc), 3)
+    FACTORS = full
+    return out
 if __name__ == "__main__":
     from lb_gold import GOLD; from lb_gold_series import SERIES_GOLD
     from anchors import anchors
@@ -119,20 +134,9 @@ if __name__ == "__main__":
     out["linear_a"] = dict(words=len(lex), at_80=sum(1 for x in lex.values() if x["p"] >= .8 and not x["anchor"]), kinds_at_80=dict(collections.Counter(x["kind"] for x in lex.values() if x["p"] >= .8 and not x["anchor"])))
     out["lexicon"] = lex
     print(out["linear_a"])
+    out["ablation"] = ablation(FA, FB, gold, anc, values)
+    anc2 = {w: k for w, k in anc.items() if k != "religious"}
+    out["ablation_without_religious_anchors"] = dict(ablation(FA, FB, gold, anc2, values), majority=round(max(collections.Counter(anc2.values()).values()) / len(anc2), 3))
+    print("ablation", out["ablation"]); print("without religious anchors", out["ablation_without_religious_anchors"])
     json.dump(out, open(ROOT + "/data/factors.json", "w"), indent=1, ensure_ascii=False)
 
-def ablation(FA, FB, gold, anc, values, m=M_FIXED):
-    """Leave-one-out accuracy with each factor dropped in turn (the 'support' factor may echo how some anchors were
-    labelled: formula words are on offering objects by definition)."""
-    global FACTORS
-    full = list(FACTORS); out = {}
-    for drop in [None] + full:
-        FACTORS = [f for f in full if f != drop]
-        T_lb, n_lb = table(FB, gold); ok = 0
-        for w, k in anc.items():
-            rest = {x: y for x, y in anc.items() if x != w}; T_la, n_la = table(FA, rest); P = probs(T_lb, n_lb, T_la, n_la, m, values)
-            nn = collections.Counter(rest.values()); prior = {kk: (nn[kk] + 1) / (len(rest) + len(KINDS)) for kk in KINDS}
-            po = posterior(FA[w], P, prior); ok += max(po, key=po.get) == k
-        out["all factors" if drop is None else "without " + drop] = round(ok / len(anc), 3)
-    FACTORS = full
-    return out

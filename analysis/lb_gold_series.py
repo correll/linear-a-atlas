@@ -2,7 +2,8 @@
 hand-made key in lb_gold.py covers frequent words only). Knossos sheep tablets (series Da-Dg, Dv) follow one format,
 known since Ventris & Chadwick and Olivier's work on the D series: SHEPHERD / PLACE (collector) OVIS number. So the
 word before the divider '/' is a person and the first word after it a place. Undamaged words only. The key is checked
-against lb_gold.py where they overlap. SERIES_GOLD = {word: kind}."""
+against lb_gold.py where they overlap. SERIES_GOLD = {word: kind}.
+Added 9 Dec: Pylos Jn (bronzesmiths: the word before AES is a person) and Knossos As (NAME / PLACE VIR 1)."""
 import re, collections, aegean
 def build():
     votes = collections.defaultdict(collections.Counter)
@@ -15,6 +16,22 @@ def build():
         ok = lambda w: "-" in w and not re.search(r"[\[\]?⟦⟧•̣]", w)
         if len(before) == 1 and ok(before[0]): votes[before[0]]["person"] += 1
         if after and ok(after[0]): votes[after[0]]["place"] += 1
+        # (D series handled above)
+    ok = lambda w: "-" in w and not re.search(r"[\[\]?⟦⟧•̣]", w)
+    for d in aegean.load("damos"):
+        T = [t for t in d.tokens if t.kind.value != "unknown"]
+        if re.match(r"PY Jn ", d.id):   # bronzesmiths: NAME AES weight (Jn series; Smith 1992-93; Del Freo)
+            for i, t in enumerate(T[:-1]):
+                if t.kind.value == "word" and ok(t.text) and t.text not in ("ka-ko", "to-so", "to-so-de") and T[i + 1].kind.value == "logogram" and T[i + 1].text == "AES": votes[t.text]["person"] += 1
+        if re.match(r"KN As ", d.id):   # personnel: NAME , / PLACE VIR 1 (As series)
+            for i, t in enumerate(T):
+                if t.kind.value == "separator" and t.text == "/":
+                    j = i - 1
+                    while j >= 0 and T[j].kind.value == "separator": j -= 1
+                    k = i + 1
+                    if j >= 0 and T[j].kind.value == "word" and ok(T[j].text) and k + 1 < len(T) and T[k].kind.value == "word" and T[k + 1].kind.value == "logogram" and T[k + 1].text == "VIR":
+                        votes[T[j].text]["person"] += 1
+                        if ok(T[k].text): votes[T[k].text]["place"] += 1
     return {w: c.most_common(1)[0][0] for w, c in votes.items() if len(c) == 1}
 SERIES_GOLD = build()
 if __name__ == "__main__":

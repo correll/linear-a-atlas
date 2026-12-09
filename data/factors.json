@@ -1,5 +1,5 @@
 {
- "linear_b_gold_words_with_usage": 417,
+ "linear_b_gold_words_with_usage": 521,
  "linear_a_anchors_with_usage": 55,
  "anchor_kinds": {
   "transaction": 9,
@@ -11,9 +11,9 @@
  "likelihoods_linear_b": {
   "quantity": {
    "person": {
-    "nothing": 228,
-    "commodity sign": 23,
-    "1": 6,
+    "nothing": 250,
+    "commodity sign": 104,
+    "1": 7,
     "2-9": 1
    },
    "place": {
@@ -37,9 +37,9 @@
   },
   "position": {
    "person": {
-    "mostly": 184,
-    "sometimes": 36,
-    "never": 38
+    "mostly": 186,
+    "sometimes": 41,
+    "never": 135
    },
    "place": {
     "sometimes": 45,
@@ -64,9 +64,9 @@
   },
   "spread": {
    "person": {
-    "1": 114,
-    "2-3": 69,
-    "4-9": 54,
+    "1": 181,
+    "2-3": 103,
+    "4-9": 57,
     "10+": 21
    },
    "place": {
@@ -94,8 +94,8 @@
   },
   "sites": {
    "person": {
-    "one": 216,
-    "several": 42
+    "one": 306,
+    "several": 56
    },
    "place": {
     "one": 58,
@@ -116,9 +116,9 @@
   },
   "length": {
    "person": {
-    "3": 114,
-    "4+": 105,
-    "2": 39
+    "3": 158,
+    "4+": 159,
+    "2": 45
    },
    "place": {
     "3": 27,
@@ -143,7 +143,7 @@
   },
   "support": {
    "person": {
-    "accounts only": 257,
+    "accounts only": 361,
     "other objects": 1
    },
    "place": {
@@ -263,20 +263,20 @@
    },
    "m=2": {
     "accuracy": 0.782,
-    "n_80plus": 39,
-    "accuracy_80plus": 0.846,
+    "n_80plus": 38,
+    "accuracy_80plus": 0.842,
     "errors": [
      [
       "PO-TO-KU-RO",
       "transaction",
       "person",
-      0.61
+      0.6
      ],
      [
       "U-MI-NA-SI",
       "transaction",
       "person",
-      0.59
+      0.58
      ],
      [
       "KA-I-RO",
@@ -294,7 +294,7 @@
       "SU-KI-RI-TA",
       "place",
       "person",
-      0.66
+      0.64
      ],
      [
       "I-DA",
@@ -306,13 +306,13 @@
       "PA-SE-JA",
       "place",
       "person",
-      0.79
+      0.78
      ],
      [
       "KU-PA-RI",
       "place",
       "person",
-      0.91
+      0.92
      ],
      [
       "RI-RU-MA",
@@ -324,13 +324,13 @@
       "A-RA-NA-RE",
       "person",
       "transaction",
-      0.75
+      0.76
      ],
      [
       "KU-PA₃-NA-TU",
       "person",
       "transaction",
-      0.49
+      0.5
      ],
      [
       "QA-SA-RA-KU",
@@ -342,20 +342,20 @@
    },
    "m=5": {
     "accuracy": 0.8,
-    "n_80plus": 38,
-    "accuracy_80plus": 0.816,
+    "n_80plus": 37,
+    "accuracy_80plus": 0.811,
     "errors": [
      [
       "PO-TO-KU-RO",
       "transaction",
       "person",
-      0.7
+      0.68
      ],
      [
       "U-MI-NA-SI",
       "transaction",
       "person",
-      0.66
+      0.65
      ],
      [
       "KA-I-RO",
@@ -373,7 +373,7 @@
       "SU-KI-RI-TA",
       "place",
       "person",
-      0.76
+      0.72
      ],
      [
       "I-DA",
@@ -385,50 +385,50 @@
       "PA-SE-JA",
       "place",
       "person",
-      0.83
+      0.81
      ],
      [
       "KU-PA-RI",
       "place",
       "person",
-      0.91
+      0.92
      ],
      [
       "RI-RU-MA",
       "place",
       "person",
-      0.95
+      0.96
      ],
      [
       "A-RA-NA-RE",
       "person",
       "transaction",
-      0.57
+      0.59
      ],
      [
       "QA-SA-RA-KU",
       "person",
       "place",
-      0.98
+      0.99
      ]
     ]
    },
    "m=10": {
     "accuracy": 0.782,
-    "n_80plus": 38,
-    "accuracy_80plus": 0.789,
+    "n_80plus": 37,
+    "accuracy_80plus": 0.784,
     "errors": [
      [
       "PO-TO-KU-RO",
       "transaction",
       "person",
-      0.79
+      0.77
      ],
      [
       "U-MI-NA-SI",
       "transaction",
       "person",
-      0.72
+      0.71
      ],
      [
       "KA-I-RO",
@@ -446,13 +446,13 @@
       "SU-KI-RI-TA",
       "place",
       "person",
-      0.85
+      0.81
      ],
      [
       "TU-RU-SA",
       "place",
       "person",
-      0.52
+      0.5
      ],
      [
       "I-DA",
@@ -464,25 +464,25 @@
       "PA-SE-JA",
       "place",
       "person",
-      0.88
+      0.86
      ],
      [
       "KU-PA-RI",
       "place",
       "person",
-      0.9
+      0.93
      ],
      [
       "RI-RU-MA",
       "place",
       "person",
-      0.96
+      0.97
      ],
      [
       "A-RA-NA-RE",
       "person",
       "transaction",
-      0.43
+      0.44
      ],
      [
       "QA-SA-RA-KU",
@@ -493,15 +493,15 @@
     ]
    },
    "m=20": {
-    "accuracy": 0.764,
-    "n_80plus": 36,
-    "accuracy_80plus": 0.75,
+    "accuracy": 0.745,
+    "n_80plus": 38,
+    "accuracy_80plus": 0.763,
     "errors": [
      [
       "PO-TO-KU-RO",
       "transaction",
       "person",
-      0.87
+      0.85
      ],
      [
       "U-MI-NA-SI",
@@ -516,34 +516,40 @@
       0.99
      ],
      [
-      "KI-RA",
-      "transaction",
-      "person",
-      0.51
-     ],
-     [
       "PA-I-TO",
       "place",
       "person",
-      0.96
+      0.97
      ],
      [
       "SU-KI-RI-TA",
       "place",
       "person",
-      0.92
+      0.89
      ],
      [
       "TU-RU-SA",
       "place",
       "person",
-      0.7
+      0.69
+     ],
+     [
+      "A-DI-KI-TE",
+      "place",
+      "person",
+      0.57
+     ],
+     [
+      "A-DI-KI-TE-TE",
+      "place",
+      "person",
+      0.57
      ],
      [
       "I-DA",
       "place",
       "religious",
-      0.89
+      0.9
      ],
      [
       "SE-TO-I-JA",
@@ -555,44 +561,44 @@
       "PA-SE-JA",
       "place",
       "person",
-      0.92
+      0.9
      ],
      [
       "KU-PA-RI",
       "place",
       "person",
-      0.9
+      0.94
      ],
      [
       "RI-RU-MA",
       "place",
       "person",
-      0.97
+      0.98
      ],
      [
       "QA-SA-RA-KU",
       "person",
       "place",
-      0.9
+      0.93
      ]
     ]
    },
    "m=50": {
     "accuracy": 0.727,
-    "n_80plus": 35,
-    "accuracy_80plus": 0.743,
+    "n_80plus": 38,
+    "accuracy_80plus": 0.763,
     "errors": [
      [
       "PO-TO-KU-RO",
       "transaction",
       "person",
-      0.93
+      0.91
      ],
      [
       "U-MI-NA-SI",
       "transaction",
       "person",
-      0.82
+      0.85
      ],
      [
       "KA-I-RO",
@@ -604,128 +610,128 @@
       "KI-RA",
       "transaction",
       "person",
-      0.78
+      0.68
      ],
      [
       "PA-I-TO",
       "place",
       "person",
-      0.95
+      0.97
      ],
      [
       "SU-KI-RI-TA",
       "place",
       "person",
-      0.97
+      0.95
      ],
      [
       "TU-RU-SA",
       "place",
       "person",
-      0.84
+      0.85
      ],
      [
       "A-DI-KI-TE",
       "place",
       "person",
-      0.51
+      0.75
      ],
      [
       "A-DI-KI-TE-TE",
       "place",
       "person",
-      0.51
+      0.75
      ],
      [
       "I-DA",
       "place",
       "religious",
-      0.74
+      0.77
      ],
      [
       "SE-TO-I-JA",
       "place",
       "person",
-      0.77
+      0.8
      ],
      [
       "PA-SE-JA",
       "place",
       "person",
-      0.95
+      0.94
      ],
      [
       "KU-PA-RI",
       "place",
       "person",
-      0.89
+      0.96
      ],
      [
       "RI-RU-MA",
       "place",
       "person",
-      0.97
+      0.98
      ],
      [
       "QA-SA-RA-KU",
       "person",
       "place",
-      0.55
+      0.69
      ]
     ]
    },
    "LB only": {
-    "accuracy": 0.564,
-    "n_80plus": 18,
-    "accuracy_80plus": 0.778,
+    "accuracy": 0.582,
+    "n_80plus": 27,
+    "accuracy_80plus": 0.704,
     "errors": [
      [
       "PO-TO-KU-RO",
       "transaction",
       "person",
-      0.69
+      0.57
      ],
      [
       "KU-RA",
       "transaction",
       "religious",
-      0.62
+      0.61
      ],
      [
       "DA-I",
       "transaction",
       "religious",
-      0.62
+      0.61
      ],
      [
       "KI-RO",
       "transaction",
       "place",
-      0.47
+      0.49
      ],
      [
       "U-MI-NA-SI",
       "transaction",
       "person",
-      0.79
+      0.9
      ],
      [
       "KA-I-RO",
       "transaction",
       "person",
-      0.83
+      0.91
      ],
      [
       "KI-RA",
       "transaction",
-      "person",
-      0.48
+      "religious",
+      0.44
      ],
      [
       "PA-I-TO",
       "place",
       "person",
-      0.43
+      0.59
      ],
      [
       "SU-KI-RI-TA",
@@ -737,59 +743,59 @@
       "TU-RU-SA",
       "place",
       "person",
-      0.84
+      0.89
      ],
      [
       "A-DI-KI-TE",
       "place",
       "person",
-      0.4
+      0.82
      ],
      [
       "A-DI-KI-TE-TE",
       "place",
       "person",
-      0.4
+      0.82
      ],
      [
       "I-DA",
       "place",
       "religious",
-      0.4
+      0.5
      ],
      [
       "SE-TO-I-JA",
       "place",
       "person",
-      0.81
+      0.88
      ],
      [
       "PA-SE-JA",
       "place",
       "person",
-      0.75
+      0.62
      ]
     ]
    }
   },
   "passed": true,
-  "hit_rate_80plus": 0.789
+  "hit_rate_80plus": 0.784
  },
- "G4_shuffled_anchor_kinds_accuracy": 0.465,
+ "G4_shuffled_anchor_kinds_accuracy": 0.461,
  "linear_a": {
   "words": 916,
-  "at_80": 462,
+  "at_80": 483,
   "kinds_at_80": {
-   "person": 398,
+   "person": 381,
    "transaction": 14,
    "religious": 3,
-   "place": 47
+   "place": 85
   }
  },
  "lexicon": {
   "QE-RA₂-U": {
    "kind": "place",
-   "p": 0.332,
+   "p": 0.359,
    "features": {
     "quantity": "nothing",
     "position": "sometimes",
@@ -802,7 +808,7 @@
   },
   "KI-RO": {
    "kind": "transaction",
-   "p": 0.713,
+   "p": 0.714,
    "features": {
     "quantity": "nothing",
     "position": "sometimes",
@@ -815,7 +821,7 @@
   },
   "ZU-SU": {
    "kind": "person",
-   "p": 0.59,
+   "p": 0.569,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -828,7 +834,7 @@
   },
   "DI-DI-ZA-KE": {
    "kind": "person",
-   "p": 0.86,
+   "p": 0.876,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -841,7 +847,7 @@
   },
   "KU-PA₃-NU": {
    "kind": "person",
-   "p": 0.889,
+   "p": 0.884,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -854,7 +860,7 @@
   },
   "A-RA-NA-RE": {
    "kind": "person",
-   "p": 0.951,
+   "p": 0.957,
    "features": {
     "quantity": "100+",
     "position": "never",
@@ -867,7 +873,7 @@
   },
   "A-KA-RU": {
    "kind": "person",
-   "p": 0.806,
+   "p": 0.751,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -880,7 +886,7 @@
   },
   "KI-RE-TA-NA": {
    "kind": "place",
-   "p": 0.487,
+   "p": 0.486,
    "features": {
     "quantity": "commodity sign",
     "position": "sometimes",
@@ -893,7 +899,7 @@
   },
   "DI-NA": {
    "kind": "transaction",
-   "p": 0.899,
+   "p": 0.922,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -906,7 +912,7 @@
   },
   "QE-RA₂-JA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -919,7 +925,7 @@
   },
   "MU-RU": {
    "kind": "person",
-   "p": 0.878,
+   "p": 0.836,
    "features": {
     "quantity": "1",
     "position": "mostly",
@@ -932,7 +938,7 @@
   },
   "SI-TU-RA₂-RE": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -945,7 +951,7 @@
   },
   "MA-DI": {
    "kind": "transaction",
-   "p": 0.768,
+   "p": 0.795,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -958,7 +964,7 @@
   },
   "*306-TI-KA-A-RE": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -971,7 +977,7 @@
   },
   "DU-RI-TE": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -984,7 +990,7 @@
   },
   "PA-RE": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -997,7 +1003,7 @@
   },
   "TA-PI-SI-DI": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -1010,7 +1016,7 @@
   },
   "MA-SI": {
    "kind": "person",
-   "p": 0.56,
+   "p": 0.476,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -1023,7 +1029,7 @@
   },
   "WI-DU": {
    "kind": "person",
-   "p": 0.59,
+   "p": 0.569,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -1036,7 +1042,7 @@
   },
   "KA-PA": {
    "kind": "place",
-   "p": 0.373,
+   "p": 0.397,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -1049,7 +1055,7 @@
   },
   "DA-TA-RA": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -1062,7 +1068,7 @@
   },
   "PI-TA-JA": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -1075,7 +1081,7 @@
   },
   "MA-*321": {
    "kind": "person",
-   "p": 0.59,
+   "p": 0.569,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -1088,7 +1094,7 @@
   },
   "O-RA₂-DI-NE": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1101,7 +1107,7 @@
   },
   "KA-PA-QE": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1114,7 +1120,7 @@
   },
   "DA-QE-RA": {
    "kind": "person",
-   "p": 0.806,
+   "p": 0.751,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -1127,7 +1133,7 @@
   },
   "QE-PI-TA": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -1140,7 +1146,7 @@
   },
   "WA-DU-NI-MI": {
    "kind": "person",
-   "p": 0.891,
+   "p": 0.879,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -1166,7 +1172,7 @@
   },
   "MA-RI-RE-I": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1179,7 +1185,7 @@
   },
   "DU-DA-MA": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -1192,7 +1198,7 @@
   },
   "DA-KI": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1205,7 +1211,7 @@
   },
   "SA-MA": {
    "kind": "transaction",
-   "p": 0.725,
+   "p": 0.728,
    "features": {
     "quantity": "2-9",
     "position": "sometimes",
@@ -1218,7 +1224,7 @@
   },
   "PA₃-NI-NA": {
    "kind": "place",
-   "p": 0.332,
+   "p": 0.359,
    "features": {
     "quantity": "nothing",
     "position": "sometimes",
@@ -1231,7 +1237,7 @@
   },
   "QE-TI": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -1244,7 +1250,7 @@
   },
   "I-RU-JA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1257,7 +1263,7 @@
   },
   "DU-JA": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1270,7 +1276,7 @@
   },
   "TA-NA-TI": {
    "kind": "person",
-   "p": 0.846,
+   "p": 0.813,
    "features": {
     "quantity": "1",
     "position": "sometimes",
@@ -1283,7 +1289,7 @@
   },
   "DA-RE": {
    "kind": "transaction",
-   "p": 0.725,
+   "p": 0.728,
    "features": {
     "quantity": "2-9",
     "position": "sometimes",
@@ -1296,7 +1302,7 @@
   },
   "TE-TU": {
    "kind": "person",
-   "p": 0.884,
+   "p": 0.874,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -1309,7 +1315,7 @@
   },
   "*21F-TU-NE": {
    "kind": "person",
-   "p": 0.806,
+   "p": 0.751,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -1322,7 +1328,7 @@
   },
   "DA-RU-*329": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1335,7 +1341,7 @@
   },
   "JE-DI": {
    "kind": "place",
-   "p": 0.476,
+   "p": 0.487,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -1348,7 +1354,7 @@
   },
   "PA₃-KA-RA-TI": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -1361,7 +1367,7 @@
   },
   "TE-*301": {
    "kind": "transaction",
-   "p": 0.486,
+   "p": 0.507,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1374,7 +1380,7 @@
   },
   "QA-*310-I": {
    "kind": "person",
-   "p": 0.909,
+   "p": 0.907,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1387,7 +1393,7 @@
   },
   "SI-KI-RA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1413,7 +1419,7 @@
   },
   "PA₃-*188": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1426,7 +1432,7 @@
   },
   "PA-JA-RE": {
    "kind": "person",
-   "p": 0.889,
+   "p": 0.884,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -1439,7 +1445,7 @@
   },
   "SA-RO": {
    "kind": "place",
-   "p": 0.476,
+   "p": 0.487,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -1452,7 +1458,7 @@
   },
   "PA-DE": {
    "kind": "transaction",
-   "p": 0.486,
+   "p": 0.507,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1464,8 +1470,8 @@
    "anchor": null
   },
   "*306-TU": {
-   "kind": "person",
-   "p": 0.433,
+   "kind": "transaction",
+   "p": 0.396,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1478,7 +1484,7 @@
   },
   "DI-NA-U": {
    "kind": "religious",
-   "p": 0.724,
+   "p": 0.729,
    "features": {
     "quantity": "2-9",
     "position": "sometimes",
@@ -1491,7 +1497,7 @@
   },
   "QE-PU": {
    "kind": "transaction",
-   "p": 0.486,
+   "p": 0.507,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1504,7 +1510,7 @@
   },
   "*324-DI-RA": {
    "kind": "person",
-   "p": 0.951,
+   "p": 0.956,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1517,7 +1523,7 @@
   },
   "A-RU": {
    "kind": "transaction",
-   "p": 0.486,
+   "p": 0.507,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1543,7 +1549,7 @@
   },
   "WA-JA-PI": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -1556,7 +1562,7 @@
   },
   "KA-*305": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -1569,7 +1575,7 @@
   },
   "A-SI": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1582,7 +1588,7 @@
   },
   "KU-NI-SU": {
    "kind": "place",
-   "p": 0.619,
+   "p": 0.617,
    "features": {
     "quantity": "commodity sign",
     "position": "sometimes",
@@ -1595,7 +1601,7 @@
   },
   "U-*325-ZA": {
    "kind": "person",
-   "p": 0.951,
+   "p": 0.956,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1608,7 +1614,7 @@
   },
   "*305-RU": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1621,7 +1627,7 @@
   },
   "DA-RI-DA": {
    "kind": "person",
-   "p": 0.909,
+   "p": 0.907,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1634,7 +1640,7 @@
   },
   "ME-ZA": {
    "kind": "transaction",
-   "p": 0.486,
+   "p": 0.507,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1647,7 +1653,7 @@
   },
   "U-TI": {
    "kind": "person",
-   "p": 0.981,
+   "p": 0.974,
    "features": {
     "quantity": "1",
     "position": "mostly",
@@ -1660,7 +1666,7 @@
   },
   "TA-RI-NA": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -1673,7 +1679,7 @@
   },
   "*312-TA": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1686,7 +1692,7 @@
   },
   "KA-SA-RU": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1699,7 +1705,7 @@
   },
   "A-RU-RA": {
    "kind": "person",
-   "p": 0.977,
+   "p": 0.974,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -1712,7 +1718,7 @@
   },
   "KA-RO-NA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1725,7 +1731,7 @@
   },
   "*322-RI": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -1750,8 +1756,8 @@
    "anchor": null
   },
   "DE-NU": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -1764,7 +1770,7 @@
   },
   "RU-RA₂": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -1777,7 +1783,7 @@
   },
   "*86-KA": {
    "kind": "person",
-   "p": 0.59,
+   "p": 0.569,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -1790,7 +1796,7 @@
   },
   "RU-ZU-NA": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -1803,7 +1809,7 @@
   },
   "SA-QE-RI": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -1816,7 +1822,7 @@
   },
   "QA-TI-DA-TE": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -1829,7 +1835,7 @@
   },
   "QE-TU-NE": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -1842,7 +1848,7 @@
   },
   "DA-I": {
    "kind": "transaction",
-   "p": 0.953,
+   "p": 0.956,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -1855,7 +1861,7 @@
   },
   "KA-U-DE-TA": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -1868,7 +1874,7 @@
   },
   "RE-ZA": {
    "kind": "transaction",
-   "p": 0.958,
+   "p": 0.961,
    "features": {
     "quantity": "2-9",
     "position": "sometimes",
@@ -1881,7 +1887,7 @@
   },
   "TE-KI": {
    "kind": "transaction",
-   "p": 0.706,
+   "p": 0.719,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -1894,7 +1900,7 @@
   },
   "KU-ZU-NI": {
    "kind": "person",
-   "p": 0.844,
+   "p": 0.857,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -1907,7 +1913,7 @@
   },
   "DA-SI-*118": {
    "kind": "person",
-   "p": 0.725,
+   "p": 0.72,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -1920,7 +1926,7 @@
   },
   "I-DU-NE-SI": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -1933,7 +1939,7 @@
   },
   "A-PU₂-NA-DU": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -1946,7 +1952,7 @@
   },
   "U-*34-SI": {
    "kind": "person",
-   "p": 0.806,
+   "p": 0.751,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -1959,7 +1965,7 @@
   },
   "KA-KU-PA": {
    "kind": "person",
-   "p": 0.806,
+   "p": 0.751,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -1972,7 +1978,7 @@
   },
   "SA-PO": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -1985,7 +1991,7 @@
   },
   "RA-󽇫-TI": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -1998,7 +2004,7 @@
   },
   "SI-DA-RE": {
    "kind": "person",
-   "p": 0.951,
+   "p": 0.956,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2011,7 +2017,7 @@
   },
   "PA-SE": {
    "kind": "transaction",
-   "p": 0.559,
+   "p": 0.57,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -2037,7 +2043,7 @@
   },
   "RA-*164-TI": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -2050,7 +2056,7 @@
   },
   "DU-ME-DI": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -2063,7 +2069,7 @@
   },
   "PA-RO-SU": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -2076,7 +2082,7 @@
   },
   "KU-MA-JU": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2089,7 +2095,7 @@
   },
   "QE-KU-RE": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -2102,7 +2108,7 @@
   },
   "SA-RE-JU": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2115,7 +2121,7 @@
   },
   "PI-TA-KA-SE": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -2128,7 +2134,7 @@
   },
   "KA-NA": {
    "kind": "transaction",
-   "p": 0.559,
+   "p": 0.57,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -2141,7 +2147,7 @@
   },
   "*21F-RI-TU-QA": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2154,7 +2160,7 @@
   },
   "SA-SA-ME": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2167,7 +2173,7 @@
   },
   "KO-RU": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -2180,7 +2186,7 @@
   },
   "NI-RA": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -2193,7 +2199,7 @@
   },
   "KU-PA₃-RI-JA": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -2206,7 +2212,7 @@
   },
   "PA-SA-RI-JA": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -2219,7 +2225,7 @@
   },
   "RU-I-KO": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -2232,7 +2238,7 @@
   },
   "RU-NI": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -2258,7 +2264,7 @@
   },
   "A-RI-NI-TA": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.883,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -2271,7 +2277,7 @@
   },
   "TU-QE-NU": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -2297,7 +2303,7 @@
   },
   "DU-RU-WI": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -2323,7 +2329,7 @@
   },
   "WI-TE-RO": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -2336,7 +2342,7 @@
   },
   "I-TI": {
    "kind": "religious",
-   "p": 0.586,
+   "p": 0.584,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -2349,7 +2355,7 @@
   },
   "*312-TE-TE": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -2362,7 +2368,7 @@
   },
   "TA-TI": {
    "kind": "transaction",
-   "p": 0.706,
+   "p": 0.719,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -2375,7 +2381,7 @@
   },
   "MI-KI-SE-NA": {
    "kind": "person",
-   "p": 0.86,
+   "p": 0.876,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -2388,7 +2394,7 @@
   },
   "U-NU-*21F": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2401,7 +2407,7 @@
   },
   "RO-NI": {
    "kind": "person",
-   "p": 0.832,
+   "p": 0.779,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -2414,7 +2420,7 @@
   },
   "KA-U-ZU-NI": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2427,7 +2433,7 @@
   },
   "I-*308": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2440,7 +2446,7 @@
   },
   "*188-*86": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2453,7 +2459,7 @@
   },
   "TI-NI-TA": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -2466,7 +2472,7 @@
   },
   "I-MI-SA-RA": {
    "kind": "person",
-   "p": 0.86,
+   "p": 0.876,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -2479,7 +2485,7 @@
   },
   "KI-DA": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -2492,7 +2498,7 @@
   },
   "KI-*310": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -2505,7 +2511,7 @@
   },
   "KU-*305": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -2518,7 +2524,7 @@
   },
   "SA-RA-DI": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2531,7 +2537,7 @@
   },
   "MI-DA": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -2544,7 +2550,7 @@
   },
   "A-SI-JA-KA": {
    "kind": "person",
-   "p": 0.654,
+   "p": 0.585,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -2557,7 +2563,7 @@
   },
   "JA-*21F": {
    "kind": "transaction",
-   "p": 0.558,
+   "p": 0.537,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -2570,7 +2576,7 @@
   },
   "A-RU-DA-RA": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -2583,7 +2589,7 @@
   },
   "I-TA-JA": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -2596,7 +2602,7 @@
   },
   "U-MI-NA-SI": {
    "kind": "person",
-   "p": 0.674,
+   "p": 0.664,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -2609,7 +2615,7 @@
   },
   "PU-RA₂": {
    "kind": "transaction",
-   "p": 0.558,
+   "p": 0.537,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -2622,7 +2628,7 @@
   },
   "WI-DI-NA": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -2635,7 +2641,7 @@
   },
   "RU-MA-TA": {
    "kind": "person",
-   "p": 0.947,
+   "p": 0.939,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -2648,7 +2654,7 @@
   },
   "DI-JA-I": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2674,7 +2680,7 @@
   },
   "KI-TA": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2687,7 +2693,7 @@
   },
   "A-RE-DA-I": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2700,7 +2706,7 @@
   },
   "KA-DU-MA-NE": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -2713,7 +2719,7 @@
   },
   "SA-RA-RA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2725,8 +2731,8 @@
    "anchor": null
   },
   "TI-SA": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -2739,7 +2745,7 @@
   },
   "PU-KO": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -2752,7 +2758,7 @@
   },
   "SA-JA-MA": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -2765,7 +2771,7 @@
   },
   "KI-DE-MA-*323-NA": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -2778,7 +2784,7 @@
   },
   "SU-RE": {
    "kind": "person",
-   "p": 0.687,
+   "p": 0.667,
    "features": {
     "quantity": "100+",
     "position": "never",
@@ -2791,7 +2797,7 @@
   },
   "DA-JU-TE": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -2804,7 +2810,7 @@
   },
   "TI-TI-KU": {
    "kind": "place",
-   "p": 0.393,
+   "p": 0.389,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -2817,7 +2823,7 @@
   },
   "I-KU-TA": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -2830,7 +2836,7 @@
   },
   "DU-ZU-WA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2843,7 +2849,7 @@
   },
   "KA-KI": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -2856,7 +2862,7 @@
   },
   "RE-SU": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2882,7 +2888,7 @@
   },
   "DA-RO-PA": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -2895,7 +2901,7 @@
   },
   "KU-RE-JU": {
    "kind": "person",
-   "p": 0.951,
+   "p": 0.956,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2908,7 +2914,7 @@
   },
   "SA-MA-TI": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -2921,7 +2927,7 @@
   },
   "KU-RE": {
    "kind": "transaction",
-   "p": 0.628,
+   "p": 0.683,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -2934,7 +2940,7 @@
   },
   "NU-DU-*331": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -2947,7 +2953,7 @@
   },
   "KI-DA-TA": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -2960,7 +2966,7 @@
   },
   "QE-TU": {
    "kind": "person",
-   "p": 0.56,
+   "p": 0.476,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -2973,7 +2979,7 @@
   },
   "MI-DA-NI": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -2986,7 +2992,7 @@
   },
   "PA-JA": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -2999,7 +3005,7 @@
   },
   "SU-DU": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -3012,7 +3018,7 @@
   },
   "RE-TU": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -3025,7 +3031,7 @@
   },
   "MA-SI-DU": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -3038,7 +3044,7 @@
   },
   "PA-*342-I": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -3051,7 +3057,7 @@
   },
   "I-QA-*118": {
    "kind": "person",
-   "p": 0.793,
+   "p": 0.81,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -3064,7 +3070,7 @@
   },
   "KU-PA₃-NA-TU": {
    "kind": "person",
-   "p": 0.697,
+   "p": 0.672,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -3077,7 +3083,7 @@
   },
   "KI-DA-RO": {
    "kind": "person",
-   "p": 0.951,
+   "p": 0.956,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -3090,7 +3096,7 @@
   },
   "MI-NU-MI": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -3103,7 +3109,7 @@
   },
   "RA-NA-RE": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -3115,8 +3121,8 @@
    "anchor": null
   },
   "RA₂-DU": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -3129,7 +3135,7 @@
   },
   "SU-KI": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -3155,7 +3161,7 @@
   },
   "SI-RA": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -3181,7 +3187,7 @@
   },
   "I-KI": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -3194,7 +3200,7 @@
   },
   "TI-NI": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -3207,7 +3213,7 @@
   },
   "KU-ME-TA": {
    "kind": "person",
-   "p": 0.911,
+   "p": 0.899,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -3220,7 +3226,7 @@
   },
   "ZU-DU": {
    "kind": "transaction",
-   "p": 0.486,
+   "p": 0.507,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -3233,7 +3239,7 @@
   },
   "DI-KA-KI": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -3246,7 +3252,7 @@
   },
   "SA-NE": {
    "kind": "person",
-   "p": 0.56,
+   "p": 0.476,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -3259,7 +3265,7 @@
   },
   "KU-MI-NA-QE": {
    "kind": "person",
-   "p": 0.654,
+   "p": 0.585,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -3272,7 +3278,7 @@
   },
   "KI-MI-RA₂": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -3285,7 +3291,7 @@
   },
   "MA-RE": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -3298,7 +3304,7 @@
   },
   "SI-RU": {
    "kind": "religious",
-   "p": 0.604,
+   "p": 0.623,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -3311,7 +3317,7 @@
   },
   "RI-JA": {
    "kind": "person",
-   "p": 0.981,
+   "p": 0.974,
    "features": {
     "quantity": "1",
     "position": "mostly",
@@ -3324,7 +3330,7 @@
   },
   "QE-TI-RA-DU": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -3337,7 +3343,7 @@
   },
   "U-KI": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -3350,7 +3356,7 @@
   },
   "MI-TI": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -3363,7 +3369,7 @@
   },
   "SA-RA": {
    "kind": "transaction",
-   "p": 0.876,
+   "p": 0.879,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -3376,7 +3382,7 @@
   },
   "KA-KU": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -3389,7 +3395,7 @@
   },
   "*28B-TI": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -3402,7 +3408,7 @@
   },
   "PA-I-KI": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -3415,7 +3421,7 @@
   },
   "SA-RO-QE": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -3428,7 +3434,7 @@
   },
   "KA-TI": {
    "kind": "person",
-   "p": 0.981,
+   "p": 0.974,
    "features": {
     "quantity": "1",
     "position": "mostly",
@@ -3441,7 +3447,7 @@
   },
   "SU-PU₂": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -3454,7 +3460,7 @@
   },
   "KU-ZU-NA": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -3467,7 +3473,7 @@
   },
   "RU-MA": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -3480,7 +3486,7 @@
   },
   "TA-MI": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -3493,7 +3499,7 @@
   },
   "QA-*118-SA": {
    "kind": "person",
-   "p": 0.977,
+   "p": 0.974,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -3506,7 +3512,7 @@
   },
   "KA-RU": {
    "kind": "transaction",
-   "p": 0.628,
+   "p": 0.683,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -3518,8 +3524,8 @@
    "anchor": null
   },
   "MU-*312": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -3531,8 +3537,8 @@
    "anchor": null
   },
   "DA-PA₃": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -3558,7 +3564,7 @@
   },
   "KU-NI": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -3570,8 +3576,8 @@
    "anchor": null
   },
   "JU-RA": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -3597,7 +3603,7 @@
   },
   "RI-SU-MA": {
    "kind": "person",
-   "p": 0.812,
+   "p": 0.86,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -3610,7 +3616,7 @@
   },
   "*21F-JA-DU": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -3623,7 +3629,7 @@
   },
   "NU-TI": {
    "kind": "transaction",
-   "p": 0.876,
+   "p": 0.879,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -3636,7 +3642,7 @@
   },
   "A-DU": {
    "kind": "transaction",
-   "p": 0.86,
+   "p": 0.861,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -3649,7 +3655,7 @@
   },
   "PA₃-NI": {
    "kind": "transaction",
-   "p": 0.706,
+   "p": 0.719,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -3662,7 +3668,7 @@
   },
   "TE-KE": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -3675,7 +3681,7 @@
   },
   "KI-KI-RA-JA": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -3688,7 +3694,7 @@
   },
   "KI-RE-TA₂": {
    "kind": "person",
-   "p": 0.994,
+   "p": 0.993,
    "features": {
     "quantity": "1",
     "position": "mostly",
@@ -3701,7 +3707,7 @@
   },
   "QE-KA": {
    "kind": "person",
-   "p": 0.878,
+   "p": 0.836,
    "features": {
     "quantity": "1",
     "position": "mostly",
@@ -3727,7 +3733,7 @@
   },
   "SA-RU": {
    "kind": "transaction",
-   "p": 0.501,
+   "p": 0.519,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -3740,7 +3746,7 @@
   },
   "DI-DE-RU": {
    "kind": "person",
-   "p": 0.844,
+   "p": 0.857,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -3753,7 +3759,7 @@
   },
   "QA-RA₂-WA": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -3766,7 +3772,7 @@
   },
   "DA-ME": {
    "kind": "place",
-   "p": 0.431,
+   "p": 0.429,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -3779,7 +3785,7 @@
   },
   "MI-NU-TE": {
    "kind": "place",
-   "p": 0.567,
+   "p": 0.592,
    "features": {
     "quantity": "10-99",
     "position": "sometimes",
@@ -3792,7 +3798,7 @@
   },
   "DI-DE": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -3805,7 +3811,7 @@
   },
   "MA-KA-RI-TE": {
    "kind": "person",
-   "p": 0.654,
+   "p": 0.585,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -3818,7 +3824,7 @@
   },
   "PI-TA-KE-SI": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -3844,7 +3850,7 @@
   },
   "DI-KI-SE": {
    "kind": "person",
-   "p": 0.994,
+   "p": 0.995,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -3883,7 +3889,7 @@
   },
   "A-RA": {
    "kind": "transaction",
-   "p": 0.868,
+   "p": 0.875,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -3896,7 +3902,7 @@
   },
   "A-TU": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -3909,7 +3915,7 @@
   },
   "KI-KI-NA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -3935,7 +3941,7 @@
   },
   "KA-JU": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -3974,7 +3980,7 @@
   },
   "A-SA-RA₂": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -3987,7 +3993,7 @@
   },
   "MA-I-MI": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -4000,7 +4006,7 @@
   },
   "TA-RA": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4013,7 +4019,7 @@
   },
   "I-KU-RI-NA": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -4026,7 +4032,7 @@
   },
   "SI-RU-MA-RI-TA₂": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -4039,7 +4045,7 @@
   },
   "I-KA": {
    "kind": "transaction",
-   "p": 0.559,
+   "p": 0.57,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -4052,7 +4058,7 @@
   },
   "TE-RI": {
    "kind": "transaction",
-   "p": 0.868,
+   "p": 0.864,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -4065,7 +4071,7 @@
   },
   "DI-RI-NA": {
    "kind": "person",
-   "p": 0.812,
+   "p": 0.86,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -4078,7 +4084,7 @@
   },
   "KI-DI-NI": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4091,7 +4097,7 @@
   },
   "QA-QA-RU": {
    "kind": "person",
-   "p": 0.951,
+   "p": 0.956,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4117,7 +4123,7 @@
   },
   "O-TI": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4130,7 +4136,7 @@
   },
   "PA-SE-JA": {
    "kind": "person",
-   "p": 0.831,
+   "p": 0.809,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -4143,7 +4149,7 @@
   },
   "*318-*306": {
    "kind": "person",
-   "p": 0.59,
+   "p": 0.569,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -4156,7 +4162,7 @@
   },
   "TU-MA": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -4169,7 +4175,7 @@
   },
   "PA-TA-NE": {
    "kind": "person",
-   "p": 0.945,
+   "p": 0.939,
    "features": {
     "quantity": "1",
     "position": "sometimes",
@@ -4182,7 +4188,7 @@
   },
   "DE-DI": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -4221,7 +4227,7 @@
   },
   "*21F-TU": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -4234,7 +4240,7 @@
   },
   "DA-DU-MA-TA": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -4247,7 +4253,7 @@
   },
   "I-TI-TI-KU-NI": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -4260,7 +4266,7 @@
   },
   "A-PA-RA-NE": {
    "kind": "person",
-   "p": 0.654,
+   "p": 0.585,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -4273,7 +4279,7 @@
   },
   "SI-MI-TA": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -4286,7 +4292,7 @@
   },
   "RU-SA": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4299,7 +4305,7 @@
   },
   "*323-*317": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -4325,7 +4331,7 @@
   },
   "*323-*344": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -4338,7 +4344,7 @@
   },
   "KU-MA-RO": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -4351,7 +4357,7 @@
   },
   "TE-NI": {
    "kind": "person",
-   "p": 0.59,
+   "p": 0.569,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -4364,7 +4370,7 @@
   },
   "QA-*118-RA-RE": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -4377,7 +4383,7 @@
   },
   "KA-NU-TI": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -4390,7 +4396,7 @@
   },
   "PA-I-TO": {
    "kind": "person",
-   "p": 0.951,
+   "p": 0.956,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4403,7 +4409,7 @@
   },
   "NA-TI": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4416,7 +4422,7 @@
   },
   "DI-RE-DI-NA": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4429,7 +4435,7 @@
   },
   "RO-KE": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4442,7 +4448,7 @@
   },
   "KA-RI-*310-I": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4455,7 +4461,7 @@
   },
   "DA-RU-NE-TE": {
    "kind": "person",
-   "p": 0.957,
+   "p": 0.952,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -4468,7 +4474,7 @@
   },
   "ZU-*22F-DI": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -4481,7 +4487,7 @@
   },
   "KU-PA₃": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -4494,7 +4500,7 @@
   },
   "MA-ZU": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4507,7 +4513,7 @@
   },
   "U-TA₂": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -4520,7 +4526,7 @@
   },
   "DA-KU-SE-NE": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4546,7 +4552,7 @@
   },
   "KI-RA": {
    "kind": "transaction",
-   "p": 0.899,
+   "p": 0.922,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -4559,7 +4565,7 @@
   },
   "TA-PA": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -4572,7 +4578,7 @@
   },
   "DA-KU-SE-NE-TI": {
    "kind": "person",
-   "p": 0.86,
+   "p": 0.876,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -4585,7 +4591,7 @@
   },
   "I-DU-TI": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -4598,7 +4604,7 @@
   },
   "PA-DA-SU-TI": {
    "kind": "person",
-   "p": 0.86,
+   "p": 0.876,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -4611,7 +4617,7 @@
   },
   "DI-NA-RO": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4624,7 +4630,7 @@
   },
   "DU-SU-NI": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4637,7 +4643,7 @@
   },
   "RA₂-TI": {
    "kind": "person",
-   "p": 0.59,
+   "p": 0.569,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -4650,7 +4656,7 @@
   },
   "A-RA-JU": {
    "kind": "person",
-   "p": 0.976,
+   "p": 0.979,
    "features": {
     "quantity": "100+",
     "position": "never",
@@ -4663,7 +4669,7 @@
   },
   "SI-DU-*34-KU-MI": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -4676,7 +4682,7 @@
   },
   "KU-PA": {
    "kind": "religious",
-   "p": 0.518,
+   "p": 0.519,
    "features": {
     "quantity": "commodity sign",
     "position": "sometimes",
@@ -4689,7 +4695,7 @@
   },
   "QA-SA": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -4702,7 +4708,7 @@
   },
   "QA-RU": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4715,7 +4721,7 @@
   },
   "SA-DI": {
    "kind": "person",
-   "p": 0.832,
+   "p": 0.779,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -4727,8 +4733,8 @@
    "anchor": null
   },
   "TU-PA": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -4741,7 +4747,7 @@
   },
   "RA-RI-DE": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -4754,7 +4760,7 @@
   },
   "WI-SA": {
    "kind": "person",
-   "p": 0.59,
+   "p": 0.569,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -4767,7 +4773,7 @@
   },
   "KI-RI-TA₂": {
    "kind": "person",
-   "p": 0.806,
+   "p": 0.751,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -4780,7 +4786,7 @@
   },
   "*47-NU-RA-JA": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -4793,7 +4799,7 @@
   },
   "RI-TA-MA-NU-WI": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4806,7 +4812,7 @@
   },
   "*301-U-RA": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -4819,7 +4825,7 @@
   },
   "NA-*21F-NE-MI-NA": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -4832,7 +4838,7 @@
   },
   "SE-KU-TU": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -4845,7 +4851,7 @@
   },
   "PA-RA-NE": {
    "kind": "person",
-   "p": 0.994,
+   "p": 0.993,
    "features": {
     "quantity": "1",
     "position": "mostly",
@@ -4858,7 +4864,7 @@
   },
   "A-SE-JA": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -4884,7 +4890,7 @@
   },
   "TI-NU-JA": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -4897,7 +4903,7 @@
   },
   "NU-WI": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -4923,7 +4929,7 @@
   },
   "KU-RU-MA": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -4949,7 +4955,7 @@
   },
   "A-I": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -4962,7 +4968,7 @@
   },
   "KU-TA": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -4975,7 +4981,7 @@
   },
   "U-TA-RO": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -4988,7 +4994,7 @@
   },
   "KU-PA-JA": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -5001,7 +5007,7 @@
   },
   "PI-*34-TE": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -5014,7 +5020,7 @@
   },
   "SI-KI-NE": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -5027,7 +5033,7 @@
   },
   "QA-NU-MA": {
    "kind": "person",
-   "p": 0.476,
+   "p": 0.496,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -5040,7 +5046,7 @@
   },
   "U-SU": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -5053,7 +5059,7 @@
   },
   "MI-TU": {
    "kind": "person",
-   "p": 0.884,
+   "p": 0.874,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -5105,7 +5111,7 @@
   },
   "MI-RU-TA-RA-RE": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -5144,7 +5150,7 @@
   },
   "SA-TA": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -5157,7 +5163,7 @@
   },
   "KU-KU-DA-RA": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -5170,7 +5176,7 @@
   },
   "KO-SA-I-TI": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -5196,7 +5202,7 @@
   },
   "DA-NE-KU-TI": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -5209,7 +5215,7 @@
   },
   "A-RI-SU": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -5222,7 +5228,7 @@
   },
   "RI-RU-MA": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -5235,7 +5241,7 @@
   },
   "RI-MI-SI": {
    "kind": "person",
-   "p": 0.911,
+   "p": 0.899,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -5248,7 +5254,7 @@
   },
   "KO-JA": {
    "kind": "person",
-   "p": 0.59,
+   "p": 0.569,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -5261,7 +5267,7 @@
   },
   "JA-*345": {
    "kind": "person",
-   "p": 0.59,
+   "p": 0.569,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -5274,7 +5280,7 @@
   },
   "*327-JU": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -5287,7 +5293,7 @@
   },
   "DA-U-*49": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -5299,8 +5305,8 @@
    "anchor": null
   },
   "RA-RI": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -5313,7 +5319,7 @@
   },
   "U-DE-ZA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -5326,7 +5332,7 @@
   },
   "JA-MI-DA-RE": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -5339,7 +5345,7 @@
   },
   "KU-DA": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -5352,7 +5358,7 @@
   },
   "*306-KI-TA₂": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -5365,7 +5371,7 @@
   },
   "A-RA-JU-U-DE-ZA": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -5378,7 +5384,7 @@
   },
   "PO-TO-KU-RO": {
    "kind": "person",
-   "p": 0.697,
+   "p": 0.672,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -5391,7 +5397,7 @@
   },
   "KI-TA-I": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -5404,7 +5410,7 @@
   },
   "DA-TU": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -5417,7 +5423,7 @@
   },
   "*188-*308": {
    "kind": "person",
-   "p": 0.56,
+   "p": 0.476,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -5430,7 +5436,7 @@
   },
   "TI-DA-TA": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -5443,7 +5449,7 @@
   },
   "PI-SA": {
    "kind": "transaction",
-   "p": 0.893,
+   "p": 0.902,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -5456,7 +5462,7 @@
   },
   "*188-DU": {
    "kind": "transaction",
-   "p": 0.71,
+   "p": 0.753,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -5469,7 +5475,7 @@
   },
   "TU-PA-DI-DA": {
    "kind": "person",
-   "p": 0.951,
+   "p": 0.957,
    "features": {
     "quantity": "100+",
     "position": "never",
@@ -5482,7 +5488,7 @@
   },
   "SI-DU": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -5495,7 +5501,7 @@
   },
   "DU-MA-I-NA": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -5508,7 +5514,7 @@
   },
   "RE-TA₂": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -5521,7 +5527,7 @@
   },
   "DA-NA-SI": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -5534,7 +5540,7 @@
   },
   "A-NA": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -5560,7 +5566,7 @@
   },
   "U-*49": {
    "kind": "transaction",
-   "p": 0.5,
+   "p": 0.526,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -5586,7 +5592,7 @@
   },
   "PA-RA": {
    "kind": "transaction",
-   "p": 0.878,
+   "p": 0.888,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -5599,7 +5605,7 @@
   },
   "TU-RU-NU-SE-ME": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -5612,7 +5618,7 @@
   },
   "WA-TU-MA-RE": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -5625,7 +5631,7 @@
   },
   "MI-TA": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -5638,7 +5644,7 @@
   },
   "MA-RI": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -5651,7 +5657,7 @@
   },
   "TU-*21F-RI-NA": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -5664,7 +5670,7 @@
   },
   "QA-RE-TO": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -5677,7 +5683,7 @@
   },
   "NE-MI-NA": {
    "kind": "person",
-   "p": 0.911,
+   "p": 0.899,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -5690,7 +5696,7 @@
   },
   "MI-KA": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -5703,7 +5709,7 @@
   },
   "NA-*21F-NE": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -5716,7 +5722,7 @@
   },
   "TA-NE": {
    "kind": "person",
-   "p": 0.832,
+   "p": 0.779,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -5729,7 +5735,7 @@
   },
   "PU-MA-KU": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -5742,7 +5748,7 @@
   },
   "KA-RA₂": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -5768,7 +5774,7 @@
   },
   "*86-SI-*118-KA": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -5781,7 +5787,7 @@
   },
   "A-RI": {
    "kind": "transaction",
-   "p": 0.818,
+   "p": 0.819,
    "features": {
     "quantity": "nothing",
     "position": "sometimes",
@@ -5794,7 +5800,7 @@
   },
   "RU-DI": {
    "kind": "religious",
-   "p": 0.694,
+   "p": 0.696,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -5807,7 +5813,7 @@
   },
   "RI-*305": {
    "kind": "person",
-   "p": 0.56,
+   "p": 0.476,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -5820,7 +5826,7 @@
   },
   "RI-KA-TA": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -5833,7 +5839,7 @@
   },
   "TU-ME-PA-JA": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -5845,8 +5851,8 @@
    "anchor": null
   },
   "NU-TE": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -5859,7 +5865,7 @@
   },
   "DA-KA": {
    "kind": "place",
-   "p": 0.373,
+   "p": 0.397,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -5872,7 +5878,7 @@
   },
   "I-RA₂": {
    "kind": "place",
-   "p": 0.373,
+   "p": 0.397,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -5885,7 +5891,7 @@
   },
   "SI-KA": {
    "kind": "place",
-   "p": 0.373,
+   "p": 0.397,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -5898,7 +5904,7 @@
   },
   "SI-TU": {
    "kind": "transaction",
-   "p": 0.868,
+   "p": 0.875,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -5911,7 +5917,7 @@
   },
   "JE-TA-NA": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -5923,8 +5929,8 @@
    "anchor": null
   },
   "E-*301": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -5936,8 +5942,8 @@
    "anchor": null
   },
   "KA-SI": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -5950,7 +5956,7 @@
   },
   "*301-*301": {
    "kind": "transaction",
-   "p": 0.628,
+   "p": 0.683,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -5963,7 +5969,7 @@
   },
   "KA-RE-RO": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -5976,7 +5982,7 @@
   },
   "TA-NI-KA": {
    "kind": "person",
-   "p": 0.793,
+   "p": 0.81,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -5989,7 +5995,7 @@
   },
   "WA-O-MI": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6002,7 +6008,7 @@
   },
   "RA-*314-RA": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6015,7 +6021,7 @@
   },
   "WA-DI-NI": {
    "kind": "person",
-   "p": 0.806,
+   "p": 0.751,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6028,7 +6034,7 @@
   },
   "RU-JA-TA-DI": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6041,7 +6047,7 @@
   },
   "*333-DI-SU-KA": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -6054,7 +6060,7 @@
   },
   "*333-DI-NA-SU-KA": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6067,7 +6073,7 @@
   },
   "ZU-DI-RA": {
    "kind": "person",
-   "p": 0.806,
+   "p": 0.751,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6080,7 +6086,7 @@
   },
   "RE-RO": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6093,7 +6099,7 @@
   },
   "QA-KU-RE": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6106,7 +6112,7 @@
   },
   "DI-*306": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6119,7 +6125,7 @@
   },
   "A-RA-TU-ME": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -6132,7 +6138,7 @@
   },
   "TU-SE-SU-KI": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6145,7 +6151,7 @@
   },
   "SU-KI-RI-TE-I-JA": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6158,7 +6164,7 @@
   },
   "A-NA-NU-SI-JA-SE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6171,7 +6177,7 @@
   },
   "PA-TA-DA-DU-PU₂-RE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6184,7 +6190,7 @@
   },
   "SI-PU": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6197,7 +6203,7 @@
   },
   "DI-𐄉-TI-DU": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6210,7 +6216,7 @@
   },
   "A-JU": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6223,7 +6229,7 @@
   },
   "WI-JA-SU-MA-TI-TI": {
    "kind": "place",
-   "p": 0.811,
+   "p": 0.792,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -6236,7 +6242,7 @@
   },
   "TA-JA": {
    "kind": "place",
-   "p": 0.562,
+   "p": 0.586,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -6249,7 +6255,7 @@
   },
   "A-JE-SA": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6275,7 +6281,7 @@
   },
   "JA-DI-KI-TU": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6301,7 +6307,7 @@
   },
   "U-NA-KA-NA-SI": {
    "kind": "religious",
-   "p": 0.947,
+   "p": 0.948,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6327,7 +6333,7 @@
   },
   "SI-RU-TE": {
    "kind": "religious",
-   "p": 0.913,
+   "p": 0.914,
    "features": {
     "quantity": "nothing",
     "position": "sometimes",
@@ -6340,7 +6346,7 @@
   },
   "TA-NA-RA-TE-U-TI-NU": {
    "kind": "place",
-   "p": 0.786,
+   "p": 0.72,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6353,7 +6359,7 @@
   },
   "*301-WA": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6366,7 +6372,7 @@
   },
   "I-JA-RE-DI-JA": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6379,7 +6385,7 @@
   },
   "I-JA-PA": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6392,7 +6398,7 @@
   },
   "TA-NA-I-*301-U-TI-NU": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6405,7 +6411,7 @@
   },
   "I-NA-TA-I-ZU-DI-SI-KA": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6418,7 +6424,7 @@
   },
   "JA-TI-*321": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6431,7 +6437,7 @@
   },
   "A-NA-TI-*301-WA-JA": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6444,7 +6450,7 @@
   },
   "A-SA-SA-RA-ME": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6457,7 +6463,7 @@
   },
   "DA-DA": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6470,7 +6476,7 @@
   },
   "U-TI-NU": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6483,7 +6489,7 @@
   },
   "I-NA-I-DA": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6509,7 +6515,7 @@
   },
   "SA-RA-ME": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6522,7 +6528,7 @@
   },
   "MA-I": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6535,7 +6541,7 @@
   },
   "I-DI": {
    "kind": "place",
-   "p": 0.877,
+   "p": 0.898,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6548,7 +6554,7 @@
   },
   "JA-SA-SA-RA": {
    "kind": "place",
-   "p": 0.811,
+   "p": 0.792,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -6561,7 +6567,7 @@
   },
   "U-NA-RU-KA-NA-SI": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6574,7 +6580,7 @@
   },
   "TU-NU": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6587,7 +6593,7 @@
   },
   "NU-RO": {
    "kind": "religious",
-   "p": 0.661,
+   "p": 0.665,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6599,8 +6605,8 @@
    "anchor": null
   },
   "KA-SA": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6613,7 +6619,7 @@
   },
   "JA-SI-E": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6626,7 +6632,7 @@
   },
   "A-DU-RE": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -6639,7 +6645,7 @@
   },
   "A-DA-KI-SI-KA": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6652,7 +6658,7 @@
   },
   "A-RA-U-DA": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6665,7 +6671,7 @@
   },
   "WI-SA-SA-NE": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6678,7 +6684,7 @@
   },
   "WI-NA-DU": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6691,7 +6697,7 @@
   },
   "*301-NA": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6704,7 +6710,7 @@
   },
   "KU-PA-ZU": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6716,8 +6722,8 @@
    "anchor": null
   },
   "DI-SI": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6730,7 +6736,7 @@
   },
   "TE-NU-RE": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6743,7 +6749,7 @@
   },
   "KI-SA-NE": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6756,7 +6762,7 @@
   },
   "RI-TA-JE": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6769,7 +6775,7 @@
   },
   "AU-RE-TE": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6782,7 +6788,7 @@
   },
   "E-NA-SI": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -6795,7 +6801,7 @@
   },
   "I-JA-PA-ME": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6808,7 +6814,7 @@
   },
   "TA-TA": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6821,7 +6827,7 @@
   },
   "QA-TI-KI": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6834,7 +6840,7 @@
   },
   "SE-*305": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6847,7 +6853,7 @@
   },
   "KO-E": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6860,7 +6866,7 @@
   },
   "U-TA-I-SE": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -6873,7 +6879,7 @@
   },
   "PA-NA-TU": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6886,7 +6892,7 @@
   },
   "A-SI-SU-PO-A": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -6899,7 +6905,7 @@
   },
   "I-SI": {
    "kind": "transaction",
-   "p": 0.876,
+   "p": 0.879,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -6912,7 +6918,7 @@
   },
   "I-PA-SA-JA": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6925,7 +6931,7 @@
   },
   "QA-*118": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -6938,7 +6944,7 @@
   },
   "A-KI-PI-E-TE": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6951,7 +6957,7 @@
   },
   "A-TO-*349-TO-I": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6964,7 +6970,7 @@
   },
   "A-TA-*350": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -6977,7 +6983,7 @@
   },
   "A-SE-RE-ZA": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -6990,7 +6996,7 @@
   },
   "A-MA-JA": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7003,7 +7009,7 @@
   },
   "U-TA-I-SI": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7016,7 +7022,7 @@
   },
   "I-KU-PI": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7029,7 +7035,7 @@
   },
   "A-SI-KI-RA": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7042,7 +7048,7 @@
   },
   "DU-RE-ZA": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -7055,7 +7061,7 @@
   },
   "*306-QE-DU": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7068,7 +7074,7 @@
   },
   "I-*331": {
    "kind": "person",
-   "p": 0.832,
+   "p": 0.779,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -7081,7 +7087,7 @@
   },
   "A-TA": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7093,8 +7099,8 @@
    "anchor": null
   },
   "SI-NA": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7107,7 +7113,7 @@
   },
   "KA-TA-RE": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7120,7 +7126,7 @@
   },
   "QA-NE": {
    "kind": "person",
-   "p": 0.832,
+   "p": 0.779,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -7133,7 +7139,7 @@
   },
   "SI-I-SI": {
    "kind": "person",
-   "p": 0.977,
+   "p": 0.974,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -7145,8 +7151,8 @@
    "anchor": null
   },
   "TA-U": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7158,8 +7164,8 @@
    "anchor": null
   },
   "A-*301": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7172,7 +7178,7 @@
   },
   "RA-KI-TA-NA-SI": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7185,7 +7191,7 @@
   },
   "JA-DA-SU": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7197,8 +7203,8 @@
    "anchor": null
   },
   "MI-NA": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7211,7 +7217,7 @@
   },
   "PA-TA": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7224,7 +7230,7 @@
   },
   "PA-DA-NI": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7237,7 +7243,7 @@
   },
   "A-DI-NE": {
    "kind": "person",
-   "p": 0.911,
+   "p": 0.899,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -7250,7 +7256,7 @@
   },
   "PI-NU": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -7276,7 +7282,7 @@
   },
   "PU-DE": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -7289,7 +7295,7 @@
   },
   "MA-TA-RI-TA": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7302,7 +7308,7 @@
   },
   "A-DA-*21F-RI": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7315,7 +7321,7 @@
   },
   "KU-NI-TE": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -7328,7 +7334,7 @@
   },
   "NA-KI": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -7341,7 +7347,7 @@
   },
   "QA-PU": {
    "kind": "person",
-   "p": 0.56,
+   "p": 0.476,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -7354,7 +7360,7 @@
   },
   "I-ZA": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7367,7 +7373,7 @@
   },
   "RE-A-JA": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7379,8 +7385,8 @@
    "anchor": null
   },
   "SE-I": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7393,7 +7399,7 @@
   },
   "PA-RI-DE": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7406,7 +7412,7 @@
   },
   "A-SI-*118": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7419,7 +7425,7 @@
   },
   "KU-KA": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7432,7 +7438,7 @@
   },
   "*352-*306": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7445,7 +7451,7 @@
   },
   "*86-RO": {
    "kind": "place",
-   "p": 0.373,
+   "p": 0.397,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7458,7 +7464,7 @@
   },
   "KA-NA-NI-TI": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7471,7 +7477,7 @@
   },
   "JA-KU-TI": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7484,7 +7490,7 @@
   },
   "JA-DU-RA-TI": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7497,7 +7503,7 @@
   },
   "RU-NA": {
    "kind": "person",
-   "p": 0.832,
+   "p": 0.779,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -7510,7 +7516,7 @@
   },
   "SU-JU-TA": {
    "kind": "person",
-   "p": 0.911,
+   "p": 0.899,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -7523,7 +7529,7 @@
   },
   "KA-JE": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7536,7 +7542,7 @@
   },
   "PO-DI-PA₃": {
    "kind": "person",
-   "p": 0.974,
+   "p": 0.97,
    "features": {
     "quantity": "100+",
     "position": "mostly",
@@ -7549,7 +7555,7 @@
   },
   "MA-SU-MI": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7562,7 +7568,7 @@
   },
   "A-PA": {
    "kind": "transaction",
-   "p": 0.878,
+   "p": 0.888,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7575,7 +7581,7 @@
   },
   "A-KA-TA": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7588,7 +7594,7 @@
   },
   "SA-PU": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7601,7 +7607,7 @@
   },
   "JA-SU": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7614,7 +7620,7 @@
   },
   "PU-RA": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7626,8 +7632,8 @@
    "anchor": null
   },
   "QA-KI": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7640,7 +7646,7 @@
   },
   "NU-SE": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7653,7 +7659,7 @@
   },
   "KA-I-KA": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7665,8 +7671,8 @@
    "anchor": null
   },
   "RU-JA": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7679,7 +7685,7 @@
   },
   "NI-PI": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7691,8 +7697,8 @@
    "anchor": null
   },
   "JA-RA": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7705,7 +7711,7 @@
   },
   "TA-NU-MU-TI": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7718,7 +7724,7 @@
   },
   "JA-SA-SA-RA-MA": {
    "kind": "place",
-   "p": 0.786,
+   "p": 0.72,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -7731,7 +7737,7 @@
   },
   "DA-WA": {
    "kind": "place",
-   "p": 0.877,
+   "p": 0.898,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7744,7 +7750,7 @@
   },
   "DU-WA-TO": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7757,7 +7763,7 @@
   },
   "I-JA": {
    "kind": "religious",
-   "p": 0.694,
+   "p": 0.696,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7770,7 +7776,7 @@
   },
   "JA-QE": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7783,7 +7789,7 @@
   },
   "JA-WA": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7796,7 +7802,7 @@
   },
   "KE-JU-MI": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7809,7 +7815,7 @@
   },
   "*118-MI-NA": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7822,7 +7828,7 @@
   },
   "JA-SI": {
    "kind": "religious",
-   "p": 0.547,
+   "p": 0.548,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7835,7 +7841,7 @@
   },
   "A-TU-RI-SI-TI": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7848,7 +7854,7 @@
   },
   "NA-A-PA₃": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7861,7 +7867,7 @@
   },
   "JA-DI-WI": {
    "kind": "place",
-   "p": 0.704,
+   "p": 0.685,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -7874,7 +7880,7 @@
   },
   "A-PA-KI": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7887,7 +7893,7 @@
   },
   "U-NA-A": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7900,7 +7906,7 @@
   },
   "ZU-RI-NI-MA": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7913,7 +7919,7 @@
   },
   "SA-SA-RA-ME": {
    "kind": "religious",
-   "p": 0.816,
+   "p": 0.825,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7926,7 +7932,7 @@
   },
   "*34-TI-RI-A-DI-DA-KI-TI-PA-KU": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7939,7 +7945,7 @@
   },
   "NI-JA-NU": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7952,7 +7958,7 @@
   },
   "JU-KU-NA-PA-KU-NU-U-I-ZU": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7965,7 +7971,7 @@
   },
   "A-KA-NU-ZA-TI": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -7978,7 +7984,7 @@
   },
   "DU-RA-RE": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -7991,7 +7997,7 @@
   },
   "A-ZU-RA": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8004,7 +8010,7 @@
   },
   "JA-SA-RA-A-NA-NE": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8017,7 +8023,7 @@
   },
   "WI-PI": {
    "kind": "place",
-   "p": 0.877,
+   "p": 0.898,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8030,7 +8036,7 @@
   },
   "A-PI": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8043,7 +8049,7 @@
   },
   "I-WA-JA": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8056,7 +8062,7 @@
   },
   "KA-SI-A-TE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8069,7 +8075,7 @@
   },
   "KE-SI-TE": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8082,7 +8088,7 @@
   },
   "O-DA": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8095,7 +8101,7 @@
   },
   "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8108,7 +8114,7 @@
   },
   "SI-SI-ZA-NE-*310": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8121,7 +8127,7 @@
   },
   "DA-DU-MI-NE": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8134,7 +8140,7 @@
   },
   "QA-MI-*47-NA-RA": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8147,7 +8153,7 @@
   },
   "A-WA-PI": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8160,7 +8166,7 @@
   },
   "TE-SU-DE-SE-KE-I": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8173,7 +8179,7 @@
   },
   "A-DA-RA": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8186,7 +8192,7 @@
   },
   "TI-DI-TE-QA-TI": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8199,7 +8205,7 @@
   },
   "TA-SA-ZA": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8212,7 +8218,7 @@
   },
   "TA-TE-I-KE-ZA-RE": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8225,7 +8231,7 @@
   },
   "JA-SA-JA": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8238,7 +8244,7 @@
   },
   "TU-RU-SA": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8251,7 +8257,7 @@
   },
   "DU-*314-RE": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8264,7 +8270,7 @@
   },
   "I-DA-A": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8277,7 +8283,7 @@
   },
   "A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8290,7 +8296,7 @@
   },
   "DA-MA-TE": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8303,7 +8309,7 @@
   },
   "JA-TI-TU-KU": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8316,7 +8322,7 @@
   },
   "QE-DE-MI-NU": {
    "kind": "person",
-   "p": 0.674,
+   "p": 0.664,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8329,7 +8335,7 @@
   },
   "A-MA": {
    "kind": "religious",
-   "p": 0.661,
+   "p": 0.665,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8342,7 +8348,7 @@
   },
   "DU-RA": {
    "kind": "person",
-   "p": 0.832,
+   "p": 0.779,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -8355,7 +8361,7 @@
   },
   "RE-TI": {
    "kind": "transaction",
-   "p": 0.543,
+   "p": 0.56,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -8368,7 +8374,7 @@
   },
   "JA-KU": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -8381,7 +8387,7 @@
   },
   "U-NA-NA": {
    "kind": "person",
-   "p": 0.977,
+   "p": 0.974,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -8394,7 +8400,7 @@
   },
   "JA-MA-U-TI": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -8407,7 +8413,7 @@
   },
   "A-JA": {
    "kind": "religious",
-   "p": 0.661,
+   "p": 0.665,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8433,7 +8439,7 @@
   },
   "A-SA-DA-KA": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -8446,7 +8452,7 @@
   },
   "QE-SI-TE": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8459,7 +8465,7 @@
   },
   "DU-KA": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -8472,7 +8478,7 @@
   },
   "KI-RU": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8485,7 +8491,7 @@
   },
   "PA₃-SI-*47": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8498,7 +8504,7 @@
   },
   "*333-SA-MU": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8524,7 +8530,7 @@
   },
   "A-KU-JU-PA-*118": {
    "kind": "person",
-   "p": 0.842,
+   "p": 0.827,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -8537,7 +8543,7 @@
   },
   "U-KA-RE-A-SE-SI-NA": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8550,7 +8556,7 @@
   },
   "KU-PA-RI": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -8563,7 +8569,7 @@
   },
   "E-KA": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -8589,7 +8595,7 @@
   },
   "A-*325-ZA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -8602,7 +8608,7 @@
   },
   "A-RI-PA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -8615,7 +8621,7 @@
   },
   "QA-QA-DA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -8628,7 +8634,7 @@
   },
   "TO-ME": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -8654,7 +8660,7 @@
   },
   "A-NU": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8667,7 +8673,7 @@
   },
   "JA-WA-PI": {
    "kind": "person",
-   "p": 0.978,
+   "p": 0.975,
    "features": {
     "quantity": "1",
     "position": "mostly",
@@ -8680,7 +8686,7 @@
   },
   "I-NA": {
    "kind": "place",
-   "p": 0.92,
+   "p": 0.926,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -8693,7 +8699,7 @@
   },
   "TA-NA-MA-JE": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8706,7 +8712,7 @@
   },
   "DI-RA-DI-NA": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -8732,7 +8738,7 @@
   },
   "RA-O-DI-KI": {
    "kind": "person",
-   "p": 0.86,
+   "p": 0.876,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -8745,7 +8751,7 @@
   },
   "PI-RU-E-JU": {
    "kind": "person",
-   "p": 0.86,
+   "p": 0.876,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -8758,7 +8764,7 @@
   },
   "SE-SA-PA₃": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -8771,7 +8777,7 @@
   },
   "I-NA-WA": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8784,7 +8790,7 @@
   },
   "I-ZU-RI-NI-TA": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8797,7 +8803,7 @@
   },
   "I-DA-PA₃-I-SA-RI": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8810,7 +8816,7 @@
   },
   "DI-PA-JA": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8823,7 +8829,7 @@
   },
   "U-DI-RI-KI": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8836,7 +8842,7 @@
   },
   "JA-RU-MA-NE": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8849,7 +8855,7 @@
   },
   "JA-SI-DA-RA": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8862,7 +8868,7 @@
   },
   "DA-RA": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -8875,7 +8881,7 @@
   },
   "*317-QE-*353": {
    "kind": "person",
-   "p": 0.977,
+   "p": 0.974,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -8888,7 +8894,7 @@
   },
   "*355-E-*354": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -8900,8 +8906,8 @@
    "anchor": null
   },
   "TE-ZU": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8914,7 +8920,7 @@
   },
   "JA-*304": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -8927,7 +8933,7 @@
   },
   "A-MI": {
    "kind": "transaction",
-   "p": 0.878,
+   "p": 0.888,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8940,7 +8946,7 @@
   },
   "MA-TE-RE": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -8952,8 +8958,8 @@
    "anchor": null
   },
   "TI-NA": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8966,7 +8972,7 @@
   },
   "*358-NI": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -8978,8 +8984,8 @@
    "anchor": null
   },
   "WI-JA": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -8991,8 +8997,8 @@
    "anchor": null
   },
   "PI-O": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9004,8 +9010,8 @@
    "anchor": null
   },
   "RO-E": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9017,8 +9023,8 @@
    "anchor": null
   },
   "A-PA₃": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9031,7 +9037,7 @@
   },
   "JA-KI-PA₃": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9044,7 +9050,7 @@
   },
   "A-RI-JA": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9057,7 +9063,7 @@
   },
   "MA-RE-RI-MI-DE": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9070,7 +9076,7 @@
   },
   "AU-SI-RE": {
    "kind": "person",
-   "p": 0.994,
+   "p": 0.995,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -9096,7 +9102,7 @@
   },
   "DU-RI": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -9109,7 +9115,7 @@
   },
   "NE-*22M": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -9122,7 +9128,7 @@
   },
   "RI-RU-MA-TI": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -9135,7 +9141,7 @@
   },
   "A-MI-DA-O": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -9148,7 +9154,7 @@
   },
   "SU-KI-RI-TA": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9161,7 +9167,7 @@
   },
   "KA-*314-SI": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -9174,7 +9180,7 @@
   },
   "*314-TA-MA": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9187,7 +9193,7 @@
   },
   "JA-DI": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -9200,7 +9206,7 @@
   },
   "TI-TI-MA": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -9213,7 +9219,7 @@
   },
   "*328-E": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -9226,7 +9232,7 @@
   },
   "E-TA₂-QE": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9239,7 +9245,7 @@
   },
   "SI-MA": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9252,7 +9258,7 @@
   },
   "I-JA-TE": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9265,7 +9271,7 @@
   },
   "WA-PI-TI-NA-RA₂": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9278,7 +9284,7 @@
   },
   "QA-*305": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9291,7 +9297,7 @@
   },
   "NE-TI": {
    "kind": "person",
-   "p": 0.981,
+   "p": 0.974,
    "features": {
     "quantity": "1",
     "position": "mostly",
@@ -9304,7 +9310,7 @@
   },
   "KA-QA": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -9356,7 +9362,7 @@
   },
   "O-KA-MI-ZA-SI-I-NA": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -9382,7 +9388,7 @@
   },
   "RA-NA-TU-SU": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -9395,7 +9401,7 @@
   },
   "NI-MI": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -9408,7 +9414,7 @@
   },
   "TU-SU": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -9421,7 +9427,7 @@
   },
   "MA-TI-ZA-I-TE": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -9447,7 +9453,7 @@
   },
   "MA-KA-I-TA": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.883,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -9460,7 +9466,7 @@
   },
   "A-SA-SA-RA": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9473,7 +9479,7 @@
   },
   "PA₃-E": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9486,7 +9492,7 @@
   },
   "JA-DI-KI-TE-TE-*307-PU₂-RE": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9499,7 +9505,7 @@
   },
   "TU-ME-I": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9512,7 +9518,7 @@
   },
   "JA-SA-U-NA-KA-NA-SI": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9525,7 +9531,7 @@
   },
   "I-PI": {
    "kind": "place",
-   "p": 0.877,
+   "p": 0.898,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9538,7 +9544,7 @@
   },
   "JA-U-PA-MA-I-DA": {
    "kind": "place",
-   "p": 0.811,
+   "p": 0.792,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -9551,7 +9557,7 @@
   },
   "I-PI-NA-MI-NA": {
    "kind": "place",
-   "p": 0.718,
+   "p": 0.703,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -9564,7 +9570,7 @@
   },
   "A-TA-I-*301-WA-E": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9577,7 +9583,7 @@
   },
   "A-DI-KI-TE-TE": {
    "kind": "place",
-   "p": 0.786,
+   "p": 0.72,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -9590,7 +9596,7 @@
   },
   "PI-TE-RI": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9603,7 +9609,7 @@
   },
   "A-KO-A-NE": {
    "kind": "place",
-   "p": 0.786,
+   "p": 0.72,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -9616,7 +9622,7 @@
   },
   "U-NA-RU-KA-NA-TI": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9629,7 +9635,7 @@
   },
   "I-NA-JA-PA-QA": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9642,7 +9648,7 @@
   },
   "A-DI-KI-TE": {
    "kind": "place",
-   "p": 0.786,
+   "p": 0.72,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -9655,7 +9661,7 @@
   },
   "RA-ME": {
    "kind": "place",
-   "p": 0.877,
+   "p": 0.898,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9668,7 +9674,7 @@
   },
   "A-NE": {
    "kind": "religious",
-   "p": 0.661,
+   "p": 0.665,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9681,7 +9687,7 @@
   },
   "U-NA-RU-KA-JA-SI": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9694,7 +9700,7 @@
   },
   "A-PA-DU-PA": {
    "kind": "place",
-   "p": 0.786,
+   "p": 0.72,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -9707,7 +9713,7 @@
   },
   "JA-PA-QA": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9720,7 +9726,7 @@
   },
   "TU-ME": {
    "kind": "place",
-   "p": 0.92,
+   "p": 0.926,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -9733,7 +9739,7 @@
   },
   "JA-SA-SA": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9746,7 +9752,7 @@
   },
   "JA-DI-KI-TE-TE-DU-PU₂-RE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9759,7 +9765,7 @@
   },
   "TO-SA": {
    "kind": "place",
-   "p": 0.92,
+   "p": 0.926,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -9772,7 +9778,7 @@
   },
   "RE-JA": {
    "kind": "religious",
-   "p": 0.661,
+   "p": 0.665,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9785,7 +9791,7 @@
   },
   "JA-JA": {
    "kind": "religious",
-   "p": 0.694,
+   "p": 0.696,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9798,7 +9804,7 @@
   },
   "U-NA-KA": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9811,7 +9817,7 @@
   },
   "A-PA₃-DI": {
    "kind": "place",
-   "p": 0.704,
+   "p": 0.685,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -9824,7 +9830,7 @@
   },
   "SE-SI-TA": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9837,7 +9843,7 @@
   },
   "KI-TA-NI-TE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9850,7 +9856,7 @@
   },
   "MI-DA-RA": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9863,7 +9869,7 @@
   },
   "NU-RI-JA": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9876,7 +9882,7 @@
   },
   "WI-TE-JA-MU": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9889,7 +9895,7 @@
   },
   "U-QE-TI": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9902,7 +9908,7 @@
   },
   "TA-NU-NI-KI-NA": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9915,7 +9921,7 @@
   },
   "NI-NU-NI": {
    "kind": "place",
-   "p": 0.671,
+   "p": 0.593,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -9928,7 +9934,7 @@
   },
   "RI-QE-TI-A-SA-SA-RA-*325": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9941,7 +9947,7 @@
   },
   "TA-NA-SU-TE-KE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9954,7 +9960,7 @@
   },
   "SE-TO-I-JA": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9967,7 +9973,7 @@
   },
   "RE-I-KE": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -9980,7 +9986,7 @@
   },
   "TA-NA-I-*301-TI": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -9993,7 +9999,7 @@
   },
   "𐄌-JA-TI": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10006,7 +10012,7 @@
   },
   "*188-DU-SE": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10019,7 +10025,7 @@
   },
   "TI-MA-RU-WI-TE": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10032,7 +10038,7 @@
   },
   "TE-JA": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10045,7 +10051,7 @@
   },
   "DA-KU": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10058,7 +10064,7 @@
   },
   "DA-*118": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10071,7 +10077,7 @@
   },
   "A-MA-RA-NE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10084,7 +10090,7 @@
   },
   "NA-TU-*301-NE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10097,7 +10103,7 @@
   },
   "QA-KI-TI": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10110,7 +10116,7 @@
   },
   "I-DA-MI": {
    "kind": "place",
-   "p": 0.671,
+   "p": 0.593,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -10123,7 +10129,7 @@
   },
   "SE-KA-NA-SI": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10136,7 +10142,7 @@
   },
   "JA-I-NWA-ZA": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10149,7 +10155,7 @@
   },
   "PA₃-NI-WI": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10162,7 +10168,7 @@
   },
   "MI-JA": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10175,7 +10181,7 @@
   },
   "JA-WA-PA₃": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10188,7 +10194,7 @@
   },
   "DA-SE-RA-TE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10201,7 +10207,7 @@
   },
   "RA-KI-NI-SE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10214,7 +10220,7 @@
   },
   "JA-PA-RA-JA-SE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10227,7 +10233,7 @@
   },
   "QA-SA-RA-KU": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10240,7 +10246,7 @@
   },
   "RO-QA": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10253,7 +10259,7 @@
   },
   "WA-TE": {
    "kind": "place",
-   "p": 0.92,
+   "p": 0.926,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -10266,7 +10272,7 @@
   },
   "TE-ME-DA-I": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10279,7 +10285,7 @@
   },
   "SI-NI": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10292,7 +10298,7 @@
   },
   "A-RE-SA-NA": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10305,7 +10311,7 @@
   },
   "A-RE": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10318,7 +10324,7 @@
   },
   "A-JE": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10331,7 +10337,7 @@
   },
   "KA-A-SI-TE": {
    "kind": "person",
-   "p": 0.757,
+   "p": 0.777,
    "features": {
     "quantity": "100+",
     "position": "never",
@@ -10344,7 +10350,7 @@
   },
   "*301-SI": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10357,7 +10363,7 @@
   },
   "O-SU-QA-RE": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10370,7 +10376,7 @@
   },
   "U-NA-KA-NA": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10383,7 +10389,7 @@
   },
   "PI-MI-TA-TI-RA₂": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10396,7 +10402,7 @@
   },
   "DU-MI-TA-TI-RA₂": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10409,7 +10415,7 @@
   },
   "NE-MI": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10422,7 +10428,7 @@
   },
   "MI-NE": {
    "kind": "place",
-   "p": 0.877,
+   "p": 0.898,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10435,7 +10441,7 @@
   },
   "*309B-*34-PU-PI": {
    "kind": "person",
-   "p": 0.946,
+   "p": 0.94,
    "features": {
     "quantity": "100+",
     "position": "mostly",
@@ -10448,7 +10454,7 @@
   },
   "*309B-KI-PU": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -10461,7 +10467,7 @@
   },
   "*309-DA-PU": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -10474,7 +10480,7 @@
   },
   "PA-DA-RU": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10487,7 +10493,7 @@
   },
   "*309-JU-KI": {
    "kind": "person",
-   "p": 0.976,
+   "p": 0.979,
    "features": {
     "quantity": "100+",
     "position": "never",
@@ -10500,7 +10506,7 @@
   },
   "*309-RI-JU": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -10513,7 +10519,7 @@
   },
   "*309C-DA-JU": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -10526,7 +10532,7 @@
   },
   "*309C-RU-KA": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -10539,7 +10545,7 @@
   },
   "*309-RI-WA-JU": {
    "kind": "person",
-   "p": 0.951,
+   "p": 0.957,
    "features": {
     "quantity": "100+",
     "position": "never",
@@ -10552,7 +10558,7 @@
   },
   "*309B-RI-JU": {
    "kind": "person",
-   "p": 0.976,
+   "p": 0.979,
    "features": {
     "quantity": "100+",
     "position": "never",
@@ -10565,7 +10571,7 @@
   },
   "ZA-*321": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -10578,7 +10584,7 @@
   },
   "NE-KI": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -10591,7 +10597,7 @@
   },
   "A-DA": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -10604,7 +10610,7 @@
   },
   "KO-A-DU-WA": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -10617,7 +10623,7 @@
   },
   "A-KU-TU-*361": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -10630,7 +10636,7 @@
   },
   "KI-RI-SI": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -10643,7 +10649,7 @@
   },
   "PI-KU-ZU": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -10656,7 +10662,7 @@
   },
   "A-*301-KI-TA-A": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10669,7 +10675,7 @@
   },
   "MA-RU-A": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -10682,7 +10688,7 @@
   },
   "KI-RE-ZA": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -10695,7 +10701,7 @@
   },
   "E-MI": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -10708,7 +10714,7 @@
   },
   "JA-TO-JA": {
    "kind": "person",
-   "p": 0.977,
+   "p": 0.974,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -10721,7 +10727,7 @@
   },
   "A-TI-RU": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -10734,7 +10740,7 @@
   },
   "JA-PA": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -10747,7 +10753,7 @@
   },
   "TU-ME-SE": {
    "kind": "person",
-   "p": 0.922,
+   "p": 0.929,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -10760,7 +10766,7 @@
   },
   "QE-SI-ZU-E": {
    "kind": "person",
-   "p": 0.899,
+   "p": 0.911,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -10773,7 +10779,7 @@
   },
   "*28B-NU-MA-RE": {
    "kind": "transaction",
-   "p": 0.516,
+   "p": 0.523,
    "features": {
     "quantity": "10-99",
     "position": "sometimes",
@@ -10786,7 +10792,7 @@
   },
   "SI-PI-KI": {
    "kind": "person",
-   "p": 0.951,
+   "p": 0.956,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -10799,7 +10805,7 @@
   },
   "E-*82": {
    "kind": "person",
-   "p": 0.59,
+   "p": 0.569,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -10812,7 +10818,7 @@
   },
   "KA-DI": {
    "kind": "transaction",
-   "p": 0.5,
+   "p": 0.575,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -10825,7 +10831,7 @@
   },
   "KI-NI-MA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -10838,7 +10844,7 @@
   },
   "O-TA-NI-ZA-SE": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -10851,7 +10857,7 @@
   },
   "SA-MI-DA-E": {
    "kind": "person",
-   "p": 0.674,
+   "p": 0.664,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10864,7 +10870,7 @@
   },
   "*305-WA-NA": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -10877,7 +10883,7 @@
   },
   "*34-JU-TE-MI": {
    "kind": "person",
-   "p": 0.951,
+   "p": 0.957,
    "features": {
     "quantity": "100+",
     "position": "never",
@@ -10890,7 +10896,7 @@
   },
   "I-SE": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -10903,7 +10909,7 @@
   },
   "PU₂-RA₂": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -10916,7 +10922,7 @@
   },
   "I-KU-JU-TI-*28B": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -10929,7 +10935,7 @@
   },
   "*312-TA₂": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -10942,7 +10948,7 @@
   },
   "PA-ZA": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10955,7 +10961,7 @@
   },
   "I-MA": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -10968,7 +10974,7 @@
   },
   "U-JU": {
    "kind": "person",
-   "p": 0.832,
+   "p": 0.779,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -10981,7 +10987,7 @@
   },
   "A-RA-TU": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -10994,7 +11000,7 @@
   },
   "A-RE-TU-MI": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -11007,7 +11013,7 @@
   },
   "A-TA-RE": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11020,7 +11026,7 @@
   },
   "KU-TU-KO-RE": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -11033,7 +11039,7 @@
   },
   "TA-I-NU-MA-PA": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11046,7 +11052,7 @@
   },
   "MA-KA-I-SE": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11059,7 +11065,7 @@
   },
   "DA-I-PI-TA": {
    "kind": "person",
-   "p": 0.899,
+   "p": 0.911,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11072,7 +11078,7 @@
   },
   "KA-I-RO": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11085,7 +11091,7 @@
   },
   "RO-SI-RA": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11098,7 +11104,7 @@
   },
   "A-TA-NA": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11111,7 +11117,7 @@
   },
   "MA-JU": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11124,7 +11130,7 @@
   },
   "WI-RA-RE-MI-TE": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11137,7 +11143,7 @@
   },
   "TA-NA-TE": {
    "kind": "person",
-   "p": 0.977,
+   "p": 0.974,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -11150,7 +11156,7 @@
   },
   "A-KU-MI-NA": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -11163,7 +11169,7 @@
   },
   "A-TA-NA-TE": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -11176,7 +11182,7 @@
   },
   "A-MI-DA-U": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -11189,7 +11195,7 @@
   },
   "A-DU-KU-MI-NA": {
    "kind": "person",
-   "p": 0.996,
+   "p": 0.997,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -11202,7 +11208,7 @@
   },
   "DU-RE-ZA-SE": {
    "kind": "place",
-   "p": 0.422,
+   "p": 0.409,
    "features": {
     "quantity": "commodity sign",
     "position": "sometimes",
@@ -11215,7 +11221,7 @@
   },
   "WA-*362": {
    "kind": "person",
-   "p": 0.832,
+   "p": 0.779,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -11228,7 +11234,7 @@
   },
   "MA-ZA": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11241,7 +11247,7 @@
   },
   "MA-KI-DE-TE": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11254,7 +11260,7 @@
   },
   "A-DE": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11267,7 +11273,7 @@
   },
   "A-MI-TA": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11280,7 +11286,7 @@
   },
   "RA₂-RO-RE": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11293,7 +11299,7 @@
   },
   "KA-KU-NE-TE": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11306,7 +11312,7 @@
   },
   "DI-DI-KO-RA-ME-TA₂": {
    "kind": "person",
-   "p": 0.738,
+   "p": 0.764,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -11319,7 +11325,7 @@
   },
   "RA-MA-SI": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11332,7 +11338,7 @@
   },
   "E-KU-RU": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11345,7 +11351,7 @@
   },
   "PI-*310-A": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11358,7 +11364,7 @@
   },
   "E-TO-RI": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -11371,7 +11377,7 @@
   },
   "SA-*301-RI": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11384,7 +11390,7 @@
   },
   "I-DE": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11396,8 +11402,8 @@
    "anchor": null
   },
   "SU-PA": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -11423,7 +11429,7 @@
   },
   "PU-NI-KA-*363": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11436,7 +11442,7 @@
   },
   "QA-TI-JU": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11449,7 +11455,7 @@
   },
   "KU-PI": {
    "kind": "person",
-   "p": 0.983,
+   "p": 0.981,
    "features": {
     "quantity": "1",
     "position": "never",
@@ -11462,7 +11468,7 @@
   },
   "TU-MI-TI-ZA-SE": {
    "kind": "person",
-   "p": 0.86,
+   "p": 0.876,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -11475,7 +11481,7 @@
   },
   "PA-NU-QE": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11488,7 +11494,7 @@
   },
   "JA-WI": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -11501,7 +11507,7 @@
   },
   "*47-KU-NA": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -11514,7 +11520,7 @@
   },
   "I-TI-NI-SA": {
    "kind": "person",
-   "p": 0.86,
+   "p": 0.876,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -11527,7 +11533,7 @@
   },
   "MI-ZA-SE": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11540,7 +11546,7 @@
   },
   "JA-SA-MU": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11553,7 +11559,7 @@
   },
   "*363-KE-MA-SE": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11566,7 +11572,7 @@
   },
   "DA-RE-KU": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -11579,7 +11585,7 @@
   },
   "KU-*321": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11591,8 +11597,8 @@
    "anchor": null
   },
   "RA-TE": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -11618,7 +11624,7 @@
   },
   "RU-MA-TA-SE": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11631,7 +11637,7 @@
   },
   "KU-RA": {
    "kind": "transaction",
-   "p": 0.96,
+   "p": 0.962,
    "features": {
     "quantity": "100+",
     "position": "never",
@@ -11644,7 +11650,7 @@
   },
   "PI-MU": {
    "kind": "person",
-   "p": 0.56,
+   "p": 0.476,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -11657,7 +11663,7 @@
   },
   "TA-KE": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11670,7 +11676,7 @@
   },
   "TA-MA-PI": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11683,7 +11689,7 @@
   },
   "*118-MI": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -11696,7 +11702,7 @@
   },
   "SA-RI": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11709,7 +11715,7 @@
   },
   "DU-JU": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -11721,8 +11727,8 @@
    "anchor": null
   },
   "TE-TE": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -11735,7 +11741,7 @@
   },
   "MI-RE": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -11748,7 +11754,7 @@
   },
   "SI-TE": {
    "kind": "religious",
-   "p": 0.661,
+   "p": 0.665,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -11761,7 +11767,7 @@
   },
   "DI-DI": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11774,7 +11780,7 @@
   },
   "JA-KI": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11787,7 +11793,7 @@
   },
   "DI-KI": {
    "kind": "person",
-   "p": 0.832,
+   "p": 0.779,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -11800,7 +11806,7 @@
   },
   "O-MI": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -11813,7 +11819,7 @@
   },
   "A-TI-KA-A-DU-KO-MI": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -11826,7 +11832,7 @@
   },
   "DI-DI-KA-SE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -11839,7 +11845,7 @@
   },
   "A-SA-MU-NE": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -11852,7 +11858,7 @@
   },
   "A-TA-I-*301-DE-KA": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -11865,7 +11871,7 @@
   },
   "A-RE-PI-RE-NA": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -11878,7 +11884,7 @@
   },
   "PU₂-RE-JA": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -11891,7 +11897,7 @@
   },
   "KO-MU": {
    "kind": "place",
-   "p": 0.877,
+   "p": 0.898,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -11904,7 +11910,7 @@
   },
   "ME-MI-JA-RU": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -11917,7 +11923,7 @@
   },
   "SE-WA-AU-DE": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -11930,7 +11936,7 @@
   },
   "JA-TA-I-*301-U-JA": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -11943,7 +11949,7 @@
   },
   "NA-SI": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -11956,7 +11962,7 @@
   },
   "I-KU-PA₃-NA-TU-NA-TE": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -11969,7 +11975,7 @@
   },
   "PI-MI-NA-TE": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -11982,7 +11988,7 @@
   },
   "I-NA-JA-RE-TA": {
    "kind": "place",
-   "p": 0.786,
+   "p": 0.72,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -11995,7 +12001,7 @@
   },
   "I-DA-MA-TE": {
    "kind": "place",
-   "p": 0.617,
+   "p": 0.65,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12008,7 +12014,7 @@
   },
   "TA-PI": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -12021,7 +12027,7 @@
   },
   "A-SU-MI-*118": {
    "kind": "person",
-   "p": 0.765,
+   "p": 0.827,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -12034,7 +12040,7 @@
   },
   "MI-KI-SA-NE": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -12047,7 +12053,7 @@
   },
   "JA-RE": {
    "kind": "person",
-   "p": 0.832,
+   "p": 0.779,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -12060,7 +12066,7 @@
   },
   "SI-DA-TE": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12073,7 +12079,7 @@
   },
   "A-SI-DA-TO-I": {
    "kind": "person",
-   "p": 0.86,
+   "p": 0.876,
    "features": {
     "quantity": "10-99",
     "position": "never",
@@ -12086,7 +12092,7 @@
   },
   "ZU-*301-SE-DE-*21F-*118": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -12099,7 +12105,7 @@
   },
   "A-SU-PU-WA": {
    "kind": "person",
-   "p": 0.962,
+   "p": 0.967,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -12112,7 +12118,7 @@
   },
   "RU-MI": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -12125,7 +12131,7 @@
   },
   "KA-NE": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -12138,7 +12144,7 @@
   },
   "KI-NU": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -12151,7 +12157,7 @@
   },
   "JA-PI": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -12164,7 +12170,7 @@
   },
   "PI-*314": {
    "kind": "person",
-   "p": 0.48,
+   "p": 0.521,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -12177,7 +12183,7 @@
   },
   "NI-TA": {
    "kind": "place",
-   "p": 0.459,
+   "p": 0.477,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -12190,7 +12196,7 @@
   },
   "DE-SU": {
    "kind": "person",
-   "p": 0.521,
+   "p": 0.456,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -12203,7 +12209,7 @@
   },
   "*47-TE": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -12216,7 +12222,7 @@
   },
   "PI-TI-NE-A": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -12229,7 +12235,7 @@
   },
   "DE-MI": {
    "kind": "person",
-   "p": 0.56,
+   "p": 0.476,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -12242,7 +12248,7 @@
   },
   "I-*47": {
    "kind": "person",
-   "p": 0.847,
+   "p": 0.835,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -12255,7 +12261,7 @@
   },
   "A-KI-RO": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -12268,7 +12274,7 @@
   },
   "ZA-SI-ZU": {
    "kind": "person",
-   "p": 0.98,
+   "p": 0.982,
    "features": {
     "quantity": "2-9",
     "position": "never",
@@ -12281,7 +12287,7 @@
   },
   "A-DU-NI-TA-NA": {
    "kind": "person",
-   "p": 0.842,
+   "p": 0.827,
    "features": {
     "quantity": "10-99",
     "position": "mostly",
@@ -12294,7 +12300,7 @@
   },
   "A-DA-RO": {
    "kind": "person",
-   "p": 0.861,
+   "p": 0.899,
    "features": {
     "quantity": "commodity sign",
     "position": "never",
@@ -12307,7 +12313,7 @@
   },
   "DA-NA-TU": {
    "kind": "person",
-   "p": 0.843,
+   "p": 0.857,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -12320,7 +12326,7 @@
   },
   "*306-TA-JE": {
    "kind": "religious",
-   "p": 0.493,
+   "p": 0.518,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12333,7 +12339,7 @@
   },
   "JA-KI-SI-KI-NU": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12346,7 +12352,7 @@
   },
   "MI-DA-MA-RA₂": {
    "kind": "place",
-   "p": 0.733,
+   "p": 0.743,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -12359,7 +12365,7 @@
   },
   "A-MA-WA-SI": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12372,7 +12378,7 @@
   },
   "KA-NI-JA-MI": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -12385,7 +12391,7 @@
   },
   "QA-KI-SE-NU-TI": {
    "kind": "person",
-   "p": 0.804,
+   "p": 0.797,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -12398,7 +12404,7 @@
   },
   "A-TA-DE": {
    "kind": "person",
-   "p": 0.887,
+   "p": 0.88,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -12411,7 +12417,7 @@
   },
   "I-DA-DA": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12424,7 +12430,7 @@
   },
   "A-RO-TE": {
    "kind": "place",
-   "p": 0.61,
+   "p": 0.629,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -12437,7 +12443,7 @@
   },
   "SI-DA-RO": {
    "kind": "person",
-   "p": 0.977,
+   "p": 0.974,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -12449,8 +12455,8 @@
    "anchor": null
   },
   "SE-SI": {
-   "kind": "person",
-   "p": 0.489,
+   "kind": "place",
+   "p": 0.48,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12463,7 +12469,7 @@
   },
   "A-SA-SU-MA-I-SE": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12476,7 +12482,7 @@
   },
   "PA₃-PU₂": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12489,7 +12495,7 @@
   },
   "RE-*86": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12502,7 +12508,7 @@
   },
   "TU-PI-TA": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12515,7 +12521,7 @@
   },
   "TO-PA3-DI": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12528,7 +12534,7 @@
   },
   "RE-SA": {
    "kind": "place",
-   "p": 0.598,
+   "p": 0.675,
    "features": {
     "quantity": "2-9",
     "position": "mostly",
@@ -12541,7 +12547,7 @@
   },
   "A-TA-NA-JE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12554,7 +12560,7 @@
   },
   "DA-DU-*301": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12567,7 +12573,7 @@
   },
   "TI-MA": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12580,7 +12586,7 @@
   },
   "RI-DA-U": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12593,7 +12599,7 @@
   },
   "SE-JE": {
    "kind": "place",
-   "p": 0.877,
+   "p": 0.898,
    "features": {
     "quantity": "nothing",
     "position": "never",
@@ -12606,7 +12612,7 @@
   },
   "I-SA-RI-KE": {
    "kind": "person",
-   "p": 0.78,
+   "p": 0.727,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12619,7 +12625,7 @@
   },
   "PU₂-RE": {
    "kind": "place",
-   "p": 0.92,
+   "p": 0.926,
    "features": {
     "quantity": "commodity sign",
     "position": "mostly",
@@ -12632,7 +12638,7 @@
   },
   "DE-KI-TI": {
    "kind": "person",
-   "p": 0.872,
+   "p": 0.832,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12645,7 +12651,7 @@
   },
   "*164-RI-DA": {
    "kind": "place",
-   "p": 0.646,
+   "p": 0.717,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12658,7 +12664,7 @@
   },
   "I-KI-RU-QE": {
    "kind": "place",
-   "p": 0.763,
+   "p": 0.809,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12671,7 +12677,7 @@
   },
   "PO-SA": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12684,7 +12690,7 @@
   },
   "U-TE": {
    "kind": "place",
-   "p": 0.893,
+   "p": 0.925,
    "features": {
     "quantity": "nothing",
     "position": "mostly",
@@ -12698,7 +12704,7 @@
  },
  "ablation": {
   "all factors": 0.782,
-  "without quantity": 0.745,
+  "without quantity": 0.691,
   "without position": 0.8,
   "without spread": 0.8,
   "without sites": 0.727,
@@ -12707,7 +12713,7 @@
  },
  "ablation_without_religious_anchors": {
   "all factors": 0.76,
-  "without quantity": 0.76,
+  "without quantity": 0.7,
   "without position": 0.78,
   "without spread": 0.78,
   "without sites": 0.76,
