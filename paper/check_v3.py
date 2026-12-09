@@ -24,6 +24,7 @@ checks = {
  "KH/ZA/Thebes in text": all(x in T for x in (f"Khania ({S['KH']['goods_kappa_one_class_per_tablet']['minoan']:.2f})", f"{abs(S['ZA']['goods_kappa_one_class_per_tablet']['minoan']):.2f}", f"Thebes ({S['KH']['goods_kappa_one_class_per_tablet']['TH']['mean']:.2f})")),
  "single offices in text": all(f"{S['HT']['goods_kappa_one_class_per_tablet'][k]['mean']:.2f}" in T for k in ("PY Room 8", "KN I3")),
  "headings in text": f"{S['headings_HT']['kappa']:.2f}" in T and f"{S['headings_HT']['LB_matched']['mean']:.2f}" in T,
+ "persons by 3+ hands": S["persons_by_3plus_hands"]["HT"] == 7 and S["persons_by_3plus_hands"]["KN"]["p95"] == 0 and S["persons_by_3plus_hands"]["PY"]["p95"] <= 2,
 }
 bad = [k for k, v in checks.items() if not v]
 print(f"{len(checks) - len(bad)} of {len(checks)} checks agree", "; mismatches: " + ", ".join(bad) if bad else "")

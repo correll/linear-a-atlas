@@ -355,3 +355,16 @@ res["headings_HT"] = dict(tablets=len(HH), headings=len({t[0] for t in HH}), top
                          LB_matched=dict(summarise(hv), share_at_or_below_minoan=round(float(np.mean(np.array(hv) <= hk)), 4)))
 print("headings", res["headings_HT"])
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# persons (names only) recorded by 3+ hands: Haghia Triada vs Linear B matched (Pylos also without its chief scribe, Hand 1)
+def nmulti(T, K, kinds):
+    H = collections.defaultdict(set)
+    for h, ws, _ in T:
+        for w in ws:
+            if K.get(w) in kinds: H[w].add(h)
+    return sum(len(v) >= 3 for v in H.values())
+pm = dict(HT=nmulti(LA["HT"], KA, ("person", "name")))
+for lb, TB in (("KN", LB["KN"]), ("PY", LB["PY"]), ("PY without Hand 1", [t for t in LB["PY"] if t[0] != "1"])):
+    v = [nmulti(matched(TB, profile(LA["HT"])), KB, ("person",)) for _ in range(200)]
+    pm[lb] = dict(summarise(v), share_at_or_above_minoan=round(float(np.mean(np.array(v) >= pm["HT"])), 4))
+res["persons_by_3plus_hands"] = pm; print("persons", pm)
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
