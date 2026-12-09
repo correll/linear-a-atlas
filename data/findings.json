@@ -4339,7 +4339,7 @@
   "status": "against",
   "added": "2026-12-09",
   "title": "Combined test: Linear A language is not organised by document type or site rather than scribe; the scribe is the strongest link in both scripts",
-  "claim": "Working claim (owner, 07:35): in Minoan Crete the written language was organised by seals and document type, not by scribes as in Mycenaean Greece. Test on the knowledge graph, linear models on document pairs. Part A (tablets, matched): the partial effect of same scribe on sharing a content word is 0.067 at Haghia Triada (permutation p 0.001) against 0.055 at Knossos and 0.089 at Pylos sampled to Haghia Triada's hand profile (42-69% of draws as low): Minoan scribes share vocabulary across their own tablets as much as Mycenaean ones. What differs is word form: same-scribe tablets share word-initial and word-final signs much less at Haghia Triada (0.013 and 0.028) than in Linear B (0.088-0.094 and 0.098-0.122; 2-6% of draws as low). Same findspot adds nothing in either script. Part B (all 553 Linear A documents with words, no Linear B counterpart): same scribe is again the strongest link (0.10-0.12 across the three measures, p 0.0005), same site and same object type are small but significant (0.007-0.024), and genre adds nothing beyond object type. So the claim as phrased is not supported: language follows the scribe in both scripts. The combined picture the data do support is narrower: Minoan scribes are linguistic units like Mycenaean ones (shared vocabulary) but not economic units (no commodity departments), and their tablets do not share the word forms that Mycenaean scribes' tablets share.",
+  "claim": "Working claim (owner, 07:35): in Minoan Crete the written language was organised by seals and document type, not by scribes as in Mycenaean Greece. Test on the knowledge graph, linear models on document pairs. Part A (tablets, matched): the partial effect of same scribe on sharing a content word is 0.067 at Haghia Triada (permutation p 0.001) against 0.055 at Knossos and 0.089 at Pylos sampled to Haghia Triada's hand profile (42-69% of draws as low): Minoan scribes share vocabulary across their own tablets as much as Mycenaean ones. What differs is word form: same-scribe tablets share word-initial and word-final signs much less at Haghia Triada (0.013 and 0.028) than in Linear B (0.088-0.094 and 0.098-0.122; 2-6% of draws as low). Same findspot adds nothing in either script. Part B (all 553 Linear A documents with words, no Linear B counterpart): same scribe is again the strongest link (0.10-0.12 across the three measures, p 0.0005), same site and same object type are small but significant (0.007-0.024), and genre adds nothing beyond object type. So the claim as phrased is not supported: language follows the scribe in both scripts. The combined picture the data do support is narrower: Minoan scribes are linguistic units like Mycenaean ones (shared vocabulary) but not economic units (no commodity departments), and their tablets do not share the word forms that Mycenaean scribes' tablets share. Stress test at 10,000 draws (analysis/net/word_form_scribe.py, Linear B cut to Haghia Triada's hand profile): the weaker same-scribe sharing of word-initial and word-final signs at Haghia Triada (0.013 and 0.028) holds overall (share of Linear B draws as low: Knossos 1.8% and 6.2%, Pylos 1.3% and 2.3%) but fades when goods are held fixed (Knossos 13% and 17%, Pylos 4%) or the five commonest signs are removed (Knossos 8% and 27%, Pylos 18% and 9%); so it rests largely on which goods and which common signs a scribe handles, not on spelling habits of the scribe as such.",
   "numbers": [
    {
     "label": "Same scribe -> shared content word (partial effect)",
@@ -4358,13 +4358,21 @@
     "observed": "0.10-0.12 / 0.007-0.022 / 0.007-0.024 / about 0",
     "control": "node-label permutations, 2,000 (p 0.0005 for scribe, site, object type)",
     "kind": "permutation"
+   },
+   {
+    "label": "Same-scribe sharing of word-initial / final signs",
+    "observed": "HT 0.013 / 0.028",
+    "control": "Linear B as low: overall KN 1.8% / 6.2%, PY 1.3% / 2.3%; goods held fixed KN 13% / 17%, PY 4% / 4%; top signs removed KN 8% / 27%, PY 18% / 9%",
+    "kind": "matched resampling (10,000)"
    }
   ],
   "sources": [
    "data/language_by_layer.json",
    "analysis/net/language_by_layer.py",
    "data/language_by_context.json",
-   "analysis/net/language_by_context.py"
+   "analysis/net/language_by_context.py",
+   "data/word_form_scribe.json",
+   "analysis/net/word_form_scribe.py"
   ]
  },
  {
