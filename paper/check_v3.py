@@ -2,9 +2,10 @@
 import json, os, re
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"); J = lambda f: json.load(open(os.path.join(R, f + ".json")))
 T = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "science-v3.tex")).read()
-S, A, C = J("specialisation"), J("answerability")["questions"], J("channel_ablation"); AM = J("affix_matched"); GM = J("grammar_matched"); SC = J("seal_control"); OT = J("office_test")
+S, A, C = J("specialisation"), J("answerability")["questions"], J("channel_ablation"); AM = J("affix_matched"); GM = J("grammar_matched"); SC = J("seal_control"); OT = J("office_test"); DT = J("desk_test")
 def f2(x): return f"{x:.2f}".replace("-", "$-") if x < 0 else f"{x:.2f}"
 checks = {
+ "desk test": (lambda r: f'({r["HT"]["kappa_link"]:.2f} against {min(r[k]["kappa_link"]["mean"] for k in ("KN","PY","PY Room 8","KN I3")):.2f}--{max(r[k]["kappa_link"]["mean"] for k in ("KN","PY","PY Room 8","KN I3")):.2f} in Mycenaean' in T and max(r[k]["kappa_link"]["share_at_or_below_HT"] for k in ("KN","PY","PY Room 8","KN I3")) < 0.02)(DT["all words"]),
  "KH minor hands": f'$\\kappa={OT["KH"]["kappa_minor"]:.2f}$, $p={OT["KH"]["kappa_minor_perm_p"]:.2f}$' in T and OT["KH"]["kappa_minor_perm_p"] < 0.05,
  "HT without largest hand": f'it gives {OT["HT"]["kappa_minor"]:.2f} against' in T and OT["HT"]["PY Room 8"]["share_at_or_below_minoan"] == 0 and OT["HT"]["KN I3"]["share_at_or_below_minoan"] == 0,
  "Thebes seal->goods 0.20": abs(SC["TH_goods"]["seal_all"]["kappa"] - 0.20) < 0.01 and "$\\kappa=0.20$" in T,

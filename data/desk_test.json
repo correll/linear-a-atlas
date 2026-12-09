@@ -1,0 +1,152 @@
+{
+ "all words": {
+  "HT": {
+   "tablets": 75,
+   "dropped_words": 5,
+   "link_density": 0.0303,
+   "kappa_link": 0.093,
+   "desks": 34,
+   "largest_desk": 39,
+   "kappa_desk": 0.003,
+   "single_pick": {
+    "kappa_link": 0.115,
+    "p_goods_shuffled": 0.0322
+   }
+  },
+  "KN": {
+   "tablets_per_draw": 75,
+   "draws": 2000,
+   "link_density": 0.0057,
+   "kappa_link": {
+    "mean": 0.61,
+    "p5": 0.283,
+    "p95": 0.926,
+    "share_at_or_below_HT": 0.007
+   },
+   "kappa_desk": {
+    "mean": 0.471,
+    "share_at_or_below_HT": 0.0527
+   }
+  },
+  "PY": {
+   "tablets_per_draw": 75,
+   "draws": 2000,
+   "link_density": 0.0327,
+   "kappa_link": {
+    "mean": 0.595,
+    "p5": 0.408,
+    "p95": 0.776,
+    "share_at_or_below_HT": 0.0
+   },
+   "kappa_desk": {
+    "mean": 0.232,
+    "share_at_or_below_HT": 0.1094
+   }
+  },
+  "PY Room 8": {
+   "tablets_per_draw": 75,
+   "draws": 2000,
+   "link_density": 0.0308,
+   "kappa_link": {
+    "mean": 0.62,
+    "p5": 0.418,
+    "p95": 0.8,
+    "share_at_or_below_HT": 0.0
+   },
+   "kappa_desk": {
+    "mean": 0.235,
+    "share_at_or_below_HT": 0.1033
+   }
+  },
+  "KN I3": {
+   "tablets_per_draw": 75,
+   "draws": 2000,
+   "link_density": 0.005,
+   "kappa_link": {
+    "mean": 0.439,
+    "p5": 0.195,
+    "p95": 0.668,
+    "share_at_or_below_HT": 0.013
+   },
+   "kappa_desk": {
+    "mean": 0.301,
+    "share_at_or_below_HT": 0.043
+   }
+  }
+ },
+ "goods-bound words removed": {
+  "HT": {
+   "tablets": 73,
+   "dropped_words": 23,
+   "link_density": 0.0255,
+   "kappa_link": 0.013,
+   "desks": 40,
+   "largest_desk": 34,
+   "kappa_desk": null,
+   "single_pick": {
+    "kappa_link": 0.011,
+    "p_goods_shuffled": 0.4524
+   }
+  },
+  "KN": {
+   "tablets_per_draw": 73,
+   "draws": 1997,
+   "link_density": 0.0041,
+   "kappa_link": {
+    "mean": 0.379,
+    "p5": -0.07,
+    "p95": 0.866,
+    "share_at_or_below_HT": 0.0921
+   },
+   "kappa_desk": {
+    "mean": 0.266,
+    "share_at_or_below_HT": null
+   }
+  },
+  "PY": {
+   "tablets_per_draw": 73,
+   "draws": 2000,
+   "link_density": 0.0157,
+   "kappa_link": {
+    "mean": 0.241,
+    "p5": -0.002,
+    "p95": 0.519,
+    "share_at_or_below_HT": 0.065
+   },
+   "kappa_desk": {
+    "mean": 0.083,
+    "share_at_or_below_HT": null
+   }
+  },
+  "PY Room 8": {
+   "tablets_per_draw": 73,
+   "draws": 2000,
+   "link_density": 0.007,
+   "kappa_link": {
+    "mean": -0.015,
+    "p5": -0.262,
+    "p95": 0.264,
+    "share_at_or_below_HT": 0.6015
+   },
+   "kappa_desk": {
+    "mean": 0.019,
+    "share_at_or_below_HT": null
+   }
+  },
+  "KN I3": {
+   "tablets_per_draw": 73,
+   "draws": 1652,
+   "link_density": 0.0009,
+   "kappa_link": {
+    "mean": -0.341,
+    "p5": -0.435,
+    "p95": 0.012,
+    "share_at_or_below_HT": 0.9498
+   },
+   "kappa_desk": {
+    "mean": -0.247,
+    "share_at_or_below_HT": null
+   }
+  }
+ }
+}

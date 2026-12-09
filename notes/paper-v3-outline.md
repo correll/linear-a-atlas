@@ -53,6 +53,18 @@ Minoan language built words with prefixes as well as suffixes, unlike Greek.
 4. Grammar profile (fig2 of v2).
 
 ## Open
+- Owner decision (drafted 09:08Z, NOT applied): scope the scribal claim to Haghia Triada. The office test
+  (data/office_test.json) shows Khania looks like a Mycenaean office with a chief scribe, and Zakros is too small, so
+  the evidence for "no commodity departments" is Haghia Triada's alone. Proposed wording:
+  - Title: "At Haghia Triada, Minoan scribes kept no commodity departments: reading an undeciphered archive against a
+    deciphered one" (or keep the current title and add "at Haghia Triada" to the subtitle).
+  - Section heading and Fig. 2 title: "Haghia Triada's scribes kept no commodity departments".
+  - Abstract: "...that the scribes of Haghia Triada, the largest Minoan archive, unlike Mycenaean ones, kept no
+    commodity departments, while a smaller Minoan archive (Khania) may have been organised like a Mycenaean office..."
+  - Discussion: replace "The Minoan centres that preceded them ... did not. Their scribes recorded every kind of good"
+    with "The largest Minoan archive that preceded them on the same island, at Haghia Triada, ... did not; Khania may
+    have, with one generalist scribe and a second who wrote only of spices. At Haghia Triada the scribes recorded every
+    kind of good".
 - Owner: confirm the storyline; decide whether the grammar result counts as literature-derived.
 - Specialist co-author (Aegean administration / sealing) to check hand attributions and the nodule mark families.
 
