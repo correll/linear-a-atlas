@@ -17,7 +17,7 @@ from lb_gold import GOLD; from lb_gold_series import SERIES_GOLD
 from support import support as SUPPORT
 KINDS = ["person", "place", "transaction", "religious", "other"]
 MAP_LB = {"person": "person", "title": "person", "function": "person", "place": "place", "transaction": "transaction", "religious": "religious", "qualifier": "other", "goods": "other"}
-CH = {"S": ["quantity", "position", "length"], "N": ["spread", "listnb"], "G": ["sites", "reach"], "C": ["support", "context"]}
+CH = {"S": ["quantity", "position", "length"], "N": ["spread", "listnb"], "G": ["sites", "reach"], "C": ["support", "context"], "P": ["hands"]}
 LBXY = {"KN": (35.298, 25.163), "KH": (35.517, 24.02), "PY": (37.028, 21.695), "TH": (38.32, 23.319), "MY": (37.731, 22.756), "TI": (37.6, 22.8)}
 SITES = {s["site"]: s for s in json.load(open(ROOT + "/data/sites.json"))}
 def km(a, b):
@@ -41,7 +41,7 @@ def extract(docs, site_of, xy_of, nonadmin, ctx_of):
             if t.kind.value != "word" or "-" not in t.text or sign_class(t.text): continue
             nxt = toks[i + 1] if i + 1 < len(toks) else None
             if nxt is not None and nxt.kind.value in ("numeral", "logogram"): E.append(t.text)
-            occ[t.text].append(dict(doc=d.id, site=site_of(d), first=i == first, q=qclass(nxt), z=nonadmin(d), c=ctx_of(d)))
+            occ[t.text].append(dict(doc=d.id, site=site_of(d), first=i == first, q=qclass(nxt), z=nonadmin(d), c=ctx_of(d), h=(getattr(d.meta, "scribe", "") or "").replace("?", "").strip()))
         if len(E) >= 2: lists.append(E)
     F = {}
     for w, oc in occ.items():
@@ -50,7 +50,8 @@ def extract(docs, site_of, xy_of, nonadmin, ctx_of):
         F[w] = dict(quantity=q, position="never" if fs == 0 else "mostly" if fs >= .5 else "sometimes", length=str(min(len(w.split("-")), 4)),
                     spread="1" if nd == 1 else "2-3" if nd <= 3 else "4-9" if nd <= 9 else "10+", sites="one" if len(ss) == 1 else "several",
                     reach="0" if rc == 0 else "<50" if rc < 50 else "50+", support="other objects" if any(o["z"] for o in oc) else "accounts only",
-                    context=collections.Counter(o["c"] for o in oc).most_common(1)[0][0])
+                    context=collections.Counter(o["c"] for o in oc).most_common(1)[0][0],
+                    hands=(lambda hs, nd: "no hand" if not hs else "one hand" if len(hs) == 1 and nd > 1 else "single doc" if nd == 1 else "2" if len(hs) == 2 else "3+")({o["h"] for o in oc if o["h"]}, len({o["doc"] for o in oc})))
     nb = collections.defaultdict(list)
     for E in lists:
         for w in set(E): nb[w].append([v for v in E if v != w])
@@ -77,7 +78,7 @@ def probs(Tb, nb_, Ta, na, m, vals, feats):
 def post(Fw, P, prior, feats):
     lp = {k: math.log(prior[k]) + sum(math.log(max(P[f][k].get(Fw[f], 1e-6), 1e-6)) for f in feats) for k in KINDS}
     mx = max(lp.values()); z = sum(math.exp(v - mx) for v in lp.values()); return {k: math.exp(v - mx) / z for k, v in lp.items()}
-COMBOS = {"S": "S", "N": "N", "G": "G", "C": "C", "all": "SNGC", "no S": "NGC", "no N": "SGC", "no G": "SNC", "no C": "SNG"}
+COMBOS = {"S": "S", "N": "N", "G": "G", "C": "C", "P": "P", "all": "SNGC", "all+P": "SNGCP", "no S": "NGC", "no N": "SGC", "no G": "SNC", "no C": "SNG"}
 def score(rows):
     """rows: (truth, posterior) -> accuracy, balanced accuracy, mean log2 probability of the truth"""
     acc = sum(max(p, key=p.get) == t for t, p in rows) / len(rows)
@@ -132,7 +133,7 @@ def boot(R, a, b, n=2000):
         try: c += score(A)["bal"] <= score(B)["bal"]
         except ZeroDivisionError: pass
     return round((1 + c) / (1 + n), 4)
-best_lb = max("SNGC", key=lambda c: res_lb[c]["bal"]); best_la = max("SNGC", key=lambda c: res_la[c]["bal"])
+best_lb = max("SNGCP", key=lambda c: res_lb[c]["bal"]); best_la = max("SNGCP", key=lambda c: res_la[c]["bal"])
 res_lb["all_vs_best_single"] = dict(best=best_lb, p=boot(ROWS_LB, "all", best_lb)); res_la["all_vs_best_single"] = dict(best=best_la, p=boot(ROWS_LA, "all", best_la))
 print(res_lb["all_vs_best_single"], res_la["all_vs_best_single"])
 # temperature for calibration (argmax unchanged): fitted on Linear B out-of-fold posteriors of 'all'
