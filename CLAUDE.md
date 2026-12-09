@@ -118,7 +118,9 @@ Plan P7 (gates as before; every step logged as a finding with controls):
 - [ ] N6 Paper: the integrated finding as the headline. As of 9 Dec the grammar profile, e/o pattern, 'not Greek' and
       'one language' are published (Duhoux 1978, Packard 1974, Davis 2026) and cannot be headlines; the candidate
       headline is the administrative contrast with matched Mycenaean controls (no commodity departments; at HT one seal
-      carries several writers, at Thebes the sealer writes; SigLA drawings back the HT hands).
+      carries several writers, at Thebes the sealer writes; SigLA drawings back the HT hands). 9 Dec evening: the sealer-is-not-writer
+      pattern also holds at Khania (kappa 0.44 vs Thebes 1.0), but HT's seal-to-commodity tie does not (Khania 0.32 vs 0.85 matched):
+      headline the separation of sealing and writing, not seal-holders as commodity specialists.
 Linguistic payoff (owner, 8 Dec, 23:42): the integrated method must also give a **linguistic** result beyond the prefix
 statistic. Targets, each needing geography or archaeology or network evidence that text statistics alone cannot give:
 - L1 place-name grammar: which words are toponyms (located on the map), and how Minoan derives words from them
