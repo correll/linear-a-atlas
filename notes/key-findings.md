@@ -3,6 +3,10 @@
 The most important results, strongest first. "New" means not found in the literature checked, not proven new.
 Each links to its finding on the site (Evidence → Findings) and its data file.
 
+0. **Minoan scribes kept no commodity departments; Mycenaean scribes did** (`specialisation`): hand–commodity kappa
+   HT 0.06, KH 0.03, ZA -0.11 against Knossos/Pylos/Thebes 0.5-0.99 matched to the same hand profile; rooms likewise;
+   the specialists were the seal-holders (seal vs mark family 0.76). With the answerability map (`answerability`)
+   this is the core of paper v3 (paper/science-v3.tex).
 1. **A grammar unlike Greek, built with prefixes.** Word beginnings use signs as Linear B does, word endings do not
    (`signpos`); prefix signs stand out as much as suffix signs, where Greek favours suffixes (`affixinventory`,
    `affixes9`: A-, I-, -TI, -TE, -JA; JA- only in the formula); no small set of favourite endings (`endingspread`);
