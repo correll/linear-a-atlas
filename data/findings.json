@@ -4366,5 +4366,31 @@
    "data/language_by_context.json",
    "analysis/net/language_by_context.py"
   ]
+ },
+ {
+  "id": "peopleorgoods",
+  "area": "Places and administration",
+  "status": "against",
+  "added": "2026-12-09",
+  "title": "Minoan scribes do not repeat names more than Mycenaean scribes do: 'organised around people, not goods' is not supported",
+  "claim": "Follow-up to languagebylayer. The content words a scribe writes on two or more of their own tablets were labelled with the one person-labeller used for both scripts (threshold 0.3). At Haghia Triada 15 such words, 60% persons by the Pylos-trained model and 47% by the Knossos-trained one; Knossos sampled to Haghia Triada's hand profile 58% (49% of 844 draws as high), Pylos 30% (16% of 1,964 draws as high). Words repeated across different scribes: Haghia Triada 54% / 32% persons against 39% / 34%. No contrast survives: Minoan scribes' repeated vocabulary is no more about people than Mycenaean scribes'. With languagebylayer, the combined linguistic-archaeological difference the data support is limited to word form: tablets by one Mycenaean scribe share word-initial and word-final signs, tablets by one Haghia Triada scribe do not.",
+  "numbers": [
+   {
+    "label": "Persons among a scribe's own repeated words",
+    "observed": "HT 0.60 (Pylos-trained) / 0.47 (Knossos-trained), 15 words",
+    "control": "KN 0.58 (49% of draws as high), PY 0.30 (16%)",
+    "kind": "matched, same labeller"
+   },
+   {
+    "label": "Persons among words repeated across scribes",
+    "observed": "HT 0.54 / 0.32",
+    "control": "KN 0.39 (28%), PY 0.34 (50%)",
+    "kind": "matched, same labeller"
+   }
+  ],
+  "sources": [
+   "data/people_or_goods.json",
+   "analysis/net/people_or_goods.py"
+  ]
  }
 ]

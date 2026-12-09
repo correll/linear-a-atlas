@@ -1,0 +1,89 @@
+{
+ "threshold": 0.3,
+ "HT_labelled_by_PY": {
+  "own_repeated_words": 15,
+  "own_person_share": 0.6,
+  "across_words": 28,
+  "across_person_share": 0.536,
+  "own_words": {
+   "*21F-TU-NE": false,
+   "*306-TU": true,
+   "DA-ME": true,
+   "DA-RE": false,
+   "DA-RI-DA": true,
+   "DI-KI-SE": true,
+   "DI-RI-NA": true,
+   "KI-RE-TA-NA": true,
+   "KI-RI-TA₂": false,
+   "MA-KA-RI-TE": false,
+   "MI-TU": true,
+   "PA-TA-NE": true,
+   "QA-*310-I": true,
+   "SA-RO": false,
+   "SA-RU": false
+  }
+ },
+ "HT_labelled_by_KN": {
+  "own_repeated_words": 15,
+  "own_person_share": 0.467,
+  "across_words": 28,
+  "across_person_share": 0.321,
+  "own_words": {
+   "*21F-TU-NE": true,
+   "*306-TU": false,
+   "DA-ME": false,
+   "DA-RE": false,
+   "DA-RI-DA": false,
+   "DI-KI-SE": true,
+   "DI-RI-NA": true,
+   "KI-RE-TA-NA": false,
+   "KI-RI-TA₂": true,
+   "MA-KA-RI-TE": true,
+   "MI-TU": true,
+   "PA-TA-NE": true,
+   "QA-*310-I": false,
+   "SA-RO": false,
+   "SA-RU": false
+  }
+ },
+ "KN_labelled_by_PY": {
+  "draws": 844,
+  "own_repeated_words": {
+   "mean": 7.835,
+   "p5": 3.0,
+   "p95": 15.0
+  },
+  "own_person_share": {
+   "mean": 0.583,
+   "p5": 0.286,
+   "p95": 1.0,
+   "share_at_or_above_HT": 0.4917
+  },
+  "across_person_share": {
+   "mean": 0.387,
+   "p5": 0.0,
+   "p95": 1.0,
+   "share_at_or_above_HT": 0.2767
+  }
+ },
+ "PY_labelled_by_KN": {
+  "draws": 1964,
+  "own_repeated_words": {
+   "mean": 10.504,
+   "p5": 4.0,
+   "p95": 19.0
+  },
+  "own_person_share": {
+   "mean": 0.302,
+   "p5": 0.0,
+   "p95": 0.625,
+   "share_at_or_above_HT": 0.1609
+  },
+  "across_person_share": {
+   "mean": 0.336,
+   "p5": 0.1,
+   "p95": 0.612,
+   "share_at_or_above_HT": 0.5043
+  }
+ }
+}
