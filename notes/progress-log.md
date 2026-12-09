@@ -89,3 +89,7 @@
   (n.s., as expected for Greek against Anatolian). Also downloaded: Myrtos-Pyrgos (BSA 2024 postprint), PK Za 28
   (Del Freo, Zurbach, Knappett 2022), a Hittite-English glossary (HF ryfye181). Blocked: RILA-S1 (Torrossa, paid),
   Melchert's Cuneiform Luvian Lexicon page (bot challenge), SMEA 2025 PDFs (403).
+- 9 Dec (night), P0 factor interface: `co/factors.py`. Lesson: Linear B's usage likelihoods alone do not transfer
+  (LOO on Linear A anchors = the 56% majority), but shrinking them toward Linear A's 55 anchors does (78%). The
+  sites and support factors carry most (ablation: -5.5 points each); position and spread add nothing. Vessel-name
+  tokens must be excluded or they come out 'person'.

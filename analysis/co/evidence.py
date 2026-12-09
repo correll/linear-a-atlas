@@ -88,6 +88,14 @@ for w, x in PC.items():
 ES = J("entry_slot"); _has = {r["word"] for r in rows if r["factor"] in ("list", "unit list", "anchor")}
 for w in ES["linear_a_words"]:
     if w in n and w not in _has: rows.append(dict(word=w, factor="entry slot", kind="name", value="entry in a list of " + ("6 or more" if ES["linear_a_longest_list"][w] >= 6 else "5"), hit_rate=ES["rates"]["6+" if ES["linear_a_longest_list"][w] >= 6 else "5"], bits=None, assumed=False, coarse_only=True, note="weak: the only evidence at sites without anchors (co/entry_slot.py)"))
+# step 48 (9 Dec, plan P0): the factor interface (co/factors.py): six usage factors with Linear B likelihoods shrunk
+# toward Linear A's own anchors (m = 10, fixed in advance); passes G5 (leave-one-out 78% vs 56% commonest kind; 76% vs
+# 62% without the religious anchors; shuffled kinds 47%). Used only for words with no usage, list, unit-list or anchor
+# row, so the same usage is not counted twice; hit rate = leave-one-out accuracy of its 80%+ bin.
+FX = J("factors"); _has2 = {r["word"] for r in rows if r["factor"] in ("usage", "list", "unit list", "anchor")}
+for w, x in FX["lexicon"].items():
+    if w in n and w not in _has2 and not x["anchor"] and x["p"] >= .8 and x["kind"] in KINDS:
+        add(w, "usage (Linear A-shrunk)", x["kind"], FX["G5"]["hit_rate_80plus"], f"naive Bayes {x['p']:.2f} on six usage factors", "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors")
 led = {}
 K1 = len(KINDS) - 1
 for w in n:

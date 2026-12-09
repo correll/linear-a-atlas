@@ -1,9 +1,9 @@
 {
  "summary": {
   "word_types": 995,
-  "with_evidence": 360,
-  "with_fine_evidence": 285,
-  "rows": 551,
+  "with_evidence": 617,
+  "with_fine_evidence": 598,
+  "rows": 864,
   "by_factor": {
    "anchor": 55,
    "usage": 55,
@@ -17,11 +17,12 @@
    "frequency": 15,
    "bench": 49,
    "people count": 21,
-   "entry slot": 77
+   "entry slot": 77,
+   "usage (Linear A-shrunk)": 313
   },
   "posterior_80": 159,
   "posterior_90": 123,
-  "two_or_more_factors": 73,
+  "two_or_more_factors": 71,
   "conflicts": 32,
   "kinds_at_80": {
    "transaction": 9,
@@ -30,9 +31,9 @@
    "place": 10,
    "religious": 5
   },
-  "name_class_only_80": 154,
-  "something_at_80": 313,
-  "probable_50_80": 39,
+  "name_class_only_80": 166,
+  "something_at_80": 325,
+  "probable_50_80": 284,
   "groups": 21,
   "individuals": 2
  },
@@ -248,6 +249,34 @@
    "label": "person",
    "label_p": 0.804
   },
+  "DU-RI-TE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "TA-PI-SI-DI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "KA-PA": {
    "uses": 6,
    "kind": "person",
@@ -265,19 +294,33 @@
    "label": "name",
    "label_p": 0.807
   },
-  "PI-TA-JA": {
+  "DA-TA-RA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.789
+  },
+  "PI-TA-JA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.937
   },
   "MA-*321": {
    "uses": 1,
@@ -295,31 +338,31 @@
   },
   "O-RA₂-DI-NE": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.937
   },
   "KA-PA-QE": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.937
   },
   "DA-QE-RA": {
    "uses": 3,
@@ -337,17 +380,17 @@
   },
   "QE-PI-TA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.937
   },
   "WA-DU-NI-MI": {
    "uses": 2,
@@ -541,6 +584,20 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.688
+  },
+  "DA-RU-*329": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "JE-DI": {
    "uses": 4,
@@ -796,19 +853,33 @@
    "label": "transaction",
    "label_p": 0.997
   },
-  "A-SI": {
+  "WA-JA-PI": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.789
+  },
+  "A-SI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.982
   },
   "KU-NI-SU": {
    "uses": 5,
@@ -842,17 +913,17 @@
   },
   "*305-RU": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "DA-RI-DA": {
    "uses": 4,
@@ -943,59 +1014,59 @@
   },
   "A-RU-RA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.937
   },
   "KA-RO-NA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.937
   },
   "*322-RI": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.937
   },
   "A-SU-JA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.937
   },
   "VIR+[?]-I": {
    "uses": 2,
@@ -1010,6 +1081,48 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.852
+  },
+  "RU-ZU-NA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SA-QE-RI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "QE-TU-NE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "DA-I": {
    "uses": 2,
@@ -1057,18 +1170,17 @@
   },
   "KU-ZU-NI": {
    "uses": 2,
-   "kind": "name",
-   "name_class": 0.984,
-   "posterior": 0.984,
-   "bits": 7.55,
+   "kind": "person",
+   "name_class": 0.999,
+   "entry": "group",
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot",
-    "people count"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": "group",
    "label": "name",
-   "label_p": 0.984
+   "label_p": 0.999
   },
   "DA-SI-*118": {
    "uses": 4,
@@ -1087,17 +1199,17 @@
   },
   "I-DU-NE-SI": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "PU-VIN": {
    "uses": 2,
@@ -1141,6 +1253,20 @@
    "label": "place",
    "label_p": 0.415
   },
+  "RA-󽇫-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "SI-DA-RE": {
    "uses": 2,
    "kind": "person",
@@ -1171,6 +1297,48 @@
    ],
    "label": "name",
    "label_p": 0.999
+  },
+  "RA-*164-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DU-ME-DI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PA-RO-SU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "KU-MA-JU": {
    "uses": 1,
@@ -1214,6 +1382,48 @@
    "label": "name",
    "label_p": 0.852
   },
+  "*21F-RI-TU-QA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SA-SA-ME": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "KO-RU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "KI-MA-RU": {
    "uses": 1,
    "kind": "other",
@@ -1243,6 +1453,34 @@
    ],
    "label": "other",
    "label_p": 0.929
+  },
+  "PA-SA-RI-JA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RU-I-KO": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "RU-NI": {
    "uses": 1,
@@ -1287,6 +1525,20 @@
    "label": "person",
    "label_p": 0.945
   },
+  "TU-QE-NU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "ZU-JU-PU₂": {
    "uses": 1,
    "kind": "person",
@@ -1300,6 +1552,20 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.887
+  },
+  "DU-RU-WI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "I-KI-RA": {
    "uses": 1,
@@ -1315,6 +1581,20 @@
    "label": "name",
    "label_p": 0.887
   },
+  "WI-TE-RO": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "I-TI": {
    "uses": 2,
    "kind": "name",
@@ -1328,6 +1608,20 @@
    "entry": "group",
    "label": "name",
    "label_p": 0.81
+  },
+  "*312-TE-TE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "TA-TI": {
    "uses": 2,
@@ -1343,33 +1637,131 @@
    "label": "name",
    "label_p": 0.852
   },
-  "RO-NI": {
+  "MI-KI-SE-NA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.81,
-   "posterior": 0.81,
-   "bits": 3.68,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "people count"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": "group",
    "label": "name",
-   "label_p": 0.81
+   "label_p": 0.789
+  },
+  "U-NU-*21F": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RO-NI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.98,
+   "entry": "group",
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.98
   },
   "KA-U-ZU-NI": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.81,
-   "posterior": 0.81,
-   "bits": 3.68,
+   "kind": "person",
+   "name_class": 0.98,
+   "entry": "group",
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "people count"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": "group",
    "label": "name",
-   "label_p": 0.81
+   "label_p": 0.98
+  },
+  "I-*308": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "*188-*86": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "TI-NI-TA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "I-MI-SA-RA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SA-RA-DI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "JA-*21F": {
    "uses": 2,
@@ -1457,6 +1849,20 @@
    "label": "name",
    "label_p": 0.571
   },
+  "WI-DI-NA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "RU-MA-TA": {
    "uses": 2,
    "kind": "person",
@@ -1541,6 +1947,20 @@
    "label": "name",
    "label_p": 0.852
   },
+  "SA-RA-RA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "*410-VS": {
    "uses": 1,
    "kind": "other",
@@ -1599,17 +2019,17 @@
   },
   "SA-JA-MA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "KI-DE-MA-*323-NA": {
    "uses": 1,
@@ -1653,6 +2073,34 @@
    "label": "other",
    "label_p": 0.9
   },
+  "DA-JU-TE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "I-KU-TA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "*307+*387-GRA+QE": {
    "uses": 1,
    "kind": "other",
@@ -1667,6 +2115,62 @@
    "label": "other",
    "label_p": 0.95
   },
+  "DU-ZU-WA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RE-SU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "KI-*310-RE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DA-RO-PA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "*403-VS": {
    "uses": 1,
    "kind": "other",
@@ -1680,6 +2184,118 @@
    "conflicts": [],
    "label": "other",
    "label_p": 0.95
+  },
+  "KU-RE-JU": {
+   "uses": 2,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SA-MA-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "NU-DU-*331": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "KI-DA-TA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "MI-DA-NI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PA-JA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "MA-SI-DU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PA-*342-I": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "KU-PA₃-NA-TU": {
    "uses": 2,
@@ -1709,6 +2325,48 @@
    "conflicts": [],
    "label": "person",
    "label_p": 0.989
+  },
+  "MI-NU-MI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RA-NA-RE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SU-KI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "TI-DU-NI": {
    "uses": 1,
@@ -1755,6 +2413,216 @@
    "label": "person",
    "label_p": 0.982
   },
+  "KU-ME-TA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DI-KA-KI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "KI-MI-RA₂": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "MA-RE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RI-JA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SA-RA": {
+   "uses": 2,
+   "kind": "transaction",
+   "name_class": 0.07,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "transaction",
+   "label_p": 0.789
+  },
+  "KA-KU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "*28B-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PA-I-KI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SA-RO-QE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "KA-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "KU-ZU-NA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RU-MA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "QA-*118-SA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "TU-PA-RI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "A-SE": {
    "uses": 4,
    "kind": "place",
@@ -1782,6 +2650,34 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.852
+  },
+  "*21F-JA-DU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "NU-TI": {
+   "uses": 2,
+   "kind": "transaction",
+   "name_class": 0.07,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "transaction",
+   "label_p": 0.789
   },
   "A-DU": {
    "uses": 10,
@@ -1816,18 +2712,17 @@
   },
   "TE-KE": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.984,
-   "posterior": 0.984,
-   "bits": 7.55,
+   "kind": "person",
+   "name_class": 0.999,
+   "entry": "group",
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot",
-    "people count"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": "group",
    "label": "name",
-   "label_p": 0.984
+   "label_p": 0.999
   },
   "KI-RE-TA₂": {
    "uses": 2,
@@ -2128,6 +3023,48 @@
    "label": "person",
    "label_p": 0.95
   },
+  "A-SA-RA₂": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "MA-I-MI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "TA-RA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "I-KA": {
    "uses": 2,
    "kind": "name",
@@ -2348,31 +3285,31 @@
   },
   "DE-ME-TE": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "*21F-TU": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "SI-MI-TA": {
    "uses": 1,
@@ -2446,6 +3383,20 @@
    "conflicts": [],
    "label": "person",
    "label_p": 0.945
+  },
+  "KU-MA-RO": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "TE-NI": {
    "uses": 1,
@@ -2545,19 +3496,47 @@
    "label": "person",
    "label_p": 0.824
   },
-  "MA-ZU": {
+  "DA-RU-NE-TE": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.789
+  },
+  "ZU-*22F-DI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "MA-ZU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.982
   },
   "U-TA₂": {
    "uses": 1,
@@ -2575,31 +3554,31 @@
   },
   "DA-KU-SE-NE": {
    "uses": 2,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.937
   },
   "DA-KU-NA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.937
   },
   "KI-RA": {
    "uses": 2,
@@ -2615,6 +3594,90 @@
    "label": "transaction",
    "label_p": 0.9
   },
+  "DA-KU-SE-NE-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "I-DU-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PA-DA-SU-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DI-NA-RO": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DU-SU-NI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-RA-JU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "KU-PA": {
    "uses": 4,
    "kind": "transaction",
@@ -2629,6 +3692,62 @@
    "label": "transaction",
    "label_p": 0.688
   },
+  "QA-RU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SA-DI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RA-RI-DE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "KI-RI-TA₂": {
+   "uses": 2,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "RI-TA-MA-NU-WI": {
    "uses": 1,
    "kind": "person",
@@ -2642,6 +3761,20 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.852
+  },
+  "*301-U-RA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "NA-*21F-NE-MI-NA": {
    "uses": 1,
@@ -2685,6 +3818,20 @@
    "label": "person",
    "label_p": 0.9
   },
+  "A-SE-JA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "KA-PO-RU": {
    "uses": 1,
    "kind": "person",
@@ -2698,6 +3845,20 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.852
+  },
+  "TI-NU-JA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "NU-WI": {
    "uses": 1,
@@ -2769,47 +3930,61 @@
    "label": "name",
    "label_p": 0.852
   },
-  "KU-PA-JA": {
+  "U-TA-RO": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.789
+  },
+  "KU-PA-JA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.937
   },
   "PI-*34-TE": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.937
   },
   "SI-KI-NE": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.937
   },
   "QA-NU-MA": {
    "uses": 2,
@@ -3105,6 +4280,20 @@
    "label": "name",
    "label_p": 0.852
   },
+  "DA-U-*49": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "U-DE-ZA": {
    "uses": 1,
    "kind": "person",
@@ -3192,17 +4381,17 @@
   },
   "KI-TA-I": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "DA-TU": {
    "uses": 1,
@@ -3232,19 +4421,33 @@
    "label": "name",
    "label_p": 0.83
   },
-  "PI-SA": {
-   "uses": 2,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+  "TI-DA-TA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.789
+  },
+  "PI-SA": {
+   "uses": 2,
+   "kind": "transaction",
+   "name_class": 0.526,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "transaction",
+   "label_p": 0.789
   },
   "*188-DU": {
    "uses": 3,
@@ -3262,45 +4465,59 @@
   },
   "TU-PA-DI-DA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "SI-DU": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "DU-MA-I-NA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
+  },
+  "DA-NA-SI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "A-NA": {
    "uses": 1,
@@ -3345,6 +4562,146 @@
    "label": "person",
    "label_p": 0.979
   },
+  "DU-NE-MI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PA-RA": {
+   "uses": 2,
+   "kind": "transaction",
+   "name_class": 0.07,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "transaction",
+   "label_p": 0.789
+  },
+  "QA-RE-TO": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "NE-MI-NA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "MI-KA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "NA-*21F-NE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "TA-NE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PU-MA-KU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "*86-SI-NI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "*86-SI-*118-KA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "A-RI": {
    "uses": 3,
    "kind": "transaction",
@@ -3358,6 +4715,20 @@
    "conflicts": [],
    "label": "transaction",
    "label_p": 0.415
+  },
+  "RI-KA-TA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "DA-KA": {
    "uses": 5,
@@ -3407,17 +4778,31 @@
   },
   "SI-TU": {
    "uses": 2,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "transaction",
+   "name_class": 0.526,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
+   "label": "transaction",
+   "label_p": 0.789
+  },
+  "JE-TA-NA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
    "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.789
   },
   "SI+SE-RA+KA": {
    "uses": 1,
@@ -3449,6 +4834,104 @@
    "label": "other",
    "label_p": 0.665
   },
+  "KA-RE-RO": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "WA-O-MI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RA-*314-RA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "WA-DI-NI": {
+   "uses": 2,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RU-JA-TA-DI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "ZU-DI-RA": {
+   "uses": 2,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "QA-KU-RE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "CYP+D-*304+PA": {
    "uses": 1,
    "kind": "other",
@@ -3462,6 +4945,48 @@
    "conflicts": [],
    "label": "other",
    "label_p": 0.95
+  },
+  "SI-PU": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-JU": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "WI-JA-SU-MA-TI-TI": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "A-TA-I-*301-WA-JA": {
    "uses": 11,
@@ -3546,6 +5071,34 @@
    "label": "religious",
    "label_p": 0.98
   },
+  "*301-WA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DA-DA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "JA-SA": {
    "uses": 4,
    "kind": "transaction",
@@ -3560,33 +5113,215 @@
    "label": "transaction",
    "label_p": 0.415
   },
-  "E-NA-SI": {
+  "MA-I": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.81,
-   "posterior": 0.81,
-   "bits": 3.68,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "people count"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": "group",
    "label": "name",
-   "label_p": 0.81
+   "label_p": 0.789
+  },
+  "I-DI": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "JA-SA-SA-RA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "TU-NU": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-DU-RE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-RA-U-DA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "WI-NA-DU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "KU-PA-ZU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "TE-NU-RE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "KI-SA-NE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RI-TA-JE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "AU-RE-TE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "E-NA-SI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.98,
+   "entry": "group",
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.98
+  },
+  "I-JA-PA-ME": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "QA-TI-KI": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.81,
-   "posterior": 0.81,
-   "bits": 3.68,
+   "kind": "person",
+   "name_class": 0.98,
+   "entry": "group",
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "people count"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": "group",
    "label": "name",
-   "label_p": 0.81
+   "label_p": 0.98
   },
   "KO-E": {
    "uses": 1,
@@ -3602,6 +5337,118 @@
    "label": "name",
    "label_p": 0.81
   },
+  "PA-NA-TU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "I-SI": {
+   "uses": 2,
+   "kind": "transaction",
+   "name_class": 0.07,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "transaction",
+   "label_p": 0.789
+  },
+  "A-TA-*350": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-MA-JA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "I-KU-PI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DU-RE-ZA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "*306-QE-DU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "I-*331": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "KA-TA-RE": {
    "uses": 1,
    "kind": "person",
@@ -3615,6 +5462,90 @@
    "conflicts": [],
    "label": "person",
    "label_p": 0.9
+  },
+  "QA-NE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SI-I-SI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "JA-DA-SU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PA-DA-NI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-DI-NE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PI-NU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "*21F-*118": {
    "uses": 3,
@@ -3630,6 +5561,20 @@
    "conflicts": [],
    "label": "person",
    "label_p": 0.829
+  },
+  "PU-DE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "KU-NI-TE": {
    "uses": 1,
@@ -3658,6 +5603,48 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.852
+  },
+  "RE-A-JA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PA-RI-DE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-SI-*118": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "*86-RO": {
    "uses": 4,
@@ -3750,6 +5737,90 @@
    "label": "other",
    "label_p": 0.9
   },
+  "JA-KU-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RU-NA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SU-JU-TA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PO-DI-PA₃": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "MA-SU-MI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-PA": {
+   "uses": 2,
+   "kind": "transaction",
+   "name_class": 0.07,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "transaction",
+   "label_p": 0.789
+  },
   "A-KA-TA": {
    "uses": 1,
    "kind": "person",
@@ -3764,6 +5835,34 @@
    "label": "person",
    "label_p": 0.9
   },
+  "KA-I-KA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DA-WA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "I-JA": {
    "uses": 2,
    "kind": "religious",
@@ -3777,6 +5876,90 @@
    "conflicts": [],
    "label": "religious",
    "label_p": 0.556
+  },
+  "JA-QE": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "JA-WA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SA-SA-RA-ME": {
+   "uses": 2,
+   "kind": "religious",
+   "name_class": 0.07,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.789
+  },
+  "WI-PI": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-PI": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "O-DA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "TU-RU-SA": {
    "uses": 1,
@@ -3806,6 +5989,62 @@
    "label": "transaction",
    "label_p": 0.415
   },
+  "DU-RA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "JA-KU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "U-NA-NA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "JA-MA-U-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "A-JA": {
    "uses": 3,
    "kind": "transaction",
@@ -3819,6 +6058,20 @@
    "conflicts": [],
    "label": "transaction",
    "label_p": 0.415
+  },
+  "DU-PI-TE-WA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "*404-VS": {
    "uses": 1,
@@ -3848,6 +6101,20 @@
    "label": "other",
    "label_p": 0.95
   },
+  "KI-RU": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "I-DA": {
    "uses": 5,
    "kind": "place",
@@ -3861,6 +6128,20 @@
    "conflicts": [],
    "label": "place",
    "label_p": 0.9
+  },
+  "A-KU-JU-PA-*118": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "KU-PA-RI": {
    "uses": 1,
@@ -3892,87 +6173,297 @@
   },
   "RU-PI-*305-MI": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "A-*325-ZA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "A-RI-PA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "QA-QA-DA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "TO-ME": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "TO-*49-RE": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
+  },
+  "A-NU": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "JA-WA-PI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "I-NA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-SE-TU-*21F": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RA-O-DI-KI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PI-RU-E-JU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SE-SA-PA₃": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "I-NA-WA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "I-ZU-RI-NI-TA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "I-DA-PA₃-I-SA-RI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DI-PA-JA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "U-DI-RI-KI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "JA-RU-MA-NE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "JA-SI-DA-RA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "*317-QE-*353": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "*412-VS-VIN": {
    "uses": 1,
@@ -3987,6 +6478,76 @@
    "conflicts": [],
    "label": "other",
    "label_p": 0.95
+  },
+  "*355-E-*354": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-MI": {
+   "uses": 2,
+   "kind": "transaction",
+   "name_class": 0.07,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "transaction",
+   "label_p": 0.789
+  },
+  "MA-TE-RE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "JA-KI-PA₃": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-RI-JA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "AU-SI-RE": {
    "uses": 2,
@@ -4087,33 +6648,117 @@
    "label": "place",
    "label_p": 0.985
   },
-  "NE-TI": {
+  "KA-*314-SI": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.789
+  },
+  "*314-TA-MA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "TI-TI-MA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "E-TA₂-QE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SI-MA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "QA-*305": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "NE-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.982
   },
   "KA-QA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "A-DU-ZA": {
    "uses": 1,
@@ -4269,6 +6914,48 @@
    "label": "name",
    "label_p": 0.887
   },
+  "PA₃-E": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "I-PI": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "JA-U-PA-MA-I-DA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "I-PI-NA-MI-NA": {
    "uses": 2,
    "kind": "religious",
@@ -4310,6 +6997,48 @@
    "conflicts": [],
    "label": "place",
    "label_p": 0.9
+  },
+  "RA-ME": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "TU-ME": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "TO-SA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "JA-JA": {
    "uses": 2,
@@ -4367,6 +7096,62 @@
    "label": "other",
    "label_p": 0.95
   },
+  "TE-JA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DA-KU": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DA-*118": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "MI-JA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "QA-SA-RA-KU": {
    "uses": 1,
    "kind": "person",
@@ -4381,131 +7166,257 @@
    "label": "person",
    "label_p": 0.9
   },
-  "*309B-*34-PU-PI": {
+  "RO-QA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.789
+  },
+  "WA-TE": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SI-NI": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-RE": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-JE": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "*301-SI": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "NE-MI": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "MI-NE": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "*309B-*34-PU-PI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.982
   },
   "*309B-KI-PU": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "*309-DA-PU": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
+  },
+  "PA-DA-RU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "*309-JU-KI": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "*309-RI-JU": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "*309C-DA-JU": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "*309C-RU-KA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "*309-RI-WA-JU": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "*309B-RI-JU": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "ZA-*321": {
    "uses": 1,
@@ -4523,17 +7434,17 @@
   },
   "NE-KI": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.571,
-   "posterior": 0.571,
-   "bits": 2.0,
+   "kind": "person",
+   "name_class": 0.937,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.571
+   "label_p": 0.937
   },
   "A-DA": {
    "uses": 1,
@@ -4576,6 +7487,48 @@
    "entry": null,
    "label": "name",
    "label_p": 0.571
+  },
+  "KI-RI-SI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PI-KU-ZU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "KI-RE-ZA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "JA-TO-JA": {
    "uses": 1,
@@ -4705,6 +7658,34 @@
    "label": "name",
    "label_p": 0.852
   },
+  "KI-NI-MA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "O-TA-NI-ZA-SE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "SA-MI-DA-E": {
    "uses": 2,
    "kind": "name",
@@ -4719,6 +7700,76 @@
    "label": "name",
    "label_p": 0.83
   },
+  "*305-WA-NA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "*34-JU-TE-MI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "U-JU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-RA-TU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-RE-TU-MI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "A-TA-RE": {
    "uses": 1,
    "kind": "person",
@@ -4732,6 +7783,20 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.852
+  },
+  "KU-TU-KO-RE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "TA-I-NU-MA-PA": {
    "uses": 1,
@@ -5034,6 +8099,76 @@
    "label": "person",
    "label_p": 0.824
   },
+  "RA-MA-SI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "E-KU-RU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PI-*310-A": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "E-TO-RI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SA-*301-RI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "ME-KI-DI": {
    "uses": 1,
    "kind": "person",
@@ -5118,75 +8253,103 @@
    "label": "name",
    "label_p": 0.852
   },
-  "I-TI-NI-SA": {
+  "*47-KU-NA": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.789
+  },
+  "I-TI-NI-SA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.982
   },
   "MI-ZA-SE": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "JA-SA-MU": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "*363-KE-MA-SE": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
+  },
+  "DA-RE-KU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   },
   "SI-TE-TU": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "TE-AROM": {
    "uses": 1,
@@ -5204,17 +8367,17 @@
   },
   "RU-MA-TA-SE": {
    "uses": 1,
-   "kind": "name",
-   "name_class": 0.83,
-   "posterior": 0.83,
-   "bits": 3.87,
+   "kind": "person",
+   "name_class": 0.982,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
    "factors": [
-    "entry slot"
+    "usage (Linear A-shrunk)"
    ],
    "conflicts": [],
-   "entry": null,
    "label": "name",
-   "label_p": 0.83
+   "label_p": 0.982
   },
   "KU-RA": {
    "uses": 2,
@@ -5230,6 +8393,76 @@
    "label": "transaction",
    "label_p": 0.9
   },
+  "TA-MA-PI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "*118-MI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DI-KI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "KO-MU": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "NA-SI": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
   "I-DA-MA-TE": {
    "uses": 2,
    "kind": "religious",
@@ -5243,6 +8476,370 @@
    "conflicts": [],
    "label": "religious",
    "label_p": 0.556
+  },
+  "MI-KI-SA-NE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "JA-RE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SI-DA-TE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-SI-DA-TO-I": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "ZU-*301-SE-DE-*21F-*118": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-SU-PU-WA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "*47-TE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PI-TI-NE-A": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "I-*47": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-KI-RO": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "ZA-SI-ZU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-DU-NI-TA-NA": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-DA-RO": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DA-NA-TU": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "KA-NI-JA-MI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "QA-KI-SE-NU-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "A-TA-DE": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SI-DA-RO": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PA₃-PU₂": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "RE-*86": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "TI-MA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "SE-JE": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PU₂-RE": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "DE-KI-TI": {
+   "uses": 1,
+   "kind": "person",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "PO-SA": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
+  },
+  "U-TE": {
+   "uses": 1,
+   "kind": "place",
+   "name_class": 0.789,
+   "entry": null,
+   "posterior": 0.789,
+   "bits": 3.9,
+   "factors": [
+    "usage (Linear A-shrunk)"
+   ],
+   "conflicts": [],
+   "label": "name",
+   "label_p": 0.789
   }
  },
  "rows": [
@@ -10853,6 +14450,3136 @@
    "assumed": false,
    "coarse_only": true,
    "note": "weak: the only evidence at sites without anchors (co/entry_slot.py)"
+  },
+  {
+   "word": "DU-RI-TE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TA-PI-SI-DI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-TA-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PI-TA-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "O-RA₂-DI-NE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KA-PA-QE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "QE-PI-TA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-RU-*329",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "WA-JA-PI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-SI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*305-RU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-RU-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KA-RO-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*322-RI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-SU-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RU-ZU-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SA-QE-RI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "QE-TU-NE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KU-ZU-NI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-DU-NE-SI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RA-󽇫-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RA-*164-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DU-ME-DI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA-RO-SU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*21F-RI-TU-QA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SA-SA-ME",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KO-RU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA-SA-RI-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RU-I-KO",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TU-QE-NU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DU-RU-WI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "WI-TE-RO",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*312-TE-TE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MI-KI-SE-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "U-NU-*21F",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RO-NI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.83 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KA-U-ZU-NI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-*308",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*188-*86",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TI-NI-TA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-MI-SA-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SA-RA-DI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "WI-DI-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SA-RA-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SA-JA-MA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-JU-TE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-KU-TA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DU-ZU-WA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RE-SU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KI-*310-RE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-RO-PA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KU-RE-JU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.95 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SA-MA-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "NU-DU-*331",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KI-DA-TA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MI-DA-NI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MA-SI-DU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA-*342-I",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MI-NU-MI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RA-NA-RE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SU-KI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KU-ME-TA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.91 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DI-KA-KI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KI-MI-RA₂",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MA-RE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RI-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SA-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "transaction",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KA-KU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*28B-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA-I-KI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SA-RO-QE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KA-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KU-ZU-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RU-MA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "QA-*118-SA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TU-PA-RI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*21F-JA-DU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "NU-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "transaction",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TE-KE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-SA-RA₂",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MA-I-MI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TA-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DE-ME-TE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*21F-TU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KU-MA-RO",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-RU-NE-TE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "ZU-*22F-DI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MA-ZU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-KU-SE-NE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-KU-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-KU-SE-NE-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-DU-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA-DA-SU-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DI-NA-RO",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DU-SU-NI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-RA-JU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "QA-RU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SA-DI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.83 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RA-RI-DE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KI-RI-TA₂",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.81 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*301-U-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-SE-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TI-NU-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "U-TA-RO",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KU-PA-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PI-*34-TE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SI-KI-NE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-U-*49",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KI-TA-I",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TI-DA-TA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PI-SA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "transaction",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TU-PA-DI-DA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.95 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SI-DU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DU-MA-I-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-NA-SI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DU-NE-MI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "transaction",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "QA-RE-TO",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "NE-MI-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.91 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MI-KA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "NA-*21F-NE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TA-NE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.83 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PU-MA-KU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*86-SI-NI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*86-SI-*118-KA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RI-KA-TA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SI-TU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "transaction",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JE-TA-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KA-RE-RO",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "WA-O-MI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RA-*314-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "WA-DI-NI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.81 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RU-JA-TA-DI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "ZU-DI-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.81 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "QA-KU-RE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SI-PU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-JU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "WI-JA-SU-MA-TI-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.81 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*301-WA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-DA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MA-I",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-DI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-SA-SA-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.81 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TU-NU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-DU-RE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-RA-U-DA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "WI-NA-DU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KU-PA-ZU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TE-NU-RE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KI-SA-NE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RI-TA-JE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "AU-RE-TE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "E-NA-SI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-JA-PA-ME",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "QA-TI-KI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA-NA-TU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-SI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "transaction",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-TA-*350",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-MA-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-KU-PI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DU-RE-ZA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*306-QE-DU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-*331",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.83 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "QA-NE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.83 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SI-I-SI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-DA-SU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA-DA-NI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-DI-NE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.91 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PI-NU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PU-DE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RE-A-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA-RI-DE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-SI-*118",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-KU-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RU-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.83 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SU-JU-TA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.91 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PO-DI-PA₃",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.97 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MA-SU-MI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-PA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "transaction",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KA-I-KA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-WA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-QE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-WA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SA-SA-RA-ME",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "religious",
+   "value": "naive Bayes 0.82 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "WI-PI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-PI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "O-DA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DU-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.83 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-KU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "U-NA-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-MA-U-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DU-PI-TE-WA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KI-RU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-KU-JU-PA-*118",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RU-PI-*305-MI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-*325-ZA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-RI-PA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "QA-QA-DA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TO-ME",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TO-*49-RE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-NU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-WA-PI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-SE-TU-*21F",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RA-O-DI-KI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PI-RU-E-JU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SE-SA-PA₃",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-NA-WA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-ZU-RI-NI-TA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-DA-PA₃-I-SA-RI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DI-PA-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "U-DI-RI-KI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-RU-MA-NE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-SI-DA-RA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*317-QE-*353",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*355-E-*354",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-MI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "transaction",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MA-TE-RE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-KI-PA₃",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-RI-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KA-*314-SI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*314-TA-MA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TI-TI-MA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "E-TA₂-QE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SI-MA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "QA-*305",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "NE-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KA-QA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA₃-E",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-PI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-U-PA-MA-I-DA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.81 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RA-ME",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TU-ME",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TO-SA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TE-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-KU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-*118",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MI-JA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RO-QA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "WA-TE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SI-NI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-RE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-JE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*301-SI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "NE-MI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MI-NE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*309B-*34-PU-PI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.95 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*309B-KI-PU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*309-DA-PU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA-DA-RU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*309-JU-KI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*309-RI-JU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*309C-DA-JU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*309C-RU-KA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*309-RI-WA-JU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.95 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*309B-RI-JU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "NE-KI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KI-RI-SI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PI-KU-ZU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KI-RE-ZA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KI-NI-MA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "O-TA-NI-ZA-SE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*305-WA-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*34-JU-TE-MI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.95 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "U-JU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.83 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-RA-TU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-RE-TU-MI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KU-TU-KO-RE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RA-MA-SI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "E-KU-RU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PI-*310-A",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "E-TO-RI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SA-*301-RI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*47-KU-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-TI-NI-SA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MI-ZA-SE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-SA-MU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*363-KE-MA-SE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-RE-KU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SI-TE-TU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 1.00 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RU-MA-TA-SE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TA-MA-PI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*118-MI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DI-KI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.83 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KO-MU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "NA-SI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "MI-KI-SA-NE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "JA-RE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.83 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SI-DA-TE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-SI-DA-TO-I",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "ZU-*301-SE-DE-*21F-*118",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-SU-PU-WA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.96 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "*47-TE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PI-TI-NE-A",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "I-*47",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.85 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-KI-RO",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "ZA-SI-ZU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-DU-NI-TA-NA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-DA-RO",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.86 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DA-NA-TU",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.84 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "KA-NI-JA-MI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "QA-KI-SE-NU-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.80 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "A-TA-DE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SI-DA-RO",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.98 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PA₃-PU₂",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "RE-*86",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "TI-MA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "SE-JE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.88 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PU₂-RE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.92 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "DE-KI-TI",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "person",
+   "value": "naive Bayes 0.87 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "PO-SA",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
+  },
+  {
+   "word": "U-TE",
+   "factor": "usage (Linear A-shrunk)",
+   "kind": "place",
+   "value": "naive Bayes 0.89 on six usage factors",
+   "hit_rate": 0.789,
+   "bits": 3.9,
+   "assumed": false,
+   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
   }
  ]
 }
