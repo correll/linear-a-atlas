@@ -112,7 +112,7 @@ Plan P7 (gates as before; every step logged as a finding with controls):
 - [-] (parked 9 Dec: N2 and N3 say the text channel cannot carry it) N4 Joint model: multilayer network / stochastic block model over sites with all channels, plus a gravity model
       (affinity ~ size × size / distance^b) whose residuals show political boundaries; compare 'one state' vs
       'k regional polities' by likelihood, with permutation nulls; report which channels carry the decision.
-- [ ] (still worth one try with seals and rings as the geographic channel) N5 Places: locate the place-name candidates (words of kind place, ledger) by joint inference from where their
+- [ ] (9 Dec: seals tried as the geographic channel — only 5 sealed objects carry a place-type word (PA-SE-JA on two HT roundels of seal CMS II.6 142; KA-KU-PA on two of seals 11 and 21; KN Zf 13 ring); SigLA shows no seal on inscribed documents at two sites. Too thin: N5 parked) N5 Places: locate the place-name candidates (words of kind place, ledger) by joint inference from where their
       documents were found, which persons and goods go with them, and distance decay; validate leave-one-out on the
       anchored places; produce a map of Minoan toponyms with uncertainty.
 - [ ] N6 Paper: the integrated finding as the headline. As of 9 Dec the grammar profile, e/o pattern, 'not Greek' and
