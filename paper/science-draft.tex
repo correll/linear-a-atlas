@@ -11,6 +11,7 @@
 \usepackage{booktabs}
 \usepackage{xcolor}
 \usepackage{url}
+\usepackage{caption}
 \usepackage[hidelinks]{hyperref}
 \newcommand{\todo}[1]{\textcolor{red}{[#1]}}
 \newcommand{\la}[1]{\textsc{#1}}   % Linear A transliteration
@@ -101,7 +102,10 @@ What changes is who can work at the frontier and how quickly claims can be check
 
 \section*{Figures}
 \noindent\fbox{\parbox{0.95\linewidth}{\textbf{Fig.~1. Corpus and workflow.} (A) Map of Linear A findspots (42 with archaeological summaries), objects per site. (B) The control-first workflow: hypothesis $\rightarrow$ test on Linear~B at Linear A's size $\rightarrow$ transfer gate on Linear A's own known words $\rightarrow$ Linear A run with permutation null $\rightarrow$ robustness and literature check $\rightarrow$ public record.}}\\[6pt]
-\fbox{\parbox{0.95\linewidth}{\textbf{Fig.~2. A grammar unlike Greek.} Five measures on Linear A (two transcriptions), Linear~B (Knossos, Pylos), Greek Cypriot and Eteocypriot: (A) word-initial vs word-final sign rates against Linear~B; (B) prefix vs suffix enrichment; (C) entropy of final vs middle signs; (D) e/o share by syllable position; (E) bootstrap placement of Linear A between Greek and Eteocypriot.}}\\[6pt]
+\begin{figure}[h]\centering\includegraphics[width=\linewidth]{fig2.pdf}
+\caption*{\textbf{Fig.~2. A grammar unlike Greek.} (A, B) Share of words that each sign shared with Linear~B begins (A) or ends (B), Linear A against Knossos Linear~B; beginnings agree, endings do not (Spearman $\rho$, 10,000 sign shuffles). (C) Signs that stand out as prefixes or suffixes against vocabularies reshuffled position by position (Benjamini--Hochberg $q<0.05$): Greek has many suffix signs and almost no prefix signs; Linear A has few of either, mainly prefixes. (D) Entropy of the last sign minus the middle signs (291-word samples): Greek, in either script, has a compact set of endings; Linear A has none. (E) Share of e/o syllables by position: in Linear A, e and o gather at the end of the word (mostly e); in Greek they are spread through it. (F) Vowel shares on a known pair in one script (Greek and non-Greek Eteocypriot, Cypriot syllabary): Linear A lies nearer the non-Greek side in 98\% of bootstrap resamples.}
+\end{figure}
+
 \fbox{\parbox{0.95\linewidth}{\textbf{Fig.~3. Minoan names in Knossos Linear~B.} The 13 Linear A / Linear~B pairs with the final vowel changed to \emph{-o}; observed counts at Knossos and Pylos against the null distribution from shuffled sound values.}}\\[6pt]
 \fbox{\parbox{0.95\linewidth}{\textbf{Fig.~4. Calibration.} Predicted probability against observed accuracy for word kinds on Linear~B (blind) and on Linear A's known words; the scrambled-corpus and shuffled-label controls.}}\\[6pt]
 \fbox{\parbox{0.95\linewidth}{\textbf{Fig.~5. Process audit.} Timeline of the 34 hours: director's prompts, agent commits, findings added, errors caught (and by which control), findings weakened.}}
