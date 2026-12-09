@@ -8,6 +8,7 @@ Strength:  secure    listed as securely identified in a recent synthesis (Salgar
 Writes data/literature_readings.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, collections
+S24E = "Salgarella 2024 (Element), HT 28 worked example"
 S25 = "Salgarella 2025 (after Schoep 2002; Younger, Linear A Lexicon)"
 CURATED = [
  ("KU-RO", "total", "transaction", "secure", S25), ("PO-TO-KU-RO", "grand total", "transaction", "secure", S25), ("DA-I", "total", "transaction", "secure", S25),
@@ -38,6 +39,11 @@ CURATED = [
  ("PA-JA-RE", "a man's name (Linear B pa-ja-ro)", "person", "pair", "Salgarella 2025, after Steele and Meissner 2017"),
  ("DI-DE-RU", "a man's name (Linear B di-de-ro)", "person", "pair", "Salgarella 2025, after Steele and Meissner 2017"),
  ("MA-I-MI", "perhaps 'grown-ups', as an Anatolian participle; marks an age group in a personnel list", "other", "proposed", "Finkelberg 1990/91; Uchitel 2006"),
+ ("JA-*21F", "a female personal name (ja-qi)", "person", "proposed", S24E),
+ ("A-RU-DA-RA", "a female personal name", "person", "proposed", S24E),
+ ("I-TA-JA", "a female personal name (also Linear B i-ta-ja)", "person", "proposed", S24E + "; Davis 2026"),
+ ("PU-RA₂", "a female personal name", "person", "proposed", S24E),
+ ("WI-DI-NA", "a female personal name", "person", "proposed", S24E),
  ("A-RI-NI-TA", "a word shared by Haghia Triada and Zakros", "person", "proposed", "Davis 2026"),
 ]
 if __name__ == "__main__":
