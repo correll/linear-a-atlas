@@ -117,7 +117,9 @@ if __name__ == "__main__":
         ek = (ed or {}).get("edition_id") or re.sub(r"[a-e]$", "", d.id)
         sg = SIG.get(d.id)
         if sg is not None:
-            if sg["ours_not_in_sigla"] or sg["sigla_not_in_ours"]:
+            if sg.get("from_sign_records") and sg["ours_not_in_sigla"] and not sg["sigla_not_in_ours"]:
+                notes.append(dict(text="SigLA's sign-by-sign records (Salgarella and Castellan) agree where they overlap, but do not include our " + ", ".join(sg["ours_not_in_sigla"]) + " (SigLA may record only part of this object).", finding=None))
+            elif sg["ours_not_in_sigla"] or sg["sigla_not_in_ours"]:
                 notes.append(dict(text="SigLA (Salgarella and Castellan) reads differently: our " + (", ".join(sg["ours_not_in_sigla"]) or "—") + "; SigLA " + (", ".join(sg["sigla_not_in_ours"]) or "—") + " (sign notation normalised; many differences are ligatures or word division).", finding=None))
             else: notes.append(dict(text="SigLA (Salgarella and Castellan) reads the same words (allowing for word division and unread signs).", finding=None))
         if range_note(d.id): notes.append(dict(text="Younger's edition: " + range_note(d.id), finding=None))

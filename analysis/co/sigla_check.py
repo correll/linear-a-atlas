@@ -1,5 +1,5 @@
 """Compare our corpus words with SigLA's reading of the same object (Salgarella and Castellan; field sigla_reading in
-data/objects.json). SigLA writes *56 for PA3, *79 for ZU, QI for *21F, and *? for an unread sign; these are normalised
+data/objects.json; for objects without one, the words rebuilt from SigLA sign records in data/sigla_words.json). SigLA writes *56 for PA3, *79 for ZU, QI for *21F, and *? for an unread sign; these are normalised
 first. Words containing an unread sign are compared only on their readable part. Differences in word division are
 recognised when the joined signs agree. Writes data/sigla_check.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
@@ -10,7 +10,11 @@ def norm(w):
 def words(s): return [norm(w) for w in (s or "").split() if "-" in w and "[" not in w and "?" not in w.replace("*?", "")]
 if __name__ == "__main__":
     O = json.load(open(ROOT + "/data/objects.json")); out = {}; C = collections.Counter()
+    try: SW = json.load(open(ROOT + "/data/sigla_words.json"))["objects"]    # words rebuilt from SigLA's sign records
+    except FileNotFoundError: SW = {}
     for o in O:
+        rebuilt = not o.get("sigla_reading") and o["id"] in SW
+        if rebuilt: o = dict(o, sigla_reading=SW[o["id"]]); C["compared via rebuilt SigLA words"] += 1
         if not o.get("sigla_reading"): continue
         ours = [w for w in words(o.get("words")) if "+" not in w and "VS" not in w]
         sig = words(o["sigla_reading"])
@@ -25,7 +29,7 @@ if __name__ == "__main__":
             if any(pat.match(x) for x in sig_part): C["SigLA leaves a sign unread"] += 1; continue
             diff.append(w)
         extra = [w for w in sig_clear if w not in ours and ("-" + w + "-") not in ("-" + "-".join(ours) + "-")]
-        out[o["id"]] = dict(ours_not_in_sigla=diff, sigla_not_in_ours=extra)
+        out[o["id"]] = dict(ours_not_in_sigla=diff, sigla_not_in_ours=extra, **({"from_sign_records": True} if rebuilt else {}))
         C["objects compared"] += 1; C["objects agreeing" if not diff and not extra else "objects with a reading difference"] += 1
     json.dump(out, open(ROOT + "/data/sigla_check.json", "w"), indent=1, ensure_ascii=False)
     print(dict(C))
