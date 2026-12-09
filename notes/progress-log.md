@@ -273,3 +273,5 @@
   arithmetic singles out only KU-RO (meaningsearch step 3), and further Linear B name matches beyond exact and Greek
   -o/-a forms are near chance (greekadaptation: -e 10 vs 4.9). The caveat stays; more anchors need new evidence
   (a bilingual, or new accounts whose sums fix further terms).
+- 08:07Z: HT hand provenance: 76 of 146 tablets attributed (edition hands via pyaegean), none uncertain, no conflicting
+  hands across faces; unattributed tablets have the same goods mix — attribution did not select by commodity.
