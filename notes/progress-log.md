@@ -253,3 +253,6 @@
   0.07-0.27) — no chief-scribe pattern; leave-one-hand-out 0.05-0.08. Caveat: KH and ZA (2-6 hands) are not
   distinguishable from one Mycenaean office led by a generalist chief scribe (Pylos Hand 1). Summaries vs primary
   records: Mycenaean summaries stay departmentalised. v3 draft with Table S1 and checker (16/16).
+- 05:52Z: heading words at HT organise neither goods (kappa 0.01 vs Linear B 0.60, in 'specialisation') nor hands
+  strongly (heading–hand 0.22 on 18 tablets vs Linear B 0.43, unmatched; too few to rank). Khania roundels carry no
+  findspots in our data, so the mark-family-by-findspot test cannot be run there.
