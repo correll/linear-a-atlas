@@ -2,7 +2,7 @@
 import json, os, re
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"); J = lambda f: json.load(open(os.path.join(R, f + ".json")))
 T = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "science-v3.tex")).read()
-S, A, C = J("specialisation"), J("answerability")["questions"], J("channel_ablation"); AM = J("affix_matched")
+S, A, C = J("specialisation"), J("answerability")["questions"], J("channel_ablation"); AM = J("affix_matched"); GM = J("grammar_matched")
 def f2(x): return f"{x:.2f}".replace("-", "$-") if x < 0 else f"{x:.2f}"
 checks = {
  "HT kappa 0.06": round(S["HT"]["goods_kappa_one_class_per_tablet"]["minoan"], 2) == 0.06 or round(S["HT"]["goods_kappa_one_class_per_tablet"]["minoan"], 2) == 0.07,
@@ -27,6 +27,7 @@ checks = {
  "persons by 3+ hands": S["persons_by_3plus_hands"]["HT"] == 7 and S["persons_by_3plus_hands"]["KN"]["p95"] == 0 and S["persons_by_3plus_hands"]["PY"]["p95"] <= 2,
  "affix balance in text": all(f"{v:.2f}" in T for v in (AM["Linear A, all"]["balance"], AM["Linear A, accounts and sealings"]["balance"], AM["Linear B matched to all"]["balance_mean"])),
  "without one prefix sign": f"{min(AM['Linear A, balance without one prefix sign'].values()):.2f}" in T,
+ "grammar matched in text": all(f"{v:.2f}" in T for v in (GM["Linear B (Knossos) matched"]["ending_entropy"]["mean"], GM["position rho"]["final"]["pylos_vs_knossos"]["mean"], GM["position rho"]["initial"]["linear_a_vs_knossos"]["mean"])),
 }
 bad = [k for k, v in checks.items() if not v]
 print(f"{len(checks) - len(bad)} of {len(checks)} checks agree", "; mismatches: " + ", ".join(bad) if bad else "")

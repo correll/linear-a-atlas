@@ -1,0 +1,49 @@
+{
+ "Linear A": {
+  "vocab": 785,
+  "ending_entropy": -0.009,
+  "eo_last_first": 3.08
+ },
+ "Linear B (Knossos) matched": {
+  "draws": 200,
+  "ending_entropy": {
+   "mean": -1.051,
+   "p5": -1.134,
+   "p95": -0.969,
+   "share_at_or_above_linear_a": 0.0
+  },
+  "eo_last_first": {
+   "mean": 1.765,
+   "p5": 1.651,
+   "p95": 1.885,
+   "share_at_or_above_linear_a": 0.0
+  }
+ },
+ "position rho": {
+  "initial": {
+   "linear_a_vs_knossos": {
+    "mean": 0.345,
+    "p5": 0.266,
+    "p95": 0.415
+   },
+   "pylos_vs_knossos": {
+    "mean": 0.745,
+    "p5": 0.678,
+    "p95": 0.799
+   }
+  },
+  "final": {
+   "linear_a_vs_knossos": {
+    "mean": 0.085,
+    "p5": 0.015,
+    "p95": 0.156
+   },
+   "pylos_vs_knossos": {
+    "mean": 0.825,
+    "p5": 0.769,
+    "p95": 0.873
+   }
+  },
+  "final_share_linear_a_at_or_above_same_language": 0.0
+ }
+}
