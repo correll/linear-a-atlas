@@ -262,3 +262,6 @@
   balance 0.94 (accounts 1.14) vs 0.42 (0.28-0.58), robust to dropping any prefix sign (0.90-0.97), Cypriot Greek
   0.38; ending entropy -0.01 vs -1.05; e/o last:first 3.1 vs 1.8; sign-position propensity with Knossos: endings
   0.15 vs same-language Pylos 0.83, beginnings 0.65 vs 0.80. Table S2 in v3; checker 23/23. Scripts deterministic.
+- 07:28Z: specialisation also holds on page-like tablets (HT 0.09 vs Linear B pages 0.55) and with Linear B restricted
+  to HT's seven commodity classes (0.06 vs 0.77/0.60); seal vs mark family 0.77 against shuffled seals 0.00 (p 0.002).
+  Marks as logograms on tablets show no clear goods mapping (KU with grain only) — not pursued.

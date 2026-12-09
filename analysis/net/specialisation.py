@@ -402,3 +402,11 @@ for lb in ("KN", "PY"):
     inv[lb] = dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= rk2)), 4)) if vals else None
 res["same_commodity_inventory"] = dict(classes=sorted(keep_cls), HT=round(rk2, 3), **inv); print("inventory", res["same_commodity_inventory"])
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# seal vs mark family against shuffled seals (same deposit; keeps each seal's number of nodules)
+sl_seals = [a for a, _ in sm]; sl_marks = [b for _, b in sm]; nulls = []
+for _ in range(500):
+    p = sl_seals[:]; rng.shuffle(p); nulls.append(kap_pairs(list(zip(p, sl_marks))))
+res["HT_seal_vs_mark_family"]["shuffled_seals"] = dict(mean=round(float(np.mean(nulls)), 3), p95=round(float(np.percentile(nulls, 95)), 3),
+                                                       p=round(float((1 + sum(x >= kap_pairs(sm) for x in nulls)) / 501), 4))
+print("seal null", res["HT_seal_vs_mark_family"]["shuffled_seals"])
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
