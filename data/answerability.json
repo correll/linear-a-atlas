@@ -1,9 +1,8 @@
 {
  "linear_a_word_tokens": 1381,
- "draws": 50,
+ "draws": 20,
  "sizes": [
-  0.5,
-  1.0,
+  0.125,
   2.0
  ],
  "questions": {
@@ -145,6 +144,48 @@
      "sites": 9,
      "auc": 0.728,
      "p": 0.02
+    }
+   }
+  },
+  "departments": {
+   "0.25": {
+    "power": 1.0,
+    "example": {
+     "tablets": 47,
+     "kappa": 0.793,
+     "p": 0.01
+    }
+   },
+   "0.5": {
+    "power": 1.0,
+    "example": {
+     "tablets": 54,
+     "kappa": 0.855,
+     "p": 0.01
+    }
+   },
+   "1.0": {
+    "power": 1.0,
+    "example": {
+     "tablets": 155,
+     "kappa": 0.901,
+     "p": 0.01
+    }
+   },
+   "0.125": {
+    "power": 0.95,
+    "example": {
+     "tablets": 23,
+     "kappa": 0.692,
+     "p": 0.01
+    }
+   },
+   "2.0": {
+    "power": 1.0,
+    "example": {
+     "tablets": 304,
+     "kappa": 0.957,
+     "p": 0.01
     }
    }
   }

@@ -175,6 +175,30 @@ def q_polity_int(docs, nperm=200):
         st = r.permutation(state); null.append(auc(st[iu[0]] == st[iu[1]]))
     p = (1 + sum(x >= ao for x in null)) / 201
     return p < .05, dict(sites=len(S), auc=round(float(ao), 3), p=round(float(p), 3))
+# ---- departments: do scribes keep to their own goods? (hand-commodity kappa above 100 hand shuffles, p < 0.05)
+_sp = open(ROOT + "/analysis/net/specialisation.py").read().split("def tab_kind")[0]; _sns = {"__name__": "sp"}; exec(compile(_sp, "sp", "exec"), _sns)
+def q_depart(docs):
+    T = collections.defaultdict(lambda: [None, set()])
+    for d in docs:
+        h = (d.meta.scribe or "").replace("?", "").strip()
+        if not h: continue
+        k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); T[k][0] = h; T[k][1] |= {_sns["coarse"](x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+    G = [(h, g) for h, g in T.values() if g]
+    if len({h for h, _ in G}) < 3: return False, dict(tablets=len(G))
+    r = random.Random(rng.random())
+    def kap(G, reps=5):
+        ks = []
+        for _ in range(reps):
+            pick = [r.choice(sorted(g)) for _, g in G]; same, diff = [], []
+            for i, j in itertools.combinations(range(len(G)), 2): (same if G[i][0] == G[j][0] else diff).append(pick[i] == pick[j])
+            pd = np.mean(diff); ks.append((np.mean(same) - pd) / (1 - pd) if pd < 1 else 0)
+        return np.mean(ks)
+    o = kap(G); hs = [h for h, _ in G]; null = []
+    for _ in range(100):
+        r.shuffle(hs); null.append(kap(list(zip(hs, [g for _, g in G])), 1))
+    p = (1 + sum(x >= o for x in null)) / 101
+    return p < .05, dict(tablets=len(G), kappa=round(float(o), 3), p=round(p, 3))
+import re
 out = dict(linear_a_word_tokens=LA_TOK, draws=R, sizes=SIZES, questions={})
 for q in Q:
     out["questions"][q] = {}
@@ -183,7 +207,7 @@ for q in Q:
         for r in range(R):
             if q == "territory": docs = sample(PYD, f * LA_TOK)
             else: docs = sample(LB, f * LA_TOK)
-            ok, info = {"grammar": q_grammar, "classes": q_classes, "territory": q_territory, "polity": q_polity, "polity_integrated": q_polity_int}[q](docs); res.append((ok, info))
+            ok, info = {"grammar": q_grammar, "classes": q_classes, "territory": q_territory, "polity": q_polity, "polity_integrated": q_polity_int, "departments": q_depart}[q](docs); res.append((ok, info))
         out["questions"][q][str(f)] = dict(power=round(sum(o for o, _ in res) / R, 2), example=res[0][1])
         print(q, f, out["questions"][q][str(f)], flush=True)
     OUTF = ROOT + "/data/answerability.json"; old = json.load(open(OUTF)) if os.path.exists(OUTF) else {}
