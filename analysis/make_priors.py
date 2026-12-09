@@ -47,7 +47,7 @@ p("vso", "syntax", "Minoan word order was verb-subject-object, from the libation
 p("formula", "religion", "The libation formula is a fixed liturgy with variant spellings by site.", ["Duhoux 1992", "Davis 2013, 2014", "Thomas 2020"], "accepted", ["formula"], True, True)
 p("a-feminine", "morphology", "Words ending in -A on HT lists may be women's names (-A feminine).", ["Godart 1984", "Schoep 2002", "Younger"], "open", ["nameendings"], False, True)
 # --- administration and numbers
-p("kuro", "administration", "KU-RO means total, PO-TO-KU-RO grand total, KI-RO deficit or owed; U-MI-NA-SI perhaps owed; A-DU assessment.", ["Bennett", "Schoep 2002", "Salgarella 2024"], "accepted", ["accounts", "kiro"], True, True)
+p("kuro", "administration", "KU-RO means total, PO-TO-KU-RO grand total, KI-RO deficit or owed; U-MI-NA-SI perhaps owed; A-DU assessment.", ["Bennett", "Schoep 2002", "Salgarella 2024"], "accepted", ["accounts", "kiro", "totalentries"], True, True)
 p("fractions", "numbers", "Fraction signs: J = 1/2, E = 1/4 (Bennett system) perform best; K perhaps 1/16; W only at Khania.", ["Bennett 1950", "Schrijver 2014", "Corazza, Ferrara and Montecchi 2020"], "supported", ["ht123", "scribefractions"], False, True)
 p("gra-land", "administration", "GRA with fractions may measure land, as in Linear B.", ["Schoep 2002"], "open", [], False, True)
 p("feast", "administration", "HT 114/121 may record contributions to a communal feast.", ["Salgarella 2024 summarising earlier work"], "open", [], False, True)

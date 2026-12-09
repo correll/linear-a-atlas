@@ -4502,5 +4502,26 @@
    "data/knossos_time.json",
    "analysis/net/knossos_time.py"
   ]
+ },
+ {
+  "id": "totalentries",
+  "area": "Accounting",
+  "status": "open",
+  "added": "2026-12-09",
+  "title": "Arithmetic anchors are nearly used up: the entries summed by checked KU-RO totals are already in the ledger as persons",
+  "claim": "Opportunity item 6 asked whether more totals that check could fix more word roles. Priors: KU-RO total and KI-RO deficit (Bennett; Schoep 2002; Salgarella 2024); our accounts and totals tests. On the 9 Haghia Triada documents whose KU-RO total checks (data/totals_solve.json), 45 word types carry the summed numbers. The evidence ledger already labels 39 of them persons, 3 names, 1 place and 1 transaction term; only 6 lack a kind at 80% (*86-KA, DA-KU-SE-NE-TI, I-DU-TI, MA-I-MI, PA-DA-SU-TI, TA-RA). Linear B key: on Knossos and Pylos documents with a total word, the entries before the total that have a gold kind are persons (76%) or titles (24%), so these 6 are most likely persons or occupational titles. The arithmetic route adds a handful of words, not enough to move word-class confidence; more anchors must come from other evidence (new texts, seals, Linear B names).",
+  "numbers": [
+   {
+    "label": "Entries before checked totals",
+    "observed": "45 types on 9 documents; 39 already persons in the ledger, 6 new",
+    "control": "Linear B entries before totals: persons 76%, titles 24% (21 with gold kinds)",
+    "kind": "count"
+   }
+  ],
+  "sources": [
+   "data/total_entries.json",
+   "analysis/net/total_entries.py",
+   "data/totals_solve.json"
+  ]
  }
 ]
