@@ -38,3 +38,21 @@ R["library_summary"] = dict(files_read=len(files), status=dict(C))
 json.dump(R, open(ROOT + "/data/lexicon_novelty.json", "w"), indent=1, ensure_ascii=False)
 print(len(files), dict(C))
 print("differs:", [(w, x["ours"], x["library"]["cues"]) for w, x in D.items() if x["library"]["status"] == "kind stated, differs"][:30])
+# Combined verdict: also the published proposals collected in data/proposals_verdicts.json (Younger's online lexicon,
+# Valerio, Gordon, Davis, Pope and others; their category = kind).
+PV = collections.defaultdict(set)
+for r in json.load(open(ROOT + "/data/proposals_verdicts.json"))["rows"]:
+    PV[r["word"]].add({"person": "person", "place": "place", "transaction": "term", "religious": "religious"}.get(r["cat"], r["cat"]))
+CC = collections.Counter(); KK = collections.defaultdict(collections.Counter)
+for w, x in D.items():
+    ours = x["ours"]; pub = set(x.get("published", [])) | PV.get(w, set())
+    def agree(k): return k == ours or (ours == "name" and k in ("person", "place"))
+    if pub: v = "published kind agrees" if any(agree(k) for k in pub) else "published kind differs"
+    elif x["status"] == "published kind agrees" or x["library"]["status"] == "kind stated, agrees": v = "literature states the kind (cue)"
+    elif x["status"] == "published kind conflicts" or x["library"]["status"] == "kind stated, differs": v = "literature cue differs"
+    else: v = "no published kind found"
+    x["combined"] = v; CC[v] += 1; KK[ours][v] += 1
+R["combined_summary"] = dict(status=dict(CC), by_kind={k: dict(v) for k, v in KK.items()})
+json.dump(R, open(ROOT + "/data/lexicon_novelty.json", "w"), indent=1, ensure_ascii=False)
+print("combined", dict(CC)); [print(" ", k, dict(v)) for k, v in KK.items()]
+print("no published kind, not name/person:", [(w, x["ours"]) for w, x in D.items() if x["combined"] == "no published kind found" and x["ours"] not in ("name", "person", "other")])
