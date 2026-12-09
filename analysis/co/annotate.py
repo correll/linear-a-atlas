@@ -38,7 +38,7 @@ if __name__ == "__main__":
     for x in J("formula_slots"):
         for v in x.get("variants", {}): FORM.setdefault(v, x["word"])
     EDC = J("edition_check"); NUMC = J("numeral_check"); SPREAD = J("word_spread")["words"]; SIG = J("sigla_check"); CLS = J("classes")
-    from edition_notes import Y as EDN, range_note
+    from edition_notes import Y as EDN, range_note, OTHER_SOURCE
     SEALN = collections.Counter(v["seal"].split(" =")[0] for v in EDC.values() if v.get("seal"))
     LIT = J("literature_readings"); LV = {"secure": 4, "perhaps": 3, "pair": 3, "proposed": 1}
     SECURE_KURO = {"HT9a", "HT9b", "HT11a", "HT11b", "HT13", "HT25a", "HT25b", "HT85a", "HT88", "HT89", "HT94a", "HT94b", "HT104", "HT117a", "HT118", "HT123+124a", "HT127b", "PH(?)31a", "ZA15b"}
@@ -113,7 +113,7 @@ if __name__ == "__main__":
         if not ed and sg is None and ek not in EDN and not HAND.get(d.id) and not range_note(d.id) and ek.replace("r", "").replace("v", "") not in EDN:
             notes.append(dict(text="Not cross-checked: no entry or commentary found for this object in Younger's edition (the copy read) or in SigLA. Our reading rests on our corpus alone.", finding=None))
         if ek not in EDN and re.sub(r"[rv]$", "", d.id) in EDN: ek = re.sub(r"[rv]$", "", d.id)
-        if ek in EDN: notes.append(dict(text="Younger's commentary (summarised): " + EDN[ek], finding=None))
+        if ek in EDN: notes.append(dict(text=(f"Published description ({OTHER_SOURCE[ek]}, summarised): " if ek in OTHER_SOURCE else "Younger's commentary (summarised): ") + EDN[ek], finding=None))
         if O.get(d.id, {}).get("reading_corrections"):
             notes.append(dict(text="Our transliteration was corrected: " + "; ".join(O[d.id]["reading_corrections"]) + " (analysis/co/corpus_corrections.py).", finding=None))
         if d.id in NUMC:

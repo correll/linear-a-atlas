@@ -236,6 +236,8 @@ Y = {
  "IOZa13": "A fragment of a square libation table from the Iouktas peak sanctuary.",
  "IOZa14": "A fragment of a square libation table from Iouktas, with SI-]RU-TE from the offering formula.",
  "IOZa15": "A fragment of a square libation table from Iouktas, with I-PI-NA-MA and SI-RU-[TE from the offering formula.",
+ "KNZg57": "The ivory ring from the Anetaki cult building at Knossos (Kanta, Nakassis, Palaima, Perna 2024): about 119 signs in metopes on four faces, the longest Linear A text, with no numerals. Top: 12 animals, then at least ten vessels (amphorae, a rhyton, a tripod), most with a syllable joined to them. Bottom: six sign groups, then grain and probably figs and olives. Outer face: at least nine sign groups and five kinds of cloth. Inner face: about nine hides. The editors read it as a calligraphic record of the elements of a ritual feast. No sign-by-sign transcription is published yet (data/kn_zg57_58.json).",
+ "KNZg58": "The ivory handle found with the ring (Kanta et al. 2024): vessels with joined syllables, the sign for ten, a probably new sign and the Hieroglyphic-repertory signs *180 and *181; a hide; a boar and probably a pig; and two vessels followed by units and six different fraction signs in a row, whose order differs from earlier proposed fraction values. The first Linear A account from a cult building, by a different hand from the ring.",
 }
 
 # Notes that Younger gives for a whole run of sealings
@@ -249,3 +251,6 @@ def range_note(oid):
     if not m: return None
     for p, a, b, t in RANGES:
         if m.group(1) == p and a <= int(m.group(2)) <= b: return t
+
+# Notes that summarise another publication, not Younger's edition
+OTHER_SOURCE = {"KNZg57": "Kanta, Nakassis, Palaima and Perna 2024", "KNZg58": "Kanta, Nakassis, Palaima and Perna 2024"}
