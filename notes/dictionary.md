@@ -370,3 +370,21 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **KA-KU-PA** — a place, 42%. in accounts: unclassed. 3× at Haghia Triada. with CYP. evidence: usage: 0.643.
 - **MA-RU-ME** — a person (name or designation), 42%. 3× at Haghia Triada. amounts 6, 10. evidence: usage: 0.592.
 - **SA-RO** — an accounting word, 42%. 4× at Haghia Triada. with TE, OLE+KI. amounts 5, 8, 10. evidence: usage: 0.513.
+
+## Literature check of the annotations (9 Dec 2026)
+
+24 object faces were checked by hand against the literature (analysis/co/hand_checks.py); 38 words carry a published
+reading (analysis/co/literature_readings.py → data/literature_readings.json). Where we were wrong or differ:
+
+- **KI-KI-NA** (HT 88): our evidence labels it a name; it follows the fig sign and Neumann (1960) read it as a kind of
+  (sycamore) fig. Now marked as disputed.
+- **qi-tu-ne (*21F-TU-NE)**, **MA-KA-RI-TE**, **SA-TA**: Davis and Valério (2020) treat these as headings or
+  subheadings, not names. Our "two words before one number" note was rewritten: usually a lost numeral or a heading.
+- **HT 25a**: the three two-word places are lost numerals in the edition used by Uchitel (11 + about 5 = 16).
+- **HT 102**: our total mismatch (1060 vs 1070) is a damaged 10 restored by Uchitel. **HT 122b**: our corpus reads
+  PO-TO-KU-RO 97, the two totals give 96 (Gordon) — to check against GORILA.
+- **HT 123+124a**: the olive total checks per commodity; our checker fails on the layout.
+- **IO Za 2 / PK Za 11**: corpus segmentation (I for the damaged I-DA; A + SA-SA-RA-ME) differs from Valério's
+  reading; formula variants now inherit the formula reading.
+- **'Words that keep company'** (wordnet): the fixed circuit of 19 Haghia Triada words was published by Davis and
+  Valério (2020); credited.

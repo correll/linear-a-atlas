@@ -24,9 +24,7 @@ FACTOR_FINDING = {"anchor": "knossosnames", "usage": "roles3", "list": "meanings
                   "frequency": "meaningsearch", "people count": "meaningsearch", "entry slot": "meaningsearch"}
 LABEL = {"name": "a name (person or place)", "person": "a person (name or designation)", "place": "a place", "transaction": "an accounting word", "religious": "a word of the offering formula", "other": "a goods or vessel sign written out"}
 COL = ["red", "orange", "yellow", "lightgreen", "green"]
-HAND = {  # objects checked one by one against the literature
- "HT25a": dict(checked="2026-12-08", note="A list of individuals with 1 each. Uchitel ('Listing by age and occupation in Minoan Linear A') prints every word as its own entry and restores the lost numbers after DI-NA-U, TU-QE-NU and DU-RU-WI: 11 preserved entries plus about 5 lost make the 16 of KU-RO on side b. So the three places where two words stand before one number are lost numerals, not two-word entries (our first reading on 8 Dec was wrong on this). Uchitel takes DI-NA-U, which recurs inside the list, as a supervisor of a work team ('decurion'); Davis (2026) lists DI-NA-U at Haghia Triada and Knossos and A-RI-NI-TA at Haghia Triada and Zakros among words shared between sites.", agrees=True),
- "HT25b": dict(checked="2026-12-08", note="KU-RO 16 totals the list on side a; then WI-TE-RO, I-TI and two counts of men, 28 + 24 = KU-RO 52. 'Total' for KU-RO is considered secure on this tablet (Schoep 2002; Younger 2003, cited by Davis 2026). WI-TE-RO stands where a heading would; its sense is unknown.", agrees=True)}
+import sys as _sys; _sys.path.insert(0, ROOT + '/analysis/co'); from hand_checks import HAND
 def sign_token(x, sealing):
     base = re.split(r"\+", x)[0]
     if x in GOODS: return 4, GOODS[x], "goods sign of known meaning"
@@ -37,6 +35,10 @@ def sign_token(x, sealing):
     return 0, "undeciphered sign", "no value and no meaning known"
 if __name__ == "__main__":
     led = J("evidence")["ledger"]; O = {o["id"]: o for o in J("objects")}; R = J("readings"); FORM = {x["form"]: x["canon"] for x in J("formula")}
+    for x in J("formula_slots"):
+        for v in x.get("variants", {}): FORM.setdefault(v, x["word"])
+    LIT = J("literature_readings"); LV = {"secure": 4, "perhaps": 3, "pair": 3, "proposed": 1}
+    SECURE_KURO = {"HT9a", "HT9b", "HT11a", "HT11b", "HT13", "HT25a", "HT25b", "HT85a", "HT88", "HT89", "HT94a", "HT94b", "HT104", "HT117a", "HT118", "HT123+124a", "HT127b", "PH(?)31a", "ZA15b"}
     props = collections.defaultdict(list)
     for r in J("proposals_verdicts")["rows"]: props[r["word"]].append(dict(gloss=r["gloss"], source=r["source"].split(",")[0], verdict=r["verdict"], cat=r["cat"]))
     cited = collections.defaultdict(list)
@@ -59,7 +61,17 @@ if __name__ == "__main__":
             elif e and e["label_p"] >= .8: lv, g = 2, LABEL["name"]
             elif e and e["label_p"] >= .5: lv, g = 1, "probably " + LABEL.get(e["label"], e["label"])
             else: lv, g = 0, "unknown word"
+            if x in FORM and FORM[x] != x and lv < 2: lv, g = 2, "a word of the offering formula (variant of " + FORM[x] + ")"
+            lits = LIT.get(x, []) or [dict(L_, reading=L_["reading"] + " (said of " + FORM[x] + "; this is a variant)", strength="proposed") for L_ in LIT.get(FORM.get(x, ""), [])] if x in FORM and FORM[x] != x else LIT.get(x, []); conflict = None
+            for L_ in lits:
+                if LV[L_["strength"]] is not None and LV[L_["strength"]] > lv: lv, g = LV[L_["strength"]], ("“" + L_["reading"] + "”" if L_["strength"] in ("secure", "perhaps") else L_["reading"])
+            ours = e["label"] if e and e["label_p"] >= .5 else None
+            for L_ in lits:
+                if ours and L_["kind"] and not (L_["kind"] == ours or (ours == "name" and L_["kind"] in ("person", "place")) or (ours in ("person", "place") and L_["kind"] in ("person", "place") and L_["strength"] == "proposed")):
+                    conflict = f"our evidence says {LABEL.get(ours, ours)}; {L_['source']} reads it as {L_['reading']}"; lv = min(lv, 1); g = "disputed: " + L_["reading"]
             tk = dict(t=x, c=COL[lv], lv=lv, g=g)
+            if lits: tk["pub"] = [dict(reading=L_["reading"], strength=L_["strength"], source=L_["source"]) for L_ in lits]
+            if conflict: tk["conflict"] = conflict
             if e:
                 tk["p"] = e["label_p"]; tk["ev"] = [dict(f=f, finding=FACTOR_FINDING.get(f, "meaningsearch")) for f in e["factors"]]
                 if e.get("entry") == "group": tk["g"] += "; a group of people"
@@ -67,7 +79,8 @@ if __name__ == "__main__":
             if x in props:
                 tk["lit"] = props[x]
                 for pr in props[x]:
-                    if pr["verdict"].startswith("fits"): lit.append(f"{x}: {pr['gloss']} ({pr['source']}) fits")
+                    if False: pass
+                    elif pr["verdict"].startswith("fits"): lit.append(f"{x}: {pr['gloss']} ({pr['source']}) fits")
                     elif pr["verdict"] == "does not fit": lit.append(f"{x}: {pr['gloss']} ({pr['source']}) does NOT fit where the word stands")
             if lv == 0: unknown.append(x)
             toks.append(tk)
@@ -82,7 +95,11 @@ if __name__ == "__main__":
             notes.append(dict(text=f"KU-RO {c['total']}: " + ("equals the sum of the entries above it." if c["agrees"] else f"does not equal the sum above ({c['sum_above']}) with the simple section rule."), finding="accounts"))
         for i in range(len(T) - 2):
             if T[i].kind.value == "word" and "-" in T[i].text and T[i + 1].kind.value == "word" and "-" in T[i + 1].text and T[i + 2].kind.value == "numeral" and i and T[i - 1].kind.value == "numeral":
-                notes.append(dict(text=f"{T[i].text} {T[i + 1].text} stand before one number: a two-word entry, or a number lost after {T[i].text} (as on HT 25a).", finding=None)); break
+                if led.get(T[i].text, {}).get("label") == "transaction" or T[i].text in LIT and any(L_["kind"] == "transaction" for L_ in LIT[T[i].text]): continue
+                notes.append(dict(text=f"{T[i].text} {T[i + 1].text} stand before one number. Usually a numeral is lost after {T[i].text} (as the edition restores on HT 25a), or {T[i].text} is a heading or subheading (as SA-TA on HT 117a); rarely one entry of two words.", finding=None)); break
+        if d.id in SECURE_KURO: notes.append(dict(text="KU-RO 'total' is treated as secure on this tablet in the literature (Schoep 2002; Younger 2003; cited in Davis 2026).", finding="accounts"))
+        disputed = [t for t in toks if t.get("conflict")]
+        if disputed: notes.append(dict(text="Our evidence and the literature disagree on: " + "; ".join(f"{t['t']} ({t['conflict']})" for t in disputed) + ".", finding=None))
         if any(t.text in FORM for t in words): notes.append(dict(text="Carries words of the offering formula (fixed order across sanctuaries).", finding="formula"))
         grp = [t.text for t in words if PC.get(t.text, {}).get("entry", "").startswith("group")]
         if grp: notes.append(dict(text="Counted with two or more people, so groups not individuals: " + ", ".join(sorted(set(grp))) + ".", finding="meaningsearch"))
@@ -90,7 +107,7 @@ if __name__ == "__main__":
         dmg = sum(1 for t in toks if t["c"] == "grey")
         cs = sorted(cited.get(d.id, []), reverse=True)
         out[d.id] = dict(site=d.meta.site, object=o.get("object"), group=o.get("group"), score=score, colour=colour, tokens=toks, notes=notes, literature=sorted(set(lit)),
-                         cited_by=dict(papers=len(cs), most_cited=[x[1] for x in cs[:4]]), unknown=sorted(set(unknown)), damaged=dmg, hand_checked=HAND.get(d.id))
+                         cited_by=dict(papers=len(cs), most_cited=[x[1] for x in cs[:4]]), unknown=sorted(set(unknown)), damaged=dmg, hand_checked=HAND.get(d.id), published=sorted({f"{t['t']}: {p['reading']} ({p['source']}; {p['strength']})" for t in toks for p in t.get('pub', [])}))
     json.dump(out, open(ROOT + "/data/annotations.json", "w"), ensure_ascii=False, separators=(",", ":"))
     c = collections.Counter(x["colour"] for x in out.values()); print(len(out), dict(c)); g = collections.defaultdict(collections.Counter)
     for x in out.values(): g[x["group"]][x["colour"]] += 1

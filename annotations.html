@@ -37,11 +37,14 @@ document.getElementById('legend').innerHTML=Object.entries(NAMES).map(([k,v])=>`
 let D={},rows=[],shown=60;
 function tipText(t){if(t.c==='num')return '';let s=`<b>${esc(t.t)}</b>: ${esc(t.g||t.n||'')}`;if(t.p)s+=` (${Math.round(t.p*100)}%)`;if(t.n&&t.g)s+=`<br>${esc(t.n)}`;
  if(t.ev)s+='<br>Evidence: '+t.ev.map(e=>esc(e.f)+' ['+esc(e.finding)+']').join('; ');
+ if(t.pub)s+='<br>Published: '+t.pub.map(l=>esc(l.reading)+' ('+esc(l.source)+'; '+esc(l.strength)+')').join('; ');
+ if(t.conflict)s+='<br><b>Disagreement:</b> '+esc(t.conflict);
  if(t.lit)s+='<br>Literature: '+t.lit.map(l=>esc(l.gloss)+' ('+esc(l.source)+') — '+esc(l.verdict)).join('; ');
  if(t.c==='red')s+='<br>Not known.';return s;}
 function card(id,x){const tk=x.tokens.map((t,i)=>`<span class="tk ${t.c}" data-i="${id}|${i}">${esc(t.t)}</span>`).join(' ');
  let det='';if(x.notes.length)det+='<ul>'+x.notes.map(n=>`<li>${esc(n.text)}${n.finding?` <a href="index.html#/findings" title="finding ${esc(n.finding)}">[finding: ${esc(n.finding)}]</a>`:''}</li>`).join('')+'</ul>';
- if(x.hand_checked)det+=`<div><b>Checked against the literature (${esc(x.hand_checked.checked)}):</b> ${esc(x.hand_checked.note)}</div>`;
+ if(x.hand_checked)det+=`<div><b>Checked by hand against the literature</b> (${x.hand_checked.agrees===true?'agrees':x.hand_checked.agrees==='partly'?'agrees in part':'disagrees'}): ${esc(x.hand_checked.note)}${x.hand_checked.corrections?`<br><b>Where we differ or were wrong:</b> ${esc(x.hand_checked.corrections)}`:''}</div>`;
+ if(x.published&&x.published.length)det+=`<div><b>Published readings of words here:</b> ${x.published.map(esc).join('; ')}</div>`;
  if(x.literature.length)det+=`<div><b>Published readings tested:</b> ${x.literature.map(esc).join('; ')}</div>`;
  if(x.cited_by.papers)det+=`<div><b>Discussed in</b> ${x.cited_by.papers} paper(s) of the literature list, e.g. ${x.cited_by.most_cited.map(esc).join(', ')}</div>`;
  if(x.unknown.length||x.damaged)det+=`<div><b>Not known:</b> ${x.unknown.map(esc).join(', ')||'—'}${x.damaged?`; ${x.damaged} damaged or illegible place(s)`:''}</div>`;

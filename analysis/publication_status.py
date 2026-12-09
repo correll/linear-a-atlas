@@ -68,7 +68,7 @@ S = {
  "splaces": ("unpublished", "Tests a lead of our own (pre-registered).", "Rejected."),
  "network": ("partly published", "Hogan (2025, in Salgarella and Petrakis eds, The Wor(l)ds of Linear A, ch. 4) built a network of Linear A tablets at lineara.xyz/network: entities (persons, places, centres) linked by proposed movements of goods.", "Our network links words by account structure (heading, entries, total) and tests its inferences on Linear B first."),
  "matrix": ("unpublished", "", "Association of all object attributes against shuffles."),
- "wordnet": ("partly published", "Hogan (2025) network of Linear A transactions; some fixed lists (the SA-RA2 bundles, HT 86/95) are discussed in the literature.", "The co-occurrence test against shuffles."),
+ "wordnet": ("partly published", "Davis and Valério 2020 found 19 Haghia Triada words (DA-RI-DA, PA₃-NI, DA-SI-*118, KU-ZU-NI ...) recurring in a fixed circuit across 14 tablet faces; Hogan (2025) network of Linear A transactions; fixed lists such as HT 86/95 are discussed in the literature.", "The co-occurrence test against shuffles."),
  "goods": ("unpublished", "Commodity bundles are described in Schoep (2002).", "The co-occurrence test against shuffles."),
  "power": ("unpublished", "", "Growth of testable words with corpus size."),
  "coverage": ("unpublished", "Uses Del Freo's report on new texts 2016-2021.", "Audit of the online corpus."),
