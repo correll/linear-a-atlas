@@ -1,0 +1,89 @@
+% Draft research article for Science, version 3 (9 Dec 2026, night): integrated method, archaeological and linguistic results. For the owner's decision; v2 kept in science-draft.tex.
+% Numbers come from data/findings.json, data/robustness.json and data/pvalues.json of the repository.
+% Items marked in red must be resolved before submission.
+\documentclass[12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{times}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+\newcommand{\la}[1]{\textsc{#1}}
+\newcommand{\lb}[1]{\textit{#1}}
+\doublespacing
+
+\title{Minoan scribes kept no commodity departments: reading an undeciphered archive against a deciphered one}
+\author{Nikolaus Correll$^{1\ast}$ \todo{+ Aegean specialist co-author}\\[4pt]
+\normalsize{$^{1}$Department of Aerospace and Mechanical Engineering, University of Notre Dame, Notre Dame, IN, USA.}\\
+\normalsize{$^\ast$Corresponding author. Email: \todo{address}}}
+\date{}
+\begin{document}
+\maketitle
+
+\noindent\textbf{One-sentence summary:} Every question put to the undeciphered Minoan archives is first put to Mycenaean archives cut to the same size and shape, which shows what the Minoan texts can tell us, that Minoan administration had no commodity departments, and that its language was not built like Greek.
+
+\begin{abstract}
+\noindent Undeciphered record systems are usually studied one technique at a time and without a measure of what their small corpora can reveal. We treat an archive as a graph of documents, words, signs, scribal hands, seals, findspots and goods, and ask each question of it only after asking it of a deciphered sister archive cut to the same size and hand profile. Applied to Linear A of Minoan Crete against Linear~B, this shows which questions the surviving 1,381 words can settle (grammar type, word classes, administrative organisation) and which need two to four times more text (political units, territories). It reveals that Minoan scribes, unlike Mycenaean ones, kept no commodity departments, that the specialists of Minoan administration were the holders of seals, and that the Minoan language built words with prefixes as well as suffixes, unlike Greek.
+\end{abstract}
+
+\section*{Introduction}
+Writing systems that cannot be read still record how the people who used them organised work, goods and language. Linear A, the script of Minoan Crete (c.~1800--1450~BCE), survives on about 1,700 objects, most of them clay accounts and sealings from the destruction of a few administrative centres around 1450~BCE \cite{gorila}. Its successor Linear~B, used by the Mycenaean palaces that followed, was deciphered as Greek \cite{ventris}. Because the two scripts share most signs, numbers, commodity signs and document types, Linear~B is a deciphered sister archive: any question asked of Linear A can first be asked of Linear~B, where the answer is known.
+
+We make this the rule. Each analysis is run on Linear~B cut to Linear A's size and shape (the same amount of text, or the same number of scribes with the same number of tablets each), and only if it recovers the known answer there is it applied to Linear A. Repeating this at several sizes gives an \emph{answerability map}: for each question, how much text is needed to answer it (Fig.~1). Each analysis combines several kinds of evidence---the texts, the hands that wrote them, the seals that authorised them, where they were found and what goods they record---and the weight given to each is set by the known answer, not by assumption.
+
+\section*{Results}
+\subsection*{What the surviving text can answer}
+Four questions illustrate the range (Fig.~1). Whether a language builds words mainly with suffixes is recovered from Linear~B cut to Linear A's size in 95\% of draws, and the kinds of words (persons, places, accounting terms) from their usage in 90\%. Whether scribes keep to their own goods is visible from a quarter of Linear A's text. By contrast, telling archives of the same state from archives of different states succeeds in 30\% of draws at Linear A's size (76\% at twice, 100\% at four times), and recovering the two provinces of the kingdom of Pylos from its tablets in 20\% (60\% at four times, and only through the palace's district lists). Combining evidence channels helps when they carry the answer: for word kinds, text statistics, network position, findspot geography and object context together beat each alone on blind Linear~B (balanced accuracy 0.41 against 0.33, $p=0.01$); for political units only shared vocabulary carries signal, and adding sign and commodity overlap dilutes it (area under the curve 0.64 against 0.57). Accordingly, Linear A shows no ties between sites beyond chance and no borders or distance gradient once sanctuaries are allowed for, exactly what this power predicts; these questions must wait for more text.
+
+\subsection*{Minoan scribes kept no commodity departments}
+In the Mycenaean palaces each scribe kept to his goods: two Knossos tablets by the same hand record the same kind of commodity far more often than two by different hands. We measured this as chance-corrected agreement ($\kappa$) on one commodity class per tablet (grain, wine, oil, olives, figs, livestock, people, textiles, metal, spices, vessels), sampling Mycenaean archives to exactly the Minoan archive's hand profile. Haghia Triada, the largest Minoan archive, gives $\kappa=0.06$ against 0.69 at Knossos and 0.59 at Pylos; no matched draw is as low (Fig.~2A). Khania ($0.03$) and the palace of Zakros ($-0.11$) agree, while the small Mycenaean archive of Thebes ($0.94$--$0.99$) and hands drawn from a single Mycenaean office (Pylos Archives Room~8, 0.35; Knossos deposit I3, 0.46) do not. The result holds on single-commodity tablets (Haghia Triada 0.12 against 0.78 and 0.69), on each script's own commodity signs without any mapping between scripts (0.06 against 0.61 and 0.63), and on findspots, which do not depend on how hands were attributed: Haghia Triada's rooms do not divide the goods ($-0.01$) where Knossos and Pylos deposits do (0.38, 0.23). Misattribution cannot explain it: Knossos falls to Haghia Triada's value only when about three quarters of its hand labels are reassigned at random (Fig.~2B), and Haghia Triada's departmentalisation is at most a quarter of Knossos's.
+
+Minoan scribes instead shared their material. Eleven words are written by three or more Haghia Triada hands---four accounting terms (\la{ku-ro} 12 hands, \la{sa-ra$_2$} 9, \la{ki-ro} 6, \la{a-du} 5) and seven persons, each recorded by three or four hands---against fewer than one at Knossos and four at Pylos for the same hand profile. Usage across hands thus singles out a small accounting vocabulary common to all scribes.
+
+\subsection*{The specialists were the seal-holders}
+Specialisation in Minoan administration sits elsewhere. On 771 sealed nodules from Haghia Triada, each seal goes with one of two families of signs written on its nodules ($\kappa=0.76$, as strong as a Mycenaean hand with its goods; Fig.~2C), and the family follows the seal, not the scribe who wrote on the nodule: the nodules of one gold ring were inscribed by some 23 different hands, almost all in one family, and seals agree with scribes only weakly ($\kappa=0.24$). Authority over different kinds of transaction lay with the holders of seals, while those who kept the written accounts worked across all goods.
+
+\subsection*{A grammar unlike Greek}
+The same design applied to word structure shows a non-Greek language (Fig.~3). Across signs shared by the two scripts, how often a sign begins a word agrees between Linear A and Linear~B (Spearman $\rho=0.68$, $p=10^{-4}$) but how often it ends one does not ($\rho=0.14$). Greek concentrates grammar at word ends, so its last sign is about one bit less varied than its middle signs ($-1.02$ at Knossos, $-0.83$ in Cypriot Greek); Linear A's is not ($-0.02$). Testing every sign as an added first or last sign against reshuffled vocabularies, Greek shows many suffixes and almost no prefixes at any size down to Linear A's, while in Linear A prefix pairs are as enriched as suffix pairs (2.2$\times$ and 2.3$\times$), led by \la{i-} (8 pairs against 2.0 expected; Greek 1). In words of three or more signs, \emph{e} gathers in the last syllable (three times the first) while \emph{o} is almost absent. A known pair written in one script---Greek and non-Greek Eteocypriot in the Cypriot syllabary---validates the vowel measure, and Linear A falls on the non-Greek side in 98\% of resamples. \todo{owner: confirm whether the grammar results count as literature-derived; prefixes in Minoan have been proposed before}
+
+\section*{Discussion}
+Mycenaean palaces administered by commodity: flax, wool, sheep and bronze each had their scribes and their rooms. The Minoan centres that preceded them on the same island, writing on the same kind of tablets with largely the same signs, did not. Their scribes recorded every kind of good for the same people and shared one small accounting vocabulary, while the seal-holders, among them owners of gold rings, divided the business between them. Whether this reflects a smaller, more personal administration, or authority vested in persons rather than in offices, the contrast is measured against matched Mycenaean archives and survives the controls we could devise. \todo{relate to the debate on Minoan vs Mycenaean administration with a specialist co-author}
+
+The approach is general. Any undeciphered record system with a deciphered relative or a comparable archive---Cypro-Minoan against the Cypriot syllabary, Proto-Elamite against Mesopotamian archives---can be asked questions in the same way, with an answerability map that tells which questions its text can settle and how much new text would settle the others. For Linear A, the grammar, the word classes and the organisation of its scribes are within reach now; its political geography needs two to four times more text, a measurable goal for excavation.
+
+The limits are those of the evidence. Hand attributions are modern and could be revised, though the findspot test does not depend on them; most Minoan tablets come from one horizon and one site; the sound values of Linear A are borrowed from Linear~B, which affects only the vowel analysis.
+
+\section*{Materials and Methods}
+\small
+\textbf{Corpora.} Linear A from the GORILA-based transcription \cite{gorila} via pyaegean (1,735 objects; object types corrected), with hands, findspots and seals as recorded there and in the DBAS-HTC catalogue; the independent SigLA transcription \cite{sigla} for replication. Linear~B: Knossos, Pylos and Thebes from DAMOS \cite{damos}, with hands and findspots. Cypriot syllabary: IG XV~1.
+\textbf{Matched known answers.} Linear~B is sampled to the Linear A archive's exact hand profile (same number of hands, same tablets per hand; 40--500 draws), or to multiples of Linear A's 1,381 word tokens (whole documents; 15--50 draws per size). Agreement is Cohen-style $\kappa=(P_{\mathrm{same}}-P_{\mathrm{diff}})/(1-P_{\mathrm{diff}})$ over tablet pairs, with one commodity class drawn per tablet. Power is the share of draws in which the known answer is recovered at $p<0.05$.
+\textbf{Integration.} Word kinds: naive-Bayes likelihoods per channel learned on Linear~B and shrunk toward Linear A anchors that use no published reading (persons and places through exact matches with Linear~B names and places; the total by the corpus' own arithmetic; formula words by object type), combined and calibrated by temperature. Political units: pair z-scores of shared word types against 10,000 shuffles of documents' sites within object type.
+\textbf{Statistics.} Permutation tests (10,000 draws unless stated); multiple comparisons by Benjamini--Hochberg or by the maximum over pairs.
+\textbf{Use of AI.} The analysis was carried out by an AI coding agent (Claude, Anthropic) under the author's direction, over two days: the agent wrote and ran the code, assembled the corpus, summarised the literature and drafted this text; the author set the questions and checked the results. Every step is in the public repository, and problems found in the agent's work, with how each was caught, are listed in Table~S1. \todo{align with the journal's AI policy}
+\normalsize
+
+\section*{Figures}
+\begin{figure}[h]\centering\includegraphics[width=.6\linewidth]{fig_answer.pdf}
+\caption*{\textbf{Fig.~1. What the surviving text can answer.} Power to recover a known answer on Linear~B cut to multiples of Linear A's text (20--50 draws per size). Dashed line: Linear A today.}
+\end{figure}
+\begin{figure}[h]\centering\includegraphics[width=\linewidth]{fig_spec.pdf}
+\caption*{\textbf{Fig.~2. Minoan scribes kept no commodity departments.} (A) Same-hand commodity agreement in three Minoan archives (red) and in Mycenaean archives sampled to each Minoan hand profile (blue; mean and 5--95\%). (B) Knossos agreement as its hand labels are reassigned at random; Haghia Triada's value needs about 75\%. (C) At Haghia Triada, agreement of hands and of rooms with goods, sharing of names and terms by same-hand tablets, and agreement of seals with the families of signs written on their nodules, against Knossos matched.}
+\end{figure}
+\begin{figure}[h]\centering\includegraphics[width=\linewidth]{fig2.pdf}
+\caption*{\textbf{Fig.~3. A grammar unlike Greek.} Sign position (A, B), affix signs above chance (C), ending variety (D), vowel position (E) and the Greek/Eteocypriot control in one script (F); details as in the text.}
+\end{figure}
+
+\begin{thebibliography}{99}
+\small
+\bibitem{gorila} L. Godart, J.-P. Olivier, \emph{Recueil des inscriptions en lin\'eaire A} (GORILA), vols.\ 1--5 (\'Etudes cr\'etoises 21, 1976--1985).
+\bibitem{ventris} M. Ventris, J. Chadwick, \emph{Documents in Mycenaean Greek} (Cambridge Univ.\ Press, 1956).
+\bibitem{sigla} E. Salgarella, S. Castellan, SigLA: the signs of Linear A, a palaeographic database (2020--). \url{https://sigla.phis.me}
+\bibitem{damos} F. Aurora, DAMOS: Database of Mycenaean at Oslo (University of Oslo, 2015--).
+\end{thebibliography}
+\end{document}
