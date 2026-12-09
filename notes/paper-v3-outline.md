@@ -65,6 +65,24 @@ Minoan language built words with prefixes as well as suffixes, unlike Greek.
 4. Grammar profile (fig2 of v2).
 
 ## Open
+- Owner decision (drafted 12:35Z, NOT applied): length against Science's Research Article limits (science.org
+  information for authors: main text <= 3,000 words, abstract ideally <= 125 words, 3-5 display items with brief
+  legends, about 50 references, Materials and Methods in the supplement; one-sentence summary <= 150 characters and
+  title <= 135 characters per the revised-article instructions). v3 now: main text 2,415 words (Introduction 223,
+  Results 1,630, Discussion 562) - fits; 3 figures, 8 references, title 102 characters - fit; abstract 181 words -
+  cut ~56; one-sentence summary 370 characters - cut to 150; Methods 701 words - move to the supplement.
+  Draft one-sentence summaries (<= 150 characters):
+    a) "Agentic coding and Monte Carlo tests against Mycenaean archives show Minoan scribes kept no commodity departments." (114)
+    b) "An AI agent built a knowledge graph of the Minoan archives and, testing it against Mycenaean ones, found no scribal departments." (128)
+    c) "A knowledge graph built by agentic coding, tested against Mycenaean archives, shows how Minoan administration and language worked." (130)
+  Draft 118-word abstract: "Undeciphered record systems are usually studied one technique at a time, without knowing
+  what their small corpora can reveal. Using agentic coding, we assembled the Minoan archives in Linear A into a
+  geospatial semantic knowledge graph of texts, scribes, seals, findspots and goods, and tested every hypothesis by
+  Monte Carlo against the deciphered Mycenaean archives in Linear B, cut to the same size and shape. This
+  answerability map shows that grammar and administrative organisation are within reach of the surviving text, but
+  political geography is not. At Haghia Triada, the largest Minoan archive, scribes kept no commodity departments,
+  unlike Mycenaean scribes, while seal-holders did specialise. The Minoan language built words with prefixes as well
+  as suffixes, unlike Greek."
 - Owner decision (drafted 09:08Z, NOT applied): scope the scribal claim to Haghia Triada. The office test
   (data/office_test.json) shows Khania looks like a Mycenaean office with a chief scribe, and Zakros is too small, so
   the evidence for "no commodity departments" is Haghia Triada's alone. Proposed wording:

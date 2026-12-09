@@ -31,6 +31,6 @@ OT = D("office_test")
 for la, name in (("HT", "HT"), ("KH", "Khania")):
     o = OT[la]; rows.append((f"{name} without its largest hand", r(o["kappa_minor"]), f"PY Room 8 {m(o['PY Room 8'])}; KN I3 {m(o['KN I3'])}; KN {m(o['KN'])}; PY {m(o['PY'])} (largest hand removed in the offices)"))
 DT = D("desk_test")["all words"]; rows.append(("No hands: goods agreement of tablets sharing a word", r(DT["HT"]["kappa_link"]), "; ".join(f"{k} {m(DT[k]['kappa_link'])}" for k in ("KN", "PY", "PY Room 8", "KN I3"))))
-out = ["\\begin{tabular}{p{5.2cm}p{2.0cm}p{8.2cm}}", "\\toprule", "Test & Minoan & Mycenaean, matched (mean, 5--95\\%) \\\\", "\\midrule"]
+out = ["\\begin{tabular}{p{5.2cm}p{2.0cm}p{7.9cm}}", "\\toprule", "Test & Minoan & Mycenaean, matched (mean, 5--95\\%) \\\\", "\\midrule"]
 out += [f"{a} & {b} & {c} \\\\" for a, b, c in rows] + ["\\bottomrule", "\\end{tabular}"]
 open(os.path.join(H, "table_spec.tex"), "w").write("\n".join(out).replace("_", "\\_").replace("\\\\_", "\\_")); print(len(rows), "rows")
