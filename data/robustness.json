@@ -1642,5 +1642,14 @@
    "script": "analysis/co/cypriot_profiles.py",
    "date": "2026-12-09"
   }
+ ],
+ "wordspread": [
+  {
+   "check": "without Haghia Triada",
+   "verdict": "weakens",
+   "detail": "outside Haghia Triada (313 documents, 48 repeated words): names and persons at 1.30 sites against 2.15 by chance (p less 0.0012); transaction and formula words 3.33 against 3.90; their excess over names beyond chance p 0.249 (only 9 terms and 10 names repeat)",
+   "script": "analysis/robust/rb_wordspread.py",
+   "date": "2026-12-09"
+  }
  ]
 }

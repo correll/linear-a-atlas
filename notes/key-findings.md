@@ -18,7 +18,7 @@ Each links to its finding on the site (Evidence → Findings) and its data file.
    each seal goes with its own written marks (`sealmarks`); scribes lean to particular goods (`scribegoods`).
 5. **Answers to the owner's hypotheses.** Site-bound complex signs are local accounting signs, as in Linear B, not
    local scripts (`signsites`); vocabulary is local but so is Linear B's, and formula and account terms are Crete-wide
-   (`locality`, `wordspread`); the Linear B values carry over, so the Mycenaeans did not reuse shapes only.
+   (`locality`, `wordspread`; outside Haghia Triada names stay local, p 0.001, but the terms' wider spread is mostly their frequency, p 0.25); the Linear B values carry over, so the Mycenaeans did not reuse shapes only.
 6. **Negative results that redirect effort.** No candidate language identifiable at this size (Greek, Semitic,
    Anatolian incl. two Luwian lexicons, Hurrian, Etruscan, Elamite); about 40 Linear A terms with a known field are
    needed, there are 27 (`langnull9`). Phaistos Disc readings that fit are not diagnostic (`discreadings`); look-alikes
