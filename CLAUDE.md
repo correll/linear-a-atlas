@@ -33,6 +33,11 @@ No literature-derived findings in the paper.
   (0.41 vs 0.33, paired bootstrap p 0.01); on Linear A 0.75 vs 0.50 (19 anchors, p 0.37).
 - Archive composition (archive_composition): leave-one-archive-out on Linear B fails (error 0.37; label-shift EM
   worse) -> what an archive administered cannot yet be read off the classifier.
+- **Specialisation (finding 'specialisation', holds)**: Minoan hands (HT, KH, ZA) and HT rooms show no commodity
+  departments (kappa 0.06 / 0.03 / -0.11 vs Knossos 0.5-0.75, Pylos 0.55-0.59, Thebes 0.94-0.99, all matched to the
+  Minoan hand profile; single-commodity tablets same; ~75% attribution noise needed); HT hands share people like
+  Knossos hands (+0.05 vs +0.03) but not terms (+0.06 vs +0.47) -> person-centred vs commodity-centred administration.
+  Strongest archaeological result so far; dig deeper: more Linear B controls (Mycenae, Tiryns), seal/nodule side.
 Candidate frame: an **answerability map** — for each question about the Minoans (language family, word classes,
 grammar type, polities, territory, dialects, archive composition), the known-answer pipeline on Linear B subsampled
 to 1x, 2x, 4x ... Linear A's size gives the text needed for 80% power; compare with what exists. General (any

@@ -3814,8 +3814,8 @@
   "area": "Places and administration",
   "status": "holds",
   "added": "2026-12-09",
-  "title": "Minoan scribes were not departmentalised by commodity; Mycenaean scribes were",
-  "claim": "In Mycenaean archives each hand keeps to its own goods: two Knossos or Pylos tablets by the same hand record the same kind of commodity far more often than tablets by different hands. Measured as chance-corrected agreement (kappa) on one coarse commodity class drawn per tablet (grain, wine, oil, olives, figs, livestock, people, textiles, metal, spices, vessels; the same classes in both scripts), with Knossos and Pylos sampled to exactly the Minoan archive's hand profile (same number of hands, same tablets per hand): Haghia Triada 0.06 against Knossos 0.69 and Pylos 0.59 (no matched draw as low); Khania 0.03 against 0.50 and 0.57; Zakros -0.11 against 0.75 and 0.55 (2.5% of draws as low). To fall to Haghia Triada's value, Knossos needs about three quarters of its hand labels reassigned at random, so poor attribution of the Minoan hands cannot explain it. The same holds for place: Haghia Triada's rooms do not divide the goods either (kappa -0.01 against 0.37 for Knossos findspots matched in size; no draw as low), and its hands are less tied to rooms (0.23 against 0.76). Shared words show the same direction (Haghia Triada same-hand excess 0.08 against 0.24 at Knossos, 9% of draws as low). Tablets recording a single commodity give the same result (Haghia Triada 0.12 against Knossos 0.78 and Pylos 0.69), so multi-commodity Minoan lists do not produce it, and the small Mycenaean archive at Thebes is as departmentalised as Knossos. Minoan accounts were kept by scribes who each handled the whole range of goods, not by commodity departments.",
+  "title": "Minoan scribes kept their people, not their goods: no commodity departments, unlike Mycenaean scribes",
+  "claim": "In Mycenaean archives each hand keeps to its own goods: two Knossos or Pylos tablets by the same hand record the same kind of commodity far more often than tablets by different hands. Measured as chance-corrected agreement (kappa) on one coarse commodity class drawn per tablet (grain, wine, oil, olives, figs, livestock, people, textiles, metal, spices, vessels; the same classes in both scripts), with Knossos and Pylos sampled to exactly the Minoan archive's hand profile (same number of hands, same tablets per hand): Haghia Triada 0.06 against Knossos 0.69 and Pylos 0.59 (no matched draw as low); Khania 0.03 against 0.50 and 0.57; Zakros -0.11 against 0.75 and 0.55 (2.5% of draws as low). To fall to Haghia Triada's value, Knossos needs about three quarters of its hand labels reassigned at random, so poor attribution of the Minoan hands cannot explain it. The same holds for place: Haghia Triada's rooms do not divide the goods either (kappa -0.01 against 0.37 for Knossos findspots matched in size; no draw as low), and its hands are less tied to rooms (0.23 against 0.76). Shared words show the same direction (Haghia Triada same-hand excess 0.08 against 0.24 at Knossos, 9% of draws as low). Tablets recording a single commodity give the same result (Haghia Triada 0.12 against Knossos 0.78 and Pylos 0.69), so multi-commodity Minoan lists do not produce it, and the small Mycenaean archive at Thebes is as departmentalised as Knossos. Minoan accounts were kept by scribes who each handled the whole range of goods, not by commodity departments. What a Haghia Triada hand does keep is its people: same-hand tablets share personal names at least as much as at Knossos (+0.05 against +0.03), while sharing of terms is far below Knossos (+0.06 against +0.47). Minoan record-keeping was organised around persons, Mycenaean around commodities.",
   "numbers": [
    {
     "label": "Hand–commodity agreement, Haghia Triada (76 tablets, matched draws)",
@@ -3857,6 +3857,12 @@
     "label": "Hand–room agreement, Haghia Triada",
     "observed": "0.23",
     "control": "Knossos matched 0.76 (0.55–0.93)",
+    "kind": "control"
+   },
+   {
+    "label": "What Haghia Triada hands do share: names vs terms (same-hand minus different-hand share of tablet pairs with a common word of that kind)",
+    "observed": "names +0.05; terms +0.06",
+    "control": "Knossos matched: names +0.03 (Haghia Triada at or above 89% of draws); terms +0.47 (Haghia Triada below 99%)",
     "kind": "control"
    }
   ],
