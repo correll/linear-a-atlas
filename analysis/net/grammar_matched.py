@@ -29,10 +29,14 @@ def eo_ratio(V):
     f = np.mean([vowel(w[0]) in ("E", "O") for w in W]); l = np.mean([vowel(w[-1]) in ("E", "O") for w in W])
     return l / f if f else float("nan")
 def rates(V):
-    n = len(V); ini = collections.Counter(w[0] for w in V); fin = collections.Counter(w[-1] for w in V)
-    return {s: ini[s] / n for s in ini}, {s: fin[s] / n for s in fin}
+    """positional propensity, as in the original sign-position test: of a sign's occurrences in word types, the share
+    that are word-initial (word-final); signs seen 5+ times"""
+    occ = collections.Counter(x for w in V for x in w); ini = collections.Counter(w[0] for w in V); fin = collections.Counter(w[-1] for w in V)
+    return {s: ini[s] / occ[s] for s in occ if occ[s] >= 5}, {s: fin[s] / occ[s] for s in occ if occ[s] >= 5}
+FREQ = None
 def rho(V1, V2, which):
     a, b = rates(V1)[which], rates(V2)[which]; S = sorted(set(a) & set(b))
+    if FREQ is not None: S = [x for x in S if x in FREQ]
     return spearmanr([a[s] for s in S], [b[s] for s in S])[0] if len(S) > 5 else float("nan")
 LA = set().union(*[wt(d) for d in aegean.load("lineara")]); target = len(LA)
 KN = [d for d in aegean.load("damos") if d.id.startswith("KN")]; PY = [d for d in aegean.load("damos") if d.id.startswith("PY")]
@@ -50,6 +54,17 @@ for _ in range(ND):
 def summ(v): v = np.array([x for x in v if x == x]); return dict(mean=round(float(v.mean()), 3), p5=round(float(np.percentile(v, 5)), 3), p95=round(float(np.percentile(v, 95)), 3))
 res["Linear B (Knossos) matched"] = dict(draws=ND, ending_entropy=dict(summ(E), share_at_or_above_linear_a=round(float(np.mean(np.array(E) >= res["Linear A"]["ending_entropy"])), 4)),
                                          eo_last_first=dict(summ(R), share_at_or_above_linear_a=round(float(np.mean(np.array(R) >= res["Linear A"]["eo_last_first"])), 4)))
+# same correlations on frequent shared signs only (in 10+ Linear A word types), as in the original sign-position test
+FREQ = {x for x, n in collections.Counter(x for w in LA for x in set(w)).items() if n >= 10}
+FI, FF, PI_, PF_ = [], [], [], []
+for _ in range(ND):
+    K = draw(KN, target); P = draw(PY, target); FI.append(rho(LA, K, 0)); FF.append(rho(LA, K, 1)); PI_.append(rho(P, K, 0)); PF_.append(rho(P, K, 1))
+res["position rho, frequent signs"] = dict(signs=len(FREQ), initial=dict(linear_a_vs_knossos=summ(FI), pylos_vs_knossos=summ(PI_)), final=dict(linear_a_vs_knossos=summ(FF), pylos_vs_knossos=summ(PF_)))
+# against the whole Knossos archive (the original test): Linear A vs a Pylos sample of Linear A's size
+KF = set().union(*[wt(d) for d in KN]); FREQ = {x for x, n in collections.Counter(x for w in LA for x in set(w)).items() if n >= 10}
+PW0 = [rho(draw(PY, target), KF, 0) for _ in range(ND)]; rng.seed(77); PW1 = [rho(draw(PY, target), KF, 1) for _ in range(ND)]
+res["position rho vs whole Knossos, frequent signs"] = dict(initial=dict(linear_a=round(float(rho(LA, KF, 0)), 3), pylos_sample=summ(PW0)), final=dict(linear_a=round(float(rho(LA, KF, 1)), 3), pylos_sample=summ(PW1)))
+FREQ = None
 res["position rho"] = dict(initial=dict(linear_a_vs_knossos=summ(LI), pylos_vs_knossos=summ(RI)), final=dict(linear_a_vs_knossos=summ(LF), pylos_vs_knossos=summ(RF)),
                            final_share_linear_a_at_or_above_same_language=round(float(np.mean(np.array(LF)[:, None] >= np.array(RF)[None, :])), 4))
 print(json.dumps(res, indent=0))

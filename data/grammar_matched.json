@@ -19,29 +19,74 @@
    "share_at_or_above_linear_a": 0.0
   }
  },
- "position rho": {
+ "position rho, frequent signs": {
+  "signs": 50,
   "initial": {
    "linear_a_vs_knossos": {
-    "mean": 0.345,
-    "p5": 0.266,
-    "p95": 0.415
+    "mean": 0.638,
+    "p5": 0.583,
+    "p95": 0.692
    },
    "pylos_vs_knossos": {
-    "mean": 0.745,
-    "p5": 0.678,
-    "p95": 0.799
+    "mean": 0.821,
+    "p5": 0.763,
+    "p95": 0.884
    }
   },
   "final": {
    "linear_a_vs_knossos": {
-    "mean": 0.085,
-    "p5": 0.015,
-    "p95": 0.156
+    "mean": 0.182,
+    "p5": 0.078,
+    "p95": 0.285
    },
    "pylos_vs_knossos": {
-    "mean": 0.825,
-    "p5": 0.769,
-    "p95": 0.873
+    "mean": 0.834,
+    "p5": 0.759,
+    "p95": 0.895
+   }
+  }
+ },
+ "position rho vs whole Knossos, frequent signs": {
+  "initial": {
+   "linear_a": 0.664,
+   "pylos_sample": {
+    "mean": 0.854,
+    "p5": 0.801,
+    "p95": 0.9
+   }
+  },
+  "final": {
+   "linear_a": 0.289,
+   "pylos_sample": {
+    "mean": 0.882,
+    "p5": 0.845,
+    "p95": 0.912
+   }
+  }
+ },
+ "position rho": {
+  "initial": {
+   "linear_a_vs_knossos": {
+    "mean": 0.652,
+    "p5": 0.599,
+    "p95": 0.702
+   },
+   "pylos_vs_knossos": {
+    "mean": 0.798,
+    "p5": 0.717,
+    "p95": 0.864
+   }
+  },
+  "final": {
+   "linear_a_vs_knossos": {
+    "mean": 0.149,
+    "p5": 0.045,
+    "p95": 0.242
+   },
+   "pylos_vs_knossos": {
+    "mean": 0.831,
+    "p5": 0.744,
+    "p95": 0.892
    }
   },
   "final_share_linear_a_at_or_above_same_language": 0.0
