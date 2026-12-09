@@ -33,6 +33,10 @@ def clean(x): return x and "[" not in x and "]" not in x and "?" not in x
 docs = []
 for d in aegean.load(CORPUS):
     s = d.meta.site if CORPUS == "lineara" else LB_SITES.get(d.id[:2], (None,))[0]
+    if CORPUS != "lineara" and os.environ.get("LB_DEPOSITS"):
+        fs = (d.meta.findspot or "").split(",")[-1].strip(); fs = fs.split(" — ")[0].split(":")[0].strip()
+        s = (d.id[:2] + " " + fs) if d.id[:2] in ("KN", "PY") and fs else None
+        if s and s not in SITES: SITES[s] = LB_SITES[d.id[:2]][1:]
     if s not in SITES: continue
     words = {t.text for t in d.tokens if t.kind.value == "word" and "-" in t.text and clean(t.text)}
     signs = set()

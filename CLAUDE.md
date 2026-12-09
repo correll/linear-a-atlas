@@ -95,7 +95,8 @@ Linear B / Cypriot known answers as controls. (Literature-free dictionary re-run
   (`~/Downloads/linear-a-papers/`, `/home/claude/dl/`). Never bypass bot checks.
 - Work directly in `~/Downloads/linear-a-atlas` on the Mac (see Pipeline). No bundles, no file cards. Commit there
   with the attribution trailers; the owner pushes.
-- Keep going unprompted: set a `send_later` reminder at the end of each stretch. Never ask the owner to click.
+- Keep going unprompted: set a `send_later` reminder every 5 minutes whose text says **dig deeper** (push the current
+  thread one level further: missing control, strongest alternative, finer analysis). Never ask the owner to click.
 - Review the big picture (`notes/big-picture.md`) after every phase; keep the plan below ticked and dated.
 - Owner's hypotheses are tested, not assumed: H-a (A and B share only sign shapes: against, 0 : 7), H-b (local
   meanings: against, 1 : 6), H-c (seal series are provenance chains: some support).

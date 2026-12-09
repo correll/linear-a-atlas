@@ -1,0 +1,16 @@
+[
+ {
+  "id": "distancedecay",
+  "area": "Places and administration",
+  "status": "against",
+  "added": "2026-12-09",
+  "title": "Linear A sites do not become less alike with distance once sanctuaries are allowed for, and regions add nothing",
+  "claim": "Pair z-scores of five text channels (data/site_channels.json) were tested against distance between the 15 sites (Mantel test, site labels permuted). Combining the channels gives a decline with distance (Spearman -0.32, p 0.011; goods alone -0.42, p 0.008), but it comes from the four sanctuaries of central Crete sharing the offering formula: with 'both sanctuaries' and 'one sanctuary' as covariates the distance effect is not significant (combined p 0.13, goods p 0.33), and the goods decline reverses without Khania. Grouping the sites into four regions (west, Mesara, north-central, east) adds nothing beyond distance (p 0.63). The text record shows neither borders nor a gradient across Neopalatial Crete.",
+  "numbers": [
+   {"label": "Combined channels, z against log distance", "observed": "Spearman -0.32", "control": "Mantel p 0.011 (3,000 permutations); with sanctuary covariates p 0.13", "kind": "permutation"},
+   {"label": "Goods profiles", "observed": "Spearman -0.42", "control": "Mantel p 0.008; with sanctuary covariates p 0.33; sign reverses without Khania", "kind": "permutation"},
+   {"label": "Same region beyond distance", "observed": "coefficient -0.04", "control": "p 0.63 (region labels permuted)", "kind": "permutation"}
+  ],
+  "sources": ["data/distance_decay.json", "analysis/net/distance_decay.py", "data/site_channels.json"]
+ }
+]
