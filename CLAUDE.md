@@ -201,7 +201,8 @@ the handful accepted today; share of 4+ word artifacts above chance; an honest B
   The cloud copy `/home/claude/linear-a-atlas` is stale after 5a07109; use it only for long computations.
 - Corpora: `aegean.load('lineara'|'damos'|'cypriot'|'sigla')`. Linear B gold kinds: `analysis/lb_gold.py`.
   Downloaded lexicons and name lists (cloud only): `/home/claude/dl/lex`, `/home/claude/dl/names`.
-- After any change: `co/evidence.py` → `co/dictionary_build.py` → `co/annotate.py` when the dictionary changes; `findings_add.py <file>` → `publication_status.py` (re-attaches the literature labels) → `pvalues_build.py` → `knowledge_build.py` → `hypotheses_build.py`
+- Site (9 Dec): four tabs, place → text → word → evidence (`#/place/<site>`, `#/text/<id>`, `#/word/<w>`, `#/evidence/<section>`); show current facts only, no correction history. Creator credit: Nikolaus Correll, AME, University of Notre Dame.
+- After any change: `co/evidence.py` → `co/dictionary_build.py` → `co/annotate.py` → `lexicon_site.py` when the dictionary changes; `findings_add.py <file>` → `publication_status.py` (re-attaches the literature labels) → `pvalues_build.py` → `knowledge_build.py` → `hypotheses_build.py`
   → `bigpicture_build.py`; `node --check assets/js/app.js`; new data files get a line in app.js FILES.
 - Downloads: the Mac's built-in browser (institutional access to Cambridge Core and De Gruyter; ≤1 request per
   few seconds); files land in `~/Downloads`. The Mac shell has no network; the cloud shell reaches GitHub only.
