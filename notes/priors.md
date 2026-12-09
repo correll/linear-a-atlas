@@ -16,7 +16,7 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | liquids | phonology | The r-series covered both l and r. | Davis 2026, hyp 14 |  | Not testable from the texts alone. |
 | formula | religion | The libation formula is a fixed liturgy with variant spellings by site. | Duhoux 1992; Davis 2013, 2014; Thomas 2020 | formula (*rediscovered*) |  |
 | kuro | administration | KU-RO means total, PO-TO-KU-RO grand total, KI-RO deficit or owed; U-MI-NA-SI perhaps owed; A-DU assessment. | Bennett; Schoep 2002; Salgarella 2024 | accounts, kiro, totalentries (*rediscovered*) |  |
-| hands-uncertain | administration | Identifying scribes' and nodule makers' hands on HT roundels is uncertain. | Montecchi 2019 | personslabeller, desktest | Why our hand-free tests exist |
+| hands-uncertain | administration | Identifying scribes' and nodule makers' hands on HT roundels is uncertain. | Montecchi 2019 | personslabeller, desktest, siglahands | Why our hand-free tests exist; siglahands finds the published HT hands supported by the drawings on average |
 | khania-archive | archaeology | Khania kept a Linear A archive with tablets, roundels and nodules in LM IB. | Hallager 1973; Hallager and Vlasakis 1986; Hallager and Andreadaki-Vlazaki 2018 | officetest |  |
 | placenames | places | Linear A writes place names that survive in Linear B and Greek (Phaistos, Tylissos, Sybrita, Ida, Setoija, Dikte). | Salgarella 2024; many | placenamesgeo, lyktos |  |
 | no-family | language | No language or family can yet be identified behind Linear A. | Davis 2026, Epilogue; Salgarella 2024; Duhoux 1998 | candidatelanguage, langnull9 |  |

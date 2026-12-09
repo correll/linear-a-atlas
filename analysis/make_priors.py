@@ -55,7 +55,7 @@ p("mixedgoods", "administration", "Linear A tablets mix several commodities, unl
 p("roundels", "administration", "Roundels are receipts; the seal names a person, perhaps of high rank, and the way it is impressed may be personal.", ["Hallager 1996, CMS Beiheft"], "supported", ["roundels"], False, True)
 p("nodules-perishable", "administration", "Hanging nodules hung from documents on perishable material, or from containers and goods.", ["Montecchi 2018"], "open", ["sealpractice"], False, False)
 p("ht-series", "administration", "The 147 HT tablets fall into Linear B-style series by commodity class.", ["Montecchi 2011"], "supported", ["siteeconomy"], False, True)
-p("hands-uncertain", "administration", "Identifying scribes' and nodule makers' hands on HT roundels is uncertain.", ["Montecchi 2019"], "accepted", ["personslabeller", "desktest"], False, True, "Why our hand-free tests exist")
+p("hands-uncertain", "administration", "Identifying scribes' and nodule makers' hands on HT roundels is uncertain.", ["Montecchi 2019"], "accepted", ["personslabeller", "desktest", "siglahands"], False, True, "Why our hand-free tests exist; siglahands finds the published HT hands supported by the drawings on average")
 p("ht-centre", "archaeology", "Haghia Triada was an administrative centre, not a summer villa.", ["Tomas 2001"], "supported", [], False, False)
 p("khania-archive", "archaeology", "Khania kept a Linear A archive with tablets, roundels and nodules in LM IB.", ["Hallager 1973", "Hallager and Vlasakis 1986", "Hallager and Andreadaki-Vlazaki 2018"], "accepted", ["officetest"], False, True)
 p("lb-from-tablets", "script", "Linear B was developed from Linear A as written on tablets, at Knossos.", ["Salgarella 2020", "Tomas"], "supported", [], False, True)

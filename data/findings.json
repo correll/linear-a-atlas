@@ -4549,5 +4549,31 @@
    "data/scribe_seal.json",
    "analysis/net/scribe_seal.py"
   ]
+ },
+ {
+  "id": "siglahands",
+  "area": "Script",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Drawings back the published Haghia Triada scribal hands: tablets given to one scribe draw the same signs more alike",
+  "claim": "Opportunity item 3, an attribution-free check of scribal hands. Priors: Godart and Olivier's hand attributions (GORILA), Montecchi (2019) on their uncertainty, Firth and Skelton (2016) on phylogenetic hands at Knossos. SigLA (Salgarella and Castellan; drawings CC BY-NC-SA, kept outside the repository) supplies a drawing of every sign: 5,189 drawings from 827 documents; 365 documents with three or more drawn signs (4,292 drawings) enter the test. Each drawing becomes a normalised 24x24 ink image; two documents' distance is the mean, over shared sign types, of the mean distance between their drawings of that sign; the two faces of one tablet are never compared. Among 89 Haghia Triada tablets with a published hand, pairs given to the same scribe draw shared signs more alike than pairs given to different scribes (205 and 2,903 pairs; p = 0.0001, 10,000 label permutations), also when hands are permuted only among tablets of the same findspot (p = 0.0001). Pairs from the same site are not more alike than pairs from different sites (p = 0.65). But a tablet's nearest neighbour by drawing shares its published hand only 11% of the time against 7% by chance (p = 0.11, 2,000 permutations), so hands cannot yet be assigned to single tablets from drawings. This supports the hand attributions on which our scribe tests rest (specialisation, desktest, scribeseal). Caveat: SigLA drawings are modern tracings, which may also carry the tracer's per-tablet habits.",
+  "numbers": [
+   {
+    "label": "Same published hand draws more alike (HT tablets)",
+    "observed": "distance gap 0.043 (205 same-hand pairs)",
+    "control": "label permutations p = 0.0001; within findspot p = 0.0001; same site p = 0.65",
+    "kind": "permutation (10,000)"
+   },
+   {
+    "label": "Nearest neighbour by drawing has the same hand",
+    "observed": "11%",
+    "control": "7% by chance (p = 0.11)",
+    "kind": "permutation (2,000)"
+   }
+  ],
+  "sources": [
+   "data/sigla_hands.json",
+   "analysis/net/sigla_hands.py"
+  ]
  }
 ]
