@@ -1,0 +1,152 @@
+{
+ "word_types": {
+  "Greek (Marion, Kurion)": 154,
+  "Eteocypriot (Amathus)": 106,
+  "Linear B Pylos (reference)": 1817,
+  "Linear A (reference)": 785
+ },
+ "full_corpus": {
+  "Greek (Marion, Kurion)": {
+   "final": 0.212,
+   "initial": 0.536,
+   "balance": 0.367,
+   "final_dropped_dead_e": 0.417,
+   "balance_dropped_dead_e": 0.371
+  },
+  "Eteocypriot (Amathus)": {
+   "final": 0.273,
+   "initial": 0.595,
+   "balance": 1.953,
+   "final_dropped_dead_e": 0.267,
+   "balance_dropped_dead_e": 2.486
+  },
+  "Linear B Pylos (reference)": {
+   "final": 0.856,
+   "initial": 0.848,
+   "balance": 0.4,
+   "final_dropped_dead_e": null,
+   "balance_dropped_dead_e": null
+  },
+  "Linear A (reference)": {
+   "final": 0.194,
+   "initial": 0.675,
+   "balance": 0.929,
+   "final_dropped_dead_e": null,
+   "balance_dropped_dead_e": null
+  }
+ },
+ "size_curve": {
+  "25": {
+   "draws": 10000,
+   "final": {
+    "greek_mean": 0.038,
+    "eteo_mean": 0.311,
+    "valid": 2260,
+    "power_greek_higher": 0.267
+   },
+   "final_dropped_dead_e": {
+    "greek_mean": 0.388,
+    "eteo_mean": 0.311,
+    "valid": 1644,
+    "power_greek_higher": 0.585
+   },
+   "initial": {
+    "greek_mean": 0.387,
+    "eteo_mean": 0.525,
+    "valid": 2423,
+    "power_greek_higher": 0.363
+   },
+   "balance": {
+    "draws": 500,
+    "greek_mean": 0.199,
+    "eteo_mean": 0.143,
+    "valid": 7,
+    "power_greek_lower": 0.143
+   }
+  },
+  "50": {
+   "draws": 10000,
+   "final": {
+    "greek_mean": 0.137,
+    "eteo_mean": 0.375,
+    "valid": 10000,
+    "power_greek_higher": 0.147
+   },
+   "final_dropped_dead_e": {
+    "greek_mean": 0.462,
+    "eteo_mean": 0.382,
+    "valid": 10000,
+    "power_greek_higher": 0.642
+   },
+   "initial": {
+    "greek_mean": 0.588,
+    "eteo_mean": 0.605,
+    "valid": 10000,
+    "power_greek_higher": 0.459
+   },
+   "balance": {
+    "draws": 500,
+    "greek_mean": 0.609,
+    "eteo_mean": 0.681,
+    "valid": 56,
+    "power_greek_lower": 0.393
+   }
+  },
+  "75": {
+   "draws": 10000,
+   "final": {
+    "greek_mean": 0.217,
+    "eteo_mean": 0.298,
+    "valid": 10000,
+    "power_greek_higher": 0.29
+   },
+   "final_dropped_dead_e": {
+    "greek_mean": 0.51,
+    "eteo_mean": 0.299,
+    "valid": 10000,
+    "power_greek_higher": 0.935
+   },
+   "initial": {
+    "greek_mean": 0.653,
+    "eteo_mean": 0.627,
+    "valid": 10000,
+    "power_greek_higher": 0.609
+   },
+   "balance": {
+    "draws": 500,
+    "greek_mean": 0.987,
+    "eteo_mean": 1.426,
+    "valid": 206,
+    "power_greek_lower": 0.626
+   }
+  },
+  "100": {
+   "draws": 10000,
+   "final": {
+    "greek_mean": 0.231,
+    "eteo_mean": 0.262,
+    "valid": 10000,
+    "power_greek_higher": 0.361
+   },
+   "final_dropped_dead_e": {
+    "greek_mean": 0.513,
+    "eteo_mean": 0.255,
+    "valid": 10000,
+    "power_greek_higher": 0.998
+   },
+   "initial": {
+    "greek_mean": 0.645,
+    "eteo_mean": 0.607,
+    "valid": 10000,
+    "power_greek_higher": 0.684
+   },
+   "balance": {
+    "draws": 500,
+    "greek_mean": 1.056,
+    "eteo_mean": 2.578,
+    "valid": 428,
+    "power_greek_lower": 0.911
+   }
+  }
+ }
+}

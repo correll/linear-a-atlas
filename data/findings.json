@@ -4268,5 +4268,43 @@
   ],
   "sigla_replication": "yes",
   "updated": "2026-12-08"
+ },
+ {
+  "id": "cypriottransfer",
+  "area": "Language",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "The word-ending test transfers to the Cypriot syllabary, once spelling is aligned; it is sensitive to how a script spells word ends",
+  "claim": "Third script with a known answer: Greek (Marion, Kurion; 154 word types) and non-Greek Eteocypriot (Amathus; 106) in the Cypriot syllabary. Word-final positional propensity against the whole Knossos vocabulary: as written, Cypriot Greek gives rho 0.21 and Eteocypriot 0.27 - the test fails, because Cypriot spells a word-final consonant with a dead -e syllable (-se, -ne, -re, -ke). With such syllables removed, as Linear B would spell the words, Greek gives 0.42 and Eteocypriot 0.27, and draws of m word types from each tell them apart in 58% (m = 25), 64% (50), 94% (75) and nearly 100% (100) of 10,000 paired draws. The prefix/suffix balance (Greek 0.37, Eteocypriot 1.95) separates them in 91% of draws at 100 types but rests on too few affix pairs below that. For reference: Pylos Linear B 0.86, Linear A 0.19 (balance 0.93). So Linear A's word endings sit with the non-Greek language of Cyprus, provided Linear A spelled word ends as Linear B does; the test cannot exclude that a different spelling convention, rather than a different language, makes Linear A's endings unlike Greek.",
+  "numbers": [
+   {
+    "label": "Word-final rho vs Knossos, dead -e dropped",
+    "observed": "Greek 0.42; Eteocypriot 0.27",
+    "control": "power to tell them apart 0.58 / 0.64 / 0.94 / 1.00 at 25 / 50 / 75 / 100 word types (10,000 paired draws)",
+    "kind": "matched resampling"
+   },
+   {
+    "label": "Same, as written",
+    "observed": "Greek 0.21; Eteocypriot 0.27",
+    "control": "power 0.15-0.36: the test fails on Cypriot spelling",
+    "kind": "matched resampling"
+   },
+   {
+    "label": "Prefix/suffix balance",
+    "observed": "Greek 0.37; Eteocypriot 1.95",
+    "control": "power 0.91 at 100 types; too few pairs below",
+    "kind": "matched resampling"
+   },
+   {
+    "label": "References",
+    "observed": "Linear A final 0.19, balance 0.93",
+    "control": "Pylos 0.86, balance 0.40",
+    "kind": "reference"
+   }
+  ],
+  "sources": [
+   "data/cypriot_transfer.json",
+   "analysis/net/cypriot_transfer.py"
+  ]
  }
 ]
