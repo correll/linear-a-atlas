@@ -1,3 +1,17 @@
+# What changed tonight (9 Dec, 00:00-02:10 local) — for the owner
+1. New core result: Minoan scribes kept no commodity departments (HT kappa 0.06 vs Knossos 0.71, Pylos 0.54, single
+   Mycenaean offices 0.35/0.47); every HT hand a generalist; lists mix goods; same heading, different goods; 7 persons
+   recorded by 3+ hands (Knossos 0). Specialists were the seal-holders (seal vs mark family 0.77). KH/ZA: same
+   direction, but too few hands to separate from one Mycenaean office.
+2. Answerability map: grammar and word classes answerable at Linear A's size; departments from 1/4 of it;
+   polities 2x, provinces 4x+ more text needed. Combined channels beat single ones on blind Linear B (0.41-0.44 vs 0.33).
+3. Grammar re-done with the matched design (Table S2, Fig. 3): prefix/suffix balance 0.94 vs 0.42; endings unlike
+   Greek (0.15 vs 0.83), beginnings closer (0.65 vs 0.80).
+4. Negative and corrected: site ties (artefact of mislabelled Zakros tablets), distance decay, dialects, archive
+   composition, provinces without lists — all logged as 'against'.
+5. Draft: paper/science-v3.tex/.pdf (11 pp), Tables S1/S2 and number checker generated from data; v2 untouched.
+Decisions for you: the storyline; whether the grammar counts as literature-derived.
+
 # Paper v3 outline (draft, 9 Dec 2026 night) — for the owner's decision
 
 Criteria (owner): linguistic AND archaeological impact; new, generally applicable method; no literature-derived findings.

@@ -16,7 +16,7 @@ for i, (k, lab) in enumerate(rows):
         if lb in g:
             x = i + .15 + .1 * j; a.plot([x, x], [g[lb]["p5"], g[lb]["p95"]], color=c, lw=1.2); a.scatter([x], [g[lb]["mean"]], color=c, s=12, label={"KN": "Knossos", "PY": "Pylos", "TH": "Thebes"}[lb] + " (matched)" if i == 1 else None)
 a.axhline(0, color="#999", lw=.6, ls=":"); a.set_xticks(range(3)); a.set_xticklabels([l for _, l in rows]); a.set_ylabel("same-hand commodity agreement (kappa)")
-a.set_title("A  scribes and their goods", loc="left"); a.legend(frameon=False, fontsize=5.5, loc="upper center", bbox_to_anchor=(0.5, 0.62))
+a.set_title("A  scribes and their goods", loc="left"); a.legend(frameon=False, fontsize=5.5, loc="upper center", bbox_to_anchor=(0.5, -0.22), ncol=2)
 # B: attribution noise needed at Knossos
 a = ax[1]; n = S["knossos_attribution_noise_vs_HT"]["knossos_goods_kappa_by_share_reassigned"]
 xs = sorted(float(k) for k in n); a.plot([100 * x for x in xs], [n[str(x) if str(x) in n else str(int(x))] if (str(x) in n or str(int(x)) in n) else None for x in xs], color=KN, marker="o", ms=3)
