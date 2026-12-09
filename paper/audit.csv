@@ -1,0 +1,25 @@
+date,what went wrong,kind,how it was caught,consequence
+2026-12-07,DBAS per-seal 'marks' field read as a nodule count,data misread,recount from the corpus nodules,nodule-marks finding rebuilt and its first claim reversed
+2026-12-07,two faces of one tablet counted as separate documents in pairwise tests,counting unit,robustness check at tablet level,hand classifier 31% to 15%; same-hand word sharing +8.5 to +6.6 points
+2026-12-07,entries shuffled one by one where entries cluster on tablets,null too weak,robustness check with tablet-level permutation,fractions-by-hand p 0.0003 to 0.04
+2026-12-07,KU-NI-SU counted on 3 of 3 documents (faces double-counted),counting unit,tablet-level recount,2 of 2 tablets; p 0.024 to 0.08
+2026-12-07,sign-company result unstable across halves of the corpus,overreach,split-half robustness check,finding set to open and its weight lowered
+2026-12-07,ligatures vs words not matched on document count,null too weak,matched comparison,finding weakened (p 0.12)
+2026-12-07,analysis script rewrote a data file when imported by another,process,reproducibility re-run of 27 scripts,import guard added; data reproduce
+2026-12-08,D~R alternation tested against a null giving every consonant pair the same expectation,null too weak,null with each consonant's frequency kept,1.5x (p 0.07): from lead to weak lead
+2026-12-08,run piped into head stopped before saving; data file older than the text,process,reproducibility check (data vs finding text),re-run and rule adopted (never pipe data-writing scripts)
+2026-12-08,a 55% person prior applied on top of calibrated hit rates (counted twice),method,Linear B calibration (blind run),149 'confident' words fell to the correct 61
+2026-12-08,joint kind solver good on Linear B but worse than baseline on Linear A's known words,method,transfer gate (G5),solver not used; gate added for all later models
+2026-12-08,'quantity 100+ means place' rule,method,transfer gate,rule withdrawn
+2026-12-08,novelty overclaimed: Minoan-name pairs said to be mostly unknown,novelty,literature check,8 of 14 pairs credited to Gordon 1966 and Younger; six remain new
+2026-12-08,pre-registered lead: place names end in S- or T-series signs,hypothesis,pre-registered test on later labels,rejected
+2026-12-08,goods and vessel signs written like words entered the word statistics,data hygiene,dark-artifact diagnosis by site,sign-class filter added
+2026-12-09,entries on HT 25 read as two-word entries where numerals are lost,misreading,hand check against two editions,reading withdrawn; KU-RO 16 balances
+2026-12-09,source transcription renders undeciphered commodity signs *304/*308 as 'olive oil',data (source),alignment of transcription with the sign string and editions,29 objects corrected
+2026-12-09,four totals with transcription typos (e.g. HT 127b 291 for 292),data (source),transliteration vs Unicode numerals and Younger's edition,arithmetic re-run with the corrected numbers
+2026-12-09,usage model labelled vessel-name tokens as persons,method,sign-class filter (inspection of errors),fine kinds restored
+2026-12-09,spelling variants of offering-formula words labelled as names,method,comparison with published proposals,findspot evidence takes precedence
+2026-12-09,naive exact-suffix test for place names,method,cross-check with the existing derivation test,only the vowel-change ethnic pattern counts as place evidence
+2026-12-09,generated dictionary file overwrote hand-written notes,process,version control diff,notes recovered into a separate file
+2026-12-09,Crete-wide spread of accounting terms vs local names,overreach,robustness check without Haghia Triada,names local holds; the term contrast is frequency (p 0.25)
+2026-12-09,-TE ending leaning to offering texts,overreach,leave-out control (without Dikte and -MA-TE),p 0.057: weak lead only
