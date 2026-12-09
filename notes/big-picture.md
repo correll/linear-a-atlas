@@ -4,6 +4,25 @@ Last review: 9 Dec 2026, night (after the factor interface, the edition cross-ch
 `data/findings.json`, `data/hypotheses.json` and `data/pvalues.json`; rebuild with `analysis/bigpicture_build.py`).
 Every permutation test uses 10,000 draws (`data/perm10k.json`).
 
+## 0. Update, 9 Dec 2026 daytime: priors first, then tests
+
+The owner asked that all known facts be treated as priors. `notes/priors.md` (from `analysis/make_priors.py`) now lists 74
+published claims with sources, status and our tests; `notes/novelty-vs-priors.md` sorts our findings into those that
+repeat a published claim (24), test one (32) and have no published counterpart found yet (44). Main points:
+- **Language.** Prefix-and-suffix grammar, the e/o pattern, "not Greek" and "one language" were already published
+  (Duhoux 1978, Packard 1974, Davis 2026). New screen (`candidatelanguage`): 17 languages respelled the Linear B way;
+  the method recovers Greek, excludes Greek and the suffixing agglutinative languages, and finds no language as close
+  as two Linear B archives are; respelled Hebrew comes nearest. Eteocretan is too small and Hattic has no corpus.
+- **Script history.** Pierini's *34 holds against same-frequency signs (`sign34`), but otherwise the early Knossos
+  deposits are not more Minoan than later ones (`knossostime`).
+- **Administration.** Schoep's SA-RA2/TE exclusion is beyond chance, but the two terms have different scribes
+  (`sarate`). Arithmetic anchors are nearly used up (`totalentries`). At Haghia Triada a seal carries several writing
+  hands, against Pope's "scribes did the sealing" (`scribeseal`); Thebes looks one-to-one, but its edition may tie
+  hands to seals.
+- **Scribes and word forms.** The weaker same-scribe sharing of word forms at Haghia Triada (10,000 draws) rests
+  largely on which goods and common signs a scribe handled (`languagebylayer`).
+- **Blocked.** Literature downloads wait for the browser pane; SigLA sign shapes would need a bulk scrape.
+
 ## 1. What the evidence now carries
 
 | Layer | State | Main evidence |

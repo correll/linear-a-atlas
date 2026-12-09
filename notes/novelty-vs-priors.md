@@ -1,10 +1,10 @@
 # Our findings against the priors
 
 Which of our findings repeat a published claim, which test one, and which have no published counterpart in the
-library read so far (data/priors.json). Rebuild after the priors grow (snippet in the progress log, 9 Dec 2026).
+library read so far (data/priors.json). Rebuilt from data/findings.json after the priors grow.
 'No prior found' is not proof of novelty: the library is still being read (Davis 2026 ch. 4 text is missing).
 
-## Repeats a published claim (23)
+## Repeats a published claim (24)
 
 - **chdavis** (against): Cretan Hieroglyphic: Davis's sign matches do no better than frequency alone — priors: ch-same
 - **accounts** (holds): Totals add up commodity by commodity — priors: kuro
@@ -29,11 +29,14 @@ library read so far (data/priors.json). Rebuild after the priors grow (snippet i
 - **candidatelanguage** (open): Which known language has words shaped like Linear A's? None passes as the same language; respelled Hebrew comes nearest, Greek and the agglutinative suffixing languages are far — priors: isolate, notIEnotAA, semitic, luwian, etruscan, indoeuropean, syllabotactic, no-family
 - **chdiscstructure** (open): Without any sign values, Cretan Hieroglyphic words are built like Linear A words; the Phaistos Disc's are not — priors: ch-same, syllabotactic
 - **nameendings** (open): Persons in Linear A lists end in -U and -RE more often; in Linear B they end in -o — priors: greeknames-o, a-feminine
+- **totalentries** (open): Arithmetic anchors are nearly used up: the entries summed by checked KU-RO totals are already in the ledger as persons — priors: kuro
 
-## Tests a published claim (30)
+## Tests a published claim (32)
 
 - **discreadings** (against): Generated readings of the Phaistos Disc: thousands fit its structure, and none fits better than readings of a scrambled Disc — priors: disc-same
+- **knossostime** (against): Minoan writing habits do not fade from the early to the later Knossos deposits, apart from *34 — priors: *34-minoan
 - **placenamesgeo** (against): Look-alikes of later Cretan place names are not found near those places — priors: placenames
+- **scribeseal** (against): At Haghia Triada a seal does not belong to one scribe, unlike at Thebes: Pope's 'scribes did the sealing' fails for nodules — priors: scribe-seals
 - **ht123** (correction): The HT 123 fraction lead does not hold — priors: fractions
 - **knossosnames** (holds): Knossos Linear B kept Minoan names; Pylos matches are Greek words — priors: pregreek, la-lb-lookalikes
 - **officetest** (holds): Khania looks like a Mycenaean office with a chief scribe; Haghia Triada does not — priors: khania-archive
