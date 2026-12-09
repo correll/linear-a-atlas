@@ -65,7 +65,15 @@
    "log2p": -1.18
   },
   "majority": 0.695,
-  "words": 521
+  "words": 521,
+  "all_vs_best_single": {
+   "best": "N",
+   "p": 0.01
+  },
+  "temperature": {
+   "T": 1.5,
+   "log2p_all": -1.089
+  }
  },
  "linear_a_loo_literature_free": {
   "S": {
@@ -114,6 +122,32 @@
    "log2p": -1.393
   },
   "majority": 0.526,
-  "anchors": 19
+  "anchors": 19,
+  "all_vs_best_single": {
+   "best": "N",
+   "p": 0.3678
+  },
+  "temperature": {
+   "T": 1.5,
+   "log2p_all": -1.125
+  }
+ },
+ "stacked": {
+  "linear_b_5fold": {
+   "acc": 0.668,
+   "bal": 0.475,
+   "log2p": -1.43
+  },
+  "linear_a_loo": {
+   "acc": 0.737,
+   "bal": 0.475,
+   "log2p": -1.482
+  },
+  "weights_linear_b": {
+   "S": 0.0,
+   "N": 0.714,
+   "G": 0.273,
+   "C": 0.0
+  }
  }
 }

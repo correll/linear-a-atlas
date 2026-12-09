@@ -90,7 +90,7 @@ lb_docs = [d for d in aegean.load("damos") if d.id[:2] in LBXY]
 FB, NBB = extract(lb_docs, lambda d: d.id[:2], lambda s: LBXY.get(s), lambda d: " Z" in d.id, lambda d: "palace")
 gold = {w: MAP_LB[k] for w, k in {**SERIES_GOLD, **GOLD}.items() if k in MAP_LB and w in FB}
 words = sorted(gold); random.Random(4).shuffle(words); folds = [words[i::5] for i in range(5)]
-res_lb = {}
+res_lb = {}; ROWS_LB = {}; ROWS_LA = {}
 for name, c in COMBOS.items():
     fe = feats_of(c); rows = []
     for k in range(5):
@@ -100,7 +100,7 @@ for name, c in COMBOS.items():
         prior = {kk: (n[kk] + 1) / (sum(n.values()) + 5) for kk in KINDS}
         for w in test:
             rows.append((gold[w], post(FB[w], P, prior, fe)))
-    res_lb[name] = score(rows)
+    res_lb[name] = score(rows); ROWS_LB[name] = rows
 res_lb["majority"] = round(max(collections.Counter(gold.values()).values()) / len(gold), 3); res_lb["words"] = len(gold)
 print("Linear B", res_lb)
 # --- Linear A (literature-free anchors), Linear B tables as prior
@@ -120,7 +120,83 @@ for name, c in COMBOS.items():
         Tb, nb_ = tables(FB, gold, fe); Ta, na = tables(FA, rest, fe); P = probs(Tb, nb_, Ta, na, 10, vals, fe)
         nn = collections.Counter(rest.values()); prior = {kk: (nn[kk] + 1) / (len(rest) + 5) for kk in KINDS}
         rows.append((k, post(FA[w], P, prior, fe)))
-    res_la[name] = score(rows)
+    res_la[name] = score(rows); ROWS_LA[name] = rows
 res_la["majority"] = round(max(collections.Counter(ANC.values()).values()) / len(ANC), 3); res_la["anchors"] = len(ANC)
 print("Linear A", res_la)
+def boot(R, a, b, n=2000):
+    """paired bootstrap over words: share of resamples where balanced accuracy of a <= that of b"""
+    rng = random.Random(9); m = len(R[a]); c = 0
+    for _ in range(n):
+        idx = [rng.randrange(m) for _ in range(m)]
+        A = [R[a][i] for i in idx]; B = [R[b][i] for i in idx]
+        try: c += score(A)["bal"] <= score(B)["bal"]
+        except ZeroDivisionError: pass
+    return round((1 + c) / (1 + n), 4)
+best_lb = max("SNGC", key=lambda c: res_lb[c]["bal"]); best_la = max("SNGC", key=lambda c: res_la[c]["bal"])
+res_lb["all_vs_best_single"] = dict(best=best_lb, p=boot(ROWS_LB, "all", best_lb)); res_la["all_vs_best_single"] = dict(best=best_la, p=boot(ROWS_LA, "all", best_la))
+print(res_lb["all_vs_best_single"], res_la["all_vs_best_single"])
+# temperature for calibration (argmax unchanged): fitted on Linear B out-of-fold posteriors of 'all'
+def tll(T, R): return sum(math.log2(max((p[t] ** (1 / T)) / sum(v ** (1 / T) for v in p.values()), 1e-9)) for t, p in R) / len(R)
+Tbest = max([1, 1.25, 1.5, 2, 2.5, 3, 4], key=lambda T: tll(T, ROWS_LB["all"]))
+res_lb["temperature"] = dict(T=Tbest, log2p_all=round(tll(Tbest, ROWS_LB["all"]), 3)); res_la["temperature"] = dict(T=Tbest, log2p_all=round(tll(Tbest, ROWS_LA["all"]), 3))
+print(res_lb["temperature"], res_la["temperature"])
 json.dump(dict(channels=CH, linear_b_5fold=res_lb, linear_a_loo_literature_free=res_la), open(ROOT + "/data/channel_ablation.json", "w"), indent=1)
+
+# ---------------- calibrated stacking: score_k = b_k + sum_c w_c * log P_c(k | word), fitted on Linear B -------------
+import numpy as np
+CHS = ["S", "N", "G", "C"]
+def chan_post(F, words, Tsets, prior):
+    """per word: array [channel, kind] of log posteriors from each channel alone"""
+    out = {}
+    for w in words:
+        out[w] = np.array([[math.log(max(post(F[w], Tsets[c], prior, CH[c])[k], 1e-9)) for k in KINDS] for c in CHS])
+    return out
+def lb_tables(F, lab):
+    vals = {f: sorted({F[w][f] for w in F}) for c in CHS for f in CH[c]}; T = {}
+    for c in CHS:
+        Tt, n = tables(F, lab, CH[c]); T[c] = probs(Tt, n, None, None, 0, vals, CH[c])
+    n = collections.Counter(lab.values()); prior = {k: (n[k] + 1) / (len(lab) + 5) for k in KINDS}
+    return T, prior
+def fit_stack(X, y, balanced=True, iters=3000, lr=0.05):
+    """X: [n, C, K] log posteriors; y: [n] kind index. Returns w [C], b [K]."""
+    n, C, K = X.shape; w = np.ones(C) * .5; b = np.zeros(K)
+    cw = np.ones(n) if not balanced else np.array([1.0 / np.sum(y == yi) for yi in y]); cw = cw / cw.sum()
+    for _ in range(iters):
+        S = np.einsum("nck,c->nk", X, w) + b; S -= S.max(1, keepdims=True); P = np.exp(S); P /= P.sum(1, keepdims=True)
+        G = P.copy(); G[np.arange(n), y] -= 1; G *= cw[:, None]
+        w -= lr * np.einsum("nk,nck->c", G, X); w = np.clip(w, 0, None); b -= lr * G.sum(0)
+    return w, b
+def stack_pred(X, w, b):
+    S = X @ np.zeros(0) if False else np.einsum("ck,c->k", X, w) + b; S -= S.max(); P = np.exp(S); P /= P.sum(); return dict(zip(KINDS, P))
+KI = {k: i for i, k in enumerate(KINDS)}
+add_listnb(FB, NBB, gold)
+rows = []; W_lb = []
+for k in range(5):
+    test = set(folds[k]); train = {w: gold[w] for w in gold if w not in test}; tw = sorted(train)
+    # inner out-of-fold channel posteriors for the stacker
+    inner = [tw[i::5] for i in range(5)]; Xtr, ytr = [], []
+    for j in range(5):
+        it = set(inner[j]); tr2 = {w: train[w] for w in train if w not in it}; add_listnb(FB, NBB, tr2)
+        T, pr = lb_tables(FB, tr2); cp = chan_post(FB, it, T, pr)
+        for w in it: Xtr.append(cp[w]); ytr.append(KI[train[w]])
+    w_, b_ = fit_stack(np.array(Xtr), np.array(ytr)); W_lb.append(w_)
+    add_listnb(FB, NBB, train); T, pr = lb_tables(FB, train); cp = chan_post(FB, test, T, pr)
+    for w in test: rows.append((gold[w], stack_pred(cp[w], w_, b_)))
+res_stack_lb = score(rows); print("Linear B stacked", res_stack_lb, "weights", np.round(np.mean(W_lb, 0), 2))
+# Linear A: stacker fitted on all of Linear B (out-of-fold posteriors), channel tables shrunk toward Linear A anchors
+add_listnb(FB, NBB, gold); Xall, yall = [], []
+for j in range(5):
+    it = set(folds[j]); tr2 = {w: gold[w] for w in gold if w not in it}; add_listnb(FB, NBB, tr2); T, pr = lb_tables(FB, tr2); cp = chan_post(FB, it, T, pr)
+    for w in it: Xall.append(cp[w]); yall.append(KI[gold[w]])
+w_all, b_all = fit_stack(np.array(Xall), np.array(yall)); add_listnb(FB, NBB, gold)
+rows = []
+for w, k in ANC.items():
+    rest = {x: y for x, y in ANC.items() if x != w}; add_listnb(FA, NBA, rest); Ts = {}
+    for c in CHS:
+        fe = CH[c]; vals = {f: sorted({F[x][f] for F in (FA, FB) for x in F}) for f in fe}
+        Tb, nb_ = tables(FB, gold, fe); Ta, na = tables(FA, rest, fe); Ts[c] = probs(Tb, nb_, Ta, na, 10, vals, fe)
+    nn = collections.Counter(rest.values()); prior = {kk: (nn[kk] + 1) / (len(rest) + 5) for kk in KINDS}
+    cp = chan_post(FA, [w], Ts, prior); rows.append((k, stack_pred(cp[w], w_all, b_all - 0)))
+res_stack_la = score(rows); print("Linear A stacked", res_stack_la, "weights", np.round(w_all, 2))
+J = json.load(open(ROOT + "/data/channel_ablation.json")); J["stacked"] = dict(linear_b_5fold=res_stack_lb, linear_a_loo=res_stack_la, weights_linear_b=dict(zip(CHS, np.round(w_all, 3).tolist())))
+json.dump(J, open(ROOT + "/data/channel_ablation.json", "w"), indent=1)
