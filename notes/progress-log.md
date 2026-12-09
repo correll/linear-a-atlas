@@ -170,3 +170,12 @@
   not only ethnics. So a Linear A pair X / X-JA or X / X-TI is not evidence that X is a place, and the class 'place
   (derived form)' stays limited to words already of kind place. Linear A has two -DE pairs (RA-RI / RA-RI-DE,
   A-TA / A-TA-DE): too few to use.
+- 9 Dec (night), P5 value of a bilingual, from measured curves (no new run): (a) for word kinds, ten newly identified
+  words anywhere are worth +1.3 settled key words on Linear B at Linear A's size (`data/voi.json`, interval -4 to +5),
+  less than fifty more tablets (+1.45, more reliable) — kinds spread along lists, and a bilingual's words mostly sit
+  outside them; (b) for the language question it is worth far more: the meaning-constrained test's power on Linear B
+  is 36% at 20 terms and 74% at 40 (`data/language_test.json`); Linear A has 27 terms with a fine field (about 49%),
+  so ten glossed words from a bilingual would lift it to about 68%, twenty to about 74%. (c) A bilingual also fixes
+  sign values directly, which nothing internal can (`co/sign_variants.py`: variants fix 6 of 44). So its value is
+  small for the dictionary of kinds and large for the language and the sound values; a votive bilingual adds little
+  to the accounts, an account bilingual (Linear A with Linear B or cuneiform) would add to both.
