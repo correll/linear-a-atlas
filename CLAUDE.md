@@ -44,6 +44,9 @@ What already constrains the problem:
   the best, no better than scrambled Discs; positive control fails (true 48.5, found 10.4). Solver (`disc_solver.py`): recovers Greek test texts when all words
   are known, but outscores the truth with wrong readings when only a quarter are; Disc 16.75 vs scrambled 14.0. Sampler with
   English glosses (`disc_sampler.py`, 10,000 readings): no reading makes sense.
+- Lore (owner's direction, step 45; `co/lore_names.py`, `co/lore_control.py`): 14 Linear A words match 74 cult/myth names
+  (3.6 shuffled, 5.7 random LB words); long matches are forms of da-ma-te and a-ta-na only; no myth name proper.
+  Next: profile the non-administrative texts (formula slots, variable words) as the place where lore would sit.
 - Davis's full Disc mapping (BSA, online 2 Dec 2026: 108/115): his values not accessible; our control
   (`analysis/disc_fit_all.py`, `disc_fit_relabel.py`) shows search-fitted free values give 87% on the real Disc and
   85% (max 92%) on relabelled Discs (p 0.28). If his values become available, run them through these controls. Held-out version

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "lorenames",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-08",
+  "title": "Names from Cretan cult and myth turn up in Linear A more often than chance, mostly as forms of two names",
+  "claim": "Linear B holds no stories, only accounts; but its offering records name gods and shrines, and later Greek keeps the names of Cretan myth. A list of 74 such names (Linear B cult names; myth names in Linear B spelling) was searched for among Linear A words: the same word, the same but for the last vowel, the name plus one sign, or the name behind a formula prefix (A-, JA-, I-). Fourteen Linear A words match, against 3.6 with shuffled sign values and 5.7 when the list is replaced by random Linear B words. On non-administrative objects (stone vessels, pins, cups, graffiti) 5 match, against about 1.",
+  "numbers": [
+   {
+    "label": "Linear A words matching a cult or myth name",
+    "observed": 14,
+    "control": "3.6 with Linear A sign values shuffled (p 0.0005, 2,000 shuffles); 5.7 with random Linear B words of the same lengths in place of the names (p 0.005, 2,000 draws)"
+   },
+   {
+    "label": "Of these, on non-administrative objects",
+    "observed": 5,
+    "control": "0.9 (shuffled values, p 0.002) and 1.1 (random Linear B words, p 0.005)"
+   },
+   {
+    "label": "Matches of three or more signs",
+    "observed": "5: DA-MA-TE (Kythera stone vessel), I-DA-MA-TE (two gold and silver axes, Arkalochori), A-TA-NA (Zakros), A-TA-NA-TE (Zakros), A-TA-NA-JE (Thera)",
+    "control": "0.13 (shuffled values) and 1.0 (random Linear B words, p 0.001). They are forms of two names only: da-ma-te (Demeter in the standard list; the Linear B reading is itself disputed) and a-ta-na (as in Linear B a-ta-na-po-ti-ni-ja)"
+   },
+   {
+    "label": "Short matches (two signs), not evidence singly",
+    "observed": "PA-DE (three Haghia Triada tablets; pa-de receives offerings at Knossos), A-RE, MI-NE and MI-NA (cf. Minos), TA-RA (cf. Talos), RA-TE, A-RA, A-RI, A-RU",
+    "control": "two-sign words match by chance at about the rate seen; PA-DE is the one with a Knossos cult counterpart, but in Linear A it stands in lists of persons",
+    "kind": "exploratory"
+   }
+  ],
+  "detail": "With the place layer added (Ida, Dikte, Phaistos, Sybrita, Setoia: already known matches, so left out of the test) 20 words match. No name of the myths proper (Minos, Ariadne, Pasiphae, Daidalos, Ikaros, Europa, Rhadamanthys, Britomartis, Diktynna, Velchanos) is found in a form of three or more signs. What the non-administrative texts hold is the fixed offering formula and a few divine or place names (Ida, Dikte, da-ma-te, a-ta-na), not narrative.",
+  "caveat": "The cult list is the standard list of Linear B theonyms; the myth spellings are ours, by the usual Linear B spelling rules, and approximate. Three of the five long matches are forms of one stem. All of these resemblances have been noted before (DA-MA-TE and I-DA-MA-TE: Duhoux, Owens, Davis; A-TA-NA: Younger; PA-DE: Younger); what is new is the test against two controls.",
+  "data": [
+   "lore_names"
+  ]
+ }
+]

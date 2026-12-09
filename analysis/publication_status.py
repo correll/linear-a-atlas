@@ -73,6 +73,7 @@ S = {
  "power": ("unpublished", "", "Growth of testable words with corpus size."),
  "coverage": ("unpublished", "Uses Del Freo's report on new texts 2016-2021.", "Audit of the online corpus."),
  "discreadings": ("unpublished", "Many published Disc decipherments propose single readings in a chosen language; none we know of counts how many structure-preserving readings a period vocabulary admits, against scrambled Discs.", "Generation of readings from period vocabularies with controls; positive control shows the generator lacks power."),
+ "lorenames": ("partly published", "The individual resemblances are published: DA-MA-TE and I-DA-MA-TE (Duhoux 1997; Owens; Davis 2026), A-TA-NA and PA-DE (Younger's lexicon and commentary).", "The test of a whole cult-and-myth name list against shuffled sign values and against random Linear B words, split by administrative and other objects."),
  "dikte": ("partly published", "Valério (2008) on A-DI-KI-TE / Dikte.", "The site-concentration test is ours."),
 }
 if __name__ == "__main__":
