@@ -68,3 +68,9 @@ _set("ZA15b", f"{Y}: the entries of a.1-5 total 78½, answering to KU-RO 78; a.6
 _set("ZA8", f"{Y}: the numbers and fractions add to almost 13 (12 59/60); there is no KU-RO on the tablet.", agrees=True)
 _set("KNZf31", f"{Y}: found in a tomb at Mavrospelio (LM IA); the back of the pin has a row of crocus flowers. DA-DU-MI-NE might also be read DA-KU-MI-NE.", agrees=True)
 _set("HT88", f"{Y} notes FIC KI-KI-NA as one of very few cases of a word following a logogram, which supports the commodity reading.")
+# 9 Dec, longest objects with no edition commentary, checked against the works on hand (paraphrased)
+UC, WAS, SAL20 = "Uchitel 2007 (Listing by age and occupation)", "Was 1974 (Numerical fractions V)", "Salgarella 2020 (the wine ideogram AB 131 and its variants)"
+HAND["HT96a"] = dict(note=f"{UC} takes the double-axe sign *317 with *323 on this tablet as one of the qualifiers of personnel by category or age. {WAS} reads the labrys sign here as a class of personnel paid only in wheat. Both are proposals; the sign's sense is not established.", agrees="partly", corrections="")
+HAND["KH6"] = dict(note=f"{UC}: an unidentified animal sign (*334) stands beside the goat (male) and the ox on this tablet, so the tablet lists livestock.", agrees=True, corrections="")
+HAND["ZA10b"] = dict(note=f"{SAL20}: the large quantities of the wine-sign variant AB 131b recorded here argue against reading the variant as vinegar; by Linear B analogy she prefers must (new wine).", agrees=True, corrections="")
+HAND["HT33"] = dict(note=f"{UC}: *304 is drawn above the jar sign (*401) here, as on HT 82 and KH 12; with its usual company of grain, oil and olives this makes *304 an agricultural commodity.", agrees=True, corrections="")
