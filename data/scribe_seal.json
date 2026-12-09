@@ -35,5 +35,73 @@
   "p5": 0.241,
   "p95": 0.705,
   "share_at_or_below_thebes": 1.0
+ },
+ "Khania": {
+  "objects": 34,
+  "roundels": 28,
+  "seals": 9,
+  "hands": 11,
+  "kappa": 0.441,
+  "p": 0.0001,
+  "seals_2plus_one_hand": "3 of 7",
+  "hands_one_seal": "8 of 11",
+  "seals_with_several_hands": {
+   "CMS V Suppl. 1A 169": [
+    "KH Scribe 50",
+    "KH Scribe 51",
+    "KH Scribe 55"
+   ],
+   "CMS V 236 (two lions)": [
+    "KH Scribe 59",
+    "KH Scribe 60"
+   ],
+   "CMS V Suppl. 1A 158": [
+    "KH Scribe 53",
+    "KH Scribe 54"
+   ],
+   "CMS V Suppl. 1A 182": [
+    "KH Scribe 56",
+    "KH Scribe 59"
+   ]
+  },
+  "hands_with_several_seals": {
+   "KH Scribe 59": [
+    "CMS V 236 (two lions)",
+    "CMS V Suppl. 1A 182"
+   ],
+   "KH Scribe 54": [
+    "CMS V Suppl. 1A 158",
+    "CMS V Suppl. 1A 170"
+   ],
+   "KH Scribe 56": [
+    "CMS V Suppl. 1A 176",
+    "CMS V Suppl. 1A 182"
+   ]
+  },
+  "roundels_only": {
+   "objects": 28,
+   "seals": 8,
+   "hands": 8,
+   "kappa": 0.602,
+   "p": 0.0001
+  },
+  "HT at Khania profile": {
+   "draws": 2000,
+   "seal_profile": [
+    9,
+    9,
+    6,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   "kappa_mean": 0.51,
+   "p5": 0.26,
+   "p95": 0.785,
+   "share_at_or_above_khania": 0.648
+  }
  }
 }

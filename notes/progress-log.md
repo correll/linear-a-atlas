@@ -416,3 +416,5 @@
 
 - 22:55Z P6: findings page now shows, under each finding, the published claims it repeats or tests (from data/priors.json; preprints left out per the owner's rule), plus three filters: repeats published work (24), tests a published claim (39), no published counterpart found (35). Checked in a headless browser: renders, no console errors.
 - 22:50Z P5 follow-up: Hallager's 1996 roundel chapter already shows several hands on one Khania seal (seal 13, at least three hands) - added to the roundel-procedure prior. A quantitative Khania test needs his per-roundel seal catalogue; added to incoming/for_owner.md.
+
+- 23:20Z Scribe-seal at Khania: SigLA document pages give each Khania roundel's and nodule's seal by CMS number (read in the browser pane; data/khania_seals.json, 99 objects). Joined to GORILA hands: 34 objects, 9 seals, 11 hands, kappa 0.44 (p 0.0001); roundels only 0.60; four seals with several hands, three hands with several seals. Haghia Triada at Khania's seal profile: 0.51 (0.26-0.79). So the Minoan pattern (sealer is not the writer) holds in a second deposit, against Thebes's one-to-one 1.0. Finding scribeseal updated.
