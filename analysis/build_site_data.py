@@ -44,6 +44,7 @@ for o in json.load(open(f"{W}/out/objects.json")):
     if sch: r["discussed_by"] = sch
     objs.append(r)
 import sys as _s, os as _o; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "co"))
+from sigla_additions import apply as _sigla_add; _sigla_add(objs)   # SigLA documents our corpus lacks (analysis/co/sigla_additions.py)
 from corpus_corrections import apply as _fix_readings; _fix_readings(objs)   # see analysis/co/corpus_corrections.py
 json.dump(objs, open(f"{OUT}/objects.json", "w"), ensure_ascii=False, separators=(",", ":"))
 copy = ["object_links", "sites", "links", "coastline", "words", "clusters", "word_context", "toponym_hits", "toponym_summary",

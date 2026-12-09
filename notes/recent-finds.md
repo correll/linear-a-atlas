@@ -36,6 +36,6 @@ Wor(l)ds of Linear A* (Salgarella and Petrakis, eds, 2025); several non-academic
 
 1. KN Zg 57 and 58: enter what the article gives (sign classes per face) and wait for *Anetaki II* for a full text.
    The six fractions in a row on the handle bear directly on our fraction work (Corazza et al. 2021 values).
-2. THE 7-12, KE 6 (empty in our corpus), and the other June 2026 SigLA additions: refresh our SigLA readings.
+2. Done 9 Dec: SigLA documents our corpus lacked were added from SigLA's pages (analysis/co/sigla_additions.py): THE 7a-b, 8-12 (Akrotiri tablets, LM IA; THE 8 has the wool sign MA+RU), SA We 3 (Samothrace nodule), PK Wy 22, KN Wc 24-25; 29 SigLA readings filled in for objects that had none. KE 6 has no legible sign in SigLA either.
 3. Myrtos-Pyrgos: compare our four PYR documents with the 2024 catalogue.
 4. Check our post-1985 documents against RILA-S1 when a copy is available.
