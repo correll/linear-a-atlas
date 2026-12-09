@@ -29,10 +29,10 @@
 
   /* ---------- router ---------- */
   /* Organising principle: place -> text -> word -> evidence. Four top tabs; every page links to the others. */
-  const pages = ['home', 'place', 'atlas', 'text', 'words', 'word', 'meaning', 'knowledge', 'seals', 'stats', 'hypotheses', 'findings', 'literature', 'data'];
+  const pages = ['home', 'place', 'atlas', 'text', 'words', 'word', 'key', 'meaning', 'knowledge', 'seals', 'stats', 'hypotheses', 'findings', 'literature', 'data'];
   const TOP = { home: 'places', place: 'places', atlas: 'texts', text: 'texts', words: 'words', word: 'words' };
-  const EVID = [['hypotheses', 'Hypotheses'], ['findings', 'Findings'], ['stats', 'Statistics'], ['seals', 'Seals'], ['meaning', 'Meaning map'], ['knowledge', 'Knowledge graph'], ['literature', 'Literature'], ['data', 'Data & methods']];
-  const ALIAS = { '': 'home', places: 'home', texts: 'atlas', evidence: 'hypotheses' };
+  const EVID = [['key', 'Key findings'], ['hypotheses', 'Hypotheses'], ['findings', 'Findings'], ['stats', 'Statistics'], ['seals', 'Seals'], ['meaning', 'Meaning map'], ['knowledge', 'Knowledge graph'], ['literature', 'Literature'], ['data', 'Data & methods']];
+  const ALIAS = { '': 'home', places: 'home', texts: 'atlas', evidence: 'key' };
   const rendered = {};
   function route() {
     const h = location.hash.replace(/^#\/?/, '');
@@ -51,7 +51,7 @@
     if (page === 'text') { renderText(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
     if (page === 'word') { renderWordPage(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
     if (page === 'place') { renderPlace(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
-    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, knowledge: renderKnowledge, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData })[page](); }
+    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, key: renderKey, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, knowledge: renderKnowledge, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData })[page](); }
     if (page === 'knowledge' && id) { const go = () => showEntity(decodeURIComponent(id)); if (KG) go(); else load('knowledge').then(() => setTimeout(go, 50)); }
     else window.scrollTo({ top: 0 });
   }
@@ -1216,6 +1216,10 @@
       el('tbody', {}, ...AU.map((r) => el('tr', {}, el('td', { text: r.kind }), el('td', {}, el('button', { class: 'wordlink', type: 'button', text: r.id, onclick: () => openObject(r.id) })), el('td', { class: 'mono', text: r.detail })))));
   }
 
+  async function renderKey() {
+    const F = await load('findings'); const T = new Map(F.map((f) => [f.id, f.title]));
+    $$('.keylinks').forEach((sp) => sp.replaceChildren(...sp.dataset.f.split(' ').filter((id) => T.has(id)).flatMap((id, i) => [i ? ' · ' : '', el('a', { href: '#/evidence/findings', class: 'small', title: T.get(id), onclick: () => setTimeout(() => { const e = $('#f-' + id); if (e) e.scrollIntoView({ behavior: 'smooth' }); }, 120), text: T.get(id).length > 64 ? T.get(id).slice(0, 62).replace(/\s\S*$/, '') + '…' : T.get(id) })])));
+  }
   /* ---------- annotated reading (text pages) ---------- */
   const COLNAME = { green: 'meaning known', lightgreen: 'kind known', yellow: 'a name, or a sealing mark', orange: 'probable only', red: 'unknown', grey: 'damaged' };
   function legendLine() {
