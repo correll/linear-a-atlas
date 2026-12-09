@@ -159,3 +159,7 @@
   a second script, and Linear A's 1.10x says nothing either way. The meaning-constrained test is the only usable one,
   and the Cypriot corpus has too few glossable terms to carry it. Eteocypriot remains a useful non-Greek control for
   sound-profile tests (vowel shares, word ends), which is the next G3 step.
+- 9 Dec (night), G3 step 2 (`co/cypriot_profiles.py`): vowel profiles on the Cypriot pair. Eteocypriot (a 0.33,
+  e 0.09) looks like Linear A (a 0.41, e 0.14); Greek Cypriot (a 0.25, e 0.25) like Linear B. Linear A is closer to
+  Eteocypriot than to Greek Cypriot in 98% of bootstraps (all syllables) and 86% (word ends). The profile measure
+  passes the known-pair control; kinship is not implied (Linear A's missing o is not Eteocypriot's). Finding cypriotbed.

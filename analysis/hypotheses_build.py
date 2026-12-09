@@ -105,6 +105,7 @@ E = [  # id, title, finding id, status
  ("E_signsites", "Complex and Linear A-only signs stay at one site (0.44 vs 0.26), as Linear B's ligatured logograms do; the shared core is Crete-wide", "signsites"),
  ("E_spread", "Formula and account terms are Crete-wide, names stay local (1.2 sites vs 2.4)", "wordspread"),
  ("E_affix9", "-TI, -TE, -JA, A-, I- pair up beyond chance; JA- only in the formula", "affixes9"),
+ ("E_cyp", "On the Greek / Eteocypriot control pair, vowel profiles separate the languages; Linear A sits with the non-Greek side (98% of bootstraps)", "cypriotbed"),
 ]
 L = [  # from, to, relation, weight
  ("E_topo", "H1", "supports", 2), ("E_ab", "H1", "supports", 2), ("E_init", "H1", "supports", 2),
@@ -125,7 +126,7 @@ L = [  # from, to, relation, weight
  ("E_slot", "H30", "undermines", 1), ("E_names", "H4", "supports", 1), ("E_lmB", "H3", "undermines", 1), ("E_econ", "H21", "supports", 2), ("E_dr", "H32", "supports", 1), ("E_bench", "H29", "supports", 1), ("E_goodslex", "H15", "supports", 1), ("E_bench", "H8", "supports", 1), ("E_bench", "H27", "undermines", 1), ("E_marks", "H9", "supports", 1), ("E_kirol", "H12", "supports", 1), ("E_kirol", "H11", "supports", 1), ("H32", "H1", "requires", 1), ("E_rings", "H20", "supports", 1), ("E_rings", "H9", "supports", 1), ("E_ration", "H31", "supports", 2), ("E_ration", "H13", "supports", 1), ("E_ration", "H14", "supports", 1), ("H31", "H11", "requires", 1), ("H30", "H7", "requires", 1), ("E_loan", "H29", "supports", 1), ("E_loan", "H15", "supports", 1), ("H29", "H15", "contradicts", 1), ("H29", "H1", "requires", 1),
  ("E_discD", "H17", "supports", 1), ("E_chD", "H28", "undermines", 1), ("H28", "H2", "requires", 1), ("E_discD", "H1", "supports", 1),
  ("E_onelang", "H2", "supports", 2), ("E_onelang", "H3", "undermines", 1),
- ("E_signsites", "H21", "supports", 1), ("E_signsites", "H3", "undermines", 1), ("E_signsites", "H2", "supports", 1), ("E_spread", "H2", "supports", 1), ("E_affix9", "H19", "supports", 1),
+ ("E_signsites", "H21", "supports", 1), ("E_signsites", "H3", "undermines", 1), ("E_signsites", "H2", "supports", 1), ("E_spread", "H2", "supports", 1), ("E_affix9", "H19", "supports", 1), ("E_cyp", "H4", "supports", 1),
  ("E_roles2", "H15", "supports", 1), ("E_roles2", "H25", "supports", 1), ("E_roles2", "H11", "supports", 1),
  ("E_decay", "H22", "undermines", 1), ("E_decay", "H21", "supports", 1), ("E_decay", "H3", "undermines", 1), ("H27", "H1", "requires", 1),
  # dependencies between hypotheses: X requires Y

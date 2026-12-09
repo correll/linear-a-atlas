@@ -646,6 +646,12 @@
 "finding": "affixes9"
 },
 {
+"id": "E_cyp",
+"type": "evidence",
+"title": "On the Greek / Eteocypriot control pair, vowel profiles separate the languages; Linear A sits with the non-Greek side (98% of bootstraps)",
+"finding": "cypriotbed"
+},
+{
 "id": "T1",
 "type": "future",
 "title": "A bilingual text (Linear A with Egyptian, Akkadian or Greek)",
@@ -1388,6 +1394,12 @@
 {
 "source": "E_affix9",
 "target": "H19",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_cyp",
+"target": "H4",
 "rel": "supports",
 "w": 1
 },

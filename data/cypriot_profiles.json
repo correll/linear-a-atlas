@@ -1,0 +1,92 @@
+{
+ "profiles": {
+  "Greek Cypriot": {
+   "all": [
+    0.249,
+    0.247,
+    0.203,
+    0.246,
+    0.055
+   ],
+   "final": [
+    0.078,
+    0.532,
+    0.13,
+    0.195,
+    0.065
+   ],
+   "word_types": 154
+  },
+  "Eteocypriot": {
+   "all": [
+    0.33,
+    0.094,
+    0.223,
+    0.248,
+    0.104
+   ],
+   "final": [
+    0.217,
+    0.075,
+    0.33,
+    0.292,
+    0.085
+   ],
+   "word_types": 106
+  },
+  "Linear B": {
+   "all": [
+    0.268,
+    0.227,
+    0.154,
+    0.275,
+    0.076
+   ],
+   "final": [
+    0.232,
+    0.177,
+    0.063,
+    0.479,
+    0.049
+   ],
+   "word_types": 2872
+  },
+  "Linear A": {
+   "all": [
+    0.411,
+    0.143,
+    0.246,
+    0.031,
+    0.169
+   ],
+   "final": [
+    0.363,
+    0.224,
+    0.231,
+    0.032,
+    0.149
+   ],
+   "word_types": 782
+  }
+ },
+ "distance_to_linear_a": {
+  "all": {
+   "Greek Cypriot": 0.1165,
+   "Eteocypriot": 0.0822,
+   "Linear B": 0.1193
+  },
+  "final": {
+   "Greek Cypriot": 0.1881,
+   "Eteocypriot": 0.1408,
+   "Linear B": 0.2376
+  }
+ },
+ "distance_greek_vs_eteo": {
+  "all": 0.0356,
+  "final": 0.2048
+ },
+ "bootstrap_linear_a_closer_to_eteocypriot": {
+  "all": 0.976,
+  "final": 0.855
+ }
+}

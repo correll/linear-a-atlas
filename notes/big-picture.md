@@ -29,18 +29,19 @@ Every permutation test uses 10,000 draws (`data/perm10k.json`).
 | Edition cross-check (9 Dec) | every object annotated green→red; 1,594 of 1,722 checked against Younger's 2024 edition, SigLA or by hand (12 of them known only from SigLA, annotated 9 Dec); four totals, 29 '*304/*308 = oil' labels and the MA+RU monogram corrected | annotations.html, data/corpus_corrections.json |
 | Language priors with fine fields (9 Dec) | 27 terms with published meanings and Linear B fine fields: no language beats shuffled (Greek 5 vs 3.5, Akkadian 4 vs 2.6; Hittite, eDiAna Anatolian, Melchert's Cuneiform Luvian, Hurrian, Etruscan, Elamite 0). Power about 40%: no signal at this size | data/language_fine.json |
 | Archaeology per site (9 Dec) | 33 findspots described (buildings, uninscribed finds, production, cult). Excavated production does not predict the goods a site's tablets record (p 0.83): the tablets track what passed through an office. Outside the archives Linear A sits on sanctuary offerings and on traded objects | data/site_context.json, site_goods_test.json; `notes/minoan-life-by-site.md` |
+| Second test bed, G3 (9 Dec) | the Cypriot syllabary holds Greek (Marion, Kurion) and non-Greek Eteocypriot (Amathus): vowel profiles separate them and put Linear A with Eteocypriot (98% of bootstraps); form matching against a Greek lexicon barely separates them (1.23x vs 1.17x) and stays excluded | data/cypriot_bed.json, cypriot_profiles.json |
 | New finds (9 Dec) | KN Zg 57/58 (ivory ring and handle, Knossos, 2024 overview): the handle's run of six fraction signs is the only direct evidence for fraction order (our totals cannot fix fraction values); PK Za 27/28 libation tables; THE 7–12 from SigLA | `notes/recent-finds.md`, data/kn_zg57_58.json |
 | Literature check (8 Dec) | all findings labelled: 7 published (replicated), 27 partly published (our test new), 34 unpublished | `notes/2026-12-08-literature-check.md` |
 
 ### All hypotheses
 
 <!-- AUTO -->
-Generated from the data files: 78 findings (34 hold, 33 open, 8 against, 3 corrections); 173 p-values in the ledger, 108 survive Benjamini–Hochberg at 5%.
+Generated from the data files: 79 findings (35 hold, 33 open, 8 against, 3 corrections); 176 p-values in the ledger, 108 survive Benjamini–Hochberg at 5%.
 
 | Hypothesis | Support : against (weighted links) |
 |---|---|
 | H1 Linear B sound values (mostly) hold for Linear A | 12 : 1 |
-| H4 The language is not Greek | 7 : 0 |
+| H4 The language is not Greek | 8 : 0 |
 | H2 One language across Minoan Crete | 7 : 1 |
 | H21 Conventions are set by the settlement | 8 : 2 |
 | H9 Seals stood for offices with fixed procedures | 6 : 0 |

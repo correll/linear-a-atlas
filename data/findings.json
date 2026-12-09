@@ -3654,5 +3654,45 @@
    "ours": "Applying the comparison to this corpus.",
    "checked": "2026-12-09"
   }
+ },
+ {
+  "id": "cypriotbed",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Second test bed: on the Greek / Eteocypriot pair in the Cypriot syllabary, vowel profiles separate the languages and put Linear A with the non-Greek side",
+  "claim": "pyaegean's Cypriot corpus (IG XV 1) holds Greek inscriptions (Marion, Kurion; 154 word types) and non-Greek Eteocypriot ones (Amathus; 106) in one syllabary. Vowel shares by word type: Eteocypriot is a-rich and e-poor (a 0.33, e 0.09) like Linear A (a 0.41, e 0.14), while Greek Cypriot is not (a 0.25, e 0.25). Linear A is closer to Eteocypriot than to Greek Cypriot in 98% of bootstrap resamples on all syllables and 86% on word-final syllables. Form matching against a Greek lexicon, by contrast, barely separates the pair (1.23x vs 1.17x over shuffled syllables).",
+  "numbers": [
+   {
+    "label": "Jensen-Shannon distance, all syllables",
+    "observed": "Linear A to Eteocypriot 0.082, to Greek Cypriot 0.117, to Linear B 0.119",
+    "control": "bootstrap: closer to Eteocypriot in 976 of 1,000",
+    "kind": "bootstrap"
+   },
+   {
+    "label": "Jensen-Shannon distance, word-final syllables",
+    "observed": "0.141 vs 0.188 (Linear B 0.238)",
+    "control": "bootstrap 855 of 1,000",
+    "kind": "bootstrap"
+   },
+   {
+    "label": "Greek-lexicon form matches over shuffled syllables",
+    "observed": "Greek Cypriot 1.23x (p 0.05), Eteocypriot 1.17x (p 0.14), Linear A 1.10x (p 0.24)",
+    "control": "1,000 shuffles, 106 types each",
+    "kind": "permutation"
+   }
+  ],
+  "detail": "This is the known-language control the plan asked for (gate G3): a measure used to call Linear A 'not Greek' should separate a Greek from a non-Greek text in the same kind of syllabary, and the vowel profile does. It does not show kinship: the earlier name-profile test put Linear A about equally close to many non-Greek languages, and Linear A's rarity of o is not shared by Eteocypriot (o 0.25). Form matching stays excluded as a language test.",
+  "caveat": "Small corpora (106-154 word types). Cypriot spelling writes final consonants with a dead e (-se, -ne), which inflates Greek Cypriot final e; the all-syllable profile is less affected. Eteocypriot itself is undeciphered, so 'non-Greek' is its only known property.",
+  "data": [
+   "cypriot_bed",
+   "cypriot_profiles"
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "Eteocypriot as non-Greek and its possible links to the Cypro-Minoan script tradition are discussed by Steele (2013, A Linguistic History of Ancient Cyprus) and others; vowel statistics of Linear A by Packard (1974).",
+   "ours": "Using the Greek/Eteocypriot pair as a control for Linear A language measures.",
+   "checked": "2026-12-09"
+  }
  }
 ]
