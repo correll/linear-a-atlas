@@ -224,3 +224,22 @@ for q in (0.3, 0.4, 0.5, 0.6, 0.7):
     ub[str(q)] = dict(mean_kappa=round(float(np.mean(vals)), 3), share_at_or_below_HT=round(float(np.mean(np.array(vals) <= htk)), 3))
 res["upper_bound_HT"] = dict(HT_kappa=round(htk, 3), knossos_degraded=ub); print("upper bound", res["upper_bound_HT"])
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# robustness: each script's own commodity signs (no mapping between the scripts)
+def raw(x):
+    h = re.sub(r"[\[\]:;].*$", "", x.split("+")[0])
+    return h if (len(h) >= 3 and h.isupper() and h.isalpha()) or h.startswith("*") else None
+def raw_tabs(corpus, keep, hand):
+    T = collections.defaultdict(lambda: [None, set(), set()])
+    for d in aegean.load(corpus):
+        if not keep(d) or not hand(d): continue
+        k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); t = T[k]; t[0] = hand(d)
+        t[2] |= {raw(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+    return [tuple(v) for v in T.values() if v[2]]
+RHT = raw_tabs("lineara", lambda d: d.id.startswith("HT") and tab_kind(d), lambda d: d.meta.scribe)
+rk = kappa_goods(RHT); rr = dict(HT=round(rk, 3), tablets=len(RHT))
+for lb in ("KN", "PY"):
+    TB = raw_tabs("damos", lambda d, lb=lb: d.id.startswith(lb), lambda d: d.meta.scribe.replace("?", "").strip() or None)
+    vals = [kappa_goods(matched(TB, profile(RHT)), 8) for _ in range(60)]
+    rr[lb] = dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= rk)), 4))
+res["raw_logograms_HT"] = rr; print("raw", rr)
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
