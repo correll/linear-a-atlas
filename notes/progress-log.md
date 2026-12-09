@@ -268,3 +268,8 @@
 - 07:48Z: answerability per archive: grammar 0.85 (KN) / 1.0 (PY), classes 1.0 / 0.6 at 1x. Kind mix of the keys is
   alike (persons 69% / 65%); Pylos draws hold fewer labelled words (~135 vs ~160). Caveat recorded: Linear A's
   word classes rest on 19 literature-free anchors plus Linear B tables (LOO p 0.37 on Linear A alone).
+- 08:00Z: considered growing Linear A's literature-free anchors from the corpus itself. Not done: list-heading or
+  position-based anchors would be circular (the word-class model uses the same usage features), the accounts'
+  arithmetic singles out only KU-RO (meaningsearch step 3), and further Linear B name matches beyond exact and Greek
+  -o/-a forms are near chance (greekadaptation: -e 10 vs 4.9). The caveat stays; more anchors need new evidence
+  (a bilingual, or new accounts whose sums fix further terms).
