@@ -37,11 +37,15 @@ No literature-derived findings in the paper.
   departments (kappa 0.06 / 0.03 / -0.11 vs Knossos 0.5-0.75, Pylos 0.55-0.59, Thebes 0.94-0.99, all matched to the
   Minoan hand profile; single-commodity tablets same; ~75% attribution noise needed); HT hands share people like
   Knossos hands (+0.05 vs +0.03) but not terms (+0.06 vs +0.47) -> person-centred vs commodity-centred administration.
-  Single-office controls (PY Room 8 0.35, KN I3 0.46) hold; seal vs mark family at HT kappa 0.76 (specialists = seal-holders).
+  Caveat (05:45Z): KH and ZA (2-6 hands) are NOT distinguishable from a single Mycenaean office led by a generalist
+  chief scribe (PY Room 8 matched to KH 0.02); HT (15 hands) is the decisive case. Single-office controls at HT's
+  profile (PY Room 8 0.35, KN I3 0.47) hold; seal vs mark family at HT kappa 0.76 (specialists = seal-holders).
   Figure: paper/fig_spec.py. Polity power: only shared words carry state signal (AUC 0.64); signs and goods are
   script/economy-wide and dilute it -> integration must be weighted by known-answer calibration, not equal.
 - Paper v3 draft (paper/science-v3.tex/.pdf, 8 pp; v2 kept): answerability map (paper/fig_answer.pdf, incl.
   'departments' detectable from 1/4 of Linear A's text), specialisation + seal-holders (fig_spec), grammar (fig2).
+  Table S1 (paper/table_spec.py) and number checker (paper/check_v3.py, 16/16) generated from data; refs
+  Palaima 1987/1990 and Tomas 2001 verified and credited.
   Awaiting the owner's go on the storyline (notes/paper-v3-outline.md) and on whether the grammar counts as
   literature-derived. Names-in-Greek-dress and Hattic discussion dropped from v3 (literature-derived).
 Candidate frame: an **answerability map** — for each question about the Minoans (language family, word classes,
