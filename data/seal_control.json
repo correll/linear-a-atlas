@@ -1,0 +1,156 @@
+{
+ "n_HT": 838,
+ "seals_HT": 56,
+ "n_TH": 59,
+ "seals_TH": 25,
+ "HT_mark": {
+  "objects": 838,
+  "seals": 56,
+  "seal_all": {
+   "kappa": 0.188,
+   "p": 0.0001
+  },
+  "both": {
+   "objects": 362,
+   "seals": 29,
+   "scribes": 51,
+   "seal": 0.197,
+   "seal_p": 0.0001,
+   "scribe": 0.999,
+   "scribe_p": 0.0001,
+   "gap": -0.801
+  }
+ },
+ "HT_family": {
+  "objects": 831,
+  "seals": 56,
+  "seal_all": {
+   "kappa": 0.569,
+   "p": 0.0001
+  },
+  "both": {
+   "objects": 362,
+   "seals": 29,
+   "scribes": 51,
+   "seal": 0.461,
+   "seal_p": 0.0001,
+   "scribe": 0.999,
+   "scribe_p": 0.0001,
+   "gap": -0.538
+  }
+ },
+ "TH_word": {
+  "objects": 34,
+  "seals": 15,
+  "seal_all": {
+   "kappa": 0.205,
+   "p": 0.0001
+  },
+  "both": {
+   "objects": 21,
+   "seals": 8,
+   "scribes": 8,
+   "seal": 0.305,
+   "seal_p": 0.0001,
+   "scribe": 0.303,
+   "scribe_p": 0.0001,
+   "gap": 0.002
+  }
+ },
+ "TH_goods": {
+  "objects": 50,
+  "seals": 22,
+  "seal_all": {
+   "kappa": 0.196,
+   "p": 0.0077
+  },
+  "both": {
+   "objects": 28,
+   "seals": 10,
+   "scribes": 10,
+   "seal": 0.347,
+   "seal_p": 0.0038,
+   "scribe": 0.351,
+   "scribe_p": 0.0049,
+   "gap": -0.004
+  }
+ },
+ "HT_seals_at_TH_word_profile": {
+  "seal_profile": [
+   6,
+   5,
+   4,
+   3,
+   3,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "mark": {
+   "draws": 2000,
+   "mean": 0.433,
+   "p5": 0.166,
+   "p95": 0.73,
+   "share_HT_at_or_below_TH": 0.091
+  },
+  "fam": {
+   "draws": 2000,
+   "mean": 0.841,
+   "p5": 0.557,
+   "p95": 1.0,
+   "share_HT_at_or_below_TH": 0.0005
+  }
+ },
+ "HT_seals_at_TH_goods_profile": {
+  "seal_profile": [
+   7,
+   5,
+   5,
+   4,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "mark": {
+   "draws": 2000,
+   "mean": 0.455,
+   "p5": 0.222,
+   "p95": 0.714,
+   "share_HT_at_or_below_TH": 0.029
+  },
+  "fam": {
+   "draws": 2000,
+   "mean": 0.848,
+   "p5": 0.627,
+   "p95": 1.0,
+   "share_HT_at_or_below_TH": 0.0
+  }
+ },
+ "HT_nodule_hands": {
+  "hands": 51,
+  "hands_with_one_mark": 44,
+  "seals_per_hand_max": 10
+ }
+}

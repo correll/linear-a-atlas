@@ -1,0 +1,17 @@
+[
+ {
+  "id": "sealcontrol",
+  "area": "Places and administration",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Minoan seals are tied to what is written on their nodules more than Mycenaean seals at Thebes; the nodule scribes cannot settle seal against scribe",
+  "claim": "Thebes, Odos Oidipodos (TH Wu) is the one Linear B deposit in our data whose nodules record the seal (letters A-Z in the edition), the scribe and what was written (a livestock logogram and words). Seal agreement there is real but modest: kappa 0.20 for the goods (p 0.008, 10,000 shuffles) and 0.21 for the words (p 0.0001). Haghia Triada seals drawn to Thebes's exact seal profile agree with the exact mark on their nodules at kappa 0.45 on average (5-95%: 0.22-0.71); Thebes's goods value lies at or below 3% of those draws and its word value at or below 9%. On Thebes nodules carrying both, seal and scribe predict the goods equally (0.35 and 0.35) and the words equally (0.31 and 0.30): there is no seal-over-scribe gap in the Mycenaean deposit. The same gap cannot be measured on Haghia Triada nodules, because 44 of the 51 hands identified there wrote a single mark (scribe -> mark kappa 1.00), so that hands and marks are not independent; the earlier wording that the mark family follows the seal 'not the scribe' is withdrawn. The Minoan contrast therefore rests on two separate observations against Mycenaean controls: tablet scribes far below Mycenaean scribes (0.06 against 0.54-0.71), and seals above the Thebes seals.",
+  "numbers": [
+   {"label": "Thebes seal -> goods", "observed": "kappa 0.20 (50 nodules, 22 seals)", "control": "p 0.008 (10,000 seal shuffles)", "kind": "permutation"},
+   {"label": "HT seals at Thebes seal profile -> exact mark", "observed": "mean kappa 0.45 (0.22-0.71)", "control": "Thebes goods 0.20 at or below 2.9% of 2,000 draws; Thebes words 0.21 at or below 9.1%", "kind": "matched"},
+   {"label": "Thebes seal vs scribe on the same nodules", "observed": "goods 0.35 vs 0.35; words 0.31 vs 0.30", "control": "gap 0.00", "kind": "same objects"},
+   {"label": "HT nodule hands", "observed": "44 of 51 wrote one mark", "control": "scribe -> mark kappa 1.00: not interpretable", "kind": "diagnostic"}
+  ],
+  "sources": ["data/seal_control.json", "analysis/net/seal_control.py", "data/objects.json"]
+ }
+]

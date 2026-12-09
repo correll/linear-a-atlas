@@ -2,9 +2,14 @@
 import json, os, re
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"); J = lambda f: json.load(open(os.path.join(R, f + ".json")))
 T = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "science-v3.tex")).read()
-S, A, C = J("specialisation"), J("answerability")["questions"], J("channel_ablation"); AM = J("affix_matched"); GM = J("grammar_matched")
+S, A, C = J("specialisation"), J("answerability")["questions"], J("channel_ablation"); AM = J("affix_matched"); GM = J("grammar_matched"); SC = J("seal_control")
 def f2(x): return f"{x:.2f}".replace("-", "$-") if x < 0 else f"{x:.2f}"
 checks = {
+ "Thebes seal->goods 0.20": abs(SC["TH_goods"]["seal_all"]["kappa"] - 0.20) < 0.01 and "$\\kappa=0.20$" in T,
+ "Thebes seal=scribe 0.35": round(SC["TH_goods"]["both"]["seal"], 2) == 0.35 and round(SC["TH_goods"]["both"]["scribe"], 2) == 0.35,
+ "HT seals at Thebes profile 0.45": abs(SC["HT_seals_at_TH_goods_profile"]["mark"]["mean"] - 0.45) < 0.01 and "0.22--0.71" in T,
+ "Thebes below 97%": SC["HT_seals_at_TH_goods_profile"]["mark"]["share_HT_at_or_below_TH"] <= 0.03,
+ "44 of 51 hands": SC["HT_nodule_hands"]["hands_with_one_mark"] == 44 and SC["HT_nodule_hands"]["hands"] == 51,
  "HT kappa 0.06": round(S["HT"]["goods_kappa_one_class_per_tablet"]["minoan"], 2) == 0.06 or round(S["HT"]["goods_kappa_one_class_per_tablet"]["minoan"], 2) == 0.07,
  "numbers in text": all(f"{v:.2f}" in T for v in (S["HT"]["goods_kappa_one_class_per_tablet"]["KN"]["mean"], S["HT"]["goods_kappa_one_class_per_tablet"]["PY"]["mean"], S["single_commodity_tablets"]["HT"]["minoan"])),
  "KH 0.03": abs(S["KH"]["goods_kappa_one_class_per_tablet"]["minoan"] - 0.03) < 0.01,
