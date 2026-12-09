@@ -109,4 +109,72 @@ for q in (0, .25, .5, .75, .9, 1.0):
     kn[str(q)] = round(float(np.mean(vals)), 3)
 res["knossos_attribution_noise_vs_HT"] = dict(HT_excess=round(ht_ex, 3), knossos_excess_by_share_reassigned=noise, HT_goods_kappa=round(kappa_goods(LA["HT"]), 3), knossos_goods_kappa_by_share_reassigned=kn)
 print(res["knossos_attribution_noise_vs_HT"])
-json.dump(res, open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# single-commodity tablets only
+sc = {}
+for la in ("HT", "KH"):
+    T = [t for t in LA[la] if len(t[2]) == 1]; hc = collections.Counter(t[0] for t in T); T = [t for t in T if hc[t[0]] >= 2]
+    kg = kappa_goods(T, 5); row = dict(tablets=len(T), hands=len({t[0] for t in T}), minoan=round(kg, 3))
+    for lb in ("KN", "PY"):
+        TB = [t for t in LB[lb] if len(t[2]) == 1]; vals = []
+        for _ in range(100):
+            M = matched(TB, profile(T))
+            if M is None: break
+            vals.append(kappa_goods(M, 3))
+        if vals: row[lb] = dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= kg)), 4))
+    sc[la] = row
+res["single_commodity_tablets"] = sc; print("single", sc)
+# rooms (findspots): hand-room and room-commodity agreement, Haghia Triada vs Knossos findspots matched in size
+def rooms(corpus, pre, tabonly):
+    T = collections.defaultdict(lambda: [None, None, set()])
+    for d in aegean.load(corpus):
+        if not d.id.startswith(pre) or (tabonly and not tab_kind(d)) or not d.meta.findspot: continue
+        fs = d.meta.findspot if corpus == "lineara" else d.meta.findspot.split(",")[-1].strip().split(":")[0]
+        if not fs: continue
+        k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); t = T[k]; t[0] = fs
+        t[1] = (d.meta.scribe or "").replace("?", "").strip() or t[1]; t[2] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+    return list(T.values())
+def kap_pairs(items):
+    same, diff = [], []
+    for (a1, b1), (a2, b2) in itertools.combinations(items, 2): (same if a1 == a2 else diff).append(b1 == b2)
+    pd = np.mean(diff); return (np.mean(same) - pd) / (1 - pd)
+RH, RK = rooms("lineara", "HT", True), rooms("damos", "KN", False)
+hr = [(t[1], t[0]) for t in RH if t[1]]; prof_hr = sorted(collections.Counter(h for h, _ in hr).values(), reverse=True)
+byh = collections.defaultdict(list)
+for t in RK:
+    if t[1]: byh[t[1]].append((t[1], t[0]))
+vals = []
+for _ in range(200):
+    used = set(); M = []
+    for k in prof_hr:
+        c = [h for h, v in byh.items() if len(v) >= k and h not in used]; h = rng.choice(c); used.add(h); M += rng.sample(byh[h], k)
+    vals.append(kap_pairs(M))
+rc = [(t[0], None, t[2]) for t in RH if t[2]]; rc_k = kappa_goods(rc)
+byr = collections.defaultdict(list)
+for t in RK:
+    if t[2]: byr[t[0]].append((t[0], None, t[2]))
+prof_rc = sorted(collections.Counter(t[0] for t in rc).values(), reverse=True); v2 = []
+for _ in range(100):
+    used = set(); M = []
+    for k in prof_rc:
+        c = [h for h, v in byr.items() if len(v) >= k and h not in used]; h = rng.choice(c); used.add(h); M += rng.sample(byr[h], k)
+    v2.append(kappa_goods(M, 10))
+res["rooms_HT"] = dict(hand_room=dict(minoan=round(kap_pairs(hr), 3), KN=summarise(vals)), room_commodity=dict(minoan=round(rc_k, 3), KN=dict(summarise(v2), share_at_or_below_minoan=round(float(np.mean(np.array(v2) <= rc_k)), 4))))
+print("rooms", res["rooms_HT"])
+# names vs terms shared by same-hand tablets (Linear A kinds from the evidence store; Linear B from the key)
+sys.path.insert(0, ROOT + "/analysis"); from lb_gold import GOLD; from lb_gold_series import SERIES_GOLD
+KB = {**SERIES_GOLD, **GOLD}; KA = {w: v.get("kind") for w, v in json.load(open(ROOT + "/data/evidence.json"))["ledger"].items()}
+def exc(T, K, kinds):
+    same, diff = [], []
+    for a, b in itertools.combinations(T, 2):
+        A = {w for w in a[1] if K.get(w) in kinds}; B = {w for w in b[1] if K.get(w) in kinds}
+        if A and B: (same if a[0] == b[0] else diff).append(bool(A & B))
+    return (np.mean(same) - np.mean(diff)) if same and diff else np.nan
+nt = {}
+for name, ka, kb in (("names", ("person", "name"), ("person",)), ("terms", ("transaction", "place", "religious", "other"), ("transaction", "place", "qualifier", "function", "title", "goods", "religious"))):
+    e = exc(LA["HT"], KA, ka); vals = []
+    for _ in range(200):
+        v = exc(matched(LB["KN"], profile(LA["HT"])), KB, kb)
+        if v == v: vals.append(v)
+    nt[name] = dict(HT=round(float(e), 3), KN=dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= e)), 4)))
+res["names_vs_terms_HT"] = nt; print("names/terms", nt)
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)

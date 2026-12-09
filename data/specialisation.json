@@ -71,23 +71,23 @@
     "excess": {
      "mean": 0.096,
      "p5": 0.013,
-     "p95": 0.21
+     "p95": 0.219
     },
     "ratio": {
-     "mean": 41.674,
-     "p5": 10.338,
-     "p95": 95.486
+     "mean": 41.468,
+     "p5": 10.327,
+     "p95": 95.522
     },
-    "share_at_or_below_minoan": 0.39
+    "share_at_or_below_minoan": 0.395
    },
    "PY": {
     "excess": {
      "mean": 0.135,
      "p5": 0.044,
-     "p95": 0.294
+     "p95": 0.3
     },
     "ratio": {
-     "mean": 14.508,
+     "mean": 14.465,
      "p5": 4.557,
      "p95": 30.702
     },
@@ -229,9 +229,9 @@
      "p95": 0.376
     },
     "ratio": {
-     "mean": 11.147,
-     "p5": 0.961,
-     "p95": 38.774
+     "mean": 11.094,
+     "p5": 0.962,
+     "p95": 38.565
     },
     "share_at_or_below_minoan": 0.06
    },
@@ -242,7 +242,7 @@
      "p95": 0.145
     },
     "ratio": {
-     "mean": 14.094,
+     "mean": 14.098,
      "p5": 3.607,
      "p95": 27.028
     },
@@ -386,12 +386,12 @@
     "excess": {
      "mean": 0.013,
      "p5": 0.0,
-     "p95": 0.097
+     "p95": 0.1
     },
     "ratio": {
-     "mean": 6.757,
-     "p5": 2.543,
-     "p95": 13.651
+     "mean": 8.671,
+     "p5": 3.117,
+     "p95": 14.225
     },
     "share_at_or_below_minoan": 0.865
    },
@@ -402,7 +402,7 @@
      "p95": 0.2
     },
     "ratio": {
-     "mean": 6.436,
+     "mean": 6.393,
      "p5": 1.511,
      "p95": 12.236
     },
@@ -415,11 +415,11 @@
      "p95": 0.2
     },
     "ratio": {
-     "mean": 5.825,
-     "p5": 0.41,
+     "mean": 6.458,
+     "p5": 1.231,
      "p95": 13.312
     },
-    "share_at_or_below_minoan": 0.825
+    "share_at_or_below_minoan": 0.82
    }
   },
   "goods": {
@@ -508,6 +508,81 @@
    "0.75": 0.06,
    "0.9": 0.031,
    "1.0": 0.004
+  }
+ },
+ "single_commodity_tablets": {
+  "HT": {
+   "tablets": 20,
+   "hands": 7,
+   "minoan": 0.115,
+   "KN": {
+    "mean": 0.762,
+    "p5": 0.47,
+    "p95": 1.0,
+    "share_at_or_below_minoan": 0.0
+   },
+   "PY": {
+    "mean": 0.654,
+    "p5": 0.323,
+    "p95": 0.947,
+    "share_at_or_below_minoan": 0.0
+   }
+  },
+  "KH": {
+   "tablets": 14,
+   "hands": 2,
+   "minoan": -0.116,
+   "KN": {
+    "mean": 0.597,
+    "p5": -0.129,
+    "p95": 1.0,
+    "share_at_or_below_minoan": 0.07
+   },
+   "PY": {
+    "mean": 0.501,
+    "p5": -0.143,
+    "p95": 1.0,
+    "share_at_or_below_minoan": 0.07
+   }
+  }
+ },
+ "rooms_HT": {
+  "hand_room": {
+   "minoan": 0.226,
+   "KN": {
+    "mean": 0.757,
+    "p5": 0.588,
+    "p95": 0.923
+   }
+  },
+  "room_commodity": {
+   "minoan": -0.008,
+   "KN": {
+    "mean": 0.382,
+    "p5": 0.078,
+    "p95": 0.917,
+    "share_at_or_below_minoan": 0.0
+   }
+  }
+ },
+ "names_vs_terms_HT": {
+  "names": {
+   "HT": 0.053,
+   "KN": {
+    "mean": 0.028,
+    "p5": -0.059,
+    "p95": 0.133,
+    "share_at_or_below_minoan": 0.9435
+   }
+  },
+  "terms": {
+   "HT": 0.064,
+   "KN": {
+    "mean": 0.438,
+    "p5": 0.176,
+    "p95": 0.716,
+    "share_at_or_below_minoan": 0.01
+   }
   }
  }
 }
