@@ -1,0 +1,829 @@
+[
+ {
+  "id": "notgreek",
+  "topic": "language",
+  "claim": "The language of Linear A is not Greek.",
+  "sources": [
+   "Ventris and Chadwick 1956/1973",
+   "Davis 2026, hyps 28-29, 33, 46"
+  ],
+  "status": "accepted",
+  "ours": [
+   "grammarrobust",
+   "endingspread",
+   "values"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "onelanguage",
+  "topic": "language",
+  "claim": "One language (a koine at least for accounts and cult) is written across Crete, with regional spelling.",
+  "sources": [
+   "Davis 2026, hyp 31 and ch. 2",
+   "Salgarella 2024"
+  ],
+  "status": "supported",
+  "ours": [
+   "onelanguage",
+   "wordspread"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "isolate",
+  "topic": "language",
+  "claim": "Minoan has no known relatives; it was probably native to Crete, developed there over millennia and absorbed loans.",
+  "sources": [
+   "Chadwick 1975",
+   "Duhoux 1998",
+   "Davis 2026, ch. 2",
+   "Salgarella 2024"
+  ],
+  "status": "supported",
+  "ours": [
+   "candidatelanguage",
+   "langnull9"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "agglutinative",
+  "topic": "language",
+  "claim": "Minoan was agglutinative, with many prefixes as well as suffixes.",
+  "sources": [
+   "Duhoux 1978",
+   "Davis 2014",
+   "Davis 2026, ch. 2 and hyp 23"
+  ],
+  "status": "supported",
+  "ours": [
+   "affixinventory",
+   "affixes9",
+   "morph",
+   "grammarrobust"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "notIEnotAA",
+  "topic": "language",
+  "claim": "Because it prefixes and suffixes agglutinatively, Minoan is unlikely to be Indo-European or Afroasiatic; an Afroasiatic language would show stem-internal vowel change in verbs, an Indo-European one many declensions and mostly suffixes.",
+  "sources": [
+   "Davis 2026, ch. 2, implications 7-8"
+  ],
+  "status": "supported",
+  "ours": [
+   "candidatelanguage"
+  ],
+  "rediscovered": false,
+  "testable_with_text": false,
+  "note": "Our root-and-pattern test of the Afroasiatic diagnostic failed its known-answer check (root_pattern.py)"
+ },
+ {
+  "id": "hattic",
+  "topic": "language",
+  "claim": "The only regional language of the same type (agglutinative, prefixing and suffixing) is Hattic of central Anatolia; Hurrian is agglutinative but only suffixing.",
+  "sources": [
+   "Davis 2026, ch. 2",
+   "Salgarella and Petrakis eds. 2026 (a contribution likens the prefixes to Hattic)"
+  ],
+  "status": "open",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": false,
+  "note": "No Hattic corpus usable by our method"
+ },
+ {
+  "id": "semitic",
+  "topic": "language",
+  "claim": "Linear A writes a Semitic language (West Semitic dialect; KU-NI-SU emmer, etc.).",
+  "sources": [
+   "Gordon 1957, 1966, 1969",
+   "Best 1972, 2001",
+   "Woudhuizen and Best 1989"
+  ],
+  "status": "contested",
+  "ours": [
+   "candidatelanguage",
+   "loanwords"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": "Hooker 1975 and Davis 2026 criticise it; our word-shape screen puts respelled Hebrew nearest but cannot single out a relative"
+ },
+ {
+  "id": "luwian",
+  "topic": "language",
+  "claim": "Minoan is Luwian or another Anatolian Indo-European language.",
+  "sources": [
+   "Palmer 1958",
+   "Brown 1992/93",
+   "Finkelberg"
+  ],
+  "status": "contested",
+  "ours": [
+   "langnull9",
+   "candidatelanguage"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "etruscan",
+  "topic": "language",
+  "claim": "Minoan is related to Etruscan (Tyrsenian).",
+  "sources": [
+   "Facchetti 2001, 2017 review"
+  ],
+  "status": "contested",
+  "ours": [
+   "candidatelanguage"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "hurrian",
+  "topic": "language",
+  "claim": "Minoan is related to Hurro-Urartian.",
+  "sources": [
+   "Monti 2002"
+  ],
+  "status": "contested",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": "No running Hurrian corpus in hand"
+ },
+ {
+  "id": "indoeuropean",
+  "topic": "language",
+  "claim": "Minoan is an archaic Indo-European language.",
+  "sources": [
+   "Witczak 2000",
+   "Witczak and Zawiasa 2002-3"
+  ],
+  "status": "contested",
+  "ours": [
+   "candidatelanguage"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "othermatches",
+  "topic": "language",
+  "claim": "Look-alike matching with Uralic, Proto-Celtic, Luwian and other lexicons gives candidate glosses.",
+  "sources": [
+   "Revesz 2017",
+   "Nepal and Perono Cacciafoco 2024"
+  ],
+  "status": "contested",
+  "ours": [
+   "langnull9",
+   "vocabbench"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "eteocretan",
+  "topic": "language",
+  "claim": "Eteocretan (Praisos, Dreros, 7th-3rd c. BCE) continues Minoan.",
+  "sources": [
+   "Duhoux 1982",
+   "Brown 1976",
+   "Guarducci IC III",
+   "Finkelberg 2002"
+  ],
+  "status": "supported",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": false,
+  "note": "Corpus of a few dozen words: too small for our word-shape method"
+ },
+ {
+  "id": "pregreek",
+  "topic": "language",
+  "claim": "Many pre-Greek words in Greek (weaving, plants, place names) come from Minoan.",
+  "sources": [
+   "Furnee 1972",
+   "Renfrew 1998",
+   "Beekes 2008, 2010"
+  ],
+  "status": "supported",
+  "ours": [
+   "knossosnames",
+   "greekadaptation"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "greeknames-o",
+  "topic": "language",
+  "claim": "Linear B adapts Minoan personal names by adding Greek -o; Linear A -u and -e may answer Greek -os.",
+  "sources": [
+   "Salgarella 2025 talk",
+   "Pierini 2025"
+  ],
+  "status": "supported",
+  "ours": [
+   "greekadaptation",
+   "nameendings"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "cm-different",
+  "topic": "language",
+  "claim": "Cypro-Minoan writes a different language from Linear A; Eteocypriot is the language of Cypro-Minoan.",
+  "sources": [
+   "Davis 2026, hyps 49-50"
+  ],
+  "status": "supported",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "ch-same",
+  "topic": "language",
+  "claim": "Cretan Hieroglyphic writes the same language as Linear A.",
+  "sources": [
+   "Davis 2026, hyp 39"
+  ],
+  "status": "supported",
+  "ours": [
+   "chdiscstructure",
+   "chdavis"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "disc-same",
+  "topic": "language",
+  "claim": "The Phaistos Disc writes the language of Linear A.",
+  "sources": [
+   "Davis 2026, hyp 35"
+  ],
+  "status": "contested",
+  "ours": [
+   "discdavis",
+   "discreadings"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "lbvalues",
+  "topic": "phonology",
+  "claim": "Signs shared with Linear B have roughly the same sound values in Linear A.",
+  "sources": [
+   "Ventris and Chadwick 1973",
+   "Salgarella 2024"
+  ],
+  "status": "accepted",
+  "ours": [
+   "values"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": "Steele and Meissner 2017 warn against projecting values back wholesale"
+ },
+ {
+  "id": "vowels3",
+  "topic": "phonology",
+  "claim": "Minoan had three basic vowels a, i, u; e and o are secondary, mostly in final and penultimate syllables near suffixes; Linear A had no full o-series.",
+  "sources": [
+   "Davis 2026, hyp 19",
+   "Salgarella 2020",
+   "Nagy 1963"
+  ],
+  "status": "supported",
+  "ours": [
+   "vowelposition"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "novoicing",
+  "topic": "phonology",
+  "claim": "Voiced and aspirated stops were not phonemic; the stop series are voicing-indifferent.",
+  "sources": [
+   "Davis 2026, hyps 1-4"
+  ],
+  "status": "supported",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": false,
+  "note": ""
+ },
+ {
+  "id": "d-fricative",
+  "topic": "phonology",
+  "claim": "Linear A d was a dental fricative, hence Greek d/l renderings.",
+  "sources": [
+   "Davis 2026, hyps 5-7"
+  ],
+  "status": "supported",
+  "ours": [
+   "alternations"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "z-affricate",
+  "topic": "phonology",
+  "claim": "Linear A z was an affricate near ch; Mycenaeans wrote it with z or k.",
+  "sources": [
+   "Davis 2026, hyps 9-13"
+  ],
+  "status": "supported",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": false,
+  "note": ""
+ },
+ {
+  "id": "liquids",
+  "topic": "phonology",
+  "claim": "The r-series covered both l and r.",
+  "sources": [
+   "Davis 2026, hyp 14"
+  ],
+  "status": "accepted",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": false,
+  "note": ""
+ },
+ {
+  "id": "u-reduction",
+  "topic": "phonology",
+  "claim": "u was reduced before labials (Linear B a).",
+  "sources": [
+   "Davis 2026, hyp 20"
+  ],
+  "status": "supported",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "clusters",
+  "topic": "spelling",
+  "claim": "Linear A spells consonant clusters by a hierarchy of orthographic strength, differently in central and eastern Crete.",
+  "sources": [
+   "Davis 2026, hyp 26"
+  ],
+  "status": "open",
+  "ours": [
+   "spellingconvention"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": "Davis calls it very tentative"
+ },
+ {
+  "id": "du-su",
+  "topic": "spelling",
+  "claim": "Linear A du became Cypriot su by acrophony.",
+  "sources": [
+   "Valerio 2009"
+  ],
+  "status": "open",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": false,
+  "note": ""
+ },
+ {
+  "id": "affix-list",
+  "topic": "morphology",
+  "claim": "Initial a-, i- and final -re, -ro, -te, -ti mark affixes; coronals n, r, s, t and e, o matter in suffixes.",
+  "sources": [
+   "Davis 2026, hyps 22-23",
+   "Duhoux 1978"
+  ],
+  "status": "supported",
+  "ours": [
+   "affixes9",
+   "affixinventory",
+   "vowelposition"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "te-ti",
+  "topic": "morphology",
+  "claim": "-te marks a genitive/ablative or toponymic adjective; -ti means 'from, of' (TU-RI-SI-TI from Tylissos).",
+  "sources": [
+   "Davis 2026, hyp 24",
+   "Salgarella 2024",
+   "Facchetti 1999 (locative -ti)"
+  ],
+  "status": "supported",
+  "ours": [
+   "affixes9"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "ja-prefix",
+  "topic": "morphology",
+  "claim": "JA- marks an object or locative case in the offering formula.",
+  "sources": [
+   "Salgarella 2024",
+   "Davis 2013"
+  ],
+  "status": "supported",
+  "ours": [
+   "affixes9",
+   "votiveinitials"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "vso",
+  "topic": "syntax",
+  "claim": "Minoan word order was verb-subject-object, from the libation formula.",
+  "sources": [
+   "Davis 2013, 2026 hyp 25"
+  ],
+  "status": "supported",
+  "ours": [
+   "formulaslots"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": "Our formula test cannot decide"
+ },
+ {
+  "id": "formula",
+  "topic": "religion",
+  "claim": "The libation formula is a fixed liturgy with variant spellings by site.",
+  "sources": [
+   "Duhoux 1992",
+   "Davis 2013, 2014",
+   "Thomas 2020"
+  ],
+  "status": "accepted",
+  "ours": [
+   "formula"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "a-feminine",
+  "topic": "morphology",
+  "claim": "Words ending in -A on HT lists may be women's names (-A feminine).",
+  "sources": [
+   "Godart 1984",
+   "Schoep 2002",
+   "Younger"
+  ],
+  "status": "open",
+  "ours": [
+   "nameendings"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "kuro",
+  "topic": "administration",
+  "claim": "KU-RO means total, PO-TO-KU-RO grand total, KI-RO deficit or owed; U-MI-NA-SI perhaps owed; A-DU assessment.",
+  "sources": [
+   "Bennett",
+   "Schoep 2002",
+   "Salgarella 2024"
+  ],
+  "status": "accepted",
+  "ours": [
+   "accounts",
+   "kiro"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "fractions",
+  "topic": "numbers",
+  "claim": "Fraction signs: J = 1/2, E = 1/4 (Bennett system) perform best; K perhaps 1/16; W only at Khania.",
+  "sources": [
+   "Bennett 1950",
+   "Schrijver 2014",
+   "Corazza, Ferrara and Montecchi 2020"
+  ],
+  "status": "supported",
+  "ours": [
+   "ht123",
+   "scribefractions"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "gra-land",
+  "topic": "administration",
+  "claim": "GRA with fractions may measure land, as in Linear B.",
+  "sources": [
+   "Schoep 2002"
+  ],
+  "status": "open",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "feast",
+  "topic": "administration",
+  "claim": "HT 114/121 may record contributions to a communal feast.",
+  "sources": [
+   "Salgarella 2024 summarising earlier work"
+  ],
+  "status": "open",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "mixedgoods",
+  "topic": "administration",
+  "claim": "Linear A tablets mix several commodities, unlike the specialised Linear B tablets; so they were likely written away from the storerooms.",
+  "sources": [
+   "Palaima 1987",
+   "Schoep 2002",
+   "Montecchi 2018"
+  ],
+  "status": "supported",
+  "ours": [
+   "specialisation",
+   "desktest"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": "Our matched test quantifies it"
+ },
+ {
+  "id": "roundels",
+  "topic": "administration",
+  "claim": "Roundels are receipts; the seal names a person, perhaps of high rank, and the way it is impressed may be personal.",
+  "sources": [
+   "Hallager 1996, CMS Beiheft"
+  ],
+  "status": "supported",
+  "ours": [
+   "roundels"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "nodules-perishable",
+  "topic": "administration",
+  "claim": "Hanging nodules hung from documents on perishable material, or from containers and goods.",
+  "sources": [
+   "Montecchi 2018"
+  ],
+  "status": "open",
+  "ours": [
+   "sealpractice"
+  ],
+  "rediscovered": false,
+  "testable_with_text": false,
+  "note": ""
+ },
+ {
+  "id": "ht-series",
+  "topic": "administration",
+  "claim": "The 147 HT tablets fall into Linear B-style series by commodity class.",
+  "sources": [
+   "Montecchi 2011"
+  ],
+  "status": "supported",
+  "ours": [
+   "siteeconomy"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "hands-uncertain",
+  "topic": "administration",
+  "claim": "Identifying scribes' and nodule makers' hands on HT roundels is uncertain.",
+  "sources": [
+   "Montecchi 2019"
+  ],
+  "status": "accepted",
+  "ours": [
+   "personslabeller",
+   "desktest"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": "Why our hand-free tests exist"
+ },
+ {
+  "id": "ht-centre",
+  "topic": "archaeology",
+  "claim": "Haghia Triada was an administrative centre, not a summer villa.",
+  "sources": [
+   "Tomas 2001"
+  ],
+  "status": "supported",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": false,
+  "note": ""
+ },
+ {
+  "id": "khania-archive",
+  "topic": "archaeology",
+  "claim": "Khania kept a Linear A archive with tablets, roundels and nodules in LM IB.",
+  "sources": [
+   "Hallager 1973",
+   "Hallager and Vlasakis 1986",
+   "Hallager and Andreadaki-Vlazaki 2018"
+  ],
+  "status": "accepted",
+  "ours": [
+   "officetest"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "lb-from-tablets",
+  "topic": "script",
+  "claim": "Linear B was developed from Linear A as written on tablets, at Knossos.",
+  "sources": [
+   "Salgarella 2020",
+   "Tomas"
+  ],
+  "status": "supported",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "one-script",
+  "topic": "script",
+  "claim": "Linear A and Linear B are essentially one script adapted for another language.",
+  "sources": [
+   "Salgarella 2020"
+  ],
+  "status": "open",
+  "ours": [
+   "signsites"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "site-signs",
+  "topic": "script",
+  "claim": "A shared core of simple signs plus site-specific subsets; complex signs are mostly local.",
+  "sources": [
+   "Salgarella 2020, 2024"
+  ],
+  "status": "supported",
+  "ours": [
+   "signsites"
+  ],
+  "rediscovered": true,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "radix",
+  "topic": "script",
+  "claim": "A composite logogram in Linear A and B stands for 'root' (spice), distinct from wool.",
+  "sources": [
+   "Ferrara, Salgarella and Bellinato 2025"
+  ],
+  "status": "open",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "wine-variants",
+  "topic": "script",
+  "claim": "Variants of the wine sign carry different meanings by graphic alteration.",
+  "sources": [
+   "Salgarella 2020 (Ktema)"
+  ],
+  "status": "open",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "dikte",
+  "topic": "places",
+  "claim": "A-DI-KI-TE names Dikte ('Diktaian master').",
+  "sources": [
+   "Valerio 2008"
+  ],
+  "status": "supported",
+  "ours": [
+   "dikte"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "placenames",
+  "topic": "places",
+  "claim": "Linear A writes place names that survive in Linear B and Greek (Phaistos, Tylissos, Sybrita, Ida, Setoija, Dikte).",
+  "sources": [
+   "Salgarella 2024",
+   "many"
+  ],
+  "status": "accepted",
+  "ours": [
+   "placenamesgeo",
+   "lyktos"
+  ],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ },
+ {
+  "id": "keftiu",
+  "topic": "places",
+  "claim": "The Egyptian 'Keftiu' spell and name lists record Minoan.",
+  "sources": [
+   "Vercoutter 1956"
+  ],
+  "status": "open",
+  "ours": [
+   "keftiu",
+   "keftiunames"
+  ],
+  "rediscovered": false,
+  "testable_with_text": false,
+  "note": ""
+ },
+ {
+  "id": "*34-minoan",
+  "topic": "script",
+  "claim": "Linear B sign *34 is a Linear A leftover whose use shrinks over time at Knossos.",
+  "sources": [
+   "Pierini 2025"
+  ],
+  "status": "supported",
+  "ours": [],
+  "rediscovered": false,
+  "testable_with_text": true,
+  "note": ""
+ }
+]

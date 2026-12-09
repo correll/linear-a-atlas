@@ -1,0 +1,92 @@
+"""Priors: claims about Linear A and its setting already made in the literature, in our own words, with sources, a
+status and where this project has tested them. Built by hand from the library (linear-a-papers, outside the repo:
+hypothesis sentences in derived/hypothesis_strong.tsv; Davis 2026, Appendix A; Salgarella 2024/2025; the Facchetti
+review of language proposals) and from data/hypotheses.json. status: 'accepted' (field consensus, take as given),
+'supported' (argued with evidence, not settled), 'contested', 'open' (stated as an open question).
+ours: our finding ids that test the claim; 'rediscovered' marks findings that reached a published claim again.
+Writes data/priors.json. Run from the repo root."""
+import json
+P = []
+def p(id, topic, claim, sources, status, ours=(), rediscovered=False, testable=None, note=""):
+    P.append(dict(id=id, topic=topic, claim=claim, sources=list(sources), status=status, ours=list(ours),
+                  rediscovered=rediscovered, testable_with_text=testable, note=note))
+# --- language: identity and affiliation
+p("notgreek", "language", "The language of Linear A is not Greek.", ["Ventris and Chadwick 1956/1973", "Davis 2026, hyps 28-29, 33, 46"], "accepted", ["grammarrobust", "endingspread", "values"], True, True)
+p("onelanguage", "language", "One language (a koine at least for accounts and cult) is written across Crete, with regional spelling.", ["Davis 2026, hyp 31 and ch. 2", "Salgarella 2024"], "supported", ["onelanguage", "wordspread"], True, True)
+p("isolate", "language", "Minoan has no known relatives; it was probably native to Crete, developed there over millennia and absorbed loans.", ["Chadwick 1975", "Duhoux 1998", "Davis 2026, ch. 2", "Salgarella 2024"], "supported", ["candidatelanguage", "langnull9"], False, True)
+p("agglutinative", "language", "Minoan was agglutinative, with many prefixes as well as suffixes.", ["Duhoux 1978", "Davis 2014", "Davis 2026, ch. 2 and hyp 23"], "supported", ["affixinventory", "affixes9", "morph", "grammarrobust"], True, True)
+p("notIEnotAA", "language", "Because it prefixes and suffixes agglutinatively, Minoan is unlikely to be Indo-European or Afroasiatic; an Afroasiatic language would show stem-internal vowel change in verbs, an Indo-European one many declensions and mostly suffixes.", ["Davis 2026, ch. 2, implications 7-8"], "supported", ["candidatelanguage"], False, False, "Our root-and-pattern test of the Afroasiatic diagnostic failed its known-answer check (root_pattern.py)")
+p("hattic", "language", "The only regional language of the same type (agglutinative, prefixing and suffixing) is Hattic of central Anatolia; Hurrian is agglutinative but only suffixing.", ["Davis 2026, ch. 2", "Salgarella and Petrakis eds. 2026 (a contribution likens the prefixes to Hattic)"], "open", [], False, False, "No Hattic corpus usable by our method")
+p("semitic", "language", "Linear A writes a Semitic language (West Semitic dialect; KU-NI-SU emmer, etc.).", ["Gordon 1957, 1966, 1969", "Best 1972, 2001", "Woudhuizen and Best 1989"], "contested", ["candidatelanguage", "loanwords"], False, True, "Hooker 1975 and Davis 2026 criticise it; our word-shape screen puts respelled Hebrew nearest but cannot single out a relative")
+p("luwian", "language", "Minoan is Luwian or another Anatolian Indo-European language.", ["Palmer 1958", "Brown 1992/93", "Finkelberg"], "contested", ["langnull9", "candidatelanguage"], False, True)
+p("etruscan", "language", "Minoan is related to Etruscan (Tyrsenian).", ["Facchetti 2001, 2017 review"], "contested", ["candidatelanguage"], False, True)
+p("hurrian", "language", "Minoan is related to Hurro-Urartian.", ["Monti 2002"], "contested", [], False, True, "No running Hurrian corpus in hand")
+p("indoeuropean", "language", "Minoan is an archaic Indo-European language.", ["Witczak 2000", "Witczak and Zawiasa 2002-3"], "contested", ["candidatelanguage"], False, True)
+p("othermatches", "language", "Look-alike matching with Uralic, Proto-Celtic, Luwian and other lexicons gives candidate glosses.", ["Revesz 2017", "Nepal and Perono Cacciafoco 2024"], "contested", ["langnull9", "vocabbench"], False, True)
+p("eteocretan", "language", "Eteocretan (Praisos, Dreros, 7th-3rd c. BCE) continues Minoan.", ["Duhoux 1982", "Brown 1976", "Guarducci IC III", "Finkelberg 2002"], "supported", [], False, False, "Corpus of a few dozen words: too small for our word-shape method")
+p("pregreek", "language", "Many pre-Greek words in Greek (weaving, plants, place names) come from Minoan.", ["Furnee 1972", "Renfrew 1998", "Beekes 2008, 2010"], "supported", ["knossosnames", "greekadaptation"], False, True)
+p("greeknames-o", "language", "Linear B adapts Minoan personal names by adding Greek -o; Linear A -u and -e may answer Greek -os.", ["Salgarella 2025 talk", "Pierini 2025"], "supported", ["greekadaptation", "nameendings"], True, True)
+p("cm-different", "language", "Cypro-Minoan writes a different language from Linear A; Eteocypriot is the language of Cypro-Minoan.", ["Davis 2026, hyps 49-50"], "supported", [], False, True)
+p("ch-same", "language", "Cretan Hieroglyphic writes the same language as Linear A.", ["Davis 2026, hyp 39"], "supported", ["chdiscstructure", "chdavis"], True, True)
+p("disc-same", "language", "The Phaistos Disc writes the language of Linear A.", ["Davis 2026, hyp 35"], "contested", ["discdavis", "discreadings"], False, True)
+# --- phonology and spelling
+p("lbvalues", "phonology", "Signs shared with Linear B have roughly the same sound values in Linear A.", ["Ventris and Chadwick 1973", "Salgarella 2024"], "accepted", ["values"], True, True, "Steele and Meissner 2017 warn against projecting values back wholesale")
+p("vowels3", "phonology", "Minoan had three basic vowels a, i, u; e and o are secondary, mostly in final and penultimate syllables near suffixes; Linear A had no full o-series.", ["Davis 2026, hyp 19", "Salgarella 2020", "Nagy 1963"], "supported", ["vowelposition"], True, True)
+p("novoicing", "phonology", "Voiced and aspirated stops were not phonemic; the stop series are voicing-indifferent.", ["Davis 2026, hyps 1-4"], "supported", [], False, False)
+p("d-fricative", "phonology", "Linear A d was a dental fricative, hence Greek d/l renderings.", ["Davis 2026, hyps 5-7"], "supported", ["alternations"], False, True)
+p("z-affricate", "phonology", "Linear A z was an affricate near ch; Mycenaeans wrote it with z or k.", ["Davis 2026, hyps 9-13"], "supported", [], False, False)
+p("liquids", "phonology", "The r-series covered both l and r.", ["Davis 2026, hyp 14"], "accepted", [], False, False)
+p("u-reduction", "phonology", "u was reduced before labials (Linear B a).", ["Davis 2026, hyp 20"], "supported", [], False, True)
+p("clusters", "spelling", "Linear A spells consonant clusters by a hierarchy of orthographic strength, differently in central and eastern Crete.", ["Davis 2026, hyp 26"], "open", ["spellingconvention"], False, True, "Davis calls it very tentative")
+p("du-su", "spelling", "Linear A du became Cypriot su by acrophony.", ["Valerio 2009"], "open", [], False, False)
+# --- morphology and syntax
+p("affix-list", "morphology", "Initial a-, i- and final -re, -ro, -te, -ti mark affixes; coronals n, r, s, t and e, o matter in suffixes.", ["Davis 2026, hyps 22-23", "Duhoux 1978"], "supported", ["affixes9", "affixinventory", "vowelposition"], True, True)
+p("te-ti", "morphology", "-te marks a genitive/ablative or toponymic adjective; -ti means 'from, of' (TU-RI-SI-TI from Tylissos).", ["Davis 2026, hyp 24", "Salgarella 2024", "Facchetti 1999 (locative -ti)"], "supported", ["affixes9"], True, True)
+p("ja-prefix", "morphology", "JA- marks an object or locative case in the offering formula.", ["Salgarella 2024", "Davis 2013"], "supported", ["affixes9", "votiveinitials"], True, True)
+p("vso", "syntax", "Minoan word order was verb-subject-object, from the libation formula.", ["Davis 2013, 2026 hyp 25"], "supported", ["formulaslots"], False, True, "Our formula test cannot decide")
+p("formula", "religion", "The libation formula is a fixed liturgy with variant spellings by site.", ["Duhoux 1992", "Davis 2013, 2014", "Thomas 2020"], "accepted", ["formula"], True, True)
+p("a-feminine", "morphology", "Words ending in -A on HT lists may be women's names (-A feminine).", ["Godart 1984", "Schoep 2002", "Younger"], "open", ["nameendings"], False, True)
+# --- administration and numbers
+p("kuro", "administration", "KU-RO means total, PO-TO-KU-RO grand total, KI-RO deficit or owed; U-MI-NA-SI perhaps owed; A-DU assessment.", ["Bennett", "Schoep 2002", "Salgarella 2024"], "accepted", ["accounts", "kiro"], True, True)
+p("fractions", "numbers", "Fraction signs: J = 1/2, E = 1/4 (Bennett system) perform best; K perhaps 1/16; W only at Khania.", ["Bennett 1950", "Schrijver 2014", "Corazza, Ferrara and Montecchi 2020"], "supported", ["ht123", "scribefractions"], False, True)
+p("gra-land", "administration", "GRA with fractions may measure land, as in Linear B.", ["Schoep 2002"], "open", [], False, True)
+p("feast", "administration", "HT 114/121 may record contributions to a communal feast.", ["Salgarella 2024 summarising earlier work"], "open", [], False, True)
+p("mixedgoods", "administration", "Linear A tablets mix several commodities, unlike the specialised Linear B tablets; so they were likely written away from the storerooms.", ["Palaima 1987", "Schoep 2002", "Montecchi 2018"], "supported", ["specialisation", "desktest"], True, True, "Our matched test quantifies it")
+p("roundels", "administration", "Roundels are receipts; the seal names a person, perhaps of high rank, and the way it is impressed may be personal.", ["Hallager 1996, CMS Beiheft"], "supported", ["roundels"], False, True)
+p("nodules-perishable", "administration", "Hanging nodules hung from documents on perishable material, or from containers and goods.", ["Montecchi 2018"], "open", ["sealpractice"], False, False)
+p("ht-series", "administration", "The 147 HT tablets fall into Linear B-style series by commodity class.", ["Montecchi 2011"], "supported", ["siteeconomy"], False, True)
+p("hands-uncertain", "administration", "Identifying scribes' and nodule makers' hands on HT roundels is uncertain.", ["Montecchi 2019"], "accepted", ["personslabeller", "desktest"], False, True, "Why our hand-free tests exist")
+p("ht-centre", "archaeology", "Haghia Triada was an administrative centre, not a summer villa.", ["Tomas 2001"], "supported", [], False, False)
+p("khania-archive", "archaeology", "Khania kept a Linear A archive with tablets, roundels and nodules in LM IB.", ["Hallager 1973", "Hallager and Vlasakis 1986", "Hallager and Andreadaki-Vlazaki 2018"], "accepted", ["officetest"], False, True)
+p("lb-from-tablets", "script", "Linear B was developed from Linear A as written on tablets, at Knossos.", ["Salgarella 2020", "Tomas"], "supported", [], False, True)
+p("one-script", "script", "Linear A and Linear B are essentially one script adapted for another language.", ["Salgarella 2020"], "open", ["signsites"], False, True)
+p("site-signs", "script", "A shared core of simple signs plus site-specific subsets; complex signs are mostly local.", ["Salgarella 2020, 2024"], "supported", ["signsites"], True, True)
+p("radix", "script", "A composite logogram in Linear A and B stands for 'root' (spice), distinct from wool.", ["Ferrara, Salgarella and Bellinato 2025"], "open", [], False, True)
+p("wine-variants", "script", "Variants of the wine sign carry different meanings by graphic alteration.", ["Salgarella 2020 (Ktema)"], "open", [], False, True)
+# --- names, places, religion
+p("dikte", "places", "A-DI-KI-TE names Dikte ('Diktaian master').", ["Valerio 2008"], "supported", ["dikte"], False, True)
+p("placenames", "places", "Linear A writes place names that survive in Linear B and Greek (Phaistos, Tylissos, Sybrita, Ida, Setoija, Dikte).", ["Salgarella 2024", "many"], "accepted", ["placenamesgeo", "lyktos"], False, True)
+p("keftiu", "places", "The Egyptian 'Keftiu' spell and name lists record Minoan.", ["Vercoutter 1956"], "open", ["keftiu", "keftiunames"], False, False)
+p("*34-minoan", "script", "Linear B sign *34 is a Linear A leftover whose use shrinks over time at Knossos.", ["Pierini 2025"], "supported", [], False, True)
+json.dump(P, open("data/priors.json", "w"), indent=1, ensure_ascii=False)
+print(len(P), "priors;", sum(x["rediscovered"] for x in P), "marked as rediscovered by this project")
+# notes/priors.md: the same list for reading, grouped by status
+S = {"accepted": "Accepted: take as given", "supported": "Supported: argued with evidence, not settled", "contested": "Contested", "open": "Open questions"}
+md = ["# Priors from the literature", "",
+      "What the field already holds or proposes about Linear A, in our words, with sources and where this project tests it.",
+      "Built by `analysis/make_priors.py` (data in `data/priors.json`). Claims marked *rediscovered* are ones our own tests",
+      "reached again; from now on they are priors to start from, and a result is new only if it goes beyond them.",
+      "Texts of the sources stay outside the repository (linear-a-papers).",
+      "First pass (9 Dec 2026): Davis 2026 Appendix A, Salgarella 2024/2025, the 391 strongest hypothesis sentences in 173",
+      "library texts, and data/hypotheses.json; to be extended as the rest of the library is read.", ""]
+for st in ("accepted", "supported", "contested", "open"):
+    md += [f"## {S[st]}", "", "| id | topic | claim | sources | our tests | note |", "|---|---|---|---|---|---|"]
+    for x in P:
+        if x["status"] != st: continue
+        ours = ", ".join(x["ours"]) + (" (*rediscovered*)" if x["rediscovered"] else "")
+        note = x["note"] + ("" if x["testable_with_text"] is not False else (" Not testable from the texts alone." if x["note"] else "Not testable from the texts alone."))
+        md.append(f"| {x['id']} | {x['topic']} | {x['claim']} | {'; '.join(x['sources'])} | {ours} | {note.strip()} |")
+    md.append("")
+untested = [x["id"] for x in P if not x["ours"] and x["testable_with_text"]]
+md += ["## Testable and not yet tested by us", "", ", ".join(untested), ""]
+open("notes/priors.md", "w").write("\n".join(md))

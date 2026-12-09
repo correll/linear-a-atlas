@@ -1,0 +1,85 @@
+# Priors from the literature
+
+What the field already holds or proposes about Linear A, in our words, with sources and where this project tests it.
+Built by `analysis/make_priors.py` (data in `data/priors.json`). Claims marked *rediscovered* are ones our own tests
+reached again; from now on they are priors to start from, and a result is new only if it goes beyond them.
+Texts of the sources stay outside the repository (linear-a-papers).
+First pass (9 Dec 2026): Davis 2026 Appendix A, Salgarella 2024/2025, the 391 strongest hypothesis sentences in 173
+library texts, and data/hypotheses.json; to be extended as the rest of the library is read.
+
+## Accepted: take as given
+
+| id | topic | claim | sources | our tests | note |
+|---|---|---|---|---|---|
+| notgreek | language | The language of Linear A is not Greek. | Ventris and Chadwick 1956/1973; Davis 2026, hyps 28-29, 33, 46 | grammarrobust, endingspread, values (*rediscovered*) |  |
+| lbvalues | phonology | Signs shared with Linear B have roughly the same sound values in Linear A. | Ventris and Chadwick 1973; Salgarella 2024 | values (*rediscovered*) | Steele and Meissner 2017 warn against projecting values back wholesale |
+| liquids | phonology | The r-series covered both l and r. | Davis 2026, hyp 14 |  | Not testable from the texts alone. |
+| formula | religion | The libation formula is a fixed liturgy with variant spellings by site. | Duhoux 1992; Davis 2013, 2014; Thomas 2020 | formula (*rediscovered*) |  |
+| kuro | administration | KU-RO means total, PO-TO-KU-RO grand total, KI-RO deficit or owed; U-MI-NA-SI perhaps owed; A-DU assessment. | Bennett; Schoep 2002; Salgarella 2024 | accounts, kiro (*rediscovered*) |  |
+| hands-uncertain | administration | Identifying scribes' and nodule makers' hands on HT roundels is uncertain. | Montecchi 2019 | personslabeller, desktest | Why our hand-free tests exist |
+| khania-archive | archaeology | Khania kept a Linear A archive with tablets, roundels and nodules in LM IB. | Hallager 1973; Hallager and Vlasakis 1986; Hallager and Andreadaki-Vlazaki 2018 | officetest |  |
+| placenames | places | Linear A writes place names that survive in Linear B and Greek (Phaistos, Tylissos, Sybrita, Ida, Setoija, Dikte). | Salgarella 2024; many | placenamesgeo, lyktos |  |
+
+## Supported: argued with evidence, not settled
+
+| id | topic | claim | sources | our tests | note |
+|---|---|---|---|---|---|
+| onelanguage | language | One language (a koine at least for accounts and cult) is written across Crete, with regional spelling. | Davis 2026, hyp 31 and ch. 2; Salgarella 2024 | onelanguage, wordspread (*rediscovered*) |  |
+| isolate | language | Minoan has no known relatives; it was probably native to Crete, developed there over millennia and absorbed loans. | Chadwick 1975; Duhoux 1998; Davis 2026, ch. 2; Salgarella 2024 | candidatelanguage, langnull9 |  |
+| agglutinative | language | Minoan was agglutinative, with many prefixes as well as suffixes. | Duhoux 1978; Davis 2014; Davis 2026, ch. 2 and hyp 23 | affixinventory, affixes9, morph, grammarrobust (*rediscovered*) |  |
+| notIEnotAA | language | Because it prefixes and suffixes agglutinatively, Minoan is unlikely to be Indo-European or Afroasiatic; an Afroasiatic language would show stem-internal vowel change in verbs, an Indo-European one many declensions and mostly suffixes. | Davis 2026, ch. 2, implications 7-8 | candidatelanguage | Our root-and-pattern test of the Afroasiatic diagnostic failed its known-answer check (root_pattern.py) Not testable from the texts alone. |
+| eteocretan | language | Eteocretan (Praisos, Dreros, 7th-3rd c. BCE) continues Minoan. | Duhoux 1982; Brown 1976; Guarducci IC III; Finkelberg 2002 |  | Corpus of a few dozen words: too small for our word-shape method Not testable from the texts alone. |
+| pregreek | language | Many pre-Greek words in Greek (weaving, plants, place names) come from Minoan. | Furnee 1972; Renfrew 1998; Beekes 2008, 2010 | knossosnames, greekadaptation |  |
+| greeknames-o | language | Linear B adapts Minoan personal names by adding Greek -o; Linear A -u and -e may answer Greek -os. | Salgarella 2025 talk; Pierini 2025 | greekadaptation, nameendings (*rediscovered*) |  |
+| cm-different | language | Cypro-Minoan writes a different language from Linear A; Eteocypriot is the language of Cypro-Minoan. | Davis 2026, hyps 49-50 |  |  |
+| ch-same | language | Cretan Hieroglyphic writes the same language as Linear A. | Davis 2026, hyp 39 | chdiscstructure, chdavis (*rediscovered*) |  |
+| vowels3 | phonology | Minoan had three basic vowels a, i, u; e and o are secondary, mostly in final and penultimate syllables near suffixes; Linear A had no full o-series. | Davis 2026, hyp 19; Salgarella 2020; Nagy 1963 | vowelposition (*rediscovered*) |  |
+| novoicing | phonology | Voiced and aspirated stops were not phonemic; the stop series are voicing-indifferent. | Davis 2026, hyps 1-4 |  | Not testable from the texts alone. |
+| d-fricative | phonology | Linear A d was a dental fricative, hence Greek d/l renderings. | Davis 2026, hyps 5-7 | alternations |  |
+| z-affricate | phonology | Linear A z was an affricate near ch; Mycenaeans wrote it with z or k. | Davis 2026, hyps 9-13 |  | Not testable from the texts alone. |
+| u-reduction | phonology | u was reduced before labials (Linear B a). | Davis 2026, hyp 20 |  |  |
+| affix-list | morphology | Initial a-, i- and final -re, -ro, -te, -ti mark affixes; coronals n, r, s, t and e, o matter in suffixes. | Davis 2026, hyps 22-23; Duhoux 1978 | affixes9, affixinventory, vowelposition (*rediscovered*) |  |
+| te-ti | morphology | -te marks a genitive/ablative or toponymic adjective; -ti means 'from, of' (TU-RI-SI-TI from Tylissos). | Davis 2026, hyp 24; Salgarella 2024; Facchetti 1999 (locative -ti) | affixes9 (*rediscovered*) |  |
+| ja-prefix | morphology | JA- marks an object or locative case in the offering formula. | Salgarella 2024; Davis 2013 | affixes9, votiveinitials (*rediscovered*) |  |
+| vso | syntax | Minoan word order was verb-subject-object, from the libation formula. | Davis 2013, 2026 hyp 25 | formulaslots | Our formula test cannot decide |
+| fractions | numbers | Fraction signs: J = 1/2, E = 1/4 (Bennett system) perform best; K perhaps 1/16; W only at Khania. | Bennett 1950; Schrijver 2014; Corazza, Ferrara and Montecchi 2020 | ht123, scribefractions |  |
+| mixedgoods | administration | Linear A tablets mix several commodities, unlike the specialised Linear B tablets; so they were likely written away from the storerooms. | Palaima 1987; Schoep 2002; Montecchi 2018 | specialisation, desktest (*rediscovered*) | Our matched test quantifies it |
+| roundels | administration | Roundels are receipts; the seal names a person, perhaps of high rank, and the way it is impressed may be personal. | Hallager 1996, CMS Beiheft | roundels |  |
+| ht-series | administration | The 147 HT tablets fall into Linear B-style series by commodity class. | Montecchi 2011 | siteeconomy |  |
+| ht-centre | archaeology | Haghia Triada was an administrative centre, not a summer villa. | Tomas 2001 |  | Not testable from the texts alone. |
+| lb-from-tablets | script | Linear B was developed from Linear A as written on tablets, at Knossos. | Salgarella 2020; Tomas |  |  |
+| site-signs | script | A shared core of simple signs plus site-specific subsets; complex signs are mostly local. | Salgarella 2020, 2024 | signsites (*rediscovered*) |  |
+| dikte | places | A-DI-KI-TE names Dikte ('Diktaian master'). | Valerio 2008 | dikte |  |
+| *34-minoan | script | Linear B sign *34 is a Linear A leftover whose use shrinks over time at Knossos. | Pierini 2025 |  |  |
+
+## Contested
+
+| id | topic | claim | sources | our tests | note |
+|---|---|---|---|---|---|
+| semitic | language | Linear A writes a Semitic language (West Semitic dialect; KU-NI-SU emmer, etc.). | Gordon 1957, 1966, 1969; Best 1972, 2001; Woudhuizen and Best 1989 | candidatelanguage, loanwords | Hooker 1975 and Davis 2026 criticise it; our word-shape screen puts respelled Hebrew nearest but cannot single out a relative |
+| luwian | language | Minoan is Luwian or another Anatolian Indo-European language. | Palmer 1958; Brown 1992/93; Finkelberg | langnull9, candidatelanguage |  |
+| etruscan | language | Minoan is related to Etruscan (Tyrsenian). | Facchetti 2001, 2017 review | candidatelanguage |  |
+| hurrian | language | Minoan is related to Hurro-Urartian. | Monti 2002 |  | No running Hurrian corpus in hand |
+| indoeuropean | language | Minoan is an archaic Indo-European language. | Witczak 2000; Witczak and Zawiasa 2002-3 | candidatelanguage |  |
+| othermatches | language | Look-alike matching with Uralic, Proto-Celtic, Luwian and other lexicons gives candidate glosses. | Revesz 2017; Nepal and Perono Cacciafoco 2024 | langnull9, vocabbench |  |
+| disc-same | language | The Phaistos Disc writes the language of Linear A. | Davis 2026, hyp 35 | discdavis, discreadings |  |
+
+## Open questions
+
+| id | topic | claim | sources | our tests | note |
+|---|---|---|---|---|---|
+| hattic | language | The only regional language of the same type (agglutinative, prefixing and suffixing) is Hattic of central Anatolia; Hurrian is agglutinative but only suffixing. | Davis 2026, ch. 2; Salgarella and Petrakis eds. 2026 (a contribution likens the prefixes to Hattic) |  | No Hattic corpus usable by our method Not testable from the texts alone. |
+| clusters | spelling | Linear A spells consonant clusters by a hierarchy of orthographic strength, differently in central and eastern Crete. | Davis 2026, hyp 26 | spellingconvention | Davis calls it very tentative |
+| du-su | spelling | Linear A du became Cypriot su by acrophony. | Valerio 2009 |  | Not testable from the texts alone. |
+| a-feminine | morphology | Words ending in -A on HT lists may be women's names (-A feminine). | Godart 1984; Schoep 2002; Younger | nameendings |  |
+| gra-land | administration | GRA with fractions may measure land, as in Linear B. | Schoep 2002 |  |  |
+| feast | administration | HT 114/121 may record contributions to a communal feast. | Salgarella 2024 summarising earlier work |  |  |
+| nodules-perishable | administration | Hanging nodules hung from documents on perishable material, or from containers and goods. | Montecchi 2018 | sealpractice | Not testable from the texts alone. |
+| one-script | script | Linear A and Linear B are essentially one script adapted for another language. | Salgarella 2020 | signsites |  |
+| radix | script | A composite logogram in Linear A and B stands for 'root' (spice), distinct from wool. | Ferrara, Salgarella and Bellinato 2025 |  |  |
+| wine-variants | script | Variants of the wine sign carry different meanings by graphic alteration. | Salgarella 2020 (Ktema) |  |  |
+| keftiu | places | The Egyptian 'Keftiu' spell and name lists record Minoan. | Vercoutter 1956 | keftiu, keftiunames | Not testable from the texts alone. |
+
+## Testable and not yet tested by us
+
+hurrian, cm-different, u-reduction, gra-land, feast, lb-from-tablets, radix, wine-variants, *34-minoan
