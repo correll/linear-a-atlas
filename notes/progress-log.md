@@ -163,3 +163,10 @@
   e 0.09) looks like Linear A (a 0.41, e 0.14); Greek Cypriot (a 0.25, e 0.25) like Linear B. Linear A is closer to
   Eteocypriot than to Greek Cypriot in 98% of bootstraps (all syllables) and 86% (word ends). The profile measure
   passes the known-pair control; kinship is not implied (Linear A's missing o is not Eteocypriot's). Finding cypriotbed.
+- 9 Dec (night), P1 class check for place-derived forms (`co/derived_place_lb.py` -> `data/derived_place_lb.json`): on
+  Linear B, does a word X with a partner X-ending mark X as a place? Only for the allative -de (pu-ro / pu-ro-de):
+  bases are places 73% against 15% (p < 0.0001). Bases of -ja (17%), -jo (22%) and -te (0%) pairs are no likelier to be
+  places than any keyed word (15%; p 0.63, 0.20, 1.0): Greek -jo/-ja make patronymics and adjectives of every kind,
+  not only ethnics. So a Linear A pair X / X-JA or X / X-TI is not evidence that X is a place, and the class 'place
+  (derived form)' stays limited to words already of kind place. Linear A has two -DE pairs (RA-RI / RA-RI-DE,
+  A-TA / A-TA-DE): too few to use.
