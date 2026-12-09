@@ -149,3 +149,13 @@
   place adjectives as untestable). 143 proposals on 130 words; all together fit 0.80 vs 0.38 (shuffled 0.43, p 0.0001).
   New verdicts: MA-KA-RI-TE, *21F-TU-NE as headings fit; DA-RI-DA, PA₃-NI, DA-SI-*118, KU-ZU-NI as recipients fit;
   JA-*21F, PU-RA₂, A-RI-NI-TA as persons fit; RI-KA-TA and the place adjectives are too rare to judge.
+- 9 Dec (night), G3 scoping with the Cypriot syllabary (`co/cypriot_bed.py` -> `data/cypriot_bed.json`): pyaegean's
+  IG XV 1 holds Greek (Marion, Kurion; 154 word types) and the non-Greek Eteocypriot (Amathus; 106 types) in one
+  syllabary, a ready-made known-Greek / known-non-Greek pair. Form matching against a Greek lexicon (word types vs the
+  same syllables shuffled; all corpora cut to 106 types): Greek Cypriot 0.90x as written (the dead final -se/-ne
+  defeats Linear B-style keys), 1.23x (p 0.05) once final consonant syllables are also dropped; Eteocypriot 1.19x /
+  1.17x (p 0.12-0.14); Linear B 1.28x (p 0.04); Linear A 1.10x (p 0.24). So at this size form matching barely
+  separates a Greek text from a non-Greek one in the same script: it confirms step 11 (form matching has no power) on
+  a second script, and Linear A's 1.10x says nothing either way. The meaning-constrained test is the only usable one,
+  and the Cypriot corpus has too few glossable terms to carry it. Eteocypriot remains a useful non-Greek control for
+  sound-profile tests (vowel shares, word ends), which is the next G3 step.
