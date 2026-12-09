@@ -40,6 +40,8 @@ No literature-derived findings in the paper.
   Caveat (05:45Z): KH and ZA (2-6 hands) are NOT distinguishable from a single Mycenaean office led by a generalist
   chief scribe (PY Room 8 matched to KH 0.02); HT (15 hands) is the decisive case. Single-office controls at HT's
   profile (PY Room 8 0.35, KN I3 0.47) hold; seal vs mark family at HT kappa 0.76 (specialists = seal-holders).
+  More controls (05:50Z): every HT hand a generalist (no chief scribe); Minoan lists mix goods (1.8 vs 1.2 classes,
+  matched by entries); same heading, different goods (0.01 vs 0.60); RCT also departmentalised (0.37).
   Figure: paper/fig_spec.py. Polity power: only shared words carry state signal (AUC 0.64); signs and goods are
   script/economy-wide and dilute it -> integration must be weighted by known-answer calibration, not equal.
 - Paper v3 draft (paper/science-v3.tex/.pdf, 8 pp; v2 kept): answerability map (paper/fig_answer.pdf, incl.
