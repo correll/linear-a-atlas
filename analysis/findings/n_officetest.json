@@ -1,0 +1,16 @@
+[
+ {
+  "id": "officetest",
+  "area": "Places and administration",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Khania looks like a Mycenaean office with a chief scribe; Haghia Triada does not",
+  "claim": "A single Mycenaean office can look unspecialised at a small Minoan archive's hand profile because its chief scribe (Pylos Hand 1) records many goods, but its other hands still keep to theirs. Removing each archive's largest hand separates the cases. At Khania the remaining hands keep to their goods (kappa 0.52, p 0.02 against 10,000 hand shuffles; Scribe 2 wrote only tablets with spices), inside the range of Mycenaean archives matched to the same minor-hand profile (mean 0.50-0.63; 40-69% of draws at or below). Khania therefore does not support the Minoan contrast and may well have been organised like a Mycenaean office. At Haghia Triada the remaining hands give 0.07 against 0.54-0.56 for single offices (Pylos Room 8, Knossos I3) without their chief scribes and 0.54-0.73 for whole archives; no draw in 10,000 from a single office is as low. Zakros (four hands with goods) is uninformative. Findspots cannot help: no Khania or Zakros tablet has a recorded findspot in the data, and Khania's roundels and nodules carry one seal identification.",
+  "numbers": [
+   {"label": "Khania without Scribe 1", "observed": "kappa 0.52", "control": "p 0.02 (10,000 hand shuffles); Mycenaean matched mean 0.50-0.63", "kind": "permutation + matched"},
+   {"label": "Haghia Triada without its largest hand", "observed": "kappa 0.07", "control": "single offices without chief scribe 0.54-0.56; 0 of 10,000 draws as low", "kind": "matched"},
+   {"label": "Zakros without its largest hand", "observed": "kappa -0.02 (4 tablets)", "control": "p 0.42; uninformative", "kind": "permutation"}
+  ],
+  "sources": ["data/office_test.json", "analysis/net/office_test.py", "data/specialisation.json"]
+ }
+]
