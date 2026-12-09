@@ -37,6 +37,7 @@ CURATED = [
  ("A-DA-RA", "compared with a Linear B man's name", "person", "proposed", "Davis 2026"),
  ("PA-JA-RE", "a man's name (Linear B pa-ja-ro)", "person", "pair", "Salgarella 2025, after Steele and Meissner 2017"),
  ("DI-DE-RU", "a man's name (Linear B di-de-ro)", "person", "pair", "Salgarella 2025, after Steele and Meissner 2017"),
+ ("MA-I-MI", "perhaps 'grown-ups', as an Anatolian participle; marks an age group in a personnel list", "other", "proposed", "Finkelberg 1990/91; Uchitel 2006"),
  ("A-RI-NI-TA", "a word shared by Haghia Triada and Zakros", "person", "proposed", "Davis 2026"),
 ]
 if __name__ == "__main__":
