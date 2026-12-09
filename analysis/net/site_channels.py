@@ -40,6 +40,8 @@ for d in aegean.load(CORPUS):
         if t.kind.value == "logogram" and clean(t.text): signs.add(t.text)
     goods = collections.Counter(t.text.split("+")[0] for t in d.tokens if t.kind.value == "logogram" and t.text.split("+")[0].isupper() and len(t.text.split("+")[0]) >= 3)
     sup = (d.meta.support or "").lower() if CORPUS == "lineara" else (d.id.split()[1][:1] if len(d.id.split()) > 1 else "?")   # LB: series letter
+    if os.environ.get("TABLETS_ONLY") and not ("tablet" in sup or "lames" in sup or "bar" in sup or CORPUS != "lineara"): continue
+    words -= set(os.environ.get("DROP", "").split(","))
     if words: docs.append(dict(site=s, support=sup, words=words, signs=signs, goods=goods))
 wd = collections.Counter(d["site"] for d in docs)
 SEL = sorted(s for s, n in wd.items() if n >= MIN); docs = [d for d in docs if d["site"] in SEL]
@@ -72,11 +74,15 @@ for r in range(N):
     for g in groups: lab[g] = lab0[rng.permutation(g)]
     st = stats(lab)
     for c in st: acc[c].append(st[c])
-res = {}
+res = {}; glob = {}
 pairs = [(SEL[i], SEL[j]) for i, j in zip(*iu)]
 for c in obs:
     A = np.array(acc[c]); m = np.nanmean(A, 0); sd = np.nanstd(A, 0); sd[sd == 0] = 1e-9
     ph = (1 + np.nansum(A >= obs[c] - 1e-9, 0)) / (1 + N); pl = (1 + np.nansum(A <= obs[c] + 1e-9, 0)) / (1 + N)
+    Z = (A - m) / sd; zo = (obs[c] - m) / sd
+    if np.isfinite(zo).any():
+        mx = np.nanmax(np.where(np.isfinite(Z), Z, -np.inf), 1); top = int(np.nanargmax(np.where(np.isfinite(zo), zo, -np.inf)))
+        glob[c] = dict(top_pair=list(pairs[top]), top_z=round(float(zo[top]), 2), p_any_pair_this_high=round(float((1 + (mx >= zo[top] - 1e-9).sum()) / (1 + N)), 5))
     res[c] = [dict(a=a, b=b, km=round(km(a, b)), obs=round(float(o), 3), null=round(float(mm), 3), z=None if o != o else round(float((o - mm) / s), 2), p_high=round(float(h), 5), p_low=round(float(l), 5))
               for (a, b), o, mm, s, h, l in zip(pairs, obs[c], m, sd, ph, pl)]
 if CORPUS == "lineara":
@@ -90,9 +96,10 @@ if CORPUS == "lineara":
     def prod(s): return set(ctx.get(s, {}).get("production", []))
     res["arch"] = [dict(a=a, b=b, km=round(km(a, b)), obs=round(len(prod(a) & prod(b)) / len(prod(a) | prod(b)), 3) if prod(a) | prod(b) else None) for a, b in pairs]
 out = dict(corpus=CORPUS, sites={s: dict(docs_with_words=wd[s], lat=SITES[s][0], lon=SITES[s][1]) for s in SEL},
-           permutations=N, null="documents' site labels shuffled within support type (Linear B: within series letter)", channels=res)
+           permutations=N, global_max_test=glob, null="documents' site labels shuffled within support type (Linear B: within series letter)", channels=res)
 OUT = os.environ.get("OUT") or ROOT + "/data/site_channels" + ("" if CORPUS == "lineara" else "_lb") + ".json"
 json.dump(out, open(OUT, "w"), indent=1, ensure_ascii=False)
+print("global:", glob)
 for c in res:
     rows = [r for r in res[c] if r.get("z") is not None] if "z" in res[c][0] else []
     if rows: print(c, [(r["a"][:7], r["b"][:7], r["km"], r["obs"], r["z"], r["p_high"]) for r in sorted(rows, key=lambda r: -r["z"])[:5]])

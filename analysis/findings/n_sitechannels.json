@@ -1,0 +1,17 @@
+[
+ {
+  "id": "sitechannels",
+  "area": "Places and administration",
+  "status": "open",
+  "added": "2026-12-09",
+  "title": "Which Linear A sites are tied together? Haghia Triada and Zakros lead in every text channel, but not beyond what 105 site pairs allow",
+  "claim": "Fifteen Cretan sites with 3+ inscribed documents were compared pair by pair on five text channels (shared word types, shared personal names, shared terms, shared signs weighted by rarity, commodity profiles), each against 10,000 shuffles of the documents' site labels within support type, plus two fixed channels (sealing rings impressed at both sites; overlap of production evidence). Haghia Triada and Zakros, 134 km apart, are the top pair for words (13 shared, including the names A-RI-NI-TA, PA-JA-RE, SA-MA, U-*49 and the terms KU-RO, KI-RA, SI-TU; p 0.009), names and signs (p 0.0002), and they share three sealing rings; Haghia Triada with Phaistos (2 km) and with Khania sit below chance, as do all other pairs, because Linear A words are local. Corrected for having looked at 105 pairs, the lead is not significant (any pair this high by chance: words 0.85, signs 0.07), and it disappears on tablets alone. In Linear B, no pair of archives (Knossos, Pylos, Thebes, Mycenae, Tiryns, Khania) shares more words than chance either. The site network is too thin to decide Knossian control against independent polities; the ring links (Haghia Triada, Zakros, Knossos, Gournia; Hallager, Betts, Weingarten) are not matched by text ties except for Haghia Triada–Zakros. Prior work: Palmer 1995 and Schoep 1999 (administrative differences between sites, argued as independent administrations), Kyriakidis 2003 (comparison of LM IB archives).",
+  "numbers": [
+   {"label": "Haghia Triada–Zakros, shared word types", "observed": "13 (z 2.7)", "control": "p 0.009 for this pair; 0.85 for the best of 105 pairs (10,000 shuffles within support type)", "kind": "control"},
+   {"label": "Haghia Triada–Zakros, rarity-weighted shared signs", "observed": "z 3.7", "control": "p 0.0002 for this pair; 0.07 for the best of 105 pairs", "kind": "control"},
+   {"label": "Robustness", "observed": "without KU-RO: words p 0.014, signs p 0.0002; tablets only: Zakros drops out, no pair above chance", "control": "same shuffles"},
+   {"label": "Linear B archives (6 sites, same test)", "observed": "no pair shares more words than chance (all z < 0); goods profiles do overlap (Thebes–Tiryns, Mycenae–Thebes)", "control": "2,000 shuffles within series letter"}
+  ],
+  "sources": ["data/site_channels.json", "data/site_channels_lb.json", "analysis/net/site_channels.py"]
+ }
+]
