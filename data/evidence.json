@@ -1,9 +1,9 @@
 {
  "summary": {
   "word_types": 995,
-  "with_evidence": 359,
-  "with_fine_evidence": 284,
-  "rows": 548,
+  "with_evidence": 360,
+  "with_fine_evidence": 285,
+  "rows": 551,
   "by_factor": {
    "anchor": 55,
    "usage": 55,
@@ -12,26 +12,26 @@
    "derivation": 1,
    "findspot": 9,
    "unit list": 86,
-   "logogram": 17,
+   "logogram": 20,
    "vessel name": 6,
    "frequency": 15,
    "bench": 49,
    "people count": 21,
    "entry slot": 77
   },
-  "posterior_80": 158,
-  "posterior_90": 122,
-  "two_or_more_factors": 74,
-  "conflicts": 30,
+  "posterior_80": 159,
+  "posterior_90": 123,
+  "two_or_more_factors": 73,
+  "conflicts": 32,
   "kinds_at_80": {
    "transaction": 9,
-   "person": 112,
-   "other": 22,
+   "person": 111,
+   "other": 24,
    "place": 10,
    "religious": 5
   },
-  "name_class_only_80": 153,
-  "something_at_80": 311,
+  "name_class_only_80": 154,
+  "something_at_80": 313,
   "probable_50_80": 39,
   "groups": 21,
   "individuals": 2
@@ -1214,19 +1214,35 @@
    "label": "name",
    "label_p": 0.852
   },
-  "MA-RU-ME": {
-   "uses": 3,
-   "kind": "person",
-   "name_class": 0.415,
+  "KI-MA-RU": {
+   "uses": 1,
+   "kind": "other",
+   "name_class": 0.017,
    "entry": null,
-   "posterior": 0.415,
-   "bits": 1.5,
+   "posterior": 0.95,
+   "bits": 6.25,
    "factors": [
-    "usage"
+    "logogram"
    ],
    "conflicts": [],
-   "label": "person",
-   "label_p": 0.415
+   "label": "other",
+   "label_p": 0.95
+  },
+  "MA-RU-ME": {
+   "uses": 3,
+   "kind": "other",
+   "name_class": 0.035,
+   "entry": null,
+   "posterior": 0.929,
+   "bits": 5.7,
+   "factors": [
+    "logogram"
+   ],
+   "conflicts": [
+    "person"
+   ],
+   "label": "other",
+   "label_p": 0.929
   },
   "RU-NI": {
    "uses": 1,
@@ -2856,18 +2872,19 @@
   },
   "MA-RU": {
    "uses": 1,
-   "kind": "person",
-   "name_class": 0.997,
+   "kind": "other",
+   "name_class": 0.949,
    "entry": null,
-   "posterior": 0.95,
-   "bits": 6.25,
+   "posterior": 0.49,
+   "bits": 1.95,
    "factors": [
-    "list",
-    "unit list"
+    "logogram"
    ],
-   "conflicts": [],
-   "label": "person",
-   "label_p": 0.95
+   "conflicts": [
+    "person"
+   ],
+   "label": "name",
+   "label_p": 0.949
   },
   "TU-JU-MA": {
    "uses": 1,
@@ -8860,6 +8877,26 @@
    "note": "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons"
   },
   {
+   "word": "KI-MA-RU",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "MA-RU-ME",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
    "word": "VIR+KA-VIN",
    "factor": "logogram",
    "kind": "other",
@@ -8951,6 +8988,16 @@
   },
   {
    "word": "*406-VS",
+   "factor": "logogram",
+   "kind": "other",
+   "value": "goods or vessel sign",
+   "hit_rate": 0.95,
+   "bits": 6.25,
+   "assumed": true,
+   "note": "not a word: a logogram or ligature"
+  },
+  {
+   "word": "MA-RU",
    "factor": "logogram",
    "kind": "other",
    "value": "goods or vessel sign",

@@ -8,8 +8,12 @@ out), SA-VIN, PU-VIN, I-GRA+PA (a syllable beside a goods sign), ligatures with 
 Logograms: VS, VIN, OLE, OLIV, GRA, CYP, VIR, AROM, TELA, FIC, any part with '+', and sign numbers *4xx-*9xx (the
 *3xx range holds undeciphered syllabograms and is treated as syllabic)."""
 import re
+# Sign groups that the corpus writes as words but the editions read as the wool monogram MA+RU (GORILA A 559, the
+# forerunner of Linear B *145 LANA; Greek mallos) with a sign beside it: HT 24a (Younger's edition: KI MA+RU, MA+RU ME).
+MONOGRAM_WORDS = {"KI-MA-RU": "the wool sign MA+RU with KI", "MA-RU-ME": "the wool sign MA+RU with ME", "MA-RU": "the wool sign MA+RU"}
 LOGO = re.compile(r"^(VS|VIN[a-z]?|OLE|OLIV|GRA|CYP|VIR|AROM|TELA|FIC|\*[4-9]\d\d[A-Z]*|.*\+.*)$")
 def sign_class(word):
+    if word in MONOGRAM_WORDS: return "sign"
     parts = word.split("-"); lg = [bool(LOGO.match(p)) for p in parts]
     if not any(lg): return None
     syl = len(parts) - sum(lg)

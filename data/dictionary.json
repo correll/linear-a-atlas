@@ -2826,12 +2826,43 @@
   "formula": null,
   "lore": null
  },
- "MA-RU-ME": {
-  "is_": "a person (name or designation)",
-  "probability": 0.415,
+ "KI-MA-RU": {
+  "is_": "a goods or vessel sign, or its name",
+  "probability": 0.95,
   "fine_kind": {
-   "kind": "person",
-   "probability": 0.415
+   "kind": "other",
+   "probability": 0.95
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Haghia Triada": 1
+  },
+  "documents": [
+   "HT24a"
+  ],
+  "recorded_with": {},
+  "quantities": [
+   6
+  ],
+  "evidence": [
+   "logogram: goods or vessel sign"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [],
+  "see_also": [],
+  "accounts_position": null,
+  "formula": null,
+  "lore": null
+ },
+ "MA-RU-ME": {
+  "is_": "a goods or vessel sign, or its name",
+  "probability": 0.929,
+  "fine_kind": {
+   "kind": "other",
+   "probability": 0.929
   },
   "meaning": null,
   "one_or_many": null,
@@ -2848,9 +2879,12 @@
    10
   ],
   "evidence": [
-   "usage: 0.592"
+   "usage: 0.592",
+   "logogram: goods or vessel sign"
   ],
-  "conflicts": [],
+  "conflicts": [
+   "person"
+  ],
   "published": [],
   "linear_b": [],
   "see_also": [],
@@ -6578,11 +6612,11 @@
   "lore": null
  },
  "MA-RU": {
-  "is_": "a person (name or designation)",
-  "probability": 0.95,
+  "is_": "a name (person or place)",
+  "probability": 0.949,
   "fine_kind": {
-   "kind": "person",
-   "probability": 0.95
+   "kind": "other",
+   "probability": 0.49
   },
   "meaning": null,
   "one_or_many": null,
@@ -6599,9 +6633,12 @@
   ],
   "evidence": [
    "list: 3+ votes, unanimous",
-   "unit list: in a run of 3+ entries with 1 each"
+   "unit list: in a run of 3+ entries with 1 each",
+   "logogram: goods or vessel sign"
   ],
-  "conflicts": [],
+  "conflicts": [
+   "person"
+  ],
   "published": [],
   "linear_b": [],
   "see_also": [],

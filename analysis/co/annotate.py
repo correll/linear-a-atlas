@@ -17,7 +17,7 @@ import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a
 import json, collections, re
 import aegean
 J = lambda f: json.load(open(ROOT + "/data/" + f + ".json"))
-GOODS = {"GRA": "grain", "VIN": "wine", "OLE": "oil", "OLIV": "olives", "NI": "figs", "FIC": "figs", "CYP": "cyperus", "VIR": "man / person", "MUL": "woman", "OVIS": "sheep", "CAP": "goat", "SUS": "pig",
+GOODS = {"*559": "wool (the monogram MA+RU; Greek mallos)", "*560": "wool (MA+RU monogram, variant *560)", "MA+RU": "wool (the monogram MA+RU; Greek mallos)", "GRA": "grain", "VIN": "wine", "OLE": "oil", "OLIV": "olives", "NI": "figs", "FIC": "figs", "CYP": "cyperus", "VIR": "man / person", "MUL": "woman", "OVIS": "sheep", "CAP": "goat", "SUS": "pig",
          "BOS": "cattle", "TELA": "cloth", "AROM": "aromatic", "HIDE": "hide", "AU": "pig (sign AU)", "*21F": "ewe", "*21M": "ram", "*22F": "she-goat", "*22M": "he-goat", "*23M": "ox", "*23F": "cow", "*131A": "wine", "*131B": "wine", "*131C": "wine", "VINa": "wine", "VINb": "wine"}
 MEAN = {"KU-RO": "total", "PO-TO-KU-RO": "grand total", "KI-RO": "owed / outstanding", "PA-I-TO": "Phaistos", "SU-KI-RI-TA": "Sybrita", "I-DA": "Mount Ida", "A-DI-KI-TE": "Dikte", "A-DI-KI-TE-TE": "Dikte (a form of)", "SE-TO-I-JA": "Setoia"}
 FACTOR_FINDING = {"anchor": "knossosnames", "usage": "roles3", "list": "meaningsearch", "unit list": "kiro", "arithmetic": "accounts", "findspot": "formula", "derivation": "network", "logogram": "meaningsearch", "vessel name": "vocabbench",
@@ -67,7 +67,7 @@ if __name__ == "__main__":
             if x in FORM and FORM[x] != x and lv < 2: lv, g = 2, "a word of the offering formula (variant of " + FORM[x] + ")"
             lits = LIT.get(x, []) or [dict(L_, reading=L_["reading"] + " (said of " + FORM[x] + "; this is a variant)", strength="proposed") for L_ in LIT.get(FORM.get(x, ""), [])] if x in FORM and FORM[x] != x else LIT.get(x, []); conflict = None
             for L_ in lits:
-                if LV[L_["strength"]] is not None and LV[L_["strength"]] > lv: lv, g = LV[L_["strength"]], ("“" + L_["reading"] + "”" if L_["strength"] in ("secure", "perhaps") else L_["reading"])
+                if LV[L_["strength"]] is not None and (LV[L_["strength"]] > lv or (LV[L_["strength"]] == lv and L_["strength"] in ("secure", "perhaps"))): lv, g = LV[L_["strength"]], ("“" + L_["reading"] + "”" if L_["strength"] in ("secure", "perhaps") else L_["reading"])
             ours = e["label"] if e and e["label_p"] >= .5 else None
             for L_ in lits:
                 if ours and L_["kind"] and not (L_["kind"] == ours or (ours == "name" and L_["kind"] in ("person", "place")) or (ours in ("person", "place") and L_["kind"] in ("person", "place") and L_["strength"] == "proposed")):
