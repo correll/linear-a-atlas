@@ -25,6 +25,7 @@ FACTOR_FINDING = {"anchor": "knossosnames", "usage": "roles3", "list": "meanings
 LABEL = {"name": "a name (person or place)", "person": "a person (name or designation)", "place": "a place", "transaction": "an accounting word", "religious": "a word of the offering formula", "other": "a goods or vessel sign written out"}
 COL = ["red", "orange", "yellow", "lightgreen", "green"]
 import sys as _sys; _sys.path.insert(0, ROOT + '/analysis/co'); from hand_checks import HAND
+from glyphs import glyphs as GLY
 def sign_token(x, sealing):
     base = re.split(r"\+", x)[0]
     if x in GOODS: return 4, GOODS[x], "goods sign of known meaning"
@@ -65,7 +66,7 @@ if __name__ == "__main__":
             if k == "numeral": toks.append(dict(t=x, c="num")); continue
             if k == "unknown": toks.append(dict(t=x if len(x) < 12 else "[…]", c="grey", n="damaged or illegible")); continue
             if k == "logogram" or (k == "word" and "-" not in x):
-                lv, g, why = sign_token(x, sealing); toks.append(dict(t=x, c=COL[lv], lv=lv, g=g, n=why))
+                lv, g, why = sign_token(x, sealing); toks.append(dict(t=x, c=COL[lv], lv=lv, g=g, n=why, gl=GLY(x)))
                 if lv == 0: unknown.append(x)
                 continue
             e = led.get(x)
@@ -82,7 +83,7 @@ if __name__ == "__main__":
             for L_ in lits:
                 if ours and L_["kind"] and not (L_["kind"] == ours or (ours == "name" and L_["kind"] in ("person", "place")) or (ours in ("person", "place") and L_["kind"] in ("person", "place") and L_["strength"] == "proposed")):
                     conflict = f"our evidence says {LABEL.get(ours, ours)}; {L_['source']} reads it as {L_['reading']}"; lv = min(lv, 1); g = "disputed: " + L_["reading"]
-            tk = dict(t=x, c=COL[lv], lv=lv, g=g)
+            tk = dict(t=x, c=COL[lv], lv=lv, g=g, gl=GLY(x))
             if lits: tk["pub"] = [dict(reading=L_["reading"], strength=L_["strength"], source=L_["source"]) for L_ in lits]
             if conflict: tk["conflict"] = conflict
             if e:
@@ -125,9 +126,7 @@ if __name__ == "__main__":
         if ek not in EDN and re.sub(r"[rv]$", "", d.id) in EDN: ek = re.sub(r"[rv]$", "", d.id)
         if (o.get("source") or "").startswith("SigLA"): notes.append(dict(text="Known to us only from SigLA (Salgarella and Castellan, read 2026); not in our base corpus or in the copy of Younger's edition we read. Signs as SigLA gives them" + (f"; size {o['size']}" if o.get("size") else "") + ".", finding=None))
         if ek in EDN: notes.append(dict(text=(f"Published description ({OTHER_SOURCE[ek]}, summarised): " if ek in OTHER_SOURCE else "Younger's commentary (summarised): ") + EDN[ek], finding=None))
-        if O.get(d.id, {}).get("reading_corrections"):
-            notes.append(dict(text="Our transliteration was corrected: " + "; ".join(O[d.id]["reading_corrections"]) + " (analysis/co/corpus_corrections.py).", finding=None))
-        if d.id in NUMC:
+        if False and d.id in NUMC:
             nc = NUMC[d.id]; notes.append(dict(text=f"Numbers: the transliteration has {nc['reading_only'] or 'nothing'} where the sign string has {nc['glyphs_only'] or 'nothing'}; one of the two fields of our corpus is wrong." + ((" Younger's edition has " + str(ed["numbers_edition"]["glyph_values_in_edition"]) + ", as the sign string: the transliteration is wrong.") if ed and ed.get("numbers_edition", {}).get("glyph_values_in_edition") and not ed["numbers_edition"]["reading_values_in_edition"] else ""), finding=None))
         a = re.sub(r"[a-e]$", "", d.id.split("+")[0]); words = [t for t in T if t.kind.value == "word" and "-" in t.text]
         ones = sum(1 for i, t in enumerate(T[:-1]) if t.kind.value == "word" and T[i + 1].kind.value == "numeral" and T[i + 1].text == "1")

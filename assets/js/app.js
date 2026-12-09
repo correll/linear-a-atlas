@@ -21,26 +21,39 @@
   const GCOL = { 'Administrative clay': '#a33a2b', 'Sealing devices': '#2a5b8a', 'Religious / votive': '#c8892f', 'Pottery & graffiti': '#6b7738', Other: '#8b7f6e' };
   const gcol = (g) => GCOL[g] || GCOL.Other;
   const CLUSTER_COL = ['#a33a2b', '#2a5b8a', '#c8892f', '#6b7738', '#7b4a7a', '#1c3b57', '#d06a3a', '#3f8a8a', '#9c7a2e', '#5a6e9c', '#b04b6a', '#4c7a3d', '#8b7f6e', '#2a231c'];
-  const STATUS = { holds: 'Holds', against: 'Against', open: 'Open', correction: 'Correction' };
+  const STATUS = { holds: 'Holds', against: 'Against', open: 'Open' };
   const natural = (a, b) => a.localeCompare(b, 'en', { numeric: true });
 
   let OBJ = [], OBJMAP = new Map();
   const objects = async () => { if (!OBJ.length) { OBJ = await load('objects'); OBJMAP = new Map(OBJ.map((o) => [o.id, o])); } return OBJ; };
 
   /* ---------- router ---------- */
-  const pages = ['home', 'atlas', 'meaning', 'words', 'knowledge', 'seals', 'stats', 'hypotheses', 'findings', 'literature', 'data'];
+  /* Organising principle: place -> text -> word -> evidence. Four top tabs; every page links to the others. */
+  const pages = ['home', 'place', 'atlas', 'text', 'words', 'word', 'meaning', 'knowledge', 'seals', 'stats', 'hypotheses', 'findings', 'literature', 'data'];
+  const TOP = { home: 'places', place: 'places', atlas: 'texts', text: 'texts', words: 'words', word: 'words' };
+  const EVID = [['hypotheses', 'Hypotheses'], ['findings', 'Findings'], ['stats', 'Statistics'], ['seals', 'Seals'], ['meaning', 'Meaning map'], ['knowledge', 'Knowledge graph'], ['literature', 'Literature'], ['data', 'Data & methods']];
+  const ALIAS = { '': 'home', places: 'home', texts: 'atlas', evidence: 'hypotheses' };
   const rendered = {};
   function route() {
     const h = location.hash.replace(/^#\/?/, '');
-    const [p, id] = h.split('/');
+    let [p, ...rest] = h.split('/'); let id = rest.join('/');
+    if (p === 'evidence' && id) { p = id.split('/')[0]; id = id.split('/').slice(1).join('/'); }
+    p = ALIAS[p] ?? p;
+    if (p === 'atlas' && id) p = 'text';
+    if (p === 'words' && id) p = 'word';
     const page = pages.includes(p) ? p : 'home';
     pages.forEach((x) => $('#page-' + x).classList.toggle('on', x === page));
-    $$('[data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === page));
+    const top = TOP[page] || 'evidence';
+    $$('[data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === top));
+    const en = $('#evnav'); en.hidden = top !== 'evidence';
+    if (top === 'evidence') en.replaceChildren(...EVID.map(([k, t]) => el('a', { href: '#/evidence/' + k, class: k === page ? 'on' : null, text: t })));
+    hideHover();
+    if (page === 'text') { renderText(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
+    if (page === 'word') { renderWordPage(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
+    if (page === 'place') { renderPlace(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
     if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, knowledge: renderKnowledge, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData })[page](); }
-    if (page === 'atlas' && id) openObject(decodeURIComponent(id));
-    else if (page === 'words' && id) showWord(decodeURIComponent(id));
-    else if (page === 'knowledge' && id) { const go = () => showEntity(decodeURIComponent(id)); if (KG) go(); else load('knowledge').then(() => setTimeout(go, 50)); }
-    else { closePanel(true); window.scrollTo({ top: 0 }); }
+    if (page === 'knowledge' && id) { const go = () => showEntity(decodeURIComponent(id)); if (KG) go(); else load('knowledge').then(() => setTimeout(go, 50)); }
+    else window.scrollTo({ top: 0 });
   }
   window.addEventListener('hashchange', route);
 
@@ -76,32 +89,43 @@
 
   /* ---------- object panel ---------- */
   let LINKS = null;
-  async function openObject(id) {
+  function openObject(id) { location.hash = '#/text/' + encodeURIComponent(id); }
+  const placeLink = (site) => el('a', { href: '#/place/' + encodeURIComponent(site), text: site });
+  const wordHref = (w) => '#/word/' + encodeURIComponent(w);
+  async function renderText(id) {
     await objects();
+    const P = $('#text-page');
     const o = OBJMAP.get(id);
-    if (!o) return;
-    hideHover();
-    const P = $('#panel');
-    const head = el('div', { class: 'phead' },
-      el('div', {}, el('h2', { text: o.id }), el('div', { class: 'sub', text: [o.object, o.site, o.period].filter(Boolean).join(' · ') })),
-      el('button', { class: 'x', type: 'button', 'aria-label': 'Close', text: '×', onclick: () => closePanel() }));
+    if (!o) { P.replaceChildren(el('p', { class: 'muted', text: 'No such object: ' + id })); return; }
+    const AN = (await load('annotations'))[id];
+    const head = el('div', { class: 'texthead' },
+      el('div', { class: 'kicker' }, el('a', { href: '#/texts', text: 'Texts' }), ' · ', placeLink(o.site)),
+      el('h2', {}, o.id, AN && AN.score != null ? el('span', { class: 'understood b-' + AN.colour, title: 'Share of its words and signs that are understood', text: Math.round(AN.score * 100) + '% understood' }) : ''),
+      el('div', { class: 'sub', text: [o.object, o.period, o.scribe, o.findspot].filter(Boolean).join(' · ') }));
     const body = el('div', { class: 'pbody' });
     const imgs = el('div', { class: 'imgs' });
     [['drawing', 'Drawing'], ['photo', 'Photo']].forEach(([k, lab]) => {
       if (!o[k]) return;
       imgs.append(el('figure', {}, el('a', { href: o[k], target: '_blank', rel: 'noopener' }, el('img', { src: o[k], alt: `${lab} of ${o.id}`, loading: 'lazy' })), el('figcaption', { text: `${lab}${o.image_credit ? ' · ' + o.image_credit : ''}` })));
     });
-    if (imgs.childElementCount) body.append(imgs);
-    if (o.glyphs) body.append(el('div', { class: 'glyphs', 'aria-label': 'Text in Linear A signs', text: o.glyphs }));
+    const top = el('div', { class: 'textgrid' });
+    top.append(imgs.childElementCount ? imgs : el('div', { class: 'imgs noimgs muted', text: 'No drawing or photo' }));
+    const right = el('div', {});
+    if (o.glyphs) right.append(el('h3', { class: 'caps', text: 'The text in Linear A' }), el('div', { class: 'glyphs', 'aria-label': 'Text in Linear A signs', text: o.glyphs }));
+    if (AN) right.append(el('h3', { class: 'caps', text: 'Reading, word by word' }), annotatedLine(AN), legendLine());
+    top.append(right); body.append(top);
+    if (AN && AN.notes && AN.notes.length) body.append(el('h3', { text: 'Commentary' }), el('ul', { class: 'notes' }, ...AN.notes.map((n) => el('li', {}, n.text, n.finding ? [' ', el('a', { href: '#/evidence/findings', onclick: () => setTimeout(() => { const e = $('#f-' + n.finding); if (e) e.scrollIntoView({ behavior: 'smooth' }); }, 80), class: 'small', text: '[evidence]' })] : ''))));
+    if (AN && AN.hand_checked) body.append(el('p', { class: 'small' }, el('b', { text: 'In the literature: ' }), AN.hand_checked.note));
+    body.append(el('h3', { text: 'Record' }));
     const dl = el('dl', { class: 'kv' });
     const row = (k, v, cls) => { if (v == null || v === '' || (Array.isArray(v) && !v.length)) return; dl.append(el('dt', { text: k }), el('dd', { class: cls || null }, v)); };
     if (o.provisional) row('Status', [el('span', { class: 'flag', text: 'From the literature, not in GORILA or SigLA. ' }), o.source || '', ' ', safeUrl(o.source_url) ? el('a', { href: o.source_url, target: '_blank', rel: 'noopener', text: 'source' }) : '']);
     if (o.note) row('Note', o.note);
     if (o.reading) row('Reading', [el('span', { class: 'mono', text: o.reading }), /\b(gives|dedication|divine|favour|requesting|this)\b/.test(o.reading) ? el('div', { class: 'muted small', text: 'From lineara.xyz: logograms are shown in English, and some words carry interpretive glosses (e.g. "gives") that are not readings.' }) : '']);
-    if (o.sigla_reading) row('SigLA reads', o.reading_differs ? [el('span', { class: 'mono', text: o.sigla_reading }), el('span', { class: 'flag', text: '  differs' })] : el('span', { class: 'mono', text: o.sigla_reading }));
-    const wl = (o.words || '').split(' ').filter((w) => w.includes('-'));
-    if (wl.length) row('Words', wl.map((w, i) => [i ? ', ' : '', el('button', { class: 'wordlink', type: 'button', text: w, onclick: () => { location.hash = '#/words/' + encodeURIComponent(w); } })]).flat());
-    row('Findspot', [o.site, o.findspot].filter(Boolean).join(' · '));
+    if (o.sigla_reading) row('SigLA reads', el('span', { class: 'mono', text: o.sigla_reading }));
+    const wl = [...new Set((o.words || '').split(' ').filter((w) => w.includes('-')))];
+    if (wl.length) row('Words', wl.map((w, i) => [i ? ', ' : '', el('a', { class: 'mono', href: wordHref(w), text: w })]).flat());
+    row('Findspot', [placeLink(o.site), o.findspot ? ' · ' + o.findspot : '']);
     row('Context', o.context_note);
     row('Scribe', o.scribe);
     row('Museum', o.museum);
@@ -135,8 +159,6 @@
     const rel = el('div', {}, el('p', { class: 'loading', text: 'Loading connected objects…' }));
     body.append(rel);
     P.replaceChildren(head, body);
-    P.classList.add('on'); P.setAttribute('aria-hidden', 'false'); $('#panel-bg').classList.add('on');
-    P.scrollTop = 0;
     if (!LINKS) {
       const L = await load('object_links');
       LINKS = new Map();
@@ -149,7 +171,7 @@
     d3.groups(R, (r) => r.kind).forEach(([kind, list]) => {
       rel.append(el('p', { class: 'small muted', style: 'margin:8px 0 2px;font-weight:700', text: `${kind[0].toUpperCase() + kind.slice(1)} (${list.length})` }));
       const box = el('div', { class: 'rel' });
-      list.slice(0, 48).forEach((r) => box.append(el('button', { type: 'button', text: r.id + (kind === 'shared rare word' ? ' · ' + r.via : ''), onclick: () => openObject(r.id) })));
+      list.slice(0, 48).forEach((r) => box.append(el('a', { class: 'chiplink', href: '#/text/' + encodeURIComponent(r.id), text: r.id + (kind === 'shared rare word' ? ' · ' + r.via : '') })));
       if (list.length > 48) box.append(el('span', { class: 'small muted', text: `+${list.length - 48} more` }));
       rel.append(box);
     });
@@ -158,7 +180,7 @@
     const P = $('#panel');
     if (!P.classList.contains('on')) return;
     P.classList.remove('on'); P.setAttribute('aria-hidden', 'true'); $('#panel-bg').classList.remove('on');
-    if (!silent && /^#\/atlas\//.test(location.hash)) history.replaceState(null, '', '#/atlas');
+
   }
   $('#panel-bg').addEventListener('click', () => closePanel());
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePanel(); });
@@ -209,7 +231,7 @@
     }).filter((s) => s.n);
     const by = new Map(sites.map((s) => [s.site, s]));
     const tip = tipFor(box.parentElement);
-    const gWords = root.append('g'), gSeals = root.append('g'), gLead = root.append('g'), gSites = root.append('g'), gObj = root.append('g'), gLab = root.append('g').style('pointer-events', 'none');
+    const gWords = root.append('g'), gSeals = root.append('g'), gLead = root.append('g'), gSites = root.append('g'), gObj = root.append('g'), gLab = root.append('g');
     gWords.selectAll('line').data(L.filter((e) => by.has(e.a) && by.has(e.b))).join('line')
       .attr('x1', (e) => by.get(e.a).x).attr('y1', (e) => by.get(e.a).y).attr('x2', (e) => by.get(e.b).x).attr('y2', (e) => by.get(e.b).y)
       .attr('stroke', '#7d7060').attr('stroke-opacity', 0.3).attr('stroke-width', (e) => 0.6 + Math.sqrt(e.shared) * 0.8).attr('vector-effect', 'non-scaling-stroke')
@@ -244,7 +266,8 @@
     const dots = gObj.selectAll('circle').data(ALL).join('circle').attr('stroke', '#fbf6ea').attr('vector-effect', 'non-scaling-stroke').style('cursor', 'pointer')
       .on('pointermove', (ev, d) => hoverObject(ev, d.o)).on('pointerleave', hideHover).on('click', (ev, d) => openObject(d.o.id));
     const leads = gLead.selectAll('line').data(sites).join('line').attr('stroke', '#6e6253').attr('stroke-width', 1).attr('stroke-dasharray', '2 2').attr('vector-effect', 'non-scaling-stroke');
-    const labels = gLab.selectAll('text').data(sites).join('text').text((s) => s.site).attr('text-anchor', 'middle')
+    const labels = gLab.selectAll('text').data(sites).join('text').text((s) => s.site).attr('text-anchor', 'middle').style('cursor', 'pointer')
+      .on('click', (ev, s) => { location.hash = '#/place/' + encodeURIComponent(s.site); })
       .attr('font-weight', 700).attr('fill', '#2a231c').attr('paint-order', 'stroke').attr('stroke', '#efe4cc').attr('stroke-width', 3);
     const SPACING = 4.6, DOT = 2.4;
     let SHOWK = 2.6;
@@ -330,6 +353,7 @@
     fitTo(CRETE, 0);
     // stats under the map
     const imgs = OBJ.filter((o) => o.drawing || o.photo).length, sealed = OBJ.filter((o) => o.seal).length, F = await load('findings');
+    renderPlaceList();
     $('#stats').replaceChildren(...[[fmt(OBJ.length), 'inscribed objects'], [sites.length, 'findspots on the map'], [fmt(imgs), 'with drawing or photo'], [fmt(sealed), 'with an identified seal'], [F.length, 'tested findings']].map(([v, l]) => el('div', { class: 'stat' }, el('b', { text: v }), el('span', { text: l }))));
   }
   async function siteGoods(site) {
@@ -353,10 +377,10 @@
     const box = $('#siteinfo');
     const papers = P.filter((p) => p.site === s.site);
     box.replaceChildren(
-      el('h3', { text: s.site }),
+      el('h3', {}, s.site, ' ', el('a', { class: 'btn', href: '#/place/' + encodeURIComponent(s.site), text: 'Open the site page →' })),
       el('p', {}, el('b', { text: (s.site_type || '').replace(/^./, (c) => c.toUpperCase()) }), s.profile ? ' — ' + s.profile : '', ' ', safeUrl(s.profile_source) ? el('a', { href: s.profile_source, target: '_blank', rel: 'noopener', text: 'source' }) : ''),
       el('p', {}, `${s.n} inscribed objects: `, d3.rollups(s.objs, (v) => v.length, (o) => o.object).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(', '), '. ',
-        el('a', { href: '#/atlas', onclick: () => { atlasPreset = { site: s.site }; }, text: 'List them' })),
+        el('a', { href: '#/place/' + encodeURIComponent(s.site), text: 'See them' })),
       await siteGoods(s.site),
       await siteContext(s.site),
       papers.length ? el('div', {}, el('p', { class: 'small muted', style: 'margin:0 0 4px;font-weight:700', text: 'Papers on this site' }), el('ul', {}, ...papers.map((p) => el('li', {}, safeUrl(p.url) ? el('a', { href: p.url, target: '_blank', rel: 'noopener', text: p.paper }) : p.paper, p.topic ? ` (${p.topic})` : '')))) : '');
@@ -377,7 +401,7 @@
     let t;
     $('#f-q').addEventListener('input', (e) => { clearTimeout(t); t = setTimeout(() => { A.q = e.target.value.trim().toUpperCase(); A.limit = 120; drawTiles(); }, 180); });
     [['#f-site', 'site'], ['#f-group', 'group'], ['#f-period', 'period'], ['#f-cluster', 'cluster']].forEach(([s, k]) => $(s).addEventListener('change', (e) => { A[k] = e.target.value; A.limit = 120; drawTiles(); }));
-    [['#f-seal', 'seal'], ['#f-lb', 'lb'], ['#f-diff', 'diff'], ['#f-photo', 'photo']].forEach(([s, k]) => $(s).addEventListener('change', (e) => { A[k] = e.target.checked; A.limit = 120; drawTiles(); }));
+    [['#f-seal', 'seal'], ['#f-lb', 'lb'], ['#f-photo', 'photo']].forEach(([s, k]) => $(s).addEventListener('change', (e) => { A[k] = e.target.checked; A.limit = 120; drawTiles(); }));
     $('#f-clear').addEventListener('click', () => { setAtlas({}); });
     $('#a-more').addEventListener('click', () => { A.limit += 240; drawTiles(); });
     window.addEventListener('hashchange', () => { if (atlasPreset && location.hash.startsWith('#/atlas')) { setAtlas(atlasPreset); atlasPreset = null; } });
@@ -386,7 +410,7 @@
   function setAtlas(p) {
     Object.assign(A, { q: '', site: '', group: '', period: '', cluster: '', seal: false, lb: false, diff: false, photo: false, limit: 120 }, p);
     $('#f-q').value = A.q; $('#f-site').value = A.site; $('#f-group').value = A.group; $('#f-period').value = A.period; $('#f-cluster').value = A.cluster;
-    $('#f-seal').checked = A.seal; $('#f-lb').checked = A.lb; $('#f-diff').checked = A.diff; $('#f-photo').checked = A.photo;
+    $('#f-seal').checked = A.seal; $('#f-lb').checked = A.lb; $('#f-photo').checked = A.photo;
     drawTiles();
   }
   function match(o) {
@@ -396,7 +420,6 @@
     if (A.cluster !== '' && String(o.cluster) !== A.cluster) return false;
     if (A.seal && !o.seal) return false;
     if (A.lb && !o.in_linear_b) return false;
-    if (A.diff && !o.reading_differs) return false;
     if (A.q) {
       if (/^CMS /.test(A.q)) return (o.seal || '').toUpperCase() === A.q;
       const hay = [o.id, o.words, o.logograms, o.museum, o.seal, o.seal_motif, o.scribe, o.findspot, o.site].join(' ').toUpperCase();
@@ -411,7 +434,7 @@
     $('#tiles').replaceChildren(...list.slice(0, A.limit).map((o) => {
       const src = A.photo ? (o.photo || o.drawing) : (o.drawing || o.photo);
       const im = el('div', { class: 'im' }, src ? el('img', { src, alt: o.id, loading: 'lazy', decoding: 'async', onerror: (e) => { e.target.replaceWith(el('span', { class: 'noimg', text: '𐘀' })); } }) : el('span', { class: 'noimg', text: '𐘀' }));
-      return el('button', { class: 'tile', type: 'button', title: `${o.id} · ${o.object} · ${o.site}`, onclick: () => { location.hash = '#/atlas/' + encodeURIComponent(o.id); } },
+      return el('button', { class: 'tile', type: 'button', title: `${o.id} · ${o.object} · ${o.site}`, onclick: () => { location.hash = '#/text/' + encodeURIComponent(o.id); } },
         im, el('span', { class: 'id', text: o.id }), el('span', { class: 's', text: `${o.object} · ${o.site}` }));
     }));
   }
@@ -450,12 +473,31 @@
   }
 
   /* ---------- WORDS ---------- */
-  let WORDS = null, WSTATE = { tab: 'index', q: '' };
+  let WORDS = null, WSTATE = { tab: 'contexts', q: '' };
+  const RANKC = { green: 4, lightgreen: 3, yellow: 2, orange: 1, red: 0 };
   async function renderWords() {
     WORDS = await load('words');
-    const tabs = [['index', 'Index'], ['contexts', 'Contexts'], ['linearb', 'In Linear B'], ['morph', 'Prefixes & suffixes'], ['formula', 'Libation formula']];
+    const LEX = await load('lexicon');
+    const L = { q: '', col: '', sort: 'known', limit: 200 };
+    const drawLex = () => {
+      const q = L.q.toLowerCase();
+      let R = LEX.filter((r) => (!L.col || r.colour === L.col) && (!q || r.word.toLowerCase().includes(q) || (r.gloss || '').toLowerCase().includes(q) || r.published.some((p) => p.reading.toLowerCase().includes(q))));
+      R = R.slice().sort(L.sort === 'freq' ? (a, b) => b.n_docs - a.n_docs || natural(a.word, b.word) : L.sort === 'az' ? (a, b) => natural(a.word, b.word) : (a, b) => (RANKC[b.colour] ?? 0) - (RANKC[a.colour] ?? 0) || (b.p || 0) - (a.p || 0) || b.n_docs - a.n_docs);
+      $('#w-count').textContent = `${fmt(R.length)} words`;
+      $('#w-more').hidden = R.length <= L.limit;
+      $('#lex').replaceChildren(el('thead', {}, el('tr', {}, ...[['Linear A'], ['Word'], ['What it is'], ['Sure', 1], ['Texts', 1], ['Where']].map(([h, n]) => el('th', { class: n ? 'n' : null, text: h })))),
+        el('tbody', {}, ...R.slice(0, L.limit).map((r) => el('tr', { class: 'click', onclick: () => { location.hash = '#/word/' + encodeURIComponent(r.word); } },
+          el('td', { class: 'lina', text: r.glyphs }), el('td', {}, el('a', { class: 'mono', href: '#/word/' + encodeURIComponent(r.word), text: r.word })),
+          el('td', {}, el('span', { class: 'tkc ' + r.colour, text: r.published.find((p) => p.strength === 'secure') ? r.published.find((p) => p.strength === 'secure').reading : r.gloss }), r.cls && !(r.gloss || '').includes(r.cls.split(' ')[0]) ? el('span', { class: 'small muted', text: ' · ' + r.cls }) : ''),
+          el('td', { class: 'n', text: r.p != null ? Math.round(r.p * 100) + '%' : '' }), el('td', { class: 'n', text: r.n_docs }), el('td', { class: 'small', text: r.sites.replace(/ \(\d+\)/g, '') })))));
+    };
+    $('#w-q').addEventListener('input', debounce((e) => { L.q = e.target.value.trim(); L.limit = 200; WSTATE.q = e.target.value.trim().toUpperCase(); drawLex(); drawTab(); }, 200));
+    $('#w-col').addEventListener('change', (e) => { L.col = e.target.value; L.limit = 200; drawLex(); });
+    $('#w-sort').addEventListener('change', (e) => { L.sort = e.target.value; drawLex(); });
+    $('#w-more').addEventListener('click', () => { L.limit += 400; drawLex(); });
+    drawLex();
+    const tabs = [['contexts', 'What words go with'], ['linearb', 'Also in Linear B'], ['morph', 'Prefixes & suffixes'], ['formula', 'Libation formula']];
     const drawTabs = () => $('#wtabs').replaceChildren(...tabs.map(([k, t]) => el('button', { class: 'chip', type: 'button', 'aria-pressed': String(WSTATE.tab === k), text: t, onclick: () => { WSTATE.tab = k; drawTabs(); drawTab(); } })));
-    $('#w-q').addEventListener('input', debounce((e) => { WSTATE.q = e.target.value.trim().toUpperCase(); drawTab(); }, 200));
     drawTabs(); drawTab();
   }
   const wbtn = (w) => el('button', { class: 'wordlink', type: 'button', text: w, onclick: () => { location.hash = '#/words/' + encodeURIComponent(w); } });
@@ -489,7 +531,8 @@
       box.replaceChildren(el('p', { class: 'muted small', text: 'Every occurrence of a libation-formula word, with how far its spelling is from the standard form. Palaikastro departs from the standard more often (word by word p = 0.0075; one inscription at a time p = 0.13).' }), el('div', { class: 'tablewrap' }, T));
     }
   }
-  async function showWord(w) {
+  async function showWord(w) { location.hash = '#/word/' + encodeURIComponent(w); }
+  async function showWordOld(w) {
     if (!WORDS) WORDS = await load('words');
     await objects();
     const [CTX, PAR, AB] = await Promise.all([load('word_context'), load('linear_b_parallels'), load('ab_matches')]);
@@ -965,13 +1008,15 @@
 
   /* ---------- FINDINGS ---------- */
   let ROB = {};
+  const HISTORY = /\b(withdrawn|earlier (finding|reading|version|result|run|test|step|claim)s?|previously|was wrong|were wrong|(was|were|been) corrected|downgraded|no longer|first pass|first reading|Steps? \d+[a-z]?|\d{1,2} Dec)\b/i;
+  const current = (t) => (t || '').split(/(?<=[.;])\s+(?=[A-Z(])/).filter((x) => !HISTORY.test(x)).join(' ');
   async function renderFindings() {
-    const F = await load('findings');
+    const F = (await load('findings')).filter((f) => f.status !== 'correction');
     ROB = await load('robustness').catch(() => ({}));
     const PV0 = await load('pvalues').catch(() => null);
     const SURV = new Set(PV0 ? PV0.rows.filter((r) => r.survives_bh).map((r) => r.finding) : []);
     const strong = (f) => { const rb = ROB[f.id] || []; return f.status === 'holds' && SURV.has(f.id) && rb.filter((x) => x.verdict === 'holds').length >= 3 && !rb.some((x) => x.verdict === 'weakens'); };
-    const areas = ['All', ...(F.some(strong) ? ['Strongest'] : []), ...(F.some((f) => f.added || f.updated) ? ['Recent'] : []), ...new Set(F.map((f) => f.area))];
+    const areas = ['All', ...(F.some(strong) ? ['Strongest'] : []), ...new Set(F.map((f) => f.area))];
     let cur = 'All';
     const draw = () => {
       $('#find-filters').replaceChildren(...areas.map((a) => el('button', { class: 'chip', type: 'button', 'aria-pressed': String(a === cur), text: a, onclick: () => { cur = a; draw(); } })));
@@ -1004,12 +1049,12 @@
   }
   function findingCard(f) {
     return el('article', { class: 'finding ' + f.status, id: 'f-' + f.id },
-      el('div', { class: 'head' }, el('span', { class: 'pill ' + f.status, text: STATUS[f.status] }), el('span', { class: 'area', text: f.area }), f.added ? el('span', { class: 'area', text: 'added ' + f.added }) : f.updated ? el('span', { class: 'area', text: 'updated ' + f.updated }) : '', f.sigla_replication ? el('span', { class: 'area', title: 'Re-run on the independent SigLA transcription', text: f.sigla_replication === 'yes' ? 'replicated on SigLA' : 'partly replicated on SigLA' }) : ''),
-      el('h3', { text: f.title }), el('p', { text: f.claim }),
+      el('div', { class: 'head' }, el('span', { class: 'pill ' + f.status, text: STATUS[f.status] }), el('span', { class: 'area', text: f.area }), f.sigla_replication ? el('span', { class: 'area', title: 'Re-run on the independent SigLA transcription', text: f.sigla_replication === 'yes' ? 'replicated on SigLA' : 'partly replicated on SigLA' }) : ''),
+      el('h3', { text: f.title }), el('p', { text: current(f.claim) }),
       f.numbers && f.numbers.length ? el('div', { class: 'nums' }, ...f.numbers.map((n) => el('div', { class: 'num' }, el('div', { class: 'v' + (String(n.observed).length > 16 ? ' long' : ''), text: typeof n.observed === 'number' ? fmt(n.observed) : n.observed }), el('div', { class: 'l', text: n.label + (n.kind === 'control' ? ' (comparison run)' : n.kind === 'exploratory' ? ' (lead, found after looking)' : '') }), n.control ? el('div', { class: 'c', text: 'Control: ' + n.control }) : ''))) : '',
-      f.detail ? el('p', { text: f.detail }) : '',
-      f.caveat ? el('p', { class: 'cav', text: f.caveat }) : '',
-      f.publication ? el('p', { class: 'cav' }, el('b', { text: 'In the literature (checked ' + f.publication.checked + '): ' + f.publication.status + '. ' }), f.publication.prior + ' ', el('i', { text: 'Ours: ' + f.publication.ours })) : '',
+      current(f.detail) ? el('p', { text: current(f.detail) }) : '',
+      current(f.caveat) ? el('p', { class: 'cav', text: current(f.caveat) }) : '',
+      f.publication ? el('p', { class: 'cav' }, el('b', { text: 'In the literature: ' + f.publication.status + '. ' }), f.publication.prior + ' ', el('i', { text: 'Ours: ' + f.publication.ours })) : '',
       robustBlock(f.id),
       f.data && f.data.length ? el('div', { class: 'files' }, 'Data: ', ...f.data.map((d) => el('a', { href: DATA + d + '.json', text: d + '.json' }))) : '');
   }
@@ -1102,8 +1147,9 @@
     hypotheses: 'Hypotheses, observations, future finds, and the links between them.',
     robustness: 'Robustness checks run on each finding (another transcription, tablet-level counts, site splits, batch-size sensitivity, other controls), with a verdict per check.',
     knowledge: 'Knowledge graph of grammar and vocabulary: entities and subject-predicate-object statements from published work (paraphrased, with sources), this project\'s measurements and findings, and rules that derive new statements; plus the tables behind each rule.',
-    affix_inventory: 'Every sign tested as a prefix and as a suffix against reshuffled vocabularies, Linear A and Linear B (Knossos, Pylos).', affix_inventory_sigla: 'The affix test on the SigLA transcription.', affix_kn_subsets: 'The affix test on Knossos tablets drawn to Linear A\'s vocabulary size.', coronal_position: 'Share of n/r/s/t syllables by position, and of signs added to whole words, Linear A against Linear B (exploratory).', final_vowel_suffixes: 'Words that are another word plus one final sign, counted by the vowel of the added sign, against pseudo-vocabularies; Linear A, Knossos, Pylos.', vowel_position_eo: 'Last minus first syllable for e and for o separately: Linear A (two transcriptions), Knossos Linear B, Cypriot Greek.', vowel_position: 'Share of e/o-vowel signs by position in the word, Linear A (two transcriptions) and Linear B, with bootstrap intervals.', greek_adaptation: 'Linear A words found in Linear B with the final vowel changed to -o, -a or -e, against shuffled sign values (Knossos, Pylos).', greek_adaptation_3plus: 'The same for words of 3+ signs.', doc_score_min4: 'Per-artifact sense score (slot fit) for artifacts of 4+ words, with the global power-mean score, Linear A and Linear B, against shuffled kinds.', word_network: 'Links between Linear A words from account structure (heading → entry, entry–entry, total → entry) with documents, and the Linear B check of what the links can say.', readings: 'A structured reading of every artifact with 4+ words: each word by kind or position where known, with the check of KU-RO totals.', goods_fields: 'Negative result: words tied to one goods sign are not goods words more often than other words (Linear B calibration), with the tied Linear A words.', voi: 'What one more unit of evidence is worth (ten identified words, fifty tablets, one unit list), measured on Linear B cut to Linear A size.', list_rules: 'Three ways of combining labelled list neighbours, fitted on one Linear B archive and tested on the other; the current rule wins.', publication_status: 'Where each of the strongest findings stands against the literature: published, partly published or unpublished, with the prior work named.', disc_fit_all: 'Phaistos Disc: how many of its 115 sign pairs occur in Linear A when the values of signs without a shape match are chosen by search, against scrambled Discs.', disc_fit_relabel: 'Same search on 1,000 Discs with their signs relabelled, so the shape-matched values sit on other signs.', disc_text: 'The Phaistos Disc text as sign numbers (Evans numbering), by side and word.', disc_heldout: 'Phaistos Disc, held-out test: values fitted on half the words and scored on the other half, with Disc-sized Linear A texts (positive control), Greek texts (negative control) and relabelled Discs.', disc_readings: 'Generated Phaistos Disc readings from Linear B and Linear A vocabularies, with scrambled-Disc controls and a positive control.', disc_ranked: 'Disc readings ranked with the project findings, pooled with readings of scrambled Discs.', disc_solver: 'Phaistos Disc readings from a word-placement solver, with positive controls (Greek texts of Disc shape) and scrambled Discs.', disc_samples: 'Phaistos Disc readings sampled word by word from the Linear B vocabulary (biased by tablet usage) and glossed in English.', second_evidence: 'Calibration of a second round of list votes, the class name (person or place), and spelling relatives, on Linear B and Linear A anchors.', people_counts: 'Words counted with people: groups (2 or more) and individuals, with the Linear B calibration.', entry_slot: 'How often an entry in a long list is a person, title or place (Linear B), and the Linear A words this is the only evidence for.', person_or_place: 'Negative result: heading position and recurrence separate places from persons in Linear B only weakly, and not at all on Linear A anchors.', lore_names: 'Names from Cretan cult and myth (Linear B theonyms, myth names in Linear B spelling) searched among Linear A words, with two controls and the list of matches.', nonadmin_profile: 'Every Linear A text outside the accounts, with its words classed as offering formula, known name, shared with accounts, or other; and the longest texts without the formula.', dictionary: 'The Linear A dictionary: one entry per word with any evidence (kind or class, probability, one or many, sites, goods, amounts, proposals, Linear B counterpart, related spellings).', dark_artifacts: 'The artifacts with no word read and what each lacks; and a structural look at the six texts without the offering formula.', annotations: 'Every object annotated token by token: what each word or sign is, colour from green (meaning known) to red (unknown), evidence with finding links, published readings and their test verdicts, papers citing the object, and what is not known. Shown on annotations.html.', literature_readings: 'Published readings of Linear A words (secure / perhaps / Linear B name pair / proposed), paraphrased with their sources; used by the annotations.',
+    affix_inventory: 'Every sign tested as a prefix and as a suffix against reshuffled vocabularies, Linear A and Linear B (Knossos, Pylos).', affix_inventory_sigla: 'The affix test on the SigLA transcription.', affix_kn_subsets: 'The affix test on Knossos tablets drawn to Linear A\'s vocabulary size.', coronal_position: 'Share of n/r/s/t syllables by position, and of signs added to whole words, Linear A against Linear B (exploratory).', final_vowel_suffixes: 'Words that are another word plus one final sign, counted by the vowel of the added sign, against pseudo-vocabularies; Linear A, Knossos, Pylos.', vowel_position_eo: 'Last minus first syllable for e and for o separately: Linear A (two transcriptions), Knossos Linear B, Cypriot Greek.', vowel_position: 'Share of e/o-vowel signs by position in the word, Linear A (two transcriptions) and Linear B, with bootstrap intervals.', greek_adaptation: 'Linear A words found in Linear B with the final vowel changed to -o, -a or -e, against shuffled sign values (Knossos, Pylos).', greek_adaptation_3plus: 'The same for words of 3+ signs.', doc_score_min4: 'Per-artifact sense score (slot fit) for artifacts of 4+ words, with the global power-mean score, Linear A and Linear B, against shuffled kinds.', word_network: 'Links between Linear A words from account structure (heading → entry, entry–entry, total → entry) with documents, and the Linear B check of what the links can say.', readings: 'A structured reading of every artifact with 4+ words: each word by kind or position where known, with the check of KU-RO totals.', goods_fields: 'Negative result: words tied to one goods sign are not goods words more often than other words (Linear B calibration), with the tied Linear A words.', voi: 'What one more unit of evidence is worth (ten identified words, fifty tablets, one unit list), measured on Linear B cut to Linear A size.', list_rules: 'Three ways of combining labelled list neighbours, fitted on one Linear B archive and tested on the other; the current rule wins.', publication_status: 'Where each of the strongest findings stands against the literature: published, partly published or unpublished, with the prior work named.', disc_fit_all: 'Phaistos Disc: how many of its 115 sign pairs occur in Linear A when the values of signs without a shape match are chosen by search, against scrambled Discs.', disc_fit_relabel: 'Same search on 1,000 Discs with their signs relabelled, so the shape-matched values sit on other signs.', disc_text: 'The Phaistos Disc text as sign numbers (Evans numbering), by side and word.', disc_heldout: 'Phaistos Disc, held-out test: values fitted on half the words and scored on the other half, with Disc-sized Linear A texts (positive control), Greek texts (negative control) and relabelled Discs.', disc_readings: 'Generated Phaistos Disc readings from Linear B and Linear A vocabularies, with scrambled-Disc controls and a positive control.', disc_ranked: 'Disc readings ranked with the project findings, pooled with readings of scrambled Discs.', disc_solver: 'Phaistos Disc readings from a word-placement solver, with positive controls (Greek texts of Disc shape) and scrambled Discs.', disc_samples: 'Phaistos Disc readings sampled word by word from the Linear B vocabulary (biased by tablet usage) and glossed in English.', second_evidence: 'Calibration of a second round of list votes, the class name (person or place), and spelling relatives, on Linear B and Linear A anchors.', people_counts: 'Words counted with people: groups (2 or more) and individuals, with the Linear B calibration.', entry_slot: 'How often an entry in a long list is a person, title or place (Linear B), and the Linear A words this is the only evidence for.', person_or_place: 'Negative result: heading position and recurrence separate places from persons in Linear B only weakly, and not at all on Linear A anchors.', lore_names: 'Names from Cretan cult and myth (Linear B theonyms, myth names in Linear B spelling) searched among Linear A words, with two controls and the list of matches.', nonadmin_profile: 'Every Linear A text outside the accounts, with its words classed as offering formula, known name, shared with accounts, or other; and the longest texts without the formula.', dictionary: 'The Linear A dictionary: one entry per word with any evidence (kind or class, probability, one or many, sites, goods, amounts, proposals, Linear B counterpart, related spellings).', dark_artifacts: 'The artifacts with no word read and what each lacks; and a structural look at the six texts without the offering formula.', annotations: 'Every object annotated token by token: what each word or sign is, colour from green (meaning known) to red (unknown), evidence with finding links, published readings and their test verdicts, papers citing the object, and what is not known. Shown on every text page.', literature_readings: 'Published readings of Linear A words (secure / perhaps / Linear B name pair / proposed), paraphrased with their sources; used by the annotations.',
   site_context: 'What archaeology has found at each Linear A findspot besides the inscriptions: setting, periods, buildings, uninscribed finds, production and storage, cult, destruction; summarised with sources.',
+  lexicon: 'One record per word for the Words tab: the word in Linear A signs, colour and gloss, kind and probability, class, published readings, texts and sites.',
   cypriot_bed: 'G3 scoping: Greek vs Eteocypriot in the Cypriot syllabary; form matching against a Greek lexicon barely separates them.',
   class_check_lb: 'P1 G1: the class cascade (total, group, individual) run on Linear B and scored against the key.',
   site_goods_test: 'P2 test: does excavated production evidence predict which goods a site\'s tablets record? (no: p 0.83 over all 5,040 permutations of 7 sites).',
@@ -1163,6 +1209,105 @@
     const AU = await load('audit');
     $('#audit').replaceChildren(el('thead', {}, el('tr', {}, el('th', { text: 'Problem' }), el('th', { text: 'Object' }), el('th', { text: 'Detail' }))),
       el('tbody', {}, ...AU.map((r) => el('tr', {}, el('td', { text: r.kind }), el('td', {}, el('button', { class: 'wordlink', type: 'button', text: r.id, onclick: () => openObject(r.id) })), el('td', { class: 'mono', text: r.detail })))));
+  }
+
+  /* ---------- annotated reading (text pages) ---------- */
+  const COLNAME = { green: 'meaning known', lightgreen: 'kind known', yellow: 'a name, or a sealing mark', orange: 'probable only', red: 'unknown', grey: 'damaged' };
+  function legendLine() {
+    return el('p', { class: 'small muted legendline' }, ...Object.entries(COLNAME).map(([k, v]) => el('span', {}, el('i', { class: 'sw ' + k }), v)));
+  }
+  function tokenTip(t) {
+    const L = [];
+    if (t.p) L.push(`${Math.round(t.p * 100)}% sure of its kind`);
+    if (t.n && t.g) L.push(t.n);
+    if (t.cls) L.push('Class: ' + t.cls);
+    if (t.spread) L.push('Where: ' + t.spread);
+    if (t.pub) L.push('Published: ' + t.pub.map((l) => `${l.reading} (${l.source}; ${l.strength})`).join('; '));
+    if (t.conflict) L.push('Disagreement: ' + t.conflict);
+    if (t.ev) L.push('Evidence: ' + t.ev.map((e) => e.f).join('; '));
+    return L;
+  }
+  function annotatedLine(AN) {
+    const box = el('div', { class: 'anno' });
+    const tip = el('div', { class: 'annotip', hidden: true });
+    AN.tokens.forEach((t) => {
+      if (t.c === 'num') { box.append(el('span', { class: 'tk num' }, el('span', { class: 'gl' }, ' '), el('span', { class: 'tr', text: t.t }), el('span', { class: 'gs', text: t.t }))); return; }
+      const isWord = t.t.includes('-');
+      const short = (t.g || '').replace(/^“|”$/g, '').replace(/^a (person|name) \(.*?\)/, '$1').replace(/^undeciphered sign$/, '?').replace(/^unknown word$/, '?').replace(/; a group of people/, ' (group)');
+      const node = el(isWord ? 'a' : 'span', { class: 'tk ' + t.c, href: isWord ? wordHref(t.t) : null },
+        el('span', { class: 'gl', text: t.gl || ' ' }), el('span', { class: 'tr', text: t.t }), el('span', { class: 'gs', text: short }));
+      node.addEventListener('pointerenter', () => { tip.replaceChildren(el('b', { text: `${t.t}: ${t.g || ''}` }), ...tokenTip(t).map((l) => el('div', { text: l }))); tip.hidden = false; });
+      node.addEventListener('pointerleave', () => { tip.hidden = true; });
+      box.append(node);
+    });
+    return el('div', { class: 'annowrap' }, box, tip);
+  }
+
+  /* ---------- PLACE pages ---------- */
+  async function renderPlace(site) {
+    await objects();
+    const P = $('#place-page');
+    const [S, C, LIFE, PAP, LEX] = await Promise.all([load('sites'), load('site_context').catch(() => ({})), load('site_life').catch(() => ({})), load('papers').catch(() => []), load('lexicon')]);
+    const s = S.find((x) => x.site === site) || { site };
+    const c = C[site] || {}, life = LIFE[site];
+    const objs = OBJ.filter((o) => o.site === site).sort((a, b) => GROUPS.indexOf(a.group) - GROUPS.indexOf(b.group) || natural(a.id, b.id));
+    const li = (k, v) => (v && (Array.isArray(v) ? v.length : true)) ? el('div', { class: 'fact' }, el('dt', { text: k }), el('dd', { text: Array.isArray(v) ? v.join('; ') : v })) : '';
+    const words = LEX.filter((w) => w.docs.some((d) => objs.some((o) => o.id === d))).sort((a, b) => b.n_docs - a.n_docs).slice(0, 40);
+    P.replaceChildren(
+      el('div', { class: 'kicker' }, el('a', { href: '#/', text: 'Places' }), ' · ', s.site_type && s.site_type !== 'unknown' ? s.site_type : 'findspot'),
+      el('h2', { text: site }),
+      c.setting ? el('p', { class: 'lede', text: c.setting }) : (s.profile ? el('p', { class: 'lede', text: s.profile }) : ''),
+      el('div', { class: 'grid2' },
+        el('div', { class: 'card' }, el('h3', { text: 'The place' }), el('dl', { class: 'facts' }, li('Periods', c.periods), li('Buildings', c.buildings), li('Finds without writing', c.finds), li('Production and storage', c.production), li('Cult', c.cult), li('Destruction', c.destruction), li('Writing found here', c.scripts)),
+          (c.sources || []).length ? el('p', { class: 'small muted' }, 'Sources: ', ...(c.sources || []).filter(safeUrl).flatMap((u, i) => [i ? ', ' : '', el('a', { href: u, target: '_blank', rel: 'noopener', text: new URL(u).hostname })])) : el('p', { class: 'small muted', text: 'No archaeological summary yet for this findspot.' })),
+        el('div', { class: 'card' }, el('h3', { text: 'What its texts record' }),
+          life && life.documents_with_goods ? el('p', {}, `${life.documents_with_goods} documents name goods: `, Object.entries(life.goods).map(([k, v]) => `${k} ${v}`).join(', '), '.') : el('p', { class: 'muted', text: 'No goods signs recorded here.' }),
+          el('p', {}, `${objs.length} inscribed objects: `, d3.rollups(objs, (v) => v.length, (o) => o.object).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(', '), '.'),
+          words.length ? el('div', {}, el('p', { class: 'small muted', text: 'Its commonest words' }), el('div', { class: 'rel' }, ...words.map((w) => el('a', { class: 'chiplink tkc ' + w.colour, href: wordHref(w.word), title: w.gloss }, el('span', { class: 'lina', text: w.glyphs }), ' ', w.word)))) : '',
+          PAP.filter((p) => p.site === site).length ? el('div', {}, el('p', { class: 'small muted', text: 'Papers on this site' }), el('ul', {}, ...PAP.filter((p) => p.site === site).map((p) => el('li', {}, safeUrl(p.url) ? el('a', { href: p.url, target: '_blank', rel: 'noopener', text: p.paper }) : p.paper, p.topic ? ` (${p.topic})` : '')))) : '')),
+      el('h3', { style: 'margin-top:22px', text: 'Inscribed objects found here' }),
+      el('div', { class: 'tiles' }, ...objs.map(tileFor)));
+  }
+  function tileFor(o) {
+    const src = o.drawing || o.photo;
+    const im = el('div', { class: 'im' }, src ? el('img', { src, alt: o.id, loading: 'lazy', decoding: 'async', onerror: (e) => { e.target.replaceWith(el('span', { class: 'noimg', text: '𐘀' })); } }) : el('span', { class: 'noimg', text: (o.glyphs || '𐘀').slice(0, 6) }));
+    return el('a', { class: 'tile', href: '#/text/' + encodeURIComponent(o.id), title: `${o.id} · ${o.object} · ${o.site}` }, im, el('span', { class: 'id', text: o.id }), el('span', { class: 's', text: `${o.object} · ${o.site}` }));
+  }
+  async function renderPlaceList() {
+    const box = $('#placelist'); if (!box) return;
+    const [S, C] = await Promise.all([load('sites'), load('site_context').catch(() => ({}))]);
+    await objects();
+    const n = d3.rollup(OBJ, (v) => v.length, (o) => o.site);
+    const L = [...n.keys()].filter((k) => k && k !== 'Unknown').sort((a, b) => n.get(b) - n.get(a));
+    box.replaceChildren(...L.map((k) => el('a', { class: 'placecard', href: '#/place/' + encodeURIComponent(k) }, el('b', { text: k }), el('span', { class: 'muted small', text: ` ${n.get(k)} object${n.get(k) === 1 ? '' : 's'}` }), el('span', { class: 'small', text: (C[k] && C[k].setting) || '' }))));
+  }
+
+  /* ---------- WORD pages ---------- */
+  async function renderWordPage(w) {
+    await objects();
+    const P = $('#word-page');
+    const [LEX, CTX, PAR, AB, ANN] = await Promise.all([load('lexicon'), load('word_context'), load('linear_b_parallels'), load('ab_matches'), load('annotations')]);
+    const x = LEX.find((r) => r.word === w);
+    const docs = x ? x.docs : OBJ.filter((o) => (o.words || '').split(' ').includes(w)).map((o) => o.id);
+    const snippet = (id) => {
+      const A = ANN[id]; if (!A) return '';
+      const i = A.tokens.findIndex((t) => t.t === w); if (i < 0) return '';
+      return el('span', { class: 'snip mono' }, ...A.tokens.slice(Math.max(0, i - 3), i + 4).map((t, j) => el('span', { class: t.t === w ? 'hit' : null, text: t.t + ' ' })));
+    };
+    const sites = d3.rollups(docs.map((d) => OBJMAP.get(d)).filter(Boolean), (v) => v.length, (o) => o.site).sort((a, b) => b[1] - a[1]);
+    P.replaceChildren(
+      el('div', { class: 'kicker' }, el('a', { href: '#/words', text: 'Words' })),
+      el('div', { class: 'wordhead' }, el('span', { class: 'lina big', text: x ? x.glyphs : '' }), el('h2', { class: 'mono', text: w })),
+      x ? el('p', { class: 'lede' }, el('span', { class: 'tkc ' + x.colour, text: x.gloss }), x.p != null ? ` · ${Math.round(x.p * 100)}% sure of its kind` : '', x.cls ? ` · class: ${x.cls}` : '') : '',
+      x && x.published.length ? el('div', { class: 'card' }, el('h3', { text: 'Published readings' }), el('ul', {}, ...x.published.map((r) => el('li', {}, el('b', { text: r.reading }), ` (${r.source}; ${r.strength})`)))) : '',
+      el('div', { class: 'grid2' },
+        el('div', { class: 'card' }, el('h3', { text: `In ${docs.length} text${docs.length === 1 ? '' : 's'}` }), el('ul', { class: 'occ' }, ...docs.map((d) => el('li', {}, el('a', { href: '#/text/' + encodeURIComponent(d), text: d }), ' ', snippet(d))))),
+        el('div', { class: 'card' }, el('h3', { text: 'Where' }), el('ul', {}, ...sites.map(([sname, k]) => el('li', {}, placeLink(sname), ` (${k})`))),
+          x && x.evidence.length ? el('div', {}, el('h3', { text: 'Evidence for its kind' }), el('p', { class: 'small', text: x.evidence.join('; ') + (x.bits != null ? ` · ${x.bits} bits` : '') })) : '',
+          ...CTX.filter((c) => c.word === w).map((c) => el('p', { class: 'small' }, `Goes with ${c.context}: ${c.k} of ${c.n} (usual ${c.base_pct}%).`)),
+          ...AB.filter((a) => a.word === w).map((a) => el('p', { class: 'small' }, el('b', { text: 'Also in Linear B: ' }), `${a.linear_b_series} — ${a.linear_b_use}`)),
+          ...PAR.filter((a) => a.word === w).slice(0, 8).map((a) => el('p', { class: 'small' }, el('b', { text: a.kind + ' in Linear B: ' }), el('span', { class: 'mono', text: a.linear_b }))),
+          await wordRole(w), await wordGloss(w), await wordLit(w))));
   }
 
   route();

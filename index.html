@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linear A Atlas</title>
+<meta name="author" content="Nikolaus Correll, University of Notre Dame">
 <meta name="description" content="Every Linear A inscription in one place, on a zoomable map, linked to its findspot, seal, scribe, images and publications, with statistical tests and their controls.">
 <link rel="icon" href="assets/img/labrys.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,24 +18,16 @@
   <div class="wrap bar">
     <a class="brand" href="#/"><img src="assets/img/labrys.svg" alt=""><b>Linear A Atlas</b><span aria-hidden="true">𐘇𐘳𐘚𐙕𐘮𐘱</span></a>
     <nav class="main" aria-label="Sections">
-      <a href="#/" data-nav="home">Map</a>
-      <a href="#/atlas" data-nav="atlas">Objects</a>
-      <a href="#/meaning" data-nav="meaning">Meaning map</a>
+      <a href="#/" data-nav="places">Places</a>
+      <a href="#/texts" data-nav="texts">Texts</a>
       <a href="#/words" data-nav="words">Words</a>
-      <a href="lexicon.html">Lexicon</a>
-      <a href="annotations.html">Annotated</a>
-      <a href="#/knowledge" data-nav="knowledge">Knowledge</a>
-      <a href="#/seals" data-nav="seals">Seals</a>
-      <a href="#/stats" data-nav="stats">Statistics</a>
-      <a href="#/hypotheses" data-nav="hypotheses">Hypotheses</a>
-      <a href="#/findings" data-nav="findings">Findings</a>
-      <a href="#/literature" data-nav="literature">Literature</a>
-      <a href="#/data" data-nav="data">Data</a>
+      <a href="#/evidence" data-nav="evidence">Evidence</a>
     </nav>
   </div>
 </header>
 
 <main>
+  <nav class="evnav wrap" id="evnav" aria-label="Evidence sections" hidden></nav>
   <!-- MAP (home) -->
   <section class="page" id="page-home">
     <div class="wrap">
@@ -43,7 +36,7 @@
           <div class="kicker">The undeciphered script of Bronze Age Crete</div>
           <h1 class="maptitle">Every Linear A inscription, <em>where it was found</em></h1>
         </div>
-        <p class="muted small mapintro">Zoom in and each findspot opens into its objects, one dot per inscription. Point at a dot to see the object; tap to open its record. Readings use Linear B sound values by convention.</p>
+        <p class="muted small mapintro">Start from a place. Tap a findspot for a summary, or its name for the full site page: what was built and found there, what its texts record, and every inscribed object. Zoom in and each findspot opens into its objects, one dot per inscription; tap a dot to read the text. Readings use Linear B sound values by convention.</p>
       </div>
       <div class="maptools">
         <input type="search" id="m-q" class="mapsearch" placeholder="Highlight a word, ID or seal (e.g. KU-RO)" autocomplete="off" spellcheck="false" aria-label="Highlight objects">
@@ -68,15 +61,21 @@
     <div class="wrap">
       <div class="siteinfo card" id="siteinfo"><p class="muted" style="margin:0">Tap a findspot for its profile, its objects and the papers on it.</p></div>
       <div class="stats" id="stats"></div>
+      <h3 style="margin-top:26px">All places</h3>
+      <p class="muted small">Every findspot with inscribed objects, largest first. Each opens its site page.</p>
+      <div class="placelist" id="placelist"></div>
     </div>
   </section>
+
+  <!-- PLACE page -->
+  <section class="page" id="page-place"><div class="wrap" id="place-page"></div></section>
 
   <!-- OBJECTS -->
   <section class="page" id="page-atlas">
     <div class="wrap">
-      <div class="kicker">Objects</div>
+      <div class="kicker">Texts</div>
       <h2>Every inscription</h2>
-      <p class="lede">Drawings and photos are shown from lineara.xyz (images © École française d'Athènes, from GORILA). Tap an object for its record.</p>
+      <p class="lede">Tap an object to read it: the drawing or photo, the text in Linear A signs, and the reading word by word with what is known about each word. Drawings and photos are shown from lineara.xyz (images © École française d'Athènes, from GORILA).</p>
       <div class="atlas">
         <aside class="side" aria-label="Filters">
           <label>Search<input type="search" id="f-q" placeholder="ID, word, museum no., seal" autocomplete="off" spellcheck="false"></label>
@@ -87,7 +86,6 @@
           <label>Cluster<select id="f-cluster"><option value="">All clusters</option></select></label>
           <label class="check"><input type="checkbox" id="f-seal"> With a seal impression</label>
           <label class="check"><input type="checkbox" id="f-lb"> Has a word found in Linear B</label>
-          <label class="check"><input type="checkbox" id="f-diff"> SigLA reads it differently</label>
           <label class="check"><input type="checkbox" id="f-photo"> Show photos, not drawings</label>
           <button class="btn ghost" id="f-clear" type="button">Clear filters</button>
           </div></details>
@@ -100,6 +98,9 @@
       </div>
     </div>
   </section>
+
+  <!-- TEXT page -->
+  <section class="page" id="page-text"><div class="wrap" id="text-page"></div></section>
 
   <!-- MEANING MAP -->
   <section class="page" id="page-meaning">
@@ -123,18 +124,26 @@
     </div>
   </section>
 
-  <!-- WORDS -->
+  <!-- WORDS (lexicon) -->
   <section class="page" id="page-words">
     <div class="wrap">
       <div class="kicker">Words</div>
-      <h2>The vocabulary</h2>
-      <p class="lede">Every word of two or more signs, where it occurs, what it goes with, and whether Linear B has it.</p>
-      <div class="maptools"><input type="search" id="w-q" class="mapsearch" placeholder="Find a word (e.g. SA-RA₂ or KU-RO)" autocomplete="off" spellcheck="false" aria-label="Find a word"></div>
-      <div id="wordinfo" class="card" style="margin-bottom:18px"><p class="muted" style="margin:0">Tap a word in any table to see everything about it.</p></div>
+      <h2>The lexicon</h2>
+      <p class="lede">Every word of two or more signs, written in Linear A and transliterated with Linear B sound values, with what is known about it. Colours as on the text pages: green, meaning known; light green, kind known; yellow, a name; orange, probable only; red, unknown. Tap a word for its page: every text it occurs in, where, and the evidence.</p>
+      <div class="maptools"><input type="search" id="w-q" class="mapsearch" placeholder="Find a word or meaning (e.g. KU-RO, total, Phaistos)" autocomplete="off" spellcheck="false" aria-label="Find a word">
+        <select id="w-col" class="mapselect" aria-label="How much is known"><option value="">Everything</option><option value="green">Meaning known</option><option value="lightgreen">Kind known</option><option value="yellow">Names</option><option value="orange">Probable</option><option value="red">Unknown</option></select>
+        <select id="w-sort" class="mapselect" aria-label="Sort"><option value="known">Best understood first</option><option value="freq">Most frequent first</option><option value="az">Alphabetical</option></select>
+        <span class="small muted" id="w-count"></span></div>
+      <div class="tablewrap"><table class="t lex" id="lex"></table></div>
+      <p style="text-align:center"><button class="btn ghost" type="button" id="w-more">Show more</button></p>
+      <h3 style="margin-top:28px">Word patterns</h3>
       <div class="tabs" id="wtabs"></div>
       <div id="wtab"></div>
     </div>
   </section>
+
+  <!-- WORD page -->
+  <section class="page" id="page-word"><div class="wrap" id="word-page"></div></section>
 
   <!-- KNOWLEDGE -->
   <section class="page" id="page-knowledge">
@@ -261,7 +270,7 @@
     <div class="wrap">
       <div class="kicker">Findings</div>
       <h2>What holds, what doesn't</h2>
-      <p class="lede">Each result is stated with the number that was observed and what a control gave: shuffled sound values, shuffled sites, scrambled texts, or the same test run on Linear B, where the language is known. Blue holds, red goes against an idea, ochre is open, olive is a correction to the data.</p>
+      <p class="lede">Each result is stated with the number that was observed and what a control gave: shuffled sound values, shuffled sites, scrambled texts, or the same test run on Linear B, where the language is known. Blue holds, red goes against an idea, ochre is open.</p>
       <p class="muted small" id="rob-sum"></p>
       <div class="filters" id="find-filters"></div>
       <div id="findings"></div>
@@ -354,7 +363,7 @@
 <div class="frieze wave" aria-hidden="true"></div>
 <footer class="site">
   <div class="wrap cols">
-    <div><h4>Linear A Atlas</h4><p>An open, testable map of what is known about Linear A. Every number links to the file it comes from.</p></div>
+    <div><h4>Linear A Atlas</h4><p>An open, testable map of what is known about Linear A. Every number links to the file it comes from.</p><p>Created by <b>Nikolaus Correll</b>, Department of Aerospace and Mechanical Engineering, University of Notre Dame.</p></div>
     <div><h4>Images</h4><p>Drawings and photos © École française d'Athènes (GORILA), served by <a href="https://lineara.xyz/">lineara.xyz</a>.</p></div>
     <div><h4>Repository</h4><p>Code, data and analysis scripts on <a href="https://github.com/correll/linear-a-atlas">GitHub</a>.</p></div>
   </div>

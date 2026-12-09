@@ -15,13 +15,16 @@ decide most. Every permutation test uses 10,000 draws; old and new p-values are 
 
 ## What is here
 
-| Page | What it shows |
+The site is organised from place to text to word to evidence. Four tabs, each linked to the others:
+
+| Tab | What it shows |
 |---|---|
-| Objects | All 1,721 inscribed objects, with drawing/photo (linked from lineara.xyz), Linear A glyphs, reading, SigLA's reading, findspot, scribe, museum number, size, seal, and links to connected objects |
-| Map | Findspots, shared words between sites, and seals that stamped clay at more than one site |
-| Findings | Each test with the observed number and its control; 'Recent' shows what was added or updated last |
-| Hypotheses | What rests on what, and which future finds would change most |
-| Data & methods | Every data file, sources and licences |
+| Places | The map of findspots. Each place has its own page: setting, buildings, finds without writing, production, cult, destruction, the goods its texts record, its commonest words and every inscribed object found there |
+| Texts | Every inscribed object. Each text page shows the drawing or photo, the text in Linear A signs, the reading word by word (each word in Linear A, transliterated and glossed, coloured from green = meaning known to red = unknown), commentary, the record (findspot, scribe, seal, size, museum number) and connected objects |
+| Words | The lexicon: every word in Linear A signs and transliteration with what is known about it. Each word page lists every text it occurs in, where, the evidence for its kind, published readings and Linear B parallels |
+| Evidence | Hypotheses (including rejected ones), findings with their controls, statistics, seals, the meaning map, the knowledge graph, literature, and data and methods |
+
+Created by Nikolaus Correll, Department of Aerospace and Mechanical Engineering, University of Notre Dame.
 
 ## Headline results
 
