@@ -256,3 +256,5 @@
 - 05:52Z: heading words at HT organise neither goods (kappa 0.01 vs Linear B 0.60, in 'specialisation') nor hands
   strongly (heading–hand 0.22 on 18 tablets vs Linear B 0.43, unmatched; too few to rank). Khania roundels carry no
   findspots in our data, so the mark-family-by-findspot test cannot be run there.
+- 05:58Z: persons recorded by 3+ hands (names only): HT 7 vs Knossos 0, Pylos 0.3, Pylos without Hand 1 0.2 (matched;
+  none reaches 7). Khania/Zakros caveat explained: their goods tablets are dominated by one hand (19 of 33; 4 of 8).
