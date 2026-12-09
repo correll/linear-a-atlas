@@ -57,6 +57,8 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | occupations | administration | Complex signs on HT personnel lists mark occupations and age groups: *304+PA textile workers (fullers?), the 'table' *318 a female occupation (cooks?), the 'double bow' *305 an age group. | Uchitel 2007, 2017 | quantities |  |
 | second-formula | religion | Petsophas has a second libation formula, and the 'branch' sign of the Hieroglyphic formula may mean 'holy'. | Davaras 1972; Grumach 1968 | formula, lorenames |  |
 | open-syllables | language | The syllabary suggests a language of open syllables without complex clusters, with qu = kw. | Chadwick 1959 |  | Not testable from the texts alone. |
+| seal-offices | administration | Seals stood for offices with fixed procedures rather than for individuals. | Pope 1960; Hallager 1996 | sealmarks, sealpractice, sealcontrol |  |
+| grain-recipients | administration | Words listed with grain on HT tablets are recipients, not kinds of grain. | Best 1972 | recipients (*rediscovered*) |  |
 
 ## Contested
 
@@ -71,6 +73,7 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | disc-same | language | The Phaistos Disc writes the language of Linear A. | Davis 2026, hyp 35 | discdavis, discreadings |  |
 | metrology | numbers | Minoan weights and dry and liquid measures can be reconstructed from fractions; at HT a quarter unit of wool was one fleece. | Was 1971-1974 | rations, scribefractions | Superseded in part by Schrijver 2014 and Corazza et al. 2020 |
 | ht31-semitic | language | The vessel names on HT 31 have Semitic etymologies. | Gordon 1976 | loanwords |  |
+| kunisu | language | KU-NI-SU is a Semitic loanword for emmer wheat. | Gordon 1966; Best 1972 | loanwords | Ours: KU-NI-SU sits with grain; the other proposed loans are too rare to test |
 
 ## Open questions
 

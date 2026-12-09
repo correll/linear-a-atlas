@@ -362,3 +362,5 @@
 - 14:22Z Root-and-pattern test at 2,000 draws (data/root_pattern.json): Linear A 1.09; Hebrew 1.08, Akkadian 1.09, Arabic 1.17, yet Tamil 1.09 and Hittite 1.09; fails its known-answer check, recorded in candidatelanguage. Mac was unreachable 14:14-14:20Z; built-in browser tools dropped from the session for a while, so the Zenodo/OpenAlex blobs fetched earlier may be lost.
 
 - 14:30Z Untested prior tested: Pierini 2025 on *34 (analysis/net/sign34_deposits.py). Knossos tablets with findspot 1,627; RCT+NEP share 0.33; *34 on 5 of 6 early tablets (binomial p = 0.018); among 13 same-frequency signs only a2 (6/6) as concentrated. Finding sign34 (holds, small n); priors updated.
+
+- 14:30Z Priors: added the three literature-origin entries of data/hypotheses.json not yet listed (KU-NI-SU Semitic emmer; seals as offices; grain-listed words as recipients, which our recipients finding rediscovered). 66 priors. Browser pane still hidden.

@@ -79,6 +79,10 @@ p("second-formula", "religion", "Petsophas has a second libation formula, and th
 p("ht31-semitic", "language", "The vessel names on HT 31 have Semitic etymologies.", ["Gordon 1976"], "contested", ["loanwords"], False, True)
 p("open-syllables", "language", "The syllabary suggests a language of open syllables without complex clusters, with qu = kw.", ["Chadwick 1959"], "supported", [], False, False)
 p("potnia", "religion", "A Minoan 'mistress' (Potnia) figure can be traced in Linear A sources behind the Linear B title.", ["Tomas 2014"], "open", ["lorenames"], False, True)
+# --- from data/hypotheses.json (literature-origin entries not yet listed)
+p("kunisu", "language", "KU-NI-SU is a Semitic loanword for emmer wheat.", ["Gordon 1966", "Best 1972"], "contested", ["loanwords"], False, True, "Ours: KU-NI-SU sits with grain; the other proposed loans are too rare to test")
+p("seal-offices", "administration", "Seals stood for offices with fixed procedures rather than for individuals.", ["Pope 1960", "Hallager 1996"], "supported", ["sealmarks", "sealpractice", "sealcontrol"], False, True)
+p("grain-recipients", "administration", "Words listed with grain on HT tablets are recipients, not kinds of grain.", ["Best 1972"], "supported", ["recipients"], True, True)
 json.dump(P, open("data/priors.json", "w"), indent=1, ensure_ascii=False)
 print(len(P), "priors;", sum(x["rediscovered"] for x in P), "marked as rediscovered by this project")
 # notes/priors.md: the same list for reading, grouped by status
