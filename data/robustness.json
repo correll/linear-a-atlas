@@ -1578,5 +1578,69 @@
    "script": "analysis/vocab_bench.py (BENCH_KM)",
    "date": "2026-12-07"
   }
+ ],
+ "signsites": [
+  {
+   "check": "without sealings",
+   "verdict": "holds",
+   "detail": "complex signs single-site 0.435 vs 0.049 (p 0.0001), Linear A-only simple signs 0.406 vs 0.052 (p 0.0001); 528 documents",
+   "script": "analysis/sign_sites.py",
+   "date": "2026-12-09"
+  },
+  {
+   "check": "without Haghia Triada",
+   "verdict": "holds",
+   "detail": "complex signs single-site 0.536 vs 0.103 (p 0.0001), Linear A-only simple signs 0.37 vs 0.087 (p 0.0001); 518 documents",
+   "script": "analysis/sign_sites.py",
+   "date": "2026-12-09"
+  },
+  {
+   "check": "Linear B at Linear A's size",
+   "verdict": "holds",
+   "detail": "Linear B ligatured logograms, corpus cut to Linear A's size: single-site 0.923 vs 0.36 (p 0.0001), the same pattern",
+   "script": "analysis/sign_sites.py",
+   "date": "2026-12-09"
+  }
+ ],
+ "affixes9": [
+  {
+   "check": "Linear B control",
+   "verdict": "holds",
+   "detail": "the same pair test on Knossos Linear B finds the Greek -te (7 vs 2.98, p 0.031) but no -ti pairs (0 vs 1.91): the test finds real affixes and does not create Linear A's",
+   "script": "analysis/affix_ti_ja.py",
+   "date": "2026-12-09"
+  }
+ ],
+ "factors": [
+  {
+   "check": "scrambled corpus",
+   "verdict": "holds",
+   "detail": "words moved to random slots: leave-one-out 0.638 vs 0.782 on the real corpus (majority 0.564)",
+   "script": "analysis/co/factors.py",
+   "date": "2026-12-09"
+  },
+  {
+   "check": "shrinkage strength",
+   "verdict": "holds",
+   "detail": "leave-one-out 0.8 at m=5, 0.782 at m=10, 0.745 at m=20, all above the majority 0.564; Linear B tables alone 0.582",
+   "script": "analysis/co/factors.py",
+   "date": "2026-12-09"
+  },
+  {
+   "check": "without religious anchors",
+   "verdict": "holds",
+   "detail": "0.76 vs majority 0.62 with the formula words left out (their 'support' factor is partly how they were found)",
+   "script": "analysis/co/factors.py",
+   "date": "2026-12-09"
+  }
+ ],
+ "cypriotbed": [
+  {
+   "check": "word-final syllables",
+   "verdict": "holds",
+   "detail": "closer to Eteocypriot than to Greek Cypriot in 86% of bootstraps on word-final syllables (98% on all syllables)",
+   "script": "analysis/co/cypriot_profiles.py",
+   "date": "2026-12-09"
+  }
  ]
 }
