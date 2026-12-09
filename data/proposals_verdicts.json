@@ -1,17 +1,17 @@
 {
- "proposals": 120,
+ "proposals": 143,
  "by_basis": {
   "external": {
    "fits": 19,
-   "too rare to judge": 26,
+   "too rare to judge": 31,
    "does not fit": 4,
-   "untestable": 12,
+   "untestable": 18,
    "not in the corpus": 2
   },
   "internal": {
-   "fits": 13,
+   "fits": 22,
    "not in the corpus": 1,
-   "too rare to judge": 10,
+   "too rare to judge": 13,
    "does not fit": 3
   },
   "findspot": {
@@ -26,7 +26,7 @@
    "too rare to judge": 45,
    "not in the corpus": 2,
    "does not fit": 4,
-   "untestable": 7
+   "untestable": 13
   },
   "Gordon": {
    "fits": 2,
@@ -60,16 +60,26 @@
    "too rare to judge": 1
   },
   "Davis": {
-   "not in the corpus": 1
+   "not in the corpus": 1,
+   "too rare to judge": 2,
+   "fits": 1
   },
   "Salgarella": {
-   "fits": 1,
-   "not in the corpus": 1
+   "fits": 3,
+   "not in the corpus": 1,
+   "too rare to judge": 4
   },
   "Thomas": {
    "fits": 4
   },
   "Neumann": {
+   "too rare to judge": 1
+  },
+  "Davis and Valério": {
+   "fits": 6,
+   "too rare to judge": 1
+  },
+  "Valério": {
    "too rare to judge": 1
   }
  },
@@ -1437,6 +1447,258 @@
    "bin_mean": 0.2,
    "rank_p": 0.2258,
    "uses": 1
+  },
+  {
+   "word": "MA-KA-RI-TE",
+   "cat": "heading",
+   "gloss": "heading or subheading word, not a personal name",
+   "source": "Davis and Valério 2020",
+   "basis": "internal",
+   "verdict": "fits",
+   "fit": 1.0,
+   "bin_mean": 0.6,
+   "rank_p": 0.5484,
+   "uses": 2
+  },
+  {
+   "word": "*21F-TU-NE",
+   "cat": "heading",
+   "gloss": "heading or subheading word, not a personal name",
+   "source": "Davis and Valério 2020",
+   "basis": "internal",
+   "verdict": "fits",
+   "fit": 1.0,
+   "bin_mean": 0.472,
+   "rank_p": 0.3871,
+   "uses": 3
+  },
+  {
+   "word": "SA-TA",
+   "cat": "heading",
+   "gloss": "heading or subheading word, not a personal name",
+   "source": "Davis and Valério 2020",
+   "basis": "internal",
+   "verdict": "too rare to judge",
+   "fit": 0.0,
+   "bin_mean": 0.2,
+   "rank_p": 1.0,
+   "uses": 1
+  },
+  {
+   "word": "DA-RI-DA",
+   "cat": "recipient",
+   "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+   "source": "Davis and Valério 2020",
+   "basis": "internal",
+   "verdict": "fits",
+   "fit": 0.75,
+   "bin_mean": 0.733,
+   "rank_p": 0.5806,
+   "uses": 4
+  },
+  {
+   "word": "PA₃-NI",
+   "cat": "recipient",
+   "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+   "source": "Davis and Valério 2020",
+   "basis": "internal",
+   "verdict": "fits",
+   "fit": 1.0,
+   "bin_mean": 0.617,
+   "rank_p": 0.6129,
+   "uses": 2
+  },
+  {
+   "word": "DA-SI-*118",
+   "cat": "recipient",
+   "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+   "source": "Davis and Valério 2020",
+   "basis": "internal",
+   "verdict": "fits",
+   "fit": 1.0,
+   "bin_mean": 0.733,
+   "rank_p": 0.5161,
+   "uses": 4
+  },
+  {
+   "word": "KU-ZU-NI",
+   "cat": "recipient",
+   "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+   "source": "Davis and Valério 2020",
+   "basis": "internal",
+   "verdict": "fits",
+   "fit": 1.0,
+   "bin_mean": 0.617,
+   "rank_p": 0.6129,
+   "uses": 2
+  },
+  {
+   "word": "A-DI-KI-TE-TE",
+   "cat": "place:35.162,25.445;35.198,26.258",
+   "gloss": "of Dikte",
+   "source": "Valério 2008; Davis 2014; Salgarella 2025",
+   "basis": "external",
+   "verdict": "too rare to judge",
+   "fit": 1.0,
+   "bin_mean": 0.0,
+   "rank_p": 0.0323,
+   "uses": 1
+  },
+  {
+   "word": "SU-KI-RI-TE-I-JA",
+   "cat": "place:35.25,24.63",
+   "gloss": "of Sybrita (adjective)",
+   "source": "Salgarella 2025",
+   "basis": "external",
+   "verdict": "too rare to judge",
+   "fit": 1.0,
+   "bin_mean": 1.0,
+   "rank_p": 1.0,
+   "uses": 1
+  },
+  {
+   "word": "RI-KA-TA",
+   "cat": "place:35.205,25.37",
+   "gloss": "Lyktos (Egyptian Kom el-Hetan list)",
+   "source": "Davis 2026",
+   "basis": "external",
+   "verdict": "too rare to judge",
+   "fit": 0.0,
+   "bin_mean": 0.0,
+   "rank_p": 1.0,
+   "uses": 1
+  },
+  {
+   "word": "PA-SE-JA",
+   "cat": "untestable",
+   "gloss": "place name or place adjective, location unknown",
+   "source": "Younger; Salgarella 2025",
+   "basis": "external",
+   "verdict": "untestable"
+  },
+  {
+   "word": "KU-PA₃-RI-JA",
+   "cat": "untestable",
+   "gloss": "place name or place adjective, location unknown",
+   "source": "Younger; Salgarella 2025",
+   "basis": "external",
+   "verdict": "untestable"
+  },
+  {
+   "word": "PA-SA-RI-JA",
+   "cat": "untestable",
+   "gloss": "place name or place adjective, location unknown",
+   "source": "Younger; Salgarella 2025",
+   "basis": "external",
+   "verdict": "untestable"
+  },
+  {
+   "word": "DA-KU-SE-NE-TI",
+   "cat": "untestable",
+   "gloss": "place name or place adjective, location unknown",
+   "source": "Younger; Salgarella 2025",
+   "basis": "external",
+   "verdict": "untestable"
+  },
+  {
+   "word": "A-DA-RA",
+   "cat": "person",
+   "gloss": "compared with a Linear B man's name",
+   "source": "Davis 2026",
+   "basis": "external",
+   "verdict": "too rare to judge",
+   "fit": 0.0,
+   "bin_mean": 0.667,
+   "rank_p": 1.0,
+   "uses": 1
+  },
+  {
+   "word": "I-TA-JA",
+   "cat": "person",
+   "gloss": "woman's name (also Linear B i-ta-ja)",
+   "source": "Salgarella 2024 (Element), HT 28; Davis 2026",
+   "basis": "external",
+   "verdict": "too rare to judge",
+   "fit": 1.0,
+   "bin_mean": 0.667,
+   "rank_p": 0.6774,
+   "uses": 1
+  },
+  {
+   "word": "JA-*21F",
+   "cat": "person",
+   "gloss": "woman's name",
+   "source": "Salgarella 2024 (Element), HT 28",
+   "basis": "internal",
+   "verdict": "fits",
+   "fit": 1.0,
+   "bin_mean": 0.367,
+   "rank_p": 0.2903,
+   "uses": 2
+  },
+  {
+   "word": "A-RU-DA-RA",
+   "cat": "person",
+   "gloss": "woman's name",
+   "source": "Salgarella 2024 (Element), HT 28",
+   "basis": "internal",
+   "verdict": "too rare to judge",
+   "fit": 1.0,
+   "bin_mean": 0.667,
+   "rank_p": 0.6774,
+   "uses": 1
+  },
+  {
+   "word": "PU-RA₂",
+   "cat": "person",
+   "gloss": "woman's name",
+   "source": "Salgarella 2024 (Element), HT 28",
+   "basis": "internal",
+   "verdict": "fits",
+   "fit": 1.0,
+   "bin_mean": 0.367,
+   "rank_p": 0.2903,
+   "uses": 2
+  },
+  {
+   "word": "WI-DI-NA",
+   "cat": "person",
+   "gloss": "woman's name",
+   "source": "Salgarella 2024 (Element), HT 28",
+   "basis": "internal",
+   "verdict": "too rare to judge",
+   "fit": 1.0,
+   "bin_mean": 0.667,
+   "rank_p": 0.6774,
+   "uses": 1
+  },
+  {
+   "word": "A-RI-NI-TA",
+   "cat": "person",
+   "gloss": "a name shared by Haghia Triada and Zakros",
+   "source": "Davis 2026",
+   "basis": "internal",
+   "verdict": "fits",
+   "fit": 1.0,
+   "bin_mean": 0.367,
+   "rank_p": 0.2903,
+   "uses": 2
+  },
+  {
+   "word": "MA-RU-ME",
+   "cat": "untestable",
+   "gloss": "the wool monogram MA+RU with a sign beside it, not a word",
+   "source": "Younger; Salgarella 2024",
+   "basis": "external",
+   "verdict": "untestable"
+  },
+  {
+   "word": "KI-MA-RU",
+   "cat": "untestable",
+   "gloss": "the wool monogram MA+RU with a sign beside it, not a word",
+   "source": "Younger; Salgarella 2024",
+   "basis": "external",
+   "verdict": "untestable"
   }
  ]
 }

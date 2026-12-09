@@ -144,3 +144,8 @@
   HT 127b now totals 292 = 156 + 72 + 24 + 15 + 11 + 14, but it is marked damaged so the totals score is unchanged
   (9 of 32 exact by one rule, chance 0.7). Commodity labels: *304/*308 rendered 'olive oil' now fixed on 29 objects
   (sign-by-sign alignment of the sign string with the transliteration), up from 13.
+- 9 Dec (night), vocabulary bench: 23 published readings from the readings layer added to `proposals.py` (Davis and
+  Valério 2020 headings and 'entities', Salgarella's HT 28 names, A-DI-KI-TE-TE, SU-KI-RI-TE-I-JA, RI-KA-TA as Lyktos,
+  place adjectives as untestable). 143 proposals on 130 words; all together fit 0.80 vs 0.38 (shuffled 0.43, p 0.0001).
+  New verdicts: MA-KA-RI-TE, *21F-TU-NE as headings fit; DA-RI-DA, PA₃-NI, DA-SI-*118, KU-ZU-NI as recipients fit;
+  JA-*21F, PU-RA₂, A-RI-NI-TA as persons fit; RI-KA-TA and the place adjectives are too rare to judge.

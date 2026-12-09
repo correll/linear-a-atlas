@@ -700,10 +700,10 @@
    ]
   },
   "Groups of people (Schrijver 2014; Finkelberg, Uchitel)": {
-   "words": 4,
-   "score": 0.846,
-   "null_mean": 0.587,
-   "p": 0.09969,
+   "words": 8,
+   "score": 0.892,
+   "null_mean": 0.63,
+   "p": 0.0236,
    "meanings_shuffled_mean": null,
    "p_meanings_shuffled": null,
    "entries": [
@@ -754,16 +754,64 @@
      "bin_mean": 0.479,
      "rank_p": 0.3548,
      "uses": 6
+    },
+    {
+     "word": "DA-RI-DA",
+     "cat": "recipient",
+     "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 0.75,
+     "bin_mean": 0.733,
+     "rank_p": 0.5806,
+     "uses": 4
+    },
+    {
+     "word": "PA₃-NI",
+     "cat": "recipient",
+     "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.617,
+     "rank_p": 0.6129,
+     "uses": 2
+    },
+    {
+     "word": "DA-SI-*118",
+     "cat": "recipient",
+     "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.733,
+     "rank_p": 0.5161,
+     "uses": 4
+    },
+    {
+     "word": "KU-ZU-NI",
+     "cat": "recipient",
+     "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.617,
+     "rank_p": 0.6129,
+     "uses": 2
     }
    ]
   },
   "Proposed place names (Valério, Davis, others)": {
-   "words": 12,
+   "words": 14,
    "score": 0.5,
-   "null_mean": 0.275,
+   "null_mean": 0.307,
    "p": 0.0001,
-   "meanings_shuffled_mean": 0.322,
-   "p_meanings_shuffled": 0.11429,
+   "meanings_shuffled_mean": 0.328,
+   "p_meanings_shuffled": 0.10329,
    "entries": [
     {
      "word": "TU-RU-SA",
@@ -908,16 +956,40 @@
      "bin_mean": 0.0,
      "rank_p": 1.0,
      "uses": 1
+    },
+    {
+     "word": "SU-KI-RI-TE-I-JA",
+     "cat": "place:35.25,24.63",
+     "gloss": "of Sybrita (adjective)",
+     "source": "Salgarella 2025",
+     "basis": "external",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 1.0,
+     "rank_p": 1.0,
+     "uses": 1
+    },
+    {
+     "word": "RI-KA-TA",
+     "cat": "place:35.205,25.37",
+     "gloss": "Lyktos (Egyptian Kom el-Hetan list)",
+     "source": "Davis 2026",
+     "basis": "external",
+     "status": "proposed",
+     "fit": 0.0,
+     "bin_mean": 0.0,
+     "rank_p": 1.0,
+     "uses": 1
     }
    ]
   },
   "Semitic etymologies (Gordon 1975; S. Davis 1959)": {
    "words": 10,
    "score": 0.438,
-   "null_mean": 0.28,
-   "p": 0.0185,
+   "null_mean": 0.281,
+   "p": 0.0202,
    "meanings_shuffled_mean": 0.372,
-   "p_meanings_shuffled": 0.19328,
+   "p_meanings_shuffled": 0.18788,
    "entries": [
     {
      "word": "KU-RO",
@@ -1042,11 +1114,11 @@
    ]
   },
   "Everything published, external basis only": {
-   "words": 50,
-   "score": 0.675,
-   "null_mean": 0.415,
+   "words": 54,
+   "score": 0.662,
+   "null_mean": 0.427,
    "p": 0.0001,
-   "meanings_shuffled_mean": 0.483,
+   "meanings_shuffled_mean": 0.475,
    "p_meanings_shuffled": 0.0001,
    "entries": [
     {
@@ -1648,6 +1720,54 @@
      "bin_mean": 0.2,
      "rank_p": 0.2258,
      "uses": 1
+    },
+    {
+     "word": "SU-KI-RI-TE-I-JA",
+     "cat": "place:35.25,24.63",
+     "gloss": "of Sybrita (adjective)",
+     "source": "Salgarella 2025",
+     "basis": "external",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 1.0,
+     "rank_p": 1.0,
+     "uses": 1
+    },
+    {
+     "word": "RI-KA-TA",
+     "cat": "place:35.205,25.37",
+     "gloss": "Lyktos (Egyptian Kom el-Hetan list)",
+     "source": "Davis 2026",
+     "basis": "external",
+     "status": "proposed",
+     "fit": 0.0,
+     "bin_mean": 0.0,
+     "rank_p": 1.0,
+     "uses": 1
+    },
+    {
+     "word": "A-DA-RA",
+     "cat": "person",
+     "gloss": "compared with a Linear B man's name",
+     "source": "Davis 2026",
+     "basis": "external",
+     "status": "proposed",
+     "fit": 0.0,
+     "bin_mean": 0.667,
+     "rank_p": 1.0,
+     "uses": 1
+    },
+    {
+     "word": "I-TA-JA",
+     "cat": "person",
+     "gloss": "woman's name (also Linear B i-ta-ja)",
+     "source": "Salgarella 2024 (Element), HT 28; Davis 2026",
+     "basis": "external",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.667,
+     "rank_p": 0.6774,
+     "uses": 1
     }
    ]
   },
@@ -1655,7 +1775,7 @@
    "words": 21,
    "score": 0.835,
    "null_mean": 0.549,
-   "p": 0.001,
+   "p": 0.0004,
    "meanings_shuffled_mean": null,
    "p_meanings_shuffled": null,
    "entries": [
@@ -1916,10 +2036,10 @@
   "Younger's lexicon: transaction terms and totals": {
    "words": 12,
    "score": 0.849,
-   "null_mean": 0.512,
-   "p": 0.0021,
+   "null_mean": 0.511,
+   "p": 0.001,
    "meanings_shuffled_mean": 0.753,
-   "p_meanings_shuffled": 0.08819,
+   "p_meanings_shuffled": 0.08439,
    "entries": [
     {
      "word": "KU-RO",
@@ -2068,9 +2188,9 @@
    ]
   },
   "Younger's lexicon: heading words": {
-   "words": 9,
-   "score": 0.935,
-   "null_mean": 0.456,
+   "words": 12,
+   "score": 0.868,
+   "null_mean": 0.45,
    "p": 0.0004,
    "meanings_shuffled_mean": null,
    "p_meanings_shuffled": null,
@@ -2182,13 +2302,49 @@
      "bin_mean": 0.6,
      "rank_p": 0.5484,
      "uses": 2
+    },
+    {
+     "word": "MA-KA-RI-TE",
+     "cat": "heading",
+     "gloss": "heading or subheading word, not a personal name",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.6,
+     "rank_p": 0.5484,
+     "uses": 2
+    },
+    {
+     "word": "*21F-TU-NE",
+     "cat": "heading",
+     "gloss": "heading or subheading word, not a personal name",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.472,
+     "rank_p": 0.3871,
+     "uses": 3
+    },
+    {
+     "word": "SA-TA",
+     "cat": "heading",
+     "gloss": "heading or subheading word, not a personal name",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 0.0,
+     "bin_mean": 0.2,
+     "rank_p": 1.0,
+     "uses": 1
     }
    ]
   },
   "Younger's lexicon: formula words": {
    "words": 21,
    "score": 1.0,
-   "null_mean": 0.056,
+   "null_mean": 0.055,
    "p": 0.0001,
    "meanings_shuffled_mean": null,
    "p_meanings_shuffled": null,
@@ -2453,7 +2609,7 @@
    "null_mean": 0.33,
    "p": 0.0001,
    "meanings_shuffled_mean": 0.336,
-   "p_meanings_shuffled": 0.18098,
+   "p_meanings_shuffled": 0.18068,
    "entries": [
     {
      "word": "A-DI-KI-TE",
@@ -2580,10 +2736,10 @@
   "Gordon (Semitic, 1957-1975)": {
    "words": 6,
    "score": 0.549,
-   "null_mean": 0.435,
-   "p": 0.17718,
-   "meanings_shuffled_mean": 0.466,
-   "p_meanings_shuffled": 0.19148,
+   "null_mean": 0.431,
+   "p": 0.17178,
+   "meanings_shuffled_mean": 0.464,
+   "p_meanings_shuffled": 0.18538,
    "entries": [
     {
      "word": "KU-RO",
@@ -2660,10 +2816,10 @@
    ]
   },
   "Groups and ranks of people (Pope, Uchitel, Finkelberg, Schrijver)": {
-   "words": 4,
-   "score": 0.846,
-   "null_mean": 0.588,
-   "p": 0.10319,
+   "words": 8,
+   "score": 0.892,
+   "null_mean": 0.63,
+   "p": 0.0246,
    "meanings_shuffled_mean": null,
    "p_meanings_shuffled": null,
    "entries": [
@@ -2714,15 +2870,63 @@
      "bin_mean": 0.479,
      "rank_p": 0.3548,
      "uses": 6
+    },
+    {
+     "word": "DA-RI-DA",
+     "cat": "recipient",
+     "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 0.75,
+     "bin_mean": 0.733,
+     "rank_p": 0.5806,
+     "uses": 4
+    },
+    {
+     "word": "PA₃-NI",
+     "cat": "recipient",
+     "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.617,
+     "rank_p": 0.6129,
+     "uses": 2
+    },
+    {
+     "word": "DA-SI-*118",
+     "cat": "recipient",
+     "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.733,
+     "rank_p": 0.5161,
+     "uses": 4
+    },
+    {
+     "word": "KU-ZU-NI",
+     "cat": "recipient",
+     "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.617,
+     "rank_p": 0.6129,
+     "uses": 2
     }
    ]
   },
   "All published proposals (every source, one row per word and prediction)": {
-   "words": 95,
-   "score": 0.8,
-   "null_mean": 0.351,
+   "words": 111,
+   "score": 0.799,
+   "null_mean": 0.378,
    "p": 0.0001,
-   "meanings_shuffled_mean": 0.427,
+   "meanings_shuffled_mean": 0.428,
    "p_meanings_shuffled": 0.0001,
    "entries": [
     {
@@ -3863,6 +4067,198 @@
      "fit": 1.0,
      "bin_mean": 0.6,
      "rank_p": 0.5484,
+     "uses": 2
+    },
+    {
+     "word": "MA-KA-RI-TE",
+     "cat": "heading",
+     "gloss": "heading or subheading word, not a personal name",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.6,
+     "rank_p": 0.5484,
+     "uses": 2
+    },
+    {
+     "word": "*21F-TU-NE",
+     "cat": "heading",
+     "gloss": "heading or subheading word, not a personal name",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.472,
+     "rank_p": 0.3871,
+     "uses": 3
+    },
+    {
+     "word": "SA-TA",
+     "cat": "heading",
+     "gloss": "heading or subheading word, not a personal name",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 0.0,
+     "bin_mean": 0.2,
+     "rank_p": 1.0,
+     "uses": 1
+    },
+    {
+     "word": "DA-RI-DA",
+     "cat": "recipient",
+     "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 0.75,
+     "bin_mean": 0.733,
+     "rank_p": 0.5806,
+     "uses": 4
+    },
+    {
+     "word": "PA₃-NI",
+     "cat": "recipient",
+     "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.617,
+     "rank_p": 0.6129,
+     "uses": 2
+    },
+    {
+     "word": "DA-SI-*118",
+     "cat": "recipient",
+     "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.733,
+     "rank_p": 0.5161,
+     "uses": 4
+    },
+    {
+     "word": "KU-ZU-NI",
+     "cat": "recipient",
+     "gloss": "a recurring 'entity' of the accounts (person, group, workshop or building)",
+     "source": "Davis and Valério 2020",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.617,
+     "rank_p": 0.6129,
+     "uses": 2
+    },
+    {
+     "word": "SU-KI-RI-TE-I-JA",
+     "cat": "place:35.25,24.63",
+     "gloss": "of Sybrita (adjective)",
+     "source": "Salgarella 2025",
+     "basis": "external",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 1.0,
+     "rank_p": 1.0,
+     "uses": 1
+    },
+    {
+     "word": "RI-KA-TA",
+     "cat": "place:35.205,25.37",
+     "gloss": "Lyktos (Egyptian Kom el-Hetan list)",
+     "source": "Davis 2026",
+     "basis": "external",
+     "status": "proposed",
+     "fit": 0.0,
+     "bin_mean": 0.0,
+     "rank_p": 1.0,
+     "uses": 1
+    },
+    {
+     "word": "A-DA-RA",
+     "cat": "person",
+     "gloss": "compared with a Linear B man's name",
+     "source": "Davis 2026",
+     "basis": "external",
+     "status": "proposed",
+     "fit": 0.0,
+     "bin_mean": 0.667,
+     "rank_p": 1.0,
+     "uses": 1
+    },
+    {
+     "word": "I-TA-JA",
+     "cat": "person",
+     "gloss": "woman's name (also Linear B i-ta-ja)",
+     "source": "Salgarella 2024 (Element), HT 28; Davis 2026",
+     "basis": "external",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.667,
+     "rank_p": 0.6774,
+     "uses": 1
+    },
+    {
+     "word": "JA-*21F",
+     "cat": "person",
+     "gloss": "woman's name",
+     "source": "Salgarella 2024 (Element), HT 28",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.367,
+     "rank_p": 0.2903,
+     "uses": 2
+    },
+    {
+     "word": "A-RU-DA-RA",
+     "cat": "person",
+     "gloss": "woman's name",
+     "source": "Salgarella 2024 (Element), HT 28",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.667,
+     "rank_p": 0.6774,
+     "uses": 1
+    },
+    {
+     "word": "PU-RA₂",
+     "cat": "person",
+     "gloss": "woman's name",
+     "source": "Salgarella 2024 (Element), HT 28",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.367,
+     "rank_p": 0.2903,
+     "uses": 2
+    },
+    {
+     "word": "WI-DI-NA",
+     "cat": "person",
+     "gloss": "woman's name",
+     "source": "Salgarella 2024 (Element), HT 28",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.667,
+     "rank_p": 0.6774,
+     "uses": 1
+    },
+    {
+     "word": "A-RI-NI-TA",
+     "cat": "person",
+     "gloss": "a name shared by Haghia Triada and Zakros",
+     "source": "Davis 2026",
+     "basis": "internal",
+     "status": "proposed",
+     "fit": 1.0,
+     "bin_mean": 0.367,
+     "rank_p": 0.2903,
      "uses": 2
     }
    ]

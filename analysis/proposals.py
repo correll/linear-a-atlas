@@ -10,7 +10,7 @@ Schrijver 2014, Finkelberg 1990, Neumann 1960, Thomas 2020. Writes data/proposal
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json
 PL = {"Tylissos": (35.299, 25.019), "Ida": (35.21, 24.77), "Dikte": "35.162,25.445;35.198,26.258", "Sybrita": (35.25, 24.63),
-      "Phaistos": (35.051, 24.814), "Inatos": (34.99, 25.29), "Syme": (35.04, 25.49), "Riruma": (35.37, 24.47)}
+      "Phaistos": (35.051, 24.814), "Inatos": (34.99, 25.29), "Syme": (35.04, 25.49), "Riruma": (35.37, 24.47), "Lyktos": (35.205, 25.37)}
 def place(n): v = PL[n]; return "place:" + (v if isinstance(v, str) else "%s,%s" % v)
 Y = "Younger, Linear A Lexicon (online, 2008-2022)"
 R = []
@@ -62,6 +62,19 @@ add("KA-I-RO", "transaction", "balance", "Younger 2024; Salgarella 2025", "inter
 add("U-MI-NA-SI", "transaction", "owed", "Younger 2024; Salgarella 2025", "internal")
 add("I-PI-NA-MA SI-RU-TE U-NA-KA-NA-SI JA-SA-SA-RA-ME", "formula", "formula slots (head noun, qualifier, verb, object)", "Thomas 2020", "findspot")
 add("KI-KI-NA", "goods:NI|FIC", "sycamore figs", "Neumann 1960", "external")
+# --- added 9 Dec from the published-readings layer (co/literature_readings.py), same categories
+DV = "Davis and Valério 2020"; SE = "Salgarella 2024 (Element), HT 28"
+add("MA-KA-RI-TE *21F-TU-NE SA-TA", "heading", "heading or subheading word, not a personal name", DV, "internal")
+add("DA-RI-DA PA₃-NI DA-SI-*118 KU-ZU-NI", "recipient", "a recurring 'entity' of the accounts (person, group, workshop or building)", DV, "internal")
+add("A-DI-KI-TE-TE", place("Dikte"), "of Dikte", "Valério 2008; Davis 2014; Salgarella 2025", "external")
+add("SU-KI-RI-TE-I-JA", place("Sybrita"), "of Sybrita (adjective)", "Salgarella 2025", "external")
+add("RI-KA-TA", place("Lyktos"), "Lyktos (Egyptian Kom el-Hetan list)", "Davis 2026", "external")
+add("PA-SE-JA KU-PA₃-RI-JA PA-SA-RI-JA DA-KU-SE-NE-TI", "untestable", "place name or place adjective, location unknown", "Younger; Salgarella 2025", "external")
+add("A-DA-RA", "person", "compared with a Linear B man's name", "Davis 2026", "external")
+add("I-TA-JA", "person", "woman's name (also Linear B i-ta-ja)", SE + "; Davis 2026", "external")
+add("JA-*21F A-RU-DA-RA PU-RA₂ WI-DI-NA", "person", "woman's name", SE, "internal")
+add("A-RI-NI-TA", "person", "a name shared by Haghia Triada and Zakros", "Davis 2026", "internal")
+add("MA-RU-ME KI-MA-RU", "untestable", "the wool monogram MA+RU with a sign beside it, not a word", "Younger; Salgarella 2024", "external")
 seen = set(); out = []
 for r in R:
     k = (r["word"], r["cat"], r["source"])
