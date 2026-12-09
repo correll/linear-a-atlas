@@ -332,3 +332,6 @@ the handful accepted today; share of 4+ word artifacts above chance; an honest B
   few seconds); files land in `~/Downloads`. The Mac shell has no network; the cloud shell reaches GitHub only.
 - Notes: `notes/big-picture.md` (state), `notes/2026-12-08-constraint-optimisation.md` (report on steps 16–32), `notes/2026-12-08-meaning-search.md` (steps 1–15),
   `notes/progress-log.md` (history and every lesson learned; append there, not here).
+
+## No preprint citations (owner, 9 Dec 2026, 16:29 local)
+The paper does not cite preprints (Zenodo, SSRN, OSF, arXiv-only, Humanities Commons and similar unreviewed works, including Goi 2026). They stay in the 'preprint' tier of data/priors.json as overlap to check, never as sources.
