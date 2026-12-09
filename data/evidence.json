@@ -1,16 +1,16 @@
 {
  "summary": {
   "word_types": 995,
-  "with_evidence": 640,
-  "with_fine_evidence": 623,
-  "rows": 898,
+  "with_evidence": 656,
+  "with_fine_evidence": 639,
+  "rows": 916,
   "by_factor": {
    "anchor": 55,
    "usage": 55,
    "list": 156,
    "arithmetic": 1,
    "derivation": 1,
-   "findspot": 9,
+   "findspot": 32,
    "unit list": 86,
    "logogram": 20,
    "vessel name": 6,
@@ -18,22 +18,22 @@
    "bench": 58,
    "people count": 21,
    "entry slot": 77,
-   "usage (Linear A-shrunk)": 338
+   "usage (Linear A-shrunk)": 333
   },
-  "posterior_80": 159,
-  "posterior_90": 123,
+  "posterior_80": 160,
+  "posterior_90": 122,
   "two_or_more_factors": 72,
-  "conflicts": 32,
+  "conflicts": 33,
   "kinds_at_80": {
    "transaction": 9,
    "person": 111,
    "other": 24,
    "place": 10,
-   "religious": 5
+   "religious": 6
   },
   "name_class_only_80": 168,
-  "something_at_80": 327,
-  "probable_50_80": 305,
+  "something_at_80": 328,
+  "probable_50_80": 320,
   "groups": 21,
   "individuals": 2
  },
@@ -5186,17 +5186,17 @@
   },
   "A-NA-TI-*301-WA-JA": {
    "uses": 1,
-   "kind": "place",
-   "name_class": 0.784,
+   "kind": "religious",
+   "name_class": 0.148,
    "entry": null,
-   "posterior": 0.784,
-   "bits": 3.86,
+   "posterior": 0.556,
+   "bits": 2.32,
    "factors": [
-    "usage (Linear A-shrunk)"
+    "findspot"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.784
+   "label": "religious",
+   "label_p": 0.556
   },
   "A-SA-SA-RA-ME": {
    "uses": 1,
@@ -5240,6 +5240,20 @@
    "label": "transaction",
    "label_p": 0.415
   },
+  "SA-RA-ME": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
+  },
   "MA-I": {
    "uses": 1,
    "kind": "place",
@@ -5267,6 +5281,34 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.784
+  },
+  "JA-SA-SA-RA": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
+  },
+  "U-NA-RU-KA-NA-SI": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
   },
   "TU-NU": {
    "uses": 1,
@@ -5948,6 +5990,20 @@
    "label": "name",
    "label_p": 0.784
   },
+  "JA-SA-SA-RA-MA": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
+  },
   "DA-WA": {
    "uses": 1,
    "kind": "place",
@@ -6104,17 +6160,31 @@
   },
   "KA-SI-A-TE": {
    "uses": 1,
-   "kind": "place",
-   "name_class": 0.784,
+   "kind": "religious",
+   "name_class": 0.148,
    "entry": null,
-   "posterior": 0.784,
-   "bits": 3.86,
+   "posterior": 0.556,
+   "bits": 2.32,
    "factors": [
-    "usage (Linear A-shrunk)"
+    "findspot"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.784
+   "label": "religious",
+   "label_p": 0.556
+  },
+  "KE-SI-TE": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
   },
   "O-DA": {
    "uses": 1,
@@ -6161,16 +6231,46 @@
   "TU-RU-SA": {
    "uses": 1,
    "kind": "place",
-   "name_class": 0.9,
+   "name_class": 0.824,
    "entry": null,
-   "posterior": 0.9,
-   "bits": 5.17,
+   "posterior": 0.818,
+   "bits": 4.17,
    "factors": [
     "anchor"
    ],
-   "conflicts": [],
+   "conflicts": [
+    "religious"
+   ],
    "label": "place",
-   "label_p": 0.9
+   "label_p": 0.818
+  },
+  "I-DA-A": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
+  },
+  "DA-MA-TE": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
   },
   "JA-TI-TU-KU": {
    "uses": 1,
@@ -6297,6 +6397,20 @@
    "conflicts": [],
    "label": "other",
    "label_p": 0.95
+  },
+  "QE-SI-TE": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
   },
   "KI-RU": {
    "uses": 1,
@@ -7057,17 +7171,17 @@
   },
   "A-SA-SA-RA": {
    "uses": 1,
-   "kind": "place",
-   "name_class": 0.784,
+   "kind": "religious",
+   "name_class": 0.148,
    "entry": null,
-   "posterior": 0.784,
-   "bits": 3.86,
+   "posterior": 0.556,
+   "bits": 2.32,
    "factors": [
-    "usage (Linear A-shrunk)"
+    "findspot"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.784
+   "label": "religious",
+   "label_p": 0.556
   },
   "PA₃-E": {
    "uses": 1,
@@ -7082,6 +7196,20 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.784
+  },
+  "JA-SA-U-NA-KA-NA-SI": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
   },
   "I-PI": {
    "uses": 1,
@@ -7100,6 +7228,20 @@
   "I-PI-NA-MI-NA": {
    "uses": 2,
    "kind": "religious",
+   "name_class": 0.058,
+   "entry": null,
+   "posterior": 0.862,
+   "bits": 4.65,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.862
+  },
+  "A-TA-I-*301-WA-E": {
+   "uses": 1,
+   "kind": "religious",
    "name_class": 0.148,
    "entry": null,
    "posterior": 0.556,
@@ -7110,20 +7252,6 @@
    "conflicts": [],
    "label": "religious",
    "label_p": 0.556
-  },
-  "A-TA-I-*301-WA-E": {
-   "uses": 1,
-   "kind": "place",
-   "name_class": 0.784,
-   "entry": null,
-   "posterior": 0.784,
-   "bits": 3.86,
-   "factors": [
-    "usage (Linear A-shrunk)"
-   ],
-   "conflicts": [],
-   "label": "name",
-   "label_p": 0.784
   },
   "A-DI-KI-TE-TE": {
    "uses": 1,
@@ -7138,6 +7266,20 @@
    "conflicts": [],
    "label": "place",
    "label_p": 0.9
+  },
+  "U-NA-RU-KA-NA-TI": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
   },
   "A-DI-KI-TE": {
    "uses": 1,
@@ -7166,6 +7308,20 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.784
+  },
+  "U-NA-RU-KA-JA-SI": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
   },
   "TU-ME": {
    "uses": 1,
@@ -7211,6 +7367,20 @@
   },
   "JA-JA": {
    "uses": 2,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
+  },
+  "U-NA-KA": {
+   "uses": 1,
    "kind": "religious",
    "name_class": 0.148,
    "entry": null,
@@ -7390,6 +7560,20 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.784
+  },
+  "I-DA-MI": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
   },
   "MI-JA": {
    "uses": 1,
@@ -7866,6 +8050,20 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.784
+  },
+  "MA-RU-A": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
   },
   "KI-RE-ZA": {
    "uses": 1,
@@ -8744,6 +8942,20 @@
    "label": "name",
    "label_p": 0.784
   },
+  "A-TA-I-*301-DE-KA": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
+  },
   "KO-MU": {
    "uses": 1,
    "kind": "place",
@@ -8774,17 +8986,17 @@
   },
   "JA-TA-I-*301-U-JA": {
    "uses": 1,
-   "kind": "place",
-   "name_class": 0.784,
+   "kind": "religious",
+   "name_class": 0.148,
    "entry": null,
-   "posterior": 0.784,
-   "bits": 3.86,
+   "posterior": 0.556,
+   "bits": 2.32,
    "factors": [
-    "usage (Linear A-shrunk)"
+    "findspot"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.784
+   "label": "religious",
+   "label_p": 0.556
   },
   "NA-SI": {
    "uses": 1,
@@ -8995,6 +9207,20 @@
    "conflicts": [],
    "label": "name",
    "label_p": 0.784
+  },
+  "MI-DA-MA-RA₂": {
+   "uses": 1,
+   "kind": "religious",
+   "name_class": 0.148,
+   "entry": null,
+   "posterior": 0.556,
+   "bits": 2.32,
+   "factors": [
+    "findspot"
+   ],
+   "conflicts": [],
+   "label": "religious",
+   "label_p": 0.556
   },
   "A-TA-DE": {
    "uses": 1,
@@ -11935,6 +12161,236 @@
    "bits": 2.32,
    "assumed": false,
    "note": "rate among labelled offering-only words (9)"
+  },
+  {
+   "word": "A-NA-TI-*301-WA-JA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "A-TA-I-*301-WA-E",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "A-TA-I-*301-DE-KA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "JA-TA-I-*301-U-JA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "SA-RA-ME",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "JA-SA-SA-RA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "JA-SA-SA-RA-MA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "A-SA-SA-RA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "U-NA-RU-KA-NA-SI",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word U-NA-KA-NA-SI, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "JA-SA-U-NA-KA-NA-SI",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word U-NA-KA-NA-SI, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "U-NA-RU-KA-NA-TI",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word U-NA-KA-NA-SI, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "U-NA-RU-KA-JA-SI",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word U-NA-KA-NA-SI, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "U-NA-KA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word U-NA-KA-NA-SI, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "I-PI-NA-MI-NA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word I-PI-NA-MA, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "KA-SI-A-TE",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word SI-RU-TE, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "KE-SI-TE",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word SI-RU-TE, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "TU-RU-SA",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word SI-RU-TE, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "QE-SI-TE",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word SI-RU-TE, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "MA-RU-A",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word SI-RU-TE, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "I-DA-A",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word I-DA-MA-TE, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "DA-MA-TE",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word I-DA-MA-TE, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "I-DA-MI",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word I-DA-MA-TE, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
+  },
+  {
+   "word": "MI-DA-MA-RA₂",
+   "factor": "findspot",
+   "kind": "religious",
+   "value": "spelling variant of the formula word I-DA-MA-TE, on an offering object",
+   "hit_rate": 0.556,
+   "bits": 2.32,
+   "assumed": false,
+   "note": "formula slot and findspot (co/formula_slots)"
   },
   {
    "word": "*306-TU",
@@ -16335,16 +16791,6 @@
    "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
   },
   {
-   "word": "A-NA-TI-*301-WA-JA",
-   "factor": "usage (Linear A-shrunk)",
-   "kind": "place",
-   "value": "naive Bayes 0.81 on six usage factors",
-   "hit_rate": 0.784,
-   "bits": 3.86,
-   "assumed": false,
-   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
-  },
-  {
    "word": "A-SA-SA-RA-ME",
    "factor": "usage (Linear A-shrunk)",
    "kind": "place",
@@ -16845,16 +17291,6 @@
    "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
   },
   {
-   "word": "KA-SI-A-TE",
-   "factor": "usage (Linear A-shrunk)",
-   "kind": "place",
-   "value": "naive Bayes 0.81 on six usage factors",
-   "hit_rate": 0.784,
-   "bits": 3.86,
-   "assumed": false,
-   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
-  },
-  {
    "word": "O-DA",
    "factor": "usage (Linear A-shrunk)",
    "kind": "place",
@@ -17255,16 +17691,6 @@
    "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
   },
   {
-   "word": "A-SA-SA-RA",
-   "factor": "usage (Linear A-shrunk)",
-   "kind": "place",
-   "value": "naive Bayes 0.81 on six usage factors",
-   "hit_rate": 0.784,
-   "bits": 3.86,
-   "assumed": false,
-   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
-  },
-  {
    "word": "PA₃-E",
    "factor": "usage (Linear A-shrunk)",
    "kind": "place",
@@ -17279,16 +17705,6 @@
    "factor": "usage (Linear A-shrunk)",
    "kind": "place",
    "value": "naive Bayes 0.90 on six usage factors",
-   "hit_rate": 0.784,
-   "bits": 3.86,
-   "assumed": false,
-   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
-  },
-  {
-   "word": "A-TA-I-*301-WA-E",
-   "factor": "usage (Linear A-shrunk)",
-   "kind": "place",
-   "value": "naive Bayes 0.81 on six usage factors",
    "hit_rate": 0.784,
    "bits": 3.86,
    "assumed": false,
@@ -17966,16 +18382,6 @@
   },
   {
    "word": "ME-MI-JA-RU",
-   "factor": "usage (Linear A-shrunk)",
-   "kind": "place",
-   "value": "naive Bayes 0.81 on six usage factors",
-   "hit_rate": 0.784,
-   "bits": 3.86,
-   "assumed": false,
-   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
-  },
-  {
-   "word": "JA-TA-I-*301-U-JA",
    "factor": "usage (Linear A-shrunk)",
    "kind": "place",
    "value": "naive Bayes 0.81 on six usage factors",

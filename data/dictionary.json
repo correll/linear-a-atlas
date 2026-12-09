@@ -3459,7 +3459,9 @@
    "the wool monogram MA+RU with a sign beside it, not a word (Younger; Salgarella 2024): untestable"
   ],
   "linear_b": [],
-  "see_also": [],
+  "see_also": [
+   "MA-RU-A"
+  ],
   "accounts_position": null,
   "formula": null,
   "lore": null
@@ -4110,7 +4112,8 @@
   "published": [],
   "linear_b": [],
   "see_also": [
-   "SA-RA-RA"
+   "SA-RA-RA",
+   "SA-RA-ME"
   ],
   "accounts_position": null,
   "formula": null,
@@ -4576,7 +4579,8 @@
   "published": [],
   "linear_b": [],
   "see_also": [
-   "SA-RA-DI"
+   "SA-RA-DI",
+   "SA-RA-ME"
   ],
   "accounts_position": null,
   "formula": null,
@@ -11721,7 +11725,9 @@
    "formula slots (head noun, qualifier, verb, object) (Thomas 2020): fits"
   ],
   "linear_b": [],
-  "see_also": [],
+  "see_also": [
+   "JA-SA-SA-RA-MA"
+  ],
   "accounts_position": "no account (stands on documents without quantities)",
   "formula": "formula word",
   "lore": null
@@ -11945,11 +11951,11 @@
   "lore": null
  },
  "A-NA-TI-*301-WA-JA": {
-  "is_": "a name (person or place)",
-  "probability": 0.784,
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
   "fine_kind": {
-   "kind": "place",
-   "probability": 0.784
+   "kind": "religious",
+   "probability": 0.556
   },
   "meaning": null,
   "one_or_many": null,
@@ -11963,7 +11969,7 @@
   "recorded_with": {},
   "quantities": [],
   "evidence": [
-   "usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors"
+   "findspot: spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object"
   ],
   "conflicts": [],
   "published": [],
@@ -12070,6 +12076,38 @@
   "formula": null,
   "lore": null
  },
+ "SA-RA-ME": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Iouktas": 1
+  },
+  "documents": [
+   "IOZa12"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [],
+  "see_also": [
+   "SA-RA-DI",
+   "SA-RA-RA"
+  ],
+  "accounts_position": null,
+  "formula": "variant of JA-SA-SA-RA-ME",
+  "lore": null
+ },
  "MA-I": {
   "is_": "a name (person or place)",
   "probability": 0.784,
@@ -12127,6 +12165,68 @@
   "accounts_position": null,
   "formula": null,
   "lore": "cf. i-da (place; last vowel differs)"
+ },
+ "JA-SA-SA-RA": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Iouktas": 1
+  },
+  "documents": [
+   "IOZa16"
+  ],
+  "recorded_with": {
+   "ME": 1
+  },
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [],
+  "see_also": [],
+  "accounts_position": null,
+  "formula": "variant of JA-SA-SA-RA-ME",
+  "lore": null
+ },
+ "U-NA-RU-KA-NA-SI": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Iouktas": 1
+  },
+  "documents": [
+   "IOZa16"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [],
+  "see_also": [
+   "U-NA-RU-KA-NA-TI"
+  ],
+  "accounts_position": null,
+  "formula": "variant of U-NA-KA-NA-SI",
+  "lore": null
  },
  "TU-NU": {
   "is_": "a name (person or place)",
@@ -13676,6 +13776,39 @@
   "formula": null,
   "lore": null
  },
+ "JA-SA-SA-RA-MA": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Knossos": 1
+  },
+  "documents": [
+   "KNZa10"
+  ],
+  "recorded_with": {
+   "NA": 1
+  },
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [],
+  "see_also": [
+   "JA-SA-SA-RA-ME"
+  ],
+  "accounts_position": null,
+  "formula": "variant of JA-SA-SA-RA-ME",
+  "lore": null
+ },
  "DA-WA": {
   "is_": "a name (person or place)",
   "probability": 0.784,
@@ -14002,11 +14135,11 @@
   "lore": null
  },
  "KA-SI-A-TE": {
-  "is_": "a name (person or place)",
-  "probability": 0.784,
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
   "fine_kind": {
-   "kind": "place",
-   "probability": 0.784
+   "kind": "religious",
+   "probability": 0.556
   },
   "meaning": null,
   "one_or_many": null,
@@ -14020,7 +14153,36 @@
   "recorded_with": {},
   "quantities": [],
   "evidence": [
-   "usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors"
+   "findspot: spelling variant of the formula word SI-RU-TE, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [],
+  "see_also": [],
+  "accounts_position": null,
+  "formula": "variant of SI-RU-TE",
+  "lore": null
+ },
+ "KE-SI-TE": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Knossos": 1
+  },
+  "documents": [
+   "KNZe49"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word SI-RU-TE, on an offering object"
   ],
   "conflicts": [],
   "published": [],
@@ -14119,10 +14281,10 @@
  },
  "TU-RU-SA": {
   "is_": "a place",
-  "probability": 0.9,
+  "probability": 0.818,
   "fine_kind": {
    "kind": "place",
-   "probability": 0.9
+   "probability": 0.818
   },
   "meaning": "Tylissos?",
   "one_or_many": null,
@@ -14136,9 +14298,12 @@
   "recorded_with": {},
   "quantities": [],
   "evidence": [
-   "anchor: roles3 label"
+   "anchor: roles3 label",
+   "findspot: spelling variant of the formula word SI-RU-TE, on an offering object"
   ],
-  "conflicts": [],
+  "conflicts": [
+   "religious"
+  ],
   "published": [
    "names Tylissos (Younger): too rare to judge"
   ],
@@ -14147,6 +14312,70 @@
   "accounts_position": null,
   "formula": "variant of SI-RU-TE",
   "lore": null
+ },
+ "I-DA-A": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Kophinas": 1
+  },
+  "documents": [
+   "KOZa1"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word I-DA-MA-TE, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [
+   "word of the libation formula (Younger): too rare to judge"
+  ],
+  "linear_b": [],
+  "see_also": [
+   "I-DA-MI"
+  ],
+  "accounts_position": null,
+  "formula": "variant of I-DA-MA-TE",
+  "lore": null
+ },
+ "DA-MA-TE": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Kythera": 1
+  },
+  "documents": [
+   "KYZa2"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word I-DA-MA-TE, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [
+   "da-ma-te (Pylos 1)"
+  ],
+  "see_also": [],
+  "accounts_position": null,
+  "formula": "variant of I-DA-MA-TE",
+  "lore": "cf. da-ma-te (cult; same)"
  },
  "JA-TI-TU-KU": {
   "is_": "a name (person or place)",
@@ -14269,7 +14498,9 @@
   "conflicts": [],
   "published": [],
   "linear_b": [],
-  "see_also": [],
+  "see_also": [
+   "U-NA-KA"
+  ],
   "accounts_position": null,
   "formula": null,
   "lore": null
@@ -14427,6 +14658,35 @@
   "see_also": [],
   "accounts_position": null,
   "formula": null,
+  "lore": null
+ },
+ "QE-SI-TE": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Malia": 1
+  },
+  "documents": [
+   "MAZe11"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word SI-RU-TE, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [],
+  "see_also": [],
+  "accounts_position": null,
+  "formula": "variant of SI-RU-TE",
   "lore": null
  },
  "KI-RU": {
@@ -16144,11 +16404,11 @@
   "lore": null
  },
  "A-SA-SA-RA": {
-  "is_": "a name (person or place)",
-  "probability": 0.784,
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
   "fine_kind": {
-   "kind": "place",
-   "probability": 0.784
+   "kind": "religious",
+   "probability": 0.556
   },
   "meaning": null,
   "one_or_many": null,
@@ -16162,7 +16422,7 @@
   "recorded_with": {},
   "quantities": [],
   "evidence": [
-   "usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors"
+   "findspot: spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object"
   ],
   "conflicts": [],
   "published": [],
@@ -16201,6 +16461,35 @@
   "formula": null,
   "lore": null
  },
+ "JA-SA-U-NA-KA-NA-SI": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Palaikastro": 1
+  },
+  "documents": [
+   "PKZa8"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [],
+  "see_also": [],
+  "accounts_position": null,
+  "formula": "variant of U-NA-KA-NA-SI",
+  "lore": null
+ },
  "I-PI": {
   "is_": "a name (person or place)",
   "probability": 0.784,
@@ -16232,10 +16521,10 @@
  },
  "I-PI-NA-MI-NA": {
   "is_": "a word of the offering formula",
-  "probability": 0.556,
+  "probability": 0.862,
   "fine_kind": {
    "kind": "religious",
-   "probability": 0.556
+   "probability": 0.862
   },
   "meaning": null,
   "one_or_many": null,
@@ -16252,7 +16541,8 @@
   },
   "quantities": [],
   "evidence": [
-   "findspot: 2 uses, all on offering objects"
+   "findspot: 2 uses, all on offering objects",
+   "findspot: spelling variant of the formula word I-PI-NA-MA, on an offering object"
   ],
   "conflicts": [],
   "published": [
@@ -16265,11 +16555,11 @@
   "lore": null
  },
  "A-TA-I-*301-WA-E": {
-  "is_": "a name (person or place)",
-  "probability": 0.784,
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
   "fine_kind": {
-   "kind": "place",
-   "probability": 0.784
+   "kind": "religious",
+   "probability": 0.556
   },
   "meaning": null,
   "one_or_many": null,
@@ -16283,7 +16573,7 @@
   "recorded_with": {},
   "quantities": [],
   "evidence": [
-   "usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors"
+   "findspot: spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object"
   ],
   "conflicts": [],
   "published": [
@@ -16328,6 +16618,39 @@
   "see_also": [],
   "accounts_position": null,
   "formula": null,
+  "lore": null
+ },
+ "U-NA-RU-KA-NA-TI": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Palaikastro": 1
+  },
+  "documents": [
+   "PKZa11"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [
+   "word of the libation formula (Younger): too rare to judge"
+  ],
+  "linear_b": [],
+  "see_also": [
+   "U-NA-RU-KA-NA-SI"
+  ],
+  "accounts_position": null,
+  "formula": "variant of U-NA-KA-NA-SI",
   "lore": null
  },
  "A-DI-KI-TE": {
@@ -16390,6 +16713,35 @@
   "see_also": [],
   "accounts_position": null,
   "formula": null,
+  "lore": null
+ },
+ "U-NA-RU-KA-JA-SI": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Palaikastro": 1
+  },
+  "documents": [
+   "PKZa12"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [],
+  "see_also": [],
+  "accounts_position": null,
+  "formula": "variant of U-NA-KA-NA-SI",
   "lore": null
  },
  "TU-ME": {
@@ -16512,6 +16864,37 @@
   "see_also": [],
   "accounts_position": "no account (stands on documents without quantities)",
   "formula": null,
+  "lore": null
+ },
+ "U-NA-KA": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Palaikastro": 1
+  },
+  "documents": [
+   "PKZa20"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [],
+  "see_also": [
+   "U-NA-NA"
+  ],
+  "accounts_position": null,
+  "formula": "variant of U-NA-KA-NA-SI",
   "lore": null
  },
  "KI-TA-NI-TE": {
@@ -16868,6 +17251,41 @@
   "see_also": [],
   "accounts_position": null,
   "formula": null,
+  "lore": null
+ },
+ "I-DA-MI": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Syme": 1
+  },
+  "documents": [
+   "SYZa1"
+  ],
+  "recorded_with": {
+   "JA": 1
+  },
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word I-DA-MA-TE, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [
+   "names Ida (Younger): too rare to judge"
+  ],
+  "linear_b": [],
+  "see_also": [
+   "I-DA-A"
+  ],
+  "accounts_position": null,
+  "formula": "variant of I-DA-MA-TE",
   "lore": null
  },
  "MI-JA": {
@@ -17912,6 +18330,37 @@
   "see_also": [],
   "accounts_position": null,
   "formula": null,
+  "lore": null
+ },
+ "MA-RU-A": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Tylissos": 1
+  },
+  "documents": [
+   "TYZg1"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word SI-RU-TE, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [],
+  "see_also": [
+   "MA-RU-ME"
+  ],
+  "accounts_position": null,
+  "formula": "variant of SI-RU-TE",
   "lore": null
  },
  "KI-RE-ZA": {
@@ -19921,6 +20370,37 @@
   "formula": null,
   "lore": null
  },
+ "A-TA-I-*301-DE-KA": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Zakros": 1
+  },
+  "documents": [
+   "ZAZb3"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [
+   "word of the libation formula (Younger): too rare to judge"
+  ],
+  "linear_b": [],
+  "see_also": [],
+  "accounts_position": null,
+  "formula": "variant of A-TA-I-*301-WA-JA",
+  "lore": null
+ },
  "KO-MU": {
   "is_": "a name (person or place)",
   "probability": 0.784,
@@ -19980,11 +20460,11 @@
   "lore": null
  },
  "JA-TA-I-*301-U-JA": {
-  "is_": "a name (person or place)",
-  "probability": 0.784,
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
   "fine_kind": {
-   "kind": "place",
-   "probability": 0.784
+   "kind": "religious",
+   "probability": 0.556
   },
   "meaning": null,
   "one_or_many": null,
@@ -19998,7 +20478,7 @@
   "recorded_with": {},
   "quantities": [],
   "evidence": [
-   "usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors"
+   "findspot: spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object"
   ],
   "conflicts": [],
   "published": [
@@ -20477,6 +20957,35 @@
   "see_also": [],
   "accounts_position": null,
   "formula": null,
+  "lore": null
+ },
+ "MI-DA-MA-RA₂": {
+  "is_": "a word of the offering formula",
+  "probability": 0.556,
+  "fine_kind": {
+   "kind": "religious",
+   "probability": 0.556
+  },
+  "meaning": null,
+  "one_or_many": null,
+  "uses": 1,
+  "sites": {
+   "Arkhalkhori": 1
+  },
+  "documents": [
+   "ARKHZf9"
+  ],
+  "recorded_with": {},
+  "quantities": [],
+  "evidence": [
+   "findspot: spelling variant of the formula word I-DA-MA-TE, on an offering object"
+  ],
+  "conflicts": [],
+  "published": [],
+  "linear_b": [],
+  "see_also": [],
+  "accounts_position": null,
+  "formula": "variant of I-DA-MA-TE",
   "lore": null
  },
  "A-TA-DE": {

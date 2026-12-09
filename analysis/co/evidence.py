@@ -59,6 +59,9 @@ for p in D["Linear A"]: add(p["base"], "derivation", "place", lb["places_among_b
 rl = [w for w, k in lab.items() if n[w] and vot[w] == n[w]]; rate = sum(lab[w] == "religious" for w in rl) / max(len(rl), 1)
 for w in n:
     if vot[w] == n[w] and n[w] >= 2: add(w, "findspot", "religious", rate, f"{n[w]} uses, all on offering objects", f"rate among labelled offering-only words ({len(rl)})")
+for x in J("formula_slots"):   # spelling variants of a formula word, found in the same slot on offering objects (co/formula_slots)
+    for v in x.get("variants", {}):
+        if v != x["word"] and v in n and vot[v] == n[v]: add(v, "findspot", "religious", rate, f"spelling variant of the formula word {x['word']}, on an offering object", "formula slot and findspot (co/formula_slots)")
 UL = J("unit_lists")   # step 25: the 'quantity 1' signal lives in unit lists (runs of 3+ entries with 1 each): Linear B words there are
 # persons 49% and persons or titles 72% (our 'person' includes designations); quantity 1 elsewhere: persons 10% -> not used
 _ul = UL["Linear B"]["in_unit_lists"]; _rate = (_ul["kinds"].get("person", 0) + _ul["kinds"].get("title", 0)) / _ul["words"]
@@ -92,7 +95,7 @@ for w in ES["linear_a_words"]:
 # toward Linear A's own anchors (m = 10, fixed in advance); passes G5 (leave-one-out 78% vs 56% commonest kind; 76% vs
 # 62% without the religious anchors; shuffled kinds 47%). Used only for words with no usage, list, unit-list or anchor
 # row, so the same usage is not counted twice; hit rate = leave-one-out accuracy of its 80%+ bin.
-FX = J("factors"); _has2 = {r["word"] for r in rows if r["factor"] in ("usage", "list", "unit list", "anchor")}
+FX = J("factors"); _has2 = {r["word"] for r in rows if r["factor"] in ("usage", "list", "unit list", "anchor", "findspot")}
 for w, x in FX["lexicon"].items():
     if w in n and w not in _has2 and not x["anchor"] and x["p"] >= .8 and x["kind"] in KINDS:
         add(w, "usage (Linear A-shrunk)", x["kind"], FX["G5"]["hit_rate_80plus"], f"naive Bayes {x['p']:.2f} on six usage factors", "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors")

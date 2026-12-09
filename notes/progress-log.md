@@ -192,3 +192,12 @@
   (Knossos alone 88%); class 'individual' with both keys 61% vs chance 30% (p < 0.0001), 'group' 89% vs 71%
   (p 0.02); G5 still passes (78.2% vs 56.4%; 80%+ bin right 78.4%; shuffled anchors 46%; ablation: quantity,
   sites and support carry most). Evidence ledger 617 -> 640 words; 159 fine kinds and 168 names at 80%+.
+- 9 Dec (night), P4 published proposals against the evidence store (`co/proposals_vs_store.py` ->
+  `data/proposals_vs_store.json`): of 97 proposals whose word has a kind at 50%+, 74% agree with the store, against
+  34% with the proposed kinds shuffled (p < 0.0001). By kind: persons and places almost always agree; transaction terms
+  half; goods words never (the store has no way to call a word a commodity: goods are written with signs). Where they
+  differ the store mostly calls Younger's 'possible transaction terms' (KI-RE-ZA, KI-RI-SI, KI-RU, KO-RU, MA-SI-DU,
+  SI-DA-TE) probable names on usage alone (78%), and the Semitic goods etymologies (KU-NI-SU, DA-ME, KI-KI-NA) names
+  from their lists: these are the open conflicts to watch. Fix made on the way: spelling variants of formula words on
+  offering objects now carry the findspot row and are not overruled by the usage model (A-TA-I-*301-WA-E,
+  JA-TA-I-*301-U-JA: religious, not 'name').

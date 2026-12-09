@@ -1,6 +1,6 @@
 # A Linear A dictionary, as far as the evidence goes
 
-640 of 995 word types have an entry. 159 have a kind at 80% or better; 168 more are known to be a name (person or place); 305 are probable (50–80%).
+656 of 995 word types have an entry. 160 have a kind at 80% or better; 168 more are known to be a name (person or place); 320 are probable (50–80%).
 Entries say what kind of word it is, not what it means, except where a meaning is given in quotation marks. Probabilities are calibrated on Linear B. Built by `analysis/co/dictionary_build.py`; do not edit by hand.
 
 ## Settled (80% or better)
@@ -93,7 +93,7 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **TU-PA-DI-DA** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.96 on six usage factors.
 - **A-TA-I-*301-WA-JA** — a word of the offering formula, 98%. in accounts: no account (stands on documents without quantities). formula word. 11× at Iouktas, Kophinas, Palaikastro, Syme, Troullos. with AU. published: word of the libation formula (Younger): fits. see also A-TA-I-*301-WA-E. evidence: anchor: roles3 label; findspot: 11 uses, all on offering objects; frequency: on 11 tablets.
 - **I-PI-NA-MA** — a word of the offering formula, 98%. in accounts: no account (stands on documents without quantities). formula word. 6× at Iouktas, Kophinas, Troullos, Vrysinas, Apodoulou. published: word of the libation formula (Younger): fits; formula slots (head noun, qualifier, verb, object) (Thomas 2020): fits. evidence: anchor: roles3 label; findspot: 6 uses, all on offering objects; frequency: on 6 tablets.
-- **JA-SA-SA-RA-ME** — a word of the offering formula, 98%. in accounts: no account (stands on documents without quantities). formula word. 7× at Iouktas, Platanos, Psykhro, Troullos, Palaikastro. published: word of the libation formula (Younger): fits; formula slots (head noun, qualifier, verb, object) (Thomas 2020): fits. evidence: anchor: roles3 label; findspot: 7 uses, all on offering objects; frequency: on 7 tablets.
+- **JA-SA-SA-RA-ME** — a word of the offering formula, 98%. in accounts: no account (stands on documents without quantities). formula word. 7× at Iouktas, Platanos, Psykhro, Troullos, Palaikastro. published: word of the libation formula (Younger): fits; formula slots (head noun, qualifier, verb, object) (Thomas 2020): fits. see also JA-SA-SA-RA-MA. evidence: anchor: roles3 label; findspot: 7 uses, all on offering objects; frequency: on 7 tablets.
 - **SI-RU-TE** — a word of the offering formula, 98%. in accounts: no account (stands on documents without quantities). formula word. 7× at Iouktas, Kophinas, Syme, Troullos, Vrysinas. published: word of the libation formula (Younger): fits; formula slots (head noun, qualifier, verb, object) (Thomas 2020): fits. evidence: anchor: roles3 label; findspot: 7 uses, all on offering objects; frequency: on 7 tablets.
 - **DA-SI-*118** — a person (name or designation), 98%. a group of people, not one person. 4× at Haghia Triada. amounts 2, 2, 19, 24. published: a recurring 'entity' of the accounts (person, group, workshop or building) (Davis and Valério 2020): fits. evidence: usage: 0.705; list: 3+ votes, unanimous (second round); people count: counted with 24 people.
 - **E-NA-SI** — a name (person or place), 98%. perhaps person (78%). a group of people, not one person. 1× at Khania. with VIR+*313b. amounts 10. evidence: people count: counted with 10 people; usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
@@ -155,7 +155,7 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **PI-TA-JA** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. amounts 24. see also PI-TA-RA. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
 - **QE-PI-TA** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. amounts 22. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
 - **SI-KI-NE** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. with GRA. amounts 12. see also SI-KI-RA. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **MA-RU-ME** — a goods or vessel sign, or its name, 93%. 3× at Haghia Triada. amounts 6, 10. published: the wool monogram MA+RU with a sign beside it, not a word (Younger; Salgarella 2024): untestable. evidence: usage: 0.592; logogram: goods or vessel sign.
+- **MA-RU-ME** — a goods or vessel sign, or its name, 93%. 3× at Haghia Triada. amounts 6, 10. published: the wool monogram MA+RU with a sign beside it, not a word (Younger; Salgarella 2024): untestable. see also MA-RU-A. evidence: usage: 0.592; logogram: goods or vessel sign.
 - **MI-NU-TE** — a name (person or place), 92%. perhaps person (56%). 4× at Haghia Triada. with CYP. amounts 6, 10, 10, 20. see also MI-NU-MI. evidence: usage: 0.654; list: 3+ votes, unanimous.
 - **TA-I-AROM** — a name (person or place), 91%. perhaps person (42%). 3× at Haghia Triada. amounts 2, 2, 10. evidence: usage: 0.641; entry slot: entry in a list of 6 or more.
 - **A-DU** — an accounting word, 91%. in accounts: unclassed. 10× at Haghia Triada, Khania, Tylissos. with *307+*387, VIR+KA, GRA, TE, ZA. amounts 20, 680. published: bakers (Pope 1958): fits; assessment (Younger 2024; Salgarella 2025): does not fit. evidence: anchor: roles3 label; frequency: on 10 tablets.
@@ -199,7 +199,6 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **SI-KI-RA** — a person (name or designation), 90%. 1× at Haghia Triada. Linear B: si-ki-ro (Knossos). published: personal name (matches a Linear B name) (Younger): too rare to judge. see also SI-KI-NE. evidence: anchor: roles3 label.
 - **SI-MI-TA** — a person (name or designation), 90%. 1× at Haghia Triada. with GRA. amounts 5. published: personal name (matches a Linear B name) (Younger): too rare to judge. evidence: anchor: Linear B name match (Younger's lexicon).
 - **TA-NA-TE** — a person (name or designation), 90%. 1× at Zakros. amounts 2. Linear B: ta-na-to (Knossos). see also TA-NA-TI. evidence: anchor: roles3 label.
-- **TU-RU-SA** — a place, 90%. “Tylissos?”. variant of SI-RU-TE. 1× at Kophinas. published: names Tylissos (Younger): too rare to judge. evidence: anchor: roles3 label.
 - **U-MI-NA-SI** — an accounting word, 90%. in accounts: heading term. 2× at Haghia Triada. published: word that heads a record (Younger): fits; owed (Younger 2024; Salgarella 2025): fits. evidence: anchor: roles3 label.
 - **WI-RA-RE-MI-TE** — a person (name or designation), 90%. 1× at Zakros. with *22F. amounts 1. published: personal name (matches a Linear B name) (Younger): too rare to judge. evidence: anchor: Linear B name match (Younger's lexicon).
 - **DI-NA-U** — a person (name or designation), 90%. 6× at Haghia Triada, Knossos. with VIN. amounts 1, 4, 4, 17. published: place name, location unknown (Younger): untestable; a rank (decurion) (Uchitel 2007): fits. see also DI-NA-RO. evidence: usage: 0.503; unit list: in a run of 3+ entries with 1 each.
@@ -233,6 +232,7 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - ***411-VS** — a goods or vessel sign, or its name, 87%. in accounts: no account (stands on documents without quantities). 15× at Khania. evidence: usage: 0.777; logogram: goods or vessel sign; frequency: on 15 tablets.
 - ***408-VS** — a goods or vessel sign, or its name, 86%. in accounts: no account (stands on documents without quantities). 4× at Khania. evidence: usage: 0.777; logogram: goods or vessel sign.
 - ***409-VS** — a goods or vessel sign, or its name, 86%. in accounts: no account (stands on documents without quantities). 5× at Khania, Zominthos. amounts 217. evidence: usage: 0.86; logogram: goods or vessel sign.
+- **I-PI-NA-MI-NA** — a word of the offering formula, 86%. in accounts: no account (stands on documents without quantities). variant of I-PI-NA-MA. 2× at Palaikastro. with SI. published: word of the libation formula (Younger): fits. evidence: findspot: 2 uses, all on offering objects; findspot: spelling variant of the formula word I-PI-NA-MA, on an offering object.
 - ***306-TU-JA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
 - ***327-JU** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 8. evidence: list: 1 vote, unanimous.
 - **A-I** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
@@ -327,6 +327,7 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **RO-KE** — a person (name or designation), 82%. 1× at Haghia Triada. evidence: list: 2 votes, unanimous (second round).
 - **RU-MA-TA** — a person (name or designation), 82%. 2× at Haghia Triada. amounts 1, 2. evidence: list: 2 votes, unanimous (second round).
 - **WA-*362** — a person (name or designation), 82%. 1× at Zakros. amounts 2. evidence: list: 2 votes, unanimous (second round).
+- **TU-RU-SA** — a place, 82%. “Tylissos?”. variant of SI-RU-TE. 1× at Kophinas. published: names Tylissos (Younger): too rare to judge. evidence: anchor: roles3 label; findspot: spelling variant of the formula word SI-RU-TE, on an offering object.
 - **I-TI** — a name (person or place), 81%. a group of people, not one person. 2× at Haghia Triada, Iouktas. with VIR+[?]. amounts 28. evidence: people count: counted with 28 people.
 - **KO-E** — a name (person or place), 81%. a group of people, not one person. 1× at Khania. with VIR+*313b. amounts 18. evidence: people count: counted with 18 people.
 - **RO-NI** — a name (person or place), 81%. a group of people, not one person. 1× at Haghia Triada. amounts 3. evidence: people count: counted with 3 people.
@@ -370,7 +371,6 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **A-MA-RA-NE** — a name (person or place), 78%. perhaps place (78%). 1× at Skhinia. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
 - **A-MI** — an accounting word, 78%. in accounts: no account (stands on documents without quantities). 2× at Phaistos, Khania. evidence: usage (Linear A-shrunk): naive Bayes 0.89 on six usage factors.
 - **A-NA-NU-SI-JA-SE** — a name (person or place), 78%. perhaps place (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **A-NA-TI-*301-WA-JA** — a name (person or place), 78%. perhaps place (78%). variant of A-TA-I-*301-WA-JA. 1× at Iouktas. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
 - **A-NU** — a name (person or place), 78%. perhaps place (78%). 1× at Petras. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
 - **A-PA** — an accounting word, 78%. 2× at Knossos, Arkhalkhori. evidence: usage (Linear A-shrunk): naive Bayes 0.89 on six usage factors.
 - **A-PI** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
@@ -382,7 +382,6 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **A-RE-SA-NA** — a name (person or place), 78%. perhaps place (78%). 1× at Thera. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
 - **A-RI-JA** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. see also A-RI-SU, A-RI-PA. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
 - **A-SA-RA₂** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with *307. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **A-SA-SA-RA** — a name (person or place), 78%. perhaps place (78%). variant of JA-SA-SA-RA-ME. 1× at Palaikastro. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
 - **A-SA-SA-RA-ME** — a name (person or place), 78%. perhaps place (78%). 1× at Iouktas. published: a goddess, or homage (Evans 1921; Facchetti 1999): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
 - **A-SE-JA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
 - **A-SE-TU-*21F** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
@@ -392,7 +391,6 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **A-SU-PU-WA** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. amounts 4. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
 - **A-TA-*350** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with *301. amounts 1. see also A-TA-RE, A-TA-NA, A-TA-DE. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
 - **A-TA-DE** — a name (person or place), 78%. perhaps person (78%). 1× at Crete. see also A-TA-*350, A-TA-RE, A-TA-NA. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **A-TA-I-*301-WA-E** — a name (person or place), 78%. perhaps place (78%). variant of A-TA-I-*301-WA-JA. 1× at Palaikastro. published: word of the libation formula (Younger): too rare to judge. see also A-TA-I-*301-WA-JA. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
 - **A-TA-NA-JE** — a name (person or place), 78%. perhaps place (78%). cf. a-ta-na (cult (Knossos); name + one sign). 1× at Thera. see also A-TA-NA-TE. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
 - **A-TO-*349-TO-I** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with CYP+E. amounts 3. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
 - **A-TU-RI-SI-TI** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. published: names Tylissos (Younger): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
@@ -453,7 +451,6 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **JA-MA-U-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Malia. amounts 6. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
 - **JA-PA-RA-JA-SE** — a name (person or place), 78%. perhaps place (78%). 1× at Syme. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
 - **JA-QE** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **JA-TA-I-*301-U-JA** — a name (person or place), 78%. perhaps place (78%). variant of A-TA-I-*301-WA-JA. 1× at Apodoulou. published: word of the libation formula (Younger): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
 - **JA-TI-TU-KU** — a name (person or place), 78%. perhaps place (78%). 1× at Larani. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
 - **JA-WA** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
 - **JA-WA-PI** — a name (person or place), 78%. perhaps person (78%). 1× at Petras. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
@@ -462,7 +459,6 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **KA-I-KA** — a name (person or place), 78%. perhaps person (78%). 1× at Knossos. see also KA-I-RO. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
 - **KA-KU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 4. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
 - **KA-RE-RO** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **KA-SI-A-TE** — a name (person or place), 78%. perhaps place (78%). variant of SI-RU-TE. 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
 - **KA-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
 - **KI-*310-RE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
 - **KI-DA-TA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with GRA. amounts 134. see also KI-DA-RO. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
@@ -557,8 +553,8 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **SA-MA-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 10. see also SA-MA-RO. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
 - **SA-QE-RI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with KA. amounts 30. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
 - **SA-RA** — an accounting word, 78%. 2× at Haghia Triada, Samothrace. with TE. amounts 10. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **SA-RA-DI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 5. see also SA-RA-RA. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **SA-RA-RA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. see also SA-RA-DI. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
+- **SA-RA-DI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 5. see also SA-RA-RA, SA-RA-ME. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
+- **SA-RA-RA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. see also SA-RA-DI, SA-RA-ME. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
 - **SA-RO-QE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 28. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
 - **SA-SA-ME** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. published: sesame (Linear B sa-sa-ma) (Younger): too rare to judge; sesame (S. Davis 1959; Facchetti 1999): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
 - **SA-SA-RA-ME** — a word of the offering formula, 78%. in accounts: no account (stands on documents without quantities). variant of JA-SA-SA-RA-ME. 2× at Knossos, Palaikastro. evidence: usage (Linear A-shrunk): naive Bayes 0.82 on six usage factors.
@@ -598,7 +594,7 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **TU-QE-NU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
 - **TU-RU-NU-SE-ME** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with GRA. amounts 10. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
 - **TU-SE-SU-KI** — a name (person or place), 78%. perhaps place (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **U-NA-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Malia. amounts 3. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
+- **U-NA-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Malia. amounts 3. see also U-NA-KA. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
 - **U-NU-*21F** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 5. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
 - **U-TA-RO** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with TE. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
 - **U-TE** — a name (person or place), 78%. perhaps place (78%). 1× at Vrysinas. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
@@ -636,10 +632,30 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **QA-NU-MA** — a name (person or place), 57%. 2× at Haghia Triada, Khania. with GRA. amounts 20. evidence: entry slot: entry in a list of 5.
 - **U-TA₂** — a name (person or place), 57%. 1× at Haghia Triada. with NI. amounts 40. evidence: entry slot: entry in a list of 5.
 - **ZA-*321** — a name (person or place), 57%. 1× at Tylissos. with OLE+KI. amounts 15. evidence: entry slot: entry in a list of 5.
+- **A-NA-TI-*301-WA-JA** — a word of the offering formula, 56%. variant of A-TA-I-*301-WA-JA. 1× at Iouktas. evidence: findspot: spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object.
+- **A-SA-SA-RA** — a word of the offering formula, 56%. variant of JA-SA-SA-RA-ME. 1× at Palaikastro. evidence: findspot: spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object.
+- **A-TA-I-*301-DE-KA** — a word of the offering formula, 56%. variant of A-TA-I-*301-WA-JA. 1× at Zakros. published: word of the libation formula (Younger): too rare to judge. evidence: findspot: spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object.
+- **A-TA-I-*301-WA-E** — a word of the offering formula, 56%. variant of A-TA-I-*301-WA-JA. 1× at Palaikastro. published: word of the libation formula (Younger): too rare to judge. see also A-TA-I-*301-WA-JA. evidence: findspot: spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object.
+- **DA-MA-TE** — a word of the offering formula, 56%. variant of I-DA-MA-TE. cf. da-ma-te (cult; same). 1× at Kythera. Linear B: da-ma-te (Pylos 1). evidence: findspot: spelling variant of the formula word I-DA-MA-TE, on an offering object.
+- **I-DA-A** — a word of the offering formula, 56%. variant of I-DA-MA-TE. 1× at Kophinas. published: word of the libation formula (Younger): too rare to judge. see also I-DA-MI. evidence: findspot: spelling variant of the formula word I-DA-MA-TE, on an offering object.
 - **I-DA-MA-TE** — a word of the offering formula, 56%. in accounts: no account (stands on documents without quantities). formula word. cf. da-ma-te (cult; prefix + name). 2× at Arkhalkhori. evidence: findspot: 2 uses, all on offering objects.
+- **I-DA-MI** — a word of the offering formula, 56%. variant of I-DA-MA-TE. 1× at Syme. with JA. published: names Ida (Younger): too rare to judge. see also I-DA-A. evidence: findspot: spelling variant of the formula word I-DA-MA-TE, on an offering object.
 - **I-JA** — a word of the offering formula, 56%. in accounts: no account (stands on documents without quantities). 2× at Knossos, Crete. evidence: findspot: 2 uses, all on offering objects.
-- **I-PI-NA-MI-NA** — a word of the offering formula, 56%. in accounts: no account (stands on documents without quantities). variant of I-PI-NA-MA. 2× at Palaikastro. with SI. published: word of the libation formula (Younger): fits. evidence: findspot: 2 uses, all on offering objects.
 - **JA-JA** — a word of the offering formula, 56%. in accounts: no account (stands on documents without quantities). 2× at Palaikastro, Syme. evidence: findspot: 2 uses, all on offering objects.
+- **JA-SA-SA-RA** — a word of the offering formula, 56%. variant of JA-SA-SA-RA-ME. 1× at Iouktas. with ME. evidence: findspot: spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object.
+- **JA-SA-SA-RA-MA** — a word of the offering formula, 56%. variant of JA-SA-SA-RA-ME. 1× at Knossos. with NA. see also JA-SA-SA-RA-ME. evidence: findspot: spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object.
+- **JA-SA-U-NA-KA-NA-SI** — a word of the offering formula, 56%. variant of U-NA-KA-NA-SI. 1× at Palaikastro. evidence: findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object.
+- **JA-TA-I-*301-U-JA** — a word of the offering formula, 56%. variant of A-TA-I-*301-WA-JA. 1× at Apodoulou. published: word of the libation formula (Younger): too rare to judge. evidence: findspot: spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object.
+- **KA-SI-A-TE** — a word of the offering formula, 56%. variant of SI-RU-TE. 1× at Knossos. evidence: findspot: spelling variant of the formula word SI-RU-TE, on an offering object.
+- **KE-SI-TE** — a word of the offering formula, 56%. variant of SI-RU-TE. 1× at Knossos. evidence: findspot: spelling variant of the formula word SI-RU-TE, on an offering object.
+- **MA-RU-A** — a word of the offering formula, 56%. variant of SI-RU-TE. 1× at Tylissos. see also MA-RU-ME. evidence: findspot: spelling variant of the formula word SI-RU-TE, on an offering object.
+- **MI-DA-MA-RA₂** — a word of the offering formula, 56%. variant of I-DA-MA-TE. 1× at Arkhalkhori. evidence: findspot: spelling variant of the formula word I-DA-MA-TE, on an offering object.
+- **QE-SI-TE** — a word of the offering formula, 56%. variant of SI-RU-TE. 1× at Malia. evidence: findspot: spelling variant of the formula word SI-RU-TE, on an offering object.
+- **SA-RA-ME** — a word of the offering formula, 56%. variant of JA-SA-SA-RA-ME. 1× at Iouktas. see also SA-RA-DI, SA-RA-RA. evidence: findspot: spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object.
+- **U-NA-KA** — a word of the offering formula, 56%. variant of U-NA-KA-NA-SI. 1× at Palaikastro. see also U-NA-NA. evidence: findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object.
+- **U-NA-RU-KA-JA-SI** — a word of the offering formula, 56%. variant of U-NA-KA-NA-SI. 1× at Palaikastro. evidence: findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object.
+- **U-NA-RU-KA-NA-SI** — a word of the offering formula, 56%. variant of U-NA-KA-NA-SI. 1× at Iouktas. see also U-NA-RU-KA-NA-TI. evidence: findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object.
+- **U-NA-RU-KA-NA-TI** — a word of the offering formula, 56%. variant of U-NA-KA-NA-SI. 1× at Palaikastro. published: word of the libation formula (Younger): too rare to judge. see also U-NA-RU-KA-NA-SI. evidence: findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object.
 
 ## Weak evidence only
 
