@@ -93,3 +93,67 @@ res["HT_nodule_hands"] = dict(hands=len(per), hands_with_one_mark=sum(len(v) == 
                               seals_per_hand_max=max(len({y["seal"] for y in Z if y["scribe"] == h}) for h in per))
 print(res["HT_nodule_hands"])
 json.dump(res, open(os.environ.get("OUT") or ROOT + "/data/seal_control.json", "w"), indent=1)
+# ---- robustness of the Thebes comparison ----
+def eff(labels):  # effective number of classes, exp(Shannon entropy)
+    c = np.array(list(collections.Counter(labels).values()), float); q = c / c.sum(); return float(np.exp(-(q * np.log(q)).sum()))
+def ht_matched(P, lab, pool, draws=DRAWS):
+    by = collections.defaultdict(list)
+    for x in pool:
+        l = lab(x)
+        if l is not None: by[x["seal"]].append(l)
+    vals = []
+    for _ in range(draws):
+        used, S, A = set(), [], []
+        for k in P:
+            c = [h for h in by if len(by[h]) >= k and h not in used]
+            if not c: S = None; break
+            h = rng.choice(sorted(c)); used.add(h); S += rng.sample(by[h], k); A += [h] * k
+        if S:
+            v = kap(A, S)
+            if v == v: vals.append(v)
+    return np.array(vals)
+def th_kappa(lab):
+    Y = [(x["seal"], lab(x)) for x in TH if lab(x) is not None]
+    return kap([a for a, _ in Y], [b for _, b in Y]), [a for a, _ in Y], [b for _, b in Y]
+rob = {}
+# Thebes targets: goods (species), goods with sex, first word
+TH_raw = {}
+for d in aegean.load("damos"):
+    if d.id.startswith("TH Wu"):
+        s = [t.text.split("=")[1] for t in d.tokens if t.text.startswith("sigillum=")]
+        lg = [t.text for t in d.tokens if t.kind.value == "logogram"]
+        if s and lg: TH_raw[len(TH_raw)] = (s[0], lg[0])
+th_targets = {"goods (species)": [(s, re.sub(r"[:+].*$", "", g)) for s, g in TH_raw.values()],
+              "goods with sex": [(s, g) for s, g in TH_raw.values()]}
+mark_counts = collections.Counter(next(iter(x["mark"])) for x in HT)
+for name, pairs in th_targets.items():
+    k_th = float(kap([a for a, _ in pairs], [b for _, b in pairs])); e_th = eff([b for _, b in pairs])
+    P = sorted(collections.Counter(a for a, _ in pairs).values(), reverse=True)
+    # HT marks coarsened to the same effective number of classes: keep the commonest m marks, rest -> "other"
+    best = None
+    for m in range(1, len(mark_counts) + 1):
+        keep = {w for w, _ in mark_counts.most_common(m)}
+        e = eff([w if w in keep else "other" for w in (next(iter(x["mark"])) for x in HT)])
+        if best is None or abs(e - e_th) < abs(best[1] - e_th): best = (m, e, keep)
+    m, e_ht, keep = best
+    out = dict(thebes_kappa=round(k_th, 3), thebes_eff_classes=round(e_th, 2), thebes_nodules=len(pairs), seal_profile=P)
+    for vname, lab, ee in (("HT exact mark", lambda x: next(iter(x["mark"])), eff([next(iter(x["mark"])) for x in HT])),
+                           (f"HT commonest {m} marks + other", lambda x, keep=keep: (lambda w: w if w in keep else "other")(next(iter(x["mark"]))), e_ht)):
+        v = ht_matched(P, lab, HT)
+        out[vname] = dict(eff_classes=round(ee, 2), mean=round(float(v.mean()), 3), p5=round(float(np.percentile(v, 5)), 3), p95=round(float(np.percentile(v, 95)), 3),
+                          share_HT_at_or_below_TH=round(float(np.mean(v <= k_th)), 4))
+    # Thebes p by shuffling seals (NPERM)
+    a = np.array([s for s, _ in pairs]); b = [g for _, g in pairs]
+    out["thebes_p"] = round((1 + sum(kap(nrng.permutation(a), b) >= k_th for _ in range(NPERM))) / (1 + NPERM), 4)
+    rob[name] = out; print("granularity", name, out, flush=True)
+# leave one seal out: drop each HT seal with 20+ nodules in turn (goods-species profile, exact mark)
+pairs = th_targets["goods (species)"]; k_th = float(kap([a for a, _ in pairs], [b for _, b in pairs]))
+P = sorted(collections.Counter(a for a, _ in pairs).values(), reverse=True); loo = {}
+for sd, n in collections.Counter(x["seal"] for x in HT).most_common():
+    if n < 20: break
+    v = ht_matched(P, lambda x: next(iter(x["mark"])), [x for x in HT if x["seal"] != sd], draws=max(200, DRAWS // 2))
+    loo[sd] = dict(nodules=n, mean=round(float(v.mean()), 3), share_HT_at_or_below_TH=round(float(np.mean(v <= k_th)), 4))
+rob["leave_one_seal_out"] = loo; print("loo", loo, flush=True)
+rob["leave_one_seal_out_worst"] = max(loo.items(), key=lambda kv: kv[1]["share_HT_at_or_below_TH"])[0]
+res["robustness"] = rob
+json.dump(res, open(os.environ.get("OUT") or ROOT + "/data/seal_control.json", "w"), indent=1)

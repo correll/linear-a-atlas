@@ -8,7 +8,9 @@ checks = {
  "Thebes seal->goods 0.20": abs(SC["TH_goods"]["seal_all"]["kappa"] - 0.20) < 0.01 and "$\\kappa=0.20$" in T,
  "Thebes seal=scribe 0.35": round(SC["TH_goods"]["both"]["seal"], 2) == 0.35 and round(SC["TH_goods"]["both"]["scribe"], 2) == 0.35,
  "HT seals at Thebes profile 0.45": abs(SC["HT_seals_at_TH_goods_profile"]["mark"]["mean"] - 0.45) < 0.01 and "0.22--0.71" in T,
- "Thebes below 97%": SC["HT_seals_at_TH_goods_profile"]["mark"]["share_HT_at_or_below_TH"] <= 0.03,
+ "Thebes below 93-98%": (lambda R: (lambda sh: round(100 * (1 - max(sh))) == 93 and round(100 * (1 - min(sh))) == 98)(
+     [v["share_HT_at_or_below_TH"] for g in ("goods (species)", "goods with sex") for k, v in R[g].items() if k.startswith("HT ")]
+     + [v["share_HT_at_or_below_TH"] for v in R["leave_one_seal_out"].values()]))(SC["robustness"]) and "93--98" in T,
  "44 of 51 hands": SC["HT_nodule_hands"]["hands_with_one_mark"] == 44 and SC["HT_nodule_hands"]["hands"] == 51,
  "HT kappa 0.06": round(S["HT"]["goods_kappa_one_class_per_tablet"]["minoan"], 2) == 0.06 or round(S["HT"]["goods_kappa_one_class_per_tablet"]["minoan"], 2) == 0.07,
  "numbers in text": all(f"{v:.2f}" in T for v in (S["HT"]["goods_kappa_one_class_per_tablet"]["KN"]["mean"], S["HT"]["goods_kappa_one_class_per_tablet"]["PY"]["mean"], S["single_commodity_tablets"]["HT"]["minoan"])),

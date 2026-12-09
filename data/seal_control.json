@@ -152,5 +152,143 @@
   "hands": 51,
   "hands_with_one_mark": 44,
   "seals_per_hand_max": 10
+ },
+ "robustness": {
+  "goods (species)": {
+   "thebes_kappa": 0.206,
+   "thebes_eff_classes": 5.29,
+   "thebes_nodules": 50,
+   "seal_profile": [
+    7,
+    5,
+    5,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "HT exact mark": {
+    "eff_classes": 8.6,
+    "mean": 0.451,
+    "p5": 0.219,
+    "p95": 0.708,
+    "share_HT_at_or_below_TH": 0.0345
+   },
+   "HT commonest 5 marks + other": {
+    "eff_classes": 5.69,
+    "mean": 0.432,
+    "p5": 0.186,
+    "p95": 0.692,
+    "share_HT_at_or_below_TH": 0.07
+   },
+   "thebes_p": 0.0092
+  },
+  "goods with sex": {
+   "thebes_kappa": 0.19,
+   "thebes_eff_classes": 10.73,
+   "thebes_nodules": 50,
+   "seal_profile": [
+    7,
+    5,
+    5,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "HT exact mark": {
+    "eff_classes": 8.6,
+    "mean": 0.45,
+    "p5": 0.218,
+    "p95": 0.707,
+    "share_HT_at_or_below_TH": 0.028
+   },
+   "HT commonest 29 marks + other": {
+    "eff_classes": 8.6,
+    "mean": 0.454,
+    "p5": 0.223,
+    "p95": 0.7,
+    "share_HT_at_or_below_TH": 0.02
+   },
+   "thebes_p": 0.0023
+  },
+  "leave_one_seal_out": {
+   "CMS II.6 11": {
+    "nodules": 253,
+    "mean": 0.482,
+    "share_HT_at_or_below_TH": 0.015
+   },
+   "CMS II.6 110": {
+    "nodules": 137,
+    "mean": 0.443,
+    "share_HT_at_or_below_TH": 0.042
+   },
+   "CMS II.6 101": {
+    "nodules": 99,
+    "mean": 0.471,
+    "share_HT_at_or_below_TH": 0.025
+   },
+   "CMS II.6 28": {
+    "nodules": 60,
+    "mean": 0.474,
+    "share_HT_at_or_below_TH": 0.035
+   },
+   "CMS II.6 70": {
+    "nodules": 42,
+    "mean": 0.478,
+    "share_HT_at_or_below_TH": 0.026
+   },
+   "CMS II.6 117": {
+    "nodules": 38,
+    "mean": 0.419,
+    "share_HT_at_or_below_TH": 0.04
+   },
+   "CMS II.6 134": {
+    "nodules": 27,
+    "mean": 0.441,
+    "share_HT_at_or_below_TH": 0.047
+   },
+   "CMS II.6 85": {
+    "nodules": 25,
+    "mean": 0.467,
+    "share_HT_at_or_below_TH": 0.034
+   },
+   "CMS II.6 99": {
+    "nodules": 24,
+    "mean": 0.445,
+    "share_HT_at_or_below_TH": 0.04
+   }
+  },
+  "leave_one_seal_out_worst": "CMS II.6 134"
  }
 }
