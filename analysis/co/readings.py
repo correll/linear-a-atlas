@@ -9,7 +9,7 @@ import json, collections, re, sys
 import aegean
 sys.path.insert(0, ROOT + "/analysis/co"); from tokens import sign_class
 FR = {"¹⁄₂": .5, "¹⁄₄": .25, "¹⁄₃": 1 / 3, "¹⁄₈": .125, "³⁄₄": .75, "¹⁄₁₆": 1 / 16, "¹⁄₅": .2, "²⁄₃": 2 / 3, "¹⁄₆": 1 / 6, "≈ ¹⁄₆": 1 / 6, "³⁄₈": .375}
-LAB = {"person": "PERSON", "place": "PLACE", "religious": "formula word", "transaction": "accounting word", "other": "sign"}
+LAB = {"name": "NAME", "person": "PERSON", "place": "PLACE", "religious": "formula word", "transaction": "accounting word", "other": "sign"}
 if __name__ == "__main__":
     J = lambda f: json.load(open(ROOT + "/data/" + f + ".json")); led = J("evidence")["ledger"]; TF = J("transaction_fields")
     POS = {w: x["position_class"] for w, x in TF.items() if x["position_class"] in ("total", "in-list amount", "heading term")}
@@ -24,11 +24,11 @@ if __name__ == "__main__":
             for i, t in enumerate(T):
                 k = t.kind.value
                 if k == "word" and "-" in t.text:
-                    nw += 1; e = led.get(t.text, {}); p = e.get("posterior", 0); w = t.text
+                    nw += 1; e = led.get(t.text, {}); p = e.get("label_p", 0); w = t.text
                     if sign_class(w) == "sign": g = f"‹{w}›"; rd += 1
                     elif w in POS and (e.get("kind") == "transaction" or POS[w] == "heading term"): g = f"{POS[w]} {w}"; rd += p >= .8
-                    elif p >= .8: g = f"{LAB[e['kind']]} {w}"; rd += 1
-                    elif p >= .5: g = f"{LAB[e['kind']]}? {w}"
+                    elif p >= .8: g = f"{LAB[e['label']]} {w}"; rd += 1
+                    elif p >= .5: g = f"{LAB[e['label']]}? {w}"
                     else: g = w
                     toks.append(g)
                     nk = T[i + 1].kind.value if i + 1 < len(T) else "end"   # a word without a quantity opens a new section: the sum starts again

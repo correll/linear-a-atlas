@@ -97,9 +97,9 @@ for w, x in J("roles3")["predictions"].items():   # usage-based kind, from a mod
              note=f"nearest-centroid on usage; margin {x['margin']}, {x['uses']} uses", score=x["margin"])
 _KLAB = {"person": "person (a name or a recipient designation)", "place": "place", "transaction": "transaction term", "religious": "word of the offering formula", "other": "goods or vessel sign, or its name"}
 for w, x in J("evidence")["ledger"].items():   # constraint-optimisation evidence store (analysis/co/evidence.py; finding 'meaningsearch', steps 16-26)
-    if x["posterior"] >= 0.7:
-        fact("w:" + w, "kind_calibrated", _KLAB.get(x["kind"], x["kind"]), "derived", "model", finding="meaningsearch", lit_o=True, score=x["posterior"],
-             note=f"probability {round(100 * x['posterior'])}% from {', '.join(x['factors'])} ({x['bits']} bits over an even prior)" + (f"; other evidence points to {', '.join(x['conflicts'])}" if x["conflicts"] else "")
+    if x.get("label_p", x["posterior"]) >= 0.7:
+        fact("w:" + w, "kind_calibrated", _KLAB.get(x.get("label", x["kind"]), x.get("label", x["kind"])) + (" (a group, not one person)" if x.get("entry") == "group" else ""), "derived", "model", finding="meaningsearch", lit_o=True, score=x.get("label_p", x["posterior"]),
+             note=f"probability {round(100 * x.get('label_p', x['posterior']))}% from {', '.join(x['factors'])} ({x['bits']} bits over an even prior)" + (f"; other evidence points to {', '.join(x['conflicts'])}" if x["conflicts"] else "")
                   + "; rates measured on Linear B, except anchors and sign classes (set at 90-95%)")
 for _r in J("proposals"):   # published proposals collected systematically (owner's to-do A; analysis/proposals.py)
     fact("w:" + _r["word"], "proposed_as", _r["gloss"], "literature", "proposed", refs=[_r["source"]], lit_o=True,

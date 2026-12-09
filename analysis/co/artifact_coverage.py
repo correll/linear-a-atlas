@@ -15,7 +15,7 @@ if __name__ == "__main__":
     rows = []
     for a, W in A.items():
         if len(W) < 4: continue
-        rd = sum(1 for w in W if led.get(w, {}).get("posterior", 0) >= .8); gs = sum(1 for w in W if .5 <= led.get(w, {}).get("posterior", 0) < .8)
+        rd = sum(1 for w in W if led.get(w, {}).get("label_p", 0) >= .8); gs = sum(1 for w in W if .5 <= led.get(w, {}).get("label_p", 0) < .8)
         rows.append(dict(artifact=a, site=meta[a][0], group=meta[a][1], words=len(W), read=round(rd / len(W), 3), guessed=round(gs / len(W), 3), dark=round(1 - (rd + gs) / len(W), 3)))
     r = np.array([x["read"] for x in rows]); g = {}
     for grp in sorted({x["group"] or "?" for x in rows}):

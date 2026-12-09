@@ -17,23 +17,23 @@ right 92% of the time. “Person” means an entry that receives a quantity in a
 designation. Meanings beyond the kind are known for very few words; see the word page for published proposals.</p>
 <p id="sum" class="small"></p>
 <div class="ctl"><label>Filter <input id="q" placeholder="word or kind"></label>
-<label>At least <select id="min"><option value="0">any</option><option value="0.7">70%</option><option value="0.8">80%</option><option value="0.9" selected>90%</option></select></label>
+<label>At least <select id="min"><option value="0">any</option><option value="0.7">70%</option><option value="0.8" selected>80%</option><option value="0.9">90%</option></select></label>
 <span id="n" class="small"></span></div>
-<table><thead><tr><th data-k="word">Word</th><th data-k="kind">Kind</th><th data-k="posterior">Probability</th><th data-k="bits">Evidence (bits)</th><th data-k="uses">Uses</th><th>From</th><th>Conflicts</th></tr></thead><tbody id="tb"></tbody></table>
+<table><thead><tr><th data-k="word">Word</th><th data-k="label">Kind</th><th data-k="entry">One or many</th><th data-k="label_p">Probability</th><th data-k="bits">Evidence (bits)</th><th data-k="uses">Uses</th><th>From</th><th>Conflicts</th></tr></thead><tbody id="tb"></tbody></table>
 <h2>Artifacts: how much of each is read</h2>
 <p class="small">Artifacts with four or more words; share of their words with a kind at 80% or better, and a reading that shows each word by its kind or position. Where KU-RO closes a section, its number is checked against the sum of the entries above it.</p>
 <table><thead><tr><th>Artifact</th><th>Site</th><th>Words</th><th>Read</th><th>Reading (kinds and positions only; ‹…› = goods sign; ? = 50–80%)</th></tr></thead><tbody id="ta"></tbody></table>
 </main><script>
-const KL={person:'person (name or recipient)',place:'place',transaction:'transaction term',religious:'offering-formula word',other:'goods or vessel sign / name'};
-let rows=[],key='posterior',dir=-1;
+const KL={name:'name (person or place)',person:'person (name or recipient)',place:'place',transaction:'transaction term',religious:'offering-formula word',other:'goods or vessel sign / name'};
+let rows=[],key='label_p',dir=-1;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function draw(){const q=document.getElementById('q').value.toLowerCase(),m=+document.getElementById('min').value;
- const R=rows.filter(r=>r.posterior>=m&&(!q||r.word.toLowerCase().includes(q)||KL[r.kind].includes(q))).sort((a,b)=>(a[key]>b[key]?1:a[key]<b[key]?-1:0)*dir);
+ const R=rows.filter(r=>r.label_p>=m&&(!q||r.word.toLowerCase().includes(q)||(KL[r.label]||'').includes(q)||(r.entry||'').includes(q))).sort((a,b)=>(a[key]>b[key]?1:a[key]<b[key]?-1:0)*dir);
  document.getElementById('n').textContent=R.length+' words';
- document.getElementById('tb').innerHTML=R.map(r=>`<tr><td class="mono"><a href="index.html#/words/${encodeURIComponent(r.word)}">${esc(r.word)}</a></td><td>${KL[r.kind]||r.kind}</td><td><span class="bar" style="width:${Math.round(r.posterior*60)}px"></span> ${Math.round(r.posterior*100)}%</td><td class="num">${r.bits}</td><td class="num">${r.uses}</td><td>${esc(r.factors.join(', '))}</td><td>${esc(r.conflicts.join(', '))}</td></tr>`).join('');}
+ document.getElementById('tb').innerHTML=R.map(r=>`<tr><td class="mono"><a href="index.html#/words/${encodeURIComponent(r.word)}">${esc(r.word)}</a></td><td>${KL[r.label]||r.label}${r.label==='name'&&r.kind!=='name'?' — perhaps '+r.kind+' ('+Math.round(r.posterior*100)+'%)':''}</td><td>${r.entry||''}</td><td><span class="bar" style="width:${Math.round(r.label_p*60)}px"></span> ${Math.round(r.label_p*100)}%</td><td class="num">${r.bits}</td><td class="num">${r.uses}</td><td>${esc(r.factors.join(', '))}</td><td>${esc(r.conflicts.join(', '))}</td></tr>`).join('');}
 fetch('data/evidence.json').then(r=>r.json()).then(d=>{rows=Object.entries(d.ledger).map(([w,x])=>({word:w,...x}));const s=d.summary;
- document.getElementById('sum').textContent=`${s.word_types} word types in the corpus; ${s.with_evidence} with evidence; ${s.posterior_80} with a kind at 80%+; ${s.posterior_90} at 90%+.`;draw();});
+ document.getElementById('sum').textContent=`${s.word_types} word types in the corpus; ${s.with_evidence} with evidence; ${s.posterior_80} with a kind at 80%+; ${s.name_class_only_80} more known to be a name (person or place) at 80%+; ${s.probable_50_80} probable (50–80%); ${s.groups} are groups of people, not individuals.`;draw();});
 fetch('data/readings.json').then(r=>r.json()).then(d=>{document.getElementById('ta').innerHTML=Object.entries(d).sort((a,b)=>b[1].read-a[1].read||b[1].words-a[1].words).map(([k,x])=>`<tr><td class="mono"><a href="index.html#/atlas/${encodeURIComponent(k)}">${esc(k)}</a></td><td>${esc(x.site||'')}</td><td class="num">${x.words}</td><td><span class="bar" style="width:${Math.round(x.read*60)}px"></span> ${Math.round(x.read*100)}%</td><td class="small">${esc(x.gloss)}${x.sums.length?'<br><b>'+x.sums.map(c=>'total '+c.total+(c.agrees?' = sum above':' ≠ sum above ('+c.sum_above+')')).join('; ')+'</b>':''}</td></tr>`).join('');});
 document.getElementById('q').oninput=draw;document.getElementById('min').onchange=draw;
-document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;dir=key===k?-dir:(k==='word'||k==='kind'?1:-1);key=k;draw();});
+document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;dir=key===k?-dir:(k==='word'||k==='label'||k==='entry'?1:-1);key=k;draw();});
 </script></body></html>
