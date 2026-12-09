@@ -1,0 +1,78 @@
+{
+ "literature_free_anchors": {
+  "n": 19,
+  "kinds": {
+   "person": 10,
+   "place": 3,
+   "transaction": 1,
+   "religious": 5
+  },
+  "words": {
+   "KA-SA-RU": "person",
+   "KA-TI": "person",
+   "DI-DE-RU": "person",
+   "A-TU": "person",
+   "KA-JU": "person",
+   "PA-I-TO": "place",
+   "KU-DA": "person",
+   "A-TA": "person",
+   "KA-JE": "person",
+   "A-KA-TA": "person",
+   "SU-KI-RI-TA": "place",
+   "SE-TO-I-JA": "place",
+   "TE-JA": "person",
+   "KU-RO": "transaction",
+   "A-TA-I-*301-WA-JA": "religious",
+   "JA-SA-SA-RA-ME": "religious",
+   "U-NA-KA-NA-SI": "religious",
+   "I-PI-NA-MA": "religious",
+   "SI-RU-TE": "religious"
+  }
+ },
+ "published_anchors": {
+  "n": 55,
+  "kinds": {
+   "transaction": 9,
+   "place": 10,
+   "person": 31,
+   "religious": 5
+  }
+ },
+ "overlap": [
+  "A-KA-TA",
+  "A-TA-I-*301-WA-JA",
+  "DI-DE-RU",
+  "I-PI-NA-MA",
+  "JA-SA-SA-RA-ME",
+  "KA-SA-RU",
+  "KU-RO",
+  "PA-I-TO",
+  "SE-TO-I-JA",
+  "SI-RU-TE",
+  "SU-KI-RI-TA",
+  "U-NA-KA-NA-SI"
+ ],
+ "same_kind_on_overlap": 12,
+ "loo_literature_free": {
+  "accuracy": 0.632,
+  "majority": 0.526
+ },
+ "loo_published": {
+  "accuracy": 0.782,
+  "majority": 0.564
+ },
+ "lexicon_80plus_published": 483,
+ "same_kind_in_literature_free_model": 382,
+ "literature_free_model_on_published_anchors": {
+  "n": 43,
+  "right": 30,
+  "by_kind": {
+   "person": "28 of 28",
+   "place": "0 of 7",
+   "transaction": "2 of 8",
+   "religious": "0 of 0",
+   "other": "0 of 0"
+  },
+  "majority_kind_share": 0.651
+ }
+}

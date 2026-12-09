@@ -50,17 +50,10 @@ statistic. Targets, each needing geography or archaeology or network evidence th
 Success = a claim about Minoan political geography or toponymy that (i) beats each single channel on known answers,
 (ii) survives the permutation and robustness controls, (iii) is new against the archaeological literature.
 
-## Literature contamination (owner, 9 Dec 2026, 23:52)
-The downloaded literature and the model's own training both carry the field's published ideas, so "we found it
-ourselves" cannot be claimed for anything already published. Rules from now on:
-- Before a new test: write the hypothesis, the test and the control into `notes/preregistered.md` (dated, committed)
-  **before** any literature search on it; search the literature only after the result is committed.
-- Every finding records `provenance`: hypothesis source (owner / literature / exhaustive scan / data-driven),
-  literature-derived inputs (Linear B sign values, anchors, place identifications, edition corrections), and
-  whether the result was published before (known / partly known / not found).
-- Headline findings get a literature-free re-run (corpus + Linear B known answers only; no literature anchors, no
-  curated lists): `analysis/audit/litfree.py`, results in `data/litfree.json`. Report what survives.
-- Provenance audit of all key findings: `notes/provenance-audit.md` (git timestamps of test vs first citation).
+## Literature rule for the paper (owner, 9 Dec 2026, 23:54)
+Do not use in the paper any finding that rests on or restates published claims (published readings as anchors,
+literature-suggested tests). The paper rests on what the combined methods find from the corpora themselves, with
+Linear B / Cypriot known answers as controls. (Literature-free dictionary re-run: data/litfree.json.)
 
 ## Standing rules (owner's instructions; they override habit)
 - Every result gets a control: shuffles (10,000 draws wherever feasible), and the same test on Linear B at Linear
