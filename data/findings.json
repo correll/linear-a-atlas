@@ -81,17 +81,17 @@
   "area": "Script and language",
   "status": "holds",
   "title": "Word beginnings behave like Linear B; word endings do not",
-  "claim": "How often each sign starts a word in Linear A tracks how often it starts a word in Linear B at Knossos. How often it ends a word does not.",
+  "claim": "How often each sign starts a word in Linear A tracks how often it starts a word in Linear B at Knossos. How often it ends a word does not. (Re-run 9 Dec 11:50Z on the current corpus with its own seeded script: initial 0.676, final 0.16, p 0.14; the earlier 0.14 / p 0.17 predate the SigLA additions to the corpus.)",
   "numbers": [
    {
     "label": "Correlation of word-initial rates, 48 shared signs",
     "observed": 0.676,
-    "control": "0.464 at most over 10,000 shuffles of the signs (p 0.0001)"
+    "control": "0.541 at most over 10,000 shuffles of the signs (p 0.0001)"
    },
    {
     "label": "Correlation of word-final rates",
-    "observed": 0.14,
-    "control": "p = 0.17 (10,000 shuffles), no better than chance"
+    "observed": 0.16,
+    "control": "p = 0.14 (10,000 shuffles), no better than chance"
    },
    {
     "label": "Replication on the SigLA transcription (40 shared signs)",
@@ -111,7 +111,11 @@
    "prior": "Sign frequencies by word position were tabulated for Linear B (Ktistopoulos, Minos) and for Linear A (Packard 1974).",
    "ours": "The comparison of initial and final positions between the two scripts was not found in print.",
    "checked": "2026-12-08"
-  }
+  },
+  "sources": [
+   "data/sign_position.json",
+   "analysis/net/sign_position.py"
+  ]
  },
  {
   "id": "locality",

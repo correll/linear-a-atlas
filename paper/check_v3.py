@@ -5,6 +5,7 @@ T = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "science-v3.te
 S, A, C = J("specialisation"), J("answerability")["questions"], J("channel_ablation"); AM = J("affix_matched"); GM = J("grammar_matched"); SC = J("seal_control"); OT = J("office_test"); DT = J("desk_test"); PL = J("persons_labeller"); PLS = J("persons_labeller_strict")
 def f2(x): return f"{x:.2f}".replace("-", "$-") if x < 0 else f"{x:.2f}"
 checks = {
+ "sign position rho in text": (lambda SP: f"$\\rho={SP['initial']['rho']:.2f}$ on the whole corpora" in T and f"does not ($\\rho={SP['final']['rho']:.2f}$)" in T and SP["initial"]["p"] < 0.001)(J("sign_position")["tests"]),
  "persons, same labeller": f'against {PL["KN_labelled_by_PY"]["persons"]["mean"]:.2f} at Knossos (no draw as high) and {PL["PY_labelled_by_KN"]["persons"]["mean"]:.2f} at Pylos' in T and PL["KN_labelled_by_PY"]["persons"]["share_at_or_above_HT"] == 0 and PL["PY_labelled_by_KN"]["persons"]["share_at_or_above_HT"] < 0.05,
  "territory needs more than 4x": A["territory"]["4.0"]["power"] < 0.8 and "territories more than four times" in T and "(political units, territories)" not in T,
  "multi-hand words vs KN": S["words_by_3plus_hands"]["HT"]["n"] == 11 and S["words_by_3plus_hands"]["KN"]["mean"] < 1.5 and "eleven words written by three or more hands" in T,

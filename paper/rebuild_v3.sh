@@ -55,7 +55,7 @@ step quick "persons labeller, threshold 0.3 (~10 s)"                  env THR=0.
 step quick "prefix/suffix balance, matched (~40 s)"                   env NPSEUDO=100 DRAWS=200 "$PY" analysis/net/affix_matched.py
 step quick "ending entropy, e/o, positional rho, matched (~30 s)"      env DRAWS=200 "$PY" analysis/net/grammar_matched.py
 step quick "affix inventory (~45 s)"                                         "$PY" analysis/affix_inventory.py
-step slow "sign position"                                             "$PY" analysis/stats_more.py
+step quick "sign position (~3 s)"                                     "$PY" analysis/net/sign_position.py
 step slow "position entropy"                                          "$PY" analysis/position_entropy.py
 step slow "vowel position (~115 s)"                                       "$PY" analysis/vowel_position.py
 step slow "Cypriot profiles"                                          "$PY" analysis/co/cypriot_profiles.py
