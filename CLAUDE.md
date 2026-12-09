@@ -133,6 +133,7 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
         (8 Dec: `co/solve.py` = message passing along lists; passes G1 at weak coupling, fails G5 → not used.
         Next: learn per-kind likelihoods from Linear A's own anchors with shrinkage toward Linear B; more anchors.)
 - [ ] **P1 Kinds and classes as a joint problem.** Re-derive kinds with all S, G, P factors at once (target: from
+      (9 Dec: 159 types with a fine kind at 80%+, 154 more with class 'name' at 80%+ (target 150+ met for kind, uncalibrated for classes). Classes still open. Published readings now a separate layer (`co/literature_readings.py`, 50 words, secure/perhaps/pair/proposed) with conflicts flagged, e.g. KI-KI-NA, qi-tu-ne, MA-KA-RI-TE as headings.)
       65 to 150+ types at 80%+, calibrated). Add classes: person / recipient group / title; place / ethnic;
       total / deficit / heading term; formula verb / deity / dedicant; goods qualifier. Each class needs G1.
       (`co/transaction_fields.py`: accounting terms by position — KU-RO total; KI-RO and five rarer in-list amount words;
@@ -143,6 +144,7 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       `co/ending_classes.py`: endings separate titles from names in Linear B (73% vs 49%), but Linear A list persons end
       like the anchored names (p 0.66): no designation class visible.)
 - [~] **P2 Concept inventory and cultural priors.** (8 Dec, `co/concept_prior.py` → `data/concept_prior.json`: 15 fields
+      (9 Dec: archaeology per site started — `site_context_data.py` → `data/site_context.json` (16 findspots: buildings, uninscribed finds, production, cult) and `site_life.py` → goods recorded vs production evidence; leads: wine at Zakros/Phaistos presses and pips, cyperus at Khania, metal absent from the clay records. Affix test `affix_ti_ja.py`: -TI/-TE and A-/I- are real affixes; JA- only in the formula. State of the art from Salgarella's 2025 talk in `notes/state-of-the-art.md`.)
       from the Linear B hand key with token shares, overall and in farm-goods documents; 23 of the 25 commonest
       words there are terms, not names; frequency prior gated and admitted for words on 6+ tablets (`co/frequency_prior.py`:
       Linear B persons 8–14%, Linear A anchors 1 of 8); offering texts sorted by spread (`co/offering_classes.py`: 5 core words, 144 of 154 types on one object only);
@@ -161,17 +163,20 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       lexicon as a prior on concept choices, and compare total evidence against the same lexicon shuffled.
       Power first: how big a Bayes factor does blind Linear B give for Greek at Linear A's size?
 - [~] **P4 Linear A runs.** (8 Dec baseline, `co/artifact_coverage.py`: 104 artifacts of 4+ words, mean share of words
+      (9 Dec: every object annotated (`co/annotate.py` → `annotations.html`, colour green→red): 1,582 of 1,710 checked against Younger's edition (`co/edition_check.py`, `co/edition_notes.py`: 208 documents' commentary summarised), SigLA (`co/sigla_check.py`) or by hand (`co/hand_checks.py`, 30 faces); 128 marked not cross-checked. Corpus fixes in `co/corpus_corrections.py` (*304/*308 shown as 'olive oil'; 4 totals) and `co/tokens.py` (MA+RU wool monogram). SigLA-only documents added (`co/sigla_additions.py`: THE 7-12 etc.). artifact_coverage: mean read 0.47, 25 of 104 dark, power mean 0.049. ZA 15 'lead' is published (Schoep 2002).)
       with a kind at 80%+ = 25%, 33 artifacts with none, harsh global mean 0.036.
       Dark artifacts are mostly outside Haghia Triada (25 of 48 there, 8 of 56 at HT): no anchors at those sites.
       Token hygiene in `co/tokens.py` (goods/vessel signs tokenised as words). Raise these numbers.
       `co/readings.py` → `data/readings.json`: a kind-and-position reading of each artifact with its KU-RO check, on lexicon.html. `co/totals_solve.py` → `data/totals_solve.json` (step 35): one rule (since previous KU-RO or KI-RO) gives 9 of 32 exact, 13 near, chance 0.7; per-tablet rule choice adds 2; totals decide only the 1/2 sign. Possible lead: ZA 15 a+b entries 95.5 vs the two totals 78 + 17 = 95. Step 36 `co/goods_fields.py` (negative): a word tied to one goods sign is no likelier to be a goods word (LB 24% vs 22%); not a factor.) Full solve; lexicon with marginals and bit ledger; per-artifact scores and the
       gibberish list; comparison with every published proposal (which the optimiser prefers, and why).
 - [~] **P5 What would help most.** (8 Dec, `co/voi_anchors.py`: per site, what one new anchor reaches — Zakros 21 words,
+      (9 Dec: recent finds surveyed, `notes/recent-finds.md`: KN Zg 57/58 ivory (about 119 signs; six fractions in a row on the handle; no full transliteration yet, edition in Anetaki II), RILA-S1 (2024; 1,534 documents) not yet compared, Myrtos-Pyrgos 2024 catalogue.)
       Palaikastro 12 of 13, Tylissos 8 of 17; Khania needs five. `co/voi_signs.py`: *301 22 word types, *118 17, *21F 13, *306 11; 52 signs
       touch 182 types; `co/sign_variants.py`: variants cannot fix a value (calibration 6 of 44). `co/voi.py` → `data/voi.json` (step 37): on LB at LA size ten anchors ≈ fifty tablets ≈ +1.3–1.5 settled key words; tablets more reliable (93% vs 71%); new anchors can split votes. Step 38 `co/list_rules.py`: checked — the current rule still beats independent votes and adjacent-only neighbours (KN↔PY); kept. Still to do: value of a KN Zg 57/58 reading, of a bilingual; feed `data/power.json` and the future-finds list.) Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
       a personnel list outside Haghia Triada, a bilingual, an undeciphered sign's value), the expected gain in
       settled words. Feeds "where to dig" (`data/power.json`) and the hypothesis graph's future finds.
 - [~] **P6 Site.** (8 Dec: evidence-store kinds shown on each word page as 'is probably a …' with probability, factors and bits, via
+      (9 Dec: annotations page with filters and per-token evidence; site panel shows the archaeological context.)
       knowledge facts; `lexicon.html` (standalone page, linked in the nav): sortable lexicon from data/evidence.json and the per-artifact
       table from data/artifact_coverage.json; network view still to do.) Lexicon page: every word with its distribution, its evidence in bits and its artifacts; an
       artifact page with the reading and its sense score; the network as a view.
@@ -179,7 +184,7 @@ Measures of success: types with a calibrated kind at 80%+ (now 65); types with a
 the handful accepted today; share of 4+ word artifacts above chance; an honest Bayes factor per language.
 
 ### 4. Open items carried over
-- Proposal sources still to add: Younger's other pages (blocked to the fetch tool), Davis 2026 chapters, Duhoux,
+- Proposal sources still to add: (Younger's edition now read from academia.edu through the built-in browser, 9 Dec; local text in ../linear-a-papers/txt), Davis 2026 chapters, Duhoux,
   Best, Owens, Palmer, Georgiev, Nagy; fringe proposals as a negative control. KI-RO's in-list position needs a
   rule fixed in advance. PO Zg 1 reading (Dimopoulou, Olivier & Rethemiotakis 1993) not yet seen.
 - Earlier directions 1–7 and the 8 Dec to-do list: `notes/directions-and-todo-until-2026-12-08.md` (all first

@@ -1,6 +1,6 @@
 # A Linear A dictionary, as far as the evidence goes
 
-359 of 995 word types have an entry. 158 have a kind at 80% or better; 153 more are known to be a name (person or place); 39 are probable (50–80%).
+360 of 995 word types have an entry. 159 have a kind at 80% or better; 154 more are known to be a name (person or place); 39 are probable (50–80%).
 Entries say what kind of word it is, not what it means, except where a meaning is given in quotation marks. Probabilities are calibrated on Linear B. Built by `analysis/co/dictionary_build.py`; do not edit by hand.
 
 ## Settled (80% or better)
@@ -78,10 +78,10 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **DA-NE-KU-TI** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **DA-TA-RE** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **KA-JU** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **KI-MA-RU** — a goods or vessel sign, or its name, 95%. 1× at Haghia Triada. amounts 6. evidence: logogram: goods or vessel sign.
 - **KO-SA-I-TI** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **KU-PA₃-PA₃** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. see also KU-PA₃-NU. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **KU-RA-MU** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **MA-RU** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **MI-RU-TA-RA-RE** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **MI-TU** — a person (name or designation), 95%. 2× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **NA-DA-RE** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
@@ -90,6 +90,7 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **U-DI-MI** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **U-SU** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **VIN-VIN** — a goods or vessel sign, or its name, 95%. 1× at Palaikastro. evidence: logogram: goods or vessel sign.
+- **MA-RU** — a name (person or place), 95%. perhaps other (49%). 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each; logogram: goods or vessel sign.
 - ***323-*317** — a person (name or designation), 94%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
 - ***323-*344** — a person (name or designation), 94%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **A-RI-NI-TA** — a person (name or designation), 94%. 2× at Haghia Triada, Zakros. amounts 1, 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
@@ -100,6 +101,7 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **PI-TA-RA** — a person (name or designation), 94%. 1× at Haghia Triada. amounts 1. see also PI-TA-JA. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **QE-SU-PU** — a person (name or designation), 94%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **KI-KI-NA** — a name (person or place), 94%. perhaps person (65%). 1× at Haghia Triada. amounts 7. published: figs (Younger): too rare to judge; sycamore figs (Neumann 1960): too rare to judge. evidence: list: 3+ votes, unanimous.
+- **MA-RU-ME** — a goods or vessel sign, or its name, 93%. 3× at Haghia Triada. amounts 6, 10. evidence: usage: 0.592; logogram: goods or vessel sign.
 - **MI-NU-TE** — a name (person or place), 92%. perhaps person (56%). 4× at Haghia Triada. with CYP. amounts 6, 10, 10, 20. evidence: usage: 0.654; list: 3+ votes, unanimous.
 - **TA-I-AROM** — a name (person or place), 91%. perhaps person (42%). 3× at Haghia Triada. amounts 2, 2, 10. evidence: usage: 0.641; entry slot: entry in a list of 6 or more.
 - **A-DU** — an accounting word, 91%. in accounts: unclassed. 10× at Haghia Triada, Khania, Tylissos. with *307+*387, VIR+KA, GRA, TE, ZA. amounts 20, 680. published: bakers (Pope 1958): fits; assessment (Younger 2024; Salgarella 2025): does not fit. evidence: anchor: roles3 label; frequency: on 10 tablets.
@@ -368,44 +370,4 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **A-SE** — a place, 42%. 4× at Haghia Triada, Zakros. with MI+JA+RU, *904. amounts 5. evidence: usage: 0.586.
 - **JA-SA** — an accounting word, 42%. in accounts: no account (stands on documents without quantities). 4× at Iouktas, Malia, Phaistos, Samothrace. with TI. evidence: usage: 0.557.
 - **KA-KU-PA** — a place, 42%. in accounts: unclassed. 3× at Haghia Triada. with CYP. evidence: usage: 0.643.
-- **MA-RU-ME** — a person (name or designation), 42%. 3× at Haghia Triada. amounts 6, 10. evidence: usage: 0.592.
 - **SA-RO** — an accounting word, 42%. 4× at Haghia Triada. with TE, OLE+KI. amounts 5, 8, 10. evidence: usage: 0.513.
-
-## Literature check of the annotations (9 Dec 2026)
-
-24 object faces were checked by hand against the literature (analysis/co/hand_checks.py); 38 words carry a published
-reading (analysis/co/literature_readings.py → data/literature_readings.json). Where we were wrong or differ:
-
-- **KI-KI-NA** (HT 88): our evidence labels it a name; it follows the fig sign and Neumann (1960) read it as a kind of
-  (sycamore) fig. Now marked as disputed.
-- **qi-tu-ne (*21F-TU-NE)**, **MA-KA-RI-TE**, **SA-TA**: Davis and Valério (2020) treat these as headings or
-  subheadings, not names. Our "two words before one number" note was rewritten: usually a lost numeral or a heading.
-- **HT 25a**: the three two-word places are lost numerals in the edition used by Uchitel (11 + about 5 = 16).
-- **HT 102**: our total mismatch (1060 vs 1070) has two published explanations: a damaged 10 restored by Uchitel, or
-  WI marking an absent entry that is not counted (Younger). **HT 122b**: PO-TO-KU-RO 97 is right (GORILA, Younger:
-  65 + 31 + 1); Gordon's 96 is the outlier.
-- **HT 123+124a**: the olive total checks per commodity; our checker fails on the layout.
-- **IO Za 2 / PK Za 11**: corpus segmentation (I for the damaged I-DA; A + SA-SA-RA-ME) differs from Valério's
-  reading; formula variants now inherit the formula reading.
-- **'Words that keep company'** (wordnet): the fixed circuit of 19 Haghia Triada words was published by Davis and
-  Valério (2020); credited.
-
-### Second pass against Younger's online edition (9 Dec 2026)
-
-Younger's edition (2024 version, now on academia.edu; local text copy outside the repo) settles several points:
-HT 27a follows GORILA in our corpus (KU-RO 335; numbers partly lost), so Uchitel's table is the outlier; HT 127b's
-final KU-RO is 292 in Younger and Uchitel, against 291 in our corpus (a corpus error); HT 94a's 111 against KU-RO 110
-is confirmed; on ZA 15 the match of the two totals with the entries is already in Schoep 2002 and Younger.
-
-### Third check: SigLA (Salgarella and Castellan), 9 Dec 2026 (analysis/co/sigla_check.py)
-
-350 objects have a SigLA reading. After normalising notation (*56 = PA₃, *79 = ZU, QI = *21F) 282 agree; 72 words
-differ only in word division and 6 only because SigLA leaves a sign unread. Real reading differences that touch our
-dictionary or the literature layer:
-- **HT 117a TE-JA-RE**: SigLA reads TE-PA₃-RE. Davis's pair te-ja-re / Linear B te-ja-ro depends on the JA.
-- **PH Wa 32 SU-KI-RI-TA** (Sybrita): SigLA reads SU-KI-RA-TA.
-- **HT 129 KI-RE-TA₂**: SigLA reads TU-RU-TA₂ (Younger links KI-RE-TA₂ with ]RE-TA₂ on HT 125b).
-- **HT 122a PA-TA-NE**: SigLA PA-RI-NE. **HT 52a DI-KA-KI**: SigLA DI-KA-TU. **HT 95b DA-ME**: SigLA DA-ZA.
-  **HT 6b DA-KI**: SigLA DU-KI. **KN Zc 7 A-KA-NU-ZA-TI**: SigLA A-KA-NU-ZE-TI.
-- Zakros *28B (Younger's Ib) is I in SigLA; Zakros *363 (Younger's SO) is *364 in SigLA.
-Each object's annotation now states whether SigLA agrees.
