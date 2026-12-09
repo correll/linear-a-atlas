@@ -8,15 +8,15 @@ library read so far (data/priors.json). Rebuilt from data/findings.json after th
 
 - **chdavis** (against): Cretan Hieroglyphic: Davis's sign matches do no better than frequency alone — priors: ch-same
 - **accounts** (holds): Totals add up commodity by commodity — priors: kuro
-- **affixes9** (holds): -TI, -TE and -JA endings and A-, I- prefixes are real affixes; JA- only in the formula — priors: agglutinative, affix-list, te-ti, ja-prefix, i-to-a-from
+- **affixes9** (holds): -TI, -TE and -JA endings and A-, I- prefixes are real affixes; JA- only in the formula — priors: agglutinative, affix-list, te-ti, ja-prefix, i-to-a-from, adu-prefix
 - **affixinventory** (holds): Prefix signs stand out in Linear A as much as suffix signs; in Greek, suffixes dominate — priors: agglutinative, affix-list, packard-positional
 - **desktest** (holds): Without hand attributions: Haghia Triada tablets that share a word do not share goods, unlike Mycenaean ones (not robust to removing commodity-tied words) — priors: mixedgoods, hands-uncertain
 - **endingspread** (holds): Linear A has no small set of favourite word endings; Greek does, in either script — priors: notgreek
 - **formula** (holds): The libation formula has a fixed order, and Palaikastro spells it differently — priors: formula, second-formula
 - **grammarrobust** (holds): Linear A word endings disagree with Greek ones however the signs are chosen, in accounts and formulae alike — priors: notgreek, agglutinative, packard-positional
 - **greekadaptation** (holds): Knossos Linear B writes Minoan names with a Greek -o: thirteen pairs, eight times chance — priors: pregreek, greeknames-o, la-lb-lookalikes
-- **kiro** (holds): KI-RO heads lists of people with one unit each — priors: kuro
-- **morph** (holds): Prefix I- is real; A- pairs are no more than Greek shows — priors: agglutinative, i-to-a-from, vso-prepositions
+- **kiro** (holds): KI-RO heads lists of people with one unit each — priors: kuro, ch-transaction
+- **morph** (holds): Prefix I- is real; A- pairs are no more than Greek shows — priors: agglutinative, i-to-a-from, vso-prepositions, adu-prefix
 - **onelanguage** (holds): Sign patterns differ across Crete no more than within one language — priors: onelanguage, syllabotactic
 - **recipients** (holds): Grain-linked words are recipients, not kinds of grain — priors: grain-recipients
 - **signpos** (holds): Word beginnings behave like Linear B; word endings do not — priors: packard-positional
@@ -31,20 +31,27 @@ library read so far (data/priors.json). Rebuilt from data/findings.json after th
 - **nameendings** (open): Persons in Linear A lists end in -U and -RE more often; in Linear B they end in -o — priors: greeknames-o, a-feminine
 - **totalentries** (open): Arithmetic anchors are nearly used up: the entries summed by checked KU-RO totals are already in the ledger as persons — priors: kuro
 
-## Tests a published claim (32)
+## Tests a published claim (40)
 
 - **discreadings** (against): Generated readings of the Phaistos Disc: thousands fit its structure, and none fits better than readings of a scrambled Disc — priors: disc-same
+- **distancedecay** (against): Linear A sites do not become less alike with distance once sanctuaries are allowed for, and regions add nothing — priors: neopalatial-politics
 - **knossostime** (against): Minoan writing habits do not fade from the early to the later Knossos deposits, apart from *34 — priors: *34-minoan
 - **placenamesgeo** (against): Look-alikes of later Cretan place names are not found near those places — priors: placenames
-- **scribeseal** (against): At Haghia Triada a seal does not belong to one scribe, unlike at Thebes: Pope's 'scribes did the sealing' fails for nodules — priors: scribe-seals
+- **scribeseal** (against): At Haghia Triada a seal does not belong to one scribe, unlike at Thebes: Pope's 'scribes did the sealing' fails for nodules — priors: scribe-seals, roundel-procedure
+- **sitechannels** (against): No two Linear A sites share more words, names, signs or goods than chance: the text network cannot map Minoan polities — priors: neopalatial-politics
+- **corpuscorr** (correction): Corpus fixes from the edition cross-check: four totals, *304/*308 mislabelled as oil, the MA+RU wool monogram — priors: maru-wool
 - **ht123** (correction): The HT 123 fraction lead does not hold — priors: fractions
+- **answerability** (holds): Which questions Linear A's text can answer: grammar type and word classes yes, polities and territory need two to four times more text — priors: neopalatial-politics
+- **docframe** (holds): Linear A accounts are bare lists: few words stand between the entries — priors: heading-terms
 - **knossosnames** (holds): Knossos Linear B kept Minoan names; Pylos matches are Greek words — priors: pregreek, la-lb-lookalikes
 - **officetest** (holds): Khania looks like a Mycenaean office with a chief scribe; Haghia Triada does not — priors: khania-archive
 - **personslabeller** (holds): With one person-labeller for both scripts, more Haghia Triada persons are recorded by 3+ hands than at Knossos or Pylos — priors: hands-uncertain, scribe-seals
 - **quantities** (holds): People are counted whole; goods are measured — priors: occupations
 - **rations** (holds): Goods were allotted in fixed proportions — priors: metrology
+- **roles2** (holds): Fusing place, goods, position and object type sorts words into roles — priors: heading-terms
+- **roles3** (holds): How a word is used predicts what kind of word it is, judged against outside evidence — priors: heading-terms
 - **sara** (holds): SA-RA₂ opens two fixed bundles of goods — priors: sara2
-- **sealcontrol** (holds): Minoan seals are tied to what is written on their nodules more than Mycenaean seals at Thebes; the nodule scribes cannot settle seal against scribe — priors: roundel-rim-seals, scribe-seals, seal-offices
+- **sealcontrol** (holds): Minoan seals are tied to what is written on their nodules more than Mycenaean seals at Thebes; the nodule scribes cannot settle seal against scribe — priors: roundel-rim-seals, scribe-seals, seal-offices, intersite-sealing
 - **sealmarks** (holds): Each seal goes with one set of written marks — priors: seal-offices
 - **sealpractice** (holds): Whether a nodule was written on depended on the seal — priors: nodules-perishable, seal-offices
 - **sign34** (holds): Linear B sign *34 clusters in the early Knossos deposits, as Pierini proposed; only one sign of its frequency clusters as much — priors: *34-minoan
@@ -61,35 +68,29 @@ library read so far (data/priors.json). Rebuilt from data/findings.json after th
 - **loanwords** (open): Commodity loanwords: KU-NI-SU sits with grain, the others are too rare — priors: semitic, ht31-semitic, kunisu
 - **lorenames** (open): Lore in Linear A: a few divine names beyond chance, a fixed offering formula, and 28 words of other connected text — priors: second-formula, potnia
 - **lyktos** (open): RI-KA-TA: Lyktos as the Egyptians wrote it? — priors: placenames
-- **roundels** (open): Roundels: one seal for names, other seals for goods — priors: roundels, roundel-rim-seals
+- **rings** (open): Rings are the seals that cross between sites, and they seldom carry writing — priors: intersite-sealing
+- **roundels** (open): Roundels: one seal for names, other seals for goods — priors: roundels, roundel-rim-seals, roundel-procedure
 - **sarate** (open): SA-RA₂ and TE never share a Haghia Triada tablet, more than chance allows even within deposits; but different scribes write them — priors: sara2, te-incoming
 - **scribefractions** (open): Some scribes write fractions more than others — priors: fractions, metrology
 - **vocabbench** (open): A test bench for proposed vocabularies: meanings can be tested in groups, rarely one word at a time — priors: othermatches
 
-## No prior found (44)
+## No prior found (36)
 
 - **disc** (against): Readings of the Phaistos Disc that 'fit' are not diagnostic
-- **distancedecay** (against): Linear A sites do not become less alike with distance once sanctuaries are allowed for, and regions add nothing
 - **languagebylayer** (against): Combined test: Linear A language is not organised by document type or site rather than scribe; the scribe is the strongest link in both scripts
 - **locality** (against): Vocabulary is local, but so is Linear B's
 - **peopleorgoods** (against): Minoan scribes do not repeat names more than Mycenaean scribes do: 'organised around people, not goods' is not supported
-- **sitechannels** (against): No two Linear A sites share more words, names, signs or goods than chance: the text network cannot map Minoan polities
 - **sitegoods** (against): Excavated production does not predict which goods a site's tablets record
 - **splaces** (against): Pre-registered test: Linear A place names do not end in S- or T-series signs more than other words
 - **vocabdistance** (against): Shared vocabulary does not fall off with distance
-- **corpuscorr** (correction): Corpus fixes from the edition cross-check: four totals, *304/*308 mislabelled as oil, the MA+RU wool monogram
 - **datafixes** (correction): Data problems found and fixed
-- **answerability** (holds): Which questions Linear A's text can answer: grammar type and word classes yes, polities and territory need two to four times more text
 - **cypriotbed** (holds): Second test bed: on the Greek / Eteocypriot pair in the Cypriot syllabary, vowel profiles separate the languages and put Linear A with the non-Greek side
 - **cypriottransfer** (holds): The word-ending test transfers to the Cypriot syllabary, once spelling is aligned; it is sensitive to how a script spells word ends
-- **docframe** (holds): Linear A accounts are bare lists: few words stand between the entries
 - **factors** (holds): Six usage factors, learned on Linear B and shrunk toward Linear A's anchors, predict word kinds on Linear A (gate G5 passed)
 - **genrecheck** (holds): Formula words begin with different signs than account words; the prefix result comes from the accounts
 - **goodslexicon** (holds): Linear A words keep their place in a document but not their goods: a role lexicon can be learned, a goods lexicon cannot
 - **kober** (holds): Kober-style alternations: only at word ends, and weaker than in Greek
 - **phonotactics** (holds): Linear A sounds most like the names at Knossos
-- **roles2** (holds): Fusing place, goods, position and object type sorts words into roles
-- **roles3** (holds): How a word is used predicts what kind of word it is, judged against outside evidence
 - **roleslb** (holds): Checked on Linear B, 'followed by a number' does not mean 'name'
 - **scribegoods** (holds): Scribes lean towards particular goods
 - **tabletsize** (holds): Tablet format is set by the place, not the scribe
@@ -105,7 +106,6 @@ library read so far (data/priors.json). Rebuilt from data/findings.json after th
 - **network** (open): From kinds to a network: account structure gives 1,787 links between Linear A words, but only derivation carries meaning, and Linear A has almost no derivation pairs
 - **nodulemarks** (open): Seals share one set of nodule marks but each uses it in its own mix
 - **power** (open): Where new texts would help most
-- **rings** (open): Rings are the seals that cross between sites, and they seldom carry writing
 - **sacredlandscape** (open): Do Linear A offering sites become Greek sanctuaries?
 - **signcompany** (open): Signs that Linear B gives the same consonant keep the same company in Linear A
 - **signvalues** (open): Predicting a sign's consonant from its company: right one time in four
