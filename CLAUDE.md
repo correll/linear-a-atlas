@@ -188,7 +188,7 @@ the handful accepted today; share of 4+ word artifacts above chance; an honest B
 ### 4. Open items carried over
 - Proposal sources still to add: (Younger's edition now read from academia.edu through the built-in browser, 9 Dec; local text in ../linear-a-papers/txt), Davis 2026 chapters, Duhoux,
   Best, Owens, Palmer, Georgiev, Nagy; fringe proposals as a negative control. KI-RO's in-list position needs a
-  rule fixed in advance. PO Zg 1 reading (Dimopoulou, Olivier & Rethemiotakis 1993) not yet seen.
+  rule fixed in advance. PO Zg 1 reading (Dimopoulou, Olivier & Rethemiotakis 1993, BCH 117: an LM IIIA clay statuette from Poros) not yet seen.
 - Earlier directions 1–7 and the 8 Dec to-do list: `notes/directions-and-todo-until-2026-12-08.md` (all first
   passes done).
 
