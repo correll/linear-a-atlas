@@ -289,3 +289,33 @@ for room in ("Villa Magazine", "Casa Room 7"):
     wr[room] = dict(tablets=len(G), hands=len({g[0] for g in G}), kappa=round(k, 3), KN=dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= k)), 4)) if vals else None)
 res["within_room_HT"] = wr; print("within room", wr)
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# is there one generalist 'chief scribe' (as Pylos Hand 1) or are all Haghia Triada hands generalists?
+def hand_diversity(T, mint=3):
+    """per hand with mint+ tablets: 1 - Simpson concentration of one class drawn per tablet (expected over draws)"""
+    by = collections.defaultdict(list)
+    for h, _, g in T:
+        if g: by[h].append(sorted(g))
+    out = []
+    for h, L in by.items():
+        if len(L) < mint: continue
+        ds = []
+        for _ in range(50):
+            c = collections.Counter(rng.choice(x) for x in L); n = sum(c.values()); ds.append(1 - sum((v / n) ** 2 for v in c.values()))
+        out.append(float(np.mean(ds)))
+    return sorted(out)
+HTd = hand_diversity(LA["HT"]); chief = dict(HT=dict(hands=len(HTd), median=round(float(np.median(HTd)), 3), values=[round(x, 2) for x in HTd]))
+for lb, TB, mf in (("KN", LB["KN"], matched), ("PY", LB["PY"], matched), ("PY Room 8", LB["PY Room 8"], matched_relaxed)):
+    meds = []; mins = []
+    for _ in range(100):
+        M = mf([t for t in TB if t[2]], profile([t for t in LA["HT"] if t[2]]))
+        if M: v = hand_diversity(M); meds.append(np.median(v)); mins.append(min(v))
+    chief[lb] = dict(median=summarise(meds), share_median_at_or_above_HT=round(float(np.mean(np.array(meds) >= np.median(HTd))), 4))
+res["generalist_hands"] = chief; print("chief", chief)
+# leave one hand out, and bootstrap over tablets, for Haghia Triada's kappa
+G = [t for t in LA["HT"] if t[2]]; hs = sorted({t[0] for t in G}); lo = {}
+for h in hs:
+    if sum(t[0] == h for t in G) >= 3: lo[h] = round(kappa_goods([t for t in G if t[0] != h], 100), 3)
+bs = [kappa_goods(rng.sample(G, int(.8 * len(G))), 20) for _ in range(200)]   # 80% subsamples (resampling with replacement duplicates tablets and inflates same-hand agreement)
+res["HT_kappa_stability"] = dict(leave_one_hand_out=lo, subsample80_5_95=[round(float(np.percentile(bs, 5)), 3), round(float(np.percentile(bs, 95)), 3)])
+print("stability", res["HT_kappa_stability"])
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)

@@ -69,16 +69,16 @@
    },
    "KN": {
     "excess": {
-     "mean": 0.097,
+     "mean": 0.096,
      "p5": 0.015,
      "p95": 0.216
     },
     "ratio": {
-     "mean": 40.211,
-     "p5": 7.59,
-     "p95": 98.179
+     "mean": 40.17,
+     "p5": 7.263,
+     "p95": 97.978
     },
-    "share_at_or_below_minoan": 0.387
+    "share_at_or_below_minoan": 0.39
    },
    "PY": {
     "excess": {
@@ -87,11 +87,11 @@
      "p95": 0.297
     },
     "ratio": {
-     "mean": 15.302,
-     "p5": 4.99,
+     "mean": 15.413,
+     "p5": 5.019,
      "p95": 33.75
     },
-    "share_at_or_below_minoan": 0.205
+    "share_at_or_below_minoan": 0.206
    }
   },
   "goods": {
@@ -251,12 +251,12 @@
     "excess": {
      "mean": 0.012,
      "p5": 0.0,
-     "p95": 0.06
+     "p95": 0.061
     },
     "ratio": {
-     "mean": 4.964,
+     "mean": 4.95,
      "p5": 0.0,
-     "p95": 15.355
+     "p95": 15.284
     },
     "share_at_or_below_minoan": 0.649
    },
@@ -267,11 +267,11 @@
      "p95": 0.383
     },
     "ratio": {
-     "mean": 11.34,
-     "p5": 0.914,
-     "p95": 42.247
+     "mean": 11.139,
+     "p5": 0.887,
+     "p95": 41.735
     },
-    "share_at_or_below_minoan": 0.058
+    "share_at_or_below_minoan": 0.061
    },
    "TH": {
     "excess": {
@@ -280,7 +280,7 @@
      "p95": 0.152
     },
     "ratio": {
-     "mean": 13.696,
+     "mean": 13.673,
      "p5": 2.673,
      "p95": 32.15
     },
@@ -293,11 +293,11 @@
      "p95": 0.356
     },
     "ratio": {
-     "mean": 11.196,
-     "p5": 0.876,
-     "p95": 40.954
+     "mean": 11.211,
+     "p5": 0.841,
+     "p95": 40.929
     },
-    "share_at_or_below_minoan": 0.055
+    "share_at_or_below_minoan": 0.056
    },
    "KN I3": {
     "excess": {
@@ -530,9 +530,9 @@
      "p95": 0.102
     },
     "ratio": {
-     "mean": 7.156,
+     "mean": 6.864,
      "p5": 0.0,
-     "p95": 19.508
+     "p95": 20.146
     },
     "share_at_or_below_minoan": 0.87
    },
@@ -543,34 +543,34 @@
      "p95": 0.214
     },
     "ratio": {
-     "mean": 6.882,
+     "mean": 6.811,
      "p5": 0.0,
-     "p95": 22.109
+     "p95": 21.186
     },
-    "share_at_or_below_minoan": 0.728
+    "share_at_or_below_minoan": 0.732
    },
    "TH": {
     "excess": {
      "mean": 0.033,
      "p5": 0.0,
-     "p95": 0.204
+     "p95": 0.2
     },
     "ratio": {
-     "mean": 4.081,
+     "mean": 4.41,
      "p5": 0.0,
-     "p95": 14.98
+     "p95": 15.564
     },
-    "share_at_or_below_minoan": 0.807
+    "share_at_or_below_minoan": 0.808
    },
    "MY": {
     "excess": {
-     "mean": 0.138,
-     "p5": 0.096,
-     "p95": 0.192
+     "mean": 0.144,
+     "p5": 0.11,
+     "p95": 0.193
     },
     "ratio": {
-     "mean": 9.235,
-     "p5": 3.714,
+     "mean": 9.458,
+     "p5": 3.773,
      "p95": 16.429
     },
     "share_at_or_below_minoan": 0.0
@@ -582,9 +582,9 @@
      "p95": 0.269
     },
     "ratio": {
-     "mean": 6.07,
+     "mean": 6.188,
      "p5": 0.0,
-     "p95": 18.159
+     "p95": 19.199
     },
     "share_at_or_below_minoan": 0.519
    },
@@ -595,9 +595,9 @@
      "p95": 0.0
     },
     "ratio": {
-     "mean": 1.335,
+     "mean": 2.151,
      "p5": 0.0,
-     "p95": 4.475
+     "p95": 7.409
     },
     "share_at_or_below_minoan": 0.974
    }
@@ -1006,5 +1006,59 @@
     "share_at_or_below_minoan": 0.0167
    }
   }
+ },
+ "generalist_hands": {
+  "HT": {
+   "hands": 7,
+   "median": 0.619,
+   "values": [
+    0.44,
+    0.5,
+    0.58,
+    0.62,
+    0.67,
+    0.69,
+    0.78
+   ]
+  },
+  "KN": {
+   "median": {
+    "mean": 0.073,
+    "p5": 0.0,
+    "p95": 0.351
+   },
+   "share_median_at_or_above_HT": 0.0
+  },
+  "PY": {
+   "median": {
+    "mean": 0.271,
+    "p5": 0.0,
+    "p95": 0.444
+   },
+   "share_median_at_or_above_HT": 0.0
+  },
+  "PY Room 8": {
+   "median": {
+    "mean": 0.128,
+    "p5": 0.0,
+    "p95": 0.444
+   },
+   "share_median_at_or_above_HT": 0.0
+  }
+ },
+ "HT_kappa_stability": {
+  "leave_one_hand_out": {
+   "HT Scribe 11": 0.057,
+   "HT Scribe 2": 0.079,
+   "HT Scribe 3": 0.075,
+   "HT Scribe 5": 0.062,
+   "HT Scribe 6": 0.061,
+   "HT Scribe 8": 0.082,
+   "HT Scribe 9": 0.046
+  },
+  "subsample80_5_95": [
+   -0.003,
+   0.124
+  ]
  }
 }
