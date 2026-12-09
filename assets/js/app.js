@@ -1013,15 +1013,20 @@
   async function renderFindings() {
     const F = (await load('findings')).filter((f) => f.status !== 'correction');
     ROB = await load('robustness').catch(() => ({}));
+    PRI = (await load('priors').catch(() => [])).filter((x) => x.status !== 'preprint');
+    const priorsOf = (id) => PRI.filter((x) => (x.ours || []).includes(id));
+    const novelty = (f) => { const P = priorsOf(f.id); return !P.length ? 'none' : P.some((x) => x.rediscovered) ? 'repeats' : 'tests'; };
     const PV0 = await load('pvalues').catch(() => null);
     const SURV = new Set(PV0 ? PV0.rows.filter((r) => r.survives_bh).map((r) => r.finding) : []);
     const strong = (f) => { const rb = ROB[f.id] || []; return f.status === 'holds' && SURV.has(f.id) && rb.filter((x) => x.verdict === 'holds').length >= 3 && !rb.some((x) => x.verdict === 'weakens'); };
-    const areas = ['All', ...(F.some(strong) ? ['Strongest'] : []), ...new Set(F.map((f) => f.area))];
+    const NOV = { 'Repeats published work': 'repeats', 'Tests a published claim': 'tests', 'No published counterpart found': 'none' };
+    const areas = ['All', ...(F.some(strong) ? ['Strongest'] : []), ...Object.keys(NOV), ...new Set(F.map((f) => f.area))];
     let cur = 'All';
     const draw = () => {
       $('#find-filters').replaceChildren(...areas.map((a) => el('button', { class: 'chip', type: 'button', 'aria-pressed': String(a === cur), text: a, onclick: () => { cur = a; draw(); } })));
-      const L = F.filter((f) => cur === 'All' || f.area === cur || (cur === 'Recent' && (f.added || f.updated)) || (cur === 'Strongest' && strong(f)));
-      $('#findings').replaceChildren(...(cur === 'Strongest' ? [el('p', { class: 'muted small', text: 'Findings that hold, have a p-value that survives the correction across all findings, and have passed three or more robustness checks with none weakening them.' })] : []), ...L.map(findingCard));
+      const L = F.filter((f) => cur === 'All' || f.area === cur || (cur === 'Recent' && (f.added || f.updated)) || (cur === 'Strongest' && strong(f)) || (NOV[cur] && novelty(f) === NOV[cur]));
+      $('#findings').replaceChildren(...(cur === 'Strongest' ? [el('p', { class: 'muted small', text: 'Findings that hold, have a p-value that survives the correction across all findings, and have passed three or more robustness checks with none weakening them.' })] : []),
+        ...(NOV[cur] ? [el('p', { class: 'muted small', text: 'Sorted against ' + PRI.length + ' published claims read so far (data/priors.json; preprints not counted). "No published counterpart found" is not proof of novelty: the library is still being read.' })] : []), ...L.map(findingCard));
     };
     draw();
     const RV = Object.values(ROB).flat(); const rc = (v) => RV.filter((x) => x.verdict === v).length;
@@ -1039,6 +1044,15 @@
     $('#localitytable').replaceChildren(el('thead', {}, el('tr', {}, ...['Objects', 'With words', 'Repeated words', 'At one site %', 'If random %'].map((h, i) => el('th', { class: i ? 'n' : null, text: h })))),
       el('tbody', {}, ...LO.map((r) => el('tr', {}, el('td', { text: r.group }), el('td', { class: 'n', text: r.docs_with_words }), el('td', { class: 'n', text: r.repeated_words }), el('td', { class: 'n', text: Math.round(r.observed_single_site * 100) }), el('td', { class: 'n', text: Math.round(r.expected_if_random * 100) })))));
   }
+  let PRI = [];
+  const PSTAT = { accepted: 'accepted', supported: 'argued with evidence', contested: 'contested', open: 'an open question' };
+  function priorsBlock(id) {
+    const P = PRI.filter((x) => (x.ours || []).includes(id));
+    if (!P.length) return '';
+    const rep = P.some((x) => x.rediscovered);
+    return el('details', { class: 'robust' }, el('summary', { text: (rep ? 'Repeats published work' : 'Tests published claims') + ` (${P.length})` }),
+      el('ul', {}, ...P.map((x) => el('li', {}, el('span', { class: 'rv rv-' + (x.rediscovered ? 'weakens' : 'holds'), text: x.rediscovered ? 'repeats' : 'tests' }), ' ' + x.claim + ' ', el('span', { class: 'muted', text: '(' + x.sources.join('; ') + '; ' + (PSTAT[x.status] || x.status) + ')' + (x.note ? ' — ' + x.note : '') })))));
+  }
   function robustBlock(id) {
     const L = ROB[id];
     if (!L || !L.length) return '';
@@ -1055,6 +1069,7 @@
       current(f.detail) ? el('p', { text: current(f.detail) }) : '',
       current(f.caveat) ? el('p', { class: 'cav', text: current(f.caveat) }) : '',
       f.publication ? el('p', { class: 'cav' }, el('b', { text: 'In the literature: ' + f.publication.status + '. ' }), f.publication.prior + ' ', el('i', { text: 'Ours: ' + f.publication.ours })) : '',
+      priorsBlock(f.id),
       robustBlock(f.id),
       f.data && f.data.length ? el('div', { class: 'files' }, 'Data: ', ...f.data.map((d) => el('a', { href: DATA + d + '.json', text: d + '.json' }))) : '');
   }

@@ -299,7 +299,8 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       a personnel list outside Haghia Triada, a bilingual, an undeciphered sign's value), the expected gain in
       settled words. Feeds "where to dig" (`data/power.json`) and the hypothesis graph's future finds.
 - [~] **P6 Site.** (8 Dec: evidence-store kinds shown on each word page as 'is probably a …' with probability, factors and bits, via
-      (9 Dec: annotations page with filters and per-token evidence; site panel shows the archaeological context.)
+      (9 Dec: annotations page with filters and per-token evidence; site panel shows the archaeological context. Findings page: each finding lists the published
+      claims it repeats or tests (data/priors.json, preprints excluded), with filters 'Repeats published work' 24 / 'Tests a published claim' 39 / 'No published counterpart found' 35.)
       knowledge facts; `lexicon.html` (standalone page, linked in the nav): sortable lexicon from data/evidence.json and the per-artifact
       table from data/artifact_coverage.json; network view: 9 Dec, each word page draws its neighbours in the accounts from data/word_network.json.) Lexicon page: every word with its distribution, its evidence in bits and its artifacts; an
       artifact page with the reading and its sense score; the network as a view.
