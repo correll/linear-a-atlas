@@ -2,7 +2,8 @@
 status and where this project has tested them. Built by hand from the library (linear-a-papers, outside the repo:
 hypothesis sentences in derived/hypothesis_strong.tsv; Davis 2026, Appendix A; Salgarella 2024/2025; the Facchetti
 review of language proposals) and from data/hypotheses.json. status: 'accepted' (field consensus, take as given),
-'supported' (argued with evidence, not settled), 'contested', 'open' (stated as an open question).
+'supported' (argued with evidence, not settled), 'contested', 'open' (stated as an open question), 'preprint'
+(unreviewed 2025-26 preprints, many AI-assisted: overlap to check, never counted as known facts).
 ours: our finding ids that test the claim; 'rediscovered' marks findings that reached a published claim again.
 Writes data/priors.json. Run from the repo root."""
 import json
@@ -105,13 +106,13 @@ p("roundel-procedure", "administration", "A roundel was shaped first, then each 
 p("intersite-sealing", "administration", "Sealed containers and documents moved between Neopalatial sites (two-hole hanging nodules, ring impressions such as the Sklavokambos bull-leaping rings); Pyrgos had its own bureaucracy.", ["Rehak and Younger 1998 (overview)", "Weingarten"], "supported", ["rings", "sealcontrol"], False, True)
 p("neopalatial-politics", "archaeology", "Two rival models of Neopalatial political organisation (Knossos-centred state against several polities), with change in LM IA after the Thera eruption.", ["Rehak and Younger 1998 (overview)"], "open", ["answerability", "sitechannels", "distancedecay"], False, False, "Our answerability result: polities and territory need more text than exists")
 # --- new downloads 9 Dec 17:10Z: recent preprints that overlap our methods
-p("goi-simulator", "method", "Linear B cut to Linear A's size as a test bed: about 130 languages tested against Linear A with positive controls and Markov-generated fake word lists; no language matches beyond chance, the test only finds near-identical languages, lists of commodities and livestock carry little signal, and a small bilingual matters more than more tablets.", ["Goi 2026 (preprint, 6 Dec 2026, Zenodo)"], "supported", ["answerability", "candidatelanguage", "langnull9", "power"], True, True, "Very close to our matched Linear B design and our language tests; must be cited and our novelty restated against it")
-p("gorila-pipeline", "method", "Corpus records used in Linear A studies are not tied to GORILA's printed pages; errors propagate unless records are checked against the edition.", ["Walter-Evans 2026 (working paper, Zenodo)"], "supported", ["corpuscorr", "datafixes"], True, True, "Our edition cross-check addresses the same problem")
-p("ku-family", "administration", "The KU- family on HT accounts splits into closing terms (KU-RO, KI-RO, PO-TO-KU-RO), process signs and names (KU-PA3-NU).", ["Halloub 2026 (preprint, Zenodo)"], "open", ["accounts", "totalentries"], False, True)
+p("goi-simulator", "method", "Linear B cut to Linear A's size as a test bed: about 130 languages tested against Linear A with positive controls and Markov-generated fake word lists; no language matches beyond chance, the test only finds near-identical languages, lists of commodities and livestock carry little signal, and a small bilingual matters more than more tablets.", ["Goi 2026 (preprint, 6 Dec 2026, Zenodo)"], "preprint", ["answerability", "candidatelanguage", "langnull9", "power"], False, True, "Unreviewed, likely AI-assisted preprint (owner: weak); same design idea as our matched Linear B controls, so check overlap but do not treat as established")
+p("gorila-pipeline", "method", "Corpus records used in Linear A studies are not tied to GORILA's printed pages; errors propagate unless records are checked against the edition.", ["Walter-Evans 2026 (working paper, Zenodo)"], "preprint", ["corpuscorr", "datafixes"], True, True, "Our edition cross-check addresses the same problem")
+p("ku-family", "administration", "The KU- family on HT accounts splits into closing terms (KU-RO, KI-RO, PO-TO-KU-RO), process signs and names (KU-PA3-NU).", ["Halloub 2026 (preprint, Zenodo)"], "preprint", ["accounts", "totalentries"], False, True)
 json.dump(P, open("data/priors.json", "w"), indent=1, ensure_ascii=False)
 print(len(P), "priors;", sum(x["rediscovered"] for x in P), "marked as rediscovered by this project")
 # notes/priors.md: the same list for reading, grouped by status
-S = {"accepted": "Accepted: take as given", "supported": "Supported: argued with evidence, not settled", "contested": "Contested", "open": "Open questions"}
+S = {"accepted": "Accepted: take as given", "supported": "Supported: argued with evidence, not settled", "contested": "Contested", "open": "Open questions", "preprint": "Unreviewed preprints (2025-26 wave, many AI-assisted): overlap to check, not known facts"}
 md = ["# Priors from the literature", "",
       "What the field already holds or proposes about Linear A, in our words, with sources and where this project tests it.",
       "Built by `analysis/make_priors.py` (data in `data/priors.json`). Claims marked *rediscovered* are ones our own tests",
@@ -119,7 +120,7 @@ md = ["# Priors from the literature", "",
       "Texts of the sources stay outside the repository (linear-a-papers).",
       "First pass (9 Dec 2026): Davis 2026 Appendix A, Salgarella 2024/2025, the 391 strongest hypothesis sentences in 173",
       "library texts, data/hypotheses.json, and a second pass over 19 further Linear A papers; to be extended as the rest of the library is read.", ""]
-for st in ("accepted", "supported", "contested", "open"):
+for st in ("accepted", "supported", "contested", "open", "preprint"):
     md += [f"## {S[st]}", "", "| id | topic | claim | sources | our tests | note |", "|---|---|---|---|---|---|"]
     for x in P:
         if x["status"] != st: continue
