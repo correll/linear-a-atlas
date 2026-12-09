@@ -18,7 +18,7 @@ src = open(ROOT + "/analysis/net/channel_ablation.py").read().split("COMBOS =")[
 SIZES = [float(x) for x in os.environ.get("SIZES", "0.5,1,2,4").split(",")]; R = int(os.environ.get("DRAWS", 20)); Q = os.environ.get("Q", "grammar,classes,territory").split(",")
 rng = random.Random(17)
 LA_TOK = sum(1 for d in aegean.load("lineara") for t in d.tokens if t.kind.value == "word")
-LB = [d for d in aegean.load("damos") if d.id[:2] in ("KN", "PY")]
+LB = [d for d in aegean.load("damos") if d.id[:2] in tuple(os.environ.get("LBARCH", "KN,PY").split(","))]
 tok = {d.id: sum(1 for t in d.tokens if t.kind.value == "word") for d in LB}
 def sample(docs, target):
     D = docs[:]; rng.shuffle(D); out = []; n = 0
@@ -210,6 +210,6 @@ for q in Q:
             ok, info = {"grammar": q_grammar, "classes": q_classes, "territory": q_territory, "polity": q_polity, "polity_integrated": q_polity_int, "departments": q_depart}[q](docs); res.append((ok, info))
         out["questions"][q][str(f)] = dict(power=round(sum(o for o, _ in res) / R, 2), example=res[0][1])
         print(q, f, out["questions"][q][str(f)], flush=True)
-    OUTF = ROOT + "/data/answerability.json"; old = json.load(open(OUTF)) if os.path.exists(OUTF) else {}
+    OUTF = os.environ.get("OUTF") or ROOT + "/data/answerability.json"; old = json.load(open(OUTF)) if os.path.exists(OUTF) else {}
     for qq, v in out["questions"].items(): old.setdefault("questions", {}).setdefault(qq, {}).update(v); old.update({k: v for k, v in out.items() if k != "questions"})
     json.dump(old, open(OUTF, "w"), indent=1)
