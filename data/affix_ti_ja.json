@@ -1,0 +1,588 @@
+{
+ "Linear A": {
+  "n_words": 971,
+  "tests": {
+   "suffix TI": {
+    "pairs": 5,
+    "expected": 1.69,
+    "p": 0.0294,
+    "rank": 8,
+    "of": 67,
+    "examples": [
+     [
+      "QA-KI",
+      "QA-KI-TI"
+     ],
+     [
+      "RI-RU-MA",
+      "RI-RU-MA-TI"
+     ],
+     [
+      "SA-MA",
+      "SA-MA-TI"
+     ],
+     [
+      "DA-KU-SE-NE",
+      "DA-KU-SE-NE-TI"
+     ],
+     [
+      "JA-KU",
+      "JA-KU-TI"
+     ]
+    ]
+   },
+   "suffix TE": {
+    "pairs": 6,
+    "expected": 1.48,
+    "p": 0.0033,
+    "rank": 6,
+    "of": 67,
+    "examples": [
+     [
+      "DU-RI",
+      "DU-RI-TE"
+     ],
+     [
+      "SI-RU",
+      "SI-RU-TE"
+     ],
+     [
+      "A-DI-KI-TE",
+      "A-DI-KI-TE-TE"
+     ],
+     [
+      "KU-NI",
+      "KU-NI-TE"
+     ],
+     [
+      "A-TA-NA",
+      "A-TA-NA-TE"
+     ],
+     [
+      "I-JA",
+      "I-JA-TE"
+     ]
+    ]
+   },
+   "suffix JA": {
+    "pairs": 8,
+    "expected": 2.3,
+    "p": 0.0018,
+    "rank": 1,
+    "of": 67,
+    "examples": [
+     [
+      "*306-TU",
+      "*306-TU-JA"
+     ],
+     [
+      "JA-SA",
+      "JA-SA-JA"
+     ],
+     [
+      "KU-PA",
+      "KU-PA-JA"
+     ],
+     [
+      "A-RI",
+      "A-RI-JA"
+     ],
+     [
+      "PU2-RE",
+      "PU2-RE-JA"
+     ],
+     [
+      "A-MA",
+      "A-MA-JA"
+     ],
+     [
+      "A-SE",
+      "A-SE-JA"
+     ],
+     [
+      "PA-SE",
+      "PA-SE-JA"
+     ]
+    ]
+   },
+   "suffix NA": {
+    "pairs": 6,
+    "expected": 2.12,
+    "p": 0.0187,
+    "rank": 3,
+    "of": 67,
+    "examples": [
+     [
+      "PA3-NI",
+      "PA3-NI-NA"
+     ],
+     [
+      "*118-MI",
+      "*118-MI-NA"
+     ],
+     [
+      "U-NA-KA",
+      "U-NA-KA-NA"
+     ],
+     [
+      "NE-MI",
+      "NE-MI-NA"
+     ],
+     [
+      "DA-KU",
+      "DA-KU-NA"
+     ],
+     [
+      "A-TA",
+      "A-TA-NA"
+     ]
+    ]
+   },
+   "suffix RE": {
+    "pairs": 6,
+    "expected": 1.57,
+    "p": 0.0052,
+    "rank": 4,
+    "of": 67,
+    "examples": [
+     [
+      "A-TA",
+      "A-TA-RE"
+     ],
+     [
+      "KI-*310",
+      "KI-*310-RE"
+     ],
+     [
+      "DU-RA",
+      "DU-RA-RE"
+     ],
+     [
+      "PA-JA",
+      "PA-JA-RE"
+     ],
+     [
+      "A-DU",
+      "A-DU-RE"
+     ],
+     [
+      "TE-JA",
+      "TE-JA-RE"
+     ]
+    ]
+   },
+   "prefix JA": {
+    "pairs": 1,
+    "expected": 2.33,
+    "p": 0.9052,
+    "rank": 27,
+    "of": 67,
+    "examples": [
+     [
+      "SA-SA-RA-ME",
+      "JA-SA-SA-RA-ME"
+     ]
+    ]
+   },
+   "prefix A": {
+    "pairs": 11,
+    "expected": 2.53,
+    "p": 0.0001,
+    "rank": 1,
+    "of": 67,
+    "examples": [
+     [
+      "KI-RO",
+      "A-KI-RO"
+     ],
+     [
+      "DA-RA",
+      "A-DA-RA"
+     ],
+     [
+      "SI-KI-RA",
+      "A-SI-KI-RA"
+     ],
+     [
+      "RI-JA",
+      "A-RI-JA"
+     ],
+     [
+      "KA-RU",
+      "A-KA-RU"
+     ],
+     [
+      "SA-RA2",
+      "A-SA-RA2"
+     ],
+     [
+      "PA-RA-NE",
+      "A-PA-RA-NE"
+     ],
+     [
+      "RA-NA-RE",
+      "A-RA-NA-RE"
+     ],
+     [
+      "SA-SA-RA-ME",
+      "A-SA-SA-RA-ME"
+     ],
+     [
+      "MI-TA",
+      "A-MI-TA"
+     ],
+     [
+      "TA-NA-TE",
+      "A-TA-NA-TE"
+     ]
+    ]
+   },
+   "prefix I": {
+    "pairs": 9,
+    "expected": 1.98,
+    "p": 0.0002,
+    "rank": 2,
+    "of": 67,
+    "examples": [
+     [
+      "JA-PA",
+      "I-JA-PA"
+     ],
+     [
+      "KI-RA",
+      "I-KI-RA"
+     ],
+     [
+      "DA-MA-TE",
+      "I-DA-MA-TE"
+     ],
+     [
+      "DA-DA",
+      "I-DA-DA"
+     ],
+     [
+      "RU-JA",
+      "I-RU-JA"
+     ],
+     [
+      "KU-TA",
+      "I-KU-TA"
+     ],
+     [
+      "KU-PI",
+      "I-KU-PI"
+     ],
+     [
+      "QA-*118",
+      "I-QA-*118"
+     ],
+     [
+      "TA-JA",
+      "I-TA-JA"
+     ]
+    ]
+   },
+   "prefix U": {
+    "pairs": 1,
+    "expected": 0.91,
+    "p": 0.6001,
+    "rank": 34,
+    "of": 67,
+    "examples": [
+     [
+      "QE-TI",
+      "U-QE-TI"
+     ]
+    ]
+   },
+   "prefix DA": {
+    "pairs": 3,
+    "expected": 1.75,
+    "p": 0.2544,
+    "rank": 7,
+    "of": 67,
+    "examples": [
+     [
+      "NA-SI",
+      "DA-NA-SI"
+     ],
+     [
+      "U-*49",
+      "DA-U-*49"
+     ],
+     [
+      "TA-RA",
+      "DA-TA-RA"
+     ]
+    ]
+   }
+  }
+ },
+ "Linear B Knossos": {
+  "n_words": 2657,
+  "tests": {
+   "suffix TI": {
+    "pairs": 0,
+    "expected": 1.91,
+    "p": 1.0,
+    "rank": 45,
+    "of": 165,
+    "examples": []
+   },
+   "suffix TE": {
+    "pairs": 7,
+    "expected": 2.98,
+    "p": 0.031,
+    "rank": 13,
+    "of": 165,
+    "examples": [
+     [
+      "TE-MI-DWE",
+      "TE-MI-DWE-TE"
+     ],
+     [
+      "E-RE-PA",
+      "E-RE-PA-TE"
+     ],
+     [
+      "]-TE",
+      "]-TE-TE"
+     ],
+     [
+      "WA-NA-KA",
+      "WA-NA-KA-TE"
+     ],
+     [
+      "A-MO",
+      "A-MO-TE"
+     ],
+     [
+      "]I-JO",
+      "]I-JO-TE"
+     ],
+     [
+      "PI-RI-JE",
+      "PI-RI-JE-TE"
+     ]
+    ]
+   },
+   "suffix JA": {
+    "pairs": 12,
+    "expected": 4.95,
+    "p": 0.0045,
+    "rank": 3,
+    "of": 165,
+    "examples": [
+     [
+      "PO-TI-NI-JA-WE",
+      "PO-TI-NI-JA-WE-JA"
+     ],
+     [
+      "A-PA-TA-WA",
+      "A-PA-TA-WA-JA"
+     ],
+     [
+      "DA-WI",
+      "DA-WI-JA"
+     ],
+     [
+      "]-WE",
+      "]-WE-JA"
+     ],
+     [
+      "KE-RA",
+      "KE-RA-JA"
+     ],
+     [
+      "KO-WE",
+      "KO-WE-JA"
+     ],
+     [
+      "DU-NI",
+      "DU-NI-JA"
+     ],
+     [
+      "E-TI-WA",
+      "E-TI-WA-JA"
+     ],
+     [
+      "E-RA",
+      "E-RA-JA"
+     ],
+     [
+      "]E-RA",
+      "]E-RA-JA"
+     ],
+     [
+      "TO-NI",
+      "TO-NI-JA"
+     ],
+     [
+      "PA-SA",
+      "PA-SA-JA"
+     ]
+    ]
+   },
+   "suffix NA": {
+    "pairs": 5,
+    "expected": 2.23,
+    "p": 0.0755,
+    "rank": 18,
+    "of": 165,
+    "examples": [
+     [
+      "PA-KA",
+      "PA-KA-NA"
+     ],
+     [
+      "A-TO-MO",
+      "A-TO-MO-NA"
+     ],
+     [
+      "A-JA-ME",
+      "A-JA-ME-NA"
+     ],
+     [
+      "KE-RE",
+      "KE-RE-NA"
+     ],
+     [
+      "KI-TO",
+      "KI-TO-NA"
+     ]
+    ]
+   },
+   "suffix RE": {
+    "pairs": 1,
+    "expected": 2.49,
+    "p": 0.9125,
+    "rank": 35,
+    "of": 165,
+    "examples": [
+     [
+      "A-MO-TE",
+      "A-MO-TE-RE"
+     ]
+    ]
+   },
+   "prefix JA": {
+    "pairs": 2,
+    "expected": 4.96,
+    "p": 0.952,
+    "rank": 13,
+    "of": 165,
+    "examples": [
+     [
+      "RA-TO",
+      "JA-RA-TO"
+     ],
+     [
+      "MA-RA",
+      "JA-MA-RA"
+     ]
+    ]
+   },
+   "prefix A": {
+    "pairs": 8,
+    "expected": 4.34,
+    "p": 0.0695,
+    "rank": 1,
+    "of": 165,
+    "examples": [
+     [
+      "TE-JO",
+      "A-TE-JO"
+     ],
+     [
+      "KA-TO",
+      "A-KA-TO"
+     ],
+     [
+      "KO-RO",
+      "A-KO-RO"
+     ],
+     [
+      "MI-NI-SO",
+      "A-MI-NI-SO"
+     ],
+     [
+      "PE-RE",
+      "A-PE-RE"
+     ],
+     [
+      "NU-TO",
+      "A-NU-TO"
+     ],
+     [
+      "KE-TO-RO",
+      "A-KE-TO-RO"
+     ],
+     [
+      "KO-TO",
+      "A-KO-TO"
+     ]
+    ]
+   },
+   "prefix I": {
+    "pairs": 2,
+    "expected": 2.37,
+    "p": 0.6997,
+    "rank": 20,
+    "of": 165,
+    "examples": [
+     [
+      "WI-RO",
+      "I-WI-RO"
+     ],
+     [
+      "]Q̣Ị-JA",
+      "I-]Q̣Ị-JA"
+     ]
+    ]
+   },
+   "prefix U": {
+    "pairs": 1,
+    "expected": 2.65,
+    "p": 0.938,
+    "rank": 41,
+    "of": 165,
+    "examples": [
+     [
+      "QA-MO",
+      "U-QA-MO"
+     ]
+    ]
+   },
+   "prefix DA": {
+    "pairs": 2,
+    "expected": 2.21,
+    "p": 0.6517,
+    "rank": 17,
+    "of": 165,
+    "examples": [
+     [
+      "*83-JA-DE",
+      "DA-*83-JA-DE"
+     ],
+     [
+      "KO-SO",
+      "DA-KO-SO"
+     ]
+    ]
+   }
+  }
+ },
+ "position": {
+  "other": {
+   "first": 503,
+   "all": 1248,
+   "share_first": 0.403
+  },
+  "ends -TI/-TE": {
+   "first": 46,
+   "all": 106,
+   "share_first": 0.434
+  },
+  "p_more_often_first": 0.3009
+ }
+}

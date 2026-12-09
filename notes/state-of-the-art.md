@@ -64,3 +64,26 @@ inscribed on handle and head, probably cultic.
 | HT 28 reconstruction | Our corpus reproduces grain 30, figs 10, wine 16¼ and VIR+KA wine 6; oil comes to about 27 with all oil ligatures counted, against her 25. The five women's names are now in the literature layer (proposed). |
 | Isolate, agglutinative | Consistent with our affix inventory and the failure of our language-family scans; we have no independent test of 'isolate'. |
 | New ivory object, Knossos 2025 | Not in our corpus yet. |
+
+## Test: the affixes -TI 'from' and JA- 'to, at' (analysis/affix_ti_ja.py → data/affix_ti_ja.json)
+
+For each syllable used as a suffix or prefix we counted the words B that occur together with B+syllable (or
+syllable+B) in the corpus, against a shuffle of syllables within word length (10,000 runs for Linear A, 2,000 for the
+Knossos Linear B control).
+
+| Affix | Linear A pairs | chance | p | rank of 67 syllables | Linear B (Knossos) pairs vs chance |
+|---|---|---|---|---|---|
+| -TI | 5 (QA-KI/-TI, SA-MA/-TI, DA-KU-SE-NE/-TI ...) | 1.7 | 0.03 | 8 | 0 vs 1.9 |
+| -TE | 6 (SI-RU/-TE, A-DI-KI-TE/-TE, A-TA-NA/-TE ...) | 1.5 | 0.003 | 6 | 7 vs 3.0 |
+| -JA | 8 (KU-PA/-JA, A-RI/-JA, PU₂-RE/-JA ...) | 2.3 | 0.002 | 1 | 12 vs 5.0 |
+| JA- | 1 (SA-SA-RA-ME / JA-SA-SA-RA-ME only) | 2.3 | 0.91 | 27 | 2 vs 5.0 |
+| A- | 11 (KI-RO/A-KI-RO, DA-RA/A-DA-RA ...) | 2.5 | 0.0001 | 1 | 8 vs 4.3 |
+| I- | 9 (DA-MA-TE/I-DA-MA-TE, JA-PA/I-JA-PA ...) | 2.0 | 0.0002 | 2 | 2 vs 2.4 |
+
+Reading: -TI and -TE behave as suffixes (more pairs than chance), as the literature says, but they are not
+exceptional: -JA, -RE and -NA pair as often, and -JA (the adjective ending of SU-KI-RI-TE-I-JA) most of all. JA- is a
+prefix only in the offering formula; outside it the corpus gives no support. The strongest prefixes are A- and I-;
+I- has no Linear B counterpart, which fits Younger's 'to, at' reading of I- (PH 6: I-NA-WA, I-ZU-RI-NI-TA, I-DA-PA₃-I-SA-RI).
+-TI/-TE words are not more often the first word of a document than other words (43% vs 40%, p = 0.30), so the
+'from' sense is not visible in heading position. The pairing counts confirm the published affixes; they cannot by
+themselves give meanings.
