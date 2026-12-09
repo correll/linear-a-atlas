@@ -6,7 +6,7 @@ Each links to its finding on the site (Evidence → Findings) and its data file.
 0. **At Haghia Triada, Minoan scribes kept no commodity departments; Mycenaean scribes did** (`specialisation`):
    hand–commodity kappa HT 0.06 against Knossos/Pylos 0.71/0.54 matched to the same hand profile; rooms likewise; it
    survives without the largest hand (0.07 vs single offices 0.54-0.56, `officetest`) and without hand attributions
-   (word-linked tablets 0.09 vs 0.44-0.62, `desktest`). Khania looks like a Mycenaean office with a chief scribe;
+   (word-linked tablets 0.14 vs 0.43-0.60, `desktest`). Khania looks like a Mycenaean office with a chief scribe;
    Zakros is too small. Seals are tied to the marks on their nodules (0.76), and more tightly than the seals of
    the Thebes sealings to their goods (0.46 matched vs 0.20, `sealcontrol`). With the answerability map
    (`answerability`) this is the core of paper v3 (paper/science-v3.tex).

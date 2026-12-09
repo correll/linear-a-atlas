@@ -61,7 +61,7 @@ No literature-derived findings in the paper.
   'Mark family follows the seal, not the scribe' WITHDRAWN (HT nodule hands write one mark each). Office test:
   without its largest hand Khania keeps goods by hand (0.52, p 0.02) like a Mycenaean office; HT 0.07 vs offices
   0.54-0.56 (officetest) -> the scribal finding is Haghia Triada's; scoped title drafted, owner decides. Desk test
-  without hands: word-linked HT tablets 0.09 vs 0.44-0.62 (desktest). Grammar: endings gap 0.69 (CI low 0.40),
+  without hands: word-linked HT tablets 0.14 vs 0.43-0.60 (desktest). Grammar: endings gap 0.69 (CI low 0.40),
   holds in accounts and formulae; prefix balance from the accounts (1.12 vs 0.39); formula words begin differently
   (genrecheck); genre x region open (genregeo). Checker 32/32; 89 findings.
   Awaiting the owner's go on the storyline (notes/paper-v3-outline.md) and on whether the grammar counts as

@@ -1,5 +1,5 @@
 """Attribution-free version of the scribal test. Instead of modern hand attributions, tablets are linked when they
-share a written word (any word except the archive's five commonest, so totals and headings such as KU-RO do not link
+share a written word (any word except the archive's five commonest and any tied with the fifth, so totals and headings such as KU-RO do not link
 everything); goods (logograms) are never used to build links. Agreement in goods is then measured over linked
 against unlinked tablet pairs with the same chance correction as for hands:
     kappa_link = (P_same goods | linked - P_same goods | unlinked) / (1 - P_same goods | unlinked),
@@ -17,7 +17,9 @@ src = open(ROOT + "/analysis/net/specialisation.py").read(); exec(src[:src.index
 DRAWS = int(os.environ.get("DRAWS", 2000)); REPS = int(os.environ.get("REPS", 50)); NPERM = int(os.environ.get("NPERM", 10000))
 nrng = np.random.default_rng(5)
 def _fs(d): return (d.meta.findspot or "").split(",")[-1].strip().split(":")[0].split(" — ")[0].split("+")[0].strip()
-def top(T, k=5): return frozenset(w for w, _ in collections.Counter(w for t in T for w in t[1]).most_common(k))
+def topk(c, k=5):   # the k commonest words and every word tied with the k-th (no hash-order tie-breaking)
+    s = sorted(c.items(), key=lambda kv: (-kv[1], kv[0])); return frozenset(w for w, n in s if n >= s[min(k, len(s)) - 1][1]) if s else frozenset()
+def top(T, k=5): return topk(collections.Counter(w for t in T for w in t[1]), k)
 ALLT = {"HT": tablets("lineara", lambda d: d.id.startswith("HT") and tab_kind(d), lambda d: "x")}
 for s in ("KN", "PY"): ALLT[s] = tablets("damos", lambda d, s=s: d.id.startswith(s), lambda d: "x")
 ALLT["PY Room 8"] = tablets("damos", lambda d: d.id.startswith("PY") and _fs(d) == "Room 8", lambda d: "x")
@@ -81,11 +83,12 @@ for lb in ("KN", "PY", "PY Room 8", "KN I3"):
     for _ in range(DRAWS if len(U) >= n else 1):
         S = rng.sample(U, n) if len(U) >= n else U
         # the five commonest words are dropped within the sample, as at Haghia Triada
-        drop = frozenset(w for w, _ in collections.Counter(w for ws, _ in S for w in ws).most_common(5))
+        drop = topk(collections.Counter(w for ws, _ in S for w in ws), 5)
         S = [(ws - drop, g) for ws, g in S if ws - drop]
         L = link_matrix(S); P = picks(S, 10); v = kappa_link(L, P)
         if v == v: vals.append(v); dens.append(describe(L)); d = kappa_desk(components(L), P); dvals.append(d)
     v = np.array(vals); dv = np.array([x for x in dvals if x == x])
+    if not len(v): res[lb] = dict(res.get(lb, {}), tablets_per_draw=n, draws=0, kappa_link=None, kappa_desk=None); print(lb, res[lb], flush=True); continue
     res[lb] = dict(res.get(lb, {}), tablets_per_draw=n, draws=len(v), link_density=round(float(np.mean(dens)), 4),
                    kappa_link=dict(mean=round(float(v.mean()), 3), p5=round(float(np.percentile(v, 5)), 3), p95=round(float(np.percentile(v, 95)), 3),
                                    share_at_or_below_HT=round(float(np.mean(v <= k_ht)), 4)),

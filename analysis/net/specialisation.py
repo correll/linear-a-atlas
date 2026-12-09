@@ -45,7 +45,8 @@ def stat(T, which, drop=frozenset()):
         (same if hands[i] == hands[j] else diff).append(bool(sets[i] & sets[j]))
     s = np.mean(same) if same else np.nan; d = np.mean(diff) if diff else np.nan
     return s, d
-def top(T, k=5): return frozenset(w for w, _ in collections.Counter(w for t in T for w in t[1]).most_common(k))
+def top(T, k=5):   # ties broken by the word itself, not by hash order
+    c = collections.Counter(w for t in T for w in t[1]); return frozenset(w for w, _ in sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))[:k])
 def profile(T): return sorted(collections.Counter(t[0] for t in T).values(), reverse=True)
 def matched(Tlb, prof):
     by = collections.defaultdict(list)

@@ -1,152 +1,143 @@
 {
  "all words": {
   "HT": {
-   "tablets": 75,
-   "dropped_words": 5,
-   "link_density": 0.0303,
-   "kappa_link": 0.093,
+   "tablets": 74,
+   "dropped_words": 6,
+   "link_density": 0.0259,
+   "kappa_link": 0.143,
    "desks": 34,
-   "largest_desk": 39,
-   "kappa_desk": 0.003,
+   "largest_desk": 38,
+   "kappa_desk": -0.008,
    "single_pick": {
-    "kappa_link": 0.115,
-    "p_goods_shuffled": 0.0322
+    "kappa_link": 0.162,
+    "p_goods_shuffled": 0.0051
    }
   },
   "KN": {
-   "tablets_per_draw": 75,
-   "draws": 2000,
-   "link_density": 0.0057,
+   "tablets_per_draw": 74,
+   "draws": 1359,
+   "link_density": 0.0047,
    "kappa_link": {
-    "mean": 0.61,
-    "p5": 0.283,
-    "p95": 0.926,
-    "share_at_or_below_HT": 0.007
+    "mean": 0.588,
+    "p5": 0.217,
+    "p95": 0.933,
+    "share_at_or_below_HT": 0.0243
    },
    "kappa_desk": {
-    "mean": 0.471,
-    "share_at_or_below_HT": 0.0527
+    "mean": 0.468,
+    "share_at_or_below_HT": 0.0541
    }
   },
   "PY": {
-   "tablets_per_draw": 75,
+   "tablets_per_draw": 74,
    "draws": 2000,
-   "link_density": 0.0327,
+   "link_density": 0.0299,
    "kappa_link": {
-    "mean": 0.595,
-    "p5": 0.408,
-    "p95": 0.776,
-    "share_at_or_below_HT": 0.0
+    "mean": 0.582,
+    "p5": 0.382,
+    "p95": 0.778,
+    "share_at_or_below_HT": 0.0005
    },
    "kappa_desk": {
-    "mean": 0.232,
-    "share_at_or_below_HT": 0.1094
+    "mean": 0.222,
+    "share_at_or_below_HT": 0.1242
    }
   },
   "PY Room 8": {
-   "tablets_per_draw": 75,
+   "tablets_per_draw": 74,
    "draws": 2000,
-   "link_density": 0.0308,
+   "link_density": 0.0285,
    "kappa_link": {
-    "mean": 0.62,
-    "p5": 0.418,
-    "p95": 0.8,
-    "share_at_or_below_HT": 0.0
+    "mean": 0.601,
+    "p5": 0.387,
+    "p95": 0.798,
+    "share_at_or_below_HT": 0.001
    },
    "kappa_desk": {
-    "mean": 0.235,
-    "share_at_or_below_HT": 0.1033
+    "mean": 0.227,
+    "share_at_or_below_HT": 0.1157
    }
   },
   "KN I3": {
-   "tablets_per_draw": 75,
-   "draws": 2000,
-   "link_density": 0.005,
+   "tablets_per_draw": 74,
+   "draws": 768,
+   "link_density": 0.0049,
    "kappa_link": {
-    "mean": 0.439,
-    "p5": 0.195,
-    "p95": 0.668,
-    "share_at_or_below_HT": 0.013
+    "mean": 0.426,
+    "p5": 0.191,
+    "p95": 0.638,
+    "share_at_or_below_HT": 0.0273
    },
    "kappa_desk": {
-    "mean": 0.301,
-    "share_at_or_below_HT": 0.043
+    "mean": 0.292,
+    "share_at_or_below_HT": 0.0352
    }
   }
  },
  "goods-bound words removed": {
   "HT": {
-   "tablets": 73,
-   "dropped_words": 23,
-   "link_density": 0.0255,
-   "kappa_link": 0.013,
-   "desks": 40,
-   "largest_desk": 34,
+   "tablets": 72,
+   "dropped_words": 24,
+   "link_density": 0.0207,
+   "kappa_link": 0.03,
+   "desks": 41,
+   "largest_desk": 32,
    "kappa_desk": null,
    "single_pick": {
-    "kappa_link": 0.011,
-    "p_goods_shuffled": 0.4524
+    "kappa_link": 0.01,
+    "p_goods_shuffled": 0.489
    }
   },
   "KN": {
-   "tablets_per_draw": 73,
-   "draws": 1997,
-   "link_density": 0.0041,
+   "tablets_per_draw": 72,
+   "draws": 1187,
+   "link_density": 0.0035,
    "kappa_link": {
-    "mean": 0.379,
-    "p5": -0.07,
-    "p95": 0.866,
-    "share_at_or_below_HT": 0.0921
+    "mean": 0.307,
+    "p5": -0.176,
+    "p95": 0.824,
+    "share_at_or_below_HT": 0.171
    },
    "kappa_desk": {
-    "mean": 0.266,
+    "mean": 0.234,
     "share_at_or_below_HT": null
    }
   },
   "PY": {
-   "tablets_per_draw": 73,
-   "draws": 2000,
-   "link_density": 0.0157,
+   "tablets_per_draw": 72,
+   "draws": 1992,
+   "link_density": 0.0133,
    "kappa_link": {
-    "mean": 0.241,
-    "p5": -0.002,
-    "p95": 0.519,
-    "share_at_or_below_HT": 0.065
+    "mean": 0.208,
+    "p5": -0.055,
+    "p95": 0.5,
+    "share_at_or_below_HT": 0.1521
    },
    "kappa_desk": {
-    "mean": 0.083,
+    "mean": 0.088,
     "share_at_or_below_HT": null
    }
   },
   "PY Room 8": {
-   "tablets_per_draw": 73,
-   "draws": 2000,
-   "link_density": 0.007,
+   "tablets_per_draw": 72,
+   "draws": 1743,
+   "link_density": 0.0054,
    "kappa_link": {
-    "mean": -0.015,
-    "p5": -0.262,
-    "p95": 0.264,
-    "share_at_or_below_HT": 0.6015
+    "mean": -0.092,
+    "p5": -0.355,
+    "p95": 0.224,
+    "share_at_or_below_HT": 0.7854
    },
    "kappa_desk": {
-    "mean": 0.019,
+    "mean": -0.002,
     "share_at_or_below_HT": null
    }
   },
   "KN I3": {
-   "tablets_per_draw": 73,
-   "draws": 1652,
-   "link_density": 0.0009,
-   "kappa_link": {
-    "mean": -0.341,
-    "p5": -0.435,
-    "p95": 0.012,
-    "share_at_or_below_HT": 0.9498
-   },
-   "kappa_desk": {
-    "mean": -0.247,
-    "share_at_or_below_HT": null
-   }
+   "tablets_per_draw": 72,
+   "draws": 0,
+   "kappa_link": null,
+   "kappa_desk": null
   }
  }
 }

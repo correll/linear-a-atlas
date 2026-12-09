@@ -32,7 +32,7 @@ def rates_weighted(D):
             for x in w: occ[x] += 1
     return {s: ini[s] / occ[s] for s in occ if occ[s] >= 5}, None
 res = {"vocab": {g: len(v) for g, v in V.items()}}
-dc = collections.Counter(w for d in docs["formulae"] for w in wt(d)); top10 = [w for w, _ in dc.most_common(10)]
+dc = collections.Counter(w for d in docs["formulae"] for w in wt(d)); top10 = [w for w, _ in sorted(dc.items(), key=lambda kv: (-kv[1], kv[0]))[:10]]
 res["initial"] = dict(accounts=round(float(rho_ini(rates(V["accounts"]))), 3), formulae=round(float(rho_ini(rates(V["formulae"]))), 3),
                       formulae_top10_removed=round(float(rho_ini(rates(V["formulae"] - set(top10)))), 3), top10=["-".join(w) for w in top10],
                       top10_share_of_formula_word_uses=round(sum(dc[w] for w in top10) / sum(dc.values()), 3),

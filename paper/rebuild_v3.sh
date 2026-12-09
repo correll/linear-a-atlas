@@ -27,7 +27,7 @@ step slow "language family power (Linear B vs Greek terms)"           "$PY" anal
 step slow "literature-free anchors"                                   "$PY" analysis/audit/litfree.py
 step slow "channel ablation (~2 min)"                                 env DRAWS=200 "$PY" analysis/net/channel_ablation.py
 # ---- 3. scribes, rooms, seals (Fig. 2, Table S1)
-step slow "specialisation, 1000 draws (~70 s)"                        env DRAWS=1000 "$PY" analysis/net/specialisation.py
+step quick "specialisation, 1000 draws (~30 s)"                        env DRAWS=1000 "$PY" analysis/net/specialisation.py
 step quick "Thebes seal control, 10,000 shuffles (~15 s)"             "$PY" analysis/net/seal_control.py
 step slow "office test, 10,000 draws (~60 s)"                         env DRAWS=10000 REPS=400 "$PY" analysis/net/office_test.py
 step quick "desk test, all words (~10 s)"                             env VARIANT="all words" DRAWS=2000 REPS=50 "$PY" analysis/net/desk_test.py
@@ -44,7 +44,7 @@ step slow "vowel position"                                            "$PY" anal
 step slow "Cypriot profiles"                                          "$PY" analysis/co/cypriot_profiles.py
 step slow "word-kind factors"                                         "$PY" analysis/co/factors.py
 # ---- robustness reported in the findings (not quoted in the paper)
-step quick "grammar stress tests (~60 s)"                             "$PY" analysis/net/grammar_robust.py
+step quick "grammar stress tests (~15 s)"                             "$PY" analysis/net/grammar_robust.py
 step quick "genre check (~20 s)"                                      env DRAWS=200 NPSEUDO=100 "$PY" analysis/net/genre_check.py
 step quick "genre x site (~15 s)"                                     env NPERM=10000 RARE=20 "$PY" analysis/net/genre_geo.py
 # ---- 5. paper

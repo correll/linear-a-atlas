@@ -7,7 +7,7 @@
    one Mycenaean sealing deposit that names its seals (Thebes) Minoan seals are tied to content more strongly (0.46
    matched vs 0.20). Khania, without its largest hand, looks like a Mycenaean office (0.52); Zakros too small: the
    scribal finding is Haghia Triada's (survives without its largest hand, 0.07 vs 0.54-0.56, and without hand
-   attributions, word-linked tablets 0.09 vs 0.44-0.62). Withdrawn: 'the mark family follows the seal, not the scribe'.
+   attributions, word-linked tablets 0.14 vs 0.43-0.60). Withdrawn: 'the mark family follows the seal, not the scribe'.
 2. Answerability map: grammar and word classes answerable at Linear A's size; departments from 1/4 of it;
    polities 2x, provinces 4x+ more text needed. Combined channels beat single ones on blind Linear B (0.41-0.44 vs 0.33).
 3. Grammar re-done with the matched design (Table S2, Fig. 3): prefix/suffix balance 0.94 vs 0.42; endings unlike
