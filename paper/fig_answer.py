@@ -23,6 +23,6 @@ C = json.load(open(os.path.join(R, "channel_ablation.json")))["linear_b_5fold"]
 names = [("S", "text\nstatistics"), ("N", "network"), ("G", "geography"), ("C", "context"), ("P", "scribal\nhands"), ("all", "combined"), ("all+P", "combined\n+ hands")]
 vals = [C[k]["bal"] for k, _ in names if k in C]; labs = [l for k, l in names if k in C]
 bx.bar(range(len(vals)), vals, color=["#999"] * (len(vals) - 2) + ["#2a5b8a", "#2a5b8a"]); bx.axhline(.2, color="#a33a2b", lw=.6, ls=":"); bx.text(0, .205, "chance", color="#a33a2b", fontsize=6)
-bx.set_xticks(range(len(vals))); bx.set_xticklabels(labs, fontsize=6); bx.set_ylabel("balanced accuracy, blind Linear B"); bx.set_title("B  word kinds: channels alone and combined", loc="left", fontsize=8)
+bx.set_xticks(range(len(vals))); bx.set_xticklabels(labs, fontsize=6, rotation=45, ha="right"); bx.set_ylabel("balanced accuracy, blind Linear B"); bx.set_title("B  word kinds by channel", loc="left", fontsize=8)
 ax.set_title("A  power vs text available", loc="left", fontsize=8)
 fig.tight_layout(); fig.savefig(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fig_answer.pdf")); print("ok")

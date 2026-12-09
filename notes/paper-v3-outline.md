@@ -20,8 +20,9 @@ Minoan language built words with prefixes as well as suffixes, unlike Greek.
    - calibrated integration: combined channels beat every single channel on Linear B (balanced accuracy 0.41 vs 0.33,
      p 0.01); equal weighting can hurt (polity: words AUC 0.64, + signs/goods 0.57) -> weights from the known answer.
 2. Archaeology: no commodity departments (finding 'specialisation', fig paper/fig_spec.pdf)
-   - hand–commodity kappa HT 0.06 / KH 0.03 / ZA -0.11 vs Knossos 0.5-0.75, Pylos 0.55-0.59, Thebes 0.94-0.99,
-     single offices (Pylos Room 8 0.35, Knossos I3 0.46); single-commodity tablets same; rooms same (HT -0.01 vs
+   - hand–commodity kappa HT 0.06 vs Knossos 0.71, Pylos 0.54, single offices (Pylos Room 8 0.35, Knossos I3 0.47);
+     KH 0.03 / ZA -0.08 point the same way but cannot be told from one Mycenaean office (dominated by one hand);
+     every HT hand a generalist; lists mix goods; same heading, different goods; 7 persons by 3+ hands (Knossos 0); single-commodity tablets same; rooms same (HT -0.01 vs
      Knossos 0.38, Pylos 0.23); ~75% attribution noise needed; HT at most ~1/4 of Knossos's departmentalisation.
    - specialisation sits in sealing: seal vs mark family kappa 0.76 (771 nodules, 49 seals).
    - negative results that the power analysis predicts: site ties, distance decay, borders (sitechannels, distancedecay).
@@ -40,3 +41,7 @@ Minoan language built words with prefixes as well as suffixes, unlike Greek.
 ## Open
 - Owner: confirm the storyline; decide whether the grammar result counts as literature-derived.
 - Specialist co-author (Aegean administration / sealing) to check hand attributions and the nodule mark families.
+
+## Status (06:15Z)
+Draft paper/science-v3.tex (10 pp) with Fig. 1 (answerability + channels), Fig. 2 (fig_spec), Fig. 3 (grammar),
+Table S1 (paper/table_spec.py), number checker paper/check_v3.py (20/20).
