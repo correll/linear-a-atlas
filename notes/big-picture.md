@@ -1,6 +1,6 @@
 # Where the decipherment stands (kept up to date)
 
-Last review: 8 Dec 2026, afternoon (after the constraint-optimisation steps 16–27). Current counts are in the generated block under "All hypotheses" (from
+Last review: 9 Dec 2026, night (after the factor interface, the edition cross-check, the sign-site and word-spread tests, the class gates and the site archaeology). Current counts are in the generated block under "All hypotheses" (from
 `data/findings.json`, `data/hypotheses.json` and `data/pvalues.json`; rebuild with `analysis/bigpicture_build.py`).
 Every permutation test uses 10,000 draws (`data/perm10k.json`).
 
@@ -14,7 +14,7 @@ Every permutation test uses 10,000 draws (`data/perm10k.json`).
 | Owner's H-b (words meant different things at different sites) | against (1 : 6) | Linear B shows the same locality; the cross-site tests are not able to tell local meaning |
 | Owner's H-c (seal series are chains of provenance) | some support (seals as offices 6 : 0; chains 2 : 0) | rings cross sites; marks per seal |
 | Accounting | KU-RO total, KI-RO lists of persons with one unit each (holds), fractions as measures, fixed ration scales, grain words are recipients | arithmetic, ratios, held-out tests |
-| Dictionary (9 Dec, steps 16–47) | 359 of 995 word types have an entry. 158 have an exact kind at 80%+ (112 persons, 22 signs, 10 places, 9 accounting words, 5 formula words); 153 more are known to be a name (person or place) at 80%+; 39 are probable. 21 are groups of people, not individuals. Meanings proper: totals, 'owed', a dozen place names | evidence store calibrated on Linear B (90%+ → 92% right blind); second-round list votes 82–84%; name class 85–89%; lists of 6+ entries 83% (53 Linear B words: the weakest tier). `notes/dictionary.md` |
+| Dictionary (9 Dec night) | 617 word types in the evidence ledger (360 before the usage factors). 159 have an exact kind at 80%+, 166 more are a name (person or place) at 80%+. 164 carry a class (82 individuals, 21 groups, formula slots, totals, heading terms); on Linear B 'individual' is right 38–54% (chance 13–24%), 'group' barely beats its base rate. 50 published readings are a separate layer (13 secure), with 6 conflicts flagged. Meanings proper: totals, 'owed', a dozen place names, the MA+RU wool sign | evidence store calibrated on Linear B (90%+ → 92% right blind); second-round list votes 82–84%; name class 85–89%; lists of 6+ entries 83% (53 Linear B words: the weakest tier). `notes/dictionary.md` |
 | Per-artifact score (9 Dec) | 104 artifacts of 4+ words: 47% of words read on average (25% on 8 Dec), 25 with none read (33), 52 at least half read (18); harsh mean 0.049 | dark ones: 9 short lists, 6 non-accounts, 6 heading-like, 3 without numbers (`notes/dark-artifacts.md`) |
 | Language priors (8 Dec) | matching that requires form and meaning to fit finds Greek in Linear B (24 vs 10.6, p 0.0001; Hebrew 11 vs 7.9, Akkadian 2 vs 3.2) and needs about 40 terms with a semantic field; Linear A has about 15: Greek 4 vs 4.6, Hebrew 2 vs 2.8, Akkadian 2 vs 1.3. No language supported, none excluded by this test | data/language_hyp.json |
 | Cultural priors (8 Dec) | in Linear B farm-goods documents the 25 commonest words are terms (23) not names (2); words on 6+ tablets are persons 8–14%; a quantity of 1 marks a person only inside runs of 3+ such entries (72% person or title) | data/concept_prior.json, frequency_prior.json, unit_lists.json |
@@ -23,22 +23,29 @@ Every permutation test uses 10,000 draws (`data/perm10k.json`).
 | Published proposals (8 Dec) | 120 proposals from 14 sources: as a whole they fit (0.80 vs 0.35, meanings shuffled 0.43); 39 fit singly, 7 do not, 52 are too rare to judge | vocabbench |
 | Lore and non-administrative texts (9 Dec) | cult and myth names match Linear A words beyond chance (14 vs 3.6 / 5.7), but the long matches are forms of da-ma-te and a-ta-na only; no myth name. Outside the accounts: 154 objects, 271 words, a quarter of them the offering formula, 165 of 172 other words used once; six texts (28 words) are the only possible connected text | lorenames; `notes/non-administrative-texts.md` |
 | Phaistos Disc (8 Dec) | under fitted values the Disc behaves like a Linear A text (held-out 43% vs Linear A 42%, Greek 33%), but shape-based values are only weakly supported and generated readings do no better than on scrambled Discs | discdavis, discreadings |
+| Usage factors, P0 (9 Dec) | six factors measured the same way on both scripts, Linear B likelihoods shrunk toward 55 Linear A anchors: gate G5 passed (78% leave-one-out vs 56% commonest kind; shuffled anchors 47%; 80%+ bin right 79%) | data/factors.json |
+| Owner's first hypothesis: site-bound signs (9 Dec) | complex and Linear A-only signs are single-site far beyond chance (0.44 vs 0.26, p 0.009; 0.43 vs 0.24, p 0.004); shared AB signs are everywhere; Linear B ligatured logograms behave the same way (0.70 vs 0.29). Reading: one syllabary, local accounting signs, not local scripts | data/sign_sites.json, sign_configurations.json |
+| Crete-wide vs local words (9 Dec) | formula, transaction and religious words spread across sites; names stay at one (1.2 vs 2.4 sites). Affixes -TI, -TE, -JA, A-, I- pair up beyond chance; JA- only in the formula | data/word_spread.json, affix_ti_ja.json |
+| Edition cross-check (9 Dec) | every object annotated green→red; 1,582 of 1,710 checked against Younger's 2024 edition, SigLA or by hand; four totals, 13 '*304 = oil' labels and the MA+RU monogram corrected; 12 SigLA-only documents added | annotations.html, data/corpus_corrections.json |
+| Language priors with fine fields (9 Dec) | 27 terms with published meanings and Linear B fine fields: no language beats shuffled (Greek 5 vs 3.5, Akkadian 4 vs 2.6; Hittite, eDiAna Anatolian, Melchert's Cuneiform Luvian, Hurrian, Etruscan, Elamite 0). Power about 40%: no signal at this size | data/language_fine.json |
+| Archaeology per site (9 Dec) | 33 findspots described (buildings, uninscribed finds, production, cult). Excavated production does not predict the goods a site's tablets record (p 0.83): the tablets track what passed through an office. Outside the archives Linear A sits on sanctuary offerings and on traded objects | data/site_context.json, site_goods_test.json; `notes/minoan-life-by-site.md` |
+| New finds (9 Dec) | KN Zg 57/58 (ivory ring and handle, Knossos, 2024 overview): the handle's run of six fraction signs is the only direct evidence for fraction order (our totals cannot fix fraction values); PK Za 27/28 libation tables; THE 7–12 from SigLA | `notes/recent-finds.md`, data/kn_zg57_58.json |
 | Literature check (8 Dec) | all findings labelled: 7 published (replicated), 27 partly published (our test new), 34 unpublished | `notes/2026-12-08-literature-check.md` |
 
 ### All hypotheses
 
 <!-- AUTO -->
-Generated from the data files: 70 findings (30 hold, 31 open, 7 against, 2 corrections); 161 p-values in the ledger, 100 survive Benjamini–Hochberg at 5%.
+Generated from the data files: 78 findings (34 hold, 33 open, 8 against, 3 corrections); 173 p-values in the ledger, 108 survive Benjamini–Hochberg at 5%.
 
 | Hypothesis | Support : against (weighted links) |
 |---|---|
 | H1 Linear B sound values (mostly) hold for Linear A | 12 : 1 |
 | H4 The language is not Greek | 7 : 0 |
+| H2 One language across Minoan Crete | 7 : 1 |
+| H21 Conventions are set by the settlement | 8 : 2 |
 | H9 Seals stood for offices with fixed procedures | 6 : 0 |
 | H25 Knossos Linear B preserves Minoan names | 6 : 0 |
-| H21 Conventions are set by the settlement | 7 : 2 |
-| H2 One language across Minoan Crete | 5 : 1 |
-| H19 Prefixes A- and I- are grammar | 4 : 0 |
+| H19 Prefixes A- and I- are grammar | 5 : 0 |
 | H11 KU-RO means 'total' | 4 : 0 |
 | H15 Grain-linked words are recipients | 6 : 2 |
 | H7 The libation formula is a fixed liturgy | 3 : 0 |
@@ -62,7 +69,7 @@ Generated from the data files: 70 findings (30 hold, 31 open, 7 against, 2 corre
 | H30 Minoan put the verb first (VSO) | 0 : 1 |
 | H17 The Phaistos Disc is in the Linear A language | 1 : 3 |
 | H27 Look-alikes of Greek place names reveal Linear A words | 0 : 2 |
-| H3 Words meant different things at different sites | 1 : 6 |
+| H3 Words meant different things at different sites | 1 : 7 |
 | H5 Mycenaeans reused the shapes only | 0 : 7 |
 | H23 Inflects like Greek | 0 : 7 |
 <!-- /AUTO -->
@@ -83,10 +90,18 @@ only for totals, persons and places, and only as groups. Published meanings from
 
 1. A bilingual (T1) — fixes values and meanings at once.
 2. Personnel lists outside Haghia Triada: about 60 persons (some 11 tablets) would test the -RE/-RU name ending.
-3. The KN Zg 57/58 readings (final publication forthcoming; the 2024 overview gives none): the ring is a ritual inventory, mostly logograms in panels with about 15 sign groups, not prose; the handle's run of six fraction signs would test the fraction values (H13).
+3. The full KN Zg 57/58 edition (Anetaki II): the handle's six fraction signs in order would be a hard constraint on fraction values for all 160 documents with fractions (H13); the ring's sign groups have few parallels, so little vocabulary gain.
 4. More offering texts from west Crete: is the formula pan-Cretan?
+5. Linear A terms with a known field (now 27; 40+ needed for 74% power): every new secure reading raises the power of the language test more than any new lexicon does.
 
 ## 4. Next steps without new data
+
+- (9 Dec) The bottleneck is no longer lexicons (Greek, Hebrew, Akkadian, Hittite, Luwian, Ugaritic, Hurrian are in) but
+  Linear A terms with a semantic field. Raise that number from internal evidence: totals, owed, heading terms, place
+  derivatives (-JA, -TI), the wool monogram; then re-run the language test.
+- (9 Dec) Classes need their own Linear B-calibrated rates (done for individual, group, total); the next class check is
+  place-derived forms (-JA, -TI) against Linear B ethnics (-ja, -jo).
+- (9 Dec) Annotate the 12 SigLA-only documents; fix the last *304 objects whose commodity alignment failed.
 
 - A document grammar (heading – entries – total) to find the words outside that frame; two-word entries are too
   few (18) to settle modifier order, so this needs a different angle.

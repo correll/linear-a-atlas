@@ -3356,5 +3356,303 @@
    "ours": "The evidence store, its Linear B calibration and gates, meaning-constrained language matching, the per-artifact score and the KU-RO constraint solve.",
    "checked": "2026-12-08"
   }
+ },
+ {
+  "id": "signsites",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Site-bound signs are accounting signs: complex and Linear A-only signs stay at one site, as Linear B's ligatured logograms do",
+  "claim": "Signs were split by Unicode class. Signs shared with Linear B occur at many sites; complex (ligatured) signs and simple Linear A-only signs occur at a single site far more often than their frequency predicts. Linear B shows the same split for its ligatured logograms, so the site-bound signs are local bookkeeping signs, not local scripts or local languages. Composite signs are single-site 75% of the time (63% expected, p 0.0001) and 55% are used once; their component signs are no more widely shared than chance.",
+  "numbers": [
+   {
+    "label": "complex signs single-site",
+    "observed": "0.44",
+    "control": "0.26 expected (frequency-matched), p 0.009",
+    "kind": "permutation"
+   },
+   {
+    "label": "Linear A-only simple signs single-site",
+    "observed": "0.43",
+    "control": "0.24 expected, p 0.004",
+    "kind": "permutation"
+   },
+   {
+    "label": "Linear B ligatured logograms single-site",
+    "observed": "0.70",
+    "control": "0.29 expected",
+    "kind": "control"
+   },
+   {
+    "label": "composites single-site",
+    "observed": "0.75",
+    "control": "0.63, p 0.0001",
+    "kind": "permutation"
+   }
+  ],
+  "detail": "The owner's first hypothesis, prompted by Salgarella's distinction between a shared core and site-specific complex signs. The shared core (AB signs) is the syllabary; what varies by site is the set of commodity and measure ligatures each office made for its own goods.",
+  "caveat": "Sites differ hugely in size (Haghia Triada holds most documents); expectations are frequency-matched by permutation, but a single-site sign at a small site is weak evidence on its own.",
+  "data": [
+   "sign_sites",
+   "sign_configurations"
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "Salgarella (2020, Aegean Linear Script(s); 2025 talk) distinguishes the shared core from site-specific complex signs; Schoep (2002) on local administrative practice.",
+   "ours": "The frequency-matched permutation test and the Linear B control are ours.",
+   "checked": "2026-12-09"
+  }
+ },
+ {
+  "id": "wordspread",
+  "area": "Was meaning local?",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Formula and account terms are Crete-wide; names are local",
+  "claim": "Words of each kind were counted by the number of sites where they occur, against the same words placed at random documents. Formula, transaction and religious words are spread across sites; personal names and other names stay at one site far more than chance (mean 1.2 sites vs 2.4). Transaction and religious words are more widely spread than person and name words (p 0.017).",
+  "numbers": [
+   {
+    "label": "names: mean sites",
+    "observed": "1.24",
+    "control": "2.40 at random, p 0.0001 (less spread)",
+    "kind": "permutation"
+   },
+   {
+    "label": "transaction + religious vs person + name spread",
+    "observed": "more spread",
+    "control": "p 0.017",
+    "kind": "permutation"
+   }
+  ],
+  "detail": "Same pattern as in Linear B (names local, terms shared): a shared administrative vocabulary across Crete with local populations.",
+  "caveat": "Kinds come from the evidence store, which uses site spread as one of its factors for some words; formula words are defined by their objects.",
+  "data": [
+   "word_spread"
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "The pan-Cretan spread of the libation formula and of KU-RO is long noted (Davis 2014; Schoep 2002).",
+   "ours": "The spread test by kind against random placement is ours.",
+   "checked": "2026-12-09"
+  }
+ },
+ {
+  "id": "affixes9",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "-TI, -TE and -JA endings and A-, I- prefixes are real affixes; JA- only in the formula",
+  "claim": "For each candidate affix, pairs of words differing only by it were counted against reshuffled vocabularies. -TI (5 vs 1.7, p 0.03), -TE (6 vs 1.5, p 0.003), -JA (8 vs 2.3, p 0.002), A- (11 vs 2.5) and I- (9 vs 2.0) exceed chance; JA- does not (1 vs 2.3) outside the offering formula. Words in -TI do not hold a special position on documents (p 0.30).",
+  "numbers": [
+   {
+    "label": "-TE pairs",
+    "observed": "6",
+    "control": "1.5, p 0.003",
+    "kind": "permutation"
+   },
+   {
+    "label": "-JA pairs",
+    "observed": "8",
+    "control": "2.3, p 0.002",
+    "kind": "permutation"
+   },
+   {
+    "label": "JA- pairs",
+    "observed": "1",
+    "control": "2.3",
+    "kind": "permutation"
+   }
+  ],
+  "detail": "Fits Salgarella's 2025 summary (-JA adjectival, -TI/-TE 'from'), Duhoux on prefixes. Example pairs: SI-RU / SI-RU-TE, A-DI-KI-TE / A-DI-KI-TE-TE, DA-KU-SE-NE / DA-KU-SE-NE-TI.",
+  "caveat": "Pair counts are small; the test shows the affixes exist, not what they mean.",
+  "data": [
+   "affix_ti_ja"
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "Duhoux (1978; 1997) on prefixes; Salgarella (2025 talk) on -JA and -TI.",
+   "ours": "The pair test against reshuffled vocabularies is ours.",
+   "checked": "2026-12-09"
+  }
+ },
+ {
+  "id": "factors",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Six usage factors, learned on Linear B and shrunk toward Linear A's anchors, predict word kinds on Linear A (gate G5 passed)",
+  "claim": "Quantity, position, spread, sites, length and support were measured identically on both scripts. Linear B likelihoods shrunk toward Linear A's 55 anchors (m = 10, fixed in advance) give 78% leave-one-out on the anchors against 56% for the commonest kind; Linear B tables alone give 56%, shuffled anchor kinds 47%, and without religious anchors 76% vs 62%. Words given 80%+ are right 79% of the time.",
+  "numbers": [
+   {
+    "label": "leave-one-out on Linear A anchors",
+    "observed": "78.2%",
+    "control": "56.4% commonest kind; 46.5% shuffled anchors",
+    "kind": "gate"
+   },
+   {
+    "label": "80%+ bin",
+    "observed": "78.9% right",
+    "control": "calibration",
+    "kind": "gate"
+   }
+  ],
+  "detail": "Fed to the evidence store only for words with no other usage, list or anchor row: the ledger grows from 360 to 617 words. Naive Bayes overstates its confidence, so its bin rate, not its probability, is used.",
+  "caveat": "55 anchors are few and dominated by persons; the gate is leave-one-out on the same anchors that shape the shrinkage.",
+  "data": [
+   "factors",
+   "evidence"
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Related: word-class induction from distribution in undeciphered scripts (Packard 1974; Ferrara and colleagues on Cypro-Minoan).",
+   "ours": "The factor interface, its Linear B calibration and the G5 gate are ours.",
+   "checked": "2026-12-09"
+  }
+ },
+ {
+  "id": "classcheck",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-09",
+  "title": "Classes checked on Linear B: 'individual' is a likely personal name (38-54%), 'group' adds little, 'total' cannot be tested there",
+  "claim": "The class cascade used on Linear A (sum match on 2+ documents gives total; counted with 2+ people gives group; counted with 1 or in a unit list gives individual) was run unchanged on Knossos and Pylos. Individual: 38% right with the hand key, 54% with the series key, against 13% / 24% by chance (p < 0.0001). Group: 92% / 89% right but chance is 87% / 75%. Total: the rule finds no total word in Linear B. Separately, the sum rule matches 19 of 1,555 positions in Linear B, and to-so/to-sa only 2 of 14: a single sum match means nothing, repeated ones do.",
+  "numbers": [
+   {
+    "label": "individual precision",
+    "observed": "0.38 / 0.54",
+    "control": "0.13 / 0.24, p < 0.0001",
+    "kind": "gate"
+   },
+   {
+    "label": "group precision",
+    "observed": "0.92 / 0.89",
+    "control": "0.87 / 0.75 (p 0.33 / 0.07)",
+    "kind": "gate"
+   },
+   {
+    "label": "Linear B sum matches",
+    "observed": "19 of 1,555 (1.2%)",
+    "control": "to-so/to-sa 2 of 14",
+    "kind": "control"
+   }
+  ],
+  "detail": "The rates are attached to each class in the annotations. Linear A's total class rests on KU-RO's own record (4 of 12 sums, p 0.002) and its published reading.",
+  "caveat": "Linear B tablets list several goods each, which breaks the sum rule there; Linear A accounts are simpler lists.",
+  "data": [
+   "class_check_lb",
+   "total_check_lb",
+   "classes"
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "",
+   "ours": "The Linear B check of the class rules is ours.",
+   "checked": "2026-12-09"
+  }
+ },
+ {
+  "id": "langnull9",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-09",
+  "title": "No candidate language fits Linear A terms with published meanings (27 terms, fine fields), including Luwian (eDiAna, Melchert's lexicon) and Hittite",
+  "claim": "27 Linear A words with published meanings were given Linear B's fine fields before the run. Meaning-constrained matching finds no language above shuffled fields: Greek 5 vs 3.5 (p 0.19), Akkadian 4 vs 2.6 (p 0.17), Hebrew 2 vs 3.6; Hittite (two lists), eDiAna Anatolian (2,337 glossed lemmata), Melchert's Cuneiform Luvian Lexicon (691 lemmata), Hurrian, Etruscan, Elamite 0. On the wider term list Cuneiform Luwian gives 2 of 28 vs 1.7.",
+  "numbers": [
+   {
+    "label": "Greek",
+    "observed": "5 fits",
+    "control": "3.53 shuffled, p 0.19",
+    "kind": "permutation"
+   },
+   {
+    "label": "Akkadian",
+    "observed": "4 fits",
+    "control": "2.57, p 0.17",
+    "kind": "permutation"
+   },
+   {
+    "label": "Cuneiform Luwian (Melchert)",
+    "observed": "0 fine / 2 of 28 wide",
+    "control": "0 / 1.71",
+    "kind": "permutation"
+   }
+  ],
+  "detail": "Look-alikes to note, not to build on: MA-RU 'wool' ~ Akkadian malû (matted hair); SI-RU-TE ~ Cuneiform Luwian šarlātta- (an offering of praise).",
+  "caveat": "Power at 27 terms is low (Linear B vs Greek about 40%): 'no signal at this size', not a disproof. Some lexicons are too small to find Greek in Linear B.",
+  "data": [
+   "language_fine",
+   "language_hyp"
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "Luwian and Anatolian proposals: Palmer (1958), Finkelberg (1990s), Brown; Semitic: Gordon, Best.",
+   "ours": "The meaning-constrained test with Linear B control and fixed fields is ours.",
+   "checked": "2026-12-09"
+  }
+ },
+ {
+  "id": "sitegoods",
+  "area": "Administration",
+  "status": "against",
+  "added": "2026-12-09",
+  "title": "Excavated production does not predict which goods a site's tablets record",
+  "claim": "For the 7 sites with 3+ goods documents, the share of documents naming oil, wine, grain, cloth or wool, metal and livestock was set beside the production found there. Sites with the evidence record the good no more often (mean difference -0.08, p 0.83 over all 5,040 permutations). Oil and grain run the other way.",
+  "numbers": [
+   {
+    "label": "with minus without production evidence",
+    "observed": "-0.08",
+    "control": "0.00, p 0.83 (5,040 permutations)",
+    "kind": "permutation"
+   }
+  ],
+  "detail": "The tablets record what passed through an office (receipts, rations, dues), not what the place made; archaeology is no per-site prior for goods words. Single-site leads stay leads: wine at Zakros, cyperus at Khania, wool on Akrotiri THE 8; metal is almost absent from the clay records despite oxhide ingots at Haghia Triada and Zakros.",
+  "caveat": "7 sites with presence tags; Haghia Triada and Khania hold most documents; tags are summaries of excavation reports.",
+  "data": [
+   "site_goods_test",
+   "site_life",
+   "site_context"
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Site archaeology: excavation reports and summaries per site (data/site_context.json).",
+   "ours": "The test is ours.",
+   "checked": "2026-12-09"
+  }
+ },
+ {
+  "id": "corpuscorr",
+  "area": "Corrections",
+  "status": "correction",
+  "added": "2026-12-09",
+  "title": "Corpus fixes from the edition cross-check: four totals, *304/*308 mislabelled as oil, the MA+RU wool monogram",
+  "claim": "1,582 of 1,710 objects were checked against Younger's 2024 edition, SigLA or by hand. Transliteration typos in four totals were fixed (HT 107 86, HT 127b 292, HT 131b 452, TY 2 84); signs *304 and *308 had been shown as 'olive oil' on 13 objects (HT 28 oil is then 25.5, close to Salgarella's 25); KI-MA-RU, MA-RU-ME and MA-RU are the wool monogram MA+RU, not words. HT 27a follows GORILA; HT 122b 97 is right.",
+  "numbers": [
+   {
+    "label": "numbers in transliteration vs Unicode numerals",
+    "observed": "348 of 353 agree after fixes",
+    "control": "",
+    "kind": "check"
+   },
+   {
+    "label": "SigLA word agreement",
+    "observed": "282 of 350",
+    "control": "",
+    "kind": "check"
+   }
+  ],
+  "detail": "Fixes are applied in analysis/co/corpus_corrections.py with the original kept; every annotation says whether its object was cross-checked.",
+  "caveat": "68 SigLA differences are mostly word division and doubtful signs, not reviewed one by one.",
+  "data": [
+   "corpus_corrections",
+   "edition_check",
+   "numeral_check",
+   "sigla_check"
+  ],
+  "publication": {
+   "status": "published",
+   "prior": "Younger (2024 edition); SigLA (Salgarella and Castellan).",
+   "ours": "Applying the comparison to this corpus.",
+   "checked": "2026-12-09"
+  }
  }
 ]

@@ -628,6 +628,24 @@
 "finding": "alternations"
 },
 {
+"id": "E_signsites",
+"type": "evidence",
+"title": "Complex and Linear A-only signs stay at one site (0.44 vs 0.26), as Linear B's ligatured logograms do; the shared core is Crete-wide",
+"finding": "signsites"
+},
+{
+"id": "E_spread",
+"type": "evidence",
+"title": "Formula and account terms are Crete-wide, names stay local (1.2 sites vs 2.4)",
+"finding": "wordspread"
+},
+{
+"id": "E_affix9",
+"type": "evidence",
+"title": "-TI, -TE, -JA, A-, I- pair up beyond chance; JA- only in the formula",
+"finding": "affixes9"
+},
+{
 "id": "T1",
 "type": "future",
 "title": "A bilingual text (Linear A with Egyptian, Akkadian or Greek)",
@@ -1341,6 +1359,36 @@
 "source": "E_onelang",
 "target": "H3",
 "rel": "undermines",
+"w": 1
+},
+{
+"source": "E_signsites",
+"target": "H21",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_signsites",
+"target": "H3",
+"rel": "undermines",
+"w": 1
+},
+{
+"source": "E_signsites",
+"target": "H2",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_spread",
+"target": "H2",
+"rel": "supports",
+"w": 1
+},
+{
+"source": "E_affix9",
+"target": "H19",
+"rel": "supports",
 "w": 1
 },
 {
