@@ -29,6 +29,9 @@ What already constrains the problem:
 - Dictionary (9 Dec UTC, steps 41-43): 359 types with an entry; 158 with a fine kind at 80%+, 109 more with the class
   'name (person or place)' at 80%+, 83 probable; 21 groups (counted with 2+ people). Artifacts: 42% of words read, 28 dark.
   Ledger fields: kind/posterior (fine), name_class, label/label_p (what is shown), entry (group/individual).
+- Dictionary document: `co/dictionary_build.py` → `data/dictionary.json`, `notes/dictionary.md` (rebuild after evidence.py).
+  Dark artifacts: `co/dark_artifacts.py` → `notes/dark-artifacts.md` (28: 10 short lists, 6 non-accounts, 6 heading-like,
+  3 without numbers, 3 long lists of probable names). The six non-formula texts share no stems.
 - Kinds (before step 41): 139 types have a kind at 80%+ (93 of them 'person', which includes recipient designations), 122 at 90%+, 284 have some evidence (evidence store, steps 16–26; 55 anchors in `co/anchors.py`). Goods words are
   not learnable (goods are written with signs). Meanings are not local.
 - Published proposals: 120 from 14 sources; as a set they fit (0.80 vs 0.35), 39 fit singly, 7 do not.

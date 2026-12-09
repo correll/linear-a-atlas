@@ -79,3 +79,4 @@
 - 9 Dec: step 44 person_or_place (negative): no feature splits 'name' into person/place on LA anchors.
 - 9 Dec: step 45 lore_names: cult/myth names in Linear A 14 vs 3.6/5.7; strict 5 vs 0.13/1.0 (da-ma-te, a-ta-na forms).
 - 9 Dec: step 46 nonadmin_profile: non-formula connected text = 6 texts, 28 words; notes/non-administrative-texts.md.
+- 9 Dec: dictionary_build (notes/dictionary.md, 359 entries), dark_artifacts (28 classified), six non-formula texts: no shared stems.
