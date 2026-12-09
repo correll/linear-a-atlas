@@ -319,3 +319,22 @@ bs = [kappa_goods(rng.sample(G, int(.8 * len(G))), 20) for _ in range(200)]   # 
 res["HT_kappa_stability"] = dict(leave_one_hand_out=lo, subsample80_5_95=[round(float(np.percentile(bs, 5)), 3), round(float(np.percentile(bs, 95)), 3)])
 print("stability", res["HT_kappa_stability"])
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# tablet level: do multi-entry lists keep to one commodity? Haghia Triada vs Linear B matched by number of entries
+def lists(corpus, keep):
+    T = collections.defaultdict(lambda: [0, set()])
+    for d in aegean.load(corpus):
+        if not keep(d): continue
+        k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); toks = [t for t in d.tokens if t.kind.value != "separator"]
+        T[k][0] += sum(1 for i, t in enumerate(toks[:-1]) if t.kind.value == "word" and toks[i + 1].kind.value in ("numeral", "logogram"))
+        T[k][1] |= {coarse(t.text) for t in toks if t.kind.value == "logogram"} - {None}
+    return [(e, len(g)) for e, g in T.values() if g and e >= 3]
+HL = lists("lineara", lambda d: d.id.startswith("HT") and tab_kind(d)); BL = lists("damos", lambda d: d.id[:2] in ("KN", "PY"))
+byb = collections.defaultdict(list)
+for e, g in BL: byb[min(e, 10)].append(g)
+mv, ov = [], []
+for _ in range(500):
+    smp = [rng.choice(byb[min(e, 10)]) for e, _ in HL if byb[min(e, 10)]]; mv.append(np.mean(smp)); ov.append(np.mean([x == 1 for x in smp]))
+res["lists_mixing_goods"] = dict(HT=dict(tablets=len(HL), mean_classes=round(float(np.mean([g for _, g in HL])), 2), share_one_class=round(float(np.mean([g == 1 for _, g in HL])), 2)),
+                                 LB_matched_by_entries=dict(mean_classes=summarise(mv), share_one_class=summarise(ov)))
+print("lists", res["lists_mixing_goods"])
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
