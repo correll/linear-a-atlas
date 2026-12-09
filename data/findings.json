@@ -4204,5 +4204,32 @@
    "data/grammar_robust.json",
    "data/affix_matched.json"
   ]
+ },
+ {
+  "id": "genregeo",
+  "area": "Language",
+  "status": "open",
+  "added": "2026-12-09",
+  "title": "Accounts and formulae begin words differently at the same site, but the data cannot say whether formulae vary by region",
+  "claim": "Question: do a site's formulae begin words like its own accounts (a local writing practice) or like formulae elsewhere (a genre)? No site has 30 or more word types in both genres; with a floor of 10, three do (Haghia Triada, Knossos, Palaikastro; smallest cells 10-14 types). With word-initial sign profiles compared by rarefied Jensen-Shannon divergence, the two genres at one site are as far apart as one genre at two sites (D = -0.007), and farther apart than when genre labels are shuffled among each site's word types (null mean -0.077, 5-95%: -0.134 to -0.015; p 0.03, 10,000 shuffles). So genre separates word beginnings within a site, in line with the genre check, but three sites with cells of 10-14 word types cannot show whether formulae differ by region. Recorded as open until more formula inscriptions from sites with accounts are available.",
+  "numbers": [
+   {
+    "label": "Same site, other genre minus same genre, other site (rarefied JSD)",
+    "observed": "D = -0.007",
+    "control": "genre labels shuffled within site: mean -0.077 (-0.134 to -0.015); p 0.03 (10,000)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Sites with 30+ word types in both genres",
+    "observed": "none",
+    "control": "3 sites at a 10-type floor",
+    "kind": "coverage"
+   }
+  ],
+  "sources": [
+   "data/genre_geo.json",
+   "analysis/net/genre_geo.py",
+   "data/genre_check.json"
+  ]
  }
 ]
