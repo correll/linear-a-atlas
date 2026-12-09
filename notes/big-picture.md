@@ -14,18 +14,21 @@ Every permutation test uses 10,000 draws (`data/perm10k.json`).
 | Owner's H-b (words meant different things at different sites) | against (1 : 6) | Linear B shows the same locality; the cross-site tests are not able to tell local meaning |
 | Owner's H-c (seal series are chains of provenance) | some support (seals as offices 6 : 0; chains 2 : 0) | rings cross sites; marks per seal |
 | Accounting | KU-RO total, KI-RO lists of persons with one unit each (holds), fractions as measures, fixed ration scales, grain words are recipients | arithmetic, ratios, held-out tests |
-| Word kinds | evidence store (8 Dec, steps 16–26): each factor with its Linear B hit rate, combined per word. 284 of 995 word types have evidence; 139 have a kind at 80%+ (93 persons incl. recipient designations, 22 goods/vessel signs or names, 10 places, 9 transaction terms, 5 formula words), 122 at 90%+. A joint solver passed its Linear B gate and failed on Linear A's own labels: not used | meaningsearch, data/evidence.json |
-| Per-artifact score (8 Dec) | 104 artifacts of 4+ words: 25% of words read at kind level on average, 33 artifacts dark (25 of 48 outside Haghia Triada, 8 of 56 there), harsh global mean 0.036. One new anchor at Zakros would reach 21 words, at Palaikastro 12 of 13 | data/artifact_coverage.json, data/voi_anchors.json |
+| Dictionary (9 Dec, steps 16–47) | 359 of 995 word types have an entry. 158 have an exact kind at 80%+ (112 persons, 22 signs, 10 places, 9 accounting words, 5 formula words); 153 more are known to be a name (person or place) at 80%+; 39 are probable. 21 are groups of people, not individuals. Meanings proper: totals, 'owed', a dozen place names | evidence store calibrated on Linear B (90%+ → 92% right blind); second-round list votes 82–84%; name class 85–89%; lists of 6+ entries 83% (53 Linear B words: the weakest tier). `notes/dictionary.md` |
+| Per-artifact score (9 Dec) | 104 artifacts of 4+ words: 47% of words read on average (25% on 8 Dec), 25 with none read (33), 52 at least half read (18); harsh mean 0.049 | dark ones: 9 short lists, 6 non-accounts, 6 heading-like, 3 without numbers (`notes/dark-artifacts.md`) |
 | Language priors (8 Dec) | matching that requires form and meaning to fit finds Greek in Linear B (24 vs 10.6, p 0.0001; Hebrew 11 vs 7.9, Akkadian 2 vs 3.2) and needs about 40 terms with a semantic field; Linear A has about 15: Greek 4 vs 4.6, Hebrew 2 vs 2.8, Akkadian 2 vs 1.3. No language supported, none excluded by this test | data/language_hyp.json |
 | Cultural priors (8 Dec) | in Linear B farm-goods documents the 25 commonest words are terms (23) not names (2); words on 6+ tablets are persons 8–14%; a quantity of 1 marks a person only inside runs of 3+ such entries (72% person or title) | data/concept_prior.json, frequency_prior.json, unit_lists.json |
 | Word network (8 Dec) | 1,787 links from account structure; on Linear B a heading's kind cannot be read from its entries, frames of transaction words do not identify meanings, derivation pairs do mark places (Linear A has one); names stay at their site | network |
 | Lexicon | roles are stable across documents (68% vs 35% held-out); goods are not (+0.15 vs Linear B +0.50) | goodslexicon |
 | Published proposals (8 Dec) | 120 proposals from 14 sources: as a whole they fit (0.80 vs 0.35, meanings shuffled 0.43); 39 fit singly, 7 do not, 52 are too rare to judge | vocabbench |
+| Lore and non-administrative texts (9 Dec) | cult and myth names match Linear A words beyond chance (14 vs 3.6 / 5.7), but the long matches are forms of da-ma-te and a-ta-na only; no myth name. Outside the accounts: 154 objects, 271 words, a quarter of them the offering formula, 165 of 172 other words used once; six texts (28 words) are the only possible connected text | lorenames; `notes/non-administrative-texts.md` |
+| Phaistos Disc (8 Dec) | under fitted values the Disc behaves like a Linear A text (held-out 43% vs Linear A 42%, Greek 33%), but shape-based values are only weakly supported and generated readings do no better than on scrambled Discs | discdavis, discreadings |
+| Literature check (8 Dec) | all findings labelled: 7 published (replicated), 27 partly published (our test new), 34 unpublished | `notes/2026-12-08-literature-check.md` |
 
 ### All hypotheses
 
 <!-- AUTO -->
-Generated from the data files: 69 findings (30 hold, 30 open, 7 against, 2 corrections); 156 p-values in the ledger, 95 survive Benjamini–Hochberg at 5%.
+Generated from the data files: 70 findings (30 hold, 31 open, 7 against, 2 corrections); 161 p-values in the ledger, 100 survive Benjamini–Hochberg at 5%.
 
 | Hypothesis | Support : against (weighted links) |
 |---|---|
