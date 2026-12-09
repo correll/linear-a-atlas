@@ -118,6 +118,7 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
   neighbours 81/81%, frequent persons 7/10%; no corpus outside them is usable yet: needs a key for Thebes; 9 Dec `co/cypriot_bed.py`: the Cypriot corpus gives a Greek (Marion, Kurion) vs non-Greek (Eteocypriot, Amathus) pair in one syllabary — form matching barely separates them, 1.23x vs 1.17x, so it stays excluded; next: sound profiles on the pair) second test bed, so factors are not tuned to Greek: the Cypriot syllabary (in pyaegean) and one non-Greek
   account archive (Ugaritic or Akkadian administrative texts with glosses, from open data).
 - G4 scrambled-corpus and shuffled-lexicon controls for every Linear A run.
+- (9 Dec: list factor on Linear A anchors undecidable — 15 of 16 anchors in lists are persons; `co/list_vote_g5.py`.)
 - G5 transfer (added 8 Dec after step 17): a factor or solver that passes on Linear B must also beat the commonest
   kind on Linear A's own outside-labelled words, leave-one-out, before its output is used.
 

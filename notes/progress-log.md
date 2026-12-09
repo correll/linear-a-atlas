@@ -226,3 +226,9 @@
   the lean may be one word, not an ending. A test that separates the two: -TE words that are not -MA-TE, in slot 2.
   Run: without the -MA-TE words and A-DI-KI-TE(-TE), the -TE lean weakens to 0.33 vs 0.21 (40 types, p 0.057). So
   much of it is carried by a few names (Dikte, the -MA-TE pair); the rest is suggestive only. Status: weak lead.
+- 9 Dec (night), G5/G4 for the list factor on Linear A (`co/list_vote_g5.py` -> `data/list_vote_g5.json`): leave-one-
+  out on Linear A's own anchors (transaction words excluded as in the store). Only 16 anchors share a list with another
+  labelled anchor, and 15 of them are persons: list votes get 14 of 16 (87.5%), the commonest kind 15 of 16, scrambled
+  lists 81%. The gate cannot be decided on Linear A (no non-person anchors in lists); the list factor rests on its
+  Linear B calibration (two archives held apart: 81/81%), as before. With transaction words allowed to vote, list votes
+  fall to 57% (KU-RO and KI-RO stand in person lists) — which is why the store excludes them.
