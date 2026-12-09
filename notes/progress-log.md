@@ -212,3 +212,11 @@
   to a random word slot (10 scrambles) and the model re-fitted. Leave-one-out on the anchors falls from 78.2% to
   63.8% (majority 56.4%, shuffled anchor kinds 46.1%). What survives scrambling is word length, which belongs to the
   word itself; the usage of words in their documents adds about 14 points.
+- 9 Dec (night), Linear B control for the e-ending lead (`co/e_endings_lb.py` -> `data/e_endings_lb.json`): in Greek
+  the same measure (share of word types found only on religious tablets: KN Fp, Fs, Gg, Fh; PY Fr, Fn, Tn, Un 219/718)
+  picks out -ne (0.26 vs 0.065, p < 0.0001: datives of n-stems, po-se-da-o-ne 'to Poseidon') and -de (0.21, p 0.0002:
+  the 'to' ending of destinations); -te, -re, -se, -me do not. So an ending leaning to the offering texts is, in a known
+  language, a case that marks the recipient or the destination of the offering. Linear A's -TE lean (0.39 vs 0.21) is
+  the pattern such a case would leave; with A-DI-KI-TE / A-DI-KI-TE-TE (Dikte) among its words, '-TE marks a place or
+  recipient of the offering' is the hypothesis to test next (a fixed slot in the formula, and pairs X / X-TE where X
+  occurs elsewhere). Lead; the Linear A count is small (44 types).
