@@ -40,6 +40,10 @@ No literature-derived findings in the paper.
   Single-office controls (PY Room 8 0.35, KN I3 0.46) hold; seal vs mark family at HT kappa 0.76 (specialists = seal-holders).
   Figure: paper/fig_spec.py. Polity power: only shared words carry state signal (AUC 0.64); signs and goods are
   script/economy-wide and dilute it -> integration must be weighted by known-answer calibration, not equal.
+- Paper v3 draft (paper/science-v3.tex/.pdf, 8 pp; v2 kept): answerability map (paper/fig_answer.pdf, incl.
+  'departments' detectable from 1/4 of Linear A's text), specialisation + seal-holders (fig_spec), grammar (fig2).
+  Awaiting the owner's go on the storyline (notes/paper-v3-outline.md) and on whether the grammar counts as
+  literature-derived. Names-in-Greek-dress and Hattic discussion dropped from v3 (literature-derived).
 Candidate frame: an **answerability map** — for each question about the Minoans (language family, word classes,
 grammar type, polities, territory, dialects, archive composition), the known-answer pipeline on Linear B subsampled
 to 1x, 2x, 4x ... Linear A's size gives the text needed for 80% power; compare with what exists. General (any
