@@ -370,3 +370,5 @@
 - 14:50Z Priors 74 (added SA-RA2 and TE per Schoep 2002 and Davis 2026; Younger's vowel harmony, which our vowelagree test speaks against; Younger's Linear A/B look-alikes). New notes/novelty-vs-priors.md sorts all findings into: repeats a published claim / tests one / no prior found (with the caveat that the library is still being read).
 
 - 15:05Z Prior tested: Schoep's SA-RA2 / TE exclusion (analysis/net/sara_te.py, 10,000 permutations, Linear B pair control). 0 of 207 HT tablets carry both (20 each); chance 1.8%, within deposits 3.4%; Linear B exclusive pairs reach p<0.05 in 0-3%. Scribes almost disjoint (only Scribe 2 writes both), so scribal habit is not excluded. Finding sarate (open).
+
+- 14:45Z Quick look (not a finding): on Linear A tablets, words ending -TI/-TE are followed straight by a number as often as other words (58% vs 54%; first word 24% vs 18%, n = 55 and 797); Linear B -ijo adjectives show the same small heading lift (24% vs 18%). Position cannot tell a toponymic adjective from a name, so the te-ti prior stays untested in meaning.
