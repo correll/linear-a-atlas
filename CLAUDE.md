@@ -27,8 +27,7 @@ Evidence channels (each alone is what the field does now):
   for co-occurrence, heading/entry/total roles, shared seals and rings, shared people.
 Plan P7 (gates as before; every step logged as a finding with controls):
 - [ ] N1 Graph: build `data/network_graph.json` (nodes and typed edges above) from existing data.
-- [~] N2 Single channels (9 Dec: analysis/net/site_channels.py; HT–Zakros stands out in words p 0.009, signs p 0.0002, 3 shared rings, 134 km apart; Linear B: no archive pair shares more words than chance): site-to-site affinity from each channel alone (S words, S names, S conventions, C seals,
-      C goods, G distance), each against site-label permutations; the distance-decay curve per channel.
+- [x] N2 Single channels (9 Dec: analysis/net/site_channels.py, finding 'sitechannels', against): with Zakros tablets typed right (analysis/support.py!), no site pair shares more words/names/signs/goods than chance; HT–Zakros lead was an artefact of the mislabelled ZA tablets. Linear B archives the same. Lesson: site-level text networks are too thin; use them only as one channel.
 - [ ] N3 Known answer: the same pipeline on Linear B (Knossos-era Crete as one state; mainland palaces as separate
       states: KN, KH, PY, TH, MY, TI) — does the joint model recover the known political structure, and does it beat
       every single channel? Credit Bennet for Knossos geography.

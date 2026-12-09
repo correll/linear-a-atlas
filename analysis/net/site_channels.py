@@ -12,6 +12,7 @@ import os, sys, json, math, collections
 import numpy as np
 ROOT = os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import aegean
+sys.path.insert(0, ROOT + "/analysis"); from support import support as SUPPORT
 N = int(os.environ.get("NPERM", 10000)); rng = np.random.default_rng(7)
 CORPUS = os.environ.get("CORPUS", "lineara"); MIN = int(os.environ.get("MIN_DOCS", 3))
 LB_SITES = {"KN": ("Knossos", 35.298, 25.163), "KH": ("Khania", 35.517, 24.020), "PY": ("Pylos", 37.028, 21.695),
@@ -39,7 +40,7 @@ for d in aegean.load(CORPUS):
         if t.kind.value == "word": signs |= {x for x in t.text.split("-") if clean(x)}
         if t.kind.value == "logogram" and clean(t.text): signs.add(t.text)
     goods = collections.Counter(t.text.split("+")[0] for t in d.tokens if t.kind.value == "logogram" and t.text.split("+")[0].isupper() and len(t.text.split("+")[0]) >= 3)
-    sup = (d.meta.support or "").lower() if CORPUS == "lineara" else (d.id.split()[1][:1] if len(d.id.split()) > 1 else "?")   # LB: series letter
+    sup = (SUPPORT(d) or "").lower() if CORPUS == "lineara" else (d.id.split()[1][:1] if len(d.id.split()) > 1 else "?")   # LB: series letter
     if os.environ.get("TABLETS_ONLY") and not ("tablet" in sup or "lames" in sup or "bar" in sup or CORPUS != "lineara"): continue
     words -= set(os.environ.get("DROP", "").split(","))
     if words: docs.append(dict(site=s, support=sup, words=words, signs=signs, goods=goods))
