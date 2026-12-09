@@ -96,5 +96,39 @@
    "p5": 1.0,
    "p95": 8.0
   }
+ },
+ "names_vs_terms_same_labeller": {
+  "names": {
+   "HT_labelled_by_PY": 0.072,
+   "HT_labelled_by_KN": 0.037,
+   "KN_labelled_by_PY": {
+    "mean": 0.157,
+    "p5": 0.028,
+    "p95": 0.355,
+    "share_at_or_below_HT": 0.225
+   },
+   "PY_labelled_by_KN": {
+    "mean": 0.066,
+    "p5": 0.008,
+    "p95": 0.157,
+    "share_at_or_below_HT": 0.29
+   }
+  },
+  "terms": {
+   "HT_labelled_by_PY": 0.077,
+   "HT_labelled_by_KN": 0.125,
+   "KN_labelled_by_PY": {
+    "mean": 0.413,
+    "p5": 0.141,
+    "p95": 0.731,
+    "share_at_or_below_HT": 0.035
+   },
+   "PY_labelled_by_KN": {
+    "mean": 0.479,
+    "p5": 0.21,
+    "p95": 0.735,
+    "share_at_or_below_HT": 0.005
+   }
+  }
  }
 }

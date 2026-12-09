@@ -3,7 +3,7 @@ import json, os, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
-S = json.load(open(os.path.join(R, "specialisation.json"))); SC = json.load(open(os.path.join(R, "seal_control.json")))
+S = json.load(open(os.path.join(R, "specialisation.json"))); SC = json.load(open(os.path.join(R, "seal_control.json"))); NT = json.load(open(os.path.join(R, "persons_labeller_strict.json")))["names_vs_terms_same_labeller"]
 plt.rcParams.update({"font.size": 8, "axes.spines.top": False, "axes.spines.right": False})
 LA, KN, PY, TH = "#a33a2b", "#2a5b8a", "#6b8fb3", "#8aa6c8"
 fig, ax = plt.subplots(1, 3, figsize=(7.2, 2.6))
@@ -26,8 +26,8 @@ a.set_xlabel("Knossos hand labels reassigned at random (%)"); a.set_ylabel("kapp
 a = ax[2]; r = S["rooms_HT"]; nt = S["names_vs_terms_HT"]
 labs = ["hand–\ngoods", "room–\ngoods", "hand–\nnames", "hand–\nterms", "seal–\nwriting"]
 sm = SC["HT_seals_at_TH_goods_profile"]["mark"]
-ht = [S["HT"]["goods_kappa_one_class_per_tablet"]["minoan"], r["room_commodity"]["minoan"], nt["names"]["HT"], nt["terms"]["HT"], sm["mean"]]
-kn = [S["HT"]["goods_kappa_one_class_per_tablet"]["KN"]["mean"], r["room_commodity"]["KN"]["mean"], nt["names"]["KN"]["mean"], nt["terms"]["KN"]["mean"], None]
+ht = [S["HT"]["goods_kappa_one_class_per_tablet"]["minoan"], r["room_commodity"]["minoan"], NT["names"]["HT_labelled_by_PY"], NT["terms"]["HT_labelled_by_PY"], sm["mean"]]
+kn = [S["HT"]["goods_kappa_one_class_per_tablet"]["KN"]["mean"], r["room_commodity"]["KN"]["mean"], NT["names"]["KN_labelled_by_PY"]["mean"], NT["terms"]["KN_labelled_by_PY"]["mean"], None]
 x = range(len(labs)); a.bar([i - .2 for i in x], ht, .4, color=LA, label="Haghia Triada")
 a.errorbar([4 - .2], [sm["mean"]], yerr=[[sm["mean"] - sm["p5"]], [sm["p95"] - sm["mean"]]], color="#333", lw=.8, capsize=2)
 a.bar([i + .2 for i in x if kn[i] is not None], [v for v in kn if v is not None], .4, color=KN, label="Knossos (matched)")

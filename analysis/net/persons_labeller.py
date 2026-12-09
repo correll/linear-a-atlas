@@ -65,3 +65,25 @@ for te, tr in (("KN", "PY"), ("PY", "KN")):
                                          multi_hand_words=summarise(va))
     print(te, res[f"{te}_labelled_by_{tr}"], "HT", res[f"HT_labelled_by_{tr}"], flush=True)
 json.dump(res, open(os.environ.get("OUT") or ROOT + "/data/persons_labeller.json", "w"), indent=1, ensure_ascii=False, default=float)
+# names vs terms shared by same-hand tablets (Fig. 2C), with the same labeller on both sides:
+# excess = P(share a word of that kind | same hand) - P(... | different hands); person = P(person) >= THR, term = below
+def exc_lab(T, isp, want_person):
+    same, diff = [], []
+    for a, b in itertools.combinations(T, 2):
+        A = {w for w in a[1] if isp(w) is not None and isp(w) == want_person}; B = {w for w in b[1] if isp(w) is not None and isp(w) == want_person}
+        if A and B: (same if a[0] == b[0] else diff).append(bool(A & B))
+    return (np.mean(same) - np.mean(diff)) if same and diff else np.nan
+LAB = {("HT", tr): {w: L[tr](FA, w) >= THR for w in FA} for tr in ("PY", "KN")}
+LAB.update({(te, tr): {w: L[tr](FBa[te], w) >= THR for w in FBa[te]} for te, tr in (("KN", "PY"), ("PY", "KN"))})
+nt = {}
+for kind, wp in (("names", True), ("terms", False)):
+    row = {}
+    for tr in ("PY", "KN"):
+        row[f"HT_labelled_by_{tr}"] = round(float(exc_lab(HT, LAB[("HT", tr)].get, wp)), 3)
+    for te, tr in (("KN", "PY"), ("PY", "KN")):
+        v = [exc_lab(M, LAB[(te, tr)].get, wp) for M in (matched(LB[te], prof) for _ in range(int(os.environ.get("NTDRAWS", 200)))) if M]
+        v = [x for x in v if x == x]; ht = row[f"HT_labelled_by_{tr}"]
+        row[f"{te}_labelled_by_{tr}"] = dict(summarise(v), share_at_or_below_HT=round(float(np.mean(np.array(v) <= ht)), 4))
+    nt[kind] = row; print(kind, row, flush=True)
+res["names_vs_terms_same_labeller"] = nt
+json.dump(res, open(os.environ.get("OUT") or ROOT + "/data/persons_labeller.json", "w"), indent=1, ensure_ascii=False, default=float)
