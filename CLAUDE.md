@@ -16,8 +16,11 @@ explained by archaeological links (same scribe, same findspot, same goods; withi
 type, same seal), by regression on pairs with node-label permutations, run identically on Linear A and on Linear B
 matched to Linear A's hand profile (Thebes nodules for the seal layer). Reframe the paper around it only if it holds;
 if it does not, say so and keep the parallel results.
+Outcome (9 Dec): the claim as phrased fails (language follows the scribe in both scripts; languagebylayer, against).
+What holds is narrower: no commodity departments; seals carry several writers at HT but not at Thebes; drawings back
+the HT hands; weaker word-form sharing by HT scribes rests on goods and common signs (word_form_scribe).
 
-## Paper criteria (owner, 9 Dec 2026, 23:56)
+## Paper criteria (owner, 8 Dec 2026, 23:56)
 Science only if (1) the impact is linguistic AND archaeological, and (2) the method is new and generally applicable.
 Working frame: **calibrated evidence integration over an archive graph** — every channel (text statistics, network,
 geography of findspots, cultural/object context, transfer from a known-answer script) yields likelihoods learned on a
@@ -30,7 +33,7 @@ single channel on known answers (data/channel_ablation.json; first run: balanced
   shared administrative terms vs local personnel across centres), each with known-answer checks on Linear B states.
 No literature-derived findings in the paper.
 
-## P7 results, night of 9 Dec (what the integrated tests gave)
+## P7 results, night of 8-9 Dec (what the integrated tests gave)
 - Site-to-site text ties (N2): none beyond chance; Linear B archives the same -> polity mapping from shared
   vocabulary is not possible even on a deciphered corpus (sitechannels, against).
 - Dialect geography (dialect_geo): Linear A east-Crete spelling split p 0.01, but Linear B archives vary as much ->
@@ -81,7 +84,7 @@ grammar type, polities, territory, dialects, archive composition), the known-ans
 to 1x, 2x, 4x ... Linear A's size gives the text needed for 80% power; compare with what exists. General (any
 undeciphered corpus) and archaeologically actionable (how much new text, from where, would settle which question).
 
-## North star for the paper (owner, 9 Dec 2026, 23:36): an integrated finding
+## North star for the paper (owner, 8 Dec 2026, 23:36): an integrated finding
 A single-technique result (a statistic of characters) is a specialist-journal finding. The target is a finding that
 only the **combination** of statistics, geography, cultural priors and graph networks can produce, and that beats
 every single-technique baseline on a known-answer test. Working question:
@@ -100,19 +103,23 @@ Evidence channels (each alone is what the field does now):
 - **N networks**: a heterogeneous graph (documents, words, persons, places, sites, seals, commodities) with edges
   for co-occurrence, heading/entry/total roles, shared seals and rings, shared people.
 Plan P7 (gates as before; every step logged as a finding with controls):
-- [ ] N1 Graph: build `data/network_graph.json` (nodes and typed edges above) from existing data.
+- [~] N1 Graph: build `data/network_graph.json` (nodes and typed edges above) from existing data. (9 Dec: the pair
+      regressions in language_by_layer, desk_test, scribe_seal use the graph layers; no single graph file yet.)
 - [x] N2 Single channels (9 Dec: analysis/net/site_channels.py, finding 'sitechannels', against): with Zakros tablets typed right (analysis/support.py!), no site pair shares more words/names/signs/goods than chance; HT–Zakros lead was an artefact of the mislabelled ZA tablets. Linear B archives the same. Lesson: site-level text networks are too thin; use them only as one channel.
-- [ ] N3 Known answer: the same pipeline on Linear B (Knossos-era Crete as one state; mainland palaces as separate
-      states: KN, KH, PY, TH, MY, TI) — does the joint model recover the known political structure, and does it beat
-      every single channel? Credit Bennet for Knossos geography.
-- [ ] N4 Joint model: multilayer network / stochastic block model over sites with all channels, plus a gravity model
+- [x] N3 Known answer (9 Dec, territory_py, archive_composition, answerability; against): on Linear B the joint model
+      recovers Pylos's provinces only through the canonical district lists, and what an archive administered cannot be
+      read off the classifier. Political structure is not recoverable from text at Linear A's size.
+- [-] (parked 9 Dec: N2 and N3 say the text channel cannot carry it) N4 Joint model: multilayer network / stochastic block model over sites with all channels, plus a gravity model
       (affinity ~ size × size / distance^b) whose residuals show political boundaries; compare 'one state' vs
       'k regional polities' by likelihood, with permutation nulls; report which channels carry the decision.
-- [ ] N5 Places: locate the place-name candidates (words of kind place, ledger) by joint inference from where their
+- [ ] (still worth one try with seals and rings as the geographic channel) N5 Places: locate the place-name candidates (words of kind place, ledger) by joint inference from where their
       documents were found, which persons and goods go with them, and distance decay; validate leave-one-out on the
       anchored places; produce a map of Minoan toponyms with uncertainty.
-- [ ] N6 Paper: the integrated finding as the headline; the grammar profile and the Knossos names as supporting results.
-Linguistic payoff (owner, 23:42): the integrated method must also give a **linguistic** result beyond the prefix
+- [ ] N6 Paper: the integrated finding as the headline. As of 9 Dec the grammar profile, e/o pattern, 'not Greek' and
+      'one language' are published (Duhoux 1978, Packard 1974, Davis 2026) and cannot be headlines; the candidate
+      headline is the administrative contrast with matched Mycenaean controls (no commodity departments; at HT one seal
+      carries several writers, at Thebes the sealer writes; SigLA drawings back the HT hands).
+Linguistic payoff (owner, 8 Dec, 23:42): the integrated method must also give a **linguistic** result beyond the prefix
 statistic. Targets, each needing geography or archaeology or network evidence that text statistics alone cannot give:
 - L1 place-name grammar: which words are toponyms (located on the map), and how Minoan derives words from them
   (A-DI-KI-TE → A-DI-KI-TE-TE, SU-KI-RI-TA → SU-KI-RI-TE-I-JA, I-DA → I-DA-MA-TE): a derived form should travel
@@ -124,7 +131,7 @@ statistic. Targets, each needing geography or archaeology or network evidence th
 Success = a claim about Minoan political geography or toponymy that (i) beats each single channel on known answers,
 (ii) survives the permutation and robustness controls, (iii) is new against the archaeological literature.
 
-## Literature rule for the paper (owner, 9 Dec 2026, 23:54)
+## Literature rule for the paper (owner, 8 Dec 2026, 23:54)
 Do not use in the paper any finding that rests on or restates published claims (published readings as anchors,
 literature-suggested tests). The paper rests on what the combined methods find from the corpora themselves, with
 Linear B / Cypriot known answers as controls. (Literature-free dictionary re-run: data/litfree.json.)
@@ -144,50 +151,34 @@ Linear B / Cypriot known answers as controls. (Literature-free dictionary re-run
 - Owner's hypotheses are tested, not assumed: H-a (A and B share only sign shapes: against, 0 : 7), H-b (local
   meanings: against, 1 : 6), H-c (seal series are provenance chains: some support).
 
-## Where we stand (8 Dec 2026; details in `notes/big-picture.md`, history in `notes/progress-log.md`)
+## Where we stand (9 Dec 2026, 16:40 local; details in `notes/big-picture.md`, history in `notes/progress-log.md`)
 Corpus: 995 word types, 1,381 tokens; 835 types (84%) occur once; 114 artifacts have 4+ words, 67 have 6+.
-What already constrains the problem:
-- Sound values: Linear B values mostly hold (12 : 1). Language: not Greek (7 : 0); no candidate language can be
-  identified at this size (word matching, vocabulary profiles and name profiles all fail or tie; steps 11–13).
-- Dictionary (9 Dec UTC, steps 41-47): 359 types with an entry; 158 with a fine kind at 80%+, 153 more with the class
-  'name (person or place)' at 80%+ (44 of them only from standing in a list of 6+ entries, 83%), 39 probable; 21 groups.
-  Artifacts: 47% of words read, 25 dark.
-  Ledger fields: kind/posterior (fine), name_class, label/label_p (what is shown), entry (group/individual).
-- Annotated objects (9 Dec): `co/annotate.py` → `data/annotations.json`, page `annotations.html` (colour per token and object:
-  green meaning known → red unknown; evidence links; literature verdicts; unknowns). Hand-checked objects go in HAND in
-  annotate.py with the source named (so far HT 25a/b: Uchitel's restoration shows the 'two-word entries' are lost numerals).
-  Rebuild after evidence.py. To do: hand-check more objects against Younger's commentary and GORILA, longest first.
-- Dictionary document: `co/dictionary_build.py` → `data/dictionary.json`, `notes/dictionary.md` (rebuild after evidence.py).
-  Dark artifacts: `co/dark_artifacts.py` → `notes/dark-artifacts.md` (28: 10 short lists, 6 non-accounts, 6 heading-like,
-  3 without numbers, 3 long lists of probable names). The six non-formula texts share no stems.
-- Kinds (before step 41): 139 types have a kind at 80%+ (93 of them 'person', which includes recipient designations), 122 at 90%+, 284 have some evidence (evidence store, steps 16–26; 55 anchors in `co/anchors.py`). Goods words are
-  not learnable (goods are written with signs). Meanings are not local.
-- Published proposals: 120 from 14 sources; as a set they fit (0.80 vs 0.35), 39 fit singly, 7 do not.
-- Network: 1,787 links; names stay at their site; derivation pairs mark places in Linear B but Linear A has one.
-- Accounts: KU-RO is a sum line under one rule (9 of 32 exact, chance 0.7; step 35). Per-artifact score: 104 artifacts,
-  25% of words read, 33 dark, harsh mean 0.036 (unchanged since the baseline; the limit is anchors outside Haghia Triada).
-- Test beds: Knossos ↔ Pylos only; Thebes, Mycenae, Tiryns and Khania are too small or damaged for a keyed check.
-- Step 39: large Hittite lexicon (HPM glossed texts, Zenodo 14266302, 11,779 forms, in ~/Downloads/linear-a-lexicons):
-  Linear A no Hittite signal (1/11 vs 1.4; wide 6/58 vs 7.0); LB control correctly null. Bottleneck now = LA terms.
-- Step 40: no route found to ~40 Linear A terms with a field (Greek-ending matches 8 two-sign words vs 3.8 chance;
-  qualifiers are ligatures; formula words already counted). Language identification by meaning is blocked until new texts.
-- Disc readings (owner's idea, 8 Dec; `analysis/disc_readings.py`, `disc_rank.py`): 843 Greek / 154 Linear A readings near
-  the best, no better than scrambled Discs; positive control fails (true 48.5, found 10.4). Solver (`disc_solver.py`): recovers Greek test texts when all words
-  are known, but outscores the truth with wrong readings when only a quarter are; Disc 16.75 vs scrambled 14.0. Sampler with
-  English glosses (`disc_sampler.py`, 10,000 readings): no reading makes sense.
-- Lore (owner's direction, step 45; `co/lore_names.py`, `co/lore_control.py`): 14 Linear A words match 74 cult/myth names
-  (3.6 shuffled, 5.7 random LB words); long matches are forms of da-ma-te and a-ta-na only; no myth name proper.
-  Step 46 `co/nonadmin_profile.py`: 154 non-accounting objects, 271 words, 71 formula; 165 of 172 other words occur once;
-  only six texts of 3+ words lack the formula (28 words: KN Zf 31, KN Zc 6/7, CR(?) Zf 1, IO Za 11, ZA Zb 34).
-- Davis's full Disc mapping (BSA, online 2 Dec 2026: 108/115): his values not accessible; our control
-  (`analysis/disc_fit_all.py`, `disc_fit_relabel.py`) shows search-fitted free values give 87% on the real Disc and
-  85% (max 92%) on relabelled Discs (p 0.28). If his values become available, run them through these controls. Held-out version
-  (`analysis/disc_heldout.py`, 300 draws): Disc 43%, Linear A texts 42%, Greek 33%, relabelled Disc 37% (14% reach
-  the Disc) — the Disc is Linear-A-like under fitting; the shape anchors are only weakly supported.
-- Literature check (8 Dec, `analysis/publication_status.py`, `notes/2026-12-08-literature-check.md`): all 66 research findings
-  labelled: 7 published results we replicate, 26 partly published (our test is new), 33 unpublished (incl. tests of
-  others' published claims). Every new
-  finding gets a label there before it is called new.
+Priors first (owner, 9 Dec 08:26): `notes/priors.md` / `data/priors.json` (built by `analysis/make_priors.py`) list
+92 published claims with sources, status and our tests; unreviewed 2025-26 preprints are a separate tier and are never
+cited. `notes/novelty-vs-priors.md` sorts our 100 findings: 24 repeat a published claim, ~32 test one, ~44 have no
+prior found yet. Library: ~300 texts in `~/Downloads/linear-a-papers` (Davis 2026 complete; Thebes Wu edition;
+SigLA drawings in `sigla/`); still missing: Schoep 2002 book / 1996 thesis, Hallager 1996, list in incoming/for_owner.md.
+Language:
+- Sound values: Linear B values mostly hold (12 : 1). Not Greek (7 : 0). Prefix+suffix grammar, e/o placement, one
+  language across Crete: all hold, all already published (Duhoux 1978, Packard 1974, Davis 2026) - not headlines.
+- No candidate language identifiable: lexicon matching null (Greek, Hebrew, Akkadian, Hittite, Luwian); word-shape
+  screen of 17 respelled languages (candidatelanguage) excludes Greek and the suffixing agglutinative languages but
+  admits several (Hebrew nearest); root-and-pattern test fails its control; Eteocretan too small, Hattic has no corpus.
+- Dictionary: 359 types with an entry; ~160 with a fine kind at 80%+, ~155 more 'name' at 80%+; arithmetic anchors
+  nearly spent (totalentries: 6 new). Artifacts: 47% of words read, 25 of 104 dark.
+Administration and archaeology (the candidate headline):
+- No commodity departments among Minoan scribes, unlike Mycenaean (specialisation, desktest); Khania looks like a
+  Mycenaean office with a chief scribe, Haghia Triada does not (officetest).
+- Seals: HT seals tie to their nodule marks more than Thebes seals do (sealcontrol); at HT one seal carries several
+  writing hands, at Thebes the sealer normally wrote the nodule (scribeseal, Thebes edition 1990); SigLA drawings
+  back the published HT hands (siglahands, p 0.0001).
+- Negative structure results: no site-to-site text ties, no distance decay, production does not predict recorded
+  goods, polities not recoverable even on Linear B (sitechannels, distancedecay, sitegoods, N3).
+- Tests of published claims: *34 early at Knossos holds (sign34), otherwise no fading of Minoan habits (knossostime);
+  SA-RA2/TE exclusion beyond chance but scribe-confounded (sarate); Pope's 'scribes sealed' fails at HT (scribeseal).
+Method: combination beats every single channel on Linear B (0.41 vs 0.33, p 0.01); on Linear A not significant
+(0.75 vs 0.50, 19 anchors). Test beds: Knossos/Pylos for language, Thebes Wu for seals, Cypriot for spelling.
+Open owner decisions: paper headline and edits (after priors review), length cuts, Schoep via ILL, git push.
 Lessons that shape the design (each cost us a wrong turn):
 1. **A score can be gamed.** On Linear B, kinds found by search beat the true kinds on usage-based scores, even on
    held-out documents (step 10). No factor enters the objective until the true Linear B reading is its optimum.
