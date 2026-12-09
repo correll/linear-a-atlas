@@ -18,6 +18,7 @@ sl = S["HT_seal_vs_mark_family"]; rows.append(("HT nodules: seal vs mark family;
 mh = S["words_by_3plus_hands"]; rows.append(("Words written by 3+ hands", str(mh["HT"]["n"]), f"KN {m(mh['KN'])}; PY {m(mh['PY'])}"))
 ch = S["generalist_hands"]; rows.append(("HT hands with 3+ tablets: goods diversity (median)", r(ch["HT"]["median"]), f"KN {m(ch['KN']['median'])}; PY {m(ch['PY']['median'])}; PY Room 8 {m(ch['PY Room 8']['median'])}"))
 st = S["HT_kappa_stability"]; rows.append(("HT kappa, leave one hand out / 80\\% subsamples", f"{r(min(st['leave_one_hand_out'].values()))}--{r(max(st['leave_one_hand_out'].values()))} / {r(st['subsample80_5_95'][0])}--{r(st['subsample80_5_95'][1])}", "--"))
+li = S["lists_mixing_goods"]; rows.append(("Lists of 3+ entries: goods classes per list", r(li["HT"]["mean_classes"]), f"Linear B matched by entries {m(li['LB_matched_by_entries']['mean_classes'])}"))
 out = ["\\begin{tabular}{p{5.2cm}p{2.0cm}p{8.2cm}}", "\\toprule", "Test & Minoan & Mycenaean, matched (mean, 5--95\\%) \\\\", "\\midrule"]
 out += [f"{a} & {b} & {c} \\\\" for a, b, c in rows] + ["\\bottomrule", "\\end{tabular}"]
 open(os.path.join(H, "table_spec.tex"), "w").write("\n".join(out).replace("_", "\\_").replace("\\\\_", "\\_")); print(len(rows), "rows")
