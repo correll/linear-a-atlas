@@ -31,7 +31,8 @@ if __name__ == "__main__":
     NUMC = json.load(open(ROOT + "/data/numeral_check.json")); E = entries(); O = json.load(open(ROOT + "/data/objects.json")); out = {}; C = collections.Counter()
     for o in O:
         base = re.sub(r"(?<=\d)[a-z]$", "", o["id"]); base = re.sub(r"[a-z]$", "", base) if base not in E else base
-        k = next((x for x in (o["id"], base) if x in E), None)
+        nk = lambda i: re.sub(r"[<>?.]|\(\?\)", "", i); EK = {nk(x): x for x in E}
+        k = next((x for x in (o["id"], base) if x in E), None) or EK.get(nk(o["id"])) or EK.get(nk(base))
         if not k: C["not in edition"] += 1; continue
         f, yw, yn = facts(E[k]); C["matched"] += 1
         ours = {norm_w(w) for w in (o.get("words") or "").split() if "-" in w and "[" not in w and "?" not in w}
