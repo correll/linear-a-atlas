@@ -265,3 +265,6 @@
 - 07:28Z: specialisation also holds on page-like tablets (HT 0.09 vs Linear B pages 0.55) and with Linear B restricted
   to HT's seven commodity classes (0.06 vs 0.77/0.60); seal vs mark family 0.77 against shuffled seals 0.00 (p 0.002).
   Marks as logograms on tablets show no clear goods mapping (KU with grain only) — not pursued.
+- 07:48Z: answerability per archive: grammar 0.85 (KN) / 1.0 (PY), classes 1.0 / 0.6 at 1x. Kind mix of the keys is
+  alike (persons 69% / 65%); Pylos draws hold fewer labelled words (~135 vs ~160). Caveat recorded: Linear A's
+  word classes rest on 19 literature-free anchors plus Linear B tables (LOO p 0.37 on Linear A alone).
