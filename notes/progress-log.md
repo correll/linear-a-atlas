@@ -224,3 +224,5 @@
   DA-MA-TE (Kythera ladle) and I-DA-MA-TE (Arkhalkhori axe), A-TA-NA-TE, A-RO-TE. The -MA-TE pair has been read as
   containing a word for 'mother' (Owens and others; compare Linear B ma-te-re 'to the Mother' on PY Fr), so part of
   the lean may be one word, not an ending. A test that separates the two: -TE words that are not -MA-TE, in slot 2.
+  Run: without the -MA-TE words and A-DI-KI-TE(-TE), the -TE lean weakens to 0.33 vs 0.21 (40 types, p 0.057). So
+  much of it is carried by a few names (Dikte, the -MA-TE pair); the rest is suggestive only. Status: weak lead.
