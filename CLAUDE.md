@@ -267,7 +267,10 @@ about 1. The ledger shows which words can be settled at all and what evidence wo
       still to do: Near Eastern accounts, archaeology of goods per site, concept-level glosses.) Build W per genre (accounts, offering texts, inscribed
       vessels and jewellery) from Linear B, Ugaritic/Akkadian accounts and votive texts, and Aegean archaeology:
       concept, kind, expected rank and share of tokens, typical slot, typical quantity. Test the prior on Linear
-      B with half the gold held out. Emotions and abstractions enter only with their measured (near-zero) rate.
+      B with half the gold held out (9 Dec, `co/concept_prior_heldout.py` → `data/concept_prior_heldout.json`: fit P(field | frequency band) on half of 583
+      Linear B farm-goods documents, score the other half, 1,000 splits: +0.054 bits per key word (5–95%: −0.04 to +0.14), most-likely-field
+      accuracy 23.8% vs 22.4% for the base rate; gain in 83% of splits. Frequency alone barely tells the field: the concept prior stays a
+      share-of-tokens description, not a per-word factor in the evidence store). Emotions and abstractions enter only with their measured (near-zero) rate.
 - [~] **P3 Language priors as hypotheses.** (8 Dec, `co/language_test.py`: meaning-constrained matching finds Greek in
       Linear B, 24 fitting matches vs 10.6 shuffled, p 0.0001, with a New Testament lexicon; power 36% / 74% / 97% at
       20 / 40 / 80 terms. Linear A vs Greek: 1 vs 1.3. Step 23, `co/language_hyp.py`: lexicons in `~/Downloads/linear-a-lexicons/` (fetch through the

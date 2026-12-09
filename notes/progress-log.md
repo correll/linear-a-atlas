@@ -407,3 +407,5 @@
 - 21:35Z Owner (16:29 local): we don't cite preprints - recorded in CLAUDE.md. Schoep's 1996 Leuven thesis is not online in open form: catalogues call it unpublished; CRL lists an online copy for member libraries only (record 95955090-0d2a-55de-bc9c-5d5b8c46c3a6, refused our browser).
 
 - 21:45Z Owner (16:37 local): rewrite the big picture in CLAUDE.md, then continue P2-P6. CLAUDE.md: 'Where we stand' rewritten for 9 Dec (priors first; language results all published or null; administrative contrast as candidate headline); North-star checklist updated (N2, N3 done/against; N4 parked; N5 one more try via seals; N6 headline candidates); outcome added to the 'main result' section; three owner entries re-dated to the night of 8 Dec.
+
+- 22:00Z P2 gate run: concept prior held out on Linear B (`co/concept_prior_heldout.py`, 1,000 half-splits of 583 farm-goods documents). Frequency band predicts a key word's semantic field only slightly better than the base rate: +0.054 bits per word (5-95%: -0.04 to +0.14), accuracy 23.8% vs 22.4%. Not admitted to the evidence store as a per-word factor.
