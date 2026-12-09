@@ -113,6 +113,8 @@ if __name__ == "__main__":
             notes.append(dict(text="Not cross-checked: no entry or commentary found for this object in Younger's edition (the copy read) or in SigLA. Our reading rests on our corpus alone.", finding=None))
         if ek not in EDN and re.sub(r"[rv]$", "", d.id) in EDN: ek = re.sub(r"[rv]$", "", d.id)
         if ek in EDN: notes.append(dict(text="Younger's commentary (summarised): " + EDN[ek], finding=None))
+        if O.get(d.id, {}).get("reading_corrections"):
+            notes.append(dict(text="Our transliteration was corrected: " + "; ".join(O[d.id]["reading_corrections"]) + " (analysis/co/corpus_corrections.py).", finding=None))
         if d.id in NUMC:
             nc = NUMC[d.id]; notes.append(dict(text=f"Numbers: the transliteration has {nc['reading_only'] or 'nothing'} where the sign string has {nc['glyphs_only'] or 'nothing'}; one of the two fields of our corpus is wrong." + ((" Younger's edition has " + str(ed["numbers_edition"]["glyph_values_in_edition"]) + ", as the sign string: the transliteration is wrong.") if ed and ed.get("numbers_edition", {}).get("glyph_values_in_edition") and not ed["numbers_edition"]["reading_values_in_edition"] else ""), finding=None))
         a = re.sub(r"[a-e]$", "", d.id.split("+")[0]); words = [t for t in T if t.kind.value == "word" and "-" in t.text]

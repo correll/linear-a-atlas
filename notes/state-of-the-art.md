@@ -61,7 +61,7 @@ inscribed on handle and head, probably cultic.
 | Place names, -TI, JA- | Place names in the literature layer. JA- in the formula is in data/formula_slots.json. A -TI 'from' test against our corpus is still to do. |
 | MA+RU wool, NI figs | MA+RU is shared across 3 sites; KI-KI-NA (HT 88) disputed between our 'name' label and the fig word. |
 | VSO formula | Our formula slots follow the same order; no independent syntax test beyond the formula. |
-| HT 28 reconstruction | Our corpus reproduces grain 30, figs 10, wine 16¼ and VIR+KA wine 6; oil comes to about 27 with all oil ligatures counted, against her 25. The five women's names are now in the literature layer (proposed). |
+| HT 28 reconstruction | Our corpus reproduces grain 30, figs 10, wine 16¼ and VIR+KA wine 6. Oil first came to about 27½, because our transliteration rendered the unidentified sign *304 as 'olive oil'; corrected (analysis/co/corpus_corrections.py, 17 objects), oil is 25½ plus a small fraction, matching her 25. The five women's names are now in the literature layer (proposed). |
 | Isolate, agglutinative | Consistent with our affix inventory and the failure of our language-family scans; we have no independent test of 'isolate'. |
 | New ivory object, Knossos 2025 | Not in our corpus yet. |
 

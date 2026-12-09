@@ -43,6 +43,8 @@ for o in json.load(open(f"{W}/out/objects.json")):
     sch = [x for x in Y.get(o["id"], {}).get("scholars", []) if x not in NOT_NAMES]
     if sch: r["discussed_by"] = sch
     objs.append(r)
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "co"))
+from corpus_corrections import apply as _fix_readings; _fix_readings(objs)   # see analysis/co/corpus_corrections.py
 json.dump(objs, open(f"{OUT}/objects.json", "w"), ensure_ascii=False, separators=(",", ":"))
 copy = ["object_links", "sites", "links", "coastline", "words", "clusters", "word_context", "toponym_hits", "toponym_summary",
         "locality", "seal_marks", "seal_tests", "seal_practice", "seal_practice_test", "ht_roundels", "deposit_tests", "linb_control",
