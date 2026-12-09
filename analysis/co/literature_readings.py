@@ -44,6 +44,9 @@ CURATED = [
  ("I-TA-JA", "a female personal name (also Linear B i-ta-ja)", "person", "proposed", S24E + "; Davis 2026"),
  ("PU-RA₂", "a female personal name", "person", "proposed", S24E),
  ("WI-DI-NA", "a female personal name", "person", "proposed", S24E),
+ ("DU-PU₂-RE", "a title, 'master, lord' (in JA-DI-KI-TE-TE-DU-PU₂-RE, 'lord of Dikte')", "religious", "proposed", "Younger (online edition)"),
+ ("A-TU-RI-SI-TI", "'from Tylissos' (TU-RI-SA with the suffix -TI 'from, of')", "place", "proposed", "Valério 2007; Younger; Salgarella 2024"),
+ ("DA-KU-SE-NE-TI", "'from DA-KU-SE-NE' (suffix -TI)", "place", "proposed", "Younger (online edition)"),
  ("A-RI-NI-TA", "a word shared by Haghia Triada and Zakros", "person", "proposed", "Davis 2026"),
 ]
 if __name__ == "__main__":
