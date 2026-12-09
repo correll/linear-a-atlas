@@ -20,7 +20,7 @@ Y = {
  "HT15": "DU-*123-A is squeezed in as an afterthought and was probably meant to precede U-*34-SI GRA (Schoep). Large numbers and a deficit (400 owed out of 1254 expected) suggest incoming goods; the amounts are roughly multiples of 57, which Schoep takes as a sign of a tax system.",
  "HT22": "The tablet looks deliberately cut down; the signs are neatly written.",
  "HT23": "None of its five words occurs elsewhere; the contrast between fractional amounts and whole numbers (10s, 17) is striking.",
- "HT24": "Found on a threshold with 45 noduli; since the wool here exceeds 36½ units, the noduli may record its units (Schoep). KU-PA₃-RI-JA looks like an adjective from the place name KU-PA-RI.",
+ "HT24": "Found on a threshold with 45 noduli; since the wool here exceeds 36½ units, the noduli may record its units (Schoep). KU-PA₃-RI-JA looks like an adjective from the place name KU-PA-RI. Reading difference: Younger reads KI MA+RU and MA+RU ME as wool ligatures (MA+RU), where our corpus has the words KI-MA-RU and MA-RU-ME.",
  "HT25": "Two sections: a.1 to b.2 lists people by name with KU-RO 16 (side a and the top of b); b.2-4 lists groups, perhaps by supervisor or place, with KU-RO 52 for b.2-3. A-RI-NI-TA recurs on ZA 8.",
  "HT26": "*406VAS occurs only here; *188 and the ship *86 are written side by side.",
  "HT27": "KU-RO 335 totalled the original numbers of a.1-6 (now 322 survive), with the three rations added; side b may be a separate section in two paragraphs.",
@@ -125,7 +125,7 @@ Y = {
  "KNZc7": "Signs written upside down inside a cup. GORILA reads ZU in the third group, but the sign looks more like ZA. With KN Zc 6, perhaps deliberately garbled religious phrases.",
  "KNZe16": "A-PI on the door jamb of a tholos tomb; Monti (2008) compares a Hittite and Hurrian word for a pit used for offerings to the dead, which fits the niches and cists of the tomb.",
 
- "KOZa1": "GORILA reads one sign as RE, perhaps because a commodity sign inside an otherwise complete offering formula seemed out of place, and because of the DU-/PU-RE forms on PK Za 8 and 15.",
+ "KOZa1": "GORILA reads one sign as RE, perhaps because a commodity sign inside an otherwise complete offering formula seemed out of place, and because of the DU-/PU-RE forms on PK Za 8 and 15. Younger reads DU-PU₃-RE (our DU-*314-RE); Davis notes that the RE closely resembles the olive sign.",
  "LAZb1": "The second sign group is written a little larger than the first.",
  "MA1": "A clay bar read by rolling it: side a, then b, then c. Side a rightly begins with X; the document resembles a Cretan Hieroglyphic bar.",
  "MA2": "A clay bar read by rolling it from side a to b to c.",
@@ -140,10 +140,10 @@ Y = {
  "PH9": "*412VAS is a jug with a pointed foot; a hole runs through the object from side b to side a.",
  "PH13": "GORILA V lists the signs separately with no hint of how they connect; the double fraction E E recurs only on PH 12.",
  "PH14": "Read right to left; JA is written over an erased JA.",
- "PH(?)31": "Younger restores the lost names to match other Haghia Triada documents and the animal numbers to match the totals; most of the names recur on Haghia Triada tablets.",
+ "PH(?)31": "Younger restores the lost names to match other Haghia Triada documents and the animal numbers to match the totals; most of the names recur on Haghia Triada tablets. Reading difference: Younger reads SI+AU+RE as a ligature (the forerunner of Linear B si-a₂-ro, fattened pigs), where our corpus has a word AU-SI-RE.",
  "PK1": "Younger asks whether the list is in some alphabetical or geographical order (MA-KA-I-TA lying on the border between Zakros and Palaikastro). Fontán-Tejeiro notes parallels among RA-NA-TU-SU, NI-MI TU-SU and TU-SU-PU₂. Line 8 might be MA-DA-TI.",
  "PKZa4": "Younger (at Valério's prompting) reads JA-DI-KI-TE-TE-*307-PU₂-RE: the sixth sign looks like the commodity sign *307 rather than DU, the seventh could be PU₂. JA-NA-KI-TE-TE-KU-PU₂-RE is not impossible.",
- "PKZa12": "The last word JA-PA-QA wraps around the corner: JA at the end of d1, PA below it, QA around the corner on side a.",
+ "PKZa12": "The last word JA-PA-QA wraps around the corner: JA at the end of d1, PA below it, QA around the corner on side a. Younger reads the formula word as U-NA-RU-KA[ ]JA-SI, possibly U-NA-RU-KA-NA-JA-SI; our corpus has U-NA-RU-KA-JA-SI.",
  "PKZa18": "The inscription reads from the inside of the vessel.",
  "PKZb21": "The improved reading is Davis's (Kadmos 47, 2008), who notes KI-TA-N- also on PE Zb 3 and KH 60.",
  "POZg1": "Painted on a wheel-made female figurine of LM IIIA, the latest Linear A inscription known. Read right to left; Younger finds all the signs slightly doubtful. Borgdorff divides it RI-QE-TI A-SA-SA-RA-*325; *325 probably stands for the ending -ME or -MA-NA of the formula word.",
@@ -162,6 +162,7 @@ Y = {
  "ZAWa38": "The seal shows a woman with a goat.",
  "ZAWb37": "The seal shows a griffin looking back.",
  "ZAZb3": "Wine 32 units: about 920 litres with the Linear B unit; the pithos (about 1.7 m high) holds a little over 1000 litres by its profile, so the record fits the jar.",
+ "ZA14": "Younger reads PU-NI-KA-SO where our corpus has PU-NI-KA-*363: our *363 is his SO (also SO-KE-MA-SE on ZA 15).",
 }
 
 # Notes that Younger gives for a whole run of sealings
