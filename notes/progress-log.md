@@ -248,3 +248,8 @@
   specialists were the seal-holders (seal vs mark family 0.76). Figure paper/fig_spec.pdf.
 - Literature-free dictionary re-run (audit/litfree.py): LOO 63% vs 53% majority.
 - notes/paper-v3-outline.md: storyline for the owner (method + answerability; person-centred administration; grammar).
+- 05:45Z: specialisation stabilised (400 reps per kappa, 200 matched draws). HT 0.06 vs KN 0.71, PY 0.54, single
+  offices 0.35/0.47; every HT hand with 3+ tablets a generalist (diversity 0.44-0.78 vs median Mycenaean hand
+  0.07-0.27) — no chief-scribe pattern; leave-one-hand-out 0.05-0.08. Caveat: KH and ZA (2-6 hands) are not
+  distinguishable from one Mycenaean office led by a generalist chief scribe (Pylos Hand 1). Summaries vs primary
+  records: Mycenaean summaries stay departmentalised. v3 draft with Table S1 and checker (16/16).
