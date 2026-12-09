@@ -1,0 +1,17 @@
+[
+ {
+  "id": "grammarrobust",
+  "area": "Language",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Linear A word endings disagree with Greek ones however the signs are chosen, in accounts and formulae alike",
+  "claim": "Stress tests of the positional-propensity result (share of each sign's uses that end a word; data/grammar_matched.json). Against the whole Knossos vocabulary, Linear A gives rho 0.19 over 50 shared signs where Pylos drawn to Linear A's vocabulary gives 0.87 (5-95%: 0.81-0.90). Resampling the signs 10,000 times gives Linear A 95% interval -0.09 to 0.45 and a Pylos-minus-Linear A gap of 0.69 (2.5th percentile 0.40; never at or below zero). The result does not depend on the sign set (signs with 5+ uses in all corpora: 0.14 against 0.86; 10+: 0.21 against 0.90), on any one sign (leave-one-out 0.15-0.26) or on the five commonest signs (removed: 0.15 against 0.86). It holds in accounts (0.30 against 0.85 for Pylos at 590 word types) and in the formulae and other inscribed objects (0.30 against 0.82 at 208 word types; no Pylos draw as low in either). Word beginnings agree with Greek on accounts (0.66 against 0.81) but not in the formulae (0.24 against 0.76), so the formula vocabulary begins its words differently.",
+  "numbers": [
+   {"label": "Word-final rho, Linear A vs Knossos", "observed": "0.19 (95% CI -0.09 to 0.45 over signs)", "control": "Pylos at Linear A's size 0.87 (0.81-0.90); gap 0.69, 2.5th pct 0.40", "kind": "bootstrap (10,000) + matched"},
+   {"label": "Robustness", "observed": "0.14-0.26", "control": "common sign sets, leave one sign out, top 5 removed; Pylos 0.86-0.90", "kind": "sensitivity"},
+   {"label": "By genre (final)", "observed": "accounts 0.30; formulae 0.30", "control": "Pylos matched 0.85 / 0.82; 0% of draws as low", "kind": "matched"},
+   {"label": "By genre (initial)", "observed": "accounts 0.66; formulae 0.24", "control": "Pylos matched 0.81 / 0.76", "kind": "matched"}
+  ],
+  "sources": ["data/grammar_robust.json", "analysis/net/grammar_robust.py", "data/grammar_matched.json"]
+ }
+]

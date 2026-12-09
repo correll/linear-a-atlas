@@ -1,0 +1,134 @@
+{
+ "vocab": {
+  "linear_a": 785,
+  "knossos": 1440
+ },
+ "final": {
+  "signs": 50,
+  "linear_a": 0.194,
+  "pylos": {
+   "mean": 0.865,
+   "p5": 0.812,
+   "p95": 0.902
+  },
+  "bootstrap_linear_a": {
+   "p2_5": -0.086,
+   "p97_5": 0.446
+  },
+  "bootstrap_gap_pylos_minus_linear_a": {
+   "mean": 0.688,
+   "p2_5": 0.402,
+   "share_at_or_below_0": 0.0
+  },
+  "common_5plus": {
+   "signs": 42,
+   "linear_a": 0.144,
+   "pylos_mean": 0.856,
+   "pylos_p5": 0.818
+  },
+  "common_10plus": {
+   "signs": 36,
+   "linear_a": 0.212,
+   "pylos_mean": 0.897,
+   "pylos_p5": 0.869
+  },
+  "leave_one_sign_out": {
+   "min": 0.153,
+   "max": 0.263,
+   "sign_at_max": "MU"
+  },
+  "top5_removed": {
+   "signs": [
+    "A",
+    "JA",
+    "NA",
+    "TA",
+    "I"
+   ],
+   "linear_a": 0.153,
+   "pylos_mean": 0.863
+  }
+ },
+ "initial": {
+  "signs": 50,
+  "linear_a": 0.675,
+  "pylos": {
+   "mean": 0.808,
+   "p5": 0.753,
+   "p95": 0.872
+  },
+  "bootstrap_linear_a": {
+   "p2_5": 0.481,
+   "p97_5": 0.808
+  },
+  "bootstrap_gap_pylos_minus_linear_a": {
+   "mean": 0.132,
+   "p2_5": -0.121,
+   "share_at_or_below_0": 0.1354
+  },
+  "common_5plus": {
+   "signs": 42,
+   "linear_a": 0.708,
+   "pylos_mean": 0.86,
+   "pylos_p5": 0.813
+  },
+  "common_10plus": {
+   "signs": 37,
+   "linear_a": 0.678,
+   "pylos_mean": 0.835,
+   "pylos_p5": 0.789
+  },
+  "leave_one_sign_out": {
+   "min": 0.655,
+   "max": 0.713,
+   "sign_at_max": "JA"
+  },
+  "top5_removed": {
+   "signs": [
+    "A",
+    "JA",
+    "NA",
+    "TA",
+    "I"
+   ],
+   "linear_a": 0.684,
+   "pylos_mean": 0.779
+  }
+ },
+ "genres": {
+  "accounts": {
+   "vocab": 590,
+   "final": {
+    "signs": 47,
+    "linear_a": 0.303,
+    "pylos_mean": 0.853,
+    "pylos_p5": 0.779,
+    "share_pylos_at_or_below": 0.0
+   },
+   "initial": {
+    "signs": 47,
+    "linear_a": 0.661,
+    "pylos_mean": 0.808,
+    "pylos_p5": 0.731,
+    "share_pylos_at_or_below": 0.0
+   }
+  },
+  "formulae and other objects": {
+   "vocab": 208,
+   "final": {
+    "signs": 40,
+    "linear_a": 0.296,
+    "pylos_mean": 0.817,
+    "pylos_p5": 0.745,
+    "share_pylos_at_or_below": 0.0
+   },
+   "initial": {
+    "signs": 40,
+    "linear_a": 0.237,
+    "pylos_mean": 0.762,
+    "pylos_p5": 0.661,
+    "share_pylos_at_or_below": 0.0
+   }
+  }
+ }
+}
