@@ -16,7 +16,7 @@ def counts(V):
     return pre, suf
 
 def bh(rows):
-    rows = sorted(rows, key=lambda r: r["p"]); m = len(rows); q = 1.0
+    rows = sorted(rows, key=lambda r: (r["p"], r.get("sign", ""))); m = len(rows); q = 1.0
     for i in range(m - 1, -1, -1):
         q = min(q, rows[i]["p"] * m / (i + 1)); rows[i]["q"] = round(q, 4)
     return rows

@@ -23,7 +23,7 @@ def pairs(V):
     return c
 def pseudo(V):
     bylen = collections.defaultdict(list)
-    for w in V: bylen[len(w)].append(list(w))
+    for w in sorted(V): bylen[len(w)].append(list(w))
     out = set()
     for L, ws in bylen.items():
         cols = [[w[i] for w in ws] for i in range(L)]

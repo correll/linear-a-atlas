@@ -54,10 +54,10 @@ step quick "persons labeller, threshold 0.3 (~10 s)"                  env THR=0.
 # ---- 4. grammar (Fig. 3, Table S2)
 step quick "prefix/suffix balance, matched (~40 s)"                   env NPSEUDO=100 DRAWS=200 "$PY" analysis/net/affix_matched.py
 step quick "ending entropy, e/o, positional rho, matched (~30 s)"      env DRAWS=200 "$PY" analysis/net/grammar_matched.py
-step slow "affix inventory"                                           "$PY" analysis/affix_inventory.py
+step quick "affix inventory (~45 s)"                                         "$PY" analysis/affix_inventory.py
 step slow "sign position"                                             "$PY" analysis/stats_more.py
 step slow "position entropy"                                          "$PY" analysis/position_entropy.py
-step slow "vowel position"                                            "$PY" analysis/vowel_position.py
+step slow "vowel position (~115 s)"                                       "$PY" analysis/vowel_position.py
 step slow "Cypriot profiles"                                          "$PY" analysis/co/cypriot_profiles.py
 step slow "word-kind factors"                                         "$PY" analysis/co/factors.py
 # ---- robustness reported in the findings (not quoted in the paper)

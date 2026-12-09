@@ -116,7 +116,7 @@ def profile(words):
         for i, x in enumerate(s): c[x][0 if i == 0 else 2 if i == len(s) - 1 else 1] += 1
     return c
 PA, PB = profile(aw), profile(bw)
-shared = [s for s in PA if s in PB and sum(PA[s]) >= 8 and sum(PB[s]) >= 8]
+shared = sorted(s for s in PA if s in PB and sum(PA[s]) >= 8 and sum(PB[s]) >= 8)   # sorted: permutation nulls must not depend on hash order
 ini = lambda P, s: P[s][0] / sum(P[s]); fin = lambda P, s: P[s][2] / sum(P[s])
 res4 = {}
 for lab, f in [("initial", ini), ("final", fin)]:

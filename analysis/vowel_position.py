@@ -24,7 +24,7 @@ def profile(V):
 def stat(p): return (p["penult"] + p["last"]) / 2 - (p["first"] + p["middle"]) / 2 if p["middle"] == p["middle"] else 0
 def test(V, name, n=10000):
     obs = profile(V); o = stat(obs); null = []
-    W = [list(w) for w in V if len(w) >= 3]
+    W = [list(w) for w in sorted(V) if len(w) >= 3]
     for _ in range(n):
         S = set()
         for w in W:
@@ -48,7 +48,7 @@ def ratios(V):
     p = profile(V); return p["last"] / p["first"], p["penult"] / p["first"]
 boot = {}
 for name, V in (("Linear A", vocab("lineara")), ("Linear A (SigLA)", VS), ("Linear B Knossos", vocab("damos", "KN")), ("Linear B Pylos", vocab("damos", "PY"))):
-    W = [w for w in V if len(w) >= 3]; R1, R2 = [], []
+    W = [w for w in sorted(V) if len(w) >= 3]; R1, R2 = [], []
     for _ in range(10000):
         S = [W[rng.randrange(len(W))] for _ in W]
         a, b = ratios(S); R1.append(a); R2.append(b)
