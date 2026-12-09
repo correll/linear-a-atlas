@@ -69,16 +69,16 @@
    },
    "KN": {
     "excess": {
-     "mean": 0.096,
+     "mean": 0.095,
      "p5": 0.016,
      "p95": 0.229
     },
     "ratio": {
-     "mean": 40.805,
-     "p5": 8.808,
+     "mean": 40.718,
+     "p5": 7.835,
      "p95": 104.6
     },
-    "share_at_or_below_minoan": 0.4
+    "share_at_or_below_minoan": 0.405
    },
    "PY": {
     "excess": {
@@ -87,11 +87,11 @@
      "p95": 0.293
     },
     "ratio": {
-     "mean": 14.252,
-     "p5": 4.433,
+     "mean": 14.301,
+     "p5": 4.461,
      "p95": 29.263
     },
-    "share_at_or_below_minoan": 0.205
+    "share_at_or_below_minoan": 0.21
    }
   },
   "goods": {
@@ -267,33 +267,33 @@
      "p95": 0.449
     },
     "ratio": {
-     "mean": 9.284,
-     "p5": 1.213,
-     "p95": 38.784
+     "mean": 9.146,
+     "p5": 1.165,
+     "p95": 38.739
     },
-    "share_at_or_below_minoan": 0.06
+    "share_at_or_below_minoan": 0.065
    },
    "TH": {
     "excess": {
      "mean": 0.09,
      "p5": 0.014,
-     "p95": 0.169
+     "p95": 0.176
     },
     "ratio": {
-     "mean": 15.793,
+     "mean": 15.742,
      "p5": 3.035,
-     "p95": 38.145
+     "p95": 37.248
     },
     "share_at_or_below_minoan": 0.0
    },
    "PY Room 8": {
     "excess": {
      "mean": 0.113,
-     "p5": 0.001,
-     "p95": 0.34
+     "p5": 0.002,
+     "p95": 0.338
     },
     "ratio": {
-     "mean": 12.247,
+     "mean": 12.274,
      "p5": 1.116,
      "p95": 37.263
     },
@@ -530,7 +530,7 @@
      "p95": 0.27
     },
     "ratio": {
-     "mean": 5.992,
+     "mean": 5.93,
      "p5": 0.0,
      "p95": 15.17
     },
@@ -538,29 +538,29 @@
    },
    "TH": {
     "excess": {
-     "mean": 0.041,
+     "mean": 0.042,
      "p5": 0.0,
-     "p95": 0.23
+     "p95": 0.25
     },
     "ratio": {
-     "mean": 5.533,
+     "mean": 5.175,
      "p5": 0.0,
-     "p95": 12.73
+     "p95": 11.259
     },
     "share_at_or_below_minoan": 0.785
    },
    "PY Room 8": {
     "excess": {
-     "mean": 0.058,
-     "p5": -0.013,
-     "p95": 0.257
+     "mean": 0.057,
+     "p5": -0.011,
+     "p95": 0.252
     },
     "ratio": {
-     "mean": 6.42,
+     "mean": 6.334,
      "p5": 0.0,
      "p95": 13.143
     },
-    "share_at_or_below_minoan": 0.505
+    "share_at_or_below_minoan": 0.5
    },
    "KN I3": {
     "excess": {
@@ -834,6 +834,88 @@
    "p5": 0.397,
    "p95": 0.829,
    "share_at_or_below_minoan": 0.0
+  }
+ },
+ "words_by_3plus_hands": {
+  "HT": {
+   "n": 11,
+   "words": {
+    "KU-RO": 12,
+    "SA-RA\u2082": 9,
+    "KI-RO": 6,
+    "A-DU": 5,
+    "KA-PA": 4,
+    "KU-PA\u2083-NU": 3,
+    "TE-TU": 3,
+    "JE-DI": 3,
+    "DA-SI-*118": 3,
+    "MA-DI": 3,
+    "QA-QA-RU": 3
+   }
+  },
+  "KN": {
+   "mean": 0.7,
+   "p5": 0.0,
+   "p95": 3.0,
+   "share_at_or_above_minoan": 0.0,
+   "commonest": [
+    [
+     "to-so",
+     35
+    ],
+    [
+     "ko-wo",
+     32
+    ],
+    [
+     "ko-wa",
+     23
+    ],
+    [
+     "o-pe-ro",
+     6
+    ],
+    [
+     "ku-ta-to",
+     5
+    ],
+    [
+     "ku-pi-ri-jo",
+     5
+    ]
+   ]
+  },
+  "PY": {
+   "mean": 4.085,
+   "p5": 1.0,
+   "p95": 8.0,
+   "share_at_or_above_minoan": 0.015,
+   "commonest": [
+    [
+     "pa-ro",
+     173
+    ],
+    [
+     "ko-wo",
+     120
+    ],
+    [
+     "pu-ro",
+     95
+    ],
+    [
+     "o-pe-ro",
+     93
+    ],
+    [
+     "to-so-de",
+     58
+    ],
+    [
+     "we-da-ne-wo",
+     44
+    ]
+   ]
   }
  }
 }

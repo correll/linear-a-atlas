@@ -248,3 +248,17 @@ for lb in ("KN", "PY"):
     rr[lb] = dict(summarise(vals), share_at_or_below_minoan=round(float(np.mean(np.array(vals) <= rk)), 4))
 res["raw_logograms_HT"] = rr; print("raw", rr)
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# words written by 3+ hands: Haghia Triada vs Linear B matched to its hand profile
+def multi(T, k=3):
+    H = collections.defaultdict(set)
+    for h, ws, _ in T:
+        for w in ws: H[w].add(h)
+    return sorted([w for w in H if len(H[w]) >= k], key=lambda w: -len(H[w])), {w: len(H[w]) for w in H}
+ws, Hn = multi(LA["HT"]); mh = dict(HT=dict(n=len(ws), words={w: Hn[w] for w in ws}))
+for lb in ("KN", "PY"):
+    vals = []; ex = collections.Counter()
+    for _ in range(200):
+        m, _ = multi(matched(LB[lb], profile(LA["HT"]))); vals.append(len(m)); ex.update(m)
+    mh[lb] = dict(summarise(vals), share_at_or_above_minoan=round(float(np.mean(np.array(vals) >= len(ws))), 4), commonest=ex.most_common(6))
+res["words_by_3plus_hands"] = mh; print("multihand", mh)
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
