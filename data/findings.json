@@ -4392,5 +4392,40 @@
    "data/people_or_goods.json",
    "analysis/net/people_or_goods.py"
   ]
+ },
+ {
+  "id": "candidatelanguage",
+  "area": "Language",
+  "status": "open",
+  "added": "2026-12-09",
+  "title": "Which known language has words shaped like Linear A's? None passes as the same language; respelled Hebrew comes nearest, Greek and the agglutinative suffixing languages are far",
+  "claim": "Priors: Duhoux (1978) and Davis (2026, ch. 2) argue from prefixes plus suffixes that Minoan is agglutinative and probably neither Indo-European nor Afroasiatic, with Hattic the only regional language of that type (no usable corpus); proposed relatives include Semitic (Gordon, Best), Luwian (Palmer, Brown), Etruscan (Facchetti), Hurrian (Monti) and Indo-European (Witczak); Eteocretan, the likeliest descendant, has too few words for this method. New test: texts of other languages were written the way Linear B writes Greek (analysis/net/lbspell.py) and compared with Linear A on word-shape signatures (ending entropy, e/o placement, vowel-initial share, length, vowel shares, prefix/suffix balance), all at Linear A's 785 word types (10,000 draws; affix balance 200). Pipeline check: the Iliad respelled lands next to Linear B Pylos (distance 5.7, structural 4.2), as far from Pylos as Knossos is (6.0, 4.2), and far from Linear A (22.2, 12.0). Among 15 running-text corpora, Hebrew with its clitics split off is nearest to Linear A in 93% of paired draws (100% on the four vowel-free measures; structural distance 0.7, inside the Knossos-Pylos same-language distance of 4.2), then Akkadian 3.8, Hebrew as written 4.2, Latin 4.3 and Indonesian 4.5; Tamil (7.1) is about as far as Linear B (7.4), and Greek, Hittite, Turkish, Finnish, Hungarian, Georgian, Basque and Arabic lie further, at 7.9-16.4. On all measures together no corpus comes within the same-language distance (nearest 8.3 against 6.0). So the screen excludes Greek and the suffixing agglutinative languages, it does not single out a relative: four structural numbers admit Latin and Indonesian too, Hebrew's closeness depends on how its words are cut, and vowel shares mostly reflect how each script writes vowels (cuneiform and Semitic transliterations hardly write o, like Linear A). A root-and-pattern test of Davis's Afroasiatic diagnostic (analysis/net/root_pattern.py) failed its own known-answer check: Semitic controls did not separate from Tamil or Hittite.",
+  "numbers": [
+   {
+    "label": "Pipeline check: Iliad respelled vs Linear B",
+    "observed": "to Pylos 5.7 (structural 4.2), to Knossos 10.8",
+    "control": "Knossos to Pylos 6.0 (4.2); Iliad to Linear A 22.2 (12.0)",
+    "kind": "matched resampling (10,000)"
+   },
+   {
+    "label": "Nearest running-text corpus to Linear A",
+    "observed": "Hebrew, clitics split: 93% of draws (vowel-free 100%); distance 8.3 (structural 0.7)",
+    "control": "Akkadian 9.6 (3.8); Hebrew as written 10.2 (4.2); Latin 13.9 (4.3); Linear B Knossos 16.7 (7.4)",
+    "kind": "matched resampling (10,000)"
+   },
+   {
+    "label": "Linear A word shape",
+    "observed": "ending entropy -0.01, vowel-initial 0.24, 3.04 signs, prefix/suffix balance 1.01",
+    "control": "Hebrew split -0.04 to 0.14, 0.19-0.24, 2.95-3.04, 0.75-1.42; Knossos -1.08 to -0.93, 0.27-0.31, 3.41-3.48, 0.30-0.64 (5-95%)",
+    "kind": "matched resampling (10,000; balance 200)"
+   }
+  ],
+  "sources": [
+   "data/candidate_language.json",
+   "analysis/net/candidate_language.py",
+   "analysis/net/candidate_corpora.py",
+   "analysis/net/lbspell.py",
+   "analysis/net/root_pattern.py"
+  ]
  }
 ]

@@ -1,0 +1,2799 @@
+{
+ "draws": 10000,
+ "balance_draws": 200,
+ "shuffles": 20,
+ "tiers": {
+  "m=100": {
+   "scale_sd": {
+    "ending_entropy": 0.1717,
+    "eo_last_first": 0.2365,
+    "vowel_initial": 0.0441,
+    "length": 0.0957,
+    "share_a": 0.0234,
+    "share_e": 0.0234,
+    "share_i": 0.0188,
+    "share_o": 0.0228,
+    "share_u": 0.0135,
+    "affix_balance": 0.4339
+   },
+   "corpora": {
+    "Linear A": {
+     "kind": "target",
+     "word_types": 785,
+     "ending_entropy": {
+      "mean": -0.237,
+      "p5": -0.541,
+      "p95": 0.063
+     },
+     "eo_last_first": {
+      "mean": 3.613,
+      "p5": 1.7,
+      "p95": 7.0
+     },
+     "vowel_initial": {
+      "mean": 0.236,
+      "p5": 0.17,
+      "p95": 0.3
+     },
+     "length": {
+      "mean": 3.04,
+      "p5": 2.87,
+      "p95": 3.23
+     },
+     "share_a": {
+      "mean": 0.399,
+      "p5": 0.356,
+      "p95": 0.442
+     },
+     "share_e": {
+      "mean": 0.146,
+      "p5": 0.116,
+      "p95": 0.178
+     },
+     "share_i": {
+      "mean": 0.254,
+      "p5": 0.215,
+      "p95": 0.293
+     },
+     "share_o": {
+      "mean": 0.032,
+      "p5": 0.016,
+      "p95": 0.05
+     },
+     "share_u": {
+      "mean": 0.17,
+      "p5": 0.137,
+      "p95": 0.204
+     },
+     "affix_balance": {
+      "mean": 0.951,
+      "p5": 0.0,
+      "p95": 2.594
+     },
+     "distance_to": {
+      "Linear A": 0.0,
+      "Linear B KN": 17.28,
+      "Linear B PY": 21.2
+     },
+     "distance_structural": {
+      "Linear A": 0.0,
+      "Linear B KN": 6.61,
+      "Linear B PY": 9.65
+     }
+    },
+    "Linear B KN": {
+     "kind": "known answer",
+     "word_types": 1440,
+     "ending_entropy": {
+      "mean": -1.054,
+      "p5": -1.353,
+      "p95": -0.755
+     },
+     "eo_last_first": {
+      "mean": 1.806,
+      "p5": 1.371,
+      "p95": 2.364
+     },
+     "vowel_initial": {
+      "mean": 0.291,
+      "p5": 0.22,
+      "p95": 0.36
+     },
+     "length": {
+      "mean": 3.444,
+      "p5": 3.3,
+      "p95": 3.59
+     },
+     "share_a": {
+      "mean": 0.294,
+      "p5": 0.255,
+      "p95": 0.333
+     },
+     "share_e": {
+      "mean": 0.188,
+      "p5": 0.151,
+      "p95": 0.225
+     },
+     "share_i": {
+      "mean": 0.163,
+      "p5": 0.131,
+      "p95": 0.196
+     },
+     "share_o": {
+      "mean": 0.271,
+      "p5": 0.235,
+      "p95": 0.307
+     },
+     "share_u": {
+      "mean": 0.084,
+      "p5": 0.061,
+      "p95": 0.108
+     },
+     "affix_balance": {
+      "mean": 0.385,
+      "p5": 0.0,
+      "p95": 1.855
+     },
+     "distance_to": {
+      "Linear A": 17.28,
+      "Linear B KN": 0.0,
+      "Linear B PY": 6.01
+     },
+     "distance_structural": {
+      "Linear A": 6.61,
+      "Linear B KN": 0.0,
+      "Linear B PY": 4.19
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0015
+    },
+    "Linear B PY": {
+     "kind": "known answer",
+     "word_types": 1817,
+     "ending_entropy": {
+      "mean": -0.954,
+      "p5": -1.219,
+      "p95": -0.687
+     },
+     "eo_last_first": {
+      "mean": 1.333,
+      "p5": 1.078,
+      "p95": 1.641
+     },
+     "vowel_initial": {
+      "mean": 0.325,
+      "p5": 0.25,
+      "p95": 0.4
+     },
+     "length": {
+      "mean": 3.832,
+      "p5": 3.66,
+      "p95": 4.0
+     },
+     "share_a": {
+      "mean": 0.25,
+      "p5": 0.212,
+      "p95": 0.288
+     },
+     "share_e": {
+      "mean": 0.258,
+      "p5": 0.219,
+      "p95": 0.299
+     },
+     "share_i": {
+      "mean": 0.146,
+      "p5": 0.117,
+      "p95": 0.176
+     },
+     "share_o": {
+      "mean": 0.275,
+      "p5": 0.236,
+      "p95": 0.314
+     },
+     "share_u": {
+      "mean": 0.071,
+      "p5": 0.05,
+      "p95": 0.092
+     },
+     "affix_balance": {
+      "mean": 0.201,
+      "p5": 0.0,
+      "p95": 1.0
+     },
+     "distance_to": {
+      "Linear A": 21.2,
+      "Linear B KN": 6.01,
+      "Linear B PY": 0.0
+     },
+     "distance_structural": {
+      "Linear A": 9.65,
+      "Linear B KN": 4.19,
+      "Linear B PY": 0.0
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Greek (Iliad), respelled": {
+     "kind": "running text, pipeline check",
+     "word_types": 12449,
+     "ending_entropy": {
+      "mean": -0.675,
+      "p5": -0.92,
+      "p95": -0.44
+     },
+     "eo_last_first": {
+      "mean": 1.146,
+      "p5": 0.918,
+      "p95": 1.415
+     },
+     "vowel_initial": {
+      "mean": 0.45,
+      "p5": 0.37,
+      "p95": 0.53
+     },
+     "length": {
+      "mean": 4.045,
+      "p5": 3.86,
+      "p95": 4.23
+     },
+     "share_a": {
+      "mean": 0.226,
+      "p5": 0.191,
+      "p95": 0.262
+     },
+     "share_e": {
+      "mean": 0.323,
+      "p5": 0.284,
+      "p95": 0.364
+     },
+     "share_i": {
+      "mean": 0.121,
+      "p5": 0.096,
+      "p95": 0.147
+     },
+     "share_o": {
+      "mean": 0.241,
+      "p5": 0.206,
+      "p95": 0.278
+     },
+     "share_u": {
+      "mean": 0.089,
+      "p5": 0.066,
+      "p95": 0.112
+     },
+     "affix_balance": {
+      "mean": 0.223,
+      "p5": 0.0,
+      "p95": 1.0
+     },
+     "distance_to": {
+      "Linear A": 23.11,
+      "Linear B KN": 10.69,
+      "Linear B PY": 5.54
+     },
+     "distance_structural": {
+      "Linear A": 11.96,
+      "Linear B KN": 7.58,
+      "Linear B PY": 3.95
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Hebrew (5 books), respelled": {
+     "kind": "running text",
+     "word_types": 10887,
+     "ending_entropy": {
+      "mean": -0.201,
+      "p5": -0.481,
+      "p95": 0.069
+     },
+     "eo_last_first": {
+      "mean": 1.894,
+      "p5": 1.143,
+      "p95": 3.0
+     },
+     "vowel_initial": {
+      "mean": 0.17,
+      "p5": 0.11,
+      "p95": 0.24
+     },
+     "length": {
+      "mean": 3.412,
+      "p5": 3.26,
+      "p95": 3.57
+     },
+     "share_a": {
+      "mean": 0.414,
+      "p5": 0.367,
+      "p95": 0.461
+     },
+     "share_e": {
+      "mean": 0.176,
+      "p5": 0.137,
+      "p95": 0.217
+     },
+     "share_i": {
+      "mean": 0.203,
+      "p5": 0.164,
+      "p95": 0.242
+     },
+     "share_o": {
+      "mean": 0.118,
+      "p5": 0.085,
+      "p95": 0.152
+     },
+     "share_u": {
+      "mean": 0.089,
+      "p5": 0.06,
+      "p95": 0.12
+     },
+     "affix_balance": {
+      "mean": 0.416,
+      "p5": 0.0,
+      "p95": 1.815
+     },
+     "distance_to": {
+      "Linear A": 11.44,
+      "Linear B KN": 10.43,
+      "Linear B PY": 13.29
+     },
+     "distance_structural": {
+      "Linear A": 4.35,
+      "Linear B KN": 5.68,
+      "Linear B PY": 7.15
+     },
+     "nearest_share": 0.0689,
+     "nearest_share_structural": 0.0362
+    },
+    "Hebrew, prefixes and suffixes split off": {
+     "kind": "running text, word-division control",
+     "word_types": 5812,
+     "ending_entropy": {
+      "mean": -0.087,
+      "p5": -0.392,
+      "p95": 0.222
+     },
+     "eo_last_first": {
+      "mean": 1.707,
+      "p5": 1.0,
+      "p95": 2.7
+     },
+     "vowel_initial": {
+      "mean": 0.214,
+      "p5": 0.15,
+      "p95": 0.28
+     },
+     "length": {
+      "mean": 2.997,
+      "p5": 2.87,
+      "p95": 3.12
+     },
+     "share_a": {
+      "mean": 0.376,
+      "p5": 0.329,
+      "p95": 0.424
+     },
+     "share_e": {
+      "mean": 0.167,
+      "p5": 0.128,
+      "p95": 0.207
+     },
+     "share_i": {
+      "mean": 0.227,
+      "p5": 0.186,
+      "p95": 0.27
+     },
+     "share_o": {
+      "mean": 0.114,
+      "p5": 0.081,
+      "p95": 0.148
+     },
+     "share_u": {
+      "mean": 0.116,
+      "p5": 0.081,
+      "p95": 0.152
+     },
+     "affix_balance": {
+      "mean": 0.636,
+      "p5": 0.0,
+      "p95": 2.178
+     },
+     "distance_to": {
+      "Linear A": 9.97,
+      "Linear B KN": 11.62,
+      "Linear B PY": 15.34
+     },
+     "distance_structural": {
+      "Linear A": 1.32,
+      "Linear B KN": 7.54,
+      "Linear B PY": 10.44
+     },
+     "nearest_share": 0.3037,
+     "nearest_share_structural": 0.4533
+    },
+    "Akkadian (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 2067,
+     "ending_entropy": {
+      "mean": -0.397,
+      "p5": -0.69,
+      "p95": -0.102
+     },
+     "eo_last_first": {
+      "mean": 1.89,
+      "p5": 0.769,
+      "p95": 3.75
+     },
+     "vowel_initial": {
+      "mean": 0.376,
+      "p5": 0.3,
+      "p95": 0.45
+     },
+     "length": {
+      "mean": 3.12,
+      "p5": 2.98,
+      "p95": 3.27
+     },
+     "share_a": {
+      "mean": 0.363,
+      "p5": 0.318,
+      "p95": 0.409
+     },
+     "share_e": {
+      "mean": 0.112,
+      "p5": 0.082,
+      "p95": 0.145
+     },
+     "share_i": {
+      "mean": 0.277,
+      "p5": 0.236,
+      "p95": 0.319
+     },
+     "share_o": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "share_u": {
+      "mean": 0.247,
+      "p5": 0.207,
+      "p95": 0.289
+     },
+     "affix_balance": {
+      "mean": 0.839,
+      "p5": 0.0,
+      "p95": 3.062
+     },
+     "distance_to": {
+      "Linear A": 10.28,
+      "Linear B KN": 19.34,
+      "Linear B PY": 22.39
+     },
+     "distance_structural": {
+      "Linear A": 3.44,
+      "Linear B KN": 5.56,
+      "Linear B PY": 8.33
+     },
+     "nearest_share": 0.1742,
+     "nearest_share_structural": 0.0601
+    },
+    "Arabic (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 5270,
+     "ending_entropy": {
+      "mean": -0.295,
+      "p5": -0.58,
+      "p95": -0.02
+     },
+     "eo_last_first": {
+      "mean": 0.016,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "vowel_initial": {
+      "mean": 0.498,
+      "p5": 0.42,
+      "p95": 0.58
+     },
+     "length": {
+      "mean": 4.021,
+      "p5": 3.84,
+      "p95": 4.21
+     },
+     "share_a": {
+      "mean": 0.553,
+      "p5": 0.519,
+      "p95": 0.588
+     },
+     "share_e": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "share_i": {
+      "mean": 0.297,
+      "p5": 0.261,
+      "p95": 0.332
+     },
+     "share_o": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.005
+     },
+     "share_u": {
+      "mean": 0.149,
+      "p5": 0.12,
+      "p95": 0.18
+     },
+     "affix_balance": {
+      "mean": 0.635,
+      "p5": 0.0,
+      "p95": 2.42
+     },
+     "distance_to": {
+      "Linear A": 21.55,
+      "Linear B KN": 23.17,
+      "Linear B PY": 24.46
+     },
+     "distance_structural": {
+      "Linear A": 11.87,
+      "Linear B KN": 8.84,
+      "Linear B PY": 5.91
+     },
+     "nearest_share": 0.0047,
+     "nearest_share_structural": 0.0
+    },
+    "Basque (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 13649,
+     "ending_entropy": {
+      "mean": -1.103,
+      "p5": -1.418,
+      "p95": -0.808
+     },
+     "eo_last_first": {
+      "mean": 1.004,
+      "p5": 0.743,
+      "p95": 1.323
+     },
+     "vowel_initial": {
+      "mean": 0.376,
+      "p5": 0.3,
+      "p95": 0.46
+     },
+     "length": {
+      "mean": 4.486,
+      "p5": 4.25,
+      "p95": 4.73
+     },
+     "share_a": {
+      "mean": 0.33,
+      "p5": 0.296,
+      "p95": 0.363
+     },
+     "share_e": {
+      "mean": 0.25,
+      "p5": 0.216,
+      "p95": 0.285
+     },
+     "share_i": {
+      "mean": 0.178,
+      "p5": 0.147,
+      "p95": 0.209
+     },
+     "share_o": {
+      "mean": 0.145,
+      "p5": 0.117,
+      "p95": 0.175
+     },
+     "share_u": {
+      "mean": 0.098,
+      "p5": 0.074,
+      "p95": 0.122
+     },
+     "affix_balance": {
+      "mean": 0.127,
+      "p5": 0.0,
+      "p95": 1.0
+     },
+     "distance_to": {
+      "Linear A": 22.06,
+      "Linear B KN": 13.25,
+      "Linear B PY": 10.08
+     },
+     "distance_structural": {
+      "Linear A": 16.35,
+      "Linear B KN": 11.08,
+      "Linear B PY": 6.98
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Coptic (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 591,
+     "ending_entropy": {
+      "mean": -0.528,
+      "p5": -0.804,
+      "p95": -0.241
+     },
+     "eo_last_first": {
+      "mean": 1.565,
+      "p5": 1.229,
+      "p95": 2.0
+     },
+     "vowel_initial": {
+      "mean": 0.285,
+      "p5": 0.22,
+      "p95": 0.35
+     },
+     "length": {
+      "mean": 3.072,
+      "p5": 2.92,
+      "p95": 3.23
+     },
+     "share_a": {
+      "mean": 0.231,
+      "p5": 0.193,
+      "p95": 0.269
+     },
+     "share_e": {
+      "mean": 0.286,
+      "p5": 0.246,
+      "p95": 0.325
+     },
+     "share_i": {
+      "mean": 0.139,
+      "p5": 0.11,
+      "p95": 0.169
+     },
+     "share_o": {
+      "mean": 0.248,
+      "p5": 0.212,
+      "p95": 0.285
+     },
+     "share_u": {
+      "mean": 0.096,
+      "p5": 0.073,
+      "p95": 0.119
+     },
+     "affix_balance": {
+      "mean": 2.071,
+      "p5": 0.0,
+      "p95": 5.695
+     },
+     "distance_to": {
+      "Linear A": 18.17,
+      "Linear B KN": 8.3,
+      "Linear B PY": 9.83
+     },
+     "distance_structural": {
+      "Linear A": 3.3,
+      "Linear B KN": 6.29,
+      "Linear B PY": 9.42
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.1329
+    },
+    "Finnish (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 6367,
+     "ending_entropy": {
+      "mean": -0.905,
+      "p5": -1.176,
+      "p95": -0.642
+     },
+     "eo_last_first": {
+      "mean": 0.775,
+      "p5": 0.5,
+      "p95": 1.115
+     },
+     "vowel_initial": {
+      "mean": 0.227,
+      "p5": 0.16,
+      "p95": 0.3
+     },
+     "length": {
+      "mean": 4.222,
+      "p5": 3.96,
+      "p95": 4.49
+     },
+     "share_a": {
+      "mean": 0.345,
+      "p5": 0.305,
+      "p95": 0.386
+     },
+     "share_e": {
+      "mean": 0.2,
+      "p5": 0.166,
+      "p95": 0.235
+     },
+     "share_i": {
+      "mean": 0.214,
+      "p5": 0.179,
+      "p95": 0.249
+     },
+     "share_o": {
+      "mean": 0.127,
+      "p5": 0.101,
+      "p95": 0.154
+     },
+     "share_u": {
+      "mean": 0.113,
+      "p5": 0.087,
+      "p95": 0.141
+     },
+     "affix_balance": {
+      "mean": 0.252,
+      "p5": 0.0,
+      "p95": 1.0
+     },
+     "distance_to": {
+      "Linear A": 19.08,
+      "Linear B KN": 12.04,
+      "Linear B PY": 10.72
+     },
+     "distance_structural": {
+      "Linear A": 13.05,
+      "Linear B KN": 8.31,
+      "Linear B PY": 4.66
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Georgian (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 3626,
+     "ending_entropy": {
+      "mean": -1.013,
+      "p5": -1.322,
+      "p95": -0.716
+     },
+     "eo_last_first": {
+      "mean": 0.515,
+      "p5": 0.296,
+      "p95": 0.788
+     },
+     "vowel_initial": {
+      "mean": 0.198,
+      "p5": 0.14,
+      "p95": 0.26
+     },
+     "length": {
+      "mean": 4.528,
+      "p5": 4.269,
+      "p95": 4.79
+     },
+     "share_a": {
+      "mean": 0.298,
+      "p5": 0.259,
+      "p95": 0.336
+     },
+     "share_e": {
+      "mean": 0.24,
+      "p5": 0.205,
+      "p95": 0.275
+     },
+     "share_i": {
+      "mean": 0.255,
+      "p5": 0.221,
+      "p95": 0.29
+     },
+     "share_o": {
+      "mean": 0.134,
+      "p5": 0.105,
+      "p95": 0.165
+     },
+     "share_u": {
+      "mean": 0.073,
+      "p5": 0.053,
+      "p95": 0.094
+     },
+     "affix_balance": {
+      "mean": 0.182,
+      "p5": 0.0,
+      "p95": 1.0
+     },
+     "distance_to": {
+      "Linear A": 23.31,
+      "Linear B KN": 15.11,
+      "Linear B PY": 12.23
+     },
+     "distance_structural": {
+      "Linear A": 16.31,
+      "Linear B KN": 11.53,
+      "Linear B PY": 7.83
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Hungarian (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 5812,
+     "ending_entropy": {
+      "mean": -0.288,
+      "p5": -0.533,
+      "p95": -0.051
+     },
+     "eo_last_first": {
+      "mean": 0.93,
+      "p5": 0.741,
+      "p95": 1.143
+     },
+     "vowel_initial": {
+      "mean": 0.273,
+      "p5": 0.2,
+      "p95": 0.35
+     },
+     "length": {
+      "mean": 4.199,
+      "p5": 3.95,
+      "p95": 4.45
+     },
+     "share_a": {
+      "mean": 0.299,
+      "p5": 0.248,
+      "p95": 0.351
+     },
+     "share_e": {
+      "mean": 0.33,
+      "p5": 0.271,
+      "p95": 0.39
+     },
+     "share_i": {
+      "mean": 0.12,
+      "p5": 0.092,
+      "p95": 0.15
+     },
+     "share_o": {
+      "mean": 0.19,
+      "p5": 0.155,
+      "p95": 0.226
+     },
+     "share_u": {
+      "mean": 0.061,
+      "p5": 0.041,
+      "p95": 0.083
+     },
+     "affix_balance": {
+      "mean": 0.273,
+      "p5": 0.0,
+      "p95": 1.0
+     },
+     "distance_to": {
+      "Linear A": 22.84,
+      "Linear B KN": 12.41,
+      "Linear B PY": 8.01
+     },
+     "distance_structural": {
+      "Linear A": 12.24,
+      "Linear B KN": 9.07,
+      "Linear B PY": 5.58
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Indonesian (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 3015,
+     "ending_entropy": {
+      "mean": -0.657,
+      "p5": -0.983,
+      "p95": -0.334
+     },
+     "eo_last_first": {
+      "mean": 0.294,
+      "p5": 0.166,
+      "p95": 0.444
+     },
+     "vowel_initial": {
+      "mean": 0.138,
+      "p5": 0.08,
+      "p95": 0.2
+     },
+     "length": {
+      "mean": 3.287,
+      "p5": 3.12,
+      "p95": 3.46
+     },
+     "share_a": {
+      "mean": 0.376,
+      "p5": 0.33,
+      "p95": 0.421
+     },
+     "share_e": {
+      "mean": 0.22,
+      "p5": 0.184,
+      "p95": 0.258
+     },
+     "share_i": {
+      "mean": 0.195,
+      "p5": 0.157,
+      "p95": 0.234
+     },
+     "share_o": {
+      "mean": 0.093,
+      "p5": 0.062,
+      "p95": 0.127
+     },
+     "share_u": {
+      "mean": 0.116,
+      "p5": 0.085,
+      "p95": 0.148
+     },
+     "affix_balance": {
+      "mean": 0.776,
+      "p5": 0.0,
+      "p95": 2.107
+     },
+     "distance_to": {
+      "Linear A": 16.08,
+      "Linear B KN": 12.05,
+      "Linear B PY": 13.69
+     },
+     "distance_structural": {
+      "Linear A": 4.2,
+      "Linear B KN": 4.57,
+      "Linear B PY": 7.43
+     },
+     "nearest_share": 0.0014,
+     "nearest_share_structural": 0.0367
+    },
+    "Latin (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 3846,
+     "ending_entropy": {
+      "mean": -0.331,
+      "p5": -0.607,
+      "p95": -0.067
+     },
+     "eo_last_first": {
+      "mean": 0.855,
+      "p5": 0.595,
+      "p95": 1.167
+     },
+     "vowel_initial": {
+      "mean": 0.251,
+      "p5": 0.18,
+      "p95": 0.32
+     },
+     "length": {
+      "mean": 3.438,
+      "p5": 3.27,
+      "p95": 3.61
+     },
+     "share_a": {
+      "mean": 0.226,
+      "p5": 0.188,
+      "p95": 0.266
+     },
+     "share_e": {
+      "mean": 0.244,
+      "p5": 0.205,
+      "p95": 0.285
+     },
+     "share_i": {
+      "mean": 0.247,
+      "p5": 0.21,
+      "p95": 0.287
+     },
+     "share_o": {
+      "mean": 0.122,
+      "p5": 0.092,
+      "p95": 0.154
+     },
+     "share_u": {
+      "mean": 0.16,
+      "p5": 0.127,
+      "p95": 0.193
+     },
+     "affix_balance": {
+      "mean": 0.379,
+      "p5": 0.0,
+      "p95": 1.51
+     },
+     "distance_to": {
+      "Linear A": 15.62,
+      "Linear B KN": 11.96,
+      "Linear B PY": 12.46
+     },
+     "distance_structural": {
+      "Linear A": 4.41,
+      "Linear B KN": 4.31,
+      "Linear B PY": 5.76
+     },
+     "nearest_share": 0.0004,
+     "nearest_share_structural": 0.0451
+    },
+    "Tamil (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 1855,
+     "ending_entropy": {
+      "mean": -0.321,
+      "p5": -0.601,
+      "p95": -0.047
+     },
+     "eo_last_first": {
+      "mean": 0.152,
+      "p5": 0.0,
+      "p95": 0.333
+     },
+     "vowel_initial": {
+      "mean": 0.272,
+      "p5": 0.2,
+      "p95": 0.34
+     },
+     "length": {
+      "mean": 3.698,
+      "p5": 3.51,
+      "p95": 3.89
+     },
+     "share_a": {
+      "mean": 0.5,
+      "p5": 0.458,
+      "p95": 0.542
+     },
+     "share_e": {
+      "mean": 0.063,
+      "p5": 0.043,
+      "p95": 0.085
+     },
+     "share_i": {
+      "mean": 0.223,
+      "p5": 0.19,
+      "p95": 0.257
+     },
+     "share_o": {
+      "mean": 0.034,
+      "p5": 0.019,
+      "p95": 0.05
+     },
+     "share_u": {
+      "mean": 0.18,
+      "p5": 0.147,
+      "p95": 0.213
+     },
+     "affix_balance": {
+      "mean": 0.8,
+      "p5": 0.0,
+      "p95": 2.977
+     },
+     "distance_to": {
+      "Linear A": 17.23,
+      "Linear B KN": 18.68,
+      "Linear B PY": 20.51
+     },
+     "distance_structural": {
+      "Linear A": 6.94,
+      "Linear B KN": 5.13,
+      "Linear B PY": 4.35
+     },
+     "nearest_share": 0.0001,
+     "nearest_share_structural": 0.0012
+    },
+    "Turkish (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 9291,
+     "ending_entropy": {
+      "mean": -0.46,
+      "p5": -0.712,
+      "p95": -0.21
+     },
+     "eo_last_first": {
+      "mean": 0.642,
+      "p5": 0.432,
+      "p95": 0.889
+     },
+     "vowel_initial": {
+      "mean": 0.278,
+      "p5": 0.21,
+      "p95": 0.35
+     },
+     "length": {
+      "mean": 4.027,
+      "p5": 3.82,
+      "p95": 4.24
+     },
+     "share_a": {
+      "mean": 0.286,
+      "p5": 0.235,
+      "p95": 0.337
+     },
+     "share_e": {
+      "mean": 0.221,
+      "p5": 0.173,
+      "p95": 0.27
+     },
+     "share_i": {
+      "mean": 0.312,
+      "p5": 0.27,
+      "p95": 0.354
+     },
+     "share_o": {
+      "mean": 0.07,
+      "p5": 0.05,
+      "p95": 0.092
+     },
+     "share_u": {
+      "mean": 0.111,
+      "p5": 0.077,
+      "p95": 0.149
+     },
+     "affix_balance": {
+      "mean": 0.248,
+      "p5": 0.0,
+      "p95": 1.0
+     },
+     "distance_to": {
+      "Linear A": 18.28,
+      "Linear B KN": 14.84,
+      "Linear B PY": 13.94
+     },
+     "distance_structural": {
+      "Linear A": 10.56,
+      "Linear B KN": 7.02,
+      "Linear B PY": 3.69
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Hittite (Hethitologie Portal texts), respelled": {
+     "kind": "running text",
+     "word_types": 3435,
+     "ending_entropy": {
+      "mean": -0.677,
+      "p5": -0.961,
+      "p95": -0.4
+     },
+     "eo_last_first": {
+      "mean": 0.524,
+      "p5": 0.143,
+      "p95": 1.1
+     },
+     "vowel_initial": {
+      "mean": 0.261,
+      "p5": 0.19,
+      "p95": 0.33
+     },
+     "length": {
+      "mean": 3.722,
+      "p5": 3.55,
+      "p95": 3.89
+     },
+     "share_a": {
+      "mean": 0.485,
+      "p5": 0.445,
+      "p95": 0.526
+     },
+     "share_e": {
+      "mean": 0.097,
+      "p5": 0.072,
+      "p95": 0.123
+     },
+     "share_i": {
+      "mean": 0.264,
+      "p5": 0.231,
+      "p95": 0.298
+     },
+     "share_o": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "share_u": {
+      "mean": 0.153,
+      "p5": 0.126,
+      "p95": 0.182
+     },
+     "affix_balance": {
+      "mean": 0.469,
+      "p5": 0.0,
+      "p95": 1.844
+     },
+     "distance_to": {
+      "Linear A": 15.85,
+      "Linear B KN": 17.92,
+      "Linear B PY": 19.72
+     },
+     "distance_structural": {
+      "Linear A": 7.67,
+      "Linear B KN": 3.7,
+      "Linear B PY": 2.53
+     },
+     "nearest_share": 0.002,
+     "nearest_share_structural": 0.0003
+    },
+    "Hittite lemmas": {
+     "kind": "lemma list",
+     "word_types": 201,
+     "ending_entropy": {
+      "mean": -0.887,
+      "p5": -1.175,
+      "p95": -0.605
+     },
+     "eo_last_first": {
+      "mean": 0.114,
+      "p5": 0.0,
+      "p95": 0.333
+     },
+     "vowel_initial": {
+      "mean": 0.354,
+      "p5": 0.3,
+      "p95": 0.41
+     },
+     "length": {
+      "mean": 2.88,
+      "p5": 2.76,
+      "p95": 3.0
+     },
+     "share_a": {
+      "mean": 0.501,
+      "p5": 0.465,
+      "p95": 0.537
+     },
+     "share_e": {
+      "mean": 0.083,
+      "p5": 0.065,
+      "p95": 0.101
+     },
+     "share_i": {
+      "mean": 0.233,
+      "p5": 0.203,
+      "p95": 0.262
+     },
+     "share_o": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "share_u": {
+      "mean": 0.183,
+      "p5": 0.156,
+      "p95": 0.21
+     },
+     "affix_balance": {
+      "mean": 2.069,
+      "p5": 0.344,
+      "p95": 5.212
+     },
+     "distance_to": {
+      "Linear A": 16.74,
+      "Linear B KN": 20.27,
+      "Linear B PY": 23.48
+     },
+     "distance_structural": {
+      "Linear A": 5.56,
+      "Linear B KN": 7.26,
+      "Linear B PY": 10.86
+     },
+     "nearest_share": 0.0008,
+     "nearest_share_structural": 0.0067
+    },
+    "Etruscan lemmas": {
+     "kind": "lemma list",
+     "word_types": 521,
+     "ending_entropy": {
+      "mean": -0.52,
+      "p5": -0.841,
+      "p95": -0.214
+     },
+     "eo_last_first": {
+      "mean": 1.266,
+      "p5": 0.792,
+      "p95": 1.909
+     },
+     "vowel_initial": {
+      "mean": 0.33,
+      "p5": 0.26,
+      "p95": 0.4
+     },
+     "length": {
+      "mean": 3.081,
+      "p5": 2.95,
+      "p95": 3.22
+     },
+     "share_a": {
+      "mean": 0.396,
+      "p5": 0.354,
+      "p95": 0.439
+     },
+     "share_e": {
+      "mean": 0.232,
+      "p5": 0.194,
+      "p95": 0.27
+     },
+     "share_i": {
+      "mean": 0.18,
+      "p5": 0.147,
+      "p95": 0.213
+     },
+     "share_o": {
+      "mean": 0.016,
+      "p5": 0.003,
+      "p95": 0.031
+     },
+     "share_u": {
+      "mean": 0.176,
+      "p5": 0.142,
+      "p95": 0.212
+     },
+     "affix_balance": {
+      "mean": 0.967,
+      "p5": 0.0,
+      "p95": 3.014
+     },
+     "distance_to": {
+      "Linear A": 11.64,
+      "Linear B KN": 15.06,
+      "Linear B PY": 17.45
+     },
+     "distance_structural": {
+      "Linear A": 2.73,
+      "Linear B KN": 5.16,
+      "Linear B PY": 8.43
+     },
+     "nearest_share": 0.1219,
+     "nearest_share_structural": 0.0951
+    },
+    "Ugaritic lemmas": {
+     "kind": "lemma list",
+     "word_types": 311,
+     "ending_entropy": {
+      "mean": -0.965,
+      "p5": -1.324,
+      "p95": -0.619
+     },
+     "eo_last_first": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "vowel_initial": {
+      "mean": 0.277,
+      "p5": 0.22,
+      "p95": 0.34
+     },
+     "length": {
+      "mean": 2.828,
+      "p5": 2.72,
+      "p95": 2.94
+     },
+     "share_a": {
+      "mean": 0.425,
+      "p5": 0.387,
+      "p95": 0.462
+     },
+     "share_e": {
+      "mean": 0.011,
+      "p5": 0.003,
+      "p95": 0.021
+     },
+     "share_i": {
+      "mean": 0.11,
+      "p5": 0.085,
+      "p95": 0.138
+     },
+     "share_o": {
+      "mean": 0.006,
+      "p5": 0.0,
+      "p95": 0.011
+     },
+     "share_u": {
+      "mean": 0.447,
+      "p5": 0.411,
+      "p95": 0.484
+     },
+     "affix_balance": {
+      "mean": 1.479,
+      "p5": 0.451,
+      "p95": 3.94
+     },
+     "distance_to": {
+      "Linear A": 27.8,
+      "Linear B KN": 32.54,
+      "Linear B PY": 35.17
+     },
+     "distance_structural": {
+      "Linear A": 5.03,
+      "Linear B KN": 6.94,
+      "Linear B PY": 10.96
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0144
+    },
+    "Elamite lemmas": {
+     "kind": "lemma list",
+     "word_types": 223,
+     "ending_entropy": {
+      "mean": -0.173,
+      "p5": -0.492,
+      "p95": 0.158
+     },
+     "eo_last_first": {
+      "mean": 3.026,
+      "p5": 1.0,
+      "p95": 7.0
+     },
+     "vowel_initial": {
+      "mean": 0.305,
+      "p5": 0.25,
+      "p95": 0.36
+     },
+     "length": {
+      "mean": 2.475,
+      "p5": 2.39,
+      "p95": 2.56
+     },
+     "share_a": {
+      "mean": 0.388,
+      "p5": 0.348,
+      "p95": 0.429
+     },
+     "share_e": {
+      "mean": 0.087,
+      "p5": 0.063,
+      "p95": 0.111
+     },
+     "share_i": {
+      "mean": 0.302,
+      "p5": 0.265,
+      "p95": 0.339
+     },
+     "share_o": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "share_u": {
+      "mean": 0.223,
+      "p5": 0.19,
+      "p95": 0.255
+     },
+     "affix_balance": {
+      "mean": 0.928,
+      "p5": 0.0,
+      "p95": 2.254
+     },
+     "distance_to": {
+      "Linear A": 8.61,
+      "Linear B KN": 22.2,
+      "Linear B PY": 26.55
+     },
+     "distance_structural": {
+      "Linear A": 6.12,
+      "Linear B KN": 11.42,
+      "Linear B PY": 14.99
+     },
+     "nearest_share": 0.1765,
+     "nearest_share_structural": 0.0027
+    },
+    "Proto-Semitic roots": {
+     "kind": "lemma list",
+     "word_types": 108,
+     "ending_entropy": {
+      "mean": 0.067,
+      "p5": -0.152,
+      "p95": 0.277
+     },
+     "eo_last_first": null,
+     "vowel_initial": {
+      "mean": 0.213,
+      "p5": 0.19,
+      "p95": 0.23
+     },
+     "length": {
+      "mean": 2.185,
+      "p5": 2.16,
+      "p95": 2.2
+     },
+     "share_a": {
+      "mean": 0.767,
+      "p5": 0.755,
+      "p95": 0.781
+     },
+     "share_e": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "share_i": {
+      "mean": 0.165,
+      "p5": 0.152,
+      "p95": 0.175
+     },
+     "share_o": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "share_u": {
+      "mean": 0.068,
+      "p5": 0.056,
+      "p95": 0.074
+     },
+     "affix_balance": {
+      "mean": 0.94,
+      "p5": 0.663,
+      "p95": 1.277
+     },
+     "distance_to": {
+      "Linear A": 22.37,
+      "Linear B KN": 30.47,
+      "Linear B PY": 34.92
+     },
+     "distance_structural": {
+      "Linear A": 9.12,
+      "Linear B KN": 14.84,
+      "Linear B PY": 18.46
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Luwian lemmas (CLL)": {
+     "kind": "lemma list",
+     "word_types": 604,
+     "ending_entropy": {
+      "mean": -0.663,
+      "p5": -0.946,
+      "p95": -0.379
+     },
+     "eo_last_first": null,
+     "vowel_initial": {
+      "mean": 0.22,
+      "p5": 0.16,
+      "p95": 0.28
+     },
+     "length": {
+      "mean": 3.152,
+      "p5": 3.01,
+      "p95": 3.3
+     },
+     "share_a": {
+      "mean": 0.621,
+      "p5": 0.581,
+      "p95": 0.66
+     },
+     "share_e": {
+      "mean": 0.006,
+      "p5": 0.0,
+      "p95": 0.016
+     },
+     "share_i": {
+      "mean": 0.224,
+      "p5": 0.191,
+      "p95": 0.257
+     },
+     "share_o": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "share_u": {
+      "mean": 0.148,
+      "p5": 0.12,
+      "p95": 0.178
+     },
+     "affix_balance": {
+      "mean": 0.839,
+      "p5": 0.0,
+      "p95": 2.625
+     },
+     "distance_to": {
+      "Linear A": 12.5,
+      "Linear B KN": 22.31,
+      "Linear B PY": 26.34
+     },
+     "distance_structural": {
+      "Linear A": 2.78,
+      "Linear B KN": 4.27,
+      "Linear B PY": 7.83
+     },
+     "nearest_share": 0.1454,
+     "nearest_share_structural": 0.1137
+    },
+    "Eteocypriot (Amathus)": {
+     "kind": "inscriptions",
+     "word_types": 106,
+     "ending_entropy": {
+      "mean": -0.82,
+      "p5": -0.908,
+      "p95": -0.74
+     },
+     "eo_last_first": {
+      "mean": 1.872,
+      "p5": 1.714,
+      "p95": 2.077
+     },
+     "vowel_initial": {
+      "mean": 0.321,
+      "p5": 0.3,
+      "p95": 0.34
+     },
+     "length": {
+      "mean": 3.774,
+      "p5": 3.69,
+      "p95": 3.84
+     },
+     "share_a": {
+      "mean": 0.333,
+      "p5": 0.324,
+      "p95": 0.341
+     },
+     "share_e": {
+      "mean": 0.088,
+      "p5": 0.081,
+      "p95": 0.092
+     },
+     "share_i": {
+      "mean": 0.225,
+      "p5": 0.217,
+      "p95": 0.233
+     },
+     "share_o": {
+      "mean": 0.25,
+      "p5": 0.24,
+      "p95": 0.259
+     },
+     "share_u": {
+      "mean": 0.105,
+      "p5": 0.097,
+      "p95": 0.111
+     },
+     "affix_balance": {
+      "mean": 2.325,
+      "p5": 1.0,
+      "p95": 4.036
+     },
+     "distance_to": {
+      "Linear A": 16.41,
+      "Linear B KN": 8.33,
+      "Linear B PY": 11.0
+     },
+     "distance_structural": {
+      "Linear A": 9.17,
+      "Linear B KN": 5.85,
+      "Linear B PY": 5.0
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0001
+    }
+   }
+  },
+  "m=785": {
+   "scale_sd": {
+    "ending_entropy": 0.1717,
+    "eo_last_first": 0.2365,
+    "vowel_initial": 0.0441,
+    "length": 0.0957,
+    "share_a": 0.0234,
+    "share_e": 0.0234,
+    "share_i": 0.0188,
+    "share_o": 0.0228,
+    "share_u": 0.0135,
+    "affix_balance": 0.4339
+   },
+   "corpora": {
+    "Linear A": {
+     "kind": "target",
+     "word_types": 785,
+     "ending_entropy": {
+      "mean": -0.009,
+      "p5": -0.009,
+      "p95": -0.009
+     },
+     "eo_last_first": {
+      "mean": 3.042,
+      "p5": 3.042,
+      "p95": 3.042
+     },
+     "vowel_initial": {
+      "mean": 0.236,
+      "p5": 0.236,
+      "p95": 0.236
+     },
+     "length": {
+      "mean": 3.039,
+      "p5": 3.039,
+      "p95": 3.039
+     },
+     "share_a": {
+      "mean": 0.399,
+      "p5": 0.399,
+      "p95": 0.399
+     },
+     "share_e": {
+      "mean": 0.146,
+      "p5": 0.146,
+      "p95": 0.146
+     },
+     "share_i": {
+      "mean": 0.254,
+      "p5": 0.254,
+      "p95": 0.254
+     },
+     "share_o": {
+      "mean": 0.032,
+      "p5": 0.032,
+      "p95": 0.032
+     },
+     "share_u": {
+      "mean": 0.169,
+      "p5": 0.169,
+      "p95": 0.169
+     },
+     "affix_balance": {
+      "mean": 1.012,
+      "p5": 1.012,
+      "p95": 1.012
+     },
+     "distance_to": {
+      "Linear A": 0.0,
+      "Linear B KN": 16.74,
+      "Linear B PY": 20.38
+     },
+     "distance_structural": {
+      "Linear A": 0.0,
+      "Linear B KN": 7.38,
+      "Linear B PY": 9.97
+     }
+    },
+    "Linear B KN": {
+     "kind": "known answer",
+     "word_types": 1440,
+     "ending_entropy": {
+      "mean": -1.003,
+      "p5": -1.079,
+      "p95": -0.926
+     },
+     "eo_last_first": {
+      "mean": 1.771,
+      "p5": 1.657,
+      "p95": 1.893
+     },
+     "vowel_initial": {
+      "mean": 0.291,
+      "p5": 0.273,
+      "p95": 0.31
+     },
+     "length": {
+      "mean": 3.444,
+      "p5": 3.408,
+      "p95": 3.48
+     },
+     "share_a": {
+      "mean": 0.294,
+      "p5": 0.284,
+      "p95": 0.304
+     },
+     "share_e": {
+      "mean": 0.188,
+      "p5": 0.178,
+      "p95": 0.197
+     },
+     "share_i": {
+      "mean": 0.163,
+      "p5": 0.155,
+      "p95": 0.171
+     },
+     "share_o": {
+      "mean": 0.271,
+      "p5": 0.262,
+      "p95": 0.28
+     },
+     "share_u": {
+      "mean": 0.084,
+      "p5": 0.078,
+      "p95": 0.09
+     },
+     "affix_balance": {
+      "mean": 0.457,
+      "p5": 0.304,
+      "p95": 0.641
+     },
+     "distance_to": {
+      "Linear A": 16.74,
+      "Linear B KN": 0.0,
+      "Linear B PY": 5.99
+     },
+     "distance_structural": {
+      "Linear A": 7.38,
+      "Linear B KN": 0.0,
+      "Linear B PY": 4.22
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Linear B PY": {
+     "kind": "known answer",
+     "word_types": 1817,
+     "ending_entropy": {
+      "mean": -0.863,
+      "p5": -0.94,
+      "p95": -0.788
+     },
+     "eo_last_first": {
+      "mean": 1.318,
+      "p5": 1.243,
+      "p95": 1.398
+     },
+     "vowel_initial": {
+      "mean": 0.325,
+      "p5": 0.304,
+      "p95": 0.345
+     },
+     "length": {
+      "mean": 3.832,
+      "p5": 3.786,
+      "p95": 3.879
+     },
+     "share_a": {
+      "mean": 0.25,
+      "p5": 0.239,
+      "p95": 0.26
+     },
+     "share_e": {
+      "mean": 0.258,
+      "p5": 0.247,
+      "p95": 0.27
+     },
+     "share_i": {
+      "mean": 0.147,
+      "p5": 0.139,
+      "p95": 0.155
+     },
+     "share_o": {
+      "mean": 0.275,
+      "p5": 0.264,
+      "p95": 0.286
+     },
+     "share_u": {
+      "mean": 0.071,
+      "p5": 0.065,
+      "p95": 0.077
+     },
+     "affix_balance": {
+      "mean": 0.416,
+      "p5": 0.229,
+      "p95": 0.601
+     },
+     "distance_to": {
+      "Linear A": 20.38,
+      "Linear B KN": 5.99,
+      "Linear B PY": 0.0
+     },
+     "distance_structural": {
+      "Linear A": 9.97,
+      "Linear B KN": 4.22,
+      "Linear B PY": 0.0
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Greek (Iliad), respelled": {
+     "kind": "running text, pipeline check",
+     "word_types": 12449,
+     "ending_entropy": {
+      "mean": -0.555,
+      "p5": -0.638,
+      "p95": -0.473
+     },
+     "eo_last_first": {
+      "mean": 1.137,
+      "p5": 1.057,
+      "p95": 1.221
+     },
+     "vowel_initial": {
+      "mean": 0.451,
+      "p5": 0.422,
+      "p95": 0.479
+     },
+     "length": {
+      "mean": 4.044,
+      "p5": 3.98,
+      "p95": 4.11
+     },
+     "share_a": {
+      "mean": 0.225,
+      "p5": 0.213,
+      "p95": 0.238
+     },
+     "share_e": {
+      "mean": 0.324,
+      "p5": 0.31,
+      "p95": 0.337
+     },
+     "share_i": {
+      "mean": 0.121,
+      "p5": 0.112,
+      "p95": 0.13
+     },
+     "share_o": {
+      "mean": 0.242,
+      "p5": 0.229,
+      "p95": 0.254
+     },
+     "share_u": {
+      "mean": 0.089,
+      "p5": 0.081,
+      "p95": 0.096
+     },
+     "affix_balance": {
+      "mean": 0.863,
+      "p5": 0.425,
+      "p95": 1.384
+     },
+     "distance_to": {
+      "Linear A": 22.17,
+      "Linear B KN": 10.8,
+      "Linear B PY": 5.7
+     },
+     "distance_structural": {
+      "Linear A": 12.01,
+      "Linear B KN": 7.76,
+      "Linear B PY": 4.16
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Hebrew (5 books), respelled": {
+     "kind": "running text",
+     "word_types": 10887,
+     "ending_entropy": {
+      "mean": -0.021,
+      "p5": -0.114,
+      "p95": 0.069
+     },
+     "eo_last_first": {
+      "mean": 1.803,
+      "p5": 1.535,
+      "p95": 2.11
+     },
+     "vowel_initial": {
+      "mean": 0.17,
+      "p5": 0.149,
+      "p95": 0.192
+     },
+     "length": {
+      "mean": 3.412,
+      "p5": 3.361,
+      "p95": 3.465
+     },
+     "share_a": {
+      "mean": 0.414,
+      "p5": 0.398,
+      "p95": 0.431
+     },
+     "share_e": {
+      "mean": 0.176,
+      "p5": 0.163,
+      "p95": 0.19
+     },
+     "share_i": {
+      "mean": 0.203,
+      "p5": 0.189,
+      "p95": 0.216
+     },
+     "share_o": {
+      "mean": 0.118,
+      "p5": 0.107,
+      "p95": 0.129
+     },
+     "share_u": {
+      "mean": 0.089,
+      "p5": 0.078,
+      "p95": 0.099
+     },
+     "affix_balance": {
+      "mean": 1.258,
+      "p5": 0.796,
+      "p95": 1.908
+     },
+     "distance_to": {
+      "Linear A": 10.23,
+      "Linear B KN": 10.97,
+      "Linear B PY": 13.54
+     },
+     "distance_structural": {
+      "Linear A": 4.21,
+      "Linear B KN": 6.61,
+      "Linear B PY": 7.71
+     },
+     "nearest_share": 0.0052,
+     "nearest_share_structural": 0.0
+    },
+    "Hebrew, prefixes and suffixes split off": {
+     "kind": "running text, word-division control",
+     "word_types": 5812,
+     "ending_entropy": {
+      "mean": 0.038,
+      "p5": -0.066,
+      "p95": 0.14
+     },
+     "eo_last_first": {
+      "mean": 1.63,
+      "p5": 1.385,
+      "p95": 1.91
+     },
+     "vowel_initial": {
+      "mean": 0.214,
+      "p5": 0.192,
+      "p95": 0.236
+     },
+     "length": {
+      "mean": 2.997,
+      "p5": 2.954,
+      "p95": 3.038
+     },
+     "share_a": {
+      "mean": 0.376,
+      "p5": 0.36,
+      "p95": 0.392
+     },
+     "share_e": {
+      "mean": 0.167,
+      "p5": 0.154,
+      "p95": 0.18
+     },
+     "share_i": {
+      "mean": 0.228,
+      "p5": 0.214,
+      "p95": 0.241
+     },
+     "share_o": {
+      "mean": 0.114,
+      "p5": 0.103,
+      "p95": 0.125
+     },
+     "share_u": {
+      "mean": 0.116,
+      "p5": 0.104,
+      "p95": 0.128
+     },
+     "affix_balance": {
+      "mean": 1.058,
+      "p5": 0.752,
+      "p95": 1.424
+     },
+     "distance_to": {
+      "Linear A": 8.28,
+      "Linear B KN": 11.91,
+      "Linear B PY": 15.42
+     },
+     "distance_structural": {
+      "Linear A": 0.72,
+      "Linear B KN": 7.97,
+      "Linear B PY": 10.6
+     },
+     "nearest_share": 0.9297,
+     "nearest_share_structural": 1.0
+    },
+    "Akkadian (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 2067,
+     "ending_entropy": {
+      "mean": -0.322,
+      "p5": -0.401,
+      "p95": -0.242
+     },
+     "eo_last_first": {
+      "mean": 1.601,
+      "p5": 1.291,
+      "p95": 1.977
+     },
+     "vowel_initial": {
+      "mean": 0.377,
+      "p5": 0.354,
+      "p95": 0.4
+     },
+     "length": {
+      "mean": 3.121,
+      "p5": 3.079,
+      "p95": 3.164
+     },
+     "share_a": {
+      "mean": 0.363,
+      "p5": 0.35,
+      "p95": 0.376
+     },
+     "share_e": {
+      "mean": 0.113,
+      "p5": 0.104,
+      "p95": 0.121
+     },
+     "share_i": {
+      "mean": 0.277,
+      "p5": 0.265,
+      "p95": 0.289
+     },
+     "share_o": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "share_u": {
+      "mean": 0.248,
+      "p5": 0.236,
+      "p95": 0.259
+     },
+     "affix_balance": {
+      "mean": 0.866,
+      "p5": 0.688,
+      "p95": 1.067
+     },
+     "distance_to": {
+      "Linear A": 9.64,
+      "Linear B KN": 19.39,
+      "Linear B PY": 22.26
+     },
+     "distance_structural": {
+      "Linear A": 3.8,
+      "Linear B KN": 5.63,
+      "Linear B PY": 8.22
+     },
+     "nearest_share": 0.0651,
+     "nearest_share_structural": 0.0
+    },
+    "Arabic (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 5270,
+     "ending_entropy": {
+      "mean": -0.157,
+      "p5": -0.246,
+      "p95": -0.069
+     },
+     "eo_last_first": {
+      "mean": 0.14,
+      "p5": 0.0,
+      "p95": 1.0
+     },
+     "vowel_initial": {
+      "mean": 0.497,
+      "p5": 0.47,
+      "p95": 0.525
+     },
+     "length": {
+      "mean": 4.021,
+      "p5": 3.958,
+      "p95": 4.083
+     },
+     "share_a": {
+      "mean": 0.554,
+      "p5": 0.543,
+      "p95": 0.565
+     },
+     "share_e": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "share_i": {
+      "mean": 0.296,
+      "p5": 0.285,
+      "p95": 0.308
+     },
+     "share_o": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.001
+     },
+     "share_u": {
+      "mean": 0.149,
+      "p5": 0.139,
+      "p95": 0.159
+     },
+     "affix_balance": {
+      "mean": 1.091,
+      "p5": 0.776,
+      "p95": 1.537
+     },
+     "distance_to": {
+      "Linear A": 19.59,
+      "Linear B KN": 23.11,
+      "Linear B PY": 24.4
+     },
+     "distance_structural": {
+      "Linear A": 11.88,
+      "Linear B KN": 9.2,
+      "Linear B PY": 6.2
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Basque (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 13649,
+     "ending_entropy": {
+      "mean": -0.952,
+      "p5": -1.063,
+      "p95": -0.842
+     },
+     "eo_last_first": {
+      "mean": 0.99,
+      "p5": 0.894,
+      "p95": 1.091
+     },
+     "vowel_initial": {
+      "mean": 0.377,
+      "p5": 0.35,
+      "p95": 0.405
+     },
+     "length": {
+      "mean": 4.487,
+      "p5": 4.403,
+      "p95": 4.569
+     },
+     "share_a": {
+      "mean": 0.33,
+      "p5": 0.318,
+      "p95": 0.342
+     },
+     "share_e": {
+      "mean": 0.25,
+      "p5": 0.238,
+      "p95": 0.262
+     },
+     "share_i": {
+      "mean": 0.178,
+      "p5": 0.167,
+      "p95": 0.188
+     },
+     "share_o": {
+      "mean": 0.145,
+      "p5": 0.135,
+      "p95": 0.155
+     },
+     "share_u": {
+      "mean": 0.098,
+      "p5": 0.089,
+      "p95": 0.106
+     },
+     "affix_balance": {
+      "mean": 0.484,
+      "p5": 0.206,
+      "p95": 0.845
+     },
+     "distance_to": {
+      "Linear A": 21.05,
+      "Linear B KN": 13.24,
+      "Linear B PY": 10.06
+     },
+     "distance_structural": {
+      "Linear A": 16.44,
+      "Linear B KN": 11.07,
+      "Linear B PY": 6.96
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Finnish (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 6367,
+     "ending_entropy": {
+      "mean": -0.752,
+      "p5": -0.844,
+      "p95": -0.661
+     },
+     "eo_last_first": {
+      "mean": 0.758,
+      "p5": 0.66,
+      "p95": 0.861
+     },
+     "vowel_initial": {
+      "mean": 0.227,
+      "p5": 0.205,
+      "p95": 0.25
+     },
+     "length": {
+      "mean": 4.222,
+      "p5": 4.132,
+      "p95": 4.311
+     },
+     "share_a": {
+      "mean": 0.345,
+      "p5": 0.331,
+      "p95": 0.359
+     },
+     "share_e": {
+      "mean": 0.2,
+      "p5": 0.189,
+      "p95": 0.212
+     },
+     "share_i": {
+      "mean": 0.214,
+      "p5": 0.202,
+      "p95": 0.226
+     },
+     "share_o": {
+      "mean": 0.127,
+      "p5": 0.118,
+      "p95": 0.136
+     },
+     "share_u": {
+      "mean": 0.113,
+      "p5": 0.105,
+      "p95": 0.122
+     },
+     "affix_balance": {
+      "mean": 0.473,
+      "p5": 0.271,
+      "p95": 0.714
+     },
+     "distance_to": {
+      "Linear A": 17.77,
+      "Linear B KN": 12.08,
+      "Linear B PY": 10.72
+     },
+     "distance_structural": {
+      "Linear A": 13.15,
+      "Linear B KN": 8.39,
+      "Linear B PY": 4.69
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Georgian (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 3626,
+     "ending_entropy": {
+      "mean": -0.815,
+      "p5": -0.914,
+      "p95": -0.719
+     },
+     "eo_last_first": {
+      "mean": 0.504,
+      "p5": 0.432,
+      "p95": 0.585
+     },
+     "vowel_initial": {
+      "mean": 0.198,
+      "p5": 0.177,
+      "p95": 0.219
+     },
+     "length": {
+      "mean": 4.526,
+      "p5": 4.442,
+      "p95": 4.61
+     },
+     "share_a": {
+      "mean": 0.298,
+      "p5": 0.285,
+      "p95": 0.31
+     },
+     "share_e": {
+      "mean": 0.24,
+      "p5": 0.228,
+      "p95": 0.251
+     },
+     "share_i": {
+      "mean": 0.255,
+      "p5": 0.244,
+      "p95": 0.266
+     },
+     "share_o": {
+      "mean": 0.134,
+      "p5": 0.125,
+      "p95": 0.144
+     },
+     "share_u": {
+      "mean": 0.073,
+      "p5": 0.066,
+      "p95": 0.08
+     },
+     "affix_balance": {
+      "mean": 0.505,
+      "p5": 0.293,
+      "p95": 0.817
+     },
+     "distance_to": {
+      "Linear A": 22.04,
+      "Linear B KN": 15.09,
+      "Linear B PY": 12.2
+     },
+     "distance_structural": {
+      "Linear A": 16.29,
+      "Linear B KN": 11.56,
+      "Linear B PY": 7.81
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Hungarian (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 5812,
+     "ending_entropy": {
+      "mean": -0.048,
+      "p5": -0.125,
+      "p95": 0.028
+     },
+     "eo_last_first": {
+      "mean": 0.922,
+      "p5": 0.856,
+      "p95": 0.991
+     },
+     "vowel_initial": {
+      "mean": 0.274,
+      "p5": 0.25,
+      "p95": 0.298
+     },
+     "length": {
+      "mean": 4.199,
+      "p5": 4.117,
+      "p95": 4.283
+     },
+     "share_a": {
+      "mean": 0.299,
+      "p5": 0.282,
+      "p95": 0.317
+     },
+     "share_e": {
+      "mean": 0.331,
+      "p5": 0.31,
+      "p95": 0.351
+     },
+     "share_i": {
+      "mean": 0.12,
+      "p5": 0.11,
+      "p95": 0.129
+     },
+     "share_o": {
+      "mean": 0.19,
+      "p5": 0.178,
+      "p95": 0.201
+     },
+     "share_u": {
+      "mean": 0.061,
+      "p5": 0.054,
+      "p95": 0.068
+     },
+     "affix_balance": {
+      "mean": 0.656,
+      "p5": 0.344,
+      "p95": 1.046
+     },
+     "distance_to": {
+      "Linear A": 21.72,
+      "Linear B KN": 12.84,
+      "Linear B PY": 8.5
+     },
+     "distance_structural": {
+      "Linear A": 12.18,
+      "Linear B KN": 9.68,
+      "Linear B PY": 6.23
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Indonesian (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 3015,
+     "ending_entropy": {
+      "mean": -0.504,
+      "p5": -0.608,
+      "p95": -0.402
+     },
+     "eo_last_first": {
+      "mean": 0.29,
+      "p5": 0.248,
+      "p95": 0.333
+     },
+     "vowel_initial": {
+      "mean": 0.138,
+      "p5": 0.121,
+      "p95": 0.157
+     },
+     "length": {
+      "mean": 3.287,
+      "p5": 3.233,
+      "p95": 3.341
+     },
+     "share_a": {
+      "mean": 0.376,
+      "p5": 0.362,
+      "p95": 0.39
+     },
+     "share_e": {
+      "mean": 0.22,
+      "p5": 0.209,
+      "p95": 0.232
+     },
+     "share_i": {
+      "mean": 0.195,
+      "p5": 0.183,
+      "p95": 0.207
+     },
+     "share_o": {
+      "mean": 0.093,
+      "p5": 0.083,
+      "p95": 0.103
+     },
+     "share_u": {
+      "mean": 0.116,
+      "p5": 0.106,
+      "p95": 0.126
+     },
+     "affix_balance": {
+      "mean": 1.058,
+      "p5": 0.768,
+      "p95": 1.394
+     },
+     "distance_to": {
+      "Linear A": 14.1,
+      "Linear B KN": 12.17,
+      "Linear B PY": 13.75
+     },
+     "distance_structural": {
+      "Linear A": 4.45,
+      "Linear B KN": 5.0,
+      "Linear B PY": 7.55
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Latin (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 3846,
+     "ending_entropy": {
+      "mean": -0.186,
+      "p5": -0.27,
+      "p95": -0.103
+     },
+     "eo_last_first": {
+      "mean": 0.846,
+      "p5": 0.758,
+      "p95": 0.939
+     },
+     "vowel_initial": {
+      "mean": 0.252,
+      "p5": 0.229,
+      "p95": 0.274
+     },
+     "length": {
+      "mean": 3.44,
+      "p5": 3.386,
+      "p95": 3.494
+     },
+     "share_a": {
+      "mean": 0.226,
+      "p5": 0.214,
+      "p95": 0.238
+     },
+     "share_e": {
+      "mean": 0.245,
+      "p5": 0.232,
+      "p95": 0.258
+     },
+     "share_i": {
+      "mean": 0.248,
+      "p5": 0.235,
+      "p95": 0.26
+     },
+     "share_o": {
+      "mean": 0.122,
+      "p5": 0.112,
+      "p95": 0.132
+     },
+     "share_u": {
+      "mean": 0.159,
+      "p5": 0.149,
+      "p95": 0.17
+     },
+     "affix_balance": {
+      "mean": 0.782,
+      "p5": 0.53,
+      "p95": 1.094
+     },
+     "distance_to": {
+      "Linear A": 13.92,
+      "Linear B KN": 12.17,
+      "Linear B PY": 12.56
+     },
+     "distance_structural": {
+      "Linear A": 4.35,
+      "Linear B KN": 4.9,
+      "Linear B PY": 5.99
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Tamil (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 1855,
+     "ending_entropy": {
+      "mean": -0.228,
+      "p5": -0.31,
+      "p95": -0.147
+     },
+     "eo_last_first": {
+      "mean": 0.147,
+      "p5": 0.108,
+      "p95": 0.189
+     },
+     "vowel_initial": {
+      "mean": 0.271,
+      "p5": 0.252,
+      "p95": 0.29
+     },
+     "length": {
+      "mean": 3.697,
+      "p5": 3.643,
+      "p95": 3.75
+     },
+     "share_a": {
+      "mean": 0.501,
+      "p5": 0.489,
+      "p95": 0.512
+     },
+     "share_e": {
+      "mean": 0.063,
+      "p5": 0.058,
+      "p95": 0.069
+     },
+     "share_i": {
+      "mean": 0.222,
+      "p5": 0.213,
+      "p95": 0.232
+     },
+     "share_o": {
+      "mean": 0.034,
+      "p5": 0.03,
+      "p95": 0.038
+     },
+     "share_u": {
+      "mean": 0.18,
+      "p5": 0.17,
+      "p95": 0.189
+     },
+     "affix_balance": {
+      "mean": 0.703,
+      "p5": 0.527,
+      "p95": 0.891
+     },
+     "distance_to": {
+      "Linear A": 15.32,
+      "Linear B KN": 18.69,
+      "Linear B PY": 20.47
+     },
+     "distance_structural": {
+      "Linear A": 7.06,
+      "Linear B KN": 5.28,
+      "Linear B PY": 4.2
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Turkish (UD treebank), respelled": {
+     "kind": "running text, Universal Dependencies",
+     "word_types": 9291,
+     "ending_entropy": {
+      "mean": -0.329,
+      "p5": -0.414,
+      "p95": -0.243
+     },
+     "eo_last_first": {
+      "mean": 0.634,
+      "p5": 0.56,
+      "p95": 0.713
+     },
+     "vowel_initial": {
+      "mean": 0.278,
+      "p5": 0.254,
+      "p95": 0.303
+     },
+     "length": {
+      "mean": 4.028,
+      "p5": 3.957,
+      "p95": 4.101
+     },
+     "share_a": {
+      "mean": 0.286,
+      "p5": 0.269,
+      "p95": 0.304
+     },
+     "share_e": {
+      "mean": 0.22,
+      "p5": 0.204,
+      "p95": 0.237
+     },
+     "share_i": {
+      "mean": 0.313,
+      "p5": 0.298,
+      "p95": 0.327
+     },
+     "share_o": {
+      "mean": 0.07,
+      "p5": 0.062,
+      "p95": 0.077
+     },
+     "share_u": {
+      "mean": 0.111,
+      "p5": 0.099,
+      "p95": 0.124
+     },
+     "affix_balance": {
+      "mean": 0.625,
+      "p5": 0.349,
+      "p95": 1.12
+     },
+     "distance_to": {
+      "Linear A": 16.72,
+      "Linear B KN": 14.94,
+      "Linear B PY": 14.0
+     },
+     "distance_structural": {
+      "Linear A": 10.57,
+      "Linear B KN": 7.27,
+      "Linear B PY": 3.9
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    },
+    "Hittite (Hethitologie Portal texts), respelled": {
+     "kind": "running text",
+     "word_types": 3435,
+     "ending_entropy": {
+      "mean": -0.578,
+      "p5": -0.666,
+      "p95": -0.492
+     },
+     "eo_last_first": {
+      "mean": 0.482,
+      "p5": 0.36,
+      "p95": 0.622
+     },
+     "vowel_initial": {
+      "mean": 0.261,
+      "p5": 0.239,
+      "p95": 0.284
+     },
+     "length": {
+      "mean": 3.724,
+      "p5": 3.669,
+      "p95": 3.778
+     },
+     "share_a": {
+      "mean": 0.486,
+      "p5": 0.473,
+      "p95": 0.499
+     },
+     "share_e": {
+      "mean": 0.097,
+      "p5": 0.089,
+      "p95": 0.105
+     },
+     "share_i": {
+      "mean": 0.264,
+      "p5": 0.253,
+      "p95": 0.275
+     },
+     "share_o": {
+      "mean": 0.0,
+      "p5": 0.0,
+      "p95": 0.0
+     },
+     "share_u": {
+      "mean": 0.153,
+      "p5": 0.145,
+      "p95": 0.162
+     },
+     "affix_balance": {
+      "mean": 0.682,
+      "p5": 0.499,
+      "p95": 0.887
+     },
+     "distance_to": {
+      "Linear A": 14.21,
+      "Linear B KN": 18.0,
+      "Linear B PY": 19.74
+     },
+     "distance_structural": {
+      "Linear A": 7.93,
+      "Linear B KN": 3.93,
+      "Linear B PY": 2.56
+     },
+     "nearest_share": 0.0,
+     "nearest_share_structural": 0.0
+    }
+   }
+  }
+ }
+}
