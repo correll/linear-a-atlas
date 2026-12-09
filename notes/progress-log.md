@@ -106,3 +106,8 @@
   object is the only direct, non-arithmetic evidence for their relative size; its value is high for the fraction
   system (a constraint on all 160 documents) and low for the vocabulary (the ring's sign groups have few parallels).
   When Anetaki II appears: re-run totals_solve with the order as a hard constraint and compare with Corazza et al. 2021.
+- 9 Dec (night), G1 for the class 'total' (`co/total_check_lb.py`): on Knossos + Pylos the sum rule matches 19 of
+  1,555 word-number positions (1.2%); Linear B's total words (to-so, to-sa) match 2 of 14 (14%, twelve times the base
+  rate) but make only 10% of all matches. Lesson: a single sum match says nothing (most Linear B matches are chance:
+  ko-wa, ko-wo); repeated matches on several tablets do (KU-RO 4 of 12, p 0.002). classes.py already uses only the
+  position class from several tablets, so the single-match words (DU-PA₃-NA, A-I, SA-RU) correctly get no class.
