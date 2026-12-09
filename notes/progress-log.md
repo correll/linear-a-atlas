@@ -220,3 +220,7 @@
   the pattern such a case would leave; with A-DI-KI-TE / A-DI-KI-TE-TE (Dikte) among its words, '-TE marks a place or
   recipient of the offering' is the hypothesis to test next (a fixed slot in the formula, and pairs X / X-TE where X
   occurs elsewhere). Lead; the Linear A count is small (44 types).
+  Which -TE words make the lean: A-DI-KI-TE, A-DI-KI-TE-TE (Dikte; formula slot 2 at Palaikastro), SI-RU-TE (formula),
+  DA-MA-TE (Kythera ladle) and I-DA-MA-TE (Arkhalkhori axe), A-TA-NA-TE, A-RO-TE. The -MA-TE pair has been read as
+  containing a word for 'mother' (Owens and others; compare Linear B ma-te-re 'to the Mother' on PY Fr), so part of
+  the lean may be one word, not an ending. A test that separates the two: -TE words that are not -MA-TE, in slot 2.
