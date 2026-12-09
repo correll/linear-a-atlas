@@ -32,7 +32,7 @@ def coarse(sign):
     return None
 def tab_kind(d): return re.match(r"^[A-Z]+\d", d.id) is not None   # Linear A tablet ids (no W/Z class letters)
 LA = {s: tablets("lineara", lambda d, s=s: d.id.startswith(s) and tab_kind(d), lambda d: d.meta.scribe) for s in ("HT", "KH", "ZA")}
-LB = {s: tablets("damos", lambda d, s=s: d.id.startswith(s), lambda d: d.meta.scribe.replace("?", "").strip() or None) for s in ("KN", "PY", "TH")}
+LB = {s: tablets("damos", lambda d, s=s: d.id.startswith(s), lambda d: d.meta.scribe.replace("?", "").strip() or None) for s in ("KN", "PY", "TH", "MY")}
 def _fs(d): return (d.meta.findspot or "").split(",")[-1].strip().split(":")[0].split(" — ")[0].split("+")[0].strip()
 # one office: hands drawn only from a single deposit (Pylos Archives Room 8; Knossos I3)
 LB["PY Room 8"] = tablets("damos", lambda d: d.id.startswith("PY") and _fs(d) == "Room 8", lambda d: d.meta.scribe.replace("?", "").strip() or None)
