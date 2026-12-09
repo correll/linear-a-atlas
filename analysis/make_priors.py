@@ -88,6 +88,11 @@ p("packard-positional", "morphology", "Where each sign falls in words (initial, 
 p("vso-prepositions", "syntax", "If Minoan was VSO, some prefixes should be prepositional and genitives should follow their nouns.", ["Davis 2026, ch. 5 (universals 16-17)"], "open", ["morph"], False, True, "Fits the proposed meanings of I- 'to' and A- 'from'")
 p("syllabotactic", "method", "Comparing which signs follow which inside words, with known-answer controls (Linear B against the Cypriot syllabary), tests whether two scripts write the same language without any sound values.", ["Davis 2026, Part II"], "supported", ["onelanguage", "chdiscstructure", "candidatelanguage"], True, True, "Our same-language and candidate-language tests belong to this family; ours add matched sizes and respelled natural languages")
 p("no-family", "language", "No language or family can yet be identified behind Linear A.", ["Davis 2026, Epilogue", "Salgarella 2024", "Duhoux 1998"], "accepted", ["candidatelanguage", "langnull9"], False, True)
+# --- targeted checks of our findings against the library (14:45Z)
+p("sara2", "administration", "SA-RA2 is a transaction term for outgoing goods (it never shares a tablet with TE, read as incoming), or the place goods go to; Davis suggests the name of the palace (Phaistos).", ["Schoep 1994-95, 2002", "Davis 2026, ch. 11", "Salgarella 2024"], "supported", ["sara"], False, True, "Our sara finding (two fixed bundles of goods) adds to this rather than repeating it")
+p("te-incoming", "administration", "TE marks incoming goods.", ["Schoep 2002"], "supported", [], False, True)
+p("vowel-harmony", "morphology", "Suffix vowels follow the stem by vowel harmony (U-TA-I-SE beside U-TA-I-SI).", ["Younger 2015"], "open", ["vowelagree"], False, True, "Our vowelagree test finds no general vowel agreement between neighbouring Linear A syllables, against a broad harmony")
+p("la-lb-lookalikes", "language", "Several Linear A words resemble Linear B words and names (A-KA-RU / a-ka-re-u, DI-DE-RU / di-de-ro).", ["Younger, Linear A texts (2024 PDFs)"], "supported", ["knossosnames", "greekadaptation"], False, True)
 json.dump(P, open("data/priors.json", "w"), indent=1, ensure_ascii=False)
 print(len(P), "priors;", sum(x["rediscovered"] for x in P), "marked as rediscovered by this project")
 # notes/priors.md: the same list for reading, grouped by status

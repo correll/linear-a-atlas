@@ -62,6 +62,9 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | grain-recipients | administration | Words listed with grain on HT tablets are recipients, not kinds of grain. | Best 1972 | recipients (*rediscovered*) |  |
 | packard-positional | morphology | Where each sign falls in words (initial, medial, final), compared with its expected share, reveals affixes; Packard (1974) did this for Linear A and Davis (2026, ch. 4) repeated it with a sign-by-sign Linear B control. | Packard 1974; Pope and Raison 1978; Davis 2026, ch. 4 | signpos, affixinventory, vowelposition, grammarrobust (*rediscovered*) | Our matched positional tests are a further refinement of this method, not a new one |
 | syllabotactic | method | Comparing which signs follow which inside words, with known-answer controls (Linear B against the Cypriot syllabary), tests whether two scripts write the same language without any sound values. | Davis 2026, Part II | onelanguage, chdiscstructure, candidatelanguage (*rediscovered*) | Our same-language and candidate-language tests belong to this family; ours add matched sizes and respelled natural languages |
+| sara2 | administration | SA-RA2 is a transaction term for outgoing goods (it never shares a tablet with TE, read as incoming), or the place goods go to; Davis suggests the name of the palace (Phaistos). | Schoep 1994-95, 2002; Davis 2026, ch. 11; Salgarella 2024 | sara | Our sara finding (two fixed bundles of goods) adds to this rather than repeating it |
+| te-incoming | administration | TE marks incoming goods. | Schoep 2002 |  |  |
+| la-lb-lookalikes | language | Several Linear A words resemble Linear B words and names (A-KA-RU / a-ka-re-u, DI-DE-RU / di-de-ro). | Younger, Linear A texts (2024 PDFs) | knossosnames, greekadaptation |  |
 
 ## Contested
 
@@ -96,7 +99,8 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | ships | administration | Some HT tablets (HT 11, 26, 140) record shipments of vessels; *86 may be a ship. | Uchitel 2017 |  |  |
 | potnia | religion | A Minoan 'mistress' (Potnia) figure can be traced in Linear A sources behind the Linear B title. | Tomas 2014 | lorenames |  |
 | vso-prepositions | syntax | If Minoan was VSO, some prefixes should be prepositional and genitives should follow their nouns. | Davis 2026, ch. 5 (universals 16-17) | morph | Fits the proposed meanings of I- 'to' and A- 'from' |
+| vowel-harmony | morphology | Suffix vowels follow the stem by vowel harmony (U-TA-I-SE beside U-TA-I-SI). | Younger 2015 | vowelagree | Our vowelagree test finds no general vowel agreement between neighbouring Linear A syllables, against a broad harmony |
 
 ## Testable and not yet tested by us
 
-hurrian, cm-different, u-reduction, gra-land, feast, lb-from-tablets, radix, wine-variants, ships
+hurrian, cm-different, u-reduction, gra-land, feast, lb-from-tablets, radix, wine-variants, ships, te-incoming
