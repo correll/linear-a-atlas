@@ -74,8 +74,8 @@
      "p95": 0.229
     },
     "ratio": {
-     "mean": 40.522,
-     "p5": 7.835,
+     "mean": 40.805,
+     "p5": 8.808,
      "p95": 104.6
     },
     "share_at_or_below_minoan": 0.4
@@ -87,11 +87,11 @@
      "p95": 0.293
     },
     "ratio": {
-     "mean": 14.314,
-     "p5": 4.461,
+     "mean": 14.252,
+     "p5": 4.433,
      "p95": 29.263
     },
-    "share_at_or_below_minoan": 0.2
+    "share_at_or_below_minoan": 0.205
    }
   },
   "goods": {
@@ -251,14 +251,14 @@
     "excess": {
      "mean": 0.014,
      "p5": 0.0,
-     "p95": 0.065
+     "p95": 0.063
     },
     "ratio": {
-     "mean": 7.003,
+     "mean": 7.042,
      "p5": 0.0,
-     "p95": 20.691
+     "p95": 20.121
     },
-    "share_at_or_below_minoan": 0.62
+    "share_at_or_below_minoan": 0.615
    },
    "PY": {
     "excess": {
@@ -267,7 +267,7 @@
      "p95": 0.449
     },
     "ratio": {
-     "mean": 9.327,
+     "mean": 9.284,
      "p5": 1.213,
      "p95": 38.784
     },
@@ -280,24 +280,24 @@
      "p95": 0.169
     },
     "ratio": {
-     "mean": 15.795,
+     "mean": 15.793,
      "p5": 3.035,
-     "p95": 37.248
+     "p95": 38.145
     },
     "share_at_or_below_minoan": 0.0
    },
    "PY Room 8": {
     "excess": {
-     "mean": 0.112,
-     "p5": 0.002,
-     "p95": 0.325
+     "mean": 0.113,
+     "p5": 0.001,
+     "p95": 0.34
     },
     "ratio": {
-     "mean": 11.872,
-     "p5": 1.16,
-     "p95": 35.941
+     "mean": 12.247,
+     "p5": 1.116,
+     "p95": 37.263
     },
-    "share_at_or_below_minoan": 0.025
+    "share_at_or_below_minoan": 0.03
    },
    "KN I3": {
     "excess": {
@@ -530,7 +530,7 @@
      "p95": 0.27
     },
     "ratio": {
-     "mean": 6.08,
+     "mean": 5.992,
      "p5": 0.0,
      "p95": 15.17
     },
@@ -540,12 +540,12 @@
     "excess": {
      "mean": 0.041,
      "p5": 0.0,
-     "p95": 0.25
+     "p95": 0.23
     },
     "ratio": {
-     "mean": 5.146,
+     "mean": 5.533,
      "p5": 0.0,
-     "p95": 10.076
+     "p95": 12.73
     },
     "share_at_or_below_minoan": 0.785
    },
@@ -556,7 +556,7 @@
      "p95": 0.257
     },
     "ratio": {
-     "mean": 6.429,
+     "mean": 6.42,
      "p5": 0.0,
      "p95": 13.143
     },
@@ -786,7 +786,14 @@
  "HT_seal_vs_mark_family": {
   "nodules": 771,
   "seals": 49,
-  "kappa": 0.767
+  "kappa": 0.767,
+  "seal_vs_nodule_scribe_kappa": 0.243,
+  "nodules_with_scribe": 362,
+  "ring_CMS_II_6_11": {
+   "scribes": 23,
+   "nodules": 137,
+   "mark_family_purity": 90
+  }
  },
  "upper_bound_HT": {
   "HT_kappa": 0.056,

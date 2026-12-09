@@ -211,7 +211,12 @@ def mg(o):
     m = (o.get("reading") or "").split("-")
     return "*301/ZE" if ("*301" in m or "ZE" in m) else "KA/KU/SI/RO/TE" if any(x in m for x in ("KA", "KU", "SI", "RO", "TE")) else None
 sm = [(o["seal"], mg(o)) for o in NOD if mg(o)]
-res["HT_seal_vs_mark_family"] = dict(nodules=len(sm), seals=len({a for a, _ in sm}), kappa=round(float(kap_pairs(sm)), 3)); print("seals", res["HT_seal_vs_mark_family"])
+ss = [(o["seal"], o["scribe"]) for o in NOD if o.get("scribe")]
+ring = collections.Counter(o["scribe"] for o in NOD if o["seal"] == "CMS II.6 11" and o.get("scribe"))
+res["HT_seal_vs_mark_family"] = dict(nodules=len(sm), seals=len({a for a, _ in sm}), kappa=round(float(kap_pairs(sm)), 3),
+                                     seal_vs_nodule_scribe_kappa=round(float(kap_pairs(ss)), 3), nodules_with_scribe=len(ss),
+                                     ring_CMS_II_6_11=dict(scribes=len(ring), nodules=sum(ring.values()), mark_family_purity=next((r["purity_pct"] for r in json.load(open(ROOT + "/data/seal_marks.json")) if r["seal"] == "CMS II.6 11"), None)))
+print("seals", res["HT_seal_vs_mark_family"])
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
 # upper bound: Knossos hands degraded by reassigning a share q of labels; for which true agreement would a value as low
 # as Haghia Triada's still appear in 5% of matched draws?
