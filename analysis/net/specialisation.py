@@ -95,7 +95,7 @@ for la, T in LA.items():
                 ex = np.array(ex); r[which][lb] = dict(excess=summarise(ex), ratio=summarise([x for x in ra if np.isfinite(x)]),
                                                         share_at_or_below_minoan=round(float((ex <= s - d).mean()), 4))
         print(la, which, r[which], flush=True)
-    kg = kappa_goods(T); kd = {}
+    kg = kappa_goods(T, 400); kd = {}
     for lb, TB in LB.items():
         vals = []
         for _ in range(max(N // 5, 40)):
@@ -121,7 +121,7 @@ for q in (0, .25, .5, .75, .9, 1.0):
         M = matched([t for t in LB["KN"] if t[2]], profg); hs = [t[0] for t in M]
         M = [(rng.choice(hs) if rng.random() < q else t[0], t[1], t[2]) for t in M]; vals.append(kappa_goods(M, reps=10))
     kn[str(q)] = round(float(np.mean(vals)), 3)
-res["knossos_attribution_noise_vs_HT"] = dict(HT_excess=round(ht_ex, 3), knossos_excess_by_share_reassigned=noise, HT_goods_kappa=round(kappa_goods(LA["HT"]), 3), knossos_goods_kappa_by_share_reassigned=kn)
+res["knossos_attribution_noise_vs_HT"] = dict(HT_excess=round(ht_ex, 3), knossos_excess_by_share_reassigned=noise, HT_goods_kappa=round(kappa_goods(LA["HT"], 400), 3), knossos_goods_kappa_by_share_reassigned=kn)
 print(res["knossos_attribution_noise_vs_HT"])
 # single-commodity tablets only
 sc = {}
@@ -220,7 +220,7 @@ print("seals", res["HT_seal_vs_mark_family"])
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
 # upper bound: Knossos hands degraded by reassigning a share q of labels; for which true agreement would a value as low
 # as Haghia Triada's still appear in 5% of matched draws?
-ub = {}; GT = [t for t in LA["HT"] if t[2]]; profg = profile(GT); htk = kappa_goods(LA["HT"])
+ub = {}; GT = [t for t in LA["HT"] if t[2]]; profg = profile(GT); htk = kappa_goods(LA["HT"], 400)
 for q in (0.3, 0.4, 0.5, 0.6, 0.7):
     vals = []
     for _ in range(60):
@@ -241,7 +241,7 @@ def raw_tabs(corpus, keep, hand):
         t[2] |= {raw(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
     return [tuple(v) for v in T.values() if v[2]]
 RHT = raw_tabs("lineara", lambda d: d.id.startswith("HT") and tab_kind(d), lambda d: d.meta.scribe)
-rk = kappa_goods(RHT); rr = dict(HT=round(rk, 3), tablets=len(RHT))
+rk = kappa_goods(RHT, 400); rr = dict(HT=round(rk, 3), tablets=len(RHT))
 for lb in ("KN", "PY"):
     TB = raw_tabs("damos", lambda d, lb=lb: d.id.startswith(lb), lambda d: d.meta.scribe.replace("?", "").strip() or None)
     vals = [kappa_goods(matched(TB, profile(RHT)), 8) for _ in range(60)]
