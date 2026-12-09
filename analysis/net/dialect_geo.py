@@ -50,11 +50,29 @@ def f(x):
     return x
 byk = collections.defaultdict(list)
 for w in long: byk[len(sig[w])].append(w)
-for L in byk:
+def diffpos(a, b):
+    """index range where a and b differ (for one-sign difference); 'final' if only the last sign differs or is added"""
+    if len(a) == len(b): i = [k for k, (x, y) in enumerate(zip(a, b)) if x != y][0]; return "final" if i == len(a) - 1 else ("initial" if i == 0 else "internal")
+    L, Sh = (a, b) if len(a) > len(b) else (b, a)
+    ks = [i for i in range(len(L)) if L[:i] + L[i + 1:] == Sh]
+    return "final" if ks == [len(L) - 1] else ("initial" if 0 in ks else "internal")
+STAR = os.environ.get("STAR"); NONFINAL = os.environ.get("NONFINAL")
+if STAR:
+    # each type joins its most frequent one-sign neighbour if that neighbour is more frequent: families are stars, no chains
+    for L in byk:
+        for a in byk[L]:
+            nb = [b for b in byk.get(L - 1, []) + byk[L] + byk.get(L + 1, []) if near(sig[a], sig[b]) and types[b] > types[a]
+                  and not (NONFINAL and diffpos(sig[a], sig[b]) == "final")]
+            if nb:
+                h = max(nb, key=lambda b: types[b]); par[a] = h
+    def f(x):
+        while par[x] != x: x = par[x]
+        return x
+for L in ([] if STAR else byk):
     for a in byk[L]:
         for b in byk[L] + byk.get(L + 1, []):
             if a < b or len(sig[b]) != len(sig[a]):
-                if near(sig[a], sig[b]): par[f(a)] = f(b)
+                if near(sig[a], sig[b]) and not (NONFINAL and diffpos(sig[a], sig[b]) == "final"): par[f(a)] = f(b)
 if CORPUS == "lineara":
     for r in json.load(open(ROOT + "/data/formula.json")):
         if r["form"] in par and r["canon"] in par and ed(sig[r["form"]], sig[r["canon"]]) <= int(os.environ.get("FORMULA_MAXED", 2)): par[f(r["form"])] = f(r["canon"])

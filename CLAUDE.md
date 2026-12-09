@@ -7,6 +7,19 @@ meaning (or "unknown"); statistical, graph, geographical, cultural and related-l
 the best assignments are searched for, and every artifact is scored on whether its reading makes sense.
 The site (GitHub Pages, repo `correll/linear-a-atlas`) is the public face; `data/*.json` is the product.
 
+## Paper criteria (owner, 9 Dec 2026, 23:56)
+Science only if (1) the impact is linguistic AND archaeological, and (2) the method is new and generally applicable.
+Working frame: **calibrated evidence integration over an archive graph** — every channel (text statistics, network,
+geography of findspots, cultural/object context, transfer from a known-answer script) yields likelihoods learned on a
+deciphered archive (Linear B; second test bed Cypriot Greek/Eteocypriot), combined with shrinkage and a calibrated
+stacker, gated by blind calibration, scrambled corpora and permutations. Must show: the combination beats every
+single channel on known answers (data/channel_ablation.json; first run: balanced accuracy all 0.41 vs best single
+0.33 on Linear B, 0.75 vs 0.50 on Linear A's 19 literature-free anchors). Outputs needed for impact:
+- linguistic: a calibrated Minoan lexicon of word classes + grammar (affix functions) from the integrated model;
+- archaeological: what Neopalatial archives administered (persons vs goods vs places; territorial reach of HT;
+  shared administrative terms vs local personnel across centres), each with known-answer checks on Linear B states.
+No literature-derived findings in the paper.
+
 ## North star for the paper (owner, 9 Dec 2026, 23:36): an integrated finding
 A single-technique result (a statistic of characters) is a specialist-journal finding. The target is a finding that
 only the **combination** of statistics, geography, cultural priors and graph networks can produce, and that beats
