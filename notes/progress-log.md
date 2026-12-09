@@ -424,3 +424,5 @@
 - 23:55Z SigLA seal lines read for all 827 documents. Cross-site seals: none among inscribed documents (KN Wc 3's SigLA entry repeats the Khania lions numbers, likely a data-entry carry-over; Hallager lists KN Wc 3 as a multi-seal roundel). Our Haghia Triada seal identifications agree with SigLA on 140 of 145 objects; recorded as a robustness check for scribeseal and sealcontrol, with the Khania results (scribeseal holds, sealcontrol weakens).
 
 - 00:05Z N5 one more try (seals as the geographic channel): only 5 of 886 sealed objects carry a word of kind place (PA-SE-JA on HT Wc 3001/3002, seal 142; KA-KU-PA on HT Wc 3015/3016, seals 11 and 21; KN Zf 13). No inscribed document shares a seal across sites in SigLA. Too thin; N5 parked.
+
+- 00:15Z P4 dark artifacts: 87% of word tokens on the 25 dark artifacts are found on that artifact only (half-read artifacts: 52%; all: 61%). Distributional evidence cannot reach them; recorded as a ceiling in CLAUDE.md.
