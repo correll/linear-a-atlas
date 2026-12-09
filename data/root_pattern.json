@@ -1,0 +1,330 @@
+{
+ "m_word_types": 785,
+ "draws": 2000,
+ "shuffles_per_draw": 3,
+ "corpora": {
+  "Linear A": {
+   "kind": "target",
+   "word_types": 785,
+   "partner_share": {
+    "mean": 0.0487,
+    "p5": 0.0487,
+    "p95": 0.0487
+   },
+   "shuffled_share": {
+    "mean": 0.0446,
+    "p5": 0.0446,
+    "p95": 0.0446
+   },
+   "ratio": {
+    "mean": 1.0909,
+    "p5": 1.0909,
+    "p95": 1.0909
+   }
+  },
+  "Linear B KN": {
+   "kind": "known answer",
+   "word_types": 1440,
+   "partner_share": {
+    "mean": 0.1005,
+    "p5": 0.0794,
+    "p95": 0.1216
+   },
+   "shuffled_share": {
+    "mean": 0.096,
+    "p5": 0.0759,
+    "p95": 0.117
+   },
+   "ratio": {
+    "mean": 1.0478,
+    "p5": 1.0149,
+    "p95": 1.0893
+   }
+  },
+  "Linear B PY": {
+   "kind": "known answer",
+   "word_types": 1817,
+   "partner_share": {
+    "mean": 0.078,
+    "p5": 0.0575,
+    "p95": 0.0978
+   },
+   "shuffled_share": {
+    "mean": 0.0752,
+    "p5": 0.0559,
+    "p95": 0.0947
+   },
+   "ratio": {
+    "mean": 1.0366,
+    "p5": 1.0064,
+    "p95": 1.073
+   }
+  },
+  "Greek (Iliad), respelled": {
+   "kind": "running text, pipeline check",
+   "word_types": 12449,
+   "partner_share": {
+    "mean": 0.096,
+    "p5": 0.0722,
+    "p95": 0.1197
+   },
+   "shuffled_share": {
+    "mean": 0.0925,
+    "p5": 0.0694,
+    "p95": 0.1156
+   },
+   "ratio": {
+    "mean": 1.0381,
+    "p5": 1.0095,
+    "p95": 1.0735
+   }
+  },
+  "Hebrew (5 books), respelled": {
+   "kind": "running text",
+   "word_types": 10887,
+   "partner_share": {
+    "mean": 0.0722,
+    "p5": 0.0502,
+    "p95": 0.0966
+   },
+   "shuffled_share": {
+    "mean": 0.0671,
+    "p5": 0.046,
+    "p95": 0.0905
+   },
+   "ratio": {
+    "mean": 1.0779,
+    "p5": 1.025,
+    "p95": 1.1455
+   }
+  },
+  "Hebrew, prefixes and suffixes split off": {
+   "kind": "running text, word-division control",
+   "word_types": 5812,
+   "partner_share": {
+    "mean": 0.1326,
+    "p5": 0.1026,
+    "p95": 0.163
+   },
+   "shuffled_share": {
+    "mean": 0.1231,
+    "p5": 0.0952,
+    "p95": 0.151
+   },
+   "ratio": {
+    "mean": 1.0777,
+    "p5": 1.0359,
+    "p95": 1.1271
+   }
+  },
+  "Akkadian (UD treebank), respelled": {
+   "kind": "running text, Universal Dependencies",
+   "word_types": 2067,
+   "partner_share": {
+    "mean": 0.2546,
+    "p5": 0.2213,
+    "p95": 0.2889
+   },
+   "shuffled_share": {
+    "mean": 0.2327,
+    "p5": 0.2015,
+    "p95": 0.265
+   },
+   "ratio": {
+    "mean": 1.0946,
+    "p5": 1.0638,
+    "p95": 1.1319
+   }
+  },
+  "Arabic (UD treebank), respelled": {
+   "kind": "running text, Universal Dependencies",
+   "word_types": 5270,
+   "partner_share": {
+    "mean": 0.0718,
+    "p5": 0.0503,
+    "p95": 0.0929
+   },
+   "shuffled_share": {
+    "mean": 0.0616,
+    "p5": 0.0428,
+    "p95": 0.0808
+   },
+   "ratio": {
+    "mean": 1.1687,
+    "p5": 1.0833,
+    "p95": 1.2676
+   }
+  },
+  "Basque (UD treebank), respelled": {
+   "kind": "running text, Universal Dependencies",
+   "word_types": 13649,
+   "partner_share": {
+    "mean": 0.0522,
+    "p5": 0.0342,
+    "p95": 0.0717
+   },
+   "shuffled_share": {
+    "mean": 0.0507,
+    "p5": 0.0332,
+    "p95": 0.0696
+   },
+   "ratio": {
+    "mean": 1.0298,
+    "p5": 1.0,
+    "p95": 1.0755
+   }
+  },
+  "Finnish (UD treebank), respelled": {
+   "kind": "running text, Universal Dependencies",
+   "word_types": 6367,
+   "partner_share": {
+    "mean": 0.0499,
+    "p5": 0.0315,
+    "p95": 0.0701
+   },
+   "shuffled_share": {
+    "mean": 0.0477,
+    "p5": 0.0304,
+    "p95": 0.0669
+   },
+   "ratio": {
+    "mean": 1.0461,
+    "p5": 1.0,
+    "p95": 1.1053
+   }
+  },
+  "Georgian (UD treebank), respelled": {
+   "kind": "running text, Universal Dependencies",
+   "word_types": 3626,
+   "partner_share": {
+    "mean": 0.0337,
+    "p5": 0.0195,
+    "p95": 0.0497
+   },
+   "shuffled_share": {
+    "mean": 0.0323,
+    "p5": 0.0188,
+    "p95": 0.0472
+   },
+   "ratio": {
+    "mean": 1.0441,
+    "p5": 1.0,
+    "p95": 1.1112
+   }
+  },
+  "Hungarian (UD treebank), respelled": {
+   "kind": "running text, Universal Dependencies",
+   "word_types": 5812,
+   "partner_share": {
+    "mean": 0.0281,
+    "p5": 0.0144,
+    "p95": 0.0435
+   },
+   "shuffled_share": {
+    "mean": 0.0267,
+    "p5": 0.0135,
+    "p95": 0.0413
+   },
+   "ratio": {
+    "mean": 1.0539,
+    "p5": 1.0,
+    "p95": 1.1429
+   }
+  },
+  "Indonesian (UD treebank), respelled": {
+   "kind": "running text, Universal Dependencies",
+   "word_types": 3015,
+   "partner_share": {
+    "mean": 0.1076,
+    "p5": 0.0812,
+    "p95": 0.1347
+   },
+   "shuffled_share": {
+    "mean": 0.1023,
+    "p5": 0.0769,
+    "p95": 0.1283
+   },
+   "ratio": {
+    "mean": 1.0524,
+    "p5": 1.0167,
+    "p95": 1.0946
+   }
+  },
+  "Latin (UD treebank), respelled": {
+   "kind": "running text, Universal Dependencies",
+   "word_types": 3846,
+   "partner_share": {
+    "mean": 0.0938,
+    "p5": 0.0693,
+    "p95": 0.1209
+   },
+   "shuffled_share": {
+    "mean": 0.0902,
+    "p5": 0.0664,
+    "p95": 0.1154
+   },
+   "ratio": {
+    "mean": 1.0406,
+    "p5": 1.0107,
+    "p95": 1.0811
+   }
+  },
+  "Tamil (UD treebank), respelled": {
+   "kind": "running text, Universal Dependencies",
+   "word_types": 1855,
+   "partner_share": {
+    "mean": 0.1879,
+    "p5": 0.1588,
+    "p95": 0.2155
+   },
+   "shuffled_share": {
+    "mean": 0.1719,
+    "p5": 0.1448,
+    "p95": 0.1981
+   },
+   "ratio": {
+    "mean": 1.0936,
+    "p5": 1.0593,
+    "p95": 1.1319
+   }
+  },
+  "Turkish (UD treebank), respelled": {
+   "kind": "running text, Universal Dependencies",
+   "word_types": 9291,
+   "partner_share": {
+    "mean": 0.0536,
+    "p5": 0.0347,
+    "p95": 0.0734
+   },
+   "shuffled_share": {
+    "mean": 0.0516,
+    "p5": 0.0334,
+    "p95": 0.0708
+   },
+   "ratio": {
+    "mean": 1.0393,
+    "p5": 1.0,
+    "p95": 1.0909
+   }
+  },
+  "Hittite (Hethitologie Portal texts), respelled": {
+   "kind": "running text",
+   "word_types": 3435,
+   "partner_share": {
+    "mean": 0.1059,
+    "p5": 0.0812,
+    "p95": 0.1314
+   },
+   "shuffled_share": {
+    "mean": 0.0976,
+    "p5": 0.0743,
+    "p95": 0.1214
+   },
+   "ratio": {
+    "mean": 1.0859,
+    "p5": 1.0425,
+    "p95": 1.14
+   }
+  }
+ }
+}
