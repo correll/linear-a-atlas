@@ -38,7 +38,7 @@ if __name__ == "__main__":
     for x in J("formula_slots"):
         for v in x.get("variants", {}): FORM.setdefault(v, x["word"])
     EDC = J("edition_check"); NUMC = J("numeral_check")
-    from edition_notes import Y as EDN
+    from edition_notes import Y as EDN, range_note
     SEALN = collections.Counter(v["seal"].split(" =")[0] for v in EDC.values() if v.get("seal"))
     LIT = J("literature_readings"); LV = {"secure": 4, "perhaps": 3, "pair": 3, "proposed": 1}
     SECURE_KURO = {"HT9a", "HT9b", "HT11a", "HT11b", "HT13", "HT25a", "HT25b", "HT85a", "HT88", "HT89", "HT94a", "HT94b", "HT104", "HT117a", "HT118", "HT123+124a", "HT127b", "PH(?)31a", "ZA15b"}
@@ -101,6 +101,7 @@ if __name__ == "__main__":
             n_same = SEALN[ed["seal"].split(" =")[0]] - 1
             notes.append(dict(text=f"Sealed with seal {ed['seal']} (Younger's edition, after GORILA){'; the same seal marks ' + str(n_same) + ' other sealings in the edition' if n_same else ''}.", finding=None))
         ek = (ed or {}).get("edition_id") or re.sub(r"[a-e]$", "", d.id)
+        if range_note(d.id): notes.append(dict(text="Younger's edition: " + range_note(d.id), finding=None))
         if ek in EDN: notes.append(dict(text="Younger's commentary (summarised): " + EDN[ek], finding=None))
         if d.id in NUMC:
             nc = NUMC[d.id]; notes.append(dict(text=f"Numbers: the transliteration has {nc['reading_only'] or 'nothing'} where the sign string has {nc['glyphs_only'] or 'nothing'}; one of the two fields of our corpus is wrong." + ((" Younger's edition has " + str(ed["numbers_edition"]["glyph_values_in_edition"]) + ", as the sign string: the transliteration is wrong.") if ed and ed.get("numbers_edition", {}).get("glyph_values_in_edition") and not ed["numbers_edition"]["reading_values_in_edition"] else ""), finding=None))

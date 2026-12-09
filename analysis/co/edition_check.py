@@ -43,7 +43,20 @@ if __name__ == "__main__":
             has = lambda n: re.search(rf"(?<![\d*]){n}(?!\d)", E[k]) is not None
             f["numbers_edition"] = dict(glyph_values_in_edition=[n for n in nc["glyphs_only"] if has(n)], reading_values_in_edition=[n for n in nc["reading_only"] if has(n)])
         out[o["id"]] = f; C["all words found" if not missing else "some words differ"] += 1
+    # sealings (HT Wa ...), often listed as ranges with the seal impression
+    WA = re.compile(r"(HT|KH|ZA|PH|KN|MA|CR|AR|TY) (W[abc]) (\d+)(?:-(\d+))? \([^)]*\) \(GORILA ([IVX]+): ?(\d+)[^)]*\)((?:(?! W[abc] \d)(?!GORILA).){0,160}?)seal impression: (AT \d+[a-z]?)(?: \(= (CMS [IVX]+,? ?\d* no\. \d+))?")
+    for fn in sorted(glob.glob(SRC + "/Younger_2024_LA_texts_*.txt")):
+        for m in WA.finditer(open(fn).read()):
+            a = int(m.group(3)); b = int(m.group(4) or a); sc = re.search(r"Scribe (\d+)", m.group(7))
+            for n in range(a, b + 1):
+                oid = f"{m.group(1)}{m.group(2)}{n}"
+                if oid in out and out[oid].get("seal"): continue
+                rec = out.setdefault(oid, dict(edition_id=oid, our_words_not_in_edition=[], n_our_words=0, schoep_type=None))
+                rec.update(gorila=f"GORILA {m.group(5)}: {m.group(6)}", scribe=f"{m.group(1)} Wa Scribe {sc.group(1)}" if sc else rec.get("scribe"),
+                           seal=m.group(8) + (" = " + m.group(9) if m.group(9) else ""))
+    ids = {o["id"] for o in O}; out = {k: v for k, v in out.items() if k in ids}
+    C["sealings with seal"] = sum(1 for v in out.values() if v.get("seal"))
     json.dump(out, open(ROOT + "/data/edition_check.json", "w"), indent=1, ensure_ascii=False)
-    print(dict(C), len(E), "edition entries")
+    print(dict(C), len(E), "edition entries;", len(out), "objects with an edition record")
     for k, v in out.items():
         if v["our_words_not_in_edition"]: print(" ", k, v["edition_id"], v["our_words_not_in_edition"][:6])
