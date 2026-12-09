@@ -67,7 +67,7 @@ p("wine-variants", "script", "Variants of the wine sign carry different meanings
 p("dikte", "places", "A-DI-KI-TE names Dikte ('Diktaian master').", ["Valerio 2008"], "supported", ["dikte"], False, True)
 p("placenames", "places", "Linear A writes place names that survive in Linear B and Greek (Phaistos, Tylissos, Sybrita, Ida, Setoija, Dikte).", ["Salgarella 2024", "many"], "accepted", ["placenamesgeo", "lyktos"], False, True)
 p("keftiu", "places", "The Egyptian 'Keftiu' spell and name lists record Minoan.", ["Vercoutter 1956"], "open", ["keftiu", "keftiunames"], False, False)
-p("*34-minoan", "script", "Linear B sign *34 is a Linear A leftover whose use shrinks over time at Knossos.", ["Pierini 2025"], "supported", ["sign34"], False, True)
+p("*34-minoan", "script", "Linear B sign *34 is a Linear A leftover whose use shrinks over time at Knossos.", ["Pierini 2025"], "supported", ["sign34", "knossostime"], False, True)
 # --- second pass (14:30Z): further library papers
 p("i-to-a-from", "morphology", "Prefix I- means 'to'; prefix A- and suffix -TU mean 'from'.", ["Duhoux 1997", "Valerio 2007", "Younger 2015"], "supported", ["morph", "affixes9"], False, True, "Our tests show the affixes are real, not their meanings")
 p("roundel-rim-seals", "administration", "Seals on roundel rims belong to the people responsible for delivering (and perhaps returning) the goods; the Gournia and Pyrgos roundels may both be LM IA.", ["Hallager 1996", "Younger 2015"], "supported", ["roundels", "sealcontrol"], False, True)

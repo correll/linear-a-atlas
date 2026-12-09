@@ -51,7 +51,7 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | lb-from-tablets | script | Linear B was developed from Linear A as written on tablets, at Knossos. | Salgarella 2020; Tomas |  |  |
 | site-signs | script | A shared core of simple signs plus site-specific subsets; complex signs are mostly local. | Salgarella 2020, 2024 | signsites (*rediscovered*) |  |
 | dikte | places | A-DI-KI-TE names Dikte ('Diktaian master'). | Valerio 2008 | dikte |  |
-| *34-minoan | script | Linear B sign *34 is a Linear A leftover whose use shrinks over time at Knossos. | Pierini 2025 | sign34 |  |
+| *34-minoan | script | Linear B sign *34 is a Linear A leftover whose use shrinks over time at Knossos. | Pierini 2025 | sign34, knossostime |  |
 | i-to-a-from | morphology | Prefix I- means 'to'; prefix A- and suffix -TU mean 'from'. | Duhoux 1997; Valerio 2007; Younger 2015 | morph, affixes9 | Our tests show the affixes are real, not their meanings |
 | roundel-rim-seals | administration | Seals on roundel rims belong to the people responsible for delivering (and perhaps returning) the goods; the Gournia and Pyrgos roundels may both be LM IA. | Hallager 1996; Younger 2015 | roundels, sealcontrol |  |
 | scribe-seals | administration | At Haghia Triada the scribes themselves sealed the roundels; inventories were also kept on perishable material. | Pope 1960 | sealcontrol, personslabeller |  |

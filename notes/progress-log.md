@@ -375,3 +375,5 @@
 - 14:48Z Hattic check for the candidate-language screen: Wiktionary lists 6 Hattic lemmas; no open Hattic corpus exists (Soysal 2004 is the glossary), so Davis's Hattic comparison cannot be run by our method. Note: the hidden browser pane still fetches and reads pages; only file downloads fail.
 
 - 15:50Z Re-ran the interrupted word_form_scribe stress test at 10,000 draws (in the cloud workspace; same code). Weaker same-scribe word-form sharing at HT holds overall (KN 1.8%/6.2%, PY 1.3%/2.3% of draws as low) but fades with goods held fixed (KN 13%/17%) or top signs removed (KN 8%/27%, PY 18%/9%). Added to finding languagebylayer; script and data now tracked.
+
+- 15:10Z Opportunity item 2 (change over time at Knossos; analysis/net/knossos_time.py, 10,000 findspot permutations): early RCT+NEP deposits are not more Minoan than random sets of later findspots - Linear A words 1.8% vs 1.5% (p 0.09), -u endings 3.6% vs 3.4% (p 0.31), rare Linear A-shared signs 7.0 vs 14.6 per 1,000 (later higher, mostly *56). Only *34 (and a2) cluster early. Finding knossostime (against).
