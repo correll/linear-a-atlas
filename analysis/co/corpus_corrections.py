@@ -8,22 +8,35 @@ this file (idempotent). The original value is kept in 'reading_original'. Writes
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, re
 NUMBERS = {"HT107": (84, 86), "HT127b": (291, 292), "HT131b": (451, 452), "TY2": (82, 84)}
-LABELS = ["olive oil", "olives", "grain", "figs", "wine", "cyperus", "men", "women", "sheep", "goats", "pigs", "cattle", "cloth", "wool", "spice"]
-LAB = re.compile("|".join(sorted(LABELS, key=len, reverse=True)))
-def commodity_logos(lg): return [x for x in lg.split() if not (re.fullmatch(r"[A-Z]{1,2}", x) and x != "NI")]
+LABELS = ["olive oil", "olives", "grain", "figs", "wine", "cyperus", "men", "women", "sheep", "goats", "pigs", "cattle", "cloth", "wool", "spice",
+          "liquid?", "talent", "vinegar", "fodder?", "double mina"]
+EXPECT = {"GRA": "grain", "OLE": "olive oil", "OLIV": "olives", "NI": "figs", "VIN": "wine", "CYP": "cyperus", "*304": "olive oil", "*308": "olive oil",
+          "QA2": "liquid?", "MI": "liquid?", "*118": "talent", "*131C": "vinegar", "*171": "fodder?"}
+def expect(x): return {EXPECT.get(x.split("+")[0]), x} - {None}
+def align(r, lg):
+    """Longest common subsequence of the object's sign string and the labels (or literal sign names) in its
+    transliteration, a label matching a sign only where it is the label the transliteration uses for that sign."""
+    pat = re.compile("|".join(re.escape(t) for t in sorted(set(LABELS) | set(lg), key=len, reverse=True)))
+    T = list(pat.finditer(r)); n, m = len(lg), len(T); D = [[0] * (m + 1) for _ in range(n + 1)]
+    for i in range(n - 1, -1, -1):
+        for j in range(m - 1, -1, -1):
+            D[i][j] = max(D[i + 1][j], D[i][j + 1], (1 + D[i + 1][j + 1]) if T[j].group(0) in expect(lg[i]) else 0)
+    i = j = 0; pairs = []
+    while i < n and j < m:
+        if T[j].group(0) in expect(lg[i]) and D[i][j] == 1 + D[i + 1][j + 1]: pairs.append((lg[i], T[j])); i += 1; j += 1
+        elif D[i + 1][j] >= D[i][j + 1]: i += 1
+        else: j += 1
+    return pairs
 def fix(o):
     notes = []
     r = o.get("reading_original") or o.get("reading") or ""; new = r
-    lg = commodity_logos(o.get("logograms") or ""); labs = list(LAB.finditer(r))
-    if labs and len(labs) == len(lg):
-        parts = []; last = 0
-        for m, x in zip(labs, lg):
-            base = x.split("+")[0]
-            if base in ("*304", "*308") and m.group(0) == "olive oil":
-                parts.append(r[last:m.start()] + base); notes.append(f"{base} was rendered 'olive oil'")
-            else: parts.append(r[last:m.end()])
-            last = m.end()
-        new = "".join(parts) + r[last:]
+    lg = [x for x in (o.get("logograms") or "").split() if x != "[?]"]
+    parts = []; last = 0
+    for x, m in align(r, lg):
+        base = x.split("+")[0]
+        if base in ("*304", "*308") and m.group(0) == "olive oil":
+            parts.append(r[last:m.start()] + base); notes.append(f"{base} was rendered 'olive oil'"); last = m.end()
+    new = "".join(parts) + r[last:]
     if o["id"] in NUMBERS:
         a, b = NUMBERS[o["id"]]
         new2 = re.sub(rf"(?<![\d.]){a}(?![\d])", str(b), new, count=1)
