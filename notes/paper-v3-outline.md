@@ -1,0 +1,42 @@
+# Paper v3 outline (draft, 9 Dec 2026 night) — for the owner's decision
+
+Criteria (owner): linguistic AND archaeological impact; new, generally applicable method; no literature-derived findings.
+
+## Working title
+Reading an undeciphered archive against a deciphered one: Minoan scribes, seal-holders and grammar
+
+## One-paragraph pitch
+Undeciphered record systems are usually studied one technique at a time. We treat an archive as a graph of documents,
+words, signs, hands, seals, findspots and goods, and ask each question of it only after asking the same question of a
+deciphered sister archive cut to exactly the same size and shape. Applied to Linear A against Linear B, this shows
+(i) which questions the surviving Minoan text can and cannot answer, (ii) that Minoan administration was not organised
+in commodity departments as Mycenaean palaces were — its specialists were the seal-holders — and (iii) that the
+Minoan language built words with prefixes as well as suffixes, unlike Greek.
+
+## Results (each with its matched known-answer control)
+1. Answerability map (data/answerability.json, fig: power vs text size)
+   - grammar type 95%, word classes 90% at Linear A's size; same-state vs different-state 30% (76% at 2x, 100% at 4x);
+     provinces 20% (60% at 4x, only through district lists); language family needs ~40 terms of known meaning.
+   - calibrated integration: combined channels beat every single channel on Linear B (balanced accuracy 0.41 vs 0.33,
+     p 0.01); equal weighting can hurt (polity: words AUC 0.64, + signs/goods 0.57) -> weights from the known answer.
+2. Archaeology: no commodity departments (finding 'specialisation', fig paper/fig_spec.pdf)
+   - hand–commodity kappa HT 0.06 / KH 0.03 / ZA -0.11 vs Knossos 0.5-0.75, Pylos 0.55-0.59, Thebes 0.94-0.99,
+     single offices (Pylos Room 8 0.35, Knossos I3 0.46); single-commodity tablets same; rooms same (HT -0.01 vs
+     Knossos 0.38, Pylos 0.23); ~75% attribution noise needed; HT at most ~1/4 of Knossos's departmentalisation.
+   - specialisation sits in sealing: seal vs mark family kappa 0.76 (771 nodules, 49 seals).
+   - negative results that the power analysis predicts: site ties, distance decay, borders (sitechannels, distancedecay).
+3. Linguistics
+   - grammar profile from exhaustive scans (sign position, affix inventory, ending entropy, vowel position) with Linear B
+     and the Cypriot Greek / Eteocypriot pair as controls. [check owner's literature rule: the scans are ours, but
+     prefixing has been proposed before]
+   - usage-based word classes with literature-free anchors (data/litfree.json: LOO 63% vs 53%).
+
+## Figures
+1. Archive graph and the matched-control design (schematic).
+2. Answerability map.
+3. Scribes, rooms and seals (fig_spec).
+4. Grammar profile (fig2 of v2).
+
+## Open
+- Owner: confirm the storyline; decide whether the grammar result counts as literature-derived.
+- Specialist co-author (Aegean administration / sealing) to check hand attributions and the nodule mark families.
