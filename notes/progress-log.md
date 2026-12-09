@@ -434,3 +434,5 @@
 - 00:55Z P5 language side (`net/candidate_power.py`, 100 reference and 200 test draws per size): small Linear B Pylos samples land nearest to Greek (Knossos or respelled Homer) among 23 corpora in 80% of draws at 20 word types, 88% at 30, 99% at 60; Knossos alone is nearest only 36-49% (Homer and Knossos compete). An Eteocretan list of 30-60 word types would suffice for the screen; none in the library (Duhoux 1982 needed; added to for_owner.md).
 
 - 01:05Z Eteocretan checked (Wikipedia summary of Duhoux 1982 and Guarducci, IC III): five certain inscriptions, two partly unsegmented; well under 20 reliably divided word types. Below what the word-shape screen needs (80% recognition at 20 types). Eteocretan cannot be screened; noted in CLAUDE.md.
+
+- 01:20Z P6: Seals page gains 'Who sealed and who wrote: three deposits' (HT 0.24, Khania 0.44, Thebes 1.0) and a Khania seal table (seal, objects, GORILA hands, first signs; from SigLA). Checked in a headless browser: renders, no errors.

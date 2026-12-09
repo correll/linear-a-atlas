@@ -573,6 +573,19 @@
     const sealBtn = (s) => el('button', { class: 'wordlink', type: 'button', text: s, onclick: () => { atlasPreset = { q: s.toUpperCase(), seal: true }; location.hash = '#/atlas'; } });
     table('#sealpractice', [['Seal', (r) => sealBtn(r.seal)], ['Motif', 'motif'], ['Seal type', 'seal_kind'], ['Nodules', 'nodules', 1], ['Written', 'inscribed', 1], ['%', 'inscribed_pct', 1], ['Practice', 'practice']], PR);
     table('#roundels', [['Roundel', (r) => el('button', { class: 'wordlink', type: 'button', text: r.id, onclick: () => openObject(r.id) })], ['Seal', 'seal'], ['Motif', 'motif'], ['Reading', (r) => el('span', { class: 'mono', text: r.reading })], ['Hand', 'scribe']], RD);
+    const SCS = await load('scribe_seal').catch(() => null), KS = await load('khania_seals').catch(() => null);
+    if (SCS) {
+      const rowsS = [['Haghia Triada (nodules)', SCS['Haghia Triada']], ['Khania (roundels and nodules)', SCS.Khania], ['Thebes, Odos Oidipodos (Mycenaean)', SCS['Thebes Wu']]].filter(([, r]) => r);
+      $('#scribeseal-sum').textContent = 'Kappa: how well the seal on an object predicts the hand that wrote on it (1 = each seal has one writer, 0 = no link). Minoan seals carry several writers; at Thebes the sealer writes.';
+      table('#scribeseal-table', [['Deposit', (r) => r[0]], ['Objects', (r) => r[1].objects || r[1].nodules, 1], ['Seals', (r) => r[1].seals, 1], ['Hands', (r) => r[1].hands, 1], ['Kappa', (r) => r[1].kappa, 1], ['Seals (2+ objects) with one hand', (r) => r[1].seals_2plus_one_hand]], rowsS);
+    }
+    if (KS) {
+      const H = new Map((await load('objects')).filter((o) => o.site === 'Khania' && o.scribe).map((o) => [o.id, o.scribe.replace(/^H Wc/, 'KH Wc')]));
+      const by = {};
+      Object.entries(KS.objects).forEach(([id, r]) => { if (!r.seal) return; const b = (by[r.seal] = by[r.seal] || { seal: r.seal, objects: [], hands: new Set(), marks: new Set() }); b.objects.push(id); if (H.get(id)) b.hands.add(H.get(id)); if (r.mark_family) b.marks.add(r.mark_family); });
+      const rowsK = Object.values(by).sort((a, b) => b.hands.size - a.hands.size || b.objects.length - a.objects.length);
+      table('#khania-seals', [['Seal', 'seal'], ['Objects', (r) => r.objects.length, 1], ['Hands (GORILA)', (r) => [...r.hands].join(', ')], ['First signs', (r) => el('span', { class: 'mono', text: [...r.marks].join(' ') })]], rowsK);
+    }
     table('#sealsites', [['Seal', 'seal'], ['Motif', 'motif'], ['CMS', 'cms'], ['Sites (nodules)', 'sites'], ['Inscribed documents', (r) => el('span', { class: 'mono', text: r.inscribed })], ['Signs', 'signs'], ['Source', (r) => (safeUrl(r.source_url) ? el('a', { href: r.source_url, target: '_blank', rel: 'noopener', text: (r.source || 'source').split(',')[0] }) : r.source)]], SS);
   }
 
