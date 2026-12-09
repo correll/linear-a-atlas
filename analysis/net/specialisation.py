@@ -213,3 +213,14 @@ def mg(o):
 sm = [(o["seal"], mg(o)) for o in NOD if mg(o)]
 res["HT_seal_vs_mark_family"] = dict(nodules=len(sm), seals=len({a for a, _ in sm}), kappa=round(float(kap_pairs(sm)), 3)); print("seals", res["HT_seal_vs_mark_family"])
 json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)
+# upper bound: Knossos hands degraded by reassigning a share q of labels; for which true agreement would a value as low
+# as Haghia Triada's still appear in 5% of matched draws?
+ub = {}; GT = [t for t in LA["HT"] if t[2]]; profg = profile(GT); htk = kappa_goods(LA["HT"])
+for q in (0.3, 0.4, 0.5, 0.6, 0.7):
+    vals = []
+    for _ in range(60):
+        M = matched([t for t in LB["KN"] if t[2]], profg); hs = [t[0] for t in M]
+        M = [(rng.choice(hs) if rng.random() < q else t[0], t[1], t[2]) for t in M]; vals.append(kappa_goods(M, 8))
+    ub[str(q)] = dict(mean_kappa=round(float(np.mean(vals)), 3), share_at_or_below_HT=round(float(np.mean(np.array(vals) <= htk)), 3))
+res["upper_bound_HT"] = dict(HT_kappa=round(htk, 3), knossos_degraded=ub); print("upper bound", res["upper_bound_HT"])
+json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/specialisation.json", "w"), indent=1)

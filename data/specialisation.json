@@ -74,11 +74,11 @@
      "p95": 0.229
     },
     "ratio": {
-     "mean": 40.552,
-     "p5": 7.835,
+     "mean": 40.754,
+     "p5": 8.808,
      "p95": 104.6
     },
-    "share_at_or_below_minoan": 0.395
+    "share_at_or_below_minoan": 0.4
    },
    "PY": {
     "excess": {
@@ -87,7 +87,7 @@
      "p95": 0.293
     },
     "ratio": {
-     "mean": 14.265,
+     "mean": 14.292,
      "p5": 4.461,
      "p95": 29.263
     },
@@ -254,11 +254,11 @@
      "p95": 0.063
     },
     "ratio": {
-     "mean": 7.042,
+     "mean": 6.877,
      "p5": 0.0,
      "p95": 20.121
     },
-    "share_at_or_below_minoan": 0.615
+    "share_at_or_below_minoan": 0.625
    },
    "PY": {
     "excess": {
@@ -267,35 +267,35 @@
      "p95": 0.449
     },
     "ratio": {
-     "mean": 9.171,
-     "p5": 1.184,
-     "p95": 38.739
+     "mean": 9.341,
+     "p5": 1.161,
+     "p95": 38.784
     },
-    "share_at_or_below_minoan": 0.06
+    "share_at_or_below_minoan": 0.065
    },
    "TH": {
     "excess": {
      "mean": 0.091,
      "p5": 0.014,
-     "p95": 0.176
+     "p95": 0.169
     },
     "ratio": {
-     "mean": 15.718,
+     "mean": 15.995,
      "p5": 3.035,
-     "p95": 37.248
+     "p95": 38.145
     },
     "share_at_or_below_minoan": 0.0
    },
    "PY Room 8": {
     "excess": {
-     "mean": 0.113,
+     "mean": 0.112,
      "p5": 0.002,
      "p95": 0.338
     },
     "ratio": {
-     "mean": 12.148,
-     "p5": 1.156,
-     "p95": 36.23
+     "mean": 12.06,
+     "p5": 1.16,
+     "p95": 35.941
     },
     "share_at_or_below_minoan": 0.025
    },
@@ -514,7 +514,7 @@
     "excess": {
      "mean": 0.017,
      "p5": 0.0,
-     "p95": 0.116
+     "p95": 0.112
     },
     "ratio": {
      "mean": 4.092,
@@ -530,7 +530,7 @@
      "p95": 0.27
     },
     "ratio": {
-     "mean": 5.992,
+     "mean": 6.08,
      "p5": 0.0,
      "p95": 15.17
     },
@@ -538,27 +538,27 @@
    },
    "TH": {
     "excess": {
-     "mean": 0.042,
+     "mean": 0.04,
      "p5": 0.0,
-     "p95": 0.25
+     "p95": 0.23
     },
     "ratio": {
-     "mean": 5.175,
+     "mean": 5.667,
      "p5": 0.0,
-     "p95": 11.259
+     "p95": 12.73
     },
     "share_at_or_below_minoan": 0.785
    },
    "PY Room 8": {
     "excess": {
-     "mean": 0.058,
+     "mean": 0.057,
      "p5": -0.013,
-     "p95": 0.257
+     "p95": 0.251
     },
     "ratio": {
-     "mean": 6.313,
+     "mean": 6.297,
      "p5": 0.0,
-     "p95": 13.143
+     "p95": 13.116
     },
     "share_at_or_below_minoan": 0.505
    },
@@ -787,5 +787,30 @@
   "nodules": 771,
   "seals": 49,
   "kappa": 0.767
+ },
+ "upper_bound_HT": {
+  "HT_kappa": 0.056,
+  "knossos_degraded": {
+   "0.3": {
+    "mean_kappa": 0.338,
+    "share_at_or_below_HT": 0.017
+   },
+   "0.4": {
+    "mean_kappa": 0.244,
+    "share_at_or_below_HT": 0.0
+   },
+   "0.5": {
+    "mean_kappa": 0.182,
+    "share_at_or_below_HT": 0.1
+   },
+   "0.6": {
+    "mean_kappa": 0.11,
+    "share_at_or_below_HT": 0.3
+   },
+   "0.7": {
+    "mean_kappa": 0.061,
+    "share_at_or_below_HT": 0.617
+   }
+  }
  }
 }
