@@ -81,8 +81,8 @@ Minoan language built words with prefixes as well as suffixes, unlike Greek.
   Monte Carlo against the deciphered Mycenaean archives in Linear B, cut to the same size and shape. This
   answerability map shows that grammar and administrative organisation are within reach of the surviving text, but
   political geography is not. At Haghia Triada, the largest Minoan archive, scribes kept no commodity departments,
-  unlike Mycenaean scribes, while seal-holders did specialise. The Minoan language built words with prefixes as well
-  as suffixes, unlike Greek."
+  unlike Mycenaean scribes, while seal-holders did specialise. Under the same control, the earlier proposal that Minoan
+  built words with prefixes as well as suffixes holds."
 - Owner decision (drafted 09:08Z, NOT applied): scope the scribal claim to Haghia Triada. The office test
   (data/office_test.json) shows Khania looks like a Mycenaean office with a chief scribe, and Zakros is too small, so
   the evidence for "no commodity departments" is Haghia Triada's alone. Proposed wording:
@@ -95,7 +95,7 @@ Minoan language built words with prefixes as well as suffixes, unlike Greek.
     with "The largest Minoan archive that preceded them on the same island, at Haghia Triada, ... did not; Khania may
     have, with one generalist scribe and a second who wrote only of spices. At Haghia Triada the scribes recorded every
     kind of good".
-- Owner: confirm the storyline; decide whether the grammar result counts as literature-derived.
+- Owner: confirm the storyline. (Grammar: answered 07:46 local - prefixes are a known proposal, Duhoux 1978 and Davis 2014/2026; v3 now presents the result as a matched-control confirmation, credited.)
 - Specialist co-author (Aegean administration / sealing) to check hand attributions and the nodule mark families.
 
 ## Status (06:15Z)

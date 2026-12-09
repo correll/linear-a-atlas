@@ -10,7 +10,7 @@ Each links to its finding on the site (Evidence → Findings) and its data file.
    Zakros is too small. Seals are tied to the marks on their nodules (0.76), and more tightly than the seals of
    the Thebes sealings to their goods (0.46 matched vs 0.20, `sealcontrol`). With the answerability map
    (`answerability`) this is the core of paper v3 (paper/science-v3.tex).
-1. **A grammar unlike Greek, built with prefixes.** Word beginnings use signs as Linear B does, word endings do not
+1. **A grammar built with prefixes as well as suffixes - a known proposal (Duhoux 1978; Davis 2014, 2026), confirmed here under a matched Linear B control, not discovered here.** Word beginnings use signs as Linear B does, word endings do not
    (`signpos`); prefix signs stand out as much as suffix signs, where Greek favours suffixes (`affixinventory`,
    `affixes9`: A-, I-, -TI, -TE, -JA; JA- only in the formula); no small set of favourite endings (`endingspread`);
    no vowel harmony (`vowelagree`); e at word ends, o rare (`vowelposition`). On the Greek / Eteocypriot pair in the
