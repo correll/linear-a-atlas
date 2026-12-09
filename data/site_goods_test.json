@@ -1,0 +1,97 @@
+{
+ "sites": [
+  "Haghia Triada",
+  "Khania",
+  "Phaistos",
+  "Knossos",
+  "Zakros",
+  "Thera",
+  "Arkhalkhori"
+ ],
+ "statistic": -0.076,
+ "null_mean": -0.0,
+ "p": 0.831,
+ "permutations": 5040,
+ "per_good": {
+  "oil": {
+   "with_evidence": {
+    "Khania": 0.11,
+    "Knossos": 0.1
+   },
+   "without": {
+    "Haghia Triada": 0.44,
+    "Phaistos": 0.0,
+    "Zakros": 0.4,
+    "Thera": 0.5,
+    "Arkhalkhori": 0.67
+   }
+  },
+  "wine": {
+   "with_evidence": {
+    "Khania": 0.09,
+    "Phaistos": 0.45,
+    "Knossos": 0.5,
+    "Zakros": 0.5
+   },
+   "without": {
+    "Haghia Triada": 0.21,
+    "Thera": 0.0,
+    "Arkhalkhori": 0.33
+   }
+  },
+  "grain": {
+   "with_evidence": {
+    "Knossos": 0.1
+   },
+   "without": {
+    "Haghia Triada": 0.4,
+    "Khania": 0.12,
+    "Phaistos": 0.0,
+    "Zakros": 0.6,
+    "Thera": 0.0,
+    "Arkhalkhori": 0.67
+   }
+  },
+  "cloth/wool": {
+   "with_evidence": {
+    "Haghia Triada": 0.03,
+    "Knossos": 0.0,
+    "Zakros": 0.0
+   },
+   "without": {
+    "Khania": 0.0,
+    "Phaistos": 0.09,
+    "Thera": 0.25,
+    "Arkhalkhori": 0.0
+   }
+  },
+  "talent / metal": {
+   "with_evidence": {
+    "Haghia Triada": 0.02,
+    "Zakros": 0.0,
+    "Thera": 0.0,
+    "Arkhalkhori": 0.0
+   },
+   "without": {
+    "Khania": 0.0,
+    "Phaistos": 0.0,
+    "Knossos": 0.1
+   }
+  },
+  "livestock": {
+   "with_evidence": {
+    "Knossos": 0.0
+   },
+   "without": {
+    "Haghia Triada": 0.02,
+    "Khania": 0.01,
+    "Phaistos": 0.09,
+    "Zakros": 0.0,
+    "Thera": 0.25,
+    "Arkhalkhori": 0.0
+   }
+  }
+ },
+ "verdict": "archaeology does not predict which goods a site's tablets record at this resolution",
+ "caveat": "7 sites, presence/absence tags; Haghia Triada and Khania hold 176 of 211 goods documents"
+}

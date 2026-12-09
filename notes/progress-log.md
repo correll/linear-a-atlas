@@ -111,3 +111,11 @@
   rate) but make only 10% of all matches. Lesson: a single sum match says nothing (most Linear B matches are chance:
   ko-wa, ko-wo); repeated matches on several tablets do (KU-RO 4 of 12, p 0.002). classes.py already uses only the
   position class from several tablets, so the single-match words (DU-PA₃-NA, A-I, SA-RU) correctly get no class.
+- 9 Dec (night), P2 site archaeology as a prior (`site_goods_test.py` -> `data/site_goods_test.json`): for the 7 sites
+  with 3+ goods documents, the share of documents naming oil, wine, grain, cloth/wool, metal and livestock set beside
+  whether excavation found that production there. Sites with the evidence record the good no more often than sites
+  without (mean difference -0.08; p 0.83 over all 5,040 permutations of the tags). Oil and grain run the other way:
+  Haghia Triada, Zakros and Arkhalkhori record them often with no press or granary tag. Reading: the tablets record
+  what moved through an office (receipts, rations, dues), not what the place made; archaeology is not usable as a
+  per-site prior for goods or for the words tied to them at this resolution. Caveat: 7 sites, presence tags, and
+  Haghia Triada + Khania hold most of the documents. Single-site leads (wine at Zakros, cyperus at Khania) stay leads.
