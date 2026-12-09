@@ -20,6 +20,7 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | khania-archive | archaeology | Khania kept a Linear A archive with tablets, roundels and nodules in LM IB. | Hallager 1973; Hallager and Vlasakis 1986; Hallager and Andreadaki-Vlazaki 2018 | officetest |  |
 | placenames | places | Linear A writes place names that survive in Linear B and Greek (Phaistos, Tylissos, Sybrita, Ida, Setoija, Dikte). | Salgarella 2024; many | placenamesgeo, lyktos |  |
 | no-family | language | No language or family can yet be identified behind Linear A. | Davis 2026, Epilogue; Salgarella 2024; Duhoux 1998 | candidatelanguage, langnull9 |  |
+| maru-wool | language | The monogram MA+RU is the Minoan word for wool; Linear B kept it as the wool sign and Greek borrowed the word (mallos). | Salgarella 2024; Neumann | corpuscorr | Not testable from the texts alone. |
 
 ## Supported: argued with evidence, not settled
 
@@ -64,6 +65,9 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | sara2 | administration | SA-RA2 is a transaction term for outgoing goods (it never shares a tablet with TE, read as incoming), or the place goods go to; Davis suggests the name of the palace (Phaistos). | Schoep 1994-95, 2002; Davis 2026, ch. 11; Salgarella 2024 | sara, sarate | Our sara finding (two fixed bundles of goods) adds to this rather than repeating it |
 | te-incoming | administration | TE marks incoming goods. | Schoep 2002 | sarate |  |
 | la-lb-lookalikes | language | Several Linear A words resemble Linear B words and names (A-KA-RU / a-ka-re-u, DI-DE-RU / di-de-ro). | Younger, Linear A texts (2024 PDFs) | knossosnames, greekadaptation |  |
+| kairo-balance | administration | KA-I-RO (and perhaps KI-RA) mean 'balance'; KU-RA and DA-I may be further words for 'total'. | Schoep 2002; Younger, Linear A Lexicon; Salgarella 2024 |  | Each is attested once or twice: too rare for our arithmetic tests |
+| adu-prefix | morphology | A-DU ('assessment') also occurs as a prefix (A-DU-RE-ZA, A-DU-KU-MI-NA). | Salgarella 2024; Davis 2026 | affixes9, morph |  |
+| heading-terms | administration | One-off words that open both sides of a tablet (A-SI-JA-KA on HT 28) act as headings or transaction terms by position. | Salgarella 2024 | roles2, roles3, docframe |  |
 
 ## Contested
 
@@ -103,4 +107,4 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 
 ## Testable and not yet tested by us
 
-hurrian, cm-different, u-reduction, gra-land, feast, lb-from-tablets, radix, wine-variants, ships
+hurrian, cm-different, u-reduction, gra-land, feast, lb-from-tablets, radix, wine-variants, ships, kairo-balance

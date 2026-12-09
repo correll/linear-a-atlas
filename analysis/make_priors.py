@@ -93,6 +93,11 @@ p("sara2", "administration", "SA-RA2 is a transaction term for outgoing goods (i
 p("te-incoming", "administration", "TE marks incoming goods.", ["Schoep 2002"], "supported", ["sarate"], False, True)
 p("vowel-harmony", "morphology", "Suffix vowels follow the stem by vowel harmony (U-TA-I-SE beside U-TA-I-SI).", ["Younger 2015"], "open", ["vowelagree"], False, True, "Our vowelagree test finds no general vowel agreement between neighbouring Linear A syllables, against a broad harmony")
 p("la-lb-lookalikes", "language", "Several Linear A words resemble Linear B words and names (A-KA-RU / a-ka-re-u, DI-DE-RU / di-de-ro).", ["Younger, Linear A texts (2024 PDFs)"], "supported", ["knossosnames", "greekadaptation"], False, True)
+# --- Salgarella 2024 Element, transaction terms and commodities (15:35Z)
+p("maru-wool", "language", "The monogram MA+RU is the Minoan word for wool; Linear B kept it as the wool sign and Greek borrowed the word (mallos).", ["Salgarella 2024", "Neumann"], "accepted", ["corpuscorr"], False, False)
+p("kairo-balance", "administration", "KA-I-RO (and perhaps KI-RA) mean 'balance'; KU-RA and DA-I may be further words for 'total'.", ["Schoep 2002", "Younger, Linear A Lexicon", "Salgarella 2024"], "supported", [], False, True, "Each is attested once or twice: too rare for our arithmetic tests")
+p("adu-prefix", "morphology", "A-DU ('assessment') also occurs as a prefix (A-DU-RE-ZA, A-DU-KU-MI-NA).", ["Salgarella 2024", "Davis 2026"], "supported", ["affixes9", "morph"], False, True)
+p("heading-terms", "administration", "One-off words that open both sides of a tablet (A-SI-JA-KA on HT 28) act as headings or transaction terms by position.", ["Salgarella 2024"], "supported", ["roles2", "roles3", "docframe"], False, True)
 json.dump(P, open("data/priors.json", "w"), indent=1, ensure_ascii=False)
 print(len(P), "priors;", sum(x["rediscovered"] for x in P), "marked as rediscovered by this project")
 # notes/priors.md: the same list for reading, grouped by status

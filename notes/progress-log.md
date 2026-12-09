@@ -387,3 +387,5 @@
 - 15:35Z scribeseal robustness: with hands and seals of 5+ nodules (280 nodules, 11 seals, 14 hands) 6 of 11 seals still carry 2+ hands; every hand writes one mark only (attributions may partly follow the mark), yet several hands write the same mark under one seal (CMS II.6 117: KU by 4 hands) - one office, several writers. Finding text extended.
 
 - 15:40Z notes/big-picture.md: new section 0 summarising today's daytime work (priors first; candidate-language screen; sign34, knossostime, sarate, totalentries, scribeseal, word-form stress test; what is blocked). novelty-vs-priors refreshed: 24 repeat, 32 test, 44 no prior found.
+
+- 15:45Z Priors 78: from Salgarella 2024's sections on transaction terms (MA+RU wool; KA-I-RO/KI-RA balance and KU-RA/DA-I totals, too rare to test; A-DU also a prefix; heading terms by position). Hallager 1996 and Schoep 2002 themselves are not in the library (only cited) - on the download list.
