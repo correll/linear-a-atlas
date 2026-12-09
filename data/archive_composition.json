@@ -1,0 +1,453 @@
+{
+ "linear_b_leave_one_archive_out": {
+  "KN": {
+   "tokens": 1682,
+   "gold": {
+    "person": 0.375,
+    "place": 0.365,
+    "transaction": 0.058,
+    "religious": 0.018,
+    "other": 0.183
+   },
+   "predicted": {
+    "person": 0.116,
+    "place": 0.258,
+    "transaction": 0.247,
+    "religious": 0.114,
+    "other": 0.264
+   },
+   "abs_error": 0.366
+  },
+  "PY": {
+   "tokens": 3031,
+   "gold": {
+    "person": 0.491,
+    "place": 0.079,
+    "transaction": 0.174,
+    "religious": 0.044,
+    "other": 0.212
+   },
+   "predicted": {
+    "person": 0.117,
+    "place": 0.297,
+    "transaction": 0.169,
+    "religious": 0.031,
+    "other": 0.386
+   },
+   "abs_error": 0.392
+  },
+  "TH": {
+   "tokens": 54,
+   "gold": {
+    "person": 0.63,
+    "place": 0.019,
+    "transaction": 0.259,
+    "religious": 0.019,
+    "other": 0.074
+   },
+   "predicted": {
+    "person": 0.153,
+    "place": 0.027,
+    "transaction": 0.211,
+    "religious": 0.157,
+    "other": 0.452
+   },
+   "abs_error": 0.525
+  },
+  "MY": {
+   "tokens": 24,
+   "gold": {
+    "person": 0.375,
+    "place": 0.0,
+    "transaction": 0.5,
+    "religious": 0.042,
+    "other": 0.083
+   },
+   "predicted": {
+    "person": 0.148,
+    "place": 0.152,
+    "transaction": 0.049,
+    "religious": 0.114,
+    "other": 0.536
+   },
+   "abs_error": 0.677
+  }
+ },
+ "linear_a": {
+  "Haghia Triada": {
+   "documents": 210,
+   "tokens": 657,
+   "site_type": "villa",
+   "composition": {
+    "person": 0.764,
+    "place": 0.089,
+    "transaction": 0.112,
+    "religious": 0.03,
+    "other": 0.005
+   },
+   "ci90": {
+    "person": [
+     0.742,
+     0.787
+    ],
+    "place": [
+     0.078,
+     0.099
+    ],
+    "transaction": [
+     0.096,
+     0.128
+    ],
+    "religious": [
+     0.023,
+     0.038
+    ],
+    "other": [
+     0.004,
+     0.006
+    ]
+   }
+  },
+  "Khania": {
+   "documents": 46,
+   "tokens": 80,
+   "site_type": "palace",
+   "composition": {
+    "person": 0.757,
+    "place": 0.114,
+    "transaction": 0.062,
+    "religious": 0.046,
+    "other": 0.02
+   },
+   "ci90": {
+    "person": [
+     0.711,
+     0.797
+    ],
+    "place": [
+     0.102,
+     0.127
+    ],
+    "transaction": [
+     0.036,
+     0.091
+    ],
+    "religious": [
+     0.026,
+     0.072
+    ],
+    "other": [
+     0.016,
+     0.027
+    ]
+   }
+  },
+  "Knossos": {
+   "documents": 35,
+   "tokens": 60,
+   "site_type": "palace",
+   "composition": {
+    "person": 0.752,
+    "place": 0.151,
+    "transaction": 0.011,
+    "religious": 0.078,
+    "other": 0.008
+   },
+   "ci90": {
+    "person": [
+     0.705,
+     0.794
+    ],
+    "place": [
+     0.128,
+     0.171
+    ],
+    "transaction": [
+     0.005,
+     0.018
+    ],
+    "religious": [
+     0.041,
+     0.127
+    ],
+    "other": [
+     0.007,
+     0.009
+    ]
+   }
+  },
+  "Zakros": {
+   "documents": 33,
+   "tokens": 127,
+   "site_type": "palace",
+   "composition": {
+    "person": 0.716,
+    "place": 0.126,
+    "transaction": 0.043,
+    "religious": 0.096,
+    "other": 0.019
+   },
+   "ci90": {
+    "person": [
+     0.672,
+     0.751
+    ],
+    "place": [
+     0.113,
+     0.138
+    ],
+    "transaction": [
+     0.029,
+     0.06
+    ],
+    "religious": [
+     0.068,
+     0.132
+    ],
+    "other": [
+     0.016,
+     0.023
+    ]
+   }
+  },
+  "Phaistos": {
+   "documents": 32,
+   "tokens": 55,
+   "site_type": "palace",
+   "composition": {
+    "person": 0.734,
+    "place": 0.118,
+    "transaction": 0.067,
+    "religious": 0.069,
+    "other": 0.013
+   },
+   "ci90": {
+    "person": [
+     0.664,
+     0.813
+    ],
+    "place": [
+     0.092,
+     0.157
+    ],
+    "transaction": [
+     0.019,
+     0.119
+    ],
+    "religious": [
+     0.03,
+     0.113
+    ],
+    "other": [
+     0.009,
+     0.016
+    ]
+   }
+  },
+  "Palaikastro": {
+   "documents": 22,
+   "tokens": 56,
+   "site_type": "town",
+   "composition": {
+    "person": 0.447,
+    "place": 0.227,
+    "transaction": 0.028,
+    "religious": 0.286,
+    "other": 0.012
+   },
+   "ci90": {
+    "person": [
+     0.287,
+     0.587
+    ],
+    "place": [
+     0.157,
+     0.309
+    ],
+    "transaction": [
+     0.015,
+     0.053
+    ],
+    "religious": [
+     0.194,
+     0.417
+    ],
+    "other": [
+     0.011,
+     0.014
+    ]
+   }
+  },
+  "Iouktas": {
+   "documents": 16,
+   "tokens": 34,
+   "site_type": "peak sanctuary",
+   "composition": {
+    "person": 0.14,
+    "place": 0.108,
+    "transaction": 0.009,
+    "religious": 0.738,
+    "other": 0.005
+   },
+   "ci90": {
+    "person": [
+     0.094,
+     0.194
+    ],
+    "place": [
+     0.077,
+     0.146
+    ],
+    "transaction": [
+     0.003,
+     0.016
+    ],
+    "religious": [
+     0.651,
+     0.816
+    ],
+    "other": [
+     0.003,
+     0.007
+    ]
+   }
+  },
+  "Arkhalkhori": {
+   "documents": 13,
+   "tokens": 33,
+   "site_type": "cave sanctuary",
+   "composition": {
+    "person": 0.441,
+    "place": 0.183,
+    "transaction": 0.056,
+    "religious": 0.299,
+    "other": 0.021
+   },
+   "ci90": {
+    "person": [
+     0.357,
+     0.513
+    ],
+    "place": [
+     0.163,
+     0.198
+    ],
+    "transaction": [
+     0.031,
+     0.078
+    ],
+    "religious": [
+     0.221,
+     0.403
+    ],
+    "other": [
+     0.016,
+     0.024
+    ]
+   }
+  },
+  "Syme": {
+   "documents": 11,
+   "tokens": 19,
+   "site_type": "sanctuary",
+   "composition": {
+    "person": 0.144,
+    "place": 0.114,
+    "transaction": 0.009,
+    "religious": 0.728,
+    "other": 0.005
+   },
+   "ci90": {
+    "person": [
+     0.091,
+     0.205
+    ],
+    "place": [
+     0.08,
+     0.157
+    ],
+    "transaction": [
+     0.005,
+     0.012
+    ],
+    "religious": [
+     0.628,
+     0.814
+    ],
+    "other": [
+     0.004,
+     0.006
+    ]
+   }
+  },
+  "Thera": {
+   "documents": 11,
+   "tokens": 11,
+   "site_type": "overseas",
+   "composition": {
+    "person": 0.165,
+    "place": 0.681,
+    "transaction": 0.008,
+    "religious": 0.143,
+    "other": 0.004
+   },
+   "ci90": {
+    "person": [
+     0.118,
+     0.21
+    ],
+    "place": [
+     0.549,
+     0.77
+    ],
+    "transaction": [
+     0.004,
+     0.013
+    ],
+    "religious": [
+     0.047,
+     0.303
+    ],
+    "other": [
+     0.003,
+     0.005
+    ]
+   }
+  },
+  "Malia": {
+   "documents": 10,
+   "tokens": 13,
+   "site_type": "palace",
+   "composition": {
+    "person": 0.587,
+    "place": 0.113,
+    "transaction": 0.018,
+    "religious": 0.266,
+    "other": 0.017
+   },
+   "ci90": {
+    "person": [
+     0.444,
+     0.726
+    ],
+    "place": [
+     0.074,
+     0.152
+    ],
+    "transaction": [
+     0.01,
+     0.026
+    ],
+    "religious": [
+     0.12,
+     0.428
+    ],
+    "other": [
+     0.01,
+     0.024
+    ]
+   }
+  }
+ },
+ "temperature": 1.5
+}

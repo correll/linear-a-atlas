@@ -1,0 +1,146 @@
+{
+ "towns": [
+  "a-ke-re-wa",
+  "a-pu2",
+  "a-si-ja-ti-ja",
+  "e-ra-te-re-wa",
+  "e-re-i",
+  "ka-ra-do-ro",
+  "me-ta-pa",
+  "pa-ki-ja-ne",
+  "pe-to-no",
+  "pi-*82",
+  "ra-u-ra-ti-ja",
+  "ri-jo",
+  "ro-u-so",
+  "sa-ma-ra",
+  "ti-mi-to-a-ke-e",
+  "za-ma-e-wi-ja"
+ ],
+ "n_tablets": {
+  "a-ke-re-wa": 16,
+  "a-pu2": 10,
+  "a-si-ja-ti-ja": 8,
+  "e-ra-te-re-wa": 4,
+  "e-re-i": 1,
+  "ka-ra-do-ro": 12,
+  "me-ta-pa": 16,
+  "pa-ki-ja-ne": 25,
+  "pe-to-no": 6,
+  "pi-*82": 13,
+  "ra-u-ra-ti-ja": 4,
+  "ri-jo": 9,
+  "ro-u-so": 15,
+  "sa-ma-ra": 5,
+  "ti-mi-to-a-ke-e": 8,
+  "za-ma-e-wi-ja": 3
+ },
+ "channels": {
+  "N1 shared tablets": {
+   "accuracy": 0.938,
+   "p": 0.0003,
+   "groups": [
+    [
+     "a-si-ja-ti-ja",
+     "e-ra-te-re-wa",
+     "e-re-i",
+     "ra-u-ra-ti-ja",
+     "ro-u-so",
+     "sa-ma-ra",
+     "ti-mi-to-a-ke-e",
+     "za-ma-e-wi-ja"
+    ],
+    [
+     "a-ke-re-wa",
+     "a-pu2",
+     "ka-ra-do-ro",
+     "me-ta-pa",
+     "pa-ki-ja-ne",
+     "pe-to-no",
+     "pi-*82",
+     "ri-jo"
+    ]
+   ]
+  },
+  "N2 shared persons": {
+   "accuracy": 0.5,
+   "p": 1.0,
+   "groups": [
+    [
+     "a-ke-re-wa",
+     "a-pu2",
+     "e-re-i",
+     "pa-ki-ja-ne",
+     "pe-to-no",
+     "ra-u-ra-ti-ja",
+     "ro-u-so",
+     "sa-ma-ra",
+     "za-ma-e-wi-ja"
+    ],
+    [
+     "a-si-ja-ti-ja",
+     "e-ra-te-re-wa",
+     "ka-ra-do-ro",
+     "me-ta-pa",
+     "pi-*82",
+     "ri-jo",
+     "ti-mi-to-a-ke-e"
+    ]
+   ]
+  },
+  "C goods profile": {
+   "accuracy": 0.688,
+   "p": 0.1229,
+   "groups": [
+    [
+     "a-si-ja-ti-ja",
+     "e-re-i",
+     "me-ta-pa",
+     "pe-to-no",
+     "ra-u-ra-ti-ja",
+     "ri-jo",
+     "sa-ma-ra",
+     "za-ma-e-wi-ja"
+    ],
+    [
+     "a-ke-re-wa",
+     "a-pu2",
+     "e-ra-te-re-wa",
+     "ka-ra-do-ro",
+     "pa-ki-ja-ne",
+     "pi-*82",
+     "ro-u-so",
+     "ti-mi-to-a-ke-e"
+    ]
+   ]
+  },
+  "combined": {
+   "accuracy": 0.812,
+   "p": 0.0092,
+   "groups": [
+    [
+     "a-si-ja-ti-ja",
+     "e-re-i",
+     "me-ta-pa",
+     "pe-to-no",
+     "ra-u-ra-ti-ja",
+     "sa-ma-ra",
+     "ti-mi-to-a-ke-e",
+     "za-ma-e-wi-ja"
+    ],
+    [
+     "a-ke-re-wa",
+     "a-pu2",
+     "e-ra-te-re-wa",
+     "ka-ra-do-ro",
+     "pa-ki-ja-ne",
+     "pi-*82",
+     "ri-jo",
+     "ro-u-so"
+    ]
+   ]
+  }
+ },
+ "null_mean": 0.593,
+ "excluded_series": []
+}

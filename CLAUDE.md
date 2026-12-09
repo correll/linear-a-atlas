@@ -20,6 +20,24 @@ single channel on known answers (data/channel_ablation.json; first run: balanced
   shared administrative terms vs local personnel across centres), each with known-answer checks on Linear B states.
 No literature-derived findings in the paper.
 
+## P7 results, night of 9 Dec (what the integrated tests gave)
+- Site-to-site text ties (N2): none beyond chance; Linear B archives the same -> polity mapping from shared
+  vocabulary is not possible even on a deciphered corpus (sitechannels, against).
+- Dialect geography (dialect_geo): Linear A east-Crete spelling split p 0.01, but Linear B archives vary as much ->
+  cannot separate dialect from scribal habit.
+- Name-language map of Knossos D series (name_lang AUC 0.89; minoan_names_map): no regional difference; 'collectors
+  have Greek names' p 0.08 after merging inflections -> not robust. Cross-script name geography p 0.99.
+- Pylos provinces from the archive graph (territory_py): recovered (94%) only through the canonical district lists;
+  without them no channel or combination recovers them.
+- Channel ablation (channel_ablation): combined beats every single channel on Linear B in balanced accuracy
+  (0.41 vs 0.33, paired bootstrap p 0.01); on Linear A 0.75 vs 0.50 (19 anchors, p 0.37).
+- Archive composition (archive_composition): leave-one-archive-out on Linear B fails (error 0.37; label-shift EM
+  worse) -> what an archive administered cannot yet be read off the classifier.
+Candidate frame: an **answerability map** — for each question about the Minoans (language family, word classes,
+grammar type, polities, territory, dialects, archive composition), the known-answer pipeline on Linear B subsampled
+to 1x, 2x, 4x ... Linear A's size gives the text needed for 80% power; compare with what exists. General (any
+undeciphered corpus) and archaeologically actionable (how much new text, from where, would settle which question).
+
 ## North star for the paper (owner, 9 Dec 2026, 23:36): an integrated finding
 A single-technique result (a statistic of characters) is a specialist-journal finding. The target is a finding that
 only the **combination** of statistics, geography, cultural priors and graph networks can produce, and that beats
