@@ -1651,5 +1651,37 @@
    "script": "analysis/robust/rb_wordspread.py",
    "date": "2026-12-09"
   }
+ ],
+ "scribeseal": [
+  {
+   "check": "seal identifications against SigLA",
+   "verdict": "holds",
+   "detail": "140 of 145 Haghia Triada nodules and roundels SigLA covers carry the same CMS II.6 seal as in our data; the 5 differences (HTWa1147 ours CMS II.6 114, SigLA CMS II.6 142; HTWa1256 ours CMS II.6 132, SigLA CMS II.6 13; HTWa1255 ours CMS II.6 132, SigLA CMS II.6 13; HTWa1319 ours CMS II.6 67, SigLA CMS II.6 60; HTWa1603 ours CMS II.6 132, SigLA CMS II.6 28) are too few to move a kappa",
+   "script": "analysis/robust/rb_seal_ids_sigla.py",
+   "date": "2026-12-09"
+  },
+  {
+   "check": "second Linear A deposit (Khania)",
+   "verdict": "holds",
+   "detail": "Khania roundels and nodules, seals from SigLA: kappa(seal -> hand) 0.441 on 34 objects (roundels only 0.602), inside Haghia Triada at Khania's profile (0.26-0.785) and far from Thebes 1.0",
+   "script": "analysis/net/scribe_seal_khania.py",
+   "date": "2026-12-09"
+  }
+ ],
+ "sealcontrol": [
+  {
+   "check": "seal identifications against SigLA",
+   "verdict": "holds",
+   "detail": "140 of 145 Haghia Triada nodules and roundels SigLA covers carry the same CMS II.6 seal as in our data; the 5 differences (HTWa1147 ours CMS II.6 114, SigLA CMS II.6 142; HTWa1256 ours CMS II.6 132, SigLA CMS II.6 13; HTWa1255 ours CMS II.6 132, SigLA CMS II.6 13; HTWa1319 ours CMS II.6 67, SigLA CMS II.6 60; HTWa1603 ours CMS II.6 132, SigLA CMS II.6 28) are too few to move a kappa",
+   "script": "analysis/robust/rb_seal_ids_sigla.py",
+   "date": "2026-12-09"
+  },
+  {
+   "check": "second Linear A deposit (Khania)",
+   "verdict": "weakens",
+   "detail": "Khania roundels and nodules: seal -> mark family kappa 0.318 on 97 objects, below Haghia Triada nodules at Khania's profile (0.661-0.992); mostly roundels there, so document type may matter",
+   "script": "analysis/net/seal_mark_khania.py",
+   "date": "2026-12-09"
+  }
  ]
 }
