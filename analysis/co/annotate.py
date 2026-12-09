@@ -14,7 +14,7 @@ Evidence links name the finding on the site. Literature: published proposals for
 (HAND below) where an object was verified against the literature one by one.
 Writes data/annotations.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
-import json, collections, re
+import json, itertools, collections, re
 import aegean
 J = lambda f: json.load(open(ROOT + "/data/" + f + ".json"))
 GOODS = {"*559": "wool (the monogram MA+RU; Greek mallos)", "*560": "wool (MA+RU monogram, variant *560)", "MA+RU": "wool (the monogram MA+RU; Greek mallos)", "GRA": "grain", "VIN": "wine", "OLE": "oil", "OLIV": "olives", "NI": "figs", "FIC": "figs", "CYP": "cyperus", "VIR": "man / person", "MUL": "woman", "OVIS": "sheep", "CAP": "goat", "SUS": "pig",
@@ -48,7 +48,17 @@ if __name__ == "__main__":
     for p in J("literature"):
         for i in p.get("inscriptions") or []: cited[i].append((p.get("cited") or 0, f"{(p['authors'] or ['?'])[0].split()[-1]} {p['year']}"))
     PC = J("people_counts")["Linear A"]["list"]; out = {}
-    for d in aegean.load("lineara"):
+    # documents known only from SigLA (co/sigla_additions.py): tokens built from SigLA's reading, signs normalised
+    from types import SimpleNamespace as NS
+    SIGN = {"AB21f/OVIS": "*21F", "AB22f/CAP": "*22F", "A559": "*559", "AB04": "TE", "AB77": "KA"}
+    def sig_tok(x):
+        if x.startswith("[") or x == "?": return NS(kind=NS(value="unknown"), text=x)
+        if re.fullmatch(r"\d+", x): return NS(kind=NS(value="numeral"), text=x)
+        if "-" in x: return NS(kind=NS(value="word"), text=x)
+        return NS(kind=NS(value="logogram"), text=SIGN.get(x, re.sub(r"^A(\d+)\w*$", r"*\1", x)))
+    SIGDOCS = [NS(id=o["id"], meta=NS(site=o["site"]), tokens=[sig_tok(x) for x in ((o.get("sigla_reading") or "") + " " + (o.get("logograms") or "")).split()] or [NS(kind=NS(value="unknown"), text="[no signs read]")])
+               for o in O.values() if (o.get("source") or "").startswith("SigLA")]
+    for d in itertools.chain(aegean.load("lineara"), SIGDOCS):
         o = O.get(d.id, {}); sealing = o.get("group") == "Sealing devices"; toks = []; unknown = []; lit = []; T = [t for t in d.tokens if t.kind.value != "separator"]
         for i, t in enumerate(T):
             k = t.kind.value; x = t.text
@@ -110,9 +120,10 @@ if __name__ == "__main__":
                 notes.append(dict(text="SigLA (Salgarella and Castellan) reads differently: our " + (", ".join(sg["ours_not_in_sigla"]) or "—") + "; SigLA " + (", ".join(sg["sigla_not_in_ours"]) or "—") + " (sign notation normalised; many differences are ligatures or word division).", finding=None))
             else: notes.append(dict(text="SigLA (Salgarella and Castellan) reads the same words (allowing for word division and unread signs).", finding=None))
         if range_note(d.id): notes.append(dict(text="Younger's edition: " + range_note(d.id), finding=None))
-        if not ed and sg is None and ek not in EDN and not HAND.get(d.id) and not range_note(d.id) and ek.replace("r", "").replace("v", "") not in EDN:
+        if not (o.get("source") or "").startswith("SigLA") and not ed and sg is None and ek not in EDN and not HAND.get(d.id) and not range_note(d.id) and ek.replace("r", "").replace("v", "") not in EDN:
             notes.append(dict(text="Not cross-checked: no entry or commentary found for this object in Younger's edition (the copy read) or in SigLA. Our reading rests on our corpus alone.", finding=None))
         if ek not in EDN and re.sub(r"[rv]$", "", d.id) in EDN: ek = re.sub(r"[rv]$", "", d.id)
+        if (o.get("source") or "").startswith("SigLA"): notes.append(dict(text="Known to us only from SigLA (Salgarella and Castellan, read 2026); not in our base corpus or in the copy of Younger's edition we read. Signs as SigLA gives them" + (f"; size {o['size']}" if o.get("size") else "") + ".", finding=None))
         if ek in EDN: notes.append(dict(text=(f"Published description ({OTHER_SOURCE[ek]}, summarised): " if ek in OTHER_SOURCE else "Younger's commentary (summarised): ") + EDN[ek], finding=None))
         if O.get(d.id, {}).get("reading_corrections"):
             notes.append(dict(text="Our transliteration was corrected: " + "; ".join(O[d.id]["reading_corrections"]) + " (analysis/co/corpus_corrections.py).", finding=None))

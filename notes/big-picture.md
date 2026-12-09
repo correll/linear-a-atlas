@@ -26,7 +26,7 @@ Every permutation test uses 10,000 draws (`data/perm10k.json`).
 | Usage factors, P0 (9 Dec) | six factors measured the same way on both scripts, Linear B likelihoods shrunk toward 55 Linear A anchors: gate G5 passed (78% leave-one-out vs 56% commonest kind; shuffled anchors 47%; 80%+ bin right 79%) | data/factors.json |
 | Owner's first hypothesis: site-bound signs (9 Dec) | complex and Linear A-only signs are single-site far beyond chance (0.44 vs 0.26, p 0.009; 0.43 vs 0.24, p 0.004); shared AB signs are everywhere; Linear B ligatured logograms behave the same way (0.70 vs 0.29). Reading: one syllabary, local accounting signs, not local scripts | data/sign_sites.json, sign_configurations.json |
 | Crete-wide vs local words (9 Dec) | formula, transaction and religious words spread across sites; names stay at one (1.2 vs 2.4 sites). Affixes -TI, -TE, -JA, A-, I- pair up beyond chance; JA- only in the formula | data/word_spread.json, affix_ti_ja.json |
-| Edition cross-check (9 Dec) | every object annotated green→red; 1,582 of 1,710 checked against Younger's 2024 edition, SigLA or by hand; four totals, 13 '*304 = oil' labels and the MA+RU monogram corrected; 12 SigLA-only documents added | annotations.html, data/corpus_corrections.json |
+| Edition cross-check (9 Dec) | every object annotated green→red; 1,594 of 1,722 checked against Younger's 2024 edition, SigLA or by hand (12 of them known only from SigLA, annotated 9 Dec); four totals, 13 '*304 = oil' labels and the MA+RU monogram corrected | annotations.html, data/corpus_corrections.json |
 | Language priors with fine fields (9 Dec) | 27 terms with published meanings and Linear B fine fields: no language beats shuffled (Greek 5 vs 3.5, Akkadian 4 vs 2.6; Hittite, eDiAna Anatolian, Melchert's Cuneiform Luvian, Hurrian, Etruscan, Elamite 0). Power about 40%: no signal at this size | data/language_fine.json |
 | Archaeology per site (9 Dec) | 33 findspots described (buildings, uninscribed finds, production, cult). Excavated production does not predict the goods a site's tablets record (p 0.83): the tablets track what passed through an office. Outside the archives Linear A sits on sanctuary offerings and on traded objects | data/site_context.json, site_goods_test.json; `notes/minoan-life-by-site.md` |
 | New finds (9 Dec) | KN Zg 57/58 (ivory ring and handle, Knossos, 2024 overview): the handle's run of six fraction signs is the only direct evidence for fraction order (our totals cannot fix fraction values); PK Za 27/28 libation tables; THE 7–12 from SigLA | `notes/recent-finds.md`, data/kn_zg57_58.json |
@@ -101,7 +101,7 @@ only for totals, persons and places, and only as groups. Published meanings from
   derivatives (-JA, -TI), the wool monogram; then re-run the language test.
 - (9 Dec) Classes need their own Linear B-calibrated rates (done for individual, group, total); the next class check is
   place-derived forms (-JA, -TI) against Linear B ethnics (-ja, -jo).
-- (9 Dec) Annotate the 12 SigLA-only documents; fix the last *304 objects whose commodity alignment failed.
+- (9 Dec) Fix the last *304 objects whose commodity alignment failed (the 12 SigLA-only documents are now annotated).
 
 - A document grammar (heading – entries – total) to find the words outside that frame; two-word entries are too
   few (18) to settle modifier order, so this needs a different angle.
