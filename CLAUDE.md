@@ -7,6 +7,16 @@ meaning (or "unknown"); statistical, graph, geographical, cultural and related-l
 the best assignments are searched for, and every artifact is scored on whether its reading makes sense.
 The site (GitHub Pages, repo `correll/linear-a-atlas`) is the public face; `data/*.json` is the product.
 
+## Main result must combine language and archaeology (owner, 9 Dec 2026, 07:35 local)
+The owner agreed that v3's two parallel results (scribes/seals; prefixes/endings) should become ONE combined result.
+Working claim to test, not yet established: in Minoan Crete the written language was organised by seals and by the
+kind of document, not by scribes and commodities as in Mycenaean Greece. Test it as one analysis on the knowledge
+graph: for pairs of documents, linguistic similarity (shared content words, shared word-initial / word-final signs)
+explained by archaeological links (same scribe, same findspot, same goods; within Linear A also same site, same object
+type, same seal), by regression on pairs with node-label permutations, run identically on Linear A and on Linear B
+matched to Linear A's hand profile (Thebes nodules for the seal layer). Reframe the paper around it only if it holds;
+if it does not, say so and keep the parallel results.
+
 ## Paper criteria (owner, 9 Dec 2026, 23:56)
 Science only if (1) the impact is linguistic AND archaeological, and (2) the method is new and generally applicable.
 Working frame: **calibrated evidence integration over an archive graph** — every channel (text statistics, network,

@@ -1,0 +1,16 @@
+[
+ {
+  "id": "languagebylayer",
+  "area": "Places and administration",
+  "status": "against",
+  "added": "2026-12-09",
+  "title": "Combined test: Linear A language is not organised by document type or site rather than scribe; the scribe is the strongest link in both scripts",
+  "claim": "Working claim (owner, 07:35): in Minoan Crete the written language was organised by seals and document type, not by scribes as in Mycenaean Greece. Test on the knowledge graph, linear models on document pairs. Part A (tablets, matched): the partial effect of same scribe on sharing a content word is 0.067 at Haghia Triada (permutation p 0.001) against 0.055 at Knossos and 0.089 at Pylos sampled to Haghia Triada's hand profile (42-69% of draws as low): Minoan scribes share vocabulary across their own tablets as much as Mycenaean ones. What differs is word form: same-scribe tablets share word-initial and word-final signs much less at Haghia Triada (0.013 and 0.028) than in Linear B (0.088-0.094 and 0.098-0.122; 2-6% of draws as low). Same findspot adds nothing in either script. Part B (all 553 Linear A documents with words, no Linear B counterpart): same scribe is again the strongest link (0.10-0.12 across the three measures, p 0.0005), same site and same object type are small but significant (0.007-0.024), and genre adds nothing beyond object type. So the claim as phrased is not supported: language follows the scribe in both scripts. The combined picture the data do support is narrower: Minoan scribes are linguistic units like Mycenaean ones (shared vocabulary) but not economic units (no commodity departments), and their tablets do not share the word forms that Mycenaean scribes' tablets share.",
+  "numbers": [
+   {"label": "Same scribe -> shared content word (partial effect)", "observed": "HT 0.067 (p 0.001)", "control": "KN 0.055, PY 0.089 matched (42-69% as low)", "kind": "matched + permutation"},
+   {"label": "Same scribe -> shared word-initial / word-final signs", "observed": "HT 0.013 / 0.028", "control": "KN 0.088 / 0.098, PY 0.094 / 0.122 (2-6% as low)", "kind": "matched"},
+   {"label": "All Linear A documents: same scribe / site / object type / genre", "observed": "0.10-0.12 / 0.007-0.022 / 0.007-0.024 / about 0", "control": "node-label permutations, 2,000 (p 0.0005 for scribe, site, object type)", "kind": "permutation"}
+  ],
+  "sources": ["data/language_by_layer.json", "analysis/net/language_by_layer.py", "data/language_by_context.json", "analysis/net/language_by_context.py"]
+ }
+]

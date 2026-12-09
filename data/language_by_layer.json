@@ -1,0 +1,165 @@
+{
+ "tablets": {
+  "HT": 73,
+  "KN": 1210,
+  "PY": 704
+ },
+ "HT": {
+  "words": {
+   "hand": 0.0666,
+   "room": -0.0088,
+   "goods": 0.0141
+  },
+  "initial": {
+   "hand": 0.0128,
+   "room": 0.006,
+   "goods": 0.0215
+  },
+  "final": {
+   "hand": 0.0281,
+   "room": -0.0036,
+   "goods": 0.0227
+  }
+ },
+ "HT_perm_p": {
+  "words": {
+   "hand": 0.001,
+   "room": 0.9005,
+   "goods": 0.0635
+  },
+  "initial": {
+   "hand": 0.1444,
+   "room": 0.2104,
+   "goods": 0.0345
+  },
+  "final": {
+   "hand": 0.0055,
+   "room": 0.7186,
+   "goods": 0.006
+  }
+ },
+ "KN": {
+  "words": {
+   "hand": {
+    "mean": 0.0547,
+    "p5": 0.0,
+    "p95": 0.1464,
+    "share_at_or_below_HT": 0.694
+   },
+   "room": {
+    "mean": 0.0058,
+    "p5": -0.0088,
+    "p95": 0.0267,
+    "share_at_or_below_HT": 0.05
+   },
+   "goods": {
+    "mean": 0.0048,
+    "p5": -0.011,
+    "p95": 0.0258,
+    "share_at_or_below_HT": 0.84
+   }
+  },
+  "initial": {
+   "hand": {
+    "mean": 0.0881,
+    "p5": 0.0232,
+    "p95": 0.2018,
+    "share_at_or_below_HT": 0.02
+   },
+   "room": {
+    "mean": 0.0152,
+    "p5": -0.0157,
+    "p95": 0.0631,
+    "share_at_or_below_HT": 0.392
+   },
+   "goods": {
+    "mean": 0.0019,
+    "p5": -0.0319,
+    "p95": 0.039,
+    "share_at_or_below_HT": 0.85
+   }
+  },
+  "final": {
+   "hand": {
+    "mean": 0.0977,
+    "p5": 0.0263,
+    "p95": 0.1854,
+    "share_at_or_below_HT": 0.062
+   },
+   "room": {
+    "mean": 0.0113,
+    "p5": -0.0234,
+    "p95": 0.0563,
+    "share_at_or_below_HT": 0.266
+   },
+   "goods": {
+    "mean": 0.0249,
+    "p5": -0.0158,
+    "p95": 0.0783,
+    "share_at_or_below_HT": 0.502
+   }
+  }
+ },
+ "PY": {
+  "words": {
+   "hand": {
+    "mean": 0.089,
+    "p5": 0.0186,
+    "p95": 0.2129,
+    "share_at_or_below_HT": 0.422
+   },
+   "room": {
+    "mean": 0.0291,
+    "p5": -0.029,
+    "p95": 0.1382,
+    "share_at_or_below_HT": 0.206
+   },
+   "goods": {
+    "mean": 0.043,
+    "p5": 0.0045,
+    "p95": 0.1027,
+    "share_at_or_below_HT": 0.164
+   }
+  },
+  "initial": {
+   "hand": {
+    "mean": 0.0939,
+    "p5": 0.0236,
+    "p95": 0.2237,
+    "share_at_or_below_HT": 0.018
+   },
+   "room": {
+    "mean": 0.0482,
+    "p5": -0.0146,
+    "p95": 0.1351,
+    "share_at_or_below_HT": 0.15
+   },
+   "goods": {
+    "mean": 0.0362,
+    "p5": -0.0049,
+    "p95": 0.0826,
+    "share_at_or_below_HT": 0.3
+   }
+  },
+  "final": {
+   "hand": {
+    "mean": 0.122,
+    "p5": 0.0389,
+    "p95": 0.258,
+    "share_at_or_below_HT": 0.022
+   },
+   "room": {
+    "mean": 0.0058,
+    "p5": -0.0482,
+    "p95": 0.0584,
+    "share_at_or_below_HT": 0.382
+   },
+   "goods": {
+    "mean": 0.0571,
+    "p5": 0.0173,
+    "p95": 0.11,
+    "share_at_or_below_HT": 0.088
+   }
+  }
+ }
+}
