@@ -21,6 +21,9 @@ checks = {
  "polity 30/76/100": (A["polity"]["1.0"]["power"], A["polity"]["2.0"]["power"], A["polity"]["4.0"]["power"]) == (0.3, 0.76, 1.0),
  "territory 20/60": (A["territory"]["1.0"]["power"], A["territory"]["4.0"]["power"]) == (0.2, 0.6),
  "ablation 0.41 vs 0.33": (C["linear_b_5fold"]["all"]["bal"], C["linear_b_5fold"]["N"]["bal"]) == (0.408, 0.33),
+ "KH/ZA/Thebes in text": all(x in T for x in (f"Khania ({S['KH']['goods_kappa_one_class_per_tablet']['minoan']:.2f})", f"{abs(S['ZA']['goods_kappa_one_class_per_tablet']['minoan']):.2f}", f"Thebes ({S['KH']['goods_kappa_one_class_per_tablet']['TH']['mean']:.2f})")),
+ "single offices in text": all(f"{S['HT']['goods_kappa_one_class_per_tablet'][k]['mean']:.2f}" in T for k in ("PY Room 8", "KN I3")),
+ "headings in text": f"{S['headings_HT']['kappa']:.2f}" in T and f"{S['headings_HT']['LB_matched']['mean']:.2f}" in T,
 }
 bad = [k for k, v in checks.items() if not v]
 print(f"{len(checks) - len(bad)} of {len(checks)} checks agree", "; mismatches: " + ", ".join(bad) if bad else "")
