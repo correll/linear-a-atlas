@@ -4454,5 +4454,25 @@
    "data/sign34_deposits.json",
    "analysis/net/sign34_deposits.py"
   ]
+ },
+ {
+  "id": "sarate",
+  "area": "Accounting",
+  "status": "open",
+  "added": "2026-12-09",
+  "title": "SA-RA₂ and TE never share a Haghia Triada tablet, more than chance allows even within deposits; but different scribes write them",
+  "claim": "Prior: Schoep (1994-95, 2002) noted that SA-RA₂ never shares a tablet with TE and read the pair as outgoing versus incoming goods (Davis 2026 suggests SA-RA₂ may name the palace). Test on the 207 Haghia Triada tablets: SA-RA₂ is on 20, TE (written as a single sign) on 20, and they share none. Placing each word on tablets at random in proportion to tablet length (10,000 permutations), no overlap happens in 1.8% of permutations; keeping each word's count in each deposit (Villa magazine: SA-RA₂ 7, TE 16 of 96 tablets; Casa del Lebete: 13 and 4 of 96), 3.4%. Linear B control: among word pairs of similar frequency at Pylos and Knossos that never share a tablet (75% and 90% of such pairs), the same test gives p < 0.05 for 3% and 0% of 30 checked, so the model does not overreach. But the two terms have almost separate scribes (SA-RA₂: Scribes 1, 2, 4, 5, 7, 9, 13, 19, 20; TE: 2, 8, 14, 18, 22, 23; only Scribe 2 writes both), so the exclusion may be scribal habit rather than opposite meanings.",
+  "numbers": [
+   {
+    "label": "SA-RA₂ and TE on the same tablet",
+    "observed": "0 of 207 tablets (20 and 20)",
+    "control": "chance of no overlap 1.8%; within deposits 3.4%; Linear B exclusive pairs significant in 0-3%",
+    "kind": "permutation (10,000)"
+   }
+  ],
+  "sources": [
+   "data/sara_te.json",
+   "analysis/net/sara_te.py"
+  ]
  }
 ]

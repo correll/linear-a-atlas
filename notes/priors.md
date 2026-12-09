@@ -62,8 +62,8 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | grain-recipients | administration | Words listed with grain on HT tablets are recipients, not kinds of grain. | Best 1972 | recipients (*rediscovered*) |  |
 | packard-positional | morphology | Where each sign falls in words (initial, medial, final), compared with its expected share, reveals affixes; Packard (1974) did this for Linear A and Davis (2026, ch. 4) repeated it with a sign-by-sign Linear B control. | Packard 1974; Pope and Raison 1978; Davis 2026, ch. 4 | signpos, affixinventory, vowelposition, grammarrobust (*rediscovered*) | Our matched positional tests are a further refinement of this method, not a new one |
 | syllabotactic | method | Comparing which signs follow which inside words, with known-answer controls (Linear B against the Cypriot syllabary), tests whether two scripts write the same language without any sound values. | Davis 2026, Part II | onelanguage, chdiscstructure, candidatelanguage (*rediscovered*) | Our same-language and candidate-language tests belong to this family; ours add matched sizes and respelled natural languages |
-| sara2 | administration | SA-RA2 is a transaction term for outgoing goods (it never shares a tablet with TE, read as incoming), or the place goods go to; Davis suggests the name of the palace (Phaistos). | Schoep 1994-95, 2002; Davis 2026, ch. 11; Salgarella 2024 | sara | Our sara finding (two fixed bundles of goods) adds to this rather than repeating it |
-| te-incoming | administration | TE marks incoming goods. | Schoep 2002 |  |  |
+| sara2 | administration | SA-RA2 is a transaction term for outgoing goods (it never shares a tablet with TE, read as incoming), or the place goods go to; Davis suggests the name of the palace (Phaistos). | Schoep 1994-95, 2002; Davis 2026, ch. 11; Salgarella 2024 | sara, sarate | Our sara finding (two fixed bundles of goods) adds to this rather than repeating it |
+| te-incoming | administration | TE marks incoming goods. | Schoep 2002 | sarate |  |
 | la-lb-lookalikes | language | Several Linear A words resemble Linear B words and names (A-KA-RU / a-ka-re-u, DI-DE-RU / di-de-ro). | Younger, Linear A texts (2024 PDFs) | knossosnames, greekadaptation |  |
 
 ## Contested
@@ -103,4 +103,4 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 
 ## Testable and not yet tested by us
 
-hurrian, cm-different, u-reduction, gra-land, feast, lb-from-tablets, radix, wine-variants, ships, te-incoming
+hurrian, cm-different, u-reduction, gra-land, feast, lb-from-tablets, radix, wine-variants, ships
