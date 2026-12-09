@@ -258,3 +258,7 @@
   findspots in our data, so the mark-family-by-findspot test cannot be run there.
 - 05:58Z: persons recorded by 3+ hands (names only): HT 7 vs Knossos 0, Pylos 0.3, Pylos without Hand 1 0.2 (matched;
   none reaches 7). Khania/Zakros caveat explained: their goods tablets are dominated by one hand (19 of 33; 4 of 8).
+- 06:45Z: grammar with the matched design (Linear B drawn to Linear A's 785 word types, 200 draws): prefix/suffix
+  balance 0.94 (accounts 1.14) vs 0.42 (0.28-0.58), robust to dropping any prefix sign (0.90-0.97), Cypriot Greek
+  0.38; ending entropy -0.01 vs -1.05; e/o last:first 3.1 vs 1.8; sign-position propensity with Knossos: endings
+  0.15 vs same-language Pylos 0.83, beginnings 0.65 vs 0.80. Table S2 in v3; checker 23/23. Scripts deterministic.

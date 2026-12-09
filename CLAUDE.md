@@ -48,6 +48,9 @@ No literature-derived findings in the paper.
   'departments' detectable from 1/4 of Linear A's text), specialisation + seal-holders (fig_spec), grammar (fig2).
   Table S1 (paper/table_spec.py) and number checker (paper/check_v3.py, 16/16) generated from data; refs
   Palaima 1987/1990 and Tomas 2001 verified and credited.
+  Grammar now matched too (06:45Z): data/affix_matched.json + data/grammar_matched.json, Table S2 (paper/table_affix.py):
+  prefix/suffix balance LA 0.94 (accounts 1.14) vs LB 0.42 (0.28-0.58); ending entropy -0.01 vs -1.05; e/o last:first
+  3.1 vs 1.8; positional propensity rho with Knossos: endings 0.15 vs Pylos 0.83, beginnings 0.65 vs 0.80.
   Awaiting the owner's go on the storyline (notes/paper-v3-outline.md) and on whether the grammar counts as
   literature-derived. Names-in-Greek-dress and Hattic discussion dropped from v3 (literature-derived).
 Candidate frame: an **answerability map** — for each question about the Minoans (language family, word classes,
