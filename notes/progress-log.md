@@ -511,3 +511,5 @@
 - 01:35Z P13 T2 fails its Linear B gate: rower and worker lists (PY An) share fewer words than random length-matched Pylos documents (ratio 0.39) and fewer than festival recipients (Fn 0.79), the reverse of the prediction; word overlap tracks names vs recurring terms, not stable groups. Linear A people lists likewise below chance (0.63).
 
 - 01:45Z P13 T1 fails its Linear B gate: PY An rower/worker lists have no recurring size (modal share 0.24 vs 0.41, p 1.0); PY Aa/Ab recur (0.71) only through their fixed women/girls/boys format. Linear A people lists show no recurring size either. T2 rerun at 10,000 draws gives the same verdict.
+
+- 01:40Z P13 T3 fails as posed: on Linear B, group nouns (ko-wa, ko-wo) also head ration tablets, so 'heads people lists, never on goods' finds nothing; recurring headings of Linear B people lists are places (pu-ro 12) or group nouns (ko-wa 5). No Linear A people-list heading recurs.
