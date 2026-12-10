@@ -245,3 +245,6 @@ The word-type questions can't be settled with the present tablets. P26 turns to 
 
 ### 08:53Z  P26 V1: why the counting check can't decide
 I simulated the counting check with Linear B's rates for head-count lists and amount lists. "The crib names are persons" and "they're half persons, half terms" make the same prediction when about 3 in 10 lists are head counts. That is exactly where Linear A sits (crib names counted 1 in 34%, others 33%). So no number of new tablets would settle it with this check alone; what's missing is knowing which tablets are head counts. V3 tries the best proxy available: tablets with fractions are certainly amount lists.
+
+### 08:59Z  P26 V2: power isn't the problem
+If Linear A words behaved like Linear B words, the one referee that works at both Linear B sites would easily detect even a mediocre Linear A split (power 0.95–1.0 with today's 765 words). It found nothing (U4). Either the Linear A split is poor, or Linear A persons have changing numbers as often as other words because they stand in lists of amounts, as Pylos persons do in such lists. V4 measures how much of U4's null that alone explains.
