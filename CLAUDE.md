@@ -343,6 +343,27 @@ owner: the bull-leaping scene is a fresco (painted relief plaster), with three f
 - [ ] I7 Local personnel: if the HT Casa keeps more people lists (I4), names on Casa lists should recur within the Casa more than across Casa and Villa (people lists kept where the people were managed). Gate: Pylos An/Aa names within vs across findspots.
 - [ ] I6 Image-implied roles as word classes: the images give a closed list of roles people cared about (leaders with staff, robed officiants, cup-bearers, musicians, athletes, harvesters, women gatherers). Prediction for the annealing (W5): role-like words (recurring, not names, heading or ending people lists) should be few and recur across sites, like Linear B titles; test the count and spread against Linear B title words.
 
+## Plan P15: one probabilistic model for all clues (owner, 9 Dec 2026, 20:37 local)
+Owner: "if adding a findspot increases something on average, we need many such clues working together. what is the
+appropriate representation ... a probabilistic graphical model? ... find as many priors then combine them".
+Representation: a factor graph (Markov random field) over hidden variables, solved by Gibbs sampling / annealing (the
+owner's simulated annealing is MAP search in this model).
+- Hidden: genre of each document; class of each word (name, title/role, place, commodity, transaction, religious,
+  qualifier); role of each entry (heading, entry, total).
+- Observed: signs, logograms, numbers, list shape, object type, site, findspot, scribe, seal, deposit.
+- Factors (each one a clue already measured or measurable): genre signature (W3/W4), findspot (I5), site, object type,
+  scribe; word class given genre and slot; same word = same class everywhere (ties documents through shared words);
+  arithmetic (totals, KU-RO); name cribs (namecribs); stem/variant families; heading position; seal motif (I3).
+- Weights: learned on Linear B where every variable is known (pseudo-likelihood or held-out tuning per factor), so
+  correlated clues are not double-counted; the Linear A run uses the same weights. Gate: leave-one-series-out on
+  Linear B (genre accuracy and word-class accuracy must beat the best single clue and the local baseline of M4).
+- Output for Linear A: posterior probabilities per document genre and per word class, plus which clue moved each.
+- [ ] G1 Build the factor graph on Linear B with the clues already measured (signature, findspot, slot, number bucket, same-word tie); learn weights; gate.
+- [ ] G2 Add clues one at a time and keep only those that raise the held-out Linear B score (ablation table).
+- [ ] G3 Run on Linear A with the kept clues; report words whose class is >= 0.8 and which clues carried them.
+- [ ] G4 Prediction: the gain of combined clues over the best single clue is largest for the social genres (people, offerings), where single clues failed (W3, T1-T3).
+- [ ] G5 Prediction: words tied across many documents (shared-word factor) move most; words on one document stay at their prior (the sparsity limit found in P10).
+
 ## The plan: vocabulary as constraint optimisation
 
 ### 1. Formulation
