@@ -121,3 +121,8 @@ Most of the tablets carrying the 7 words have no total. On HT 88, PA-JA-RE (and 
 
 ### 06:54Z  P24 S6-S7
 Adding the size of the number (S6) or the word's place in the list (S7) doesn't help. At Haghia Triada, KU-RO, KI-RO, PO-TO-KU-RO and PA-I-TO still rank among the name-like words. On Linear B the same ranking works (AUC about 0.9). S8 asks whether that is the list format or a mix of names and non-names among the 27 Linear A names, by deliberately spoiling the Linear B anchor names and watching what happens.
+
+### 06:59Z  P24 S8-S9: how clean are the 27 Linear A names?
+- **S8:** the Linear A check I used in S5–S7 was too strict. Even with clean names, the Linear B ranking leaves its totals near the middle and, at Pylos, most place names in the top half. Spoiling 30% of the Linear B anchor names wrecks the ranking (AUC 0.92 → 0.52 at Knossos).
+- **S9:** this gives a ruler. How often a held-out anchor name still ranks above the middle falls steadily as the anchor names get spoiled. Linear A's names score 0.74, which on the Linear B ruler means about 10–20% of the 27 (roughly 2–5 words) may not be names. It's an upper bound, since the Haghia Triada format blurs the ranking too.
+- **S10** asks which of the 27 those are.

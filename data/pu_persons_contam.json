@@ -1,0 +1,84 @@
+{
+ "S4": {
+  "KN": {
+   "persons": 215,
+   "non_persons": 137,
+   "mean_auc": 0.909,
+   "min_auc": 0.882,
+   "max_auc": 0.927
+  },
+  "PY": {
+   "persons": 129,
+   "non_persons": 175,
+   "mean_auc": 0.855,
+   "min_auc": 0.821,
+   "max_auc": 0.888
+  }
+ },
+ "S4_passes": true,
+ "S8": {
+  "contamination": 0.3,
+  "KN": {
+   "mean_auc": 0.516,
+   "totals_mean_rank_from_top": 0.503,
+   "totals_top_half": 0.471,
+   "places_mean_rank_from_top": 0.439,
+   "places_top_half": 0.586,
+   "totals": 10,
+   "places": 39
+  },
+  "PY": {
+   "mean_auc": 0.653,
+   "totals_mean_rank_from_top": 0.495,
+   "totals_top_half": 0.475,
+   "places_mean_rank_from_top": 0.53,
+   "places_top_half": 0.458,
+   "totals": 17,
+   "places": 23
+  }
+ },
+ "S5": {
+  "words_2plus": 160,
+  "known_non_person_rank_from_top": {
+   "KU-RO": 0.27,
+   "KI-RO": 0.384,
+   "PO-TO-KU-RO": 0.308,
+   "PA-I-TO": 0.119,
+   "RI-KA-TA": null
+  },
+  "all_known_bottom_half": false,
+  "loo_crib_above_median": 0.741,
+  "top30": [
+   "SA-MI-DA-E",
+   "TE-TU",
+   "TE-*301",
+   "QA-*310-I",
+   "PA-JA-RE",
+   "*306-TU",
+   "QE-PU",
+   "*324-DI-RA",
+   "A-RU",
+   "U-*325-ZA",
+   "ME-ZA",
+   "TE-KI",
+   "KU-ZU-NI",
+   "DA-SI-*118",
+   "SI-DA-RE",
+   "KI-DA-RO",
+   "ZU-DU",
+   "DI-DE-RU",
+   "DI-KI-SE",
+   "PA-I-TO",
+   "U-*49",
+   "MA-KA-I-TA",
+   "SI-PI-KI",
+   "SI-RU",
+   "SI-CYP",
+   "TA-TI",
+   "KU-RE-JU",
+   "QE-SI-ZU-E",
+   "DA-KU-SE-NE",
+   "KU-PA₃-NU"
+  ]
+ }
+}

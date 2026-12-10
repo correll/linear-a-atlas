@@ -6,7 +6,8 @@ anchors per draw, AUC of held-out persons vs non-persons (wide key), 20 draws pe
 both. S5 Linear A (only if S4 passes): crib persons as anchors; ranks of the 5 known non-persons among words with 2+
 uses; leave-one-crib-out rank above the median. S6: SIZE=1 adds the size of the number after the word (1 / 2-9 /
 10+ / fraction / none), output data/pu_persons_size.json. S7: WHERE=1 adds first / last / between among the
-document's words, output data/pu_persons_where.json. Writes data/pu_persons.json."""
+document's words, output data/pu_persons_where.json. S8: CONTAM=0.3 replaces that share of the anchors with
+random non-persons and reports Linear B mean ranks of transaction words and places (CONTAM=0 for the clean baseline). Writes data/pu_persons.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, re, math, random, collections, sys
 sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co")
@@ -55,6 +56,34 @@ for site in ("KN", "PY"):
     out["S4"][site] = dict(persons=len(P), non_persons=len(N), mean_auc=round(sum(A) / len(A), 3), min_auc=round(min(A), 3), max_auc=round(max(A), 3))
     print(site, out["S4"][site], flush=True)
 out["S4_passes"] = all(r["mean_auc"] >= 0.70 for r in out["S4"].values()); print("S4 passes:", out["S4_passes"])
+if _os.environ.get("CURVE"):   # S9: leave-one-anchor-out 'above the median' rate on Linear B vs contamination
+    out["S9"] = {}
+    for site in ("KN", "PY"):
+        O = occs([d for d in LB if d.id[:2] == site]); P = [w for w in O if GOLD.get(w) == "person"]; N = [w for w in O if w in GOLD and GOLD[w] != "person"]
+        W2 = [w for w in O if len(O[w]) >= 2]; out["S9"][site] = {}
+        for q in (0, 0.1, 0.2, 0.3, 0.4):
+            rng = random.Random(9); vals = []
+            for _ in range(20):
+                k = round(27 * q); anc = rng.sample(P, 27 - k) + rng.sample(N, k); hits = []
+                for w in anc:
+                    s2 = scorer(O, [x for x in anc if x != w]); pool = W2 if len(O[w]) >= 2 else list(O); v = s2(w)
+                    hits.append(sum(s2(x) < v for x in pool) / len(pool) > 0.5)
+                vals.append(sum(hits) / len(hits))
+            out["S9"][site][str(q)] = round(sum(vals) / len(vals), 3); print("S9", site, q, out["S9"][site][str(q)], flush=True)
+if _os.environ.get("CONTAM"):   # S8: a share of the 27 anchors replaced by random non-persons; ranks of totals and places
+    q = float(_os.environ["CONTAM"]); out["S8"] = {"contamination": q}
+    for site in ("KN", "PY"):
+        O = occs([d for d in LB if d.id[:2] == site]); P = [w for w in O if GOLD.get(w) == "person"]; N = [w for w in O if w in GOLD and GOLD[w] != "person"]
+        TOT = [w for w in O if GOLD.get(w) == "transaction" and len(O[w]) >= 2]; PL = [w for w in O if GOLD.get(w) == "place" and len(O[w]) >= 2]
+        rng = random.Random(8); A = []; rt = []; rp = []
+        for _ in range(20):
+            k = round(27 * q); anc = rng.sample(P, 27 - k) + rng.sample(N, k); sc = scorer(O, anc)
+            A.append(auc([sc(w) for w in P if w not in anc], [sc(w) for w in N if w not in anc]))
+            W2 = sorted([w for w in O if len(O[w]) >= 2], key=sc, reverse=True); rk = {w: i / (len(W2) - 1) for i, w in enumerate(W2)}
+            rt += [rk[w] for w in TOT if w not in anc]; rp += [rk[w] for w in PL if w not in anc]
+        out["S8"][site] = dict(mean_auc=round(sum(A) / len(A), 3), totals_mean_rank_from_top=round(sum(rt) / max(1, len(rt)), 3), totals_top_half=round(sum(r < 0.5 for r in rt) / max(1, len(rt)), 3),
+                               places_mean_rank_from_top=round(sum(rp) / max(1, len(rp)), 3), places_top_half=round(sum(r < 0.5 for r in rp) / max(1, len(rp)), 3), totals=len(TOT), places=len(PL))
+        print("S8", site, out["S8"][site], flush=True)
 if out["S4_passes"]:
     O = occs(list(load_lineara())); anc = [w for w, c in json.load(open(ROOT + "/data/fg_anchor_la_r7.json"))["anchor_words"].items() if c == "person" and w in O]
     sc = scorer(O, anc); W2 = sorted([w for w in O if len(O[w]) >= 2], key=sc, reverse=True); rank = {w: i / (len(W2) - 1) for i, w in enumerate(W2)}

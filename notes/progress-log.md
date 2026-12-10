@@ -629,3 +629,4 @@
 - 06:53Z S1 fails threshold (same direction, p 0.03/0.05); S2-S3 moot; S4-S5 drafted (positive-unlabelled person ranking).
 - 06:53Z S4 passes (PU AUC 0.91/0.86); S5 fails (KU-RO, PA-I-TO rank person-like); S6 drafted (number size).
 - 06:54Z S6, S7 fail (known LA non-persons stay person-like); S8 drafted (anchor contamination test on LB).
+- 06:59Z S8: S5-S7 bar too strict (LB fails it too); contamination 30% collapses LB ranking. S9: cribs ~10-20% contaminated (2-5 of 27), upper bound. S10 drafted.
