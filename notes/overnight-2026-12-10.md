@@ -24,5 +24,7 @@ The owner asked (20:54) to keep working all night on the factor graph and to add
 - A list-length feature does not fix the three likely names among the 13 (G26).
 - Places cannot be learned in Linear A (one accepted place on administrative documents; G16).
 
+- Why the misses (G27): in Linear B, names and terms standing before numbers differ consistently only in how many documents they occur on. The Linear A non-names are frequent words (6 documents on average against 1.5 for name anchors), so frequently recurring names like MA-DI and DA-RE get misclassed. The cross-site check controls for this and still holds.
+
 ## Next (CLAUDE.md G19-G21)
 Robustness of the 13 non-names to anchor changes, their context, and a genre-swap test of whether the genre factor carries the Linear A result.

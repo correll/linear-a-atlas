@@ -549,3 +549,5 @@
 - 06:25Z P15 G22 library check of the 13 non-names (preprints not used): 5 agree with published term readings (SA-RA2, A-DU, KA-PA, KU-PA, SA-MA), 3 disagree (MA-DI a name; DA-RE a place; *306-TU in a name list), 3 unclear, 2 without readings (TE-RI, A-RI). New G26 (list-run feature to catch names standing before numbers).
 
 - 06:40Z P15 G26 fails (list-length feature does not move MA-DI, DA-RE, *306-TU back to names). G25: Linear B totals go with land and bronze allotment tablets (named holders with amounts), as Linear A totals go with name lists - same accounting habit in both scripts. New G27.
+
+- 06:55Z P15 G27: in Linear B the only cue that separates persons from terms standing before numbers at both sites is the number of documents (persons on fewer; AUC 0.39 / 0.28). The Linear A non-names are frequent words (mean 6 documents vs 1.5 for name anchors), so frequent names (MA-DI, DA-RE) are expected errors. New G28 (frequency-matched rerun).
