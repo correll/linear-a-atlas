@@ -173,3 +173,9 @@ The numbers check isn't a universal referee: at Pylos the real persons carry num
 
 ### 07:41Z  P25 U1-U2: the referees fail
 In Linear B, where the answers are known, persons turn up at both Knossos and Pylos as often as other words do (13% vs 12%). Only places stay at one site. So the cross-site check couldn't tell persons from non-persons either. Both referees I used for the Linear A split (S16–S23) fail on known Linear B words, and I'm withdrawing all those results as evidence either way. Any later attempt needs a referee that passes on Linear B first.
+
+### 07:41Z  P25 U3-U4
+- **U3** can't be done: the museum layer is a selection of famous objects with only building-level findspots.
+- **U4:** the one clue that does work on known Linear B words in both archives (words whose numbers change between uses are rarely persons) finds no person / non-person split in the Linear A model (7.0% vs 8.8%, p 0.85).
+
+So the honest verdict for tonight's word-type work in Linear A is negative. U5 tries using that clue to supply the non-person examples Linear A lacks.
