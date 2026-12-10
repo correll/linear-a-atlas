@@ -13,7 +13,7 @@ for d in load_lineara():
     if d.id not in GLA: continue
     W = {t.text for t in d.tokens if t.kind.value == "word" and "-" in t.text and not re.search(r"[\[\]]", t.text)}
     A.append(dict(id=d.id, site=GLA[d.id]["site"], sig=GLA[d.id]["guessed"], unary={g: math.log(max(GLA[d.id]["p"].get(g, 1e-6), 1e-6)) for g in GEN},
-                  room=place(O.get(d.id, {}).get("findspot")), words=W))
+                  room=(("hand " + str(O.get(d.id, {}).get("scribe"))) if O.get(d.id, {}).get("scribe") else None) if _os.environ.get("TIEKEY") == "scribe" else place(O.get(d.id, {}).get("findspot")), words=W))  # K5: tie by hand
 occ = collections.defaultdict(set)
 for i, x in enumerate(A):
     for w in x["words"]: occ[w].add(i)

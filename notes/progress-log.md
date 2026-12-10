@@ -581,3 +581,5 @@
 - 09:50Z P17 K1: the scribe is a strong genre prior on Linear B (Pylos +11.5, Knossos +20.0 points, intervals above zero), stronger than findspot. K2: at Haghia Triada scribe predicts genre beyond findspot at p 0.069 (Scribe 9 people lists, Scribe 2 aromatics, Scribe 8 oil/rations).
 
 - 10:00Z P17 K4: an unsupervised scribe tie in the factor graph lifts Pylos genres 54.7 -> 59.1% alone and 64.2% with shared words (room tie: 55.2 / 62.8%); no gain at Knossos.
+
+- 10:10Z P17 K5: scribe tie moves 5 Linear A documents to people lists (output only). K3 not supported (only Scribe 9 writes people lists; its other documents rarely carry KU-RO).
