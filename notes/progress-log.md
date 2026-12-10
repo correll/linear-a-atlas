@@ -706,3 +706,4 @@
 - 11:41Z S11: 95% of non-anchor 0.8+ calls are 'person' (337/353); 16 transaction. S12 drafted.
 - 11:41Z S12: 16 transaction calls all two-sign (length); without length all 0.8+ calls are person and G5 gain is 2 pts -> factors lexicon nearly uninformative; flagged. S13 drafted.
 - 11:47Z FIX: restored co/unit_lists.py + data/unit_lists.json (overwritten by S1 at 06:53Z); S1 moved to co/unit_lists_s1.py.
+- 11:52Z S13 started: unit-list factor rate 75% -> 63% (person or title) on hand key. Overnight loop stopped: owner back.

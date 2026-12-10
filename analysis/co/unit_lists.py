@@ -27,7 +27,7 @@ def scan(corpus, keep, minrun=3):
                 run = []
     return inlist, single
 if __name__ == "__main__":
-    K = dict(SERIES_GOLD); K.update(GOLD); out = {}
+    K = dict({} if _os.environ.get('HANDONLY') else SERIES_GOLD); K.update(GOLD); out = {}   # S13: HANDONLY=1 hand key only
     il, sg = scan("damos", lambda i: i[:2] in ("KN", "PY"))
     def share(C): W = [w for w in C if w in K]; return sum(K[w] == "person" for w in W), len(W), dict(collections.Counter(K[w] for w in W))
     a, n, ka = share(il); b, m, kb = share({w: 1 for w in sg if w not in il})
@@ -36,4 +36,4 @@ if __name__ == "__main__":
     ila, sga = scan("lineara", lambda i: True); A = {w: k for w, (k, s) in anchors().items()}
     ka = collections.Counter(A[w] for w in ila if w in A); out["Linear A anchors in unit lists"] = dict(ka)
     out["Linear A words in unit lists"] = sorted(ila); print(dict(ka), len(ila))
-    json.dump(out, open(ROOT + "/data/unit_lists.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(out, open(ROOT + "/data/unit_lists" + ("_step25_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1, ensure_ascii=False)
