@@ -1,59 +1,43 @@
 {
- "Linear A": {
-  "seals_with_words": 16,
-  "seals_with_2plus_different_words": 7,
-  "words": 32,
-  "words_with_2plus_seals": 4,
-  "busiest_seals": {
-   "CMS II.6 11": {
-    "DA-KA": 5,
-    "I-RA₂": 7,
-    "SI-KA": 5,
-    "KA-KU-PA": 1
-   },
-   "CMS II.6 142": {
-    "PA-SE-JA": 2,
-    "KA-RE-RO": 1,
-    "TA-NI-KA": 2,
-    "WA-O-MI": 1,
-    "RA-*314-RA": 1,
-    "WA-DI-NI": 2,
-    "RU-JA-TA-DI": 1,
-    "*333-DI-SU-KA": 1,
-    "*333-DI-NA-SU-KA": 1,
-    "ZU-DI-RA": 2,
-    "RE-RO": 1
-   },
-   "CMS II.6 21": {
-    "KA-KU-PA": 1,
-    "QA-KU-RE": 1,
-    "DI-*306": 1,
-    "A-RA-TU-ME": 1
-   },
-   "CMS II.6 122": {
-    "PA-TA-NE": 1,
-    "SI-TU": 1
-   },
-   "CMS II.6 28": {
-    "KA-SI": 1,
-    "SI-KA": 1
-   },
-   "CMS X.12 0": {
-    "RU-JA": 1,
-    "NI-PI": 1
-   }
-  }
+ "Haghia Triada": {
+  "seal_words": 31,
+  "on_tablets": 5,
+  "share": 0.161,
+  "null_mean": 0.452,
+  "p": 0.9997,
+  "shared": [
+   "*188-DU",
+   "KA-KU-PA",
+   "KU-MI-NA-QE",
+   "PA-SE-JA",
+   "PA-TA-NE"
+  ]
  },
- "Linear B sealings": {
-  "running_words": 161,
-  "covered_by_key": 26,
-  "kinds": {
-   "not in key": 135,
-   "transaction": 21,
-   "place": 1,
-   "goods": 1,
-   "function": 3
-  },
-  "transaction_share_of_covered": 0.808
+ "Khania": {
+  "seal_words": 9,
+  "on_tablets": 0,
+  "share": 0.0,
+  "null_mean": 0.103,
+  "p": 1.0,
+  "shared": []
+ },
+ "Zakros": {
+  "seal_words": 1,
+  "on_tablets": 0,
+  "share": 0.0,
+  "null_mean": 0.0,
+  "p": 1.0,
+  "shared": []
+ },
+ "Thebes (Linear B control)": {
+  "seal_words": 30,
+  "on_tablets": 2,
+  "share": 0.067,
+  "null_mean": 0.057,
+  "p": 0.5107,
+  "shared": [
+   "a-e-ri-qo",
+   "pa-ro"
+  ]
  }
 }

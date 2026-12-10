@@ -491,3 +491,5 @@
 - 03:15Z Owner (20:01 local): more hypotheses. Plan P9 (R1-R8) in CLAUDE.md; starting R1.
 
 - 03:25Z P9 R1 against (`net/shared_names_sites.py`): names shared with Knossos come from Haghia Triada, Zakros, Khania, Petras, Phaistos, Prassa in the same mix as Linear A names overall (no central bias, p > 0.2).
+
+- 03:45Z P9 R2 not testable (2 Minoan-named shepherds with places), R3/R4 covered by existing findings, R5 against (HT sealing-device words: 5 of 31 on HT tablets vs ~14 for random words; Thebes control at chance), R6 not testable (HT roundels carry words, not mark families).

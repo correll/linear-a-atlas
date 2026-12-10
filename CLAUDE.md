@@ -229,18 +229,18 @@ Each with a known-answer control; logged as findings.
 - [x] R1 (9 Dec, `net/shared_names_sites.py`, against: the Linear A words that recur at Knossos come from sites in the same mix as Linear A names in general - Haghia Triada 54% vs 54%, central Crete 62% vs 70%, east 31% vs 23%, Khania 8% vs 7%; all p > 0.2 over 10,000 draws. Shared names are Crete-wide, not a central-Crete continuity.) Geography of shared names: Linear A names that recur at Knossos (namecribs) come more from central Crete (Haghia
       Triada, Phaistos, Knossos) than Linear A names in general - continuity of central Cretan naming. Test: site mix
       of matched vs unmatched name-class words, permutation.
-- [ ] R2 Minoan shepherds at Minoan places: in the Knossos sheep tablets (SHEPHERD / PLACE), shepherds with Linear A
+- [-] R2 (9 Dec, `net/minoan_shepherds.py`: not testable - only 2 of 169 Knossos D-tablet shepherds with a keyed place carry a Linear A name (a-ka-to at ra-to, ta-na-to at e-ko-so)) Minoan shepherds at Minoan places: in the Knossos sheep tablets (SHEPHERD / PLACE), shepherds with Linear A
       names are tied to particular places (south-central Crete: pa-i-to, su-ki-ri-ta, da-*22-to ...) more than other
       shepherds. Test: place distribution of matched vs other shepherds, permutation; geography where places are located.
-- [ ] R3 Stems through Greek eyes: Greek scribes kept the Minoan stem and replaced the ending, so Linear A words that
+- [-] R3 (9 Dec: one case only - TA-NA-TI and TA-NA-TE both give ta-na-to; final-sign alternations are already covered by findings 'affixes9' and 'te-ti') Stems through Greek eyes: Greek scribes kept the Minoan stem and replaced the ending, so Linear A words that
       differ only in their last sign (TA-NA-TI / TA-NA-TE -> ta-na-to) are one stem with different endings. Test: pairs of
       Linear A words mapping to the same Linear B form vs chance; which final signs alternate (candidate case endings).
-- [ ] R4 A Minoan ethnic suffix: if SU-KI-RI-TA -> su-ki-ri-ta-jo is Greek, the Minoan equivalent should exist on
+- [-] R4 (9 Dec: the anchored places give A-DI-KI-TE-TE, RI-RU-MA-TI, SU-KI-RI-TE-I-JA, I-DA-MA-TE - the -TE/-TI and vowel-change ethnic patterns already in 'derivation_pairs' and the 'te-ti' prior; nothing new to test) A Minoan ethnic suffix: if SU-KI-RI-TA -> su-ki-ri-ta-jo is Greek, the Minoan equivalent should exist on
       Linear A place anchors (A-DI-KI-TE -> A-DI-KI-TE-TE, TU-RI-SI-TI?). Test: suffixes added to anchored places vs to
       names; the suffixed form found away from the place (plan L1).
-- [ ] R5 Roundel words are tablet people: single words on roundels and nodules (PA-SE-JA, *805-MI ...) recur on the same
+- [x] R5 (9 Dec, `net/sealing_words.py`, against: of 31 word types on Haghia Triada sealing devices only 5 recur on its tablets (KA-KU-PA, PA-SE-JA, KU-MI-NA-QE, PA-TA-NE, *188-DU), against 14 for random Linear A words of the same length (the null leans on Haghia Triada's own vocabulary, so it overstates); Khania 0 of 9. Thebes control: 2 of 30 nodule words on Thebes tablets, at chance. Sealing devices carry a vocabulary of their own, not the tablet persons.) Roundel words are tablet people: single words on roundels and nodules (PA-SE-JA, *805-MI ...) recur on the same
       site's tablets as entries more than chance. Control: Thebes Wu nodule words against the Thebes tablets.
-- [ ] R6 The document-type confound: is the seal->commodity tie weaker on Haghia Triada roundels than on its nodules, as
+- [-] R6 (9 Dec: not testable - the 22 Haghia Triada roundels with a seal carry words, not the nodule mark families, so seal->mark cannot be compared on one scale) The document-type confound: is the seal->commodity tie weaker on Haghia Triada roundels than on its nodules, as
       at Khania (roundels)? Decides whether Khania contradicts or matches HT.
 - [ ] R7 Non-Greek sounds: Linear A names with signs Linear B rarely uses (*34, *56, *79, pu2, ra3 ...) are borrowed into
       Linear B less often, or re-spelled. Test: share of such signs in matched vs unmatched names.
