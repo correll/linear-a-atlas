@@ -95,6 +95,8 @@ for w in ES["linear_a_words"]:
 # toward Linear A's own anchors (m = 10, fixed in advance); passes G5 (leave-one-out 78% vs 56% commonest kind; 76% vs
 # 62% without the religious anchors; shuffled kinds 47%). Used only for words with no usage, list, unit-list or anchor
 # row, so the same usage is not counted twice; hit rate = leave-one-out accuracy of its 80%+ bin.
+try: SL = J("single_list_votes")["p_name_given_vote"]
+except Exception: SL = {}
 FX = J("factors"); _has2 = {r["word"] for r in rows if r["factor"] in ("usage", "list", "unit list", "anchor", "findspot")}
 for w, x in FX["lexicon"].items():
     if w in n and w not in _has2 and not x["anchor"] and x["p"] >= .8 and x["kind"] in KINDS:
@@ -117,6 +119,8 @@ for w in n:
         if r["word"] != w or r["hit_rate"] is None: continue
         c = "name" if r["kind"] in ("person", "place") else r["kind"]; h = r["hit_rate"]
         if c == "name" and r["factor"] == "list": h = SE["coarse_rates"]["list"].get(r["value"].replace(" (second round)", ""), h)
+        if c == "name" and r["factor"] == "list" and n[w] <= 2 and SL:   # seen once or twice: one-list calibration (co/single_list_votes.py, 9 Dec)
+            h = SL.get(r["value"].replace(" (second round)", ""), h)
         if c == "name" and r["factor"] == "unit list": h = SE["coarse_rates"]["unit_list"]
         if r["factor"] == "frequency": continue
         h = min(max(h, .01), .99)
