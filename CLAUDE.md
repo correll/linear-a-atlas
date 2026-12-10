@@ -123,6 +123,11 @@ Plan P7 (gates as before; every step logged as a finding with controls):
       carries several writers, at Thebes the sealer writes; SigLA drawings back the HT hands). 9 Dec evening: the sealer-is-not-writer
       pattern also holds at Khania (kappa 0.44 vs Thebes 1.0), but HT's seal-to-commodity tie does not (Khania 0.32 vs 0.85 matched):
       headline the separation of sealing and writing, not seal-holders as commodity specialists.
+      Linguistic partner (9 Dec night, finding 'namecribs', P8 Q1): Linear A names pass into Knossos Linear B under Greek
+      spelling rules (-o, -a stems, ethnic -jo; prefix A- detachable), 28 matches vs ~3 by chance, 27 names, only at Knossos,
+      robust to SigLA readings and to leaving out published pairs; name pools overlap 1.6% vs 12.4% Knossos-Pylos. Together with
+      the administrative contrast it gives the paper a language + archaeology pair: Minoan names in a Mycenaean archive, Minoan
+      sealing practice against Mycenaean. (Most -o pairs are published; the tests and the -a/-jo forms are ours.)
 Linguistic payoff (owner, 8 Dec, 23:42): the integrated method must also give a **linguistic** result beyond the prefix
 statistic. Targets, each needing geography or archaeology or network evidence that text statistics alone cannot give:
 - L1 place-name grammar: which words are toponyms (located on the map), and how Minoan derives words from them
