@@ -4,7 +4,8 @@ per site (data/lengthfree_cues_lb.json tables). For a Linear A split that is as 
 (balanced accuracy acc = 0.75 or 0.90, applied symmetrically) and a true non-person share PI (default 0.3; first draft
 fixed the PREDICTED share at 30% instead, which made acc 0.75 nonsensical), the
 expected 'varies' rates in the two predicted groups; power of a one-sided Fisher test (alpha 0.05) by number of words
-N (2,000 simulations); compared with Linear A's present 765. Writes data/v2_power_referee.json."""
+N (2,000 simulations); compared with Linear A's present 765. V4: VP=0.42 sets the persons' 'varies' rate to
+the Pylos amount-list rate (U14), writing data/v4_power_amountlist.json. Writes data/v2_power_referee.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, random
 from scipy.stats import fisher_exact
@@ -14,7 +15,9 @@ def rates(site):
     return t["varies"].get("person", 0) / P, sum(v for c, v in t["varies"].items() if c != "person") / N
 PI = float(_os.environ.get("PI", 0.3)); rng = random.Random(2); SIMS = int(_os.environ.get("SIMS", 600)); out = {}
 for site in ("KN", "PY"):
-    vp, vn = rates(site); out[site] = {"p_varies_person": round(vp, 3), "p_varies_nonperson": round(vn, 3)}
+    vp, vn = rates(site)
+    if _os.environ.get("VP"): vp = float(_os.environ["VP"])   # V4: persons' 'varies' rate set to the Pylos amount-list rate (0.42)
+    out[site] = {"p_varies_person": round(vp, 3), "p_varies_nonperson": round(vn, 3)}
     for acc in (0.75, 0.90):
         # true non-person share PI (default 0.3, Linear A's unknown); symmetric accuracy acc; predicted non-person share q
         pi = PI; q = pi * acc + (1 - pi) * (1 - acc)
@@ -29,4 +32,4 @@ for site in ("KN", "PY"):
             res["power_N%d" % n] = round(float(hit) / SIMS, 3)
         out[site]["acc_%.2f" % acc] = res; print(site, acc, res, flush=True)
 out["linear_a_observed"] = "U4: varies 16 of 229 predicted non-persons (7.0%) vs 47 of 536 persons (8.8%)"
-json.dump(out, open(ROOT + "/data/v2_power_referee.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/" + ("v4_power_amountlist" if _os.environ.get("VP") else "v2_power_referee") + ".json", "w"), indent=1)

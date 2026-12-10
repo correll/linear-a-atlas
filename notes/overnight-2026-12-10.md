@@ -248,3 +248,8 @@ I simulated the counting check with Linear B's rates for head-count lists and am
 
 ### 08:59Z  P26 V2: power isn't the problem
 If Linear A words behaved like Linear B words, the one referee that works at both Linear B sites would easily detect even a mediocre Linear A split (power 0.95–1.0 with today's 765 words). It found nothing (U4). Either the Linear A split is poor, or Linear A persons have changing numbers as often as other words because they stand in lists of amounts, as Pylos persons do in such lists. V4 measures how much of U4's null that alone explains.
+
+### 09:04Z  P26 V4: the last referee can't judge Linear A either
+If Linear A names sit in lists of amounts, as Pylos persons do in such lists, they change numbers more often than other words. Then the one referee that works at both Linear B sites points the wrong way and has no power (0.00–0.02). So U4's null says nothing about the Linear A model.
+
+Conclusion for the word-type line: with today's tablets, no available referee can judge a split of Linear A words into persons and non-persons. That is a real finding for the paper's limits section, with numbers: V1, V2 and V4.
