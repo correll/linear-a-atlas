@@ -282,6 +282,20 @@ slots) - not to the hapax names. Plan P10 below.
 - [ ] M5 Run on Linear A with restarts; report each word's meaning distribution over restarts (stability) and which
       constraints drive it; check against published proposals (data/proposals_verdicts.json) only after the run.
 
+## Plan P11: next hypotheses (standing rule; drafted 9 Dec night, awaiting the owner's pick for P10)
+- [ ] S1 Linked annealing (P10 continued): add names as linking variables so terms on different tablets are tied through
+      shared persons; Linear B gate as M4 (must beat local neighbours). Owner to confirm.
+- [ ] S2 Term profiles by commodity: each accounting term's commodity mix over the whole tablet (the feature that helped in
+      M6) against Linear B term groups with the same features; leave-one-out on Linear B terms first.
+- [ ] S3 Roundel vocabulary as its own register: the 26 words on Haghia Triada sealing devices that do not recur on tablets
+      (R5) - are they single-sign-group labels of goods or offices? Test their shapes and endings against tablet names.
+- [ ] S4 Knossos reuse of Minoan names over time: within the Knossos Linear B archive, do the namecribs forms sit with
+      particular scribes (hands 101, 103, 117 ...) - one office keeping Minoan names? Hands as in the Linear B metadata.
+- [ ] S5 Cross-site parallels: lists with the same structure at different sites (same heading term, same commodity order)
+      as aligned pairs, giving word-to-word correspondences between sites; known answer Knossos vs Pylos parallel series.
+- [ ] S6 Ethnic -ja women: sa-ma-ti-ja is a woman (MUL) - do Linear B Knossos women's names more often carry place
+      ethnics than men's, and do Linear A lists with women (if any) show -JA endings at the same rate (prior 'a-feminine')?
+
 ## The plan: vocabulary as constraint optimisation
 
 ### 1. Formulation
