@@ -477,3 +477,5 @@
 - 01:55Z P8 Q3 (`net/bundle_order_lb.py`, 10,000 shuffles): Linear B (74 documents with 2+ of grain, oil, olives, figs, wine, cyperus) puts grain first (47 times before figs) and figs before wine and oil. SA-RA₂ bundles follow the Linear B majority order in 28 of 37 pairs (p 0.005), all Linear A documents in 82 of 123 (p 0.0009). Confound: 'commoner good first' (Linear A frequencies) fits 29 of 43 bundle pairs. Open: the shared order may be a general staples-first habit.
 
 - 02:05Z P8 Q4 (`net/before_logogram.py`): Linear B gate fails - concentration on one commodity sign does not tell goods words (qualifiers, goods, functions) from parties (persons, titles, places): 69% leave-one-out vs 72% majority, 137 keyed words. Linear A placements not used.
+
+- 02:15Z P8 Q5 parked (4 Linear A words before vessel signs; HT 31 vessel words are ligatures), Q6 partly done and blocked on dedication corpora, Q8 stated (no related language passes, so cognate-model decipherment does not apply). Next: Q7 joint constraint solver.

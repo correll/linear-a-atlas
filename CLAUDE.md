@@ -210,13 +210,13 @@ logged as a finding (holds / against / open). Keep 5-minute wake-ups while worki
       KN F, Fs)? Permutation test on order agreement.
 - [x] Q4 (9 Dec, `net/before_logogram.py`, FAILS its gate: on Linear B, how concentrated a word before logograms is on one commodity separates goods words from parties only at 69% leave-one-out against 72% for the majority (137 keyed words; mean concentration 0.81 vs 0.68). Not applied.) (Hrozný, logograms as anchors): words immediately before a commodity sign (PA-SE GRA/VIN, KA-KU-PA CYP,
       KU-MI-NA-QE CAP ...): qualifier of the goods or recipient? Calibrate on Linear B words before logograms.
-- [ ] Q5 (Meroitic, loanwords): vessel names and vessel-sign ligatures (HT 31, *4xx-VS) against Linear B vessel names
+- [-] Q5 (9 Dec: not testable as designed - only 4 Linear A words stand directly before a vessel sign (SA-RA₂, KU-RO, DU-KA, PU₂-RE); the HT 31 vessel words are written as ligatures with the vessel sign, and their published etymologies (Gordon; prior 'ht31-semitic', contested) cannot be checked against chance with so few. Linear B has 36 such words. Parked.) (Meroitic, loanwords): vessel names and vessel-sign ligatures (HT 31, *4xx-VS) against Linear B vessel names
       and pre-Greek vessel words; known answer: does the method find Linear B vessel names from their vessel signs?
-- [ ] Q6 (Grotefend, templates): dedication formulas in known languages (Linear B Fp/Fr/Tn, archaic Greek dedications,
+- [~] Q6 (9 Dec: partly done earlier - Linear B offering lists (Fp) recur 23% of recipients, Linear A lists 2-11% ('Linear A lists are not offering lists'); the formula has fixed opener, variable slot, fixed chain ('formula'). Greek, Punic and Egyptian dedication corpora are not in the library; the only known-language template we hold is Linear B, whose religious texts are lists, not dedications. Blocked on corpora.) (Grotefend, templates): dedication formulas in known languages (Linear B Fp/Fr/Tn, archaic Greek dedications,
       Punic votive) as slot templates for the libation formula; which template fits each slot best.
 - [ ] Q7 (cribs, joint constraints): one joint solver over all fixed facts (sums, fraction values, name matches, formula
       alignments) instead of one constraint at a time.
-- [ ] Q8 (statistical decipherment; Snyder, Barzilay and Knight 2010 Ugaritic; Luo et al. on Linear B): only if a
+- [x] Q8 (9 Dec: statement for the paper - cognate-based decipherment models need a known related language; our word-shape screen finds none within the same-language distance (finding 'candidatelanguage'), so they cannot be applied; this is also why recent machine attempts on Linear A do not reach a language) (statistical decipherment; Snyder, Barzilay and Knight 2010 Ugaritic; Luo et al. on Linear B): only if a
       candidate language passes the screen; otherwise state in the paper why these models cannot apply to Linear A.
 
 ## The plan: vocabulary as constraint optimisation
