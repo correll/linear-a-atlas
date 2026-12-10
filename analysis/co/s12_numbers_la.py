@@ -7,7 +7,7 @@ Passes if p < 0.05 (non-persons larger). Writes data/s12_numbers_la.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, re, random, collections, sys
 sys.path.insert(0, ROOT + "/analysis/co"); from corpus_corrections import load_lineara
-W = json.load(open(ROOT + "/data/fg_anchor_la_s12.json"))["words"]
+W = json.load(open(ROOT + "/data/" + _os.environ.get("MODEL", "fg_anchor_la_s12") + ".json"))["words"]   # S19: MODEL picks another run
 V = collections.defaultdict(list)
 for d in load_lineara():
     T = [x for x in d.tokens if x.kind.value != "separator"]
@@ -35,4 +35,4 @@ out = dict(words_with_numbers=len(words), non_person_words=lab.count("np"), pers
            share_10plus_nonperson=round(sum(x for w, l in zip(words, lab) if l == "np" for x in V[w]) / max(1, sum(len(V[w]) for w, l in zip(words, lab) if l == "np")), 3),
            share_10plus_person=round(sum(x for w, l in zip(words, lab) if l == "p" for x in V[w]) / max(1, sum(len(V[w]) for w, l in zip(words, lab) if l == "p")), 3),
            difference=round(obs, 3), p=round((ge + 1) / 10001, 4))
-out["passes"] = out["p"] < 0.05; print(out); json.dump(out, open(ROOT + "/data/s12_numbers_la.json", "w"), indent=1)
+out["passes"] = out["p"] < 0.05; print(out); json.dump(out, open(ROOT + "/data/" + _os.environ.get("OUTF", "s12_numbers_la") + ".json", "w"), indent=1)

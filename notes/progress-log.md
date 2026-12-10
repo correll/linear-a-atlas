@@ -635,3 +635,4 @@
 - 07:06Z S14: LB atypical-drop lowers person share only 6-8 pts vs LA 29 -> moderate support that some of the 5 cribs are non-persons. S15 drafted (length leak check for the S12 non-persons).
 - 07:11Z S15: no length leak, crosssite p 0.12; S16 pooled non-persons p 0.045 (forking paths); S17 'place' class behaves like terms; S18 drafted (logogram adjacency).
 - 07:11Z S18 withdrawn (circular); S18b passes (10+ numbers 38% vs 28%, p 0.035); S19 drafted (random-prune comparison).
+- 07:17Z S19: 0/20 random-pruned pass both (but 6-38 non-persons vs 229: power confound); S20 drafted (power-matched).

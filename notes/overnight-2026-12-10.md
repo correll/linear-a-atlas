@@ -144,3 +144,6 @@ Dropping the five least typical names from clean Linear B anchors lowers the sha
 
 ### 07:11Z  P24 S18b: a second, independent check agrees
 The pruned model never sees the numbers, so numbers make a fair check. The words it calls non-persons are followed by 10 or more in 38% of uses, against 28% for its persons (p 0.035). With the cross-site check (p 0.045), two independent signals agree on its person / non-person split. Both are near the line, and the model rests on tonight's choice of five names to drop. S19 repeats both checks on models with five random names dropped, to see whether that choice matters.
+
+### 07:17Z  P24 S19
+Dropping five random names instead of the five doubtful ones gives models that still call almost everything a person (95–99%). None of 20 passes both checks, but with only 6–38 non-persons each they have too little power to say much. S20 compares at equal size: each model's 229 least person-like words.
