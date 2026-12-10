@@ -893,3 +893,5 @@
 - 10 Dec 2026 21:1xZ: Z120: wool too rare to test (4 occurrences). L5-3: source classes for the 235 local files (101 peer-reviewed, 58 preprint/self); 17 curated cards. Caveat: Younger writes *303 where our corpus has CYP on the KU-PA documents; the KU-PA/CYP lead depends on *303 = CYP.
 
 - 10 Dec 2026 21:1xZ: KU-PA lead downgraded: the corpus's 'CYP' on those documents is A303, unidentified in Navarre's sign table and in Younger; the ku-pa-ro link has no support. What remains: KU-PA family beside A303 (layout).
+
+- 10 Dec 2026 21:2xZ: sign-name check: GRA, VIN, OLE, OLIV, NI, livestock supported by the editions; CYP (A303) and *301/*304/*305/*308/*188 unnamed. Lore fits through CYP (KU-PA, cumin, sesame, saffron) are fits to an unnamed sign. Cloth (TELA = WA) may be undercounted.

@@ -90,3 +90,6 @@ notes/lore/HT24-wool.md. The clearest meeting of tablet, find context and lore: 
 | L5-3b | Curated fact cards, batch 1 | 17 cards; caveat: Younger writes *303 where our corpus has CYP on the KU-PA documents |
 
 **Downgrade (21:1xZ):** the sign called CYP on the KU-PA documents is A303, which Navarre's sign table and Younger leave unidentified ('?303', confidence none). The ku-pa-ro link needs A303 = cyperus; no source here supports it. The KU-PA lead is now layout only (KU-PA family beside A303).
+
+## Sign names (21:2xZ)
+data/sign_names_sources.json. Lore links through GRA, VIN, OLE, OLIV, NI and livestock rest on edition-supported names. Links through CYP (A303) rest on our corpus's label only: the cumin, sesame, saffron and KU-PA links via CYP are unsupported. TELA is the syllable WA in most uses, so cloth may be undercounted, not absent.

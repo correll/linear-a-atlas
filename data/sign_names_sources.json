@@ -1,0 +1,17 @@
+{
+ "_about": "How the commodity signs named in our corpus (lineara.net encoding via pyaegean) are named in the editions we hold: Navarre's signs.json (id, name, confidence; readings in its merged corpus), the GORILA variant tableau (Navarre copy), and Younger 2024 (local copy). Built 21:2xZ, 10 Dec 2026, after the A303/CYP problem. 'supported' = the edition uses the same commodity name for that sign.",
+ "signs": {
+  "GRA": {"edition_id": "AB120", "navarre": "read GRA in 54 of 56 occurrences", "younger": "GRA (barley, after Palmer 1995)", "supported": true},
+  "VIN": {"edition_id": "AB131 (a, b, c)", "navarre": "read VIN", "younger": "VINa/b/c", "supported": true},
+  "OLIV": {"edition_id": "AB122", "navarre": "read OLIV", "younger": "OLIV", "supported": true},
+  "OLE": {"edition_id": "AB302 (Linear A only)", "navarre": "read OLE", "younger": "OLE with many ligatures (OLE+U, OLE+KI ...)", "supported": true},
+  "NI": {"edition_id": "AB30", "navarre": "read FIC in 66 of 114, ni in 48", "younger": "NI/FIC = figs (Palmer 1995)", "supported": true},
+  "TELA": {"edition_id": "AB54", "navarre": "read TELA in 3 of 21 (otherwise the syllable wa)", "younger": "TELA in ligatures (e.g. TELA+KU)", "supported": true, "note": "the cloth sign is mostly read as the syllable WA, so cloth may be undercounted"},
+  "VIR": {"edition_id": "AB100", "navarre": "named VIR, confidence none", "younger": "VIR (men)", "supported": "weak"},
+  "OVIS / CAP / BOS / SUS": {"edition_id": "AB21 / AB22 / AB23 / AB85", "navarre": "read OVIS, CAP, BOS, SUS in logogram use", "younger": "same", "supported": true},
+  "CYP": {"edition_id": "A303", "navarre": "'?303', no Linear B equivalent, confidence none (48 occurrences, 37 documents)", "gorila_tableau": "A 303 attested e.g. HT Wc 3015b", "younger": "written *303 on HT Wc 3015/3016 and HT 110a; CYP appears in Younger only inside ligature names", "supported": false, "affects": "Z85, Z95 (KU-PA lead), and lore entries whose predicted sign is CYP (sesame, cumin, saffron) in Z75, Z82, Z83, Z84"},
+  "AROM": {"edition_id": "not checked", "navarre": "no entry named AROM", "younger": "AROM = herbs, condiments, spices on KH 54 and ZA 21", "supported": "Younger only"},
+  "*301, *304, *305, *308, *188": {"edition_id": "A301, A304, A305, A308, A188", "navarre": "'?301' etc., confidence none", "younger": "unnamed", "supported": false},
+  "wool": {"edition_id": "*558-*562 (MA+RU, MA+RU+ME, MA+RU+RU)", "navarre": "A560 logogram, unnamed", "younger": "wool (no separate LANA sign in Linear A)", "supported": "Younger", "note": "our corpus renders these as words (MA-RU-ME, KI-MA-RU) or *560 (Z120)"}
+ }
+}
