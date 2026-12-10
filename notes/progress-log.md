@@ -553,3 +553,5 @@
 - 06:55Z P15 G27: in Linear B the only cue that separates persons from terms standing before numbers at both sites is the number of documents (persons on fewer; AUC 0.39 / 0.28). The Linear A non-names are frequent words (mean 6 documents vs 1.5 for name anchors), so frequent names (MA-DI, DA-RE) are expected errors. New G28 (frequency-matched rerun).
 
 - 07:10Z RETRACTION: the Linear A name/non-name split of G14 is a word-length artifact (all 13 'non-names' have two signs, like the KU-RO/KI-RO anchors; without the length feature the split and the crosssite check vanish, p 0.53). G13/G19/G22 lists are frequent two-sign words. New G29 (length-safe anchors), G30 (length check on all earlier Linear A word-class results).
+
+- 07:25Z P15 G30: earlier Linear A word-class results survive the length check (roles3 0.714 -> 0.690 without length, p 0.0001; evidence store and combined_kinds show no two-sign shortcut). Only the overnight anchor model was length-driven.

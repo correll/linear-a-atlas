@@ -37,7 +37,7 @@ for d in docs:
 def feat(w):
     s = st[w]; n = max(s["n"], 1)
     return [s["num"] / n, s["log"] / n, s["first"] / n, s["last"] / n, s["ones"] / max(s["nums"], 1), min(len(s["sites"]), 4) / 4, s["vot"] / n,
-            min(w.count("-") + 1, 6) / 6, float(w.split("-")[-1] in ("RE", "RU"))]
+            *([] if _os.environ.get("NOLEN") else [min(w.count("-") + 1, 6) / 6]), float(w.split("-")[-1] in ("RE", "RU"))]   # NOLEN: length feature removed (G30)
 X = [(w, k) for w, k in lab.items() if st[w]["n"] >= 1]
 print(collections.Counter(k for _, k in X))
 M = np.array([feat(w) for w, _ in X]); Y = [k for _, k in X]
@@ -67,5 +67,5 @@ for w, s in st.items():
     d = sorted((float(np.linalg.norm(v - c)), k) for k, c in cents.items())
     pred[w] = dict(kind=d[0][1], margin=round(d[1][0] - d[0][0], 2), uses=s["n"])
 json.dump(dict(labels=dict(collections.Counter(Y)), accuracy=round(acc, 3), shuffled=round(float(np.mean(null)), 3), majority=round(base, 3), p=round(p, 4),
-               labelled=dict(X), predictions=dict(sorted(pred.items(), key=lambda x: -x[1]["margin"]))), open(ROOT + "/data/roles3.json", "w"), indent=1, ensure_ascii=False)
+               labelled=dict(X), predictions=dict(sorted(pred.items(), key=lambda x: -x[1]["margin"]))), open(ROOT + "/data/" + _os.environ.get("OUTF", "roles3") + ".json", "w"), indent=1, ensure_ascii=False)
 print(sorted(pred.items(), key=lambda x: -x[1]["margin"])[:25])
