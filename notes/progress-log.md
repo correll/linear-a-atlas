@@ -827,3 +827,5 @@
 - 10 Dec 2026 19:0xZ: Z61: forcing SigLA's alternative readings shows which disputed tablets matter most: HT62+73 (moves ~10 of 58 roles vs 3 noise), HT95b (7), HT39 and HT9a (5). None has an INSCRIBE model. Z91 queued for a proper noise floor.
 
 - 10 Dec 2026 19:0xZ: Z91: with a proper noise floor (95th percentile 6 role changes), two disputed readings matter: HT62+73 (SA-RA vs SA-RO-QE, 10) and HT95b (DA-ME vs DA-ZA, 7). These are the first objects to examine.
+
+- 10 Dec 2026 19:1xZ: Z93 worksheet for the owner (HT62+73 and HT95b in both readings). Z94 exploratory: among words on CYP documents, KU-PA has the highest share (2 of 4) apart from SI-CYP; KA-KU-PA also on a CYP document.
