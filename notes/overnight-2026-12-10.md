@@ -211,3 +211,6 @@ So the long-standing doubt (R15: crib names recur with changing numbers far more
 - **U16:** the crib names don't cluster. Only 3 tablets carry two of them, against about 5 expected by chance.
 
 U17 checks whether real Linear B names cluster under the same test before I read anything into this.
+
+### 08:16Z  P25 U17
+Real Linear B names don't cluster on list tablets under the same test either (Knossos p 0.10, Pylos p 0.62; too few tablets and names). So U16 says nothing, and nothing from U15–U17 counts against the crib names. Next (U18) is a change of subject: does scribal arithmetic with fractions balance as often as arithmetic with whole numbers?
