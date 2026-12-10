@@ -10,7 +10,7 @@ src = open(ROOT + "/analysis/co/z43_dictionary.py").read().split("def role_of")[
 g = {"__name__": "z74", "_os": _os}; exec(compile(src, "z43", "exec"), g); sk_sem, sk_la = g["sk_sem"], g["sk_la"]
 import aegean
 LEX = _os.path.expanduser("~/mnt/Downloads/linear-a-lexicons/kaphtor")
-L = json.load(open(ROOT + "/data/lore_fabric.json"))["entries"]
+L = [e for e in json.load(open(ROOT + "/data/lore_fabric.json"))["entries"] if e.get("list", "v1") in _os.environ.get("LISTS", "v1").split(",")]   # Z84: LISTS
 docs = collections.defaultdict(set); logs = collections.defaultdict(set)
 for d in aegean.load("lineara"):
     lg = {t.text for t in d.tokens if t.kind.value == "logogram"}
@@ -68,5 +68,5 @@ out = dict(HK=bool(_os.environ.get("HK")), recurring_words=len(REC), Z74=dict(en
            null_p95=sorted(null)[9500], p=round(p74, 4), partners={k: v for k, v in real.items() if v}),
            Z75=dict(pairs=[(i, w, s, fit(w, s), sorted(logs[w])) for i, w, s in pairs], fits=obs, null_mean=sum(n75) / len(n75) if pairs else None, p=p75),
            Z77=dict(table=[[a, b], [c, d_]], p_one_sided=round(fisher_greater(a, b, c, d_), 4)))
-json.dump(out, open(ROOT + "/data/z74_lore" + ("_hk" if out["HK"] else "") + ("_prefix" if _os.environ.get("PREFIX") else "") + ("_perm" if _os.environ.get("NULL") == "perm" else "") + ".json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/z74_lore" + ("_hk" if out["HK"] else "") + ("_prefix" if _os.environ.get("PREFIX") else "") + ("_perm" if _os.environ.get("NULL") == "perm" else "") + _os.environ.get("TAG", "") + ".json", "w"), indent=1, ensure_ascii=False)
 print(json.dumps(out, indent=1, ensure_ascii=False))

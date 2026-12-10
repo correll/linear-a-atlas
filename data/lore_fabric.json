@@ -1,24 +1,420 @@
 {
  "_about": "Lore fabric v1 (owner 10:57 local): Bronze Age culture words that travelled between the Near East and the Aegean. Fixed 16:0xZ before any Linear A context was examined for them. Forms are standard dictionary citations; sources: E. Masson 1967 (Recherches sur les plus anciens emprunts semitiques en grec), R. Rosol 2013 (Fruehe semitische Lehnwoerter im Griechischen), M. van der Poel 2019 (Leiden BA thesis, local copy outside the repo). 'myc' = attested in Mycenaean Linear B; 'period' = earliest Near Eastern attestation used here (bronze = Akkadian/Ugaritic/Amarna; later = first in Iron Age texts). 'domain' and 'la_signs' = the Linear A commodity signs where the word would be expected if it is there.",
  "entries": [
-  {"id": "gold", "sem": ["ḫurāṣu", "ḫrṣ"], "greek": "khrusos", "myc": "ku-ru-so", "period": "bronze", "domain": "metal", "la_signs": []},
-  {"id": "linen-tunic", "sem": ["kitû", "ktn"], "greek": "khiton", "myc": "ki-to", "period": "bronze", "domain": "cloth", "la_signs": ["TELA"]},
-  {"id": "sesame", "sem": ["šamaššammū", "ššmn"], "greek": "sesamon", "myc": "sa-sa-ma", "period": "bronze", "domain": "spice", "la_signs": ["AROM", "CYP"]},
-  {"id": "cumin", "sem": ["kamūnu", "kmn"], "greek": "kuminon", "myc": "ku-mi-no", "period": "bronze", "domain": "spice", "la_signs": ["AROM", "CYP"]},
-  {"id": "myrrh", "sem": ["murru", "mr"], "greek": "murrha", "myc": null, "period": "bronze", "domain": "aromatic", "la_signs": ["AROM"]},
-  {"id": "fine-flour", "sem": ["samīdu"], "greek": "semidalis", "myc": null, "period": "bronze", "domain": "grain", "la_signs": ["GRA"]},
-  {"id": "wine", "sem": ["yn", "yayin"], "greek": "oinos", "myc": "wo-no", "period": "bronze", "domain": "wine", "la_signs": ["VIN"]},
-  {"id": "jar", "sem": ["kd", "kad"], "greek": "kados", "myc": null, "period": "bronze", "domain": "vessel", "la_signs": ["VIN", "OLE"]},
-  {"id": "sack", "sem": ["saqqu", "śaq"], "greek": "sakkos", "myc": null, "period": "bronze", "domain": "cloth", "la_signs": ["TELA"]},
-  {"id": "jasper", "sem": ["yašpû", "yāšpeh"], "greek": "iaspis", "myc": null, "period": "bronze", "domain": "stone", "la_signs": []},
-  {"id": "mina", "sem": ["manû", "mn"], "greek": "mna", "myc": null, "period": "bronze", "domain": "measure", "la_signs": []},
-  {"id": "shekel", "sem": ["šiqlu", "ṯql"], "greek": "siglos", "myc": null, "period": "bronze", "domain": "measure", "la_signs": []},
-  {"id": "kor", "sem": ["kurru", "kōr"], "greek": "koros", "myc": null, "period": "bronze", "domain": "measure", "la_signs": ["GRA"]},
-  {"id": "measure-portion", "sem": ["minītu", "mnt"], "greek": null, "myc": null, "period": "bronze", "domain": "measure", "la_signs": []},
-  {"id": "frankincense", "sem": ["lebōnāh"], "greek": "libanos", "myc": null, "period": "later", "domain": "aromatic", "la_signs": ["AROM"]},
-  {"id": "cassia", "sem": ["qeṣīʿāh"], "greek": "kasia", "myc": null, "period": "later", "domain": "aromatic", "la_signs": ["AROM"]},
-  {"id": "cinnamon", "sem": ["qinnāmōn"], "greek": "kinnamomon", "myc": null, "period": "later", "domain": "aromatic", "la_signs": ["AROM"]},
-  {"id": "hyssop", "sem": ["ʾēzōb"], "greek": "hussopos", "myc": null, "period": "later", "domain": "aromatic", "la_signs": ["AROM"]},
-  {"id": "natron", "sem": ["neter"], "greek": "nitron", "myc": null, "period": "later", "domain": "mineral", "la_signs": []}
- ]
+  {
+   "id": "gold",
+   "sem": [
+    "ḫurāṣu",
+    "ḫrṣ"
+   ],
+   "greek": "khrusos",
+   "myc": "ku-ru-so",
+   "period": "bronze",
+   "domain": "metal",
+   "la_signs": [],
+   "list": "v1"
+  },
+  {
+   "id": "linen-tunic",
+   "sem": [
+    "kitû",
+    "ktn"
+   ],
+   "greek": "khiton",
+   "myc": "ki-to",
+   "period": "bronze",
+   "domain": "cloth",
+   "la_signs": [
+    "TELA"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "sesame",
+   "sem": [
+    "šamaššammū",
+    "ššmn"
+   ],
+   "greek": "sesamon",
+   "myc": "sa-sa-ma",
+   "period": "bronze",
+   "domain": "spice",
+   "la_signs": [
+    "AROM",
+    "CYP"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "cumin",
+   "sem": [
+    "kamūnu",
+    "kmn"
+   ],
+   "greek": "kuminon",
+   "myc": "ku-mi-no",
+   "period": "bronze",
+   "domain": "spice",
+   "la_signs": [
+    "AROM",
+    "CYP"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "myrrh",
+   "sem": [
+    "murru",
+    "mr"
+   ],
+   "greek": "murrha",
+   "myc": null,
+   "period": "bronze",
+   "domain": "aromatic",
+   "la_signs": [
+    "AROM"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "fine-flour",
+   "sem": [
+    "samīdu"
+   ],
+   "greek": "semidalis",
+   "myc": null,
+   "period": "bronze",
+   "domain": "grain",
+   "la_signs": [
+    "GRA"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "wine",
+   "sem": [
+    "yn",
+    "yayin"
+   ],
+   "greek": "oinos",
+   "myc": "wo-no",
+   "period": "bronze",
+   "domain": "wine",
+   "la_signs": [
+    "VIN"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "jar",
+   "sem": [
+    "kd",
+    "kad"
+   ],
+   "greek": "kados",
+   "myc": null,
+   "period": "bronze",
+   "domain": "vessel",
+   "la_signs": [
+    "VIN",
+    "OLE"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "sack",
+   "sem": [
+    "saqqu",
+    "śaq"
+   ],
+   "greek": "sakkos",
+   "myc": null,
+   "period": "bronze",
+   "domain": "cloth",
+   "la_signs": [
+    "TELA"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "jasper",
+   "sem": [
+    "yašpû",
+    "yāšpeh"
+   ],
+   "greek": "iaspis",
+   "myc": null,
+   "period": "bronze",
+   "domain": "stone",
+   "la_signs": [],
+   "list": "v1"
+  },
+  {
+   "id": "mina",
+   "sem": [
+    "manû",
+    "mn"
+   ],
+   "greek": "mna",
+   "myc": null,
+   "period": "bronze",
+   "domain": "measure",
+   "la_signs": [],
+   "list": "v1"
+  },
+  {
+   "id": "shekel",
+   "sem": [
+    "šiqlu",
+    "ṯql"
+   ],
+   "greek": "siglos",
+   "myc": null,
+   "period": "bronze",
+   "domain": "measure",
+   "la_signs": [],
+   "list": "v1"
+  },
+  {
+   "id": "kor",
+   "sem": [
+    "kurru",
+    "kōr"
+   ],
+   "greek": "koros",
+   "myc": null,
+   "period": "bronze",
+   "domain": "measure",
+   "la_signs": [
+    "GRA"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "measure-portion",
+   "sem": [
+    "minītu",
+    "mnt"
+   ],
+   "greek": null,
+   "myc": null,
+   "period": "bronze",
+   "domain": "measure",
+   "la_signs": [],
+   "list": "v1"
+  },
+  {
+   "id": "frankincense",
+   "sem": [
+    "lebōnāh"
+   ],
+   "greek": "libanos",
+   "myc": null,
+   "period": "later",
+   "domain": "aromatic",
+   "la_signs": [
+    "AROM"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "cassia",
+   "sem": [
+    "qeṣīʿāh"
+   ],
+   "greek": "kasia",
+   "myc": null,
+   "period": "later",
+   "domain": "aromatic",
+   "la_signs": [
+    "AROM"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "cinnamon",
+   "sem": [
+    "qinnāmōn"
+   ],
+   "greek": "kinnamomon",
+   "myc": null,
+   "period": "later",
+   "domain": "aromatic",
+   "la_signs": [
+    "AROM"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "hyssop",
+   "sem": [
+    "ʾēzōb"
+   ],
+   "greek": "hussopos",
+   "myc": null,
+   "period": "later",
+   "domain": "aromatic",
+   "la_signs": [
+    "AROM"
+   ],
+   "list": "v1"
+  },
+  {
+   "id": "natron",
+   "sem": [
+    "neter"
+   ],
+   "greek": "nitron",
+   "myc": null,
+   "period": "later",
+   "domain": "mineral",
+   "la_signs": [],
+   "list": "v1"
+  },
+  {
+   "id": "kab",
+   "sem": [
+    "qab"
+   ],
+   "greek": "kabos",
+   "myc": null,
+   "period": "later",
+   "domain": "measure",
+   "la_signs": [
+    "GRA"
+   ],
+   "list": "v2"
+  },
+  {
+   "id": "hin",
+   "sem": [
+    "hīn"
+   ],
+   "greek": "hin",
+   "myc": null,
+   "period": "later",
+   "domain": "measure",
+   "la_signs": [
+    "VIN",
+    "OLE"
+   ],
+   "list": "v2"
+  },
+  {
+   "id": "bath",
+   "sem": [
+    "bat"
+   ],
+   "greek": "batos",
+   "myc": null,
+   "period": "later",
+   "domain": "measure",
+   "la_signs": [
+    "VIN",
+    "OLE"
+   ],
+   "list": "v2"
+  },
+  {
+   "id": "seah",
+   "sem": [
+    "seʾāh"
+   ],
+   "greek": "saton",
+   "myc": null,
+   "period": "later",
+   "domain": "measure",
+   "la_signs": [
+    "GRA"
+   ],
+   "list": "v2"
+  },
+  {
+   "id": "pledge",
+   "sem": [
+    "ʿērābōn",
+    "erubbātu"
+   ],
+   "greek": "arrabon",
+   "myc": null,
+   "period": "bronze",
+   "domain": "measure",
+   "la_signs": [],
+   "list": "v2"
+  },
+  {
+   "id": "mulberry-fig",
+   "sem": [
+    "šiqmāh"
+   ],
+   "greek": "sukaminos",
+   "myc": null,
+   "period": "later",
+   "domain": "fig",
+   "la_signs": [
+    "NI"
+   ],
+   "list": "v2"
+  },
+  {
+   "id": "fine-linen",
+   "sem": [
+    "būṣu",
+    "bûṣ"
+   ],
+   "greek": "bussos",
+   "myc": null,
+   "period": "bronze",
+   "domain": "cloth",
+   "la_signs": [
+    "TELA"
+   ],
+   "list": "v2"
+  },
+  {
+   "id": "galbanum",
+   "sem": [
+    "ḥelbenāh"
+   ],
+   "greek": "khalbane",
+   "myc": null,
+   "period": "later",
+   "domain": "aromatic",
+   "la_signs": [
+    "AROM"
+   ],
+   "list": "v2"
+  },
+  {
+   "id": "ladanum",
+   "sem": [
+    "ladinnu",
+    "lōṭ"
+   ],
+   "greek": "ledanon",
+   "myc": null,
+   "period": "bronze",
+   "domain": "aromatic",
+   "la_signs": [
+    "AROM"
+   ],
+   "list": "v2"
+  },
+  {
+   "id": "saffron",
+   "sem": [
+    "karkōm"
+   ],
+   "greek": "krokos",
+   "myc": null,
+   "period": "later",
+   "domain": "spice",
+   "la_signs": [
+    "AROM",
+    "CYP"
+   ],
+   "list": "v2"
+  }
+ ],
+ "_about_v2": "v2 entries added 16:2xZ (Z84), fixed before any Linear A context was examined for them; same sources plus standard Hebrew/Akkadian dictionary citations. Measures and commerce words weighted toward what the tablets record (staples)."
 }

@@ -31,6 +31,7 @@ tablet rules). The tests ask whether lore-favoured matches behave differently fr
 | Z81 | Lore v2: Mari Kaptara and Egyptian Keftiu goods as domain weights | fail (p 0.11 / 0.16); Crete's known exports (cloth, vessels, metal) are nearly absent from the tablets (TELA on 1 of 1,721 documents) |
 | Z82 | Lore v3: staple and measure entries vs prestige entries | fail but in the predicted direction (staple p 0.15 / 0.10, prestige 0 fits) |
 | Z83 | Combined lore score; top vs bottom third by context fit | fail, p 0.08 (kor pairs dominate; KU-RO, KI-RO among them) |
+| Z84 | Lore list v2 (10 new entries fixed in advance) as a held-out replication | fail: v2 alone at chance (p 0.42 / 0.66); v1 + v2 combined score p 0.06 |
 
 ## Candidate pairs carried forward (leads, weighted by lore, not evidence)
 | Linear A | lore word | why it is in the fabric | tablet context |
@@ -47,3 +48,7 @@ tablet rules). The tests ask whether lore-favoured matches behave differently fr
 - The lore strands point the same way, but each is too thin to pass alone: lore words match more than ordinary words only through their consonants (Z78/Z79); staple-domain partners fit their tablets more than prestige ones (Z82), not significantly.
 - The tablets record staples; the goods Crete exported (cloth, vessels, metal) hardly appear. Loanwords from that trade, if any, would sit in records that did not survive or were never written on clay.
 - Next strands: combine strands into one score per pair (a joint likelihood), and test the combined score rather than each strand (Z83).
+
+## Status after Z84 (16:2xZ)
+The fabric ranks leads but does not confirm any. Strands agree in direction; none passes; a fresh list did not replicate.
+Ranked leads (combined score, context fit): KU-MI-NA-QE cumin (2.5, no fit); KA-DI jar (2, fits VIN); A-KA-RU and QE-RA₂-U kor (2, fit GRA); SA-MI-DA-E fine flour (2, no fit); MI-NU-TE measure/mina (no predicted sign, so unscored on context).

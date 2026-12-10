@@ -807,3 +807,5 @@
 - 10 Dec 2026 16:1xZ: Z81 (Mari Kaptara and Egyptian Keftiu goods as weights) fails, p 0.11; Crete's exports are almost absent from the tablets (TELA on 1 document). Z82 (staple vs prestige lore) fails in the predicted direction (p 0.10-0.15). Z83 queued: one combined lore score per pair.
 
 - 10 Dec 2026 16:2xZ: Z83: combined lore score separates context fits top vs bottom third by 28 points, p 0.08; not a pass. Next for the fabric: more lore entries fixed in advance (list v2).
+
+- 10 Dec 2026 16:2xZ: Z84: lore list v2 (10 new entries fixed in advance) does not replicate the v1 excess (p 0.42); combined v1 + v2 score p 0.06. The fabric ranks leads but confirms none on today's corpus.
