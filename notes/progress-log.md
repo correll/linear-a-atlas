@@ -761,3 +761,5 @@
 - 10 Dec 2026 14:41Z: Z46 SigLA sign map (95/96); real reading/division differences on target documents listed (HT95a/b, HT9a, HT97a, ZA4a, ZA15a, HT122a); Navarre-only documents add 11 word uses after de-duplication.
 
 - 10 Dec 2026 14:44Z: Navarre-only records pulled in as an opt-in overlay (data/navarre_additions.json, co/corpus_plus.py): 73 records, 38 with words; recurring 154 -> 156.
+
+- 10 Dec 2026 14:45Z: SolariResearch/linear-a-project ingested as a reading copy (no licence; outside the repo); corpus adds nothing; Hurrian list kept as rival-language control (Z48). Z49 (*301 as goods sign) queued.
