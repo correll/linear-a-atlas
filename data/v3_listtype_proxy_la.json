@@ -1,0 +1,44 @@
+{
+ "headcount_proxy": {
+  "documents": 16,
+  "crib_one_vs_more": [
+   4,
+   2
+  ],
+  "other_one_vs_more": [
+   60,
+   19
+  ],
+  "gap": -0.093,
+  "p": 0.8426,
+  "alternative": "greater"
+ },
+ "amount": {
+  "documents": 30,
+  "crib_one_vs_more": [
+   3,
+   6
+  ],
+  "other_one_vs_more": [
+   22,
+   108
+  ],
+  "gap": 0.164,
+  "p": 0.9449,
+  "alternative": "less"
+ },
+ "neither": {
+  "documents": 38,
+  "crib_one_vs_more": [
+   3,
+   11
+  ],
+  "other_one_vs_more": [
+   42,
+   122
+  ],
+  "gap": -0.042,
+  "p": 1.0,
+  "alternative": "two-sided"
+ }
+}
