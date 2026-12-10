@@ -222,3 +222,9 @@ U17 checks whether real Linear B names cluster under the same test before I read
 
 ### 08:16Z  P25 U17
 Real Linear B names don't cluster on list tablets under the same test either (Knossos p 0.10, Pylos p 0.62; too few tablets and names). So U16 says nothing, and nothing from U15–U17 counts against the crib names. Next (U18) is a change of subject: does scribal arithmetic with fractions balance as often as arithmetic with whole numbers?
+
+### 08:29Z  P25 U19-U21: totals that are almost right
+- **U19–U20:** two of the Linear A totals with fractions (HT 9a, HT 13) miss their entries by less than 1 (by ¾ and ½), which is more than chance (p 0.018, but only two cases). Counting them, 12 of 25 KU-RO totals agree with their entries.
+- **U21:** at Knossos, Linear B totals also miss by exactly one unit now and then (2 of 10, p 0.05).
+
+So "almost right" totals look like ordinary scribal practice, but the counts are tiny. U22 adds the Pylos totals.

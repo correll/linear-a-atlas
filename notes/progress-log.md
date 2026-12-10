@@ -653,3 +653,4 @@
 - 08:17Z U18: whole sections balance 9/20 (p 0.0001), fraction sections 1/5 (p 0.20, too few). U19 drafted.
 - 08:23Z U19: 2 of 4 fraction misses under 1; U20 drafted. Morning summary banner added at the top of the overnight notes.
 - 08:28Z U20 passes on 2 cases (HT 9a, HT 13; p 0.018): 12 of 25 totals consistent. U21 drafted (LB near misses).
+- 08:29Z U21 weak (KN 10 totals: 2 near misses, p 0.05; PY 0 cases). U22 drafted.
