@@ -109,3 +109,6 @@ The Linear B names that the Linear A words were matched to have siblings far mor
 
 ### 06:47Z  P23 R34-R36: the 7 recurring names
 In Linear B, the persons who come back with different numbers are flock owners written before sheep signs (9% of such words at Knossos, 15% at Pylos; the rest are mostly places). The 7 Linear A words never stand before a commodity sign at all: they carry small bare numbers (1, 2, 5, 9, fractions; at most 20). Linear B has almost no words that behave like that, names or not, so this is a Haghia Triada list format that Linear B can't explain. The doubt about these names doesn't count as evidence against them. R37 checks whether their tablets balance against a KU-RO total, which would make them recipients in a tally.
+
+### 06:47Z  P23 R37: do their tablets add up?
+Most of the tablets carrying the 7 words have no total. On HT 88, PA-JA-RE (and another crib name, SA-MA-RO) are among six words with one unit each, which KU-RO 6 sums exactly. On HT 117a, KI-DA-RO sits in a list of single units right after a list that balances to KU-RO 10. One balancing tablet instead of the two I asked for, so the test fails. But where these words do sit in tallies, they are counted one each, like names in a personnel list.
