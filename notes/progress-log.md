@@ -670,3 +670,4 @@
 - 09:17Z V7 withdrawn (circular); V8 descriptive contexts; limits paragraph drafted in overnight notes; V9 drafted.
 - 09:23Z V9: offering objects move 4 admin documents (back to signature); V10 drafted (clay vs stone vessels share words with tablets).
 - 09:23Z V10 reversed (stone vessels share tablet words 8/56 vs clay 2/55); V11 drafted.
+- 09:28Z V11: shared stone-vessel words all outside the formula; V12 drafted.
