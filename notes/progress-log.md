@@ -729,3 +729,5 @@
 - 10 Dec 2026 13:33Z: Z17 power: only 1 of 98 targets settleable word by word. Z18 (literature: Schoep 2002 types) passes: recurring words are type-bound (p 0.0018; Linear B series p 0.0001); 17 targets in one type. Z19-Z20 queued.
 
 - 10 Dec 2026 13:41Z: Z19 passes (types differ in known-word kinds, p 0.007), Z20 half (type III = few commodity signs, not more 1s), Z10 does not single out KU-NI-SU (its list-mates share the grain tie). FIX: three of today's scripts used pyaegean's raw object type (Zakros tablets as stone vessels); patched; Z5b rerun queued. Z22 (recurring entry groups) queued.
+
+- 10 Dec 2026 13:47Z: Z5b rerun with the Zakros fix: checks still pass (0.804 / 0.750); 4 of the 36 stable calls change (A-JA, NU-TI no longer religious).

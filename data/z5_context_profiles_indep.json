@@ -24,29 +24,27 @@
    "religious": 6
   },
   "chosen": [
-   "next_number",
-   "next_commodity",
    "number_1",
+   "subunit",
    "prev_word",
-   "total_after",
    "on_tablet"
   ],
-  "acc": 0.719,
+  "acc": 0.75,
   "commonest": 0.312,
   "null_95_with_search": 0.531,
-  "p": 0.0007,
-  "n_perm": 1385
+  "p": 0.001,
+  "n_perm": 1023
  },
  "targets": {
   "SA-RA₂": {
-   "vote": "transaction",
-   "of5": 4,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "A-DU",
-    "KU-RA",
+    "TA-NA-TI",
     "KI-RO",
-    "KU-RO",
-    "TA-NA-TI"
+    "A-DU",
+    "WA-DU-NI-MI",
+    "PA-RA-NE"
    ],
    "n_docs": 20
   },
@@ -64,13 +62,13 @@
   },
   "MA-DI": {
    "vote": "person",
-   "of5": 4,
+   "of5": 3,
    "neighbours": [
-    "KU-RO",
-    "WA-DU-NI-MI",
-    "KU-PA₃-NA-TU",
     "KI-DA-RO",
-    "PA-RA-NE"
+    "KU-PA₃-NU",
+    "A-DU",
+    "DA-I",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 6
   },
@@ -78,11 +76,11 @@
    "vote": "transaction",
    "of5": 4,
    "neighbours": [
-    "KI-RO",
-    "A-DU",
-    "QA-QA-RU",
     "KU-RO",
-    "KI-RA"
+    "A-DU",
+    "PA-I-TO",
+    "KI-RA",
+    "PO-TO-KU-RO"
    ],
    "n_docs": 6
   },
@@ -99,26 +97,26 @@
    "n_docs": 6
   },
   "DI-NA-U": {
-   "vote": "person",
-   "of5": 3,
+   "vote": "transaction",
+   "of5": 4,
    "neighbours": [
     "KI-RO",
+    "A-DU",
     "KU-RO",
-    "QA-QA-RU",
-    "KU-PA₃-NA-TU",
-    "TA-NA-TI"
+    "DA-I",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 5
   },
   "KU-NI-SU": {
    "vote": "transaction",
-   "of5": 4,
+   "of5": 3,
    "neighbours": [
     "KU-RA",
-    "KU-RO",
-    "A-DU",
     "KI-RO",
-    "TA-NA-TI"
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU"
    ],
    "n_docs": 5
   },
@@ -135,26 +133,26 @@
    "n_docs": 5
   },
   "KI-RE-TA-NA": {
-   "vote": "transaction",
-   "of5": 4,
+   "vote": "person",
+   "of5": 5,
    "neighbours": [
-    "A-DU",
-    "KU-RO",
-    "TA-NA-TI",
-    "KU-RA",
-    "KI-RO"
+    "WA-DU-NI-MI",
+    "PA-JA-RE",
+    "KI-DA-RO",
+    "PA-RA-NE",
+    "DA-I-PI-TA"
    ],
    "n_docs": 4
   },
   "SA-MA": {
-   "vote": "transaction",
+   "vote": "person",
    "of5": 3,
    "neighbours": [
-    "KU-RO",
     "DA-I",
+    "KU-PA₃-NA-TU",
     "DI-DE-RU",
-    "PA-I-TO",
-    "KI-RA"
+    "QA-QA-RU",
+    "KU-RA"
    ],
    "n_docs": 4
   },
@@ -164,9 +162,9 @@
    "neighbours": [
     "A-DU",
     "KI-RO",
-    "KI-RA",
     "KU-RO",
-    "QA-QA-RU"
+    "WA-DU-NI-MI",
+    "DA-I"
    ],
    "n_docs": 4
   },
@@ -175,22 +173,22 @@
    "of5": 4,
    "neighbours": [
     "KU-RO",
-    "KI-RO",
-    "QA-QA-RU",
     "A-DU",
-    "DA-I"
+    "KI-RO",
+    "DA-I",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 4
   },
   "A-SE": {
    "vote": "transaction",
-   "of5": 3,
+   "of5": 4,
    "neighbours": [
-    "A-DU",
-    "KI-RA",
-    "*409-VS",
     "KI-RO",
-    "PA-SE-JA"
+    "KU-RO",
+    "A-DU",
+    "DA-I",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 4
   },
@@ -199,46 +197,46 @@
    "of5": 4,
    "neighbours": [
     "KU-RA",
-    "KU-RO",
     "KI-RO",
-    "TA-NA-TI",
-    "A-DU"
+    "DA-I",
+    "U-MI-NA-SI",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 4
   },
   "MI-NU-TE": {
-   "vote": "person",
-   "of5": 3,
+   "vote": "transaction",
+   "of5": 4,
    "neighbours": [
+    "A-DU",
+    "KI-RO",
     "KU-RO",
     "WA-DU-NI-MI",
-    "TA-NA-TI",
-    "DA-I",
-    "KI-DA-RO"
+    "DA-I"
    ],
    "n_docs": 4
   },
   "KU-PA": {
-   "vote": "transaction",
-   "of5": 2,
+   "vote": "person",
+   "of5": 5,
    "neighbours": [
-    "KI-RA",
+    "WA-DU-NI-MI",
     "PA-JA-RE",
-    "TA-NA-TI",
-    "KI-RO",
-    "PA-SE-JA"
+    "KI-DA-RO",
+    "PA-RA-NE",
+    "DA-I-PI-TA"
    ],
    "n_docs": 4
   },
   "JA-SA": {
    "vote": "other",
-   "of5": 4,
+   "of5": 3,
    "neighbours": [
     "*409-VS",
+    "I-DA",
     "A-TA-I-*301-WA-JA",
     "*417-VS",
-    "*411-VS",
-    "*408-VS"
+    "*411-VS"
    ],
    "n_docs": 4
   },
@@ -255,74 +253,74 @@
    "n_docs": 4
   },
   "QE-RA₂-U": {
-   "vote": "transaction",
-   "of5": 3,
-   "neighbours": [
-    "KU-RO",
-    "DA-I",
-    "DI-DE-RU",
-    "PA-I-TO",
-    "PO-TO-KU-RO"
-   ],
-   "n_docs": 3
-  },
-  "A-KA-RU": {
-   "vote": "transaction",
-   "of5": 4,
-   "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "KI-RA",
-    "KU-RO",
-    "*409-VS"
-   ],
-   "n_docs": 3
-  },
-  "DA-QE-RA": {
-   "vote": "transaction",
-   "of5": 4,
-   "neighbours": [
-    "A-DU",
-    "TA-NA-TI",
-    "KI-RO",
-    "KU-RO",
-    "KI-RA"
-   ],
-   "n_docs": 3
-  },
-  "*21F-TU-NE": {
-   "vote": "transaction",
-   "of5": 4,
-   "neighbours": [
-    "A-DU",
-    "TA-NA-TI",
-    "KI-RO",
-    "KU-RO",
-    "KI-RA"
-   ],
-   "n_docs": 3
-  },
-  "TA-I-AROM": {
    "vote": "person",
    "of5": 3,
    "neighbours": [
-    "QA-QA-RU",
+    "DA-I",
     "KU-PA₃-NA-TU",
-    "KU-PA₃-NU",
-    "KI-RO",
+    "DI-DE-RU",
+    "QA-QA-RU",
     "KU-RO"
    ],
    "n_docs": 3
   },
-  "RE-ZA": {
+  "A-KA-RU": {
    "vote": "person",
    "of5": 3,
    "neighbours": [
-    "QA-QA-RU",
-    "KI-RO",
+    "DA-I",
     "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU",
+    "KU-RO"
+   ],
+   "n_docs": 3
+  },
+  "DA-QE-RA": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "WA-DU-NI-MI",
+    "PA-RA-NE",
+    "DA-I-PI-TA",
+    "KI-RO",
+    "A-DU"
+   ],
+   "n_docs": 3
+  },
+  "*21F-TU-NE": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "KI-DA-RO",
+    "KU-PA₃-NU",
+    "A-DU",
+    "DA-I",
+    "KU-PA₃-NA-TU"
+   ],
+   "n_docs": 3
+  },
+  "TA-I-AROM": {
+   "vote": "transaction",
+   "of5": 4,
+   "neighbours": [
     "KU-RO",
-    "KU-PA₃-NU"
+    "A-DU",
+    "PA-I-TO",
+    "KI-RA",
+    "PO-TO-KU-RO"
+   ],
+   "n_docs": 3
+  },
+  "RE-ZA": {
+   "vote": "transaction",
+   "of5": 4,
+   "neighbours": [
+    "KU-RO",
+    "A-DU",
+    "PA-I-TO",
+    "KI-RA",
+    "PO-TO-KU-RO"
    ],
    "n_docs": 3
   },
@@ -339,66 +337,42 @@
    "n_docs": 3
   },
   "A-RA": {
-   "vote": "transaction",
-   "of5": 5,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "KI-RA",
-    "U-MI-NA-SI",
-    "KU-RO"
+    "KU-RA",
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU"
    ],
    "n_docs": 3
   },
   "TE-RI": {
-   "vote": "transaction",
-   "of5": 4,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "A-DU",
+    "WA-DU-NI-MI",
+    "PA-RA-NE",
+    "DA-I-PI-TA",
     "KI-RO",
-    "KI-RA",
-    "KU-RO",
-    "TA-NA-TI"
+    "A-DU"
    ],
    "n_docs": 3
   },
   "*188-DU": {
-   "vote": "other",
-   "of5": 4,
+   "vote": "place",
+   "of5": 2,
    "neighbours": [
+    "I-DA",
     "*409-VS",
+    "PA-SE-JA",
     "A-TA-I-*301-WA-JA",
-    "*417-VS",
-    "*411-VS",
-    "*408-VS"
+    "*417-VS"
    ],
    "n_docs": 3
   },
   "A-MA": {
-   "vote": "other",
-   "of5": 4,
-   "neighbours": [
-    "A-TA-I-*301-WA-JA",
-    "*417-VS",
-    "*411-VS",
-    "*408-VS",
-    "*409-VS"
-   ],
-   "n_docs": 3
-  },
-  "A-JA": {
-   "vote": "religious",
-   "of5": 3,
-   "neighbours": [
-    "I-DA",
-    "I-PI-NA-MI-NA",
-    "*409-VS",
-    "A-TA-I-*301-WA-JA",
-    "I-PI-NA-MA"
-   ],
-   "n_docs": 3
-  },
-  "DU-RE-ZA-SE": {
    "vote": "other",
    "of5": 3,
    "neighbours": [
@@ -410,14 +384,38 @@
    ],
    "n_docs": 3
   },
-  "DI-NA": {
-   "vote": "transaction",
+  "A-JA": {
+   "vote": "other",
+   "of5": 2,
+   "neighbours": [
+    "I-DA",
+    "*409-VS",
+    "I-PI-NA-MI-NA",
+    "*304+PA-CYP+D",
+    "A-TA-I-*301-WA-JA"
+   ],
+   "n_docs": 3
+  },
+  "DU-RE-ZA-SE": {
+   "vote": "person",
    "of5": 3,
    "neighbours": [
     "DA-I",
+    "KU-PA₃-NA-TU",
     "DI-DE-RU",
-    "PA-I-TO",
-    "PO-TO-KU-RO",
+    "QA-QA-RU",
+    "KU-RO"
+   ],
+   "n_docs": 3
+  },
+  "DI-NA": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU",
     "KU-RO"
    ],
    "n_docs": 2
@@ -426,23 +424,23 @@
    "vote": "person",
    "of5": 5,
    "neighbours": [
-    "KU-PA₃-NU",
     "PA-JA-RE",
-    "WA-DU-NI-MI",
+    "KU-PA₃-NU",
     "KI-DA-RO",
+    "WA-DU-NI-MI",
     "PA-RA-NE"
    ],
    "n_docs": 2
   },
   "PA₃-NI-NA": {
    "vote": "transaction",
-   "of5": 5,
+   "of5": 4,
    "neighbours": [
-    "A-DU",
     "KU-RO",
-    "KI-RO",
+    "A-DU",
+    "PA-I-TO",
     "KI-RA",
-    "DA-I"
+    "PO-TO-KU-RO"
    ],
    "n_docs": 2
   },
@@ -450,23 +448,23 @@
    "vote": "person",
    "of5": 3,
    "neighbours": [
-    "QA-QA-RU",
+    "DA-I",
     "KU-PA₃-NA-TU",
-    "KU-PA₃-NU",
-    "KI-RO",
+    "DI-DE-RU",
+    "QA-QA-RU",
     "KU-RO"
    ],
    "n_docs": 2
   },
   "U-*325-ZA": {
    "vote": "person",
-   "of5": 2,
+   "of5": 3,
    "neighbours": [
-    "KU-PA₃-NA-TU",
     "DA-I",
+    "KU-PA₃-NA-TU",
     "DI-DE-RU",
-    "PA-I-TO",
-    "PO-TO-KU-RO"
+    "QA-QA-RU",
+    "KU-RO"
    ],
    "n_docs": 2
   },
@@ -474,10 +472,10 @@
    "vote": "person",
    "of5": 3,
    "neighbours": [
-    "QA-QA-RU",
+    "DA-I",
     "KU-PA₃-NA-TU",
-    "KU-PA₃-NU",
-    "KI-RO",
+    "DI-DE-RU",
+    "QA-QA-RU",
     "KU-RO"
    ],
    "n_docs": 2
@@ -486,35 +484,35 @@
    "vote": "transaction",
    "of5": 4,
    "neighbours": [
-    "A-DU",
+    "PA-I-TO",
+    "KI-RA",
+    "PO-TO-KU-RO",
     "KI-RO",
-    "QA-QA-RU",
-    "KU-RO",
-    "KI-RA"
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "U-*34-SI": {
-   "vote": "transaction",
-   "of5": 5,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "KI-RA",
-    "KU-RO",
-    "KU-RA"
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU",
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "PA-SE": {
-   "vote": "transaction",
-   "of5": 5,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "KU-RO",
-    "KI-RA",
-    "KU-RA"
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU",
+    "KU-RO"
    ],
    "n_docs": 2
   },
@@ -522,10 +520,10 @@
    "vote": "transaction",
    "of5": 4,
    "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "QA-QA-RU",
+    "PA-I-TO",
     "KI-RA",
+    "PO-TO-KU-RO",
+    "KI-RO",
     "KU-RO"
    ],
    "n_docs": 2
@@ -536,57 +534,57 @@
    "neighbours": [
     "U-MI-NA-SI",
     "U-NA-KA-NA-SI",
-    "KU-RA",
     "SI-RU-TE",
-    "JA-SA-SA-RA-ME"
+    "JA-SA-SA-RA-ME",
+    "*304+PA-CYP+D"
    ],
    "n_docs": 2
   },
   "TA-TI": {
    "vote": "transaction",
-   "of5": 3,
+   "of5": 4,
    "neighbours": [
+    "KU-RA",
+    "KI-RO",
     "DA-I",
-    "DI-DE-RU",
-    "PA-I-TO",
-    "PO-TO-KU-RO",
-    "KU-RO"
+    "U-MI-NA-SI",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 2
   },
   "A-SI-JA-KA": {
-   "vote": "transaction",
-   "of5": 4,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "KI-RA",
-    "KU-RO",
-    "*409-VS"
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU",
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "JA-*21F": {
-   "vote": "transaction",
+   "vote": "person",
    "of5": 4,
    "neighbours": [
-    "A-DU",
-    "KU-RA",
     "TA-NA-TI",
-    "KI-RO",
-    "U-MI-NA-SI"
+    "WA-DU-NI-MI",
+    "PA-RA-NE",
+    "DA-I-PI-TA",
+    "KI-RO"
    ],
    "n_docs": 2
   },
   "PU-RA₂": {
-   "vote": "transaction",
-   "of5": 4,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
+    "KI-DA-RO",
+    "KU-PA₃-NU",
+    "PA-JA-RE",
     "A-DU",
-    "KI-RO",
-    "TA-NA-TI",
-    "KU-RO",
-    "KI-RA"
+    "KI-RO"
    ],
    "n_docs": 2
   },
@@ -595,142 +593,142 @@
    "of5": 5,
    "neighbours": [
     "PA-JA-RE",
-    "WA-DU-NI-MI",
+    "KU-PA₃-NU",
     "KI-DA-RO",
-    "PA-RA-NE",
-    "TA-NA-TI"
+    "WA-DU-NI-MI",
+    "PA-RA-NE"
    ],
    "n_docs": 2
   },
   "TI-TI-KU": {
    "vote": "religious",
-   "of5": 4,
+   "of5": 2,
    "neighbours": [
     "I-PI-NA-MI-NA",
-    "I-PI-NA-MA",
-    "JA-SA-SA-RA-ME",
-    "SI-RU-TE",
-    "*409-VS"
+    "KU-RA",
+    "I-DA",
+    "*304+PA-CYP+D",
+    "I-PI-NA-MA"
    ],
    "n_docs": 2
   },
   "KU-RE-JU": {
    "vote": "person",
-   "of5": 5,
+   "of5": 3,
    "neighbours": [
+    "KI-DA-RO",
+    "KU-RA",
     "KU-PA₃-NU",
     "TA-NA-TI",
-    "PA-JA-RE",
-    "WA-DU-NI-MI",
-    "KU-PA₃-NA-TU"
+    "KI-RO"
    ],
    "n_docs": 2
   },
   "KU-RE": {
-   "vote": "transaction",
-   "of5": 4,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "A-DU",
-    "KI-RO",
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
     "QA-QA-RU",
-    "KI-RA",
     "KU-RO"
    ],
    "n_docs": 2
   },
   "I-QA-*118": {
-   "vote": "transaction",
-   "of5": 4,
-   "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "TA-NA-TI",
-    "KU-RO",
-    "KI-RA"
-   ],
-   "n_docs": 2
-  },
-  "ZU-DU": {
    "vote": "person",
    "of5": 5,
    "neighbours": [
     "WA-DU-NI-MI",
-    "KI-DA-RO",
     "PA-RA-NE",
+    "DA-I-PI-TA",
     "TA-NA-TI",
     "PA-JA-RE"
    ],
    "n_docs": 2
   },
-  "KU-MI-NA-QE": {
-   "vote": "other",
+  "ZU-DU": {
+   "vote": "person",
    "of5": 3,
    "neighbours": [
+    "KI-DA-RO",
+    "KU-PA₃-NU",
+    "PA-JA-RE",
+    "A-DU",
+    "KI-RO"
+   ],
+   "n_docs": 2
+  },
+  "KU-MI-NA-QE": {
+   "vote": "person",
+   "of5": 2,
+   "neighbours": [
+    "I-DA",
     "*409-VS",
-    "KI-RA",
-    "A-TA-I-*301-WA-JA",
-    "*417-VS",
-    "*411-VS"
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU"
    ],
    "n_docs": 2
   },
   "SI-RU": {
-   "vote": "transaction",
+   "vote": "person",
    "of5": 2,
    "neighbours": [
-    "PA-SE-JA",
-    "TA-NA-TI",
-    "KI-RA",
+    "KI-DA-RO",
+    "I-PI-NA-MI-NA",
     "KU-RA",
-    "*304+PA-CYP+D"
+    "I-DA",
+    "KU-PA₃-NU"
    ],
    "n_docs": 2
   },
   "SA-RA": {
-   "vote": "religious",
-   "of5": 3,
+   "vote": "place",
+   "of5": 2,
    "neighbours": [
-    "KU-RA",
-    "I-PI-NA-MI-NA",
-    "I-DA",
-    "I-PI-NA-MA",
-    "JA-SA-SA-RA-ME"
+    "PA-SE-JA",
+    "PA-I-TO",
+    "KI-RA",
+    "PO-TO-KU-RO",
+    "TA-NA-TI"
    ],
    "n_docs": 2
   },
   "KA-RU": {
-   "vote": "transaction",
-   "of5": 4,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "KI-RA",
-    "KU-RO",
-    "*409-VS"
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU",
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "RI-SU-MA": {
    "vote": "transaction",
-   "of5": 5,
+   "of5": 4,
    "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "KU-RO",
+    "PA-I-TO",
     "KI-RA",
-    "KU-RA"
+    "PO-TO-KU-RO",
+    "KI-RO",
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "NU-TI": {
-   "vote": "religious",
+   "vote": "transaction",
    "of5": 4,
    "neighbours": [
-    "I-PI-NA-MI-NA",
-    "I-PI-NA-MA",
-    "JA-SA-SA-RA-ME",
-    "SI-RU-TE",
-    "*409-VS"
+    "KU-RA",
+    "KI-RO",
+    "DA-I",
+    "U-MI-NA-SI",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 2
   },
@@ -738,11 +736,11 @@
    "vote": "person",
    "of5": 3,
    "neighbours": [
-    "QA-QA-RU",
-    "KI-RO",
+    "DA-I",
     "KU-PA₃-NA-TU",
-    "KU-PA₃-NU",
-    "A-DU"
+    "DI-DE-RU",
+    "QA-QA-RU",
+    "KU-RO"
    ],
    "n_docs": 2
   },
@@ -750,167 +748,167 @@
    "vote": "transaction",
    "of5": 4,
    "neighbours": [
-    "U-MI-NA-SI",
-    "A-DU",
+    "KU-RA",
     "KI-RO",
-    "QA-QA-RU",
-    "KI-RA"
+    "DA-I",
+    "U-MI-NA-SI",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 2
   },
   "I-KA": {
    "vote": "transaction",
-   "of5": 3,
+   "of5": 4,
    "neighbours": [
+    "PA-I-TO",
+    "KI-RA",
+    "PO-TO-KU-RO",
     "KI-RO",
-    "QA-QA-RU",
-    "KU-PA₃-NA-TU",
-    "KU-RO",
-    "A-DU"
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "DI-RI-NA": {
    "vote": "transaction",
-   "of5": 3,
+   "of5": 4,
    "neighbours": [
+    "PA-I-TO",
+    "KI-RA",
+    "PO-TO-KU-RO",
     "KI-RO",
-    "QA-QA-RU",
-    "KU-PA₃-NA-TU",
-    "KU-RO",
-    "A-DU"
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "I-GRA+PA": {
-   "vote": "person",
-   "of5": 2,
+   "vote": "transaction",
+   "of5": 4,
    "neighbours": [
+    "U-MI-NA-SI",
+    "KU-RA",
+    "KI-RO",
     "TA-NA-TI",
-    "DA-I",
-    "DI-DE-RU",
-    "PA-I-TO",
-    "PO-TO-KU-RO"
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "A-PA-RA-NE": {
    "vote": "transaction",
-   "of5": 5,
+   "of5": 4,
    "neighbours": [
-    "A-DU",
-    "U-MI-NA-SI",
+    "KU-RA",
     "KI-RO",
-    "KI-RA",
-    "KU-RA"
+    "DA-I",
+    "U-MI-NA-SI",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 2
   },
   "KI-RI-TA₂": {
-   "vote": "transaction",
-   "of5": 5,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "KU-RO",
-    "KI-RA",
-    "KU-RA"
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU",
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "SA-VIN": {
    "vote": "transaction",
-   "of5": 2,
+   "of5": 4,
    "neighbours": [
-    "PA-SE-JA",
-    "KI-RA",
     "KU-RA",
-    "*304+PA-CYP+D",
-    "*409-VS"
+    "KI-RO",
+    "DA-I",
+    "U-MI-NA-SI",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 2
   },
   "QA-NU-MA": {
-   "vote": "transaction",
-   "of5": 5,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "KU-RO",
-    "KI-RA",
-    "KU-RA"
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU",
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "PI-SA": {
-   "vote": "transaction",
-   "of5": 3,
+   "vote": "person",
+   "of5": 4,
    "neighbours": [
-    "KI-RO",
     "TA-NA-TI",
-    "KU-PA₃-NU",
-    "KU-RA",
-    "KU-RO"
+    "WA-DU-NI-MI",
+    "PA-RA-NE",
+    "DA-I-PI-TA",
+    "KI-RO"
    ],
    "n_docs": 2
   },
   "PA-RA": {
-   "vote": "transaction",
-   "of5": 4,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
+    "KI-DA-RO",
+    "KU-PA₃-NU",
+    "PA-JA-RE",
     "A-DU",
-    "KI-RO",
-    "TA-NA-TI",
-    "KI-RA",
-    "KU-RO"
+    "KI-RO"
    ],
    "n_docs": 2
   },
   "SI-CYP": {
    "vote": "transaction",
-   "of5": 3,
+   "of5": 4,
    "neighbours": [
-    "KU-RO",
+    "KU-RA",
     "KI-RO",
-    "TA-NA-TI",
     "DA-I",
-    "DI-DE-RU"
+    "U-MI-NA-SI",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 2
   },
   "A-RI": {
    "vote": "transaction",
-   "of5": 5,
+   "of5": 4,
    "neighbours": [
-    "U-MI-NA-SI",
-    "A-DU",
-    "KI-RO",
     "KU-RA",
-    "KI-RA"
+    "U-MI-NA-SI",
+    "KI-RO",
+    "DA-I",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 2
   },
   "RU-DI": {
    "vote": "religious",
-   "of5": 4,
+   "of5": 3,
    "neighbours": [
+    "U-MI-NA-SI",
     "U-NA-KA-NA-SI",
     "SI-RU-TE",
     "JA-SA-SA-RA-ME",
-    "I-PI-NA-MA",
     "*304+PA-CYP+D"
    ],
    "n_docs": 2
   },
   "SI-TU": {
    "vote": "religious",
-   "of5": 3,
+   "of5": 2,
    "neighbours": [
-    "*304+PA-CYP+D",
-    "PA-SE-JA",
     "I-PI-NA-MI-NA",
-    "I-PI-NA-MA",
-    "JA-SA-SA-RA-ME"
+    "KU-RA",
+    "I-DA",
+    "*304+PA-CYP+D",
+    "I-PI-NA-MA"
    ],
    "n_docs": 2
   },
@@ -928,13 +926,13 @@
   },
   "TA-NI-KA": {
    "vote": "other",
-   "of5": 3,
+   "of5": 4,
    "neighbours": [
-    "I-DA",
     "A-TA-I-*301-WA-JA",
     "*417-VS",
     "*411-VS",
-    "*408-VS"
+    "*408-VS",
+    "*409-VS"
    ],
    "n_docs": 2
   },
@@ -975,14 +973,14 @@
    "n_docs": 2
   },
   "I-SI": {
-   "vote": "other",
+   "vote": "place",
    "of5": 3,
    "neighbours": [
-    "*409-VS",
+    "PA-SE-JA",
+    "PA-I-TO",
     "KI-RA",
-    "A-TA-I-*301-WA-JA",
-    "*417-VS",
-    "*411-VS"
+    "PO-TO-KU-RO",
+    "I-DA"
    ],
    "n_docs": 2
   },
@@ -999,14 +997,14 @@
    "n_docs": 2
   },
   "A-PA": {
-   "vote": "transaction",
-   "of5": 4,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "KI-RA",
-    "KU-RO",
-    "*409-VS"
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU",
+    "KU-RO"
    ],
    "n_docs": 2
   },
@@ -1017,8 +1015,8 @@
     "U-NA-KA-NA-SI",
     "SI-RU-TE",
     "JA-SA-SA-RA-ME",
-    "I-PI-NA-MA",
-    "*304+PA-CYP+D"
+    "*304+PA-CYP+D",
+    "I-PI-NA-MA"
    ],
    "n_docs": 2
   },
@@ -1027,10 +1025,10 @@
    "of5": 4,
    "neighbours": [
     "I-PI-NA-MI-NA",
+    "*304+PA-CYP+D",
     "I-PI-NA-MA",
     "JA-SA-SA-RA-ME",
-    "SI-RU-TE",
-    "*304+PA-CYP+D"
+    "SI-RU-TE"
    ],
    "n_docs": 2
   },
@@ -1059,50 +1057,50 @@
    "n_docs": 2
   },
   "RE-TI": {
-   "vote": "person",
-   "of5": 1,
+   "vote": "other",
+   "of5": 4,
    "neighbours": [
-    "DA-I-PI-TA",
-    "*409-VS",
-    "PA-SE-JA",
-    "KI-RA",
-    "A-TA-I-*301-WA-JA"
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "*409-VS"
    ],
    "n_docs": 2
   },
   "A-MI": {
-   "vote": "transaction",
-   "of5": 4,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "A-DU",
-    "KI-RO",
-    "KI-RA",
-    "KU-RO",
-    "*409-VS"
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU",
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "AU-SI-RE": {
    "vote": "person",
-   "of5": 4,
+   "of5": 3,
    "neighbours": [
-    "KI-RO",
-    "TA-NA-TI",
+    "KI-DA-RO",
+    "KU-RA",
     "KU-PA₃-NU",
-    "QA-QA-RU",
-    "PA-JA-RE"
+    "TA-NA-TI",
+    "KI-RO"
    ],
    "n_docs": 2
   },
   "MA-KA-I-TA": {
    "vote": "person",
-   "of5": 5,
+   "of5": 3,
    "neighbours": [
-    "PA-JA-RE",
-    "WA-DU-NI-MI",
     "KI-DA-RO",
-    "PA-RA-NE",
-    "DA-I-PI-TA"
+    "KU-PA₃-NU",
+    "PA-JA-RE",
+    "A-DU",
+    "KI-RO"
    ],
    "n_docs": 2
   },
@@ -1111,10 +1109,10 @@
    "of5": 4,
    "neighbours": [
     "I-PI-NA-MI-NA",
+    "*304+PA-CYP+D",
     "I-PI-NA-MA",
     "JA-SA-SA-RA-ME",
-    "SI-RU-TE",
-    "*304+PA-CYP+D"
+    "SI-RU-TE"
    ],
    "n_docs": 2
   },
@@ -1137,56 +1135,56 @@
     "U-NA-KA-NA-SI",
     "SI-RU-TE",
     "JA-SA-SA-RA-ME",
-    "I-PI-NA-MA",
-    "*304+PA-CYP+D"
+    "*304+PA-CYP+D",
+    "I-PI-NA-MA"
    ],
    "n_docs": 2
   },
   "QE-SI-ZU-E": {
    "vote": "transaction",
-   "of5": 2,
+   "of5": 4,
    "neighbours": [
-    "PA-SE-JA",
-    "*304+PA-CYP+D",
-    "DA-I-PI-TA",
-    "KI-RA",
-    "KU-RA"
+    "KU-RA",
+    "KI-RO",
+    "DA-I",
+    "U-MI-NA-SI",
+    "KU-PA₃-NA-TU"
    ],
    "n_docs": 2
   },
   "KA-DI": {
-   "vote": "other",
-   "of5": 2,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "*409-VS",
-    "PA-SE-JA",
-    "KI-RA",
-    "A-TA-I-*301-WA-JA",
-    "*417-VS"
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU",
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "SA-MI-DA-E": {
-   "vote": "other",
-   "of5": 2,
+   "vote": "person",
+   "of5": 3,
    "neighbours": [
-    "*409-VS",
-    "PA-SE-JA",
-    "KI-RA",
-    "A-TA-I-*301-WA-JA",
-    "*417-VS"
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU",
+    "QA-QA-RU",
+    "KU-RO"
    ],
    "n_docs": 2
   },
   "SI-TE": {
-   "vote": "other",
-   "of5": 4,
+   "vote": "person",
+   "of5": 2,
    "neighbours": [
-    "A-TA-I-*301-WA-JA",
-    "*417-VS",
-    "*411-VS",
-    "*408-VS",
-    "*409-VS"
+    "I-DA",
+    "*409-VS",
+    "DA-I",
+    "KU-PA₃-NA-TU",
+    "DI-DE-RU"
    ],
    "n_docs": 2
   },
@@ -1216,9 +1214,10 @@
   }
  },
  "target_votes": {
-  "transaction": 45,
-  "other": 25,
-  "person": 17,
-  "religious": 11
+  "person": 42,
+  "other": 20,
+  "transaction": 25,
+  "place": 3,
+  "religious": 8
  }
 }
