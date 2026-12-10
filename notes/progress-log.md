@@ -913,3 +913,5 @@
 - 10 Dec 2026 21:3xZ: Z125: on 16 HT roundels, figurative seals (animals, men, a woman) go with goods signs, the talismanic 'fly' seal with names or places (p 0.006); but the fly roundels all share one seal, so this is one office's practice. Data in data/seal_motifs.json.
 
 - 10 Dec 2026 21:3xZ: Z127: formula words do not resemble the neighbouring pantheons' deity names (1 match, SI-RU-TE ~ Šaḥar 'dawn', vs 1.2 by chance; p 0.81). List fixed first in data/lore_deities.json.
+
+- 10 Dec 2026 21:4xZ: Z126: the religious crossword as set up recovers no held-out place, but all four known places in the formula stand right after A-TA-I-*301-WA-JA (p 0.0005, post hoc): a place slot. Its other 8 occupants are candidate place names. Z129 queued to test that on held-out evidence.

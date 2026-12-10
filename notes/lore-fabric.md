@@ -107,5 +107,6 @@ Idea: if religious practice depicts certain genders or animals, those beings are
 
 ## Celestial symbols and the religious crossword (owner 16:27 local)
 Sun, moon and star symbols, depicted genders and animals become priors for a crossword of the religious texts (a separate board from the accounts). Known letters: the place names inside the formula.
-| Z126 | Religious crossword: recover held-out place names | pre-registered |
+| Z126 | Religious crossword: recover held-out place names | fail as set up; post hoc: all 4 places sit right after A-TA-I-*301-WA-JA (p 0.0005), a place slot; 8 other words there are candidate places |
+| Z129 | Do the place-slot words behave like places elsewhere? | pre-registered |
 | Z127 | Deity-name lexicon (with gender and celestial domain) vs formula words | fail: one match (SI-RU-TE ~ Šaḥar, 'dawn') where chance gives 1.2 (p 0.81) |
