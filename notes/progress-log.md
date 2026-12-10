@@ -819,3 +819,5 @@
 - 10 Dec 2026 18:5xZ: Z87 (2+ consonants only): Akkadian-branch reflexes p 0.0045 vs shuffled (0.010 vs random), Anatolian 0.002 vs shuffled (0.12 vs random); actual Akkadian words at chance. Mixed; no language confirmed. Z88 (split-half replication) queued.
 
 - 10 Dec 2026 18:5xZ: Z88: the excess over shuffled spellings replicates in split halves for both Akkadian reflexes (15/20) and Anatolian (18/20), so it reflects Linear A phonotactics, not a language. Z89 queued: Semitic against Anatolian head to head.
+
+- 10 Dec 2026 18:5xZ: Z89: Akkadian reflexes vs Anatolian head to head, equal lexicon sizes: Semitic leads by 1.36 vs 1.02 expected from phonotactics (p 0.066). Not a pass. Z90 queued: same on the 58-word board with the commodity filter.
