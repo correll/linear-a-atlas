@@ -559,3 +559,5 @@
 - 07:40Z I11 acrophony: not supported, low power (Linear B control finds only O with o- words; Greek monograms do not co-occur with their full words). G29 blocked (no length-safe non-name anchors in Linear A administrative documents).
 
 - 07:50Z P15 G1 extended grid: Knossos-tuned weights stay at shared-word 2 / room 0.5 (not a grid-edge artefact); Pylos -> Knossos gains nothing with any weights. New G32 (gain by shared-word degree).
+
+- 08:00Z P15 G32: the genre gain from shared words is confined to well-connected documents (Pylos degree 21+: +19.6 points; nothing below degree 6). Knossos and Linear A are mostly unconnected (66% and 66% of documents share no word), so little gain is possible there.

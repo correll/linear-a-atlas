@@ -20,6 +20,8 @@ The owner asked (20:54) to keep working all night on the factor graph and to add
 
 - Totals (G25): in Linear B, totalling words stand mostly on land and bronze-allotment tablets (named holders with amounts); in Linear A, KU-RO stands mostly on lists of names with amounts. Same accounting habit in both scripts.
 
+- Where the shared-word tie helps (G32): only on documents that share words with many others (Pylos, 21+ neighbours: 60% -> 80%). Two thirds of Knossos and of Linear A documents share no word with any other, which is why the gain is one-directional and why little can be expected for Linear A genres.
+
 ## What failed
 - Tables learned on Linear B do not carry to Linear A (G3) - or even from Knossos to Pylos (G11: 10-17%, below the commonest class).
 - With a representative Linear B key the first word-class model lost accuracy; fixed by learning genre-class links on inferred genres (post hoc, G6 revised).
