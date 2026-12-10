@@ -628,3 +628,4 @@
 - 06:48Z P23 closed (R1-R37). P24 drafted: S1-S3 unit lists as a person source.
 - 06:53Z S1 fails threshold (same direction, p 0.03/0.05); S2-S3 moot; S4-S5 drafted (positive-unlabelled person ranking).
 - 06:53Z S4 passes (PU AUC 0.91/0.86); S5 fails (KU-RO, PA-I-TO rank person-like); S6 drafted (number size).
+- 06:54Z S6, S7 fail (known LA non-persons stay person-like); S8 drafted (anchor contamination test on LB).

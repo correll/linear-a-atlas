@@ -1,0 +1,63 @@
+{
+ "S4": {
+  "KN": {
+   "persons": 215,
+   "non_persons": 137,
+   "mean_auc": 0.901,
+   "min_auc": 0.855,
+   "max_auc": 0.927
+  },
+  "PY": {
+   "persons": 129,
+   "non_persons": 175,
+   "mean_auc": 0.861,
+   "min_auc": 0.82,
+   "max_auc": 0.913
+  }
+ },
+ "S4_passes": true,
+ "S5": {
+  "words_2plus": 160,
+  "known_non_person_rank_from_top": {
+   "KU-RO": 0.289,
+   "KI-RO": 0.44,
+   "PO-TO-KU-RO": 0.314,
+   "PA-I-TO": 0.101,
+   "RI-KA-TA": null
+  },
+  "all_known_bottom_half": false,
+  "loo_crib_above_median": 0.815,
+  "top30": [
+   "ZU-DU",
+   "TE-*301",
+   "QA-*310-I",
+   "DI-KI-SE",
+   "PA-JA-RE",
+   "A-RU",
+   "ME-ZA",
+   "SI-DA-RE",
+   "KI-DA-RO",
+   "U-*49",
+   "MA-KA-I-TA",
+   "TE-TU",
+   "*324-DI-RA",
+   "SI-PI-KI",
+   "*306-TU",
+   "QE-PU",
+   "PA-I-TO",
+   "U-*325-ZA",
+   "KU-RE-JU",
+   "DA-KU-SE-NE",
+   "TE-KI",
+   "KU-ZU-NI",
+   "DA-SI-*118",
+   "A-RI-NI-TA",
+   "PA-DE",
+   "DI-DE-RU",
+   "TA-NA-TI",
+   "DA-I-PI-TA",
+   "TA-TI",
+   "QE-SI-ZU-E"
+  ]
+ }
+}

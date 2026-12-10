@@ -118,3 +118,6 @@ Most of the tablets carrying the 7 words have no total. On HT 88, PA-JA-RE (and 
 - **S4:** with only 27 known persons and no other labels, the position clues rank Linear B words by personhood very well (AUC 0.91 at Knossos, 0.86 at Pylos). That is the situation Linear A is in.
 - **S5:** in Linear A the same ranking puts the known non-persons (KU-RO, KI-RO, PO-TO-KU-RO, PA-I-TO) among the person-like words, because at Haghia Triada nearly everything stands in a list before a number.
 - **S6** adds the size of the number, which should separate a total from a name.
+
+### 06:54Z  P24 S6-S7
+Adding the size of the number (S6) or the word's place in the list (S7) doesn't help. At Haghia Triada, KU-RO, KI-RO, PO-TO-KU-RO and PA-I-TO still rank among the name-like words. On Linear B the same ranking works (AUC about 0.9). S8 asks whether that is the list format or a mix of names and non-names among the 27 Linear A names, by deliberately spoiling the Linear B anchor names and watching what happens.
