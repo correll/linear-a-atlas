@@ -262,8 +262,8 @@
     const ARTS = ART.items.map((a) => { const g = artBy.get(a.site), i = g.indexOf(a), n = g.length, [x, y] = proj([a.lon, a.lat]); return { a, x, y, ang: (2 * Math.PI * i) / n - Math.PI / 2, n }; });
     const artG = gArt.selectAll('path').data(ARTS).join('path').attr('d', d3.symbol(d3.symbolStar, 70)())
       .attr('fill', (d) => (d.a.contemporary_with_linear_a === 'yes' ? '#7a4f9a' : '#b9a0cc')).attr('stroke', '#fbf6ea').attr('stroke-width', 0.8).attr('vector-effect', 'non-scaling-stroke').style('cursor', 'pointer')
-      .on('pointermove', (ev, d) => tip.show(ev, d.a.name, [`${d.a.site}${d.a.findspot ? ', ' + d.a.findspot : ''} · ${d.a.date}`, d.a.kind, d.a.description, `Heraklion Museum${d.a.room ? ', room ' + d.a.room : ''} · tap for source`])).on('pointerleave', () => tip.hide())
-      .on('click', (ev, d) => { tip.hide(); window.open(d.a.source, '_blank', 'noopener'); });
+      .on('pointermove', (ev, d) => tip.show(ev, d.a.name, [`${d.a.site}${d.a.findspot ? ', ' + d.a.findspot : ''} · ${d.a.date}`, d.a.kind, d.a.description, `Heraklion Museum${d.a.room ? ', room ' + d.a.room : ''} · tap for photo and source`])).on('pointerleave', () => tip.hide())
+      .on('click', (ev, d) => { tip.hide(); artInfo(d.a); });
     const rS = d3.scaleSqrt([0, d3.max(sites, (s) => s.n)], [3.5, 26]);
     const siteG = gSites.selectAll('circle').data(sites.slice().sort((a, b) => b.n - a.n)).join('circle')
       .attr('cx', (s) => s.x).attr('cy', (s) => s.y).attr('fill', (s) => gcol(s.dom)).attr('fill-opacity', 0.8).attr('stroke', '#fbf6ea').attr('vector-effect', 'non-scaling-stroke')
@@ -383,6 +383,17 @@
       el('p', { class: 'small muted' }, 'Sources: ', ...(c.sources || []).filter(safeUrl).flatMap((u, i) => [i ? ', ' : '', el('a', { href: u, target: '_blank', rel: 'noopener', text: new URL(u).hostname })])));
   }
 
+  function artInfo(a) {
+    const box = $('#siteinfo');
+    box.replaceChildren(
+      el('h3', {}, a.name, ' ', el('span', { class: 'muted small', text: `${a.site}${a.findspot ? ', ' + a.findspot : ''}` })),
+      a.image ? el('figure', { class: 'artfig' }, el('a', { href: a.image_page, target: '_blank', rel: 'noopener' }, el('img', { src: a.image, alt: `Photo of ${a.name}`, loading: 'lazy', style: 'max-width:100%;max-height:360px' })), el('figcaption', { class: 'small muted' }, 'Photo: ', el('a', { href: a.image_page, target: '_blank', rel: 'noopener', text: a.image_credit }))) : el('p', { class: 'muted small', text: 'No openly licensed photo found yet.' }),
+      el('p', {}, el('b', { text: a.kind }), ` · ${a.date}${a.contemporary_with_linear_a === 'yes' ? ' · made while Linear A was in use' : ' · partly later than Linear A'}`),
+      el('p', { text: a.description }),
+      (a.signs || []).length ? el('div', { class: 'small' }, el('b', { text: 'Linear A signs that draw this kind of object: ' }), ...a.signs.map((g) => el('div', {}, el('span', { class: 'lina', style: 'font-size:1.6em;margin-right:.4em', text: g.glyph }), `${g.sign}: ${g.reading}. `, el('span', { class: 'muted', text: g.why })))) : '',
+      el('p', { class: 'small' }, `Heraklion Archaeological Museum${a.room ? ', room ' + a.room : ''} · themes: ${a.themes.join(', ')} · `, safeUrl(a.source) ? el('a', { href: a.source, target: '_blank', rel: 'noopener', text: 'source' }) : ''));
+    box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
   async function siteInfo(s) {
     const P = await load('papers');
     const box = $('#siteinfo');
