@@ -40,3 +40,16 @@ recurring vocabulary that is neither a name nor a known term: the best targets f
 | RE-JA | 2 | Palaikastro 1, Traostalos 1 | last word 2 | — | TO-SA | —  |
 | SI-TE | 2 | Zakros 1, Miletos 1 | heading 1, last word 1 | — | DI-DI | —  |
 | *306-TA-JE | 2 | Arkhalkhori 1, Fourni 1 | last word 2 | — |  | —  |
+
+## The short words on vessels and small objects (9 Dec, evening)
+
+JA-SA, A-MA, A-JA, A-NE, RE-JA, NU-RO, RE-TI, SI-TE, JA-SI, *306-TA-JE stand alone, or nearly so, on clay vessels,
+stone vessels, ink inscriptions and small objects at many sites (Malia, Petras, Palaikastro, Traostalos, Kamilari,
+Arkhalkhori, Fourni, and off Crete at Thera, Milos, Miletos and Samothrace), and several also appear once on a tablet.
+- Linear B parallel: the words painted on Linear B transport jars (TH, KH, TI, MY Z; 204 documents, 45 word types) are,
+  where our key knows them, persons and places (wi-na-jo, ta-de-so; da-*22-to, *56-ko-we) and the adjective
+  wa-na-ka-te-ro 'royal'. Only 5 of the 45 are keyed, too few to type the Linear A words by analogy; it supports
+  'name or owner/maker mark' as the working reading, which is the usual one.
+- Two are probably not separate words: JA-SA on the Iouktas stone vessel (IO Za 12, JA-SA SA-RA-ME) is the formula word
+  JA-SA-SA-RA-ME divided in two, and A-NE on PK Za 12 stands inside the formula. Their counts mix two things.
+- A-JA and JA-SI occur together on the Petras ink inscription (PE Zc 4), and JA-SI again on a Knossos vessel.
