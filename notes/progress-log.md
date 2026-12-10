@@ -617,3 +617,5 @@
 - 06:17Z R17 fails (LB recurring persons not same-hand); R18 moot.
 - 06:23Z R19 no gain (qspread inside archive); R20-R21 drafted (anchor-free place/term rule).
 - 06:23Z R20 fails (anchor-free rule picks terms at KN, nothing at PY); R21 moot.
+- 06:24Z R22-R23 drafted (commodity -> word type, transfer gate).
+- 06:24Z R22 fails on power (rho 0.80, p 0.16; livestock->persons both sites); R23 moot; R24 (post hoc) and R25 drafted.

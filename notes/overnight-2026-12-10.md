@@ -90,3 +90,6 @@ Adding the quantity clue to the Linear B model that works inside one archive cha
 
 ### 06:23Z  P23 R20
 The anchor-free rule (numbers change AND the same neighbours come back) does not find places in Linear B: at Knossos it picks out terms, at Pylos it is no better than chance. In Linear A it would also flag three of the crib names. Places in Linear A stay out of reach without more known place names.
+
+### 06:24Z  P23 R22
+What a word is written before hints at its type in both Linear B archives: shepherds stand before sheep signs (20% persons at Knossos, 59% at Pylos), while grain and oil entries are almost never persons. But only four commodity groups are common enough at both sites, so the agreement (rho 0.80) isn't significant (p 0.16). R24 tests the livestock rule directly across archives; it was set up after seeing these numbers, so it counts for less.
