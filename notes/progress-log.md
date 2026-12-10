@@ -885,3 +885,5 @@
 - 10 Dec 2026 21:0xZ: owner 16:02: build the lore from the full descriptive text. Lore v5 step 1: mention index over 235 local text files; 1,067 of 1,721 documents are described somewhere. Z119 pre-registered (descriptive context as a crossing, independent terms only).
 
 - 10 Dec 2026 21:0xZ: Z119 fails (p 0.99): term counts in windows around sigla reflect the papers' topics (sealings dominate), not find contexts. Next lore step L5-2: sentence-level fact cards with find verbs, hand-checked before testing.
+
+- 10 Dec 2026 21:0xZ: L5-2: automatic fact cards from the local texts: 71 cards, precision about 0.53 on a hand check of 30. Next: hand-curated cards from peer-reviewed editions, with a source-quality tag (no preprints in tests).

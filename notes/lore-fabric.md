@@ -79,3 +79,5 @@ Step 1 (21:0xZ): mention index of the 235 local text files: 1,067 of 1,721 corpu
 Next steps: (2) Z119, the descriptive context as a crossing; (3) the same index for words (what the literature says near each recurring word), kept apart from tests that must stay literature-free; (4) widen the body: excavation reports and catalogues from the owner, open-access papers via the browser, CC0 museum data where reachable; (5) fact cards (subject, relation, object, source, page) for the findspots and objects that matter most (HT62+73, HT95b, the KU-PA/CYP documents).
 | L5-1 | Mention index of local texts | done: 1,067 of 1,721 documents described |
 | Z119 | Descriptive context as a crossing (window counts) | fail, below chance (p 0.99): windows reflect what papers discuss, not what was found; next: fact cards (L5-2) |
+
+| L5-2 | Automatic fact cards (sentence: siglum + find verb + object) | 71 cards; hand-checked precision ~0.53 (16/30); too noisy to test; preprints must be tagged and excluded |
