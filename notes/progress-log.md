@@ -573,3 +573,5 @@
 - 09:05Z P14 I12 not supported: goat logogram not commoner at goat-image sites (p 0.39); vessel logograms rarer at stone-vessel sites (p 0.76). Images and accounts track different things, as in I1.
 
 - 09:15Z P13 T5 fails its gate (festival lists not more equal, p 0.19; Linear A contrast circular). I10 marked infeasible (no vessel-shape typology).
+
+- 09:25Z P16 H1 fails its gate: room spread does not separate persons from terms in Linear B (Pylos p 0.52; Knossos reversed) - series are stored by room, so terms cluster too.
