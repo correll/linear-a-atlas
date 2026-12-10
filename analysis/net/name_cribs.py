@@ -18,11 +18,21 @@ NPERM = int(_os.environ.get("NPERM", 2000)); rng = random.Random(int(_os.environ
 NULLDIR = _os.environ.get("NULLDIR")   # chunked runs: save each chunk's shuffled counts here and pool them with POOL=1
 SY = re.compile(r"^([A-Z]*?)([AEIOU])$")
 L = json.load(open(ROOT + "/data/evidence.json"))["ledger"]
+MINLEN = int(_os.environ.get("MINLEN", 3)); SOURCE = _os.environ.get("SOURCE", "corpus")   # robustness: MINLEN=2; SOURCE=sigla (SigLA words)
+EXCLUDE = set(_os.environ.get("EXCLUDE", "").split(",")) - {""}                               # robustness: leave out published pairs
 LA = {}
-for d in aegean.load("lineara"):
-    for w in d.words:
-        s = tuple(x.upper() for x in (w.signs or w.text.split("-")))
-        if len(s) >= 3 and all(SY.match(x) for x in s): LA[s] = "-".join(w.signs or w.text.split("-")).upper()
+if SOURCE == "sigla":
+    for r in json.load(open(ROOT + "/data/sigla_words.json"))["objects"].values():
+        for w in r.split():
+            s = tuple(x.upper().replace("₂", "2").replace("₃", "3") for x in w.split("-"))
+            if len(s) >= MINLEN and all(SY.match(x) for x in s): LA[s] = "-".join(s)
+else:
+    for d in aegean.load("lineara"):
+        for w in d.words:
+            s = tuple(x.upper() for x in (w.signs or w.text.split("-")))
+            if len(s) >= MINLEN and all(SY.match(x) for x in s): LA[s] = "-".join(w.signs or w.text.split("-")).upper()
+LA = {s: v for s, v in LA.items() if "-".join(s) not in EXCLUDE}
+OUT = _os.environ.get("OUT", "name_cribs")
 def klass(s):
     e = L.get("-".join(s), {})
     return "name" if e.get("label") in ("name", "person", "place") and e.get("label_p", 0) >= .5 else "other"
@@ -76,4 +86,4 @@ v = [sum(w in voc["PY"] for w in random.Random(i).sample(KNw, len(LA))) / len(LA
 res["calibration: Knossos words found exactly at Pylos (sample of Linear A's size)"] = dict(share_mean=round(float(np.mean(v)), 3), p5=round(float(np.percentile(v, 5)), 3), p95=round(float(np.percentile(v, 95)), 3))
 res["Linear A words found exactly at Knossos, share"] = round(res["KN | exact"]["observed"] / len(LA), 3)
 print(res["Linear A words (3+ signs)"], res["calibration: Knossos words found exactly at Pylos (sample of Linear A's size)"], res["Linear A words found exactly at Knossos, share"])
-json.dump(res, open(ROOT + "/data/name_cribs.json", "w"), indent=1, ensure_ascii=False)
+json.dump(res, open(ROOT + f"/data/{OUT}.json", "w"), indent=1, ensure_ascii=False)

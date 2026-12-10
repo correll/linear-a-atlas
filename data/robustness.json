@@ -1683,5 +1683,28 @@
    "script": "analysis/net/seal_mark_khania.py",
    "date": "2026-12-09"
   }
+ ],
+ "namecribs": [
+  {
+   "check": "published pairs left out",
+   "verdict": "holds",
+   "detail": "leaving out the 11 published pairs and place names, Knossos still gives 15 matches against about 3.1 by chance (exact 4 vs 0.49, -o 5 vs 1.5, other vowel 4 vs 0.96, A- dropped 1 vs 0.0; -jo/-ja 1 vs 0.14 not significant), all but one names (300 shuffles)",
+   "script": "analysis/net/name_cribs.py EXCLUDE=...",
+   "date": "2026-12-10"
+  },
+  {
+   "check": "SigLA readings",
+   "verdict": "holds",
+   "detail": "on SigLA's transliteration (321 words of 3+ signs): Knossos 23 matches vs about 2.9 (exact 6, -o 11, other vowel 4, A- dropped 1, -jo/-ja 1), 21 of 23 names; Pylos nothing above chance (300 shuffles)",
+   "script": "analysis/net/name_cribs.py SOURCE=sigla",
+   "date": "2026-12-10"
+  },
+  {
+   "check": "two-sign words included",
+   "verdict": "holds",
+   "detail": "with 2-sign words (707 types) chance matches rise steeply (exact 13.2, -o 27.6 expected) but Knossos still exceeds them: exact 23, -o 54, other vowel 48 (p 0.008-0.017, 120 shuffles); the names share falls (two-sign words match common Greek words), so the 3+ sign version is the cleaner test",
+   "script": "analysis/net/name_cribs.py MINLEN=2",
+   "date": "2026-12-10"
+  }
  ]
 }

@@ -485,3 +485,5 @@
 - 02:35Z Correction to Q1: the -a forms are not a feminine of the Minoan names. In Linear B, qa-ti-ja is one man (KN As 1519, VIR 1), ku-ni-ta a group of men (KN B 798, VIR 3), ka-ta-ra goes with saffron (KN Np 85); they fit Greek masculine -a stems. sa-ma-ti-ja is a woman (KN Ap 639, MUL 1): the feminine ethnic of SA-MA-TI. Finding namecribs reworded.
 
 - 02:50Z namecribs follow-up (`net/namecribs_contexts.py`, 10,000 draws): the 26 matched Linear B words stand on 79 Knossos tablets, mostly D sheep tablets (40) and personnel lists; early-deposit share 13% vs 12.6% for keyed Knossos names (p 0.44): no chronological concentration. Prior 'greeknames-o' now lists namecribs (Lejeune; Steele and Meissner 2017).
+
+- 03:05Z namecribs robustness (record.py): holds without the published pairs (15 vs ~3.1), on SigLA's readings (23 vs ~2.9; Pylos none), and with 2-sign words (noisier). p-values rebuilt.
