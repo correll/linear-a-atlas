@@ -84,3 +84,6 @@ The 7 crib names that recur with numbers mostly stay at one site and in one room
 
 ### 06:17Z  P23 R17
 In Linear B, persons who recur with numbers are not more often written by one hand than other recurring words (Knossos p 0.46, Pylos p 0.91). So 'one office listing its people again' isn't how real persons recur there, and the Linear A lean in R16 doesn't count as evidence. R15 stays open: the clash between the quantity clue and the name cribs is unexplained.
+
+### 06:23Z  P23 R19
+Adding the quantity clue to the Linear B model that works inside one archive changes its accuracy by between -0.01 and +0.02, which is noise. Inside an archive, word position already carries what this clue knows; its value is only that it carries over between archives. R20 asks whether it can find places with no known place names at all, which is exactly what Linear A lacks.

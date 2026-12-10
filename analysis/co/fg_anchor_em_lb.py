@@ -18,6 +18,16 @@ if _os.environ.get("NOLEN"):   # P23 R4: drop the word-length slot feature every
 ALPHA = float(_os.environ.get("ALPHA", 0.2)); MEANEV = float(_os.environ.get("MEANEV", 0)); ITERS = int(_os.environ.get("ITERS", 6)); DRAWS = int(_os.environ.get("DRAWS", 5))
 SHAPE = json.loads(_os.environ.get("SHAPE", '{"person": 20, "place": 10, "transaction": 3, "religious": 6}')); C4 = list(SHAPE)
 CAL = []  # (stated probability, correct, predicted class) of the anchors-only model, for G13 calibration
+QS = bool(_os.environ.get("QSPREAD")); QVAL = {"KN": collections.defaultdict(set), "PY": collections.defaultdict(set)}
+if QS:
+    for _d in _ae_q.load("damos") if (_ae_q := __import__("aegean")) else []:
+        if _d.id[:2] not in QVAL: continue
+        _T = [x for x in _d.tokens if x.kind.value != "separator"]
+        for _i, _x in enumerate(_T[:-1]):
+            if _x.kind.value != "word": continue
+            _a = _T[_i + 1]; _b = _T[_i + 2] if _i + 2 < len(_T) else None
+            _v = _a.text if _a.kind.value == "numeral" else _b.text if (_a.kind.value == "logogram" and _b is not None and _b.kind.value == "numeral") else None
+            if _v: QVAL[_d.id[:2]][_x.text].add(_v)
 HW = float(_os.environ.get("HANDF", 0))   # P18 L2: weight of the hand-spread type feature (persons are written by more hands per document)
 import aegean as _ae
 SCR = {d.id: str(d.meta.scribe) for d in _ae.load("damos") if d.id[:2] in ("KN", "PY") and getattr(d.meta, "scribe", None)}
@@ -33,6 +43,8 @@ def run(site, seed, em=True, genre=True):
         for w, fs in D[i]["occ"]: occ[w].append((i, fs))
     keyed = [w for w in occ if GOLD.get(w) in C4]
     def hf(w):
+        if QS:   # P23 R19: the type feature is the R13 quantity spread instead of hand spread (h:hi = varies, h:lo = one value, h:na = no number)
+            v = QVAL[site].get(w); return "h:na" if not v else "h:hi" if len(v) > 1 else "h:lo"
         ds = {D[i]["id"] for i, _ in occ[w]}; hs = [SCR[x] for x in ds if x in SCR]
         if len(hs) < 3: return "h:na"
         return "h:hi" if len(set(hs)) / len(hs) >= 0.5 else "h:lo"

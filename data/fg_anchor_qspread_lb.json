@@ -1,0 +1,53 @@
+{
+ "note": "P23 R19: R13 quantity spread as a type feature (QSPREAD=1 HANDF=1) in the no-length anchor model, person vs place, 20 draws; balanced accuracy, chance 0.5",
+ "runs": {
+  "3_per_class_base": {
+   "PY": {
+    "anchors only": 0.784,
+    "EM": 0.54,
+    "EM, no genre factor": 0.772
+   },
+   "KN": {
+    "anchors only": 0.853,
+    "EM": 0.85,
+    "EM, no genre factor": 0.861
+   }
+  },
+  "3_per_class_with_qspread": {
+   "PY": {
+    "anchors only": 0.773,
+    "EM": 0.545,
+    "EM, no genre factor": 0.688
+   },
+   "KN": {
+    "anchors only": 0.87,
+    "EM": 0.839,
+    "EM, no genre factor": 0.849
+   }
+  },
+  "5_per_class_base": {
+   "PY": {
+    "anchors only": 0.816,
+    "EM": 0.539,
+    "EM, no genre factor": 0.802
+   },
+   "KN": {
+    "anchors only": 0.864,
+    "EM": 0.845,
+    "EM, no genre factor": 0.865
+   }
+  },
+  "5_per_class_with_qspread": {
+   "PY": {
+    "anchors only": 0.828,
+    "EM": 0.535,
+    "EM, no genre factor": 0.73
+   },
+   "KN": {
+    "anchors only": 0.877,
+    "EM": 0.846,
+    "EM, no genre factor": 0.856
+   }
+  }
+ }
+}
