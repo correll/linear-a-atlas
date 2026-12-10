@@ -1285,6 +1285,14 @@ Measures of success: types with a calibrated kind at 80%+ (now 65); types with a
 the handful accepted today; share of 4+ word artifacts above chance; an honest Bayes factor per language.
 
 ### 4. Open items carried over
+- **Next session** (written 22:50Z, 10 Dec 2026):
+  1. Z136 meaning tree (owner's idea, 22:32Z; spec notes/meaning-tree.md): waits on the owner's go-ahead and his three choices (where names on objects go, how fine the goods families are, sampler vs walk). Then pre-register in full and run the Linear B gate first.
+  2. Z37: waits on the owner's corrections to notes/readings-2026-12-10.md.
+  3. JA-WA-PI / A-WA-PI (KNZf31, PEZb7; Z133): the one JA-/A- pair outside SA-SA-RA. Check both objects' type and context in the local texts before any test.
+  4. Y2 Linear A lead (sealed documents lean to livestock, p 0.029 on 11 documents, sign list fixed after a look): repeat when more roundels and nodules with goods are published; pre-register with Y3's sign list.
+  5. Z134 celestial prior: needs per-object motif coding (inscribed stone vessels; seals impressed on Linear A documents), coded before any matching. Arachne refuses automated access, so this needs a manual or licensed route; ask the owner.
+  6. X2 (calibration of the corrected store) and X4 (site rebuild dry run into data/_scratch/): pre-registered, not run.
+
 - Proposal sources still to add: (Younger's edition now read from academia.edu through the built-in browser, 9 Dec; local text in ../linear-a-papers/txt), Davis 2026 chapters, Duhoux,
   Best, Owens, Palmer, Georgiev, Nagy; fringe proposals as a negative control. KI-RO's in-list position needs a
   rule fixed in advance. PO Zg 1 reading (Dimopoulou, Olivier & Rethemiotakis 1993, BCH 117: an LM IIIA clay statuette from Poros) not yet seen.
