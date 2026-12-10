@@ -397,6 +397,13 @@ owner's simulated annealing is MAP search in this model).
 - [x] G34 (10 Dec, data/fg_hub_lb.json, data/la_genres_fg_conc.json): restricting the tie to words whose documents concentrate in one SIGNATURE genre (>= 0.5; measured without truth) keeps two thirds of the Pylos gain (60.1% vs 62.8% all words, 54.7% signature; >= 0.7 keeps nothing). On Linear A the same restriction leaves 104 tie words and changes only 8 of 516 genres (mostly room ties at Haghia Triada), so Linear A genres stay essentially at their signature values. The factor graph cannot currently add to Linear A document genres. Genre-specific Linear A hubs: keep in the tie only frequent words whose documents concentrate in one signature genre (e.g. SA-RA2 on aromatics documents, 9 of 20); Linear B check: does a tie restricted to words with genre concentration >= 0.5 (measured on signatures, not truth) keep the Pylos gain? If yes, rerun G31 with it.
 - [ ] G5 Prediction: words tied across many documents (shared-word factor) move most; words on one document stay at their prior (the sparsity limit found in P10).
 
+## Plan P16: length-free cues from what held overnight (standing rule; drafted 10 Dec 04:05Z)
+What held on Linear B: findspot carries genre (I5); names cluster in one findspot (I7); frequent words specific to one
+kind of document tie documents together (G33/G34). Each gives a cue that does not depend on word length (the G14 trap).
+- [ ] H1 Room spread: personal names stay in one findspot, terms (totals, commodities, titles) spread across rooms. Linear B gate: among word types on 3+ documents of one site, the share of documents in the word's commonest findspot separates persons from terms (AUC, permutation), controlling for document count. Then Linear A (Haghia Triada tablets): KU-RO, KI-RO and the name anchors as a check; the words it marks as spread.
+- [ ] H2 Genre-concentrated frequent words are terms: in Linear B, word types on 5+ documents whose documents concentrate in one signature genre (>= 0.5) are mostly terms (ko-wo, o-na-to, pe-mo) rather than names; gate by gold class. Then the Linear A list of such words as candidate document-specific terms (SA-RA2 on aromatics documents is one).
+- [ ] H3 Combined cue: room spread + genre concentration + document count in one logistic model learned on Linear B persons vs terms, tested across archives (Knossos -> Pylos) - only if each cue carries across archives (the G11 lesson).
+
 ## The plan: vocabulary as constraint optimisation
 
 ### 1. Formulation
