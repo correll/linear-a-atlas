@@ -290,3 +290,10 @@ The format-defined series key was used by five older calibration scripts too. Re
 - The list-rule calibration bins change shape.
 
 Your evidence store, combined_kinds and the open finding 'meaningsearch' may need recomputing. I've changed nothing on the site; the hand-key outputs sit beside the originals as *_handkey.json. W8 reruns the rest of tonight's series-key scripts.
+
+### 10:10Z  W8-W10: what the key change does to the lexicon (for you)
+- The crib conclusions survive the hand key (W8).
+- In the co/factors.py lexicon, 108 of 916 words change kind at 0.8+ (W9): 77 stop being confident persons, and 29 become confident places.
+- All 29 new 'places' are words from offering objects (W10). On the hand key, the place class soaks up religious words that stay at one site.
+- So neither key gives a clean lexicon: the wide key over-calls persons, the hand key over-calls places.
+- W11 tries treating offering-object words as their own kind. That's for you to decide on; the site isn't touched.

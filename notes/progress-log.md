@@ -682,3 +682,4 @@
 - 09:59Z W7: older calibrations on hand key - G5 holds; quantity 'one->person' 0.51->0.29; lexicon persons@0.8 381->310; list_rules bins reshape. Flagged for owner; findings untouched. W8 drafted.
 - 10:05Z W8: ten overnight scripts rerun on hand key; crib conclusions (U10, U13, U14) survive; S1 weakens; others unchanged or uninformative. W9 drafted (lexicon changes for owner).
 - 10:05Z W9: 108 of 916 lexicon words change kind@0.8 (77 lose person, 29 gain place); W10 drafted.
+- 10:10Z W10: all 29 new hand-key places are offering-object words -> new artifact; W11 drafted (exclude offering words).
