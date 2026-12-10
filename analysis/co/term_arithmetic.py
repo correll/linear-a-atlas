@@ -10,16 +10,31 @@ Entries as in total_words.py (word, optional logogram, number; fractions with th
 unread signs skipped; corrected numerals). Null per relation: the same check at every numbered position of the same
 documents (the share of entries that satisfy it by chance). Per word: hits / occurrences and a binomial p against the
 null. Words: all with 2+ checkable occurrences, plus every word marked transaction in the evidence store.
-Writes data/term_arithmetic.json."""
+With SEGMENTS=1, damaged documents are used too: the relations are checked inside each intact run of tokens between
+breaks (writes data/term_arithmetic_segments.json). Writes data/term_arithmetic.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, collections, sys
 from scipy.stats import binomtest
 sys.path.insert(0, ROOT + "/analysis/co"); from corpus_corrections import load_lineara
 FR = {"¹⁄₂": .5, "¹⁄₄": .25, "¹⁄₃": 1 / 3, "¹⁄₈": .125, "³⁄₄": .75, "¹⁄₁₆": 1 / 16, "¹⁄₅": .2, "≈ ¹⁄₆": 1 / 6, "³⁄₈": .375}
 TOT = {"KU-RO", "PO-TO-KU-RO"}; EPS = float(_os.environ.get("EPS", .01))   # exact up to rounding (total_words.py allowed 1/2)
-def entries(d):
+SEG = bool(_os.environ.get("SEGMENTS"))   # damaged documents: split at every break and check inside intact runs only
+def segments(d):
     T = [t for t in d.tokens if t.kind.value != "separator"]
-    if any(t.kind.value == "unknown" or "[" in t.text or "]" in t.text for t in T): return None
+    if not SEG:
+        return [] if any(t.kind.value == "unknown" or "[" in t.text or "]" in t.text for t in T) else [T]
+    out, cur = [], []
+    for t in T:
+        if t.kind.value == "unknown" or "[" in t.text or "]" in t.text:
+            if cur: out.append(cur); cur = []
+        else: cur.append(t)
+    if cur: out.append(cur)
+    return out
+def entries(d, T=None):
+    if T is None:
+        S = segments(d)
+        if not S: return None
+        T = S[0]
     E = []; i = 0
     while i < len(T):
         if T[i].kind.value == "word":
@@ -48,7 +63,8 @@ def rel(E, k):
     return out
 per = collections.defaultdict(lambda: collections.defaultdict(lambda: [0, 0])); base = collections.defaultdict(lambda: [0, 0]); ex = collections.defaultdict(list)
 for d in load_lineara():
-    E = entries(d)
+  for SEGT in segments(d):
+    E = entries(d, SEGT)
     if not E or len(E) < 2: continue
     for k in range(len(E)):
         for r, hit in rel(E, k).items():
@@ -66,6 +82,6 @@ for w, R in per.items():
             rows.append(dict(word=w, relation=r, hits=a, occurrences=n, chance=round(p0[r], 3), p=round(float(p), 5), term=w in terms, documents=ex[(w, r)][:8]))
 rows.sort(key=lambda x: x["p"])
 out = dict(null_rates={r: round(v, 3) for r, v in p0.items()}, checks={r: n for r, (a, n) in base.items()}, rows=rows)
-json.dump(out, open(ROOT + "/data/term_arithmetic.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + ("/data/term_arithmetic_segments.json" if SEG else "/data/term_arithmetic.json"), "w"), indent=1, ensure_ascii=False)
 print(out["null_rates"], out["checks"])
 for x in rows[:30]: print(x["word"], x["relation"], f'{x["hits"]}/{x["occurrences"]}', "chance", x["chance"], "p", x["p"], "term" if x["term"] else "", x["documents"][:5])
