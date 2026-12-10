@@ -555,3 +555,5 @@
 - 07:10Z RETRACTION: the Linear A name/non-name split of G14 is a word-length artifact (all 13 'non-names' have two signs, like the KU-RO/KI-RO anchors; without the length feature the split and the crosssite check vanish, p 0.53). G13/G19/G22 lists are frequent two-sign words. New G29 (length-safe anchors), G30 (length check on all earlier Linear A word-class results).
 
 - 07:25Z P15 G30: earlier Linear A word-class results survive the length check (roles3 0.714 -> 0.690 without length, p 0.0001; evidence store and combined_kinds show no two-sign shortcut). Only the overnight anchor model was length-driven.
+
+- 07:40Z I11 acrophony: not supported, low power (Linear B control finds only O with o- words; Greek monograms do not co-occur with their full words). G29 blocked (no length-safe non-name anchors in Linear A administrative documents).
