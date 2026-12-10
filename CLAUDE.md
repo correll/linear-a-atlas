@@ -697,7 +697,15 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
   - Size: data/evidence.json mentions 'place' 238 times, data/lexicon.json 12 times, data/knowledge.json 52 times; how many of those come from the factors lexicon is not yet separated.
   - Original: (pre-registered 10:11Z) Which published finding, map layer or data file uses the evidence store's 'place' kind for Linear A words? grep data/findings.json, assets/js/app.js and data/*.json loaded by the site for 'place' fed from co/factors.py / combined_kinds / the evidence store, and list them for the owner. Report only.
 
-- [ ] W13 (pre-registered 10:17Z) In data/evidence.json, for each Linear A word whose recorded kind is 'place': is the place call sourced from co/factors.py (the 'factors' source the G5 note describes: words with no usage / list / anchor row) or from another source (anchors_map, cribs, derivation)? Count by source and by object type (offering vs account). Prediction: the factors-sourced places are offering-object words; the others (PA-I-TO, SU-KI-RI-TA, the derivation places) are on tablets. Report only.
+- [x] W13 THE DAMAGE IS LIMITED (10:17Z; `co/w13_place_sources.py`, data/w13_place_sources.json):
+  - data/evidence.json has 113 'place' rows. 80 come from the factors usage model ('usage (Linear A-shrunk)'), and 79 of those are offering-object words: the W11 artifact.
+  - The other places come from lists (12), Linear B usage (8), anchors (10), derivation (1) and bench (2).
+  - But only 10 words reach place at posterior 0.8+ in the ledger: PA-SE-JA, PA-I-TO, RI-RU-MA, TU-RU-SA, I-DA, KU-PA-RI, SU-KI-RI-TA, A-DI-KI-TE-TE, A-DI-KI-TE, SE-TO-I-JA. These rest on anchors and lists, not on the factors rows.
+  - So the artifact adds weak place votes to about 79 offering words but does not create confident places.
+  - One conflict to check: KU-PA-RI is a place at 0.8+ in the store and a crib PERSON in the anchor model (and one of S10's five doubtful cribs).
+  - Original: (pre-registered 10:17Z) In data/evidence.json, for each Linear A word whose recorded kind is 'place': is the place call sourced from co/factors.py (the 'factors' source the G5 note describes: words with no usage / list / anchor row) or from another source (anchors_map, cribs, derivation)? Count by source and by object type (offering vs account). Prediction: the factors-sourced places are offering-object words; the others (PA-I-TO, SU-KI-RI-TA, the derivation places) are on tablets. Report only.
+
+- [ ] W14 (pre-registered 10:17Z) KU-PA-RI: list every evidence row for it (data/evidence.json) and its crib source (data/name_cribs.json), and report which sources call it a place and which a person. Report only; the owner decides which stands.
 
 ## The plan: vocabulary as constraint optimisation
 

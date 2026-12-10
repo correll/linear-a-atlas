@@ -300,3 +300,8 @@ Your evidence store, combined_kinds and the open finding 'meaningsearch' may nee
 
 ### 10:11Z  W11: the lexicon's 'places' are offering-object words (important, for you)
 Leave out the inscriptions on offering objects and no Linear A word reaches 'place at 0.8+', on either key. In the published lexicon all 86 confident places come from offering objects (formula variants such as A-NA-TI-*301-WA-JA, and other site-bound religious words). The 'support' and 'site' factors turn 'only on stone vessels at one site' into 'place'. So the evidence store's place kind looks like an offering class. W12 lists where the site uses it; changing anything is your decision.
+
+### 10:17Z  W12-W13: how far the 'offering = place' artifact reaches
+- The factors lexicon feeds the site's Lexicon tab, its knowledge graph and the evidence store (W12).
+- In the evidence store, 79 weak 'place' votes come from it, all on offering-object words. None of the 10 confident places (PA-I-TO, SU-KI-RI-TA, TU-RU-SA, the Dikte forms ...) depends on it (W13).
+- One conflict to look at: KU-PA-RI is a confident place in the store and a crib person in tonight's model. W14 lists its sources.
