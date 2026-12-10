@@ -829,3 +829,5 @@
 - 10 Dec 2026 19:0xZ: Z91: with a proper noise floor (95th percentile 6 role changes), two disputed readings matter: HT62+73 (SA-RA vs SA-RO-QE, 10) and HT95b (DA-ME vs DA-ZA, 7). These are the first objects to examine.
 
 - 10 Dec 2026 19:1xZ: Z93 worksheet for the owner (HT62+73 and HT95b in both readings). Z94 exploratory: among words on CYP documents, KU-PA has the highest share (2 of 4) apart from SI-CYP; KA-KU-PA also on a CYP document.
+
+- 10 Dec 2026 19:1xZ: KU-PA lead strengthened by layout: KU-PA family words stand next to CYP on KH5, KH29 and two HT roundels (KA-KU-PA CYP). Z95 adjacency test queued.

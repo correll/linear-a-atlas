@@ -57,3 +57,6 @@ Ranked leads (combined score, context fit): KU-MI-NA-QE cumin (2.5, no fit); KA-
 
 ## Strongest lead so far (16:2xZ): KU-PA and the CYP sign
 Tablets: KU-PA reads as GOODS once its family is pooled (Z65, q 0.065); its family sits on CYP documents 3 times in 7 at HT and KH (Z85, exploratory p 0.01). Lore: Mycenaean ku-pa-ro, Greek kupeiros 'cyperus', is the word Linear B writes with the same CYP sign; Greek kupros 'henna' has a Semitic etymology (kōper). Two independent strands meet on one word. Found by looking: needs replication (Z86).
+
+## 19:1xZ: KU-PA beside CYP
+KH5 KU-PA-ZU CYP 3; KH29 KU-PA 2 CYP 1/2; HTWc3015 KA-KU-PA CYP; HTWc3016 KA-KU-PA *304+PA-CYP+D; HT110a CYP+E 20 KU-PA 1. Four of five next to the sign, two of them on single-transaction roundels with nothing else written. This is how Linear B writes ku-pa-ro beside CYP. Lead, not result; Z95 tests adjacency.
