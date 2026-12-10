@@ -392,3 +392,8 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 - Each tablet is parsed into headings, entries (word + number), lists and totals, using Linear A's own layout and no Linear B usage. A reading gives every word one role, and the same role on every tablet, under four written rules (lists are homogeneous; goods don't take the people sign; a total is at least as large as the entries of its section; heading words aren't entries).
 - Eight readings from the literature clash with the tablets. The 'grain kinds' DA-ME and QE-RA₂-U and 'emmer' KU-NI-SU stand in one list with the crib names SA-RU and DI-DE-RU, so either those readings or those names have to give. KA-PA 'all, total' stands in a heading slot and after a larger entry. Four 'heading words' stand as ordinary entries elsewhere.
 - Most other words fit almost any role, so the next step (Z27) is the joint tree search over all 101 tablets with two or more recurring words, checked by hiding the known words.
+
+### 14:07Z  The joint reading: what the layout alone can and cannot say
+- Hiding the known words and asking the search to rebuild them: only KU-RO comes back reliably (Z27 fails, p 0.18). Layout shows where totals and headings are, but not whether an entry is a person, a group or a place.
+- Leaving one known word out at a time, with the others given (a crossword with letters filled in): 5 of 14 come back, mostly crib persons, propagated through lists of names (p 0.03; narrow).
+- The first full fill has an artifact (ordinary entries labelled 'total' to dodge the same-role-in-a-list rule), so its readings aren't usable. The rules get tightened (Z31) and rechecked before any tablet is rendered.

@@ -1,0 +1,157 @@
+"""P31 Z27 (pre-registered 13:58Z; scoring weights written 14:05Z BEFORE any run): joint reading of all tablets with a
+recurring word. Each recurring word gets one role (sentences.ROLES). Score = sum over uses of role expectations minus
+rule penalties. Expectations are hand-set leaps of faith (no Linear B, not tuned on the known words):
+  TOTAL      +3 if its number equals the sum of a run of 2+ earlier entries of the tablet; +1 if it is the last numbered
+             phrase of its section; -2 per use in a heading slot or first on the tablet
+  DEFICIT    +1 if a TOTAL word stands earlier on the same tablet
+  HEADING    +1 per use in a heading slot or unnumbered phrase; R4 penalty otherwise
+  PERSON     +0.5 per entry use with a whole number of 1-10 and no fraction
+  GOODS      +0.5 per use with a fraction or a commodity sign in its phrase
+  PLACE      +0.25 per use in a heading slot or unnumbered phrase
+  GROUP, TRANSACTION, OCCASION  +0.25 per use (any slot); UNKNOWN 0
+  Penalties: R1 (list mixes roles) -2 per offending tablet-list; R2 -2; R3 (total below its section) -2; R4 -2.
+Search: simulated annealing + coordinate ascent from 20 random starts; best kept. Check: strict knowns hidden;
+recovered = KU-RO, PO-TO-KU-RO -> TOTAL, KI-RO -> DEFICIT, crib persons -> PERSON, places -> PLACE. Null: word tokens
+shuffled among all word positions (tablet layouts kept), 200 runs. Writes data/z27_joint.json (+ _null)."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
+import sys, json, random, collections, math, copy
+sys.path.insert(0, ROOT + "/analysis/co"); from sentences import tablets, violations, ROLES
+D, rec = tablets(1)
+src = open(ROOT + "/analysis/co/z9_subset_sums.py").read()
+def sumhit(vals, v):
+    return any(abs(sum(vals[a:b]) - v) < 1e-6 for a in range(len(vals)) for b in range(a + 2, len(vals) + 1))
+def uses_of(D):
+    U = collections.defaultdict(list)
+    for t in D:
+        P = t["phrases"]; num = [p for p in P if p["numbered"]]; seen_total = []
+        sec_last = set(); cur = []
+        for p in P:
+            if p["numbered"]: cur.append(p["i"])
+            else:
+                if cur: sec_last.add(cur[-1])
+                cur = []
+        if cur: sec_last.add(cur[-1])
+        for p in P:
+            for w in p["heads"]:
+                if w in rec: U[w].append(dict(t=t["id"], slot="head", first=p["i"] == 0))
+            w = p["entry"]
+            if w and w in rec:
+                prev = [q["value"] for q in num if q["i"] < p["i"] and q["value"] is not None]
+                U[w].append(dict(t=t["id"], slot="entry", first=p["i"] == 0, sumhit=p["value"] is not None and sumhit(prev, p["value"]),
+                                 last=p["i"] in sec_last, small=p["value"] is not None and float(p["value"]).is_integer() and 1 <= p["value"] <= 10,
+                                 frac=p["value"] is not None and not float(p["value"]).is_integer(), comm=bool(p["logs"])))
+    return U
+def unary(U):
+    S = {}
+    for w, L in U.items():
+        s = dict.fromkeys(ROLES, 0.0)
+        for u in L:
+            h = u["slot"] == "head"
+            s["TOTAL"] += (-2 if (h or u["first"]) else 3 * u.get("sumhit", False) + 1 * u.get("last", False))
+            s["HEADING"] += 1 if h else -2
+            s["PERSON"] += 0.5 if (not h and u.get("small")) else 0
+            s["GOODS"] += 0.5 if (not h and (u.get("frac") or u.get("comm"))) else 0
+            s["PLACE"] += 0.25 if h else 0
+            for r in ("GROUP", "TRANSACTION", "OCCASION"): s[r] += 0.25
+        S[w] = s
+    return S
+def deficit_bonus(D, role):
+    b = 0.0
+    for t in D:
+        tot = False
+        for p in t["phrases"]:
+            for w in p["heads"] + ([p["entry"]] if p["entry"] else []):
+                if role.get(w) == "DEFICIT" and tot: b += 1
+                if role.get(w) == "TOTAL": tot = True
+    return b
+TAB = {}
+for t in D:
+    for p in t["phrases"]:
+        for w in p["words"]: TAB.setdefault(w, set()).add(t["id"])
+TD = {t["id"]: t for t in D}
+def tab_pen(t, role): return -2.0 * len(violations(t, role))
+def search(D, U, fixed, rng, starts=20, iters=4000):
+    S = unary(U); words = sorted(w for w in U if w not in fixed); best = (-1e18, None)
+    TABS = {w: [TD[i] for i in TAB.get(w, ())] for w in U}
+    for st in range(starts):
+        role = dict(fixed); role.update({w: rng.choice(ROLES) for w in words})
+        T = 2.0
+        for it in range(iters):
+            w = rng.choice(words); old = role[w]; new = rng.choice(ROLES)
+            if new == old: continue
+            ts = TABS[w]
+            d0 = S[w][old] + sum(tab_pen(t, role) for t in ts); role[w] = new; d1 = S[w][new] + sum(tab_pen(t, role) for t in ts)
+            if d1 < d0 and rng.random() > math.exp((d1 - d0) / max(T, 1e-3)): role[w] = old
+            T *= 0.999
+        for _ in range(3):   # coordinate ascent
+            for w in words:
+                ts = TABS[w]; sc = {}
+                for r in ROLES:
+                    role[w] = r; sc[r] = S[w][r] + sum(tab_pen(t, role) for t in ts)
+                role[w] = max(sc, key=sc.get)
+        tot = sum(S[w][role[w]] for w in U) + sum(tab_pen(t, role) for t in D) + deficit_bonus(D, role)
+        if tot > best[0]: best = (tot, dict(role))
+    return best
+LEX = {e["word"]: e for e in json.load(open(ROOT + "/data/lexicon.json"))}
+CR = set(json.load(open(ROOT + "/data/w15_crib_defaults.json"))["contexts"])
+PLACES = {"PA-I-TO", "SU-KI-RI-TA", "TU-RU-SA", "A-DI-KI-TE", "A-DI-KI-TE-TE", "I-DA", "SE-TO-I-JA", "PA-SE-JA", "KU-PA-RI", "RI-RU-MA"}
+TRUTH = {"KU-RO": "TOTAL", "PO-TO-KU-RO": "TOTAL", "KI-RO": "DEFICIT"}
+TRUTH.update({w: "PERSON" for w in CR}); TRUTH.update({w: "PLACE" for w in PLACES})
+TRUTH = {w: r for w, r in TRUTH.items() if w in rec}
+def score(role): return {w: (TRUTH[w], role.get(w)) for w in TRUTH}, sum(role.get(w) == r for w, r in TRUTH.items())
+rng = random.Random(int(_os.environ.get("SEED", 27)))
+if _os.environ.get("NULL"):
+    # shuffle word tokens among all word positions, keep layouts
+    allw = [w for t in D for p in t["phrases"] for w in p["words"]]; rng.shuffle(allw); k = 0
+    D = copy.deepcopy(D)
+    for t in D:
+        for p in t["phrases"]:
+            n = len(p["words"]); p["words"] = allw[k:k + n]; k += n
+            p["entry"] = p["words"][-1] if p["numbered"] else None; p["heads"] = p["words"][:-1] if p["numbered"] else p["words"]
+    TD = {t["id"]: t for t in D}; TAB = {}
+    for t in D:
+        for p in t["phrases"]:
+            for w in p["words"]: TAB.setdefault(w, set()).add(t["id"])
+U = uses_of(D); best = search(D, U, {}, rng, starts=int(_os.environ.get("STARTS", 20)), iters=int(_os.environ.get("ITERS", 4000)))
+detail, k = score(best[1])
+out = dict(null=bool(_os.environ.get("NULL")), score=best[0], recovered=k, of=len(TRUTH), detail=detail,
+           by_truth={r: [sum(1 for w in TRUTH if TRUTH[w] == r and best[1].get(w) == r), sum(1 for w in TRUTH if TRUTH[w] == r)] for r in set(TRUTH.values())},
+           role_counts=dict(collections.Counter(best[1].values())), roles=best[1])
+tag = ("_null" + _os.environ.get("SEED", "")) if out["null"] else ""
+json.dump(out, open(ROOT + f"/data/{'_scratch/' if out['null'] else ''}z27_joint{tag}.json", "w"), indent=1, ensure_ascii=False)
+print({k: v for k, v in out.items() if k not in ("roles", "detail")})
+
+# ---- Z29 (pre-registered 14:12Z, after Z27 failed): crossword with given letters. Leave-one-out over the strict knowns:
+# all other knowns fixed to their roles, the one hidden; recovered if the best joint reading gives it its role. Null:
+# the same with word tokens shuffled among positions (layouts kept). MODE=loo.
+if _os.environ.get("MODE") == "loo":
+    hits = {}
+    for w in sorted(TRUTH):
+        fixed = {x: r for x, r in TRUTH.items() if x != w}
+        b = search(D, U, fixed, rng, starts=int(_os.environ.get("STARTS", 5)), iters=int(_os.environ.get("ITERS", 2000)))
+        hits[w] = (TRUTH[w], b[1].get(w))
+    k = sum(a == b for a, b in hits.values())
+    o = dict(null=bool(_os.environ.get("NULL")), recovered=k, of=len(hits), detail=hits)
+    json.dump(o, open(ROOT + f"/data/{'_scratch/' if o['null'] else ''}z29_loo{tag}.json", "w"), indent=1, ensure_ascii=False); print("LOO", k, len(hits), hits if not o["null"] else "")
+
+# ---- Z30 (pre-registered 14:18Z, after Z29 passed narrowly): the fill. All strict knowns given; best joint reading
+# (20 starts); per target, the LOCAL margin = score of its role minus the best other role with everything else held;
+# margin >= 2 (one broken rule) counts as forced. Renders every tablet with 2+ recurring words. MODE=fill.
+if _os.environ.get("MODE") == "fill":
+    from sentences import render
+    b = search(D, U, dict(TRUTH), rng, starts=20, iters=4000); role = b[1]; S = unary(U)
+    TG = json.load(open(ROOT + "/data/recurring_unknown_targets.json")); mg = {}
+    for w in TG:
+        if w not in U: continue
+        ts = [TD[i] for i in TAB.get(w, ())]; sc = {}
+        cur = role[w]
+        for r in ROLES:
+            role[w] = r; sc[r] = S[w][r] + sum(tab_pen(t, role) for t in ts)
+        role[w] = cur; srt = sorted(sc, key=sc.get, reverse=True)
+        mg[w] = dict(role=cur, margin=round(sc[cur] - max(v for r, v in sc.items() if r != cur), 2), runner_up=srt[1] if srt[0] == cur else srt[0])
+    forced = {w: m for w, m in mg.items() if m["margin"] >= 2}
+    D2 = [t for t in D if len({w for p in t["phrases"] for w in p["words"]} & rec) >= 2]
+    R = {t["id"]: render(t, role) for t in D2}
+    json.dump(dict(score=b[0], targets=mg, forced=forced, readings=R), open(ROOT + "/data/z30_fill.json", "w"), indent=1, ensure_ascii=False)
+    print("forced", len(forced), collections.Counter(m["role"] for m in forced.values()), {w: (m["role"], m["margin"]) for w, m in sorted(forced.items(), key=lambda x: -x[1]["margin"])})
+    print("all target roles", collections.Counter(m["role"] for m in mg.values()))

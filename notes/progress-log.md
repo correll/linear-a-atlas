@@ -737,3 +737,5 @@
 - 10 Dec 2026 13:58Z: owner 08:57 local: no Linear B usage patterns; guess whole tablet readings and cross-reference them as a crossword. Plan P31 (Z25-Z28) written.
 
 - 10 Dec 2026 14:01Z: P31 Z25 (tablet grammar; rules amended once; 4 KU-RO breaks left) and Z26 (8 literature readings clash with the tablets under the rules: DA-ME / QE-RA₂-U grain kinds and KU-NI-SU emmer vs the crib persons SA-RU, DI-DE-RU; KA-PA total; SA-RA₂ group; 4 heading readings).
+
+- 10 Dec 2026 14:07Z: Z27 joint reading fails (4/14, p 0.18); Z29 crossword with given letters passes narrowly (5/14, p 0.03; persons propagate through lists); Z30 fill shows an artifact (entries labelled TOTAL to escape the list rule), readings not used; Z31 tightened rules queued.
