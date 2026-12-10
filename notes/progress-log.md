@@ -853,3 +853,5 @@
 - 10 Dec 2026 19:4xZ: Z104: the priors do not move any known's unary role; the ending prior's drop is real (Mann-Whitney p 0.02), the lore prior's borderline (p 0.06); the harm comes through crossings, by pushing unknown neighbours into roles that break the knowns' tablets.
 
 - 10 Dec 2026 19:5xZ: Z105: the ending-slot pattern learned at Haghia Triada does not predict slots at other sites (p 0.57). Z102 holds for HT-dominated data only. Z106 queued: split HT by scribe.
+
+- 10 Dec 2026 19:5xZ: Z106: within Haghia Triada the ending pattern transfers only weakly between halves of the scribes (median p 0.14; 6 of 20 splits p < 0.05). The ending signal looks like local/scribal convention. Z107 queued: endings vs tablet type.
