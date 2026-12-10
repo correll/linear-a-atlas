@@ -781,3 +781,5 @@
 - 10 Dec 2026 15:21Z: Z56: recurring words bound to scribes (p 0.0003) but not to findspot rooms (p 0.79). Z57 queued. Also drafted the owner's Medium article 'Linear A needs more data, and physical AI can find it' as a Claude Doc (owner 10:18).
 
 - 10 Dec 2026 15:3xZ: Z57: adding a same-scribe rule to the joint fill recovers 6 of 14 strict knowns by leave-one-out (null mean 1.96, p 0.0099), one more than Z29. Seal crossings (Z58) and stacked scribe+seal (Z59) queued. Medium draft revised per owner 10:27: physical record and access as the limit, INSCRIBE (Bologna) cited, robots toned down.
+
+- 10 Dec 2026 15:4xZ: Z60 (owner link to INSCRIBE viewer): 72 Linear A objects modelled; they carry 7% of the unknown recurring words' uses and 5 of 32 disputed documents. Haghia Triada holds most disputed documents and has 3 models. Shortlist of disputed documents without a model recorded. Z61 queued. Article updated with the INSCRIBE viewer and these counts.
