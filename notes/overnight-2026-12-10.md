@@ -132,3 +132,6 @@ The 7 names that recur with changing numbers are the most name-like by position,
 
 ### 07:05Z  P24 S12-S13
 Without the five doubtful names, the Linear A model stops calling nearly every word a person (99% → 70%), and for the first time classes about a hundred words each as totals-like and place-like. Dropping five random names never does this (200 tries; the lowest was 88%). But those five were picked for being the least typical names, and dropping atypical examples narrows any class. S14 runs the same move on clean Linear B names to see whether that alone produces the effect.
+
+### 07:06Z  P24 S14: a Linear B check on dropping the five
+Dropping the five least typical names from clean Linear B anchors lowers the share of words called persons by only 6–8 points; in Linear A the drop was 29 points. So most of the Linear A shift isn't just the side effect of removing atypical examples, which moderately supports some of the five being non-names. Without them, the Linear A model again calls SA-RA₂, KA-PA, MA-DI, SA-MA and other two-sign words totals-like: words from the retracted length artifact. S15 tests whether length is leaking back in through the other clues before anything is made of it.

@@ -28,6 +28,7 @@ if QS:
             _a = _T[_i + 1]; _b = _T[_i + 2] if _i + 2 < len(_T) else None
             _v = _a.text if _a.kind.value == "numeral" else _b.text if (_a.kind.value == "logogram" and _b is not None and _b.kind.value == "numeral") else None
             if _v: QVAL[_d.id[:2]][_x.text].add(_v)
+DROPATYP = int(_os.environ.get("DROPATYP", 0))
 HW = float(_os.environ.get("HANDF", 0))   # P18 L2: weight of the hand-spread type feature (persons are written by more hands per document)
 import aegean as _ae
 SCR = {d.id: str(d.meta.scribe) for d in _ae.load("damos") if d.id[:2] in ("KN", "PY") and getattr(d.meta, "scribe", None)}
@@ -53,6 +54,13 @@ def run(site, seed, em=True, genre=True):
         pool = [w for w in keyed if GOLD[w] == c]; rng.shuffle(pool)
         for w in pool[:n]: anchors[w] = c
     test = [w for w in keyed if w not in anchors]
+    if DROPATYP:   # P24 S14: drop the k least typical person anchors (positive-unlabelled held-out score, as S10 in co/pu_persons.py)
+        pa = [w for w, c in anchors.items() if c == "person"]
+        call = collections.Counter(f for v in occ.values() for _, fs in v for f in fs); nall = sum(call.values()); V = len(call)
+        def held(w):
+            ca = collections.Counter(f for x in pa if x != w for _, fs in occ[x] for f in fs); na = sum(ca.values())
+            return sum(math.log((ca[f] + 1) / (na + V)) - math.log((call[f] + 1) / (nall + V)) for _, fs in occ[w] for f in fs) / len(occ[w])
+        for w in sorted(pa, key=held)[:DROPATYP]: anchors.pop(w)
     post = {w: {c: float(c == anchors[w]) for c in C4} for w in anchors}
     def mstep(post):
         slot = collections.defaultdict(collections.Counter); gen = collections.defaultdict(collections.Counter); pri = collections.Counter(); hcnt = collections.defaultdict(collections.Counter)
@@ -87,11 +95,12 @@ def run(site, seed, em=True, genre=True):
     base = collections.Counter(GOLD[w] for w in test).most_common(1)[0]
     rec = [sum(1 for w in test if GOLD[w] == c and max(pred[w], key=pred[w].get) == c) / n for c in C4 if (n := sum(GOLD[w] == c for w in test))]
     CAL.extend((max(pred[w].values()), max(pred[w], key=pred[w].get) == GOLD[w], max(pred[w], key=pred[w].get)) for w in test) if (em is False and genre) else None
-    return dict(test=len(test), acc=hit / len(test), commonest=base[1] / len(test), balanced=sum(rec) / len(rec))
+    return dict(test=len(test), acc=hit / len(test), commonest=base[1] / len(test), balanced=sum(rec) / len(rec),
+                pshare=sum(max(pred[w], key=pred[w].get) == "person" for w in test) / len(test))
 out = {}
 for site in ("PY", "KN"):
     rows = {m: [run(site, s, **kw) for s in range(DRAWS)] for m, kw in (("anchors only", dict(em=False)), ("EM", {}), ("EM, no genre factor", dict(genre=False)))}
-    out[site] = {m: dict(mean_acc=round(sum(r["acc"] for r in v) / len(v), 3), balanced=round(sum(r["balanced"] for r in v) / len(v), 3), per_draw=[round(r["acc"], 3) for r in v]) for m, v in rows.items()}
+    out[site] = {m: dict(mean_acc=round(sum(r["acc"] for r in v) / len(v), 3), balanced=round(sum(r["balanced"] for r in v) / len(v), 3), person_share=round(sum(r["pshare"] for r in v) / len(v), 3), per_draw=[round(r["acc"], 3) for r in v]) for m, v in rows.items()}
     out[site]["commonest"] = round(rows["EM"][0]["commonest"], 3); out[site]["test_words"] = rows["EM"][0]["test"]
 # G13: isotonic calibration (pool adjacent violators) of stated probability -> hit rate, per predicted class
 def pav(pts):
