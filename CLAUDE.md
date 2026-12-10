@@ -770,7 +770,15 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
   - FLAG for the owner.
   - Was: (pre-registered 11:22Z) Next owner-independent item from the older list: G9 - on Linear A, are words reaching class probability >= 0.8 in the hand-key, offering-free lexicon (data/factors_handkey_nooffer.json) mostly words on 3+ documents? Share of 0.8+ words among words on 1 / 2 / 3+ documents; prediction from G9: rising with documents, words on one document mostly below 0.8.
 
-- [ ] S9b (pre-registered 11:28Z) Calibrate the lexicon by evidence: on Linear B (hand key), fit the same co/factors.py naive Bayes and measure the leave-one-word-out hit rate of 0.8+ calls separately for words with 1 use and with 2+ uses. Prediction: 0.8+ calls on 1-use words are right well under 80%; report the per-bin hit rates as the honest confidence for the Linear A lexicon.
+- [~] S9b UNTESTABLE AS DESIGNED, BUT INFORMATIVE (11:34Z; `co/s9b_lexicon_calibration_lb.py`, data/s9b_lexicon_calibration_lb.json):
+  - The hand key holds only 4 Linear B words with a single use; the gold words are frequent (82 on 10+ documents).
+  - The Linear B-only version of the co/factors.py model (m = 1e9) never reaches 0.8 on any held-out gold word. Its accuracy over five kinds is 0.36-0.50 by spread bin.
+  - So the Linear A lexicon's 0.8+ calls come entirely from tables shrunk toward the 55 Linear A anchors (m = 10), not from anything Linear B validates.
+  - Their only calibration is G5's leave-one-anchor-out on those anchors.
+  - The wide key has many single-use words, but its persons are format-defined (W2), so it cannot calibrate either.
+  - Was: (pre-registered 11:28Z) Calibrate the lexicon by evidence: on Linear B (hand key), fit the same co/factors.py naive Bayes and measure the leave-one-word-out hit rate of 0.8+ calls separately for words with 1 use and with 2+ uses. Prediction: 0.8+ calls on 1-use words are right well under 80%; report the per-bin hit rates as the honest confidence for the Linear A lexicon.
+
+- [ ] S10b (pre-registered 11:34Z) G5's calibration of 0.8+ calls by spread: rerun the G5 leave-one-anchor-out (m = 10, hand key, offering objects excluded) and report the hit rate of 0.8+ calls on anchors with 1 document vs 2+ documents. If 1-document anchors at 0.8+ are right less often, the lexicon's hapax-heavy 0.8+ counts (S8) overstate what is known; report the per-bin rates as the honest confidence.
 
 ## The plan: vocabulary as constraint optimisation
 

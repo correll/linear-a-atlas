@@ -701,3 +701,4 @@
 - 11:16Z S5e: HT true-commodity lists still no (+0.06, p 0.24, 25 lists). S5f drafted (power via Pylos subsample).
 - 11:22Z S5f: power at 25 lists ~0.695/0.58 (PY/KN) -> HT null weak evidence. S8 (G9 on hand-key offering-free lexicon) drafted.
 - 11:28Z S8: lexicon 0.8+ share falls with documents (1 doc 56%, 4-9 docs 14%) -> over-confidence on hapaxes; flagged. S9b drafted.
+- 11:34Z S9b untestable (hand key has 4 hapaxes; LB-only model never reaches 0.8) -> LA 0.8 calls rest on anchor-shrunk tables only. S10b drafted.
