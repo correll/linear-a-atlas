@@ -195,6 +195,30 @@ Lessons that shape the design (each cost us a wrong turn):
 6. Faces of one tablet are one document; shuffle tablets, not entries; never subsample a vocabulary; never pipe a
    data-writing script into `head`; the kind models use -RE/-RU, so ending tests must not reuse their output.
 
+## Plan P8: decipherment tricks (owner, 9 Dec 2026, 19:48 local: "take a note of all of these, then do them one after the other")
+Ideas from past decipherments and cryptography, ranked; do them in this order, each with a Linear B known-answer gate,
+logged as a finding (holds / against / open). Keep 5-minute wake-ups while working through them.
+- [ ] Q1 (H-a, names as cribs; Ventris, Champollion, Linear Elamite): Linear A list names vs the Minoan-looking names in
+      Linear B (Knossos above all): match the two name inventories sign by sign with spelling rules (extends finding
+      'greekadaptation': 13 pairs with Greek -o). Known answer: Knossos vs Pylos names. Output: certain matches, the
+      adaptation rules, any sound-value or word-building evidence.
+- [ ] Q2 (H-b, depth; cryptography): align all copies of the libation formula and other repeated sequences; classify each
+      variant as spelling or ending (sign alternations at word end vs inside), calibrated on Linear B variant spellings
+      of the same word. Output: candidate grammatical endings.
+- [ ] Q3 (H-c, structure without reading; Proskouriakoff): do the SA-RA₂ bundle orders (grain, oil, figs, wine;
+      cyperus, figs, wine, oil) match the order of commodities in Mycenaean ration and offering lists (PY Un, Fn, Fr,
+      KN F, Fs)? Permutation test on order agreement.
+- [ ] Q4 (Hrozný, logograms as anchors): words immediately before a commodity sign (PA-SE GRA/VIN, KA-KU-PA CYP,
+      KU-MI-NA-QE CAP ...): qualifier of the goods or recipient? Calibrate on Linear B words before logograms.
+- [ ] Q5 (Meroitic, loanwords): vessel names and vessel-sign ligatures (HT 31, *4xx-VS) against Linear B vessel names
+      and pre-Greek vessel words; known answer: does the method find Linear B vessel names from their vessel signs?
+- [ ] Q6 (Grotefend, templates): dedication formulas in known languages (Linear B Fp/Fr/Tn, archaic Greek dedications,
+      Punic votive) as slot templates for the libation formula; which template fits each slot best.
+- [ ] Q7 (cribs, joint constraints): one joint solver over all fixed facts (sums, fraction values, name matches, formula
+      alignments) instead of one constraint at a time.
+- [ ] Q8 (statistical decipherment; Snyder, Barzilay and Knight 2010 Ugaritic; Luo et al. on Linear B): only if a
+      candidate language passes the screen; otherwise state in the paper why these models cannot apply to Linear A.
+
 ## The plan: vocabulary as constraint optimisation
 
 ### 1. Formulation

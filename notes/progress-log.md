@@ -467,3 +467,5 @@
 - 05:30Z G5 for the heading factor cannot be run: the only Linear A anchors among the 46 heading words are three transaction terms (A-DU, KI-RO, KI-RA), none a person or place. Note the contrast: anchored Linear A headings are terms, Linear B headings mostly places (1 transaction term in 28). Factor not entered; recorded as a lead.
 
 - 05:45Z `co/untyped_recurring.py` → data/untyped_recurring.json, notes/untyped-recurring.md: the 35 words on 2+ documents with no kind at 50%+, each with sites, slots, logograms after it and neighbours. Groups visible: Haghia Triada headings (A-KA-RU, A-SI-JA-KA, MA-KA-RI-TE, KA-RU, SA-RO once); single words that end an inscription at scattered sites (JA-SA, A-MA, A-JA, RE-JA, A-NE: Iouktas, Malia, Palaikastro, Petras, Syme, Thera - short votive or owner inscriptions); words before a commodity sign (PA-SE GRA/VIN, KA-KU-PA CYP, KU-MI-NA-QE CAP). Ready for the owner to pick targets.
+
+- 00:50Z Owner (19:48 local): note all decipherment ideas and do them one after the other. Plan P8 (Q1-Q8) written into CLAUDE.md; starting with Q1 (names as cribs).
