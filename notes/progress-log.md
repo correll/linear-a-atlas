@@ -597,3 +597,5 @@
 - 11:10Z P19 M2: trusting scribe rescues by genre dominance works at Knossos (0.63-0.88) but not at Pylos (dominance 1.0: 0-8%); no rule carries across archives; stopped.
 
 - 11:20Z P20 N1/N2: same-genre scribes share slightly more vocabulary at Knossos (p 0.0003) but not at Pylos or Haghia Triada; tiny effects, not usable.
+
+- 11:35Z 10,000-permutation tests for the Linear B genre priors: scribe (+0.115 / +0.200) and findspot (+0.072 / +0.084) gains are never reached by shuffled labels (p < 0.0001 each).
