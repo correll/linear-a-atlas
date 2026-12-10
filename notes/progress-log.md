@@ -763,3 +763,5 @@
 - 10 Dec 2026 14:44Z: Navarre-only records pulled in as an opt-in overlay (data/navarre_additions.json, co/corpus_plus.py): 73 records, 38 with words; recurring 154 -> 156.
 
 - 10 Dec 2026 14:45Z: SolariResearch/linear-a-project ingested as a reading copy (no licence; outside the repo); corpus adds nothing; Hurrian list kept as rival-language control (Z48). Z49 (*301 as goods sign) queued.
+
+- 10 Dec 2026 14:48Z: Z47 branch points: 42/98 targets have a use under a disputed reading/division; the HT95 grain group branches on both faces, but the Z26 grain clash also holds on unbranched HT86a/b.
