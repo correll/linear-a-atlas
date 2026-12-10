@@ -723,3 +723,5 @@
 - 10 Dec 2026 13:18Z: Z13 Linear A-tuned crossword fails (0.62 vs commonest 0.60, null p 0.089; KU-RO -> PERSON). Layout-bound features suspected; Z14 queued (layout-invariant features).
 
 - 10 Dec 2026 13:25Z: Z14 (entry features) and Z15 (phrase features) fail: to-so ranks 28th / 23rd for KU-RO. Linear B profiles do not carry to Linear A at word level. Z16 queued: crossword with functional labels and script-free tests (arithmetic first, Z11).
+
+- 10 Dec 2026 13:27Z: Z11 totals search: KU-RO on top (q 0.07), nothing new; only 13 words testable; Z17 queued. FIX: CLAUDE.md had been truncated by my Z12 edit at 13:1x (slice without the tail); restored from 22c5485. Lesson: after editing CLAUDE.md, check its line count did not drop.

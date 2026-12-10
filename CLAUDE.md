@@ -809,6 +809,7 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
   - Changes: 21 person* -> name* (the hand-key list rates no longer separate person from place well enough); 16 name* fall below 80%; 6 two-sign 'transaction' words lose their label (A-MI, PA-RA, I-SI, A-PA, NU-TI, SA-RA: the G14 length artifact); PI-SA, SI-TU transaction -> name*; A-SE place -> name (0.67); SA-RO transaction -> place (0.41); KU-PA-RI stays place 0.90 (anchor).
   - paper/check_v3.py: 38 of 38 checks agree. data/findings.json, the paper and the site files (lexicon.json, knowledge.json, combined kinds) are NOT rebuilt: owner's decision (lexicon_site.py and knowledge_build.py read data/evidence.json).
 
+- [x] FIX (13:27Z) CLAUDE.md TRUNCATED AND RESTORED: my Z12 result edit (commit 8a2609b, 13:1x) inserted text with s[:j+1] + new and left out + s[j+1:], dropping everything after the Z12 block (the Z5-Z11 records, the Z1-Z4 plan, the constraint-optimisation plan, Pipeline, No preprint citations). Restored at 13:27Z from 22c5485 (the last good version; its head matched the current head exactly); 1,031 old lines + 20 new. Lesson (progress log): after any CLAUDE.md edit, check the line count did not fall.
 - [x] FIX (11:47Z) My P24 S1 script (06:53Z) was written to analysis/co/unit_lists.py and data/unit_lists.json, OVERWRITING the step-25 unit-list factor that co/evidence.py reads (its 'person or title 72%' rate and 'Linear A words in unit lists'). Both files are now restored byte-for-byte from git (ee6ffff / 2299b07); the S1 script and its outputs live on as co/unit_lists_s1.py, data/unit_lists_s1.json and data/unit_lists_s1_handkey.json. The site was never rebuilt in between, so nothing downstream used the overwritten file. Every other pre-existing script I touched tonight (factors, combine_check, quantity, list_rules, solve, fg_anchor_em_lb, fg_anchor_la, fg_transfer_lb, la_genres_fg) only gained environment switches; with no switch set they behave and write as before.
 
 ## Plan P28 (drafted 11:59Z, after the evidence rebuild): new testable hypotheses
@@ -863,3 +864,191 @@ Owner, 07:34 local: "I'm not sure the 'it has to work in linear b' is a necessar
   - Original: Z15 (pre-registered 13:25Z) Phrase-level features: a phrase runs from just after the previous number (or document start) up to and including its number(s); every word in it gets the phrase's features (has number, number 1 / 10+ / sub-unit, has commodity, people / livestock sign, phrase is first / last on the document, a total word in a later phrase, on a tablet) plus its position (phrase-initial, phrase-final, alone in phrase). Same Linear B evidence test: to-so in the top 3 labels for KU-RO; then Z12 (weights re-chosen on Linear B by the same rule, frozen) and Z13 with the same pass criteria.
 - [ ] Z16 (pre-registered 13:25Z) Crossword with FUNCTIONAL labels and hard script-free tests instead of Linear B profiles. Labels: TOTAL (its number equals the sum of a run of earlier entries where the text is whole, the Z9 detector), DEFICIT (its number is below the preceding total and equals total minus entries where testable), PERSON (stands in unit lists of 1s, R13/S13), PLACE (stays at one site, heads entries), MEASURED GOOD (fractions follow, Y1), COUNTED ITEM, HEADING, UNKNOWN. Across: every tablet of a word must be consistent with its label (a TOTAL that never balances where it could is penalised). Down: two TOTAL-labelled words may not total the same run; one tablet's arithmetic is solved jointly by brute force over which of its words are totals. Linear A minimum check: KU-RO, PO-TO-KU-RO must come out TOTAL, KI-RO DEFICIT or UNKNOWN, known persons PERSON above a shuffled null. Linear B evidence: to-so TOTAL, o-pe-ro DEFICIT, at Knossos and Pylos.
   - First step is Z11 (unsupervised totals search over all recurring words), which is the TOTAL test on its own.
+- [x] Z5 PASSES THE LINEAR A CHECK; LINEAR B EVIDENCE WEAK BUT POSITIVE; TARGET CALLS ONLY PARTLY STABLE (12:44Z; `co/z5_context_profiles.py`, data/z5_context_profiles.json and _indep.json; amendment 12:58Z before the full null: a second known set with non-positional evidence only, KNOWN=indep).
+  - Linear B (evidence): subset chosen on Knossos scores 0.229 on Pylos (commonest 0.208, null 95th 0.194, p 0.009); chosen on Pylos scores 0.372 on Knossos (commonest 0.273, null 0.248, p 0.0001).
+  - Linear A check, all 56 known recurring words: 0.804 vs commonest 0.607; null with the full 4,095-subset search inside each permutation, 95th percentile 0.679; p 0.0009 (1,114 permutations). Known words with non-positional evidence only (32): 0.719 vs 0.312, null 0.531, p 0.0007 (1,385).
+  - Targets: the two reference sets agree on 56 of the 98 (other 17, person 15, transaction 14, religious 10); 14 with 4+ of 5 neighbours under both, e.g. MA-DI person (6 documents), PA₃-NI-NA transaction, TI-TI-KU / NU-TI / A-NE / JA-SI / RU-DI religious.
+  - Two cautions: the 'religious' votes follow the support (not on a tablet), i.e. the libation-object context, which is the W11 offering-object problem again; the 'person' votes lean on crib anchors (WA-DU-NI-MI, PA-JA-RE, KI-DA-RO, KU-PA₃-NU, TA-NA-TI), most of which are assumed persons (W15). Z6 and Z7 test both. Not in findings or the site.
+- [x] Z6 PASSES (12:53Z; DROPFEAT=on_tablet in `co/z5_context_profiles.py`, data/z5_context_profiles_nosupport.json, _indep_nosupport.json): without the support feature the check still passes: all known 0.804 (the chosen subset never used support; p 0.0009, 1,121 perms); non-positional known 0.688 vs 0.312, null 0.531, p 0.0019 (1,031). The 10 'religious' targets stay religious (10 of 10; 9 of 10 with the second reference), so the vote rests on having no numbers and standing first, not on the object type. They are still words of offering objects, so 'religious' here means 'behaves like the libation-formula words'.
+  - Original: Z6 (pre-registered 12:44Z) Without the support feature (on_tablet dropped from the search), does the Linear A check still pass (both known sets, permutation with search inside, 1,000+)? And do the 10 'religious' targets keep any class vote?
+- [x] Z7 HALF (12:53Z; NOCRIB=1, data/z5_context_profiles_nocrib.json, _indep_nocrib.json): without the 27 crib anchors the check still passes (all known 0.796 vs 0.551, null 0.633, p 0.0008, 1,185; non-positional 0.760 vs 0.320, null 0.520, p 0.0009, 1,141), but of the 15 'person' targets only 10 stay person with 4+ of 5 neighbours, and 5 with the non-positional reference (which keeps only 3 persons). Stable across all six runs: 36 of 98 targets (other 16, religious 9, transaction 6, person 5: MU-RU, RU-MA-TA, KU-RE-JU, ZU-DU, MA-KA-I-TA); data/z6_z7_consensus.json.
+  - Disagreements with the evidence store among the stable 36: KA-PA, KU-NI-SU, DA-ME, PA₃-NI-NA, I-KA come out 'transaction' (store: name); I-RA₂, SI-KA, DA-KA, *86-RO 'other' (store: weak transaction); SA-RO transaction (store: place 0.41).
+  - Original: Z7 (pre-registered 12:44Z) With the crib anchors removed from the reference set, do the 15 'person' targets still vote person (4+ of 5) and does the check still pass?
+- [x] Z9 FAILS, LOW POWER (12:54Z; `co/z9_subset_sums.py`, data/z9_subset_sums.json): the subset-sum detector works on known totals: KU-RO / PO-TO-KU-RO 6 of 25 numbered uses equal the sum of a run of 2+ earlier entries (stratified null 1.1, p 0.0003); Linear B to-so at Knossos 4 of 11 (null 1.0, p 0.0075; Pylos 1 of 1). The 6 stable 'transaction' targets: 0 of 7 usable uses (null 0.5). At KU-RO's rate (24%) 0 of 7 still happens 15% of the time, so this is a weak no: their 'transaction' vote means they stand in a totals-like slot, not that their numbers are sums.
+  - Original: Z9 (pre-registered 12:53Z) Arithmetic alignment for the 6 stable 'transaction' targets (KA-PA, KU-NI-SU, SA-RO, DA-ME, PA₃-NI-NA, I-KA): brute-force subset sums. For every use followed by a whole number, does any contiguous run of 2+ preceding entries (same document, same commodity where marked) sum to that number? Compare with all other recurring words followed by a number (permutation over words, 10,000). Linear B evidence: the same for to-so. If they pass, they behave as subtotals or totals; if not, 'transaction' means 'stands at a heading or totals-like slot' only.
+- [x] Z11 KNOWN ANSWER YES, NOTHING NEW (13:27Z; `co/z11_totals_search.py`, data/z11_totals_search.json): only 13 recurring Linear A words have 3+ numbered uses with 2+ earlier entries. KU-RO comes out on top (6 of 24 uses are sums, 1.7 expected; q 0.069); no other word comes close (best SA-RU, DI-NA-U 1 of 3, q 0.95). Linear B: at Knossos ko-wa (3 of 4, q 0.025) and to-so (3 of 8, q 0.14) lead; at Pylos pe-mo (24 of 89, q 0.001), because the total phrase is 'to-so pe-mo GRA n' and the number attaches to pe-mo (the Z14 phrase issue again). So the TOTAL test confirms KU-RO and has no power for other Linear A words: too few tablets with checkable arithmetic.
+  - Original: Z11 (pre-registered 12:54Z) Unsupervised totals search: rank EVERY recurring word (2+ documents) with 3+ numbered uses by subset-sum hits against the stratified null; Benjamini-Hochberg over words. Known answer: KU-RO must come out on top; any other word that survives is a candidate total or subtotal word (and the same on Linear B: to-so must surface at Knossos).
+- [ ] Z17 (pre-registered 13:27Z) Power for the functional crossword: for each functional test (TOTAL by sums, PERSON by unit lists, MEASURED by fractions, PLACE by one-site), how many of the 98 targets have enough uses for the test to separate the label from its alternative at 80% power (binomial, rates from Linear A's known words)? If fewer than ~20 targets are testable by any test, Z16 cannot settle much and the day should move to Z2/Z3 (alignments that use whole documents, not single words).
+- [ ] Z10 (from the literature, credited: Gordon's and later readers' proposal that KU-NI-SU is a grain word, compared with Akkadian kunāšu 'emmer'; not adopted) Does KU-NI-SU stand with the grain sign or a dry-measure fraction pattern more than other recurring words do? 5 documents only, so report power with it (exact test over word-document assignments).
+
+- [ ] Z8 (from the literature: Hallager's work on Minoan roundels, CMS Beiheft, and 'sealing without seals'; credited, not adopted) Roundels record single outgoing transactions. Cross-layer alignment: does a roundel's commodity sign match a commodity on a tablet from the same findspot more often than on tablets from other findspots at the same site (permutation of findspots, 10,000)? Restricted to recurring signs and words.
+- [ ] Z5 FIRST (owner's priority: the 98 recurring unknown words). Context-profile alignment by brute force: each word type in 2+ documents gets a profile of its uses (what follows it: number size, fraction, commodity family, total word; what precedes it; line position, heading or entry; document support, genre, number of sites). Search all subsets of the ~12 profile features (4,096) for the nearest-neighbour class vote that works best on Knossos hand-key words and score the chosen subset on Pylos, and the reverse. No word length (G14). Pre-registered gate: the chosen subset beats the commonest class and a shuffled-label null (10,000) on the other archive both ways. Only then the 98 Linear A targets get a class vote from their nearest Linear B and Linear A neighbours.
+- [ ] Z1 Fraction values by exhaustive search (from the literature: Corazza, Ferrara, Montecchi, Tamburini and Valerio 2021, J. Archaeol. Sci. 125, 105214, who proposed values for the Linear A fraction signs from statistics and typology). Gate: Linear B has sub-units rather than fractions; enumerate every ratio set for its dry, liquid and weight units over a grid of small integers and score each by how many to-so / totals balance. Pre-registered: the true ratios (dry 1:10:60:240-type chain, liquid and weight chains as in Bennett's and Ventris-Chadwick's tables) rank in the top 1% of candidate sets at Knossos and at Pylos. Only then Linear A: enumerate values for the raw fraction signs, score by KU-RO balances (U18-U20 data), and compare the top sets with Corazza et al.'s values (agreement counts, not adopted as ours).
+- [ ] Z2 Structural alignment of every Linear A document with every Linear B document (~10 million local alignments of token-type strings: word, number, fraction, commodity family, total word). Gate: a Knossos tablet's nearest Pylos neighbours share its genre (W3 genres) above a shuffled null, both ways. Then Linear A tablets get genre votes from their nearest Linear B formats, checked against the Linear A genre priors (W4).
+- [ ] Z3 Exhaustive cross-layer association search: every pair and triple of document features (site, findspot, scribe, support, seal, commodity family, recurring word, has total), Fisher tests with permutation family-wise control. Gate: on Knossos, hand x series x findspot associations known from the editions come back in the top ranks. Then Linear A, all survivors listed.
+- [ ] Z4 Word division by brute force: remove word dividers from Linear B, enumerate segmentations of each line, choose the one that maximises cross-document recurrence (MDL); gate is F1 on the true division vs a length-only baseline. If it passes, apply to Linear A lines with uncertain or missing division and list new recurring words.
+
+## The plan: vocabulary as constraint optimisation
+
+### 1. Formulation
+**Variables.** For each word type w: kind k(w); class within the kind s(w); concept c(w) from a concept inventory
+W, or NAME, or UNKNOWN; a split into stem and affix. Global variables: values of the few signs Linear B does not
+fix (*301, *118, the P/J/Z series); a language hypothesis L (isolate, Anatolian, Semitic, Hurrian, Greek).
+**Hard constraints** (an assignment that breaks one is thrown out):
+- H1 arithmetic: a "total" must equal the sum above it where the text is whole; a "deficit" must not exceed it.
+- H2 typing: a concept implies its kind; a kind implies the slots it may stand in.
+- H3 one word, one meaning across sites (H-b is against); spelling variants share a meaning.
+- H4 exclusivity: a concept such as "total" is carried by at most a few words; two words in one list are not
+  the same concept.
+- H5 abstention is always allowed: UNKNOWN and NAME have a fixed, calibrated prior cost, so the optimiser
+  is never forced to invent a meaning.
+**Soft constraints** (factors). Each is a log-likelihood ratio *measured on Linear B*, never a hand-set weight:
+`score(assignment) = Σ_factors log LR`. Families, with what we already know about each:
+| Family | Factors | State |
+|---|---|---|
+| S statistical | slot/usage kind model; list homogeneity; quantity size (1 = person, large = goods, fractions = measures); role stability; affix families (I-/A-/JA-, final e, -JA); rank–frequency match to the concept prior | usage, lists and quantity size calibrated (unit lists → person or title 72%, a lone 1 means nothing; '100+ → place' withdrawn: no transfer); the rest to build |
+| G graph | siblings in a list share a class; same stem → related meaning; variants → same meaning; same hand, seal or tablet series → same domain; derivation X / X-JA → place | lists 79% vs 27% on Linear B; derivation works; heading→entry and frames carry nothing (dropped) |
+| P place | named place within 30 km of the findspot; site-bound unit entries are persons; words crossing sites are terms, not names; the formula's slot 2 is sanctuary-specific | place rule and "names stay home" measured; cross-site factor calibrated 8 Dec (`co/crosssite.py`): Linear B words at both Knossos and Pylos are places 3 of 76 against 52 of 155 at one site; persons no different in the hand key (13% vs 12%). But Knossos and Pylos are 300 km apart, Linear A sites share an island, so use only as a weak factor against 'place' |
+| C cultural | concept inventory per genre with prior frequencies; goods known at the site from archaeology and logograms; later Cretan cult names; Egyptian and Near Eastern mentions of Keftiu/Kaptara goods | to build (phase 2) |
+| L language | Linear B sound values; Minoan names kept at Knossos; Greek -o adaptations; loanword candidates; a weak cognate prior per language hypothesis, weight = its measured LR (about 1.3–2 at this size) | name matches hold; cognate LR measured in steps 11–13 |
+**Objective for search:** the summed log LR. **Objective for reporting** (owner, 8 Dec): every artifact of 4+
+words gets its own sense score in 0–1; the global score is the power mean with exponent −2, so one gibberish
+artifact pulls it down hard. Both are reported, with the list of artifacts that stay gibberish.
+**Output is a distribution, not one answer:** per word, the share of solutions (annealing runs, bootstrap of the
+evidence) giving each kind/class/concept, calibrated on Linear B, plus an **evidence ledger in bits**: which
+factors contributed how much. A kind needs ~2 bits, a class ~4, a concept among 200 ~8; a hapax in a list has
+about 1. The ledger shows which words can be settled at all and what evidence would settle the next ones.
+
+### 2. Gates (nothing reaches Linear A without them)
+- G1 admission: on Linear B gold, the true assignment scores at least as high as anything the search finds with
+  that factor added (the step-10 test, `analysis/truth_test.py`). A factor that fails is dropped or re-specified.
+- G2 (first pass 8 Dec, `co/gate_blind_lb.py`: store's combination blind on Linear B — 90%+ right 92%, 80–90% right 73%,
+  70–80% right 85%; quote the 90%+ count; 9 Dec Knossos-only variant: 90%+ right 92%, 70–80% 89%) blind Linear B: the whole pipeline run on Linear B with the words made opaque, at Linear A's size and with
+  a Knossos-only (name-heavy) variant; report accuracy per level (kind, class, concept) and calibration.
+- G3 (8 Dec, `co/gate_cross_archive.py`: rates agree between Knossos and Pylos taken apart — unit lists 71/77%, list
+  neighbours 81/81%, frequent persons 7/10%; no corpus outside them is usable yet: needs a key for Thebes; 9 Dec `co/cypriot_bed.py`: the Cypriot corpus gives a Greek (Marion, Kurion) vs non-Greek (Eteocypriot, Amathus) pair in one syllabary — form matching barely separates them, 1.23x vs 1.17x, so it stays excluded; next: sound profiles on the pair) second test bed, so factors are not tuned to Greek: the Cypriot syllabary (in pyaegean) and one non-Greek
+  account archive (Ugaritic or Akkadian administrative texts with glosses, from open data).
+- G4 scrambled-corpus and shuffled-lexicon controls for every Linear A run.
+- (9 Dec: list factor on Linear A anchors undecidable — 15 of 16 anchors in lists are persons; `co/list_vote_g5.py`.)
+- G5 transfer (added 8 Dec after step 17): a factor or solver that passes on Linear B must also beat the commonest
+  kind on Linear A's own outside-labelled words, leave-one-out, before its output is used.
+
+### 3. Phases (tick with date; a phase ends with a finding, a notes entry and a big-picture review)
+- [ ] **P0 Foundations.**
+  - [x] (8 Dec, `analysis/co/evidence.py`: 268 rows for 191 words; 61 words at 80%+ with a flat prior; hit rates are posteriors, so do not multiply them by a prior — P2 must measure likelihood ratios) Evidence store: one table `data/evidence.json` — (word, factor, value, log LR, source finding) — built
+        from the existing outputs (roles3, kind_ensemble, list_calibration, total_words, proposals_verdicts,
+        word_network, derivation_pairs, prosopography, knowledge facts, geo tests).
+  - [ ] (9 Dec, lexicon review: 280 of the 328 words at 80%+ occur once or twice. On Linear B, list votes put rare words in the
+        class 'name' right 100% of the time (`co/coarse_by_uses.py`) — but every rare word in our key comes from the shepherd/place
+        tablet formats, so the key has no rare goods or term words and the rare-word rate is untested against non-names (hand key
+        alone: no word with 1-2 uses). Needed: rare non-name Linear B words (vessel and furniture names of the Ta series, spice and
+        ingredient words of Ga/Un, textile qualifiers) in the key, then re-measure. Same evening: 40 descriptive words of the inventory
+        series (PY Ta, KN Sd/Sf/So, PY Sa/Sh, KN Ra; `lb_gold_series.RARE_OTHER`, 5 of 5 overlaps non-names in the hand key) added;
+        30 occur 1-2 times. In 846 vote events none of them was voted into 'name': list votes do not turn rare descriptive words into
+        names. Still untested: a goods or term word standing inside a list of names (as KI-KI-NA after NI on HT 88).
+        Tested the same night (`co/single_list_votes.py`): pretending each Linear B key word was seen in one list only, non-names
+        are voted 'name' 25% of the time (44% when 3+ unanimous votes), names 93%. One-list P(name | vote) = 0.70 for 3+ unanimous
+        (against 0.94 pooled), 0.875 for 1 unanimous, 0.95 for 2 unanimous. evidence.py now uses the one-list rates for words seen
+        1-2 times: KI-KI-NA 0.94 → 0.70 and MA-RU drop below 80%; 326 words stay at 80%+, held by other factors.)
+  - [~] (8 Dec: hand key 191 → 231, now complete for words with 6+ uses bar ~25 doubtful ones; `lb_gold_series.py` adds 216 rare words (185 shepherds, 31 places) from the Knossos sheep-tablet format, 26 of 30 agree with the hand key. Caveat: format-derived labels are circular for slot-based factors — use them for sound, affix, list and site factors. 9 Dec: Pylos Jn and Knossos As formats added, series key 326 words, 32 of 36 overlaps agree; gates re-run and hold. Next: Pylos An/Cn, Knossos V) Larger Linear B gold: from 191 to 800+ words with kind, class and concept (standard Mycenaean readings;
+        pyaegean's Greek lexicon and the Linear B–Greek cognate list help), split Knossos/Pylos.
+  - [x] (9 Dec, `co/factors.py` → `data/factors.json`: six usage factors measured identically on Linear B and Linear A; Linear B likelihoods shrunk toward Linear A anchors, m = 10 fixed in advance; **G5 passed**: leave-one-out 78% vs 56% commonest kind (Linear B tables alone 56%; 76% vs 62% without religious anchors; shuffled anchor kinds 47%); 80%+ bin right 79%. Fed to the evidence store only for words with no usage/list/anchor row: ledger 360 → 617 words, names at 80%+ 154 → 166. Naive Bayes is over-confident: use its LOO bin rate, not its probability.) Factor interface: `analysis/co/factors.py` (each factor: applies(word), log LR table, Linear B fit),
+        `analysis/co/solve.py` (annealing with restarts, exact for small sub-problems), `analysis/co/gates.py`.
+        (8 Dec: `co/solve.py` = message passing along lists; passes G1 at weak coupling, fails G5 → not used.
+        Next: learn per-kind likelihoods from Linear A's own anchors with shrinkage toward Linear B; more anchors.)
+- [ ] **P1 Kinds and classes as a joint problem.**
+      (9 Dec, `co/classes.py` → `data/classes.json`: 164 words with a class from measured results — 82 individuals (unit lists), 21 groups (people counts), formula verb/object/fixed/variable (slot 2), total/owed/balance/assessment/heading; shown in the annotations. Classes rest on single sources. G1 for the cascade (`co/class_check_lb.py`): 'individual' right 38-54% vs chance 13-24% (p < 0.0001); 'group' 89-92% but chance 75-87%; 'total' not testable in Linear B. Rates attached to the classes. Place-derived forms (`co/derived_place_lb.py`): exact-suffix pairs: only the allative -de marks its base as a place (73% vs 15%); plain -ja/-jo/-te pairs do not; the ethnic pattern with vowel change (`derivation_pairs.py`, 20 of 31) does, and is the only derivation evidence the store uses.) Re-derive kinds with all S, G, P factors at once (target: from
+      (9 Dec: 159 types with a fine kind at 80%+, 154 more with class 'name' at 80%+ (target 150+ met for kind, uncalibrated for classes). Classes still open. Published readings now a separate layer (`co/literature_readings.py`, 50 words, secure/perhaps/pair/proposed) with conflicts flagged, e.g. KI-KI-NA, qi-tu-ne, MA-KA-RI-TE as headings.)
+      65 to 150+ types at 80%+, calibrated). Add classes: person / recipient group / title; place / ethnic;
+      total / deficit / heading term; formula verb / deity / dedicant; goods qualifier. Each class needs G1.
+      (`co/transaction_fields.py`: accounting terms by position — KU-RO total; KI-RO and five rarer in-list amount words;
+      heading terms U-MI-NA-SI, MA-KA-RI-TE; the usage model's ~70% 'transaction' words on sealings are wrong.)
+      (8 Dec, `co/name_vs_group.py`: name vs designation is NOT separable by goods-sign-after, quantity size, tablet
+      count or position — Linear B 50–62% leave-one-out; Linear A 'goods sign follows' 5 of 9 designations, 26 of 31
+      names. Needs another kind of evidence: morphology, or headings that name a group.
+      `co/ending_classes.py`: endings separate titles from names in Linear B (73% vs 49%), but Linear A list persons end
+      like the anchored names (p 0.66): no designation class visible.)
+- [~] **P2 Concept inventory and cultural priors.** (8 Dec, `co/concept_prior.py` → `data/concept_prior.json`: 15 fields
+      (9 Dec: `site_goods_test.py`: excavated production does not predict the goods a site's tablets record, p 0.83 over 5,040 permutations of 7 sites — the tablets track what passed through an office, so archaeology is no per-site prior.) (9 Dec: archaeology per site started — `site_context_data.py` → `data/site_context.json` (16 findspots: buildings, uninscribed finds, production, cult) and `site_life.py` → goods recorded vs production evidence; leads: wine at Zakros/Phaistos presses and pips, cyperus at Khania, metal absent from the clay records. Affix test `affix_ti_ja.py`: -TI/-TE and A-/I- are real affixes; JA- only in the formula. State of the art from Salgarella's 2025 talk in `notes/state-of-the-art.md`.)
+      from the Linear B hand key with token shares, overall and in farm-goods documents; 23 of the 25 commonest
+      words there are terms, not names; frequency prior gated and admitted for words on 6+ tablets (`co/frequency_prior.py`:
+      Linear B persons 8–14%, Linear A anchors 1 of 8); offering texts sorted by spread (`co/offering_classes.py`: 5 core words, 144 of 154 types on one object only);
+      still to do: Near Eastern accounts (9 Dec: Oracc's administrative corpora are refused by the shell proxy and did not load in the
+      browser pane; the ANEE Neo-Assyrian word file has no genre labels, too noisy for an accounts prior — needs Oracc access), archaeology of goods per site, concept-level glosses.) Build W per genre (accounts, offering texts, inscribed
+      vessels and jewellery) from Linear B, Ugaritic/Akkadian accounts and votive texts, and Aegean archaeology:
+      concept, kind, expected rank and share of tokens, typical slot, typical quantity. Test the prior on Linear
+      B with half the gold held out (9 Dec, `co/concept_prior_heldout.py` → `data/concept_prior_heldout.json`: fit P(field | frequency band) on half of 583
+      Linear B farm-goods documents, score the other half, 1,000 splits: +0.054 bits per key word (5–95%: −0.04 to +0.14), most-likely-field
+      accuracy 23.8% vs 22.4% for the base rate; gain in 83% of splits. Frequency alone barely tells the field: the concept prior stays a
+      share-of-tokens description, not a per-word factor in the evidence store). Emotions and abstractions enter only with their measured (near-zero) rate.
+- [~] **P3 Language priors as hypotheses.** (8 Dec, `co/language_test.py`: meaning-constrained matching finds Greek in
+      Linear B, 24 fitting matches vs 10.6 shuffled, p 0.0001, with a New Testament lexicon; power 36% / 74% / 97% at
+      20 / 40 / 80 terms. Linear A vs Greek: 1 vs 1.3. Step 23, `co/language_hyp.py`: lexicons in `~/Downloads/linear-a-lexicons/` (fetch through the
+      built-in browser from cdn.jsdelivr.net/gh/<owner>/<repo>@<commit>/…, raw.githubusercontent blocks fetch);
+      control ok (Linear B: Greek 24 vs 10.6, Hebrew 11 vs 7.9 n.s.); Linear A: Greek 4 vs 4.6, Hebrew 2 vs 2.8.
+      Blockers: (a) candidate lists of 139–503 glossed words are useless — large lists so far: Greek (Dodson), Hebrew (Strong), Akkadian (Oracc via ANEE, Zenodo 4646662: Linear A 2 vs 1.3,
+      n.s.); Luwian now in (eDiAna 9 Dec; Melchert's CLL 1993 parsed 9 Dec, 766 lemmata, null: LA 1/6, wide 2/28 vs 1.7), Hittite glossaries in; still thin: Hurrian; (b) only ~15 Linear A terms have a
+      field; 40+ needed.) Run the solver once per language hypothesis, with that language's
+      lexicon as a prior on concept choices, and compare total evidence against the same lexicon shuffled.
+      Power first: how big a Bayes factor does blind Linear B give for Greek at Linear A's size?
+- [~] **P4 Linear A runs.** (8 Dec baseline, `co/artifact_coverage.py`: 104 artifacts of 4+ words, mean share of words
+      (9 Dec: every object annotated (`co/annotate.py` → `annotations.html`, colour green→red): 1,582 of 1,710 checked against Younger's edition (`co/edition_check.py`, `co/edition_notes.py`: 208 documents' commentary summarised), SigLA (`co/sigla_check.py`) or by hand (`co/hand_checks.py`, 30 faces); 128 marked not cross-checked. Corpus fixes in `co/corpus_corrections.py` (*304/*308 shown as 'olive oil' on 29 objects, aligned sign by sign; 4 totals) and `co/tokens.py` (MA+RU wool monogram). SigLA-only documents added (`co/sigla_additions.py`: THE 7-12 etc.) and annotated (1,722 objects). artifact_coverage: mean read 0.47, 25 of 104 dark, power mean 0.049; after the usage factors (9 Dec night) 0.48, 55 half read or more, still 25 dark (19 accounts, mostly Zakros, Khania, Arkhalkhori; 5 votive). ZA 15 'lead' is published (Schoep 2002).)
+      with a kind at 80%+ = 25%, 33 artifacts with none, harsh global mean 0.036.
+      Dark artifacts are mostly outside Haghia Triada (25 of 48 there, 8 of 56 at HT): no anchors at those sites.
+      (9 Dec: why they stay dark — 87% of the word tokens on the 25 dark artifacts occur on that artifact only, against 52% on the 55
+      half-read ones; any evidence that needs a word to recur cannot reach them. Only slot and quantity evidence within the document,
+      or new finds at Zakros, Khania and Arkhalkhori, can move them: a ceiling, not a backlog.)
+      Token hygiene in `co/tokens.py` (goods/vessel signs tokenised as words). Raise these numbers.
+      `co/readings.py` → `data/readings.json`: a kind-and-position reading of each artifact with its KU-RO check, on lexicon.html. `co/totals_solve.py` → `data/totals_solve.json` (step 35): one rule (since previous KU-RO or KI-RO) gives 9 of 32 exact, 13 near, chance 0.7; per-tablet rule choice adds 2; totals decide only the 1/2 sign. Possible lead: ZA 15 a+b entries 95.5 vs the two totals 78 + 17 = 95. Step 36 `co/goods_fields.py` (negative): a word tied to one goods sign is no likelier to be a goods word (LB 24% vs 22%); not a factor.) Full solve; lexicon with marginals and bit ledger; per-artifact scores and the
+      gibberish list; comparison with every published proposal (which the optimiser prefers, and why). (9 Dec `co/proposals_vs_store.py`: 74% of 97 testable proposals agree with the store vs 34% shuffled; persons/places agree, goods etymologies and Younger's minor transaction terms are the open conflicts.)
+- [~] **P5 What would help most.**
+      (9 Dec: KN Zg 58's row of six fraction signs is the only direct evidence for fraction order — our totals leave every value tried at 8-9 exact totals; 160 documents carry 485 fraction signs. Value: high for fractions, low for words. Ring: few parallels with known sign groups.) (8 Dec, `co/voi_anchors.py`: per site, what one new anchor reaches — Zakros 21 words,
+      (9 Dec: recent finds surveyed, `notes/recent-finds.md`: KN Zg 57/58 ivory (about 119 signs; six fractions in a row on the handle; no full transliteration yet, edition in Anetaki II), RILA-S1 (2024; 1,534 documents) not yet compared, Myrtos-Pyrgos 2024 catalogue.)
+      Palaikastro 12 of 13, Tylissos 8 of 17; Khania needs five. `co/voi_signs.py`: *301 22 word types, *118 17, *21F 13, *306 11; 52 signs
+      touch 182 types; `co/sign_variants.py`: variants cannot fix a value (calibration 6 of 44). `co/voi.py` → `data/voi.json` (step 37): on LB at LA size ten anchors ≈ fifty tablets ≈ +1.3–1.5 settled key words; tablets more reliable (93% vs 71%); new anchors can split votes. Step 38 `co/list_rules.py`: checked — the current rule still beats independent votes and adjacent-only neighbours (KN↔PY); kept. KN Zg 58 done 9 Dec. Bilingual (9 Dec): +1.3 settled kinds per ten words (small), but ten glossed words lift the language test's power from about 49% to 68% (large) and fix sign values. Scribe-seal (9 Dec, `net/power_seal_deposit.py` → `data/power.json` scribe_seal_deposit): a new Linear A deposit with about 9–12 nodules carrying a legible seal
+      and an attributed hand (3–4 seals, 3 nodules each) decides Haghia Triada's practice against Thebes's (false alarm under 3%); Thebes Wu has 29.
+      Language side (9 Dec, `net/candidate_power.py` → `data/power.json` language_screen_size): a small corpus of the same language is
+      recognised by the word-shape screen (nearest corpus is Greek, Knossos or respelled Homer) in 80% of draws at 20 word types, 88% at 30,
+      99% at 60 (Linear B Pylos as the known answer, 23 candidate corpora). So an Eteocretan word list of 30–60 types would be enough to
+      test whether Eteocretan continues Minoan. But the surviving corpus is five certain inscriptions (Dreros, Praisos; Duhoux 1982),
+      two of them partly without word division: well under 20 reliably divided word types (Dreros gives about eight). Below the
+      screen's size, so Eteocretan cannot be tested this way unless new texts are found.
+      Done for Khania (9 Dec, `net/scribe_seal_khania.py`; seals from SigLA document pages, `data/khania_seals.json`): 34 objects, kappa 0.44
+      (roundels only 0.60), inside HT at Khania's profile (0.26-0.79), far from Thebes 1.0 — a second Linear A deposit agrees. Still to do: the future-finds list.) Value of information: for each kind of new evidence (a reading of KN Zg 57/58,
+      a personnel list outside Haghia Triada, a bilingual, an undeciphered sign's value), the expected gain in
+      settled words. Feeds "where to dig" (`data/power.json`) and the hypothesis graph's future finds.
+- [~] **P6 Site.** (8 Dec: evidence-store kinds shown on each word page as 'is probably a …' with probability, factors and bits, via
+      (9 Dec: annotations page with filters and per-token evidence; site panel shows the archaeological context. Findings page: each finding lists the published
+      claims it repeats or tests (data/priors.json, preprints excluded), with filters 'Repeats published work' 24 / 'Tests a published claim' 39 / 'No published counterpart found' 35.)
+      knowledge facts; `lexicon.html` (standalone page, linked in the nav): sortable lexicon from data/evidence.json and the per-artifact
+      table from data/artifact_coverage.json; network view: 9 Dec, each word page draws its neighbours in the accounts from data/word_network.json.) Lexicon page: every word with its distribution, its evidence in bits and its artifacts; an
+      artifact page with the reading and its sense score; the network as a view.
+Measures of success: types with a calibrated kind at 80%+ (now 65); types with a class; concepts at 70%+ beyond
+the handful accepted today; share of 4+ word artifacts above chance; an honest Bayes factor per language.
+
+### 4. Open items carried over
+- Proposal sources still to add: (Younger's edition now read from academia.edu through the built-in browser, 9 Dec; local text in ../linear-a-papers/txt), Davis 2026 chapters, Duhoux,
+  Best, Owens, Palmer, Georgiev, Nagy; fringe proposals as a negative control. KI-RO's in-list position needs a
+  rule fixed in advance. PO Zg 1 reading (Dimopoulou, Olivier & Rethemiotakis 1993, BCH 117: an LM IIIA clay statuette from Poros) not yet seen.
+- Earlier directions 1–7 and the 8 Dec to-do list: `notes/directions-and-todo-until-2026-12-08.md` (all first
+  passes done).
+
+## Pipeline
+- Working copy: `~/Downloads/linear-a-atlas` on the Mac through `device_bash` (`~/mnt/Downloads/linear-a-atlas`
+  in that shell). Python: `~/venv` (uv; pyaegean 0.80.0, numpy 2.5.3, scipy, networkx, pandas); if the session
+  is new: `uv venv -p 3.12 ~/venv` and `VIRTUAL_ENV=~/venv uv pip install pyaegean==0.80.0 numpy==2.5.3 scipy
+  networkx pandas`. Run `export ATLAS_ROOT=$PWD` first (scripts default to `/home/claude/linear-a-atlas`).
+  Calls stop after 45 s and background jobs die with the call: vectorise, or save partial results in chunks.
+  The cloud copy `/home/claude/linear-a-atlas` is stale after 5a07109; use it only for long computations.
+- Corpora: `aegean.load('lineara'|'damos'|'cypriot'|'sigla')`. Linear B gold kinds: `analysis/lb_gold.py`.
+  Downloaded lexicons and name lists (cloud only): `/home/claude/dl/lex`, `/home/claude/dl/names`.
+- Site (9 Dec): four tabs, place → text → word → evidence (`#/place/<site>`, `#/text/<id>`, `#/word/<w>`, `#/evidence/<section>`); show current facts only, no correction history. Creator credit: Nikolaus Correll, AME, University of Notre Dame.
+- After any change: `co/evidence.py` → `co/dictionary_build.py` → `co/annotate.py` → `lexicon_site.py` when the dictionary changes; `findings_add.py <file>` → `publication_status.py` (re-attaches the literature labels) → `pvalues_build.py` → `knowledge_build.py` → `hypotheses_build.py`
+  → `bigpicture_build.py`; `node --check assets/js/app.js`; new data files get a line in app.js FILES.
+- Downloads: the Mac's built-in browser (institutional access to Cambridge Core and De Gruyter; ≤1 request per
+  few seconds); files land in `~/Downloads`. The Mac shell has no network; the cloud shell reaches GitHub only.
+- Notes: `notes/big-picture.md` (state), `notes/2026-12-08-constraint-optimisation.md` (report on steps 16–32), `notes/2026-12-08-meaning-search.md` (steps 1–15),
+  `notes/progress-log.md` (history and every lesson learned; append there, not here).
+
+## No preprint citations (owner, 9 Dec 2026, 16:29 local)
+The paper does not cite preprints (Zenodo, SSRN, OSF, arXiv-only, Humanities Commons and similar unreviewed works, including Goi 2026). They stay in the 'preprint' tier of data/priors.json as overlap to check, never as sources.
