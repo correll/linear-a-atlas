@@ -783,3 +783,5 @@
 - 10 Dec 2026 15:3xZ: Z57: adding a same-scribe rule to the joint fill recovers 6 of 14 strict knowns by leave-one-out (null mean 1.96, p 0.0099), one more than Z29. Seal crossings (Z58) and stacked scribe+seal (Z59) queued. Medium draft revised per owner 10:27: physical record and access as the limit, INSCRIBE (Bologna) cited, robots toned down.
 
 - 10 Dec 2026 15:4xZ: Z60 (owner link to INSCRIBE viewer): 72 Linear A objects modelled; they carry 7% of the unknown recurring words' uses and 5 of 32 disputed documents. Haghia Triada holds most disputed documents and has 3 models. Shortlist of disputed documents without a model recorded. Z61 queued. Article updated with the INSCRIBE viewer and these counts.
+
+- 10 Dec 2026 15:5xZ: Z58: seals give no power (HT seals sit on nodules/roundels), but 21 of 98 targets never occur on a tablet and 19 on only one; DA-KA, I-RA2, SI-KA are one sealing batch under seal 11. Z62 (single-sign nodule marks as abbreviations) fails, p 0.55. Z63 queued: rerun the fill on the 58 targets with 2+ tablets.
