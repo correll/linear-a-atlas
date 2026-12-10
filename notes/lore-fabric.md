@@ -118,3 +118,5 @@ Sun, moon and star symbols, depicted genders and animals become priors for a cro
 | Z132 | Goods signs fused into formula words (offering / origin slots) | fail: p 0.049 with SYZa2, p 1.0 without it (0 of 3); the only evidence is the table that suggested the idea |
 
 | Z133 | JA-/A- prefix alternation: more than chance, and in the religious register? | fail: 3 pairs vs 1.4 by chance (p 0.16); all on inscribed objects, but without SA-SA-RA only JA-WA-PI/A-WA-PI remains (p 0.065) |
+
+| Z134 | Celestial imagery on inscribed objects vs formula words | untestable: no inscribed object with recorded sun, moon, star or rosette imagery; needs per-object motif coding (CMS) |

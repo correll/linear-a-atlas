@@ -925,3 +925,5 @@
 - 10 Dec 2026 22:07Z: Z132: goods signs fused into words on inscribed objects. Only Syme table SYZa2 has fused words in the formula slots (offering and origin); without it, 0 of 3 (p 1.0). Fails as pre-registered; the slot 3 = offering constraint in the crossword rests on that single table.
 
 - 10 Dec 2026 22:13Z: Z133: JA-/A- alternation. Only 3 pairs in the corpus, no more than chance (p 0.16). All 6 pair members occur only on inscribed objects, but that rests on SA-SA-RA(-ME); without it the one remaining pair (JA-WA-PI/A-WA-PI on a Knossos object and a Petras vessel) gives p 0.065. The prefix is a feature of the religious register at most, not shown to be grammar.
+
+- 10 Dec 2026 22:19Z: Z134: no recorded celestial imagery on any inscribed Linear A object, so the celestial prior cannot be tested yet. The only celestial mentions near object ids in the local texts are interpretive claims (preprints, one thesis). Rosettes appear on roundel seal impressions (Hallager), which never carry the formula.

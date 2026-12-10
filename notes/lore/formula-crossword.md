@@ -67,3 +67,7 @@ The corpus has 610 word types of three or more signs. Only three pairs of them d
 - **JA-DI-KI-TU and A-DI-KI-TE are not a pair.** They also differ at the end, so the origin-slot example does not count.
 - **What the prefix could be:** the data do not support a productive grammatical marker on slots 1, 2 and the origin slot. A- and JA- alternate on too few stems. The most this supports is a spelling or ritual-register variant seen in two stems.
 - **Lead:** JA-WA-PI/A-WA-PI is an independent second pair, on a Knossos object (KNZf31) and a Petras vessel (PEZb7). If more religious inscriptions turn up, it is the stem to watch.
+
+## Z134: celestial priors (22:19Z)
+
+No inscribed object in our data has recorded sun, moon, star or rosette imagery, so celestial symbols cannot yet act as priors on the board. The stone libation tables that carry the formula are described by shape, not decoration. Rosettes are known from seal impressions on roundels, which carry no formula. To test this prior we need a motif description, coded in advance, for every inscribed stone vessel and every seal impressed on a Linear A document.
