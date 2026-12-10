@@ -22,7 +22,7 @@ for d in aegean.load("damos"):
     if d.id[:2] not in ("KN", "PY"): continue
     t = SLB.truth(d.id)
     if not t or not any(x.kind.value in ("logogram", "word") for x in d.tokens): continue
-    D.append(dict(site=d.id[:2], truth=t, sig=SLB.guess(d), room=room(getattr(d.meta, "findspot", None)),
+    D.append(dict(site=d.id[:2], truth=t, sig=SLB.guess(d), room=(("hand " + str(getattr(d.meta, "scribe", ""))) if getattr(d.meta, "scribe", None) else None) if _os.environ.get("TIEKEY") == "scribe" else room(getattr(d.meta, "findspot", None)),  # K4: TIEKEY=scribe ties documents by hand instead of room
                   words={x.text for x in d.tokens if x.kind.value == "word" and clean(x.text)}))
 GEN = sorted({x["truth"] for x in D})
 def calib(train):
