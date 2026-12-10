@@ -865,3 +865,5 @@
 - 10 Dec 2026 20:1xZ: Z111: words' tablet-type binding within scribe p 0.011 (just misses 0.01). Owner 15:14: lore v4 (material culture) planned; Z112 (vessel signs) and Z113 (room contents) pre-registered; findspots exist for 200 of 437 tablets in 7 places.
 
 - 10 Dec 2026 20:1xZ: Z112 (lore v4): liquid vessel signs share documents with VIN/OLE more than tripods/basket (p 0.007), but on three documents only; vessel lists are mostly inventories of the vessels themselves.
+
+- 10 Dec 2026 20:2xZ: Z113 untestable: the local papers give room contents pointing to a commodity for only 1 of 7 tablet findspots (HT 24, wool, found with loomweights). Needs excavation room inventories (HT Villa and Casa, Zakros, Khania) and findspots for the 237 tablets without one.
