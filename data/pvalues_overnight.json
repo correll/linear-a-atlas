@@ -1,0 +1,231 @@
+{
+ "n": 29,
+ "survive": 6,
+ "tests": [
+  {
+   "id": "I5py",
+   "label": "P14 findspot genre prior, Pylos (permutation)",
+   "p": 0.0001,
+   "bh_threshold": 0.00172,
+   "survives_bh": true
+  },
+  {
+   "id": "I5kn",
+   "label": "P14 findspot genre prior, Knossos (permutation)",
+   "p": 0.0001,
+   "bh_threshold": 0.00345,
+   "survives_bh": true
+  },
+  {
+   "id": "I7kn",
+   "label": "P14 names cluster by findspot, Knossos",
+   "p": 0.0001,
+   "bh_threshold": 0.00517,
+   "survives_bh": true
+  },
+  {
+   "id": "K1py",
+   "label": "P17 scribe genre prior, Pylos (permutation)",
+   "p": 0.0001,
+   "bh_threshold": 0.0069,
+   "survives_bh": true
+  },
+  {
+   "id": "K1kn",
+   "label": "P17 scribe genre prior, Knossos (permutation)",
+   "p": 0.0001,
+   "bh_threshold": 0.00862,
+   "survives_bh": true
+  },
+  {
+   "id": "N1kn",
+   "label": "P20 same-genre scribes share vocabulary, Knossos",
+   "p": 0.0003,
+   "bh_threshold": 0.01034,
+   "survives_bh": true
+  },
+  {
+   "id": "I7py",
+   "label": "P14 names cluster by findspot, Pylos",
+   "p": 0.0232,
+   "bh_threshold": 0.01207,
+   "survives_bh": false
+  },
+  {
+   "id": "I4",
+   "label": "P14 HT Villa vs Casa genre mix",
+   "p": 0.026,
+   "bh_threshold": 0.01379,
+   "survives_bh": false
+  },
+  {
+   "id": "G6",
+   "label": "P15 word classes: joint vs slot (hand key)",
+   "p": 0.0367,
+   "bh_threshold": 0.01552,
+   "survives_bh": false
+  },
+  {
+   "id": "I11",
+   "label": "P14 acrophony, Linear A combined",
+   "p": 0.05,
+   "bh_threshold": 0.01724,
+   "survives_bh": false
+  },
+  {
+   "id": "K2",
+   "label": "P17 HT scribe predicts genre beyond findspot",
+   "p": 0.0685,
+   "bh_threshold": 0.01897,
+   "survives_bh": false
+  },
+  {
+   "id": "I9",
+   "label": "P14 talent sign at copper-ingot sites",
+   "p": 0.111,
+   "bh_threshold": 0.02069,
+   "survives_bh": false
+  },
+  {
+   "id": "I7ht",
+   "label": "P14 names cluster by findspot, HT tablets",
+   "p": 0.1626,
+   "bh_threshold": 0.02241,
+   "survives_bh": false
+  },
+  {
+   "id": "G18",
+   "label": "P15 name/non-name vs published categories",
+   "p": 0.1738,
+   "bh_threshold": 0.02414,
+   "survives_bh": false
+  },
+  {
+   "id": "T5",
+   "label": "P13 festival lists more equal (gate)",
+   "p": 0.1888,
+   "bh_threshold": 0.02586,
+   "survives_bh": false
+  },
+  {
+   "id": "N1py",
+   "label": "P20 same-genre scribes share vocabulary, Pylos",
+   "p": 0.243,
+   "bh_threshold": 0.02759,
+   "survives_bh": false
+  },
+  {
+   "id": "N1ht",
+   "label": "P20 same, HT",
+   "p": 0.3648,
+   "bh_threshold": 0.02931,
+   "survives_bh": false
+  },
+  {
+   "id": "I12a",
+   "label": "P14 goat logogram at goat-image sites",
+   "p": 0.389,
+   "bh_threshold": 0.03103,
+   "survives_bh": false
+  },
+  {
+   "id": "H1py",
+   "label": "P16 room spread persons < terms, Pylos",
+   "p": 0.5239,
+   "bh_threshold": 0.03276,
+   "survives_bh": false
+  },
+  {
+   "id": "I1",
+   "label": "P14 image themes predict site genre mix",
+   "p": 0.7,
+   "bh_threshold": 0.03448,
+   "survives_bh": false
+  },
+  {
+   "id": "L3",
+   "label": "P18 HT names more hand-spread (evidence store, label_p 0.8)",
+   "p": 0.7506,
+   "bh_threshold": 0.03621,
+   "survives_bh": false
+  },
+  {
+   "id": "I12b",
+   "label": "P14 vessel logograms at stone-vessel sites",
+   "p": 0.762,
+   "bh_threshold": 0.03793,
+   "survives_bh": false
+  },
+  {
+   "id": "K3",
+   "label": "P17 people-list hands write KU-RO documents",
+   "p": 0.9149,
+   "bh_threshold": 0.03966,
+   "survives_bh": false
+  },
+  {
+   "id": "L1kn",
+   "label": "P18 hand spread persons < terms, Knossos (predicted direction)",
+   "p": 0.9578,
+   "bh_threshold": 0.04138,
+   "survives_bh": false
+  },
+  {
+   "id": "H2",
+   "label": "P16 genre-concentrated words hold fewer persons",
+   "p": 0.959,
+   "bh_threshold": 0.0431,
+   "survives_bh": false
+  },
+  {
+   "id": "H1kn",
+   "label": "P16 room spread persons < terms, Knossos",
+   "p": 0.9765,
+   "bh_threshold": 0.04483,
+   "survives_bh": false
+  },
+  {
+   "id": "L1py",
+   "label": "P18 hand spread persons < terms, Pylos (predicted direction)",
+   "p": 0.9976,
+   "bh_threshold": 0.04655,
+   "survives_bh": false
+  },
+  {
+   "id": "T2",
+   "label": "P13 name overlap PY An > random (gate)",
+   "p": 0.9997,
+   "bh_threshold": 0.04828,
+   "survives_bh": false
+  },
+  {
+   "id": "T1",
+   "label": "P13 list size recurs for PY An (gate)",
+   "p": 1.0,
+   "bh_threshold": 0.05,
+   "survives_bh": false
+  }
+ ],
+ "exploratory": [
+  {
+   "id": "G6w",
+   "label": "P15 genre factor on inferred genres, wide key (post hoc fix)",
+   "p": 0.018
+  },
+  {
+   "id": "G18x",
+   "label": "P15 same, unambiguous categories (post hoc)",
+   "p": 0.0268
+  },
+  {
+   "id": "G23a",
+   "label": "P15 non-names rarer on people lists (retracted model)",
+   "p": 0.0001
+  },
+  {
+   "id": "G23b",
+   "label": "P15 non-names more on totalled accounts (retracted model)",
+   "p": 0.981
+  }
+ ]
+}

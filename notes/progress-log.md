@@ -599,3 +599,5 @@
 - 11:20Z P20 N1/N2: same-genre scribes share slightly more vocabulary at Knossos (p 0.0003) but not at Pylos or Haghia Triada; tiny effects, not usable.
 
 - 11:35Z 10,000-permutation tests for the Linear B genre priors: scribe (+0.115 / +0.200) and findspot (+0.072 / +0.084) gains are never reached by shuffled labels (p < 0.0001 each).
+
+- 11:45Z Overnight p-value ledger (data/pvalues_overnight.json): 29 pre-registered tests, 6 survive BH 5%, all Linear B (I5 x2, K1 x2, I7 Knossos, N1 Knossos); no Linear A test survives.

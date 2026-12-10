@@ -56,3 +56,6 @@ Robustness of the 13 non-names to anchor changes, their context, and a genre-swa
 3. Word classes cannot be carried from Linear B to Linear A (not even Knossos -> Pylos); inside Linear A the anchors are too few and too short, and tonight's apparent Linear A split was a word-length artifact (retracted).
 4. Nothing tonight is yet a Linear A finding; the paper-ready parts are the Linear B-gated methods and the negative results that bound what Linear A can give.
 
+## Multiple testing (data/pvalues_overnight.json)
+29 pre-registered tests ran overnight; after Benjamini-Hochberg at 5%, six survive - all on Linear B: findspot genre prior (Pylos, Knossos), scribe genre prior (Pylos, Knossos), names clustering by findspot (Knossos), same-genre scribes sharing vocabulary (Knossos). No Linear A test survives. These are kept apart from the site's findings ledger until you decide what goes into the paper.
+
