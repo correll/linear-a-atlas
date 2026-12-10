@@ -735,3 +735,5 @@
 - 10 Dec 2026 13:54Z: Z22 recurring groups: Knossos yes (p 0.005), Pylos no, Linear A no (groups mix totals with entries); Z23 entries-only: no power (all known members persons). TA-I-AROM warns that groups share slots, not kinds. Z24 (layer association search) queued.
 
 - 10 Dec 2026 13:58Z: owner 08:57 local: no Linear B usage patterns; guess whole tablet readings and cross-reference them as a crossword. Plan P31 (Z25-Z28) written.
+
+- 10 Dec 2026 14:01Z: P31 Z25 (tablet grammar; rules amended once; 4 KU-RO breaks left) and Z26 (8 literature readings clash with the tablets under the rules: DA-ME / QE-RA₂-U grain kinds and KU-NI-SU emmer vs the crib persons SA-RU, DI-DE-RU; KA-PA total; SA-RA₂ group; 4 heading readings).
