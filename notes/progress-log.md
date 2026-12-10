@@ -648,3 +648,4 @@
 - 07:54Z U8 passes (LB HT-like lists: persons always 1, both sites); U9 fails (LA cribs 1 in 34% vs 33%; totals never 1). U10 drafted.
 - 07:59Z U10: LB amount lists never give persons 1; U11 fails (reversed); U12: crude type rule invalid in LB; same-layout comparison: LB persons 26/26 vs LA cribs 10/29. U13 drafted (fractions).
 - 08:05Z U13: cribs carry fractions like other entries (amounts, not heads); U14: PY amount-list persons recur-varying 42% -> R15 explained, cribs stand. U15 drafted.
+- 08:11Z U15 fails (ration signs 29% both); U16 fails (cribs do not cluster, 3 vs 4.85). U17 drafted (LB control).
