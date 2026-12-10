@@ -481,3 +481,5 @@
 - 02:15Z P8 Q5 parked (4 Linear A words before vessel signs; HT 31 vessel words are ligatures), Q6 partly done and blocked on dedication corpora, Q8 stated (no related language passes, so cognate-model decipherment does not apply). Next: Q7 joint constraint solver.
 
 - 02:25Z P8 Q7 scoped, not built: the constraints act on separate unknowns (fraction values; kinds; spelling), and for kinds the evidence store is already the gated joint model; the message-passing solver failed G5 earlier. P8 complete: Q1 holds (namecribs), Q2 inconclusive, Q3 open (confounded), Q4 fails gate, Q5 parked, Q6 blocked on corpora, Q7 not built, Q8 stated.
+
+- 02:35Z Correction to Q1: the -a forms are not a feminine of the Minoan names. In Linear B, qa-ti-ja is one man (KN As 1519, VIR 1), ku-ni-ta a group of men (KN B 798, VIR 3), ka-ta-ra goes with saffron (KN Np 85); they fit Greek masculine -a stems. sa-ma-ti-ja is a woman (KN Ap 639, MUL 1): the feminine ethnic of SA-MA-TI. Finding namecribs reworded.

@@ -198,7 +198,7 @@ Lessons that shape the design (each cost us a wrong turn):
 ## Plan P8: decipherment tricks (owner, 9 Dec 2026, 19:48 local: "take a note of all of these, then do them one after the other")
 Ideas from past decipherments and cryptography, ranked; do them in this order, each with a Linear B known-answer gate,
 logged as a finding (holds / against / open). Keep 5-minute wake-ups while working through them.
-- [x] Q1 (9 Dec, finding 'namecribs', holds: 28 Knossos matches vs 3.2 by chance, 27 of 28 names; new -a and -jo adaptations; Pylos only Greek look-alikes; name pools overlap 1.6% vs 12.4% KN-PY) (H-a, names as cribs; Ventris, Champollion, Linear Elamite): Linear A list names vs the Minoan-looking names in
+- [x] Q1 (9 Dec, finding 'namecribs', holds: 28 Knossos matches vs 3.2 by chance, 27 of 28 names; new -a (not feminine: qa-ti-ja and ku-ni-ta are men in Linear B) and -jo adaptations; Pylos only Greek look-alikes; name pools overlap 1.6% vs 12.4% KN-PY) (H-a, names as cribs; Ventris, Champollion, Linear Elamite): Linear A list names vs the Minoan-looking names in
       Linear B (Knossos above all): match the two name inventories sign by sign with spelling rules (extends finding
       'greekadaptation': 13 pairs with Greek -o). Known answer: Knossos vs Pylos names. Output: certain matches, the
       adaptation rules, any sound-value or word-building evidence.
