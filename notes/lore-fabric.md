@@ -96,4 +96,5 @@ data/sign_names_sources.json. Lore links through GRA, VIN, OLE, OLIV, NI and liv
 
 ## Religious objects (owner 16:22 local)
 | Z121 | Object shape vs formula words | (a) libation tables carry formula words 45% vs 14% (p 0.002); (b) not separated from place (p 0.09); A-TA-I-*301-WA-JA on 9 tables of 11 shaped objects |
-| Z122 | Which parts of the formula each object type carries | pre-registered |
+| Z122 | Which parts of the formula each object type carries | fail (p 0.71): most objects carry one or two parts on any shape |
+| Z123 | Ritual words on administrative tablets, with libation liquids? | pre-registered |
