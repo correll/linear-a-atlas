@@ -937,3 +937,5 @@
 - 10 Dec 2026 22:28Z: Lore batch 3: nine curated cards on the wool documents (HT 12, PH 3, KH 43, KH 44, and where the wool ligatures occur). An older BSA article puts 'presumably HT 12' with the 45 noduli that Younger and Schoep put with HT 24; both are wool tablets. Z37 still waits on owner corrections (none in notes/readings-2026-12-10.md).
 
 - 10 Dec 2026 22:34Z: Z135/Z135b: tablets from the same room or deposit do not share more words than tablets from other rooms of the same site (Haghia Triada p 0.094; Khania and Zakros p 0.26 on 29 documents). Lore batch 4: five cards on the Khania and Zakros deposits. The owner proposed a meaning tree with a random-walk draw (22:32Z); it is not built yet and awaits his go-ahead.
+
+- 10 Dec 2026 22:40Z: Meaning-tree specification written to notes/meaning-tree.md (owner's idea, 22:32Z). Key design point from M4/M6: a tree alone would repeat the flat annealing's failure (disconnected constraint graph), so documents get their own nodes in the walk to link the unknown words. Not built; it waits for the owner's go-ahead and then the Linear B gate (Z136).
