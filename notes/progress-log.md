@@ -563,3 +563,5 @@
 - 08:00Z P15 G32: the genre gain from shared words is confined to well-connected documents (Pylos degree 21+: +19.6 points; nothing below degree 6). Knossos and Linear A are mostly unconnected (66% and 66% of documents share no word), so little gain is possible there.
 
 - 08:15Z P15 G31: on Linear A the genre model mostly relabels well-connected documents as 'other' (hub words like KU-RO tie everything together); not trustworthy as it stands. New G33 (drop hub words from the tie, Linear B first).
+
+- 08:30Z P15 G33: the Pylos genre gain comes entirely from frequent genre-specific words (ko-wo, ko-wa, o-na-to, ko-to-na, pe-mo, to-so-de); without words on 20+ documents it is gone. Linear A's frequent words cross genres, hence G31's collapse to 'other'. New G34 (tie restricted to genre-concentrated words, measured on signatures).

@@ -22,6 +22,8 @@ The owner asked (20:54) to keep working all night on the factor graph and to add
 
 - Where the shared-word tie helps (G32): only on documents that share words with many others (Pylos, 21+ neighbours: 60% -> 80%). Two thirds of Knossos and of Linear A documents share no word with any other, which is why the gain is one-directional and why little can be expected for Linear A genres.
 
+- What carries the genre gain (G33): at Pylos, a handful of frequent words that belong to one kind of document - ko-wo and ko-wa (boys, girls) on people lists, o-na-to, ko-to-na, pe-mo, e-ke on land tablets. Without words on 20+ tablets the gain vanishes. Linear A's frequent words (KU-RO, KI-RO, recurring names) run across document kinds, which is why the same model pulls Linear A documents towards 'other' (G31). Next test (G34): use only frequent words concentrated in one kind of document (SA-RA2 on aromatics tablets is a candidate).
+
 ## What failed
 - Tables learned on Linear B do not carry to Linear A (G3) - or even from Knossos to Pylos (G11: 10-17%, below the commonest class).
 - With a representative Linear B key the first word-class model lost accuracy; fixed by learning genre-class links on inferred genres (post hoc, G6 revised).

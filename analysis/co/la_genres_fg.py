@@ -17,7 +17,8 @@ for d in load_lineara():
 occ = collections.defaultdict(set)
 for i, x in enumerate(A):
     for w in x["words"]: occ[w].add(i)
-shared = {w: v for w, v in occ.items() if len(v) >= 2}
+HUB = int(_os.environ.get("HUB", 0))  # G33: drop hub words (on more than HUB documents) from the tie
+shared = {w: v for w, v in occ.items() if len(v) >= 2 and (not HUB or len(v) <= HUB)}
 inroom = collections.defaultdict(list)
 for i, x in enumerate(A):
     if x["room"]: inroom[x["room"]].append(i)
@@ -36,4 +37,4 @@ out = dict(documents=len(rows), changed=sum(r["changed"] for r in rows.values())
            model_genres_21_plus=dict(collections.Counter(r["model_genre"] for r in hi).most_common()),
            changes=[dict(id=k, **{kk: v[kk] for kk in ("site", "signature_genre", "model_genre", "shared_word_degree")}) for k, v in rows.items() if v["changed"]], documents_detail=rows)
 print(json.dumps({k: v for k, v in out.items() if k != "documents_detail"}, indent=1)[:2500])
-json.dump(out, open(ROOT + "/data/la_genres_fg.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/" + _os.environ.get("OUTF", "la_genres_fg") + ".json", "w"), indent=1, ensure_ascii=False)
