@@ -891,3 +891,5 @@
 - 10 Dec 2026 21:1xZ: owner 16:09: drill into HT 24 (wool, loomweights). notes/lore/HT24-wool.md written: find context, wool ligatures (MA+RU, MA+RU+ME), weighed side b (*118), wool documents elsewhere. The claude command line is not enabled on the Mac shell; descriptive text written here instead. Z120 pre-registered: wool as a commodity.
 
 - 10 Dec 2026 21:1xZ: Z120: wool too rare to test (4 occurrences). L5-3: source classes for the 235 local files (101 peer-reviewed, 58 preprint/self); 17 curated cards. Caveat: Younger writes *303 where our corpus has CYP on the KU-PA documents; the KU-PA/CYP lead depends on *303 = CYP.
+
+- 10 Dec 2026 21:1xZ: KU-PA lead downgraded: the corpus's 'CYP' on those documents is A303, unidentified in Navarre's sign table and in Younger; the ku-pa-ro link has no support. What remains: KU-PA family beside A303 (layout).
