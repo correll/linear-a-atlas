@@ -355,3 +355,8 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 - I left out the co/factors.py 'usage (Linear A-shrunk)' rows. Kept in, they would have made about 250 more words 'persons at 80%+' on nothing but the base rate.
 - Net: 381 words have evidence (was 655); 140 have a kind at 80%+ (was 160), of which persons 90 (was 111). 21 words drop from 'person' to the coarse 'name'; 6 two-sign 'transaction' words lose their label.
 - The paper checks all pass (38/38). Site, paper and findings are unchanged until the owner decides.
+
+### 12:14Z  Site rebuilt; commodities vs livestock (owner 07:10 local)
+- The site's dictionary, annotations, Lexicon and knowledge pages are rebuilt from the corrected evidence store (commit a9c2c79). In the Lexicon, 274 words lost their only evidence (orange -> red) and 21 went from light green to yellow.
+- Livestock is rare in Linear A: 26 documents carry an animal sign. Too few to train a livestock genre or word classifier.
+- Y1: whether a sign is counted or measured can be read from fractions. On Linear B, the rule gets 94% (Knossos) and 88% (Pylos) of the known sign families right. On Linear A, all commodities come out measured and goats and people come out counted, but sheep and cattle each have one stray fraction, so the check fails narrowly. Y2-Y5 are queued (sealed animal transactions, where livestock is recorded, power, and whether *23M at Haghia Triada is an animal).
