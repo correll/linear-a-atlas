@@ -53,3 +53,6 @@ Arkhalkhori, Fourni, and off Crete at Thera, Milos, Miletos and Samothrace), and
 - Two are probably not separate words: JA-SA on the Iouktas stone vessel (IO Za 12, JA-SA SA-RA-ME) is the formula word
   JA-SA-SA-RA-ME divided in two, and A-NE on PK Za 12 stands inside the formula. Their counts mix two things.
 - A-JA and JA-SI occur together on the Petras ink inscription (PE Zc 4), and JA-SI again on a Knossos vessel.
+- Split words across the whole corpus (two adjacent words whose join is a word attested elsewhere): only JA-SA + SA-RA-ME
+  (IO Za 12) and JA-SA + SA-RA (Samothrace nodule SAM Wa 1, joined form JA-SA-SA-RA seen once). So the untyped list is
+  inflated by one word at most: JA-SA's other documents (MA Zb 8, PH 16b) are independent.
