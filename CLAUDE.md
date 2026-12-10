@@ -690,7 +690,14 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
   - FLAG FOR THE OWNER: the evidence store's 'place' kind (and anything downstream, e.g. combined_kinds) appears to be an offering-object class, not places. Nothing on the site was changed.
   - Original: (pre-registered 10:10Z) Fix to test, not to ship: rerun co/factors.py on the hand key with words used mostly on offering objects EXCLUDED from Linear A (they get their own 'formula / offering' kind outside this model) and report the lexicon at 0.8+ by kind, against both earlier runs. Prediction: places at 0.8+ fall back to roughly the wide-key count (85) and persons stay near the hand-key count (310). For the owner's decision only.
 
-- [ ] W12 (pre-registered 10:11Z) Which published finding, map layer or data file uses the evidence store's 'place' kind for Linear A words? grep data/findings.json, assets/js/app.js and data/*.json loaded by the site for 'place' fed from co/factors.py / combined_kinds / the evidence store, and list them for the owner. Report only.
+- [x] W12 REPORT (10:17Z; grep only, nothing changed). data/factors.json, and so the 'place' kind of W11, is read by:
+  - Site builders: analysis/knowledge_build.py, which builds data/knowledge.json, loaded by the site's knowledge graph; and analysis/lexicon_site.py, which builds data/lexicon.json, loaded by the site's Lexicon tab.
+  - The evidence store: analysis/co/evidence.py builds data/evidence.json, which is read in turn by about 25 co/ scripts (anchors, crosssite, person_or_place, people_counts, second_evidence, lexicon_novelty ...) and by analysis/combined_kinds.py, doc_score.py, name_profiles.py, score_search.py, splaces_test.py and word_spread.py.
+  - Checks: co/annotate.py, co/ending_classes.py, co/proposals_vs_store.py, analysis/audit/litfree.py, analysis/net/persons_labeller.py, analysis/robust/rb_tonight.py.
+  - Size: data/evidence.json mentions 'place' 238 times, data/lexicon.json 12 times, data/knowledge.json 52 times; how many of those come from the factors lexicon is not yet separated.
+  - Original: (pre-registered 10:11Z) Which published finding, map layer or data file uses the evidence store's 'place' kind for Linear A words? grep data/findings.json, assets/js/app.js and data/*.json loaded by the site for 'place' fed from co/factors.py / combined_kinds / the evidence store, and list them for the owner. Report only.
+
+- [ ] W13 (pre-registered 10:17Z) In data/evidence.json, for each Linear A word whose recorded kind is 'place': is the place call sourced from co/factors.py (the 'factors' source the G5 note describes: words with no usage / list / anchor row) or from another source (anchors_map, cribs, derivation)? Count by source and by object type (offering vs account). Prediction: the factors-sourced places are offering-object words; the others (PA-I-TO, SU-KI-RI-TA, the derivation places) are on tablets. Report only.
 
 ## The plan: vocabulary as constraint optimisation
 
