@@ -369,3 +369,8 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 ### 12:53Z  Z6 and Z7: the context method survives both cautions; the word calls only partly
 - Without the 'written on a tablet or not' feature, and without the 27 assumed-person crib anchors, the method still recovers Linear A's known words well above chance (p 0.002 or better in all four runs).
 - Of the 98 unknown recurring words, 36 get the same class in all six runs. For example, KA-PA, KU-NI-SU and DA-ME behave like transaction words such as KU-RO, while the evidence store calls them names. Z9 tests this with the arithmetic, and Z10 checks a literature reading of KU-NI-SU.
+
+### 13:14Z  The crossword (owner 07:57 local), first version
+- Built as asked: each recurring word gets one of the 50 most frequent Linear B words, or PERSON NAME, PLACE NAME or UNKNOWN. A meaning must fit all of the word's tablets ('across'), and neighbours on a tablet must fit each other ('down'), scored by how often their meanings share Linear B tablets. Each specific Linear B word can be used once.
+- On Linear B, solving Pylos from Knossos works modestly: 8 of 60 hidden shared words found exactly (1 by chance), and persons and places classed right 59% of the time (26% by chance). The 'down' constraints matter: without them, no names are classed right.
+- On Linear A it fails: KU-RO comes out as 'girls' (ko-wa) instead of 'total' (to-so), and almost every known name comes out UNKNOWN. With weights taken from Linear B, the UNKNOWN fallback is too cheap. Next (Z13): tune on half of Linear A's own known words and test on the other half.
