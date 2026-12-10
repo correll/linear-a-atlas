@@ -427,3 +427,6 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 ### 15:14Z  Semitic against a fair rival: no difference
 - With 701 glossed Anatolian entries (Luwian, Hittite and the other Anatolian languages) run through the same crossword checks, Linear A words keep slightly more candidates than shuffled spellings do, just as with Semitic (x1.11 vs x1.08 over chance). So the small excess reflects the shape of Linear A words, not a particular language.
 - The Greek words thought to have reached Greek from Semitic via Pre-Greek don't turn up in Linear A more than chance would allow (1 of 14).
+
+## Z57 scribe crossings in the fill
+SCRIBE=1 leave-one-out: 6 of 14 strict knowns recovered (DI-DE-RU, KU-RO, PA-JA-RE, PA-RA-NE, QA-QA-RU, TA-NA-TI); shuffled-token null 1.96 mean, 95th 4, p 0.0099 (100 runs). One word better than Z29 (5 of 14).

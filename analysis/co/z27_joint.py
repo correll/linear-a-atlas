@@ -73,9 +73,25 @@ for t in D:
         for w in p["words"]: TAB.setdefault(w, set()).add(t["id"])
 TD = {t["id"]: t for t in D}
 def tab_pen(t, role): return -2.0 * len(violations(t, role))
+# Z57 (pre-registered 15:2xZ): SCRIBE=1 adds a soft crossing: words whose every tablet belongs to one named scribe form
+# that scribe's group; two group members with different non-UNKNOWN roles cost 0.5 (scribes keep their vocabulary, Z56).
+SCRIBE = bool(_os.environ.get("SCRIBE"))
+_SC = {d.id: (d.meta.scribe or "").strip() for d in __import__("aegean").load("lineara")}
+def scribe_groups(TAB, words):
+    G = collections.defaultdict(list)
+    for w in words:
+        sc = {_SC.get(i, "") for i in TAB.get(w, ())}
+        if len(sc) == 1 and next(iter(sc)) and "?" not in next(iter(sc)): G[next(iter(sc))].append(w)
+    M = {}
+    for g, ws in G.items():
+        for w in ws: M[w] = [u for u in ws if u != w]
+    return M
+def scribe_pen(w, role, MATES):
+    if not SCRIBE or role.get(w, "UNKNOWN") == "UNKNOWN": return 0.0
+    return -0.5 * sum(1 for u in MATES.get(w, ()) if role.get(u, "UNKNOWN") not in ("UNKNOWN", role[w]))
 def search(D, U, fixed, rng, starts=20, iters=4000):
     S = unary(U); words = sorted(w for w in U if w not in fixed); best = (-1e18, None)
-    TABS = {w: [TD[i] for i in TAB.get(w, ())] for w in U}
+    TABS = {w: [TD[i] for i in TAB.get(w, ())] for w in U}; MATES = scribe_groups(TAB, list(U))
     for st in range(starts):
         role = dict(fixed); role.update({w: rng.choice(ROLES) for w in words})
         T = 2.0
@@ -83,16 +99,16 @@ def search(D, U, fixed, rng, starts=20, iters=4000):
             w = rng.choice(words); old = role[w]; new = rng.choice(ROLES)
             if new == old: continue
             ts = TABS[w]
-            d0 = S[w][old] + sum(tab_pen(t, role) for t in ts); role[w] = new; d1 = S[w][new] + sum(tab_pen(t, role) for t in ts)
+            d0 = S[w][old] + sum(tab_pen(t, role) for t in ts) + 2 * scribe_pen(w, role, MATES); role[w] = new; d1 = S[w][new] + sum(tab_pen(t, role) for t in ts) + 2 * scribe_pen(w, role, MATES)
             if d1 < d0 and rng.random() > math.exp((d1 - d0) / max(T, 1e-3)): role[w] = old
             T *= 0.999
         for _ in range(3):   # coordinate ascent
             for w in words:
                 ts = TABS[w]; sc = {}
                 for r in ROLES:
-                    role[w] = r; sc[r] = S[w][r] + sum(tab_pen(t, role) for t in ts)
+                    role[w] = r; sc[r] = S[w][r] + sum(tab_pen(t, role) for t in ts) + 2 * scribe_pen(w, role, MATES)
                 role[w] = max(sc, key=sc.get)
-        tot = sum(S[w][role[w]] for w in U) + sum(tab_pen(t, role) for t in D) + deficit_bonus(D, role)
+        tot = sum(S[w][role[w]] for w in U) + sum(tab_pen(t, role) for t in D) + deficit_bonus(D, role) + sum(scribe_pen(w, role, MATES) for w in U)
         if tot > best[0]: best = (tot, dict(role))
     return best
 LEX = {e["word"]: e for e in json.load(open(ROOT + "/data/lexicon.json"))}
@@ -121,7 +137,7 @@ out = dict(null=bool(_os.environ.get("NULL")), score=best[0], recovered=k, of=le
            by_truth={r: [sum(1 for w in TRUTH if TRUTH[w] == r and best[1].get(w) == r), sum(1 for w in TRUTH if TRUTH[w] == r)] for r in set(TRUTH.values())},
            role_counts=dict(collections.Counter(best[1].values())), roles=best[1])
 tag = ("_null" + _os.environ.get("SEED", "")) if out["null"] else ""
-V3TAG = "_v3" if _os.environ.get("RULES") == "v3" else ""
+V3TAG = ("_v3" if _os.environ.get("RULES") == "v3" else "") + ("_scribe" if SCRIBE else "")
 json.dump(out, open(ROOT + f"/data/{'_scratch/' if out['null'] else ''}z27_joint{V3TAG}{tag}.json", "w"), indent=1, ensure_ascii=False)
 print({k: v for k, v in out.items() if k not in ("roles", "detail")})
 

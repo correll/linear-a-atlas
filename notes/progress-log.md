@@ -779,3 +779,5 @@
 - 10 Dec 2026 15:14Z: Z55 no Pre-Greek conduit signal (1 of 14 vs 1.5 shuffled). Z48b Anatolian rival (701 entries): same small excess over chance as Semitic (x1.11 vs x1.08); no language stands out.
 
 - 10 Dec 2026 15:21Z: Z56: recurring words bound to scribes (p 0.0003) but not to findspot rooms (p 0.79). Z57 queued. Also drafted the owner's Medium article 'Linear A needs more data, and physical AI can find it' as a Claude Doc (owner 10:18).
+
+- 10 Dec 2026 15:3xZ: Z57: adding a same-scribe rule to the joint fill recovers 6 of 14 strict knowns by leave-one-out (null mean 1.96, p 0.0099), one more than Z29. Seal crossings (Z58) and stacked scribe+seal (Z59) queued. Medium draft revised per owner 10:27: physical record and access as the limit, INSCRIBE (Bologna) cited, robots toned down.
