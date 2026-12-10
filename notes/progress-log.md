@@ -745,3 +745,5 @@
 - 10 Dec 2026 14:18Z: Z32 assumption fails (crib persons are commodity-bound too); Z33 passes: recurring words are bound to commodity families (3.0 vs 3.85, p 0.0002, sides merged). Z34 (readings deliverable), Z35 (scribe or commodity?) queued.
 
 - 10 Dec 2026 14:21Z: Z35: commodity binding holds within scribe (p 0.0013), scribes explain part. Z34: notes/readings-2026-12-10.md written (101 tablets as guessed sentences). Z36, Z37 queued.
+
+- 10 Dec 2026 14:25Z: Z36 all literature readings cross-referenced; against KU-RO's own break rate (11.8%), clashing: grain readings of DA-ME, QE-RA₂-U, KU-NI-SU; KA-PA 'total'; 4 heading readings (weak); fitting: KU-RO, PO-TO-KU-RO, KI-RO 'owed', A-DU 'bakers' / 'assessment', MU-RU 'issued'. Z38 (fraction values by brute force) queued.
