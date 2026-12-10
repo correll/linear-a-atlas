@@ -72,3 +72,6 @@ Without word length the Linear B anchor model does better, not worse (balanced a
 
 ### 06:03Z  P23 R7-R8
 Adding the candidate place name RI-KA-TA gives Linear A two place anchors; the model still cannot recover either when it is held out, so there is no place layer (R7 fails). Haghia Triada writes its names differently from both Linear B archives: a name followed straight by a number inside a list (two thirds of uses), where Knossos puts a name at the head of a one-person tablet and Pylos puts it before a commodity sign (R8). Haghia Triada is as far from either archive as the two are from each other, so Linear B cannot tell the Linear A model which way the position cues point.
+
+### 06:13Z  P23 R10-R12: lists that count people
+The idea was that words in lists counting men or women are personal names. On Linear B it is wrong: those lists name groups (the women of a place, the rowers of a town), and only 5% of their entries at Pylos are individuals. So this gives no new Linear A names. Of the words on the names-only roundels, only PA-SE-JA turns up on a tablet, counted as 20 men, which makes it more likely a group or place than a person. Next: R13 (does a word's count vary between uses?) and R14 (does it keep the same neighbours from list to list?), both of which need to work across the two Linear B archives before they go near Linear A.

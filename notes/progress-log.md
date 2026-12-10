@@ -611,3 +611,4 @@
 - 06:02Z P23 R4 passes (no length is better on Linear B); R6 3 anchors per class suffice for person/place; R5 Linear A has 1 place anchor -> chance. R7-R9 drafted.
 - 06:03Z P23 R7 fails (2 place anchors, LOO 0/2). R8: HT is a third tablet format (names before bare numbers), JS 0.71/0.69 vs KN-PY 0.67.
 - 06:04Z R9 moot; R10-R12 drafted (heading-commodity cue: VIR/MUL lists -> persons).
+- 06:13Z R10 fails (VIR/MUL lists name groups, not persons; PY 4.6% persons), R11 moot, R12 fails (only PA-SE-JA recurs, counted as 20 men). R13-R14 drafted.
