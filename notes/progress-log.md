@@ -899,3 +899,5 @@
 - 10 Dec 2026 21:2xZ: owner 16:22: religious artifacts and shapes. Z121: libation tables carry formula words 45% vs 14% on other inscribed objects (p 0.002), but shape and place are not separated (p 0.09). Z122 queued: which formula parts sit on which object types.
 
 - 10 Dec 2026 21:2xZ: Z122: object types do not differ in how much of the offering formula they carry (p 0.71). Z123 queued: ritual words on tablets with oil or wine.
+
+- 10 Dec 2026 21:2xZ: Z123: the offering-formula words never occur on the 437 administrative tablets; only I-DA (Mount Ida) appears twice at Zakros. Religious and accounting texts share no vocabulary.
