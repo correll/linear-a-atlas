@@ -93,3 +93,9 @@ The anchor-free rule (numbers change AND the same neighbours come back) does not
 
 ### 06:24Z  P23 R22
 What a word is written before hints at its type in both Linear B archives: shepherds stand before sheep signs (20% persons at Knossos, 59% at Pylos), while grain and oil entries are almost never persons. But only four commodity groups are common enough at both sites, so the agreement (rho 0.80) isn't significant (p 0.16). R24 tests the livestock rule directly across archives; it was set up after seeing these numbers, so it counts for less.
+
+### 06:30Z  P23 R24-R29: what carries between archives, and a doubt about the Linear A names
+- The rule that entries before animal signs are persons doesn't carry from one archive to the other (R24).
+- R26: a word that has a "sibling" (another word identical except its last sign) is less often a person in both archives (41% vs 75% at Knossos, 29% vs 54% at Pylos). With the changing-numbers clue and no length, this is the only combination tonight that beats the commonest type in both directions (R29), by 4 and 0.3 points, and I chose that combination after seeing R27.
+- R28: the 27 Linear A words taken as names (because they match Linear B names) have such siblings far more often than chance (16 vs 6.8 expected). That is the opposite of Linear B persons.
+- R15 already found these words recurring with changing numbers far more often than Linear B persons do. So two clues calibrated on Linear B say these words don't behave like Linear B names. Either the clues don't carry into Linear A, or many of those 27 words aren't names. R30 is the next test, and its own preregistered prediction leans only on part of this, because it can only show whether the Linear B matching picks names from stem families.

@@ -43,4 +43,26 @@ for _ in range(10000):
 out = dict(families_compared=fs, rho=None if obs is None else round(obs, 3), p=round((ge + 1) / (n + 1), 4) if n else None,
            per_site={s: {f: dict(entries=v[0], person_share=round(v[1] / v[0], 3)) for f, v in shares(E[s]).items()} for s in E})
 out["passes"] = bool(obs is not None and obs > 0.5 and out["p"] < 0.05)
+# R24 (drafted after the R22 shares): transfer of length + commodity family, naive Bayes, person vs not, on these entries
+import math
+EL = {s: [] for s in E}
+for d in aegean.load("damos"):
+    s = d.id[:2]
+    if s not in EL: continue
+    T = [x for x in d.tokens if x.kind.value != "separator"]
+    for i, x in enumerate(T[:-2]):
+        if x.kind.value == "word" and clean(x.text) and x.text in GOLD and T[i + 1].kind.value == "logogram" and T[i + 2].kind.value == "numeral":
+            EL[s].append((str(min(len(x.text.split("-")), 4)), fam(T[i + 1].text), GOLD[x.text] == "person"))
+def nb(tr, te, use_fam):
+    py = collections.Counter(p for _, _, p in tr); JL = collections.Counter((l, p) for l, _, p in tr); JF = collections.Counter((f, p) for _, f, p in tr)
+    VL = len({l for l, _, _ in tr + te}); VF = len({f for _, f, _ in tr + te}); ok = 0
+    for l, f, p in te:
+        sc = {k: math.log(py[k] + 1) + math.log((JL[(l, k)] + 1) / (py[k] + VL)) + (math.log((JF[(f, k)] + 1) / (py[k] + VF)) if use_fam else 0) for k in (True, False)}
+        ok += max(sc, key=sc.get) == p
+    return round(ok / len(te), 3)
+out["R24_transfer"] = {}
+for a, b in (("KN", "PY"), ("PY", "KN")):
+    com = collections.Counter(p for _, _, p in EL[b]).most_common(1)[0][1] / len(EL[b])
+    out["R24_transfer"][a + "->" + b] = dict(entries=len(EL[b]), commonest=round(com, 3), length_only=nb(EL[a], EL[b], False), length_plus_family=nb(EL[a], EL[b], True))
+out["R24_passes"] = all(r["length_plus_family"] > max(r["length_only"], r["commonest"]) for r in out["R24_transfer"].values())
 print(json.dumps(out, indent=1)); json.dump(out, open(ROOT + "/data/commodity_class_lb.json", "w"), indent=1)

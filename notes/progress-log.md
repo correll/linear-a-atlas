@@ -619,3 +619,5 @@
 - 06:23Z R20 fails (anchor-free rule picks terms at KN, nothing at PY); R21 moot.
 - 06:24Z R22-R23 drafted (commodity -> word type, transfer gate).
 - 06:24Z R22 fails on power (rho 0.80, p 0.16; livestock->persons both sites); R23 moot; R24 (post hoc) and R25 drafted.
+- 06:28Z R24 fails (livestock rule does not transfer); R25 moot; R26 drafted (final-sign siblings).
+- 06:30Z R24 fails; R26 half (siblings -> fewer persons, both sites); R27 half; R28 reversed (crib persons have MORE siblings, 16 vs 6.8); R29 passes narrowly post hoc; R30-R31 drafted.

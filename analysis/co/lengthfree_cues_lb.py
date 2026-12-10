@@ -9,7 +9,7 @@ shuffled WITHIN length strata (10,000 permutations per site and feature); and le
 on length alone vs length + feature. A cue passes at a site if p < 0.01 there; it is carried to Linear A (R5) only if it
 passes at BOTH sites with the same direction; added after the first run: R3b transfer, a naive Bayes fitted
 on one site and scored on the other (length alone vs length + cue). R13 qspread (numbers vary across uses) and R14
-partners (co-entries that recur on 2+ documents) added 06:11Z with the same two gates. Writes data/lengthfree_cues_lb.json."""
+partners (co-entries that recur on 2+ documents) added 06:11Z with the same two gates; R26 sibling (another word\nidentical except the last sign) added 06:29Z. Writes data/lengthfree_cues_lb.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, re, math, random, collections, sys
 sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co")
@@ -78,6 +78,9 @@ for s in ("KN", "PY"):
         r = sum(1 for v in c.values() if v >= 2) / len(c)
         return "none" if r == 0 else "some" if r < 0.5 else "most"
     feat["partners"] = [part(w) for w in W]
+    # R26 final-sign sibling: another attested word at this site identical except the last sign
+    stems = collections.Counter(tuple(v.split("-")[:-1]) for v in F[s])
+    feat["sibling"] = ["yes" if stems[tuple(w.split("-")[:-1])] > 1 else "no" for w in W]
     r = dict(word_types=len(W), classes=dict(collections.Counter(y)), loo_length_only=round(loo(y, [L]), 3), commonest=round(collections.Counter(y).most_common(1)[0][1] / len(y), 3), cues={})
     rng = random.Random(23)
     strata = collections.defaultdict(list)
@@ -96,7 +99,7 @@ for s in ("KN", "PY"):
     out["sites"][s] = r; out.setdefault("_data", {})[s] = (y, L, feat)
 def xfer(tr, te, cols):   # naive Bayes fitted on one site, scored on the other
     (y, L, f), (y2, L2, f2) = tr, te; K = sorted(set(y)); py = collections.Counter(y)
-    A = [L] + [f[c] for c in cols]; B = [L2] + [f2[c] for c in cols]
+    A = ([L] if "nolength" not in cols else []) + [f[c] for c in cols if c != "nolength"]; B = ([L2] if "nolength" not in cols else []) + [f2[c] for c in cols if c != "nolength"]
     J = [collections.Counter(zip(a, y)) for a in A]; V = [len(set(a) | set(b)) for a, b in zip(A, B)]
     ok = 0
     for i in range(len(y2)):
@@ -106,6 +109,8 @@ def xfer(tr, te, cols):   # naive Bayes fitted on one site, scored on the other
 DT = out.pop("_data"); out["transfer"] = {}
 for a, b in (("KN", "PY"), ("PY", "KN")):
     r = {"length_only": xfer(DT[a], DT[b], []), "commonest_on_target": out["sites"][b]["commonest"]}
-    for c in ("quant", "next", "head", "qspread", "partners"): r["length+" + c] = xfer(DT[a], DT[b], [c])
+    for c in ("quant", "next", "head", "qspread", "partners", "sibling"): r["length+" + c] = xfer(DT[a], DT[b], [c])
+    r["length+qspread+sibling"] = xfer(DT[a], DT[b], ["qspread", "sibling"])   # R27
+    r["qspread+sibling_no_length"] = xfer(DT[a], DT[b], ["nolength", "qspread", "sibling"])   # R29 (post hoc)
     out["transfer"][a + "->" + b] = r; print(a, "->", b, r)
 json.dump(out, open(_os.environ.get("OUTF", ROOT + "/data/lengthfree_cues_lb.json"), "w"), indent=1)

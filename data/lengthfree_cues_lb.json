@@ -128,6 +128,23 @@
        "place": 1
       }
      }
+    },
+    "sibling": {
+     "cmi_nats": 0.0693,
+     "p": 0.0001,
+     "loo_length_plus": 0.622,
+     "table": {
+      "no": {
+       "other": 35,
+       "place": 16,
+       "person": 156
+      },
+      "yes": {
+       "other": 62,
+       "place": 24,
+       "person": 59
+      }
+     }
     }
    }
   },
@@ -257,6 +274,23 @@
        "person": 7
       }
      }
+    },
+    "sibling": {
+     "cmi_nats": 0.0283,
+     "p": 0.0089,
+     "loo_length_plus": 0.582,
+     "table": {
+      "no": {
+       "place": 14,
+       "other": 62,
+       "person": 88
+      },
+      "yes": {
+       "other": 87,
+       "place": 12,
+       "person": 41
+      }
+     }
     }
    }
   }
@@ -269,7 +303,10 @@
    "length+next": 0.263,
    "length+head": 0.375,
    "length+qspread": 0.493,
-   "length+partners": 0.461
+   "length+partners": 0.461,
+   "length+sibling": 0.516,
+   "length+qspread+sibling": 0.579,
+   "qspread+sibling_no_length": 0.533
   },
   "PY->KN": {
    "length_only": 0.429,
@@ -278,7 +315,10 @@
    "length+next": 0.244,
    "length+head": 0.247,
    "length+qspread": 0.619,
-   "length+partners": 0.605
+   "length+partners": 0.605,
+   "length+sibling": 0.605,
+   "length+qspread+sibling": 0.582,
+   "qspread+sibling_no_length": 0.614
   }
  }
 }
