@@ -8,7 +8,7 @@ import json, re, random, itertools, collections, sys
 sys.path.insert(0, ROOT + "/analysis"); import aegean
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get('HANDONLY') else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W8
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 out = {}
 for site in ("KN", "PY"):
@@ -32,4 +32,4 @@ for site in ("KN", "PY"):
         s = rng.sample(R, len(P)); ge += sum(S[w] for w in s) / len(s) >= obs
     out[site] = dict(persons=len(P), others=len(R), persons_same_hand=round(obs, 3), others_same_hand=round(sum(S[w] for w in R) / len(R), 3), p=round((ge + 1) / 10001, 4))
     print(site, out[site])
-json.dump(out, open(ROOT + "/data/recurring_persons_lb.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/recurring_persons_lb" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1)

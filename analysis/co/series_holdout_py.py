@@ -9,7 +9,7 @@ import json, re, math, collections, sys
 sys.path.insert(0, ROOT + "/analysis"); import aegean
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get('HANDONLY') else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W8
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 def cls(w): g = GOLD.get(w); return None if g is None else g if g in ("person", "place") else "other"
 def stem(w): return tuple(w.split("-")[:-1])
@@ -51,4 +51,4 @@ for s in series:
 R = out["series"].values()
 out["mean_accuracy"] = round(sum(r["accuracy"] for r in R) / len(R), 3); out["mean_commonest"] = round(sum(r["commonest"][1] for r in R) / len(R), 3)
 out["passes"] = out["mean_accuracy"] > out["mean_commonest"]; print(out["mean_accuracy"], out["mean_commonest"], out["passes"])
-json.dump(out, open(ROOT + "/data/series_holdout_py.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/series_holdout_py" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1)

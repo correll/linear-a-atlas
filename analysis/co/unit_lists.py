@@ -9,7 +9,7 @@ sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co"
 import aegean
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get('HANDONLY') else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W8
 NPERM = int(_os.environ.get("NPERM", 10000))
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 def entries(T):
@@ -44,4 +44,4 @@ for s in ("KN", "PY"):
     print(s, out["S1"][s], flush=True)
 out["S1_passes"] = all(r["p"] < 0.01 and r["stratified_difference"] > 0 for r in out["S1"].values())
 print("S1 passes:", out["S1_passes"])
-json.dump(out, open(ROOT + "/data/unit_lists.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/unit_lists" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1)

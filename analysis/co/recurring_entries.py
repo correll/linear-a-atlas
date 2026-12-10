@@ -10,7 +10,7 @@ import aegean
 from corpus_corrections import load_lineara
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get('HANDONLY') else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W8
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 def scan(docs):
     V = collections.defaultdict(set); D = collections.defaultdict(set); LOG = collections.defaultdict(collections.Counter)
@@ -51,4 +51,4 @@ for s in ("KN", "PY"):
     c = collections.Counter(GOLD[w] for w in W)
     out["R36"][s] = dict(words=len(W), classes=dict(c), person_share=round(c["person"] / max(1, len(W)), 3), example_persons=[w for w in W if GOLD[w] == "person"][:10])
     print("R36", s, out["R36"][s])
-json.dump(out, open(ROOT + "/data/recurring_entries.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/recurring_entries" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1, ensure_ascii=False)

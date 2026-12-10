@@ -664,7 +664,20 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
   - Also on the series key and not yet rerun: co/unit_lists.py (S1), co/people_lists_lb.py (R10), co/commodity_class_lb.py (R22-R24), co/recurring_*.py, co/series_holdout_py.py, co/u10 / u14 / u17, co/s24.
   - Original: (pre-registered 09:53Z) Hand-key rerun of the five older calibrations (co/factors.py, co/combine_check.py, co/quantity.py, co/list_rules.py, co/solve.py): add HANDONLY switches, rerun, and compare each headline number with its recorded value. Any number that moves by more than its stated uncertainty gets a correction note in CLAUDE.md and is flagged for the owner before the site's findings are touched (the owner decides on findings.json).
 
-- [ ] W8 (pre-registered 09:59Z) Hand-key rerun of the remaining overnight scripts that use the series key (unit_lists S1, people_lists_lb R10, commodity_class_lb R22-R24, recurring_entries R34/R36, recurring_persons_lb R17, u10, u14, u17, s24, series_holdout_py R31): headline per script, wide vs hand, and a one-line verdict each (stands / weakens / reverses).
+- [x] W8 DONE (10:05Z; HANDONLY in ten scripts, outputs data/*_handkey.json beside the originals). Verdicts:
+  - S1 unit lists WEAKENS: Knossos +0.03 (p 0.31), Pylos +0.14 (p 0.044).
+  - R10 STANDS as a failure: entries on people documents are not persons.
+  - R22 STANDS as a failure: rho 0.63, p 0.17. Livestock -> persons still holds (Knossos 0.20, Pylos 0.55); R24 transfer still fails.
+  - R17, R34 and R36 STAND as recorded.
+  - U10 STANDS: persons in amount lists are never 1 (Pylos 0 of 33).
+  - U14 STANDS, stronger: Pylos amount-list persons recur with varying numbers 4 of 6 vs 33% of all persons, so the crib reading (U13-U14) survives.
+  - U17 is uninformative (4 and 6 persons).
+  - S24 STANDS as a failure (numbers referee): Knossos positive 12 of 20 (was 20 of 20); Pylos true-class difference -0.01.
+  - R31 is uninformative (one series with 11 words).
+  - Net: the crib conclusions (U10, U13, U14) survive the key change; nothing tonight that was a pass turns into a stronger pass.
+  - Original: (pre-registered 09:59Z) Hand-key rerun of the remaining overnight scripts that use the series key (unit_lists S1, people_lists_lb R10, commodity_class_lb R22-R24, recurring_entries R34/R36, recurring_persons_lb R17, u10, u14, u17, s24, series_holdout_py R31): headline per script, wide vs hand, and a one-line verdict each (stands / weakens / reverses).
+
+- [ ] W9 (pre-registered 10:05Z) For the owner's decision on the evidence store: build a scratch copy of the Linear A word-kind lexicon from data/factors_handkey.json (co/factors.py already wrote it) and list the Linear A words whose kind at 0.8+ changes between the wide-key and hand-key lexicons (person <-> place <-> other), with counts per change type. Report only; do not regenerate the site's evidence store or findings.
 
 ## The plan: vocabulary as constraint optimisation
 

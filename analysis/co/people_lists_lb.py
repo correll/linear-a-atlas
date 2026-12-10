@@ -10,7 +10,7 @@ sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co"
 import aegean
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get('HANDONLY') else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W8
 NPERM = int(_os.environ.get("NPERM", 10000))
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 def people(t): return t.kind.value == "logogram" and re.match(r"(VIR|MUL)", t.text) is not None
@@ -45,4 +45,4 @@ for s in ("KN", "PY"):
              person_share_on_people_docs=round(tp / max(1, tp + fp), 3), person_share_elsewhere=round(fn / max(1, len(allE) - tp - fp), 3),
              recall_of_persons=round(tp / max(1, tp + fn), 3))
     out["sites"][s] = r; print(s, r, flush=True)
-json.dump(out, open(ROOT + "/data/people_lists_lb.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/people_lists_lb" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1)

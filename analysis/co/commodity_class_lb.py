@@ -9,7 +9,7 @@ sys.path.insert(0, ROOT + "/analysis"); import aegean
 from scipy.stats import spearmanr
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get('HANDONLY') else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W8
 FAM = [("people", r"^(VIR|MUL)"), ("livestock", r"^(OVIS|CAP|SUS|BOS|EQU)"), ("grain", r"^(GRA|HORD|FAR)"), ("oil", r"^OLE"),
        ("wine", r"^VIN"), ("cloth", r"^(TELA|LANA|TUN)"), ("metal", r"^(AES|AUR)"), ("figs/olives", r"^(NI|OLIV)")]
 def fam(t):
@@ -65,4 +65,4 @@ for a, b in (("KN", "PY"), ("PY", "KN")):
     com = collections.Counter(p for _, _, p in EL[b]).most_common(1)[0][1] / len(EL[b])
     out["R24_transfer"][a + "->" + b] = dict(entries=len(EL[b]), commonest=round(com, 3), length_only=nb(EL[a], EL[b], False), length_plus_family=nb(EL[a], EL[b], True))
 out["R24_passes"] = all(r["length_plus_family"] > max(r["length_only"], r["commonest"]) for r in out["R24_transfer"].values())
-print(json.dumps(out, indent=1)); json.dump(out, open(ROOT + "/data/commodity_class_lb.json", "w"), indent=1)
+print(json.dumps(out, indent=1)); json.dump(out, open(ROOT + "/data/commodity_class_lb" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1)

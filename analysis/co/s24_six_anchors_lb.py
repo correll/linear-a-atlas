@@ -10,7 +10,7 @@ import json, re, math, random, collections, sys
 sys.path.insert(0, ROOT + "/analysis"); import aegean
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get('HANDONLY') else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W8
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 def kind(t): return "num" if t.kind.value == "numeral" else "logo" if t.kind.value == "logogram" else "word" if t.kind.value == "word" else "other"
 NPER = int(_os.environ.get("NPER", 6)); out = {"n_person_anchors": NPER}
@@ -51,4 +51,4 @@ for site in ("KN", "PY"):
     out[site] = dict(positive=sum(x > 0 for x in Dv), undefined=len(D) - len(Dv), draws=len(D), mean=round(sum(Dv) / len(Dv), 3) if Dv else None, min=round(min(Dv), 3) if Dv else None, max=round(max(Dv), 3) if Dv else None, true_class_difference=round(diff(true_np), 3))
     print(site, out[site], flush=True)
 out["passes"] = all(out[s]["positive"] >= 18 for s in ("KN", "PY")); print("passes", out["passes"])
-json.dump(out, open(ROOT + "/data/" + ("s24_six_anchors_lb" if NPER == 6 else "s24_anchors_%d_lb" % NPER) + ".json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/" + ("s24_six_anchors_lb" if NPER == 6 else "s24_anchors_%d_lb" % NPER) + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1)

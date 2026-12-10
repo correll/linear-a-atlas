@@ -7,7 +7,7 @@ import json, re, random, collections, sys
 sys.path.insert(0, ROOT + "/analysis"); import aegean
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get('HANDONLY') else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W8
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 out = {}
 for site in ("KN", "PY"):
@@ -33,4 +33,4 @@ for site in ("KN", "PY"):
     out[site] = dict(list_documents=len(DOCS), persons_as_entries=len(P), draw_size=k, draws_p_below_05=sum(p < 0.05 for p in ps), median_p=round(sorted(ps)[len(ps) // 2], 3),
                      all_persons_docs_2plus=allobs, all_persons_p=round(allp, 4))
     print(site, out[site], flush=True)
-json.dump(out, open(ROOT + "/data/u17_person_cluster_lb.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/u17_person_cluster_lb" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1)

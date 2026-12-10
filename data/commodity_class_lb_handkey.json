@@ -1,0 +1,76 @@
+{
+ "families_compared": [
+  "other",
+  "people",
+  "livestock",
+  "grain"
+ ],
+ "rho": 0.632,
+ "p": 0.1665,
+ "per_site": {
+  "KN": {
+   "oil": {
+    "entries": 7,
+    "person_share": 0.0
+   },
+   "other": {
+    "entries": 45,
+    "person_share": 0.0
+   },
+   "people": {
+    "entries": 21,
+    "person_share": 0.19
+   },
+   "livestock": {
+    "entries": 154,
+    "person_share": 0.201
+   },
+   "cloth": {
+    "entries": 28,
+    "person_share": 0.0
+   },
+   "grain": {
+    "entries": 6,
+    "person_share": 0.0
+   }
+  },
+  "PY": {
+   "people": {
+    "entries": 63,
+    "person_share": 0.032
+   },
+   "cloth": {
+    "entries": 2,
+    "person_share": 0.0
+   },
+   "livestock": {
+    "entries": 62,
+    "person_share": 0.548
+   },
+   "grain": {
+    "entries": 78,
+    "person_share": 0.013
+   },
+   "other": {
+    "entries": 81,
+    "person_share": 0.049
+   }
+  }
+ },
+ "passes": false,
+ "R24_transfer": {
+  "KN->PY": {
+   "entries": 286,
+   "commonest": 0.857,
+   "length_only": 0.857,
+   "length_plus_family": 0.857
+  },
+  "PY->KN": {
+   "entries": 261,
+   "commonest": 0.866,
+   "length_only": 0.866,
+   "length_plus_family": 0.881
+  }
+ },
+ "R24_passes": false
+}

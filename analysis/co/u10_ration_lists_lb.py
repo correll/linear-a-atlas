@@ -9,7 +9,7 @@ sys.path.insert(0, ROOT + "/analysis"); import aegean
 from scipy.stats import fisher_exact
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get('HANDONLY') else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W8
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 out = {}
 for site in ("KN", "PY"):
@@ -27,4 +27,4 @@ for site in ("KN", "PY"):
     out[site] = dict(documents=nd, person_one_vs_more=t["person"], other_one_vs_more=t["other"], p=round(float(p), 4),
                      person_share_one=round(t["person"][0] / max(1, sum(t["person"])), 3), other_share_one=round(t["other"][0] / max(1, sum(t["other"])), 3))
     print(site, out[site])
-json.dump(out, open(ROOT + "/data/u10_ration_lists_lb.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/u10_ration_lists_lb" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1)

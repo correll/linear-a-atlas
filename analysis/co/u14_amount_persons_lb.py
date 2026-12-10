@@ -7,7 +7,7 @@ import json, re, collections, sys
 sys.path.insert(0, ROOT + "/analysis"); import aegean
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get('HANDONLY') else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W8
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 out = {}
 for site in ("KN", "PY"):
@@ -27,4 +27,4 @@ for site in ("KN", "PY"):
     out[site] = dict(amount_list_persons=len(amt), recurring_varying=sum(map(rec, amt)), share=round(sum(map(rec, amt)) / max(1, len(amt)), 3),
                      all_persons=len(allp), all_share=round(sum(map(rec, allp)) / max(1, len(allp)), 3), examples=[w for w in amt if rec(w)][:10])
     print(site, out[site])
-out["linear_a_cribs"] = "7 of 27 (0.26)"; json.dump(out, open(ROOT + "/data/u14_amount_persons_lb.json", "w"), indent=1)
+out["linear_a_cribs"] = "7 of 27 (0.26)"; json.dump(out, open(ROOT + "/data/u14_amount_persons_lb" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1)
