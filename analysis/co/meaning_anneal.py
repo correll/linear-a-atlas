@@ -28,7 +28,7 @@ LAB = {w: cls(w, k) for w, k in KEY.items() if cls(w, k)}
 COARSE = {"person": "party", "title": "party", "place": "party", "total": "term", "owed": "term", "delivery": "term", "assessed": "term", "land": "term",
           "goods": "goods", "qualifier": "goods", "religious": "religious"}
 if _os.environ.get("CLASSES") == "coarse": LAB = {w: COARSE[c] for w, c in LAB.items()}   # M6 (d): coarse classes first
-DOCLOGO = bool(_os.environ.get("DOCLOGO")); STEMTIE = int(_os.environ.get("STEMTIE", 0))   # weight (edge copies) of variant ties   # M6 (c): commonest commodity sign of the whole document as the logogram feature
+DOCLOGO = bool(_os.environ.get("DOCLOGO")); STEMTIE = int(_os.environ.get("STEMTIE", 0)); SCORE = _os.environ.get("SCORE_EXCLUDE", "")   # classes left out of the score (e.g. party)   # weight (edge copies) of variant ties   # M6 (c): commonest commodity sign of the whole document as the logogram feature
 ok = lambda w: "-" in w and not re.search(r"[\[\]?⟦⟧•̣]", w)
 def fam(t): return re.split(r"[+:;]", t.upper())[0]
 def nb(v): return "none" if v is None else "1" if v <= 1 else "2-9" if v < 10 else "10-99" if v < 100 else "100+"
@@ -132,8 +132,10 @@ def gate():
             E += [e for e in V for _ in range(STEMTIE)]
         cc = anneal(hid, classes, U, P, E, vis, rng)
         maj = pr.most_common(1)[0][0]
-        for name, X in (("unary", a), ("local", b), ("annealed", cc)): R[name].append(np.mean([X[w] == LAB[w] for w in hid]))
-        R["majority"].append(np.mean([LAB[w] == maj for w in hid]))
+        SC = [w for w in hid if not SCORE or LAB[w] not in SCORE.split(",")]   # S1: score only the non-party words (Linear A's targets)
+        for name, X in (("unary", a), ("local", b), ("annealed", cc)): R[name].append(np.mean([X[w] == LAB[w] for w in SC]))
+        R["majority"].append(np.mean([LAB[w] == maj for w in SC]))
+        R["majority_among_scored"].append(max(collections.Counter(LAB[w] for w in SC).values()) / max(1, len(SC)))
         print(s, {k: round(v[-1], 3) for k, v in R.items()}, flush=True)
         if LOG: open(LOG, "a").write(json.dumps({k: float(v[-1]) for k, v in R.items()}) + "\n")
     out = dict(eligible=len(elig), classes=classes, hide=HIDE, splits=len(R['unary']), **{k: dict(mean=round(float(np.mean(v)), 3), sd=round(float(np.std(v)), 3)) for k, v in R.items()},

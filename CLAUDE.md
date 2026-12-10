@@ -283,7 +283,7 @@ slots) - not to the hapax names. Plan P10 below.
       constraints drive it; check against published proposals (data/proposals_verdicts.json) only after the run.
 
 ## Plan P11: next hypotheses (standing rule; drafted 9 Dec night, awaiting the owner's pick for P10)
-- [ ] S1 Linked annealing (P10 continued): add names as linking variables so terms on different tablets are tied through
+- [x] S1 (9 Dec night, owner said go; FAILS at Linear A-like sparsity: Linear B with 90% of meanings hidden, names left in as linking variables, scored only on non-party words (Linear A's targets), coarse classes + document commodity sign, 2 splits: unary 38%, local 38%, annealed 12-45% (unstable), while 'goods' for every non-party word scores 73-75%. Linking through names does not rescue the joint search when almost nothing is known.) Linked annealing (P10 continued): add names as linking variables so terms on different tablets are tied through
       shared persons; Linear B gate as M4 (must beat local neighbours). Owner to confirm.
 - [ ] S2 Term profiles by commodity: each accounting term's commodity mix over the whole tablet (the feature that helped in
       M6) against Linear B term groups with the same features; leave-one-out on Linear B terms first.
@@ -295,6 +295,24 @@ slots) - not to the hapax names. Plan P10 below.
       as aligned pairs, giving word-to-word correspondences between sites; known answer Knossos vs Pylos parallel series.
 - [ ] S6 Ethnic -ja women: sa-ma-ti-ja is a woman (MUL) - do Linear B Knossos women's names more often carry place
       ethnics than men's, and do Linear A lists with women (if any) show -JA endings at the same rate (prior 'a-feminine')?
+
+## Plan P12: story-based world building (owner, 9 Dec 2026, 20:15 local)
+Owner's idea: use his novel "A Hair's Breadth" (set at Knossos at the end of the Linear A period; manuscript uploaded
+9 Dec, kept outside the repository; no text from it goes into the repo or the paper) for world building: what else,
+besides stores, would an administration like the one in the story write down (participants of bull-leaping, offerings,
+saffron collection, seal-cutters' work ...)? Each such occasion becomes a candidate document genre with a predicted
+signature in the record; the Linear A artifacts are placed in the genres; then meanings are annealed with document genre
+as a shared variable (documents tie all their words together, which supplies the links the word-only graph lacked).
+Guard rails: the story is a hypothesis generator, never evidence. Every genre needs a signature measurable in the record
+(object type, findspot, commodity signs, numbers, list shape) and the genre assignment is gated on Linear B, where the
+series give the true genres (D sheep, A personnel, F rations/oil, G spices, L textiles, S chariots and armour, T and K
+vessels and furniture, U/V varia). Findings come only from what passes the gate.
+- [ ] W1 Read the manuscript for record-keeping occasions: offices, roles, goods, events, places, rituals, seals.
+- [ ] W2 Genre inventory: each occasion -> what would be written (heading, entries, numbers, commodity signs, object, findspot).
+- [ ] W3 Linear B gate: assign Linear B documents to genres from the same signature features with series labels hidden;
+      accuracy vs commonest genre and shuffled.
+- [ ] W4 Place the Linear A artifacts in the genres (with probabilities); list artifacts that fit no genre.
+- [ ] W5 Joint annealing of document genres and word meanings (bipartite: documents - words), gated on Linear B as in M4.
 
 ## The plan: vocabulary as constraint optimisation
 
