@@ -536,4 +536,4 @@
 
 - 04:45Z P15 G12 gate: inside one Linear B archive, ~39 anchors shaped like Linear A's give balanced class accuracy 0.53 (Pylos) / 0.74 (Knossos) vs 0.25 chance; the genre factor adds 12-17 points; EM adds nothing. New G14 (Linear A anchor run), G15 (leave-one-anchor-out on Linear A).
 
-- 05:05Z P15 G14/G15: the word-class layer learned inside Linear A from its own anchors (27 persons, 1 place, 3 transaction) splits names from non-names in a way the model never saw: predicted non-names on 2+ documents are at 2+ sites 47.5% vs 14.0% for predicted names (p 0.0004 within document-count strata). Leave-one-anchor-out persons 26/27, transaction 2/3. New G16-G18.
+- 05:05Z P15 G14/G15: the word-class layer learned inside Linear A from its own anchors (27 persons, 1 place, 3 transaction) splits names from non-names in a way the model never saw: predicted non-names on 2+ documents are at 2+ sites 47.5% vs 14.0% for predicted names (p 0.0005 within document-count strata). Leave-one-anchor-out persons 26/27, transaction 2/3. New G16-G18.
