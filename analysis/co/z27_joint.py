@@ -79,6 +79,15 @@ def unary(U):
             s["PLACE"] += 0.25 if h else 0
             for r in ("GROUP", "TRANSACTION", "OCCASION"): s[r] += 0.25
         S[w] = s
+    if _os.environ.get("ENDP"):   # Z103 (pre-registered 19:4xZ): final-sign prior for HEADING, estimated leaving the word out
+        _hc = collections.defaultdict(lambda: [0, 0]); _own = {}
+        for w, L in U.items():
+            h = sum(1 for u in L if u["slot"] == "head"); e = len(L) - h; _own[w] = (h, e)
+            _hc[w.split("-")[-1]][0] += h; _hc[w.split("-")[-1]][1] += e
+        for w in S:
+            h0, e0 = _hc[w.split("-")[-1]]; h, e = _own[w]; h0 -= h; e0 -= e
+            lo = math.log((h0 + 1) / (e0 + 1)) - math.log((sum(v[0] for v in _hc.values()) + 1) / (sum(v[1] for v in _hc.values()) + 1))
+            S[w]["HEADING"] += max(-2.0, min(2.0, lo))
     if _os.environ.get("LORE"):   # Z80 (pre-registered 16:0xZ): lore candidate pairs (notes/lore-fabric.md) as a soft prior
         for w, rs in LORE_PRIOR.items():
             if w in S:
@@ -165,7 +174,7 @@ out = dict(null=bool(_os.environ.get("NULL")), score=best[0], recovered=k, of=le
            by_truth={r: [sum(1 for w in TRUTH if TRUTH[w] == r and best[1].get(w) == r), sum(1 for w in TRUTH if TRUTH[w] == r)] for r in set(TRUTH.values())},
            role_counts=dict(collections.Counter(best[1].values())), roles=best[1])
 tag = ("_null" + _os.environ.get("SEED", "")) if out["null"] else ""
-V3TAG = ("_v3" if _os.environ.get("RULES") == "v3" else "") + ("_scribe" if SCRIBE else "") + ("_audit" if _os.environ.get("AUDIT") else "") + ("_lore" if _os.environ.get("LORE") else "") + (("_drop" + (("f" + _os.environ["DROPFRAC"] + "_") if _os.environ.get("DROPFRAC") else "") + _os.environ["DROPRAND"]) if _os.environ.get("DROPRAND") else "")
+V3TAG = ("_v3" if _os.environ.get("RULES") == "v3" else "") + ("_scribe" if SCRIBE else "") + ("_audit" if _os.environ.get("AUDIT") else "") + ("_lore" if _os.environ.get("LORE") else "") + ("_endp" if _os.environ.get("ENDP") else "") + (("_drop" + (("f" + _os.environ["DROPFRAC"] + "_") if _os.environ.get("DROPFRAC") else "") + _os.environ["DROPRAND"]) if _os.environ.get("DROPRAND") else "")
 json.dump(out, open(ROOT + f"/data/{'_scratch/' if out['null'] else ''}z27_joint{V3TAG}{tag}.json", "w"), indent=1, ensure_ascii=False)
 print({k: v for k, v in out.items() if k not in ("roles", "detail")})
 

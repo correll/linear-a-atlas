@@ -847,3 +847,5 @@
 - 10 Dec 2026 19:4xZ: Z101: across 20 endings none passes BH; -JA and -SI lean to headings, -I never heads a list (0 of 14), all at q 0.095. Z102 queued: endings as one system.
 
 - 10 Dec 2026 19:4xZ: Z102 PASS: taken together, word endings predict whether a word heads a list or is an entry (p 0.008; 0.005 without knowns). Grammar from layout alone. Z103 queued: endings as a crossing in the fill.
+
+- 10 Dec 2026 19:4xZ: Z103: the ending prior lowers the fill's recovery of knowns (4.05 vs 4.85, 20 seeds), as the lore prior did (Z80). Z104 queued: is that a scorer calibration problem?
