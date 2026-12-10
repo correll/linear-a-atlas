@@ -755,3 +755,5 @@
 - 10 Dec 2026 14:36Z: owner 09:34: more crossings; use Kaphtor's Semitic dictionaries (not its conclusions). Fetched to ~/Downloads/linear-a-lexicons/kaphtor/ (licences recorded, author glosses and Linear A readings left out). Z43-Z44 pre-registered.
 
 - 10 Dec 2026 14:37Z: Z42 stem families: variants share their stem's commodity (13/16, p 0.04) and type (10/21, p 0.06); usable as flagged extra crossings.
+
+- 10 Dec 2026 14:40Z: owner 09:38: Navarre-AI/linear-a ingested (outside the repo; loader co/navarre.py; alignment data/navarre_alignment.json). Z46-Z47 queued.
