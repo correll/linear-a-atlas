@@ -577,3 +577,5 @@
 - 09:25Z P16 H1 fails its gate: room spread does not separate persons from terms in Linear B (Pylos p 0.52; Knossos reversed) - series are stored by room, so terms cluster too.
 
 - 09:35Z P16 H2 fails its gate (genre-concentrated frequent words in Linear B include more persons, 21% vs 11%); H3 not run.
+
+- 09:50Z P17 K1: the scribe is a strong genre prior on Linear B (Pylos +11.5, Knossos +20.0 points, intervals above zero), stronger than findspot. K2: at Haghia Triada scribe predicts genre beyond findspot at p 0.069 (Scribe 9 people lists, Scribe 2 aromatics, Scribe 8 oil/rations).

@@ -44,4 +44,4 @@ Robustness of the 13 non-names to anchor changes, their context, and a genre-swa
 ## After 04:00 local (09:00Z onwards)
 - Names cluster by findspot in Linear B (I7: Pylos p 0.023, Knossos p 0.0001); Haghia Triada tablets point the same way (n.s.).
 - Failed or not supported: acrophony (I11, low power), local pictograms (I12), equal shares (T5), room spread as a name/term cue (P16 H1), genre-concentrated frequent words as terms (P16 H2). I10 (vessel shapes) infeasible without a shape typology.
-
+- The scribe as a genre prior (P17 K1): on Linear B it beats findspot (Pylos +11.5, Knossos +20 points). At Haghia Triada hands lean to genres (Scribe 9 people lists, Scribe 2 aromatics, Scribe 8 oil/rations), p 0.069 beyond findspot.
