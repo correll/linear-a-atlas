@@ -185,3 +185,9 @@ On Linear B, using words whose numbers change as the non-person examples works w
 
 ### 07:53Z  P25 U7: the list format explains the Linear A failure
 Restricted to Linear B tablets laid out like Haghia Triada lists (a word followed straight by a number), the same model collapses just as it does in Linear A. A held-out name ranks above the middle 27% / 16% of the time (Linear A: 14–26%). At Pylos, names even rank below the recurring-number words. The samples are small (13 and 11 persons), but the pattern is clear: in this format, a word's position can't tell a person from any other entry, even in a script we can read. So the Linear A word-type failure needs no doubt about the crib names to explain it. The one candidate left is the count itself (U8: are persons more often counted as 1?).
+
+### 07:54Z  P25 U8-U9: counting
+- **U8:** in Linear B lists laid out like Haghia Triada's, every person is counted as exactly 1 (26 of 26 at the two sites). Other entries rarely are.
+- **U9:** in Linear A lists of that layout, the totals are never 1 (0 of 24), as expected. But the crib names get 1 no more often than other entries (34% vs 33%).
+
+So either many crib names aren't persons, or these Linear A lists give amounts to people (rations) rather than counting heads. U10 checks how Linear B ration lists to named persons look.
