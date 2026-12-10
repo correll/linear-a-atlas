@@ -4595,5 +4595,44 @@
    "data/sigla_hands.json",
    "analysis/net/sigla_hands.py"
   ]
+ },
+ {
+  "id": "namecribs",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Linear A names reappear at Knossos under Greek spelling rules (masculine -o, feminine -a, ethnic -jo); the shared words are names, and only at Knossos",
+  "claim": "Plan P8 Q1, names as cribs (analysis/net/name_cribs.py; Linear A words of 3+ signs, 444 types, Linear B sound values; 1,990 shuffles of the Linear A sign values). At Knossos every adaptation rule finds more Linear A words than chance: exact 7 (0.48 expected, p 0.0005), last vowel to -o 14 (1.6, p 0.0005; the known pattern, finding greekadaptation), last vowel to another vowel 4 (0.9, p 0.016), with a Greek suffix -jo/-ja 2 (0.17, p 0.015), initial A- dropped 1 (0.0, p 0.005). 27 of the 28 matches are words the evidence store classes as names or places (against 67% of the 444 words; binomial p 0.00002): what Linear A shares with Knossos is names. New beyond the -o rule: the same Minoan name can take a Greek feminine -a beside the masculine -o (KA-TA-RE: ka-ta-ro and ka-ta-ra; also KU-NI-TE / ku-ni-ta, QA-TI-JU / qa-ti-ja, KU-RU-KU / ku-ru-ka); a Greek ethnic suffix is added to a Minoan place (SU-KI-RI-TA / su-ki-ri-ta-jo 'of Sybrita'; SA-MA-TI / sa-ma-ti-ja, which marks SA-MA-TI as a likely place); and A-PA-RA-NE stands beside pa-ra-ne (also PA-RA-NE in both scripts), a further case of the removable prefix A-. At Pylos only exact matches exceed chance (4 against 0.46), and they are Greek look-alikes, not names (DA-MA-TE, MA-TE-RE, I-JA-TE, A-RO-TE). Calibration: two archives of one language and administration share far more: 12.4% of Knossos words (a sample of Linear A's size) occur exactly at Pylos (10.4-14.0%), against 1.6% of Linear A words at Knossos (about 6% under all rules). The Linear A and Knossos name pools overlap, but as two populations or periods, not one.",
+  "caveat": "Pairs are look-alikes in sign values; meanings are not involved. Most -o pairs were published (Lejeune; Steele and Meissner 2017; Younger's lexicon); the -a and -jo adaptations and the names-only and Knossos-only tests are what is new here, as far as the library read shows.",
+  "numbers": [
+   {
+    "label": "Linear A words found at Knossos under the five rules",
+    "observed": "28 matches (exact 7, -o 14, other vowel 4, -jo/-ja 2, A- dropped 1)",
+    "control": "about 3.2 expected with shuffled sign values",
+    "kind": "permutation (1,990)"
+   },
+   {
+    "label": "Matches that are names or places",
+    "observed": "27 of 28",
+    "control": "67% of Linear A words of 3+ signs (p 0.00002)",
+    "kind": "binomial"
+   },
+   {
+    "label": "Pylos",
+    "observed": "4 exact matches, all Greek look-alikes; no adaptation rule above chance",
+    "control": "0.46 expected",
+    "kind": "permutation (1,990)"
+   },
+   {
+    "label": "Shared vocabulary, calibration",
+    "observed": "Linear A at Knossos 1.6% exact",
+    "control": "Knossos at Pylos 12.4% (10.4-14.0%)",
+    "kind": "resampling (200)"
+   }
+  ],
+  "sources": [
+   "analysis/net/name_cribs.py",
+   "data/name_cribs.json"
+  ]
  }
 ]
