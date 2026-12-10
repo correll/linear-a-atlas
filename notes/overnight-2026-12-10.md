@@ -242,3 +242,6 @@ So "almost right" totals look like ordinary scribal practice, but the counts are
 - **U28:** Zakros shows the same mixed picture as Haghia Triada, on 6 entries.
 
 The word-type questions can't be settled with the present tablets. P26 turns to power: how many more tablets of this kind would decide them.
+
+### 08:53Z  P26 V1: why the counting check can't decide
+I simulated the counting check with Linear B's rates for head-count lists and amount lists. "The crib names are persons" and "they're half persons, half terms" make the same prediction when about 3 in 10 lists are head counts. That is exactly where Linear A sits (crib names counted 1 in 34%, others 33%). So no number of new tablets would settle it with this check alone; what's missing is knowing which tablets are head counts. V3 tries the best proxy available: tablets with fractions are certainly amount lists.

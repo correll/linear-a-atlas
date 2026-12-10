@@ -661,3 +661,4 @@
 - 08:42Z U26: ZA ~ HT (0.20); KH, PH midway HT/KN-B; none like PY. U27 drafted.
 - 08:46Z U27 untestable (KH+PH: 4 cribs, no varying words). U28 drafted (Zakros count/fraction).
 - 08:46Z U28 same mixed picture at Zakros (6 crib entries). P26 drafted (power: V1, V2).
+- 08:53Z V1: A and B coincide at q~0.29, where LA sits -> count check cannot decide without list type. V3 drafted.
