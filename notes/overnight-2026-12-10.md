@@ -255,3 +255,10 @@ If Linear A words behaved like Linear B words, the one referee that works at bot
 If Linear A names sit in lists of amounts, as Pylos persons do in such lists, they change numbers more often than other words. Then the one referee that works at both Linear B sites points the wrong way and has no power (0.00–0.02). So U4's null says nothing about the Linear A model.
 
 Conclusion for the word-type line: with today's tablets, no available referee can judge a split of Linear A words into persons and non-persons. That is a real finding for the paper's limits section, with numbers: V1, V2 and V4.
+
+### 09:17Z  Draft paragraph for the paper's limits section (word types in Linear A)
+Can Linear A words be sorted into personal names and other words? On Linear B, a model using where words stand on the tablet does this well inside one archive (AUC 0.86–0.91 from persons alone). But its clues come from tablet layout and don't carry between archives. Haghia Triada and Zakros use a list layout in which, even in Linear B, position can't tell persons from other entries.
+
+The one clue that works at both Linear B sites, a number that changes from one use to the next, also loses all its power if Linear A names stand in lists of amounts (V4). The fractions after them suggest they do (U13).
+
+With today's tablets, no available check can therefore judge such a split (V1, V2, V4). Deciding it needs tablets whose list type (head count or amounts) is known independently: for example, more lists that end in a balancing KU-RO, or new finds with commodity signs between names and numbers.

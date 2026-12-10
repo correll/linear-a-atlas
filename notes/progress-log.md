@@ -667,3 +667,4 @@
 - 09:04Z V4: with amount-list person rate the referee flips, power 0 -> U4 null explained; word-type question closed for present data. V5 drafted.
 - 09:11Z V5: no difference, uninformative (null mean 0.73). V6 drafted (object type of cross-site words).
 - 09:11Z V6: 11/15 cross-site words split cleanly by object type; V7 drafted. Overnight banner updated.
+- 09:17Z V7 withdrawn (circular); V8 descriptive contexts; limits paragraph drafted in overnight notes; V9 drafted.
