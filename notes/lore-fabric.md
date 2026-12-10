@@ -130,3 +130,5 @@ Sun, moon and star symbols, depicted genders and animals become priors for a cro
 | Z135 / Z135b | Deposit binding: same findspot, more shared words? | fail: Haghia Triada +0.002 (p 0.094); Khania + Zakros (Younger's deposits) p 0.26, 29 documents |
 
 | Z138 | Stems shared across registers after stripping A-/I-/JA- | fail: 2 vs 4.6 by chance (p 0.97) |
+
+| Z140 | Pictographic residue: does the 'cow' sign KI lean to livestock tablets? | fail, low power (4 of 36 vs 31 of 325; p 0.47); axe untestable |

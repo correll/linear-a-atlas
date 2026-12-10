@@ -949,3 +949,5 @@
 - 10 Dec 2026 23:43Z: Z137: the scribe predicts a tablet's goods family better than its words do, in Linear B (0.87 with both vs 0.67 words only) and in Linear A (0.48 vs 0.34, p 0.006, 82 tablets). In Linear A the words alone point to the wrong goods more often than the bare prior does. The scribe, not the vocabulary, carries the goods in Linear A.
 
 - 10 Dec 2026 23:44Z: Z138: stems shared between inscribed objects and tablets after stripping A-, I-, JA-: 2, fewer than chance (4.6; p 0.97). The registers stay separate even at the stem level.
+
+- 10 Dec 2026 23:46Z: Z140 (owner's reading of A-KI-RO as axe, cow, cross): the 'cow' sign KI is not more frequent inside words on livestock tablets (4 of 36 tokens vs 31 of 325; p 0.47); the axe test has no metal tablets. Low power: only 36 word tokens on livestock tablets.
