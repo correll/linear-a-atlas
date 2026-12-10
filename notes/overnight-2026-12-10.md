@@ -410,3 +410,7 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 ### 14:30Z  Fraction values by brute force (owner: 'do it now')
 - Every combination of values for the six commonest fraction signs (3 million sets) was scored by how many KU-RO sections add up. Only 21 sections can be checked, and only one, HT104, depends on a fraction at all: two halves make one, which fixes 'half'. Our transcription's values tie with 10% of all combinations, and no combination does better.
 - No choice of fraction values rescues the near misses (HT9a, HT13), so those miss for another reason (damage, a section boundary, or a slip). The totals are too few to test the literature's fraction values.
+
+### 14:32Z  Words used once are often forms of recurring words
+- Few once-only words are two recurring words written together (3 of 231, two of them from the offering formula).
+- But 63 of 538 are a recurring word with one sign added, more than twice what random strings give (p 0.001), mostly a final -JA or an initial SI-, KA- or A-. That brings many 'ignored' words back into play as variants of recurring words, i.e. more crossings for the crossword (Z42 tests whether variants share their stem's commodity and tablet type).

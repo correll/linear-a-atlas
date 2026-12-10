@@ -749,3 +749,5 @@
 - 10 Dec 2026 14:25Z: Z36 all literature readings cross-referenced; against KU-RO's own break rate (11.8%), clashing: grain readings of DA-ME, QE-RA₂-U, KU-NI-SU; KA-PA 'total'; 4 heading readings (weak); fitting: KU-RO, PO-TO-KU-RO, KI-RO 'owed', A-DU 'bakers' / 'assessment', MU-RU 'issued'. Z38 (fraction values by brute force) queued.
 
 - 10 Dec 2026 14:30Z: Z38 fraction values by exhaustive search (3M sets in 2 s): fails on power; only 1/2 pinned (HT104); no value set rescues any other KU-RO section. Z39 (unmapped fraction glyphs) queued.
+
+- 10 Dec 2026 14:32Z: Z39 nothing to test; Z40 hapaxes rarely split into recurring words (3 of 231); Z41 63 of 538 hapaxes are a recurring word + one sign (p 0.001; -JA, SI-, KA-, A-). Z42 (stem families as crossings) queued.
