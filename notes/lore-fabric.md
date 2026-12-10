@@ -93,3 +93,7 @@ notes/lore/HT24-wool.md. The clearest meeting of tablet, find context and lore: 
 
 ## Sign names (21:2xZ)
 data/sign_names_sources.json. Lore links through GRA, VIN, OLE, OLIV, NI and livestock rest on edition-supported names. Links through CYP (A303) rest on our corpus's label only: the cumin, sesame, saffron and KU-PA links via CYP are unsupported. TELA is the syllable WA in most uses, so cloth may be undercounted, not absent.
+
+## Religious objects (owner 16:22 local)
+| Z121 | Object shape vs formula words | (a) libation tables carry formula words 45% vs 14% (p 0.002); (b) not separated from place (p 0.09); A-TA-I-*301-WA-JA on 9 tables of 11 shaped objects |
+| Z122 | Which parts of the formula each object type carries | pre-registered |

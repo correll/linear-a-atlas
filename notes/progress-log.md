@@ -895,3 +895,5 @@
 - 10 Dec 2026 21:1xZ: KU-PA lead downgraded: the corpus's 'CYP' on those documents is A303, unidentified in Navarre's sign table and in Younger; the ku-pa-ro link has no support. What remains: KU-PA family beside A303 (layout).
 
 - 10 Dec 2026 21:2xZ: sign-name check: GRA, VIN, OLE, OLIV, NI, livestock supported by the editions; CYP (A303) and *301/*304/*305/*308/*188 unnamed. Lore fits through CYP (KU-PA, cumin, sesame, saffron) are fits to an unnamed sign. Cloth (TELA = WA) may be undercounted.
+
+- 10 Dec 2026 21:2xZ: owner 16:22: religious artifacts and shapes. Z121: libation tables carry formula words 45% vs 14% on other inscribed objects (p 0.002), but shape and place are not separated (p 0.09). Z122 queued: which formula parts sit on which object types.
