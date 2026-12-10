@@ -681,3 +681,4 @@
 - 09:53Z W6: findings.json clean of overnight numbers; 5 older scripts use SERIES_GOLD (factors, combine_check, quantity, list_rules, solve); W7 drafted.
 - 09:59Z W7: older calibrations on hand key - G5 holds; quantity 'one->person' 0.51->0.29; lexicon persons@0.8 381->310; list_rules bins reshape. Flagged for owner; findings untouched. W8 drafted.
 - 10:05Z W8: ten overnight scripts rerun on hand key; crib conclusions (U10, U13, U14) survive; S1 weakens; others unchanged or uninformative. W9 drafted (lexicon changes for owner).
+- 10:05Z W9: 108 of 916 lexicon words change kind@0.8 (77 lose person, 29 gain place); W10 drafted.
