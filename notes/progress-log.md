@@ -879,3 +879,5 @@
 - 10 Dec 2026 20:5xZ: Mac offline 20:44-20:55Z (no loss). Z117 skipped: the Met Open Access API and Wikidata are unreachable from the shell and WebFetch. Y4 closed (depends on Linear B usage).
 
 - 10 Dec 2026 20:5xZ: Z117 via the browser (owner 15:58): 91 of 809 Met records before the API served bot-protection pages (stopped); 71 Minoan objects, mostly cups, bronze tools and gold jewellery. Museum holdings do not reach the tablets' staples; stream 3 needs excavation production evidence.
+
+- 10 Dec 2026 21:0xZ: Z118: stem + 1 variants share a scribe with their stem no more or less than chance (3 of 17, p 0.40); variants often come from other scribes and sites.
