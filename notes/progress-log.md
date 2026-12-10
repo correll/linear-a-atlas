@@ -859,3 +859,5 @@
 - 10 Dec 2026 20:0xZ: Z107: endings also track Schoep tablet type (p 0.0085) but less strongly than slot (ratio 1.37 vs 1.88). Z108 queued: slot within each tablet type.
 
 - 10 Dec 2026 20:0xZ: Z108: within each tablet type, endings do not predict slot (p 0.80). The Z102 ending-slot link is mostly document-type composition, not grammar. Summary headline corrected.
+
+- 10 Dec 2026 20:0xZ: Z109: word-commodity binding weakens to a trend within tablet type (p 0.074). Z110: word-scribe binding holds within tablet type (p 0.0002). Scribes are the most robust crossing.

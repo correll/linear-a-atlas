@@ -79,3 +79,25 @@ if _os.environ.get("Z35"):
                within_scribe_null=round(float(np.mean(nw)), 3), p_within=round((1 + sum(x <= obs3 for x in nw)) / 10001, 4),
                across_null=round(float(np.mean(na)), 3), p_across=round((1 + sum(x <= obs3 for x in na)) / 10001, 4))
     json.dump(z35, open(ROOT + "/data/z35_scribe_commodity.json", "w"), indent=1); print("Z35", z35)
+
+# Z109 (pre-registered 20:0xZ): Z33 with families shuffled only among tablets of the same Schoep type.
+if _os.environ.get("Z109"):
+    _A = json.load(open(ROOT + "/data/annotations.json")); TYP = {}
+    for d_, x in _A.items():
+        m = re.search(r"Schoep 2002 type ([IV]+[ab]?)", json.dumps(x, ensure_ascii=False))
+        if m: TYP[re.sub(r"(?<=\d)[ab]$", "", d_) if MERGE else d_] = m.group(1)
+    ids3 = [i for i in ids if i in TYP]; F0 = {i: T[i][1] for i in ids3}
+    WS3 = [w for w in rec if sum(w in T[i][0] for i in ids3) >= 2]
+    inc3 = {w: [i for i in ids3 if w in T[i][0]] for w in WS3}
+    def mf3(F): return np.mean([len(set().union(*[F[i] for i in inc3[w]])) for w in WS3])
+    groups = collections.defaultdict(list)
+    for i in ids3: groups[TYP[i]].append(i)
+    obs4 = mf3(F0); nw = []
+    for _ in range(10000):
+        F = {}
+        for g, L in groups.items():
+            v = [F0[i] for i in L]; rng.shuffle(v); F.update(zip(L, v))
+        nw.append(mf3(F))
+    z109 = dict(tablets=len(ids3), types=len(groups), words=len(WS3), mean_families=round(float(obs4), 3),
+                within_type_null=round(float(np.mean(nw)), 3), p_within=round((1 + sum(x <= obs4 for x in nw)) / 10001, 4))
+    json.dump(z109, open(ROOT + "/data/z109_type_commodity.json", "w"), indent=1); print("Z109", z109)

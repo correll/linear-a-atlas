@@ -15,9 +15,14 @@ for d in aegean.load("lineara"):
     T[k] = (w0 | W, m)
 nd = collections.Counter(w for W, _ in T.values() for w in W); rec = {w for w, n in nd.items() if n >= 2}
 rng = random.Random(56); out = {}
-for layer in ("room", "scribe"):
-    ids = [k for k, (W, m) in T.items() if m[layer] and "?" not in m[layer]]
-    lab = {k: T[k][1][layer] for k in ids}; site = {k: T[k][1]["site"] for k in ids}
+_TYP = {}
+if _os.environ.get("Z110"):   # Z110 (pre-registered 20:0xZ): scribe labels shuffled only within Schoep tablet type
+    for d_, x in json.load(open(ROOT + "/data/annotations.json")).items():
+        m_ = re.search(r"Schoep 2002 type ([IV]+[ab]?)", json.dumps(x, ensure_ascii=False))
+        if m_: _TYP[re.sub(r"(?<=\d)[ab]$", "", d_)] = m_.group(1)
+for layer in (("scribe",) if _os.environ.get("Z110") else ("room", "scribe")):
+    ids = [k for k, (W, m) in T.items() if m[layer] and "?" not in m[layer] and (not _os.environ.get("Z110") or k in _TYP)]
+    lab = {k: T[k][1][layer] for k in ids}; site = {k: (_TYP[k] if _os.environ.get("Z110") else T[k][1]["site"]) for k in ids}
     inc = {w: [k for k in ids if w in T[k][0]] for w in rec}; inc = {w: v for w, v in inc.items() if len(v) >= 2}
     def stat(L): return float(np.mean([collections.Counter(L[k] for k in v).most_common(1)[0][1] / len(v) for v in inc.values()]))
     obs = stat(lab); bysite = collections.defaultdict(list)
@@ -32,4 +37,4 @@ for layer in ("room", "scribe"):
                       null_95=round(float(np.percentile(null, 95)), 3), p=round((1 + sum(x >= obs for x in null)) / 10001, 4),
                       bound_targets=sorted(w for w, v in inc.items() if len({lab[k] for k in v}) == 1 and w in set(json.load(open(ROOT + "/data/recurring_unknown_targets.json")))))
     print(layer, {k: v for k, v in out[layer].items() if k != "bound_targets"}, "| bound targets:", len(out[layer]["bound_targets"]), flush=True)
-json.dump(out, open(ROOT + "/data/z56_rooms.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + ("/data/z110_scribe_within_type.json" if _os.environ.get("Z110") else "/data/z56_rooms.json"), "w"), indent=1, ensure_ascii=False)
