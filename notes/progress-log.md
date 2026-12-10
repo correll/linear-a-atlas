@@ -816,4 +816,6 @@
 
 - 10 Dec 2026 18:4xZ: Mac back after 16:30-18:48Z offline; Z86(b) recorded. Z71: branch-specific Semitic reflexes: Akkadian p 0.0065 vs shuffled, the other branches 0.016-0.12; nominal pass only (about 0.065 after correction, no Akkadian-only target, excess from one-consonant reflexes). Z87 queued: drop one-consonant matches in all dictionary tests.
 
-- 10 Dec 2026 19:0xZ: Z87 (2+ consonants only): Akkadian-branch reflexes p 0.0045 vs shuffled (0.010 vs random), Anatolian 0.002 vs shuffled (0.12 vs random); actual Akkadian words at chance. Mixed; no language confirmed. Z88 (split-half replication) queued.
+- 10 Dec 2026 18:5xZ: Z87 (2+ consonants only): Akkadian-branch reflexes p 0.0045 vs shuffled (0.010 vs random), Anatolian 0.002 vs shuffled (0.12 vs random); actual Akkadian words at chance. Mixed; no language confirmed. Z88 (split-half replication) queued.
+
+- 10 Dec 2026 18:5xZ: Z88: the excess over shuffled spellings replicates in split halves for both Akkadian reflexes (15/20) and Anatolian (18/20), so it reflects Linear A phonotactics, not a language. Z89 queued: Semitic against Anatolian head to head.

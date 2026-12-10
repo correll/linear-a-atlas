@@ -124,6 +124,8 @@ def share(w, r):
     return sum(1 for t in tabs[w] if any(w in v[1] for v in violations(t, role))) / len(tabs[w])
 BASE = share("KU-RO", "TOTAL")
 TG = [w for w in json.load(open(ROOT + "/data/recurring_unknown_targets.json")) if sk_la(w)]
+if _os.environ.get("HALF"):   # Z88 (pre-registered 18:5xZ): HALF=seed:part keeps one random half of the targets
+    _sd, _pt = _os.environ["HALF"].split(":"); _T = sorted(TG); random.Random(int(_sd)).shuffle(_T); TG = sorted(_T[:len(_T) // 2] if _pt == "0" else _T[len(_T) // 2:])
 WORDS = TG + ["KU-RO"]
 OK = {w: {r: share(w, r) <= BASE for r, _ in ROLEKEYS} for w in WORDS}
 def survivors(w, skel, L):
