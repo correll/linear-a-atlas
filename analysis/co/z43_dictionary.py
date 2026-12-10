@@ -79,6 +79,14 @@ for line in list(open(LX2 + "/kaikki_Hittite.tsv"))[1:]:
 for line in list(open(LX2 + "/lexicon_hit.tsv"))[1:]:
     p_ = line.rstrip("\n").split("\t")
     if len(p_) >= 5: add("anatolian", "Hittite", p_[0], p_[4].replace("_", " "))
+# Z72 (pre-registered 15:5xZ, owner 09:55 trade-route argument): period split of the Semitic index.
+# bronze = Akkadian, Amarna Canaanite, Eblaite; later = Hebrew, Aramaic, Syriac; Proto-Semitic in neither. LEXS picks the lexica.
+PER = {"bronze": {"Akkadian", "Amarna", "Eblaite"}, "later": {"Hebrew", "Aramaic", "Syriac"}}
+for L, langs in PER.items():
+    IDX[L] = collections.defaultdict(list)
+    for sk, v in IDX["semitic"].items():
+        for e in v:
+            if e[0] in langs: IDX[L][sk].append(e)
 # ---- words, tablets, role survival per word
 D, rec = tablets(1)
 FAM = [("grain", r"^(GRA|HORD)"), ("wine", r"^VIN"), ("oil", r"^OLE"), ("olives", r"^OLIV"), ("figs", r"^(NI|FIC)\b"), ("cloth", r"^TELA"), ("livestock", r"^(\*21|\*22|\*23|\*85|CAP)")]
@@ -114,7 +122,7 @@ def stat(skel_of, L):
     S = [len(survivors(w, skel_of(w), L)) for w in TG if skel_of(w) is not None]
     return (sum(S) / max(len(S), 1), sum(x > 0 for x in S))
 rng = random.Random(43); out = {"lexicon_entries_with_role": {L: sum(len(v) for v in IDX[L].values()) for L in IDX}, "targets_tested": len(TG), "BASE": round(BASE, 3)}
-for L in ("semitic", "hurrian", "anatolian"):
+for L in _os.environ.get("LEXS", "semitic,hurrian,anatolian").split(","):
     real = stat(sk_la, L); nr, ns = [], []
     for _ in range(int(_os.environ.get("NNULL", 1000))):
         rnd = {w: sk_la("-".join(rng.choice(pool) for _ in w.split("-"))) for w in TG}
