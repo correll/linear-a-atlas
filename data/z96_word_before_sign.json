@@ -1,0 +1,622 @@
+{
+ "occurrences": 442,
+ "signs": {
+  "OLE": 105,
+  "NI": 46,
+  "VIR": 29,
+  "VIN": 43,
+  "*301": 4,
+  "*304": 23,
+  "CYP": 58,
+  "GRA": 88,
+  "OLIV": 21,
+  "*188": 6,
+  "*308": 8,
+  "*305": 4,
+  "TELA": 2,
+  "HIDE": 5
+ },
+ "pairs_tested": 69,
+ "passes": [
+  {
+   "sign": "TELA",
+   "family": "*554-*118",
+   "n": 2,
+   "sign_total": 2,
+   "family_total": 2,
+   "expected": 0.01,
+   "p": 1e-05,
+   "docs": [
+    "HT38"
+   ],
+   "words": [
+    "*554-*118"
+   ],
+   "q": 0.0004
+  },
+  {
+   "sign": "VIR",
+   "family": "KA-PA",
+   "n": 3,
+   "sign_total": 29,
+   "family_total": 4,
+   "expected": 0.26,
+   "p": 0.00098,
+   "docs": [
+    "HT105",
+    "HT94a"
+   ],
+   "words": [
+    "KA-PA"
+   ],
+   "q": 0.0225
+  },
+  {
+   "sign": "OLIV",
+   "family": "I-SE",
+   "n": 2,
+   "sign_total": 21,
+   "family_total": 2,
+   "expected": 0.1,
+   "p": 0.00215,
+   "docs": [
+    "ZA6a"
+   ],
+   "words": [
+    "I-SE"
+   ],
+   "q": 0.0298
+  },
+  {
+   "sign": "CYP",
+   "family": "RI-TA-JE",
+   "n": 3,
+   "sign_total": 58,
+   "family_total": 3,
+   "expected": 0.39,
+   "p": 0.00216,
+   "docs": [
+    "KH6"
+   ],
+   "words": [
+    "RI-TA-JE"
+   ],
+   "q": 0.0298
+  },
+  {
+   "sign": "VIN",
+   "family": "MI-DA",
+   "n": 3,
+   "sign_total": 43,
+   "family_total": 4,
+   "expected": 0.39,
+   "p": 0.00322,
+   "docs": [
+    "HT27b"
+   ],
+   "words": [
+    "MI-DA"
+   ],
+   "q": 0.0325
+  },
+  {
+   "sign": "CYP",
+   "family": "A-MA",
+   "n": 4,
+   "sign_total": 58,
+   "family_total": 6,
+   "expected": 0.79,
+   "p": 0.0033,
+   "docs": [
+    "KH14"
+   ],
+   "words": [
+    "A-MA-JA"
+   ],
+   "q": 0.0325
+  },
+  {
+   "sign": "VIR",
+   "family": "I-TI",
+   "n": 2,
+   "sign_total": 29,
+   "family_total": 2,
+   "expected": 0.13,
+   "p": 0.00417,
+   "docs": [
+    "HT25b"
+   ],
+   "words": [
+    "I-TI"
+   ],
+   "q": 0.0359
+  },
+  {
+   "sign": "*304",
+   "family": "QE-TU",
+   "n": 2,
+   "sign_total": 23,
+   "family_total": 3,
+   "expected": 0.16,
+   "p": 0.00754,
+   "docs": [
+    "HT41a"
+   ],
+   "words": [
+    "QE-TU"
+   ],
+   "q": 0.045
+  },
+  {
+   "sign": "GRA",
+   "family": "DA-ME",
+   "n": 3,
+   "sign_total": 88,
+   "family_total": 3,
+   "expected": 0.6,
+   "p": 0.00768,
+   "docs": [
+    "HT120",
+    "HT86a"
+   ],
+   "words": [
+    "DA-ME"
+   ],
+   "q": 0.045
+  },
+  {
+   "sign": "GRA",
+   "family": "MI-TA",
+   "n": 3,
+   "sign_total": 88,
+   "family_total": 3,
+   "expected": 0.6,
+   "p": 0.00768,
+   "docs": [
+    "HT128a"
+   ],
+   "words": [
+    "MI-TA"
+   ],
+   "q": 0.045
+  },
+  {
+   "sign": "CYP",
+   "family": "I-SI",
+   "n": 3,
+   "sign_total": 58,
+   "family_total": 4,
+   "expected": 0.52,
+   "p": 0.00782,
+   "docs": [
+    "KH9"
+   ],
+   "words": [
+    "I-SI"
+   ],
+   "q": 0.045
+  }
+ ],
+ "top": [
+  {
+   "sign": "HIDE",
+   "family": "TA-HIDE+B",
+   "n": 3,
+   "sign_total": 5,
+   "family_total": 3,
+   "expected": 0.03,
+   "p": 0.0,
+   "docs": [
+    "MA4a"
+   ],
+   "words": [
+    "TA-HIDE+B"
+   ],
+   "q": 0.0
+  },
+  {
+   "sign": "TELA",
+   "family": "*554-*118",
+   "n": 2,
+   "sign_total": 2,
+   "family_total": 2,
+   "expected": 0.01,
+   "p": 1e-05,
+   "docs": [
+    "HT38"
+   ],
+   "words": [
+    "*554-*118"
+   ],
+   "q": 0.0004
+  },
+  {
+   "sign": "VIR",
+   "family": "KA-PA",
+   "n": 3,
+   "sign_total": 29,
+   "family_total": 4,
+   "expected": 0.26,
+   "p": 0.00098,
+   "docs": [
+    "HT105",
+    "HT94a"
+   ],
+   "words": [
+    "KA-PA"
+   ],
+   "q": 0.0225
+  },
+  {
+   "sign": "OLIV",
+   "family": "I-SE",
+   "n": 2,
+   "sign_total": 21,
+   "family_total": 2,
+   "expected": 0.1,
+   "p": 0.00215,
+   "docs": [
+    "ZA6a"
+   ],
+   "words": [
+    "I-SE"
+   ],
+   "q": 0.0298
+  },
+  {
+   "sign": "CYP",
+   "family": "RI-TA-JE",
+   "n": 3,
+   "sign_total": 58,
+   "family_total": 3,
+   "expected": 0.39,
+   "p": 0.00216,
+   "docs": [
+    "KH6"
+   ],
+   "words": [
+    "RI-TA-JE"
+   ],
+   "q": 0.0298
+  },
+  {
+   "sign": "VIN",
+   "family": "MI-DA",
+   "n": 3,
+   "sign_total": 43,
+   "family_total": 4,
+   "expected": 0.39,
+   "p": 0.00322,
+   "docs": [
+    "HT27b"
+   ],
+   "words": [
+    "MI-DA"
+   ],
+   "q": 0.0325
+  },
+  {
+   "sign": "CYP",
+   "family": "A-MA",
+   "n": 4,
+   "sign_total": 58,
+   "family_total": 6,
+   "expected": 0.79,
+   "p": 0.0033,
+   "docs": [
+    "KH14"
+   ],
+   "words": [
+    "A-MA-JA"
+   ],
+   "q": 0.0325
+  },
+  {
+   "sign": "VIR",
+   "family": "I-TI",
+   "n": 2,
+   "sign_total": 29,
+   "family_total": 2,
+   "expected": 0.13,
+   "p": 0.00417,
+   "docs": [
+    "HT25b"
+   ],
+   "words": [
+    "I-TI"
+   ],
+   "q": 0.0359
+  },
+  {
+   "sign": "*304",
+   "family": "QE-TU",
+   "n": 2,
+   "sign_total": 23,
+   "family_total": 3,
+   "expected": 0.16,
+   "p": 0.00754,
+   "docs": [
+    "HT41a"
+   ],
+   "words": [
+    "QE-TU"
+   ],
+   "q": 0.045
+  },
+  {
+   "sign": "GRA",
+   "family": "DA-ME",
+   "n": 3,
+   "sign_total": 88,
+   "family_total": 3,
+   "expected": 0.6,
+   "p": 0.00768,
+   "docs": [
+    "HT120",
+    "HT86a"
+   ],
+   "words": [
+    "DA-ME"
+   ],
+   "q": 0.045
+  },
+  {
+   "sign": "GRA",
+   "family": "MI-TA",
+   "n": 3,
+   "sign_total": 88,
+   "family_total": 3,
+   "expected": 0.6,
+   "p": 0.00768,
+   "docs": [
+    "HT128a"
+   ],
+   "words": [
+    "MI-TA"
+   ],
+   "q": 0.045
+  },
+  {
+   "sign": "CYP",
+   "family": "I-SI",
+   "n": 3,
+   "sign_total": 58,
+   "family_total": 4,
+   "expected": 0.52,
+   "p": 0.00782,
+   "docs": [
+    "KH9"
+   ],
+   "words": [
+    "I-SI"
+   ],
+   "q": 0.045
+  },
+  {
+   "sign": "OLE",
+   "family": "SA-RO",
+   "n": 4,
+   "sign_total": 105,
+   "family_total": 5,
+   "expected": 1.19,
+   "p": 0.01242,
+   "docs": [
+    "HT42+59"
+   ],
+   "words": [
+    "SA-RO"
+   ],
+   "q": 0.0532
+  },
+  {
+   "sign": "OLE",
+   "family": "A-KA-RU",
+   "n": 3,
+   "sign_total": 105,
+   "family_total": 3,
+   "expected": 0.71,
+   "p": 0.01311,
+   "docs": [
+    "HT2"
+   ],
+   "words": [
+    "A-KA-RU"
+   ],
+   "q": 0.0532
+  },
+  {
+   "sign": "OLE",
+   "family": "*86-SI-*118-KA",
+   "n": 3,
+   "sign_total": 105,
+   "family_total": 3,
+   "expected": 0.71,
+   "p": 0.01311,
+   "docs": [
+    "HT140"
+   ],
+   "words": [
+    "*86-SI-*118-KA"
+   ],
+   "q": 0.0532
+  },
+  {
+   "sign": "OLE",
+   "family": "NE-KI",
+   "n": 3,
+   "sign_total": 105,
+   "family_total": 3,
+   "expected": 0.71,
+   "p": 0.01311,
+   "docs": [
+    "TY3a"
+   ],
+   "words": [
+    "NE-KI"
+   ],
+   "q": 0.0532
+  },
+  {
+   "sign": "OLE",
+   "family": "PI-KU-ZU",
+   "n": 3,
+   "sign_total": 105,
+   "family_total": 3,
+   "expected": 0.71,
+   "p": 0.01311,
+   "docs": [
+    "TY3b"
+   ],
+   "words": [
+    "PI-KU-ZU"
+   ],
+   "q": 0.0532
+  },
+  {
+   "sign": "CYP",
+   "family": "A-DU",
+   "n": 6,
+   "sign_total": 58,
+   "family_total": 17,
+   "expected": 2.23,
+   "p": 0.01534,
+   "docs": [
+    "KH11",
+    "KH23",
+    "KH4"
+   ],
+   "words": [
+    "A-DU",
+    "A-DU-RE"
+   ],
+   "q": 0.0575
+  },
+  {
+   "sign": "NI",
+   "family": "RE-ZA",
+   "n": 3,
+   "sign_total": 46,
+   "family_total": 6,
+   "expected": 0.62,
+   "p": 0.01691,
+   "docs": [
+    "HT88",
+    "KH20",
+    "ZA1a"
+   ],
+   "words": [
+    "DU-RE-ZA",
+    "KI-RE-ZA",
+    "RE-ZA"
+   ],
+   "q": 0.0575
+  },
+  {
+   "sign": "CYP",
+   "family": "KI-SA-NE",
+   "n": 2,
+   "sign_total": 58,
+   "family_total": 2,
+   "expected": 0.26,
+   "p": 0.01696,
+   "docs": [
+    "KH6"
+   ],
+   "words": [
+    "KI-SA-NE"
+   ],
+   "q": 0.0575
+  },
+  {
+   "sign": "NI",
+   "family": "SA-RA₂",
+   "n": 10,
+   "sign_total": 46,
+   "family_total": 48,
+   "expected": 5.0,
+   "p": 0.01751,
+   "docs": [
+    "HT100",
+    "HT114a",
+    "HT121",
+    "HT18",
+    "HT28a",
+    "HT28b",
+    "HT30",
+    "HT90",
+    "HT94a",
+    "HT99a"
+   ],
+   "words": [
+    "SA-RA₂"
+   ],
+   "q": 0.0575
+  },
+  {
+   "sign": "VIN",
+   "family": "I-KU-JU-TI-*28B",
+   "n": 2,
+   "sign_total": 43,
+   "family_total": 3,
+   "expected": 0.29,
+   "p": 0.02607,
+   "docs": [
+    "ZA6b"
+   ],
+   "words": [
+    "I-KU-JU-TI-*28B"
+   ],
+   "q": 0.0818
+  },
+  {
+   "sign": "NI",
+   "family": "*318-*306",
+   "n": 2,
+   "sign_total": 46,
+   "family_total": 3,
+   "expected": 0.31,
+   "p": 0.02973,
+   "docs": [
+    "HT94a"
+   ],
+   "words": [
+    "*318-*306"
+   ],
+   "q": 0.0875
+  },
+  {
+   "sign": "OLE",
+   "family": "JA-*21F",
+   "n": 4,
+   "sign_total": 105,
+   "family_total": 6,
+   "expected": 1.43,
+   "p": 0.03045,
+   "docs": [
+    "HT28a"
+   ],
+   "words": [
+    "JA-*21F"
+   ],
+   "q": 0.0875
+  },
+  {
+   "sign": "CYP",
+   "family": "RE-ZA",
+   "n": 3,
+   "sign_total": 58,
+   "family_total": 6,
+   "expected": 0.79,
+   "p": 0.03216,
+   "docs": [
+    "KH20",
+    "KH86"
+   ],
+   "words": [
+    "DU-RE-ZA",
+    "RE-ZA"
+   ],
+   "q": 0.0888
+  }
+ ]
+}

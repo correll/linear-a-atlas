@@ -833,3 +833,5 @@
 - 10 Dec 2026 19:1xZ: KU-PA lead strengthened by layout: KU-PA family words stand next to CYP on KH5, KH29 and two HT roundels (KA-KU-PA CYP). Z95 adjacency test queued.
 
 - 10 Dec 2026 19:1xZ: Z95: the KU-PA family is the word right before CYP 4 times in 88 (chance 0.39); p 0.005 after fixing a tokenisation bug found after the first run (0.05 before). Best single-word lead: KU-PA ~ the CYP commodity (Mycenaean ku-pa-ro).
+
+- 10 Dec 2026 19:2xZ: Z96 (word before each commodity sign) passes only through repeated lines in single documents; Z97 at document level: no pair passes (best: RE-ZA family before figs on three sites, p 0.015; KA-PA before VIR; DA-ME and KU-NI-SU before grain). Z98 queued: do lore and layout agree beyond chance?
