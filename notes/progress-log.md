@@ -821,3 +821,7 @@
 - 10 Dec 2026 18:5xZ: Z88: the excess over shuffled spellings replicates in split halves for both Akkadian reflexes (15/20) and Anatolian (18/20), so it reflects Linear A phonotactics, not a language. Z89 queued: Semitic against Anatolian head to head.
 
 - 10 Dec 2026 18:5xZ: Z89: Akkadian reflexes vs Anatolian head to head, equal lexicon sizes: Semitic leads by 1.36 vs 1.02 expected from phonotactics (p 0.066). Not a pass. Z90 queued: same on the 58-word board with the commodity filter.
+
+- 10 Dec 2026 19:0xZ: Z90: Semitic vs Anatolian on the 58-word board: same lean (p 0.086), not larger. Hint only.
+
+- 10 Dec 2026 19:0xZ: Z61: forcing SigLA's alternative readings shows which disputed tablets matter most: HT62+73 (moves ~10 of 58 roles vs 3 noise), HT95b (7), HT39 and HT9a (5). None has an INSCRIBE model. Z91 queued for a proper noise floor.

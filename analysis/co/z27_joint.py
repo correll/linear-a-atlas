@@ -17,6 +17,19 @@ import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a
 import sys, json, random, collections, math, copy
 sys.path.insert(0, ROOT + "/analysis/co"); from sentences import tablets, violations, ROLES
 D, rec = tablets(1)
+if _os.environ.get("ALT"):   # Z61 (pre-registered 15:4xZ): force one SigLA alternative reading: ALT=doc|old|new
+    _doc, _old, _new = _os.environ["ALT"].split("|")
+    for t in D:
+        if t["id"] != _doc: continue
+        for p in t["phrases"]:
+            W = p["words"]
+            for k, x in enumerate(W):
+                if x != _old: continue
+                if k + 1 < len(W) and x + "-" + W[k + 1] == _new: W[k:k + 2] = [_new]
+                elif k > 0 and W[k - 1] + "-" + x == _new: W[k - 1:k + 1] = [_new]
+                else: W[k] = _new
+                break
+            p["entry"] = W[-1] if p["numbered"] else None; p["heads"] = W[:-1] if p["numbered"] else W
 if _os.environ.get("AUDIT"):   # Z70 (pre-registered 15:5xZ): keep only tablets where GORILA and lineara agree exactly (Navarre audit matrix)
     _M = json.load(open(_os.path.expanduser("~/mnt/Downloads/linear-a-corpora/navarre-linear-a/corpus_audit_matrix.json")))["entries"]
     _LV = {(e.get("younger_id") or e["our_id"].replace(" ", "")): e["agreement_level"] for e in _M}
@@ -187,6 +200,6 @@ if _os.environ.get("MODE") == "fill":
     forced = {w: m for w, m in mg.items() if m["margin"] >= 2}
     D2 = [t for t in D if len({w for p in t["phrases"] for w in p["words"]} & rec) >= 2]
     R = {t["id"]: render(t, role) for t in D2}
-    json.dump(dict(score=b[0], targets=mg, forced=forced, readings=R), open(ROOT + (f"/data/_scratch/z63_fill{V3TAG}{('_null' + _os.environ.get('SHUF', '')) if _os.environ.get('NULL') else ''}_s{_os.environ.get('SEED', '')}.json" if _os.environ.get("Z63") else f"/data/z30_fill{V3TAG}.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(dict(score=b[0], targets=mg, forced=forced, readings=R), open(ROOT + (f"/data/_scratch/z63_fill{V3TAG}{('_null' + _os.environ.get('SHUF', '')) if _os.environ.get('NULL') else ''}{_os.environ.get('ALTTAG', '')}_s{_os.environ.get('SEED', '')}.json" if _os.environ.get("Z63") else f"/data/z30_fill{V3TAG}.json"), "w"), indent=1, ensure_ascii=False)
     print("forced", len(forced), collections.Counter(m["role"] for m in forced.values()), {w: (m["role"], m["margin"]) for w, m in sorted(forced.items(), key=lambda x: -x[1]["margin"])})
     print("all target roles", collections.Counter(m["role"] for m in mg.values()))
