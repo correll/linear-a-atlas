@@ -48,3 +48,11 @@ Robustness of the 13 non-names to anchor changes, their context, and a genre-swa
 - Scribe in the factor graph (K4-K6): an answer-key-free scribe tie beats the room tie for Pylos genres (59.1% vs 55.2% alone; 64.2% with shared words) but does not improve word classes; on Linear A it moves 5 documents to people lists (output only). K3 (people-list hands write the KU-RO documents) not supported.
 - Hand spread (P18 L1): in Linear B, personal names are written by more different scribes per tablet than terms are (0.65 vs about 0.4 at both sites) - the opposite of my prediction, but the same at both archives and independent of word length. Next: test it as a factor across archives (L2).
 - Hand spread as a feature (L2) gives no consistent gain - most words are on too few tablets with a known scribe; at Haghia Triada the evidence store's names lean the Linear B way (L3) but on only 17-21 words.
+- Rescuing 'other' documents by scribe (P19): the scribe's other documents carry real information on Linear B (15.6% / 49.1% right vs 3% / 8% by chance), but most 'other' documents really are other, and no trust rule carries from Knossos to Pylos. 44 Haghia Triada candidates listed (data/rescue_other.json), not a finding.
+
+## Short version for the morning (05:10Z)
+1. Two document-level priors pass on Linear B and are new tools for Linear A: findspot (+5-10 points) and scribe (+12-20 points; as an answer-key-free tie +4 points at Pylos).
+2. Names stay local in Linear B: they cluster by findspot, and are written by more different scribes per tablet than terms - both checked at two archives.
+3. Word classes cannot be carried from Linear B to Linear A (not even Knossos -> Pylos); inside Linear A the anchors are too few and too short, and tonight's apparent Linear A split was a word-length artifact (retracted).
+4. Nothing tonight is yet a Linear A finding; the paper-ready parts are the Linear B-gated methods and the negative results that bound what Linear A can give.
+
