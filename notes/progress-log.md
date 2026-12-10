@@ -567,3 +567,5 @@
 - 08:30Z P15 G33: the Pylos genre gain comes entirely from frequent genre-specific words (ko-wo, ko-wa, o-na-to, ko-to-na, pe-mo, to-so-de); without words on 20+ documents it is gone. Linear A's frequent words cross genres, hence G31's collapse to 'other'. New G34 (tie restricted to genre-concentrated words, measured on signatures).
 
 - 08:45Z P15 G34: a tie restricted to signature-genre-concentrated words keeps two thirds of the Pylos gain (60.1%); on Linear A it changes 8 of 516 genres - Linear A genres stay at their signature values.
+
+- 08:55Z P14 I7: Linear B names cluster in one findspot (Pylos 25% vs 11%, p 0.023; Knossos 27% vs 8%, p 0.0001); Haghia Triada tablets same direction, 38% vs 31%, p 0.16.
