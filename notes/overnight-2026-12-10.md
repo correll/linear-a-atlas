@@ -406,3 +406,7 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 ### 14:21Z  Guessed readings written; the commodity binding is not just scribes
 - notes/readings-2026-12-10.md has the 101 tablets with two or more recurring words as sentences. They mark what is fixed (totals, crib names, places, formula words), what is still open, and where the literature's readings fit or clash. Corrections and guesses from the owner can be fed back in as given letters (Z37).
 - Words stay with one commodity even within a single scribe's tablets (p 0.0013), so the binding is not only a matter of who wrote them.
+
+### 14:30Z  Fraction values by brute force (owner: 'do it now')
+- Every combination of values for the six commonest fraction signs (3 million sets) was scored by how many KU-RO sections add up. Only 21 sections can be checked, and only one, HT104, depends on a fraction at all: two halves make one, which fixes 'half'. Our transcription's values tie with 10% of all combinations, and no combination does better.
+- No choice of fraction values rescues the near misses (HT9a, HT13), so those miss for another reason (damage, a section boundary, or a slip). The totals are too few to test the literature's fraction values.

@@ -747,3 +747,5 @@
 - 10 Dec 2026 14:21Z: Z35: commodity binding holds within scribe (p 0.0013), scribes explain part. Z34: notes/readings-2026-12-10.md written (101 tablets as guessed sentences). Z36, Z37 queued.
 
 - 10 Dec 2026 14:25Z: Z36 all literature readings cross-referenced; against KU-RO's own break rate (11.8%), clashing: grain readings of DA-ME, QE-RA₂-U, KU-NI-SU; KA-PA 'total'; 4 heading readings (weak); fitting: KU-RO, PO-TO-KU-RO, KI-RO 'owed', A-DU 'bakers' / 'assessment', MU-RU 'issued'. Z38 (fraction values by brute force) queued.
+
+- 10 Dec 2026 14:30Z: Z38 fraction values by exhaustive search (3M sets in 2 s): fails on power; only 1/2 pinned (HT104); no value set rescues any other KU-RO section. Z39 (unmapped fraction glyphs) queued.
