@@ -208,7 +208,7 @@ logged as a finding (holds / against / open). Keep 5-minute wake-ups while worki
 - [x] Q3 (9 Dec, `net/bundle_order_lb.py`, open/confounded: Linear B (74 documents) lists grain first, figs before wine and oil; SA-RA₂ bundles follow that order in 28 of 37 pairs (76%, p 0.005; all Linear A documents 67%, p 0.0009), but 'the commoner good first' fits 29 of 43 pairs (67%) as well, so the agreement may be general 'staples first', not shared Mycenaean practice) (H-c, structure without reading; Proskouriakoff): do the SA-RA₂ bundle orders (grain, oil, figs, wine;
       cyperus, figs, wine, oil) match the order of commodities in Mycenaean ration and offering lists (PY Un, Fn, Fr,
       KN F, Fs)? Permutation test on order agreement.
-- [ ] Q4 (Hrozný, logograms as anchors): words immediately before a commodity sign (PA-SE GRA/VIN, KA-KU-PA CYP,
+- [x] Q4 (9 Dec, `net/before_logogram.py`, FAILS its gate: on Linear B, how concentrated a word before logograms is on one commodity separates goods words from parties only at 69% leave-one-out against 72% for the majority (137 keyed words; mean concentration 0.81 vs 0.68). Not applied.) (Hrozný, logograms as anchors): words immediately before a commodity sign (PA-SE GRA/VIN, KA-KU-PA CYP,
       KU-MI-NA-QE CAP ...): qualifier of the goods or recipient? Calibrate on Linear B words before logograms.
 - [ ] Q5 (Meroitic, loanwords): vessel names and vessel-sign ligatures (HT 31, *4xx-VS) against Linear B vessel names
       and pre-Greek vessel words; known answer: does the method find Linear B vessel names from their vessel signs?
