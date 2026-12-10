@@ -784,10 +784,10 @@
 
 - 10 Dec 2026 15:4xZ: Z60 (owner link to INSCRIBE viewer): 72 Linear A objects modelled; they carry 7% of the unknown recurring words' uses and 5 of 32 disputed documents. Haghia Triada holds most disputed documents and has 3 models. Shortlist of disputed documents without a model recorded. Z61 queued. Article updated with the INSCRIBE viewer and these counts.
 
-- 10 Dec 2026 15:5xZ: Z58: seals give no power (HT seals sit on nodules/roundels), but 21 of 98 targets never occur on a tablet and 19 on only one; DA-KA, I-RA2, SI-KA are one sealing batch under seal 11. Z62 (single-sign nodule marks as abbreviations) fails, p 0.55. Z63 queued: rerun the fill on the 58 targets with 2+ tablets.
+- 10 Dec 2026 15:4xZ: Z58: seals give no power (HT seals sit on nodules/roundels), but 21 of 98 targets never occur on a tablet and 19 on only one; DA-KA, I-RA2, SI-KA are one sealing batch under seal 11. Z62 (single-sign nodule marks as abbreviations) fails, p 0.55. Z63 queued: rerun the fill on the 58 targets with 2+ tablets.
 
-- 10 Dec 2026 16:0xZ: Z63 fails: the fill gives 45 of 58 board words a stable role, but shuffled text gives 40 on average (p 0.19). Stable roles reflect the search, not the tablets. Only the aggregate leave-one-out carries signal. Z64 (per-word targeted permutation) queued.
+- 10 Dec 2026 15:4xZ: Z63 fails: the fill gives 45 of 58 board words a stable role, but shuffled text gives 40 on average (p 0.19). Stable roles reflect the search, not the tablets. Only the aggregate leave-one-out carries signal. Z64 (per-word targeted permutation) queued.
 
-- 10 Dec 2026 16:1xZ: Z64 fails: no single board word has tablet evidence for its role after BH (nominal: PU-VIN as TOTAL, KA-PA as TRANSACTION; chance level). Z59 moot. Z65 (pool by stem family) and Z66 (power check with KU-RO planted) queued.
+- 10 Dec 2026 15:4xZ: Z64 fails: no single board word has tablet evidence for its role after BH (nominal: PU-VIN as TOTAL, KA-PA as TRANSACTION; chance level). Z59 moot. Z65 (pool by stem family) and Z66 (power check with KU-RO planted) queued.
 
-- 10 Dec 2026 16:2xZ: Z66: the Z64 margin test had no power (planted KU-RO p 0.81); a role-identity test does (planted KU-RO p 0.005). Z67 with it: no single word passes BH, but 6 of 40 at p < 0.05 vs 2 expected (P 0.014); five are GOODS (PU-RA2, I-QA-*118, QA-NU-MA, PI-SA, PA-SE). Z68 held-out check queued.
+- 10 Dec 2026 15:4xZ: Z66: the Z64 margin test had no power (planted KU-RO p 0.81); a role-identity test does (planted KU-RO p 0.005). Z67 with it: no single word passes BH, but 6 of 40 at p < 0.05 vs 2 expected (P 0.014); five are GOODS (PU-RA2, I-QA-*118, QA-NU-MA, PI-SA, PA-SE). Z68 held-out check queued.
