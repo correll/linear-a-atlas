@@ -533,3 +533,5 @@
 - 04:15Z P15: with a representative Linear B key (56% persons) the word-class model's genre factor hurts unless P(genre|class) is learned on inferred genres (then +3.5 points, p 0.018; post hoc). The Linear A run (G3) fails: one word at 0.8 (KU-RO, misclassed), implausible class mix, non-monotone calibration. New G11 (archive transfer inside Linear B), G12 (slot tables learned inside Linear A from anchors), G13 (isotonic calibration).
 
 - 04:30Z P15 G11: inside Linear B, word-class tables do not carry between archives (Knossos->Pylos 16.7%, Pylos->Knossos 9.9%, below the commonest class), but work inside an archive and the genre factor adds 7-12 points there (Pylos 49->61%, Knossos 76->83%). Explains the Linear A failure; next G12 (learn inside Linear A from anchors).
+
+- 04:45Z P15 G12 gate: inside one Linear B archive, ~39 anchors shaped like Linear A's give balanced class accuracy 0.53 (Pylos) / 0.74 (Knossos) vs 0.25 chance; the genre factor adds 12-17 points; EM adds nothing. New G14 (Linear A anchor run), G15 (leave-one-anchor-out on Linear A).

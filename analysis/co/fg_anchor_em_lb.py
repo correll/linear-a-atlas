@@ -1,0 +1,70 @@
+"""Plan P15 G12 gate: can the word-class layer be learned INSIDE one archive from a Linear A-sized set of anchors?
+Inside one Linear B archive, keep only an anchor set shaped like the Linear A anchors (20 persons, 10 places,
+3 transaction words, 6 religious words, drawn at random from the wide key), hide every other label, learn slot tables
+and P(inferred genre | class) from the anchors, then run EM over ALL unlabelled word types of the archive (soft counts
+weighted ALPHA; anchors fixed; classes limited to the four anchor classes). Scored on the hidden key words of those four
+classes, as accuracy and as balanced accuracy (mean recall over the four classes; chance 0.25, commonest-class rule 0.25). Compared: commonest class among them; anchors only (no EM); EM; EM without the genre factor. 5 anchor draws
+per archive. Writes data/fg_anchor_em_lb.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
+import json, math, random, collections, sys, io, contextlib
+_os.environ["GOLDSET"] = "wide"; _os.environ["KEEP"] = "1"
+src = open(ROOT + "/analysis/co/factor_graph_words_lb.py").read().split("folds = [gold_types")[0]
+ns = {"__name__": "fgw", "__file__": ROOT + "/analysis/co/factor_graph_words_lb.py"}
+sys.path.insert(0, ROOT + "/analysis/co")
+with contextlib.redirect_stdout(io.StringIO()): exec(compile(src, "fgw", "exec"), ns)
+D, GOLD, GEN = ns["D"], ns["GOLD"], ns["GEN"]
+ALPHA = float(_os.environ.get("ALPHA", 0.2)); ITERS = int(_os.environ.get("ITERS", 6)); DRAWS = int(_os.environ.get("DRAWS", 5))
+C4 = ["person", "place", "transaction", "religious"]; SHAPE = {"person": 20, "place": 10, "transaction": 3, "religious": 6}
+by_site = collections.defaultdict(list)
+for i, x in enumerate(D): by_site[x["site"]].append(i)
+G0 = [None] * len(D)
+for s, idx in by_site.items():
+    for i, k in zip(idx, ns["infer_genres"]([D[i] for i in idx])): G0[i] = k
+def run(site, seed, em=True, genre=True):
+    rng = random.Random(seed); idx = by_site[site]
+    occ = collections.defaultdict(list)
+    for i in idx:
+        for w, fs in D[i]["occ"]: occ[w].append((i, fs))
+    keyed = [w for w in occ if GOLD.get(w) in C4]
+    anchors = {}
+    for c, n in SHAPE.items():
+        pool = [w for w in keyed if GOLD[w] == c]; rng.shuffle(pool)
+        for w in pool[:n]: anchors[w] = c
+    test = [w for w in keyed if w not in anchors]
+    post = {w: {c: float(c == anchors[w]) for c in C4} for w in anchors}
+    def mstep(post):
+        slot = collections.defaultdict(collections.Counter); gen = collections.defaultdict(collections.Counter); pri = collections.Counter()
+        for w, p in post.items():
+            wt = 1.0 if w in anchors else ALPHA
+            for c, q in p.items():
+                if q <= 0: continue
+                pri[c] += wt * q
+                for i, fs in occ[w]:
+                    gen[c][G0[i]] += wt * q
+                    for f in fs: slot[c][f] += wt * q
+        V = {f for c in slot for f in slot[c]}
+        LS = {c: {f: math.log((slot[c][f] + 1) / (sum(slot[c].values()) + len(V))) for f in V} for c in C4}
+        LG = {c: {g: math.log((gen[c][g] + 1) / (sum(gen[c].values()) + len(GEN))) for g in GEN} for c in C4}
+        LP = {c: math.log((pri[c] + 1) / (sum(pri.values()) + len(C4))) for c in C4}
+        return LS, LG, LP
+    def estep(LS, LG, LP, words):
+        out = {}
+        for w in words:
+            sc = {c: LP[c] + sum(sum(LS[c].get(f, 0) for f in fs) + (LG[c][G0[i]] if genre else 0) for i, fs in occ[w]) for c in C4}
+            z = max(sc.values()); e = {c: math.exp(v - z) for c, v in sc.items()}; s = sum(e.values()); out[w] = {c: v / s for c, v in e.items()}
+        return out
+    tabs = mstep(post); unl = [w for w in occ if w not in anchors]
+    if em:
+        for _ in range(ITERS):
+            post = {**{w: {c: float(c == anchors[w]) for c in C4} for w in anchors}, **estep(*tabs, unl)}; tabs = mstep(post)
+    pred = estep(*tabs, test)
+    hit = sum(max(pred[w], key=pred[w].get) == GOLD[w] for w in test)
+    base = collections.Counter(GOLD[w] for w in test).most_common(1)[0]
+    rec = [sum(1 for w in test if GOLD[w] == c and max(pred[w], key=pred[w].get) == c) / n for c in C4 if (n := sum(GOLD[w] == c for w in test))]
+    return dict(test=len(test), acc=hit / len(test), commonest=base[1] / len(test), balanced=sum(rec) / len(rec))
+out = {}
+for site in ("PY", "KN"):
+    rows = {m: [run(site, s, **kw) for s in range(DRAWS)] for m, kw in (("anchors only", dict(em=False)), ("EM", {}), ("EM, no genre factor", dict(genre=False)))}
+    out[site] = {m: dict(mean_acc=round(sum(r["acc"] for r in v) / len(v), 3), balanced=round(sum(r["balanced"] for r in v) / len(v), 3), per_draw=[round(r["acc"], 3) for r in v]) for m, v in rows.items()}
+    out[site]["commonest"] = round(rows["EM"][0]["commonest"], 3); out[site]["test_words"] = rows["EM"][0]["test"]
+print(json.dumps(out, indent=1)); json.dump(dict(alpha=ALPHA, iters=ITERS, anchor_shape=SHAPE, results=out), open(ROOT + "/data/fg_anchor_em_lb.json", "w"), indent=1)
