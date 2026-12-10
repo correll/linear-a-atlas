@@ -18,6 +18,9 @@ import json, re, math, random, collections, sys, io, contextlib
 sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co")
 with contextlib.redirect_stdout(io.StringIO()): import story_genres_lb as SLB
 from lb_gold import GOLD
+if _os.environ.get("GOLDSET") == "wide":   # hand key + series-format persons and places (lb_gold_series) + rare descriptive words; hand key wins
+    import lb_gold_series as _S
+    GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
 import aegean
 LAM = float(_os.environ.get("LAM", 1.0)); TYPEF = [f for f in _os.environ.get("TYPEF", "").split(",") if f]; SLOTW = float(_os.environ.get("SLOTW", 1.0)); NORM = float(_os.environ.get("NORM", 0)); MU = float(_os.environ.get("MU", 0.5)); C_W, E_R = 2.0, 0.5
 rng = random.Random(11)
@@ -138,7 +141,7 @@ res = collections.defaultdict(dict); preds = {m: {} for m in ("slot only", "slot
 G_joint_all = []
 for k, test in enumerate(folds):
     train = [w for w in gold_types if w not in set(test)]
-    LS, LG, LP, PGC = tables(train, truth_g)
+    LS, LG, LP, PGC = tables(train, G0 if _os.environ.get("LGFROM") == "inferred" else truth_g)  # LGFROM=inferred: learn P(genre|class) on inferred genres, as at test time
     preds["slot only"].update(classify(test, LS, LG, LP, G0, 0))
     preds["slot + true genre"].update(classify(test, LS, LG, LP, truth_g, LAM))
     preds["slot + inferred genre"].update(classify(test, LS, LG, LP, G0, LAM))
@@ -147,7 +150,7 @@ for k, test in enumerate(folds):
     for _ in range(2):
         g = genres_all({**wc, **cur}, PGC); cur = classify(test, LS, LG, LP, g, LAM)
     preds["joint"].update(cur); G_joint_all.append(g)
-out = dict(keep=KEEP, density=density(D), gold_word_types=len(gold_types), lam=LAM, mu=MU, type_features=TYPEF, slot_weight=SLOTW, class_accuracy={}, per_class={}, genres={})
+out = dict(lg_from=_os.environ.get("LGFROM", "true"), goldset=_os.environ.get("GOLDSET", "hand"), keep=KEEP, density=density(D), gold_word_types=len(gold_types), lam=LAM, mu=MU, type_features=TYPEF, slot_weight=SLOTW, class_accuracy={}, per_class={}, genres={})
 for m, p in preds.items():
     out["class_accuracy"][m] = round(sum(p[w] == GOLD[w] for w in p) / len(p), 3)
     out["per_class"][m] = {c: round(sum(1 for w in p if GOLD[w] == c and p[w] == c) / max(1, sum(GOLD[w] == c for w in p)), 3) for c in CLS}

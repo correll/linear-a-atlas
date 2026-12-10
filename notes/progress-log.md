@@ -529,3 +529,5 @@
 - 03:35Z P15 G2 ablation: only the document-genre factor helps the class layer; cross-site, frequency and one-each-run type features add nothing to the joint model on Linear B (G10 not supported, weak test with two sites).
 
 - 03:50Z P15 G8: at Linear A density (thinned Linear B, six draws) the joint word-class model still gains in every draw, pooled +6.0 points (29.7 -> 35.7%). Fixed a genre-list bug for thinned runs (full-data numbers unchanged). Next: G3 run on Linear A.
+
+- 04:15Z P15: with a representative Linear B key (56% persons) the word-class model's genre factor hurts unless P(genre|class) is learned on inferred genres (then +3.5 points, p 0.018; post hoc). The Linear A run (G3) fails: one word at 0.8 (KU-RO, misclassed), implausible class mix, non-monotone calibration. New G11 (archive transfer inside Linear B), G12 (slot tables learned inside Linear A from anchors), G13 (isotonic calibration).
