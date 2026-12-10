@@ -785,3 +785,5 @@
 - 10 Dec 2026 15:4xZ: Z60 (owner link to INSCRIBE viewer): 72 Linear A objects modelled; they carry 7% of the unknown recurring words' uses and 5 of 32 disputed documents. Haghia Triada holds most disputed documents and has 3 models. Shortlist of disputed documents without a model recorded. Z61 queued. Article updated with the INSCRIBE viewer and these counts.
 
 - 10 Dec 2026 15:5xZ: Z58: seals give no power (HT seals sit on nodules/roundels), but 21 of 98 targets never occur on a tablet and 19 on only one; DA-KA, I-RA2, SI-KA are one sealing batch under seal 11. Z62 (single-sign nodule marks as abbreviations) fails, p 0.55. Z63 queued: rerun the fill on the 58 targets with 2+ tablets.
+
+- 10 Dec 2026 16:0xZ: Z63 fails: the fill gives 45 of 58 board words a stable role, but shuffled text gives 40 on average (p 0.19). Stable roles reflect the search, not the tablets. Only the aggregate leave-one-out carries signal. Z64 (per-word targeted permutation) queued.

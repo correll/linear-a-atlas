@@ -121,7 +121,7 @@ def score(role): return {w: (TRUTH[w], role.get(w)) for w in TRUTH}, sum(role.ge
 rng = random.Random(int(_os.environ.get("SEED", 27)))
 if _os.environ.get("NULL"):
     # shuffle word tokens among all word positions, keep layouts
-    allw = [w for t in D for p in t["phrases"] for w in p["words"]]; rng.shuffle(allw); k = 0
+    allw = [w for t in D for p in t["phrases"] for w in p["words"]]; (random.Random(int(_os.environ["SHUF"])) if _os.environ.get("SHUF") else rng).shuffle(allw); k = 0  # Z63: SHUF fixes the shuffle apart from the search seed
     D = copy.deepcopy(D)
     for t in D:
         for p in t["phrases"]:
@@ -159,7 +159,7 @@ if _os.environ.get("MODE") == "loo":
 # margin >= 2 (one broken rule) counts as forced. Renders every tablet with 2+ recurring words. MODE=fill.
 if _os.environ.get("MODE") == "fill":
     from sentences import render
-    b = search(D, U, dict(TRUTH), rng, starts=20, iters=4000); role = b[1]; S = unary(U)
+    b = search(D, U, dict(TRUTH), rng, starts=int(_os.environ.get("FILLSTARTS", 20)), iters=int(_os.environ.get("FILLITERS", 4000))); role = b[1]; S = unary(U)  # Z63: env for seed runs
     TG = json.load(open(ROOT + "/data/recurring_unknown_targets.json")); mg = {}
     for w in TG:
         if w not in U: continue
@@ -172,6 +172,6 @@ if _os.environ.get("MODE") == "fill":
     forced = {w: m for w, m in mg.items() if m["margin"] >= 2}
     D2 = [t for t in D if len({w for p in t["phrases"] for w in p["words"]} & rec) >= 2]
     R = {t["id"]: render(t, role) for t in D2}
-    json.dump(dict(score=b[0], targets=mg, forced=forced, readings=R), open(ROOT + f"/data/z30_fill{V3TAG}.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(dict(score=b[0], targets=mg, forced=forced, readings=R), open(ROOT + (f"/data/_scratch/z63_fill{V3TAG}{('_null' + _os.environ.get('SHUF', '')) if _os.environ.get('NULL') else ''}_s{_os.environ.get('SEED', '')}.json" if _os.environ.get("Z63") else f"/data/z30_fill{V3TAG}.json"), "w"), indent=1, ensure_ascii=False)
     print("forced", len(forced), collections.Counter(m["role"] for m in forced.values()), {w: (m["role"], m["margin"]) for w, m in sorted(forced.items(), key=lambda x: -x[1]["margin"])})
     print("all target roles", collections.Counter(m["role"] for m in mg.values()))
