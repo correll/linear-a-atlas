@@ -744,7 +744,7 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
   - The crib conclusions (U13-U14) do not depend on the doubtful partners, but rest on 11 entries.
   - Original: (pre-registered 10:28Z) Do the crib conclusions survive on the cleaner set? Rerun U13 (fractions after crib entries on the list layout) and U9 (count of 1) with only the cribs whose Linear B partner scores above the person median in W16 (11 Linear A words: KA-TA-RE, KI-MA-RU, PA-RA-NE, KU-RU-KU, A-PA-RA-NE, A-TA-NA, A-KA-TA, DA-I-PI-TA, DI-DE-RU, QA-TI-JU, SA-MA-RO, KA-SA-RU) vs the rest; report counts (small) and whether the direction holds.
 
-- [ ] W18 (pre-registered 10:29Z) Morning hand-over: one table in notes/overnight-2026-12-10.md listing every claim from tonight that STILL STANDS after W2-W17 (with its file and number) and every claim WITHDRAWN (with the reason), so the owner can decide on paper and site in one read. Not a test; done when the table exists and matches CLAUDE.md.
+- [x] W18 DONE (10:29Z): the stands / withdrawn / flagged table is at the top of notes/overnight-2026-12-10.md. Original: (pre-registered 10:29Z) Morning hand-over: one table in notes/overnight-2026-12-10.md listing every claim from tonight that STILL STANDS after W2-W17 (with its file and number) and every claim WITHDRAWN (with the reason), so the owner can decide on paper and site in one read. Not a test; done when the table exists and matches CLAUDE.md.
 
 ## The plan: vocabulary as constraint optimisation
 

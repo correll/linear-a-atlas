@@ -1,5 +1,29 @@
 # Overnight summary, 10 Dec 2026 (factor graph, Plan P15)
 
+## Hand-over table (10:29Z): what stands and what was withdrawn after the night's corrections
+
+| Claim | Status | Evidence (file) |
+|---|---|---|
+| Findspot and scribe priors raise Linear B genre recovery (I5, K1) | stands (document genres come from series, not the word key) | data/findspot_gate_lb.json, data/scribe_prior_lb.json |
+| Genre factor adds 10-12 points to word classes inside an archive (G11) | stands on the hand key | data/w4_g11_handkey.json |
+| Word-class tables do not carry between archives (G11, R3b) | stands (one exception: Pylos -> Knossos with genres, 50% vs 43%, 70 words) | data/w4_g11_handkey.json, data/w3_lengthfree_handkey.json |
+| Persons vs places from position inside an archive (R6) | stands, lower: balanced 0.67-0.75 (wide key 0.78-0.86) | data/w4_r6_handkey_*.json |
+| Anchor model above chance with Linear A-sized anchors (G12) | stands, lower: 0.45 / 0.64 (chance 0.25) | data/w4_g12_handkey.json |
+| Persons rarely recur with changing numbers (R13) | stands in direction (Knossos p 0.001, Pylos p 0.03) | data/w3_lengthfree_handkey.json |
+| Unit count: list-layout persons counted 1 (U8) | stands at Pylos (9 of 9); Knossos too few | data/w3_u8_handkey.json |
+| Crib names receive measured amounts, fractions included (U13, U14, W17) | stands, also on the cleaner crib set (11 entries) | data/u13_fractions_la.json, data/u14_amount_persons_lb_handkey.json, data/w17_clean_cribs.json |
+| No available referee can judge a Linear A person / non-person split (V1, V2, V4) | stands | data/v1_power_lists.json, data/v2_power_referee.json, data/v4_power_amountlist.json |
+| KU-RO arithmetic: whole totals balance 9 of 20 (p 0.0001); fraction totals 1 of 5 (U18); Linear A sums the lines above more often than Linear B (U23), gap closes on single-commodity Linear B (4 cases, U24) | stands (no word key involved) | data/u18_fraction_arith.json, data/u23_balance_compare.json, data/u24_balance_single_lb.json |
+| Object type splits 11 of 15 cross-site words (V6); offering objects barely move genres (V9); words shared by stone vessels and tablets stand outside the formula (V11) | stands (descriptive) | data/v6_object_split_la.json, data/v9_offer_genres.json, data/v11_shared_positions.json |
+| Linear A name/non-name split (G14, 13 non-names) | WITHDRAWN at 07:10 (word-length artifact) | CLAUDE.md G14 |
+| Person ranking from persons alone (S4, AUC 0.91 / 0.86) | WITHDRAWN (wide key is format-defined; hand key 0.60 / 0.62) | data/w2_pu_handkey.json |
+| Crib contamination ruler 10-20% (S9), atypical-drop control (S14), 'Linear B works, Linear A fails' contrasts (U5-U7) | WITHDRAWN (rested on wide-key Linear B numbers) | data/w3_u5_handkey.json |
+| Person / non-person split of Linear A via cross-site and numbers checks (S16-S23) | WITHDRAWN (referees fail on Linear B, U1-U4) | CLAUDE.md U1-U4 |
+| Evidence-store 'place' kind from co/factors.py | FLAGGED for the owner: all 86 confident factor places are offering-object words (W11); the 10 confident places in the ledger rest on anchors and lists (W13) | data/factors_nooffer.json, data/w13_place_sources.json |
+| Older calibrations (quantity, combine_check, list_rules, solve) | FLAGGED: person-side rates shrink on the hand key (W7); site untouched | data/*_handkey.json |
+| 27 crib 'persons' | FLAGGED: 3 attested Linear B persons, 24 assumed by default (W15); KU-PA-RI likely a place (W14) | data/w15_crib_partner_classes.json |
+
+
 **Second correction (09:35Z, read first):** the strong Linear B word-type numbers of P23–P25 (S4 AUC 0.91 / 0.86, U5 gate, U8, R6) used the 'wide' answer key, whose persons are DEFINED by tablet format (the word before '/' on Knossos D tablets, before AES on Pylos Jn, NAME / PLACE VIR 1 on Knossos As). A position model partly learns that rule. With the hand key alone, S4 falls to AUC 0.60 / 0.62. All wide-key position results are suspect until rerun.
 
 W3, done on the hand key:

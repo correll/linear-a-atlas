@@ -690,3 +690,4 @@
 - 10:23Z W15: only 3 of 27 crib persons have a Linear B person partner; 24 assumed. W16 drafted.
 - 10:28Z W16: partner slot scores (AUC 0.67 reliability); 11 above person median, MA-TE-RE/I-JA-TE lowest. W17 drafted.
 - 10:29Z W17: clean cribs behave like the rest (1: 36%, fraction 18%). W18 drafted (stands / withdrawn table).
+- 10:29Z W18: hand-over table at the top of the overnight notes.
