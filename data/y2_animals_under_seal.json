@@ -1,0 +1,134 @@
+{
+ "primary": {
+  "observed": 0.7498,
+  "p_val": 9.999000099990002e-05,
+  "per_site": {
+   "Thebes": {
+    "nodules": 42,
+    "nodule_mean": 0.976,
+    "tablets": 66,
+    "tablet_mean": 0.01
+   },
+   "Knossos": {
+    "nodules": 7,
+    "nodule_mean": 0.0,
+    "tablets": 1387,
+    "tablet_mean": 0.548
+   }
+  }
+ },
+ "thebes": {
+  "observed": 0.9661,
+  "p_val": 9.999000099990002e-05,
+  "per_site": {
+   "Thebes": {
+    "nodules": 42,
+    "nodule_mean": 0.976,
+    "tablets": 66,
+    "tablet_mean": 0.01
+   }
+  }
+ },
+ "knossos": {
+  "observed": -0.5477,
+  "p_val": 1.0,
+  "per_site": {
+   "Knossos": {
+    "nodules": 7,
+    "nodule_mean": 0.0,
+    "tablets": 1387,
+    "tablet_mean": 0.548
+   }
+  }
+ },
+ "secondary": {
+  "observed": 0.212,
+  "p_val": 0.0372962703729627,
+  "per_site": {
+   "Pylos": {
+    "nodules": 8,
+    "nodule_mean": 0.375,
+    "tablets": 397,
+    "tablet_mean": 0.11
+   },
+   "Mycenae": {
+    "nodules": 2,
+    "nodule_mean": 0.0,
+    "tablets": 30,
+    "tablet_mean": 0.0
+   }
+  }
+ },
+ "linear_a": {
+  "observed": 0.1803,
+  "p_val": 0.0021997800219978004,
+  "per_site": {
+   "Haghia Triada": {
+    "nodules": 4,
+    "nodule_mean": 0.25,
+    "tablets": 82,
+    "tablet_mean": 0.004
+   },
+   "Khania": {
+    "nodules": 2,
+    "nodule_mean": 0.5,
+    "tablets": 47,
+    "tablet_mean": 0.0
+   },
+   "Malia": {
+    "nodules": 2,
+    "nodule_mean": 0.0,
+    "tablets": 6,
+    "tablet_mean": 0.0
+   },
+   "Phaistos": {
+    "nodules": 3,
+    "nodule_mean": 0.0,
+    "tablets": 2,
+    "tablet_mean": 0.0
+   }
+  },
+  "sites": [
+   "Haghia Triada",
+   "Khania",
+   "Malia",
+   "Phaistos"
+  ]
+ },
+ "linear_a_y3_signs": {
+  "observed": 0.2608,
+  "p_val": 0.028897110288971104,
+  "per_site": {
+   "Haghia Triada": {
+    "nodules": 5,
+    "nodule_mean": 0.4,
+    "tablets": 97,
+    "tablet_mean": 0.078
+   },
+   "Khania": {
+    "nodules": 2,
+    "nodule_mean": 1.0,
+    "tablets": 54,
+    "tablet_mean": 0.021
+   },
+   "Knossos": {
+    "nodules": 1,
+    "nodule_mean": 1.0,
+    "tablets": 1,
+    "tablet_mean": 0.5
+   },
+   "Phaistos": {
+    "nodules": 3,
+    "nodule_mean": 0.0,
+    "tablets": 5,
+    "tablet_mean": 0.4
+   }
+  },
+  "sites": [
+   "Haghia Triada",
+   "Khania",
+   "Knossos",
+   "Phaistos"
+  ]
+ }
+}

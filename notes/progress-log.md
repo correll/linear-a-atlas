@@ -931,3 +931,5 @@
 - 10 Dec 2026 22:21Z: Z76 (open since 16:0xZ) run: dictionary matches restricted to lore domains (spice, cloth, grain, wine, vessel, measure, metal) do worse than shuffled-sign words (Semitic p 0.82, Anatolian p 0.96). Lore weighting does not rescue the dictionary step.
 
 - 10 Dec 2026 22:22Z: X3 (open since the corrected store) run: the six two-sign words that lost 'transaction' never stand where KU-RO stands (0 of 12 uses; p 1.0), as pre-registered. KU-RO itself meets the position rule in 17 of 37 uses, KI-RO in only 2 of 16.
+
+- 10 Dec 2026 22:25Z: Y2 run: in Linear B, livestock dominate the sealed nodules at Thebes (0.98 vs 0.01 on tablets, the known Wu animal sealings), but not at Knossos. In Linear A, roundels and nodules lean to livestock too (p 0.029 with Y3's sign list, 11 documents), but the pre-registered sign rule missed the numbered livestock signs, so the correction came after a look. A lead, not a finding. Lesson: check that a sign rule matches each corpus's encoding before pre-registering it.
