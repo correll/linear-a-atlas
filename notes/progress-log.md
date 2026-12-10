@@ -815,3 +815,5 @@
 - 10 Dec 2026 16:2xZ (recorded 18:4xZ; Mac offline 16:30-18:48Z): Z86(b): the KU-PA₃ words never sit on CYP documents (0 of 11), so nothing in the corpus replicates the KU-PA/CYP lead; it waits for new documents.
 
 - 10 Dec 2026 18:4xZ: Mac back after 16:30-18:48Z offline; Z86(b) recorded. Z71: branch-specific Semitic reflexes: Akkadian p 0.0065 vs shuffled, the other branches 0.016-0.12; nominal pass only (about 0.065 after correction, no Akkadian-only target, excess from one-consonant reflexes). Z87 queued: drop one-consonant matches in all dictionary tests.
+
+- 10 Dec 2026 19:0xZ: Z87 (2+ consonants only): Akkadian-branch reflexes p 0.0045 vs shuffled (0.010 vs random), Anatolian 0.002 vs shuffled (0.12 vs random); actual Akkadian words at chance. Mixed; no language confirmed. Z88 (split-half replication) queued.

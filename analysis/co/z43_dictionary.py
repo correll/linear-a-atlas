@@ -134,8 +134,9 @@ def survivors(w, skel, L):
         out.append((lang, form, m, r))
     return out
 signs = collections.Counter(s for w in rec for s in w.split("-") if not re.search(r"[*₃+]", s)); pool = list(signs.elements())
+MINLEN = int(_os.environ.get("MINLEN", 0))   # Z87 (pre-registered 18:4xZ): drop skeletons shorter than MINLEN consonants
 def stat(skel_of, L):
-    S = [len(survivors(w, skel_of(w), L)) for w in TG if skel_of(w) is not None]
+    S = [len(survivors(w, skel_of(w), L)) for w in TG if skel_of(w) is not None and len(skel_of(w)) >= MINLEN]
     return (sum(S) / max(len(S), 1), sum(x > 0 for x in S))
 rng = random.Random(43); out = {"lexicon_entries_with_role": {L: sum(len(v) for v in IDX[L].values()) for L in IDX}, "targets_tested": len(TG), "BASE": round(BASE, 3)}
 for L in _os.environ.get("LEXS", "semitic,hurrian,anatolian").split(","):
