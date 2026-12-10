@@ -1,0 +1,19 @@
+# Overnight summary, 10 Dec 2026 (factor graph, Plan P15)
+
+The owner asked (20:54) to keep working all night on the factor graph and to add word type to it.
+
+## What works
+- Document genres in one model (G1): Knossos-tuned weights raise genre recovery at Pylos 54.7% -> 62.8% (people lists 0.65 -> 0.81); no gain the other way.
+- Findspot as a prior passes the Linear B gate (I5): Pylos +4.6, Knossos +9.5 points.
+- Word classes inside one archive (G11, G12): the document-genre factor adds 7-12 points; with Linear A-shaped anchors (30 persons, 3 places, 3 transaction words) balanced class accuracy is 0.59 (Pylos) and 0.74 (Knossos), chance 0.33.
+- Linear A (G14): learned from Linear A's own anchors (27 persons, 1 place, 3 transaction words), the model splits names from non-names, and the split predicts something it never saw: non-names on 2+ documents are found at 2+ sites 47.5% of the time against 14.0% for names (p 0.0005 within document-count strata). Leave-one-anchor-out: persons 26/27, transaction 2/3.
+- Calibrated (G13): 13 Linear A non-name words at 0.8+: SA-RA2, A-DU, DA-RE, MA-DI, KA-PA, SA-RU, SA-MA, *306-TU, KU-PA, RE-ZA, TE-RI, *21F-*118, A-RI.
+
+## What failed
+- Tables learned on Linear B do not carry to Linear A (G3) - or even from Knossos to Pylos (G11: 10-17%, below the commonest class).
+- With a representative Linear B key the first word-class model lost accuracy; fixed by learning genre-class links on inferred genres (post hoc, G6 revised).
+- Against published word categories (G18) the pre-registered comparison fails (p 0.17); unambiguous categories only (post hoc) agree 66% vs 52% (p 0.027). The model's name side is too broad.
+- Places cannot be learned in Linear A (one accepted place on administrative documents; G16).
+
+## Next (CLAUDE.md G19-G21)
+Robustness of the 13 non-names to anchor changes, their context, and a genre-swap test of whether the genre factor carries the Linear A result.

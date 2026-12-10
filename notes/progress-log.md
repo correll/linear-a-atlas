@@ -539,3 +539,5 @@
 - 05:05Z P15 G14/G15: the word-class layer learned inside Linear A from its own anchors (27 persons, 1 place, 3 transaction) splits names from non-names in a way the model never saw: predicted non-names on 2+ documents are at 2+ sites 47.5% vs 14.0% for predicted names (p 0.0005 within document-count strata). Leave-one-anchor-out persons 26/27, transaction 2/3. New G16-G18.
 
 - 05:20Z P15 G18: Linear A name/non-name classes vs published categories: pre-registered comparison fails (47% vs 42%, p 0.17); post hoc on unambiguous categories 66% vs 52% (p 0.027). 18 confident non-name words listed (SA-RA2, A-DU, DA-RE, MA-DI, KA-PA, SA-RU ...).
+
+- 05:35Z P15 G13: calibrated (isotonic, from the Linear B anchor gate) Linear A classes: 278 of 766 types at 0.8+, 13 of them non-names; words on 3+ documents reach 0.8 at 72% vs 35% for one-document words. G16 blocked (one accepted place on administrative documents), G17 deferred (no goods/title anchors). New G19-G21.

@@ -15,6 +15,7 @@ with contextlib.redirect_stdout(io.StringIO()): exec(compile(src, "fgw", "exec")
 D, GOLD, GEN = ns["D"], ns["GOLD"], ns["GEN"]
 ALPHA = float(_os.environ.get("ALPHA", 0.2)); ITERS = int(_os.environ.get("ITERS", 6)); DRAWS = int(_os.environ.get("DRAWS", 5))
 SHAPE = json.loads(_os.environ.get("SHAPE", '{"person": 20, "place": 10, "transaction": 3, "religious": 6}')); C4 = list(SHAPE)
+CAL = []  # (stated probability, correct, predicted class) of the anchors-only model, for G13 calibration
 by_site = collections.defaultdict(list)
 for i, x in enumerate(D): by_site[x["site"]].append(i)
 G0 = [None] * len(D)
@@ -61,10 +62,20 @@ def run(site, seed, em=True, genre=True):
     hit = sum(max(pred[w], key=pred[w].get) == GOLD[w] for w in test)
     base = collections.Counter(GOLD[w] for w in test).most_common(1)[0]
     rec = [sum(1 for w in test if GOLD[w] == c and max(pred[w], key=pred[w].get) == c) / n for c in C4 if (n := sum(GOLD[w] == c for w in test))]
+    CAL.extend((max(pred[w].values()), max(pred[w], key=pred[w].get) == GOLD[w], max(pred[w], key=pred[w].get)) for w in test) if (em is False and genre) else None
     return dict(test=len(test), acc=hit / len(test), commonest=base[1] / len(test), balanced=sum(rec) / len(rec))
 out = {}
 for site in ("PY", "KN"):
     rows = {m: [run(site, s, **kw) for s in range(DRAWS)] for m, kw in (("anchors only", dict(em=False)), ("EM", {}), ("EM, no genre factor", dict(genre=False)))}
     out[site] = {m: dict(mean_acc=round(sum(r["acc"] for r in v) / len(v), 3), balanced=round(sum(r["balanced"] for r in v) / len(v), 3), per_draw=[round(r["acc"], 3) for r in v]) for m, v in rows.items()}
     out[site]["commonest"] = round(rows["EM"][0]["commonest"], 3); out[site]["test_words"] = rows["EM"][0]["test"]
-print(json.dumps(out, indent=1)); json.dump(dict(alpha=ALPHA, iters=ITERS, anchor_shape=SHAPE, results=out), open(ROOT + "/data/" + _os.environ.get("OUTF", "fg_anchor_em_lb") + ".json", "w"), indent=1)
+# G13: isotonic calibration (pool adjacent violators) of stated probability -> hit rate, per predicted class
+def pav(pts):
+    pts = sorted(pts); blocks = [[p, int(c), 1] for p, c in pts]; out = []
+    for b in blocks:
+        out.append(b)
+        while len(out) > 1 and out[-2][1] / out[-2][2] > out[-1][1] / out[-1][2]:
+            a, c = out.pop(), out.pop(); out.append([c[0], a[1] + c[1], a[2] + c[2]])
+    return [[round(b[0], 4), round(b[1] / b[2], 3), b[2]] for b in out]
+calib = {c: pav([(p, ok) for p, ok, k in CAL if k == c]) for c in C4}
+print(json.dumps(out, indent=1)); json.dump(dict(calibration_isotonic=calib, alpha=ALPHA, iters=ITERS, anchor_shape=SHAPE, results=out), open(ROOT + "/data/" + _os.environ.get("OUTF", "fg_anchor_em_lb") + ".json", "w"), indent=1)
