@@ -67,6 +67,12 @@ FAM = [("grain", r"^(GRA|HORD)"), ("wine", r"^VIN"), ("oil", r"^OLE"), ("olives"
 tabs = collections.defaultdict(list); dom = collections.defaultdict(set)
 for t in D:
     f = {n for p in t["phrases"] for l in p["logs"] for n, rx in FAM if re.match(rx, l)}
+    # fix 15:0xZ (owner 09:55 discussion): goods signs written inside ligature 'words' (SA-VIN, VIN-SU, GRA+PA, OLE+KI)
+    # count for the tablet's domain too; before, SA-MI-DA-E's Zakros wine tablets showed no domain
+    # second fix 15:1xZ: only real goods signs inside ligatures count (VIN, GRA, OLE, OLIV, CYP, TELA); the first version
+    # also took the syllables NI and *21F inside words as 'figs' and 'livestock'
+    LIG = {"VIN": "wine", "GRA": "grain", "OLE": "oil", "OLIV": "olives", "TELA": "cloth"}
+    f |= {LIG[part] for p in t["phrases"] for w in p["words"] for part in re.split(r"[-+]", w) if part in LIG}
     for w in {w for p in t["phrases"] for w in p["words"]}: tabs[w].append(t); dom[w] |= f
 CR = set(json.load(open(ROOT + "/data/w15_crib_defaults.json"))["contexts"])
 PLACES = {"PA-I-TO", "SU-KI-RI-TA", "TU-RU-SA", "A-DI-KI-TE", "A-DI-KI-TE-TE", "I-DA", "SE-TO-I-JA", "PA-SE-JA", "KU-PA-RI", "RI-RU-MA"}
@@ -105,7 +111,7 @@ for L in ("semitic", "hurrian"):
     out[L + "_KU-RO"] = survivors("KU-RO", sk_la("KU-RO"), L)
     out[L + "_examples"] = {w: survivors(w, sk_la(w), L)[:6] for w in TG if survivors(w, sk_la(w), L)}
     print(L, out[L], "| KU-RO:", [x for x in out[L + "_KU-RO"] if x[3] == "TOTAL"][:5], flush=True)
-json.dump(out, open(ROOT + "/data/z43_dictionary.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/z43_dictionary" + _os.environ.get("TAG", "") + ".json", "w"), indent=1, ensure_ascii=False)
 
 # ---- subset: targets whose skeleton has 3+ consonants (pre-registered as Z44's condition)
 if _os.environ.get("SUB3"):
@@ -124,3 +130,24 @@ if _os.environ.get("SUB3"):
                       survivors={w: survivors(w, sk_la(w), L)[:5] for w in TG3 if survivors(w, sk_la(w), L)})
     out["subset_3plus_consonants"] = sub; json.dump(out, open(ROOT + "/data/z43_dictionary.json", "w"), indent=1, ensure_ascii=False)
     print("SUB3", {k: v for k, v in sub["semitic"].items() if k != "survivors"}); print(list(sub["semitic"]["survivors"].items())[:12])
+
+# ---- Z50 (pre-registered 15:0xZ, owner 09:55 local: loanwords through trade / cultural exchange). Prediction of the
+# 'culture word' view: borrowed words cluster in trade vocabulary. Statistic: among targets whose tablets carry goods
+# signs (domain not empty), the number with 1+ surviving Semitic candidate whose meaning is in TRADE; control group:
+# targets on tablets without goods signs (no enrichment expected). Nulls as in Z43 (same tablets, random / shuffled
+# spellings; 1,000 each).
+if _os.environ.get("Z50"):
+    TRADE = r"measure|portion|weight|\bmina|shekel|talent|\bjar\b|vessel|container|\bcup\b|\bbowl|grain|barley|wheat|flour|\boil\b|\bwine|cumin|coriander|sesame|spice|saffron|\bgold|silver|copper|\btin\b|bronze|\bwool|linen|cloth|garment|tunic|textile|purple|\bdye|ivory|honey|resin|incense|myrrh|cypress|\bprice|payment|tribute|ration"
+    G = [w for w in TG if dom[w]]; NG = [w for w in TG if not dom[w]]
+    def trade_hits(ws, skel_of): return sum(1 for w in ws if skel_of(w) and any(re.search(TRADE, m, re.I) for (_, _, m, _) in survivors(w, skel_of(w), "semitic")))
+    res = {}
+    for name, ws in (("goods tablets", G), ("no goods signs", NG)):
+        obs = trade_hits(ws, sk_la); nr, ns = [], []
+        for _ in range(1000):
+            rnd = {w: sk_la("-".join(rng.choice(pool) for _ in w.split("-"))) for w in ws}; nr.append(trade_hits(ws, lambda w: rnd[w]))
+            shf = {w: sk_la("-".join(rng.sample(w.split("-"), len(w.split("-"))))) for w in ws}; ns.append(trade_hits(ws, lambda w: shf[w]))
+        res[name] = dict(targets=len(ws), with_trade_survivor=obs, random_mean=round(sum(nr) / 1000, 2), p_random=round((1 + sum(x >= obs for x in nr)) / 1001, 4),
+                         shuffled_mean=round(sum(ns) / 1000, 2), p_shuffled=round((1 + sum(x >= obs for x in ns)) / 1001, 4),
+                         words={w: [(l, f, m) for (l, f, m, _) in survivors(w, sk_la(w), "semitic") if re.search(TRADE, m, re.I)][:4] for w in ws if sk_la(w) and any(re.search(TRADE, m, re.I) for (_, _, m, _) in survivors(w, sk_la(w), "semitic"))})
+        print(name, {k: v for k, v in res[name].items() if k != "words"}, flush=True); print("  ", list(res[name]["words"].items())[:8])
+    out["Z50"] = res; json.dump(out, open(ROOT + "/data/z50_trade_words.json", "w"), indent=1, ensure_ascii=False)

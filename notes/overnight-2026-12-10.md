@@ -418,3 +418,8 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 ### 14:50Z  Semitic dictionaries as crossword letters: at chance
 - Each target word's consonants were matched against Kaphtor's open Semitic lexica, and a candidate meaning was kept only if its role fits all the word's tablets and its commodity. Real words keep about as many candidates as the same words with their signs shuffled (8.95 vs 8.94 per word; for words with 3+ consonants, 1.04 vs 1.19). KU-RO does keep 'all, total' (Hebrew kol, Akkadian kalû), as it must.
 - Some single matches are tempting (MI-NU-TE ~ 'portion, measure'; SA-MI-DA-E ~ 'fine flour'), but chance yields as many. The Hurrian list is too small to serve as a rival.
+
+### 14:58Z  Can trade explain MI-NU-TE and SA-MI-DA-E? (owner 09:55 local)
+- SA-MI-DA-E 'fine flour' fails on its own tablets, once a bug of mine is fixed: it stands only on two Zakros wine tablets. MI-NU-TE 'portion, measure' still fits: it stands in the same grain lists every time.
+- The statistics don't help a loan argument. Trade vocabulary comes up as often for shuffled spellings as for real ones (Z50), and words on single-commodity tablets match a Semitic word for that very commodity at chance level (Z52). The method can see real loans, though: on Linear B it finds the accepted Semitic loan for cumin, which chance would not give (Z51).
+- A trade argument has to stand on evidence the sound match doesn't use: that the goods travelled between Crete and the Near East (texts and imports), that the gloss fits every tablet and its commodity, and that several loans share the same sound adaptations. Z53 sets these up; Z54 looks at the grain-variant signs beside KU-NI-SU and DA-ME.

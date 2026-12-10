@@ -1,0 +1,87 @@
+{
+ "Z51": {
+  "KU-MI-NO": {
+   "skeleton": "KMN",
+   "found": true,
+   "chance_shuffled": 0.171,
+   "chance_random": 0.006
+  },
+  "KU-PA-RO": {
+   "skeleton": "KPR",
+   "found": true,
+   "chance_shuffled": 0.188,
+   "chance_random": 0.042
+  },
+  "KI-TO": {
+   "skeleton": "KT",
+   "found": true,
+   "chance_shuffled": 0.521,
+   "chance_random": 0.401
+  },
+  "SA-SA-MA": {
+   "skeleton": "SSM",
+   "found": false,
+   "chance_shuffled": 0.0,
+   "chance_random": 0.004
+  },
+  "KU-RU-SO": {
+   "skeleton": "KRS",
+   "found": false,
+   "chance_shuffled": 0.0,
+   "chance_random": 0.02
+  }
+ },
+ "Z52": {
+  "targets_one_family": 18,
+  "families": {
+   "livestock": 5,
+   "wine": 6,
+   "grain": 7
+  },
+  "matches": 5,
+  "words": [
+   [
+    "KU-NI-SU",
+    "grain",
+    [
+     "emmer (emmer)"
+    ]
+   ],
+   [
+    "MI-NU-TE",
+    "grain",
+    [
+     "(a type of flour) ((a type of flour))"
+    ]
+   ],
+   [
+    "QE-RA₂-U",
+    "grain",
+    [
+     "bread (bread)",
+     "food (bread; food; loaf; unit)",
+     "grain-heap (grain-store)"
+    ]
+   ],
+   [
+    "PA-RA",
+    "grain",
+    [
+     "'harvest' 1, 'produce' 2, 'grain' 3",
+     "grain, corn"
+    ]
+   ],
+   [
+    "KA-DI",
+    "wine",
+    [
+     "wine-press"
+    ]
+   ]
+  ],
+  "random_mean": 4.32,
+  "p_random": 0.4505,
+  "shuffled_mean": 3.2,
+  "p_shuffled": 0.1169
+ }
+}
