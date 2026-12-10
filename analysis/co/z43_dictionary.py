@@ -47,7 +47,7 @@ def role_of(m):
     return None
 def com_of(m): return [c for c, rx in COM.items() if re.search(rx, m, re.I)]
 # ---- lexicon index: skeleton -> list of (lang, form, meaning, role, coms)
-IDX = {"semitic": collections.defaultdict(list), "hurrian": collections.defaultdict(list)}
+IDX = {"semitic": collections.defaultdict(list), "hurrian": collections.defaultdict(list), "anatolian": collections.defaultdict(list)}
 def add(L, lang, form, meaning):
     s = sk_sem(form); r = role_of(meaning or "")
     if s and r: IDX[L][s].append((lang, form, (meaning or "")[:60], r, com_of(meaning or "")))
@@ -63,6 +63,22 @@ for l in open(HUR):
         a, b = [x.strip() for x in l.split("|")[:2]]
         for form in re.split(r"[,/;]| also ", re.sub(r"\(.*?\)", "", b)):
             if form.strip(): add("hurrian", "Hurrian", form.strip(), a)
+# Z48b (pre-registered 15:2xZ): fair rival of comparable size: Anatolian lexica already in ~/Downloads/linear-a-lexicons
+# (eDiAna lemmata, LMU Munich; CLL Luwian lemmata; Hittite from Wiktionary via kaikki and a Wiktionary word list).
+LX2 = _os.path.expanduser("~/mnt/Downloads/linear-a-lexicons")
+for f in ("ediana_lemmata_all.tsv", "cll_lemmata.tsv"):
+    for line in open(LX2 + "/" + f):
+        parts = line.rstrip("\n").split("\t")
+        if len(parts) < 2: continue
+        m = re.match(r"(.+?)\s*[‘'](.*)[’']", parts[1])
+        if m:
+            for form in m.group(1).split("/"): add("anatolian", "Anatolian", form.strip(" -*()0123456789"), m.group(2))
+for line in list(open(LX2 + "/kaikki_Hittite.tsv"))[1:]:
+    p_ = line.rstrip("\n").split("\t")
+    if len(p_) >= 4: add("anatolian", "Hittite", p_[1] or p_[0], p_[3])
+for line in list(open(LX2 + "/lexicon_hit.tsv"))[1:]:
+    p_ = line.rstrip("\n").split("\t")
+    if len(p_) >= 5: add("anatolian", "Hittite", p_[0], p_[4].replace("_", " "))
 # ---- words, tablets, role survival per word
 D, rec = tablets(1)
 FAM = [("grain", r"^(GRA|HORD)"), ("wine", r"^VIN"), ("oil", r"^OLE"), ("olives", r"^OLIV"), ("figs", r"^(NI|FIC)\b"), ("cloth", r"^TELA"), ("livestock", r"^(\*21|\*22|\*23|\*85|CAP)")]
@@ -98,7 +114,7 @@ def stat(skel_of, L):
     S = [len(survivors(w, skel_of(w), L)) for w in TG if skel_of(w) is not None]
     return (sum(S) / max(len(S), 1), sum(x > 0 for x in S))
 rng = random.Random(43); out = {"lexicon_entries_with_role": {L: sum(len(v) for v in IDX[L].values()) for L in IDX}, "targets_tested": len(TG), "BASE": round(BASE, 3)}
-for L in ("semitic", "hurrian"):
+for L in ("semitic", "hurrian", "anatolian"):
     real = stat(sk_la, L); nr, ns = [], []
     for _ in range(int(_os.environ.get("NNULL", 1000))):
         rnd = {w: sk_la("-".join(rng.choice(pool) for _ in w.split("-"))) for w in TG}

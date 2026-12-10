@@ -423,3 +423,7 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 - SA-MI-DA-E 'fine flour' fails on its own tablets, once a bug of mine is fixed: it stands only on two Zakros wine tablets. MI-NU-TE 'portion, measure' still fits: it stands in the same grain lists every time.
 - The statistics don't help a loan argument. Trade vocabulary comes up as often for shuffled spellings as for real ones (Z50), and words on single-commodity tablets match a Semitic word for that very commodity at chance level (Z52). The method can see real loans, though: on Linear B it finds the accepted Semitic loan for cumin, which chance would not give (Z51).
 - A trade argument has to stand on evidence the sound match doesn't use: that the goods travelled between Crete and the Near East (texts and imports), that the gloss fits every tablet and its commodity, and that several loans share the same sound adaptations. Z53 sets these up; Z54 looks at the grain-variant signs beside KU-NI-SU and DA-ME.
+
+### 15:14Z  Semitic against a fair rival: no difference
+- With 701 glossed Anatolian entries (Luwian, Hittite and the other Anatolian languages) run through the same crossword checks, Linear A words keep slightly more candidates than shuffled spellings do, just as with Semitic (x1.11 vs x1.08 over chance). So the small excess reflects the shape of Linear A words, not a particular language.
+- The Greek words thought to have reached Greek from Semitic via Pre-Greek don't turn up in Linear A more than chance would allow (1 of 14).
