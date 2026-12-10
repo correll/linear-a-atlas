@@ -60,7 +60,7 @@ for site in ("KN", "PY"):
     out["gate"][site] = dict(mean_auc=round(sum(A) / len(A), 3), min_auc=round(min(A), 3), nonperson_anchors=nn[0], loo_above_median=round(sum(lo) / len(lo), 3)); print(site, out["gate"][site], flush=True)
 out["gate_passes"] = all(r["mean_auc"] >= 0.80 for r in out["gate"].values()); print("gate", out["gate_passes"])
 if out["gate_passes"]:
-    O, V = scan(list(load_lineara()))
+    O, V = scan([d for d in load_lineara() if not _os.environ.get("LASITES") or d.id.startswith(tuple(_os.environ["LASITES"].split(",")))])   # U27: LASITES=KH,PH
     cribs = [w for w, c in json.load(open(ROOT + "/data/fg_anchor_la_r7.json"))["anchor_words"].items() if c == "person" and w in O]
     na = {w for w in O if len(V[w]) > 1 and w not in cribs}; pool = [w for w in O if w not in cribs and w not in na]; hits = []
     for w in cribs:

@@ -12,6 +12,7 @@ cribs = {w for w, c in json.load(open(ROOT + "/data/fg_anchor_la_r7.json"))["anc
 TOT = {"KU-RO", "KI-RO", "PO-TO-KU-RO"}
 t = {"crib": [0, 0], "other": [0, 0], "total": [0, 0]}; per = collections.defaultdict(lambda: [0, 0]); docs = 0
 for d in load_lineara():
+    if _os.environ.get("LASITES") and not d.id.startswith(tuple(_os.environ["LASITES"].split(","))): continue   # U28
     T = [x for x in d.tokens if x.kind.value != "separator"]; wi = [i for i, x in enumerate(T) if x.kind.value == "word"]
     if not (len(wi) >= 3 and sum(1 for i in wi if i + 1 < len(T) and T[i + 1].kind.value == "numeral") >= len(wi) / 2): continue
     docs += 1
@@ -25,4 +26,4 @@ tot1 = t["total"][0] / max(1, sum(t["total"]))
 out = dict(documents=docs, crib_one_vs_more=t["crib"], other_one_vs_more=t["other"], totals_one_vs_more=t["total"], p_a=round(float(pa), 4), totals_share_one=round(tot1, 3))
 out["passes"] = bool(pa < 0.05 and tot1 < 0.20)
 out["always_one_2plus_uses_noncrib"] = sorted(w for w, (o, m) in per.items() if o >= 2 and m == 0 and w not in cribs and w not in TOT) if out["passes"] else None
-print(json.dumps(out, ensure_ascii=False)); json.dump(out, open(ROOT + "/data/u9_unit_cue_la.json", "w"), indent=1, ensure_ascii=False)
+print(json.dumps(out, ensure_ascii=False)); json.dump(out, open(ROOT + "/data/" + ("u9_unit_cue_la" if not _os.environ.get("LASITES") else "u9_unit_cue_la_" + _os.environ["LASITES"].replace(",", "_")) + ".json", "w"), indent=1, ensure_ascii=False)

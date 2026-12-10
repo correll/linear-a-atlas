@@ -659,3 +659,5 @@
 - 08:41Z U24: LB single-commodity totals (4) excess 0.31 ~ LA 0.35, CI covers 0; U25 drafted.
 - 08:41Z U25 untestable (2 unit totals). U26 drafted (layout profile of KH/ZA/PH vs HT/KN/PY).
 - 08:42Z U26: ZA ~ HT (0.20); KH, PH midway HT/KN-B; none like PY. U27 drafted.
+- 08:46Z U27 untestable (KH+PH: 4 cribs, no varying words). U28 drafted (Zakros count/fraction).
+- 08:46Z U28 same mixed picture at Zakros (6 crib entries). P26 drafted (power: V1, V2).

@@ -233,3 +233,12 @@ So "almost right" totals look like ordinary scribal practice, but the counts are
 - **U22:** at Pylos, totals that miss by one aren't above chance (1 vs 1.9), so "almost right" isn't a pattern in Linear B overall. The Linear A pair is best read as fractions handled differently.
 - **U23:** Linear A KU-RO adds up the lines right above it more often than Linear B to-so does, each compared with chance (+0.35 vs +0.11 per total). The 95% interval of the difference only just misses 0.
 - My guess is how totals are written: Linear B totals often cover several goods or a whole series. **U24** tests that by keeping only Linear B tablets with one kind of goods.
+
+### 08:46Z  P25 U24-U28, and a turn to power
+- **U24:** the arithmetic gap with Linear B closes on single-commodity Linear B tablets, but there are only 4 of them.
+- **U25:** only 2 totals stand over head-count lists, too few to compare.
+- **U26:** Zakros writes lists like Haghia Triada. Khania and Phaistos sit between Haghia Triada and Knossos-B. No Linear A archive looks like Pylos.
+- **U27:** Khania and Phaistos have too few cribs and no repeating words.
+- **U28:** Zakros shows the same mixed picture as Haghia Triada, on 6 entries.
+
+The word-type questions can't be settled with the present tablets. P26 turns to power: how many more tablets of this kind would decide them.

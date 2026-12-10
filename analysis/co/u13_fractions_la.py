@@ -13,6 +13,7 @@ cribs = {w for w, c in json.load(open(ROOT + "/data/fg_anchor_la_r7.json"))["anc
 TOT = {"KU-RO", "KI-RO", "PO-TO-KU-RO"}
 t = {"crib": [0, 0], "other": [0, 0]}; ex = []
 for d in load_lineara():
+    if _os.environ.get("LASITES") and not d.id.startswith(tuple(_os.environ["LASITES"].split(","))): continue   # U28
     T = [x for x in d.tokens if x.kind.value != "separator"]; wi = [i for i, x in enumerate(T) if x.kind.value == "word"]
     if not (len(wi) >= 3 and sum(1 for i in wi if i + 1 < len(T) and T[i + 1].kind.value == "numeral") >= len(wi) / 2): continue
     for i in wi:
@@ -26,4 +27,4 @@ for d in load_lineara():
 p = fisher_exact([t["crib"], t["other"]]).pvalue
 out = dict(crib_fraction_vs_not=t["crib"], other_fraction_vs_not=t["other"], p_two_sided=round(float(p), 4),
            crib_share=round(t["crib"][0] / max(1, sum(t["crib"])), 3), other_share=round(t["other"][0] / max(1, sum(t["other"])), 3), crib_fraction_entries=ex)
-print(json.dumps(out, ensure_ascii=False)); json.dump(out, open(ROOT + "/data/u13_fractions_la.json", "w"), indent=1, ensure_ascii=False)
+print(json.dumps(out, ensure_ascii=False)); json.dump(out, open(ROOT + "/data/" + ("u13_fractions_la" if not _os.environ.get("LASITES") else "u13_fractions_la_" + _os.environ["LASITES"].replace(",", "_")) + ".json", "w"), indent=1, ensure_ascii=False)

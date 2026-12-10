@@ -1,0 +1,36 @@
+{
+ "gate": {
+  "KN": {
+   "mean_auc": 0.898,
+   "min_auc": 0.884,
+   "nonperson_anchors": 80,
+   "loo_above_median": 0.896
+  },
+  "PY": {
+   "mean_auc": 0.817,
+   "min_auc": 0.709,
+   "nonperson_anchors": 88,
+   "loo_above_median": 0.867
+  }
+ },
+ "person_anchors": {
+  "KN": 27,
+  "PY": 27
+ },
+ "persons_available": {
+  "KN": 215,
+  "PY": 129
+ },
+ "gate_passes": true,
+ "linear_a": {
+  "cribs": 4,
+  "nonperson_anchors": 0,
+  "loo_above_median": 0.0,
+  "loo_by_crib": {
+   "KA-TA-RE": 0.0,
+   "MA-TE-RE": 0.0,
+   "I-JA-TE": 0.021,
+   "KU-NI-TE": 0.09
+  }
+ }
+}
