@@ -773,3 +773,5 @@
 - 10 Dec 2026 15:00Z: Z54 grain-variant words inconclusive (DA-ME takes two grain variants: recipient-like); Z49 *301 on tablets too rare to test.
 
 - 10 Dec 2026 15:07Z: Z53(c) ḫ -> K: Linear B loans 4/5 found, Linear A matches still at chance. Readings worksheet refreshed (variants, disputed readings, leaps of faith).
+
+- 10 Dec 2026 15:13Z: owner 10:08: download what you can. Got Soriga 2017 (Mari, Crete, textiles and purple) and van der Poel 2019 (Leiden BA, Semitic/Pre-Greek doublets); Sørensen and Alberti not reachable. Z53(a) first look: channel goods are textiles/prestige items, not grain measures. Z55 (Minoan as go-between) queued.
