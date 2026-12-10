@@ -32,7 +32,7 @@ tablet rules). The tests ask whether lore-favoured matches behave differently fr
 | Z82 | Lore v3: staple and measure entries vs prestige entries | fail but in the predicted direction (staple p 0.15 / 0.10, prestige 0 fits) |
 | Z83 | Combined lore score; top vs bottom third by context fit | fail, p 0.08 (kor pairs dominate; KU-RO, KI-RO among them) |
 | Z85 | KU-PA family on CYP documents (exploratory, found by looking) | 3 of 7 documents vs 0.35 expected (p 0.0099); fits Myc ku-pa-ro (cyperus) written with CYP |
-| Z86 | Replication of Z85 on unseen material | pre-registered |
+| Z86 | Replication of Z85 on unseen material | (b) KU-PA₃ words: 0 of 11 documents with CYP, no replication; (a) open until new documents |
 | Z84 | Lore list v2 (10 new entries fixed in advance) as a held-out replication | fail: v2 alone at chance (p 0.42 / 0.66); v1 + v2 combined score p 0.06 |
 
 ## Candidate pairs carried forward (leads, weighted by lore, not evidence)

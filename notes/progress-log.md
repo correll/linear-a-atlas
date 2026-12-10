@@ -811,3 +811,5 @@
 - 10 Dec 2026 16:2xZ: Z84: lore list v2 (10 new entries fixed in advance) does not replicate the v1 excess (p 0.42); combined v1 + v2 score p 0.06. The fabric ranks leads but confirms none on today's corpus.
 
 - 10 Dec 2026 16:2xZ: Z65 (families pooled) fails with one family: KU-PA reads GOODS (q 0.065). Exploratory Z85: KU-PA's family sits on CYP documents 3 of 7 (p 0.01), matching Mycenaean ku-pa-ro (cyperus), written with CYP. Strongest lead of the lore fabric; found by looking, so Z86 pre-registers a replication.
+
+- 10 Dec 2026 16:2xZ (recorded 18:5xZ; Mac offline 16:30-18:48Z): Z86(b): the KU-PA₃ words never sit on CYP documents (0 of 11), so nothing in the corpus replicates the KU-PA/CYP lead; it waits for new documents.
