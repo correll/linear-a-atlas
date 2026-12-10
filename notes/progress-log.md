@@ -547,3 +547,5 @@
 - 06:10Z P15 G23: the 13 non-names are rarely on people lists (13.8% vs 33.1% for matched names, p 0.0001) but, against the prediction, also less often on totalled accounts (27.7% vs 40.8%, p 0.019). Literature credit: SA-RA2 (Schrijver 2014), A-DU (Pope 1958; Younger 2024; Salgarella 2025), KA-PA (Gordon 1957; Pope 1958). New G24 (commodity-like vs entry terms), G25 (totals and personnel in Linear B).
 
 - 06:25Z P15 G22 library check of the 13 non-names (preprints not used): 5 agree with published term readings (SA-RA2, A-DU, KA-PA, KU-PA, SA-MA), 3 disagree (MA-DI a name; DA-RE a place; *306-TU in a name list), 3 unclear, 2 without readings (TE-RI, A-RI). New G26 (list-run feature to catch names standing before numbers).
+
+- 06:40Z P15 G26 fails (list-length feature does not move MA-DI, DA-RE, *306-TU back to names). G25: Linear B totals go with land and bronze allotment tablets (named holders with amounts), as Linear A totals go with name lists - same accounting habit in both scripts. New G27.

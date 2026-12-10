@@ -35,11 +35,13 @@ for d in aegean.load("damos"):
     t = SLB.truth(d.id)
     if not t or not any(x.kind.value in ("logogram", "word") for x in d.tokens): continue
     T = [x for x in d.tokens if x.kind.value != "separator"]; occ = []; firstw = True
+    _ne = sum(1 for _i, _x in enumerate(T) if _x.kind.value == "word" and any(_u.kind.value == "numeral" for _u in T[_i + 1:_i + 3]))
+    _lst = ("e:" + ("1" if _ne <= 1 else "2-3" if _ne <= 3 else "4-6" if _ne <= 6 else "7+"),) if _os.environ.get("LISTF") else ()  # G26: entries on the document
     for i, x in enumerate(T):
         if x.kind.value != "word" or not clean(x.text): continue
         nx = kind(T[i + 1]) if i + 1 < len(T) else "end"; pv = kind(T[i - 1]) if i else "start"
         L = min(len(x.text.split("-")), 4)
-        occ.append((x.text, ("n:" + nx, "p:" + pv, "f:" + str(firstw), "l:" + str(L)))); firstw = False
+        occ.append((x.text, ("n:" + nx, "p:" + pv, "f:" + str(firstw), "l:" + str(L)) + _lst)); firstw = False
     D.append(dict(id=d.id, site=d.id[:2], truth=t, sig=SLB.guess(d), room=room(getattr(d.meta, "findspot", None)), occ=occ, words={w for w, _ in occ}))
 GEN_ALL = sorted({x["truth"] for x in D} | {x["sig"] for x in D})
 KEEP = float(_os.environ.get("KEEP", 1.0))  # G8: keep this share of documents (random, seed SEED) to thin Linear B

@@ -23,10 +23,12 @@ A = []
 for d in load_lineara():
     if d.id not in GLA: continue
     T = [x for x in d.tokens if x.kind.value != "separator"]; occ = []; firstw = True
+    _ne = sum(1 for _i, _x in enumerate(T) if _x.kind.value == "word" and any(_u.kind.value == "numeral" for _u in T[_i + 1:_i + 3]))
+    _lst = ("e:" + ("1" if _ne <= 1 else "2-3" if _ne <= 3 else "4-6" if _ne <= 6 else "7+"),) if _os.environ.get("LISTF") else ()  # G26: entries on the document
     for i, x in enumerate(T):
         if x.kind.value != "word" or not clean(x.text): continue
         nx = kind(T[i + 1]) if i + 1 < len(T) else "end"; pv = kind(T[i - 1]) if i else "start"
-        occ.append((x.text, ("n:" + nx, "p:" + pv, "f:" + str(firstw), "l:" + str(min(len(x.text.split("-")), 4))))); firstw = False
+        occ.append((x.text, ("n:" + nx, "p:" + pv, "f:" + str(firstw), "l:" + str(min(len(x.text.split("-")), 4))) + _lst)); firstw = False
     if occ: A.append(dict(id=d.id, site=GLA[d.id]["site"], unary={g: math.log(max(GLA[d.id]["p"].get(g, 1e-6), 1e-6)) for g in GEN},
                           room=place_of(O.get(d.id, {}).get("findspot")), occ=occ, words={w for w, _ in occ}))
 occs = collections.defaultdict(list)

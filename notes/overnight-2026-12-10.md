@@ -15,10 +15,13 @@ The owner asked (20:54) to keep working all night on the factor graph and to add
 
 - Library check of the 13 (G22, preprints not used): 5 agree with published term readings (SA-RA2, A-DU, KA-PA, KU-PA, SA-MA), 3 disagree (MA-DI is read as a personal name; DA-RE as a place; *306-TU stands in a list of names), 3 have non-name readings only in preprints, 2 have no reading at all (TE-RI, A-RI). The list is useful but not clean.
 
+- Totals (G25): in Linear B, totalling words stand mostly on land and bronze-allotment tablets (named holders with amounts); in Linear A, KU-RO stands mostly on lists of names with amounts. Same accounting habit in both scripts.
+
 ## What failed
 - Tables learned on Linear B do not carry to Linear A (G3) - or even from Knossos to Pylos (G11: 10-17%, below the commonest class).
 - With a representative Linear B key the first word-class model lost accuracy; fixed by learning genre-class links on inferred genres (post hoc, G6 revised).
 - Against published word categories (G18) the pre-registered comparison fails (p 0.17); unambiguous categories only (post hoc) agree 66% vs 52% (p 0.027). The model's name side is too broad.
+- A list-length feature does not fix the three likely names among the 13 (G26).
 - Places cannot be learned in Linear A (one accepted place on administrative documents; G16).
 
 ## Next (CLAUDE.md G19-G21)
