@@ -726,7 +726,17 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
   - Consequence: every Linear A word-type result that uses the cribs (tonight and G14-G23) rests on 3 attested and 24 assumed persons.
   - Original: (pre-registered 10:23Z) The crib default: how many of the 27 crib persons have a Linear B partner with NO class (defaulted to person)? For each, its Linear A use counted in VIR/MUL (R10: counted in people -> group or place) or with 1 / small numbers. Prediction: the unclassed-partner cribs are the doubtful ones of S10 more often than the classed ones (Fisher one-sided). Report the list for the owner.
 
-- [ ] W16 (pre-registered 10:23Z) A data-only check of the 24 assumed partners: in the Linear B corpus, do the partner words stand where Linear B hand-key persons stand more than where hand-key non-persons stand? Use the hand-key slot profile (next / previous token, first word) and score each partner by log-likelihood ratio person vs non-person, with the hand-key AUC (W2, about 0.6) as the reliability of the score. Report the list with scores for the owner; no reclassification.
+- [x] W16 REPORT (10:28Z; `co/w16_partner_scores_lb.py`, data/w16_partner_scores_lb.json):
+  - The hand-key slot score separates Linear B persons from non-persons with leave-one-out AUC 0.67. Median score: persons +0.45, non-persons -0.34.
+  - The crib partners occur 1-3 times each in Linear B, so each score rests on one or two uses.
+  - Above the person median (11 partners): ka-ta-ra, ki-ma-ra, pa-ra-ne (for PA-RA-NE and A-PA-RA-NE), ku-ru-ka, a-ta-no, a-ka-to, da-i-pi-ta, di-de-ro, qa-ti-ja, sa-ma-ra, ka-sa-ro.
+  - Near zero: ku-pa-ro, a-ta-ro, ta-na-to (for TA-NA-TI and TA-NA-TE), qa-qa-ro, a-ti-ro.
+  - Below the non-person median: si-ki-ro, ka-ta-ro, a-ka-ta-jo, ma-te-re, i-ja-te.
+  - MA-TE-RE and I-JA-TE, two of S10's doubtful five, again look least like Linear B persons.
+  - Report only; no reclassification.
+  - Original: (pre-registered 10:23Z) A data-only check of the 24 assumed partners: in the Linear B corpus, do the partner words stand where Linear B hand-key persons stand more than where hand-key non-persons stand? Use the hand-key slot profile (next / previous token, first word) and score each partner by log-likelihood ratio person vs non-person, with the hand-key AUC (W2, about 0.6) as the reliability of the score. Report the list with scores for the owner; no reclassification.
+
+- [ ] W17 (pre-registered 10:28Z) Do the crib conclusions survive on the cleaner set? Rerun U13 (fractions after crib entries on the list layout) and U9 (count of 1) with only the cribs whose Linear B partner scores above the person median in W16 (11 Linear A words: KA-TA-RE, KI-MA-RU, PA-RA-NE, KU-RU-KU, A-PA-RA-NE, A-TA-NA, A-KA-TA, DA-I-PI-TA, DI-DE-RU, QA-TI-JU, SA-MA-RO, KA-SA-RU) vs the rest; report counts (small) and whether the direction holds.
 
 ## The plan: vocabulary as constraint optimisation
 
