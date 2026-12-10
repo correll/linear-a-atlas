@@ -698,3 +698,4 @@
 - 10:58Z S5b: LB aligned lists share words above chance (p 0.0001); LA cross-site same-commodity lists share no words. S5c drafted.
 - 11:04Z S5c: HT same-commodity lists do not align (3 vs 3.0); PY yes, KN no. S5d drafted (order-free).
 - 11:11Z S5d: entries recur with commodity at PY and KN (p<=0.0005), not at HT (p 0.17). S5e drafted.
+- 11:16Z S5e: HT true-commodity lists still no (+0.06, p 0.24, 25 lists). S5f drafted (power via Pylos subsample).

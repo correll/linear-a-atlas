@@ -48,5 +48,8 @@ def orderfree(L, site, seed):
         rng.shuffle(vals); ge += stat(dict(zip(keys, vals))) >= obs
     same = sum(1 for p in P if lab[p[0]] == lab[p[1]])
     return dict(lists=len(idx), same_commodity_pairs=same, difference=round(obs, 4), p=round((ge + 1) / (int(_os.environ.get("NPERM", 2000)) + 1), 4))
+COMM = ("GRA", "VIN", "OLE", "NI", "CYP", "OLIV", "VIR")   # S5e (pre-registered 11:12Z): HT lists with a true commodity sign only
+out["S5e_HT_commodity_only"] = orderfree([x for x in LA if x[1].startswith(COMM)], "HT", 14)
+out["S5e_main_logograms_HT"] = dict(collections.Counter(x[1] for x in LA if x[0] == "HT").most_common(15))
 out["S5d_HT"] = orderfree(LA, "HT", 11); out["S5d_PY"] = orderfree(LB, "PY", 12); out["S5d_KN"] = orderfree(LB, "KN", 13)
 print(out); json.dump(out, open(ROOT + "/data/s5b_aligned_lists.json", "w"), indent=1)
