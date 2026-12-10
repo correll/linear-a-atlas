@@ -42,4 +42,4 @@ out["Z52"] = dict(targets_one_family=len(one), families=dict(collections.Counter
                   words=[(w, next(iter(dom[w])), [m for m in FULL.get(sk_la(w), []) if re.search(COM[next(iter(dom[w]))], m, re.I)][:3]) for w in one if hit(sk_la(w), COM[next(iter(dom[w]))])],
                   random_mean=round(sum(nr) / 1000, 2), p_random=round((1 + sum(x >= obs for x in nr)) / 1001, 4), shuffled_mean=round(sum(ns) / 1000, 2), p_shuffled=round((1 + sum(x >= obs for x in ns)) / 1001, 4))
 print("Z52", out["Z52"])
-json.dump(out, open(ROOT + "/data/z51_z52_loans.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/z51_z52_loans" + ("_hk" if _os.environ.get("HK") else "") + ".json", "w"), indent=1, ensure_ascii=False)

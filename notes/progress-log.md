@@ -771,3 +771,5 @@
 - 10 Dec 2026 14:58Z: owner 09:55 (loans via trade). Domain fix: SA-MI-DA-E 'fine flour' no longer survives (wine tablets); MI-NU-TE 'portion/measure' does. Z50 no trade-field enrichment; Z51 method finds cumin / ku-pa-ro loans in Linear B but misses sesame and gold (ḫ -> k); Z52 commodity-specific matches at chance (4 of 5 are grain words in the HT86/95 group). Z53 (three-legged loan argument), Z54 (grain-variant words) queued.
 
 - 10 Dec 2026 15:00Z: Z54 grain-variant words inconclusive (DA-ME takes two grain variants: recipient-like); Z49 *301 on tablets too rare to test.
+
+- 10 Dec 2026 15:07Z: Z53(c) ḫ -> K: Linear B loans 4/5 found, Linear A matches still at chance. Readings worksheet refreshed (variants, disputed readings, leaps of faith).

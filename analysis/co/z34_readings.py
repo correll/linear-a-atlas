@@ -28,9 +28,18 @@ for t in D:
     fams = {n for p in t["phrases"] for l in p["logs"] for n, rx in FAM if re.match(rx, l)}
     for p in t["phrases"]:
         for w in p["words"]: dom[w] |= fams
+# refresh 15:1xZ: stem families (Z41/Z42), branch points (Z47), dictionary candidates as leaps of faith (Z43 domfix, Z52)
+Z41 = json.load(open(ROOT + "/data/z40_hapax_splits.json"))["Z41"]["words"]
+VAR = {v: L[0][2] for v, L in Z41.items()}
+Z47 = json.load(open(ROOT + "/data/z47_branch_points.json"))["words"]
+BR = {(w, b["doc"]): b for w, v in Z47.items() for b in v["branches"]}
+Z43 = json.load(open(ROOT + "/data/z43_dictionary_domfix.json")).get("semitic_examples", {})
+Z52 = {w: c for (w, fam, c) in json.load(open(ROOT + "/data/z51_z52_loans.json"))["Z52"]["words"]}
+CUR = [None]
 def tag(w0):
     w = w0.replace("*", "\\*")
-    if w0 not in rec: return w
+    if w0 not in rec:
+        return w + (f" [variant of {VAR[w0]}]" if w0 in VAR else "")
     if w0 in ("KU-RO", "PO-TO-KU-RO"): return f"**{w}** 'total'"
     if w0 == "KI-RO": return f"**{w}** 'deficit?' (lit.)"
     if w0 in CR: return f"**{w}** (person: Linear B name match)"
@@ -38,6 +47,10 @@ def tag(w0):
     if w0 in FORM: return f"**{w}** (offering formula)"
     bits = []
     if w0 in HEAD: bits.append("heading word by position")
+    b = BR.get((w0, CUR[0]))
+    if b: bits.append("disputed here: " + ("SigLA reads " + ", ".join(b["sigla"]) if b.get("sigla") else "") + (" contested divider" if b.get("contested_dividers") else ""))
+    if w0 in Z52: bits.append("leap of faith (chance-level): Semitic " + "; ".join(Z52[w0][:2]))
+    elif len(w0.split("-")) >= 3 and Z43.get(w0): bits.append("leap of faith (chance-level): " + "; ".join(f"{x[0]} {x[1]} '{x[2][:30]}'" for x in Z43[w0][:2]))
     if w0 in Z26:
         v = Z26[w0]; lc = v["literature_compatible"]
         for g in LIT.get(w0, []):
@@ -45,9 +58,9 @@ def tag(w0):
     elif LIT.get(w0): bits.append("lit.: " + "; ".join(sorted(LIT[w0]))[:120])
     return f"_{w}_" + (f" [{' | '.join(bits)}]" if bits else "")
 lines = ["# Guessed readings, 10 Dec 2026 (P31 Z34)", "",
-         "Tablets with two or more recurring words. Bold = fixed by evidence that does not rest on Linear B usage (arithmetic, Linear B name matches by spelling, place names, the offering formula); underlined/italic = recurring word with no supported role yet; plain = word used once. 'lit.' = a reading proposed in the literature (paraphrased from our edition notes, credited, not adopted) and whether it survives the Z26 cross-reference. Commodities come from the goods signs. Nothing here is a finding; it is a worksheet for guessing.", ""]
+         "Refreshed 10 Dec 15:1xZ with word variants (a once-used word that is a recurring word plus one sign, Z41/Z42), readings disputed by SigLA or Navarre's contested index (Z47), and Semitic dictionary candidates (Z43/Z52), which are at chance level overall and shown only as leaps of faith. Tablets with two or more recurring words. Bold = fixed by evidence that does not rest on Linear B usage (arithmetic, Linear B name matches by spelling, place names, the offering formula); underlined/italic = recurring word with no supported role yet; plain = word used once. 'lit.' = a reading proposed in the literature (paraphrased from our edition notes, credited, not adopted) and whether it survives the Z26 cross-reference. Commodities come from the goods signs. Nothing here is a finding; it is a worksheet for guessing.", ""]
 for t in sorted(D, key=lambda t: (t["id"][:2], int(re.sub(r"\D", "", t["id"]) or 0), t["id"])):
-    d = META[t["id"]]; fams = sorted({n for p in t["phrases"] for l in p["logs"] for n, rx in FAM if re.match(rx, l)})
+    CUR[0] = t["id"]; d = META[t["id"]]; fams = sorted({n for p in t["phrases"] for l in p["logs"] for n, rx in FAM if re.match(rx, l)})
     head = f"## {t['id']} ({d.meta.site}; {support(d)}; {d.meta.scribe or 'scribe unknown'})" + (f"; goods: {', '.join(fams)}" if fams else "")
     parts = []
     for p in t["phrases"]:

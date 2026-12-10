@@ -17,6 +17,8 @@ LEX = _os.path.expanduser("~/mnt/Downloads/linear-a-lexicons/kaphtor")
 HUR = _os.path.expanduser("~/mnt/Downloads/linear-a-corpora/solari-linear-a-project/HURRIAN_VOCABULARY_DATABASE.txt")
 CL = [("K", "kgqḳĝḵ"), ("T", "tdṭθṯ"), ("P", "pbf"), ("R", "rl"), ("S", "szšṣśẓḏṣ́ŝčcj"), ("M", "m"), ("N", "n"), ("W", "wv"), ("Y", "y")]
 CMAP = {ch: c for c, chars in CL for ch in chars}
+if _os.environ.get("HK"):   # Z53(c) (pre-registered 15:1xZ): Semitic ḫ (and kh, ġ) written with K, as Mycenaean ku-ru-so for ḫurāṣu
+    CMAP.update({"ḫ": "K", "ġ": "K", "x": "K"})
 def sk_sem(form):
     f = form.lower().replace("kw", "k").replace("sh", "š").replace("th", "θ").replace("ph", "p").replace("kh", "ḫ")
     out = [CMAP[ch] for ch in f if ch in CMAP]
