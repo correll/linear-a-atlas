@@ -1,0 +1,234 @@
+{
+ "null": false,
+ "score": 200.5,
+ "recovered": 2,
+ "of": 14,
+ "detail": {
+  "KU-RO": [
+   "TOTAL",
+   "TOTAL"
+  ],
+  "PO-TO-KU-RO": [
+   "TOTAL",
+   "GOODS"
+  ],
+  "KI-RO": [
+   "DEFICIT",
+   "GROUP"
+  ],
+  "DI-DE-RU": [
+   "PERSON",
+   "PERSON"
+  ],
+  "PA-RA-NE": [
+   "PERSON",
+   "UNKNOWN"
+  ],
+  "PA-JA-RE": [
+   "PERSON",
+   "TRANSACTION"
+  ],
+  "A-PA-RA-NE": [
+   "PERSON",
+   "HEADING"
+  ],
+  "KI-DA-RO": [
+   "PERSON",
+   "TOTAL"
+  ],
+  "TA-NA-TI": [
+   "PERSON",
+   "GOODS"
+  ],
+  "QA-QA-RU": [
+   "PERSON",
+   "GOODS"
+  ],
+  "DA-I-PI-TA": [
+   "PERSON",
+   "TOTAL"
+  ],
+  "PA-SE-JA": [
+   "PLACE",
+   "TRANSACTION"
+  ],
+  "PA-I-TO": [
+   "PLACE",
+   "GOODS"
+  ],
+  "I-DA": [
+   "PLACE",
+   "GROUP"
+  ]
+ },
+ "by_truth": {
+  "PERSON": [
+   1,
+   8
+  ],
+  "PLACE": [
+   0,
+   3
+  ],
+  "TOTAL": [
+   1,
+   2
+  ],
+  "DEFICIT": [
+   0,
+   1
+  ]
+ },
+ "role_counts": {
+  "PERSON": 35,
+  "GROUP": 16,
+  "TRANSACTION": 26,
+  "HEADING": 36,
+  "TOTAL": 9,
+  "GOODS": 16,
+  "UNKNOWN": 3
+ },
+ "roles": {
+  "*21F-*118": "PERSON",
+  "*21F-TU-NE": "GROUP",
+  "*28B-NU-MA-RE": "TRANSACTION",
+  "*304+PA-CYP+D": "HEADING",
+  "*306-TU": "TRANSACTION",
+  "*324-DI-RA": "TRANSACTION",
+  "*86-RO": "HEADING",
+  "A-DU": "GROUP",
+  "A-JA": "GROUP",
+  "A-KA-RU": "GROUP",
+  "A-MA": "HEADING",
+  "A-MI": "HEADING",
+  "A-NE": "HEADING",
+  "A-PA": "HEADING",
+  "A-PA-RA-NE": "HEADING",
+  "A-RA": "HEADING",
+  "A-RI": "HEADING",
+  "A-RI-NI-TA": "PERSON",
+  "A-RU": "TOTAL",
+  "A-SE": "GROUP",
+  "A-SI-JA-KA": "HEADING",
+  "A-TA-I-*301-WA-JA": "HEADING",
+  "AU-SI-RE": "PERSON",
+  "DA-I": "TOTAL",
+  "DA-I-PI-TA": "TOTAL",
+  "DA-ME": "TRANSACTION",
+  "DA-QE-RA": "GROUP",
+  "DA-RE": "TRANSACTION",
+  "DA-RI-DA": "TRANSACTION",
+  "DA-SI-*118": "TRANSACTION",
+  "DI-DE-RU": "PERSON",
+  "DI-KI-SE": "PERSON",
+  "DI-NA": "PERSON",
+  "DI-NA-U": "PERSON",
+  "DI-RI-NA": "PERSON",
+  "DU-RE-ZA-SE": "TOTAL",
+  "I-DA": "GROUP",
+  "I-DA-MA-TE": "HEADING",
+  "I-GRA+PA": "TRANSACTION",
+  "I-JA": "HEADING",
+  "I-KA": "PERSON",
+  "I-PI-NA-MA": "HEADING",
+  "I-PI-NA-MI-NA": "HEADING",
+  "I-QA-*118": "GOODS",
+  "I-SI": "GOODS",
+  "I-TI": "GROUP",
+  "JA-*21F": "GOODS",
+  "JA-JA": "HEADING",
+  "JA-SA": "HEADING",
+  "JA-SA-SA-RA-ME": "HEADING",
+  "JA-SI": "HEADING",
+  "JE-DI": "GOODS",
+  "KA-DI": "PERSON",
+  "KA-KU-PA": "HEADING",
+  "KA-NA": "GOODS",
+  "KA-PA": "TRANSACTION",
+  "KA-RU": "TRANSACTION",
+  "KI-DA-RO": "TOTAL",
+  "KI-RA": "GROUP",
+  "KI-RE-TA-NA": "TRANSACTION",
+  "KI-RE-TA₂": "PERSON",
+  "KI-RI-TA₂": "PERSON",
+  "KI-RO": "GROUP",
+  "KU-MI-NA-QE": "HEADING",
+  "KU-NI-SU": "TRANSACTION",
+  "KU-PA": "PERSON",
+  "KU-PA₃-NA-TU": "TRANSACTION",
+  "KU-PA₃-NU": "TRANSACTION",
+  "KU-RA": "GROUP",
+  "KU-RE": "HEADING",
+  "KU-RE-JU": "PERSON",
+  "KU-RO": "TOTAL",
+  "KU-ZU-NI": "PERSON",
+  "MA-DI": "TRANSACTION",
+  "MA-KA-I-TA": "PERSON",
+  "MA-KA-RI-TE": "HEADING",
+  "ME-ZA": "PERSON",
+  "MI-NU-TE": "PERSON",
+  "MI-TU": "UNKNOWN",
+  "MU-RU": "PERSON",
+  "NU-TI": "PERSON",
+  "PA-DE": "TRANSACTION",
+  "PA-I-TO": "GOODS",
+  "PA-JA-RE": "TRANSACTION",
+  "PA-RA": "PERSON",
+  "PA-RA-NE": "UNKNOWN",
+  "PA-SE": "GOODS",
+  "PA-SE-JA": "TRANSACTION",
+  "PA-TA-NE": "UNKNOWN",
+  "PA₃-NI": "TRANSACTION",
+  "PA₃-NI-NA": "TRANSACTION",
+  "PI-SA": "GOODS",
+  "PO-TO-KU-RO": "GOODS",
+  "PU-RA₂": "GOODS",
+  "PU-VIN": "GOODS",
+  "QA-*310-I": "TRANSACTION",
+  "QA-NU-MA": "GOODS",
+  "QA-QA-RU": "GOODS",
+  "QE-DE-MI-NU": "HEADING",
+  "QE-KA": "PERSON",
+  "QE-PU": "PERSON",
+  "QE-RA₂-U": "PERSON",
+  "QE-SI-ZU-E": "PERSON",
+  "RE-JA": "HEADING",
+  "RE-TI": "PERSON",
+  "RE-ZA": "TRANSACTION",
+  "RI-SU-MA": "GROUP",
+  "RU-DI": "HEADING",
+  "RU-MA-TA": "PERSON",
+  "SA-MA": "PERSON",
+  "SA-MI-DA-E": "PERSON",
+  "SA-RA₂": "TRANSACTION",
+  "SA-RO": "GROUP",
+  "SA-RU": "TOTAL",
+  "SA-SA-RA-ME": "HEADING",
+  "SA-VIN": "PERSON",
+  "SI-CYP": "GROUP",
+  "SI-DA-RE": "GROUP",
+  "SI-PI-KI": "TRANSACTION",
+  "SI-RU": "PERSON",
+  "SI-RU-TE": "HEADING",
+  "SI-TE": "HEADING",
+  "SI-TU": "GROUP",
+  "TA-I-AROM": "PERSON",
+  "TA-NA-TI": "GOODS",
+  "TA-NI-KA": "HEADING",
+  "TA-TI": "GOODS",
+  "TE-*301": "GOODS",
+  "TE-KI": "TRANSACTION",
+  "TE-RI": "TRANSACTION",
+  "TE-TU": "TOTAL",
+  "TI-TI-KU": "HEADING",
+  "U-*325-ZA": "PERSON",
+  "U-*34-SI": "HEADING",
+  "U-*49": "TOTAL",
+  "U-MI-NA-SI": "HEADING",
+  "U-NA-KA-NA-SI": "HEADING",
+  "WA-DI-NI": "HEADING",
+  "WA-DU-NI-MI": "PERSON",
+  "ZU-DI-RA": "HEADING",
+  "ZU-DU": "PERSON"
+ }
+}

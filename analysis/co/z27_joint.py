@@ -17,6 +17,15 @@ import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a
 import sys, json, random, collections, math, copy
 sys.path.insert(0, ROOT + "/analysis/co"); from sentences import tablets, violations, ROLES
 D, rec = tablets(1)
+if _os.environ.get("AUDIT"):   # Z70 (pre-registered 15:5xZ): keep only tablets where GORILA and lineara agree exactly (Navarre audit matrix)
+    _M = json.load(open(_os.path.expanduser("~/mnt/Downloads/linear-a-corpora/navarre-linear-a/corpus_audit_matrix.json")))["entries"]
+    _LV = {(e.get("younger_id") or e["our_id"].replace(" ", "")): e["agreement_level"] for e in _M}
+    D = [t for t in D if _LV.get(t["id"]) == "exact"]
+if _os.environ.get("DROPRAND"):   # Z70 size-matched control: drop as many random tablets as AUDIT drops
+    _M = json.load(open(_os.path.expanduser("~/mnt/Downloads/linear-a-corpora/navarre-linear-a/corpus_audit_matrix.json")))["entries"]
+    _LV = {(e.get("younger_id") or e["our_id"].replace(" ", "")): e["agreement_level"] for e in _M}
+    _n = sum(1 for t in D if _LV.get(t["id"]) != "exact"); _r = random.Random(int(_os.environ["DROPRAND"]))
+    _drop = set(_r.sample([t["id"] for t in D], _n)); D = [t for t in D if t["id"] not in _drop]
 src = open(ROOT + "/analysis/co/z9_subset_sums.py").read()
 def sumhit(vals, v):
     return any(abs(sum(vals[a:b]) - v) < 1e-6 for a in range(len(vals)) for b in range(a + 2, len(vals) + 1))
@@ -137,7 +146,7 @@ out = dict(null=bool(_os.environ.get("NULL")), score=best[0], recovered=k, of=le
            by_truth={r: [sum(1 for w in TRUTH if TRUTH[w] == r and best[1].get(w) == r), sum(1 for w in TRUTH if TRUTH[w] == r)] for r in set(TRUTH.values())},
            role_counts=dict(collections.Counter(best[1].values())), roles=best[1])
 tag = ("_null" + _os.environ.get("SEED", "")) if out["null"] else ""
-V3TAG = ("_v3" if _os.environ.get("RULES") == "v3" else "") + ("_scribe" if SCRIBE else "")
+V3TAG = ("_v3" if _os.environ.get("RULES") == "v3" else "") + ("_scribe" if SCRIBE else "") + ("_audit" if _os.environ.get("AUDIT") else "") + (("_drop" + _os.environ["DROPRAND"]) if _os.environ.get("DROPRAND") else "")
 json.dump(out, open(ROOT + f"/data/{'_scratch/' if out['null'] else ''}z27_joint{V3TAG}{tag}.json", "w"), indent=1, ensure_ascii=False)
 print({k: v for k, v in out.items() if k not in ("roles", "detail")})
 
