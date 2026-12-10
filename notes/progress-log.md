@@ -759,3 +759,5 @@
 - 10 Dec 2026 14:40Z: owner 09:38: Navarre-AI/linear-a ingested (outside the repo; loader co/navarre.py; alignment data/navarre_alignment.json). Z46-Z47 queued.
 
 - 10 Dec 2026 14:41Z: Z46 SigLA sign map (95/96); real reading/division differences on target documents listed (HT95a/b, HT9a, HT97a, ZA4a, ZA15a, HT122a); Navarre-only documents add 11 word uses after de-duplication.
+
+- 10 Dec 2026 14:44Z: Navarre-only records pulled in as an opt-in overlay (data/navarre_additions.json, co/corpus_plus.py): 73 records, 38 with words; recurring 154 -> 156.
