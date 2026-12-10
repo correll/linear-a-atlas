@@ -1,0 +1,1257 @@
+{
+ "features": [
+  "next_number",
+  "next_commodity",
+  "number_1",
+  "number_10plus",
+  "subunit",
+  "people_sign",
+  "livestock_sign",
+  "prev_word",
+  "prev_number",
+  "first_word",
+  "total_after",
+  "on_tablet"
+ ],
+ "Linear B (evidence)": {
+  "Knossos -> Pylos": {
+   "n_choose": 121,
+   "n_score": 144,
+   "chosen": [
+    "next_number",
+    "next_commodity",
+    "subunit",
+    "people_sign",
+    "livestock_sign",
+    "total_after"
+   ],
+   "acc_choose": 0.496,
+   "acc_score": 0.229,
+   "commonest": 0.208,
+   "null_95": 0.194,
+   "p": 0.0086
+  },
+  "Pylos -> Knossos": {
+   "n_choose": 144,
+   "n_score": 121,
+   "chosen": [
+    "next_number",
+    "number_1",
+    "people_sign",
+    "prev_number",
+    "first_word"
+   ],
+   "acc_choose": 0.347,
+   "acc_score": 0.372,
+   "commonest": 0.273,
+   "null_95": 0.248,
+   "p": 0.0001
+  }
+ },
+ "Linear A internal check": {
+  "n": 56,
+  "kinds": {
+   "transaction": 8,
+   "person": 34,
+   "place": 3,
+   "other": 5,
+   "religious": 6
+  },
+  "chosen": [
+   "next_number",
+   "number_1",
+   "prev_number",
+   "first_word"
+  ],
+  "acc": 0.804,
+  "commonest": 0.607,
+  "null_95_with_search": 0.679,
+  "p": 0.0009,
+  "n_perm": 1114
+ },
+ "targets": {
+  "SA-RA₂": {
+   "vote": "transaction",
+   "of5": 2,
+   "neighbours": [
+    "*21F-*118",
+    "KI-RO",
+    "KI-RA",
+    "JA-SA-SA-RA-ME",
+    "I-PI-NA-MA"
+   ],
+   "n_docs": 20
+  },
+  "I-RA₂": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 8
+  },
+  "MA-DI": {
+   "vote": "person",
+   "of5": 5,
+   "neighbours": [
+    "DA-RE",
+    "TA-NA-TI",
+    "WA-DU-NI-MI",
+    "QE-KA",
+    "PA-RA-NE"
+   ],
+   "n_docs": 6
+  },
+  "KA-PA": {
+   "vote": "transaction",
+   "of5": 2,
+   "neighbours": [
+    "KI-RA",
+    "A-DU",
+    "PA-SE-JA",
+    "*304+PA-CYP+D",
+    "*21F-*118"
+   ],
+   "n_docs": 6
+  },
+  "SI-KA": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 6
+  },
+  "DI-NA-U": {
+   "vote": "transaction",
+   "of5": 3,
+   "neighbours": [
+    "KI-RO",
+    "KU-RO",
+    "DA-RE",
+    "KI-RA",
+    "DA-RI-DA"
+   ],
+   "n_docs": 5
+  },
+  "KU-NI-SU": {
+   "vote": "transaction",
+   "of5": 3,
+   "neighbours": [
+    "KU-RA",
+    "KI-RO",
+    "KI-RA",
+    "*21F-*118",
+    "*304+PA-CYP+D"
+   ],
+   "n_docs": 5
+  },
+  "DA-KA": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 5
+  },
+  "KI-RE-TA-NA": {
+   "vote": "person",
+   "of5": 4,
+   "neighbours": [
+    "MI-TU",
+    "KI-RO",
+    "PA-TA-NE",
+    "*21F-*118",
+    "TA-NA-TI"
+   ],
+   "n_docs": 4
+  },
+  "SA-MA": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "*28B-NU-MA-RE",
+    "KU-RO",
+    "KI-RO",
+    "SA-RU",
+    "KU-PA₃-NA-TU"
+   ],
+   "n_docs": 4
+  },
+  "JE-DI": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-DU",
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS"
+   ],
+   "n_docs": 4
+  },
+  "SA-RO": {
+   "vote": "transaction",
+   "of5": 3,
+   "neighbours": [
+    "KI-RA",
+    "KI-RO",
+    "KU-RO",
+    "DA-RE",
+    "*28B-NU-MA-RE"
+   ],
+   "n_docs": 4
+  },
+  "A-SE": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "A-DU",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE"
+   ],
+   "n_docs": 4
+  },
+  "DA-ME": {
+   "vote": "transaction",
+   "of5": 2,
+   "neighbours": [
+    "KU-RA",
+    "PA-DE",
+    "*304+PA-CYP+D",
+    "KI-RO",
+    "*21F-*118"
+   ],
+   "n_docs": 4
+  },
+  "MI-NU-TE": {
+   "vote": "person",
+   "of5": 4,
+   "neighbours": [
+    "DA-RE",
+    "KU-RO",
+    "TA-NA-TI",
+    "DA-RI-DA",
+    "SA-RU"
+   ],
+   "n_docs": 4
+  },
+  "KU-PA": {
+   "vote": "person",
+   "of5": 4,
+   "neighbours": [
+    "MI-TU",
+    "TA-NA-TI",
+    "PA-TA-NE",
+    "KU-PA₃-NU",
+    "KI-RO"
+   ],
+   "n_docs": 4
+  },
+  "JA-SA": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 4
+  },
+  "*86-RO": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 4
+  },
+  "QE-RA₂-U": {
+   "vote": "transaction",
+   "of5": 3,
+   "neighbours": [
+    "KU-RO",
+    "KI-RO",
+    "KI-RA",
+    "DA-RE",
+    "*28B-NU-MA-RE"
+   ],
+   "n_docs": 3
+  },
+  "A-KA-RU": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 3
+  },
+  "DA-QE-RA": {
+   "vote": "person",
+   "of5": 2,
+   "neighbours": [
+    "*21F-*118",
+    "KI-RE-TA₂",
+    "KI-RA",
+    "A-DU",
+    "PA-SE-JA"
+   ],
+   "n_docs": 3
+  },
+  "*21F-TU-NE": {
+   "vote": "other",
+   "of5": 4,
+   "neighbours": [
+    "*409-VS",
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS"
+   ],
+   "n_docs": 3
+  },
+  "TA-I-AROM": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "*28B-NU-MA-RE",
+    "KU-PA₃-NA-TU",
+    "PO-TO-KU-RO",
+    "DA-RE",
+    "KU-RO"
+   ],
+   "n_docs": 3
+  },
+  "RE-ZA": {
+   "vote": "transaction",
+   "of5": 4,
+   "neighbours": [
+    "KI-RA",
+    "KU-RA",
+    "KU-PA₃-NA-TU",
+    "PO-TO-KU-RO",
+    "KI-RO"
+   ],
+   "n_docs": 3
+  },
+  "KA-KU-PA": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 3
+  },
+  "A-RA": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "U-MI-NA-SI",
+    "U-NA-KA-NA-SI",
+    "SI-RU-TE",
+    "JA-SA-SA-RA-ME",
+    "I-PI-NA-MA"
+   ],
+   "n_docs": 3
+  },
+  "TE-RI": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "KI-RO",
+    "*21F-*118",
+    "KU-RA",
+    "MI-TU",
+    "PA-DE"
+   ],
+   "n_docs": 3
+  },
+  "*188-DU": {
+   "vote": "religious",
+   "of5": 3,
+   "neighbours": [
+    "A-DU",
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "A-TA-I-*301-WA-JA",
+    "*417-VS"
+   ],
+   "n_docs": 3
+  },
+  "A-MA": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 3
+  },
+  "A-JA": {
+   "vote": "religious",
+   "of5": 3,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "A-DU",
+    "I-PI-NA-MA",
+    "A-TA-I-*301-WA-JA",
+    "*417-VS"
+   ],
+   "n_docs": 3
+  },
+  "DU-RE-ZA-SE": {
+   "vote": "transaction",
+   "of5": 4,
+   "neighbours": [
+    "KI-RO",
+    "KI-RA",
+    "KU-RA",
+    "*21F-*118",
+    "KU-RO"
+   ],
+   "n_docs": 3
+  },
+  "DI-NA": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "KU-PA₃-NA-TU",
+    "PO-TO-KU-RO",
+    "PA-SE-JA",
+    "*28B-NU-MA-RE",
+    "WA-DU-NI-MI"
+   ],
+   "n_docs": 2
+  },
+  "MU-RU": {
+   "vote": "person",
+   "of5": 5,
+   "neighbours": [
+    "WA-DU-NI-MI",
+    "A-RI-NI-TA",
+    "QE-KA",
+    "PA-RA-NE",
+    "PA-TA-NE"
+   ],
+   "n_docs": 2
+  },
+  "PA₃-NI-NA": {
+   "vote": "transaction",
+   "of5": 4,
+   "neighbours": [
+    "KI-RO",
+    "KI-RA",
+    "KU-RA",
+    "*21F-*118",
+    "KU-RO"
+   ],
+   "n_docs": 2
+  },
+  "QE-PU": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "TE-*301",
+    "DA-I",
+    "TE-KI",
+    "DI-DE-RU",
+    "PA-I-TO"
+   ],
+   "n_docs": 2
+  },
+  "U-*325-ZA": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "TE-*301",
+    "DA-I",
+    "TE-KI",
+    "DI-DE-RU",
+    "PA-I-TO"
+   ],
+   "n_docs": 2
+  },
+  "KU-ZU-NI": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "TE-*301",
+    "DA-I",
+    "TE-KI",
+    "DI-DE-RU",
+    "PA-I-TO"
+   ],
+   "n_docs": 2
+  },
+  "PU-VIN": {
+   "vote": "transaction",
+   "of5": 2,
+   "neighbours": [
+    "A-DU",
+    "KI-RA",
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "*21F-*118"
+   ],
+   "n_docs": 2
+  },
+  "U-*34-SI": {
+   "vote": "religious",
+   "of5": 3,
+   "neighbours": [
+    "A-DU",
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "A-TA-I-*301-WA-JA",
+    "*417-VS"
+   ],
+   "n_docs": 2
+  },
+  "PA-SE": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE",
+    "*304+PA-CYP+D"
+   ],
+   "n_docs": 2
+  },
+  "KA-NA": {
+   "vote": "transaction",
+   "of5": 2,
+   "neighbours": [
+    "A-DU",
+    "KI-RA",
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "*21F-*118"
+   ],
+   "n_docs": 2
+  },
+  "I-TI": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "U-MI-NA-SI",
+    "U-NA-KA-NA-SI",
+    "SI-RU-TE",
+    "JA-SA-SA-RA-ME",
+    "I-PI-NA-MA"
+   ],
+   "n_docs": 2
+  },
+  "TA-TI": {
+   "vote": "person",
+   "of5": 4,
+   "neighbours": [
+    "SA-RU",
+    "*28B-NU-MA-RE",
+    "KU-RO",
+    "DA-RI-DA",
+    "DA-RE"
+   ],
+   "n_docs": 2
+  },
+  "A-SI-JA-KA": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "JA-*21F": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "*21F-*118",
+    "KI-RO",
+    "PA-DE",
+    "U-MI-NA-SI",
+    "MI-TU"
+   ],
+   "n_docs": 2
+  },
+  "PU-RA₂": {
+   "vote": "person",
+   "of5": 4,
+   "neighbours": [
+    "MI-TU",
+    "KI-RO",
+    "TA-NA-TI",
+    "DA-RI-DA",
+    "QA-QA-RU"
+   ],
+   "n_docs": 2
+  },
+  "RU-MA-TA": {
+   "vote": "person",
+   "of5": 5,
+   "neighbours": [
+    "WA-DU-NI-MI",
+    "A-RI-NI-TA",
+    "QE-KA",
+    "PA-RA-NE",
+    "PA-TA-NE"
+   ],
+   "n_docs": 2
+  },
+  "TI-TI-KU": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE",
+    "*304+PA-CYP+D"
+   ],
+   "n_docs": 2
+  },
+  "KU-RE-JU": {
+   "vote": "person",
+   "of5": 5,
+   "neighbours": [
+    "SA-RU",
+    "PA-DE",
+    "KU-PA₃-NU",
+    "TA-NA-TI",
+    "DA-RI-DA"
+   ],
+   "n_docs": 2
+  },
+  "KU-RE": {
+   "vote": "transaction",
+   "of5": 3,
+   "neighbours": [
+    "KI-RO",
+    "KI-RA",
+    "QA-QA-RU",
+    "*21F-*118",
+    "A-DU"
+   ],
+   "n_docs": 2
+  },
+  "I-QA-*118": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-DU",
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS"
+   ],
+   "n_docs": 2
+  },
+  "ZU-DU": {
+   "vote": "person",
+   "of5": 5,
+   "neighbours": [
+    "QA-*310-I",
+    "A-RU",
+    "ME-ZA",
+    "SI-DA-RE",
+    "KI-DA-RO"
+   ],
+   "n_docs": 2
+  },
+  "KU-MI-NA-QE": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "SI-RU": {
+   "vote": "person",
+   "of5": 5,
+   "neighbours": [
+    "PA-DE",
+    "TA-NA-TI",
+    "DA-RI-DA",
+    "PA-TA-NE",
+    "*21F-*118"
+   ],
+   "n_docs": 2
+  },
+  "SA-RA": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE",
+    "*304+PA-CYP+D"
+   ],
+   "n_docs": 2
+  },
+  "KA-RU": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "RI-SU-MA": {
+   "vote": "transaction",
+   "of5": 3,
+   "neighbours": [
+    "KI-RO",
+    "QA-QA-RU",
+    "MI-TU",
+    "KU-RA",
+    "KU-RO"
+   ],
+   "n_docs": 2
+  },
+  "NU-TI": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE",
+    "*304+PA-CYP+D"
+   ],
+   "n_docs": 2
+  },
+  "PA₃-NI": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "QA-QA-RU",
+    "KI-RO",
+    "KU-RO",
+    "DA-RI-DA",
+    "DA-RE"
+   ],
+   "n_docs": 2
+  },
+  "MA-KA-RI-TE": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE",
+    "*304+PA-CYP+D"
+   ],
+   "n_docs": 2
+  },
+  "I-KA": {
+   "vote": "transaction",
+   "of5": 3,
+   "neighbours": [
+    "KI-RA",
+    "KI-RO",
+    "*21F-*118",
+    "KU-PA₃-NA-TU",
+    "PO-TO-KU-RO"
+   ],
+   "n_docs": 2
+  },
+  "DI-RI-NA": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "QA-QA-RU",
+    "KI-RO",
+    "KU-RO",
+    "DA-RI-DA",
+    "DA-RE"
+   ],
+   "n_docs": 2
+  },
+  "I-GRA+PA": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "PA-DE",
+    "SA-RU",
+    "KU-PA₃-NA-TU",
+    "PO-TO-KU-RO",
+    "KU-RA"
+   ],
+   "n_docs": 2
+  },
+  "A-PA-RA-NE": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE",
+    "*304+PA-CYP+D"
+   ],
+   "n_docs": 2
+  },
+  "KI-RI-TA₂": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "SA-VIN": {
+   "vote": "place",
+   "of5": 1,
+   "neighbours": [
+    "PA-SE-JA",
+    "*304+PA-CYP+D",
+    "KI-RE-TA₂",
+    "KI-RA",
+    "I-PI-NA-MI-NA"
+   ],
+   "n_docs": 2
+  },
+  "QA-NU-MA": {
+   "vote": "transaction",
+   "of5": 2,
+   "neighbours": [
+    "A-DU",
+    "KI-RA",
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "*21F-*118"
+   ],
+   "n_docs": 2
+  },
+  "PI-SA": {
+   "vote": "person",
+   "of5": 5,
+   "neighbours": [
+    "PA-DE",
+    "TA-NA-TI",
+    "DA-RI-DA",
+    "PA-TA-NE",
+    "*21F-*118"
+   ],
+   "n_docs": 2
+  },
+  "PA-RA": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-DU",
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS"
+   ],
+   "n_docs": 2
+  },
+  "SI-CYP": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "KU-RA",
+    "KI-RO",
+    "PA-DE",
+    "SA-RU",
+    "DA-RI-DA"
+   ],
+   "n_docs": 2
+  },
+  "A-RI": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "I-PI-NA-MI-NA",
+    "SI-RU-TE",
+    "U-MI-NA-SI"
+   ],
+   "n_docs": 2
+  },
+  "RU-DI": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "U-MI-NA-SI",
+    "U-NA-KA-NA-SI",
+    "SI-RU-TE",
+    "JA-SA-SA-RA-ME",
+    "I-PI-NA-MA"
+   ],
+   "n_docs": 2
+  },
+  "SI-TU": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "KU-RA",
+    "KI-RO",
+    "PA-DE",
+    "SA-RU",
+    "DA-RI-DA"
+   ],
+   "n_docs": 2
+  },
+  "*301-*301": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "TA-NI-KA": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "WA-DI-NI": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "ZU-DI-RA": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "NU-RO": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "I-SI": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE",
+    "*304+PA-CYP+D"
+   ],
+   "n_docs": 2
+  },
+  "*805-MI": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "A-PA": {
+   "vote": "transaction",
+   "of5": 2,
+   "neighbours": [
+    "A-DU",
+    "KI-RA",
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "*21F-*118"
+   ],
+   "n_docs": 2
+  },
+  "I-JA": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "U-MI-NA-SI",
+    "U-NA-KA-NA-SI",
+    "SI-RU-TE",
+    "JA-SA-SA-RA-ME",
+    "I-PI-NA-MA"
+   ],
+   "n_docs": 2
+  },
+  "JA-SI": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE",
+    "*304+PA-CYP+D"
+   ],
+   "n_docs": 2
+  },
+  "SA-SA-RA-ME": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE",
+    "*304+PA-CYP+D"
+   ],
+   "n_docs": 2
+  },
+  "QE-DE-MI-NU": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "U-MI-NA-SI",
+    "U-NA-KA-NA-SI",
+    "SI-RU-TE",
+    "JA-SA-SA-RA-ME",
+    "I-PI-NA-MA"
+   ],
+   "n_docs": 2
+  },
+  "RE-TI": {
+   "vote": "person",
+   "of5": 1,
+   "neighbours": [
+    "KI-RE-TA₂",
+    "*409-VS",
+    "PA-SE-JA",
+    "A-DU",
+    "A-TA-I-*301-WA-JA"
+   ],
+   "n_docs": 2
+  },
+  "A-MI": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "AU-SI-RE": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "PA-DE",
+    "KI-RE-TA₂",
+    "*21F-*118",
+    "*304+PA-CYP+D",
+    "U-MI-NA-SI"
+   ],
+   "n_docs": 2
+  },
+  "MA-KA-I-TA": {
+   "vote": "person",
+   "of5": 5,
+   "neighbours": [
+    "QA-*310-I",
+    "A-RU",
+    "ME-ZA",
+    "SI-DA-RE",
+    "KI-DA-RO"
+   ],
+   "n_docs": 2
+  },
+  "A-NE": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE",
+    "*304+PA-CYP+D"
+   ],
+   "n_docs": 2
+  },
+  "RE-JA": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "I-PI-NA-MI-NA",
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE",
+    "*304+PA-CYP+D"
+   ],
+   "n_docs": 2
+  },
+  "JA-JA": {
+   "vote": "religious",
+   "of5": 4,
+   "neighbours": [
+    "U-MI-NA-SI",
+    "U-NA-KA-NA-SI",
+    "SI-RU-TE",
+    "JA-SA-SA-RA-ME",
+    "I-PI-NA-MA"
+   ],
+   "n_docs": 2
+  },
+  "QE-SI-ZU-E": {
+   "vote": "person",
+   "of5": 4,
+   "neighbours": [
+    "SA-RU",
+    "*28B-NU-MA-RE",
+    "KU-RO",
+    "DA-RI-DA",
+    "DA-RE"
+   ],
+   "n_docs": 2
+  },
+  "KA-DI": {
+   "vote": "transaction",
+   "of5": 3,
+   "neighbours": [
+    "KI-RA",
+    "KI-RO",
+    "*21F-*118",
+    "KU-PA₃-NA-TU",
+    "PO-TO-KU-RO"
+   ],
+   "n_docs": 2
+  },
+  "SA-MI-DA-E": {
+   "vote": "person",
+   "of5": 3,
+   "neighbours": [
+    "QA-QA-RU",
+    "KI-RO",
+    "KU-RO",
+    "DA-RI-DA",
+    "DA-RE"
+   ],
+   "n_docs": 2
+  },
+  "SI-TE": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "I-DA-MA-TE": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  },
+  "*306-TA-JE": {
+   "vote": "other",
+   "of5": 3,
+   "neighbours": [
+    "A-TA-I-*301-WA-JA",
+    "*417-VS",
+    "*411-VS",
+    "*408-VS",
+    "I-DA"
+   ],
+   "n_docs": 2
+  }
+ },
+ "target_votes": {
+  "transaction": 18,
+  "other": 26,
+  "person": 31,
+  "religious": 22,
+  "place": 1
+ }
+}

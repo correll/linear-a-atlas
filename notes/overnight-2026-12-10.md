@@ -360,3 +360,8 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 - The site's dictionary, annotations, Lexicon and knowledge pages are rebuilt from the corrected evidence store (commit a9c2c79). In the Lexicon, 274 words lost their only evidence (orange -> red) and 21 went from light green to yellow.
 - Livestock is rare in Linear A: 26 documents carry an animal sign. Too few to train a livestock genre or word classifier.
 - Y1: whether a sign is counted or measured can be read from fractions. On Linear B, the rule gets 94% (Knossos) and 88% (Pylos) of the known sign families right. On Linear A, all commodities come out measured and goats and people come out counted, but sheep and cattle each have one stray fraction, so the check fails narrowly. Y2-Y5 are queued (sealed animal transactions, where livestock is recorded, power, and whether *23M at Haghia Triada is an animal).
+
+### 12:44Z  Day goal set; Z5 context profiles
+- Owner's goal for the day: brute-force methods that line up several kinds of information, with hypotheses from the literature too. Only words found in two or more documents count (154 types; 98 of them unknown). Linear B checks are now evidence, not gates; the minimum is recovering Linear A's own known words.
+- Z5 searched all 4,095 combinations of 12 context features. On Linear A it recovers the known recurring words well above chance (80% vs 61% commonest, p 0.0009; with independent evidence only 72% vs 31%, p 0.0007). On Linear B it helps only a little.
+- For the 98 unknown recurring words, the calls are only partly stable (56 agree between two reference sets). The 'religious' calls mostly mean 'written on an offering object', and the 'person' calls lean on assumed crib persons. Z6 and Z7 test this next.
