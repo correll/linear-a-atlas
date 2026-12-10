@@ -471,3 +471,5 @@
 - 00:50Z Owner (19:48 local): note all decipherment ideas and do them one after the other. Plan P8 (Q1-Q8) written into CLAUDE.md; starting with Q1 (names as cribs).
 
 - 01:25Z P8 Q1 done: finding 'namecribs' (holds). `net/name_cribs.py`, 1,990 shuffles in six chunks. Knossos: exact 7 (0.48), -o 14 (1.6), other vowel 4 (0.9), -jo/-ja 2 (0.17), A- dropped 1 (0.0); 27 of 28 matches are names/places (vs 67%, p 0.00002). New: Greek feminine -a beside masculine -o on one Minoan name (KA-TA-RE: ka-ta-ro, ka-ta-ra), ethnic -jo on a Minoan place (SU-KI-RI-TA / su-ki-ri-ta-jo; SA-MA-TI / sa-ma-ti-ja: SA-MA-TI likely a place), A-PA-RA-NE / pa-ra-ne. Pylos: 4 exact Greek look-alikes only. Calibration: LA at KN 1.6% exact vs KN at PY 12.4%.
+
+- 01:40Z P8 Q2 (`net/formula_depth.py`, 10,000 shuffles within region): formula variants sit mostly at the word end (18 of 32) or start (10), but do not cluster in inscriptions (p 0.996; final changes p 0.87): too few formula words per inscription for 'depth' to show agreement. PK Za 11 changes three endings together (-E, -TI, -MI-NA), one case. Inconclusive; needs a Linear B lemma key to tell inflection from spelling.

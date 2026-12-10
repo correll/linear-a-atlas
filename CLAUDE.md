@@ -202,7 +202,7 @@ logged as a finding (holds / against / open). Keep 5-minute wake-ups while worki
       Linear B (Knossos above all): match the two name inventories sign by sign with spelling rules (extends finding
       'greekadaptation': 13 pairs with Greek -o). Known answer: Knossos vs Pylos names. Output: certain matches, the
       adaptation rules, any sound-value or word-building evidence.
-- [ ] Q2 (H-b, depth; cryptography): align all copies of the libation formula and other repeated sequences; classify each
+- [x] Q2 (9 Dec, `net/formula_depth.py`, inconclusive: 70 formula words in 41 inscriptions; 32 variants, most at the word's end (14 final + 4 both ends; 10 initial, 4 internal); variants do not cluster in inscriptions beyond chance (3 with 2+, p 0.996; final changes p 0.87) - most inscriptions hold only one or two formula words; PK Za 11 alone changes three endings at once (-E, -TI, -MI-NA). No Linear B lemma key to calibrate 'final = inflection'.) (H-b, depth; cryptography): align all copies of the libation formula and other repeated sequences; classify each
       variant as spelling or ending (sign alternations at word end vs inside), calibrated on Linear B variant spellings
       of the same word. Output: candidate grammatical endings.
 - [ ] Q3 (H-c, structure without reading; Proskouriakoff): do the SA-RA₂ bundle orders (grain, oil, figs, wine;
