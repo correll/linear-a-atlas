@@ -915,3 +915,5 @@
 - 10 Dec 2026 21:3xZ: Z127: formula words do not resemble the neighbouring pantheons' deity names (1 match, SI-RU-TE ~ Šaḥar 'dawn', vs 1.2 by chance; p 0.81). List fixed first in data/lore_deities.json.
 
 - 10 Dec 2026 21:4xZ: Z126: the religious crossword as set up recovers no held-out place, but all four known places in the formula stand right after A-TA-I-*301-WA-JA (p 0.0005, post hoc): a place slot. Its other 8 occupants are candidate place names. Z129 queued to test that on held-out evidence.
+
+- 10 Dec 2026 21:4xZ: Z129: the place-slot words never occur on tablets (untestable), but 5 of 8 are from Syme with a different word on each table: the slot after A-TA-I-*301-WA-JA names the origin (home place or dedicant), not the sanctuary.
