@@ -124,3 +124,5 @@ Sun, moon and star symbols, depicted genders and animals become priors for a cro
 | Z76 | Lore-weighted dictionary (Z43 survivors in lore domains only) | fail: Semitic 0.69 survivors per word vs 0.76 shuffled (p 0.82); Anatolian p 0.96 |
 
 | Y2 | Animals travel under seal (owner's animals prior) | Linear B: Thebes only (known answer, p 0.0001), Knossos reversed; Linear A: sealed documents lean to livestock (p 0.029, 11 documents, sign list corrected after a look): lead |
+
+- Batch 3 cards (wool documents): the 45-noduli room holds a wool tablet in both sources (HT 12 per BSA, HT 24 per Younger/Schoep); wool amounts are small round contributions; the ligature spans MM III to LM IB at three sites.

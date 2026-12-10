@@ -933,3 +933,5 @@
 - 10 Dec 2026 22:22Z: X3 (open since the corrected store) run: the six two-sign words that lost 'transaction' never stand where KU-RO stands (0 of 12 uses; p 1.0), as pre-registered. KU-RO itself meets the position rule in 17 of 37 uses, KI-RO in only 2 of 16.
 
 - 10 Dec 2026 22:25Z: Y2 run: in Linear B, livestock dominate the sealed nodules at Thebes (0.98 vs 0.01 on tablets, the known Wu animal sealings), but not at Knossos. In Linear A, roundels and nodules lean to livestock too (p 0.029 with Y3's sign list, 11 documents), but the pre-registered sign rule missed the numbered livestock signs, so the correction came after a look. A lead, not a finding. Lesson: check that a sign rule matches each corpus's encoding before pre-registering it.
+
+- 10 Dec 2026 22:28Z: Lore batch 3: nine curated cards on the wool documents (HT 12, PH 3, KH 43, KH 44, and where the wool ligatures occur). An older BSA article puts 'presumably HT 12' with the 45 noduli that Younger and Schoep put with HT 24; both are wool tablets. Z37 still waits on owner corrections (none in notes/readings-2026-12-10.md).

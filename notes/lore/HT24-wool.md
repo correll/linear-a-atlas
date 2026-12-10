@@ -38,3 +38,13 @@ All facts paraphrased from local copies outside the repo; sources named. Built 2
 ## Next steps
 - Z120 (pre-registered): recode the wool ligatures as a WOOL commodity sign and rerun the commodity-binding tests.
 - Fact cards (L5-3): curated, peer-reviewed sources, for HT 24, HT 12, PH 3, KH 43, KH 44.
+
+## Wool documents: cards from the editions (22:28Z)
+
+Nine new curated cards (data/lore_cards_curated.json, batch 3) cover the other wool documents.
+
+- **Where the wool ligatures occur:** HT 12, HT 24, KH 43 and PH 3. The word is also spelled out as MA-RU on HT 117a and on the Tylissos object TY Zg 1 (Younger 2024).
+- **HT 12 and the 45 noduli:** an older BSA article describes the room with 45 noduli. It names the single tablet found with them only as "presumably HT 12". Younger 2024 (citing Schoep 2002) gives HT 24 instead. Both tablets list wool, so either way a wool account lay with the 45 noduli. That strengthens the HT 24 drill's point, but the two sources do not agree on which tablet it was.
+- **Amounts:** HT 12 gives about 50 wool units from QE-TU-NE. PH 3 gives one double mina. KH 43 gives 2 units (Younger 1996). These are small, round amounts, like contributions, not stores.
+- **Dates:** PH 3 is MM III, and HT 12, HT 24, KH 43 and KH 44 are LM IB. The ligature is therefore used for at least two centuries and at three sites.
+- **Not used:** a 2026 text in the folder that reads MA-RU as the Greek word for wool. It is an interpretation, and it cites work we have not checked.
