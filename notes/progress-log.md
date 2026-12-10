@@ -691,3 +691,4 @@
 - 10:28Z W16: partner slot scores (AUC 0.67 reliability); 11 above person median, MA-TE-RE/I-JA-TE lowest. W17 drafted.
 - 10:29Z W17: clean cribs behave like the rest (1: 36%, fraction 18%). W18 drafted (stands / withdrawn table).
 - 10:29Z W18: hand-over table at the top of the overnight notes.
+- 10:35Z G20/G24 marked moot (G14 withdrawn). S4 not supported (crib partners not concentrated by hand, p 0.16). S6b drafted.
