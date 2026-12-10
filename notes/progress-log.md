@@ -803,3 +803,5 @@
 - 10 Dec 2026 16:0xZ: Z73: recovery above null rises with tablet count but shallowly (rho 0.77, criterion 0.9 not met); order of magnitude ~24,000 tablets for 10 of 14. Correction: Z57's 6 of 14 was one search seed; 20 seeds give mean 4.85 (range 2-6). The pass against the null holds; the gain over Z29 does not.
 
 - 10 Dec 2026 16:1xZ: Z80 fails: the lore readings as a prior lower leave-one-out recovery slightly (4.15 vs 4.85, 20 seeds). Article (owner 11:11): added 'What the machine rediscovered in a day' (KU-RO, the half, tablet types, scribes, known loans; 80+ hypotheses in a day) and 'What I think I found' (tablet grammar, joint fill above chance, words keep company, word families, leaps of faith and the lore web).
+
+- 10 Dec 2026 16:1xZ: Z81 (Mari Kaptara and Egyptian Keftiu goods as weights) fails, p 0.11; Crete's exports are almost absent from the tablets (TELA on 1 document). Z82 (staple vs prestige lore) fails in the predicted direction (p 0.10-0.15). Z83 queued: one combined lore score per pair.

@@ -28,7 +28,8 @@ tablet rules). The tests ask whether lore-favoured matches behave differently fr
 | Z78 | Stem + 1 sign partners (prefix match) | pass vs random words (13/19 vs 8.9, p 0.010) |
 | Z79 | Same, against the lore words' own consonants shuffled | fail (p 0.08): the Z78 excess is mostly consonant make-up |
 | Z80 | Lore readings as a soft prior in the crossword | fail (recovery 4.15 vs 4.85 without) |
-| Z81 | Lore v2: Mari Kaptara and Egyptian Keftiu goods as domain weights | pre-registered |
+| Z81 | Lore v2: Mari Kaptara and Egyptian Keftiu goods as domain weights | fail (p 0.11 / 0.16); Crete's known exports (cloth, vessels, metal) are nearly absent from the tablets (TELA on 1 of 1,721 documents) |
+| Z82 | Lore v3: staple and measure entries vs prestige entries | fail but in the predicted direction (staple p 0.15 / 0.10, prestige 0 fits) |
 
 ## Candidate pairs carried forward (leads, weighted by lore, not evidence)
 | Linear A | lore word | why it is in the fabric | tablet context |
@@ -40,3 +41,8 @@ tablet rules). The tests ask whether lore-favoured matches behave differently fr
 | MU-RU | myrrh: Akk murru, Gk murrha | aromatic trade good | no AROM on its documents |
 | A-KA-RU, QE-RA₂-U | kor: Akk kurru, Heb kōr, Gk koros | dry measure for grain | on GRA documents (fits); KR skeleton common |
 | SA-SA-ME (hapax) | sesame: Akk šamaššammū, Myc sa-sa-ma | oilseed; borrowed into Mycenaean | hapax: outside the owner's rule; noted only |
+
+## What the fabric says so far (16:1xZ)
+- The lore strands point the same way, but each is too thin to pass alone: lore words match more than ordinary words only through their consonants (Z78/Z79); staple-domain partners fit their tablets more than prestige ones (Z82), not significantly.
+- The tablets record staples; the goods Crete exported (cloth, vessels, metal) hardly appear. Loanwords from that trade, if any, would sit in records that did not survive or were never written on clay.
+- Next strands: combine strands into one score per pair (a joint likelihood), and test the combined score rather than each strand (Z83).
