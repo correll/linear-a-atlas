@@ -7,6 +7,12 @@ W3, done on the hand key:
 - **Weakens:** the sibling clue (p 0.07).
 - **Fails:** person ranking from position (AUC 0.55–0.62), and every Linear B vs Linear A contrast built on it (S9, S14, U5–U7). Those are withdrawn.
 
+W4 (anchor model and early gates on the hand key):
+- **Persons vs places from position:** survives at a lower level (balanced 0.67–0.75, chance 0.5).
+- **The genre factor inside an archive:** still adds 10–12 points (G11).
+- **G12** holds above chance (0.45 / 0.64, chance 0.25).
+- **G6 and G8** were on the hand key all along.
+
 What stands from the night: the word-length retraction; the crib names explained as recipients of amounts (U13–U14); the referee limits (V1, V2, V4); the KU-RO arithmetic (U18–U23); object type (V6, V9–V11).
 
 **Update at 08:23Z (read before the 07:10 correction):** after the length retraction I tested 3 more lists of hypotheses (P23-P25, about 90 numbered tests, each set before running and recorded in CLAUDE.md with its result). Short version:
