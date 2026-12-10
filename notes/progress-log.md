@@ -621,4 +621,4 @@
 - 06:24Z R22 fails on power (rho 0.80, p 0.16; livestock->persons both sites); R23 moot; R24 (post hoc) and R25 drafted.
 - 06:28Z R24 fails (livestock rule does not transfer); R25 moot; R26 drafted (final-sign siblings).
 - 06:30Z R24 fails; R26 half (siblings -> fewer persons, both sites); R27 half; R28 reversed (crib persons have MORE siblings, 16 vs 6.8); R29 passes narrowly post hoc; R30-R31 drafted.
-- 06:35Z R30 crib selection artifact confirmed (LB partners 18 vs 8.9 siblings, p 0.0003); R32 post hoc: R15 shrinks to p~0.07 with stem-matched baseline; cribs stand. R33 drafted.
+- 06:35Z R30 crib selection artifact confirmed (LB partners 18 vs 8.9 siblings, p 0.0003); R32 post hoc: R15 shrinks to p 0.036 with stem-matched baseline (first written ~0.07, corrected); cribs stand, R15 partly open. R33 drafted.
