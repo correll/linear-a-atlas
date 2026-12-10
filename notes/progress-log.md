@@ -655,3 +655,4 @@
 - 08:28Z U20 passes on 2 cases (HT 9a, HT 13; p 0.018): 12 of 25 totals consistent. U21 drafted (LB near misses).
 - 08:29Z U21 weak (KN 10 totals: 2 near misses, p 0.05; PY 0 cases). U22 drafted.
 - 08:34Z U22: Pylos near misses not above chance (1 vs 1.9); pooled 3 vs 3.0. U23 drafted.
+- 08:36Z U23: LA totals sum the lines above more often than LB (+0.35 vs +0.11, CI 0.004-0.47). U24 drafted (single-commodity LB).
