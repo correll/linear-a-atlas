@@ -719,3 +719,5 @@
 - 10 Dec 2026 12:54Z: Z9 subset sums: detector finds KU-RO totals (p 0.0003) and to-so (KN p 0.0075); the 6 stable 'transaction' targets 0 of 7 (weak no). Z11 queued.
 
 - 10 Dec 2026 13:14Z: Z12 crossword: Linear B evidence positive (exact 8/60 vs 1/60, classes 59% vs 26%), Linear A check fails (KU-RO -> ko-wa, names -> UNKNOWN) with Linear B-set weights. Z13 queued.
+
+- 10 Dec 2026 13:18Z: Z13 Linear A-tuned crossword fails (0.62 vs commonest 0.60, null p 0.089; KU-RO -> PERSON). Layout-bound features suspected; Z14 queued (layout-invariant features).
