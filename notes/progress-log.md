@@ -672,3 +672,4 @@
 - 09:23Z V10 reversed (stone vessels share tablet words 8/56 vs clay 2/55); V11 drafted.
 - 09:28Z V11: shared stone-vessel words all outside the formula; V12 drafted.
 - 09:34Z V12: shared words are ordinary tablet entries (8/10, p 0.39). P26 closed; P27 drafted (W1 owner decision, W2 S4 robustness).
+- 09:35Z W2: hand-key S4 AUC 0.60/0.62 -> wide key is format-defined, position results circular; W3 rerun list drafted; correction banner added.

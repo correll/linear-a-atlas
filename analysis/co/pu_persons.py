@@ -15,7 +15,7 @@ import aegean
 from corpus_corrections import load_lineara
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get("HANDONLY") else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W2: HANDONLY=1 uses the hand key alone
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 def kind(t): return "num" if t.kind.value == "numeral" else "logo" if t.kind.value == "logogram" else "word" if t.kind.value == "word" else "other"
 def qsize(T, i):   # S6: size of the number after the word (directly or after one logogram)
@@ -52,7 +52,7 @@ for site in ("KN", "PY"):
     O = occs([d for d in LB if d.id[:2] == site]); P = [w for w in O if GOLD.get(w) == "person"]; N = [w for w in O if w in GOLD and GOLD[w] != "person"]
     rng = random.Random(4); A = []
     for _ in range(20):
-        anc = rng.sample(P, 27); sc = scorer(O, anc); A.append(auc([sc(w) for w in P if w not in anc], [sc(w) for w in N]))
+        anc = rng.sample(P, min(27, len(P) // 2)); sc = scorer(O, anc); A.append(auc([sc(w) for w in P if w not in anc], [sc(w) for w in N]))   # W2: hand key has fewer persons
     out["S4"][site] = dict(persons=len(P), non_persons=len(N), mean_auc=round(sum(A) / len(A), 3), min_auc=round(min(A), 3), max_auc=round(max(A), 3))
     print(site, out["S4"][site], flush=True)
 out["S4_passes"] = all(r["mean_auc"] >= 0.70 for r in out["S4"].values()); print("S4 passes:", out["S4_passes"])

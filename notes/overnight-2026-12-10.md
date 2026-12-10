@@ -1,5 +1,7 @@
 # Overnight summary, 10 Dec 2026 (factor graph, Plan P15)
 
+**Second correction (09:35Z, read first):** the strong Linear B word-type numbers of P23–P25 (S4 AUC 0.91 / 0.86, U5 gate, U8, R6) used the 'wide' answer key, whose persons are DEFINED by tablet format (the word before '/' on Knossos D tablets, before AES on Pylos Jn, NAME / PLACE VIR 1 on Knossos As). A position model partly learns that rule. With the hand key alone, S4 falls to AUC 0.60 / 0.62. All wide-key position results are suspect until rerun (W3, in progress).
+
 **Update at 08:23Z (read before the 07:10 correction):** after the length retraction I tested 3 more lists of hypotheses (P23-P25, about 90 numbered tests, each set before running and recorded in CLAUDE.md with its result). Short version:
 - **Linear B, word types:** can be learned inside one archive without word length, even from persons alone (AUC 0.86-0.91), with about 3 known examples per class. The clues mostly do not carry between archives because they come from tablet layout.
 - **Haghia Triada:** uses a third list layout. In Linear B tablets with that layout, a word's position cannot tell persons from other entries either (U7), but persons are always counted '1' (U8, 26 of 26).

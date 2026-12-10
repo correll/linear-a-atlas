@@ -617,8 +617,10 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
 
 ## Plan P27 (drafted 10 Dec 09:34Z): for the owner's morning review - no new test until the owner picks a direction
 - [ ] W1 Owner decision: which of tonight's results, if any, go to the paper's limits section (draft paragraph at the end of notes/overnight-2026-12-10.md) or to the supplementary material (fig_overnight_gates). Nothing is in data/findings.json or the paper yet.
-- [ ] W2 (pre-registered 09:34Z, runnable whenever) Robustness of the strongest Linear B result of the night (S4: person ranking from 27 persons alone, AUC 0.91 / 0.86) to the gold key: rerun with the hand key only (no series-format persons) and report AUC per site; prediction >= 0.80 at both.
+- [x] W2 FAILS - AND IT EXPOSES A CIRCULARITY (09:35Z; HANDONLY in `co/pu_persons.py`, data/w2_pu_handkey.json): with the hand key alone (17 persons at Knossos, 22 at Pylos; anchors 8 / 11) the person ranking from position gives AUC 0.60 and 0.62 (range 0.34-0.84), not 0.91 / 0.86. The wide key's persons come from lb_gold_series.py, which DEFINES persons by tablet format (the word before '/' on Knossos D tablets, before AES on Pylos Jn, NAME / PLACE VIR 1 on Knossos As). A position model then partly learns the rule that made the labels. Every wide-key result that uses position features is suspect until rerun on the hand key: S4, S8-S9 calibration, U5 gate, U7, U8, R2-R4, R6, R13-R14, R26, R29 and the G-series gates that used GOLDSET=wide. Original: (pre-registered 09:34Z, runnable whenever) Robustness of the strongest Linear B result of the night (S4: person ranking from 27 persons alone, AUC 0.91 / 0.86) to the gold key: rerun with the hand key only (no series-format persons) and report AUC per site; prediction >= 0.80 at both.
 
+
+- [ ] W3 (pre-registered 09:35Z) Rerun on the hand key only, as fast as each script allows: U8 (unit cue in list layout), R13 and R26 (quantity spread, sibling: co/lengthfree_cues_lb.py), U5 gate, R6 curve. Report each side by side with the wide-key number; any result that holds only on the wide key is withdrawn. Prediction: format-free cues (R13 quantity spread, R26 sibling) survive in direction; position cues (S4, U5, R6) weaken.
 
 ## The plan: vocabulary as constraint optimisation
 
