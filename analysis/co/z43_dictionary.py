@@ -87,6 +87,22 @@ for L, langs in PER.items():
     for sk, v in IDX["semitic"].items():
         for e in v:
             if e[0] in langs: IDX[L][sk].append(e)
+# Z71 (pre-registered 15:5xZ): branch-specific reflexes of the Proto-Semitic roots (Huehnergard 2019 table via Kaphtor's
+# semitic_correspondences.json): each root rewritten into each branch with the first listed reflex per phoneme (Ø drops it).
+FW = json.load(open(LEX + "/semitic_correspondences.json"))["forward"]
+def reflex(ps, br):
+    out = []
+    for ch in ps.strip("*-"):
+        e = FW.get("*" + ch, {}).get(br)
+        if e is None: out.append(ch); continue
+        a_ = e["alternants"][0]
+        out.append("" if a_ == "Ø" else a_.split(" > ")[-1])
+    return "".join(out)
+for br in ("Akkadian", "Ugaritic", "Hebrew", "Aramaic", "Arabic"):
+    IDX["br_" + br] = collections.defaultdict(list)
+    for x in R:
+        f = reflex(x["ps"], br); sk_ = sk_sem(f); r_ = role_of(x.get("meaning", "") or "")
+        if sk_ and r_: IDX["br_" + br][sk_].append((br, f, (x.get("meaning") or "")[:60], r_, com_of(x.get("meaning", "") or "")))
 # ---- words, tablets, role survival per word
 D, rec = tablets(1)
 FAM = [("grain", r"^(GRA|HORD)"), ("wine", r"^VIN"), ("oil", r"^OLE"), ("olives", r"^OLIV"), ("figs", r"^(NI|FIC)\b"), ("cloth", r"^TELA"), ("livestock", r"^(\*21|\*22|\*23|\*85|CAP)")]

@@ -1,0 +1,5656 @@
+{
+ "lexicon_entries_with_role": {
+  "semitic": 2390,
+  "hurrian": 10,
+  "anatolian": 701,
+  "bronze": 586,
+  "later": 1222,
+  "br_Akkadian": 581,
+  "br_Ugaritic": 582,
+  "br_Hebrew": 582,
+  "br_Aramaic": 582,
+  "br_Arabic": 581
+ },
+ "targets_tested": 80,
+ "BASE": 0.118,
+ "br_Akkadian": {
+  "mean_survivors": 2.975,
+  "targets_with_survivor": 47,
+  "random_mean_and_95": [
+   2.129,
+   2.667
+  ],
+  "random_targets_with_survivor": [
+   43.886,
+   50
+  ],
+  "shuffled_mean_and_95": [
+   2.508,
+   2.8
+  ],
+  "shuffled_targets_with_survivor": [
+   45.746,
+   49
+  ],
+  "p_random": 0.006,
+  "p_shuffled": 0.0045
+ },
+ "br_Akkadian_KU-RO": [
+  [
+   "Akkadian",
+   "gāri",
+   "'girl' 1, 'slave-girl, slave' 2",
+   "GROUP"
+  ],
+  [
+   "Akkadian",
+   "ḳʷar",
+   "'town' 1, 'village' 2",
+   "PLACE"
+  ],
+  [
+   "Akkadian",
+   "gir",
+   "'fire, deity of fire'",
+   "OCCASION"
+  ],
+  [
+   "Akkadian",
+   "aḳl",
+   "'field'",
+   "PLACE"
+  ],
+  [
+   "Akkadian",
+   "ḳar",
+   "'single mountain, hill'",
+   "PLACE"
+  ],
+  [
+   "Akkadian",
+   "ʕḳr",
+   "'to be sterile, without offspring (of man and woman)'",
+   "GROUP"
+  ],
+  [
+   "Akkadian",
+   "agar",
+   "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+   "PLACE"
+  ],
+  [
+   "Akkadian",
+   "gʕr",
+   "'in total'",
+   "TOTAL"
+  ],
+  [
+   "Akkadian",
+   "kl",
+   "'palaces or temples'",
+   "PLACE"
+  ],
+  [
+   "Akkadian",
+   "gīl",
+   "'generation, age-group; people'",
+   "TRANSACTION"
+  ],
+  [
+   "Akkadian",
+   "agar",
+   "'town, settled area'",
+   "PLACE"
+  ],
+  [
+   "Akkadian",
+   "kr",
+   "'to give a feast' 1, 'feast, banquet' 2",
+   "TRANSACTION"
+  ]
+ ],
+ "br_Akkadian_examples": {
+  "SA-RA₂": [
+   [
+    "Akkadian",
+    "ṣ̌u/ir",
+    "'flint' 1, 'rock, mountain' 2",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Akkadian",
+    "zr",
+    "'silt-field'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "šr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "sl",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ]
+  ],
+  "I-RA₂": [
+   [
+    "Akkadian",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "araḫ",
+    "'kind of barley'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "aar",
+    "'having many cattle and a big family'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "al",
+    "'ram'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "arḫ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "il",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ]
+  ],
+  "MA-DI": [
+   [
+    "Akkadian",
+    "mt",
+    "'to stretch out, be long' 1, 'a measure of length' 2",
+    "TRANSACTION"
+   ]
+  ],
+  "SI-KA": [
+   [
+    "Akkadian",
+    "ašik",
+    "'barley'",
+    "GOODS"
+   ]
+  ],
+  "DI-NA-U": [
+   [
+    "Akkadian",
+    "adōn",
+    "'lord, master (divine and secular)'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "ḫatān",
+    "'bridegroom, son-in-law; marriage alliance partner'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "ʕdn",
+    "'to remain, stay' 1, 'store' 2, 'company of men, troop' 3",
+    "GROUP"
+   ]
+  ],
+  "DA-KA": [
+   [
+    "Akkadian",
+    "dik",
+    "'flour'",
+    "GOODS"
+   ]
+  ],
+  "SA-MA": [
+   [
+    "Akkadian",
+    "šm",
+    "'to fall into debt, to be guilty'",
+    "DEFICIT"
+   ]
+  ],
+  "SA-RO": [
+   [
+    "Akkadian",
+    "ṣ̌u/ir",
+    "'flint' 1, 'rock, mountain' 2",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Akkadian",
+    "zr",
+    "'silt-field'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "šr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "sl",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ]
+  ],
+  "A-SE": [
+   [
+    "Akkadian",
+    "iš",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "saḫḫ",
+    "'meadow' 1, 'good land' 2",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ʕaŝₓ",
+    "'bread, corn food'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "ša",
+    "'gift, tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ṣ",
+    "'to level (land)'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "šʕ",
+    "'abuse, slander' 1, 'incense offering; to offer' 2",
+    "TRANSACTION"
+   ]
+  ],
+  "DA-ME": [
+   [
+    "Akkadian",
+    "dm",
+    "'to share, to have in common, to be at peace with'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ʕdm",
+    "'to lack, be destitute' 1, 'lack, desolation' 2",
+    "DEFICIT"
+   ]
+  ],
+  "KU-PA": [
+   [
+    "Akkadian",
+    "ḳīp",
+    "'official, administrator'",
+    "GROUP"
+   ]
+  ],
+  "QE-RA₂-U": [
+   [
+    "Akkadian",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "kr",
+    "'to give a feast' 1, 'feast, banquet' 2",
+    "TRANSACTION"
+   ]
+  ],
+  "A-KA-RU": [
+   [
+    "Akkadian",
+    "gāri",
+    "'girl' 1, 'slave-girl, slave' 2",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "ḳʷar",
+    "'town' 1, 'village' 2",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "gir",
+    "'fire, deity of fire'",
+    "OCCASION"
+   ],
+   [
+    "Akkadian",
+    "aḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ʕḳr",
+    "'to be sterile, without offspring (of man and woman)'",
+    "GROUP"
+   ]
+  ],
+  "RE-ZA": [
+   [
+    "Akkadian",
+    "ḫrš (1)",
+    "'to give birth, be in childbed'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "rʕṣ",
+    "'issue a command'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "rṣ̂",
+    "'pay, redeem'",
+    "TRANSACTION"
+   ]
+  ],
+  "A-RA": [
+   [
+    "Akkadian",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "araḫ",
+    "'kind of barley'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "aar",
+    "'having many cattle and a big family'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "al",
+    "'ram'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "arḫ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "il",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ]
+  ],
+  "TE-RI": [
+   [
+    "Akkadian",
+    "ɣadir",
+    "'herd' 1, 'to stay behind, be missing' 2",
+    "DEFICIT"
+   ],
+   [
+    "Akkadian",
+    "dār",
+    "'dwelling' 1, 'house' 2, 'granary' 3",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ṭala",
+    "'lamb, kid'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "ʕtl",
+    "'importune deity with prayers'",
+    "OCCASION"
+   ],
+   [
+    "Akkadian",
+    "ʔAdāru",
+    "'Adar (Babylonian month XII, late winter)'",
+    "OCCASION"
+   ],
+   [
+    "Akkadian",
+    "ṭr",
+    "'enclosure, sheepfold' 1, 'row of stones, wall course' 2",
+    "GOODS"
+   ]
+  ],
+  "A-MA": [
+   [
+    "Akkadian",
+    "māʕ",
+    "'grain (of sand)'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "ām",
+    "'year'",
+    "OCCASION"
+   ]
+  ],
+  "DI-NA": [
+   [
+    "Akkadian",
+    "tiin",
+    "'fig-tree'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "adōn",
+    "'lord, master (divine and secular)'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "ḫatān",
+    "'bridegroom, son-in-law; marriage alliance partner'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "ʕdn",
+    "'to remain, stay' 1, 'store' 2, 'company of men, troop' 3",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "ʕṭn",
+    "'to pile up (olives) to ripen; to soak, macerate'",
+    "GOODS"
+   ]
+  ],
+  "MU-RU": [
+   [
+    "Akkadian",
+    "mar",
+    "'son, boy' 1, 'child' 2, 'lord' 3, 'man' 4, 'husband' 5",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "marʕ",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "mḫr",
+    "'to face, approach; to accept' 1, 'equivalent, price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "mr",
+    "'to bring provisions of corn; provision of corn, grain'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "ɣumr",
+    "'sheaf, small heap of cut grain'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "ɣumar",
+    "'small vessel; measure for grain'",
+    "GOODS"
+   ]
+  ],
+  "QE-PU": [
+   [
+    "Akkadian",
+    "ḳīp",
+    "'official, administrator'",
+    "GROUP"
+   ]
+  ],
+  "PA-SE": [
+   [
+    "Akkadian",
+    "baṣ̂a",
+    "'cut off' 1, 'impose a fine, tribute' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "pas",
+    "'part, lot, portion; tax'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ḫbz",
+    "'to bake (bread)'",
+    "GOODS"
+   ]
+  ],
+  "KA-NA": [
+   [
+    "Akkadian",
+    "ugan",
+    "'young camel, dromedarius; ass' 1, 'bastard son, half-breed'",
+    "GROUP"
+   ]
+  ],
+  "I-TI": [
+   [
+    "Akkadian",
+    "ad",
+    "'father' 1, 'lord' 2",
+    "GROUP"
+   ]
+  ],
+  "TA-TI": [
+   [
+    "Akkadian",
+    "ḫadd",
+    "'rivulet' 1, 'narrow river-bed' 2",
+    "PLACE"
+   ]
+  ],
+  "PU-RA₂": [
+   [
+    "Akkadian",
+    "baʕl",
+    "'husband, master, owner'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "bar",
+    "'son'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "baḫūr",
+    "'young man, youth'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "abl",
+    "'rope' 1, 'bond, alliance' 2, 'vine, grapevine' 3, 'measured",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "bīr",
+    "'fortress, palace'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "pala",
+    "'land'",
+    "PLACE"
+   ]
+  ],
+  "KU-RE": [
+   [
+    "Akkadian",
+    "gāri",
+    "'girl' 1, 'slave-girl, slave' 2",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "ḳʷar",
+    "'town' 1, 'village' 2",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "gir",
+    "'fire, deity of fire'",
+    "OCCASION"
+   ],
+   [
+    "Akkadian",
+    "aḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ʕḳr",
+    "'to be sterile, without offspring (of man and woman)'",
+    "GROUP"
+   ]
+  ],
+  "ZU-DU": [
+   [
+    "Akkadian",
+    "sū-t",
+    "'garment' 1, 'covering, veil' 2",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "ŝad",
+    "'a (measured) plot of open country, cultivated land'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ša/ud",
+    "'(woman's) breast'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "zat",
+    "'olive, olive tree'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "zd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Akkadian",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ]
+  ],
+  "SI-RU": [
+   [
+    "Akkadian",
+    "ṣ̌u/ir",
+    "'flint' 1, 'rock, mountain' 2",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Akkadian",
+    "zr",
+    "'silt-field'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "šr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "sl",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ]
+  ],
+  "SA-RA": [
+   [
+    "Akkadian",
+    "ṣ̌u/ir",
+    "'flint' 1, 'rock, mountain' 2",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Akkadian",
+    "zr",
+    "'silt-field'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "šr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "sl",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ]
+  ],
+  "KA-RU": [
+   [
+    "Akkadian",
+    "ḳʷar",
+    "'town' 1, 'village' 2",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "aḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "agar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "kl",
+    "'palaces or temples'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ]
+  ],
+  "NU-TI": [
+   [
+    "Akkadian",
+    "ʕanat",
+    "'Anat (warrior goddess)'",
+    "OCCASION"
+   ]
+  ],
+  "I-KA": [
+   [
+    "Akkadian",
+    "ka",
+    "'groats (pearl barley)'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "ɣg",
+    "'to give birth (animals)'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ɣag",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "g",
+    "'to mutter; to read aloud, spell out; to meditate' 1, 'count",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ḳū",
+    "'a measure of capacity'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "kw",
+    "'strength, power; to be strong' 1, 'to fight' 2, 'solid grou",
+    "GOODS"
+   ]
+  ],
+  "PI-SA": [
+   [
+    "Akkadian",
+    "baṣ̂a",
+    "'cut off' 1, 'impose a fine, tribute' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "pas",
+    "'part, lot, portion; tax'",
+    "TRANSACTION"
+   ]
+  ],
+  "PA-RA": [
+   [
+    "Akkadian",
+    "baʕl",
+    "'husband, master, owner'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "bar",
+    "'son'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "baḫūr",
+    "'young man, youth'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "bīr",
+    "'fortress, palace'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "pala",
+    "'land'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ʕabūr",
+    "'harvest' 1, 'produce' 2, 'grain' 3",
+    "GOODS"
+   ]
+  ],
+  "A-RI": [
+   [
+    "Akkadian",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "araḫ",
+    "'kind of barley'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "aar",
+    "'having many cattle and a big family'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "al",
+    "'ram'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "arḫ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "il",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ]
+  ],
+  "RU-DI": [
+   [
+    "Akkadian",
+    "al-at",
+    "'fat tail (of a the sheep); fleshy part of the thigh, buttoc",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "ilat",
+    "'goddess'",
+    "OCCASION"
+   ],
+   [
+    "Akkadian",
+    "rd",
+    "'ledge of a mountain, ridge'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "rd",
+    "'to take out (bread from the oven, honey from the hive)'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "raṭ",
+    "'a light garment'",
+    "GOODS"
+   ]
+  ],
+  "SI-TU": [
+   [
+    "Akkadian",
+    "sū-t",
+    "'garment' 1, 'covering, veil' 2",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "ŝad",
+    "'a (measured) plot of open country, cultivated land'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ša/ud",
+    "'(woman's) breast'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "zat",
+    "'olive, olive tree'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "zd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Akkadian",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ]
+  ],
+  "ZU-DI-RA": [
+   [
+    "Akkadian",
+    "ʕaštar",
+    "'ʕAṯtar (astral god)'",
+    "OCCASION"
+   ],
+   [
+    "Akkadian",
+    "šdr",
+    "'young woman, girl'",
+    "GROUP"
+   ]
+  ],
+  "NU-RO": [
+   [
+    "Akkadian",
+    "naḫl",
+    "'river valley, wadi'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "nīr",
+    "'newly broken ground, tilled field; to plough for the first ",
+    "PLACE"
+   ]
+  ],
+  "I-SI": [
+   [
+    "Akkadian",
+    "iš",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "saḫḫ",
+    "'meadow' 1, 'good land' 2",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ša",
+    "'gift, tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ṣ",
+    "'to level (land)'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "šʕ",
+    "'abuse, slander' 1, 'incense offering; to offer' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "šʔ",
+    "'to make mischief, do harm'",
+    "GROUP"
+   ]
+  ],
+  "A-PA": [
+   [
+    "Akkadian",
+    "ʕabā",
+    "'wool cloak'",
+    "GOODS"
+   ]
+  ],
+  "RE-TI": [
+   [
+    "Akkadian",
+    "al-at",
+    "'fat tail (of a the sheep); fleshy part of the thigh, buttoc",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "ilat",
+    "'goddess'",
+    "OCCASION"
+   ],
+   [
+    "Akkadian",
+    "rd",
+    "'ledge of a mountain, ridge'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "rd",
+    "'to take out (bread from the oven, honey from the hive)'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "raṭ",
+    "'a light garment'",
+    "GOODS"
+   ]
+  ],
+  "A-MI": [
+   [
+    "Akkadian",
+    "māʕ",
+    "'grain (of sand)'",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "ām",
+    "'year'",
+    "OCCASION"
+   ]
+  ],
+  "A-NE": [
+   [
+    "Akkadian",
+    "nḍ",
+    "'to be tributary; to impose tribute'",
+    "TRANSACTION"
+   ]
+  ],
+  "QE-SI-ZU-E": [
+   [
+    "Akkadian",
+    "kss (?)",
+    "'have small teeth' 1, 'break, crush into small pieces, grind",
+    "TRANSACTION"
+   ]
+  ],
+  "KA-DI": [
+   [
+    "Akkadian",
+    "ḳaid",
+    "'chief'",
+    "GROUP"
+   ]
+  ],
+  "SI-TE": [
+   [
+    "Akkadian",
+    "ŝad",
+    "'a (measured) plot of open country, cultivated land'",
+    "TRANSACTION"
+   ],
+   [
+    "Akkadian",
+    "ša/ud",
+    "'(woman's) breast'",
+    "GROUP"
+   ],
+   [
+    "Akkadian",
+    "zd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Akkadian",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ],
+   [
+    "Akkadian",
+    "šṭ",
+    "'sell'",
+    "TRANSACTION"
+   ]
+  ]
+ },
+ "br_Ugaritic": {
+  "mean_survivors": 2.188,
+  "targets_with_survivor": 51,
+  "random_mean_and_95": [
+   1.675,
+   2.079
+  ],
+  "random_targets_with_survivor": [
+   45.115,
+   51
+  ],
+  "shuffled_mean_and_95": [
+   1.903,
+   2.138
+  ],
+  "shuffled_targets_with_survivor": [
+   48.809,
+   53
+  ],
+  "p_random": 0.02,
+  "p_shuffled": 0.027
+ },
+ "br_Ugaritic_KU-RO": [
+  [
+   "Ugaritic",
+   "gir",
+   "'fire, deity of fire'",
+   "OCCASION"
+  ],
+  [
+   "Ugaritic",
+   "ḥaḳl",
+   "'field'",
+   "PLACE"
+  ],
+  [
+   "Ugaritic",
+   "ḳar",
+   "'single mountain, hill'",
+   "PLACE"
+  ],
+  [
+   "Ugaritic",
+   "ʕḳr",
+   "'to be sterile, without offspring (of man and woman)'",
+   "GROUP"
+  ],
+  [
+   "Ugaritic",
+   "ḥagar",
+   "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+   "PLACE"
+  ],
+  [
+   "Ugaritic",
+   "gʕr",
+   "'in total'",
+   "TOTAL"
+  ],
+  [
+   "Ugaritic",
+   "gīl",
+   "'generation, age-group; people'",
+   "TRANSACTION"
+  ],
+  [
+   "Ugaritic",
+   "hagar",
+   "'town, settled area'",
+   "PLACE"
+  ]
+ ],
+ "br_Ugaritic_examples": {
+  "SA-RA₂": [
+   [
+    "Ugaritic",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Ugaritic",
+    "šʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Ugaritic",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "šrʕ",
+    "'to set in order, ordain, prescribe' 1, 'law, ordinance' 2",
+    "GROUP"
+   ]
+  ],
+  "I-RA₂": [
+   [
+    "Ugaritic",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʾarḫ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "ʾil",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ],
+   [
+    "Ugaritic",
+    "har",
+    "'mountain'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʕhr",
+    "'(FORTIFIED) TOWN'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʕrḍ",
+    "'breadth, width' 1, 'wide valley' 2",
+    "GOODS"
+   ]
+  ],
+  "MA-DI": [
+   [
+    "Ugaritic",
+    "mtḥ",
+    "'to stretch out, be long' 1, 'a measure of length' 2",
+    "TRANSACTION"
+   ]
+  ],
+  "SI-KA": [
+   [
+    "Ugaritic",
+    "ḥašik",
+    "'barley'",
+    "GOODS"
+   ]
+  ],
+  "DI-NA-U": [
+   [
+    "Ugaritic",
+    "ʾadōn",
+    "'lord, master (divine and secular)'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "ḫatān",
+    "'bridegroom, son-in-law; marriage alliance partner'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "ʾdn",
+    "'to give ear, listen; to permit'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "ʕdn",
+    "'to remain, stay' 1, 'store' 2, 'company of men, troop' 3",
+    "GROUP"
+   ]
+  ],
+  "DA-KA": [
+   [
+    "Ugaritic",
+    "dik",
+    "'flour'",
+    "GOODS"
+   ]
+  ],
+  "SA-RO": [
+   [
+    "Ugaritic",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Ugaritic",
+    "šʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Ugaritic",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "šrʕ",
+    "'to set in order, ordain, prescribe' 1, 'law, ordinance' 2",
+    "GROUP"
+   ]
+  ],
+  "A-SE": [
+   [
+    "Ugaritic",
+    "ʾiš",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "saḫḫ",
+    "'meadow' 1, 'good land' 2",
+    "PLACE"
+   ]
+  ],
+  "DA-ME": [
+   [
+    "Ugaritic",
+    "ʾdm",
+    "'to share, to have in common, to be at peace with'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "ʾṯm",
+    "'to fall into debt, to be guilty'",
+    "DEFICIT"
+   ],
+   [
+    "Ugaritic",
+    "ʕdm",
+    "'to lack, be destitute' 1, 'lack, desolation' 2",
+    "DEFICIT"
+   ]
+  ],
+  "KU-PA": [
+   [
+    "Ugaritic",
+    "ḳīp",
+    "'official, administrator'",
+    "GROUP"
+   ]
+  ],
+  "JA-SA": [
+   [
+    "Ugaritic",
+    "ʕayŝₓ",
+    "'bread, corn food'",
+    "GOODS"
+   ]
+  ],
+  "QE-RA₂-U": [
+   [
+    "Ugaritic",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ]
+  ],
+  "A-KA-RU": [
+   [
+    "Ugaritic",
+    "gir",
+    "'fire, deity of fire'",
+    "OCCASION"
+   ],
+   [
+    "Ugaritic",
+    "ḥaḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʕḳr",
+    "'to be sterile, without offspring (of man and woman)'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "ḥagar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ]
+  ],
+  "DA-QE-RA": [
+   [
+    "Ugaritic",
+    "dikar",
+    "'to remember, mention, invoke' 1, 'man, male' 2, 'phallus' 3",
+    "GROUP"
+   ]
+  ],
+  "RE-ZA": [
+   [
+    "Ugaritic",
+    "ḫrš (1)",
+    "'to give birth, be in childbed'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "rʕẓ",
+    "'issue a command'",
+    "TRANSACTION"
+   ]
+  ],
+  "A-RA": [
+   [
+    "Ugaritic",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʾarḫ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "ʾil",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ],
+   [
+    "Ugaritic",
+    "har",
+    "'mountain'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʕhr",
+    "'(FORTIFIED) TOWN'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʕrḍ",
+    "'breadth, width' 1, 'wide valley' 2",
+    "GOODS"
+   ]
+  ],
+  "TE-RI": [
+   [
+    "Ugaritic",
+    "ɣadir",
+    "'herd' 1, 'to stay behind, be missing' 2",
+    "DEFICIT"
+   ],
+   [
+    "Ugaritic",
+    "ṯ̣u/ir",
+    "'flint' 1, 'rock, mountain' 2",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "dār",
+    "'dwelling' 1, 'house' 2, 'granary' 3",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʕtl",
+    "'importune deity with prayers'",
+    "OCCASION"
+   ],
+   [
+    "Ugaritic",
+    "ʔAdāru",
+    "'Adar (Babylonian month XII, late winter)'",
+    "OCCASION"
+   ],
+   [
+    "Ugaritic",
+    "ḥtl",
+    "'to swathe (a child)' 1, 'swaddling band, nappy' 2",
+    "GROUP"
+   ]
+  ],
+  "A-MA": [
+   [
+    "Ugaritic",
+    "māʕ",
+    "'grain (of sand)'",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "ʿām",
+    "'year'",
+    "OCCASION"
+   ]
+  ],
+  "A-JA": [
+   [
+    "Ugaritic",
+    "hyʕ",
+    "'LIBATION (cf hyᶜ sense²)'",
+    "OCCASION"
+   ]
+  ],
+  "DI-NA": [
+   [
+    "Ugaritic",
+    "tiʾin",
+    "'fig-tree'",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "ʾadōn",
+    "'lord, master (divine and secular)'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "ḫatān",
+    "'bridegroom, son-in-law; marriage alliance partner'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "ʾdn",
+    "'to give ear, listen; to permit'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "ʕdn",
+    "'to remain, stay' 1, 'store' 2, 'company of men, troop' 3",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "ʕṭn",
+    "'to pile up (olives) to ripen; to soak, macerate'",
+    "GOODS"
+   ]
+  ],
+  "MU-RU": [
+   [
+    "Ugaritic",
+    "marʾ",
+    "'son, boy' 1, 'child' 2, 'lord' 3, 'man' 4, 'husband' 5",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "marʕ",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "mḫr",
+    "'to face, approach; to accept' 1, 'equivalent, price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "ɣumr",
+    "'sheaf, small heap of cut grain'",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "ɣumar",
+    "'small vessel; measure for grain'",
+    "GOODS"
+   ]
+  ],
+  "QE-PU": [
+   [
+    "Ugaritic",
+    "ḳīp",
+    "'official, administrator'",
+    "GROUP"
+   ]
+  ],
+  "PA-SE": [
+   [
+    "Ugaritic",
+    "baṣ̂aʿ",
+    "'cut off' 1, 'impose a fine, tribute' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "pas",
+    "'part, lot, portion; tax'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "ḫbz",
+    "'to bake (bread)'",
+    "GOODS"
+   ]
+  ],
+  "KA-NA": [
+   [
+    "Ugaritic",
+    "hugan",
+    "'young camel, dromedarius; ass' 1, 'bastard son, half-breed'",
+    "GROUP"
+   ]
+  ],
+  "I-TI": [
+   [
+    "Ugaritic",
+    "ʾad",
+    "'father' 1, 'lord' 2",
+    "GROUP"
+   ]
+  ],
+  "TA-TI": [
+   [
+    "Ugaritic",
+    "ḫadd",
+    "'rivulet' 1, 'narrow river-bed' 2",
+    "PLACE"
+   ]
+  ],
+  "PU-RA₂": [
+   [
+    "Ugaritic",
+    "baʕl",
+    "'husband, master, owner'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "bar",
+    "'son'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "baḫūr",
+    "'young man, youth'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "ḥabl",
+    "'rope' 1, 'bond, alliance' 2, 'vine, grapevine' 3, 'measured",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "bīr",
+    "'fortress, palace'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "palaḥ",
+    "'land'",
+    "PLACE"
+   ]
+  ],
+  "KU-RE-JU": [
+   [
+    "Ugaritic",
+    "gāriy",
+    "'girl' 1, 'slave-girl, slave' 2",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "ḳʷary",
+    "'town' 1, 'village' 2",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "kry",
+    "'heap of grain'",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "kry",
+    "'to give a feast' 1, 'feast, banquet' 2",
+    "TRANSACTION"
+   ]
+  ],
+  "KU-RE": [
+   [
+    "Ugaritic",
+    "gir",
+    "'fire, deity of fire'",
+    "OCCASION"
+   ],
+   [
+    "Ugaritic",
+    "ḥaḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʕḳr",
+    "'to be sterile, without offspring (of man and woman)'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "ḥagar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ]
+  ],
+  "ZU-DU": [
+   [
+    "Ugaritic",
+    "sū-t",
+    "'garment' 1, 'covering, veil' 2",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "zhd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Ugaritic",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "sʕṭ",
+    "'sweet odour; scented oil; to perfume, season with spices'",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʔasad",
+    "'lion' 1, 'man, warrior' 2",
+    "GROUP"
+   ]
+  ],
+  "SI-RU": [
+   [
+    "Ugaritic",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Ugaritic",
+    "šʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Ugaritic",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "šrʕ",
+    "'to set in order, ordain, prescribe' 1, 'law, ordinance' 2",
+    "GROUP"
+   ]
+  ],
+  "SA-RA": [
+   [
+    "Ugaritic",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Ugaritic",
+    "šʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Ugaritic",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "šrʕ",
+    "'to set in order, ordain, prescribe' 1, 'law, ordinance' 2",
+    "GROUP"
+   ]
+  ],
+  "KA-RU": [
+   [
+    "Ugaritic",
+    "ḥaḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ḥagar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "hagar",
+    "'town, settled area'",
+    "PLACE"
+   ]
+  ],
+  "NU-TI": [
+   [
+    "Ugaritic",
+    "ʕanat",
+    "'Anat (warrior goddess)'",
+    "OCCASION"
+   ]
+  ],
+  "I-KA": [
+   [
+    "Ugaritic",
+    "kaʾ",
+    "'groats (pearl barley)'",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "ḳū",
+    "'a measure of capacity'",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "kwḥ",
+    "'strength, power; to be strong' 1, 'to fight' 2, 'solid grou",
+    "GOODS"
+   ]
+  ],
+  "PI-SA": [
+   [
+    "Ugaritic",
+    "baṣ̂aʿ",
+    "'cut off' 1, 'impose a fine, tribute' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Ugaritic",
+    "pas",
+    "'part, lot, portion; tax'",
+    "TRANSACTION"
+   ]
+  ],
+  "PA-RA": [
+   [
+    "Ugaritic",
+    "baʕl",
+    "'husband, master, owner'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "bar",
+    "'son'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "baḫūr",
+    "'young man, youth'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "bīr",
+    "'fortress, palace'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "palaḥ",
+    "'land'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʕabūr",
+    "'harvest' 1, 'produce' 2, 'grain' 3",
+    "GOODS"
+   ]
+  ],
+  "A-RI": [
+   [
+    "Ugaritic",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʾarḫ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "ʾil",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ],
+   [
+    "Ugaritic",
+    "har",
+    "'mountain'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʕhr",
+    "'(FORTIFIED) TOWN'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʕrḍ",
+    "'breadth, width' 1, 'wide valley' 2",
+    "GOODS"
+   ]
+  ],
+  "RU-DI": [
+   [
+    "Ugaritic",
+    "ʾilat",
+    "'goddess'",
+    "OCCASION"
+   ]
+  ],
+  "SI-TU": [
+   [
+    "Ugaritic",
+    "sū-t",
+    "'garment' 1, 'covering, veil' 2",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "zhd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Ugaritic",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "sʕṭ",
+    "'sweet odour; scented oil; to perfume, season with spices'",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʔasad",
+    "'lion' 1, 'man, warrior' 2",
+    "GROUP"
+   ]
+  ],
+  "NU-RO": [
+   [
+    "Ugaritic",
+    "naḫl",
+    "'river valley, wadi'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "nīr",
+    "'newly broken ground, tilled field; to plough for the first ",
+    "PLACE"
+   ]
+  ],
+  "I-SI": [
+   [
+    "Ugaritic",
+    "ʾiš",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Ugaritic",
+    "saḫḫ",
+    "'meadow' 1, 'good land' 2",
+    "PLACE"
+   ]
+  ],
+  "A-PA": [
+   [
+    "Ugaritic",
+    "ʕabāʾ",
+    "'wool cloak'",
+    "GOODS"
+   ]
+  ],
+  "I-JA": [
+   [
+    "Ugaritic",
+    "hyʕ",
+    "'LIBATION (cf hyᶜ sense²)'",
+    "OCCASION"
+   ]
+  ],
+  "JA-SI": [
+   [
+    "Ugaritic",
+    "ʕayŝₓ",
+    "'bread, corn food'",
+    "GOODS"
+   ]
+  ],
+  "RE-TI": [
+   [
+    "Ugaritic",
+    "ʾilat",
+    "'goddess'",
+    "OCCASION"
+   ]
+  ],
+  "A-MI": [
+   [
+    "Ugaritic",
+    "māʕ",
+    "'grain (of sand)'",
+    "GOODS"
+   ],
+   [
+    "Ugaritic",
+    "ʿām",
+    "'year'",
+    "OCCASION"
+   ]
+  ],
+  "A-NE": [
+   [
+    "Ugaritic",
+    "nhḍ",
+    "'to be tributary; to impose tribute'",
+    "TRANSACTION"
+   ]
+  ],
+  "QE-SI-ZU-E": [
+   [
+    "Ugaritic",
+    "kss (?)",
+    "'have small teeth' 1, 'break, crush into small pieces, grind",
+    "TRANSACTION"
+   ]
+  ],
+  "KA-DI": [
+   [
+    "Ugaritic",
+    "ḳaʾid",
+    "'chief'",
+    "GROUP"
+   ]
+  ],
+  "SI-TE": [
+   [
+    "Ugaritic",
+    "zhd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Ugaritic",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ],
+   [
+    "Ugaritic",
+    "ʔasad",
+    "'lion' 1, 'man, warrior' 2",
+    "GROUP"
+   ]
+  ]
+ },
+ "br_Hebrew": {
+  "mean_survivors": 2.25,
+  "targets_with_survivor": 52,
+  "random_mean_and_95": [
+   1.635,
+   2.014
+  ],
+  "random_targets_with_survivor": [
+   45.078,
+   51
+  ],
+  "shuffled_mean_and_95": [
+   1.923,
+   2.175
+  ],
+  "shuffled_targets_with_survivor": [
+   49.242,
+   53
+  ],
+  "p_random": 0.0055,
+  "p_shuffled": 0.016
+ },
+ "br_Hebrew_KU-RO": [
+  [
+   "Hebrew",
+   "gir",
+   "'fire, deity of fire'",
+   "OCCASION"
+  ],
+  [
+   "Hebrew",
+   "ḥaḳl",
+   "'field'",
+   "PLACE"
+  ],
+  [
+   "Hebrew",
+   "ḳar",
+   "'single mountain, hill'",
+   "PLACE"
+  ],
+  [
+   "Hebrew",
+   "ʕḳr",
+   "'to be sterile, without offspring (of man and woman)'",
+   "GROUP"
+  ],
+  [
+   "Hebrew",
+   "ḥagar",
+   "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+   "PLACE"
+  ],
+  [
+   "Hebrew",
+   "gʕr",
+   "'in total'",
+   "TOTAL"
+  ],
+  [
+   "Hebrew",
+   "gīl",
+   "'generation, age-group; people'",
+   "TRANSACTION"
+  ],
+  [
+   "Hebrew",
+   "hagar",
+   "'town, settled area'",
+   "PLACE"
+  ]
+ ],
+ "br_Hebrew_examples": {
+  "SA-RA₂": [
+   [
+    "Hebrew",
+    "ṣ̌u/ir",
+    "'flint' 1, 'rock, mountain' 2",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Hebrew",
+    "šʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Hebrew",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ]
+  ],
+  "I-RA₂": [
+   [
+    "Hebrew",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʾarḥ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ʾil",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ],
+   [
+    "Hebrew",
+    "har",
+    "'mountain'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕhr",
+    "'(FORTIFIED) TOWN'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕrḍ",
+    "'breadth, width' 1, 'wide valley' 2",
+    "GOODS"
+   ]
+  ],
+  "MA-DI": [
+   [
+    "Hebrew",
+    "mtḥ",
+    "'to stretch out, be long' 1, 'a measure of length' 2",
+    "TRANSACTION"
+   ]
+  ],
+  "SI-KA": [
+   [
+    "Hebrew",
+    "ḥašik",
+    "'barley'",
+    "GOODS"
+   ]
+  ],
+  "DI-NA-U": [
+   [
+    "Hebrew",
+    "ʾadōn",
+    "'lord, master (divine and secular)'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "ḥatān",
+    "'bridegroom, son-in-law; marriage alliance partner'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "ʕdn",
+    "'to remain, stay' 1, 'store' 2, 'company of men, troop' 3",
+    "GROUP"
+   ]
+  ],
+  "DA-KA": [
+   [
+    "Hebrew",
+    "dik",
+    "'flour'",
+    "GOODS"
+   ]
+  ],
+  "SA-MA": [
+   [
+    "Hebrew",
+    "ʾšm",
+    "'to fall into debt, to be guilty'",
+    "DEFICIT"
+   ]
+  ],
+  "SA-RO": [
+   [
+    "Hebrew",
+    "ṣ̌u/ir",
+    "'flint' 1, 'rock, mountain' 2",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Hebrew",
+    "šʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Hebrew",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ]
+  ],
+  "A-SE": [
+   [
+    "Hebrew",
+    "ʾiš",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "saḥḥ",
+    "'meadow' 1, 'good land' 2",
+    "PLACE"
+   ]
+  ],
+  "DA-ME": [
+   [
+    "Hebrew",
+    "ʾdm",
+    "'to share, to have in common, to be at peace with'",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "ʕdm",
+    "'to lack, be destitute' 1, 'lack, desolation' 2",
+    "DEFICIT"
+   ]
+  ],
+  "KU-PA": [
+   [
+    "Hebrew",
+    "ḳīp",
+    "'official, administrator'",
+    "GROUP"
+   ]
+  ],
+  "JA-SA": [
+   [
+    "Hebrew",
+    "ʕayŝₓ",
+    "'bread, corn food'",
+    "GOODS"
+   ]
+  ],
+  "QE-RA₂-U": [
+   [
+    "Hebrew",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ]
+  ],
+  "A-KA-RU": [
+   [
+    "Hebrew",
+    "gir",
+    "'fire, deity of fire'",
+    "OCCASION"
+   ],
+   [
+    "Hebrew",
+    "ḥaḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕḳr",
+    "'to be sterile, without offspring (of man and woman)'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "ḥagar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ]
+  ],
+  "RE-ZA": [
+   [
+    "Hebrew",
+    "ḥrš (1)",
+    "'to give birth, be in childbed'",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "rʕṣ",
+    "'issue a command'",
+    "TRANSACTION"
+   ]
+  ],
+  "A-RA": [
+   [
+    "Hebrew",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʾarḥ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ʾil",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ],
+   [
+    "Hebrew",
+    "har",
+    "'mountain'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕhr",
+    "'(FORTIFIED) TOWN'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕrḍ",
+    "'breadth, width' 1, 'wide valley' 2",
+    "GOODS"
+   ]
+  ],
+  "TE-RI": [
+   [
+    "Hebrew",
+    "ɣadir",
+    "'herd' 1, 'to stay behind, be missing' 2",
+    "DEFICIT"
+   ],
+   [
+    "Hebrew",
+    "dār",
+    "'dwelling' 1, 'house' 2, 'granary' 3",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕtl",
+    "'importune deity with prayers'",
+    "OCCASION"
+   ],
+   [
+    "Hebrew",
+    "ʔAdāru",
+    "'Adar (Babylonian month XII, late winter)'",
+    "OCCASION"
+   ],
+   [
+    "Hebrew",
+    "ḥtl",
+    "'to swathe (a child)' 1, 'swaddling band, nappy' 2",
+    "GROUP"
+   ]
+  ],
+  "A-MA": [
+   [
+    "Hebrew",
+    "māʕ",
+    "'grain (of sand)'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ʿām",
+    "'year'",
+    "OCCASION"
+   ]
+  ],
+  "A-JA": [
+   [
+    "Hebrew",
+    "hyʕ",
+    "'LIBATION (cf hyᶜ sense²)'",
+    "OCCASION"
+   ]
+  ],
+  "DI-NA": [
+   [
+    "Hebrew",
+    "tiʾin",
+    "'fig-tree'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ʾadōn",
+    "'lord, master (divine and secular)'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "ḥatān",
+    "'bridegroom, son-in-law; marriage alliance partner'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "ʕdn",
+    "'to remain, stay' 1, 'store' 2, 'company of men, troop' 3",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "ʕṭn",
+    "'to pile up (olives) to ripen; to soak, macerate'",
+    "GOODS"
+   ]
+  ],
+  "MU-RU": [
+   [
+    "Hebrew",
+    "marʾ",
+    "'son, boy' 1, 'child' 2, 'lord' 3, 'man' 4, 'husband' 5",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "marʕ",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "mḥr",
+    "'to face, approach; to accept' 1, 'equivalent, price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "ɣumr",
+    "'sheaf, small heap of cut grain'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ɣumar",
+    "'small vessel; measure for grain'",
+    "GOODS"
+   ]
+  ],
+  "QE-PU": [
+   [
+    "Hebrew",
+    "ḳīp",
+    "'official, administrator'",
+    "GROUP"
+   ]
+  ],
+  "PA-SE": [
+   [
+    "Hebrew",
+    "baṣ̂aʿ",
+    "'cut off' 1, 'impose a fine, tribute' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "pas",
+    "'part, lot, portion; tax'",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "ḥbz",
+    "'to bake (bread)'",
+    "GOODS"
+   ]
+  ],
+  "KA-NA": [
+   [
+    "Hebrew",
+    "hugan",
+    "'young camel, dromedarius; ass' 1, 'bastard son, half-breed'",
+    "GROUP"
+   ]
+  ],
+  "I-TI": [
+   [
+    "Hebrew",
+    "ʾad",
+    "'father' 1, 'lord' 2",
+    "GROUP"
+   ]
+  ],
+  "TA-TI": [
+   [
+    "Hebrew",
+    "ḥadd",
+    "'rivulet' 1, 'narrow river-bed' 2",
+    "PLACE"
+   ]
+  ],
+  "PU-RA₂": [
+   [
+    "Hebrew",
+    "baʕl",
+    "'husband, master, owner'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "bar",
+    "'son'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "baḥūr",
+    "'young man, youth'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "ḥabl",
+    "'rope' 1, 'bond, alliance' 2, 'vine, grapevine' 3, 'measured",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "bīr",
+    "'fortress, palace'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "palaḥ",
+    "'land'",
+    "PLACE"
+   ]
+  ],
+  "KU-RE-JU": [
+   [
+    "Hebrew",
+    "gāriy",
+    "'girl' 1, 'slave-girl, slave' 2",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "ḳʷary",
+    "'town' 1, 'village' 2",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "kry",
+    "'heap of grain'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "kry",
+    "'to give a feast' 1, 'feast, banquet' 2",
+    "TRANSACTION"
+   ]
+  ],
+  "KU-RE": [
+   [
+    "Hebrew",
+    "gir",
+    "'fire, deity of fire'",
+    "OCCASION"
+   ],
+   [
+    "Hebrew",
+    "ḥaḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕḳr",
+    "'to be sterile, without offspring (of man and woman)'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "ḥagar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ]
+  ],
+  "ZU-DU": [
+   [
+    "Hebrew",
+    "sū-t",
+    "'garment' 1, 'covering, veil' 2",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ša/ud",
+    "'(woman's) breast'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "zhd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Hebrew",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "sʕṭ",
+    "'sweet odour; scented oil; to perfume, season with spices'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ]
+  ],
+  "SI-RU": [
+   [
+    "Hebrew",
+    "ṣ̌u/ir",
+    "'flint' 1, 'rock, mountain' 2",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Hebrew",
+    "šʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Hebrew",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ]
+  ],
+  "SA-RA": [
+   [
+    "Hebrew",
+    "ṣ̌u/ir",
+    "'flint' 1, 'rock, mountain' 2",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Hebrew",
+    "šʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Hebrew",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ]
+  ],
+  "KA-RU": [
+   [
+    "Hebrew",
+    "ḥaḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ḥagar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "hagar",
+    "'town, settled area'",
+    "PLACE"
+   ]
+  ],
+  "NU-TI": [
+   [
+    "Hebrew",
+    "ʕanat",
+    "'Anat (warrior goddess)'",
+    "OCCASION"
+   ]
+  ],
+  "I-KA": [
+   [
+    "Hebrew",
+    "kaʾ",
+    "'groats (pearl barley)'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ḳū",
+    "'a measure of capacity'",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "kwḥ",
+    "'strength, power; to be strong' 1, 'to fight' 2, 'solid grou",
+    "GOODS"
+   ]
+  ],
+  "PI-SA": [
+   [
+    "Hebrew",
+    "baṣ̂aʿ",
+    "'cut off' 1, 'impose a fine, tribute' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "pas",
+    "'part, lot, portion; tax'",
+    "TRANSACTION"
+   ]
+  ],
+  "PA-RA": [
+   [
+    "Hebrew",
+    "baʕl",
+    "'husband, master, owner'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "bar",
+    "'son'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "baḥūr",
+    "'young man, youth'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "bīr",
+    "'fortress, palace'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "palaḥ",
+    "'land'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕabūr",
+    "'harvest' 1, 'produce' 2, 'grain' 3",
+    "GOODS"
+   ]
+  ],
+  "A-RI": [
+   [
+    "Hebrew",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʾarḥ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ʾil",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ],
+   [
+    "Hebrew",
+    "har",
+    "'mountain'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕhr",
+    "'(FORTIFIED) TOWN'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕrḍ",
+    "'breadth, width' 1, 'wide valley' 2",
+    "GOODS"
+   ]
+  ],
+  "RU-DI": [
+   [
+    "Hebrew",
+    "ʾilat",
+    "'goddess'",
+    "OCCASION"
+   ]
+  ],
+  "SI-TU": [
+   [
+    "Hebrew",
+    "sū-t",
+    "'garment' 1, 'covering, veil' 2",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ša/ud",
+    "'(woman's) breast'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "zhd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Hebrew",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "sʕṭ",
+    "'sweet odour; scented oil; to perfume, season with spices'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ]
+  ],
+  "ZU-DI-RA": [
+   [
+    "Hebrew",
+    "ʕaštar",
+    "'ʕAṯtar (astral god)'",
+    "OCCASION"
+   ],
+   [
+    "Hebrew",
+    "šdr",
+    "'young woman, girl'",
+    "GROUP"
+   ]
+  ],
+  "NU-RO": [
+   [
+    "Hebrew",
+    "naḥl",
+    "'river valley, wadi'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "nīr",
+    "'newly broken ground, tilled field; to plough for the first ",
+    "PLACE"
+   ]
+  ],
+  "I-SI": [
+   [
+    "Hebrew",
+    "ʾiš",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "saḥḥ",
+    "'meadow' 1, 'good land' 2",
+    "PLACE"
+   ]
+  ],
+  "A-PA": [
+   [
+    "Hebrew",
+    "ʕabāʾ",
+    "'wool cloak'",
+    "GOODS"
+   ]
+  ],
+  "I-JA": [
+   [
+    "Hebrew",
+    "hyʕ",
+    "'LIBATION (cf hyᶜ sense²)'",
+    "OCCASION"
+   ]
+  ],
+  "JA-SI": [
+   [
+    "Hebrew",
+    "ʕayŝₓ",
+    "'bread, corn food'",
+    "GOODS"
+   ]
+  ],
+  "RE-TI": [
+   [
+    "Hebrew",
+    "ʾilat",
+    "'goddess'",
+    "OCCASION"
+   ]
+  ],
+  "A-MI": [
+   [
+    "Hebrew",
+    "māʕ",
+    "'grain (of sand)'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ʿām",
+    "'year'",
+    "OCCASION"
+   ]
+  ],
+  "A-NE": [
+   [
+    "Hebrew",
+    "nhḍ",
+    "'to be tributary; to impose tribute'",
+    "TRANSACTION"
+   ]
+  ],
+  "QE-SI-ZU-E": [
+   [
+    "Hebrew",
+    "kss (?)",
+    "'have small teeth' 1, 'break, crush into small pieces, grind",
+    "TRANSACTION"
+   ]
+  ],
+  "KA-DI": [
+   [
+    "Hebrew",
+    "ḳaʾid",
+    "'chief'",
+    "GROUP"
+   ]
+  ],
+  "SI-TE": [
+   [
+    "Hebrew",
+    "ša/ud",
+    "'(woman's) breast'",
+    "GROUP"
+   ],
+   [
+    "Hebrew",
+    "zhd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Hebrew",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ],
+   [
+    "Hebrew",
+    "ʔasad",
+    "'lion' 1, 'man, warrior' 2",
+    "GROUP"
+   ]
+  ]
+ },
+ "br_Aramaic": {
+  "mean_survivors": 2.2,
+  "targets_with_survivor": 51,
+  "random_mean_and_95": [
+   1.686,
+   2.078
+  ],
+  "random_targets_with_survivor": [
+   45.364,
+   51
+  ],
+  "shuffled_mean_and_95": [
+   1.902,
+   2.138
+  ],
+  "shuffled_targets_with_survivor": [
+   49.085,
+   53
+  ],
+  "p_random": 0.0185,
+  "p_shuffled": 0.0225
+ },
+ "br_Aramaic_KU-RO": [
+  [
+   "Aramaic",
+   "gir",
+   "'fire, deity of fire'",
+   "OCCASION"
+  ],
+  [
+   "Aramaic",
+   "ḥaḳl",
+   "'field'",
+   "PLACE"
+  ],
+  [
+   "Aramaic",
+   "ḳar",
+   "'single mountain, hill'",
+   "PLACE"
+  ],
+  [
+   "Aramaic",
+   "ʕḳr",
+   "'to be sterile, without offspring (of man and woman)'",
+   "GROUP"
+  ],
+  [
+   "Aramaic",
+   "ḥagar",
+   "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+   "PLACE"
+  ],
+  [
+   "Aramaic",
+   "gʕr",
+   "'in total'",
+   "TOTAL"
+  ],
+  [
+   "Aramaic",
+   "gīl",
+   "'generation, age-group; people'",
+   "TRANSACTION"
+  ],
+  [
+   "Aramaic",
+   "hagar",
+   "'town, settled area'",
+   "PLACE"
+  ]
+ ],
+ "br_Aramaic_examples": {
+  "SA-RA₂": [
+   [
+    "Aramaic",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "šʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Aramaic",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "srʕ",
+    "'to set in order, ordain, prescribe' 1, 'law, ordinance' 2",
+    "GROUP"
+   ]
+  ],
+  "I-RA₂": [
+   [
+    "Aramaic",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʾarḥ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "ʾil",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "har",
+    "'mountain'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʕhr",
+    "'(FORTIFIED) TOWN'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʕrḍ",
+    "'breadth, width' 1, 'wide valley' 2",
+    "GOODS"
+   ]
+  ],
+  "MA-DI": [
+   [
+    "Aramaic",
+    "mtḥ",
+    "'to stretch out, be long' 1, 'a measure of length' 2",
+    "TRANSACTION"
+   ]
+  ],
+  "SI-KA": [
+   [
+    "Aramaic",
+    "ḥašik",
+    "'barley'",
+    "GOODS"
+   ]
+  ],
+  "DI-NA-U": [
+   [
+    "Aramaic",
+    "ʾadōn",
+    "'lord, master (divine and secular)'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "ḥatān",
+    "'bridegroom, son-in-law; marriage alliance partner'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "ʾdn",
+    "'to give ear, listen; to permit'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "ʕdn",
+    "'to remain, stay' 1, 'store' 2, 'company of men, troop' 3",
+    "GROUP"
+   ]
+  ],
+  "DA-KA": [
+   [
+    "Aramaic",
+    "dik",
+    "'flour'",
+    "GOODS"
+   ]
+  ],
+  "SA-RO": [
+   [
+    "Aramaic",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "šʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Aramaic",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "srʕ",
+    "'to set in order, ordain, prescribe' 1, 'law, ordinance' 2",
+    "GROUP"
+   ]
+  ],
+  "A-SE": [
+   [
+    "Aramaic",
+    "ʾiš",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "saḥḥ",
+    "'meadow' 1, 'good land' 2",
+    "PLACE"
+   ]
+  ],
+  "DA-ME": [
+   [
+    "Aramaic",
+    "ʾdm",
+    "'to share, to have in common, to be at peace with'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "ʾtm",
+    "'to fall into debt, to be guilty'",
+    "DEFICIT"
+   ],
+   [
+    "Aramaic",
+    "ʕdm",
+    "'to lack, be destitute' 1, 'lack, desolation' 2",
+    "DEFICIT"
+   ]
+  ],
+  "KU-PA": [
+   [
+    "Aramaic",
+    "ḳīp",
+    "'official, administrator'",
+    "GROUP"
+   ]
+  ],
+  "JA-SA": [
+   [
+    "Aramaic",
+    "ʕayŝₓ",
+    "'bread, corn food'",
+    "GOODS"
+   ]
+  ],
+  "QE-RA₂-U": [
+   [
+    "Aramaic",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ]
+  ],
+  "A-KA-RU": [
+   [
+    "Aramaic",
+    "gir",
+    "'fire, deity of fire'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "ḥaḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʕḳr",
+    "'to be sterile, without offspring (of man and woman)'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "ḥagar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ]
+  ],
+  "DA-QE-RA": [
+   [
+    "Aramaic",
+    "dikar",
+    "'to remember, mention, invoke' 1, 'man, male' 2, 'phallus' 3",
+    "GROUP"
+   ]
+  ],
+  "RE-ZA": [
+   [
+    "Aramaic",
+    "ḥrš (1)",
+    "'to give birth, be in childbed'",
+    "TRANSACTION"
+   ]
+  ],
+  "A-RA": [
+   [
+    "Aramaic",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʾarḥ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "ʾil",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "har",
+    "'mountain'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʕhr",
+    "'(FORTIFIED) TOWN'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʕrḍ",
+    "'breadth, width' 1, 'wide valley' 2",
+    "GOODS"
+   ]
+  ],
+  "TE-RI": [
+   [
+    "Aramaic",
+    "ɣadir",
+    "'herd' 1, 'to stay behind, be missing' 2",
+    "DEFICIT"
+   ],
+   [
+    "Aramaic",
+    "ṭu/ir",
+    "'flint' 1, 'rock, mountain' 2",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "dār",
+    "'dwelling' 1, 'house' 2, 'granary' 3",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʕtl",
+    "'importune deity with prayers'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "ʔAdāru",
+    "'Adar (Babylonian month XII, late winter)'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "ḥtl",
+    "'to swathe (a child)' 1, 'swaddling band, nappy' 2",
+    "GROUP"
+   ]
+  ],
+  "A-MA": [
+   [
+    "Aramaic",
+    "māʕ",
+    "'grain (of sand)'",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "ʿām",
+    "'year'",
+    "OCCASION"
+   ]
+  ],
+  "A-JA": [
+   [
+    "Aramaic",
+    "hyʕ",
+    "'LIBATION (cf hyᶜ sense²)'",
+    "OCCASION"
+   ]
+  ],
+  "DI-NA": [
+   [
+    "Aramaic",
+    "tiʾin",
+    "'fig-tree'",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "ʾadōn",
+    "'lord, master (divine and secular)'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "ḥatān",
+    "'bridegroom, son-in-law; marriage alliance partner'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "ʾdn",
+    "'to give ear, listen; to permit'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "ʕdn",
+    "'to remain, stay' 1, 'store' 2, 'company of men, troop' 3",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "ʕṭn",
+    "'to pile up (olives) to ripen; to soak, macerate'",
+    "GOODS"
+   ]
+  ],
+  "MU-RU": [
+   [
+    "Aramaic",
+    "marʾ",
+    "'son, boy' 1, 'child' 2, 'lord' 3, 'man' 4, 'husband' 5",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "marʕ",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "mḥr",
+    "'to face, approach; to accept' 1, 'equivalent, price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "ɣumr",
+    "'sheaf, small heap of cut grain'",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "ɣumar",
+    "'small vessel; measure for grain'",
+    "GOODS"
+   ]
+  ],
+  "QE-PU": [
+   [
+    "Aramaic",
+    "ḳīp",
+    "'official, administrator'",
+    "GROUP"
+   ]
+  ],
+  "PA-SE": [
+   [
+    "Aramaic",
+    "baṣ̂aʿ",
+    "'cut off' 1, 'impose a fine, tribute' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "pas",
+    "'part, lot, portion; tax'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "ḥbz",
+    "'to bake (bread)'",
+    "GOODS"
+   ]
+  ],
+  "KA-NA": [
+   [
+    "Aramaic",
+    "hugan",
+    "'young camel, dromedarius; ass' 1, 'bastard son, half-breed'",
+    "GROUP"
+   ]
+  ],
+  "I-TI": [
+   [
+    "Aramaic",
+    "ʾad",
+    "'father' 1, 'lord' 2",
+    "GROUP"
+   ]
+  ],
+  "TA-TI": [
+   [
+    "Aramaic",
+    "ḥadd",
+    "'rivulet' 1, 'narrow river-bed' 2",
+    "PLACE"
+   ]
+  ],
+  "PU-RA₂": [
+   [
+    "Aramaic",
+    "baʕl",
+    "'husband, master, owner'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "bar",
+    "'son'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "baḥūr",
+    "'young man, youth'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "ḥabl",
+    "'rope' 1, 'bond, alliance' 2, 'vine, grapevine' 3, 'measured",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "bīr",
+    "'fortress, palace'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "palaḥ",
+    "'land'",
+    "PLACE"
+   ]
+  ],
+  "KU-RE-JU": [
+   [
+    "Aramaic",
+    "gāriy",
+    "'girl' 1, 'slave-girl, slave' 2",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "ḳʷary",
+    "'town' 1, 'village' 2",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "kry",
+    "'heap of grain'",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "kry",
+    "'to give a feast' 1, 'feast, banquet' 2",
+    "TRANSACTION"
+   ]
+  ],
+  "KU-RE": [
+   [
+    "Aramaic",
+    "gir",
+    "'fire, deity of fire'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "ḥaḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʕḳr",
+    "'to be sterile, without offspring (of man and woman)'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "ḥagar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ]
+  ],
+  "ZU-DU": [
+   [
+    "Aramaic",
+    "sū-t",
+    "'garment' 1, 'covering, veil' 2",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "zhd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Aramaic",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "sʕṭ",
+    "'sweet odour; scented oil; to perfume, season with spices'",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʔasad",
+    "'lion' 1, 'man, warrior' 2",
+    "GROUP"
+   ]
+  ],
+  "SI-RU": [
+   [
+    "Aramaic",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "šʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Aramaic",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "srʕ",
+    "'to set in order, ordain, prescribe' 1, 'law, ordinance' 2",
+    "GROUP"
+   ]
+  ],
+  "SA-RA": [
+   [
+    "Aramaic",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "šʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Aramaic",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "srʕ",
+    "'to set in order, ordain, prescribe' 1, 'law, ordinance' 2",
+    "GROUP"
+   ]
+  ],
+  "KA-RU": [
+   [
+    "Aramaic",
+    "ḥaḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ḥagar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "gīl",
+    "'generation, age-group; people'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "hagar",
+    "'town, settled area'",
+    "PLACE"
+   ]
+  ],
+  "NU-TI": [
+   [
+    "Aramaic",
+    "ʕanat",
+    "'Anat (warrior goddess)'",
+    "OCCASION"
+   ]
+  ],
+  "I-KA": [
+   [
+    "Aramaic",
+    "kaʾ",
+    "'groats (pearl barley)'",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "ḳū",
+    "'a measure of capacity'",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "kwḥ",
+    "'strength, power; to be strong' 1, 'to fight' 2, 'solid grou",
+    "GOODS"
+   ]
+  ],
+  "PI-SA": [
+   [
+    "Aramaic",
+    "baṣ̂aʿ",
+    "'cut off' 1, 'impose a fine, tribute' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Aramaic",
+    "pas",
+    "'part, lot, portion; tax'",
+    "TRANSACTION"
+   ]
+  ],
+  "PA-RA": [
+   [
+    "Aramaic",
+    "baʕl",
+    "'husband, master, owner'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "bar",
+    "'son'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "baḥūr",
+    "'young man, youth'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "bīr",
+    "'fortress, palace'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "palaḥ",
+    "'land'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʕabūr",
+    "'harvest' 1, 'produce' 2, 'grain' 3",
+    "GOODS"
+   ]
+  ],
+  "A-RI": [
+   [
+    "Aramaic",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʾarḥ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "ʾil",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "har",
+    "'mountain'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʕhr",
+    "'(FORTIFIED) TOWN'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʕrḍ",
+    "'breadth, width' 1, 'wide valley' 2",
+    "GOODS"
+   ]
+  ],
+  "RU-DI": [
+   [
+    "Aramaic",
+    "ʾilat",
+    "'goddess'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "rʕṭ",
+    "'issue a command'",
+    "TRANSACTION"
+   ]
+  ],
+  "SI-TU": [
+   [
+    "Aramaic",
+    "sū-t",
+    "'garment' 1, 'covering, veil' 2",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "zhd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Aramaic",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "sʕṭ",
+    "'sweet odour; scented oil; to perfume, season with spices'",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʔasad",
+    "'lion' 1, 'man, warrior' 2",
+    "GROUP"
+   ]
+  ],
+  "NU-RO": [
+   [
+    "Aramaic",
+    "naḥl",
+    "'river valley, wadi'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "nīr",
+    "'newly broken ground, tilled field; to plough for the first ",
+    "PLACE"
+   ]
+  ],
+  "I-SI": [
+   [
+    "Aramaic",
+    "ʾiš",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Aramaic",
+    "saḥḥ",
+    "'meadow' 1, 'good land' 2",
+    "PLACE"
+   ]
+  ],
+  "A-PA": [
+   [
+    "Aramaic",
+    "ʕabāʾ",
+    "'wool cloak'",
+    "GOODS"
+   ]
+  ],
+  "I-JA": [
+   [
+    "Aramaic",
+    "hyʕ",
+    "'LIBATION (cf hyᶜ sense²)'",
+    "OCCASION"
+   ]
+  ],
+  "JA-SI": [
+   [
+    "Aramaic",
+    "ʕayŝₓ",
+    "'bread, corn food'",
+    "GOODS"
+   ]
+  ],
+  "RE-TI": [
+   [
+    "Aramaic",
+    "ʾilat",
+    "'goddess'",
+    "OCCASION"
+   ],
+   [
+    "Aramaic",
+    "rʕṭ",
+    "'issue a command'",
+    "TRANSACTION"
+   ]
+  ],
+  "A-MI": [
+   [
+    "Aramaic",
+    "māʕ",
+    "'grain (of sand)'",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "ʿām",
+    "'year'",
+    "OCCASION"
+   ]
+  ],
+  "A-NE": [
+   [
+    "Aramaic",
+    "nhḍ",
+    "'to be tributary; to impose tribute'",
+    "TRANSACTION"
+   ]
+  ],
+  "QE-SI-ZU-E": [
+   [
+    "Aramaic",
+    "kss (?)",
+    "'have small teeth' 1, 'break, crush into small pieces, grind",
+    "TRANSACTION"
+   ]
+  ],
+  "KA-DI": [
+   [
+    "Aramaic",
+    "ḳaʾid",
+    "'chief'",
+    "GROUP"
+   ]
+  ],
+  "SI-TE": [
+   [
+    "Aramaic",
+    "zhd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Aramaic",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ],
+   [
+    "Aramaic",
+    "ʔasad",
+    "'lion' 1, 'man, warrior' 2",
+    "GROUP"
+   ]
+  ]
+ },
+ "br_Arabic": {
+  "mean_survivors": 2.4,
+  "targets_with_survivor": 49,
+  "random_mean_and_95": [
+   1.896,
+   2.351
+  ],
+  "random_targets_with_survivor": [
+   42.236,
+   48
+  ],
+  "shuffled_mean_and_95": [
+   2.241,
+   2.462
+  ],
+  "shuffled_targets_with_survivor": [
+   47.364,
+   51
+  ],
+  "p_random": 0.0345,
+  "p_shuffled": 0.1439
+ },
+ "br_Arabic_KU-RO": [
+  [
+   "Arabic",
+   "ḥaḳl",
+   "'field'",
+   "PLACE"
+  ],
+  [
+   "Arabic",
+   "ḳar",
+   "'single mountain, hill'",
+   "PLACE"
+  ],
+  [
+   "Arabic",
+   "ʕḳr",
+   "'to be sterile, without offspring (of man and woman)'",
+   "GROUP"
+  ]
+ ],
+ "br_Arabic_examples": {
+  "SA-RA₂": [
+   [
+    "Arabic",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Arabic",
+    "sʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Arabic",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "šrʕ",
+    "'to set in order, ordain, prescribe' 1, 'law, ordinance' 2",
+    "GROUP"
+   ]
+  ],
+  "I-RA₂": [
+   [
+    "Arabic",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ǧir",
+    "'fire, deity of fire'",
+    "OCCASION"
+   ],
+   [
+    "Arabic",
+    "ʾarḫ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "ʾil",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ],
+   [
+    "Arabic",
+    "har",
+    "'mountain'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ḥaǧar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ]
+  ],
+  "MA-DI": [
+   [
+    "Arabic",
+    "mtḥ",
+    "'to stretch out, be long' 1, 'a measure of length' 2",
+    "TRANSACTION"
+   ]
+  ],
+  "SI-KA": [
+   [
+    "Arabic",
+    "ḥasik",
+    "'barley'",
+    "GOODS"
+   ]
+  ],
+  "DI-NA-U": [
+   [
+    "Arabic",
+    "ʾadōn",
+    "'lord, master (divine and secular)'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "ḫatān",
+    "'bridegroom, son-in-law; marriage alliance partner'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "ʕdn",
+    "'to remain, stay' 1, 'store' 2, 'company of men, troop' 3",
+    "GROUP"
+   ]
+  ],
+  "DA-KA": [
+   [
+    "Arabic",
+    "dik",
+    "'flour'",
+    "GOODS"
+   ]
+  ],
+  "SA-RO": [
+   [
+    "Arabic",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Arabic",
+    "sʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Arabic",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "šrʕ",
+    "'to set in order, ordain, prescribe' 1, 'law, ordinance' 2",
+    "GROUP"
+   ]
+  ],
+  "A-SE": [
+   [
+    "Arabic",
+    "ʾis",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "ʕaǧūz",
+    "'old woman'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "saḫḫ",
+    "'meadow' 1, 'good land' 2",
+    "PLACE"
+   ]
+  ],
+  "DA-ME": [
+   [
+    "Arabic",
+    "ʾdm",
+    "'to share, to have in common, to be at peace with'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "ʾṯm",
+    "'to fall into debt, to be guilty'",
+    "DEFICIT"
+   ],
+   [
+    "Arabic",
+    "ʕdm",
+    "'to lack, be destitute' 1, 'lack, desolation' 2",
+    "DEFICIT"
+   ]
+  ],
+  "KU-PA": [
+   [
+    "Arabic",
+    "ḳīf",
+    "'official, administrator'",
+    "GROUP"
+   ]
+  ],
+  "JA-SA": [
+   [
+    "Arabic",
+    "ʕayŝₓ",
+    "'bread, corn food'",
+    "GOODS"
+   ]
+  ],
+  "A-KA-RU": [
+   [
+    "Arabic",
+    "ḥaḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ʕḳr",
+    "'to be sterile, without offspring (of man and woman)'",
+    "GROUP"
+   ]
+  ],
+  "RE-ZA": [
+   [
+    "Arabic",
+    "ḫrs (1)",
+    "'to give birth, be in childbed'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "rʕẓ",
+    "'issue a command'",
+    "TRANSACTION"
+   ]
+  ],
+  "A-RA": [
+   [
+    "Arabic",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ǧir",
+    "'fire, deity of fire'",
+    "OCCASION"
+   ],
+   [
+    "Arabic",
+    "ʾarḫ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "ʾil",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ],
+   [
+    "Arabic",
+    "har",
+    "'mountain'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ḥaǧar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ]
+  ],
+  "TE-RI": [
+   [
+    "Arabic",
+    "ɣadir",
+    "'herd' 1, 'to stay behind, be missing' 2",
+    "DEFICIT"
+   ],
+   [
+    "Arabic",
+    "ṯ̣u/ir",
+    "'flint' 1, 'rock, mountain' 2",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "dār",
+    "'dwelling' 1, 'house' 2, 'granary' 3",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ǧadīl",
+    "'land, beach'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ǧdl",
+    "'fight, kill'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "ʕtl",
+    "'importune deity with prayers'",
+    "OCCASION"
+   ]
+  ],
+  "A-MA": [
+   [
+    "Arabic",
+    "māʕ",
+    "'grain (of sand)'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "ʿām",
+    "'year'",
+    "OCCASION"
+   ]
+  ],
+  "A-JA": [
+   [
+    "Arabic",
+    "hyʕ",
+    "'LIBATION (cf hyᶜ sense²)'",
+    "OCCASION"
+   ],
+   [
+    "Arabic",
+    "ɣyǧ",
+    "'to give birth (animals)'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "ɣayǧ",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "hǧy",
+    "'to mutter; to read aloud, spell out; to meditate' 1, 'count",
+    "TRANSACTION"
+   ]
+  ],
+  "DI-NA": [
+   [
+    "Arabic",
+    "tiʾin",
+    "'fig-tree'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "ʾadōn",
+    "'lord, master (divine and secular)'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "ḫatān",
+    "'bridegroom, son-in-law; marriage alliance partner'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "daǧān",
+    "'Dagon (grain deity; Philistine/Canaanite god)'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "ʕdn",
+    "'to remain, stay' 1, 'store' 2, 'company of men, troop' 3",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "ʕṭn",
+    "'to pile up (olives) to ripen; to soak, macerate'",
+    "GOODS"
+   ]
+  ],
+  "MU-RU": [
+   [
+    "Arabic",
+    "marʾ",
+    "'son, boy' 1, 'child' 2, 'lord' 3, 'man' 4, 'husband' 5",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "marʕ",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "ǧmr",
+    "'to be perfect, complete' 1, 'champion, fighter' 2",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "mḫr",
+    "'to face, approach; to accept' 1, 'equivalent, price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "ɣumr",
+    "'sheaf, small heap of cut grain'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "ɣumar",
+    "'small vessel; measure for grain'",
+    "GOODS"
+   ]
+  ],
+  "QE-PU": [
+   [
+    "Arabic",
+    "ḳīf",
+    "'official, administrator'",
+    "GROUP"
+   ]
+  ],
+  "PA-SE": [
+   [
+    "Arabic",
+    "ǧbḏ",
+    "'ravage fields, vineyards'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "baṣ̂aʿ",
+    "'cut off' 1, 'impose a fine, tribute' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "fas",
+    "'part, lot, portion; tax'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "ḫbz",
+    "'to bake (bread)'",
+    "GOODS"
+   ]
+  ],
+  "I-TI": [
+   [
+    "Arabic",
+    "ʾad",
+    "'father' 1, 'lord' 2",
+    "GROUP"
+   ]
+  ],
+  "TA-TI": [
+   [
+    "Arabic",
+    "ḫadd",
+    "'rivulet' 1, 'narrow river-bed' 2",
+    "PLACE"
+   ]
+  ],
+  "PU-RA₂": [
+   [
+    "Arabic",
+    "baʕl",
+    "'husband, master, owner'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "bar",
+    "'son'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "baḫūr",
+    "'young man, youth'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "ḥabl",
+    "'rope' 1, 'bond, alliance' 2, 'vine, grapevine' 3, 'measured",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "bīr",
+    "'fortress, palace'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "falaḥ",
+    "'land'",
+    "PLACE"
+   ]
+  ],
+  "KU-RE-JU": [
+   [
+    "Arabic",
+    "ḳʷary",
+    "'town' 1, 'village' 2",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "kry",
+    "'heap of grain'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "kry",
+    "'to give a feast' 1, 'feast, banquet' 2",
+    "TRANSACTION"
+   ]
+  ],
+  "KU-RE": [
+   [
+    "Arabic",
+    "ḥaḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ʕḳr",
+    "'to be sterile, without offspring (of man and woman)'",
+    "GROUP"
+   ]
+  ],
+  "ZU-DU": [
+   [
+    "Arabic",
+    "sū-t",
+    "'garment' 1, 'covering, veil' 2",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "zhd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Arabic",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "sʕṭ",
+    "'sweet odour; scented oil; to perfume, season with spices'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ʔasad",
+    "'lion' 1, 'man, warrior' 2",
+    "GROUP"
+   ]
+  ],
+  "SI-RU": [
+   [
+    "Arabic",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Arabic",
+    "sʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Arabic",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "šrʕ",
+    "'to set in order, ordain, prescribe' 1, 'law, ordinance' 2",
+    "GROUP"
+   ]
+  ],
+  "SA-RA": [
+   [
+    "Arabic",
+    "ʕaṣr",
+    "'feast, time, season (of pressing fruit?), night'",
+    "OCCASION"
+   ],
+   [
+    "Arabic",
+    "sʿr",
+    "'to estimate, calculate' 1, 'price' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "slʾ",
+    "'to pay; tribute'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "ʕsr",
+    "'to press (a debtor) for payment'",
+    "DEFICIT"
+   ],
+   [
+    "Arabic",
+    "ʕŝr",
+    "'to invite; to give a banquet'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "šrʕ",
+    "'to set in order, ordain, prescribe' 1, 'law, ordinance' 2",
+    "GROUP"
+   ]
+  ],
+  "KA-RU": [
+   [
+    "Arabic",
+    "ḥaḳl",
+    "'field'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ḳar",
+    "'single mountain, hill'",
+    "PLACE"
+   ]
+  ],
+  "NU-TI": [
+   [
+    "Arabic",
+    "ʕanat",
+    "'Anat (warrior goddess)'",
+    "OCCASION"
+   ]
+  ],
+  "I-KA": [
+   [
+    "Arabic",
+    "kaʾ",
+    "'groats (pearl barley)'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "ḳū",
+    "'a measure of capacity'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "kwḥ",
+    "'strength, power; to be strong' 1, 'to fight' 2, 'solid grou",
+    "GOODS"
+   ]
+  ],
+  "PI-SA": [
+   [
+    "Arabic",
+    "ǧbḏ",
+    "'ravage fields, vineyards'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "baṣ̂aʿ",
+    "'cut off' 1, 'impose a fine, tribute' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "fas",
+    "'part, lot, portion; tax'",
+    "TRANSACTION"
+   ]
+  ],
+  "PA-RA": [
+   [
+    "Arabic",
+    "baʕl",
+    "'husband, master, owner'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "bar",
+    "'son'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "baḫūr",
+    "'young man, youth'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "bīr",
+    "'fortress, palace'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "falaḥ",
+    "'land'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "faǧal",
+    "'vessel (for libations)'",
+    "OCCASION"
+   ]
+  ],
+  "A-RI": [
+   [
+    "Arabic",
+    "ʕir",
+    "'town'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ǧir",
+    "'fire, deity of fire'",
+    "OCCASION"
+   ],
+   [
+    "Arabic",
+    "ʾarḫ",
+    "'cow, heifer'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "ʾil",
+    "'god, deity; El (supreme god)'",
+    "OCCASION"
+   ],
+   [
+    "Arabic",
+    "har",
+    "'mountain'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ḥaǧar",
+    "'gird' 1, 'prevent; enclose, set apart' 2, 'enclosed land' 3",
+    "PLACE"
+   ]
+  ],
+  "RU-DI": [
+   [
+    "Arabic",
+    "ʾilat",
+    "'goddess'",
+    "OCCASION"
+   ]
+  ],
+  "SI-TU": [
+   [
+    "Arabic",
+    "sū-t",
+    "'garment' 1, 'covering, veil' 2",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "zhd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Arabic",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "sʕṭ",
+    "'sweet odour; scented oil; to perfume, season with spices'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ʔasad",
+    "'lion' 1, 'man, warrior' 2",
+    "GROUP"
+   ]
+  ],
+  "NU-RO": [
+   [
+    "Arabic",
+    "naḫl",
+    "'river valley, wadi'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "nīr",
+    "'newly broken ground, tilled field; to plough for the first ",
+    "PLACE"
+   ]
+  ],
+  "I-SI": [
+   [
+    "Arabic",
+    "ʾis",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "ʕaǧūz",
+    "'old woman'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "saḫḫ",
+    "'meadow' 1, 'good land' 2",
+    "PLACE"
+   ]
+  ],
+  "A-PA": [
+   [
+    "Arabic",
+    "ʕabāʾ",
+    "'wool cloak'",
+    "GOODS"
+   ]
+  ],
+  "I-JA": [
+   [
+    "Arabic",
+    "hyʕ",
+    "'LIBATION (cf hyᶜ sense²)'",
+    "OCCASION"
+   ],
+   [
+    "Arabic",
+    "ɣyǧ",
+    "'to give birth (animals)'",
+    "TRANSACTION"
+   ],
+   [
+    "Arabic",
+    "ɣayǧ",
+    "'man'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "hǧy",
+    "'to mutter; to read aloud, spell out; to meditate' 1, 'count",
+    "TRANSACTION"
+   ]
+  ],
+  "JA-SI": [
+   [
+    "Arabic",
+    "ʕayŝₓ",
+    "'bread, corn food'",
+    "GOODS"
+   ]
+  ],
+  "RE-TI": [
+   [
+    "Arabic",
+    "ʾilat",
+    "'goddess'",
+    "OCCASION"
+   ]
+  ],
+  "A-MI": [
+   [
+    "Arabic",
+    "māʕ",
+    "'grain (of sand)'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "ʿām",
+    "'year'",
+    "OCCASION"
+   ]
+  ],
+  "A-NE": [
+   [
+    "Arabic",
+    "naʕǧ",
+    "'sheep'",
+    "GOODS"
+   ],
+   [
+    "Arabic",
+    "huǧan",
+    "'young camel, dromedarius; ass' 1, 'bastard son, half-breed'",
+    "GROUP"
+   ],
+   [
+    "Arabic",
+    "nhḍ",
+    "'to be tributary; to impose tribute'",
+    "TRANSACTION"
+   ]
+  ],
+  "RE-JA": [
+   [
+    "Arabic",
+    "ǧāriy",
+    "'girl' 1, 'slave-girl, slave' 2",
+    "GROUP"
+   ]
+  ],
+  "QE-SI-ZU-E": [
+   [
+    "Arabic",
+    "kss (?)",
+    "'have small teeth' 1, 'break, crush into small pieces, grind",
+    "TRANSACTION"
+   ]
+  ],
+  "KA-DI": [
+   [
+    "Arabic",
+    "ḳaʾid",
+    "'chief'",
+    "GROUP"
+   ]
+  ],
+  "SI-TE": [
+   [
+    "Arabic",
+    "zhd",
+    "'KIND OF LEGAL DOCUMENT, phps (STATEMENT OF) LACK'",
+    "DEFICIT"
+   ],
+   [
+    "Arabic",
+    "ṣdɣ",
+    "'temple (of the head)'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ʕaṣad",
+    "'courtyard, enclosure; village'",
+    "PLACE"
+   ],
+   [
+    "Arabic",
+    "ʔasad",
+    "'lion' 1, 'man, warrior' 2",
+    "GROUP"
+   ]
+  ]
+ }
+}
