@@ -54,3 +54,28 @@ for _ in range(10000):
 z33 = dict(words=len(WS), mean_families=round(float(obs2), 3), null_mean=round(float(np.mean(null2)), 3), null_5=round(float(np.percentile(null2, 5)), 3),
            p_fewer=round((1 + sum(x <= obs2 for x in null2)) / 10001, 4), one_family=sum(S[w][1] == 1 for w in WS))
 out["Z33"] = z33; json.dump(out, open(ROOT + "/data/z32_commodity_spread" + ("_merged" if MERGE else "") + ".json", "w"), indent=1, ensure_ascii=False); print("Z33", z33)
+
+# ---- Z35 (pre-registered 14:30Z; literature: Schoep 2002 and later studies tie Haghia Triada scribes to commodities):
+# Z33 repeated with families shuffled only among tablets of the same scribe (tablets with a named scribe only).
+if _os.environ.get("Z35"):
+    SC = {}
+    for d in aegean.load("lineara"):
+        k = re.sub(r"(?<=\d)[ab]$", "", d.id) if MERGE else d.id
+        if d.meta.scribe and "?" not in d.meta.scribe: SC[k] = d.meta.scribe
+    ids2 = [i for i in ids if i in SC]; F0 = {i: T[i][1] for i in ids2}
+    WS2 = [w for w in rec if sum(w in T[i][0] for i in ids2) >= 2]
+    inc2 = {w: [i for i in ids2 if w in T[i][0]] for w in WS2}
+    def mf(F): return np.mean([len(set().union(*[F[i] for i in inc2[w]])) for w in WS2])
+    groups = collections.defaultdict(list)
+    for i in ids2: groups[SC[i]].append(i)
+    obs3 = mf(F0); nw, na = [], []
+    for _ in range(10000):
+        F = {}
+        for g, L in groups.items():
+            v = [F0[i] for i in L]; rng.shuffle(v); F.update(zip(L, v))
+        nw.append(mf(F))
+        v = [F0[i] for i in ids2]; rng.shuffle(v); na.append(mf(dict(zip(ids2, v))))
+    z35 = dict(tablets=len(ids2), scribes=len(groups), words=len(WS2), mean_families=round(float(obs3), 3),
+               within_scribe_null=round(float(np.mean(nw)), 3), p_within=round((1 + sum(x <= obs3 for x in nw)) / 10001, 4),
+               across_null=round(float(np.mean(na)), 3), p_across=round((1 + sum(x <= obs3 for x in na)) / 10001, 4))
+    json.dump(z35, open(ROOT + "/data/z35_scribe_commodity.json", "w"), indent=1); print("Z35", z35)

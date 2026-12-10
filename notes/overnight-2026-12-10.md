@@ -402,3 +402,7 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 - Recurring words, names included, come back in accounts of the same commodity more than chance would allow (3.0 commodity kinds per word vs 3.85; p 0.0002, with the two sides of each tablet merged).
 - So the 'emmer' reading of KU-NI-SU can't be settled this way: the crib name DI-DE-RU is just as grain-only. But it gives every word a domain that any guessed meaning must fit.
 - Next: readable guessed readings of the 101 tablets (Z34), and whether the binding is really about scribes rather than commodities (Z35).
+
+### 14:21Z  Guessed readings written; the commodity binding is not just scribes
+- notes/readings-2026-12-10.md has the 101 tablets with two or more recurring words as sentences. They mark what is fixed (totals, crib names, places, formula words), what is still open, and where the literature's readings fit or clash. Corrections and guesses from the owner can be fed back in as given letters (Z37).
+- Words stay with one commodity even within a single scribe's tablets (p 0.0013), so the binding is not only a matter of who wrote them.
