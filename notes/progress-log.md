@@ -569,3 +569,5 @@
 - 08:45Z P15 G34: a tie restricted to signature-genre-concentrated words keeps two thirds of the Pylos gain (60.1%); on Linear A it changes 8 of 516 genres - Linear A genres stay at their signature values.
 
 - 08:55Z P14 I7: Linear B names cluster in one findspot (Pylos 25% vs 11%, p 0.023; Knossos 27% vs 8%, p 0.0001); Haghia Triada tablets same direction, 38% vs 31%, p 0.16.
+
+- 09:05Z P14 I12 not supported: goat logogram not commoner at goat-image sites (p 0.39); vessel logograms rarer at stone-vessel sites (p 0.76). Images and accounts track different things, as in I1.
