@@ -1,0 +1,135 @@
+{
+ "alpha": 1.0,
+ "sites": [
+  "Haghia Triada",
+  "Knossos",
+  "Malia",
+  "Thera",
+  "Tylissos",
+  "Zakros"
+ ],
+ "permutations": 720,
+ "observed": -781.95,
+ "null_mean": -764.71,
+ "p": 0.7,
+ "per_site": {
+  "Haghia Triada": {
+   "documents": 203,
+   "image_hits": {
+    "people": 7.0,
+    "offerings": 1.0,
+    "grain and land": 1.0,
+    "cloth": 1.0,
+    "livestock": 1.0
+   },
+   "prior_top": [
+    "people",
+    "cloth",
+    "grain and land"
+   ],
+   "documents_top": [
+    "other",
+    "people",
+    "oil, figs, rations"
+   ],
+   "own_score": -511.45
+  },
+  "Knossos": {
+   "documents": 29,
+   "image_hits": {
+    "livestock": 1.5,
+    "people": 9.0,
+    "offerings": 7.0,
+    "vessels": 1.0,
+    "cloth": 1.0,
+    "aromatics": 1.0
+   },
+   "prior_top": [
+    "people",
+    "offerings",
+    "livestock"
+   ],
+   "documents_top": [
+    "other",
+    "oil, figs, rations",
+    "people"
+   ],
+   "own_score": -82.84
+  },
+  "Malia": {
+   "documents": 18,
+   "image_hits": {
+    "people": 1.0,
+    "metal": 1.0,
+    "oil, figs, rations": 1.0
+   },
+   "prior_top": [
+    "metal",
+    "oil, figs, rations",
+    "people"
+   ],
+   "documents_top": [
+    "other",
+    "cloth",
+    "livestock"
+   ],
+   "own_score": -44.85
+  },
+  "Thera": {
+   "documents": 16,
+   "image_hits": {
+    "aromatics": 1.0,
+    "people": 2.0,
+    "offerings": 2.0,
+    "other": 1.0,
+    "livestock": 1.0
+   },
+   "prior_top": [
+    "offerings",
+    "people",
+    "aromatics"
+   ],
+   "documents_top": [
+    "other",
+    "people",
+    "livestock"
+   ],
+   "own_score": -34.69
+  },
+  "Tylissos": {
+   "documents": 4,
+   "image_hits": {
+    "people": 2.0
+   },
+   "prior_top": [
+    "people",
+    "aromatics",
+    "cloth"
+   ],
+   "documents_top": [
+    "people",
+    "oil, figs, rations",
+    "other"
+   ],
+   "own_score": -8.53
+  },
+  "Zakros": {
+   "documents": 40,
+   "image_hits": {
+    "offerings": 3.0,
+    "livestock": 2.0
+   },
+   "prior_top": [
+    "offerings",
+    "livestock",
+    "aromatics"
+   ],
+   "documents_top": [
+    "other",
+    "livestock",
+    "people"
+   ],
+   "own_score": -99.6
+  }
+ }
+}

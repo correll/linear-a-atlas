@@ -513,3 +513,5 @@
 - 01:45Z P13 T1 fails its Linear B gate: PY An rower/worker lists have no recurring size (modal share 0.24 vs 0.41, p 1.0); PY Aa/Ab recur (0.71) only through their fixed women/girls/boys format. Linear A people lists show no recurring size either. T2 rerun at 10,000 draws gives the same verdict.
 
 - 01:40Z P13 T3 fails as posed: on Linear B, group nouns (ko-wa, ko-wo) also head ration tablets, so 'heads people lists, never on goods' finds nothing; recurring headings of Linear B people lists are places (pu-ro 12) or group nouns (ko-wa 5). No Linear A people-list heading recurs.
+
+- 02:05Z (10 Dec) P14 (owner: images and findspots as priors): data/iconography.json (23 figural works, own descriptions). I1 fails (site image priors do not predict site genre mix, exact p 0.70). I2 confirms Rehak and Younger 1998 on our data: no bull, bull-leaping or cult ring among the 24 seals on inscribed Khania objects; those rings sealed perishable documents. I4 tentative: HT Villa magazines vs Casa genre mix differ (p 0.026), Linear B gate pending.

@@ -327,6 +327,21 @@ predictions here; the story never counts as evidence.
 - [ ] T5 Paired goods: participants receive rations in matching small amounts (equal shares), workers in amounts scaled to role. Test: spread of numbers next to names on people lists that also carry a commodity; Linear B gate Fn vs Ab.
 - [ ] T6 Genre as a latent variable in annealing (W5): does fixing each document's genre to its calibrated probability improve word-class recovery on Linear B beyond the local baseline of M4? Only if yes, run on Linear A.
 
+## Plan P14: images and findspots as priors (owner, 9 Dec 2026, 20:29 local)
+Owner: "integrate all mosaics and drawings that have been found in crete from minoan times and describe them with text ...
+additional cues on what people at the time cared about"; "you can use locations where things have been found as
+priors"; the story suggests priests performing rituals and other palace tasks. Catalogue: data/iconography.json (23 figural
+works: Knossos frescoes and ivory leaper, the Haghia Triada relief vessels and sarcophagus, the Zakros rhyta, the Khania
+Master Impression, Tylissos boxers, Malia pommel and pendant, Akrotiri Xeste 3 and West House; our own short
+descriptions, theme tags, date flag for "made while Linear A was in use", source links; no images kept). Note for the
+owner: the bull-leaping scene is a fresco (painted relief plaster), with three figures, not a mosaic.
+- [x] I1 FAILS (10 Dec, `co/iconography_priors.py`, data/iconography_priors.json): site priors built from the images do not fit the genres of the same site's documents better than image sets given to the wrong sites (exact test over 720 permutations of 6 sites, p 0.70). The images show people and rites (processions, sports, sacrifice); the tablets at every site are dominated by staples. Images are not a site-level prior for document genre.
+- [x] I2 CONFIRMS PRIOR WORK on our data (Rehak and Younger 1998, Aegaeum 18; Hallager; Weingarten): at Khania the gold rings with bulls, bull-leaping and cult scenes (CMS V Suppl. 1A 152, 154, 171, 172, 175, 179, 183) sealed only uninscribed parcel and document sealings; none of the 24 seals on inscribed Khania objects in our SigLA table is among them. Bull-leaping imagery travelled on sealings of perishable documents (and the same ring impressions reached Haghia Triada, Sklavokambos, Gournia, Zakros), not on the clay accounts. If participant lists for bull sports existed, they belong to the lost perishable archive (links to the owner's papyrus point).
+- [x] I4 TENTATIVE (10 Dec, `co/findspot_genres.py`, data/findspot_genres.json, 10,000 shuffles): at Haghia Triada the genre mix differs between the Villa magazines (96 documents: more oil/figs/rations) and the Casa (89: more aromatics, people lists and grain), chi-square 15.9, p 0.026. Findspot is a usable within-site prior; Linear B gate (does room-level findspot predict series genre at Pylos/Knossos?) still needed before it is used.
+- [ ] I3 Seal motif vs document genre at Haghia Triada: motifs of the seals on HT nodules and roundels (CMS II.6 descriptions; Arachne refuses automated access, so from the library: Weingarten, Hallager) against the genre of the tablets in the same deposit. Prediction: bull and cult motifs with the uninscribed/document channel, animal motifs not tied to livestock accounts.
+- [ ] I5 Linear B gate for findspot priors (I4): needs room-level findspots for Pylos (Archives Complex vs NE Workshop vs Wine Magazine) - known series-by-room patterns make this a clean known-answer test.
+- [ ] I6 Image-implied roles as word classes: the images give a closed list of roles people cared about (leaders with staff, robed officiants, cup-bearers, musicians, athletes, harvesters, women gatherers). Prediction for the annealing (W5): role-like words (recurring, not names, heading or ending people lists) should be few and recur across sites, like Linear B titles; test the count and spread against Linear B title words.
+
 ## The plan: vocabulary as constraint optimisation
 
 ### 1. Formulation
