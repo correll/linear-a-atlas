@@ -186,7 +186,7 @@
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePanel(); });
 
   /* ---------- MAP (home) ---------- */
-  const M = { q: '', layers: { words: true, seals: true, anchors: true, places: false }, hidden: new Set(), k: 1, mode: 'group' };
+  const M = { q: '', layers: { words: true, seals: true, anchors: true, places: false, artifacts: true }, hidden: new Set(), k: 1, mode: 'group' };
   const periodBin = (p) => (!p ? 'Unknown' : /^MMI(A|B)?$|^MMII$/.test(p) ? 'MM I–II' : /^MMIII/.test(p) ? 'MM III' : p === 'LMIA' ? 'LM IA' : p === 'LMIB' ? 'LM IB' : p === 'LMI' ? 'LM I' : 'Later');
   const COMS = ['grain', 'wine', 'oil', 'olives', 'figs', 'cyperus', 'people', 'livestock', 'cloth', 'none'];
   const MODES = {
@@ -255,6 +255,15 @@
     gAnch.selectAll('path').data(PL).join('path').attr('d', d3.symbol(d3.symbolDiamond, 60)())
       .attr('transform', (p) => `translate(${proj([p.lon, p.lat])})`).attr('fill', (p) => ACOL[p.ls[0].status]).attr('stroke', '#fbf6ea').attr('vector-effect', 'non-scaling-stroke')
       .on('pointermove', (ev, p) => tip.show(ev, p.place, p.ls.map((l) => `${l.word}: ${l.source} (${l.status})`))).on('pointerleave', () => tip.hide());
+    // museum artifacts made while Linear A was in use (data/artifacts.json): stars in a small ring around their site
+    const ART = await load('artifacts').catch(() => ({ items: [] }));
+    const gArt = root.append('g');
+    const artBy = d3.group(ART.items, (a) => a.site);
+    const ARTS = ART.items.map((a) => { const g = artBy.get(a.site), i = g.indexOf(a), n = g.length, [x, y] = proj([a.lon, a.lat]); return { a, x, y, ang: (2 * Math.PI * i) / n - Math.PI / 2, n }; });
+    const artG = gArt.selectAll('path').data(ARTS).join('path').attr('d', d3.symbol(d3.symbolStar, 70)())
+      .attr('fill', (d) => (d.a.contemporary_with_linear_a === 'yes' ? '#7a4f9a' : '#b9a0cc')).attr('stroke', '#fbf6ea').attr('stroke-width', 0.8).attr('vector-effect', 'non-scaling-stroke').style('cursor', 'pointer')
+      .on('pointermove', (ev, d) => tip.show(ev, d.a.name, [`${d.a.site}${d.a.findspot ? ', ' + d.a.findspot : ''} · ${d.a.date}`, d.a.kind, d.a.description, `Heraklion Museum${d.a.room ? ', room ' + d.a.room : ''} · tap for source`])).on('pointerleave', () => tip.hide())
+      .on('click', (ev, d) => { tip.hide(); window.open(d.a.source, '_blank', 'noopener'); });
     const rS = d3.scaleSqrt([0, d3.max(sites, (s) => s.n)], [3.5, 26]);
     const siteG = gSites.selectAll('circle').data(sites.slice().sort((a, b) => b.n - a.n)).join('circle')
       .attr('cx', (s) => s.x).attr('cy', (s) => s.y).attr('fill', (s) => gcol(s.dom)).attr('fill-opacity', 0.8).attr('stroke', '#fbf6ea').attr('vector-effect', 'non-scaling-stroke')
@@ -289,6 +298,8 @@
       gSeals.style('display', M.layers.seals ? null : 'none');
       gAnch.style('display', M.layers.anchors ? null : 'none');
       gPlaces.style('display', M.layers.places ? null : 'none').selectAll('circle').attr('r', 2.2 / k);
+      gArt.style('display', M.layers.artifacts ? null : 'none');
+      artG.attr('transform', (d) => { const r = (d.n > 1 ? 14 + 1.6 * d.n : 0) / k; return `translate(${d.x + r * Math.cos(d.ang)},${d.y + r * Math.sin(d.ang)}) scale(${1 / k})`; });
       gAnch.selectAll('path').attr('transform', (p) => `translate(${proj([p.lon, p.lat])}) scale(${1 / k})`);
       siteG.attr('fill', (s) => { const v = s.objs.filter(vis); return v.length ? MODES[M.mode].col(d3.greatest(d3.rollups(v, (x) => x.length, mcat), (d) => d[1])[0]) : 'transparent'; })
         .attr('r', (s) => rS(q ? s.objs.filter((o) => omatch(o, q) && vis(o)).length || 0.0001 : s.objs.filter(vis).length || 0.0001) / k)

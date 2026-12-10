@@ -517,3 +517,5 @@
 - 02:05Z (10 Dec) P14 (owner: images and findspots as priors): data/iconography.json (23 figural works, own descriptions). I1 fails (site image priors do not predict site genre mix, exact p 0.70). I2 confirms Rehak and Younger 1998 on our data: no bull, bull-leaping or cult ring among the 24 seals on inscribed Khania objects; those rings sealed perishable documents. I4 tentative: HT Villa magazines vs Casa genre mix differ (p 0.026), Linear B gate pending.
 
 - 02:15Z P14 I5 passes: on Linear B, findspot adds to the genre signature (Pylos 80.0 -> 84.6%, Knossos 70.5 -> 80.0%, bootstrap intervals above zero). The HT room prior (Villa vs Casa) can enter the joint annealing (W5). P13 T4 folded into P14. New I7 (local personnel).
+
+- 02:40Z (10 Dec) Owner asked for Heraklion-museum artifacts of the Linear A period on the map: data/artifacts.json (40 objects, own descriptions, source links) and a 'Museum artifacts' map layer (stars around their site; tooltip; tap opens the source). New I9 (raw materials vs *118) and I10 (vessel shapes vs vessel logograms).
