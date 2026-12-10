@@ -170,3 +170,6 @@ The numbers check isn't a universal referee: at Pylos the real persons carry num
 - About 2–5 of the 27 names may not be names (S9).
 - The referees themselves need checking first (P25 U1–U2).
 - Nothing from these nights is ready for the paper.
+
+### 07:41Z  P25 U1-U2: the referees fail
+In Linear B, where the answers are known, persons turn up at both Knossos and Pylos as often as other words do (13% vs 12%). Only places stay at one site. So the cross-site check couldn't tell persons from non-persons either. Both referees I used for the Linear A split (S16–S23) fail on known Linear B words, and I'm withdrawing all those results as evidence either way. Any later attempt needs a referee that passes on Linear B first.

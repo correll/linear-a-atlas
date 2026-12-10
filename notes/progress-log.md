@@ -641,3 +641,4 @@
 - 07:25Z S22 fails: unpruned model right direction at all cuts, p 0.10-0.23; significance needed data-driven pruning. S23 drafted (exact-match cribs only).
 - 07:28Z S23 fails reversed (6 exact cribs: both checks negative). P24 verdict: no robust split. S24 drafted (are 6 anchors enough? LB).
 - 07:35Z S24 fails; numbers referee invalid at Pylos (true classes -0.06). P23-P24 wrap-up written. P25 drafted (U1-U3: referee validity, cross-site referee on LB, artifacts vs genres).
+- 07:41Z U1/U2: both referees (numbers, cross-site) fail on true LB classes; S16-S23 withdrawn as evidence.
