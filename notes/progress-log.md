@@ -812,6 +812,6 @@
 
 - 10 Dec 2026 16:2xZ: Z65 (families pooled) fails with one family: KU-PA reads GOODS (q 0.065). Exploratory Z85: KU-PA's family sits on CYP documents 3 of 7 (p 0.01), matching Mycenaean ku-pa-ro (cyperus), written with CYP. Strongest lead of the lore fabric; found by looking, so Z86 pre-registers a replication.
 
-- 10 Dec 2026 16:2xZ (recorded 18:5xZ; Mac offline 16:30-18:48Z): Z86(b): the KU-PA₃ words never sit on CYP documents (0 of 11), so nothing in the corpus replicates the KU-PA/CYP lead; it waits for new documents.
+- 10 Dec 2026 16:2xZ (recorded 18:4xZ; Mac offline 16:30-18:48Z): Z86(b): the KU-PA₃ words never sit on CYP documents (0 of 11), so nothing in the corpus replicates the KU-PA/CYP lead; it waits for new documents.
 
-- 10 Dec 2026 18:5xZ: Mac back after 16:30-18:48Z offline; Z86(b) recorded. Z71: branch-specific Semitic reflexes: Akkadian p 0.0065 vs shuffled, the other branches 0.016-0.12; nominal pass only (about 0.065 after correction, no Akkadian-only target, excess from one-consonant reflexes). Z87 queued: drop one-consonant matches in all dictionary tests.
+- 10 Dec 2026 18:4xZ: Mac back after 16:30-18:48Z offline; Z86(b) recorded. Z71: branch-specific Semitic reflexes: Akkadian p 0.0065 vs shuffled, the other branches 0.016-0.12; nominal pass only (about 0.065 after correction, no Akkadian-only target, excess from one-consonant reflexes). Z87 queued: drop one-consonant matches in all dictionary tests.
