@@ -277,3 +277,7 @@ Can Linear A words be sorted into personal names and other words? On Linear B, a
 The one clue that works at both Linear B sites, a number that changes from one use to the next, also loses all its power if Linear A names stand in lists of amounts (V4). The fractions after them suggest they do (U13).
 
 With today's tablets, no available check can therefore judge such a split (V1, V2, V4). Deciding it needs tablets whose list type (head count or amounts) is known independently: for example, more lists that end in a balancing KU-RO, or new finds with commodity signs between names and numbers.
+
+### 09:53Z  W5-W6
+- **W5:** the candidate figure's panel (b) is redrawn from the hand key and checked by eye. Its caption is updated.
+- **W6:** the site's findings contain none of tonight's numbers. But five older calibration scripts (factors, combine_check, quantity, list_rules, solve) also use the format-defined series key, and the open finding 'meaningsearch' cites combined_kinds. W7 reruns them on the hand key; any change goes to you before findings.json is touched.

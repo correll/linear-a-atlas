@@ -678,3 +678,4 @@
 - 09:41Z W4 part 2: G11 on hand key - genre factor +10-12 pts within archive survives; slot-only weak; PY->KN with genres 0.50 vs 0.43.
 - 09:46Z W4 done: G12 hand key 0.45/0.64 (wide 0.53/0.74); G6/G8 were hand key. Banner updated. W5 drafted (redo figure from hand-key numbers).
 - 09:53Z W5: figure panel (b) redrawn from the hand key, checked visually, caption updated. W6 drafted (site audit).
+- 09:53Z W6: findings.json clean of overnight numbers; 5 older scripts use SERIES_GOLD (factors, combine_check, quantity, list_rules, solve); W7 drafted.

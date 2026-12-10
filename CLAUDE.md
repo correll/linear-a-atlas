@@ -645,7 +645,14 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
 
 - [x] W5 DONE (09:53Z): paper/fig_overnight_gates.py panel (b) now reads data/w4_g11_handkey.json; rendered PNG checked (bars and dashed commonest-class lines legible; Pylos 'within slot' below its line); caption in notes/overnight-2026-12-10.md updated. Panels (a) and (c) unchanged (document genres from series; Linear A length artifact). Original: (pre-registered 09:46Z) Redo the candidate supplementary figure (paper/fig_overnight_gates.py) from hand-key numbers only: panel (a) genre priors (findspot, scribe - unaffected, they use document genres), panel (b) word classes within vs across archives on the hand key (W4 G11), panel (c) the Linear A length artifact (unaffected). Look at the rendered figure before committing.
 
-- [ ] W6 (pre-registered 09:53Z) Audit of the site: does any published finding or data file shown on the site (data/findings.json, the map layers) rest on a wide-key word-class number? grep the findings for 'wide', 'series', 'G6 REVISED', 'G12', 'S4', 'U5'; list any hits for the owner. Prediction: none, since overnight results were kept out of findings.json.
+- [x] W6 TONIGHT IS CLEAN; THE OLDER PIPELINE NEEDS A LOOK (09:53Z):
+  - data/findings.json has no overnight numbers and no mention of the wide key.
+  - But five earlier pipeline scripts calibrate on SERIES_GOLD + GOLD: co/factors.py (G5 usage factors, 9 Dec), co/combine_check.py, co/quantity.py, co/list_rules.py and co/solve.py. They feed the evidence store and combined_kinds.
+  - The published finding 'meaningsearch' (status open) cites combined_kinds.
+  - Whether those calibrations use position features on format-defined persons, as S4 did, has not been checked.
+  - Original: (pre-registered 09:53Z) Audit of the site: does any published finding or data file shown on the site (data/findings.json, the map layers) rest on a wide-key word-class number? grep the findings for 'wide', 'series', 'G6 REVISED', 'G12', 'S4', 'U5'; list any hits for the owner. Prediction: none, since overnight results were kept out of findings.json.
+
+- [ ] W7 (pre-registered 09:53Z) Hand-key rerun of the five older calibrations (co/factors.py, co/combine_check.py, co/quantity.py, co/list_rules.py, co/solve.py): add HANDONLY switches, rerun, and compare each headline number with its recorded value. Any number that moves by more than its stated uncertainty gets a correction note in CLAUDE.md and is flagged for the owner before the site's findings are touched (the owner decides on findings.json).
 
 ## The plan: vocabulary as constraint optimisation
 
