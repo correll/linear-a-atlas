@@ -81,3 +81,6 @@ A word whose number changes from one use to the next is rarely a person in eithe
 
 ### 06:17Z  P23 R16: same office or a different kind of word?
 The 7 crib names that recur with numbers mostly stay at one site and in one room (6 of 7 at a single site; TA-NA-TI and DI-DE-RU on three or four Haghia Triada tablets), which looks like one office listing the same people again. But they don't stand out significantly from other recurring words (findspot p 0.18), so it stays open. R17 asks first how real persons recur in Linear B: by one hand, in one office?
+
+### 06:17Z  P23 R17
+In Linear B, persons who recur with numbers are not more often written by one hand than other recurring words (Knossos p 0.46, Pylos p 0.91). So 'one office listing its people again' isn't how real persons recur there, and the Linear A lean in R16 doesn't count as evidence. R15 stays open: the clash between the quantity clue and the name cribs is unexplained.

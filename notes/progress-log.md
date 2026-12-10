@@ -614,3 +614,4 @@
 - 06:11Z R10 fails (VIR/MUL lists name groups, not persons; PY 4.6% persons), R11 moot, R12 fails (only PA-SE-JA recurs, counted as 20 men). R13-R14 drafted.
 - 06:12Z R13 passes both gates narrowly (varying quantity -> non-person, transfers); R14 within-site only; R15 (post hoc) 7/27 LA crib persons recur with varying numbers vs 4.9% in LB (p 0.0003); R16 drafted.
 - 06:17Z R16 inconclusive (crib persons lean same-office, p 0.18); R17-R19 drafted.
+- 06:17Z R17 fails (LB recurring persons not same-hand); R18 moot.
