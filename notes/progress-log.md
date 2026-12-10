@@ -595,3 +595,5 @@
 - 11:00Z P19 M1: scribe-based rescue of 'other' documents is informative on Linear B (15.6% / 49.1% right vs 3.2% / 8.3% chance) but not net-positive, since most 'other' documents are truly other. 44 Haghia Triada candidates listed. M2 next (which rescues to trust).
 
 - 11:10Z P19 M2: trusting scribe rescues by genre dominance works at Knossos (0.63-0.88) but not at Pylos (dominance 1.0: 0-8%); no rule carries across archives; stopped.
+
+- 11:20Z P20 N1/N2: same-genre scribes share slightly more vocabulary at Knossos (p 0.0003) but not at Pylos or Haghia Triada; tiny effects, not usable.
