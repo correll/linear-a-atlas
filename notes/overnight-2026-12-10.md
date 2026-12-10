@@ -414,3 +414,7 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 ### 14:32Z  Words used once are often forms of recurring words
 - Few once-only words are two recurring words written together (3 of 231, two of them from the offering formula).
 - But 63 of 538 are a recurring word with one sign added, more than twice what random strings give (p 0.001), mostly a final -JA or an initial SI-, KA- or A-. That brings many 'ignored' words back into play as variants of recurring words, i.e. more crossings for the crossword (Z42 tests whether variants share their stem's commodity and tablet type).
+
+### 14:50Z  Semitic dictionaries as crossword letters: at chance
+- Each target word's consonants were matched against Kaphtor's open Semitic lexica, and a candidate meaning was kept only if its role fits all the word's tablets and its commodity. Real words keep about as many candidates as the same words with their signs shuffled (8.95 vs 8.94 per word; for words with 3+ consonants, 1.04 vs 1.19). KU-RO does keep 'all, total' (Hebrew kol, Akkadian kalû), as it must.
+- Some single matches are tempting (MI-NU-TE ~ 'portion, measure'; SA-MI-DA-E ~ 'fine flour'), but chance yields as many. The Hurrian list is too small to serve as a rival.

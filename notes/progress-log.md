@@ -765,3 +765,5 @@
 - 10 Dec 2026 14:45Z: SolariResearch/linear-a-project ingested as a reading copy (no licence; outside the repo); corpus adds nothing; Hurrian list kept as rival-language control (Z48). Z49 (*301 as goods sign) queued.
 
 - 10 Dec 2026 14:48Z: Z47 branch points: 42/98 targets have a use under a disputed reading/division; the HT95 grain group branches on both faces, but the Z26 grain clash also holds on unbranched HT86a/b.
+
+- 10 Dec 2026 14:50Z: Z43 Semitic dictionaries as crossword candidates: at chance (mean 8.95 vs shuffled 8.94; 3+ consonants p 0.70); KU-RO keeps kl / kalû 'all'. Z44 not run; Z48 Hurrian list too small.
