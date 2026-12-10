@@ -575,3 +575,5 @@
 - 09:15Z P13 T5 fails its gate (festival lists not more equal, p 0.19; Linear A contrast circular). I10 marked infeasible (no vessel-shape typology).
 
 - 09:25Z P16 H1 fails its gate: room spread does not separate persons from terms in Linear B (Pylos p 0.52; Knossos reversed) - series are stored by room, so terms cluster too.
+
+- 09:35Z P16 H2 fails its gate (genre-concentrated frequent words in Linear B include more persons, 21% vs 11%); H3 not run.

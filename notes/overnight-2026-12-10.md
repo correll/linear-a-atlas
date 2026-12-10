@@ -41,3 +41,7 @@ Robustness of the 13 non-names to anchor changes, their context, and a genre-swa
 - Does not carry to Linear A: word-class tables learned on Linear B (G3, G11); the anchor model (length artifact, G14 retracted); the shared-word tie (Linear A's frequent words run across kinds of document; with the safe restriction it changes 8 of 516 documents).
 - Implication for the paper: the factor graph is a sound method with clear Linear B gates and an honest negative for Linear A - Linear A lacks the frequent, document-specific words and the varied anchors that make it work. What would change this: new anchors (place names, commodity words) of several lengths.
 
+## After 04:00 local (09:00Z onwards)
+- Names cluster by findspot in Linear B (I7: Pylos p 0.023, Knossos p 0.0001); Haghia Triada tablets point the same way (n.s.).
+- Failed or not supported: acrophony (I11, low power), local pictograms (I12), equal shares (T5), room spread as a name/term cue (P16 H1), genre-concentrated frequent words as terms (P16 H2). I10 (vessel shapes) infeasible without a shape typology.
+
