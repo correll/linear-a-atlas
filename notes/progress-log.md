@@ -523,3 +523,5 @@
 - 02:50Z P14 I9 not significant: *118 on 6.4% of documents at the copper-ingot sites (HT, Zakros) vs 2.7% elsewhere, exact p 0.11 over 36 site pairs.
 
 - 03:05Z Artifact photos (Commons links, credited; none stored) and sign links on the map card (data/sign_objects.json). New I11 (acrophony) and I12 (local pictograms).
+
+- 03:20Z P15 G1 logged (quick run; Knossos->Pylos +8 points, reverse 0) and G1b word-class layer: on 231 Linear B gold word types (5 folds), slot evidence 30.7% -> joint with document genres 36.4% (p 0.037); places, titles and religious words gain, persons lose; genres gain ~1 point. Owner asked to keep working all night.

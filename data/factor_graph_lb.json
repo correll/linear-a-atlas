@@ -1,0 +1,96 @@
+{
+ "KN -> PY": {
+  "train_documents": 3267,
+  "test_documents": 935,
+  "tuned": {
+   "c": 2,
+   "e": 0.5,
+   "train_accuracy": 0.717
+  },
+  "test": {
+   "signature only": {
+    "c": 0,
+    "e": 0,
+    "accuracy": 0.547,
+    "recall": {
+     "people": 0.654,
+     "offerings": 0.189
+    }
+   },
+   "signature + room": {
+    "c": 0,
+    "e": 0.5,
+    "accuracy": 0.552,
+    "recall": {
+     "people": 0.654,
+     "offerings": 0.189
+    }
+   },
+   "signature + words": {
+    "c": 0,
+    "e": 0,
+    "accuracy": 0.547,
+    "recall": {
+     "people": 0.654,
+     "offerings": 0.189
+    }
+   },
+   "full (tuned)": {
+    "c": 2,
+    "e": 0.5,
+    "accuracy": 0.628,
+    "recall": {
+     "people": 0.806,
+     "offerings": 0.151
+    }
+   }
+  }
+ },
+ "PY -> KN": {
+  "train_documents": 935,
+  "test_documents": 3267,
+  "tuned": {
+   "c": 2,
+   "e": 1,
+   "train_accuracy": 0.842
+  },
+  "test": {
+   "signature only": {
+    "c": 0,
+    "e": 0,
+    "accuracy": 0.65,
+    "recall": {
+     "people": 0.245,
+     "offerings": 0.333
+    }
+   },
+   "signature + room": {
+    "c": 0,
+    "e": 0.5,
+    "accuracy": 0.65,
+    "recall": {
+     "people": 0.245,
+     "offerings": 0.333
+    }
+   },
+   "signature + words": {
+    "c": 2,
+    "e": 0,
+    "accuracy": 0.65,
+    "recall": {
+     "people": 0.274,
+     "offerings": 0.267
+    }
+   },
+   "full (tuned)": {
+    "c": 2,
+    "e": 1,
+    "accuracy": 0.65,
+    "recall": {
+     "people": 0.259,
+     "offerings": 0.267
+    }
+   }
+  }
+ }
+}
