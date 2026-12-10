@@ -668,3 +668,5 @@
 - 09:11Z V5: no difference, uninformative (null mean 0.73). V6 drafted (object type of cross-site words).
 - 09:11Z V6: 11/15 cross-site words split cleanly by object type; V7 drafted. Overnight banner updated.
 - 09:17Z V7 withdrawn (circular); V8 descriptive contexts; limits paragraph drafted in overnight notes; V9 drafted.
+- 09:23Z V9: offering objects move 4 admin documents (back to signature); V10 drafted (clay vs stone vessels share words with tablets).
+- 09:23Z V10 reversed (stone vessels share tablet words 8/56 vs clay 2/55); V11 drafted.
