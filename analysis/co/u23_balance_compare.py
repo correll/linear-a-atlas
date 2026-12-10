@@ -3,7 +3,8 @@ shuffled-total null? Cases: Linear A KU-RO / PO-TO-KU-RO (arith.run), Linear B t
 Knossos and Pylos (U22 conventions: logograms dropped, one word allowed between total word and number). Excess = (balancing
 - mean balancing under shuffled totals) / cases. Bootstrap over cases (10,000; the null recomputed with 200 shuffles per
 resample) for the difference Linear A minus Linear B. Prediction: no difference (95% interval covers 0).
-Writes data/u23_balance_compare.json."""
+U24: SINGLE=1 keeps only Linear B documents with at most one logogram family, writing
+data/u24_balance_single_lb.json. Writes data/u23_balance_compare.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, random, sys
 sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co")
@@ -13,6 +14,7 @@ LA = [(c["total"], c["prev"]) for c in arith.run(list(load_lineara()), trials=1)
 W = ("to-so", "to-sa", "to-so-de", "to-sa-de"); LB = []
 for d in aegean.load("damos"):
     if d.id[:2] not in ("KN", "PY"): continue
+    if _os.environ.get("SINGLE") and len({__import__("re").split(r"[+:;\[]", t.text)[0] for t in d.tokens if t.kind.value == "logogram"}) > 1: continue   # U24: one logogram family only
     toks = [(t.kind.value, t.text) for t in d.tokens if t.kind.value not in ("separator", "logogram")]
     toks = [x for i, x in enumerate(toks) if not (x[0] == "word" and i > 0 and toks[i - 1][0] == "word" and toks[i - 1][1] in W and i + 1 < len(toks) and toks[i + 1][0] == "numeral")]
     for w, tot, prev in arith.totals(toks, words=W):
@@ -28,4 +30,4 @@ for _ in range(int(_os.environ.get("NBOOT", 2000))):
 D.sort(); lo, hi = D[int(0.025 * len(D))], D[int(0.975 * len(D))]
 out = dict(linear_a_cases=len(LA), linear_b_cases=len(LB), excess_linear_a=round(ea, 3), excess_linear_b=round(eb, 3), difference=round(ea - eb, 3),
            ci95=[round(lo, 3), round(hi, 3)], bootstrap=len(D), covers_zero=bool(lo <= 0 <= hi))
-print(out); json.dump(out, open(ROOT + "/data/u23_balance_compare.json", "w"), indent=1)
+print(out); json.dump(out, open(ROOT + "/data/" + ("u24_balance_single_lb" if _os.environ.get("SINGLE") else "u23_balance_compare") + ".json", "w"), indent=1)
