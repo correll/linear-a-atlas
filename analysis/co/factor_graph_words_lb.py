@@ -19,7 +19,7 @@ sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co"
 with contextlib.redirect_stdout(io.StringIO()): import story_genres_lb as SLB
 from lb_gold import GOLD
 import aegean
-LAM = float(_os.environ.get("LAM", 1.0)); MU = float(_os.environ.get("MU", 0.5)); C_W, E_R = 2.0, 0.5
+LAM = float(_os.environ.get("LAM", 1.0)); TYPEF = [f for f in _os.environ.get("TYPEF", "").split(",") if f]; SLOTW = float(_os.environ.get("SLOTW", 1.0)); NORM = float(_os.environ.get("NORM", 0)); MU = float(_os.environ.get("MU", 0.5)); C_W, E_R = 2.0, 0.5
 rng = random.Random(11)
 def room(f):
     if not f: return None
@@ -39,6 +39,26 @@ for d in aegean.load("damos"):
         occ.append((x.text, ("n:" + nx, "p:" + pv, "f:" + str(firstw), "l:" + str(L)))); firstw = False
     D.append(dict(id=d.id, site=d.id[:2], truth=t, sig=SLB.guess(d), room=room(getattr(d.meta, "findspot", None)), occ=occ, words={w for w, _ in occ}))
 GEN = sorted({x["truth"] for x in D}); CLS = sorted(set(GOLD.values()))
+# per-type features (G2/G10): sites (one or both), documents (1, 2-3, 4+), share of occurrences inside one-each runs
+_tsites = collections.defaultdict(set); _tdocs = collections.Counter(); _trun = collections.Counter(); _tocc = collections.Counter()
+for x in D:
+    for w in x["words"]: _tsites[w].add(x["site"]); _tdocs[w] += 1
+for d in aegean.load("damos"):
+    if d.id[:2] not in ("KN", "PY"): continue
+    T = [t for t in d.tokens if t.kind.value != "separator"]; ent = []
+    for i, t in enumerate(T):
+        if t.kind.value == "word" and clean(t.text):
+            one = any(u.kind.value == "numeral" and u.text == "1" for u in T[i + 1:i + 3]) and all(u.kind.value != "word" for u in T[i + 1:i + 2])
+            ent.append((t.text, one))
+    for j, (w, one) in enumerate(ent):
+        _tocc[w] += 1
+        if one and sum(o for _, o in ent[max(0, j - 2):j + 3]) >= 3: _trun[w] += 1
+def tfeats(w):
+    f = []
+    if "xsite" in TYPEF: f.append("x:" + ("both" if len(_tsites[w]) > 1 else "one"))
+    if "freq" in TYPEF: f.append("d:" + ("1" if _tdocs[w] <= 1 else "2-3" if _tdocs[w] <= 3 else "4+"))
+    if "run" in TYPEF: f.append("r:" + ("yes" if _trun[w] * 2 >= max(1, _tocc[w]) else "no"))
+    return f
 gold_types = sorted(w for w in {w for x in D for w in x["words"]} if w in GOLD)
 def calib(train):
     c = collections.defaultdict(collections.Counter)
@@ -73,20 +93,27 @@ def tables(train_types, genre_of):
                 c = GOLD[w]; pri[c] += 1
                 for f in fs: slot[c][f] += 1
                 gen[c][genre_of[i]] += 1
+    tf = collections.defaultdict(collections.Counter)
+    for w in tt:
+        for f in tfeats(w): tf[GOLD[w]][f] += 1
+    TV = {f for c in tf for f in tf[c]}
+    TF = {c: {f: math.log((tf[c][f] + 1) / (sum(tf[c].values()) + max(1, len(TV)))) for f in TV} for c in CLS}
     V = {f for c in slot for f in slot[c]}
     LS = {c: {f: math.log((slot[c][f] + 1) / (sum(slot[c].values()) + len(V))) for f in V} for c in CLS}
     LG = {c: {g: math.log((gen[c][g] + 1) / (sum(gen[c].values()) + len(GEN))) for g in GEN} for c in CLS}
     LP = {c: math.log((pri[c] + 1) / (sum(pri.values()) + len(CLS))) for c in CLS}
     PGC = {c: {g: math.log((gen[c][g] + 1) / (sum(gen[c].values()) + len(GEN))) - math.log((sum(gen[k][g] for k in CLS) + 1) / (sum(sum(gen[k].values()) for k in CLS) + len(GEN))) for g in GEN} for c in CLS}
-    return LS, LG, LP, PGC
-def classify(types, LS, LG, LP, genre_of, lam):
+    return (LS, TF), LG, LP, PGC
+def classify(types, LSTF, LG, LP, genre_of, lam):
+    LS, TF = LSTF
     occs = collections.defaultdict(list)
     for i, x in enumerate(D):
         for w, fs in x["occ"]:
             if w in types: occs[w].append((i, fs))
     out = {}
     for w in types:
-        sc = {c: LP[c] + sum(sum(LS[c].get(f, 0) for f in fs) + (lam * LG[c][genre_of[i]] if lam else 0) for i, fs in occs[w]) for c in CLS}
+        n = len(occs[w]); scale = (NORM * math.log(1 + n) / n) if NORM else 1.0  # NORM: evidence grows with log(1+n), not n
+        sc = {c: LP[c] + sum(TF[c].get(f, 0) for f in tfeats(w)) + scale * sum(SLOTW * sum(LS[c].get(f, 0) for f in fs) + (lam * LG[c][genre_of[i]] if lam else 0) for i, fs in occs[w]) for c in CLS}
         out[w] = max(sc, key=sc.get)
     return out
 folds = [gold_types[k::5] for k in range(5)]
@@ -113,7 +140,7 @@ for k, test in enumerate(folds):
     for _ in range(2):
         g = genres_all({**wc, **cur}, PGC); cur = classify(test, LS, LG, LP, g, LAM)
     preds["joint"].update(cur); G_joint_all.append(g)
-out = dict(gold_word_types=len(gold_types), lam=LAM, mu=MU, class_accuracy={}, per_class={}, genres={})
+out = dict(gold_word_types=len(gold_types), lam=LAM, mu=MU, type_features=TYPEF, slot_weight=SLOTW, class_accuracy={}, per_class={}, genres={})
 for m, p in preds.items():
     out["class_accuracy"][m] = round(sum(p[w] == GOLD[w] for w in p) / len(p), 3)
     out["per_class"][m] = {c: round(sum(1 for w in p if GOLD[w] == c and p[w] == c) / max(1, sum(GOLD[w] == c for w in p)), 3) for c in CLS}
@@ -129,4 +156,4 @@ def gstats(g):
     return {s: dict(accuracy=round(sum(g[i] == truth_g[i] for i in idx) / len(idx), 3), offerings_recall=round(sum(1 for i in idx if truth_g[i] == "offerings" and g[i] == "offerings") / max(1, sum(truth_g[i] == "offerings" for i in idx)), 3)) for s, idx in by_site.items()}
 out["genres"]["G1 (no classes)"] = gstats(G0)
 out["genres"]["joint (fold 1)"] = gstats(G_joint_all[0])
-print(json.dumps(out, indent=1)); json.dump(out, open(ROOT + "/data/factor_graph_words_lb.json", "w"), indent=1)
+print(json.dumps(out, indent=1)); json.dump(out, open(ROOT + "/data/" + _os.environ.get("OUTF", "factor_graph_words_lb") + ".json", "w"), indent=1)

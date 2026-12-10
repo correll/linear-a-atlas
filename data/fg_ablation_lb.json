@@ -1,0 +1,8 @@
+{"note": "P15 G2 ablation of the word-class layer on Linear B (231 gold word types, 5 folds, co/factor_graph_words_lb.py). 'sum' = evidence summed over occurrences (naive Bayes); NORM = evidence scaled to grow with log(1+n). Type features: xsite (one or both sites), freq (documents 1 / 2-3 / 4+), run (inside one-each lists). Several settings were tried on the same 231 words, so the best one is optimistic; the pre-registered model is the first row.",
+ "rows": [
+  {"setting": "sum, no type features (pre-registered)", "slot_only": 0.307, "inferred_genre": 0.359, "joint": 0.364, "true_genre": 0.377, "joint_vs_slot_p": 0.037},
+  {"setting": "sum + xsite, freq, run", "slot_only": 0.299, "inferred_genre": 0.364, "joint": 0.364, "true_genre": 0.364, "joint_vs_slot_p": 0.020},
+  {"setting": "NORM 1, no type features", "slot_only": 0.294, "inferred_genre": 0.333, "joint": 0.333, "true_genre": 0.381, "joint_vs_slot_p": 0.110},
+  {"setting": "NORM 1 + xsite, freq, run", "slot_only": 0.316, "inferred_genre": 0.355, "joint": 0.355, "true_genre": 0.372, "joint_vs_slot_p": 0.100},
+  {"setting": "NORM 2 + xsite, freq, run", "slot_only": 0.303, "inferred_genre": 0.342, "joint": 0.346, "true_genre": 0.355, "joint_vs_slot_p": 0.085}
+ ]}
