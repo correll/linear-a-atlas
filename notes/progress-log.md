@@ -837,3 +837,5 @@
 - 10 Dec 2026 19:2xZ: Z96 (word before each commodity sign) passes only through repeated lines in single documents; Z97 at document level: no pair passes (best: RE-ZA family before figs on three sites, p 0.015; KA-PA before VIR; DA-ME and KU-NI-SU before grain). Z98 queued: do lore and layout agree beyond chance?
 
 - 10 Dec 2026 19:2xZ: Z98: the lore list fixed before today and the layout's leading word-sign pairs do not meet (0 of 7). The KU-PA/CYP meeting came from lore added after looking.
+
+- 10 Dec 2026 19:2xZ: Z92: on form alone, at equal lexicon size, Semitic (Akkadian reflexes), Anatolian, Elamite, Hurrian and Etruscan all match Linear A's recurring words at chance (excess 0.00 +/- 0.06). No family stands out.
