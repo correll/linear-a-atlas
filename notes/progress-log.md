@@ -715,3 +715,5 @@
 - 10 Dec 2026 12:44Z: owner's day goal (brute-force alignment, recurring words only, Linear B as evidence not gate). Z5 context profiles: Linear A check passes (p 0.0009 / 0.0007 with the search inside the null); targets partly stable; Z6-Z8 queued.
 
 - 10 Dec 2026 12:53Z: Z6 passes (no support feature), Z7 half (no cribs: check passes, person votes shrink); 36 of 98 targets stable over six runs. Z9-Z10 queued.
+
+- 10 Dec 2026 12:54Z: Z9 subset sums: detector finds KU-RO totals (p 0.0003) and to-so (KN p 0.0075); the 6 stable 'transaction' targets 0 of 7 (weak no). Z11 queued.
