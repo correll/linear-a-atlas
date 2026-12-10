@@ -112,3 +112,9 @@ In Linear B, the persons who come back with different numbers are flock owners w
 
 ### 06:47Z  P23 R37: do their tablets add up?
 Most of the tablets carrying the 7 words have no total. On HT 88, PA-JA-RE (and another crib name, SA-MA-RO) are among six words with one unit each, which KU-RO 6 sums exactly. On HT 117a, KI-DA-RO sits in a list of single units right after a list that balances to KU-RO 10. One balancing tablet instead of the two I asked for, so the test fails. But where these words do sit in tallies, they are counted one each, like names in a personnel list.
+
+### 06:53Z  P24 S1-S5: ranking names from names alone
+- **S1:** lists where every entry counts 1 hold more persons in both Linear B archives (39% / 47% vs 16% / 12%), but there are only about a dozen such lists per site, so it misses the threshold I set (p 0.03 and 0.05 vs 0.01).
+- **S4:** with only 27 known persons and no other labels, the position clues rank Linear B words by personhood very well (AUC 0.91 at Knossos, 0.86 at Pylos). That is the situation Linear A is in.
+- **S5:** in Linear A the same ranking puts the known non-persons (KU-RO, KI-RO, PO-TO-KU-RO, PA-I-TO) among the person-like words, because at Haghia Triada nearly everything stands in a list before a number.
+- **S6** adds the size of the number, which should separate a total from a name.

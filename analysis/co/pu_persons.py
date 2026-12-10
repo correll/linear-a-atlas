@@ -1,0 +1,58 @@
+"""Plan P24 S4/S5: ranking words by 'person-ness' from person anchors alone (positive-unlabelled), as Linear A must.
+Features per occurrence: next token kind, previous token kind, first word of the document (no length). Score of a word
+type = sum over its occurrences of log P(feature | anchors) - log P(feature | all words), add-one, divided by the
+number of occurrences (mean evidence per use, so frequent words are not favoured). S4 Linear B: 27 random person
+anchors per draw, AUC of held-out persons vs non-persons (wide key), 20 draws per site; passes if mean AUC >= 0.70 at
+both. S5 Linear A (only if S4 passes): crib persons as anchors; ranks of the 5 known non-persons among words with 2+
+uses; leave-one-crib-out rank above the median. Writes data/pu_persons.json."""
+import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
+import json, re, math, random, collections, sys
+sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co")
+import aegean
+from corpus_corrections import load_lineara
+from lb_gold import GOLD
+import lb_gold_series as _S
+GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
+def kind(t): return "num" if t.kind.value == "numeral" else "logo" if t.kind.value == "logogram" else "word" if t.kind.value == "word" else "other"
+def occs(docs):
+    O = collections.defaultdict(list)
+    for d in docs:
+        T = [x for x in d.tokens if x.kind.value != "separator"]; first = True
+        for i, x in enumerate(T):
+            if x.kind.value != "word": continue
+            if clean(x.text): O[x.text].append(("n:" + (kind(T[i + 1]) if i + 1 < len(T) else "end"), "p:" + (kind(T[i - 1]) if i else "start"), "f:" + str(first)))
+            first = False
+    return O
+def scorer(O, anchors):
+    ca = collections.Counter(f for w in anchors for fs in O[w] for f in fs); call = collections.Counter(f for w in O for fs in O[w] for f in fs)
+    V = len(call); na = sum(ca.values()); nall = sum(call.values())
+    lr = {f: math.log((ca[f] + 1) / (na + V)) - math.log((call[f] + 1) / (nall + V)) for f in call}
+    return lambda w: sum(lr[f] for fs in O[w] for f in fs) / len(O[w])
+def auc(pos, neg):
+    s = 0.0
+    for a in pos:
+        for b in neg: s += 1 if a > b else 0.5 if a == b else 0
+    return s / (len(pos) * len(neg))
+out = {"S4": {}}
+LB = list(aegean.load("damos"))
+for site in ("KN", "PY"):
+    O = occs([d for d in LB if d.id[:2] == site]); P = [w for w in O if GOLD.get(w) == "person"]; N = [w for w in O if w in GOLD and GOLD[w] != "person"]
+    rng = random.Random(4); A = []
+    for _ in range(20):
+        anc = rng.sample(P, 27); sc = scorer(O, anc); A.append(auc([sc(w) for w in P if w not in anc], [sc(w) for w in N]))
+    out["S4"][site] = dict(persons=len(P), non_persons=len(N), mean_auc=round(sum(A) / len(A), 3), min_auc=round(min(A), 3), max_auc=round(max(A), 3))
+    print(site, out["S4"][site], flush=True)
+out["S4_passes"] = all(r["mean_auc"] >= 0.70 for r in out["S4"].values()); print("S4 passes:", out["S4_passes"])
+if out["S4_passes"]:
+    O = occs(list(load_lineara())); anc = [w for w, c in json.load(open(ROOT + "/data/fg_anchor_la_r7.json"))["anchor_words"].items() if c == "person" and w in O]
+    sc = scorer(O, anc); W2 = sorted([w for w in O if len(O[w]) >= 2], key=sc, reverse=True); rank = {w: i / (len(W2) - 1) for i, w in enumerate(W2)}
+    known = {w: (round(rank[w], 3) if w in rank else None) for w in ("KU-RO", "KI-RO", "PO-TO-KU-RO", "PA-I-TO", "RI-KA-TA")}
+    loo = []
+    for w in anc:
+        s2 = scorer(O, [x for x in anc if x != w]); vals = sorted(s2(x) for x in W2) if len(O[w]) >= 2 else sorted(s2(x) for x in O)
+        pool = W2 if len(O[w]) >= 2 else list(O); v = s2(w); loo.append(sum(s2(x) < v for x in pool) / len(pool))
+    out["S5"] = dict(words_2plus=len(W2), known_non_person_rank_from_top=known, all_known_bottom_half=all(v is not None and v > 0.5 for v in known.values()),
+                     loo_crib_above_median=round(sum(q > 0.5 for q in loo) / len(loo), 3), top30=W2[:30])
+    print(out["S5"])
+json.dump(out, open(ROOT + "/data/pu_persons.json", "w"), indent=1, ensure_ascii=False)
