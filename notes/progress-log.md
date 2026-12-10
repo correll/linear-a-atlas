@@ -873,3 +873,5 @@
 - 10 Dec 2026 20:3xZ: Z114 PASS (known answer): libation-formula words sit on 40% of inscribed objects from sanctuary sites vs 8% elsewhere (p 3e-06). Find context works where it exists. Z115 queued: other sanctuary words.
 
 - 10 Dec 2026 20:3xZ: Z115: beyond the formula, inscribed objects repeat only 9 words; none ties to sanctuaries (best I-DA-MA-TE on the two Arkhalkhori axes, p 0.05).
+
+- 10 Dec 2026 20:3xZ: Z8 untestable (roundels lack findspots); Z116 fails (roundel goods match local tablets at chance, p 0.14); Y5 closed (its Linear B part dropped per owner). Summary headlines updated with Z109-Z116.
