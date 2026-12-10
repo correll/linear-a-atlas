@@ -70,3 +70,5 @@ Sources: local papers (Younger 2024, Schoep 2002 review, Hallager, Del Freo, Wei
 | Z112 | Vessel shapes vs commodity signs on the same documents | pass by the letter (p 0.007) on three documents; vessel documents are mostly vessel inventories |
 | Z114 | Libation-formula words on sanctuary objects (known-answer check) | pass: 40% vs 8%, p 3e-06 |
 | Z113 | Room contents vs tablet commodities | untestable: contents indicate a commodity for 1 of 7 findspots (HT 24 wool, with loomweights); needs excavation inventories |
+
+| Z117 | Met Open Access (CC0) Minoan objects for stream 3 | skipped: unreachable from shell and WebFetch; browser route possible with the owner's word |

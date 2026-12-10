@@ -875,3 +875,5 @@
 - 10 Dec 2026 20:3xZ: Z115: beyond the formula, inscribed objects repeat only 9 words; none ties to sanctuaries (best I-DA-MA-TE on the two Arkhalkhori axes, p 0.05).
 
 - 10 Dec 2026 20:3xZ: Z8 untestable (roundels lack findspots); Z116 fails (roundel goods match local tablets at chance, p 0.14); Y5 closed (its Linear B part dropped per owner). Summary headlines updated with Z109-Z116.
+
+- 10 Dec 2026 20:5xZ: Mac offline 20:44-20:55Z (no loss). Z117 skipped: the Met Open Access API and Wikidata are unreachable from the shell and WebFetch. Y4 closed (depends on Linear B usage).
