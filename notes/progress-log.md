@@ -612,4 +612,4 @@
 - 06:03Z P23 R7 fails (2 place anchors, LOO 0/2). R8: HT is a third tablet format (names before bare numbers), JS 0.71/0.69 vs KN-PY 0.67.
 - 06:04Z R9 moot; R10-R12 drafted (heading-commodity cue: VIR/MUL lists -> persons).
 - 06:11Z R10 fails (VIR/MUL lists name groups, not persons; PY 4.6% persons), R11 moot, R12 fails (only PA-SE-JA recurs, counted as 20 men). R13-R14 drafted.
-- 06:15Z R13 passes both gates narrowly (varying quantity -> non-person, transfers); R14 within-site only; R15 (post hoc) 7/27 LA crib persons recur with varying numbers vs 4.9% in LB (p 0.0003); R16 drafted.
+- 06:12Z R13 passes both gates narrowly (varying quantity -> non-person, transfers); R14 within-site only; R15 (post hoc) 7/27 LA crib persons recur with varying numbers vs 4.9% in LB (p 0.0003); R16 drafted.
