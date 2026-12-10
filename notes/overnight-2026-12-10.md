@@ -1,5 +1,13 @@
 # Overnight summary, 10 Dec 2026 (factor graph, Plan P15)
 
+**Update at 08:23Z (read before the 07:10 correction):** after the length retraction I tested 3 more lists of hypotheses (P23-P25, about 90 numbered tests, each set before running and recorded in CLAUDE.md with its result). Short version:
+- **Linear B, word types:** can be learned inside one archive without word length, even from persons alone (AUC 0.86-0.91), with about 3 known examples per class. The clues mostly do not carry between archives because they come from tablet layout.
+- **Haghia Triada:** uses a third list layout. In Linear B tablets with that layout, a word's position cannot tell persons from other entries either (U7), but persons are always counted '1' (U8, 26 of 26).
+- **The 27 crib names:** the doubts raised tonight (repeated changing numbers, siblings, scatter) are explained by how the cribs were picked and by list type. On this layout they receive measured amounts, fractions included (U13), as Pylos persons do in lists of amounts (U14). They stand.
+- **No validated person / non-person split of Linear A words exists yet.** S16-S23 were withdrawn because the checks they relied on fail on Linear B (U1, U2, U4).
+- **Arithmetic:** KU-RO totals with whole numbers balance 9 of 20 (p 0.0001); totals with fractions 1 of 5.
+- Nothing from tonight is in the paper or the site findings.
+
 **Correction at 07:10 (read this first):** the Linear A name/non-name result below (G14, the 13 non-names, the cross-site check) is a word-length artifact. All 13 'non-names' are two-sign words, as are the transaction anchors KU-RO and KI-RO; the model learned 'two signs = non-name'. Without the length feature the split and the cross-site check disappear (p 0.53). The Linear B results (findspot prior, genre factor inside an archive, failure of transfer between archives) are unaffected. Length check of earlier results (G30): roles3, the evidence store and combined_kinds are not carried by length (roles3 0.714 -> 0.690 without it, p 0.0001). The anchor model is parked (G29): Linear A has no non-name anchors except two-sign KU-RO/KI-RO and PO-TO-KU-RO. Acrophony test (I11): not supported, and the Linear B control shows it has little power.
 
 

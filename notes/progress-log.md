@@ -651,3 +651,4 @@
 - 08:11Z U15 fails (ration signs 29% both); U16 fails (cribs do not cluster, 3 vs 4.85). U17 drafted (LB control).
 - 08:16Z U17: LB persons do not cluster either -> U16 uninformative. U18 drafted (fraction arithmetic).
 - 08:17Z U18: whole sections balance 9/20 (p 0.0001), fraction sections 1/5 (p 0.20, too few). U19 drafted.
+- 08:23Z U19: 2 of 4 fraction misses under 1; U20 drafted. Morning summary banner added at the top of the overnight notes.
