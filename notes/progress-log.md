@@ -741,3 +741,5 @@
 - 10 Dec 2026 14:07Z: Z27 joint reading fails (4/14, p 0.18); Z29 crossword with given letters passes narrowly (5/14, p 0.03; persons propagate through lists); Z30 fill shows an artifact (entries labelled TOTAL to escape the list rule), readings not used; Z31 tightened rules queued.
 
 - 10 Dec 2026 14:11Z: Z31 tightened rules: no improvement; same rules give 2 or 5 of 14 depending on search budget, so layout alone has no well-defined best reading. Z32 (commodity spread as content constraint) queued.
+
+- 10 Dec 2026 14:18Z: Z32 assumption fails (crib persons are commodity-bound too); Z33 passes: recurring words are bound to commodity families (3.0 vs 3.85, p 0.0002, sides merged). Z34 (readings deliverable), Z35 (scribe or commodity?) queued.

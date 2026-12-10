@@ -397,3 +397,8 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 - Hiding the known words and asking the search to rebuild them: only KU-RO comes back reliably (Z27 fails, p 0.18). Layout shows where totals and headings are, but not whether an entry is a person, a group or a place.
 - Leaving one known word out at a time, with the others given (a crossword with letters filled in): 5 of 14 come back, mostly crib persons, propagated through lists of names (p 0.03; narrow).
 - The first full fill has an artifact (ordinary entries labelled 'total' to dodge the same-role-in-a-list rule), so its readings aren't usable. The rules get tightened (Z31) and rechecked before any tablet is rendered.
+
+### 14:18Z  Words belong to one commodity's accounts
+- Recurring words, names included, come back in accounts of the same commodity more than chance would allow (3.0 commodity kinds per word vs 3.85; p 0.0002, with the two sides of each tablet merged).
+- So the 'emmer' reading of KU-NI-SU can't be settled this way: the crib name DI-DE-RU is just as grain-only. But it gives every word a domain that any guessed meaning must fit.
+- Next: readable guessed readings of the 101 tablets (Z34), and whether the binding is really about scribes rather than commodities (Z35).
