@@ -81,3 +81,6 @@ Next steps: (2) Z119, the descriptive context as a crossing; (3) the same index 
 | Z119 | Descriptive context as a crossing (window counts) | fail, below chance (p 0.99): windows reflect what papers discuss, not what was found; next: fact cards (L5-2) |
 
 | L5-2 | Automatic fact cards (sentence: siglum + find verb + object) | 71 cards; hand-checked precision ~0.53 (16/30); too noisy to test; preprints must be tagged and excluded |
+
+## HT 24 drill (21:1xZ)
+notes/lore/HT24-wool.md. The clearest meeting of tablet, find context and lore: a wool record (MA+RU ligatures, weighed amounts with *118) found with loomweights. Wool ligatures were encoded as words or *560, so wool was invisible to commodity tests; Z120 recodes them.
