@@ -34,4 +34,19 @@ LA = lists(list(load_lineara()), lambda i: re.match(r"[A-Z]+", i).group(0))
 out = {"linear_b_KN_PY": test(LB, {"KN", "PY"}, 5), "linear_a_HT_ZA_KH": test(LA, {"HT", "ZA", "KH"}, 6),
        # S5c (added 11:00Z): within one archive - Haghia Triada, with Pylos and Knossos as the Linear B reference
        "within_HT": test(LA, {"HT"}, 7, within=True), "within_PY": test(LB, {"PY"}, 8, within=True), "within_KN": test(LB, {"KN"}, 9, within=True)}
+# S5d (pre-registered 11:06Z): order-free - shared entry words between same-commodity vs different-commodity list pairs
+# inside one archive; statistic = mean shared words per same-commodity pair minus per different-commodity pair; null =
+# commodity labels shuffled among the archive's lists (10,000)
+def orderfree(L, site, seed):
+    idx = [i for i in range(len(L)) if L[i][0] == site]; P = list(itertools.combinations(idx, 2))
+    sh = {(a, b): len(set(L[a][2]) & set(L[b][2])) for a, b in P}
+    def stat(lab):
+        s1 = [sh[p] for p in P if lab[p[0]] == lab[p[1]]]; s0 = [sh[p] for p in P if lab[p[0]] != lab[p[1]]]
+        return (sum(s1) / len(s1) if s1 else 0) - (sum(s0) / len(s0) if s0 else 0)
+    lab = {i: L[i][1] for i in idx}; obs = stat(lab); rng = random.Random(seed); ge = 0; keys = list(lab); vals = [lab[k] for k in keys]
+    for _ in range(int(_os.environ.get("NPERM", 2000))):
+        rng.shuffle(vals); ge += stat(dict(zip(keys, vals))) >= obs
+    same = sum(1 for p in P if lab[p[0]] == lab[p[1]])
+    return dict(lists=len(idx), same_commodity_pairs=same, difference=round(obs, 4), p=round((ge + 1) / (int(_os.environ.get("NPERM", 2000)) + 1), 4))
+out["S5d_HT"] = orderfree(LA, "HT", 11); out["S5d_PY"] = orderfree(LB, "PY", 12); out["S5d_KN"] = orderfree(LB, "KN", 13)
 print(out); json.dump(out, open(ROOT + "/data/s5b_aligned_lists.json", "w"), indent=1)
