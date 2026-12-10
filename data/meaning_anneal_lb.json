@@ -1,0 +1,40 @@
+{
+ "eligible": 341,
+ "classes": [
+  "assessed",
+  "delivery",
+  "goods",
+  "land",
+  "owed",
+  "person",
+  "place",
+  "qualifier",
+  "religious",
+  "title",
+  "total"
+ ],
+ "hide": 0.3,
+ "splits": 20,
+ "unary": {
+  "mean": 0.405,
+  "sd": 0.037
+ },
+ "local": {
+  "mean": 0.485,
+  "sd": 0.038
+ },
+ "annealed": {
+  "mean": 0.486,
+  "sd": 0.043
+ },
+ "majority": {
+  "mean": 0.398,
+  "sd": 0.035
+ },
+ "annealed_minus_local": {
+  "mean": 0.001,
+  "share_positive": 0.45
+ },
+ "edges": "document",
+ "lam": 0.3
+}

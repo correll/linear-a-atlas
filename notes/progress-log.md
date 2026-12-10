@@ -497,3 +497,5 @@
 - 04:00Z P9 R7 inconclusive (names with ra2/pu2/ta2: 1 of 32 match Knossos, ~3 expected); R8 against - formula slot 2 holds places (5 of 13 are Dikte/Ida/Tylissos-type anchors, Fisher p ~1e-7), confirming the published reading. Note: the evidence ledger still lists RA-\U000fd1eb-TI (evidence.py reads the uncorrected corpus); to fix.
 
 - 04:15Z Owner (20:07 local): standing rule - always generate new hypotheses; priority - simulated annealing of meanings for the few unknown multi-context words. Written into CLAUDE.md (rule + Plan P10 M1-M5); starting M4, the Linear B gate.
+
+- 04:45Z P10 M4 Linear B gate (`co/meaning_anneal.py`, 20 splits, 30% of 341 words hidden, 11 classes): unary 40.5%, local 48.5%, annealed 48.6%, commonest 39.8%. Annealing adds nothing over using known neighbours (p 0.85); at Linear A-like sparsity (80% hidden) everything falls to the commonest class. Gate fails for now; M6 (stronger constraints: arithmetic ties, variant ties, whole-tablet commodity profile, coarser classes first) added.

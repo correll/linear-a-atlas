@@ -265,9 +265,13 @@ slots) - not to the hapax names. Plan P10 below.
       the commodity sign that follows, the size of its number, and the meanings of its neighbours (a pairwise term, which
       is what makes it joint); variant forms tied (same stem meaning). Likelihood tables learned on Linear B, shrunk
       toward Linear A anchors (as in co/factors.py).
-- [ ] M4 Gate on Linear B first: hide the meanings of a random share of Linear B words with 2+ contexts, anneal, and compare
+- [x] M4 (9 Dec night, `co/meaning_anneal.py` → data/meaning_anneal_lb.json, FAILS for now: 341 Linear B words, 11 meaning classes, 30% hidden, 20 splits: unary 40.5%, local (visible neighbours) 48.5%, annealed 48.6% (no gain over local, Wilcoxon p 0.85), commonest class 39.8%. With 80% hidden (Linear A-like sparsity, 3 splits) all methods fall to the commonest class (~37%). The joint term adds nothing because the context features and pairwise table are too weak at this granularity; next: stronger constraints (M6).) Gate on Linear B first: hide the meanings of a random share of Linear B words with 2+ contexts, anneal, and compare
       with (a) the same model without the pairwise term (independent argmax), (b) the commonest meaning, (c) shuffled
       labels; 20+ splits. Annealing is used on Linear A only if it beats (a) and (b).
+- [ ] M6 Stronger constraints before M5 (new hypotheses): (a) arithmetic ties - a word whose number equals the sum of the
+      entries is a total, its entries are not; (b) variant ties - affix variants of one stem share a base meaning
+      (KU-RO / PO-TO-KU-RO; KI-RO / KI-RA?); (c) whole-tablet commodity profile instead of the next sign only; (d) coarser
+      target classes first (party / term / goods / religious), then split terms only; re-run the M4 gate after each.
 - [ ] M5 Run on Linear A with restarts; report each word's meaning distribution over restarts (stability) and which
       constraints drive it; check against published proposals (data/proposals_verdicts.json) only after the run.
 
