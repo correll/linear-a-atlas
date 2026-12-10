@@ -571,3 +571,5 @@
 - 08:55Z P14 I7: Linear B names cluster in one findspot (Pylos 25% vs 11%, p 0.023; Knossos 27% vs 8%, p 0.0001); Haghia Triada tablets same direction, 38% vs 31%, p 0.16.
 
 - 09:05Z P14 I12 not supported: goat logogram not commoner at goat-image sites (p 0.39); vessel logograms rarer at stone-vessel sites (p 0.76). Images and accounts track different things, as in I1.
+
+- 09:15Z P13 T5 fails its gate (festival lists not more equal, p 0.19; Linear A contrast circular). I10 marked infeasible (no vessel-shape typology).
