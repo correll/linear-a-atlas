@@ -681,7 +681,16 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
 
 - [x] W10 ARTIFACT CONFIRMED (10:10Z; `co/w10_new_places_objects.py`, data/w10_new_places_objects.json): ALL 29 words that newly reach 'place at 0.8+' on the hand key stand mostly on offering objects (29 of 29, vs 23% of all lexicon words). On the hand key the place class absorbs site-bound religious inscriptions (single-site words with no quantity, as V6 showed). So neither key gives a clean lexicon: the wide key over-calls persons (format-defined Linear B persons), the hand key over-calls places on offering objects. Any recomputed evidence store must treat offering-object words separately (object type as a factor, V6). Original: (pre-registered 10:05Z) The 29 new 'place at 0.8+' words on the hand key: what share stand on offering objects (stone vessels etc.) rather than tablets? If most do, the hand-key place class is absorbing site-bound religious words (V6: offering words are site-bound), which would be a new artifact to flag before any use; prediction: more than half.
 
-- [ ] W11 (pre-registered 10:10Z) Fix to test, not to ship: rerun co/factors.py on the hand key with words used mostly on offering objects EXCLUDED from Linear A (they get their own 'formula / offering' kind outside this model) and report the lexicon at 0.8+ by kind, against both earlier runs. Prediction: places at 0.8+ fall back to roughly the wide-key count (85) and persons stay near the hand-key count (310). For the owner's decision only.
+- [x] W11 PREDICTION WRONG, AND IT REVEALS MORE (10:11Z; NOOFFER in `co/factors.py`, data/factors_nooffer.json and factors_handkey_nooffer.json):
+  - With documents on offering objects removed, NO Linear A word reaches 'place at 0.8+' on either key: 0, against 85 (wide) and 114 (hand) before.
+  - In the published wide-key lexicon, all 86 'place at 0.8+' words have support 'other objects', i.e. they come from offering objects: A-NA-TI-*301-WA-JA and A-SA-SA-RA-ME are formula variants, and SU-KI-RI-TE-I-JA, A-JU, DI-...-TI-DU are others.
+  - The 'support' factor (accounts only / other objects) plus site-boundedness makes every confident place an offering-object word.
+  - Persons at 0.8+ without offering objects: 431 (wide) / 337 (hand).
+  - Leave-one-anchor-out 0.778 against a majority baseline of 0.667: the gain halves, from +22 to +11 points, once offering objects are out.
+  - FLAG FOR THE OWNER: the evidence store's 'place' kind (and anything downstream, e.g. combined_kinds) appears to be an offering-object class, not places. Nothing on the site was changed.
+  - Original: (pre-registered 10:10Z) Fix to test, not to ship: rerun co/factors.py on the hand key with words used mostly on offering objects EXCLUDED from Linear A (they get their own 'formula / offering' kind outside this model) and report the lexicon at 0.8+ by kind, against both earlier runs. Prediction: places at 0.8+ fall back to roughly the wide-key count (85) and persons stay near the hand-key count (310). For the owner's decision only.
+
+- [ ] W12 (pre-registered 10:11Z) Which published finding, map layer or data file uses the evidence store's 'place' kind for Linear A words? grep data/findings.json, assets/js/app.js and data/*.json loaded by the site for 'place' fed from co/factors.py / combined_kinds / the evidence store, and list them for the owner. Report only.
 
 ## The plan: vocabulary as constraint optimisation
 

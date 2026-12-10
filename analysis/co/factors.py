@@ -90,6 +90,9 @@ if __name__ == "__main__":
     FB = extract(lb_docs, lambda i: i[:2], lambda i: " Z" in i)
     gold = {w: MAP_LB[k] for w, k in {**({} if _os.environ.get('HANDONLY') else SERIES_GOLD), **GOLD}.items() if k in MAP_LB}
     la_docs = list(aegean.load("lineara"))
+    if _os.environ.get("NOOFFER"):   # P27 W11: drop documents on non-administrative objects (offering words get their own kind elsewhere)
+        _OB = {o["id"]: str(o.get("object", "")) for o in json.load(open(ROOT + "/data/objects.json"))}
+        la_docs = [d for d in la_docs if _OB.get(d.id, "").startswith(("Tablet", "Nodule", "Roundel", "Sealing", "Lames", "3-sided bar", "4-sided bar", "Label"))]
     O = {o["id"]: o["site"] for o in json.load(open(ROOT + "/data/objects.json"))}
     site = lambda i: O.get(i, re.match(r"[A-Z]+", i).group(0))
     FA = extract(la_docs, site, lambda i: re.search(r"[A-Z]Z[a-g]", i) is not None)
@@ -154,5 +157,5 @@ if __name__ == "__main__":
     anc2 = {w: k for w, k in anc.items() if k != "religious"}
     out["ablation_without_religious_anchors"] = dict(ablation(FA, FB, gold, anc2, values), majority=round(max(collections.Counter(anc2.values()).values()) / len(anc2), 3))
     print("ablation", out["ablation"]); print("without religious anchors", out["ablation_without_religious_anchors"])
-    json.dump(out, open(ROOT + "/data/factors" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1, ensure_ascii=False)
+    json.dump(out, open(ROOT + "/data/factors" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ("_nooffer" if _os.environ.get("NOOFFER") else "") + ".json", "w"), indent=1, ensure_ascii=False)
 

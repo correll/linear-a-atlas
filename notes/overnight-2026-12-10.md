@@ -297,3 +297,6 @@ Your evidence store, combined_kinds and the open finding 'meaningsearch' may nee
 - All 29 new 'places' are words from offering objects (W10). On the hand key, the place class soaks up religious words that stay at one site.
 - So neither key gives a clean lexicon: the wide key over-calls persons, the hand key over-calls places.
 - W11 tries treating offering-object words as their own kind. That's for you to decide on; the site isn't touched.
+
+### 10:11Z  W11: the lexicon's 'places' are offering-object words (important, for you)
+Leave out the inscriptions on offering objects and no Linear A word reaches 'place at 0.8+', on either key. In the published lexicon all 86 confident places come from offering objects (formula variants such as A-NA-TI-*301-WA-JA, and other site-bound religious words). The 'support' and 'site' factors turn 'only on stone vessels at one site' into 'place'. So the evidence store's place kind looks like an offering class. W12 lists where the site uses it; changing anything is your decision.

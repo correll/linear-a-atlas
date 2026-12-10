@@ -1,0 +1,9971 @@
+{
+ "linear_b_gold_words_with_usage": 231,
+ "linear_a_anchors_with_usage": 45,
+ "anchor_kinds": {
+  "transaction": 9,
+  "place": 6,
+  "person": 30
+ },
+ "m_fixed": 10,
+ "likelihoods_linear_b": {
+  "quantity": {
+   "person": {
+    "commodity sign": 16,
+    "nothing": 59,
+    "1": 3,
+    "2-9": 1
+   },
+   "place": {
+    "nothing": 33,
+    "commodity sign": 22
+   },
+   "transaction": {
+    "nothing": 13,
+    "commodity sign": 6
+   },
+   "religious": {
+    "nothing": 7,
+    "commodity sign": 5
+   },
+   "other": {
+    "commodity sign": 24,
+    "nothing": 39,
+    "2-9": 2,
+    "1": 1
+   }
+  },
+  "position": {
+   "person": {
+    "sometimes": 30,
+    "mostly": 11,
+    "never": 38
+   },
+   "place": {
+    "sometimes": 41,
+    "mostly": 9,
+    "never": 5
+   },
+   "transaction": {
+    "sometimes": 10,
+    "never": 7,
+    "mostly": 2
+   },
+   "religious": {
+    "never": 4,
+    "sometimes": 7,
+    "mostly": 1
+   },
+   "other": {
+    "never": 25,
+    "sometimes": 32,
+    "mostly": 9
+   }
+  },
+  "spread": {
+   "person": {
+    "10+": 21,
+    "4-9": 51,
+    "2-3": 7
+   },
+   "place": {
+    "10+": 25,
+    "4-9": 26,
+    "1": 2,
+    "2-3": 2
+   },
+   "transaction": {
+    "10+": 12,
+    "4-9": 5,
+    "2-3": 2
+   },
+   "religious": {
+    "10+": 4,
+    "4-9": 6,
+    "2-3": 2
+   },
+   "other": {
+    "10+": 20,
+    "4-9": 41,
+    "2-3": 3,
+    "1": 2
+   }
+  },
+  "sites": {
+   "person": {
+    "one": 45,
+    "several": 34
+   },
+   "place": {
+    "one": 52,
+    "several": 3
+   },
+   "transaction": {
+    "several": 8,
+    "one": 11
+   },
+   "religious": {
+    "one": 5,
+    "several": 7
+   },
+   "other": {
+    "one": 42,
+    "several": 24
+   }
+  },
+  "length": {
+   "person": {
+    "4+": 36,
+    "3": 31,
+    "2": 12
+   },
+   "place": {
+    "3": 25,
+    "4+": 21,
+    "2": 9
+   },
+   "transaction": {
+    "2": 5,
+    "3": 8,
+    "4+": 6
+   },
+   "religious": {
+    "3": 2,
+    "4+": 7,
+    "2": 3
+   },
+   "other": {
+    "2": 14,
+    "3": 23,
+    "4+": 29
+   }
+  },
+  "support": {
+   "person": {
+    "accounts only": 78,
+    "other objects": 1
+   },
+   "place": {
+    "accounts only": 54,
+    "other objects": 1
+   },
+   "transaction": {
+    "accounts only": 19
+   },
+   "religious": {
+    "accounts only": 12
+   },
+   "other": {
+    "accounts only": 66
+   }
+  }
+ },
+ "G5": {
+  "majority_baseline": 0.667,
+  "by_m": {
+   "m=0": {
+    "accuracy": 0.622,
+    "n_80plus": 30,
+    "accuracy_80plus": 0.733,
+    "errors": [
+     [
+      "PO-TO-KU-RO",
+      "transaction",
+      "place",
+      0.67
+     ],
+     [
+      "KU-RA",
+      "transaction",
+      "religious",
+      0.96
+     ],
+     [
+      "KI-RO",
+      "transaction",
+      "other",
+      0.39
+     ],
+     [
+      "U-MI-NA-SI",
+      "transaction",
+      "person",
+      0.55
+     ],
+     [
+      "A-DU",
+      "transaction",
+      "religious",
+      0.62
+     ],
+     [
+      "KA-I-RO",
+      "transaction",
+      "person",
+      0.95
+     ],
+     [
+      "PA-I-TO",
+      "place",
+      "person",
+      0.98
+     ],
+     [
+      "SU-KI-RI-TA",
+      "place",
+      "person",
+      0.84
+     ],
+     [
+      "I-DA",
+      "place",
+      "transaction",
+      0.98
+     ],
+     [
+      "KU-PA-RI",
+      "place",
+      "person",
+      0.95
+     ],
+     [
+      "RI-RU-MA",
+      "place",
+      "person",
+      0.93
+     ],
+     [
+      "DI-DE-RU",
+      "person",
+      "place",
+      0.49
+     ],
+     [
+      "A-RA-NA-RE",
+      "person",
+      "transaction",
+      0.98
+     ],
+     [
+      "KA-TA-RE",
+      "person",
+      "place",
+      0.73
+     ],
+     [
+      "TA-NA-TI",
+      "person",
+      "other",
+      0.68
+     ]
+    ]
+   },
+   "m=2": {
+    "accuracy": 0.733,
+    "n_80plus": 32,
+    "accuracy_80plus": 0.844,
+    "errors": [
+     [
+      "PO-TO-KU-RO",
+      "transaction",
+      "place",
+      0.58
+     ],
+     [
+      "U-MI-NA-SI",
+      "transaction",
+      "person",
+      0.58
+     ],
+     [
+      "KA-I-RO",
+      "transaction",
+      "person",
+      0.97
+     ],
+     [
+      "PA-I-TO",
+      "place",
+      "person",
+      0.97
+     ],
+     [
+      "SU-KI-RI-TA",
+      "place",
+      "person",
+      0.79
+     ],
+     [
+      "I-DA",
+      "place",
+      "transaction",
+      0.85
+     ],
+     [
+      "PA-SE-JA",
+      "place",
+      "person",
+      0.56
+     ],
+     [
+      "KU-PA-RI",
+      "place",
+      "person",
+      0.96
+     ],
+     [
+      "RI-RU-MA",
+      "place",
+      "person",
+      0.96
+     ],
+     [
+      "A-RA-NA-RE",
+      "person",
+      "transaction",
+      0.71
+     ],
+     [
+      "KA-TA-RE",
+      "person",
+      "place",
+      0.56
+     ],
+     [
+      "KU-PA₃-NA-TU",
+      "person",
+      "place",
+      0.51
+     ]
+    ]
+   },
+   "m=5": {
+    "accuracy": 0.756,
+    "n_80plus": 33,
+    "accuracy_80plus": 0.879,
+    "errors": [
+     [
+      "PO-TO-KU-RO",
+      "transaction",
+      "place",
+      0.47
+     ],
+     [
+      "U-MI-NA-SI",
+      "transaction",
+      "person",
+      0.65
+     ],
+     [
+      "KA-I-RO",
+      "transaction",
+      "person",
+      0.98
+     ],
+     [
+      "PA-I-TO",
+      "place",
+      "person",
+      0.97
+     ],
+     [
+      "SU-KI-RI-TA",
+      "place",
+      "person",
+      0.78
+     ],
+     [
+      "I-DA",
+      "place",
+      "transaction",
+      0.77
+     ],
+     [
+      "PA-SE-JA",
+      "place",
+      "person",
+      0.64
+     ],
+     [
+      "KU-PA-RI",
+      "place",
+      "person",
+      0.97
+     ],
+     [
+      "RI-RU-MA",
+      "place",
+      "person",
+      0.97
+     ],
+     [
+      "A-RA-NA-RE",
+      "person",
+      "transaction",
+      0.51
+     ],
+     [
+      "KU-PA₃-NA-TU",
+      "person",
+      "place",
+      0.43
+     ]
+    ]
+   },
+   "m=10": {
+    "accuracy": 0.778,
+    "n_80plus": 33,
+    "accuracy_80plus": 0.848,
+    "errors": [
+     [
+      "PO-TO-KU-RO",
+      "transaction",
+      "person",
+      0.51
+     ],
+     [
+      "U-MI-NA-SI",
+      "transaction",
+      "person",
+      0.72
+     ],
+     [
+      "KA-I-RO",
+      "transaction",
+      "person",
+      0.99
+     ],
+     [
+      "PA-I-TO",
+      "place",
+      "person",
+      0.96
+     ],
+     [
+      "SU-KI-RI-TA",
+      "place",
+      "person",
+      0.81
+     ],
+     [
+      "I-DA",
+      "place",
+      "transaction",
+      0.69
+     ],
+     [
+      "PA-SE-JA",
+      "place",
+      "person",
+      0.69
+     ],
+     [
+      "KU-PA-RI",
+      "place",
+      "person",
+      0.97
+     ],
+     [
+      "RI-RU-MA",
+      "place",
+      "person",
+      0.98
+     ],
+     [
+      "KU-PA₃-NA-TU",
+      "person",
+      "transaction",
+      0.36
+     ]
+    ]
+   },
+   "m=20": {
+    "accuracy": 0.8,
+    "n_80plus": 31,
+    "accuracy_80plus": 0.839,
+    "errors": [
+     [
+      "PO-TO-KU-RO",
+      "transaction",
+      "person",
+      0.63
+     ],
+     [
+      "U-MI-NA-SI",
+      "transaction",
+      "person",
+      0.78
+     ],
+     [
+      "KA-I-RO",
+      "transaction",
+      "person",
+      0.99
+     ],
+     [
+      "PA-I-TO",
+      "place",
+      "person",
+      0.96
+     ],
+     [
+      "SU-KI-RI-TA",
+      "place",
+      "person",
+      0.85
+     ],
+     [
+      "I-DA",
+      "place",
+      "transaction",
+      0.59
+     ],
+     [
+      "PA-SE-JA",
+      "place",
+      "person",
+      0.73
+     ],
+     [
+      "KU-PA-RI",
+      "place",
+      "person",
+      0.97
+     ],
+     [
+      "RI-RU-MA",
+      "place",
+      "person",
+      0.98
+     ]
+    ]
+   },
+   "m=50": {
+    "accuracy": 0.778,
+    "n_80plus": 34,
+    "accuracy_80plus": 0.824,
+    "errors": [
+     [
+      "PO-TO-KU-RO",
+      "transaction",
+      "person",
+      0.71
+     ],
+     [
+      "U-MI-NA-SI",
+      "transaction",
+      "person",
+      0.82
+     ],
+     [
+      "KA-I-RO",
+      "transaction",
+      "person",
+      0.99
+     ],
+     [
+      "KI-RA",
+      "transaction",
+      "person",
+      0.66
+     ],
+     [
+      "PA-I-TO",
+      "place",
+      "person",
+      0.94
+     ],
+     [
+      "SU-KI-RI-TA",
+      "place",
+      "person",
+      0.88
+     ],
+     [
+      "I-DA",
+      "place",
+      "transaction",
+      0.48
+     ],
+     [
+      "PA-SE-JA",
+      "place",
+      "person",
+      0.73
+     ],
+     [
+      "KU-PA-RI",
+      "place",
+      "person",
+      0.95
+     ],
+     [
+      "RI-RU-MA",
+      "place",
+      "person",
+      0.97
+     ]
+    ]
+   },
+   "LB only": {
+    "accuracy": 0.467,
+    "n_80plus": 3,
+    "accuracy_80plus": 0.667,
+    "errors": [
+     [
+      "PO-TO-KU-RO",
+      "transaction",
+      "person",
+      0.43
+     ],
+     [
+      "U-MI-NA-SI",
+      "transaction",
+      "person",
+      0.81
+     ],
+     [
+      "KI-RA",
+      "transaction",
+      "person",
+      0.52
+     ],
+     [
+      "PA-I-TO",
+      "place",
+      "person",
+      0.67
+     ],
+     [
+      "I-DA",
+      "place",
+      "person",
+      0.41
+     ],
+     [
+      "PA-SE-JA",
+      "place",
+      "transaction",
+      0.5
+     ],
+     [
+      "KU-PA-RI",
+      "place",
+      "transaction",
+      0.39
+     ],
+     [
+      "RI-RU-MA",
+      "place",
+      "transaction",
+      0.63
+     ],
+     [
+      "DI-DE-RU",
+      "person",
+      "transaction",
+      0.53
+     ],
+     [
+      "I-TA-JA",
+      "person",
+      "transaction",
+      0.37
+     ],
+     [
+      "A-RA-NA-RE",
+      "person",
+      "transaction",
+      0.51
+     ],
+     [
+      "A-TA-NA",
+      "person",
+      "transaction",
+      0.37
+     ],
+     [
+      "A-TI-RU",
+      "person",
+      "transaction",
+      0.43
+     ],
+     [
+      "KA-SA-RU",
+      "person",
+      "transaction",
+      0.43
+     ],
+     [
+      "KA-TA-RE",
+      "person",
+      "place",
+      0.57
+     ]
+    ]
+   }
+  },
+  "passed": true,
+  "hit_rate_80plus": 0.848
+ },
+ "G4_shuffled_anchor_kinds_accuracy": 0.624,
+ "G4_scrambled_corpus_accuracy": 0.738,
+ "linear_a": {
+  "words": 710,
+  "at_80": 353,
+  "kinds_at_80": {
+   "person": 337,
+   "transaction": 16
+  }
+ },
+ "lexicon": {
+  "QE-RA₂-U": {
+   "kind": "place",
+   "p": 0.457,
+   "features": {
+    "quantity": "nothing",
+    "position": "sometimes",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-RO": {
+   "kind": "transaction",
+   "p": 0.679,
+   "features": {
+    "quantity": "nothing",
+    "position": "sometimes",
+    "spread": "10+",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": "transaction"
+  },
+  "ZU-SU": {
+   "kind": "person",
+   "p": 0.671,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-DI-ZA-KE": {
+   "kind": "person",
+   "p": 0.932,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-PA₃-NU": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "4-9",
+    "sites": "several",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "A-RA-NA-RE": {
+   "kind": "person",
+   "p": 0.96,
+   "features": {
+    "quantity": "100+",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "A-KA-RU": {
+   "kind": "person",
+   "p": 0.483,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-RE-TA-NA": {
+   "kind": "place",
+   "p": 0.477,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "sometimes",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-NA": {
+   "kind": "transaction",
+   "p": 0.917,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QE-RA₂-JA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MU-RU": {
+   "kind": "person",
+   "p": 0.733,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-TU-RA₂-RE": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-DI": {
+   "kind": "transaction",
+   "p": 0.768,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "4-9",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*306-TI-KA-A-RE": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-RI-TE": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-RE": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-PI-SI-DI": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-SI": {
+   "kind": "place",
+   "p": 0.394,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WI-DU": {
+   "kind": "person",
+   "p": 0.671,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-PA": {
+   "kind": "place",
+   "p": 0.451,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-TA-RA": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-TA-JA": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-*321": {
+   "kind": "person",
+   "p": 0.671,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "O-RA₂-DI-NE": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-PA-QE": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-QE-RA": {
+   "kind": "person",
+   "p": 0.483,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QE-PI-TA": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WA-DU-NI-MI": {
+   "kind": "person",
+   "p": 0.729,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "RA-TI-SE": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-RI-RE-I": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-DA-MA": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-KI": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-MA": {
+   "kind": "transaction",
+   "p": 0.783,
+   "features": {
+    "quantity": "2-9",
+    "position": "sometimes",
+    "spread": "4-9",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA₃-NI-NA": {
+   "kind": "place",
+   "p": 0.457,
+   "features": {
+    "quantity": "nothing",
+    "position": "sometimes",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QE-TI": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-RU-JA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-JA": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-NA-TI": {
+   "kind": "person",
+   "p": 0.95,
+   "features": {
+    "quantity": "1",
+    "position": "sometimes",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "DA-RE": {
+   "kind": "transaction",
+   "p": 0.783,
+   "features": {
+    "quantity": "2-9",
+    "position": "sometimes",
+    "spread": "4-9",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TE-TU": {
+   "kind": "person",
+   "p": 0.878,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*21F-TU-NE": {
+   "kind": "person",
+   "p": 0.483,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-RU-*329": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JE-DI": {
+   "kind": "place",
+   "p": 0.549,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA₃-KA-RA-TI": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TE-*301": {
+   "kind": "transaction",
+   "p": 0.488,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-*310-I": {
+   "kind": "person",
+   "p": 0.96,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-KI-RA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "SU-PU₂-*188": {
+   "kind": "person",
+   "p": 0.995,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA₃-*188": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-JA-RE": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "4-9",
+    "sites": "several",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "SA-RO": {
+   "kind": "place",
+   "p": 0.549,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-DE": {
+   "kind": "transaction",
+   "p": 0.488,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*306-TU": {
+   "kind": "person",
+   "p": 0.637,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-NA-U": {
+   "kind": "person",
+   "p": 0.723,
+   "features": {
+    "quantity": "2-9",
+    "position": "sometimes",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QE-PU": {
+   "kind": "transaction",
+   "p": 0.488,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*324-DI-RA": {
+   "kind": "person",
+   "p": 0.944,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RU": {
+   "kind": "transaction",
+   "p": 0.488,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-RO": {
+   "kind": "transaction",
+   "p": 0.973,
+   "features": {
+    "quantity": "10-99",
+    "position": "sometimes",
+    "spread": "10+",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": "transaction"
+  },
+  "WA-JA-PI": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-*305": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SI": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-NI-SU": {
+   "kind": "place",
+   "p": 0.547,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "sometimes",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-*325-ZA": {
+   "kind": "person",
+   "p": 0.944,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*305-RU": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-RI-DA": {
+   "kind": "person",
+   "p": 0.96,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "ME-ZA": {
+   "kind": "transaction",
+   "p": 0.488,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-TI": {
+   "kind": "person",
+   "p": 0.955,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-RI-NA": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*312-TA": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-SA-RU": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "A-RU-RA": {
+   "kind": "person",
+   "p": 0.949,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-RO-NA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*322-RI": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SU-JA": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DE-NU": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-RA₂": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*86-KA": {
+   "kind": "person",
+   "p": 0.671,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-ZU-NA": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-QE-RI": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-TI-DA-TE": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QE-TU-NE": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-I": {
+   "kind": "transaction",
+   "p": 0.936,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": "transaction"
+  },
+  "KA-U-DE-TA": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RE-ZA": {
+   "kind": "transaction",
+   "p": 0.944,
+   "features": {
+    "quantity": "2-9",
+    "position": "sometimes",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TE-KI": {
+   "kind": "transaction",
+   "p": 0.696,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-ZU-NI": {
+   "kind": "person",
+   "p": 0.821,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-SI-*118": {
+   "kind": "person",
+   "p": 0.865,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-DU-NE-SI": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-PU₂-NA-DU": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-*34-SI": {
+   "kind": "person",
+   "p": 0.483,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-KU-PA": {
+   "kind": "person",
+   "p": 0.483,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-PO": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA-󽇫-TI": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-DA-RE": {
+   "kind": "person",
+   "p": 0.944,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-SE": {
+   "kind": "transaction",
+   "p": 0.512,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-RA₂": {
+   "kind": "transaction",
+   "p": 0.557,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "sometimes",
+    "spread": "10+",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA-*164-TI": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-ME-DI": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-RO-SU": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-MA-JU": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QE-KU-RE": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "SA-RE-JU": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-TA-KA-SE": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-NA": {
+   "kind": "transaction",
+   "p": 0.512,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*21F-RI-TU-QA": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-SA-ME": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KO-RU": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NI-RA": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-PA₃-RI-JA": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-SA-RI-JA": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-I-KO": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-NI": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-RE-WI": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RI-NI-TA": {
+   "kind": "person",
+   "p": 0.939,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-QE-NU": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "ZU-JU-PU₂": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-RU-WI": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-KI-RA": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WI-TE-RO": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-TI": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*312-TE-TE": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-TI": {
+   "kind": "transaction",
+   "p": 0.696,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-KI-SE-NA": {
+   "kind": "person",
+   "p": 0.932,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-NU-*21F": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RO-NI": {
+   "kind": "person",
+   "p": 0.682,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-U-ZU-NI": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-*308": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*188-*86": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TI-NI-TA": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-MI-SA-RA": {
+   "kind": "person",
+   "p": 0.932,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-DA": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-*310": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-*305": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-RA-DI": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-DA": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SI-JA-KA": {
+   "kind": "person",
+   "p": 0.358,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-*21F": {
+   "kind": "transaction",
+   "p": 0.54,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RU-DA-RA": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-TA-JA": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "U-MI-NA-SI": {
+   "kind": "person",
+   "p": 0.652,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": "transaction"
+  },
+  "PU-RA₂": {
+   "kind": "transaction",
+   "p": 0.54,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WI-DI-NA": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-MA-TA": {
+   "kind": "person",
+   "p": 0.827,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-JA-I": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-*323-MI": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-TA": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RE-DA-I": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-DU-MA-NE": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-RA-RA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TI-SA": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PU-KO": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-JA-MA": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-DE-MA-*323-NA": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SU-RE": {
+   "kind": "person",
+   "p": 0.692,
+   "features": {
+    "quantity": "100+",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-JU-TE": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TI-TI-KU": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-KU-TA": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-ZU-WA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-KI": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RE-SU": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-*310-RE": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-RO-PA": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-RE-JU": {
+   "kind": "person",
+   "p": 0.944,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-MA-TI": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-RE": {
+   "kind": "transaction",
+   "p": 0.65,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NU-DU-*331": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-DA-TA": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QE-TU": {
+   "kind": "place",
+   "p": 0.394,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-DA-NI": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-JA": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SU-DU": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RE-TU": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-SI-DU": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-*342-I": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-QA-*118": {
+   "kind": "person",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-PA₃-NA-TU": {
+   "kind": "person",
+   "p": 0.42,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "KI-DA-RO": {
+   "kind": "person",
+   "p": 0.944,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "MI-NU-MI": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA-NA-RE": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA₂-DU": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SU-KI": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TI-DU-NI": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-RA": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-SU-PU₂": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-KI": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TI-NI": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-ME-TA": {
+   "kind": "person",
+   "p": 0.816,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "ZU-DU": {
+   "kind": "transaction",
+   "p": 0.488,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-KA-KI": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-NE": {
+   "kind": "place",
+   "p": 0.394,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-MI-NA-QE": {
+   "kind": "person",
+   "p": 0.358,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-MI-RA₂": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-RE": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-RU": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RI-JA": {
+   "kind": "person",
+   "p": 0.955,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QE-TI-RA-DU": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-KI": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-TI": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-RA": {
+   "kind": "transaction",
+   "p": 0.904,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-KU": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*28B-TI": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-I-KI": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-RO-QE": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-TI": {
+   "kind": "person",
+   "p": 0.955,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SU-PU₂": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-ZU-NA": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-MA": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-MI": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-*118-SA": {
+   "kind": "person",
+   "p": 0.949,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-RU": {
+   "kind": "transaction",
+   "p": 0.65,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MU-*312": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-PA₃": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-PA-RI": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-NI": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JU-RA": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SE": {
+   "kind": "transaction",
+   "p": 0.512,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RI-SU-MA": {
+   "kind": "person",
+   "p": 0.82,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*21F-JA-DU": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NU-TI": {
+   "kind": "transaction",
+   "p": 0.904,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-DU": {
+   "kind": "transaction",
+   "p": 0.908,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "10+",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": "transaction"
+  },
+  "PA₃-NI": {
+   "kind": "transaction",
+   "p": 0.696,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TE-KE": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-KI-RA-JA": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-RE-TA₂": {
+   "kind": "person",
+   "p": 0.979,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QE-KA": {
+   "kind": "person",
+   "p": 0.733,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RE-DI-SE": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-RU": {
+   "kind": "transaction",
+   "p": 0.434,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-DE-RU": {
+   "kind": "person",
+   "p": 0.821,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "QA-RA₂-WA": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "DA-ME": {
+   "kind": "person",
+   "p": 0.317,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-NU-TE": {
+   "kind": "place",
+   "p": 0.493,
+   "features": {
+    "quantity": "10-99",
+    "position": "sometimes",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-DE": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-KA-RI-TE": {
+   "kind": "person",
+   "p": 0.358,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-TA-KE-SI": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-RE-MI": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-KI-SE": {
+   "kind": "person",
+   "p": 0.994,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QE-SU-PU": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-RU-KU": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "A-RA": {
+   "kind": "transaction",
+   "p": 0.909,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-TU": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-KI-NA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-PA₃-PA₃": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-JU": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-MA-RO": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "DA-TA-RE": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SA-RA₂": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-I-MI": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-RA": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-KU-RI-NA": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-RU-MA-RI-TA₂": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-KA": {
+   "kind": "transaction",
+   "p": 0.512,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TE-RI": {
+   "kind": "transaction",
+   "p": 0.858,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-RI-NA": {
+   "kind": "person",
+   "p": 0.82,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-DI-NI": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-QA-RU": {
+   "kind": "person",
+   "p": 0.944,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "DE-JU-KU": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "O-TI": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-SE-JA": {
+   "kind": "person",
+   "p": 0.553,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "place"
+  },
+  "*318-*306": {
+   "kind": "person",
+   "p": 0.671,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-MA": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-TA-NE": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "1",
+    "position": "sometimes",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DE-DI": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KE-KI-RU": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DE-ME-TE": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*21F-TU": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-DU-MA-TA": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-TI-TI-KU-NI": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-PA-RA-NE": {
+   "kind": "person",
+   "p": 0.358,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-MI-TA": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "RU-SA": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*323-*317": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-TA-RA": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*323-*344": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-MA-RO": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TE-NI": {
+   "kind": "person",
+   "p": 0.671,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-*118-RA-RE": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-NU-TI": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-I-TO": {
+   "kind": "person",
+   "p": 0.944,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "place"
+  },
+  "NA-TI": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-RE-DI-NA": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RO-KE": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-RI-*310-I": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-RU-NE-TE": {
+   "kind": "person",
+   "p": 0.927,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "ZU-*22F-DI": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-PA₃": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-ZU": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-TA₂": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-KU-SE-NE": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-KU-NA": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-RA": {
+   "kind": "transaction",
+   "p": 0.917,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": "transaction"
+  },
+  "TA-PA": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-KU-SE-NE-TI": {
+   "kind": "person",
+   "p": 0.932,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-DU-TI": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-DA-SU-TI": {
+   "kind": "person",
+   "p": 0.932,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-NA-RO": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-SU-NI": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA₂-TI": {
+   "kind": "person",
+   "p": 0.671,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RA-JU": {
+   "kind": "person",
+   "p": 0.98,
+   "features": {
+    "quantity": "100+",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-DU-*34-KU-MI": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-PA": {
+   "kind": "transaction",
+   "p": 0.486,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "sometimes",
+    "spread": "4-9",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-SA": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-RU": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-DI": {
+   "kind": "person",
+   "p": 0.682,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-PA": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA-RI-DE": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WI-SA": {
+   "kind": "person",
+   "p": 0.671,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-RI-TA₂": {
+   "kind": "person",
+   "p": 0.483,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*47-NU-RA-JA": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RI-TA-MA-NU-WI": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*301-U-RA": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NA-*21F-NE-MI-NA": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SE-KU-TU": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-RA-NE": {
+   "kind": "person",
+   "p": 0.979,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "A-SE-JA": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-PO-RU": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TI-NU-JA": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NU-WI": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-PA₃-NA": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-RU-MA": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*306-TU-JA": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-I": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-TA": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-TA-RO": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-PA-JA": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-*34-TE": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-KI-NE": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-NU-MA": {
+   "kind": "person",
+   "p": 0.466,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-SU": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-TU": {
+   "kind": "person",
+   "p": 0.878,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-RA-MU": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-JU-MA": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-DI-MI": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-RU-TA-RA-RE": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TE-JA-RE": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "NA-DA-RE": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-TA": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-KU-DA-RA": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "KO-SA-I-TI": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-MI-NU": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-NE-KU-TI": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RI-SU": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RI-RU-MA": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "place"
+  },
+  "RI-MI-SI": {
+   "kind": "person",
+   "p": 0.816,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KO-JA": {
+   "kind": "person",
+   "p": 0.671,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-*345": {
+   "kind": "person",
+   "p": 0.671,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*327-JU": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-U-*49": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA-RI": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-DE-ZA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-MI-DA-RE": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-DA": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*306-KI-TA₂": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RA-JU-U-DE-ZA": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PO-TO-KU-RO": {
+   "kind": "person",
+   "p": 0.42,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": "transaction"
+  },
+  "KI-TA-I": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-TU": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*188-*308": {
+   "kind": "place",
+   "p": 0.394,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TI-DA-TA": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-SA": {
+   "kind": "transaction",
+   "p": 0.835,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*188-DU": {
+   "kind": "transaction",
+   "p": 0.696,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-PA-DI-DA": {
+   "kind": "person",
+   "p": 0.96,
+   "features": {
+    "quantity": "100+",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-DU": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-MA-I-NA": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RE-TA₂": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-NA-SI": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-NA": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-DI-JA": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-*49": {
+   "kind": "person",
+   "p": 0.6,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-NE-MI": {
+   "kind": "person",
+   "p": 0.995,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-RA": {
+   "kind": "transaction",
+   "p": 0.94,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-RU-NU-SE-ME": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WA-TU-MA-RE": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-TA": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-RI": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-*21F-RI-NA": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-RE-TO": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NE-MI-NA": {
+   "kind": "person",
+   "p": 0.816,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-KA": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NA-*21F-NE": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-NE": {
+   "kind": "person",
+   "p": 0.682,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PU-MA-KU": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-RA₂": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*86-SI-NI": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*86-SI-*118-KA": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RI": {
+   "kind": "transaction",
+   "p": 0.911,
+   "features": {
+    "quantity": "nothing",
+    "position": "sometimes",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-DI": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RI-*305": {
+   "kind": "place",
+   "p": 0.394,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RI-KA-TA": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-ME-PA-JA": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NU-TE": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-KA": {
+   "kind": "place",
+   "p": 0.451,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-RA₂": {
+   "kind": "place",
+   "p": 0.451,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-KA": {
+   "kind": "place",
+   "p": 0.451,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-TU": {
+   "kind": "transaction",
+   "p": 0.909,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JE-TA-NA": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "E-*301": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-SI": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*301-*301": {
+   "kind": "transaction",
+   "p": 0.65,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-RE-RO": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-NI-KA": {
+   "kind": "person",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WA-O-MI": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA-*314-RA": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WA-DI-NI": {
+   "kind": "person",
+   "p": 0.483,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-JA-TA-DI": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*333-DI-SU-KA": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*333-DI-NA-SU-KA": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "ZU-DI-RA": {
+   "kind": "person",
+   "p": 0.483,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RE-RO": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-KU-RE": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-*306": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RA-TU-ME": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-SA": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-DU-RE": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-DA-KI-SI-KA": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RA-U-DA": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WI-SA-SA-NE": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WI-NA-DU": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*301-NA": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-PA-ZU": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-SI": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TE-NU-RE": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-SA-NE": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RI-TA-JE": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "AU-RE-TE": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "E-NA-SI": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-JA-PA-ME": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-TA": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-TI-KI": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SE-*305": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KO-E": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-TA-I-SE": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-NA-TU": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SI-SU-PO-A": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-SI": {
+   "kind": "transaction",
+   "p": 0.904,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-PA-SA-JA": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-*118": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-KI-PI-E-TE": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-TO-*349-TO-I": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-TA-*350": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SE-RE-ZA": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-MA-JA": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-TA-I-SI": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-KU-PI": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SI-KI-RA": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-RE-ZA": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*306-QE-DU": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-*331": {
+   "kind": "person",
+   "p": 0.682,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-TA": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-NA": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-TA-RE": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "QA-NE": {
+   "kind": "person",
+   "p": 0.682,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-I-SI": {
+   "kind": "person",
+   "p": 0.949,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-U": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-*301": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA-KI-TA-NA-SI": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-DA-SU": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-NA": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-TA": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-DA-NI": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-DI-NE": {
+   "kind": "person",
+   "p": 0.816,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-NU": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*21F-*118": {
+   "kind": "transaction",
+   "p": 0.869,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "sometimes",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PU-DE": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-TA-RI-TA": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-DA-*21F-RI": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-NI-TE": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "NA-KI": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-PU": {
+   "kind": "place",
+   "p": 0.394,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-ZA": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RE-A-JA": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SE-I": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-RI-DE": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SI-*118": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-KA": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*352-*306": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*86-RO": {
+   "kind": "place",
+   "p": 0.451,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "4-9",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-NA-NI-TI": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-KU-TI": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-DU-RA-TI": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-NA": {
+   "kind": "person",
+   "p": 0.682,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SU-JU-TA": {
+   "kind": "person",
+   "p": 0.816,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-JE": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PO-DI-PA₃": {
+   "kind": "person",
+   "p": 0.937,
+   "features": {
+    "quantity": "100+",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-SU-MI": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-PA": {
+   "kind": "transaction",
+   "p": 0.94,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-KA-TA": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "SA-PU": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-SU": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PU-RA": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-KI": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NU-SE": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-I-KA": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-JA": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NI-PI": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-RA": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QE-DE-MI-NU": {
+   "kind": "person",
+   "p": 0.652,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-MA": {
+   "kind": "transaction",
+   "p": 0.904,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-RA": {
+   "kind": "person",
+   "p": 0.682,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RE-TI": {
+   "kind": "person",
+   "p": 0.682,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-KU": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-NA-NA": {
+   "kind": "person",
+   "p": 0.949,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-MA-U-TI": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-JA": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-PI-TE-WA": {
+   "kind": "person",
+   "p": 0.992,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SA-DA-KA": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-KA": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-KU-JU-PA-*118": {
+   "kind": "person",
+   "p": 0.757,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-KA-RE-A-SE-SI-NA": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-PA-RI": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "place"
+  },
+  "E-KA": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-PI-*305-MI": {
+   "kind": "person",
+   "p": 0.992,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-*325-ZA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RI-PA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-QA-DA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TO-ME": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TO-*49-RE": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-RA-DI-NA": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SE-TU-*21F": {
+   "kind": "person",
+   "p": 0.992,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA-O-DI-KI": {
+   "kind": "person",
+   "p": 0.932,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-RU-E-JU": {
+   "kind": "person",
+   "p": 0.932,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SE-SA-PA₃": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-NA-WA": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-ZU-RI-NI-TA": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-DA-PA₃-I-SA-RI": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-PA-JA": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-DI-RI-KI": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-RU-MA-NE": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-SI-DA-RA": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-RA": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*317-QE-*353": {
+   "kind": "person",
+   "p": 0.949,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*355-E-*354": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TE-ZU": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-*304": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-MI": {
+   "kind": "transaction",
+   "p": 0.94,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-TE-RE": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TI-NA": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*358-NI": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-SA": {
+   "kind": "transaction",
+   "p": 0.904,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WI-JA": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-O": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RO-E": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-PA₃": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-KI-PA₃": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RI-JA": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-RE-RI-MI-DE": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "AU-SI-RE": {
+   "kind": "person",
+   "p": 0.994,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-TA-DA": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-RI": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NE-*22M": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RI-RU-MA-TI": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "A-MI-DA-O": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SU-KI-RI-TA": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": "place"
+  },
+  "KA-*314-SI": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*314-TA-MA": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-DI": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TI-TI-MA": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*328-E": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "E-TA₂-QE": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NE-TI": {
+   "kind": "person",
+   "p": 0.955,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-QA": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-DU-ZA": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA₂-TA-RE": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA₂-TI-TE": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "O-KA-MI-ZA-SI-I-NA": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "O-TE-JA": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA-NA-TU-SU": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NI-MI": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-SU": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-TI-ZA-I-TE": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-TE-TI": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-KA-I-TA": {
+   "kind": "person",
+   "p": 0.939,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TI-MA-RU-WI-TE": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TE-ME-DA-I": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*309B-*34-PU-PI": {
+   "kind": "person",
+   "p": 0.889,
+   "features": {
+    "quantity": "100+",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*309B-KI-PU": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*309-DA-PU": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-DA-RU": {
+   "kind": "person",
+   "p": 0.938,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*309-JU-KI": {
+   "kind": "person",
+   "p": 0.98,
+   "features": {
+    "quantity": "100+",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*309-RI-JU": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*309C-DA-JU": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*309C-RU-KA": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*309-RI-WA-JU": {
+   "kind": "person",
+   "p": 0.96,
+   "features": {
+    "quantity": "100+",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*309B-RI-JU": {
+   "kind": "person",
+   "p": 0.98,
+   "features": {
+    "quantity": "100+",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "ZA-*321": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NE-KI": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-DA": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KO-A-DU-WA": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-KU-TU-*361": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-RI-SI": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-KU-ZU": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-RE-ZA": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "E-MI": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-TO-JA": {
+   "kind": "person",
+   "p": 0.949,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-TI-RU": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "JA-PA": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-ME-SE": {
+   "kind": "person",
+   "p": 0.954,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QE-SI-ZU-E": {
+   "kind": "person",
+   "p": 0.894,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*28B-NU-MA-RE": {
+   "kind": "transaction",
+   "p": 0.392,
+   "features": {
+    "quantity": "10-99",
+    "position": "sometimes",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-PI-KI": {
+   "kind": "person",
+   "p": 0.944,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "E-*82": {
+   "kind": "person",
+   "p": 0.671,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-DI": {
+   "kind": "transaction",
+   "p": 0.616,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-NI-MA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "O-TA-NI-ZA-SE": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-MI-DA-E": {
+   "kind": "person",
+   "p": 0.652,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*305-WA-NA": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*34-JU-TE-MI": {
+   "kind": "person",
+   "p": 0.96,
+   "features": {
+    "quantity": "100+",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-SE": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PU₂-RA₂": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-KU-JU-TI-*28B": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*312-TA₂": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-ZA": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-MA": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "U-JU": {
+   "kind": "person",
+   "p": 0.682,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RA-TU": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-RE-TU-MI": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-TA-RE": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-TU-KO-RE": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-I-NU-MA-PA": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-KA-I-SE": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-I-PI-TA": {
+   "kind": "person",
+   "p": 0.894,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "KA-I-RO": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "transaction"
+  },
+  "RO-SI-RA": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-TA-NA": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "MA-JU": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WI-RA-RE-MI-TE": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "TA-NA-TE": {
+   "kind": "person",
+   "p": 0.949,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "A-KU-MI-NA": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-TA-NA-TE": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-MI-DA-U": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-DU-KU-MI-NA": {
+   "kind": "person",
+   "p": 0.998,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-RE-ZA-SE": {
+   "kind": "place",
+   "p": 0.47,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "sometimes",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "WA-*362": {
+   "kind": "person",
+   "p": 0.682,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-ZA": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MA-KI-DE-TE": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-DE": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-MI-TA": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA₂-RO-RE": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-KU-NE-TE": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-DI-KO-RA-ME-TA₂": {
+   "kind": "person",
+   "p": 0.704,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA-MA-SI": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "E-KU-RU": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-*310-A": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "E-TO-RI": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SA-*301-RI": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-DE": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SU-PA": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "ME-KI-DI": {
+   "kind": "person",
+   "p": 0.995,
+   "features": {
+    "quantity": "1",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PU-NI-KA-*363": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "QA-TI-JU": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": "person"
+  },
+  "KU-PI": {
+   "kind": "person",
+   "p": 0.985,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TU-MI-TI-ZA-SE": {
+   "kind": "person",
+   "p": 0.932,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PA-NU-QE": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-WI": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*47-KU-NA": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-TI-NI-SA": {
+   "kind": "person",
+   "p": 0.932,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-ZA-SE": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-SA-MU": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*363-KE-MA-SE": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-RE-KU": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-*321": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RA-TE": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-TE-TU": {
+   "kind": "person",
+   "p": 0.999,
+   "features": {
+    "quantity": "1",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-MA-TA-SE": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KU-RA": {
+   "kind": "transaction",
+   "p": 0.948,
+   "features": {
+    "quantity": "100+",
+    "position": "never",
+    "spread": "2-3",
+    "sites": "several",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": "transaction"
+  },
+  "PI-MU": {
+   "kind": "place",
+   "p": 0.394,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-KE": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TA-MA-PI": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*118-MI": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-DA": {
+   "kind": "transaction",
+   "p": 0.512,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "2-3",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": "place"
+  },
+  "SA-RI": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DU-JU": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "TE-TE": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-RE": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-TE": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-DI": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-KI": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DI-KI": {
+   "kind": "person",
+   "p": 0.682,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "O-MI": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-TI-KA-A-DU-KO-MI": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "ME-MI-JA-RU": {
+   "kind": "place",
+   "p": 0.531,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "other objects"
+   },
+   "anchor": null
+  },
+  "SE-WA-AU-DE": {
+   "kind": "person",
+   "p": 0.739,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "other objects"
+   },
+   "anchor": null
+  },
+  "TA-PI": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SU-MI-*118": {
+   "kind": "person",
+   "p": 0.917,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "MI-KI-SA-NE": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-RE": {
+   "kind": "person",
+   "p": 0.682,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-DA-TE": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SI-DA-TO-I": {
+   "kind": "person",
+   "p": 0.932,
+   "features": {
+    "quantity": "10-99",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "ZU-*301-SE-DE-*21F-*118": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SU-PU-WA": {
+   "kind": "person",
+   "p": 0.982,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "RU-MI": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KA-NE": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "KI-NU": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "JA-PI": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-*314": {
+   "kind": "person",
+   "p": 0.672,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "NI-TA": {
+   "kind": "place",
+   "p": 0.52,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DE-SU": {
+   "kind": "person",
+   "p": 0.615,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "*47-TE": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "PI-TI-NE-A": {
+   "kind": "person",
+   "p": 0.907,
+   "features": {
+    "quantity": "nothing",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DE-MI": {
+   "kind": "place",
+   "p": 0.394,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-*47": {
+   "kind": "person",
+   "p": 0.881,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-KI-RO": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "ZA-SI-ZU": {
+   "kind": "person",
+   "p": 0.988,
+   "features": {
+    "quantity": "2-9",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-DU-NI-TA-NA": {
+   "kind": "person",
+   "p": 0.757,
+   "features": {
+    "quantity": "10-99",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-DA-RO": {
+   "kind": "person",
+   "p": 0.942,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "never",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DA-NA-TU": {
+   "kind": "person",
+   "p": 0.767,
+   "features": {
+    "quantity": "commodity sign",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SI-DA-RO": {
+   "kind": "person",
+   "p": 0.949,
+   "features": {
+    "quantity": "2-9",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "SE-SI": {
+   "kind": "place",
+   "p": 0.466,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "2",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "A-SA-SU-MA-I-SE": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "I-SA-RI-KE": {
+   "kind": "person",
+   "p": 0.69,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "4+",
+    "support": "accounts only"
+   },
+   "anchor": null
+  },
+  "DE-KI-TI": {
+   "kind": "person",
+   "p": 0.76,
+   "features": {
+    "quantity": "nothing",
+    "position": "mostly",
+    "spread": "1",
+    "sites": "one",
+    "length": "3",
+    "support": "accounts only"
+   },
+   "anchor": null
+  }
+ },
+ "ablation": {
+  "all factors": 0.778,
+  "without quantity": 0.778,
+  "without position": 0.778,
+  "without spread": 0.756,
+  "without sites": 0.756,
+  "without length": 0.689,
+  "without support": 0.778
+ },
+ "ablation_without_religious_anchors": {
+  "all factors": 0.778,
+  "without quantity": 0.778,
+  "without position": 0.778,
+  "without spread": 0.756,
+  "without sites": 0.756,
+  "without length": 0.689,
+  "without support": 0.778,
+  "majority": 0.667
+ }
+}
