@@ -82,6 +82,52 @@
        "person": 192
       }
      }
+    },
+    "qspread": {
+     "cmi_nats": 0.162,
+     "p": 0.0001,
+     "loo_length_plus": 0.653,
+     "table": {
+      "fixed": {
+       "other": 23,
+       "place": 11,
+       "person": 30
+      },
+      "na": {
+       "other": 49,
+       "place": 8,
+       "person": 181
+      },
+      "varies": {
+       "other": 25,
+       "place": 21,
+       "person": 4
+      }
+     }
+    },
+    "partners": {
+     "cmi_nats": 0.0719,
+     "p": 0.0001,
+     "loo_length_plus": 0.653,
+     "table": {
+      "most": {
+       "other": 6
+      },
+      "na": {
+       "other": 62,
+       "place": 25,
+       "person": 189
+      },
+      "none": {
+       "other": 22,
+       "place": 14,
+       "person": 26
+      },
+      "some": {
+       "other": 7,
+       "place": 1
+      }
+     }
     }
    }
   },
@@ -164,6 +210,53 @@
        "person": 10
       }
      }
+    },
+    "qspread": {
+     "cmi_nats": 0.0976,
+     "p": 0.0001,
+     "loo_length_plus": 0.648,
+     "table": {
+      "fixed": {
+       "place": 3,
+       "other": 59,
+       "person": 24
+      },
+      "na": {
+       "other": 65,
+       "place": 12,
+       "person": 99
+      },
+      "varies": {
+       "other": 25,
+       "place": 11,
+       "person": 6
+      }
+     }
+    },
+    "partners": {
+     "cmi_nats": 0.0779,
+     "p": 0.0001,
+     "loo_length_plus": 0.628,
+     "table": {
+      "most": {
+       "other": 3
+      },
+      "na": {
+       "other": 78,
+       "place": 12,
+       "person": 99
+      },
+      "none": {
+       "place": 10,
+       "other": 62,
+       "person": 23
+      },
+      "some": {
+       "other": 6,
+       "place": 4,
+       "person": 7
+      }
+     }
     }
    }
   }
@@ -174,14 +267,18 @@
    "commonest_on_target": 0.49,
    "length+quant": 0.487,
    "length+next": 0.263,
-   "length+head": 0.375
+   "length+head": 0.375,
+   "length+qspread": 0.493,
+   "length+partners": 0.461
   },
   "PY->KN": {
    "length_only": 0.429,
    "commonest_on_target": 0.611,
    "length+quant": 0.605,
    "length+next": 0.244,
-   "length+head": 0.247
+   "length+head": 0.247,
+   "length+qspread": 0.619,
+   "length+partners": 0.605
   }
  }
 }
