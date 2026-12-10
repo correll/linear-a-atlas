@@ -841,3 +841,5 @@
 - 10 Dec 2026 19:2xZ: Z92: on form alone, at equal lexicon size, Semitic (Akkadian reflexes), Anatolian, Elamite, Hurrian and Etruscan all match Linear A's recurring words at chance (excess 0.00 +/- 0.06). No family stands out.
 
 - 10 Dec 2026 19:3xZ: Z99: day summary written (notes/summary-2026-12-10.md): 101 hypotheses, 84 run; headlines for the article.
+
+- 10 Dec 2026 19:3xZ: Z100: unknown words ending in -JA stand in heading slots 65% of the time vs 37% for other words (p 0.0101, a hair above the pre-set 0.01). Z101 queued: all endings with BH.
