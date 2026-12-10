@@ -1,130 +1,71 @@
 # A Linear A dictionary, as far as the evidence goes
 
-656 of 995 word types have an entry. 160 have a kind at 80% or better; 168 more are known to be a name (person or place); 320 are probable (50–80%).
+381 of 994 word types have an entry. 140 have a kind at 80% or better; 175 more are known to be a name (person or place); 54 are probable (50–80%).
 Entries say what kind of word it is, not what it means, except where a meaning is given in quotation marks. Probabilities are calibrated on Linear B. Built by `analysis/co/dictionary_build.py`; do not edit by hand.
 
 ## Settled (80% or better)
 
-- ***324-DI-RA** — a person (name or designation), 100%. 3× at Haghia Triada. amounts 1, 2, 2. evidence: usage: 0.909; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **KU-ZU-NI** — a name (person or place), 100%. perhaps person (78%). a group of people, not one person. 2× at Haghia Triada. amounts 5, 18. published: a recurring 'entity' of the accounts (person, group, workshop or building) (Davis and Valério 2020): fits. see also KU-ZU-NA. evidence: people count: counted with 5 people; entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **QA-*310-I** — a person (name or designation), 100%. 4× at Haghia Triada. amounts 1, 1, 3. evidence: usage: 0.907; list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **SA-RA₂** — a name (person or place), 100%. perhaps place (38%). a group of people, not one person. 20× at Haghia Triada. with GRA, CYP, OLE+DI, *308, *401+*304. amounts 1, 2, 4, 5, 5, 5. published: a class of people receiving rations (Schrijver 2014): fits. evidence: usage: 0.545; list: 1 vote, mixed; frequency: on 19 tablets.
-- **SA-RU** — a person (name or designation), 100%. 6× at Haghia Triada. with OLIV. amounts 1, 10, 16, 20, 20, 20. evidence: usage: 0.961; list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **TE-KE** — a name (person or place), 100%. perhaps person (78%). a group of people, not one person. 1× at Haghia Triada. amounts 3. evidence: people count: counted with 3 people; entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **DA-RI-DA** — a person (name or designation), 100%. a group of people, not one person. 4× at Haghia Triada. amounts 1, 8, 12. published: a recurring 'entity' of the accounts (person, group, workshop or building) (Davis and Valério 2020): fits. evidence: usage: 0.887; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **KI-RE-TA-NA** — a name (person or place), 100%. perhaps place (61%). 4× at Haghia Triada. with OLE+U, VIR+[?], GRA+B. amounts 1, 54, 60. evidence: usage: 0.814; list: 1 vote, mixed.
-- **KU-PA₃-NU** — a person (name or designation), 100%. 8× at Haghia Triada, Phaistos. amounts 1, 1, 1, 1, 1, 3. published: personal name (matches a Linear B name) (Younger): fits. see also KU-PA₃-PA₃. evidence: anchor: Linear B name match (Younger's lexicon); usage: 0.867; unit list: in a run of 3+ entries with 1 each.
-- **PA-DE** — a person (name or designation), 100%. cf. pa-de (cult (Knossos); same). 3× at Haghia Triada. amounts 1, 3, 5. evidence: usage: 0.811; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **PA-TA-NE** — a person (name or designation), 100%. 3× at Haghia Triada. amounts 1, 1. see also PA-TA-DA. evidence: usage: 0.88; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **TE-TU** — a person (name or designation), 100%. one individual. 3× at Haghia Triada. amounts 1, 1, 56. evidence: usage: 0.794; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **U-*325-ZA** — a name (person or place), 100%. perhaps person (69%). a group of people, not one person. 3× at Haghia Triada. amounts 4, 6, 14. evidence: usage: 0.705; people count: counted with 6 people; entry slot: entry in a list of 6 or more.
+- **SA-RA₂** — a name (person or place), 100%. perhaps place (63%). a group of people, not one person. 20× at Haghia Triada. with GRA, CYP, OLE+DI, *308, *401+*304. amounts 1, 2, 4, 5, 5, 5. published: a class of people receiving rations (Schrijver 2014): fits. evidence: usage: 0.748; list: 1 vote, mixed; frequency: on 19 tablets.
+- ***324-DI-RA** — a person (name or designation), 100%. 3× at Haghia Triada. amounts 1, 2, 2. evidence: usage: 0.904; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **PA-DE** — a person (name or designation), 100%. cf. pa-de (cult (Knossos); same). 3× at Haghia Triada. amounts 1, 3, 5. evidence: usage: 0.904; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **MA-DI** — a name (person or place), 100%. perhaps person (75%). 6× at Haghia Triada, Phaistos. with *21M. amounts 1, 1, 2, 4, 5, 15. evidence: usage: 0.729; list: 3+ votes, mixed; unit list: in a run of 3+ entries with 1 each.
+- **QA-*310-I** — a person (name or designation), 100%. 4× at Haghia Triada. amounts 1, 1, 3. evidence: usage: 0.909; list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **SA-RU** — a person (name or designation), 100%. 6× at Haghia Triada. with OLIV. amounts 1, 10, 16, 20, 20, 20. evidence: usage: 0.991; list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **DA-RI-DA** — a person (name or designation), 100%. a group of people, not one person. 4× at Haghia Triada. amounts 1, 8, 12. published: a recurring 'entity' of the accounts (person, group, workshop or building) (Davis and Valério 2020): fits. evidence: usage: 0.886; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **KU-PA₃-NU** — a person (name or designation), 100%. 8× at Haghia Triada, Phaistos. amounts 1, 1, 1, 1, 1, 3. published: personal name (matches a Linear B name) (Younger): fits. see also KU-PA₃-PA₃. evidence: anchor: Linear B name match (Younger's lexicon); usage: 0.855; unit list: in a run of 3+ entries with 1 each.
 - **KU-RO** — an accounting word, 100%. “total”. in accounts: total. 37× at Haghia Triada, Phaistos, Zakros. with *414+A, KU, GRA, OLIV, *307. amounts 1, 5, 6, 10, 10, 16. published: total (Younger): fits; 'all' (Semitic kull) (Gordon 1957): fits. evidence: anchor: roles3 label; arithmetic: 4 of 12 sums; unit list: in a run of 3+ entries with 1 each.
-- ***306-TU** — a person (name or designation), 100%. 4× at Haghia Triada. amounts 1, 2, 8, 10. evidence: usage: 0.772; list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **DA-RE** — a person (name or designation), 99%. a group of people, not one person. 7× at Haghia Triada, Palaikastro, Khania. with GRA. amounts 1, 2, 2, 4, 16, 72. evidence: usage: 0.717; list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **DA-I-PI-TA** — a person (name or designation), 99%. 2× at Zakros. amounts 1, 2. Linear B: da-i-pi-ta (Knossos 1). published: personal name (matches a Linear B name) (Younger): fits. evidence: anchor: roles3 label; unit list: in a run of 3+ entries with 1 each.
-- **KI-DA-RO** — a person (name or designation), 99%. 2× at Haghia Triada. amounts 1, 5. Linear B: ki-da-ro (Knossos 1). published: personal name (matches a Linear B name) (Younger): fits. see also KI-DA-TA. evidence: anchor: Linear B name match (Younger's lexicon); unit list: in a run of 3+ entries with 1 each.
-- **KU-KU-DA-RA** — a person (name or designation), 99%. 1× at Haghia Triada. amounts 1. published: personal name (matches a Linear B name) (Younger): too rare to judge. evidence: anchor: Linear B name match (Younger's lexicon); unit list: in a run of 3+ entries with 1 each.
-- **KU-RU-KU** — a person (name or designation), 99%. 1× at Haghia Triada. amounts 1. Linear B: ku-ru-ka (Knossos). published: personal name (matches a Linear B name) (Younger): too rare to judge. see also KU-RU-MA. evidence: anchor: roles3 label; unit list: in a run of 3+ entries with 1 each.
-- **PA-JA-RE** — a person (name or designation), 99%. 4× at Haghia Triada, Zakros. amounts 1, 1, 1, 2. Linear B: pa-ja-ro (Knossos). published: personal name (matches a Linear B name) (Younger): fits. evidence: anchor: roles3 label; unit list: in a run of 3+ entries with 1 each.
-- **SA-MA-RO** — a person (name or designation), 99%. 1× at Haghia Triada. amounts 1. published: personal name (matches a Linear B name) (Younger): too rare to judge. see also SA-MA-TI. evidence: anchor: Linear B name match (Younger's lexicon); unit list: in a run of 3+ entries with 1 each.
-- **TA-NA-TI** — a person (name or designation), 99%. one individual. 4× at Haghia Triada. amounts 1, 1, 9. Linear B: ta-na-to (Knossos). published: personal name (matches a Linear B name) (Younger): fits. see also TA-NA-TE. evidence: anchor: roles3 label; unit list: in a run of 3+ entries with 1 each.
-- **TE-JA-RE** — a person (name or designation), 99%. 1× at Haghia Triada. amounts 1. published: personal name (matches a Linear B name) (Younger): too rare to judge. evidence: anchor: Linear B name match (Younger's lexicon); unit list: in a run of 3+ entries with 1 each.
-- **WA-DU-NI-MI** — a person (name or designation), 99%. 2× at Haghia Triada. amounts 1, 3. published: personal name (matches a Linear B name) (Younger): fits. evidence: anchor: Linear B name match (Younger's lexicon); unit list: in a run of 3+ entries with 1 each.
-- **DU-RE-ZA-SE** — a name (person or place), 99%. perhaps place (46%). 3× at Zakros. with *131B, MI. amounts 2, 4, 5. evidence: usage: 0.835; list: 3+ votes, unanimous.
-- **DA-ME** — a name (person or place), 99%. perhaps person (62%). 4× at Haghia Triada. with GRA+B, GRA+K+L. amounts 10, 10, 20, 74. published: kinds of grain (Akkadian/West Semitic) (S. Davis 1959): fits. evidence: usage: 0.488; list: 3+ votes, mixed.
+- **PA-TA-NE** — a person (name or designation), 100%. 3× at Haghia Triada. amounts 1, 1. see also PA-TA-DA. evidence: usage: 0.884; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **TE-TU** — a person (name or designation), 100%. one individual. 3× at Haghia Triada. amounts 1, 1, 56. evidence: usage: 0.895; list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **DA-ME** — a name (person or place), 100%. perhaps person (56%). 4× at Haghia Triada. with GRA+B, GRA+K+L. amounts 10, 10, 20, 74. published: kinds of grain (Akkadian/West Semitic) (S. Davis 1959): fits. evidence: usage: 0.549; list: 3+ votes, mixed.
+- **DU-JA** — a name (person or place), 99%. perhaps person (74%). a group of people, not one person. 1× at Haghia Triada. amounts 4. evidence: list: 2 votes, unanimous (second round); people count: counted with 4 people.
+- **I-RU-JA** — a name (person or place), 99%. perhaps person (74%). a group of people, not one person. 1× at Haghia Triada. amounts 3. evidence: list: 2 votes, unanimous (second round); people count: counted with 3 people.
+- **U-*325-ZA** — a name (person or place), 99%. perhaps person (41%). a group of people, not one person. 3× at Haghia Triada. amounts 4, 6, 14. evidence: usage: 0.68; people count: counted with 6 people; entry slot: entry in a list of 6 or more.
+- ***306-TU** — a person (name or designation), 99%. 4× at Haghia Triada. amounts 1, 2, 8, 10. evidence: usage: 0.884; list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **RE-ZA** — a name (person or place), 99%. perhaps person (57%). a group of people, not one person. 3× at Haghia Triada, Khania. with CYP. amounts 5, 6. evidence: usage: 0.602; list: 3+ votes, unanimous; people count: counted with 6 people.
 - ***306-KI-TA₂** — a name (person or place), 99%. perhaps person (63%). a group of people, not one person. 1× at Haghia Triada. amounts 7. evidence: list: 1 vote, unanimous; people count: counted with 7 people.
 - **A-RA-JU-U-DE-ZA** — a name (person or place), 99%. perhaps person (63%). a group of people, not one person. 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous; people count: counted with 2 people.
 - **E-KA** — a name (person or place), 99%. perhaps place (63%). a group of people, not one person. 1× at Petras. with VIR+[?]. amounts 72. published: place name, location unknown (Younger): untestable. evidence: list: 1 vote, unanimous; people count: counted with 72 people.
-- **RE-ZA** — a name (person or place), 99%. perhaps transaction (46%). a group of people, not one person. 3× at Haghia Triada, Khania. with CYP. amounts 5, 6. evidence: usage: 0.778; list: 3+ votes, unanimous; people count: counted with 6 people.
-- **A-DU-KU-MI-NA** — a person (name or designation), 98%. 1× at Zakros. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **A-KU-MI-NA** — a person (name or designation), 98%. 1× at Zakros. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **A-MI-DA-U** — a person (name or designation), 98%. 1× at Zakros. amounts 1. see also A-MI-DA-O. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **A-RU** — a person (name or designation), 98%. cf. a-re (cult; last vowel differs). 2× at Haghia Triada. amounts 1, 4. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **A-TA-NA-TE** — a person (name or designation), 98%. cf. a-ta-na (cult (Knossos); name + one sign). 1× at Zakros. amounts 1. see also A-TA-NA-JE. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **JA-MI-DA-RE** — a person (name or designation), 98%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **ME-ZA** — a person (name or designation), 98%. 2× at Haghia Triada. amounts 1, 3. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **SI-DA-RE** — a person (name or designation), 98%. 2× at Haghia Triada. amounts 1, 5. see also SI-DA-TE, SI-DA-RO. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **SI-RA** — a person (name or designation), 98%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **KI-RE-TA-NA** — a name (person or place), 99%. perhaps place (33%). 4× at Haghia Triada. with OLE+U, VIR+[?], GRA+B. amounts 1, 54, 60. evidence: usage: 0.665; list: 1 vote, mixed.
+- **DA-RE** — a person (name or designation), 98%. a group of people, not one person. 7× at Haghia Triada, Palaikastro, Khania. with GRA. amounts 1, 2, 2, 4, 16, 72. evidence: usage: 0.773; list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
 - **SU-KI-RI-TA** — a place, 98%. “Sybrita”. cf. su-ki-ri-ta (place; same). 1× at Phaistos. Linear B: su-ki-ri-ta (Knossos 5). published: names Sybrita (Younger): too rare to judge. evidence: anchor: roles3 label; derivation: SU-KI-RI-TE-I-JA.
-- **TI-DU-NI** — a person (name or designation), 98%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **TU-SU-PU₂** — a person (name or designation), 98%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- ***28B-NU-MA-RE** — a person (name or designation), 98%. 3× at Zakros. amounts 6, 13, 20. evidence: usage: 0.949; list: 1 vote, unanimous.
-- **A-RI-SU** — a name (person or place), 98%. perhaps person (40%). 1× at Haghia Triada. amounts 4. see also A-RI-PA, A-RI-JA. evidence: list: 1 vote, mixed.
+- ***28B-NU-MA-RE** — a person (name or designation), 98%. 3× at Zakros. amounts 6, 13, 20. evidence: usage: 0.938; list: 1 vote, unanimous.
+- **DA-I-PI-TA** — a person (name or designation), 98%. 2× at Zakros. amounts 1, 2. Linear B: da-i-pi-ta (Knossos 1). published: personal name (matches a Linear B name) (Younger): fits. evidence: anchor: roles3 label; unit list: in a run of 3+ entries with 1 each.
+- **KI-DA-RO** — a person (name or designation), 98%. 2× at Haghia Triada. amounts 1, 5. Linear B: ki-da-ro (Knossos 1). published: personal name (matches a Linear B name) (Younger): fits. evidence: anchor: Linear B name match (Younger's lexicon); unit list: in a run of 3+ entries with 1 each.
+- **KU-KU-DA-RA** — a person (name or designation), 98%. 1× at Haghia Triada. amounts 1. published: personal name (matches a Linear B name) (Younger): too rare to judge. evidence: anchor: Linear B name match (Younger's lexicon); unit list: in a run of 3+ entries with 1 each.
+- **KU-RU-KU** — a person (name or designation), 98%. 1× at Haghia Triada. amounts 1. Linear B: ku-ru-ka (Knossos). published: personal name (matches a Linear B name) (Younger): too rare to judge. see also KU-RU-MA. evidence: anchor: roles3 label; unit list: in a run of 3+ entries with 1 each.
+- **PA-JA-RE** — a person (name or designation), 98%. 4× at Haghia Triada, Zakros. amounts 1, 1, 1, 2. Linear B: pa-ja-ro (Knossos). published: personal name (matches a Linear B name) (Younger): fits. evidence: anchor: roles3 label; unit list: in a run of 3+ entries with 1 each.
+- **SA-MA-RO** — a person (name or designation), 98%. 1× at Haghia Triada. amounts 1. published: personal name (matches a Linear B name) (Younger): too rare to judge. evidence: anchor: Linear B name match (Younger's lexicon); unit list: in a run of 3+ entries with 1 each.
+- **SI-PI-KI** — a person (name or designation), 98%. 3× at Zakros. amounts 1, 2, 5. evidence: usage: 0.904; list: 1 vote, unanimous.
+- **TA-NA-TI** — a person (name or designation), 98%. one individual. 4× at Haghia Triada. amounts 1, 1, 9. Linear B: ta-na-to (Knossos). published: personal name (matches a Linear B name) (Younger): fits. see also TA-NA-TE. evidence: anchor: roles3 label; unit list: in a run of 3+ entries with 1 each.
+- **TE-JA-RE** — a person (name or designation), 98%. 1× at Haghia Triada. amounts 1. published: personal name (matches a Linear B name) (Younger): too rare to judge. evidence: anchor: Linear B name match (Younger's lexicon); unit list: in a run of 3+ entries with 1 each.
+- **WA-DU-NI-MI** — a person (name or designation), 98%. 2× at Haghia Triada. amounts 1, 3. published: personal name (matches a Linear B name) (Younger): fits. evidence: anchor: Linear B name match (Younger's lexicon); unit list: in a run of 3+ entries with 1 each.
+- **JE-DI** — a name (person or place), 98%. perhaps person (51%). 4× at Haghia Triada. with OLE+KI, *346. amounts 1, 10. published: word that heads a record (Younger): fits. evidence: usage: 0.806; list: 2 votes, unanimous (second round).
+- **KU-ZU-NI** — a name (person or place), 98%. a group of people, not one person. 2× at Haghia Triada. amounts 5, 18. published: a recurring 'entity' of the accounts (person, group, workshop or building) (Davis and Valério 2020): fits. evidence: people count: counted with 5 people; entry slot: entry in a list of 6 or more.
 - **PA₃-NI** — a name (person or place), 98%. a group of people, not one person. 2× at Haghia Triada. with GRA+PA. amounts 12, 33. published: a recurring 'entity' of the accounts (person, group, workshop or building) (Davis and Valério 2020): fits. evidence: people count: counted with 12 people; entry slot: entry in a list of 6 or more.
-- **SI-PI-KI** — a person (name or designation), 98%. 3× at Zakros. amounts 1, 2, 5. evidence: usage: 0.909; list: 1 vote, unanimous.
-- **KI-RE-TA₂** — a person (name or designation), 98%. 2× at Haghia Triada. with GRA. amounts 1, 33. see also KI-RE-ZA. evidence: list: 2 votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **QE-KA** — a person (name or designation), 98%. 2× at Haghia Triada. amounts 1, 8. evidence: list: 2 votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **RE-DI-SE** — a person (name or designation), 98%. 1× at Haghia Triada. amounts 1. evidence: list: 2 votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- **U-*49** — a person (name or designation), 98%. 2× at Haghia Triada, Zakros. amounts 1, 6. evidence: list: 2 votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
-- ***21F-TU** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- ***305-RU** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. amounts 2. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- ***309-DA-PU** — a name (person or place), 98%. perhaps person (78%). 1× at Tylissos. amounts 10. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- ***309-JU-KI** — a name (person or place), 98%. perhaps person (78%). 1× at Tylissos. amounts 100. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- ***309-RI-JU** — a name (person or place), 98%. perhaps person (78%). 1× at Tylissos. with *309. amounts 6. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- ***309-RI-WA-JU** — a name (person or place), 98%. perhaps person (78%). 1× at Tylissos. amounts 160. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.96 on six usage factors.
-- ***309B-*34-PU-PI** — a name (person or place), 98%. perhaps person (78%). 1× at Tylissos. amounts 500. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.94 on six usage factors.
-- ***309B-KI-PU** — a name (person or place), 98%. perhaps person (78%). 1× at Tylissos. amounts 50. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- ***309B-RI-JU** — a name (person or place), 98%. perhaps person (78%). 1× at Tylissos. amounts 250. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- ***309C-DA-JU** — a name (person or place), 98%. perhaps person (78%). 1× at Tylissos. amounts 17. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- ***309C-RU-KA** — a name (person or place), 98%. perhaps person (78%). 1× at Tylissos. amounts 30. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- ***363-KE-MA-SE** — a name (person or place), 98%. perhaps person (78%). 1× at Zakros. amounts 5. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **A-*325-ZA** — a name (person or place), 98%. perhaps person (78%). 1× at Petras. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **A-RI-PA** — a name (person or place), 98%. perhaps person (78%). 1× at Petras. see also A-RI-SU, A-RI-JA. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **A-SI** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. amounts 3. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **DE-ME-TE** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **DU-MA-I-NA** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **I-DU-NE-SI** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. amounts 5. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **I-TI-NI-SA** — a name (person or place), 98%. perhaps person (78%). 1× at Zakros. amounts 10. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **JA-SA-MU** — a name (person or place), 98%. perhaps person (78%). 1× at Zakros. amounts 5. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **KA-QA** — a name (person or place), 98%. perhaps person (78%). 1× at Palaikastro. amounts 2. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **KI-DE-MA-*323-NA** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. with *815. amounts 400. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **KI-TA-I** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. with OLIV. amounts 31. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **MA-ZU** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. amounts 3. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **MI-ZA-SE** — a name (person or place), 98%. perhaps person (78%). 1× at Zakros. amounts 3. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **NE-TI** — a name (person or place), 98%. perhaps person (78%). 1× at Palaikastro. amounts 1. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **QA-QA-DA** — a name (person or place), 98%. perhaps person (78%). 1× at Petras. see also QA-QA-RU. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **RU-MA-TA-SE** — a name (person or place), 98%. perhaps person (78%). 1× at Zakros. amounts 3. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **RU-PI-*305-MI** — a name (person or place), 98%. perhaps person (78%). 1× at Petras. amounts 1. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **SA-JA-MA** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. amounts 30. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **SI-DU** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **SI-TE-TU** — a name (person or place), 98%. perhaps person (78%). 1× at Zakros. amounts 1. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **TO-*49-RE** — a name (person or place), 98%. perhaps person (78%). 1× at Petras. amounts 1. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **TO-ME** — a name (person or place), 98%. perhaps person (78%). 1× at Petras. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **TU-PA-DI-DA** — a name (person or place), 98%. perhaps person (78%). 1× at Haghia Triada. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.96 on six usage factors.
+- **TE-KE** — a name (person or place), 98%. a group of people, not one person. 1× at Haghia Triada. amounts 3. evidence: people count: counted with 3 people; entry slot: entry in a list of 6 or more.
 - **A-TA-I-*301-WA-JA** — a word of the offering formula, 98%. in accounts: no account (stands on documents without quantities). formula word. 11× at Iouktas, Kophinas, Palaikastro, Syme, Troullos. with AU. published: word of the libation formula (Younger): fits. see also A-TA-I-*301-WA-E. evidence: anchor: roles3 label; findspot: 11 uses, all on offering objects; frequency: on 11 tablets.
 - **I-PI-NA-MA** — a word of the offering formula, 98%. in accounts: no account (stands on documents without quantities). formula word. 6× at Iouktas, Kophinas, Troullos, Vrysinas, Apodoulou. published: word of the libation formula (Younger): fits; formula slots (head noun, qualifier, verb, object) (Thomas 2020): fits. evidence: anchor: roles3 label; findspot: 6 uses, all on offering objects; frequency: on 6 tablets.
 - **JA-SA-SA-RA-ME** — a word of the offering formula, 98%. in accounts: no account (stands on documents without quantities). formula word. 7× at Iouktas, Platanos, Psykhro, Troullos, Palaikastro. published: word of the libation formula (Younger): fits; formula slots (head noun, qualifier, verb, object) (Thomas 2020): fits. see also JA-SA-SA-RA-MA. evidence: anchor: roles3 label; findspot: 7 uses, all on offering objects; frequency: on 7 tablets.
 - **SI-RU-TE** — a word of the offering formula, 98%. in accounts: no account (stands on documents without quantities). formula word. 7× at Iouktas, Kophinas, Syme, Troullos, Vrysinas. published: word of the libation formula (Younger): fits; formula slots (head noun, qualifier, verb, object) (Thomas 2020): fits. evidence: anchor: roles3 label; findspot: 7 uses, all on offering objects; frequency: on 7 tablets.
-- **DA-SI-*118** — a person (name or designation), 98%. a group of people, not one person. 4× at Haghia Triada. amounts 2, 2, 19, 24. published: a recurring 'entity' of the accounts (person, group, workshop or building) (Davis and Valério 2020): fits. evidence: usage: 0.705; list: 3+ votes, unanimous (second round); people count: counted with 24 people.
-- **E-NA-SI** — a name (person or place), 98%. perhaps person (78%). a group of people, not one person. 1× at Khania. with VIR+*313b. amounts 10. evidence: people count: counted with 10 people; usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **KA-U-ZU-NI** — a name (person or place), 98%. perhaps person (78%). a group of people, not one person. 1× at Haghia Triada. amounts 4. evidence: people count: counted with 4 people; usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **QA-TI-KI** — a name (person or place), 98%. perhaps person (78%). a group of people, not one person. 1× at Khania. with VIR+*313b. amounts 4. see also QA-TI-JU. evidence: people count: counted with 4 people; usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
 - **U-NA-KA-NA-SI** — a word of the offering formula, 98%. in accounts: no account (stands on documents without quantities). formula word. 4× at Iouktas, Kophinas, Palaikastro. published: word of the libation formula (Younger): fits; formula slots (head noun, qualifier, verb, object) (Thomas 2020): fits. evidence: anchor: roles3 label; findspot: 4 uses, all on offering objects.
-- **I-GRA+PA** — a name (person or place), 97%. perhaps place (56%). 3× at Haghia Triada. amounts 5, 20, 26. evidence: usage: 0.544; list: 3+ votes, unanimous.
-- **KU-NI-SU** — a name (person or place), 97%. perhaps person (56%). 5× at Haghia Triada. with GRA+K+L. amounts 10, 10, 20, 20. published: emmer (Akkadian kunasu) (Gordon 1966; Pope): fits. see also KU-NI-TE. evidence: usage: 0.595; list: 3+ votes, unanimous.
-- **DA-MI-NU** — a person (name or designation), 96%. 1× at Haghia Triada. amounts 1. published: possible transaction term (Younger): too rare to judge. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **DA-NE-KU-TI** — a person (name or designation), 96%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **DA-TA-RE** — a person (name or designation), 96%. 1× at Haghia Triada. amounts 1. see also DA-TA-RA. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **KA-JU** — a person (name or designation), 96%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **KO-SA-I-TI** — a person (name or designation), 96%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **KU-PA₃-PA₃** — a person (name or designation), 96%. 1× at Haghia Triada. amounts 1. see also KU-PA₃-NU. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **KU-RA-MU** — a person (name or designation), 96%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **MI-RU-TA-RA-RE** — a person (name or designation), 96%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **MI-TU** — a person (name or designation), 96%. 2× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **NA-DA-RE** — a person (name or designation), 96%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **TU-JU-MA** — a person (name or designation), 96%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **U-DI-MI** — a person (name or designation), 96%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **U-SU** — a person (name or designation), 96%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
-- ***323-*317** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
-- ***323-*344** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **A-RI-NI-TA** — a person (name or designation), 95%. 2× at Haghia Triada, Zakros. amounts 1, 1. published: a name shared by Haghia Triada and Zakros (Davis 2026): fits. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **A-TU** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **DI-KI-SE** — a person (name or designation), 95%. 2× at Haghia Triada. amounts 1, 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **JA-RE-MI** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **PI-TA-KE-SI** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **PI-TA-RA** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. see also PI-TA-JA. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **QE-SU-PU** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
-- **JE-DI** — a name (person or place), 95%. perhaps person (76%). 4× at Haghia Triada. with OLE+KI, *346. amounts 1, 10. published: word that heads a record (Younger): fits. evidence: usage: 0.653; list: 2 votes, unanimous (second round).
+- **A-DU-KU-MI-NA** — a person (name or designation), 97%. 1× at Zakros. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **A-KU-MI-NA** — a person (name or designation), 97%. 1× at Zakros. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **A-MI-DA-U** — a person (name or designation), 97%. 1× at Zakros. amounts 1. see also A-MI-DA-O. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **A-RU** — a person (name or designation), 97%. cf. a-re (cult; last vowel differs). 2× at Haghia Triada. amounts 1, 4. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **A-TA-NA-TE** — a person (name or designation), 97%. cf. a-ta-na (cult (Knossos); name + one sign). 1× at Zakros. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **JA-MI-DA-RE** — a person (name or designation), 97%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **ME-ZA** — a person (name or designation), 97%. 2× at Haghia Triada. amounts 1, 3. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **SI-DA-RE** — a person (name or designation), 97%. 2× at Haghia Triada. amounts 1, 5. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **SI-RA** — a person (name or designation), 97%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **TI-DU-NI** — a person (name or designation), 97%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **TU-SU-PU₂** — a person (name or designation), 97%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **DU-RE-ZA-SE** — a name (person or place), 96%. perhaps person (57%). 3× at Zakros. with *131B, MI. amounts 2, 4, 5. evidence: usage: 0.677; list: 3+ votes, unanimous.
+- **I-GRA+PA** — a name (person or place), 96%. perhaps place (57%). 3× at Haghia Triada. amounts 5, 20, 26. evidence: usage: 0.68; list: 3+ votes, unanimous.
+- **KU-NI-SU** — a name (person or place), 96%. perhaps person (57%). 5× at Haghia Triada. with GRA+K+L. amounts 10, 10, 20, 20. published: emmer (Akkadian kunasu) (Gordon 1966; Pope): fits. see also KU-NI-TE. evidence: usage: 0.579; list: 3+ votes, unanimous.
+- **KI-RE-TA₂** — a person (name or designation), 95%. 2× at Haghia Triada. with GRA. amounts 1, 33. evidence: list: 2 votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **QE-KA** — a person (name or designation), 95%. 2× at Haghia Triada. amounts 1, 8. evidence: list: 2 votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **RE-DI-SE** — a person (name or designation), 95%. 1× at Haghia Triada. amounts 1. evidence: list: 2 votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
+- **U-*49** — a person (name or designation), 95%. 2× at Haghia Triada, Zakros. amounts 1, 6. evidence: list: 2 votes, unanimous (second round); unit list: in a run of 3+ entries with 1 each.
 - ***307+*387-GRA+QE** — a goods or vessel sign, or its name, 95%. 1× at Haghia Triada. amounts 64. evidence: logogram: goods or vessel sign.
 - ***403-VS** — a goods or vessel sign, or its name, 95%. 1× at Haghia Triada. amounts 1. evidence: logogram: goods or vessel sign.
 - ***404-VS** — a goods or vessel sign, or its name, 95%. 1× at Malia. evidence: logogram: goods or vessel sign.
@@ -137,29 +78,53 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **KI-MA-RU** — a goods or vessel sign, or its name, 95%. 1× at Haghia Triada. amounts 6. published: the wool monogram MA+RU with a sign beside it, not a word (Younger; Salgarella 2024): untestable. evidence: logogram: goods or vessel sign.
 - **SI+SE-RA+KA** — a goods or vessel sign, or its name, 95%. 1× at Haghia Triada. evidence: logogram: goods or vessel sign.
 - **VIN-VIN** — a goods or vessel sign, or its name, 95%. 1× at Palaikastro. evidence: logogram: goods or vessel sign.
-- **MA-RU** — a name (person or place), 95%. perhaps person (54%). 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each; logogram: goods or vessel sign.
-- **KI-KI-NA** — a name (person or place), 94%. perhaps person (65%). 1× at Haghia Triada. amounts 7. published: figs (Younger): too rare to judge; sycamore figs (Neumann 1960): too rare to judge. evidence: list: 3+ votes, unanimous.
-- ***322-RI** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **A-KU-TU-*361** — a name (person or place), 94%. perhaps person (78%). 1× at Tylissos. with KI. amounts 5. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **A-RU-RA** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. amounts 3. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **A-SU-JA** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **DA-KU-NA** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **DA-KU-SE-NE** — a name (person or place), 94%. perhaps person (78%). 2× at Haghia Triada. amounts 1, 6. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **KA-PA-QE** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. amounts 5. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **KA-RO-NA** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. amounts 2. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **KO-A-DU-WA** — a name (person or place), 94%. perhaps person (78%). 1× at Tylissos. with OLE. amounts 7. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **KU-PA-JA** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. with GRA. amounts 16. see also KU-PA-ZU, KU-PA-RI. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **NE-KI** — a name (person or place), 94%. perhaps person (78%). 1× at Tylissos. amounts 5. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **O-RA₂-DI-NE** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. amounts 2. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **PI-*34-TE** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. with GRA. amounts 5. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **PI-TA-JA** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. amounts 24. see also PI-TA-RA. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **QE-PI-TA** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. amounts 22. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **SI-KI-NE** — a name (person or place), 94%. perhaps person (78%). 1× at Haghia Triada. with GRA. amounts 12. see also SI-KI-RA. evidence: entry slot: entry in a list of 5; usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **MA-RU-ME** — a goods or vessel sign, or its name, 93%. 3× at Haghia Triada. amounts 6, 10. published: the wool monogram MA+RU with a sign beside it, not a word (Younger; Salgarella 2024): untestable. see also MA-RU-A. evidence: usage: 0.592; logogram: goods or vessel sign.
-- **MI-NU-TE** — a name (person or place), 92%. perhaps person (56%). 4× at Haghia Triada. with CYP. amounts 6, 10, 10, 20. see also MI-NU-MI. evidence: usage: 0.654; list: 3+ votes, unanimous.
-- **TA-I-AROM** — a name (person or place), 91%. perhaps person (42%). 3× at Haghia Triada. amounts 2, 2, 10. evidence: usage: 0.641; entry slot: entry in a list of 6 or more.
+- **DA-SI-*118** — a person (name or designation), 94%. a group of people, not one person. 4× at Haghia Triada. amounts 2, 2, 19, 24. published: a recurring 'entity' of the accounts (person, group, workshop or building) (Davis and Valério 2020): fits. evidence: usage: 0.68; list: 3+ votes, unanimous (second round); people count: counted with 24 people.
+- ***411-VS** — a goods or vessel sign, or its name, 93%. in accounts: no account (stands on documents without quantities). 15× at Khania. evidence: usage: 0.628; logogram: goods or vessel sign; frequency: on 15 tablets.
+- ***21F-*118** — a person (name or designation), 93%. 3× at Khania, Zakros. with NI. amounts 1, 10. evidence: usage: 0.711; list: 1 vote, unanimous.
+- ***408-VS** — a goods or vessel sign, or its name, 93%. in accounts: no account (stands on documents without quantities). 4× at Khania. evidence: usage: 0.628; logogram: goods or vessel sign.
+- **MA-RU-ME** — a goods or vessel sign, or its name, 93%. 3× at Haghia Triada. amounts 6, 10. published: the wool monogram MA+RU with a sign beside it, not a word (Younger; Salgarella 2024): untestable. see also MA-RU-A. evidence: usage: 0.569; logogram: goods or vessel sign.
+- **DA-MI-NU** — a person (name or designation), 93%. 1× at Haghia Triada. amounts 1. published: possible transaction term (Younger): too rare to judge. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **DA-NE-KU-TI** — a person (name or designation), 93%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **DA-TA-RE** — a person (name or designation), 93%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **KA-JU** — a person (name or designation), 93%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **KO-SA-I-TI** — a person (name or designation), 93%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **KU-PA₃-PA₃** — a person (name or designation), 93%. 1× at Haghia Triada. amounts 1. see also KU-PA₃-NU. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **KU-RA-MU** — a person (name or designation), 93%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **MI-RU-TA-RA-RE** — a person (name or designation), 93%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **MI-TU** — a person (name or designation), 93%. 2× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **NA-DA-RE** — a person (name or designation), 93%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **TU-JU-MA** — a person (name or designation), 93%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **U-DI-MI** — a person (name or designation), 93%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **U-SU** — a person (name or designation), 93%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each.
+- ***323-*317** — a person (name or designation), 92%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
+- ***323-*344** — a person (name or designation), 92%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **A-RI-NI-TA** — a person (name or designation), 92%. 2× at Haghia Triada, Zakros. amounts 1, 1. published: a name shared by Haghia Triada and Zakros (Davis 2026): fits. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **A-TU** — a person (name or designation), 92%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **DI-KI-SE** — a person (name or designation), 92%. 2× at Haghia Triada. amounts 1, 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **JA-RE-MI** — a person (name or designation), 92%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **PI-TA-KE-SI** — a person (name or designation), 92%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **PI-TA-RA** — a person (name or designation), 92%. 1× at Haghia Triada. amounts 1. see also PI-TA-JA. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **QE-SU-PU** — a person (name or designation), 92%. 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous; unit list: in a run of 3+ entries with 1 each.
+- **A-DE** — a name (person or place), 91%. perhaps person (74%). 1× at Zakros. amounts 4. evidence: list: 2 votes, unanimous (second round).
+- **A-MI-TA** — a name (person or place), 91%. perhaps person (74%). 1× at Zakros. amounts 3. evidence: list: 2 votes, unanimous (second round).
+- **DA-KI** — a name (person or place), 91%. perhaps person (74%). 1× at Haghia Triada. amounts 3. evidence: list: 2 votes, unanimous (second round).
+- **DI-RE-DI-NA** — a name (person or place), 91%. perhaps person (74%). 1× at Haghia Triada. evidence: list: 2 votes, unanimous (second round).
+- **DU-DA-MA** — a name (person or place), 91%. perhaps person (74%). 1× at Haghia Triada. amounts 66. evidence: list: 2 votes, unanimous (second round).
+- **KA-KU-NE-TE** — a name (person or place), 91%. perhaps person (74%). 1× at Zakros. evidence: list: 2 votes, unanimous (second round).
+- **KA-RI-*310-I** — a name (person or place), 91%. perhaps person (74%). 1× at Haghia Triada. evidence: list: 2 votes, unanimous (second round).
+- **MA-KI-DE-TE** — a name (person or place), 91%. perhaps person (74%). 1× at Zakros. amounts 5. evidence: list: 2 votes, unanimous (second round).
+- **MA-RI-RE-I** — a name (person or place), 91%. perhaps person (74%). 1× at Haghia Triada. amounts 3. evidence: list: 2 votes, unanimous (second round).
+- **MA-ZA** — a name (person or place), 91%. perhaps person (74%). 1× at Zakros. amounts 5. evidence: list: 2 votes, unanimous (second round).
+- **PA₃-KA-RA-TI** — a name (person or place), 91%. perhaps person (74%). 1× at Haghia Triada. amounts 1. evidence: list: 2 votes, unanimous (second round).
+- **RA-TI-SE** — a name (person or place), 91%. perhaps person (74%). 1× at Haghia Triada. amounts 1. evidence: list: 2 votes, unanimous (second round).
+- **RA₂-RO-RE** — a name (person or place), 91%. perhaps person (74%). 1× at Zakros. amounts 2. evidence: list: 2 votes, unanimous (second round).
+- **RO-KE** — a name (person or place), 91%. perhaps person (74%). 1× at Haghia Triada. evidence: list: 2 votes, unanimous (second round).
+- **RU-MA-TA** — a name (person or place), 91%. perhaps person (74%). 2× at Haghia Triada. amounts 1, 2. evidence: list: 2 votes, unanimous (second round).
+- **WA-*362** — a name (person or place), 91%. perhaps person (74%). 1× at Zakros. amounts 2. evidence: list: 2 votes, unanimous (second round).
+- **TA-I-AROM** — a name (person or place), 91%. perhaps person (41%). 3× at Haghia Triada. amounts 2, 2, 10. evidence: usage: 0.616; entry slot: entry in a list of 6 or more.
 - **A-DU** — an accounting word, 91%. in accounts: unclassed. 10× at Haghia Triada, Khania, Tylissos. with *307+*387, VIR+KA, GRA, TE, ZA. amounts 20, 680. published: bakers (Pope 1958): fits; assessment (Younger 2024; Salgarella 2025): does not fit. evidence: anchor: roles3 label; frequency: on 10 tablets.
 - **KI-RO** — an accounting word, 91%. “owed, outstanding (stands before amounts still due)”. in accounts: in-list amount. 16× at Haghia Triada. with CYP. amounts 1, 5, 6, 8, 37, 197. published: possible transaction term (Younger): does not fit; withheld, owed (Gordon 1957): does not fit. evidence: anchor: roles3 label; frequency: on 11 tablets.
+- **SA-MA** — a name (person or place), 90%. perhaps person (79%). 4× at Haghia Triada, Zakros. with TE. amounts 4, 4, 5, 35. evidence: usage: 0.606; list: 3+ votes, unanimous (second round).
 - ***415-VS-SU-PU** — a goods or vessel sign, or its name, 90%. 1× at Haghia Triada. amounts 10. evidence: vessel name: vessel sign with its name written out; entry slot: entry in a list of 6 or more.
 - ***416-VS-KA-RO-PA₃** — a goods or vessel sign, or its name, 90%. 1× at Haghia Triada. amounts 10. evidence: vessel name: vessel sign with its name written out; entry slot: entry in a list of 6 or more.
 - ***810-PI-KA** — a goods or vessel sign, or its name, 90%. 1× at Khania. evidence: vessel name: vessel sign with its name written out.
@@ -170,21 +135,21 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **A-DI-KI-TE-TE** — a place, 90%. “Dikte (a form of)”. 1× at Palaikastro. with RE. published: of Dikte (Valério 2008; Davis 2014; Salgarella 2025): too rare to judge. evidence: anchor: roles3 label.
 - **A-KA-TA** — a person (name or designation), 90%. 1× at Knossos. Linear B: a-ka-to (Knossos). see also A-KA-RU. evidence: anchor: roles3 label.
 - **A-RA-NA-RE** — a person (name or designation), 90%. 1× at Haghia Triada. amounts 105. Linear B: a-ra-na-ro (Knossos). published: personal name (Egyptian-style) (Gordon 1966): too rare to judge. evidence: anchor: roles3 label.
-- **A-TA-NA** — a person (name or designation), 90%. cf. a-ta-na (cult (Knossos); same). 1× at Zakros. Linear B: a-ta-no (Knossos). see also A-TA-*350, A-TA-RE, A-TA-DE. evidence: anchor: roles3 label.
+- **A-TA-NA** — a person (name or designation), 90%. cf. a-ta-na (cult (Knossos); same). 1× at Zakros. Linear B: a-ta-no (Knossos). see also A-TA-RE. evidence: anchor: roles3 label.
 - **A-TI-RU** — a person (name or designation), 90%. 1× at Zakros. amounts 4. Linear B: a-ti-ro (Knossos). evidence: anchor: roles3 label.
 - **DA-I** — an accounting word, 90%. in accounts: in-list amount. 2× at Haghia Triada, Khania. amounts 3, 50. published: possibly a total (Younger): fits. evidence: anchor: roles3 label.
 - **DI-DE-RU** — a person (name or designation), 90%. 3× at Haghia Triada. amounts 10, 10, 20. Linear B: di-de-ro (Knossos). published: personal name (matches a Linear B name) (Younger): fits. evidence: anchor: roles3 label.
 - **I-DA** — a place, 90%. “Mount Ida”. in accounts: no account (stands on documents without quantities). cf. i-da (place; same). 5× at Nerokurou, Palaikastro, Zakros. with KI, GRA. amounts 2. published: names Ida (Younger): does not fit. evidence: anchor: roles3 label.
 - **I-TA-JA** — a person (name or designation), 90%. 1× at Haghia Triada. with OLE+DI. amounts 10. Linear B: i-ta-ja (Knossos 1). published: woman's name (also Linear B i-ta-ja) (Salgarella 2024 (Element)): too rare to judge. evidence: anchor: roles3 label.
-- **KA-I-RO** — an accounting word, 90%. in accounts: in-list amount. 1× at Zakros. amounts 4. published: balance (Younger 2024; Salgarella 2025): too rare to judge. see also KA-I-KA. evidence: anchor: roles3 label.
+- **KA-I-RO** — an accounting word, 90%. in accounts: in-list amount. 1× at Zakros. amounts 4. published: balance (Younger 2024; Salgarella 2025): too rare to judge. evidence: anchor: roles3 label.
 - **KA-SA-RU** — a person (name or designation), 90%. 1× at Haghia Triada. amounts 6. Linear B: ka-sa-ro (Knossos). evidence: anchor: roles3 label.
 - **KA-TA-RE** — a person (name or designation), 90%. 1× at Khania. Linear B: ka-ta-ra (Knossos), ka-ta-ro (Knossos). evidence: anchor: roles3 label.
 - **KI-RA** — an accounting word, 90%. in accounts: in-list amount. 2× at Haghia Triada, Zakros. amounts 5. published: possible transaction term (Younger): fits. evidence: anchor: roles3 label.
 - **KU-NI-TE** — a person (name or designation), 90%. 1× at Khania. amounts 10. Linear B: ku-ni-ta (Knossos). see also KU-NI-SU. evidence: anchor: roles3 label.
-- **KU-PA-RI** — a place, 90%. “a place, or the men of a place (Petras)”. 1× at Petras. with VIR+[?]. amounts 50. Linear B: ku-pa-ro (Knossos). published: place name, location unknown (Younger): untestable. see also KU-PA-JA, KU-PA-ZU. evidence: anchor: roles3 label.
+- **KU-PA-RI** — a place, 90%. “a place, or the men of a place (Petras)”. 1× at Petras. with VIR+[?]. amounts 50. Linear B: ku-pa-ro (Knossos). published: place name, location unknown (Younger): untestable. see also KU-PA-JA. evidence: anchor: roles3 label.
 - **KU-PA₃-NA-TU** — a person (name or designation), 90%. 2× at Haghia Triada. amounts 7, 20. published: personal name (matches a Linear B name) (Younger): fits. evidence: anchor: Linear B name match (Younger's lexicon).
 - **KU-RA** — an accounting word, 90%. in accounts: in-list amount. 2× at Zakros, Arkhalkhori. with *131B. amounts 5, 130. published: total (variant of KU-RO?) (Younger 2024; Salgarella 2025): does not fit. evidence: anchor: roles3 label.
-- **PA-I-TO** — a place, 90%. “Phaistos”. cf. pa-i-to (place; same). 2× at Haghia Triada. amounts 3, 6. Linear B: pa-i-to (Knossos 36). published: names Phaistos (Younger): fits. see also PA-I-KI. evidence: anchor: roles3 label.
+- **PA-I-TO** — a place, 90%. “Phaistos”. cf. pa-i-to (place; same). 2× at Haghia Triada. amounts 3, 6. Linear B: pa-i-to (Knossos 36). published: names Phaistos (Younger): fits. evidence: anchor: roles3 label.
 - **PA-RA-NE** — a person (name or designation), 90%. 2× at Haghia Triada. amounts 1. Linear B: pa-ra-ne (Knossos 1). published: personal name (matches a Linear B name) (Younger): fits. evidence: anchor: roles3 label.
 - **PA-SE-JA** — a place, 90%. 3× at Haghia Triada. amounts 20. published: place name or place adjective, location unknown (Younger; Salgarella 2025): untestable. evidence: anchor: roles3 label.
 - **PO-TO-KU-RO** — an accounting word, 90%. “grand total”. in accounts: in-list amount. 2× at Haghia Triada. amounts 97, 451. published: grand total (Younger): fits. evidence: anchor: roles3 label.
@@ -201,96 +166,96 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **TA-NA-TE** — a person (name or designation), 90%. 1× at Zakros. amounts 2. Linear B: ta-na-to (Knossos). see also TA-NA-TI. evidence: anchor: roles3 label.
 - **U-MI-NA-SI** — an accounting word, 90%. in accounts: heading term. 2× at Haghia Triada. published: word that heads a record (Younger): fits; owed (Younger 2024; Salgarella 2025): fits. evidence: anchor: roles3 label.
 - **WI-RA-RE-MI-TE** — a person (name or designation), 90%. 1× at Zakros. with *22F. amounts 1. published: personal name (matches a Linear B name) (Younger): too rare to judge. evidence: anchor: Linear B name match (Younger's lexicon).
-- **DI-NA-U** — a person (name or designation), 90%. 6× at Haghia Triada, Knossos. with VIN. amounts 1, 4, 4, 17. published: place name, location unknown (Younger): untestable; a rank (decurion) (Uchitel 2007): fits. see also DI-NA-RO. evidence: usage: 0.503; unit list: in a run of 3+ entries with 1 each.
-- **A-DU-ZA** — a name (person or place), 89%. perhaps person (75%). 1× at Palaikastro. amounts 1. see also A-DU-RE. evidence: unit list: in a run of 3+ entries with 1 each.
-- **A-MI-DA-O** — a name (person or place), 89%. perhaps person (75%). 1× at Phaistos. with *22M. amounts 1. see also A-MI-DA-U. evidence: unit list: in a run of 3+ entries with 1 each.
-- **A-NA** — a name (person or place), 89%. perhaps person (75%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **AU-SI-RE** — a name (person or place), 89%. perhaps person (75%). 2× at Phaistos. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **DE-DI** — a name (person or place), 89%. perhaps person (75%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **DU-RI** — a name (person or place), 89%. perhaps person (75%). 1× at Phaistos. with *22M. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **I-KI-RA** — a name (person or place), 89%. perhaps person (75%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **KE-KI-RU** — a name (person or place), 89%. perhaps person (75%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **MA-KA-I-TA** — a name (person or place), 89%. perhaps person (75%). 2× at Palaikastro, Zakros. amounts 1, 3. see also MA-KA-I-SE. evidence: unit list: in a run of 3+ entries with 1 each.
-- **MA-TE-TI** — a name (person or place), 89%. perhaps person (75%). 1× at Palaikastro. amounts 1. see also MA-TE-RE. evidence: unit list: in a run of 3+ entries with 1 each.
-- **MA-TI-ZA-I-TE** — a name (person or place), 89%. perhaps person (75%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **NE-*22M** — a name (person or place), 89%. perhaps person (75%). 1× at Phaistos. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **NI-MI** — a name (person or place), 89%. perhaps person (75%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **O-KA-MI-ZA-SI-I-NA** — a name (person or place), 89%. perhaps person (75%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **O-TE-JA** — a name (person or place), 89%. perhaps person (75%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **PA-TA-DA** — a name (person or place), 89%. perhaps person (75%). 1× at Phaistos. amounts 1. see also PA-TA-NE. evidence: unit list: in a run of 3+ entries with 1 each.
-- **RA-NA-TU-SU** — a name (person or place), 89%. perhaps person (75%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **RU-NI** — a name (person or place), 89%. perhaps person (75%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **SI-DI-JA** — a name (person or place), 89%. perhaps person (75%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **TA₂-TA-RE** — a name (person or place), 89%. perhaps person (75%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **TA₂-TI-TE** — a name (person or place), 89%. perhaps person (75%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **TU-MA** — a name (person or place), 89%. perhaps person (75%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **TU-SU** — a name (person or place), 89%. perhaps person (75%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **U-RE-WI** — a name (person or place), 89%. perhaps person (75%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
-- **ZU-JU-PU₂** — a name (person or place), 89%. perhaps person (75%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
 - ***406-VS** — a goods or vessel sign, or its name, 89%. 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous; logogram: goods or vessel sign.
 - **VIR+KA-VIN** — a goods or vessel sign, or its name, 89%. 1× at Haghia Triada. amounts 6. evidence: list: 1 vote, unanimous; logogram: goods or vessel sign.
-- ***411-VS** — a goods or vessel sign, or its name, 87%. in accounts: no account (stands on documents without quantities). 15× at Khania. evidence: usage: 0.777; logogram: goods or vessel sign; frequency: on 15 tablets.
-- ***408-VS** — a goods or vessel sign, or its name, 86%. in accounts: no account (stands on documents without quantities). 4× at Khania. evidence: usage: 0.777; logogram: goods or vessel sign.
-- ***409-VS** — a goods or vessel sign, or its name, 86%. in accounts: no account (stands on documents without quantities). 5× at Khania, Zominthos. amounts 217. evidence: usage: 0.86; logogram: goods or vessel sign.
+- **PA₃-NI-NA** — a name (person or place), 88%. perhaps person (67%). 3× at Haghia Triada. amounts 17. evidence: usage: 0.517; list: 2 votes, unanimous (second round).
+- ***304+PA-CYP+D** — a goods or vessel sign, or its name, 87%. 3× at Haghia Triada. amounts 3. evidence: usage: 0.805; logogram: goods or vessel sign.
+- ***409-VS** — a goods or vessel sign, or its name, 87%. in accounts: no account (stands on documents without quantities). 5× at Khania, Zominthos. amounts 217. evidence: usage: 0.79; logogram: goods or vessel sign.
+- **KA-PA** — a name (person or place), 87%. perhaps person (48%). 6× at Haghia Triada. with VIR+[?]. amounts 62. published: 'all', a total (Gordon 1957; Pope 1958): does not fit. evidence: usage: 0.451; list: 1 vote, unanimous; frequency: on 6 tablets.
+- ***188-DU** — a name (person or place), 86%. perhaps person (30%). 3× at Haghia Triada. amounts 10. evidence: usage: 0.372; entry slot: entry in a list of 6 or more.
+- ***306-TU-JA** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
+- ***327-JU** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 8. evidence: list: 1 vote, unanimous.
+- **A-I** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
+- **A-RE-DA-I** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous.
+- **A-RU-DA-RA** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. with GRA. amounts 5. published: woman's name (Salgarella 2024 (Element)): too rare to judge. evidence: list: 1 vote, unanimous.
+- **A-TA-RE** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. with NI. see also A-TA-NA. evidence: list: 1 vote, unanimous.
+- **DE-JU-KU** — a name (person or place), 86%. perhaps place (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
+- **DI-JA-I** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous.
+- **DI-NA** — a name (person or place), 86%. perhaps person (63%). 2× at Haghia Triada, Khania. amounts 2, 5. evidence: list: 1 vote, unanimous.
+- **DI-RI-NA** — a name (person or place), 86%. perhaps place (63%). 2× at Haghia Triada. with DA+RE+SE. amounts 10, 43. evidence: list: 1 vote, unanimous.
+- **DU-PA₃-NA** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
+- **E-*82** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. amounts 50. evidence: list: 1 vote, unanimous.
+- **GRA-PA₃** — a name (person or place), 86%. perhaps place (63%). 1× at Haghia Triada. with RE+SE. amounts 12. evidence: list: 1 vote, unanimous.
+- **JA-*21F** — a name (person or place), 86%. perhaps person (63%). 2× at Haghia Triada. with GRA+QE, VIN. amounts 5, 6. published: woman's name (Salgarella 2024 (Element)): fits. evidence: list: 1 vote, unanimous.
+- **JA-*345** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 10. evidence: list: 1 vote, unanimous.
+- **JA-PA** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. amounts 1. evidence: list: 1 vote, unanimous.
+- **JA-TO-JA** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. amounts 3. evidence: list: 1 vote, unanimous.
+- **KA-DI** — a name (person or place), 86%. perhaps person (63%). 2× at Zakros. with VIN. amounts 3, 3. evidence: list: 1 vote, unanimous.
+- **KA-DU-MA-NE** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
+- **KA-NU-TI** — a name (person or place), 86%. perhaps place (63%). 1× at Haghia Triada. amounts 25. evidence: list: 1 vote, unanimous.
+- **KA-PO-RU** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
+- **KI-DI-NI** — a name (person or place), 86%. perhaps place (63%). 1× at Haghia Triada. amounts 5. evidence: list: 1 vote, unanimous.
+- **KI-TA** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous.
+- **KO-JA** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 10. evidence: list: 1 vote, unanimous.
+- **KU-MA-JU** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. evidence: list: 1 vote, unanimous.
+- **KU-PI** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. amounts 1. evidence: list: 1 vote, unanimous.
+- **KU-RU-MA** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. with I. see also KU-RU-KU. evidence: list: 1 vote, unanimous.
+- **MA-JU** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. with *22F. amounts 2. evidence: list: 1 vote, unanimous.
+- **MA-KA-I-SE** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. amounts 2. see also MA-KA-I-TA. evidence: list: 1 vote, unanimous.
+- **ME-KI-DI** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. amounts 1. evidence: list: 1 vote, unanimous.
+- **MU-RU** — a name (person or place), 86%. perhaps person (63%). 2× at Haghia Triada. amounts 1, 1. published: issued (Akkadian) (Gordon 1957): does not fit. evidence: list: 1 vote, unanimous.
+- **NA-*21F-NE-MI-NA** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
+- **NA-KI** — a name (person or place), 86%. perhaps person (63%). 1× at Khania. amounts 1. evidence: list: 1 vote, unanimous.
+- **NA-TI** — a name (person or place), 86%. perhaps place (63%). 1× at Haghia Triada. amounts 4. evidence: list: 1 vote, unanimous.
+- **NU-WI** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. with GRA. evidence: list: 1 vote, unanimous.
+- **O-TI** — a name (person or place), 86%. perhaps place (63%). 1× at Haghia Triada. amounts 3. evidence: list: 1 vote, unanimous.
+- **PA-NU-QE** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. amounts 2. evidence: list: 1 vote, unanimous.
+- **PA₃-*188** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous.
+- **PU-NI-KA-*363** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. amounts 3. evidence: list: 1 vote, unanimous.
+- **QE-RA₂-JA** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 2. see also QE-RA₂-U. evidence: list: 1 vote, unanimous.
+- **QE-SI-ZU-E** — a name (person or place), 86%. perhaps person (63%). 2× at Zakros. amounts 4, 57. evidence: list: 1 vote, unanimous.
+- **RI-MI-SI** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 13. evidence: list: 1 vote, unanimous.
+- **RI-SU-MA** — a name (person or place), 86%. perhaps person (63%). 2× at Haghia Triada. with SU. amounts 2. evidence: list: 1 vote, unanimous.
+- **RI-TA-MA-NU-WI** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous.
+- **RO-SI-RA** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. with QI+SI. amounts 4. evidence: list: 1 vote, unanimous.
+- **RU-SA** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 4. evidence: list: 1 vote, unanimous.
+- **SA-*323-MI** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
+- **SA-RE-JU** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. evidence: list: 1 vote, unanimous.
+- **SE-KU-TU** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. evidence: list: 1 vote, unanimous.
+- **SI-TU-RA₂-RE** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 5. evidence: list: 1 vote, unanimous.
+- **SU-PU₂-*188** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
+- **TA-I-NU-MA-PA** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. evidence: list: 1 vote, unanimous.
+- **TA-TI** — a name (person or place), 86%. perhaps place (63%). 2× at Haghia Triada. amounts 2, 21. evidence: list: 1 vote, unanimous.
+- **TE-NI** — a name (person or place), 86%. perhaps person (63%). 1× at Haghia Triada. amounts 20. evidence: list: 1 vote, unanimous.
+- **TU-ME-SE** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. amounts 18. evidence: list: 1 vote, unanimous.
+- **TU-MI-TI-ZA-SE** — a name (person or place), 86%. perhaps person (63%). 1× at Zakros. amounts 45. evidence: list: 1 vote, unanimous.
+- **VIR+[?]-I** — a name (person or place), 86%. perhaps place (63%). 2× at Haghia Triada. amounts 3, 6. evidence: list: 1 vote, unanimous.
 - **I-PI-NA-MI-NA** — a word of the offering formula, 86%. in accounts: no account (stands on documents without quantities). variant of I-PI-NA-MA. 2× at Palaikastro. with SI. published: word of the libation formula (Younger): fits. evidence: findspot: 2 uses, all on offering objects; findspot: spelling variant of the formula word I-PI-NA-MA, on an offering object.
-- ***306-TU-JA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
-- ***327-JU** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 8. evidence: list: 1 vote, unanimous.
-- **A-I** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
-- **A-RE-DA-I** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous.
-- **A-RU-DA-RA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. with GRA. amounts 5. published: woman's name (Salgarella 2024 (Element)): too rare to judge. evidence: list: 1 vote, unanimous.
-- **A-TA-RE** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. with NI. see also A-TA-*350, A-TA-NA, A-TA-DE. evidence: list: 1 vote, unanimous.
-- **DE-JU-KU** — a name (person or place), 85%. perhaps place (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
-- **DI-JA-I** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous.
-- **DI-NA** — a name (person or place), 85%. perhaps person (63%). 2× at Haghia Triada, Khania. amounts 2, 5. evidence: list: 1 vote, unanimous.
-- **DI-RI-NA** — a name (person or place), 85%. perhaps place (63%). 2× at Haghia Triada. with DA+RE+SE. amounts 10, 43. evidence: list: 1 vote, unanimous.
-- **DU-PA₃-NA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
-- **E-*82** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. amounts 50. evidence: list: 1 vote, unanimous.
-- **GRA-PA₃** — a name (person or place), 85%. perhaps place (63%). 1× at Haghia Triada. with RE+SE. amounts 12. evidence: list: 1 vote, unanimous.
-- **JA-*21F** — a name (person or place), 85%. perhaps person (63%). 2× at Haghia Triada. with GRA+QE, VIN. amounts 5, 6. published: woman's name (Salgarella 2024 (Element)): fits. evidence: list: 1 vote, unanimous.
-- **JA-*345** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 10. evidence: list: 1 vote, unanimous.
-- **JA-PA** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. amounts 1. evidence: list: 1 vote, unanimous.
-- **JA-TO-JA** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. amounts 3. evidence: list: 1 vote, unanimous.
-- **KA-DI** — a name (person or place), 85%. perhaps person (63%). 2× at Zakros. with VIN. amounts 3, 3. evidence: list: 1 vote, unanimous.
-- **KA-DU-MA-NE** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
-- **KA-NU-TI** — a name (person or place), 85%. perhaps place (63%). 1× at Haghia Triada. amounts 25. evidence: list: 1 vote, unanimous.
-- **KA-PO-RU** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
-- **KI-DI-NI** — a name (person or place), 85%. perhaps place (63%). 1× at Haghia Triada. amounts 5. evidence: list: 1 vote, unanimous.
-- **KI-TA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous.
-- **KO-JA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 10. evidence: list: 1 vote, unanimous.
-- **KU-MA-JU** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. see also KU-MA-RO. evidence: list: 1 vote, unanimous.
-- **KU-PI** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. amounts 1. evidence: list: 1 vote, unanimous.
-- **KU-RU-MA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. with I. see also KU-RU-KU. evidence: list: 1 vote, unanimous.
-- **MA-JU** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. with *22F. amounts 2. evidence: list: 1 vote, unanimous.
-- **MA-KA-I-SE** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. amounts 2. see also MA-KA-I-TA. evidence: list: 1 vote, unanimous.
-- **ME-KI-DI** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. amounts 1. evidence: list: 1 vote, unanimous.
-- **MU-RU** — a name (person or place), 85%. perhaps person (63%). 2× at Haghia Triada. amounts 1, 1. published: issued (Akkadian) (Gordon 1957): does not fit. evidence: list: 1 vote, unanimous.
-- **NA-*21F-NE-MI-NA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
-- **NA-KI** — a name (person or place), 85%. perhaps person (63%). 1× at Khania. amounts 1. evidence: list: 1 vote, unanimous.
-- **NA-TI** — a name (person or place), 85%. perhaps place (63%). 1× at Haghia Triada. amounts 4. evidence: list: 1 vote, unanimous.
-- **NU-WI** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. with GRA. evidence: list: 1 vote, unanimous.
-- **O-TI** — a name (person or place), 85%. perhaps place (63%). 1× at Haghia Triada. amounts 3. evidence: list: 1 vote, unanimous.
-- **PA-NU-QE** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. amounts 2. evidence: list: 1 vote, unanimous.
-- **PA₃-*188** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous.
-- **PU-NI-KA-*363** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. amounts 3. evidence: list: 1 vote, unanimous.
-- **QE-RA₂-JA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 2. see also QE-RA₂-U. evidence: list: 1 vote, unanimous.
-- **QE-SI-ZU-E** — a name (person or place), 85%. perhaps person (63%). 2× at Zakros. amounts 4, 57. evidence: list: 1 vote, unanimous.
-- **RI-MI-SI** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 13. evidence: list: 1 vote, unanimous.
-- **RI-SU-MA** — a name (person or place), 85%. perhaps person (63%). 2× at Haghia Triada. with SU. amounts 2. evidence: list: 1 vote, unanimous.
-- **RI-TA-MA-NU-WI** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 2. evidence: list: 1 vote, unanimous.
-- **RO-SI-RA** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. with QI+SI. amounts 4. evidence: list: 1 vote, unanimous.
-- **RU-SA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 4. evidence: list: 1 vote, unanimous.
-- **SA-*323-MI** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
-- **SA-RE-JU** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. evidence: list: 1 vote, unanimous.
-- **SE-KU-TU** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. evidence: list: 1 vote, unanimous.
-- **SI-TU-RA₂-RE** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 5. evidence: list: 1 vote, unanimous.
-- **SU-PU₂-*188** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: list: 1 vote, unanimous.
-- **TA-I-NU-MA-PA** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. evidence: list: 1 vote, unanimous.
-- **TA-TI** — a name (person or place), 85%. perhaps place (63%). 2× at Haghia Triada. amounts 2, 21. evidence: list: 1 vote, unanimous.
-- **TE-NI** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 20. evidence: list: 1 vote, unanimous.
-- **TU-ME-SE** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. amounts 18. evidence: list: 1 vote, unanimous.
-- **TU-MI-TI-ZA-SE** — a name (person or place), 85%. perhaps person (63%). 1× at Zakros. amounts 45. evidence: list: 1 vote, unanimous.
-- **VIR+[?]-I** — a name (person or place), 85%. perhaps place (63%). 2× at Haghia Triada. amounts 3, 6. evidence: list: 1 vote, unanimous.
-- **SA-MA** — a name (person or place), 84%. perhaps person (65%). 4× at Haghia Triada, Zakros. with TE. amounts 4, 4, 5, 35. evidence: usage: 0.781; list: 3+ votes, unanimous (second round).
+- **A-DU-ZA** — a name (person or place), 85%. perhaps person (63%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **A-MI-DA-O** — a name (person or place), 85%. perhaps person (63%). 1× at Phaistos. with *22M. amounts 1. see also A-MI-DA-U. evidence: unit list: in a run of 3+ entries with 1 each.
+- **A-NA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **AU-SI-RE** — a name (person or place), 85%. perhaps person (63%). 2× at Phaistos. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **DE-DI** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **DU-RI** — a name (person or place), 85%. perhaps person (63%). 1× at Phaistos. with *22M. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **I-KI-RA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **KE-KI-RU** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **MA-KA-I-TA** — a name (person or place), 85%. perhaps person (63%). 2× at Palaikastro, Zakros. amounts 1, 3. see also MA-KA-I-SE. evidence: unit list: in a run of 3+ entries with 1 each.
+- **MA-TE-TI** — a name (person or place), 85%. perhaps person (63%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **MA-TI-ZA-I-TE** — a name (person or place), 85%. perhaps person (63%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **NE-*22M** — a name (person or place), 85%. perhaps person (63%). 1× at Phaistos. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **NI-MI** — a name (person or place), 85%. perhaps person (63%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **O-KA-MI-ZA-SI-I-NA** — a name (person or place), 85%. perhaps person (63%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **O-TE-JA** — a name (person or place), 85%. perhaps person (63%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **PA-TA-DA** — a name (person or place), 85%. perhaps person (63%). 1× at Phaistos. amounts 1. see also PA-TA-NE. evidence: unit list: in a run of 3+ entries with 1 each.
+- **RA-NA-TU-SU** — a name (person or place), 85%. perhaps person (63%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **RU-NI** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **SI-DI-JA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **TA₂-TA-RE** — a name (person or place), 85%. perhaps person (63%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **TA₂-TI-TE** — a name (person or place), 85%. perhaps person (63%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **TU-MA** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **TU-SU** — a name (person or place), 85%. perhaps person (63%). 1× at Palaikastro. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **U-RE-WI** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
+- **ZU-JU-PU₂** — a name (person or place), 85%. perhaps person (63%). 1× at Haghia Triada. amounts 1. evidence: unit list: in a run of 3+ entries with 1 each.
 - ***312-TA** — a person (name or designation), 84%. 1× at Haghia Triada. amounts 6. evidence: list: 3+ votes, unanimous (second round).
 - **DI-DI-ZA-KE** — a person (name or designation), 84%. 1× at Haghia Triada. amounts 52. evidence: list: 3+ votes, unanimous (second round).
 - **KU-DA** — a person (name or designation), 84%. 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous (second round).
@@ -300,336 +265,92 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **U-TI** — a person (name or designation), 84%. 1× at Haghia Triada. amounts 1. published: kinds of grain (Akkadian/West Semitic) (S. Davis 1959): too rare to judge. evidence: list: 3+ votes, unanimous (second round).
 - **ZU-SU** — a person (name or designation), 84%. 1× at Haghia Triada. amounts 70. evidence: list: 3+ votes, unanimous (second round).
 - **TE-*301** — a person (name or designation), 83%. 2× at Haghia Triada. amounts 2. evidence: list: 2 votes, unanimous.
-- **MA-DI** — a person (name or designation), 83%. 6× at Haghia Triada, Phaistos. with *21M. amounts 1, 1, 2, 4, 5, 15. evidence: usage: 0.86; list: 3+ votes, mixed; unit list: in a run of 3+ entries with 1 each.
 - ***188-*308** — a name (person or place), 83%. 1× at Haghia Triada. amounts 11. evidence: entry slot: entry in a list of 6 or more.
+- ***21F-TU** — a name (person or place), 83%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 6 or more.
+- ***305-RU** — a name (person or place), 83%. 1× at Haghia Triada. amounts 2. evidence: entry slot: entry in a list of 6 or more.
+- ***309-DA-PU** — a name (person or place), 83%. 1× at Tylissos. amounts 10. evidence: entry slot: entry in a list of 6 or more.
+- ***309-JU-KI** — a name (person or place), 83%. 1× at Tylissos. amounts 100. evidence: entry slot: entry in a list of 6 or more.
+- ***309-RI-JU** — a name (person or place), 83%. 1× at Tylissos. with *309. amounts 6. evidence: entry slot: entry in a list of 6 or more.
+- ***309-RI-WA-JU** — a name (person or place), 83%. 1× at Tylissos. amounts 160. evidence: entry slot: entry in a list of 6 or more.
+- ***309B-*34-PU-PI** — a name (person or place), 83%. 1× at Tylissos. amounts 500. evidence: entry slot: entry in a list of 6 or more.
+- ***309B-KI-PU** — a name (person or place), 83%. 1× at Tylissos. amounts 50. evidence: entry slot: entry in a list of 6 or more.
+- ***309B-RI-JU** — a name (person or place), 83%. 1× at Tylissos. amounts 250. evidence: entry slot: entry in a list of 6 or more.
+- ***309C-DA-JU** — a name (person or place), 83%. 1× at Tylissos. amounts 17. evidence: entry slot: entry in a list of 6 or more.
+- ***309C-RU-KA** — a name (person or place), 83%. 1× at Tylissos. amounts 30. evidence: entry slot: entry in a list of 6 or more.
+- ***363-KE-MA-SE** — a name (person or place), 83%. 1× at Zakros. amounts 5. evidence: entry slot: entry in a list of 6 or more.
+- **A-*325-ZA** — a name (person or place), 83%. 1× at Petras. evidence: entry slot: entry in a list of 6 or more.
+- **A-RI-PA** — a name (person or place), 83%. 1× at Petras. see also A-RI-SU. evidence: entry slot: entry in a list of 6 or more.
+- **A-SI** — a name (person or place), 83%. 1× at Haghia Triada. amounts 3. evidence: entry slot: entry in a list of 6 or more.
 - **DA-TU** — a name (person or place), 83%. 1× at Haghia Triada. with OLIV. amounts 15. evidence: entry slot: entry in a list of 6 or more.
+- **DE-ME-TE** — a name (person or place), 83%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 6 or more.
+- **DU-MA-I-NA** — a name (person or place), 83%. 1× at Haghia Triada. evidence: entry slot: entry in a list of 6 or more.
+- **I-DU-NE-SI** — a name (person or place), 83%. 1× at Haghia Triada. amounts 5. evidence: entry slot: entry in a list of 6 or more.
 - **I-KA** — a name (person or place), 83%. 2× at Haghia Triada. with *326. amounts 5. evidence: entry slot: entry in a list of 6 or more.
+- **I-TI-NI-SA** — a name (person or place), 83%. 1× at Zakros. amounts 10. evidence: entry slot: entry in a list of 6 or more.
+- **JA-SA-MU** — a name (person or place), 83%. 1× at Zakros. amounts 5. evidence: entry slot: entry in a list of 6 or more.
+- **KA-QA** — a name (person or place), 83%. 1× at Palaikastro. amounts 2. evidence: entry slot: entry in a list of 6 or more.
+- **KI-DE-MA-*323-NA** — a name (person or place), 83%. 1× at Haghia Triada. with *815. amounts 400. evidence: entry slot: entry in a list of 6 or more.
+- **KI-TA-I** — a name (person or place), 83%. 1× at Haghia Triada. with OLIV. amounts 31. evidence: entry slot: entry in a list of 6 or more.
+- **MA-ZU** — a name (person or place), 83%. 1× at Haghia Triada. amounts 3. evidence: entry slot: entry in a list of 6 or more.
+- **MI-ZA-SE** — a name (person or place), 83%. 1× at Zakros. amounts 3. evidence: entry slot: entry in a list of 6 or more.
+- **NE-TI** — a name (person or place), 83%. 1× at Palaikastro. amounts 1. evidence: entry slot: entry in a list of 6 or more.
+- **PI-SA** — a name (person or place), 83%. 2× at Haghia Triada, Khania. with CYP+D. amounts 4. evidence: entry slot: entry in a list of 6 or more.
 - **PU-VIN** — a name (person or place), 83%. 2× at Haghia Triada. with TE, OLIV. amounts 31. evidence: entry slot: entry in a list of 6 or more.
+- **QA-QA-DA** — a name (person or place), 83%. 1× at Petras. see also QA-QA-RU. evidence: entry slot: entry in a list of 6 or more.
 - **QE-PU** — a name (person or place), 83%. 2× at Haghia Triada. amounts 2, 2. evidence: entry slot: entry in a list of 6 or more.
+- **RU-MA-TA-SE** — a name (person or place), 83%. 1× at Zakros. amounts 3. evidence: entry slot: entry in a list of 6 or more.
+- **RU-PI-*305-MI** — a name (person or place), 83%. 1× at Petras. amounts 1. evidence: entry slot: entry in a list of 6 or more.
+- **SA-JA-MA** — a name (person or place), 83%. 1× at Haghia Triada. amounts 30. evidence: entry slot: entry in a list of 6 or more.
 - **SA-MI-DA-E** — a name (person or place), 83%. 2× at Zakros. amounts 4. evidence: entry slot: entry in a list of 6 or more.
+- **SI-DU** — a name (person or place), 83%. 1× at Haghia Triada. evidence: entry slot: entry in a list of 6 or more.
+- **SI-TE-TU** — a name (person or place), 83%. 1× at Zakros. amounts 1. evidence: entry slot: entry in a list of 6 or more.
+- **SI-TU** — a name (person or place), 83%. 2× at Haghia Triada, Zakros. amounts 6. evidence: entry slot: entry in a list of 6 or more.
 - **TE-AROM** — a name (person or place), 83%. 1× at Zakros. amounts 12. evidence: entry slot: entry in a list of 6 or more.
-- ***21F-*118** — a person (name or designation), 83%. 3× at Khania, Zakros. with NI. amounts 1, 10. evidence: usage: 0.662; list: 1 vote, unanimous.
-- **A-DE** — a person (name or designation), 82%. 1× at Zakros. amounts 4. evidence: list: 2 votes, unanimous (second round).
-- **A-MI-TA** — a person (name or designation), 82%. 1× at Zakros. amounts 3. evidence: list: 2 votes, unanimous (second round).
-- **DA-KI** — a person (name or designation), 82%. 1× at Haghia Triada. amounts 3. evidence: list: 2 votes, unanimous (second round).
-- **DI-RE-DI-NA** — a person (name or designation), 82%. 1× at Haghia Triada. evidence: list: 2 votes, unanimous (second round).
-- **DU-DA-MA** — a person (name or designation), 82%. 1× at Haghia Triada. amounts 66. evidence: list: 2 votes, unanimous (second round).
-- **DU-JA** — a person (name or designation), 82%. a group of people, not one person. 1× at Haghia Triada. amounts 4. evidence: list: 2 votes, unanimous (second round); people count: counted with 4 people.
-- **I-RU-JA** — a person (name or designation), 82%. a group of people, not one person. 1× at Haghia Triada. amounts 3. evidence: list: 2 votes, unanimous (second round); people count: counted with 3 people.
-- **KA-KU-NE-TE** — a person (name or designation), 82%. 1× at Zakros. evidence: list: 2 votes, unanimous (second round).
-- **KA-RI-*310-I** — a person (name or designation), 82%. 1× at Haghia Triada. evidence: list: 2 votes, unanimous (second round).
-- **MA-KI-DE-TE** — a person (name or designation), 82%. 1× at Zakros. amounts 5. evidence: list: 2 votes, unanimous (second round).
-- **MA-RI-RE-I** — a person (name or designation), 82%. 1× at Haghia Triada. amounts 3. evidence: list: 2 votes, unanimous (second round).
-- **MA-ZA** — a person (name or designation), 82%. 1× at Zakros. amounts 5. evidence: list: 2 votes, unanimous (second round).
-- **PA₃-KA-RA-TI** — a person (name or designation), 82%. 1× at Haghia Triada. amounts 1. evidence: list: 2 votes, unanimous (second round).
-- **RA-TI-SE** — a person (name or designation), 82%. 1× at Haghia Triada. amounts 1. evidence: list: 2 votes, unanimous (second round).
-- **RA₂-RO-RE** — a person (name or designation), 82%. 1× at Zakros. amounts 2. evidence: list: 2 votes, unanimous (second round).
-- **RO-KE** — a person (name or designation), 82%. 1× at Haghia Triada. evidence: list: 2 votes, unanimous (second round).
-- **RU-MA-TA** — a person (name or designation), 82%. 2× at Haghia Triada. amounts 1, 2. evidence: list: 2 votes, unanimous (second round).
-- **WA-*362** — a person (name or designation), 82%. 1× at Zakros. amounts 2. evidence: list: 2 votes, unanimous (second round).
+- **TO-*49-RE** — a name (person or place), 83%. 1× at Petras. amounts 1. evidence: entry slot: entry in a list of 6 or more.
+- **TO-ME** — a name (person or place), 83%. 1× at Petras. evidence: entry slot: entry in a list of 6 or more.
+- **TU-PA-DI-DA** — a name (person or place), 83%. 1× at Haghia Triada. evidence: entry slot: entry in a list of 6 or more.
+- **MI-NU-TE** — a name (person or place), 82%. perhaps transaction (44%). 4× at Haghia Triada. with CYP. amounts 6, 10, 10, 20. evidence: usage: 0.726; list: 3+ votes, unanimous.
 - **TU-RU-SA** — a place, 82%. “Tylissos?”. variant of SI-RU-TE. 1× at Kophinas. published: names Tylissos (Younger): too rare to judge. evidence: anchor: roles3 label; findspot: spelling variant of the formula word SI-RU-TE, on an offering object.
-- **I-TI** — a name (person or place), 81%. a group of people, not one person. 2× at Haghia Triada, Iouktas. with VIR+[?]. amounts 28. evidence: people count: counted with 28 people.
-- **KO-E** — a name (person or place), 81%. a group of people, not one person. 1× at Khania. with VIR+*313b. amounts 18. evidence: people count: counted with 18 people.
-- **RO-NI** — a name (person or place), 81%. a group of people, not one person. 1× at Haghia Triada. amounts 3. evidence: people count: counted with 3 people.
-- **KA-PA** — a name (person or place), 81%. perhaps person (43%). 6× at Haghia Triada. with VIR+[?]. amounts 62. published: 'all', a total (Gordon 1957; Pope 1958): does not fit. evidence: usage: 0.658; list: 1 vote, unanimous; frequency: on 6 tablets.
-- **PA₃-NI-NA** — a person (name or designation), 80%. 3× at Haghia Triada. amounts 17. evidence: usage: 0.486; list: 2 votes, unanimous (second round).
+- **DI-NA-U** — a name (person or place), 81%. perhaps person (55%). 6× at Haghia Triada, Knossos. with VIN. amounts 1, 4, 4, 17. published: place name, location unknown (Younger): untestable; a rank (decurion) (Uchitel 2007): fits. evidence: usage: 0.519; unit list: in a run of 3+ entries with 1 each.
+- **TE-RI** — a name (person or place), 81%. perhaps person (55%). 3× at Haghia Triada, Phaistos, Arkhalkhori. with OLE+MI, *21M. amounts 1. evidence: usage: 0.6; unit list: in a run of 3+ entries with 1 each.
+- **A-RI-SU** — a name (person or place), 80%. perhaps person (40%). 1× at Haghia Triada. amounts 4. see also A-RI-PA. evidence: list: 1 vote, mixed.
+- **E-NA-SI** — a name (person or place), 80%. a group of people, not one person. 1× at Khania. with VIR+*313b. amounts 10. evidence: people count: counted with 10 people.
+- **I-TI** — a name (person or place), 80%. a group of people, not one person. 2× at Haghia Triada, Iouktas. with VIR+[?]. amounts 28. evidence: people count: counted with 28 people.
+- **KA-U-ZU-NI** — a name (person or place), 80%. a group of people, not one person. 1× at Haghia Triada. amounts 4. evidence: people count: counted with 4 people.
+- **KO-E** — a name (person or place), 80%. a group of people, not one person. 1× at Khania. with VIR+*313b. amounts 18. evidence: people count: counted with 18 people.
+- **QA-TI-KI** — a name (person or place), 80%. a group of people, not one person. 1× at Khania. with VIR+*313b. amounts 4. see also QA-TI-JU. evidence: people count: counted with 4 people.
+- **RO-NI** — a name (person or place), 80%. a group of people, not one person. 1× at Haghia Triada. amounts 3. evidence: people count: counted with 3 people.
 
 ## Probable (50–80%)
 
-- ***118-MI** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. amounts 2. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- ***188-*86** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 7. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- ***21F-JA-DU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- ***21F-RI-TU-QA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- ***28B-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 6. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- ***301-SI** — a name (person or place), 78%. perhaps place (78%). 1× at Tiryns. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- ***301-U-RA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- ***301-WA** — a name (person or place), 78%. perhaps place (78%). 1× at Iouktas. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- ***305-WA-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. with *171. amounts 19. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- ***306-QE-DU** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- ***312-TE-TE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- ***314-TA-MA** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- ***317-QE-*353** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- ***34-JU-TE-MI** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. amounts 180. evidence: usage (Linear A-shrunk): naive Bayes 0.96 on six usage factors.
-- ***34-TI-RI-A-DI-DA-KI-TI-PA-KU** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- ***355-E-*354** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. with HIDE+[?]. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- ***47-KU-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- ***47-TE** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. amounts 5. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- ***86-SI-*118-KA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 3. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- ***86-SI-NI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **A-*301-KI-TA-A** — a name (person or place), 78%. perhaps place (78%). 1× at Tylissos. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **A-DA-RO** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. with GRA. amounts 40. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **A-DI-NE** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. amounts 15. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **A-DU-NI-TA-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. amounts 41. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **A-DU-RE** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with *306. amounts 4. see also A-DU-ZA. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **A-JE** — a name (person or place), 78%. perhaps place (78%). 1× at Thera. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **A-JU** — a name (person or place), 78%. perhaps place (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **A-KA-NU-ZA-TI** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **A-KI-PI-E-TE** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with GRA. amounts 90. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **A-KI-RO** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. amounts 3. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **A-KU-JU-PA-*118** — a name (person or place), 78%. perhaps person (78%). 1× at Papourou. amounts 35. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **A-MA-JA** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with CYP. amounts 6. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **A-MA-RA-NE** — a name (person or place), 78%. perhaps place (78%). 1× at Skhinia. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **A-MI** — an accounting word, 78%. in accounts: no account (stands on documents without quantities). 2× at Phaistos, Khania. evidence: usage (Linear A-shrunk): naive Bayes 0.89 on six usage factors.
-- **A-NA-NU-SI-JA-SE** — a name (person or place), 78%. perhaps place (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **A-NU** — a name (person or place), 78%. perhaps place (78%). 1× at Petras. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **A-PA** — an accounting word, 78%. 2× at Knossos, Arkhalkhori. evidence: usage (Linear A-shrunk): naive Bayes 0.89 on six usage factors.
-- **A-PI** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **A-PU₂-NA-DU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with GRA. amounts 45. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **A-RA-JU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 123. see also A-RA-TU. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **A-RA-TU** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. amounts 4. see also A-RA-JU. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **A-RE** — a name (person or place), 78%. perhaps place (78%). cf. a-re (cult; same). 1× at Thera. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **A-RE-SA-NA** — a name (person or place), 78%. perhaps place (78%). 1× at Thera. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **A-RI-JA** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. see also A-RI-SU, A-RI-PA. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **A-SA-RA₂** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with *307. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **A-SA-SA-RA-ME** — a name (person or place), 78%. perhaps place (78%). 1× at Iouktas. published: a goddess, or homage (Evans 1921; Facchetti 1999): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **A-SE-JA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **A-SE-TU-*21F** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **A-SI-*118** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **A-SI-DA-TO-I** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. amounts 12. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **A-SU-MI-*118** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. with NE. amounts 2. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **A-SU-PU-WA** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. amounts 4. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **A-TA-*350** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with *301. amounts 1. see also A-TA-RE, A-TA-NA, A-TA-DE. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **A-TA-DE** — a name (person or place), 78%. perhaps person (78%). 1× at Crete. see also A-TA-*350, A-TA-RE, A-TA-NA. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **A-TA-NA-JE** — a name (person or place), 78%. perhaps place (78%). cf. a-ta-na (cult (Knossos); name + one sign). 1× at Thera. see also A-TA-NA-TE. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **A-TO-*349-TO-I** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with CYP+E. amounts 3. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **A-TU-RI-SI-TI** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. published: names Tylissos (Younger): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **AU-RE-TE** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with *306. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **DA-*118** — a name (person or place), 78%. perhaps place (78%). 1× at Sitia. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **DA-DA** — a name (person or place), 78%. perhaps place (78%). 1× at Iouktas. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **DA-JU-TE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **DA-KU** — a name (person or place), 78%. perhaps place (78%). 1× at Selakanos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **DA-KU-SE-NE-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 45. published: place name or place adjective, location unknown (Younger; Salgarella 2025): untestable. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **DA-NA-SI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with *318. see also DA-NA-TU. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **DA-NA-TU** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. with KU. see also DA-NA-SI. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **DA-RE-KU** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **DA-RO-PA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **DA-RU-*329** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 2. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **DA-RU-NE-TE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.95 on six usage factors.
-- **DA-SE-RA-TE** — a name (person or place), 78%. perhaps place (78%). 1× at Syme. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **DA-TA-RA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with TE. see also DA-TA-RE. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **DA-U-*49** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **DA-WA** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **DE-KI-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **DI-DI-KA-SE** — a name (person or place), 78%. perhaps place (78%). 1× at Zakros. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **DI-KA-KI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **DI-NA-RO** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 2. see also DI-NA-U. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **DI-PA-JA** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **DI-𐄉-TI-DU** — a name (person or place), 78%. perhaps place (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **DU-ME-DI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 43. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **DU-MI-TA-TI-RA₂** — a name (person or place), 78%. perhaps place (78%). 1× at Troy. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **DU-NE-MI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **DU-PI-TE-WA** — a name (person or place), 78%. perhaps person (78%). 1× at Malia. evidence: usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **DU-RE-ZA** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with CYP+E. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **DU-RI-TE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 2. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **DU-RU-WI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **DU-SU-NI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 5. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **DU-ZU-WA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 7. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **E-KU-RU** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. amounts 2. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **E-TA₂-QE** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **E-TO-RI** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. with *516. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **I-*308** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 2. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **I-*47** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. amounts 9. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **I-DI** — a name (person or place), 78%. perhaps place (78%). cf. i-da (place; last vowel differs). 1× at Iouktas. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **I-DU-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 20. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **I-JA-RE-DI-JA** — a name (person or place), 78%. perhaps place (78%). 1× at Iouktas. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **I-KI-RU-QE** — a name (person or place), 78%. perhaps place (78%). 1× at Thera. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **I-KU-PI** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with *131C. amounts 1. see also I-KU-TA. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **I-KU-TA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with CYP. amounts 1. see also I-KU-PI. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **I-MI-SA-RA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 43. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **I-NA** — a name (person or place), 78%. perhaps place (78%). 1× at Petras. with TE. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **I-NA-WA** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **I-PI** — a name (person or place), 78%. perhaps place (78%). 1× at Palaikastro. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **I-QA-*118** — a name (person or place), 78%. perhaps person (78%). 2× at Haghia Triada. with GRA. amounts 58. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **I-SI** — an accounting word, 78%. 2× at Khania, Pyrgos. with CYP+D. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **JA-DA-SU** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **JA-DI-KI-TE-TE-DU-PU₂-RE** — a name (person or place), 78%. perhaps place (78%). 1× at Palaikastro. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **JA-KI-PA₃** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **JA-KI-SI-KI-NU** — a name (person or place), 78%. perhaps place (78%). 1× at Arkhalkhori. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **JA-KU** — a name (person or place), 78%. perhaps person (78%). 1× at Malia. amounts 2. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **JA-KU-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Knossos. with E. amounts 240. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **JA-MA-U-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Malia. amounts 6. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **JA-PA-RA-JA-SE** — a name (person or place), 78%. perhaps place (78%). 1× at Syme. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **JA-QE** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **JA-TI-TU-KU** — a name (person or place), 78%. perhaps place (78%). 1× at Larani. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **JA-WA** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **JA-WA-PI** — a name (person or place), 78%. perhaps person (78%). 1× at Petras. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **JE-TA-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **KA-*314-SI** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. with *320. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **KA-I-KA** — a name (person or place), 78%. perhaps person (78%). 1× at Knossos. see also KA-I-RO. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **KA-KU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 4. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **KA-RE-RO** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **KA-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **KI-*310-RE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **KI-DA-TA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with GRA. amounts 134. see also KI-DA-RO. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **KI-MI-RA₂** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **KI-NI-MA** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. amounts 7. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **KI-RE-ZA** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. with NI. amounts 42. published: possible transaction term (Younger): too rare to judge. see also KI-RE-TA₂. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **KI-RI-SI** — a name (person or place), 78%. perhaps person (78%). 1× at Tylissos. with OLE+MI. amounts 6. published: possible transaction term (Younger): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **KI-RU** — a name (person or place), 78%. perhaps place (78%). 1× at Milos. published: possible transaction term (Younger): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **KI-SA-NE** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with CYP+D. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **KI-TA-NI-TE** — a name (person or place), 78%. perhaps place (78%). 1× at Palaikastro. published: place name, location unknown (Younger): untestable. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **KO-MU** — a name (person or place), 78%. perhaps place (78%). 1× at Zakros. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **KO-RU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 1. published: possible transaction term (Younger): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **KU-MA-RO** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. see also KU-MA-JU. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **KU-ME-TA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 12. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **KU-PA-ZU** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with CYP. amounts 3. see also KU-PA-JA, KU-PA-RI. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **KU-RE-JU** — a name (person or place), 78%. perhaps person (78%). 2× at Haghia Triada. amounts 1, 8. evidence: usage (Linear A-shrunk): naive Bayes 0.96 on six usage factors.
-- **KU-ZU-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with NA. amounts 2. see also KU-ZU-NI. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **MA-I** — a name (person or place), 78%. perhaps place (78%). 1× at Iouktas. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **MA-I-MI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 24. published: grown-ups, an age group (Uchitel 2007; Finkelberg 1990): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **MA-RE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **MA-SI-DU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. published: word that heads a record (Younger): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **MA-SU-MI** — a name (person or place), 78%. perhaps person (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **MA-TE-RE** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. with *339. amounts 11. Linear B: ma-te-re (Pylos 1). see also MA-TE-TI. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **ME-MI-JA-RU** — a name (person or place), 78%. perhaps place (78%). 1× at Zakros. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **MI-DA-NI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **MI-JA** — a name (person or place), 78%. perhaps place (78%). 1× at Syme. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **MI-KA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **MI-KI-SE-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 15. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **MI-NE** — a name (person or place), 78%. perhaps place (78%). cf. mi-no (myth; last vowel differs). 1× at Trypiti. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **MI-NU-MI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. see also MI-NU-TE. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **NA-*21F-NE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with MI. amounts 2. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **NA-SI** — a name (person or place), 78%. perhaps place (78%). 1× at Apodoulou. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **NA-TU-*301-NE** — a name (person or place), 78%. perhaps place (78%). 1× at Skoteino Cave. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **NE-MI** — a name (person or place), 78%. perhaps place (78%). 1× at Trypiti. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **NE-MI-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 10. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **NU-DU-*331** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with TE. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **NU-TI** — an accounting word, 78%. in accounts: unclassed. 2× at Haghia Triada, Zakros. with VIR+[?], ZA. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **O-DA** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **O-TA-NI-ZA-SE** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. amounts 6. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **PA-*342-I** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with I. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **PA-DA-NI** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. see also PA-DA-RU. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **PA-DA-RU** — a name (person or place), 78%. perhaps person (78%). 1× at Tylissos. see also PA-DA-NI. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **PA-DA-SU-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 29. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **PA-I-KI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 8. see also PA-I-TO. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **PA-JA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 2. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **PA-NA-TU** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with CYP+D. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **PA-RA** — an accounting word, 78%. in accounts: unclassed. 2× at Haghia Triada, Phaistos. evidence: usage (Linear A-shrunk): naive Bayes 0.89 on six usage factors.
-- **PA-RI-DE** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **PA-RO-SU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **PA-TA-DA-DU-PU₂-RE** — a name (person or place), 78%. perhaps place (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **PA₃-E** — a name (person or place), 78%. perhaps place (78%). 1× at Palaikastro. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **PA₃-PU₂** — a name (person or place), 78%. perhaps place (78%). 1× at Miletos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **PI-*310-A** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. with OLIV. amounts 2. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **PI-KU-ZU** — a name (person or place), 78%. perhaps person (78%). 1× at Tylissos. with OLE+KI. amounts 4. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **PI-MI-TA-TI-RA₂** — a name (person or place), 78%. perhaps place (78%). 1× at Troy. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **PI-NU** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. amounts 3. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **PI-RU-E-JU** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. amounts 60. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **PI-SA** — an accounting word, 78%. 2× at Haghia Triada, Khania. with CYP+D. amounts 4. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **PO-DI-PA₃** — a name (person or place), 78%. perhaps person (78%). 1× at Knossos. amounts 110. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **PO-SA** — a name (person or place), 78%. perhaps place (78%). 1× at Vrysinas. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **PU-DE** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. amounts 8. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **PU-MA-KU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with GRA. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **PU₂-RE** — a name (person or place), 78%. perhaps place (78%). 1× at Palaikastro. with *418+L2. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **QA-*118-RA-RE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with *516. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **QA-*118-SA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 2. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **QA-*305** — a name (person or place), 78%. perhaps place (78%). 1× at Phaistos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **QA-KU-RE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **QA-RE-TO** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with *22F. amounts 27. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **QA-RU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 8. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **QE-TU-NE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with QA2+[?]+PU. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **RA-*164-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with TE. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **RA-*314-RA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **RA-KI-NI-SE** — a name (person or place), 78%. perhaps place (78%). 1× at Syme. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **RA-MA-SI** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. with VIN. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **RA-ME** — a name (person or place), 78%. perhaps place (78%). 1× at Palaikastro. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **RA-NA-RE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **RA-O-DI-KI** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. amounts 60. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **RA-RI-DE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **RA-󽇫-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with TE. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **RE-*86** — a name (person or place), 78%. perhaps place (78%). 1× at Miletos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **RE-A-JA** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with NA. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **RE-SU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **RI-JA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **RI-KA-TA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 30. published: Lyktos (Egyptian Kom el-Hetan list) (Davis 2026): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **RI-QE-TI-A-SA-SA-RA-*325** — a name (person or place), 78%. perhaps place (78%). 1× at Poros Herakleiou. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **RI-TA-JE** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with CYP+D. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **RO-QA** — a name (person or place), 78%. perhaps place (78%). 1× at Syme. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **RU-I-KO** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with *560. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **RU-MA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 3. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **RU-ZU-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with KA. amounts 30. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **SA-*301-RI** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. with GRA+PA. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **SA-MA-TI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 10. see also SA-MA-RO. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **SA-QE-RI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with KA. amounts 30. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **SA-RA** — an accounting word, 78%. 2× at Haghia Triada, Samothrace. with TE. amounts 10. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **SA-RA-DI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 5. see also SA-RA-RA, SA-RA-ME. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **SA-RA-RA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. see also SA-RA-DI, SA-RA-ME. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **SA-RO-QE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 28. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **SA-SA-ME** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. published: sesame (Linear B sa-sa-ma) (Younger): too rare to judge; sesame (S. Davis 1959; Facchetti 1999): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **SA-SA-RA-ME** — a word of the offering formula, 78%. in accounts: no account (stands on documents without quantities). variant of JA-SA-SA-RA-ME. 2× at Knossos, Palaikastro. evidence: usage (Linear A-shrunk): naive Bayes 0.82 on six usage factors.
-- **SE-JE** — a name (person or place), 78%. perhaps place (78%). 1× at Larani. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **SE-SA-PA₃** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. amounts 60. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **SI-DA-RO** — a name (person or place), 78%. perhaps person (78%). 1× at Gournia. see also SI-DA-RE, SI-DA-TE. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **SI-DA-TE** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. published: word that heads a record (Younger): too rare to judge. see also SI-DA-RE, SI-DA-RO. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **SI-I-SI** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. amounts 3. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **SI-MA** — a name (person or place), 78%. perhaps place (78%). 1× at Phaistos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **SI-NI** — a name (person or place), 78%. perhaps place (78%). 1× at Thera. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **SI-PU** — a name (person or place), 78%. perhaps place (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **SI-RU-MA-RI-TA₂** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with GRA. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **SI-SI-ZA-NE-*310** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **SI-TU** — an accounting word, 78%. 2× at Haghia Triada, Zakros. amounts 6. evidence: entry slot: entry in a list of 6 or more; usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **SU-JU-TA** — a name (person or place), 78%. perhaps person (78%). 1× at Knossos. amounts 20. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **SU-KI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **SU-KI-RI-TE-I-JA** — a name (person or place), 78%. perhaps place (78%). 1× at Haghia Triada. published: of Sybrita (adjective) (Salgarella 2025): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **TA-MA-PI** — a name (person or place), 78%. perhaps person (78%). 1× at Zakros. amounts 3. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **TA-NA-I-*301-U-TI-NU** — a name (person or place), 78%. perhaps place (78%). formula word. 1× at Iouktas. published: word of the libation formula (Younger): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **TA-NA-SU-TE-KE** — a name (person or place), 78%. perhaps place (78%). 1× at Prassa. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **TA-NI-KA** — a name (person or place), 78%. perhaps person (78%). in accounts: no account (stands on documents without quantities). 2× at Haghia Triada. with SE. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **TA-NU-MU-TI** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **TA-PI-SI-DI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **TA-RA** — a name (person or place), 78%. perhaps person (78%). cf. ta-ro (myth; last vowel differs). 1× at Haghia Triada. amounts 5. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **TE-JA** — a name (person or place), 78%. perhaps place (78%). 1× at Pyrgos. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **TE-NU-RE** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **TI-DA-TA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **TI-MA** — a name (person or place), 78%. perhaps place (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **TI-NI-TA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with *307. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **TI-NU-JA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **TI-TI-MA** — a name (person or place), 78%. perhaps person (78%). 1× at Phaistos. with NA. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **TO-SA** — a name (person or place), 78%. perhaps place (78%). 1× at Palaikastro. with PU₂. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **TU-*21F-RI-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with GRA. amounts 40. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **TU-ME** — a name (person or place), 78%. perhaps place (78%). 1× at Palaikastro. with I. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **TU-NU** — a name (person or place), 78%. perhaps place (78%). 1× at Kardamoutsa. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **TU-PA-RI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 1. evidence: usage (Linear A-shrunk): naive Bayes 1.00 on six usage factors.
-- **TU-QE-NU** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **TU-RU-NU-SE-ME** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with GRA. amounts 10. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **TU-SE-SU-KI** — a name (person or place), 78%. perhaps place (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **U-NA-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Malia. amounts 3. see also U-NA-KA. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **U-NU-*21F** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. amounts 5. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **U-TA-RO** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with TE. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **U-TE** — a name (person or place), 78%. perhaps place (78%). 1× at Vrysinas. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **WA-JA-PI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **WA-O-MI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **WA-PI-TI-NA-RA₂** — a name (person or place), 78%. perhaps place (78%). 1× at Phaistos. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **WA-TE** — a name (person or place), 78%. perhaps place (78%). 1× at Tel Haror. evidence: usage (Linear A-shrunk): naive Bayes 0.93 on six usage factors.
-- **WA-TU-MA-RE** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with GRA+KU. amounts 12. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **WI-DI-NA** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with OLE+DI. amounts 3. published: woman's name (Salgarella 2024 (Element)): too rare to judge. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **WI-NA-DU** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **WI-PI** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.90 on six usage factors.
-- **WI-SA-SA-NE** — a name (person or place), 78%. perhaps person (78%). 1× at Khania. with CYP+E. amounts 2. evidence: usage (Linear A-shrunk): naive Bayes 0.83 on six usage factors.
-- **WI-TE-JA-MU** — a name (person or place), 78%. perhaps place (78%). 1× at Platanos. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- **WI-TE-RO** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. evidence: usage (Linear A-shrunk): naive Bayes 0.88 on six usage factors.
-- **ZA-SI-ZU** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. amounts 3. evidence: usage (Linear A-shrunk): naive Bayes 0.98 on six usage factors.
-- **ZU-*22F-DI** — a name (person or place), 78%. perhaps person (78%). 1× at Haghia Triada. with GRA+QE. amounts 40. evidence: usage (Linear A-shrunk): naive Bayes 0.86 on six usage factors.
-- **ZU-*301-SE-DE-*21F-*118** — a name (person or place), 78%. perhaps person (78%). 1× at Arkhalkhori. amounts 6. evidence: usage (Linear A-shrunk): naive Bayes 0.97 on six usage factors.
-- **ZU-RI-NI-MA** — a name (person or place), 78%. perhaps place (78%). 1× at Knossos. evidence: usage (Linear A-shrunk): naive Bayes 0.81 on six usage factors.
-- ***188-DU** — a name (person or place), 78%. perhaps transaction (42%). 3× at Haghia Triada. amounts 10. evidence: usage: 0.583; entry slot: entry in a list of 6 or more.
-- **QE-RA₂-U** — a name (person or place), 76%. perhaps person (63%). 3× at Haghia Triada. amounts 7, 10. published: kinds of grain (Akkadian/West Semitic) (S. Davis 1959): fits. see also QE-RA₂-JA. evidence: usage: 0.75; list: 2 votes, unanimous.
-- **TE-RI** — a name (person or place), 73%. perhaps person (51%). 3× at Haghia Triada, Phaistos, Arkhalkhori. with OLE+MI, *21M. amounts 1. evidence: usage: 0.787; unit list: in a run of 3+ entries with 1 each.
-- **I-RA₂** — an accounting word, 71%. in accounts: no account (stands on documents without quantities). 8× at Haghia Triada. evidence: usage: 0.777; frequency: on 8 tablets.
-- **SI-KA** — an accounting word, 71%. in accounts: no account (stands on documents without quantities). 6× at Haghia Triada. evidence: usage: 0.777; frequency: on 6 tablets.
-- ***21F-TU-NE** — a name (person or place), 69%. perhaps person (69%). 3× at Haghia Triada. amounts 1. published: heading or subheading word, not a personal name (Davis and Valério 2020): fits. evidence: usage: 0.752.
-- ***86-RO** — an accounting word, 69%. in accounts: no account (stands on documents without quantities). 4× at Khania. evidence: usage: 0.777.
-- **A-RA** — an accounting word, 69%. cf. a-re (cult; last vowel differs). 3× at Haghia Triada, Khania, Arkhalkhori. evidence: usage: 0.743.
-- **DA-KA** — an accounting word, 69%. in accounts: no account (stands on documents without quantities). 5× at Haghia Triada. evidence: usage: 0.777.
-- **DA-QE-RA** — a name (person or place), 69%. perhaps person (69%). 3× at Haghia Triada. amounts 1. evidence: usage: 0.735.
-- **KU-PA** — an accounting word, 69%. 4× at Haghia Triada, Khania, Zakros. with GRA+PA. amounts 1, 1, 2, 3. evidence: usage: 0.776.
-- **U-*34-SI** — a name (person or place), 69%. perhaps place (69%). 3× at Haghia Triada. with GRA. published: word that heads a record (Younger): fits. evidence: usage: 0.73.
-- ***304+PA-CYP+D** — a goods or vessel sign, or its name, 66%. 3× at Haghia Triada. amounts 3. evidence: usage: 0.929; logogram: goods or vessel sign.
+- **QE-RA₂-U** — a name (person or place), 78%. perhaps person (64%). 3× at Haghia Triada. amounts 7, 10. published: kinds of grain (Akkadian/West Semitic) (S. Davis 1959): fits. see also QE-RA₂-JA. evidence: usage: 0.805; list: 2 votes, unanimous.
+- **KI-KI-NA** — a name (person or place), 72%. perhaps person (65%). 1× at Haghia Triada. amounts 7. published: figs (Younger): too rare to judge; sycamore figs (Neumann 1960): too rare to judge. evidence: list: 3+ votes, unanimous.
+- **MA-RU** — a name (person or place), 69%. perhaps other (58%). 1× at Haghia Triada. amounts 1. evidence: list: 3+ votes, unanimous; unit list: in a run of 3+ entries with 1 each; logogram: goods or vessel sign.
+- ***21F-TU-NE** — a name (person or place), 67%. perhaps person (67%). 3× at Haghia Triada. amounts 1. published: heading or subheading word, not a personal name (Davis and Valério 2020): fits. evidence: usage: 0.738.
+- **A-SE** — a name (person or place), 67%. perhaps place (67%). 4× at Haghia Triada, Zakros. with MI+JA+RU, *904. amounts 5. evidence: usage: 0.843.
+- **DA-QE-RA** — a name (person or place), 67%. perhaps person (67%). 3× at Haghia Triada. amounts 1. evidence: usage: 0.73.
+- **JA-SA** — a word of the offering formula, 67%. in accounts: no account (stands on documents without quantities). 4× at Iouktas, Malia, Phaistos, Samothrace. with TI. evidence: usage: 0.705.
+- **U-*34-SI** — a name (person or place), 67%. perhaps place (67%). 3× at Haghia Triada. with GRA. published: word that heads a record (Younger): fits. evidence: usage: 0.702.
+- ***322-RI** — a name (person or place), 57%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5.
 - **A-DA** — a name (person or place), 57%. 1× at Tylissos. with OLE+U. amounts 21. evidence: entry slot: entry in a list of 5.
+- **A-KU-TU-*361** — a name (person or place), 57%. 1× at Tylissos. with KI. amounts 5. evidence: entry slot: entry in a list of 5.
+- **A-RU-RA** — a name (person or place), 57%. 1× at Haghia Triada. amounts 3. evidence: entry slot: entry in a list of 5.
+- **A-SU-JA** — a name (person or place), 57%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5.
+- **DA-KU-NA** — a name (person or place), 57%. 1× at Haghia Triada. amounts 1. evidence: entry slot: entry in a list of 5.
+- **DA-KU-SE-NE** — a name (person or place), 57%. 2× at Haghia Triada. amounts 1, 6. evidence: entry slot: entry in a list of 5.
+- **KA-PA-QE** — a name (person or place), 57%. 1× at Haghia Triada. amounts 5. evidence: entry slot: entry in a list of 5.
+- **KA-RO-NA** — a name (person or place), 57%. 1× at Haghia Triada. amounts 2. evidence: entry slot: entry in a list of 5.
+- **KO-A-DU-WA** — a name (person or place), 57%. 1× at Tylissos. with OLE. amounts 7. evidence: entry slot: entry in a list of 5.
+- **KU-PA-JA** — a name (person or place), 57%. 1× at Haghia Triada. with GRA. amounts 16. see also KU-PA-RI. evidence: entry slot: entry in a list of 5.
 - **MA-*321** — a name (person or place), 57%. 1× at Haghia Triada. amounts 10. evidence: entry slot: entry in a list of 5.
+- **NE-KI** — a name (person or place), 57%. 1× at Tylissos. amounts 5. evidence: entry slot: entry in a list of 5.
+- **O-RA₂-DI-NE** — a name (person or place), 57%. 1× at Haghia Triada. amounts 2. evidence: entry slot: entry in a list of 5.
+- **PI-*34-TE** — a name (person or place), 57%. 1× at Haghia Triada. with GRA. amounts 5. evidence: entry slot: entry in a list of 5.
+- **PI-TA-JA** — a name (person or place), 57%. 1× at Haghia Triada. amounts 24. see also PI-TA-RA. evidence: entry slot: entry in a list of 5.
 - **PU-RA₂** — a name (person or place), 57%. 2× at Haghia Triada. with NI, GRA. amounts 6, 40. published: woman's name (Salgarella 2024 (Element)): fits. evidence: entry slot: entry in a list of 5.
 - **QA-NU-MA** — a name (person or place), 57%. 2× at Haghia Triada, Khania. with GRA. amounts 20. evidence: entry slot: entry in a list of 5.
+- **QE-PI-TA** — a name (person or place), 57%. 1× at Haghia Triada. amounts 22. evidence: entry slot: entry in a list of 5.
+- **SI-KI-NE** — a name (person or place), 57%. 1× at Haghia Triada. with GRA. amounts 12. see also SI-KI-RA. evidence: entry slot: entry in a list of 5.
 - **U-TA₂** — a name (person or place), 57%. 1× at Haghia Triada. with NI. amounts 40. evidence: entry slot: entry in a list of 5.
 - **ZA-*321** — a name (person or place), 57%. 1× at Tylissos. with OLE+KI. amounts 15. evidence: entry slot: entry in a list of 5.
 - **A-NA-TI-*301-WA-JA** — a word of the offering formula, 56%. variant of A-TA-I-*301-WA-JA. 1× at Iouktas. evidence: findspot: spelling variant of the formula word A-TA-I-*301-WA-JA, on an offering object.
@@ -651,19 +372,23 @@ Entries say what kind of word it is, not what it means, except where a meaning i
 - **MA-RU-A** — a word of the offering formula, 56%. variant of SI-RU-TE. 1× at Tylissos. see also MA-RU-ME. evidence: findspot: spelling variant of the formula word SI-RU-TE, on an offering object.
 - **MI-DA-MA-RA₂** — a word of the offering formula, 56%. variant of I-DA-MA-TE. 1× at Arkhalkhori. evidence: findspot: spelling variant of the formula word I-DA-MA-TE, on an offering object.
 - **QE-SI-TE** — a word of the offering formula, 56%. variant of SI-RU-TE. 1× at Malia. evidence: findspot: spelling variant of the formula word SI-RU-TE, on an offering object.
-- **SA-RA-ME** — a word of the offering formula, 56%. variant of JA-SA-SA-RA-ME. 1× at Iouktas. see also SA-RA-DI, SA-RA-RA. evidence: findspot: spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object.
-- **U-NA-KA** — a word of the offering formula, 56%. variant of U-NA-KA-NA-SI. 1× at Palaikastro. see also U-NA-NA. evidence: findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object.
+- **SA-RA-ME** — a word of the offering formula, 56%. variant of JA-SA-SA-RA-ME. 1× at Iouktas. evidence: findspot: spelling variant of the formula word JA-SA-SA-RA-ME, on an offering object.
+- **U-NA-KA** — a word of the offering formula, 56%. variant of U-NA-KA-NA-SI. 1× at Palaikastro. evidence: findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object.
 - **U-NA-RU-KA-JA-SI** — a word of the offering formula, 56%. variant of U-NA-KA-NA-SI. 1× at Palaikastro. evidence: findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object.
 - **U-NA-RU-KA-NA-SI** — a word of the offering formula, 56%. variant of U-NA-KA-NA-SI. 1× at Iouktas. see also U-NA-RU-KA-NA-TI. evidence: findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object.
 - **U-NA-RU-KA-NA-TI** — a word of the offering formula, 56%. variant of U-NA-KA-NA-SI. 1× at Palaikastro. published: word of the libation formula (Younger): too rare to judge. see also U-NA-RU-KA-NA-SI. evidence: findspot: spelling variant of the formula word U-NA-KA-NA-SI, on an offering object.
 
 ## Weak evidence only
 
-- **A-JA** — an accounting word, 42%. 3× at Malia, Petras, Syme. with HIDE+[?]. amounts 123. evidence: usage: 0.684.
-- **A-KA-RU** — a person (name or designation), 42%. 3× at Haghia Triada. with OLE+U. amounts 20. published: word that heads a record (Younger): fits. see also A-KA-TA. evidence: usage: 0.581.
-- **A-MA** — an accounting word, 42%. in accounts: no account (stands on documents without quantities). 3× at Malia, Zakros, Haghios Stehanos. with *47. evidence: usage: 0.642.
-- **A-RI** — an accounting word, 42%. in accounts: no account (stands on documents without quantities). cf. a-re (cult; last vowel differs). 3× at Haghia Triada, Phaistos. evidence: usage: 0.696.
-- **A-SE** — a place, 42%. 4× at Haghia Triada, Zakros. with MI+JA+RU, *904. amounts 5. evidence: usage: 0.586.
-- **JA-SA** — an accounting word, 42%. in accounts: no account (stands on documents without quantities). 4× at Iouktas, Malia, Phaistos, Samothrace. with TI. evidence: usage: 0.557.
-- **KA-KU-PA** — a place, 42%. in accounts: unclassed. 3× at Haghia Triada. with CYP. evidence: usage: 0.643.
-- **SA-RO** — an accounting word, 42%. 4× at Haghia Triada. with TE, OLE+KI. amounts 5, 8, 10. evidence: usage: 0.513.
+- **I-RA₂** — an accounting word, 43%. in accounts: no account (stands on documents without quantities). 8× at Haghia Triada. evidence: usage: 0.628; frequency: on 8 tablets.
+- **SI-KA** — an accounting word, 43%. in accounts: no account (stands on documents without quantities). 6× at Haghia Triada. evidence: usage: 0.628; frequency: on 6 tablets.
+- ***86-RO** — an accounting word, 41%. in accounts: no account (stands on documents without quantities). 4× at Khania. evidence: usage: 0.628.
+- **A-KA-RU** — a person (name or designation), 41%. 3× at Haghia Triada. with OLE+U. amounts 20. published: word that heads a record (Younger): fits. see also A-KA-TA. evidence: usage: 0.541.
+- **A-RA** — an accounting word, 41%. cf. a-re (cult; last vowel differs). 3× at Haghia Triada, Khania, Arkhalkhori. evidence: usage: 0.509.
+- **DA-KA** — an accounting word, 41%. in accounts: no account (stands on documents without quantities). 5× at Haghia Triada. evidence: usage: 0.628.
+- **KA-KU-PA** — a place, 41%. in accounts: unclassed. 3× at Haghia Triada. with CYP. evidence: usage: 0.605.
+- **KU-PA** — an accounting word, 41%. 4× at Haghia Triada, Khania, Zakros. with GRA+PA. amounts 1, 1, 2, 3. evidence: usage: 0.659.
+- **SA-RO** — a place, 41%. 4× at Haghia Triada. with TE, OLE+KI. amounts 5, 8, 10. evidence: usage: 0.621.
+- **A-JA** — an accounting word, 30%. 3× at Malia, Petras, Syme. with HIDE+[?]. amounts 123. evidence: usage: 0.358.
+- **A-MA** — a word of the offering formula, 30%. in accounts: no account (stands on documents without quantities). 3× at Malia, Zakros, Haghios Stehanos. with *47. evidence: usage: 0.362.
+- **A-RI** — an accounting word, 30%. in accounts: no account (stands on documents without quantities). cf. a-re (cult; last vowel differs). 3× at Haghia Triada, Phaistos. evidence: usage: 0.471.
