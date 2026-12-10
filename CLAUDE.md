@@ -242,9 +242,9 @@ Each with a known-answer control; logged as findings.
       site's tablets as entries more than chance. Control: Thebes Wu nodule words against the Thebes tablets.
 - [-] R6 (9 Dec: not testable - the 22 Haghia Triada roundels with a seal carry words, not the nodule mark families, so seal->mark cannot be compared on one scale) The document-type confound: is the seal->commodity tie weaker on Haghia Triada roundels than on its nodules, as
       at Khania (roundels)? Decides whether Khania contradicts or matches HT.
-- [ ] R7 Non-Greek sounds: Linear A names with signs Linear B rarely uses (*34, *56, *79, pu2, ra3 ...) are borrowed into
+- [-] R7 (9 Dec, inconclusive: 107 of 405 Linear A names contain a sign with no plain Linear B value (RA₂, PA₃, PU₂, *-signs) and fall outside the name matching by construction; allowing ra2/pu2/ta2 and their Linear B spellings, 1 of 32 such names matches (QA-RA₂-WA / qa-ra2-wo) against ~3 expected at the 9% rate of the others - too few to tell) Non-Greek sounds: Linear A names with signs Linear B rarely uses (*34, *56, *79, pu2, ra3 ...) are borrowed into
       Linear B less often, or re-spelled. Test: share of such signs in matched vs unmatched names.
-- [ ] R8 The formula's variable slot holds personal names: its words end like list names (-RE, -RU, -JA ...) rather than like
+- [x] R8 (9 Dec, against, and in line with published work: of the 13 slot-2 words, 5 are anchored places or built on them (A-DI-KI-TE, A-DI-KI-TE-TE, JA-DI-KI-TU 'Dikte', TU-RU-SA, I-DA-MI 'Ida') against 10 place anchors among ~990 Linear A words (Fisher p ~ 1e-7): slot 2 names places, as Valerio, Davis and Younger read it, not dedicants) The formula's variable slot holds personal names: its words end like list names (-RE, -RU, -JA ...) rather than like
       places or terms. Test: ending profile of slot words vs list names vs place anchors, permutation.
 
 ## The plan: vocabulary as constraint optimisation
