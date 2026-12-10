@@ -863,3 +863,5 @@
 - 10 Dec 2026 20:0xZ: Z109: word-commodity binding weakens to a trend within tablet type (p 0.074). Z110: word-scribe binding holds within tablet type (p 0.0002). Scribes are the most robust crossing.
 
 - 10 Dec 2026 20:1xZ: Z111: words' tablet-type binding within scribe p 0.011 (just misses 0.01). Owner 15:14: lore v4 (material culture) planned; Z112 (vessel signs) and Z113 (room contents) pre-registered; findspots exist for 200 of 437 tablets in 7 places.
+
+- 10 Dec 2026 20:1xZ: Z112 (lore v4): liquid vessel signs share documents with VIN/OLE more than tripods/basket (p 0.007), but on three documents only; vessel lists are mostly inventories of the vessels themselves.
