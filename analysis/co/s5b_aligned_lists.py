@@ -21,8 +21,8 @@ def lists(docs, site_of):
         lg = collections.Counter(re.split(r"[+:;\[]", x.text)[0] for x in T if x.kind.value == "logogram")
         if len(E) >= 3 and lg: out.append((site_of(d.id), lg.most_common(1)[0][0], E))
     return out
-def test(L, sites, seed):
-    pairs = [(a, b) for a, b in itertools.combinations(range(len(L)), 2) if L[a][0] != L[b][0] and L[a][0] in sites and L[b][0] in sites and L[a][1] == L[b][1]]
+def test(L, sites, seed, within=False):
+    pairs = [(a, b) for a, b in itertools.combinations(range(len(L)), 2) if (L[a][0] == L[b][0] if within else L[a][0] != L[b][0]) and L[a][0] in sites and L[b][0] in sites and L[a][1] == L[b][1]]
     def stat(E): return sum(sum(x == y for x, y in zip(E[a], E[b])) for a, b in pairs)
     E0 = [x[2] for x in L]; obs = stat(E0); rng = random.Random(seed); ge = 0; sims = []
     for _ in range(int(_os.environ.get("NPERM", 2000))):
@@ -31,5 +31,7 @@ def test(L, sites, seed):
     return dict(pairs=len(pairs), pairs_sharing_any_word=shared, aligned_identities=obs, null_mean=round(sum(sims) / len(sims), 2), p=round((ge + 1) / (len(sims) + 1), 4))
 LB = lists([d for d in aegean.load("damos") if d.id[:2] in ("KN", "PY")], lambda i: i[:2])
 LA = lists(list(load_lineara()), lambda i: re.match(r"[A-Z]+", i).group(0))
-out = {"linear_b_KN_PY": test(LB, {"KN", "PY"}, 5), "linear_a_HT_ZA_KH": test(LA, {"HT", "ZA", "KH"}, 6)}
+out = {"linear_b_KN_PY": test(LB, {"KN", "PY"}, 5), "linear_a_HT_ZA_KH": test(LA, {"HT", "ZA", "KH"}, 6),
+       # S5c (added 11:00Z): within one archive - Haghia Triada, with Pylos and Knossos as the Linear B reference
+       "within_HT": test(LA, {"HT"}, 7, within=True), "within_PY": test(LB, {"PY"}, 8, within=True), "within_KN": test(LB, {"KN"}, 9, within=True)}
 print(out); json.dump(out, open(ROOT + "/data/s5b_aligned_lists.json", "w"), indent=1)
