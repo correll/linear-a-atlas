@@ -159,3 +159,14 @@ With all 27 names kept, the person / non-person ordering points the right way at
 
 ### 07:28Z  P24 S23: the split does not survive a clean rule
 Keeping only the 6 names whose Linear B match is spelled exactly the same, both checks point the wrong way (non-persons travel less, and carry smaller numbers). So the person / non-person ordering of S16–S22 depends on which names are used as anchors. My verdict for P24: there is no robust word-type split in Linear A built from these names. S24 checks on Linear B whether six anchors are simply too few, in which case this test says nothing either way.
+
+### 07:35Z  P24 S24, and where the word-type work stands
+The numbers check isn't a universal referee: at Pylos the real persons carry numbers of 10 or more as often as non-persons do (flocks, rowers). So neither the earlier pass (S18b) nor the reversal (S23) counts for much.
+
+**Wrap-up of P23–P24 (word type in the factor graph):**
+- On Linear B, a word-type layer works well inside one archive, without word length. Persons can even be ranked from persons alone (AUC 0.86–0.91), and about 3 known examples per class suffice.
+- The clues mostly don't carry between archives, because they come from how tablets are laid out. Haghia Triada has a third layout of its own.
+- For Linear A, the 27 crib names give a consistent but not significant person / non-person ordering. It became significant only after data-driven pruning, and it reverses when only exact-spelling matches are used.
+- About 2–5 of the 27 names may not be names (S9).
+- The referees themselves need checking first (P25 U1–U2).
+- Nothing from these nights is ready for the paper.
