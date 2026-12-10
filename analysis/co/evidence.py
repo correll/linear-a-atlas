@@ -28,7 +28,8 @@ PRI_ACC = dict(person=.2, place=.2, transaction=.2, religious=.2, other=.2)
 PRI_VOT = PRI_ACC
 O = {o["id"]: o for o in J("objects")}
 n = collections.Counter(); vot = collections.Counter()
-for d in aegean.load("lineara"):
+import sys as _s; _s.path.insert(0, ROOT + "/analysis/co")
+for d in __import__("corpus_corrections").load_lineara():   # corrected corpus (HT 17 RA-*164-TI)
     for t in d.tokens:
         if t.kind.value == "word" and "-" in t.text:
             n[t.text] += 1; vot[t.text] += O.get(d.id, {}).get("group") == "Religious / votive"

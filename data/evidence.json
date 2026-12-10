@@ -1,9 +1,9 @@
 {
  "summary": {
-  "word_types": 995,
-  "with_evidence": 656,
-  "with_fine_evidence": 639,
-  "rows": 916,
+  "word_types": 994,
+  "with_evidence": 655,
+  "with_fine_evidence": 638,
+  "rows": 915,
   "by_factor": {
    "anchor": 55,
    "usage": 55,
@@ -18,7 +18,7 @@
    "bench": 58,
    "people count": 21,
    "entry slot": 77,
-   "usage (Linear A-shrunk)": 333
+   "usage (Linear A-shrunk)": 332
   },
   "posterior_80": 160,
   "posterior_90": 122,
@@ -33,7 +33,7 @@
   },
   "name_class_only_80": 166,
   "something_at_80": 326,
-  "probable_50_80": 322,
+  "probable_50_80": 321,
   "groups": 21,
   "individuals": 2
  },
@@ -1267,8 +1267,8 @@
    "label": "place",
    "label_p": 0.415
   },
-  "RA-󽇫-TI": {
-   "uses": 1,
+  "RA-*164-TI": {
+   "uses": 2,
    "kind": "person",
    "name_class": 0.784,
    "entry": null,
@@ -1311,20 +1311,6 @@
    ],
    "label": "name",
    "label_p": 0.999
-  },
-  "RA-*164-TI": {
-   "uses": 1,
-   "kind": "person",
-   "name_class": 0.784,
-   "entry": null,
-   "posterior": 0.784,
-   "bits": 3.86,
-   "factors": [
-    "usage (Linear A-shrunk)"
-   ],
-   "conflicts": [],
-   "label": "name",
-   "label_p": 0.784
   },
   "DU-ME-DI": {
    "uses": 1,
@@ -15525,16 +15511,6 @@
    "factor": "usage (Linear A-shrunk)",
    "kind": "person",
    "value": "naive Bayes 0.83 on six usage factors",
-   "hit_rate": 0.784,
-   "bits": 3.86,
-   "assumed": false,
-   "note": "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors"
-  },
-  {
-   "word": "RA-󽇫-TI",
-   "factor": "usage (Linear A-shrunk)",
-   "kind": "person",
-   "value": "naive Bayes 0.86 on six usage factors",
    "hit_rate": 0.784,
    "bits": 3.86,
    "assumed": false,
