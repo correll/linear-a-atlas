@@ -47,4 +47,4 @@ out = dict(words=len(U), stable_90=int((best >= 0.9).sum()), stable_70=int((best
 print({k: v for k, v in out.items() if k != "lexicon"})
 top = sorted(out["lexicon"].items(), key=lambda x: -x[1]["share"])
 print([ (w, x["kind"], x["share"]) for w, x in top[:30]])
-json.dump(out, open(ROOT + "/data/kind_ensemble.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/kind_ensemble" + ("_nolen" if _os.environ.get("NOLEN") else "") + ".json", "w"), indent=1, ensure_ascii=False)   # evidence update 10 Dec: NOLEN=1 drops word length (roles3)

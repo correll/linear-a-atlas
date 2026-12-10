@@ -1,0 +1,123 @@
+{
+ "fits": 500,
+ "bins": [
+  "0-0.5",
+  "0.5-0.7",
+  "0.7-0.9",
+  "0.9-1.01"
+ ],
+ "results": {
+  "Linear A": {
+   "words": 42,
+   "accuracy": 0.69,
+   "mean_top_share": 0.75,
+   "brier_true_kind": 0.262,
+   "bins": {
+    "0.0-0.5": {
+     "words": 5,
+     "mean_share": 0.447,
+     "accuracy": 0.0
+    },
+    "0.5-0.7": {
+     "words": 11,
+     "mean_share": 0.624,
+     "accuracy": 0.727
+    },
+    "0.7-0.9": {
+     "words": 15,
+     "mean_share": 0.807,
+     "accuracy": 0.667
+    },
+    "0.9-1.0": {
+     "words": 11,
+     "mean_share": 0.938,
+     "accuracy": 1.0
+    }
+   }
+  },
+  "Linear A, labels shuffled": {
+   "words": 420,
+   "accuracy": 0.221,
+   "mean_top_share": 0.509,
+   "brier_true_kind": 0.602,
+   "bins": {
+    "0.0-0.5": {
+     "words": 209,
+     "mean_share": 0.409,
+     "accuracy": 0.244
+    },
+    "0.5-0.7": {
+     "words": 179,
+     "mean_share": 0.582,
+     "accuracy": 0.207
+    },
+    "0.7-0.9": {
+     "words": 32,
+     "mean_share": 0.764,
+     "accuracy": 0.156
+    },
+    "0.9-1.0": {
+     "words": 0,
+     "mean_share": null,
+     "accuracy": null
+    }
+   }
+  },
+  "Linear B, all labelled words": {
+   "words": 135,
+   "accuracy": 0.615,
+   "mean_top_share": 0.708,
+   "brier_true_kind": 0.325,
+   "bins": {
+    "0.0-0.5": {
+     "words": 25,
+     "mean_share": 0.416,
+     "accuracy": 0.4
+    },
+    "0.5-0.7": {
+     "words": 33,
+     "mean_share": 0.587,
+     "accuracy": 0.394
+    },
+    "0.7-0.9": {
+     "words": 50,
+     "mean_share": 0.809,
+     "accuracy": 0.72
+    },
+    "0.9-1.0": {
+     "words": 27,
+     "mean_share": 0.939,
+     "accuracy": 0.889
+    }
+   }
+  },
+  "Linear B, subsets of Linear A's size and mix": {
+   "words": 1260,
+   "accuracy": 0.509,
+   "mean_top_share": 0.641,
+   "brier_true_kind": 0.4,
+   "bins": {
+    "0.0-0.5": {
+     "words": 343,
+     "mean_share": 0.419,
+     "accuracy": 0.303
+    },
+    "0.5-0.7": {
+     "words": 415,
+     "mean_share": 0.589,
+     "accuracy": 0.407
+    },
+    "0.7-0.9": {
+     "words": 364,
+     "mean_share": 0.798,
+     "accuracy": 0.67
+    },
+    "0.9-1.0": {
+     "words": 138,
+     "mean_share": 0.932,
+     "accuracy": 0.899
+    }
+   }
+  }
+ }
+}

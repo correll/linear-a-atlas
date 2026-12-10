@@ -348,3 +348,10 @@ In the lexicon, words used only once reach 0.8+ more often (56–59%) than words
 
 ### 11:47Z  A file I broke and fixed
 At 06:53 my S1 script was saved under the name of an existing pipeline file (co/unit_lists.py and data/unit_lists.json, the 'unit list' factor of the evidence store). Both are restored exactly from git, and my script now lives as co/unit_lists_s1.py. The site wasn't rebuilt in between, so nothing downstream used the wrong file. The other existing scripts I changed tonight only gained optional switches.
+
+### 11:59Z  The evidence store, rebuilt on the corrected basis (owner's request at 06:55 local)
+- Each factor of data/evidence.json now reads a calibration made with the hand key only, and the usage factor's model no longer uses word length. Old store: data/evidence_prev.json; `LEGACY=1` rebuilds it exactly.
+- Most calibrations moved only a little (list rates by at most 0.12, people count 0.81 -> 0.80, usage bins unchanged); the unit-list rate fell most (0.75 -> 0.63).
+- I left out the co/factors.py 'usage (Linear A-shrunk)' rows. Kept in, they would have made about 250 more words 'persons at 80%+' on nothing but the base rate.
+- Net: 381 words have evidence (was 655); 140 have a kind at 80%+ (was 160), of which persons 90 (was 111). 21 words drop from 'person' to the coarse 'name'; 6 two-sign 'transaction' words lose their label.
+- The paper checks all pass (38/38). Site, paper and findings are unchanged until the owner decides.

@@ -34,7 +34,7 @@ def variants(words):
         if len(s) >= 3: by[tuple(s[:-1])].append(w)
     return [(a, b) for v in by.values() for a, b in itertools.combinations(sorted(v), 2)]
 if __name__ == "__main__":
-    K = {w: LR.k5(k) for w, k in {**SERIES_GOLD, **GOLD}.items()}; KF = {**SERIES_GOLD, **GOLD}
+    K = {w: LR.k5(k) for w, k in {**({} if _os.environ.get('HANDONLY') else SERIES_GOLD), **GOLD}.items()}; KF = {**({} if _os.environ.get('HANDONLY') else SERIES_GOLD), **GOLD}   # evidence update 10 Dec: HANDONLY=1 hand key
     D = LR.lists("damos", lambda i: i[:2] in ("KN", "PY")); present = sorted({w for E in D for w in E if w in K})
     H = {k: v["accuracy"] for k, v in json.load(open(ROOT + "/data/list_calibration.json"))["Linear B, 42 known neighbours (30 draws)"].items()}
     A = collections.defaultdict(lambda: [0, 0, 0]); B = collections.defaultdict(lambda: [0, 0]); B1 = collections.defaultdict(lambda: [0, 0])
@@ -79,5 +79,5 @@ if __name__ == "__main__":
     out["linear_a_round2"] = {w: dict(kind=t, evidence=st, linear_b_hit_rate=R2["raised: " + st]["right"]) for w, (t, st) in r2.items()
                               if w not in AN and w in r1 and r1[w][:2] != (t, st) and st in ("2 votes, unanimous", "3+ votes, unanimous")}
     out["coarse_rates"] = dict(list={st: v["name_class_right"] for st, v in out["A coarse label, Linear B"].items()}, unit_list=out["A unit lists, Linear B"]["person_title_or_place"])
-    json.dump(out, open(ROOT + "/data/second_evidence.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(out, open(ROOT + "/data/second_evidence" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1, ensure_ascii=False)
     for k, v in out.items(): print(k, json.dumps(v, ensure_ascii=False)[:900])

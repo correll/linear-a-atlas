@@ -23,6 +23,16 @@ import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a
 import json, math, collections
 import aegean
 J = lambda f: json.load(open(ROOT + "/data/" + f + ".json"))
+# Evidence update, 10 Dec 2026 (owner's request after the overnight audit, CLAUDE.md W2-W17, S8-S13): by default the
+# store now reads calibrations rebuilt on the HAND key only (lb_gold.py; the series key's persons are defined by tablet
+# format, which made position-based rates circular), the usage model without word length (G14 / S12), and co/factors.py
+# also without offering-object inscriptions (W11). LEGACY=1 rebuilds the store exactly as before from the old inputs.
+LEGACY = bool(_os.environ.get("LEGACY"))
+_NL = "" if LEGACY else "_nolen"; _HK = "" if LEGACY else "_handkey"
+if LEGACY: _PCRATE = .81
+else:
+    _pc = J("people_counts_handkey")["Linear B, word + man/woman sign + number"]["counted 2 or more"]["kinds"]
+    _PCRATE = round(sum(_pc.get(k, 0) for k in ("person", "title", "place")) / max(sum(_pc.values()), 1), 3)   # person, title or place among words counted with 2+ people
 KINDS = ["person", "place", "transaction", "religious", "other"]
 PRI_ACC = dict(person=.2, place=.2, transaction=.2, religious=.2, other=.2)
 PRI_VOT = PRI_ACC
@@ -40,7 +50,7 @@ def add(w, factor, kind, hit, value, note="", assumed=False):
     if w not in n: return
     rows.append(dict(word=w, factor=factor, kind=kind, value=value, hit_rate=round(hit, 3) if hit is not None else None,
                      bits=round(bits(hit, prior(w)[kind]), 2) if hit is not None else None, assumed=assumed, note=note))
-cal = J("kind_calibration")["results"]["Linear B, subsets of Linear A's size and mix"]["bins"]
+cal = J("kind_calibration" + _NL)["results"]["Linear B, subsets of Linear A's size and mix"]["bins"]
 def calp(s):
     for b, x in cal.items():
         lo, hi = map(float, b.split("-"))
@@ -48,8 +58,8 @@ def calp(s):
 lab = J("roles3")["labelled"]
 import sys; sys.path.insert(0, ROOT + "/analysis/co"); from anchors import anchors
 for w, (k, s) in anchors().items(): add(w, "anchor", k, .90, s, "Linear B match, place on the map or accepted reading", True)
-for w, x in J("kind_ensemble")["lexicon"].items(): add(w, "usage", x["kind"], calp(x["share"]), x["share"], "share of 2,000 fits; hit rate from Linear B")
-SE = J("second_evidence")   # step 41: second round of list votes, and coarse rates for the class 'name (person or place)'
+for w, x in J("kind_ensemble" + _NL)["lexicon"].items(): add(w, "usage", x["kind"], calp(x["share"]), x["share"], "share of 2,000 fits; hit rate from Linear B")
+SE = J("second_evidence" + _HK)   # step 41: second round of list votes, and coarse rates for the class 'name (person or place)'
 for w, x in J("list_calibration")["Linear A words given a kind by their list"]["words"].items():
     if w in SE["linear_a_round2"]: r2 = SE["linear_a_round2"][w]; add(w, "list", r2["kind"], r2["linear_b_hit_rate"], r2["evidence"] + " (second round)", "labelled neighbours plus neighbours settled in the first round (step 41)")
     elif x["linear_b_hit_rate"] is not None: add(w, "list", x["kind"], x["linear_b_hit_rate"], x["evidence"], "labelled neighbours in the same lists")
@@ -63,7 +73,7 @@ for w in n:
 for x in J("formula_slots"):   # spelling variants of a formula word, found in the same slot on offering objects (co/formula_slots)
     for v in x.get("variants", {}):
         if v != x["word"] and v in n and vot[v] == n[v]: add(v, "findspot", "religious", rate, f"spelling variant of the formula word {x['word']}, on an offering object", "formula slot and findspot (co/formula_slots)")
-UL = J("unit_lists")   # step 25: the 'quantity 1' signal lives in unit lists (runs of 3+ entries with 1 each): Linear B words there are
+UL = J("unit_lists" + ("" if LEGACY else "_step25_handkey"))   # step 25: the 'quantity 1' signal lives in unit lists (runs of 3+ entries with 1 each): Linear B words there are
 # persons 49% and persons or titles 72% (our 'person' includes designations); quantity 1 elsewhere: persons 10% -> not used
 _ul = UL["Linear B"]["in_unit_lists"]; _rate = (_ul["kinds"].get("person", 0) + _ul["kinds"].get("title", 0)) / _ul["words"]
 for w in UL["Linear A words in unit lists"]:
@@ -86,7 +96,7 @@ for r in J("proposals_verdicts")["rows"]:
 PC = J("people_counts")["Linear A"]["list"]; ENTRY = {}
 for w, x in PC.items():
     ENTRY[w] = "group" if x["entry"].startswith("group") else "individual"
-    if ENTRY[w] == "group": rows.append(dict(word=w, factor="people count", kind="name", value=f"counted with {max(x['counts'])} people", hit_rate=.81, bits=None, assumed=False, coarse_only=True, note="a group: a designation, a class of people or the men of a place (co/people_counts.py)"))
+    if ENTRY[w] == "group": rows.append(dict(word=w, factor="people count", kind="name", value=f"counted with {max(x['counts'])} people", hit_rate=_PCRATE, bits=None, assumed=False, coarse_only=True, note="a group: a designation, a class of people or the men of a place (co/people_counts.py)"))
 # step 43: entry in a list of 5+ entries: person, title or place 78% on Linear B. Used only for words with no list, unit-list or
 # anchor row (those rates were measured on entry words and already contain this)
 ES = J("entry_slot"); _has = {r["word"] for r in rows if r["factor"] in ("list", "unit list", "anchor")}
@@ -96,10 +106,14 @@ for w in ES["linear_a_words"]:
 # toward Linear A's own anchors (m = 10, fixed in advance); passes G5 (leave-one-out 78% vs 56% commonest kind; 76% vs
 # 62% without the religious anchors; shuffled kinds 47%). Used only for words with no usage, list, unit-list or anchor
 # row, so the same usage is not counted twice; hit rate = leave-one-out accuracy of its 80%+ bin.
-try: SL = J("single_list_votes")["p_name_given_vote"]
+try: SL = J("single_list_votes" + _HK)["p_name_given_vote"]
 except Exception: SL = {}
-FX = J("factors"); _has2 = {r["word"] for r in rows if r["factor"] in ("usage", "list", "unit list", "anchor", "findspot")}
-for w, x in FX["lexicon"].items():
+FX = J("factors" + ("" if LEGACY else "_handkey_nooffer_nolength")); _has2 = {r["word"] for r in rows if r["factor"] in ("usage", "list", "unit list", "anchor", "findspot")}
+# Corrected store: the co/factors.py usage model is left out. Without word length and offering objects its gate G5 gains 2
+# points over the commonest kind (0.689 vs 0.667), and its 0.8+ calls are all 'person' on single-use words, i.e. the person
+# base rate (S10b-S12). Fed in with its bin hit rate (0.84) on top of a flat prior it would add ~250 'persons at 80%+'
+# that no test supports (first corrected run, 10 Dec 12:10Z). LEGACY=1 keeps it.
+for w, x in (FX["lexicon"].items() if LEGACY else []):
     if w in n and w not in _has2 and not x["anchor"] and x["p"] >= .8 and x["kind"] in KINDS:
         add(w, "usage (Linear A-shrunk)", x["kind"], FX["G5"]["hit_rate_80plus"], f"naive Bayes {x['p']:.2f} on six usage factors", "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors")
 led = {}
@@ -147,4 +161,4 @@ summ = dict(word_types=len(n), with_evidence=len(led), with_fine_evidence=len(FI
             groups=sum(x.get("entry") == "group" for x in led.values()), individuals=sum(x.get("entry") == "individual" for x in led.values()))
 print(summ)
 print("conflicts:", [(w, x["kind"], x["conflicts"]) for w, x in led.items() if x["conflicts"]][:15])
-json.dump(dict(summary=summ, priors=dict(accounts=PRI_ACC, offering_only=PRI_VOT), ledger=led, rows=rows), open(ROOT + "/data/evidence.json", "w"), indent=1, ensure_ascii=False)
+json.dump(dict(summary=summ, priors=dict(accounts=PRI_ACC, offering_only=PRI_VOT), ledger=led, rows=rows), open(ROOT + "/data/" + _os.environ.get("OUTF", "evidence") + ".json", "w"), indent=1, ensure_ascii=False)

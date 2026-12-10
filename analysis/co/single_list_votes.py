@@ -11,7 +11,7 @@ sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co"
 from second_evidence import NAME, LR, GOLD, SERIES_GOLD, strength
 from lb_gold_series import RARE_OTHER
 NDRAW = int(_os.environ.get("NDRAW", 100))
-K = {w: LR.k5(k) for w, k in {**SERIES_GOLD, **RARE_OTHER, **GOLD}.items()}
+K = {w: LR.k5(k) for w, k in {**({} if _os.environ.get('HANDONLY') else SERIES_GOLD), **({} if _os.environ.get('HANDONLY') else RARE_OTHER), **GOLD}.items()}   # HANDONLY=1 hand key
 D = LR.lists("damos", lambda i: i[:2] in ("KN", "PY")); present = sorted({w for E in D for w in E if w in K})
 R = collections.defaultdict(lambda: [0, 0])
 for s in range(NDRAW):
@@ -31,4 +31,4 @@ out["p_name_given_vote"] = {}
 for st in sorted({st for (_, st) in R}):
     a = R.get(("name", st)); b = R.get(("non-name", st))
     if a and b and a[0] + b[0] >= 10: out["p_name_given_vote"][st] = round(a[0] / (a[0] + b[0]), 3)
-print(json.dumps(out, indent=0)); json.dump(out, open(ROOT + "/data/single_list_votes.json", "w"), indent=1)
+print(json.dumps(out, indent=0)); json.dump(out, open(ROOT + "/data/single_list_votes" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1)

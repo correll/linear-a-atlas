@@ -52,7 +52,7 @@ def headed(corpus):
             i += 1
     return C
 if __name__ == "__main__":
-    K = {**SERIES_GOLD, **GOLD}; LB = direct("damos", lambda i: i[:2] in ("KN", "PY")); out = {}
+    K = {**({} if _os.environ.get('HANDONLY') else SERIES_GOLD), **GOLD}; LB = direct("damos", lambda i: i[:2] in ("KN", "PY")); out = {}
     cal = {}
     for lab, test in (("counted 1 only", lambda q: max(q) == 1), ("counted 2 or more", lambda q: max(q) >= 2)):
         W = [w for w, v in LB.items() if w in K and test([x for x, _ in v])]; c = collections.Counter(K[w] for w in W)
@@ -70,6 +70,6 @@ if __name__ == "__main__":
     out["Linear A"] = dict(words=len(words), groups=sum(x["entry"].startswith("group") for x in words.values()), individuals=sum(x["entry"] == "individual" for x in words.values()), list=words)
     nm = [w for w in words if w in AN and AN[w][0] == "person"]
     out["check on Linear A person anchors"] = dict(words=len(nm), individuals=sum(words[w]["entry"] == "individual" for w in nm), as_groups=[(w, words[w]["counts"]) for w in nm if words[w]["entry"] != "individual"])
-    json.dump(out, open(ROOT + "/data/people_counts.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(out, open(ROOT + "/data/people_counts" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1, ensure_ascii=False)
     print(json.dumps(out["Linear B, word + man/woman sign + number"])); print({k: v for k, v in out["Linear A"].items() if k != "list"}); print(out["check on Linear A person anchors"])
     print([(w, x["counts"], x["kind_now"]) for w, x in words.items() if x["entry"].startswith("group")])

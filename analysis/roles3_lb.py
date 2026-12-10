@@ -26,7 +26,7 @@ for d in aegean.load("damos"):
         s["first"] += i == wi[0]; s["last"] += i == wi[-1]; s["sites"].add(d.id[:2])
 def feat(w):
     s = st[w]; n = max(s["n"], 1)
-    return [s["num"] / n, s["log"] / n, s["first"] / n, s["last"] / n, s["ones"] / max(s["nums"], 1), len(s["sites"]) / 2, min(w.count("-") + 1, 6) / 6]
+    return [s["num"] / n, s["log"] / n, s["first"] / n, s["last"] / n, s["ones"] / max(s["nums"], 1), len(s["sites"]) / 2] + ([] if __import__("os").environ.get("NOLEN") else [min(w.count("-") + 1, 6) / 6])   # evidence update 10 Dec: NOLEN=1 drops length
 X = [(w, k) for w, k in lab.items() if st[w]["n"] >= 3]
 print(collections.Counter(k for _, k in X))
 def loo(M, Y):

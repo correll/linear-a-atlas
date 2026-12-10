@@ -85,4 +85,4 @@ if __name__ == "__main__":
     for k, v in out.items():
         print(k, {a: v[a] for a in ("words", "accuracy", "mean_top_share", "brier_true_kind")})
         for b, x in v["bins"].items(): print("   ", b, x)
-    json.dump(dict(fits=B, bins=[f"{a}-{b}" for a, b in BINS], results=out), open(os.path.join(os.path.dirname(HERE), "data/kind_calibration.json"), "w"), indent=1)
+    json.dump(dict(fits=B, bins=[f"{a}-{b}" for a, b in BINS], results=out), open(os.path.join(os.path.dirname(HERE), "data/kind_calibration" + ("_nolen" if os.environ.get("NOLEN") else "") + ".json"), "w"), indent=1)   # evidence update 10 Dec: NOLEN=1 writes kind_calibration_nolen.json
