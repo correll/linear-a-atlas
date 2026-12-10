@@ -1,0 +1,209 @@
+{
+ "exploratory_unambiguous": {
+  "compared": 41,
+  "agree_rate": 0.659,
+  "null_mean_rate": 0.521,
+  "p": 0.0268,
+  "note": "post hoc restriction to unambiguous published categories"
+ },
+ "compared": 70,
+ "agree": 33,
+ "agree_rate": 0.471,
+ "null_mean_rate": 0.416,
+ "p": 0.1738,
+ "confusion": {
+  "pub name / model name": 18,
+  "pub non-name / model non-name": 15,
+  "pub non-name / model name": 34,
+  "pub name / model non-name": 3
+ },
+ "published_categories": {
+  "person": 15,
+  "heading": 12,
+  "transaction": 10,
+  "untestable": 10,
+  "recipient": 7,
+  "place": 6,
+  "goods": 6,
+  "total": 3,
+  "formula": 1
+ },
+ "confident_non_names": [
+  {
+   "word": "SA-RA₂",
+   "p": 1.0,
+   "documents": 20,
+   "sites": [
+    "Haghia Triada"
+   ],
+   "published": "recipient"
+  },
+  {
+   "word": "A-DU",
+   "p": 1.0,
+   "documents": 10,
+   "sites": [
+    "Haghia Triada",
+    "Khania",
+    "Tylissos"
+   ],
+   "published": "recipient"
+  },
+  {
+   "word": "DA-RE",
+   "p": 1.0,
+   "documents": 7,
+   "sites": [
+    "Haghia Triada",
+    "Khania",
+    "Palaikastro"
+   ],
+   "published": null
+  },
+  {
+   "word": "MA-DI",
+   "p": 1.0,
+   "documents": 6,
+   "sites": [
+    "Haghia Triada",
+    "Phaistos"
+   ],
+   "published": null
+  },
+  {
+   "word": "KA-PA",
+   "p": 1.0,
+   "documents": 6,
+   "sites": [
+    "Haghia Triada"
+   ],
+   "published": "total"
+  },
+  {
+   "word": "SA-RU",
+   "p": 1.0,
+   "documents": 6,
+   "sites": [
+    "Haghia Triada"
+   ],
+   "published": null
+  },
+  {
+   "word": "SA-MA",
+   "p": 1.0,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ],
+   "published": null
+  },
+  {
+   "word": "*306-TU",
+   "p": 1.0,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada"
+   ],
+   "published": null
+  },
+  {
+   "word": "KU-PA",
+   "p": 1.0,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada",
+    "Khania",
+    "Zakros"
+   ],
+   "published": null
+  },
+  {
+   "word": "SA-RO",
+   "p": 0.999,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada"
+   ],
+   "published": null
+  },
+  {
+   "word": "JE-DI",
+   "p": 0.997,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada"
+   ],
+   "published": "heading"
+  },
+  {
+   "word": "RE-ZA",
+   "p": 1.0,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "published": null
+  },
+  {
+   "word": "TE-RI",
+   "p": 1.0,
+   "documents": 3,
+   "sites": [
+    "Arkhalkhori",
+    "Haghia Triada",
+    "Phaistos"
+   ],
+   "published": null
+  },
+  {
+   "word": "*21F-*118",
+   "p": 1.0,
+   "documents": 3,
+   "sites": [
+    "Khania",
+    "Zakros"
+   ],
+   "published": null
+  },
+  {
+   "word": "TE-TU",
+   "p": 0.999,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada"
+   ],
+   "published": null
+  },
+  {
+   "word": "A-RA",
+   "p": 0.997,
+   "documents": 3,
+   "sites": [
+    "Arkhalkhori",
+    "Haghia Triada",
+    "Khania"
+   ],
+   "published": null
+  },
+  {
+   "word": "PA-DE",
+   "p": 0.996,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada"
+   ],
+   "published": null
+  },
+  {
+   "word": "A-SE",
+   "p": 0.943,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada"
+   ],
+   "published": null
+  }
+ ]
+}
