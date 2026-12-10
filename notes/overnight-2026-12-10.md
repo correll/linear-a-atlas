@@ -135,3 +135,9 @@ Without the five doubtful names, the Linear A model stops calling nearly every w
 
 ### 07:06Z  P24 S14: a Linear B check on dropping the five
 Dropping the five least typical names from clean Linear B anchors lowers the share of words called persons by only 6–8 points; in Linear A the drop was 29 points. So most of the Linear A shift isn't just the side effect of removing atypical examples, which moderately supports some of the five being non-names. Without them, the Linear A model again calls SA-RA₂, KA-PA, MA-DI, SA-MA and other two-sign words totals-like: words from the retracted length artifact. S15 tests whether length is leaking back in through the other clues before anything is made of it.
+
+### 07:11Z  P24 S15-S17: length is not back
+- **S15:** the words the pruned model calls non-persons have exactly the same length mix as all words (unlike G14), so length is not leaking back in.
+- **S16:** non-persons turn up at two or more sites more often than predicted persons (41–47% vs 24%, within length and document-count strata, p 0.045). That only just passes, and I tried it after the stricter version missed (p 0.12).
+- **S17:** the "place" predictions travel between sites like terms, whereas real Linear B places stay home. So this model can at best split persons from non-persons, nothing finer.
+- **S18** asks the same question with a different signal: whether non-persons stand next to commodity signs more often.

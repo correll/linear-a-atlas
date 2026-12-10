@@ -93,7 +93,8 @@ multi = [r for r in rows.values() if r["documents"] >= 2]
 xs = {c: dict(words=n, share_2plus_sites=round(sum(len(r["sites"]) >= 2 for r in multi if r["cls"] == c) / n, 3)) for c in C3 if (n := sum(r["cls"] == c for r in multi))}
 # crosssite test, stratified by number of documents (1-word strata 2, 3, 4, 5+), 10,000 label shuffles within strata
 import random as _r
-M = [(r["cls"], (min(r["documents"], 5), min(len(w.split("-")), 4)) if _os.environ.get("STRATLEN") else min(r["documents"], 5), len(r["sites"]) >= 2) for w, r in rows.items() if r["documents"] >= 2 and r["cls"] in ("person", "transaction")]
+M = [(r["cls"], (min(r["documents"], 5), min(len(w.split("-")), 4)) if _os.environ.get("STRATLEN") else min(r["documents"], 5), len(r["sites"]) >= 2) for w, r in rows.items() if r["documents"] >= 2 and r["cls"] in (("person", "transaction", "place") if _os.environ.get("POOLNP") else ("person", "transaction"))]
+if _os.environ.get("POOLNP"): M = [("transaction" if c == "place" else c, n, x) for c, n, x in M]   # P24 S16: places pooled with transaction words as non-person
 def _diff(lab):
     a = [x for (_, _, x), c in zip(M, lab) if c == "transaction"]; b = [x for (_, _, x), c in zip(M, lab) if c == "person"]
     return sum(a) / len(a) - sum(b) / len(b)

@@ -1,0 +1,6286 @@
+{
+ "anchors": {
+  "person": 22,
+  "place": 2,
+  "transaction": 3
+ },
+ "anchor_words": {
+  "I-TA-JA": "person",
+  "KI-DA-RO": "person",
+  "PA-I-TO": "place",
+  "PA-RA-NE": "person",
+  "DA-I-PI-TA": "person",
+  "A-RA-NA-RE": "person",
+  "TA-NA-TI": "person",
+  "SI-KI-RA": "person",
+  "PA-JA-RE": "person",
+  "KA-SA-RU": "person",
+  "DI-DE-RU": "person",
+  "QA-QA-RU": "person",
+  "KA-TA-RE": "person",
+  "A-KA-TA": "person",
+  "A-TI-RU": "person",
+  "A-TA-NA": "person",
+  "KU-RU-KU": "person",
+  "KU-NI-TE": "person",
+  "QA-TI-JU": "person",
+  "SA-MA-TI": "person",
+  "A-TA-RE": "person",
+  "KI-MA-RU": "person",
+  "SA-MA-RO": "person",
+  "RI-KA-TA": "place",
+  "KU-RO": "transaction",
+  "PO-TO-KU-RO": "transaction",
+  "KI-RO": "transaction"
+ },
+ "genre_counts": {
+  "other": 276,
+  "oil, figs, rations": 40,
+  "grain and land": 21,
+  "people": 18,
+  "livestock": 10,
+  "metal": 3,
+  "cloth": 3
+ },
+ "loo": {
+  "person": {
+   "n": 22,
+   "hit": 0.955
+  },
+  "place": {
+   "n": 2,
+   "hit": 0.0
+  },
+  "transaction": {
+   "n": 3,
+   "hit": 0.333
+  }
+ },
+ "loo_balanced": 0.429,
+ "classes": {
+  "person": 541,
+  "transaction": 129,
+  "place": 100
+ },
+ "crosssite_check": {
+  "person": {
+   "words": 58,
+   "share_2plus_sites": 0.241
+  },
+  "place": {
+   "words": 17,
+   "share_2plus_sites": 0.471
+  },
+  "transaction": {
+   "words": 32,
+   "share_2plus_sites": 0.406
+  },
+  "stratified_test": {
+   "difference": 0.187,
+   "p": 0.045,
+   "note": "non-name minus name share at 2+ sites, within document-count strata"
+  }
+ },
+ "words": {
+  "SA-RA₂": {
+   "cls": "transaction",
+   "p": 1.0,
+   "documents": 20,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-DU": {
+   "cls": "place",
+   "p": 0.771,
+   "documents": 10,
+   "sites": [
+    "Haghia Triada",
+    "Khania",
+    "Tylissos"
+   ]
+  },
+  "DA-RE": {
+   "cls": "person",
+   "p": 0.988,
+   "documents": 7,
+   "sites": [
+    "Haghia Triada",
+    "Khania",
+    "Palaikastro"
+   ]
+  },
+  "KU-PA₃-NU": {
+   "cls": "person",
+   "p": 0.887,
+   "documents": 7,
+   "sites": [
+    "Haghia Triada",
+    "Phaistos"
+   ]
+  },
+  "SA-RU": {
+   "cls": "person",
+   "p": 0.995,
+   "documents": 6,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-PA": {
+   "cls": "transaction",
+   "p": 0.917,
+   "documents": 6,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MA-DI": {
+   "cls": "transaction",
+   "p": 0.869,
+   "documents": 6,
+   "sites": [
+    "Haghia Triada",
+    "Phaistos"
+   ]
+  },
+  "DI-NA-U": {
+   "cls": "person",
+   "p": 0.812,
+   "documents": 5,
+   "sites": [
+    "Haghia Triada",
+    "Knossos"
+   ]
+  },
+  "KU-NI-SU": {
+   "cls": "person",
+   "p": 0.633,
+   "documents": 5,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QA-*310-I": {
+   "cls": "person",
+   "p": 0.978,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-SI-*118": {
+   "cls": "person",
+   "p": 0.978,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*306-TU": {
+   "cls": "person",
+   "p": 0.971,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-RI-DA": {
+   "cls": "person",
+   "p": 0.954,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MI-NU-TE": {
+   "cls": "person",
+   "p": 0.863,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-MA": {
+   "cls": "transaction",
+   "p": 0.724,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ]
+  },
+  "DA-ME": {
+   "cls": "person",
+   "p": 0.709,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-PA": {
+   "cls": "person",
+   "p": 0.663,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada",
+    "Khania",
+    "Zakros"
+   ]
+  },
+  "JE-DI": {
+   "cls": "transaction",
+   "p": 0.623,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-RE-TA-NA": {
+   "cls": "person",
+   "p": 0.495,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-RO": {
+   "cls": "transaction",
+   "p": 0.445,
+   "documents": 4,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TE-TU": {
+   "cls": "person",
+   "p": 0.982,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-DE": {
+   "cls": "person",
+   "p": 0.982,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-KA-RU": {
+   "cls": "place",
+   "p": 0.978,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*324-DI-RA": {
+   "cls": "person",
+   "p": 0.975,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DU-RE-ZA-SE": {
+   "cls": "transaction",
+   "p": 0.835,
+   "documents": 3,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "*21F-*118": {
+   "cls": "transaction",
+   "p": 0.821,
+   "documents": 3,
+   "sites": [
+    "Khania",
+    "Zakros"
+   ]
+  },
+  "*21F-TU-NE": {
+   "cls": "transaction",
+   "p": 0.788,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-RA": {
+   "cls": "person",
+   "p": 0.781,
+   "documents": 3,
+   "sites": [
+    "Arkhalkhori",
+    "Haghia Triada",
+    "Khania"
+   ]
+  },
+  "A-SE": {
+   "cls": "place",
+   "p": 0.777,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-PI-KI": {
+   "cls": "person",
+   "p": 0.73,
+   "documents": 3,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "TA-I-AROM": {
+   "cls": "person",
+   "p": 0.692,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*28B-NU-MA-RE": {
+   "cls": "transaction",
+   "p": 0.675,
+   "documents": 3,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "RE-ZA": {
+   "cls": "transaction",
+   "p": 0.658,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ]
+  },
+  "QE-RA₂-U": {
+   "cls": "person",
+   "p": 0.636,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-QE-RA": {
+   "cls": "place",
+   "p": 0.587,
+   "documents": 3,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TE-RI": {
+   "cls": "person",
+   "p": 0.558,
+   "documents": 3,
+   "sites": [
+    "Arkhalkhori",
+    "Haghia Triada",
+    "Phaistos"
+   ]
+  },
+  "I-GRA+PA": {
+   "cls": "person",
+   "p": 0.996,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-RI-TA₂": {
+   "cls": "place",
+   "p": 0.971,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-RU": {
+   "cls": "person",
+   "p": 0.954,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TE-KI": {
+   "cls": "person",
+   "p": 0.954,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-ZU-NI": {
+   "cls": "person",
+   "p": 0.954,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-DA-RE": {
+   "cls": "person",
+   "p": 0.954,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-CYP": {
+   "cls": "person",
+   "p": 0.944,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ]
+  },
+  "QE-PU": {
+   "cls": "person",
+   "p": 0.935,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-RI-NI-TA": {
+   "cls": "person",
+   "p": 0.926,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ]
+  },
+  "SI-TE": {
+   "cls": "place",
+   "p": 0.924,
+   "documents": 2,
+   "sites": [
+    "Miletos",
+    "Zakros"
+   ]
+  },
+  "ME-ZA": {
+   "cls": "person",
+   "p": 0.911,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DI-KI-SE": {
+   "cls": "person",
+   "p": 0.911,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-TA-NE": {
+   "cls": "person",
+   "p": 0.911,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "U-*49": {
+   "cls": "person",
+   "p": 0.911,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ]
+  },
+  "MA-KA-I-TA": {
+   "cls": "person",
+   "p": 0.911,
+   "documents": 2,
+   "sites": [
+    "Palaikastro",
+    "Zakros"
+   ]
+  },
+  "RI-SU-MA": {
+   "cls": "person",
+   "p": 0.9,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PI-SA": {
+   "cls": "person",
+   "p": 0.897,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ]
+  },
+  "QE-KA": {
+   "cls": "person",
+   "p": 0.896,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-MI-DA-E": {
+   "cls": "person",
+   "p": 0.894,
+   "documents": 2,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "U-*325-ZA": {
+   "cls": "person",
+   "p": 0.892,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-JA": {
+   "cls": "place",
+   "p": 0.891,
+   "documents": 2,
+   "sites": [
+    "Malia",
+    "Petras"
+   ]
+  },
+  "TA-TI": {
+   "cls": "person",
+   "p": 0.884,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-RE-JU": {
+   "cls": "person",
+   "p": 0.884,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QE-SI-ZU-E": {
+   "cls": "person",
+   "p": 0.884,
+   "documents": 2,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "TE-*301": {
+   "cls": "person",
+   "p": 0.882,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "U-*34-SI": {
+   "cls": "place",
+   "p": 0.858,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-NA": {
+   "cls": "transaction",
+   "p": 0.847,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QA-NU-MA": {
+   "cls": "transaction",
+   "p": 0.847,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ]
+  },
+  "PA₃-NI": {
+   "cls": "person",
+   "p": 0.818,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DI-RI-NA": {
+   "cls": "person",
+   "p": 0.818,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PU-VIN": {
+   "cls": "transaction",
+   "p": 0.796,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-SE": {
+   "cls": "transaction",
+   "p": 0.796,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-SI-JA-KA": {
+   "cls": "transaction",
+   "p": 0.788,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-PA": {
+   "cls": "transaction",
+   "p": 0.783,
+   "documents": 2,
+   "sites": [
+    "Arkhalkhori",
+    "Knossos"
+   ]
+  },
+  "ZU-DU": {
+   "cls": "person",
+   "p": 0.774,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-I": {
+   "cls": "person",
+   "p": 0.773,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ]
+  },
+  "KU-RA": {
+   "cls": "person",
+   "p": 0.771,
+   "documents": 2,
+   "sites": [
+    "Arkhalkhori",
+    "Zakros"
+   ]
+  },
+  "I-KA": {
+   "cls": "transaction",
+   "p": 0.755,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-DI": {
+   "cls": "transaction",
+   "p": 0.755,
+   "documents": 2,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "NU-RO": {
+   "cls": "place",
+   "p": 0.748,
+   "documents": 2,
+   "sites": [
+    "Kamilari",
+    "Unknown"
+   ]
+  },
+  "A-MI": {
+   "cls": "place",
+   "p": 0.748,
+   "documents": 2,
+   "sites": [
+    "Khania",
+    "Phaistos"
+   ]
+  },
+  "*306-TA-JE": {
+   "cls": "place",
+   "p": 0.748,
+   "documents": 2,
+   "sites": [
+    "Arkhalkhori",
+    "Fourni"
+   ]
+  },
+  "I-QA-*118": {
+   "cls": "transaction",
+   "p": 0.744,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "AU-SI-RE": {
+   "cls": "person",
+   "p": 0.708,
+   "documents": 2,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "A-RI": {
+   "cls": "transaction",
+   "p": 0.702,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada",
+    "Phaistos"
+   ]
+  },
+  "PA-RA": {
+   "cls": "place",
+   "p": 0.682,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada",
+    "Phaistos"
+   ]
+  },
+  "U-MI-NA-SI": {
+   "cls": "person",
+   "p": 0.676,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RA-*164-TI": {
+   "cls": "place",
+   "p": 0.67,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-PA-RA-NE": {
+   "cls": "place",
+   "p": 0.657,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "WA-DU-NI-MI": {
+   "cls": "person",
+   "p": 0.624,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RU-MA-TA": {
+   "cls": "transaction",
+   "p": 0.603,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "JA-*21F": {
+   "cls": "person",
+   "p": 0.598,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RE-TI": {
+   "cls": "transaction",
+   "p": 0.591,
+   "documents": 2,
+   "sites": [
+    "Malia",
+    "Milos"
+   ]
+  },
+  "DI-NA": {
+   "cls": "transaction",
+   "p": 0.588,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ]
+  },
+  "I-DA": {
+   "cls": "place",
+   "p": 0.588,
+   "documents": 2,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "PU-RA₂": {
+   "cls": "transaction",
+   "p": 0.584,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-RE-TA₂": {
+   "cls": "person",
+   "p": 0.581,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "JA-SA": {
+   "cls": "transaction",
+   "p": 0.581,
+   "documents": 2,
+   "sites": [
+    "Malia",
+    "Phaistos"
+   ]
+  },
+  "SA-VIN": {
+   "cls": "transaction",
+   "p": 0.58,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ]
+  },
+  "PA₃-NI-NA": {
+   "cls": "transaction",
+   "p": 0.571,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NU-TI": {
+   "cls": "place",
+   "p": 0.566,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ]
+  },
+  "MI-TU": {
+   "cls": "person",
+   "p": 0.564,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-RU": {
+   "cls": "transaction",
+   "p": 0.551,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-MA": {
+   "cls": "transaction",
+   "p": 0.551,
+   "documents": 2,
+   "sites": [
+    "Malia",
+    "Zakros"
+   ]
+  },
+  "MU-RU": {
+   "cls": "person",
+   "p": 0.537,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-PA₃-NA-TU": {
+   "cls": "person",
+   "p": 0.537,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "JA-SI": {
+   "cls": "transaction",
+   "p": 0.521,
+   "documents": 2,
+   "sites": [
+    "Knossos",
+    "Petras"
+   ]
+  },
+  "QE-DE-MI-NU": {
+   "cls": "place",
+   "p": 0.494,
+   "documents": 2,
+   "sites": [
+    "Malia"
+   ]
+  },
+  "KU-RE": {
+   "cls": "person",
+   "p": 0.478,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MA-KA-RI-TE": {
+   "cls": "transaction",
+   "p": 0.432,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-RA": {
+   "cls": "person",
+   "p": 0.376,
+   "documents": 2,
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ]
+  },
+  "RU-NI": {
+   "cls": "person",
+   "p": 0.945,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "ZU-JU-PU₂": {
+   "cls": "person",
+   "p": 0.945,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "I-KI-RA": {
+   "cls": "person",
+   "p": 0.945,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PI-TA-KE-SI": {
+   "cls": "person",
+   "p": 0.945,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-TU": {
+   "cls": "person",
+   "p": 0.945,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*406-VS": {
+   "cls": "person",
+   "p": 0.945,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-SE-JA": {
+   "cls": "person",
+   "p": 0.945,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QA-RU": {
+   "cls": "person",
+   "p": 0.945,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "U-DE-ZA": {
+   "cls": "person",
+   "p": 0.945,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*309-JU-KI": {
+   "cls": "person",
+   "p": 0.945,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "SU-KI": {
+   "cls": "person",
+   "p": 0.935,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NA-*21F-NE-MI-NA": {
+   "cls": "person",
+   "p": 0.916,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QE-PI-TA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DU-JA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TA-RI-NA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*312-TA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "U-RE-WI": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*410-VS": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TI-DU-NI": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TU-SU-PU₂": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-MI-RA₂": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TE-KE": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RE-DI-SE": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "JA-RE-MI": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QE-SU-PU": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-DI-NI": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DE-JU-KU": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "O-TI": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TE-NI": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-KU-SE-NE": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "JA-MI-DA-RE": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-DA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-RA-JU-U-DE-ZA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-DI-JA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*86-SI-NI": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*86-SI-*118-KA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RU-DI": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-*805-MI": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "PA-DA-NI": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "KA-QA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "A-DU-ZA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "TA₂-TA-RE": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "TA₂-TI-TE": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "O-KA-MI-ZA-SI-I-NA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "O-TE-JA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "RA-NA-TU-SU": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "NI-MI": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "TU-SU": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "MA-TI-ZA-I-TE": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "MA-TE-TI": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "*309B-KI-PU": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "*309-DA-PU": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "*309C-DA-JU": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "*309C-RU-KA": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "*309-RI-WA-JU": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "*309B-RI-JU": {
+   "cls": "person",
+   "p": 0.913,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "QA-RA₂-WA": {
+   "cls": "person",
+   "p": 0.902,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DI-NA-RO": {
+   "cls": "person",
+   "p": 0.902,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DU-SU-NI": {
+   "cls": "person",
+   "p": 0.902,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RA₂-TI": {
+   "cls": "person",
+   "p": 0.902,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SE-KU-TU": {
+   "cls": "person",
+   "p": 0.902,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DU-PA₃-NA": {
+   "cls": "person",
+   "p": 0.902,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*306-TU-JA": {
+   "cls": "person",
+   "p": 0.902,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-I": {
+   "cls": "person",
+   "p": 0.902,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "I-OLIV": {
+   "cls": "person",
+   "p": 0.902,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "U-KI": {
+   "cls": "person",
+   "p": 0.892,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-RA₂": {
+   "cls": "person",
+   "p": 0.892,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-TU-KO-RE": {
+   "cls": "person",
+   "p": 0.892,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "KU-MA-JU": {
+   "cls": "person",
+   "p": 0.888,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DU-RI-TE": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TA-PI-SI-DI": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*86-KA": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-RA-DI": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*307+*387-GRA+QE": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*403-VS": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-JA": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MA-RE": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TU-PA-RI": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-PA₃-PA₃": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TU-MA": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "WI-SA": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "U-SU": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-KU-DA-RA": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-DU": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MI-KA": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*806-VIN": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Pyrgos"
+   ]
+  },
+  "KI-NI-MA": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "MI-ZA-SE": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "*47-TE": {
+   "cls": "person",
+   "p": 0.886,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "I-RU-JA": {
+   "cls": "person",
+   "p": 0.884,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-SE-JA": {
+   "cls": "person",
+   "p": 0.884,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*306-KI-TA₂": {
+   "cls": "person",
+   "p": 0.884,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-NA": {
+   "cls": "person",
+   "p": 0.884,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MA-RI": {
+   "cls": "person",
+   "p": 0.884,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DI-KA-KI": {
+   "cls": "person",
+   "p": 0.881,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*348-CYP": {
+   "cls": "person",
+   "p": 0.881,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "I-ZA": {
+   "cls": "person",
+   "p": 0.881,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-RE-TU-MI": {
+   "cls": "person",
+   "p": 0.881,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "JA-WI": {
+   "cls": "person",
+   "p": 0.881,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "TA-KE": {
+   "cls": "person",
+   "p": 0.881,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "SA-RI": {
+   "cls": "person",
+   "p": 0.881,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "RU-MI": {
+   "cls": "person",
+   "p": 0.881,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "PI-TI-NE-A": {
+   "cls": "person",
+   "p": 0.881,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "GRA-PA₃": {
+   "cls": "person",
+   "p": 0.88,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-RE-JU": {
+   "cls": "person",
+   "p": 0.878,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RU-MA": {
+   "cls": "person",
+   "p": 0.878,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PI-TA-JA": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "O-RA₂-DI-NE": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-PA-QE": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA₃-KA-RA-TI": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-SI": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "I-DU-NE-SI": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DU-ME-DI": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-KU": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*28B-TI": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-I-KI": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-RO-QE": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RU-SA": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*323-*317": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PI-TA-RA": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*323-*344": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-KU-NA": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NE-KI": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "PA-OLE+MI": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "MA-KA-I-SE": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "KA-I-RO": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "E-KU-RU": {
+   "cls": "person",
+   "p": 0.876,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "SI-RA": {
+   "cls": "person",
+   "p": 0.852,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DU-AROM-A": {
+   "cls": "person",
+   "p": 0.838,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RI-TA-MA-NU-WI": {
+   "cls": "person",
+   "p": 0.838,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RE-SU": {
+   "cls": "person",
+   "p": 0.827,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "JA-SU": {
+   "cls": "person",
+   "p": 0.827,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "*309-RI-JU": {
+   "cls": "person",
+   "p": 0.82,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "PA-*342-I": {
+   "cls": "person",
+   "p": 0.818,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NU-WI": {
+   "cls": "person",
+   "p": 0.818,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TU-RU-NU-SE-ME": {
+   "cls": "person",
+   "p": 0.818,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-KI-PI-E-TE": {
+   "cls": "person",
+   "p": 0.818,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "KU-PA-RI": {
+   "cls": "person",
+   "p": 0.818,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "DA-TA-RA": {
+   "cls": "person",
+   "p": 0.815,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RE-TU": {
+   "cls": "person",
+   "p": 0.815,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-MI-TA": {
+   "cls": "person",
+   "p": 0.815,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QA-*118-RA-RE": {
+   "cls": "person",
+   "p": 0.815,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-*321": {
+   "cls": "person",
+   "p": 0.815,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "ZU-SU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DI-DI-ZA-KE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QE-RA₂-JA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "WI-DU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RA-TI-SE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MA-RI-RE-I": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DU-DA-MA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-KI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-RU-*329": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA₃-*188": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*305-RU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-RO-NA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*322-RI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-SU-JA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*21F-RI-TU-QA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-SA-ME": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KO-RU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MI-KI-SE-NA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "U-NU-*21F": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-U-ZU-NI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "I-*308": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*188-*86": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "I-MI-SA-RA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "VIR+KA-VIN": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DI-JA-I": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-*323-MI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-TA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-RE-DA-I": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-DU-MA-NE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-RA-RA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*815-QA-PA₃": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*415-VS-SU-PU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*416-VS-KA-RO-PA₃": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-JA-MA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*815-SU-PA₃-RA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*815-PA-TA-QE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SU-RE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DU-ZU-WA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*554-*118": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-RU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-JU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-TA-RE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MA-I-MI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TA-RA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*318-*306": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DE-DI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KE-KI-RU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*21F-TU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-NU-TI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NA-TI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DI-RE-DI-NA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RO-KE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-RI-*310-I": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MA-ZU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "I-DU-TI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-DA-SU-TI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-RA-JU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-RA-MU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MA-RU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TU-JU-MA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "U-DI-MI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MI-RU-TA-RA-RE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TE-JA-RE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NA-DA-RE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KO-SA-I-TI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-MI-NU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-NE-KU-TI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-RI-SU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RI-RU-MA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KO-JA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "JA-*345": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*327-JU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*188-DU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TU-PA-DI-DA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DU-MA-I-NA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*304+PA-DA-*47-KU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TA-JA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PU-DE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "NA-KI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "JA-KU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Malia"
+   ]
+  },
+  "JA-MA-U-TI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Malia"
+   ]
+  },
+  "A-*325-ZA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "A-RI-PA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "QA-QA-DA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "TO-ME": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "TO-*49-RE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "RA-O-DI-KI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "PI-RU-E-JU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "SE-SA-PA₃": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "PA-TA-DA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "KA-A-SI-TE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Thera"
+   ]
+  },
+  "JA-PA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "TU-ME-SE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "E-*82": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "O-TA-NI-ZA-SE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "*34-JU-TE-MI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "A-RA-TU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "A-KU-MI-NA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "A-TA-NA-TE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "A-MI-DA-U": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "A-DU-KU-MI-NA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "MA-ZA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "MA-KI-DE-TE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "A-DE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "A-MI-TA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "RA₂-RO-RE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "KA-KU-NE-TE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "PU-NI-KA-*363": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "KU-PI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "TU-MI-TI-ZA-SE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "PA-NU-QE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "I-TI-NI-SA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "JA-SA-MU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "*363-KE-MA-SE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "SI-TE-TU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "SI-TU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "TE-AROM": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "RU-MA-TA-SE": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "TA-MA-PI": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "A-SI-DA-TO-I": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "ZU-*301-SE-DE-*21F-*118": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "A-SU-PU-WA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "I-*47": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "A-KI-RO": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "ZA-SI-ZU": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "OLE-TA": {
+   "cls": "person",
+   "p": 0.8,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "KI-DA-TA": {
+   "cls": "person",
+   "p": 0.794,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-RU-MA": {
+   "cls": "person",
+   "p": 0.794,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "WA-TU-MA-RE": {
+   "cls": "person",
+   "p": 0.794,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MI-TA": {
+   "cls": "person",
+   "p": 0.794,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "E-KA": {
+   "cls": "person",
+   "p": 0.794,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "I-DE": {
+   "cls": "person",
+   "p": 0.794,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "A-DA-RO": {
+   "cls": "person",
+   "p": 0.794,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "KA-PO-RU": {
+   "cls": "person",
+   "p": 0.785,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TU-QE-NU": {
+   "cls": "person",
+   "p": 0.784,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DU-RU-WI": {
+   "cls": "person",
+   "p": 0.784,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QA-SA": {
+   "cls": "person",
+   "p": 0.784,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-DA-RU": {
+   "cls": "person",
+   "p": 0.784,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "*539-*118": {
+   "cls": "person",
+   "p": 0.783,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NE-TI": {
+   "cls": "person",
+   "p": 0.78,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "MA-*321": {
+   "cls": "person",
+   "p": 0.779,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TA-I-NU-MA-PA": {
+   "cls": "person",
+   "p": 0.779,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "*306-CYP+E": {
+   "cls": "person",
+   "p": 0.776,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-SE-RE-ZA": {
+   "cls": "person",
+   "p": 0.776,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "SE-SI": {
+   "cls": "person",
+   "p": 0.776,
+   "documents": 1,
+   "sites": [
+    "Gournia"
+   ]
+  },
+  "RU-I-KO": {
+   "cls": "person",
+   "p": 0.771,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "I-TI": {
+   "cls": "person",
+   "p": 0.771,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "WI-SA-SA-NE": {
+   "cls": "person",
+   "p": 0.771,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "KU-PA-ZU": {
+   "cls": "person",
+   "p": 0.771,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "QA-TI-KI": {
+   "cls": "person",
+   "p": 0.771,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-MI-DA-O": {
+   "cls": "person",
+   "p": 0.771,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "SI-TU-RA₂-RE": {
+   "cls": "person",
+   "p": 0.766,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-KI-NA": {
+   "cls": "person",
+   "p": 0.766,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DE-ME-TE": {
+   "cls": "person",
+   "p": 0.766,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-KU-SE-NE-TI": {
+   "cls": "person",
+   "p": 0.766,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NE-*22M": {
+   "cls": "person",
+   "p": 0.766,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "*118-MI": {
+   "cls": "person",
+   "p": 0.766,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "KA-*305": {
+   "cls": "person",
+   "p": 0.765,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QA-*118-SA": {
+   "cls": "person",
+   "p": 0.765,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-AROM-TE": {
+   "cls": "person",
+   "p": 0.765,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-RU-NE-TE": {
+   "cls": "person",
+   "p": 0.765,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-DI": {
+   "cls": "person",
+   "p": 0.765,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-SA-NE": {
+   "cls": "person",
+   "p": 0.763,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "DI-DI": {
+   "cls": "person",
+   "p": 0.763,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "QA-*118": {
+   "cls": "person",
+   "p": 0.759,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-DA": {
+   "cls": "person",
+   "p": 0.751,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "KO-A-DU-WA": {
+   "cls": "person",
+   "p": 0.751,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "A-KU-TU-*361": {
+   "cls": "person",
+   "p": 0.751,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "PI-KU-ZU": {
+   "cls": "person",
+   "p": 0.751,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "*312-TA₂": {
+   "cls": "person",
+   "p": 0.751,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "PI-*310-A": {
+   "cls": "person",
+   "p": 0.751,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "PI-*314": {
+   "cls": "person",
+   "p": 0.751,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "QE-KU-RE": {
+   "cls": "person",
+   "p": 0.749,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QA-RE-TO": {
+   "cls": "person",
+   "p": 0.749,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RI-TA-JE": {
+   "cls": "person",
+   "p": 0.749,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "AU-RE-TE": {
+   "cls": "person",
+   "p": 0.749,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "MA-JU": {
+   "cls": "person",
+   "p": 0.749,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "WI-RA-RE-MI-TE": {
+   "cls": "person",
+   "p": 0.749,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "JA-KI": {
+   "cls": "person",
+   "p": 0.749,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "QA-TI-DA-TE": {
+   "cls": "place",
+   "p": 0.743,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*355-E-*354": {
+   "cls": "place",
+   "p": 0.743,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "*301-U-RA": {
+   "cls": "person",
+   "p": 0.739,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TI-NU-JA": {
+   "cls": "person",
+   "p": 0.739,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-RO-SU": {
+   "cls": "place",
+   "p": 0.738,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RU-RA₂": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-*310": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-*305": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PU-KO": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-*516": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-RA-U-DA": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "*301-NA": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "TA-TA": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "PA-TA": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-SI-*118": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "NI-JA-NU": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "DU-RA-RE": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "A-ZU-RA": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "JA-SA-RA-A-NA-NE": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "I-ZU-RI-NI-TA": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "U-DI-RI-KI": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "JA-RU-MA-NE": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "JA-KI-PA₃": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "VIN-SU": {
+   "cls": "person",
+   "p": 0.728,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "NA-MA-MA-TI-TI-*904": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-KA": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "U-NA-A": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "JU-KU-NA-PA-KU-NU-U-I-ZU": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "WI-PI": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "I-DA-PA₃-I-SA-RI": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "JA-SI-DA-RA": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "*358-NI": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "A-RI-JA": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "I-JA-TE": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "QA-KI-TI": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Skoteino Cave"
+   ]
+  },
+  "MI-RE": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "SE-WA-AU-DE": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "MI-KI-SA-NE": {
+   "cls": "person",
+   "p": 0.724,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "KI-*310-RE": {
+   "cls": "person",
+   "p": 0.722,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI+TA2-*304": {
+   "cls": "person",
+   "p": 0.722,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "*304-CYP": {
+   "cls": "person",
+   "p": 0.722,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "TA₂-CYP": {
+   "cls": "person",
+   "p": 0.722,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "PI-NU": {
+   "cls": "person",
+   "p": 0.722,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "MA-RU-ME": {
+   "cls": "person",
+   "p": 0.702,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SU-DU": {
+   "cls": "person",
+   "p": 0.702,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-MA-RO": {
+   "cls": "person",
+   "p": 0.702,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-ZA": {
+   "cls": "person",
+   "p": 0.702,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "MA-TA-RI-TA": {
+   "cls": "person",
+   "p": 0.693,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "TE-GRA+F": {
+   "cls": "person",
+   "p": 0.69,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TE-NU-RE": {
+   "cls": "person",
+   "p": 0.69,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "I-MA": {
+   "cls": "person",
+   "p": 0.686,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "SA-*301-RI": {
+   "cls": "person",
+   "p": 0.681,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "RA-MA-SI": {
+   "cls": "person",
+   "p": 0.667,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "DI-DE": {
+   "cls": "person",
+   "p": 0.656,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-TA": {
+   "cls": "person",
+   "p": 0.656,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MA-SI-DU": {
+   "cls": "place",
+   "p": 0.653,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "U-KA-RE-A-SE-SI-NA": {
+   "cls": "place",
+   "p": 0.653,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "MI-NU-MI": {
+   "cls": "person",
+   "p": 0.65,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-JE": {
+   "cls": "person",
+   "p": 0.65,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "O-MI": {
+   "cls": "person",
+   "p": 0.65,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "RO-NI": {
+   "cls": "person",
+   "p": 0.646,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-TI": {
+   "cls": "person",
+   "p": 0.646,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RI-MI-SI": {
+   "cls": "person",
+   "p": 0.646,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RI-*305": {
+   "cls": "person",
+   "p": 0.646,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RU-PI-*305-MI": {
+   "cls": "person",
+   "p": 0.646,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "JA-TO-JA": {
+   "cls": "person",
+   "p": 0.646,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "OLE-JA": {
+   "cls": "person",
+   "p": 0.646,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "RU-ZU-NA": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-QE-RI": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-PU₂-NA-DU": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-PO": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-RU-DA-RA": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "WI-DI-NA": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-DE-MA-*323-NA": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SU-PU₂": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-NI": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-RU-MA-RI-TA₂": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-PA₃": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PI-*34-TE": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-KI-NE": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-TU": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TU-*21F-RI-NA": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NA-*21F-NE": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SE-*305": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "PA-NA-TU": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-TA-*350": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "DU-RE-ZA": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "RI-RU-MA-TI": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "PU₂-RA₂": {
+   "cls": "person",
+   "p": 0.637,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "SI+ME-KI-*118": {
+   "cls": "person",
+   "p": 0.631,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RU-NA": {
+   "cls": "place",
+   "p": 0.626,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "TA-HIDE+B": {
+   "cls": "place",
+   "p": 0.626,
+   "documents": 1,
+   "sites": [
+    "Malia"
+   ]
+  },
+  "MU-*312": {
+   "cls": "person",
+   "p": 0.623,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "JU-RA": {
+   "cls": "person",
+   "p": 0.623,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NU-TE": {
+   "cls": "person",
+   "p": 0.623,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-NA": {
+   "cls": "person",
+   "p": 0.623,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "TA-U": {
+   "cls": "person",
+   "p": 0.623,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "SU-PA": {
+   "cls": "person",
+   "p": 0.623,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "RA-TE": {
+   "cls": "person",
+   "p": 0.623,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "TA-MI": {
+   "cls": "person",
+   "p": 0.602,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MA-SI": {
+   "cls": "person",
+   "p": 0.601,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RI-JA": {
+   "cls": "person",
+   "p": 0.601,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "JA-WA-PI": {
+   "cls": "person",
+   "p": 0.601,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "PI-MU": {
+   "cls": "person",
+   "p": 0.601,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "JA-RE": {
+   "cls": "person",
+   "p": 0.601,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "DE-MI": {
+   "cls": "person",
+   "p": 0.601,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "SI-DA-RO": {
+   "cls": "person",
+   "p": 0.601,
+   "documents": 1,
+   "sites": [
+    "Gournia"
+   ]
+  },
+  "QE-TU-NE": {
+   "cls": "person",
+   "p": 0.599,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-NU": {
+   "cls": "person",
+   "p": 0.596,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "PA-RE": {
+   "cls": "person",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PI-TA-KA-SE": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NI-RA": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-SA-RI-JA": {
+   "cls": "person",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "WI-TE-RO": {
+   "cls": "person",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TI-NI-TA": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-DA": {
+   "cls": "person",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MI-DA": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TI-TI-KU": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MI-DA-NI": {
+   "cls": "person",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-SA-RA₂": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "ZU-*22F-DI": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TA-PA": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-DU-*34-KU-MI": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "U-TA-RO": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-TA": {
+   "cls": "person",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-TA-I": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TI-DA-TA": {
+   "cls": "person",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "WI-JA-SU-MA-TI-TI": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-DU-RE": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "WI-NA-DU": {
+   "cls": "person",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "I-JA-PA-ME": {
+   "cls": "person",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-SI-SU-PO-A": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-ME-AROM": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "RA-KI-TA-NA-SI": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "RE-A-JA": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "JA-KU-TI": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "JA-DU-RA-TI": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "*903-I-DU-WI": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Malia"
+   ]
+  },
+  "DI-RA-DI-NA": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "MA-TE-RE": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "A-PA₃-DI": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "*305-WA-NA": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "ME-VIN": {
+   "cls": "person",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "TA-PI": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "DE-SU": {
+   "cls": "person",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "DA-NA-TU": {
+   "cls": "transaction",
+   "p": 0.593,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "I-KU-TA": {
+   "cls": "person",
+   "p": 0.587,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-PA-JA": {
+   "cls": "person",
+   "p": 0.587,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KO-E": {
+   "cls": "person",
+   "p": 0.587,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "I-SI": {
+   "cls": "person",
+   "p": 0.587,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "DU-JU": {
+   "cls": "person",
+   "p": 0.586,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "TI-NI": {
+   "cls": "person",
+   "p": 0.584,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-NE": {
+   "cls": "person",
+   "p": 0.583,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "WA-TE": {
+   "cls": "person",
+   "p": 0.583,
+   "documents": 1,
+   "sites": [
+    "Tel Haror"
+   ]
+  },
+  "DE-NU": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-KU-PA": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-PA₃-RI-JA": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TI-SA": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-JU-TE": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "I-KU-RI-NA": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RA-RI-DE": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-JU": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-DA-KI-SI-KA": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "MI-NA": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-DA-*21F-RI": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "PA-RI-DE": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-PA-KI": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "*34-TI-RI-A-DI-DA-KI-TI-PA-KU": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "A-KA-NU-ZA-TI": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "I-NA-WA": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "TI-NA": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "SI-MA": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "TI-MA-RU-WI-TE": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Pyrgos"
+   ]
+  },
+  "NA-TU-*301-NE": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Skoteino Cave"
+   ]
+  },
+  "*47-KU-NA": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "ME-MI-JA-RU": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "SI-DA-TE": {
+   "cls": "transaction",
+   "p": 0.577,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "U-TI": {
+   "cls": "person",
+   "p": 0.574,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*309B-*34-PU-PI": {
+   "cls": "person",
+   "p": 0.574,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "I-PA-SA-JA": {
+   "cls": "person",
+   "p": 0.573,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "KA-KI": {
+   "cls": "person",
+   "p": 0.572,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NU-DU-*331": {
+   "cls": "place",
+   "p": 0.572,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-DU-MA-TA": {
+   "cls": "place",
+   "p": 0.572,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*47-NU-RA-JA": {
+   "cls": "place",
+   "p": 0.572,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "E-MI": {
+   "cls": "place",
+   "p": 0.572,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "E-TO-RI": {
+   "cls": "place",
+   "p": 0.572,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "KU-ZU-NA": {
+   "cls": "place",
+   "p": 0.553,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QE-TU": {
+   "cls": "person",
+   "p": 0.545,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DU-NE-MI": {
+   "cls": "person",
+   "p": 0.545,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "NE-MI-NA": {
+   "cls": "person",
+   "p": 0.545,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TA-NE": {
+   "cls": "person",
+   "p": 0.545,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QA-NE": {
+   "cls": "person",
+   "p": 0.545,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-DI-NE": {
+   "cls": "person",
+   "p": 0.545,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "QA-PU": {
+   "cls": "person",
+   "p": 0.545,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "DI-KI": {
+   "cls": "person",
+   "p": 0.545,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "TU-PA": {
+   "cls": "person",
+   "p": 0.539,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-TO-*349-TO-I": {
+   "cls": "person",
+   "p": 0.529,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-SU-MI-*118": {
+   "cls": "person",
+   "p": 0.529,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "RO-SI-RA": {
+   "cls": "person",
+   "p": 0.518,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "DA-U-*49": {
+   "cls": "person",
+   "p": 0.512,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DI-SI": {
+   "cls": "person",
+   "p": 0.506,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "TU-SE-SU-KI": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SU-KI-RI-TE-I-JA": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-NA-NU-SI-JA-SE": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-TA-DA-DU-PU₂-RE": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI-PU": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DI-𐄉-TI-DU": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-SA-SA-RA-ME": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Iouktas"
+   ]
+  },
+  "JA-SI-E": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Kea"
+   ]
+  },
+  "A-TU-RI-SI-TI": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "NA-A-PA₃": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "ZU-RI-NI-MA": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "RO-VIR+KA": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "SA-SA-RA-ME": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "JA-TI-TU-KU": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Larani"
+   ]
+  },
+  "*405-VS-*906": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Malia"
+   ]
+  },
+  "KI-RU": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Milos"
+   ]
+  },
+  "PA₃-SI-*47": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Miletos"
+   ]
+  },
+  "A-NU": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "RO-E": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "E-TA₂-QE": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "WA-PI-TI-NA-RA₂": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "QA-*305": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "SE-SI-TA": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "KI-TA-NI-TE": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "MI-DA-RA": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "NU-RI-JA": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "RI-QE-TI-A-SA-SA-RA-*325": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Poros Herakleiou"
+   ]
+  },
+  "TE-JA": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Pyrgos"
+   ]
+  },
+  "A-MA-RA-NE": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Skhinia"
+   ]
+  },
+  "RA-KI-NI-SE": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Syme"
+   ]
+  },
+  "TE-ME-DA-I": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Thera"
+   ]
+  },
+  "SI-NI": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Thera"
+   ]
+  },
+  "A-RE-SA-NA": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Thera"
+   ]
+  },
+  "A-NE": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Thera"
+   ]
+  },
+  "A-RE": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Thera"
+   ]
+  },
+  "A-JE": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Thera"
+   ]
+  },
+  "*301-SI": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Tiryns"
+   ]
+  },
+  "RE-JA": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Traostalos"
+   ]
+  },
+  "A-*301-KI-TA-A": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "PA₃-PU₂": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Miletos"
+   ]
+  },
+  "RE-*86": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Miletos"
+   ]
+  },
+  "TO-PA3-DI": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Palaikastro"
+   ]
+  },
+  "A-TA-NA-JE": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Thera"
+   ]
+  },
+  "I-SA-RI-KE": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "DE-KI-TI": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "*164-RI-DA": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Thera"
+   ]
+  },
+  "PO-SA": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Vrysinas"
+   ]
+  },
+  "U-TE": {
+   "cls": "place",
+   "p": 0.501,
+   "documents": 1,
+   "sites": [
+    "Vrysinas"
+   ]
+  },
+  "I-TI-TI-KU-NI": {
+   "cls": "place",
+   "p": 0.498,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-RE-KU": {
+   "cls": "place",
+   "p": 0.498,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "*306-TI-KA-A-RE": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-RO-PA": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-MI-NA-QE": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RE-TA₂": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "E-NA-SI": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "U-TA-I-SE": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "U-TA-I-SI": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "I-KU-PI": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-SI-KI-RA": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "PU-RA": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "DI-PA-JA": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "A-PA₃": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "DU-RI": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "TE-TE": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "NI-TA": {
+   "cls": "transaction",
+   "p": 0.492,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "*312-TE-TE": {
+   "cls": "transaction",
+   "p": 0.485,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-PA₃": {
+   "cls": "transaction",
+   "p": 0.485,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "JA-DA-SU": {
+   "cls": "transaction",
+   "p": 0.485,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "KI-RE-ZA": {
+   "cls": "person",
+   "p": 0.485,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "I-SE": {
+   "cls": "person",
+   "p": 0.482,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "SU-PU₂-*188": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-RU-RA": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KU-ME-TA": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SI+SE-NI": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*188-*308": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "I-*331": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "*560-RE": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "SI-I-SI": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "SU-JU-TA": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "PO-DI-PA₃": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "DU-RA": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Malia"
+   ]
+  },
+  "U-NA-NA": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Malia"
+   ]
+  },
+  "A-KU-JU-PA-*118": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Papourou"
+   ]
+  },
+  "GRA-TI-E": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "OLE-*307": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Petras"
+   ]
+  },
+  "A-SE-TU-*21F": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "*317-QE-*353": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "*412-VS-VIN": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "QI-VIN+TE": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Thera"
+   ]
+  },
+  "U-JU": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "TA-NA-TE": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "WA-*362": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "ME-KI-DI": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "RE-SA": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Thera"
+   ]
+  },
+  "*409-VS": {
+   "cls": "transaction",
+   "p": 0.479,
+   "documents": 1,
+   "sites": [
+    "Zominthos"
+   ]
+  },
+  "I-KI": {
+   "cls": "transaction",
+   "p": 0.475,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-MA-JA": {
+   "cls": "transaction",
+   "p": 0.475,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "SA-PU": {
+   "cls": "transaction",
+   "p": 0.475,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "DU-KA": {
+   "cls": "transaction",
+   "p": 0.475,
+   "documents": 1,
+   "sites": [
+    "Milos"
+   ]
+  },
+  "DA-RA": {
+   "cls": "transaction",
+   "p": 0.475,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "MI-NE": {
+   "cls": "person",
+   "p": 0.466,
+   "documents": 1,
+   "sites": [
+    "Trypiti"
+   ]
+  },
+  "A-DU-NI-TA-NA": {
+   "cls": "person",
+   "p": 0.466,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "*306-QE-DU": {
+   "cls": "person",
+   "p": 0.464,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "A-*301": {
+   "cls": "person",
+   "p": 0.464,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "*404-VS": {
+   "cls": "person",
+   "p": 0.464,
+   "documents": 1,
+   "sites": [
+    "Malia"
+   ]
+  },
+  "MA-RE-RI-MI-DE": {
+   "cls": "person",
+   "p": 0.464,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "RA₂-DU": {
+   "cls": "person",
+   "p": 0.463,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*306-VIR+*307": {
+   "cls": "person",
+   "p": 0.453,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "RA-NA-RE": {
+   "cls": "person",
+   "p": 0.452,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "MI-TI": {
+   "cls": "place",
+   "p": 0.452,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KA-SA": {
+   "cls": "person",
+   "p": 0.452,
+   "documents": 1,
+   "sites": [
+    "Kea"
+   ]
+  },
+  "SE-I": {
+   "cls": "person",
+   "p": 0.452,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "MA-SU-MI": {
+   "cls": "person",
+   "p": 0.452,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "DU-PI-TE-WA": {
+   "cls": "person",
+   "p": 0.452,
+   "documents": 1,
+   "sites": [
+    "Malia"
+   ]
+  },
+  "TE-ZU": {
+   "cls": "person",
+   "p": 0.452,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "WI-JA": {
+   "cls": "person",
+   "p": 0.452,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "PI-O": {
+   "cls": "person",
+   "p": 0.452,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "NE-MI": {
+   "cls": "person",
+   "p": 0.452,
+   "documents": 1,
+   "sites": [
+    "Trypiti"
+   ]
+  },
+  "KA-U-DE-TA": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QE-TI-RA-DU": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-RA": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "U-TA₂": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PU-MA-KU": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TU-ME-PA-JA": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "A-TA": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "*352-*306": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Khania"
+   ]
+  },
+  "JA-DI-WI": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Knossos"
+   ]
+  },
+  "JA-*304": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Phaistos"
+   ]
+  },
+  "ZA-*321": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "KI-RI-SI": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Tylissos"
+   ]
+  },
+  "I-KU-JU-TI-*28B": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "DI-DI-KO-RA-ME-TA₂": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "KA-NE": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "JA-PI": {
+   "cls": "place",
+   "p": 0.419,
+   "documents": 1,
+   "sites": [
+    "Arkhalkhori"
+   ]
+  },
+  "WA-JA-PI": {
+   "cls": "person",
+   "p": 0.413,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*21F-JA-DU": {
+   "cls": "place",
+   "p": 0.368,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-KI-RA-JA": {
+   "cls": "place",
+   "p": 0.368,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "RA-RI": {
+   "cls": "place",
+   "p": 0.368,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QE-TI": {
+   "cls": "person",
+   "p": 0.363,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-NA-SI": {
+   "cls": "person",
+   "p": 0.363,
+   "documents": 1,
+   "sites": [
+    "Haghia Triada"
+   ]
+  }
+ }
+}

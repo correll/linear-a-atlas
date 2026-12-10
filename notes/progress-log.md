@@ -633,3 +633,4 @@
 - 07:00Z S10: recurring 7 are most name-like (not suspects); bottom 5 named. S11 fails low power (I-JA-TE once off-admin). S12 drafted.
 - 07:05Z S12: dropping the 5 doubtful cribs: person share 0.99 -> 0.70; S13: no random 5-drop gets below 0.88 (but selection by atypicality caveat); S14 drafted (LB control).
 - 07:06Z S14: LB atypical-drop lowers person share only 6-8 pts vs LA 29 -> moderate support that some of the 5 cribs are non-persons. S15 drafted (length leak check for the S12 non-persons).
+- 07:11Z S15: no length leak, crosssite p 0.12; S16 pooled non-persons p 0.045 (forking paths); S17 'place' class behaves like terms; S18 drafted (logogram adjacency).
