@@ -733,3 +733,5 @@
 - 10 Dec 2026 13:47Z: Z5b rerun with the Zakros fix: checks still pass (0.804 / 0.750); 4 of the 36 stable calls change (A-JA, NU-TI no longer religious).
 
 - 10 Dec 2026 13:54Z: Z22 recurring groups: Knossos yes (p 0.005), Pylos no, Linear A no (groups mix totals with entries); Z23 entries-only: no power (all known members persons). TA-I-AROM warns that groups share slots, not kinds. Z24 (layer association search) queued.
+
+- 10 Dec 2026 13:58Z: owner 08:57 local: no Linear B usage patterns; guess whole tablet readings and cross-reference them as a crossword. Plan P31 (Z25-Z28) written.
