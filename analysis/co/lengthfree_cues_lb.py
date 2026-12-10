@@ -16,7 +16,7 @@ sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co"
 import numpy as np, aegean
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get("HANDONLY") else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W3: HANDONLY=1 uses the hand key alone
 NPERM = int(_os.environ.get("NPERM", 10000))
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 def cls(w): g = GOLD.get(w); return None if g is None else g if g in ("person", "place") else "other"

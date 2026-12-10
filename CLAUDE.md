@@ -620,7 +620,18 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
 - [x] W2 FAILS - AND IT EXPOSES A CIRCULARITY (09:35Z; HANDONLY in `co/pu_persons.py`, data/w2_pu_handkey.json): with the hand key alone (17 persons at Knossos, 22 at Pylos; anchors 8 / 11) the person ranking from position gives AUC 0.60 and 0.62 (range 0.34-0.84), not 0.91 / 0.86. The wide key's persons come from lb_gold_series.py, which DEFINES persons by tablet format (the word before '/' on Knossos D tablets, before AES on Pylos Jn, NAME / PLACE VIR 1 on Knossos As). A position model then partly learns the rule that made the labels. Every wide-key result that uses position features is suspect until rerun on the hand key: S4, S8-S9 calibration, U5 gate, U7, U8, R2-R4, R6, R13-R14, R26, R29 and the G-series gates that used GOLDSET=wide. Original: (pre-registered 09:34Z, runnable whenever) Robustness of the strongest Linear B result of the night (S4: person ranking from 27 persons alone, AUC 0.91 / 0.86) to the gold key: rerun with the hand key only (no series-format persons) and report AUC per site; prediction >= 0.80 at both.
 
 
-- [ ] W3 (pre-registered 09:35Z) Rerun on the hand key only, as fast as each script allows: U8 (unit cue in list layout), R13 and R26 (quantity spread, sibling: co/lengthfree_cues_lb.py), U5 gate, R6 curve. Report each side by side with the wide-key number; any result that holds only on the wide key is withdrawn. Prediction: format-free cues (R13 quantity spread, R26 sibling) survive in direction; position cues (S4, U5, R6) weaken.
+- [x] W3 MOST WIDE-KEY POSITIVES DO NOT SURVIVE (09:36Z; HANDONLY runs: data/w3_lengthfree_handkey.json, data/w3_u8_handkey.json, data/w3_u5_handkey.json; hand key = 17 persons at Knossos, 22 at Pylos among classed words):
+  - R13 quantity spread: SURVIVES in direction. Persons rarely vary: Knossos 4 of 50 'varies' words, Pylos 5 of 41. Within strata p 0.0013 and 0.033 (Pylos no longer < 0.01).
+  - R26 sibling: same direction at both sites, but p 0.067 / 0.068. Weakened.
+  - Transfer between archives (R3b, R27, R29): nothing beats the commonest class on the hand key.
+  - U8 unit count in the list layout: holds at Pylos (persons 9 of 9 counted 1, others 5 of 86, p < 0.0001). Knossos: 5 of 5 vs 9 of 14, p 0.17.
+  - U5 gate (persons + varying words as non-person anchors): AUC 0.55 / 0.60, leave-one-out above the median 0.55 / 0.56 (wide key: 0.90 / 0.82, 0.90 / 0.87). FAILS.
+  - S4 (W2): AUC 0.60 / 0.62. FAILS.
+  - Consequences:
+    - The 'Linear B works, Linear A fails' contrasts of S9 (contamination ruler), U5-U7 and S14 rested on wide-key Linear B numbers and are withdrawn.
+    - On the hand key, Linear B itself sits near Linear A's level for position-based person ranking.
+    - R6 / R4 (co/fg_anchor_em_lb.py forces GOLDSET=wide) still need a hand-key rerun.
+  - Original: (pre-registered 09:35Z) Rerun on the hand key only, as fast as each script allows: U8 (unit cue in list layout), R13 and R26 (quantity spread, sibling: co/lengthfree_cues_lb.py), U5 gate, R6 curve. Report each side by side with the wide-key number; any result that holds only on the wide key is withdrawn. Prediction: format-free cues (R13 quantity spread, R26 sibling) survive in direction; position cues (S4, U5, R6) weaken.
 
 ## The plan: vocabulary as constraint optimisation
 

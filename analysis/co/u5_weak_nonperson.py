@@ -11,7 +11,7 @@ import aegean
 from corpus_corrections import load_lineara
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get("HANDONLY") else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W3: HANDONLY=1 uses the hand key alone
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 def kind(t): return "num" if t.kind.value == "numeral" else "logo" if t.kind.value == "logogram" else "word" if t.kind.value == "word" else "other"
 def scan(docs):

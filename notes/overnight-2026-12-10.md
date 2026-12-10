@@ -1,6 +1,13 @@
 # Overnight summary, 10 Dec 2026 (factor graph, Plan P15)
 
-**Second correction (09:35Z, read first):** the strong Linear B word-type numbers of P23–P25 (S4 AUC 0.91 / 0.86, U5 gate, U8, R6) used the 'wide' answer key, whose persons are DEFINED by tablet format (the word before '/' on Knossos D tablets, before AES on Pylos Jn, NAME / PLACE VIR 1 on Knossos As). A position model partly learns that rule. With the hand key alone, S4 falls to AUC 0.60 / 0.62. All wide-key position results are suspect until rerun (W3, in progress).
+**Second correction (09:35Z, read first):** the strong Linear B word-type numbers of P23–P25 (S4 AUC 0.91 / 0.86, U5 gate, U8, R6) used the 'wide' answer key, whose persons are DEFINED by tablet format (the word before '/' on Knossos D tablets, before AES on Pylos Jn, NAME / PLACE VIR 1 on Knossos As). A position model partly learns that rule. With the hand key alone, S4 falls to AUC 0.60 / 0.62. All wide-key position results are suspect until rerun.
+
+W3, done on the hand key:
+- **Survives:** the quantity clue (persons rarely recur with changing numbers; Knossos p 0.001, Pylos p 0.03), and the unit count in Haghia-Triada-style lists at Pylos (9 of 9).
+- **Weakens:** the sibling clue (p 0.07).
+- **Fails:** person ranking from position (AUC 0.55–0.62), and every Linear B vs Linear A contrast built on it (S9, S14, U5–U7). Those are withdrawn.
+
+What stands from the night: the word-length retraction; the crib names explained as recipients of amounts (U13–U14); the referee limits (V1, V2, V4); the KU-RO arithmetic (U18–U23); object type (V6, V9–V11).
 
 **Update at 08:23Z (read before the 07:10 correction):** after the length retraction I tested 3 more lists of hypotheses (P23-P25, about 90 numbered tests, each set before running and recorded in CLAUDE.md with its result). Short version:
 - **Linear B, word types:** can be learned inside one archive without word length, even from persons alone (AUC 0.86-0.91), with about 3 known examples per class. The clues mostly do not carry between archives because they come from tablet layout.

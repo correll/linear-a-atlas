@@ -1,0 +1,25 @@
+{
+ "gate": {
+  "KN": {
+   "mean_auc": 0.546,
+   "min_auc": 0.302,
+   "nonperson_anchors": 80,
+   "loo_above_median": 0.55
+  },
+  "PY": {
+   "mean_auc": 0.602,
+   "min_auc": 0.374,
+   "nonperson_anchors": 86,
+   "loo_above_median": 0.564
+  }
+ },
+ "person_anchors": {
+  "KN": 8,
+  "PY": 11
+ },
+ "persons_available": {
+  "KN": 17,
+  "PY": 22
+ },
+ "gate_passes": false
+}

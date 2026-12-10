@@ -1,0 +1,321 @@
+{
+ "nperm": 10000,
+ "sites": {
+  "KN": {
+   "word_types": 146,
+   "classes": {
+    "other": 96,
+    "place": 33,
+    "person": 17
+   },
+   "loo_length_only": 0.658,
+   "commonest": 0.658,
+   "cues": {
+    "quant": {
+     "cmi_nats": 0.0719,
+     "p": 0.1003,
+     "loo_length_plus": 0.658,
+     "table": {
+      "1": {
+       "other": 5,
+       "person": 4
+      },
+      "10+": {
+       "person": 2,
+       "other": 5
+      },
+      "2-9": {
+       "other": 5
+      },
+      "none": {
+       "other": 81,
+       "place": 33,
+       "person": 11
+      }
+     }
+    },
+    "next": {
+     "cmi_nats": 0.1713,
+     "p": 0.0001,
+     "loo_length_plus": 0.678,
+     "table": {
+      "end": {
+       "place": 1
+      },
+      "logo": {
+       "other": 36,
+       "place": 10,
+       "person": 5
+      },
+      "num": {
+       "person": 3,
+       "other": 6
+      },
+      "other": {
+       "place": 17,
+       "other": 9,
+       "person": 3
+      },
+      "word": {
+       "other": 45,
+       "place": 5,
+       "person": 6
+      }
+     }
+    },
+    "head": {
+     "cmi_nats": 0.0741,
+     "p": 0.0011,
+     "loo_length_plus": 0.658,
+     "table": {
+      "no": {
+       "other": 39,
+       "person": 8,
+       "place": 2
+      },
+      "yes": {
+       "other": 57,
+       "place": 31,
+       "person": 9
+      }
+     }
+    },
+    "qspread": {
+     "cmi_nats": 0.1057,
+     "p": 0.0013,
+     "loo_length_plus": 0.603,
+     "table": {
+      "fixed": {
+       "other": 22,
+       "place": 7,
+       "person": 7
+      },
+      "na": {
+       "other": 49,
+       "place": 5,
+       "person": 6
+      },
+      "varies": {
+       "other": 25,
+       "place": 21,
+       "person": 4
+      }
+     }
+    },
+    "partners": {
+     "cmi_nats": 0.0554,
+     "p": 0.4821,
+     "loo_length_plus": 0.658,
+     "table": {
+      "most": {
+       "other": 6
+      },
+      "na": {
+       "other": 61,
+       "place": 18,
+       "person": 9
+      },
+      "none": {
+       "other": 22,
+       "place": 14,
+       "person": 8
+      },
+      "some": {
+       "other": 7,
+       "place": 1
+      }
+     }
+    },
+    "sibling": {
+     "cmi_nats": 0.033,
+     "p": 0.0674,
+     "loo_length_plus": 0.658,
+     "table": {
+      "no": {
+       "other": 34,
+       "place": 13,
+       "person": 13
+      },
+      "yes": {
+       "other": 62,
+       "place": 20,
+       "person": 4
+      }
+     }
+    }
+   }
+  },
+  "PY": {
+   "word_types": 161,
+   "classes": {
+    "other": 114,
+    "place": 25,
+    "person": 22
+   },
+   "loo_length_only": 0.708,
+   "commonest": 0.708,
+   "cues": {
+    "quant": {
+     "cmi_nats": 0.0494,
+     "p": 0.1776,
+     "loo_length_plus": 0.733,
+     "table": {
+      "1": {
+       "person": 5,
+       "other": 1
+      },
+      "10+": {
+       "place": 2,
+       "other": 9,
+       "person": 2
+      },
+      "2-9": {
+       "other": 5
+      },
+      "none": {
+       "place": 23,
+       "other": 99,
+       "person": 15
+      }
+     }
+    },
+    "next": {
+     "cmi_nats": 0.0796,
+     "p": 0.0251,
+     "loo_length_plus": 0.745,
+     "table": {
+      "end": {
+       "other": 1
+      },
+      "logo": {
+       "other": 26,
+       "place": 6,
+       "person": 3
+      },
+      "num": {
+       "other": 2,
+       "person": 6
+      },
+      "other": {
+       "place": 1,
+       "other": 3,
+       "person": 1
+      },
+      "word": {
+       "place": 18,
+       "other": 82,
+       "person": 12
+      }
+     }
+    },
+    "head": {
+     "cmi_nats": 0.0545,
+     "p": 0.0044,
+     "loo_length_plus": 0.708,
+     "table": {
+      "no": {
+       "other": 69,
+       "person": 16,
+       "place": 5
+      },
+      "yes": {
+       "other": 45,
+       "place": 20,
+       "person": 6
+      }
+     }
+    },
+    "qspread": {
+     "cmi_nats": 0.0663,
+     "p": 0.0329,
+     "loo_length_plus": 0.658,
+     "table": {
+      "fixed": {
+       "place": 3,
+       "other": 24,
+       "person": 10
+      },
+      "na": {
+       "other": 65,
+       "place": 11,
+       "person": 7
+      },
+      "varies": {
+       "other": 25,
+       "place": 11,
+       "person": 5
+      }
+     }
+    },
+    "partners": {
+     "cmi_nats": 0.0914,
+     "p": 0.007,
+     "loo_length_plus": 0.745,
+     "table": {
+      "most": {
+       "other": 3
+      },
+      "na": {
+       "other": 77,
+       "place": 11,
+       "person": 7
+      },
+      "none": {
+       "place": 10,
+       "other": 28,
+       "person": 9
+      },
+      "some": {
+       "other": 6,
+       "place": 4,
+       "person": 6
+      }
+     }
+    },
+    "sibling": {
+     "cmi_nats": 0.0335,
+     "p": 0.0676,
+     "loo_length_plus": 0.708,
+     "table": {
+      "no": {
+       "place": 14,
+       "other": 36,
+       "person": 11
+      },
+      "yes": {
+       "other": 78,
+       "place": 11,
+       "person": 11
+      }
+     }
+    }
+   }
+  }
+ },
+ "transfer": {
+  "KN->PY": {
+   "length_only": 0.708,
+   "commonest_on_target": 0.708,
+   "length+quant": 0.733,
+   "length+next": 0.689,
+   "length+head": 0.708,
+   "length+qspread": 0.671,
+   "length+partners": 0.708,
+   "length+sibling": 0.708,
+   "length+qspread+sibling": 0.689,
+   "qspread+sibling_no_length": 0.708
+  },
+  "PY->KN": {
+   "length_only": 0.658,
+   "commonest_on_target": 0.658,
+   "length+quant": 0.658,
+   "length+next": 0.644,
+   "length+head": 0.658,
+   "length+qspread": 0.637,
+   "length+partners": 0.644,
+   "length+sibling": 0.658,
+   "length+qspread+sibling": 0.616,
+   "qspread+sibling_no_length": 0.658
+  }
+ }
+}

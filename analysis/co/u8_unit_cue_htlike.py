@@ -9,7 +9,7 @@ sys.path.insert(0, ROOT + "/analysis"); import aegean
 from scipy.stats import fisher_exact
 from lb_gold import GOLD
 import lb_gold_series as _S
-GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
+GOLD = GOLD if _os.environ.get("HANDONLY") else {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}   # P27 W3: HANDONLY=1 uses the hand key alone
 def clean(w): return not re.search(r"[\[\]̣?]", w) and w.count("-") >= 1
 out = {}
 for site in ("KN", "PY"):
@@ -26,4 +26,4 @@ for site in ("KN", "PY"):
     p = fisher_exact([t["person"], t["other"]], alternative="greater").pvalue
     out[site] = dict(person_one_vs_more=t["person"], other_one_vs_more=t["other"], p=round(float(p), 4), by_list_type_U12=ty); print(site, out[site])
 out["same_direction"] = all((r["person_one_vs_more"][0] / max(1, sum(r["person_one_vs_more"]))) > (r["other_one_vs_more"][0] / max(1, sum(r["other_one_vs_more"]))) for r in [out["KN"], out["PY"]])
-print(out["same_direction"]); json.dump(out, open(ROOT + "/data/u8_unit_cue_htlike.json", "w"), indent=1)
+print(out["same_direction"]); json.dump(out, open(ROOT + "/data/" + ("w3_u8_handkey" if _os.environ.get("HANDONLY") else "u8_unit_cue_htlike") + ".json", "w"), indent=1)
