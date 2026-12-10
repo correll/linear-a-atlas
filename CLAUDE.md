@@ -247,6 +247,30 @@ Each with a known-answer control; logged as findings.
 - [x] R8 (9 Dec, against, and in line with published work: of the 13 slot-2 words, 5 are anchored places or built on them (A-DI-KI-TE, A-DI-KI-TE-TE, JA-DI-KI-TU 'Dikte', TU-RU-SA, I-DA-MI 'Ida') against 10 place anchors among ~990 Linear A words (Fisher p ~ 1e-7): slot 2 names places, as Valerio, Davis and Younger read it, not dedicants) The formula's variable slot holds personal names: its words end like list names (-RE, -RU, -JA ...) rather than like
       places or terms. Test: ending profile of slot words vs list names vs place anchors, permutation.
 
+## Always generate new hypotheses (owner, 9 Dec 2026, 20:07 local)
+Standing rule: keep proposing new, testable hypotheses (with a known-answer control) whenever a round of tests ends or
+stalls; write them into this file as a numbered plan and work through them in order. A round that ends without a new
+hypothesis list is not finished.
+Owner's priority: a simulated-annealing approach that shakes out the meanings that make the most sense, applied only to
+the few words that are still unknown AND occur in several versions or contexts (variant forms, different documents and
+slots) - not to the hapax names. Plan P10 below.
+
+## Plan P10: meaning annealing over the unknown multi-context words (owner, 20:07 local)
+- [ ] M1 Target set: Linear A words with no settled meaning that occur 2+ times in different documents or slots, grouped
+      with their variant forms (affix variants, spelling variants) - about 35-70 words (notes/untyped-recurring.md plus the
+      terms without a gloss). Names at 80%+ excluded.
+- [ ] M2 Meaning inventory (finer than kinds): person, title/occupation, place, total, owed/deficit, delivery/receipt,
+      land/payment, goods word, qualifier, religious; extendable.
+- [ ] M3 Score: per occurrence, P(context | meaning) for slot (heading, entry, before a logogram, after a total, last word),
+      the commodity sign that follows, the size of its number, and the meanings of its neighbours (a pairwise term, which
+      is what makes it joint); variant forms tied (same stem meaning). Likelihood tables learned on Linear B, shrunk
+      toward Linear A anchors (as in co/factors.py).
+- [ ] M4 Gate on Linear B first: hide the meanings of a random share of Linear B words with 2+ contexts, anneal, and compare
+      with (a) the same model without the pairwise term (independent argmax), (b) the commonest meaning, (c) shuffled
+      labels; 20+ splits. Annealing is used on Linear A only if it beats (a) and (b).
+- [ ] M5 Run on Linear A with restarts; report each word's meaning distribution over restarts (stability) and which
+      constraints drive it; check against published proposals (data/proposals_verdicts.json) only after the run.
+
 ## The plan: vocabulary as constraint optimisation
 
 ### 1. Formulation

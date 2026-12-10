@@ -495,3 +495,5 @@
 - 03:45Z P9 R2 not testable (2 Minoan-named shepherds with places), R3/R4 covered by existing findings, R5 against (HT sealing-device words: 5 of 31 on HT tablets vs ~14 for random words; Thebes control at chance), R6 not testable (HT roundels carry words, not mark families).
 
 - 04:00Z P9 R7 inconclusive (names with ra2/pu2/ta2: 1 of 32 match Knossos, ~3 expected); R8 against - formula slot 2 holds places (5 of 13 are Dikte/Ida/Tylissos-type anchors, Fisher p ~1e-7), confirming the published reading. Note: the evidence ledger still lists RA-\U000fd1eb-TI (evidence.py reads the uncorrected corpus); to fix.
+
+- 04:15Z Owner (20:07 local): standing rule - always generate new hypotheses; priority - simulated annealing of meanings for the few unknown multi-context words. Written into CLAUDE.md (rule + Plan P10 M1-M5); starting M4, the Linear B gate.
