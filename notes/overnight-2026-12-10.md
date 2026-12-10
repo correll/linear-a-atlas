@@ -345,3 +345,6 @@ In the lexicon, words used only once reach 0.8+ more often (56–59%) than words
 - Without length, every confident call is 'person', and the model's own check (G5) beats always guessing the commonest kind by only 2 points (0.689 vs 0.667).
 - So the co/factors.py lexicon tells us little about individual Linear A words beyond 'probably a name'. The evidence store's 332 'usage (Linear A-shrunk)' rows and the site's Lexicon tab rest on it.
 - I've changed nothing on the site. S13 checks the store's other kinds of evidence the same way.
+
+### 11:47Z  A file I broke and fixed
+At 06:53 my S1 script was saved under the name of an existing pipeline file (co/unit_lists.py and data/unit_lists.json, the 'unit list' factor of the evidence store). Both are restored exactly from git, and my script now lives as co/unit_lists_s1.py. The site wasn't rebuilt in between, so nothing downstream used the wrong file. The other existing scripts I changed tonight only gained optional switches.
