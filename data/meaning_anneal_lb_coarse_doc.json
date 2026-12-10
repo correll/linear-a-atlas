@@ -1,0 +1,35 @@
+{
+ "eligible": 341,
+ "classes": [
+  "goods",
+  "party",
+  "religious",
+  "term"
+ ],
+ "hide": 0.3,
+ "splits": 19,
+ "unary": {
+  "mean": 0.705,
+  "sd": 0.038
+ },
+ "local": {
+  "mean": 0.732,
+  "sd": 0.042
+ },
+ "annealed": {
+  "mean": 0.728,
+  "sd": 0.046
+ },
+ "majority": {
+  "mean": 0.66,
+  "sd": 0.035
+ },
+ "annealed_minus_local": {
+  "mean": -0.005,
+  "share_positive": 0.158
+ },
+ "edges": "document",
+ "lam": 0.3,
+ "classes_mode": "coarse",
+ "doc_logogram": true
+}

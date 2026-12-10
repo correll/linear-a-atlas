@@ -268,7 +268,14 @@ slots) - not to the hapax names. Plan P10 below.
 - [x] M4 (9 Dec night, `co/meaning_anneal.py` → data/meaning_anneal_lb.json, FAILS for now: 341 Linear B words, 11 meaning classes, 30% hidden, 20 splits: unary 40.5%, local (visible neighbours) 48.5%, annealed 48.6% (no gain over local, Wilcoxon p 0.85), commonest class 39.8%. With 80% hidden (Linear A-like sparsity, 3 splits) all methods fall to the commonest class (~37%). The joint term adds nothing because the context features and pairwise table are too weak at this granularity; next: stronger constraints (M6).) Gate on Linear B first: hide the meanings of a random share of Linear B words with 2+ contexts, anneal, and compare
       with (a) the same model without the pairwise term (independent argmax), (b) the commonest meaning, (c) shuffled
       labels; 20+ splits. Annealing is used on Linear A only if it beats (a) and (b).
-- [ ] M6 Stronger constraints before M5 (new hypotheses): (a) arithmetic ties - a word whose number equals the sum of the
+- [~] M6 (9 Dec night: (d)+(c) coarse classes with the whole document's commonest commodity sign, 19 splits: unary 70.5%,
+      local 73.2%, annealed 72.8%, commonest 66.0% (local vs commonest p 0.0005; annealed vs local -0.5 pp, p 0.24): the
+      document commodity feature helps, annealing still adds nothing. (b) variant ties: only 41 variant pairs in the Linear B
+      key, 63% same class - too few and too weak to matter. Why annealing cannot help on Linear A as targeted: the 60 unknown
+      multi-context words (35 untyped + terms) share a document in only 38 pairs and 2+ documents in 3 pairs, mostly through
+      KU-RO; their constraint graph is nearly disconnected, so each word's meaning is set by its own contexts and a joint search
+      has nothing to propagate. A joint method needs links between unknowns: include the names that connect them through lists,
+      or variant families, or cross-site parallels.) Stronger constraints before M5 (new hypotheses): (a) arithmetic ties - a word whose number equals the sum of the
       entries is a total, its entries are not; (b) variant ties - affix variants of one stem share a base meaning
       (KU-RO / PO-TO-KU-RO; KI-RO / KI-RA?); (c) whole-tablet commodity profile instead of the next sign only; (d) coarser
       target classes first (party / term / goods / religious), then split terms only; re-run the M4 gate after each.

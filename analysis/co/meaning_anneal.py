@@ -25,6 +25,10 @@ def cls(w, k):
     return {"person": "person", "title": "title", "place": "place", "goods": "goods", "function": "goods", "qualifier": "qualifier", "religious": "religious"}.get(k)
 KEY = {**SERIES_GOLD, **RARE_OTHER, **GOLD}
 LAB = {w: cls(w, k) for w, k in KEY.items() if cls(w, k)}
+COARSE = {"person": "party", "title": "party", "place": "party", "total": "term", "owed": "term", "delivery": "term", "assessed": "term", "land": "term",
+          "goods": "goods", "qualifier": "goods", "religious": "religious"}
+if _os.environ.get("CLASSES") == "coarse": LAB = {w: COARSE[c] for w, c in LAB.items()}   # M6 (d): coarse classes first
+DOCLOGO = bool(_os.environ.get("DOCLOGO")); STEMTIE = int(_os.environ.get("STEMTIE", 0))   # weight (edge copies) of variant ties   # M6 (c): commonest commodity sign of the whole document as the logogram feature
 ok = lambda w: "-" in w and not re.search(r"[\[\]?⟦⟧•̣]", w)
 def fam(t): return re.split(r"[+:;]", t.upper())[0]
 def nb(v): return "none" if v is None else "1" if v <= 1 else "2-9" if v < 10 else "10-99" if v < 100 else "100+"
@@ -34,8 +38,11 @@ def contexts(docs):
     for d in docs:
         T = [t for t in d.tokens if t.kind.value not in ("separator", "unknown")]
         W = [i for i, t in enumerate(T) if t.kind.value == "word" and ok(t.text)]
+        dl = collections.Counter(fam(x.text) for x in T if x.kind.value == "logogram")
+        dlg = dl.most_common(1)[0][0] if dl else "none"
         for n, i in enumerate(W):
             t = T[i]; nx = T[i + 1] if i + 1 < len(T) else None; lg = fam(nx.text) if nx is not None and nx.kind.value == "logogram" else "none"
+            if DOCLOGO: lg = dlg
             j = i + 1 + (lg != "none"); v = None
             while j < len(T) and T[j].kind.value == "numeral":
                 if T[j].text.isdigit(): v = (v or 0) + int(T[j].text)
@@ -115,7 +122,15 @@ def gate():
             if u in hid and v in vis: nbr[u].append(("r", vis[v]))
             if v in hid and u in vis: nbr[v].append(("l", vis[u]))
         b = {w: max(classes, key=lambda c: U(w, c) + LAM * sum(P(c, x) if d == "r" else P(x, c) for d, x in nbr[w])) for w in hid}
-        cc = anneal(hid, classes, U, P, [(u, v) for u, v in A if (u in hid or u in vis) and (v in hid or v in vis)], vis, rng)
+        E = [(u, v) for u, v in A if (u in hid or u in vis) and (v in hid or v in vis)]
+        if STEMTIE:   # M6 (b): variant ties - words of 3+ signs differing only in the last sign get extra pair edges
+            by = collections.defaultdict(list)
+            for w in elig:
+                sg = w.split("-")
+                if len(sg) >= 3: by[tuple(sg[:-1])].append(w)
+            V = [(a, b) for g in by.values() for i, a in enumerate(g) for b in g[i + 1:]]
+            E += [e for e in V for _ in range(STEMTIE)]
+        cc = anneal(hid, classes, U, P, E, vis, rng)
         maj = pr.most_common(1)[0][0]
         for name, X in (("unary", a), ("local", b), ("annealed", cc)): R[name].append(np.mean([X[w] == LAB[w] for w in hid]))
         R["majority"].append(np.mean([LAB[w] == maj for w in hid]))
@@ -123,5 +138,5 @@ def gate():
         if LOG: open(LOG, "a").write(json.dumps({k: float(v[-1]) for k, v in R.items()}) + "\n")
     out = dict(eligible=len(elig), classes=classes, hide=HIDE, splits=len(R['unary']), **{k: dict(mean=round(float(np.mean(v)), 3), sd=round(float(np.std(v)), 3)) for k, v in R.items()},
                annealed_minus_local=dict(mean=round(float(np.mean(np.array(R["annealed"]) - np.array(R["local"]))), 3), share_positive=round(float(np.mean(np.array(R["annealed"]) > np.array(R["local"]))), 3)))
-    print(json.dumps(out)); json.dump(dict(out, edges=EDGES, lam=LAM), open(ROOT + "/data/meaning_anneal_lb.json", "w"), indent=1)
+    print(json.dumps(out)); json.dump(dict(out, edges=EDGES, lam=LAM, classes_mode=_os.environ.get("CLASSES", "fine"), doc_logogram=DOCLOGO), open(ROOT + _os.environ.get("OUTF", "/data/meaning_anneal_lb.json"), "w"), indent=1)
 if __name__ == "__main__": gate()

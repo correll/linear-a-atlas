@@ -499,3 +499,5 @@
 - 04:15Z Owner (20:07 local): standing rule - always generate new hypotheses; priority - simulated annealing of meanings for the few unknown multi-context words. Written into CLAUDE.md (rule + Plan P10 M1-M5); starting M4, the Linear B gate.
 
 - 04:45Z P10 M4 Linear B gate (`co/meaning_anneal.py`, 20 splits, 30% of 341 words hidden, 11 classes): unary 40.5%, local 48.5%, annealed 48.6%, commonest 39.8%. Annealing adds nothing over using known neighbours (p 0.85); at Linear A-like sparsity (80% hidden) everything falls to the commonest class. Gate fails for now; M6 (stronger constraints: arithmetic ties, variant ties, whole-tablet commodity profile, coarser classes first) added.
+
+- 05:10Z P10 M6: coarse classes + whole-document commodity sign, 19 Linear B splits: local 73.2% vs commonest 66.0% (p 0.0005), annealed 72.8% (no gain, p 0.24). Variant ties: 41 pairs in the key, 63% same class. Structural reason: Linear A's 60 unknown multi-context words share a document in only 38 pairs (3 with 2+ documents), mostly via KU-RO - a nearly disconnected constraint graph, so annealing has nothing to propagate.
