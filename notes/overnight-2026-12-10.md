@@ -78,3 +78,6 @@ The idea was that words in lists counting men or women are personal names. On Li
 
 ### 06:12Z  P23 R13-R15: the first cue that crosses archives
 A word whose number changes from one use to the next is rarely a person in either Linear B archive (4 of 50 at Knossos, 6 of 42 at Pylos), and a model fitted on one archive with this cue beats the other archive's commonest class, if only just. It is the first word-type cue tonight that survives moving between archives, because it is about what gets counted, not where words stand. Applied to Linear A it clashes with the name cribs: 7 of 27 crib persons recur with changing numbers, where Linear B persons do that 5% of the time (p 0.0003; this check was added after seeing the result). Either Haghia Triada lists the same people again and again, or some crib "persons" are not persons; R16 is set up to tell these apart.
+
+### 06:17Z  P23 R16: same office or a different kind of word?
+The 7 crib names that recur with numbers mostly stay at one site and in one room (6 of 7 at a single site; TA-NA-TI and DI-DE-RU on three or four Haghia Triada tablets), which looks like one office listing the same people again. But they don't stand out significantly from other recurring words (findspot p 0.18), so it stays open. R17 asks first how real persons recur in Linear B: by one hand, in one office?
