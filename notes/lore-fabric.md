@@ -62,3 +62,10 @@ Tablets: KU-PA reads as GOODS once its family is pooled (Z65, q 0.065); its fami
 
 ## 19:1xZ: KU-PA beside CYP
 KH5 KU-PA-ZU CYP 3; KH29 KU-PA 2 CYP 1/2; HTWc3015 KA-KU-PA CYP; HTWc3016 KA-KU-PA *304+PA-CYP+D; HT110a CYP+E 20 KU-PA 1. Four of five next to the sign, two of them on single-transaction roundels with nothing else written. This is how Linear B writes ku-pa-ro beside CYP. Lead, not result; Z95 tests adjacency.
+
+## Lore v4: material culture (owner 15:14 local)
+Streams, by how directly they reach the tablets: (1) objects found with each tablet; (2) object types the script names (vessel signs); (3) what Minoans produced and used (saffron, purple dye, textiles, wine and oil presses, perfumed oil, metal vessels); (4) religious objects that carry Linear A.
+Inventory 20:1xZ: findspots for 200 of 437 tablets, 7 places, nearly all Haghia Triada; rooms alone did not bind words (Z56), but rooms described by their contents are a different test (Z113). Vessel signs named in Younger 2024: *414 squat jug, *415 pithoid jar, *416 pithos, *417 basket (Z112).
+Sources: local papers (Younger 2024, Schoep 2002 review, Hallager, Del Freo, Weingarten et al.), open museum data (Met Open Access, CC0), Wikidata, Open Context. Arachne/CMS refuses automated access: not used. Copyrighted or NC/SA material stays outside the repo.
+| Z112 | Vessel shapes vs commodity signs on the same documents | pre-registered |
+| Z113 | Room contents vs tablet commodities | pre-registered |

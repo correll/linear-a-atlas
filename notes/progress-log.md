@@ -861,3 +861,5 @@
 - 10 Dec 2026 20:0xZ: Z108: within each tablet type, endings do not predict slot (p 0.80). The Z102 ending-slot link is mostly document-type composition, not grammar. Summary headline corrected.
 
 - 10 Dec 2026 20:0xZ: Z109: word-commodity binding weakens to a trend within tablet type (p 0.074). Z110: word-scribe binding holds within tablet type (p 0.0002). Scribes are the most robust crossing.
+
+- 10 Dec 2026 20:1xZ: Z111: words' tablet-type binding within scribe p 0.011 (just misses 0.01). Owner 15:14: lore v4 (material culture) planned; Z112 (vessel signs) and Z113 (room contents) pre-registered; findspots exist for 200 of 437 tablets in 7 places.
