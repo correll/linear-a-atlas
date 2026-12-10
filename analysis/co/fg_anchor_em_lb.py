@@ -16,6 +16,9 @@ D, GOLD, GEN = ns["D"], ns["GOLD"], ns["GEN"]
 ALPHA = float(_os.environ.get("ALPHA", 0.2)); MEANEV = float(_os.environ.get("MEANEV", 0)); ITERS = int(_os.environ.get("ITERS", 6)); DRAWS = int(_os.environ.get("DRAWS", 5))
 SHAPE = json.loads(_os.environ.get("SHAPE", '{"person": 20, "place": 10, "transaction": 3, "religious": 6}')); C4 = list(SHAPE)
 CAL = []  # (stated probability, correct, predicted class) of the anchors-only model, for G13 calibration
+HW = float(_os.environ.get("HANDF", 0))   # P18 L2: weight of the hand-spread type feature (persons are written by more hands per document)
+import aegean as _ae
+SCR = {d.id: str(d.meta.scribe) for d in _ae.load("damos") if d.id[:2] in ("KN", "PY") and getattr(d.meta, "scribe", None)}
 by_site = collections.defaultdict(list)
 for i, x in enumerate(D): by_site[x["site"]].append(i)
 G0 = [None] * len(D)
@@ -27,6 +30,10 @@ def run(site, seed, em=True, genre=True):
     for i in idx:
         for w, fs in D[i]["occ"]: occ[w].append((i, fs))
     keyed = [w for w in occ if GOLD.get(w) in C4]
+    def hf(w):
+        ds = {D[i]["id"] for i, _ in occ[w]}; hs = [SCR[x] for x in ds if x in SCR]
+        if len(hs) < 3: return "h:na"
+        return "h:hi" if len(set(hs)) / len(hs) >= 0.5 else "h:lo"
     anchors = {}
     for c, n in SHAPE.items():
         pool = [w for w in keyed if GOLD[w] == c]; rng.shuffle(pool)
@@ -34,17 +41,19 @@ def run(site, seed, em=True, genre=True):
     test = [w for w in keyed if w not in anchors]
     post = {w: {c: float(c == anchors[w]) for c in C4} for w in anchors}
     def mstep(post):
-        slot = collections.defaultdict(collections.Counter); gen = collections.defaultdict(collections.Counter); pri = collections.Counter()
+        slot = collections.defaultdict(collections.Counter); gen = collections.defaultdict(collections.Counter); pri = collections.Counter(); hcnt = collections.defaultdict(collections.Counter)
         for w, p in post.items():
             wt = 1.0 if w in anchors else ALPHA
             for c, q in p.items():
                 if q <= 0: continue
-                pri[c] += wt * q
+                pri[c] += wt * q; hcnt[c][hf(w)] += wt * q
                 for i, fs in occ[w]:
                     gen[c][G0[i]] += wt * q
                     for f in fs: slot[c][f] += wt * q
         V = {f for c in slot for f in slot[c]}
         LS = {c: {f: math.log((slot[c][f] + 1) / (sum(slot[c].values()) + len(V))) for f in V} for c in C4}
+        for c in C4:
+            for h in ("h:hi", "h:lo", "h:na"): LS[c][h] = math.log((hcnt[c][h] + 1) / (sum(hcnt[c].values()) + 3))
         LG = {c: {g: math.log((gen[c][g] + 1) / (sum(gen[c].values()) + len(GEN))) for g in GEN} for c in C4}
         LP = {c: math.log((pri[c] + 1) / (sum(pri.values()) + len(C4))) for c in C4}
         return LS, LG, LP
@@ -52,7 +61,7 @@ def run(site, seed, em=True, genre=True):
         out = {}
         for w in words:
             k = (MEANEV / len(occ[w])) if MEANEV else 1.0   # G28: mean evidence per use (times MEANEV), so frequent words do not pile up evidence
-            sc = {c: LP[c] + k * sum(sum(LS[c].get(f, 0) for f in fs) + (LG[c][G0[i]] if genre else 0) for i, fs in occ[w]) for c in C4}
+            sc = {c: LP[c] + (HW * LS[c][hf(w)] if HW else 0) + k * sum(sum(LS[c].get(f, 0) for f in fs) + (LG[c][G0[i]] if genre else 0) for i, fs in occ[w]) for c in C4}
             z = max(sc.values()); e = {c: math.exp(v - z) for c, v in sc.items()}; s = sum(e.values()); out[w] = {c: v / s for c, v in e.items()}
         return out
     tabs = mstep(post); unl = [w for w in occ if w not in anchors]

@@ -587,3 +587,5 @@
 - 10:20Z P17 K6: the scribe tie does not change within-archive word-class accuracy (Pylos 60.8 vs 61.3%, Knossos 83.3% both).
 
 - 10:30Z P18 L1: hand spread separates persons from terms at both Linear B sites, but REVERSED from the prediction (persons more hands per document: 0.65 vs 0.38-0.41, AUC 0.73-0.76). Length-free; next L2 as a confirmatory test across archives.
+
+- 10:40Z P18 L2: hand spread as a type feature in the anchor gate gives no consistent gain (Pylos 0.585 vs 0.591, Knossos 0.751 vs 0.736); most words have too few documents with a known hand.
