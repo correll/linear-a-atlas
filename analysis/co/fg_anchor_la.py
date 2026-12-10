@@ -59,7 +59,8 @@ for l in json.load(open(ROOT + "/data/anchors_map.json"))["links"]:
     if l["status"] in (("accepted", "candidate") if _os.environ.get("CANDPLACES") else ("accepted",)): votes[l["word"]]["place"] += 5   # P23 R7: CANDPLACES adds candidate places
 for w in ("KU-RO", "PO-TO-KU-RO", "KI-RO"): votes[w]["transaction"] += 5
 ANC = {w: c.most_common(1)[0][0] for w, c in votes.items() if w in occs and c.most_common(1)[0][0] in C3}
-if _os.environ.get("ANCHOR_DROP"): ANC.pop(_os.environ["ANCHOR_DROP"], None)          # G19: one anchor left out
+if _os.environ.get("ANCHOR_DROP"):                                                       # G19: one anchor left out; P24 S12: comma-separated list
+    for _w in _os.environ["ANCHOR_DROP"].split(","): ANC.pop(_w, None)
 if _os.environ.get("RELABEL"):                                                          # G19: 10% of anchors given a wrong class
     import random as _q; _rq = _q.Random(int(_os.environ["RELABEL"])); _ks = sorted(ANC)
     for _w in _rq.sample(_ks, max(1, len(_ks) // 10)): ANC[_w] = _rq.choice([c for c in C3 if c != ANC[_w]])

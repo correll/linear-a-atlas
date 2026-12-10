@@ -631,3 +631,4 @@
 - 06:54Z S6, S7 fail (known LA non-persons stay person-like); S8 drafted (anchor contamination test on LB).
 - 06:59Z S8: S5-S7 bar too strict (LB fails it too); contamination 30% collapses LB ranking. S9: cribs ~10-20% contaminated (2-5 of 27), upper bound. S10 drafted.
 - 07:00Z S10: recurring 7 are most name-like (not suspects); bottom 5 named. S11 fails low power (I-JA-TE once off-admin). S12 drafted.
+- 07:05Z S12: dropping the 5 doubtful cribs: person share 0.99 -> 0.70; S13: no random 5-drop gets below 0.88 (but selection by atypicality caveat); S14 drafted (LB control).

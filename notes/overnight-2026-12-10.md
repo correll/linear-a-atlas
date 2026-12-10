@@ -129,3 +129,6 @@ Adding the size of the number (S6) or the word's place in the list (S7) doesn't 
 
 ### 07:00Z  P24 S10-S11: which names are doubtful?
 The 7 names that recur with changing numbers are the most name-like by position, so the two doubts point at different words (S10). The least name-like by position are MA-TE-RE, A-PA-RA-NE, TA-NA-TE, I-JA-TE and KU-PA-RI. Only I-JA-TE ever appears off the account tablets, and once isn't enough to say anything (S11, p 0.15). S12 checks that the word-type results don't depend on these five.
+
+### 07:05Z  P24 S12-S13
+Without the five doubtful names, the Linear A model stops calling nearly every word a person (99% → 70%), and for the first time classes about a hundred words each as totals-like and place-like. Dropping five random names never does this (200 tries; the lowest was 88%). But those five were picked for being the least typical names, and dropping atypical examples narrows any class. S14 runs the same move on clean Linear B names to see whether that alone produces the effect.
