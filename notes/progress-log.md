@@ -911,3 +911,5 @@
 - 10 Dec 2026 21:3xZ: Z128: no east Cretan spelling tradition beyond the formula (p 0.84).
 
 - 10 Dec 2026 21:3xZ: Z125: on 16 HT roundels, figurative seals (animals, men, a woman) go with goods signs, the talismanic 'fly' seal with names or places (p 0.006); but the fly roundels all share one seal, so this is one office's practice. Data in data/seal_motifs.json.
+
+- 10 Dec 2026 21:3xZ: Z127: formula words do not resemble the neighbouring pantheons' deity names (1 match, SI-RU-TE ~ Šaḥar 'dawn', vs 1.2 by chance; p 0.81). List fixed first in data/lore_deities.json.
