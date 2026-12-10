@@ -489,3 +489,5 @@
 - 03:05Z namecribs robustness (record.py): holds without the published pairs (15 vs ~3.1), on SigLA's readings (23 vs ~2.9; Pylos none), and with 2-sign words (noisier). p-values rebuilt.
 
 - 03:15Z Owner (20:01 local): more hypotheses. Plan P9 (R1-R8) in CLAUDE.md; starting R1.
+
+- 03:25Z P9 R1 against (`net/shared_names_sites.py`): names shared with Knossos come from Haghia Triada, Zakros, Khania, Petras, Phaistos, Prassa in the same mix as Linear A names overall (no central bias, p > 0.2).

@@ -226,7 +226,7 @@ logged as a finding (holds / against / open). Keep 5-minute wake-ups while worki
 
 ## Plan P9: new hypotheses (owner, 9 Dec 2026, 20:01 local: "create more hypotheses"), done in order like P8
 Each with a known-answer control; logged as findings.
-- [ ] R1 Geography of shared names: Linear A names that recur at Knossos (namecribs) come more from central Crete (Haghia
+- [x] R1 (9 Dec, `net/shared_names_sites.py`, against: the Linear A words that recur at Knossos come from sites in the same mix as Linear A names in general - Haghia Triada 54% vs 54%, central Crete 62% vs 70%, east 31% vs 23%, Khania 8% vs 7%; all p > 0.2 over 10,000 draws. Shared names are Crete-wide, not a central-Crete continuity.) Geography of shared names: Linear A names that recur at Knossos (namecribs) come more from central Crete (Haghia
       Triada, Phaistos, Knossos) than Linear A names in general - continuity of central Cretan naming. Test: site mix
       of matched vs unmatched name-class words, permutation.
 - [ ] R2 Minoan shepherds at Minoan places: in the Knossos sheep tablets (SHEPHERD / PLACE), shepherds with Linear A
