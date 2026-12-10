@@ -52,4 +52,4 @@ for tr, te in (("KN", "PY"), ("PY", "KN")):
     base = collections.Counter(GOLD[w] for w in test).most_common(1)[0]
     out[f"{tr} -> {te}"] = dict(train_words=len(train), test_words=len(test), test_class_mix=dict(collections.Counter(GOLD[w] for w in test).most_common()),
         commonest=[base[0], round(base[1] / len(test), 3)], transfer_slot=acc(xs), transfer_slot_genre=acc(xg), within_slot=acc(ws), within_slot_genre=acc(wg))
-print(json.dumps(out, indent=1)); json.dump(out, open(ROOT + "/data/fg_transfer_lb.json", "w"), indent=1)
+print(json.dumps(out, indent=1)); json.dump(out, open(ROOT + "/data/" + _os.environ.get("OUTF", "fg_transfer_lb") + ".json", "w"), indent=1)

@@ -583,3 +583,5 @@
 - 10:00Z P17 K4: an unsupervised scribe tie in the factor graph lifts Pylos genres 54.7 -> 59.1% alone and 64.2% with shared words (room tie: 55.2 / 62.8%); no gain at Knossos.
 
 - 10:10Z P17 K5: scribe tie moves 5 Linear A documents to people lists (output only). K3 not supported (only Scribe 9 writes people lists; its other documents rarely carry KU-RO).
+
+- 10:20Z P17 K6: the scribe tie does not change within-archive word-class accuracy (Pylos 60.8 vs 61.3%, Knossos 83.3% both).

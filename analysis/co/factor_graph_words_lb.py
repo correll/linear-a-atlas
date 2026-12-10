@@ -42,7 +42,8 @@ for d in aegean.load("damos"):
         nx = kind(T[i + 1]) if i + 1 < len(T) else "end"; pv = kind(T[i - 1]) if i else "start"
         L = min(len(x.text.split("-")), 4)
         occ.append((x.text, ("n:" + nx, "p:" + pv, "f:" + str(firstw), "l:" + str(L)) + _lst)); firstw = False
-    D.append(dict(id=d.id, site=d.id[:2], truth=t, sig=SLB.guess(d), room=room(getattr(d.meta, "findspot", None)), occ=occ, words={w for w, _ in occ}))
+    # K6: TIEKEY=scribe ties documents by hand instead of room
+    D.append(dict(id=d.id, site=d.id[:2], truth=t, sig=SLB.guess(d), room=(("hand " + str(getattr(d.meta, "scribe", ""))) if getattr(d.meta, "scribe", None) else None) if _os.environ.get("TIEKEY") == "scribe" else room(getattr(d.meta, "findspot", None)), occ=occ, words={w for w, _ in occ}))
 GEN_ALL = sorted({x["truth"] for x in D} | {x["sig"] for x in D})
 KEEP = float(_os.environ.get("KEEP", 1.0))  # G8: keep this share of documents (random, seed SEED) to thin Linear B
 if KEEP < 1:
