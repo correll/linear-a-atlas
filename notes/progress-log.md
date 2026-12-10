@@ -917,3 +917,5 @@
 - 10 Dec 2026 21:4xZ: Z126: the religious crossword as set up recovers no held-out place, but all four known places in the formula stand right after A-TA-I-*301-WA-JA (p 0.0005, post hoc): a place slot. Its other 8 occupants are candidate place names. Z129 queued to test that on held-out evidence.
 
 - 10 Dec 2026 21:4xZ: Z129: the place-slot words never occur on tablets (untestable), but 5 of 8 are from Syme with a different word on each table: the slot after A-TA-I-*301-WA-JA names the origin (home place or dedicant), not the sanctuary.
+
+- 10 Dec 2026 21:5xZ: Z130: the offering formula's five anchors are always written in the same order (43 of 43 pairs, p 0.0001). Summary headlines updated with the evening's religious findings.

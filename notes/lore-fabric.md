@@ -110,3 +110,5 @@ Sun, moon and star symbols, depicted genders and animals become priors for a cro
 | Z126 | Religious crossword: recover held-out place names | fail as set up; post hoc: all 4 places sit right after A-TA-I-*301-WA-JA (p 0.0005), a place slot; 8 other words there are candidate places |
 | Z129 | Do the place-slot words behave like places elsewhere? | untestable (none on tablets); but at Syme each table has a different word in the slot: slot = origin of the offering or offerer, not the sanctuary's name |
 | Z127 | Deity-name lexicon (with gender and celestial domain) vs formula words | fail: one match (SI-RU-TE ~ Šaḥar, 'dawn') where chance gives 1.2 (p 0.81) |
+
+| Z130 | Order of the formula's five anchors | pass: 43/43 pairs in canonical order (p 0.0001); most objects carry one anchor |
