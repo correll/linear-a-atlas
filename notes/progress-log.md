@@ -787,3 +787,5 @@
 - 10 Dec 2026 15:5xZ: Z58: seals give no power (HT seals sit on nodules/roundels), but 21 of 98 targets never occur on a tablet and 19 on only one; DA-KA, I-RA2, SI-KA are one sealing batch under seal 11. Z62 (single-sign nodule marks as abbreviations) fails, p 0.55. Z63 queued: rerun the fill on the 58 targets with 2+ tablets.
 
 - 10 Dec 2026 16:0xZ: Z63 fails: the fill gives 45 of 58 board words a stable role, but shuffled text gives 40 on average (p 0.19). Stable roles reflect the search, not the tablets. Only the aggregate leave-one-out carries signal. Z64 (per-word targeted permutation) queued.
+
+- 10 Dec 2026 16:1xZ: Z64 fails: no single board word has tablet evidence for its role after BH (nominal: PU-VIN as TOTAL, KA-PA as TRANSACTION; chance level). Z59 moot. Z65 (pool by stem family) and Z66 (power check with KU-RO planted) queued.

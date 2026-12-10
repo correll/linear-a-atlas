@@ -1,0 +1,471 @@
+{
+ "roles": {
+  "SA-RA₂": "TRANSACTION",
+  "MA-DI": "TRANSACTION",
+  "KA-PA": "TRANSACTION",
+  "DI-NA-U": "PERSON",
+  "KU-NI-SU": "TRANSACTION",
+  "KI-RE-TA-NA": "TRANSACTION",
+  "SA-MA": "TRANSACTION",
+  "JE-DI": "GROUP",
+  "SA-RO": "TRANSACTION",
+  "A-SE": "GROUP",
+  "DA-ME": "TRANSACTION",
+  "MI-NU-TE": "PERSON",
+  "KU-PA": "PERSON",
+  "QE-RA₂-U": "PERSON",
+  "A-KA-RU": "GROUP",
+  "DA-QE-RA": "GROUP",
+  "*21F-TU-NE": "GROUP",
+  "TA-I-AROM": "PERSON",
+  "RE-ZA": "TRANSACTION",
+  "A-RA": "HEADING",
+  "TE-RI": "GROUP",
+  "DU-RE-ZA-SE": "PERSON",
+  "DI-NA": "PERSON",
+  "MU-RU": "PERSON",
+  "PA₃-NI-NA": "GROUP",
+  "U-*325-ZA": "PERSON",
+  "KU-ZU-NI": "PERSON",
+  "PU-VIN": "TOTAL",
+  "U-*34-SI": "HEADING",
+  "PA-SE": "GOODS",
+  "KA-NA": "GROUP",
+  "TA-TI": "TRANSACTION",
+  "PU-RA₂": "GOODS",
+  "RU-MA-TA": "PERSON",
+  "KU-RE-JU": "PERSON",
+  "KU-RE": "HEADING",
+  "I-QA-*118": "GOODS",
+  "ZU-DU": "PERSON",
+  "KA-RU": "TRANSACTION",
+  "RI-SU-MA": "TRANSACTION",
+  "NU-TI": "PERSON",
+  "PA₃-NI": "TRANSACTION",
+  "MA-KA-RI-TE": "HEADING",
+  "I-KA": "GROUP",
+  "DI-RI-NA": "TRANSACTION",
+  "I-GRA+PA": "TRANSACTION",
+  "KI-RI-TA₂": "PERSON",
+  "SA-VIN": "PERSON",
+  "QA-NU-MA": "GOODS",
+  "PI-SA": "GOODS",
+  "PA-RA": "PERSON",
+  "SI-CYP": "GROUP",
+  "A-RI": "HEADING",
+  "A-PA": "HEADING",
+  "MA-KA-I-TA": "TRANSACTION",
+  "QE-SI-ZU-E": "TRANSACTION",
+  "KA-DI": "GOODS",
+  "SA-MI-DA-E": "TRANSACTION"
+ },
+ "words": {
+  "SA-RA₂": {
+   "role": "TRANSACTION",
+   "real_margin": 4.5,
+   "null_mean": 4.0125,
+   "p": 0.5323,
+   "q": 1
+  },
+  "SA-RO": {
+   "role": "TRANSACTION",
+   "real_margin": 0.5,
+   "null_mean": 0.62,
+   "p": 0.6617,
+   "q": 1
+  },
+  "*21F-TU-NE": {
+   "role": "GROUP",
+   "real_margin": 0.0,
+   "null_mean": 0.565,
+   "p": 1.0,
+   "q": 1
+  },
+  "PA₃-NI-NA": {
+   "role": "GROUP",
+   "real_margin": 0.0,
+   "null_mean": 0.615,
+   "p": 1.0,
+   "q": 1
+  },
+  "PU-RA₂": {
+   "role": "GOODS",
+   "real_margin": 0.5,
+   "null_mean": 0.4775,
+   "p": 0.4776,
+   "q": 1
+  },
+  "NU-TI": {
+   "role": "PERSON",
+   "real_margin": 0.0,
+   "null_mean": 0.51125,
+   "p": 1.0,
+   "q": 1
+  },
+  "QA-NU-MA": {
+   "role": "GOODS",
+   "real_margin": 0.0,
+   "null_mean": 0.48375,
+   "p": 1.0,
+   "q": 1
+  },
+  "KA-DI": {
+   "role": "GOODS",
+   "real_margin": 0.0,
+   "null_mean": 0.46,
+   "p": 1.0,
+   "q": 1
+  },
+  "MA-DI": {
+   "role": "TRANSACTION",
+   "real_margin": 1.5,
+   "null_mean": 0.93625,
+   "p": 0.3881,
+   "q": 1
+  },
+  "A-SE": {
+   "role": "GROUP",
+   "real_margin": 0.0,
+   "null_mean": 0.60625,
+   "p": 1.0,
+   "q": 1
+  },
+  "TA-I-AROM": {
+   "role": "PERSON",
+   "real_margin": 0.25,
+   "null_mean": 0.45875,
+   "p": 0.7463,
+   "q": 1
+  },
+  "U-*325-ZA": {
+   "role": "PERSON",
+   "real_margin": 0.25,
+   "null_mean": 0.6175,
+   "p": 0.8109,
+   "q": 1
+  },
+  "RU-MA-TA": {
+   "role": "PERSON",
+   "real_margin": 0.5,
+   "null_mean": 0.44625,
+   "p": 0.4876,
+   "q": 1
+  },
+  "PA₃-NI": {
+   "role": "TRANSACTION",
+   "real_margin": 0.5,
+   "null_mean": 0.5475,
+   "p": 0.5274,
+   "q": 1
+  },
+  "PI-SA": {
+   "role": "GOODS",
+   "real_margin": 0.5,
+   "null_mean": 0.4925,
+   "p": 0.4527,
+   "q": 1
+  },
+  "SA-MI-DA-E": {
+   "role": "TRANSACTION",
+   "real_margin": 0.5,
+   "null_mean": 0.55,
+   "p": 0.4975,
+   "q": 1
+  },
+  "KA-PA": {
+   "role": "TRANSACTION",
+   "real_margin": 3.5,
+   "null_mean": 0.9075,
+   "p": 0.0149,
+   "q": 0.4321
+  },
+  "DA-ME": {
+   "role": "TRANSACTION",
+   "real_margin": 1.0,
+   "null_mean": 0.625,
+   "p": 0.3582,
+   "q": 1
+  },
+  "RE-ZA": {
+   "role": "TRANSACTION",
+   "real_margin": 0.25,
+   "null_mean": 0.60125,
+   "p": 0.791,
+   "q": 1
+  },
+  "KU-ZU-NI": {
+   "role": "PERSON",
+   "real_margin": 0.0,
+   "null_mean": 0.51125,
+   "p": 1.0,
+   "q": 1
+  },
+  "KU-RE-JU": {
+   "role": "PERSON",
+   "real_margin": 0.5,
+   "null_mean": 0.55625,
+   "p": 0.5572,
+   "q": 1
+  },
+  "MA-KA-RI-TE": {
+   "role": "HEADING",
+   "real_margin": 1.0,
+   "null_mean": 0.4925,
+   "p": 0.2537,
+   "q": 1
+  },
+  "PA-RA": {
+   "role": "PERSON",
+   "real_margin": 0.0,
+   "null_mean": 0.4925,
+   "p": 1.0,
+   "q": 1
+  },
+  "DI-NA-U": {
+   "role": "PERSON",
+   "real_margin": 0.0,
+   "null_mean": 0.95375,
+   "p": 1.0,
+   "q": 1
+  },
+  "MI-NU-TE": {
+   "role": "PERSON",
+   "real_margin": 0.0,
+   "null_mean": 0.61875,
+   "p": 1.0,
+   "q": 1
+  },
+  "A-RA": {
+   "role": "HEADING",
+   "real_margin": 2.25,
+   "null_mean": 0.52125,
+   "p": 0.1095,
+   "q": 1
+  },
+  "PU-VIN": {
+   "role": "TOTAL",
+   "real_margin": 2.0,
+   "null_mean": 0.47375,
+   "p": 0.005,
+   "q": 0.29
+  },
+  "KU-RE": {
+   "role": "HEADING",
+   "real_margin": 1.5,
+   "null_mean": 0.515,
+   "p": 0.2537,
+   "q": 1
+  },
+  "I-KA": {
+   "role": "GROUP",
+   "real_margin": 0.0,
+   "null_mean": 0.4925,
+   "p": 1.0,
+   "q": 1
+  },
+  "SI-CYP": {
+   "role": "GROUP",
+   "real_margin": 0.0,
+   "null_mean": 0.49,
+   "p": 1.0,
+   "q": 1
+  },
+  "KU-NI-SU": {
+   "role": "TRANSACTION",
+   "real_margin": 0.25,
+   "null_mean": 0.775,
+   "p": 0.8657,
+   "q": 1
+  },
+  "KU-PA": {
+   "role": "PERSON",
+   "real_margin": 0.0,
+   "null_mean": 0.61625,
+   "p": 1.0,
+   "q": 1
+  },
+  "TE-RI": {
+   "role": "GROUP",
+   "real_margin": 0.0,
+   "null_mean": 0.5475,
+   "p": 1.0,
+   "q": 1
+  },
+  "U-*34-SI": {
+   "role": "HEADING",
+   "real_margin": 2.25,
+   "null_mean": 0.54125,
+   "p": 0.1095,
+   "q": 1
+  },
+  "I-QA-*118": {
+   "role": "GOODS",
+   "real_margin": 0.5,
+   "null_mean": 0.505,
+   "p": 0.5025,
+   "q": 1
+  },
+  "DI-RI-NA": {
+   "role": "TRANSACTION",
+   "real_margin": 0.5,
+   "null_mean": 0.4875,
+   "p": 0.4876,
+   "q": 1
+  },
+  "A-RI": {
+   "role": "HEADING",
+   "real_margin": 2.25,
+   "null_mean": 0.50625,
+   "p": 0.1095,
+   "q": 1
+  },
+  "KI-RE-TA-NA": {
+   "role": "TRANSACTION",
+   "real_margin": 1.0,
+   "null_mean": 0.5475,
+   "p": 0.2935,
+   "q": 1
+  },
+  "QE-RA₂-U": {
+   "role": "PERSON",
+   "real_margin": 0.25,
+   "null_mean": 0.5425,
+   "p": 0.791,
+   "q": 1
+  },
+  "DU-RE-ZA-SE": {
+   "role": "PERSON",
+   "real_margin": 0.75,
+   "null_mean": 0.61,
+   "p": 0.393,
+   "q": 1
+  },
+  "PA-SE": {
+   "role": "GOODS",
+   "real_margin": 0.5,
+   "null_mean": 0.4875,
+   "p": 0.4677,
+   "q": 1
+  },
+  "ZU-DU": {
+   "role": "PERSON",
+   "real_margin": 0.0,
+   "null_mean": 0.52125,
+   "p": 1.0,
+   "q": 1
+  },
+  "I-GRA+PA": {
+   "role": "TRANSACTION",
+   "real_margin": 0.75,
+   "null_mean": 0.54375,
+   "p": 0.3831,
+   "q": 1
+  },
+  "A-PA": {
+   "role": "HEADING",
+   "real_margin": 1.5,
+   "null_mean": 0.44875,
+   "p": 0.194,
+   "q": 1
+  },
+  "SA-MA": {
+   "role": "TRANSACTION",
+   "real_margin": 1.0,
+   "null_mean": 0.615,
+   "p": 0.3134,
+   "q": 1
+  },
+  "A-KA-RU": {
+   "role": "GROUP",
+   "real_margin": 0.0,
+   "null_mean": 0.5375,
+   "p": 1.0,
+   "q": 1
+  },
+  "DI-NA": {
+   "role": "PERSON",
+   "real_margin": 0.5,
+   "null_mean": 0.5575,
+   "p": 0.5075,
+   "q": 1
+  },
+  "KA-NA": {
+   "role": "GROUP",
+   "real_margin": 0.0,
+   "null_mean": 0.585,
+   "p": 1.0,
+   "q": 1
+  },
+  "KA-RU": {
+   "role": "TRANSACTION",
+   "real_margin": 0.25,
+   "null_mean": 0.5175,
+   "p": 0.5224,
+   "q": 1
+  },
+  "KI-RI-TA₂": {
+   "role": "PERSON",
+   "real_margin": 0.0,
+   "null_mean": 0.4975,
+   "p": 1.0,
+   "q": 1
+  },
+  "MA-KA-I-TA": {
+   "role": "TRANSACTION",
+   "real_margin": 0.5,
+   "null_mean": 0.45125,
+   "p": 0.4527,
+   "q": 1
+  },
+  "JE-DI": {
+   "role": "GROUP",
+   "real_margin": 0.0,
+   "null_mean": 0.65,
+   "p": 1.0,
+   "q": 1
+  },
+  "DA-QE-RA": {
+   "role": "GROUP",
+   "real_margin": 0.0,
+   "null_mean": 0.53125,
+   "p": 1.0,
+   "q": 1
+  },
+  "MU-RU": {
+   "role": "PERSON",
+   "real_margin": 0.5,
+   "null_mean": 0.555,
+   "p": 0.5473,
+   "q": 1
+  },
+  "TA-TI": {
+   "role": "TRANSACTION",
+   "real_margin": 0.5,
+   "null_mean": 0.5575,
+   "p": 0.4776,
+   "q": 1
+  },
+  "RI-SU-MA": {
+   "role": "TRANSACTION",
+   "real_margin": 0.5,
+   "null_mean": 0.51125,
+   "p": 0.4876,
+   "q": 1
+  },
+  "SA-VIN": {
+   "role": "PERSON",
+   "real_margin": 0.0,
+   "null_mean": 0.48875,
+   "p": 1.0,
+   "q": 1
+  },
+  "QE-SI-ZU-E": {
+   "role": "TRANSACTION",
+   "real_margin": 0.5,
+   "null_mean": 0.43625,
+   "p": 0.4328,
+   "q": 1
+  }
+ },
+ "bh_q_lt_0_1": []
+}
