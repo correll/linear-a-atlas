@@ -633,6 +633,8 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
     - R6 / R4 (co/fg_anchor_em_lb.py forces GOLDSET=wide) still need a hand-key rerun.
   - Original: (pre-registered 09:35Z) Rerun on the hand key only, as fast as each script allows: U8 (unit cue in list layout), R13 and R26 (quantity spread, sibling: co/lengthfree_cues_lb.py), U5 gate, R6 curve. Report each side by side with the wide-key number; any result that holds only on the wide key is withdrawn. Prediction: format-free cues (R13 quantity spread, R26 sibling) survive in direction; position cues (S4, U5, R6) weaken.
 
+- [ ] W4 (pre-registered 09:36Z) Hand-key rerun of the anchor-model results R4 / R6 / S14 (co/fg_anchor_em_lb.py forces GOLDSET=wide; add a HANDONLY switch to its loader and to co/factor_graph_words_lb.py) and of the earlier G-series gates that used GOLDSET=wide (G6, G8, G11, G12). Prediction from W2-W3: within-archive person/place accuracy falls toward the commonest-class rate; anything that holds only on the wide key is withdrawn in CLAUDE.md and the notes.
+
 ## The plan: vocabulary as constraint optimisation
 
 ### 1. Formulation
