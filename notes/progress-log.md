@@ -941,3 +941,5 @@
 - 10 Dec 2026 22:40Z: Meaning-tree specification written to notes/meaning-tree.md (owner's idea, 22:32Z). Key design point from M4/M6: a tree alone would repeat the flat annealing's failure (disconnected constraint graph), so documents get their own nodes in the walk to link the unknown words. Not built; it waits for the owner's go-ahead and then the Linear B gate (Z136).
 
 - 10 Dec 2026 22:45Z: Day summary updated with the evening's results (notes/summary-2026-12-10.md, evening section).
+
+- 10 Dec 2026 22:55Z: JA-WA-PI / A-WA-PI looked up (no test): A-WA-PI is on a silver pin from a Knossos tomb (with crocus blossoms) and JA-WA-PI on a storage jar in the Petras magazines. The pair crosses from personal and religious objects into storage, unlike the formula words. Day schedule ends.

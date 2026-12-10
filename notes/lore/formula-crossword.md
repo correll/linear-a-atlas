@@ -71,3 +71,11 @@ The corpus has 610 word types of three or more signs. Only three pairs of them d
 ## Z134: celestial priors (22:19Z)
 
 No inscribed object in our data has recorded sun, moon, star or rosette imagery, so celestial symbols cannot yet act as priors on the board. The stone libation tables that carry the formula are described by shape, not decoration. Rosettes are known from seal impressions on roundels, which carry no formula. To test this prior we need a motif description, coded in advance, for every inscribed stone vessel and every seal impressed on a Linear A document.
+
+## Z133 follow-up: the two JA-WA-PI / A-WA-PI objects (22:55Z, descriptive, no test)
+
+Sources: our corpus and Younger 2024 (other sites), paraphrased.
+
+- **KN Zf 31 (A-WA-PI):** a silver pin from a tomb at Knossos (Mavrospelio), LM IA by style. Its reverse carries a row of crocus blossoms. The inscription runs to nine words, separated by dividers: SI-SI-ZA-NE-*310, DA-DU-MI-NE (DA-KU-MI-NE possible), QA-MI-*47-NA-RA, A-WA-PI, TE-SU-DE-SE-KE-I, A-DA-RA, TI-DI-TE-QA-TI, TA-SA-ZA, TA-TE-I-KE-ZA-RE. None of the offering-formula anchors appears on it.
+- **PE Zb 7 (JA-WA-PI):** a storage jar (pithos) from the north magazines at Petras, LM IB. It has inscriptions on both sides of a vertical handle, one cut after firing and one before. One side reads ]-A JA-WA-PI 1. Younger notes that the '1' is a very tall stroke and may not be a number.
+- **What this changes:** the pair does not sit in the religious register as Z133 assumed. One member is on a personal object from a tomb, without the formula. The other is on a storage jar in a magazine, possibly with a count. So JA-WA-PI / A-WA-PI is the first prefix pair that may cross from the religious and personal sphere into storage. That fits the 'shared stems across registers' hypothesis (hypothesis 2 of the evening summary, not yet pre-registered). Crocus imagery on the pin is a lore item (saffron) to keep, not to match.
