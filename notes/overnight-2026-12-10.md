@@ -150,3 +150,6 @@ Dropping five random names instead of the five doubtful ones gives models that s
 
 ### 07:18Z  P24 S20: the signal is real; the five names dilute it
 At equal size (each model's 229 least person-like words), all 20 models with five random names dropped point the right way on both checks: non-persons travel between sites more often and carry bigger numbers. Few reach significance alone. The model whose dropped five are the doubtful ones sits at the strong end. The effect grows the more of the doubtful five a random draw happens to include, but I spotted that after the fact, and the 20 models share most of their anchor names. S21 tests it properly by dropping one name at a time.
+
+### 07:24Z  P24 S21: one name at a time
+Dropping one name at a time, the numbers check rises steadily the less name-like the dropped name is (rho −0.77, p 0.0001). The cross-site check shows no such trend, so the test as I set it fails. More important: the model that keeps all 27 names already shows both signals when compared at equal size. So the person / non-person ordering doesn't depend on dropping anyone. S22 makes that unpruned model the reference and checks that the cut-off of 229 words doesn't matter.

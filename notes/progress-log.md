@@ -637,3 +637,4 @@
 - 07:11Z S18 withdrawn (circular); S18b passes (10+ numbers 38% vs 28%, p 0.035); S19 drafted (random-prune comparison).
 - 07:17Z S19: 0/20 random-pruned pass both (but 6-38 non-persons vs 229: power confound); S20 drafted (power-matched).
 - 07:18Z S20: power-matched, 20/20 random models point the right way on both checks; S10 five dilute (post hoc dose pattern). S21 drafted (one-crib dose-response).
+- 07:24Z S21: numbers dose-response rho -0.77 p 0.0001, cross-site none -> fails as pre-set; unpruned model already shows both signals. S22 drafted.
