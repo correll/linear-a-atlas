@@ -199,3 +199,9 @@ So either many crib names aren't persons, or these Linear A lists give amounts t
 - U11's way of telling list types apart (by any commodity sign on the tablet) doesn't split anything in Linear B, so it says nothing.
 - Two readings remain: many crib names aren't persons, or Linear A writes amounts to persons without a commodity sign in between.
 - **U13** uses fractions, which only measured amounts can have, to tell these apart.
+
+### 08:05Z  P25 U13-U14: the crib names are recipients, and that explains the doubt
+- **U13:** on the Haghia Triada layout, crib names carry fractions (¼, ½, 1⅛, 9¼) as often as other entries do (21% vs 14%). Heads can't be fractional, so these lists give measured amounts to the named words.
+- **U14:** at Pylos, persons in lists of amounts recur with changing numbers 42% of the time, while the Linear A crib names do so 26% of the time.
+
+So the long-standing doubt (R15: crib names recur with changing numbers far more than Linear B persons) is explained by the kind of list, not by the names being wrong. The crib names stand. U15 checks whether their tablets carry ration goods.

@@ -647,3 +647,4 @@
 - 07:53Z U7: HT-like LB documents reproduce the LA failure (LOO 27%/16%; small n) -> format explains it. U8 drafted.
 - 07:54Z U8 passes (LB HT-like lists: persons always 1, both sites); U9 fails (LA cribs 1 in 34% vs 33%; totals never 1). U10 drafted.
 - 07:59Z U10: LB amount lists never give persons 1; U11 fails (reversed); U12: crude type rule invalid in LB; same-layout comparison: LB persons 26/26 vs LA cribs 10/29. U13 drafted (fractions).
+- 08:05Z U13: cribs carry fractions like other entries (amounts, not heads); U14: PY amount-list persons recur-varying 42% -> R15 explained, cribs stand. U15 drafted.
