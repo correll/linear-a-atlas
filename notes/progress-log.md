@@ -939,3 +939,5 @@
 - 10 Dec 2026 22:34Z: Z135/Z135b: tablets from the same room or deposit do not share more words than tablets from other rooms of the same site (Haghia Triada p 0.094; Khania and Zakros p 0.26 on 29 documents). Lore batch 4: five cards on the Khania and Zakros deposits. The owner proposed a meaning tree with a random-walk draw (22:32Z); it is not built yet and awaits his go-ahead.
 
 - 10 Dec 2026 22:40Z: Meaning-tree specification written to notes/meaning-tree.md (owner's idea, 22:32Z). Key design point from M4/M6: a tree alone would repeat the flat annealing's failure (disconnected constraint graph), so documents get their own nodes in the walk to link the unknown words. Not built; it waits for the owner's go-ahead and then the Linear B gate (Z136).
+
+- 10 Dec 2026 22:45Z: Day summary updated with the evening's results (notes/summary-2026-12-10.md, evening section).
