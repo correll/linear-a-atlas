@@ -849,3 +849,5 @@
 - 10 Dec 2026 19:4xZ: Z102 PASS: taken together, word endings predict whether a word heads a list or is an entry (p 0.008; 0.005 without knowns). Grammar from layout alone. Z103 queued: endings as a crossing in the fill.
 
 - 10 Dec 2026 19:4xZ: Z103: the ending prior lowers the fill's recovery of knowns (4.05 vs 4.85, 20 seeds), as the lore prior did (Z80). Z104 queued: is that a scorer calibration problem?
+
+- 10 Dec 2026 19:4xZ: Z104: the priors do not move any known's unary role; the drops in Z80/Z103 are within seed noise (Mann-Whitney p 0.02 and 0.06). Priors give no improvement rather than harm.
