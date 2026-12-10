@@ -665,3 +665,5 @@
 - 08:53Z V3 fails, both reversed (6 and 9 crib entries).
 - 08:59Z V2: R13 referee would have power 0.95-1.0 at 765 words under LB rates; U4 null = poor split OR amount-list persons. V4 drafted.
 - 09:04Z V4: with amount-list person rate the referee flips, power 0 -> U4 null explained; word-type question closed for present data. V5 drafted.
+- 09:11Z V5: no difference, uninformative (null mean 0.73). V6 drafted (object type of cross-site words).
+- 09:11Z V6: 11/15 cross-site words split cleanly by object type; V7 drafted. Overnight banner updated.
