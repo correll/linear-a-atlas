@@ -589,3 +589,5 @@
 - 10:30Z P18 L1: hand spread separates persons from terms at both Linear B sites, but REVERSED from the prediction (persons more hands per document: 0.65 vs 0.38-0.41, AUC 0.73-0.76). Length-free; next L2 as a confirmatory test across archives.
 
 - 10:40Z P18 L2: hand spread as a type feature in the anchor gate gives no consistent gain (Pylos 0.585 vs 0.591, Knossos 0.751 vs 0.736); most words have too few documents with a known hand.
+
+- 10:50Z P18 L3: Haghia Triada evidence-store names have higher hand spread than non-names (same direction as Linear B) but only 17-21 words qualify; n.s.
