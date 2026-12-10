@@ -38,5 +38,6 @@ acc = sum(a == b for a, b in rows) / len(rows); maj = collections.Counter(a for 
 rec = {g: round(sum(1 for a, b in rows if a == g and b == g) / n, 3) for g, n in collections.Counter(a for a, _ in rows).items()}
 conf = collections.Counter((a, b) for a, b in rows if {a, b} <= {"people", "offerings"})
 out = dict(documents=len(rows), accuracy=round(acc, 3), commonest=dict(genre=maj[0], share=round(maj[1] / len(rows), 3)), recall=rec,
-           people_vs_offerings={f"{a} -> {b}": n for (a, b), n in conf.items()})
+           people_vs_offerings={f"{a} -> {b}": n for (a, b), n in conf.items()},
+           confusion={f"{b} | {a}": n for (a, b), n in collections.Counter(rows).items()})  # key: guessed | true
 print(json.dumps(out, indent=0)); json.dump(out, open(ROOT + "/data/story_genres_lb.json", "w"), indent=1)

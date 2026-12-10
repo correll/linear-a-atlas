@@ -505,3 +505,5 @@
 - 05:25Z P11 S1 fails at Linear A-like sparsity (90% hidden, scored on non-party words: all methods below the 'goods' baseline of ~74%). Owner (20:15 local): story-based world building from his novel set at Knossos - Plan P12 (W1-W5) with guard rails (story = hypothesis generator; gate genre assignment on Linear B series). Manuscript stays outside the repo.
 
 - 05:45Z P12 W3 Linear B gate (`co/story_genres_lb.py`): signature genres right for 68% of 4,202 documents (commonest 42%); commodity genres well recovered (metal 87%, vessels 83%, livestock 71%), social genres poorly (people 39%, offerings 28%; offerings look like ration tablets). The story's social occasions (festivals, teams) need clues beyond commodity signs.
+
+- 01:25Z (10 Dec) P12 W4 (`co/story_genres_la.py`): 516 Linear A administrative documents get one signature genre each and calibrated probabilities from the Linear B confusion matrix; about 74 people lists expected (24 by signature, 20 at HT), 0 offerings by signature on tablets. New Plan P13 (T1-T6) on telling kinds of people list apart (team vs workers vs recipients vs participants), each gated on Linear B personnel series.

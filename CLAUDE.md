@@ -311,8 +311,21 @@ vessels and furniture, U/V varia). Findings come only from what passes the gate.
 - [x] W2 (9 Dec, `co/story_genres.py`: 12 genres; Linear A counts in notes/story-genres.md) Genre inventory: each occasion -> what would be written (heading, entries, numbers, commodity signs, object, findspot).
 - [x] W3 (9 Dec, `co/story_genres_lb.py`: 4,202 Knossos and Pylos documents, signature genre right 68% vs 42% for the commonest; commodity genres recovered (metal 87%, vessels 83%, livestock 71%, grain 71%, cloth 62%) but the social genres poorly (people 39%, offerings 28%, mostly filed under their commodity). People lists are rarely mistaken for offerings (5 of 240), but offering tablets mostly look like ration tablets. Signatures cannot carry the story's social genres; they need extra clues.) Linear B gate: assign Linear B documents to genres from the same signature features with series labels hidden;
       accuracy vs commonest genre and shuffled.
-- [ ] W4 Place the Linear A artifacts in the genres (with probabilities); list artifacts that fit no genre.
+- [x] W4 (10 Dec, `co/story_genres_la.py`, data/story_genres_la.json) 516 Linear A administrative documents (sealing devices and votive objects left out) get one signature genre each, then P(true genre | signature) from the Linear B confusion matrix. Signatures: other 270, oil/figs/rations 80, aromatics 65, grain 29, people 24 (20 of them HT), livestock 19, vessels 17, cloth 9, metal 3, offerings 0 (the formula is on votive objects, not tablets). Calibrated expectation: about 74 people lists (most hidden in 'other'), 58 oil/rations, 47 livestock, 19 offerings. Trust per signature on Linear B: livestock 0.95, grain 0.82, people 0.81, 'other' 0.66, oil 0.51, metal 0.58, cloth 0.38, vessels 0.24, aromatics 0.22, offerings 0.21. Assumes Linear A scribes mixed genres on a document as Linear B scribes did; the weak signatures (aromatics, vessels) use different signs in the two scripts, so their transfer is the shakiest part.
 - [ ] W5 Joint annealing of document genres and word meanings (bipartite: documents - words), gated on Linear B as in M4.
+
+## Plan P13: telling kinds of people list apart (standing rule; drafted 10 Dec 01:25Z after W4)
+The record separates people lists from goods well (Linear B trust 0.81) but not one kind of people list from another
+(team, work gang, ration recipients, festival participants). Each test below uses a clue outside the commodity signs and
+is gated on Linear B personnel series first (PY An rowers and workers, PY Aa/Ab women and children, KN As/Ak, PY Fn
+festival-ration lists as the participants control). Story details from the owner, when he gives them, become extra
+predictions here; the story never counts as evidence.
+- [ ] T1 List size: teams have a fixed small size that recurs across lists; ration and work lists vary. Test: size distribution of one-each lists (Linear A 24 + calibrated hidden ones) against Linear B series; a recurring mode beyond the series' spread marks a fixed body.
+- [ ] T2 Stable membership: the same names on several lists means a standing group (team, crew); recipients change. Test: name overlap between people lists vs permuted lists; Linear B gate: overlap within An vs within Fn.
+- [ ] T3 Heading word: a word that heads people lists but never goods lists is a candidate collective noun (team, crew, workers). Gate: Linear B headings recovered this way (e-re-ta, ko-wa, ko-wo, do-e-ro).
+- [ ] T4 Festival link: people lists found in the same deposit as livestock (BOS, bulls) or libation-formula objects more often than chance, by permutation of findspots. Gate: Pylos Fn and Un with their deposits.
+- [ ] T5 Paired goods: participants receive rations in matching small amounts (equal shares), workers in amounts scaled to role. Test: spread of numbers next to names on people lists that also carry a commodity; Linear B gate Fn vs Ab.
+- [ ] T6 Genre as a latent variable in annealing (W5): does fixing each document's genre to its calibrated probability improve word-class recovery on Linear B beyond the local baseline of M4? Only if yes, run on Linear A.
 
 ## The plan: vocabulary as constraint optimisation
 
