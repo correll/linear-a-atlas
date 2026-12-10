@@ -147,3 +147,6 @@ The pruned model never sees the numbers, so numbers make a fair check. The words
 
 ### 07:17Z  P24 S19
 Dropping five random names instead of the five doubtful ones gives models that still call almost everything a person (95–99%). None of 20 passes both checks, but with only 6–38 non-persons each they have too little power to say much. S20 compares at equal size: each model's 229 least person-like words.
+
+### 07:18Z  P24 S20: the signal is real; the five names dilute it
+At equal size (each model's 229 least person-like words), all 20 models with five random names dropped point the right way on both checks: non-persons travel between sites more often and carry bigger numbers. Few reach significance alone. The model whose dropped five are the doubtful ones sits at the strong end. The effect grows the more of the doubtful five a random draw happens to include, but I spotted that after the fact, and the 20 models share most of their anchor names. S21 tests it properly by dropping one name at a time.

@@ -88,7 +88,10 @@ TAB = tables(ANC); rows = {}
 for w in occs:
     if w in ANC: continue
     p = post(w, *TAB); c = max(p, key=p.get); docs = {i for i, _ in occs[w]}
-    rows[w] = dict(cls=c, p=round(p[c], 3), documents=len(docs), sites=sorted({A[i]["site"] for i in docs}))
+    rows[w] = dict(cls=c, p=round(p[c], 3), p_person=round(p.get("person", 0), 4), documents=len(docs), sites=sorted({A[i]["site"] for i in docs}))
+if _os.environ.get("TOPNP"):   # P24 S20: power matching - the TOPNP words least likely person are non-person ('transaction'), the rest person
+    _k = int(_os.environ["TOPNP"]); _ord = sorted(rows, key=lambda w: rows[w]["p_person"])
+    for _i, _w in enumerate(_ord): rows[_w]["cls"] = "transaction" if _i < _k else "person"
 multi = [r for r in rows.values() if r["documents"] >= 2]
 xs = {c: dict(words=n, share_2plus_sites=round(sum(len(r["sites"]) >= 2 for r in multi if r["cls"] == c) / n, 3)) for c in C3 if (n := sum(r["cls"] == c for r in multi))}
 # crosssite test, stratified by number of documents (1-word strata 2, 3, 4, 5+), 10,000 label shuffles within strata

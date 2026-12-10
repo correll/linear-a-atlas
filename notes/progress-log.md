@@ -636,3 +636,4 @@
 - 07:11Z S15: no length leak, crosssite p 0.12; S16 pooled non-persons p 0.045 (forking paths); S17 'place' class behaves like terms; S18 drafted (logogram adjacency).
 - 07:11Z S18 withdrawn (circular); S18b passes (10+ numbers 38% vs 28%, p 0.035); S19 drafted (random-prune comparison).
 - 07:17Z S19: 0/20 random-pruned pass both (but 6-38 non-persons vs 229: power confound); S20 drafted (power-matched).
+- 07:18Z S20: power-matched, 20/20 random models point the right way on both checks; S10 five dilute (post hoc dose pattern). S21 drafted (one-crib dose-response).
