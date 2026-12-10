@@ -657,3 +657,5 @@
 - 08:34Z U22: Pylos near misses not above chance (1 vs 1.9); pooled 3 vs 3.0. U23 drafted.
 - 08:36Z U23: LA totals sum the lines above more often than LB (+0.35 vs +0.11, CI 0.004-0.47). U24 drafted (single-commodity LB).
 - 08:41Z U24: LB single-commodity totals (4) excess 0.31 ~ LA 0.35, CI covers 0; U25 drafted.
+- 08:41Z U25 untestable (2 unit totals). U26 drafted (layout profile of KH/ZA/PH vs HT/KN/PY).
+- 08:42Z U26: ZA ~ HT (0.20); KH, PH midway HT/KN-B; none like PY. U27 drafted.

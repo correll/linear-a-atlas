@@ -47,4 +47,15 @@ for lab, S in SEL.items():
         closer += js(Q["HT"], Q["PY"]) < js(Q["HT"], Q["KN"])
     r["share_draws_HT_closer_to_PY"] = round(closer / 2000, 3); out[lab] = r
     print(lab, r["word_types"], "HT-KN", r["js_HT_KN"], "HT-PY", r["js_HT_PY"], "KN-PY", r["js_KN_PY"], "closer to PY", r["share_draws_HT_closer_to_PY"], flush=True)
+# U26 (added 08:44Z): class-blind profiles of the other Linear A archives against HT, KN and PY
+if _os.environ.get("ARCHIVES"):
+    ALLLA = list(load_lineara()); res = {}
+    for pre in ("KH", "ZA", "PH"):
+        O[pre] = occs([d for d in ALLLA if d.id.startswith(pre)])
+    P = {s: prof(s, list(O[s])) for s in ("HT", "KN", "PY", "KH", "ZA", "PH")}
+    for s2 in ("KH", "ZA", "PH"):
+        res[s2] = dict(word_types=len(O[s2]), uses=sum(len(v) for v in O[s2].values()), **{"js_" + t: round(js(P[s2], P[t]), 3) for t in ("HT", "KN", "PY")},
+                       profile={f"{n}|{'head' if f else 'inside'}": round(v, 3) for (n, f), v in zip(CELLS, P[s2])})
+        print(s2, {k: v for k, v in res[s2].items() if k != "profile"})
+    out["U26_other_archives"] = res
 json.dump(out, open(ROOT + "/data/ht_format_profile.json", "w"), indent=1)
