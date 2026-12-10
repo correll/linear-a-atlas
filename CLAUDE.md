@@ -431,7 +431,7 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
 
 ## Plan P21: comparing the two administrations (standing rule; drafted 10 Dec 05:35Z)
 - [x] O1 (10 Dec, `co/scribe_specialisation.py`, data/scribe_specialisation.json): scribal specialisation, measured the same way in both scripts (leave-one-out: a document's signature genre predicted from the same hand's other documents, minus the site's commonest genre): Haghia Triada 0.13 (21 hands, 100 documents); Linear B subsamples matched in hands and documents per hand: Pylos 0.139 (95% 0.04 below zero to 0.33), Knossos 0.127 (-0.04 to 0.30); Haghia Triada sits at the middle of both (47% / 52% of draws below it). Minoan scribes at Haghia Triada were about as specialised as Mycenaean scribes, within wide limits.
-- [ ] O2 Office size: number of hands per findspot and documents per hand at Haghia Triada vs matched Linear B rooms; were Minoan offices smaller (fewer hands per room) or did hands move between rooms more (hands found in 2+ rooms)?
+- [x] O2 INCONCLUSIVE (10 Dec, `co/hand_mobility.py`, data/hand_mobility.json): share of hands with tablets in 2+ findspots - Haghia Triada 0.52 (21 hands, tablets only), between matched Pylos 0.75 (0.62-0.91) and Knossos 0.34 (0.19-0.52). With the Portico nodules included it falls to 0.18 (nodule-writing hands stay in Portico 11/Room 13). Findspot granularity differs too much between the three sites for a firm comparison. Office size: number of hands per findspot and documents per hand at Haghia Triada vs matched Linear B rooms; were Minoan offices smaller (fewer hands per room) or did hands move between rooms more (hands found in 2+ rooms)?
 
 ## The plan: vocabulary as constraint optimisation
 
