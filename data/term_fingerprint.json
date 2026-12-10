@@ -1,0 +1,922 @@
+{
+ "gate": {
+  "terms": 18,
+  "groups": {
+   "total": [
+    "to-so",
+    "to-sa",
+    "to-so-de",
+    "to-sa-de"
+   ],
+   "owed or not delivered": [
+    "o-pe-ro",
+    "o-u-di-do-si",
+    "a-ta-ra-si-jo"
+   ],
+   "delivered or given": [
+    "a-pu-do-si",
+    "de-do-me-na",
+    "do-so-mo"
+   ],
+   "assessed or due": [
+    "ta-ra-si-ja",
+    "qe-te-o",
+    "o-pa"
+   ],
+   "land and payment": [
+    "o-na-to",
+    "o-na-ta",
+    "e-to-ni-jo",
+    "o-no",
+    "o-na"
+   ]
+  },
+  "loo_accuracy": 0.389,
+  "majority": 0.278,
+  "shuffled_mean": 0.183,
+  "p": 0.08,
+  "occurrences": {
+   "to-so": 84,
+   "to-sa": 22,
+   "to-so-de": 143,
+   "to-sa-de": 16,
+   "o-pe-ro": 32,
+   "o-u-di-do-si": 11,
+   "a-ta-ra-si-jo": 12,
+   "a-pu-do-si": 16,
+   "de-do-me-na": 3,
+   "do-so-mo": 58,
+   "ta-ra-si-ja": 20,
+   "qe-te-o": 6,
+   "o-pa": 17,
+   "o-na-to": 154,
+   "o-na-ta": 5,
+   "e-to-ni-jo": 5,
+   "o-no": 9,
+   "o-na": 6
+  }
+ },
+ "linear_b_features": {
+  "to-so": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 0.0,
+   "entries before": 1.0,
+   "relative position": 0.468,
+   "entries after": 0.0,
+   "log10 number / largest other": 0.523,
+   "= sum before": 0.0
+  },
+  "to-sa": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 0.0,
+   "entries before": 0.0,
+   "relative position": 0.401,
+   "entries after": 0.0,
+   "log10 number / largest other": 0.366,
+   "= sum before": 0.0
+  },
+  "to-so-de": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 0.0,
+   "entries before": 1.0,
+   "relative position": 0.627,
+   "entries after": 1.0,
+   "= sum before": 0.0
+  },
+  "to-sa-de": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 0.0,
+   "entries before": 1.0,
+   "relative position": 0.677,
+   "entries after": 0.0,
+   "= sum before": 0.0
+  },
+  "o-pe-ro": {
+   "number follows": 0.0,
+   "logogram follows": 1.0,
+   "first word": 0.0,
+   "entries before": 0.0,
+   "relative position": 0.424,
+   "entries after": 0.0,
+   "log10 number / largest other": -0.845,
+   "= sum before": 0.0
+  },
+  "o-u-di-do-si": {
+   "number follows": 0.0,
+   "logogram follows": 1.0,
+   "first word": 0.0,
+   "entries before": 1.0,
+   "relative position": 0.641,
+   "entries after": 0.0,
+   "log10 number / largest other": -1.352,
+   "= sum before": 0.0
+  },
+  "a-ta-ra-si-jo": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 0.0,
+   "entries before": 0.0,
+   "relative position": 0.798,
+   "entries after": 5.5,
+   "= sum before": 0.0
+  },
+  "a-pu-do-si": {
+   "number follows": 0.0,
+   "logogram follows": 1.0,
+   "first word": 0.0,
+   "entries before": 0.0,
+   "relative position": 0.367,
+   "entries after": 0.0,
+   "log10 number / largest other": -0.018,
+   "= sum before": 0.0
+  },
+  "de-do-me-na": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 1.0,
+   "entries before": 0.0,
+   "relative position": 0.0,
+   "entries after": 0.0,
+   "= sum before": 0.0
+  },
+  "do-so-mo": {
+   "number follows": 0.0,
+   "logogram follows": 1.0,
+   "first word": 0.0,
+   "entries before": 0.0,
+   "relative position": 0.459,
+   "entries after": 0.0,
+   "= sum before": 0.0
+  },
+  "ta-ra-si-ja": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 0.0,
+   "entries before": 0.0,
+   "relative position": 0.036,
+   "entries after": 5.0,
+   "= sum before": 0.0
+  },
+  "qe-te-o": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 1.0,
+   "entries before": 0.0,
+   "relative position": 0.0,
+   "entries after": 1.0,
+   "log10 number / largest other": 0.477,
+   "= sum before": 0.0
+  },
+  "o-pa": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 0.0,
+   "entries before": 0.0,
+   "relative position": 0.5,
+   "entries after": 0.0,
+   "log10 number / largest other": 0.477,
+   "= sum before": 0.0
+  },
+  "o-na-to": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 0.0,
+   "entries before": 0.0,
+   "relative position": 0.375,
+   "entries after": 0.0,
+   "= sum before": 0.0
+  },
+  "o-na-ta": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 0.0,
+   "entries before": 0.0,
+   "relative position": 0.429,
+   "entries after": 1.0,
+   "= sum before": 0.0
+  },
+  "e-to-ni-jo": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 0.0,
+   "entries before": 1.0,
+   "relative position": 0.684,
+   "entries after": 1.0,
+   "= sum before": 0.0
+  },
+  "o-no": {
+   "number follows": 0.0,
+   "logogram follows": 1.0,
+   "first word": 0.0,
+   "entries before": 0.0,
+   "relative position": 0.5,
+   "entries after": 0.0,
+   "log10 number / largest other": -0.261,
+   "= sum before": 0.0
+  },
+  "o-na": {
+   "number follows": 0.0,
+   "logogram follows": 0.0,
+   "first word": 0.0,
+   "entries before": 0.0,
+   "relative position": 0.287,
+   "entries after": 0.0,
+   "= sum before": 0.0
+  }
+ },
+ "linear_a": [
+  {
+   "word": "KU-RO",
+   "occurrences": 37,
+   "nearest": "total",
+   "distances": {
+    "total": 1000000000.0,
+    "owed or not delivered": 1000000000.0,
+    "delivered or given": 1000000000.0,
+    "assessed or due": 1000000000.0,
+    "land and payment": 1000000000.0
+   },
+   "features": {
+    "number follows": 1.0,
+    "logogram follows": 0.0,
+    "first word": 0.0,
+    "entries before": 1.0,
+    "relative position": 0.727,
+    "entries after": 0.0,
+    "log10 number / largest other": 0.456,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "SA-RA₂",
+   "occurrences": 20,
+   "nearest": "delivered or given",
+   "distances": {
+    "total": 3.54,
+    "owed or not delivered": 2.61,
+    "delivered or given": 1.68,
+    "assessed or due": 2.92,
+    "land and payment": 2.39
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 1.0,
+    "first word": 0.0,
+    "entries before": 0.0,
+    "relative position": 0.146,
+    "entries after": 1.0,
+    "log10 number / largest other": -0.301,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "KI-RO",
+   "occurrences": 16,
+   "nearest": "total",
+   "distances": {
+    "total": 500000000.0,
+    "owed or not delivered": 500000000.0,
+    "delivered or given": 500000000.0,
+    "assessed or due": 500000000.0,
+    "land and payment": 500000000.0
+   },
+   "features": {
+    "number follows": 0.5,
+    "logogram follows": 0.0,
+    "first word": 0.0,
+    "entries before": 1.0,
+    "relative position": 0.538,
+    "entries after": 2.5,
+    "log10 number / largest other": -0.602,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "A-DU",
+   "occurrences": 10,
+   "nearest": "delivered or given",
+   "distances": {
+    "total": 5.01,
+    "owed or not delivered": 5.08,
+    "delivered or given": 3.0,
+    "assessed or due": 3.19,
+    "land and payment": 4.44
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 1.0,
+    "first word": 1.0,
+    "entries before": 0.0,
+    "relative position": 0.0,
+    "entries after": 2.0,
+    "log10 number / largest other": 0.421,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "I-RA₂",
+   "occurrences": 8,
+   "nearest": "assessed or due",
+   "distances": {
+    "total": 4.37,
+    "owed or not delivered": 4.96,
+    "delivered or given": 2.87,
+    "assessed or due": 2.68,
+    "land and payment": 3.83
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 1.0,
+    "entries before": 0.0,
+    "relative position": 0.0,
+    "entries after": 0.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "KA-PA",
+   "occurrences": 6,
+   "nearest": "assessed or due",
+   "distances": {
+    "total": 4.77,
+    "owed or not delivered": 4.56,
+    "delivered or given": 3.33,
+    "assessed or due": 2.96,
+    "land and payment": 4.09
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 1.0,
+    "entries before": 0.0,
+    "relative position": 0.0,
+    "entries after": 2.0,
+    "log10 number / largest other": -0.514,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "SI-KA",
+   "occurrences": 6,
+   "nearest": "assessed or due",
+   "distances": {
+    "total": 4.37,
+    "owed or not delivered": 4.96,
+    "delivered or given": 2.87,
+    "assessed or due": 2.68,
+    "land and payment": 3.83
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 1.0,
+    "entries before": 0.0,
+    "relative position": 0.0,
+    "entries after": 0.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "DA-KA",
+   "occurrences": 5,
+   "nearest": "assessed or due",
+   "distances": {
+    "total": 4.37,
+    "owed or not delivered": 4.96,
+    "delivered or given": 2.87,
+    "assessed or due": 2.68,
+    "land and payment": 3.83
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 1.0,
+    "entries before": 0.0,
+    "relative position": 0.0,
+    "entries after": 0.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "QA-*310-I",
+   "occurrences": 4,
+   "nearest": "total",
+   "distances": {
+    "total": 1000000000.0,
+    "owed or not delivered": 1000000000.0,
+    "delivered or given": 1000000000.0,
+    "assessed or due": 1000000000.0,
+    "land and payment": 1000000000.0
+   },
+   "features": {
+    "number follows": 1.0,
+    "logogram follows": 0.0,
+    "first word": 0.0,
+    "entries before": 1.0,
+    "relative position": 0.51,
+    "entries after": 2.0,
+    "log10 number / largest other": -0.827,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "SA-RO",
+   "occurrences": 4,
+   "nearest": "total",
+   "distances": {
+    "total": 500000000.0,
+    "owed or not delivered": 500000000.0,
+    "delivered or given": 500000000.0,
+    "assessed or due": 500000000.0,
+    "land and payment": 500000000.0
+   },
+   "features": {
+    "number follows": 0.5,
+    "logogram follows": 0.5,
+    "first word": 0.5,
+    "entries before": 0.0,
+    "relative position": 0.389,
+    "entries after": 1.0,
+    "log10 number / largest other": 0.301,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "KU-PA",
+   "occurrences": 4,
+   "nearest": "total",
+   "distances": {
+    "total": 500000000.0,
+    "owed or not delivered": 500000000.0,
+    "delivered or given": 500000000.0,
+    "assessed or due": 500000000.0,
+    "land and payment": 500000000.0
+   },
+   "features": {
+    "number follows": 0.5,
+    "logogram follows": 0.5,
+    "first word": 0.0,
+    "entries before": 1.0,
+    "relative position": 0.618,
+    "entries after": 0.5,
+    "log10 number / largest other": -0.352,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "JA-SA",
+   "occurrences": 4,
+   "nearest": "assessed or due",
+   "distances": {
+    "total": 4.37,
+    "owed or not delivered": 4.96,
+    "delivered or given": 2.87,
+    "assessed or due": 2.68,
+    "land and payment": 3.83
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 1.0,
+    "entries before": 0.0,
+    "relative position": 0.0,
+    "entries after": 0.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "*86-RO",
+   "occurrences": 4,
+   "nearest": "assessed or due",
+   "distances": {
+    "total": 4.37,
+    "owed or not delivered": 4.96,
+    "delivered or given": 2.87,
+    "assessed or due": 2.68,
+    "land and payment": 3.83
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 1.0,
+    "entries before": 0.0,
+    "relative position": 0.0,
+    "entries after": 0.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "RE-ZA",
+   "occurrences": 3,
+   "nearest": "total",
+   "distances": {
+    "total": 1000000000.0,
+    "owed or not delivered": 1000000000.0,
+    "delivered or given": 1000000000.0,
+    "assessed or due": 1000000000.0,
+    "land and payment": 1000000000.0
+   },
+   "features": {
+    "number follows": 1.0,
+    "logogram follows": 0.0,
+    "first word": 0.0,
+    "entries before": 0.0,
+    "relative position": 0.136,
+    "entries after": 6.0,
+    "log10 number / largest other": -0.949,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "A-RA",
+   "occurrences": 3,
+   "nearest": "land and payment",
+   "distances": {
+    "total": 1.89,
+    "owed or not delivered": 2.42,
+    "delivered or given": 2.6,
+    "assessed or due": 2.6,
+    "land and payment": 1.2
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 0.0,
+    "entries before": 0.0,
+    "relative position": 0.667,
+    "entries after": 1.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "*188-DU",
+   "occurrences": 3,
+   "nearest": "total",
+   "distances": {
+    "total": 1000000000.0,
+    "owed or not delivered": 1000000000.0,
+    "delivered or given": 1000000000.0,
+    "assessed or due": 1000000000.0,
+    "land and payment": 1000000000.0
+   },
+   "features": {
+    "number follows": 1.0,
+    "logogram follows": 0.0,
+    "first word": 1.0,
+    "entries before": 0.0,
+    "relative position": 0.0,
+    "entries after": 0.0,
+    "log10 number / largest other": -0.301,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "A-RI",
+   "occurrences": 3,
+   "nearest": "land and payment",
+   "distances": {
+    "total": 1.77,
+    "owed or not delivered": 2.67,
+    "delivered or given": 2.08,
+    "assessed or due": 2.28,
+    "land and payment": 0.72
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 0.0,
+    "entries before": 0.0,
+    "relative position": 0.5,
+    "entries after": 0.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "A-MA",
+   "occurrences": 3,
+   "nearest": "assessed or due",
+   "distances": {
+    "total": 4.37,
+    "owed or not delivered": 4.96,
+    "delivered or given": 2.87,
+    "assessed or due": 2.68,
+    "land and payment": 3.83
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 1.0,
+    "entries before": 0.0,
+    "relative position": 0.0,
+    "entries after": 0.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "A-JA",
+   "occurrences": 3,
+   "nearest": "assessed or due",
+   "distances": {
+    "total": 4.37,
+    "owed or not delivered": 4.96,
+    "delivered or given": 2.87,
+    "assessed or due": 2.68,
+    "land and payment": 3.83
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 1.0,
+    "entries before": 0.0,
+    "relative position": 0.0,
+    "entries after": 0.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "DA-I",
+   "occurrences": 2,
+   "nearest": "total",
+   "distances": {
+    "total": 1000000000.0,
+    "owed or not delivered": 1000000000.0,
+    "delivered or given": 1000000000.0,
+    "assessed or due": 1000000000.0,
+    "land and payment": 1000000000.0
+   },
+   "features": {
+    "number follows": 1.0,
+    "logogram follows": 0.0,
+    "first word": 0.0,
+    "entries before": 1.0,
+    "relative position": 0.892,
+    "entries after": 0.0,
+    "log10 number / largest other": 0.977,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "U-MI-NA-SI",
+   "occurrences": 2,
+   "nearest": "assessed or due",
+   "distances": {
+    "total": 5.01,
+    "owed or not delivered": 4.7,
+    "delivered or given": 4.78,
+    "assessed or due": 3.38,
+    "land and payment": 4.49
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 0.0,
+    "entries before": 0.0,
+    "relative position": 0.051,
+    "entries after": 7.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "SA-RA",
+   "occurrences": 2,
+   "nearest": "delivered or given",
+   "distances": {
+    "total": 3.9,
+    "owed or not delivered": 3.36,
+    "delivered or given": 1.67,
+    "assessed or due": 2.42,
+    "land and payment": 3.01
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 1.0,
+    "first word": 0.5,
+    "entries before": 0.0,
+    "relative position": 0.125,
+    "entries after": 2.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "NU-TI",
+   "occurrences": 2,
+   "nearest": "delivered or given",
+   "distances": {
+    "total": 3.67,
+    "owed or not delivered": 3.03,
+    "delivered or given": 1.54,
+    "assessed or due": 2.43,
+    "land and payment": 2.78
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 1.0,
+    "first word": 0.5,
+    "entries before": 0.0,
+    "relative position": 0.25,
+    "entries after": 2.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "KI-RA",
+   "occurrences": 2,
+   "nearest": "total",
+   "distances": {
+    "total": 500000000.0,
+    "owed or not delivered": 500000000.0,
+    "delivered or given": 500000000.0,
+    "assessed or due": 500000000.0,
+    "land and payment": 500000000.0
+   },
+   "features": {
+    "number follows": 0.5,
+    "logogram follows": 0.0,
+    "first word": 0.5,
+    "entries before": 0.5,
+    "relative position": 0.433,
+    "entries after": 3.0,
+    "log10 number / largest other": -0.862,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "PO-TO-KU-RO",
+   "occurrences": 2,
+   "nearest": "total",
+   "distances": {
+    "total": 1000000000.0,
+    "owed or not delivered": 1000000000.0,
+    "delivered or given": 1000000000.0,
+    "assessed or due": 1000000000.0,
+    "land and payment": 1000000000.0
+   },
+   "features": {
+    "number follows": 1.0,
+    "logogram follows": 0.0,
+    "first word": 0.5,
+    "entries before": 0.5,
+    "relative position": 0.826,
+    "entries after": 0.0,
+    "log10 number / largest other": 0.174,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "PI-SA",
+   "occurrences": 2,
+   "nearest": "total",
+   "distances": {
+    "total": 500000000.0,
+    "owed or not delivered": 500000000.0,
+    "delivered or given": 500000000.0,
+    "assessed or due": 500000000.0,
+    "land and payment": 500000000.0
+   },
+   "features": {
+    "number follows": 0.5,
+    "logogram follows": 0.5,
+    "first word": 0.0,
+    "entries before": 1.0,
+    "relative position": 0.511,
+    "entries after": 3.0,
+    "log10 number / largest other": -0.977,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "PA-RA",
+   "occurrences": 2,
+   "nearest": "delivered or given",
+   "distances": {
+    "total": 3.91,
+    "owed or not delivered": 3.8,
+    "delivered or given": 2.43,
+    "assessed or due": 2.74,
+    "land and payment": 3.36
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.5,
+    "first word": 1.0,
+    "entries before": 0.0,
+    "relative position": 0.42,
+    "entries after": 1.5,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "SI-TU",
+   "occurrences": 2,
+   "nearest": "total",
+   "distances": {
+    "total": 500000000.0,
+    "owed or not delivered": 500000000.0,
+    "delivered or given": 500000000.0,
+    "assessed or due": 500000000.0,
+    "land and payment": 500000000.0
+   },
+   "features": {
+    "number follows": 0.5,
+    "logogram follows": 0.0,
+    "first word": 0.0,
+    "entries before": 0.5,
+    "relative position": 0.708,
+    "entries after": 1.5,
+    "log10 number / largest other": -1.336,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "I-SI",
+   "occurrences": 2,
+   "nearest": "total",
+   "distances": {
+    "total": 2.15,
+    "owed or not delivered": 3.2,
+    "delivered or given": 2.42,
+    "assessed or due": 2.93,
+    "land and payment": 2.34
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.5,
+    "first word": 0.5,
+    "entries before": 0.5,
+    "relative position": 0.679,
+    "entries after": 0.5,
+    "log10 number / largest other": 0.398,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "A-PA",
+   "occurrences": 2,
+   "nearest": "land and payment",
+   "distances": {
+    "total": 1.82,
+    "owed or not delivered": 3.09,
+    "delivered or given": 2.08,
+    "assessed or due": 2.23,
+    "land and payment": 1.8
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 0.5,
+    "entries before": 0.5,
+    "relative position": 0.444,
+    "entries after": 0.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "A-MI",
+   "occurrences": 2,
+   "nearest": "assessed or due",
+   "distances": {
+    "total": 4.37,
+    "owed or not delivered": 4.96,
+    "delivered or given": 2.87,
+    "assessed or due": 2.68,
+    "land and payment": 3.83
+   },
+   "features": {
+    "number follows": 0.0,
+    "logogram follows": 0.0,
+    "first word": 1.0,
+    "entries before": 0.0,
+    "relative position": 0.0,
+    "entries after": 0.0,
+    "= sum before": 0.0
+   }
+  },
+  {
+   "word": "KU-RA",
+   "occurrences": 2,
+   "nearest": "total",
+   "distances": {
+    "total": 500000000.0,
+    "owed or not delivered": 500000000.0,
+    "delivered or given": 500000000.0,
+    "assessed or due": 500000000.0,
+    "land and payment": 500000000.0
+   },
+   "features": {
+    "number follows": 0.5,
+    "logogram follows": 0.5,
+    "first word": 0.0,
+    "entries before": 0.5,
+    "relative position": 0.508,
+    "entries after": 1.5,
+    "log10 number / largest other": 0.327,
+    "= sum before": 0.0
+   }
+  }
+ ]
+}
