@@ -883,3 +883,5 @@
 - 10 Dec 2026 21:0xZ: Z118: stem + 1 variants share a scribe with their stem no more or less than chance (3 of 17, p 0.40); variants often come from other scribes and sites.
 
 - 10 Dec 2026 21:0xZ: owner 16:02: build the lore from the full descriptive text. Lore v5 step 1: mention index over 235 local text files; 1,067 of 1,721 documents are described somewhere. Z119 pre-registered (descriptive context as a crossing, independent terms only).
+
+- 10 Dec 2026 21:0xZ: Z119 fails (p 0.99): term counts in windows around sigla reflect the papers' topics (sealings dominate), not find contexts. Next lore step L5-2: sentence-level fact cards with find verbs, hand-checked before testing.
