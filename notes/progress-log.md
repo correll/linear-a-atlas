@@ -674,3 +674,4 @@
 - 09:34Z V12: shared words are ordinary tablet entries (8/10, p 0.39). P26 closed; P27 drafted (W1 owner decision, W2 S4 robustness).
 - 09:35Z W2: hand-key S4 AUC 0.60/0.62 -> wide key is format-defined, position results circular; W3 rerun list drafted; correction banner added.
 - 09:36Z W3: hand key - R13 direction survives, U8 survives at PY, R26 weakens, S4/U5 fail -> S9, S14, U5-U7 contrasts withdrawn; banner updated.
+- 09:41Z W4 part 1: R6 person/place on hand key 0.67-0.75 (wide 0.78-0.86) - survives at lower level; G-series pending.
