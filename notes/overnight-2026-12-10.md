@@ -64,11 +64,11 @@ Robustness of the 13 non-names to anchor changes, their context, and a genre-swa
 (a) Linear B document priors: genre recovered from commodity signatures alone, with the findspot and with the scribe (leave-one-out; both priors p < 0.0001 by 10,000 label shuffles). (b) Word classes are learnable inside an archive (the genre factor adds 7-12 points) but collapse below the commonest-class rate (dashed lines) when carried to the other archive. (c) The overnight Linear A anchor model classed 316 of 766 words as non-names only through word length; without length 4 remain and the cross-site check disappears. For the owner to decide whether it belongs in the supplement.
 
 
-### 06:10Z  P23 R1-R3: word-type cues without length (Linear B)
+### 05:59Z  P23 R1-R3: word-type cues without length (Linear B)
 Where the next token falls, and whether a word heads its tablet, tell persons from places and terms well inside an archive (p 0.0001 at both sites, length held fixed), but the two archives point opposite ways: at Knossos a person heads a one-person tablet and is followed by a word, at Pylos a person sits inside a list and is followed by a logogram. A model fitted on one archive and used on the other gets worse than length alone. These cues come from tablet format, so the word-type layer has to be learned inside each archive, which for Linear A means from its own few anchors (R4-R6 next). Seal motifs (I3): one geometric seal sealed only name roundels and the figural seals sealed commodity roundels, but that is one seal against seven, so it stays an observation.
 
-### 06:25Z  P23 R4-R6: what the word-type layer needs
+### 06:02Z  P23 R4-R6: what the word-type layer needs
 Without word length the Linear B anchor model does better, not worse (balanced accuracy Pylos 0.51 -> 0.56, Knossos 0.73 -> 0.88). Telling persons from places needs only about 3 known examples of each per archive (balanced 0.78 at Pylos, 0.85 at Knossos). Linear A has 27 known persons but only 1 accepted place on its administrative documents (PA-I-TO), so its layer sits at chance (0.31 vs 0.33). The bottleneck is known places, not the method. R7 (pre-registered) tries the candidate place names with an independent check; R8 and R9 ask which Linear B archive Haghia Triada resembles and whether a Haghia Triada layer carries to the other Linear A sites.
 
-### 06:35Z  P23 R7-R8
+### 06:03Z  P23 R7-R8
 Adding the candidate place name RI-KA-TA gives Linear A two place anchors; the model still cannot recover either when it is held out, so there is no place layer (R7 fails). Haghia Triada writes its names differently from both Linear B archives: a name followed straight by a number inside a list (two thirds of uses), where Knossos puts a name at the head of a one-person tablet and Pylos puts it before a commodity sign (R8). Haghia Triada is as far from either archive as the two are from each other, so Linear B cannot tell the Linear A model which way the position cues point.

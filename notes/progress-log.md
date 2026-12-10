@@ -544,11 +544,11 @@
 
 - 05:55Z P15 G21: the Linear A name/non-name split does not depend on the genre factor (removed or shuffled: unchanged, p <= 0.0007); it comes from slot patterns learned from Linear A anchors. G19: all 13 confident non-names survive every anchor drop and 10%-relabel run (41/41); KU-RO held out is still classed non-name at p 1.0. New G22 (paper statement checks), G23 (where the non-names are found).
 
-- 06:10Z P15 G23: the 13 non-names are rarely on people lists (13.8% vs 33.1% for matched names, p 0.0001) but, against the prediction, also less often on totalled accounts (27.7% vs 40.8%, p 0.019). Literature credit: SA-RA2 (Schrijver 2014), A-DU (Pope 1958; Younger 2024; Salgarella 2025), KA-PA (Gordon 1957; Pope 1958). New G24 (commodity-like vs entry terms), G25 (totals and personnel in Linear B).
+- 05:59Z P15 G23: the 13 non-names are rarely on people lists (13.8% vs 33.1% for matched names, p 0.0001) but, against the prediction, also less often on totalled accounts (27.7% vs 40.8%, p 0.019). Literature credit: SA-RA2 (Schrijver 2014), A-DU (Pope 1958; Younger 2024; Salgarella 2025), KA-PA (Gordon 1957; Pope 1958). New G24 (commodity-like vs entry terms), G25 (totals and personnel in Linear B).
 
-- 06:25Z P15 G22 library check of the 13 non-names (preprints not used): 5 agree with published term readings (SA-RA2, A-DU, KA-PA, KU-PA, SA-MA), 3 disagree (MA-DI a name; DA-RE a place; *306-TU in a name list), 3 unclear, 2 without readings (TE-RI, A-RI). New G26 (list-run feature to catch names standing before numbers).
+- 06:02Z P15 G22 library check of the 13 non-names (preprints not used): 5 agree with published term readings (SA-RA2, A-DU, KA-PA, KU-PA, SA-MA), 3 disagree (MA-DI a name; DA-RE a place; *306-TU in a name list), 3 unclear, 2 without readings (TE-RI, A-RI). New G26 (list-run feature to catch names standing before numbers).
 
-- 06:40Z P15 G26 fails (list-length feature does not move MA-DI, DA-RE, *306-TU back to names). G25: Linear B totals go with land and bronze allotment tablets (named holders with amounts), as Linear A totals go with name lists - same accounting habit in both scripts. New G27.
+- 06:04Z P15 G26 fails (list-length feature does not move MA-DI, DA-RE, *306-TU back to names). G25: Linear B totals go with land and bronze allotment tablets (named holders with amounts), as Linear A totals go with name lists - same accounting habit in both scripts. New G27.
 
 - 06:55Z P15 G27: in Linear B the only cue that separates persons from terms standing before numbers at both sites is the number of documents (persons on fewer; AUC 0.39 / 0.28). The Linear A non-names are frequent words (mean 6 documents vs 1.5 for name anchors), so frequent names (MA-DI, DA-RE) are expected errors. New G28 (frequency-matched rerun).
 
@@ -607,7 +607,7 @@
 - 12:05Z P21 O2 inconclusive: Haghia Triada hands work in 2+ rooms at 0.52 (tablets), between Pylos 0.75 and Knossos 0.34; findspot granularity differs too much.
 
 - 12:15Z P22 Q1: scribal specialisation cannot be replicated at Khania (4 hands) or Zakros (5 hands): estimates -0.05 / -0.13 inside very wide matched Linear B intervals.
-- 06:10Z P23 drafted (word type without length). R1-R3 on Linear B (`co/lengthfree_cues_lb.py`): next token and heading position carry class beyond length at both sites (p 0.0001) but point opposite ways at Knossos and Pylos; carried across archives they fall below length alone (KN->PY 0.26 / 0.38 vs 0.42). Quantity passes at Pylos only. I3 seal motifs: descriptive only (one geometric seal on name-only roundels, figural seals on commodity roundels; 1 vs 7 seals).
-- 06:25Z P23 R4 passes (no length is better on Linear B); R6 3 anchors per class suffice for person/place; R5 Linear A has 1 place anchor -> chance. R7-R9 drafted.
-- 06:35Z P23 R7 fails (2 place anchors, LOO 0/2). R8: HT is a third tablet format (names before bare numbers), JS 0.71/0.69 vs KN-PY 0.67.
-- 06:40Z R9 moot; R10-R12 drafted (heading-commodity cue: VIR/MUL lists -> persons).
+- 05:59Z P23 drafted (word type without length). R1-R3 on Linear B (`co/lengthfree_cues_lb.py`): next token and heading position carry class beyond length at both sites (p 0.0001) but point opposite ways at Knossos and Pylos; carried across archives they fall below length alone (KN->PY 0.26 / 0.38 vs 0.42). Quantity passes at Pylos only. I3 seal motifs: descriptive only (one geometric seal on name-only roundels, figural seals on commodity roundels; 1 vs 7 seals).
+- 06:02Z P23 R4 passes (no length is better on Linear B); R6 3 anchors per class suffice for person/place; R5 Linear A has 1 place anchor -> chance. R7-R9 drafted.
+- 06:03Z P23 R7 fails (2 place anchors, LOO 0/2). R8: HT is a third tablet format (names before bare numbers), JS 0.71/0.69 vs KN-PY 0.67.
+- 06:04Z R9 moot; R10-R12 drafted (heading-commodity cue: VIR/MUL lists -> persons).
