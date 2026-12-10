@@ -843,3 +843,5 @@
 - 10 Dec 2026 19:3xZ: Z99: day summary written (notes/summary-2026-12-10.md): 101 hypotheses, 84 run; headlines for the article.
 
 - 10 Dec 2026 19:3xZ: Z100: unknown words ending in -JA stand in heading slots 65% of the time vs 37% for other words (p 0.0101, a hair above the pre-set 0.01). Z101 queued: all endings with BH.
+
+- 10 Dec 2026 19:4xZ: Z101: across 20 endings none passes BH; -JA and -SI lean to headings, -I never heads a list (0 of 14), all at q 0.095. Z102 queued: endings as one system.
