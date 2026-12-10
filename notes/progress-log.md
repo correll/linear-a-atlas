@@ -515,3 +515,5 @@
 - 01:40Z P13 T3 fails as posed: on Linear B, group nouns (ko-wa, ko-wo) also head ration tablets, so 'heads people lists, never on goods' finds nothing; recurring headings of Linear B people lists are places (pu-ro 12) or group nouns (ko-wa 5). No Linear A people-list heading recurs.
 
 - 02:05Z (10 Dec) P14 (owner: images and findspots as priors): data/iconography.json (23 figural works, own descriptions). I1 fails (site image priors do not predict site genre mix, exact p 0.70). I2 confirms Rehak and Younger 1998 on our data: no bull, bull-leaping or cult ring among the 24 seals on inscribed Khania objects; those rings sealed perishable documents. I4 tentative: HT Villa magazines vs Casa genre mix differ (p 0.026), Linear B gate pending.
+
+- 02:15Z P14 I5 passes: on Linear B, findspot adds to the genre signature (Pylos 80.0 -> 84.6%, Knossos 70.5 -> 80.0%, bootstrap intervals above zero). The HT room prior (Villa vs Casa) can enter the joint annealing (W5). P13 T4 folded into P14. New I7 (local personnel).
