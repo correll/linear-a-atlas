@@ -1,0 +1,30 @@
+{
+ "splits": 20,
+ "local": {
+  "depth": 1.399,
+  "leaf_acc": 0.466,
+  "calibration": 0.586,
+  "claims_per_split": 101.2
+ },
+ "flat": {
+  "depth": 1.369,
+  "leaf_acc": 0.453,
+  "calibration": 0.582,
+  "claims_per_split": 101.3
+ },
+ "tree": {
+  "depth": 1.41,
+  "leaf_acc": 0.477,
+  "calibration": 0.654,
+  "claims_per_split": 98.9
+ },
+ "tree_minus_flat": {
+  "mean": 0.041,
+  "p_wilcoxon": 0.11601107323302873
+ },
+ "tree_minus_local": {
+  "mean": 0.011,
+  "p_wilcoxon": 0.38846864977029993
+ },
+ "PASS": false
+}

@@ -943,3 +943,5 @@
 - 10 Dec 2026 22:45Z: Day summary updated with the evening's results (notes/summary-2026-12-10.md, evening section).
 
 - 10 Dec 2026 22:55Z: JA-WA-PI / A-WA-PI looked up (no test): A-WA-PI is on a silver pin from a Knossos tomb (with crocus blossoms) and JA-WA-PI on a storage jar in the Petras magazines. The pair crosses from personal and religious objects into storage, unlike the formula words. Day schedule ends.
+
+- 10 Dec 2026 23:43Z: Z136 / Z136b, the owner's meaning tree, built (analysis/co/meaning_tree.py) and gated on Linear B. It does not beat scoring each word on its neighbours (depth 1.41 vs 1.40, p 0.39) and its claims are right 65% of the time, under the 75% bar. All methods sit just above the trivial claim 'administrative > party' (1.31). Two lessons: cooled restarts are not uncertainty (fixed in Z136b by sampling), and the per-occurrence likelihood is overconfident. Linear A not run.

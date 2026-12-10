@@ -82,3 +82,13 @@ For each word: the share of restarts, or of weighted draws, that agree at each l
 - Whether "other" stays at level 0, or names on objects go under religious.
 - How fine to make the goods families.
 - Whether the brute-force sampler or the walk is the primary method.
+
+## Results (23:43Z)
+
+The owner said "keep going, make your own choices" (23:38Z). My choices: names on objects stay under 'other', the eight goods families plus 'none', and the walk as the primary method. The prior sampler was not run.
+
+- **Z136 (cooled walk, 20 restarts):** fails. Mean correct depth: tree 1.42, flat annealing 1.36, local 1.40. Tree vs flat p 0.068, tree vs local p 0.20. Cooled restarts agree on almost every word, so the 80% rule never held back a claim, and claims were right only half the time.
+- **Z136b (posterior sampling at temperature 1, the fix):** fails. Tree 1.41, flat 1.37, local 1.40 (tree vs local p 0.39). The tree's claims are right 65% of the time, against 58% for the others, still under the 75% bar.
+- **Baseline:** claiming 'administrative > party' for every word scores 1.31. Every method is only a little above it.
+
+**What it means:** on Linear B the tree is no worse than the alternatives and somewhat better calibrated. Document nodes help slightly (+0.035 depth). Still, no way of searching adds information the contexts don't already have. Before Linear A gets a tree run, the likelihood has to admit it is uncertain: occurrences of one word are not independent. One option is to count a word's evidence as at most a few effective occurrences, fixed in advance. The other is to add genuinely new links between words, such as scribe profiles (Z137) or stems shared across registers.
