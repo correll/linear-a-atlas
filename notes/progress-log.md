@@ -794,6 +794,6 @@
 
 - 10 Dec 2026 15:5xZ: owner asked for hypotheses from the added repos. Pre-registered Z69 (GORILA sign variants as handwriting crossings), Z70 (GORILA/lineara disagreement as noise), Z71 (Semitic branch-specific reflexes), Z72 (Bronze Age vs later lexica: the trade-route test for MI-NU-TE / SA-MI-DA-E).
 
-- 10 Dec 2026 16:0xZ: Z68 untestable (the GOODS words have 2 tablet uses each, almost all at HT). Z72 fails: Bronze Age Semitic lexica match no better than later ones (x1.22 vs x1.24 over random; neither passes the shuffled-sign null). The trade-route argument for MI-NU-TE and SA-MI-DA-E gets no support from timing.
+- 10 Dec 2026 15:5xZ: Z68 untestable (the GOODS words have 2 tablet uses each, almost all at HT). Z72 fails: Bronze Age Semitic lexica match no better than later ones (x1.22 vs x1.24 over random; neither passes the shuffled-sign null). The trade-route argument for MI-NU-TE and SA-MI-DA-E gets no support from timing.
 
-- 10 Dec 2026 16:1xZ: Z69 untestable (GORILA tableau gives one exemplar per variant). Z70 fails: keeping only tablets where GORILA and lineara agree exactly gives 3 of 14, random drops of the same size 4.3 on average. Z73 queued: recovery against tablet count, to put a number on 'more data'.
+- 10 Dec 2026 15:5xZ: Z69 untestable (GORILA tableau gives one exemplar per variant). Z70 fails: keeping only tablets where GORILA and lineara agree exactly gives 3 of 14, random drops of the same size 4.3 on average. Z73 queued: recovery against tablet count, to put a number on 'more data'.
