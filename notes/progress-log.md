@@ -616,3 +616,4 @@
 - 06:17Z R16 inconclusive (crib persons lean same-office, p 0.18); R17-R19 drafted.
 - 06:17Z R17 fails (LB recurring persons not same-hand); R18 moot.
 - 06:23Z R19 no gain (qspread inside archive); R20-R21 drafted (anchor-free place/term rule).
+- 06:23Z R20 fails (anchor-free rule picks terms at KN, nothing at PY); R21 moot.

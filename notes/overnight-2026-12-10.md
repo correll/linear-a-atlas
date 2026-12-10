@@ -87,3 +87,6 @@ In Linear B, persons who recur with numbers are not more often written by one ha
 
 ### 06:23Z  P23 R19
 Adding the quantity clue to the Linear B model that works inside one archive changes its accuracy by between -0.01 and +0.02, which is noise. Inside an archive, word position already carries what this clue knows; its value is only that it carries over between archives. R20 asks whether it can find places with no known place names at all, which is exactly what Linear A lacks.
+
+### 06:23Z  P23 R20
+The anchor-free rule (numbers change AND the same neighbours come back) does not find places in Linear B: at Knossos it picks out terms, at Pylos it is no better than chance. In Linear A it would also flag three of the crib names. Places in Linear A stay out of reach without more known place names.
