@@ -13,6 +13,7 @@ so the Linear B table is a prior that Linear A's labelled words can pull away fr
 naive Bayes (factors assumed independent; a known over-confidence, so probabilities are recalibrated below).
 Gate G5 (transfer): leave-one-out on Linear A's anchors must beat the commonest kind. m is fixed in advance at 10;
 other values are reported as sensitivity. Writes data/factors.json."""
+# P27 W7: HANDONLY=1 drops lb_gold_series (format-defined persons) and writes *_handkey.json
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, re, sys, collections, math
 import aegean
@@ -87,7 +88,7 @@ if __name__ == "__main__":
     from anchors import anchors
     lb_docs = [d for d in aegean.load("damos") if d.id[:2] in ("KN", "PY")]
     FB = extract(lb_docs, lambda i: i[:2], lambda i: " Z" in i)
-    gold = {w: MAP_LB[k] for w, k in {**SERIES_GOLD, **GOLD}.items() if k in MAP_LB}
+    gold = {w: MAP_LB[k] for w, k in {**({} if _os.environ.get('HANDONLY') else SERIES_GOLD), **GOLD}.items() if k in MAP_LB}
     la_docs = list(aegean.load("lineara"))
     O = {o["id"]: o["site"] for o in json.load(open(ROOT + "/data/objects.json"))}
     site = lambda i: O.get(i, re.match(r"[A-Z]+", i).group(0))
@@ -153,5 +154,5 @@ if __name__ == "__main__":
     anc2 = {w: k for w, k in anc.items() if k != "religious"}
     out["ablation_without_religious_anchors"] = dict(ablation(FA, FB, gold, anc2, values), majority=round(max(collections.Counter(anc2.values()).values()) / len(anc2), 3))
     print("ablation", out["ablation"]); print("without religious anchors", out["ablation_without_religious_anchors"])
-    json.dump(out, open(ROOT + "/data/factors.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(out, open(ROOT + "/data/factors" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1, ensure_ascii=False)
 

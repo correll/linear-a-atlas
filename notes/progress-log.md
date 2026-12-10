@@ -679,3 +679,4 @@
 - 09:46Z W4 done: G12 hand key 0.45/0.64 (wide 0.53/0.74); G6/G8 were hand key. Banner updated. W5 drafted (redo figure from hand-key numbers).
 - 09:53Z W5: figure panel (b) redrawn from the hand key, checked visually, caption updated. W6 drafted (site audit).
 - 09:53Z W6: findings.json clean of overnight numbers; 5 older scripts use SERIES_GOLD (factors, combine_check, quantity, list_rules, solve); W7 drafted.
+- 09:59Z W7: older calibrations on hand key - G5 holds; quantity 'one->person' 0.51->0.29; lexicon persons@0.8 381->310; list_rules bins reshape. Flagged for owner; findings untouched. W8 drafted.

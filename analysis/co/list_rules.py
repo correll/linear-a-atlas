@@ -9,6 +9,7 @@ Three rules, each a probability over 5 kinds (flat prior):
 Fitted on one Linear B archive, tested on the other (KN→PY, PY→KN), 55 random anchors per draw, 200 draws.
 Scored: words at 80%+, their accuracy, log-loss, calibration. Then G5 on Linear A's own anchors (leave-one-out, tables
 fitted on all Linear B), against always guessing the commonest kind. Writes data/list_rules.json."""
+# P27 W7: HANDONLY=1 drops lb_gold_series (format-defined persons) and writes *_handkey.json
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, collections, random, re, sys, math
 import numpy as np, aegean
@@ -79,7 +80,7 @@ def evaluate(D, K, rules, draws=200, seed=1000):
                          accuracy_all=round(float(A[:, 1].mean()), 3), log_loss=round(float(-np.mean(np.log(np.clip(A[:, 2], 1e-3, 1)))), 3), bins=bins)
     return out
 if __name__ == "__main__":
-    K = {w: k5(k) for w, k in {**SERIES_GOLD, **GOLD}.items()}
+    K = {w: k5(k) for w, k in {**({} if _os.environ.get('HANDONLY') else SERIES_GOLD), **GOLD}.items()}
     KN = lists("damos", lambda i: i[:2] == "KN"); PY = lists("damos", lambda i: i[:2] == "PY"); out = {}
     for tr, te, a, b in (("Knossos", "Pylos", KN, PY), ("Pylos", "Knossos", PY, KN)):
         H, M, wt = fit(a, K); H3, M3, wt3 = fit(a, K, adj=2)
@@ -102,4 +103,4 @@ if __name__ == "__main__":
             g5[name] = dict(judged=len(rows), accuracy=round(float(R[:, 1].mean()), 3), settled=int(m.sum()), accuracy_settled=round(float(R[m, 1].mean()), 3) if m.any() else None, commonest_kind=com[0], commonest_rate=round(com[1] / len(rows), 3))
     out["G5 Linear A anchors"] = g5; print(json.dumps(g5, indent=1))
     out["fitted on all Linear B"] = dict(R2_weight=wt, R3_weight=wt3, confusion_R2=[[round(x, 3) for x in r] for r in M], kinds=KINDS)
-    json.dump(out, open(ROOT + "/data/list_rules.json", "w"), indent=1)
+    json.dump(out, open(ROOT + "/data/list_rules" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1)

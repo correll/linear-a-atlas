@@ -281,3 +281,12 @@ With today's tablets, no available check can therefore judge such a split (V1, V
 ### 09:53Z  W5-W6
 - **W5:** the candidate figure's panel (b) is redrawn from the hand key and checked by eye. Its caption is updated.
 - **W6:** the site's findings contain none of tonight's numbers. But five older calibration scripts (factors, combine_check, quantity, list_rules, solve) also use the format-defined series key, and the open finding 'meaningsearch' cites combined_kinds. W7 reruns them on the hand key; any change goes to you before findings.json is touched.
+
+### 09:59Z  W7: the series key also affects older tools (decision for you)
+The format-defined series key was used by five older calibration scripts too. Rerun on the hand key:
+- **G5 holds** (Linear A leave-one-anchor-out 0.78 → 0.80).
+- **Person-side rates shrink:** 'a word followed by 1 is a person' in Linear B falls from 51% to 29%.
+- The Linear A lexicon has 310 persons at 0.8+ instead of 381, and 114 places instead of 85.
+- The list-rule calibration bins change shape.
+
+Your evidence store, combined_kinds and the open finding 'meaningsearch' may need recomputing. I've changed nothing on the site; the hand-key outputs sit beside the originals as *_handkey.json. W8 reruns the rest of tonight's series-key scripts.

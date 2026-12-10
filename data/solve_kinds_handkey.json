@@ -1,0 +1,103 @@
+{
+ "Linear B": {
+  "entry_words_with_key": 145,
+  "prior": {
+   "person": 0.152,
+   "place": 0.285,
+   "other": 0.563
+  },
+  "likelihood_quantity_given_kind": {
+   "person": {
+    "one": 0.457,
+    "2-9": 0.152,
+    "10-99": 0.37,
+    "100+": 0.022
+   },
+   "place": {
+    "one": 0.105,
+    "2-9": 0.174,
+    "10-99": 0.5,
+    "100+": 0.221
+   },
+   "other": {
+    "one": 0.241,
+    "2-9": 0.418,
+    "10-99": 0.3,
+    "100+": 0.041
+   }
+  },
+  "by_coupling": {
+   "0/0": {
+    "accuracy": 0.613,
+    "log_score": -1.227,
+    "share_80plus": 0.0,
+    "accuracy_80plus": null,
+    "accuracy_60_80": 0.759
+   },
+   "0.1/1": {
+    "accuracy": 0.621,
+    "log_score": -1.205,
+    "share_80plus": 0.126,
+    "accuracy_80plus": 0.766,
+    "accuracy_60_80": 0.689
+   },
+   "0.2/1": {
+    "accuracy": 0.618,
+    "log_score": -1.212,
+    "share_80plus": 0.248,
+    "accuracy_80plus": 0.748,
+    "accuracy_60_80": 0.66
+   },
+   "0.3/1": {
+    "accuracy": 0.619,
+    "log_score": -1.233,
+    "share_80plus": 0.298,
+    "accuracy_80plus": 0.767,
+    "accuracy_60_80": 0.604
+   },
+   "0.5/1": {
+    "accuracy": 0.619,
+    "log_score": -1.304,
+    "share_80plus": 0.377,
+    "accuracy_80plus": 0.715,
+    "accuracy_60_80": 0.59
+   },
+   "0.1/8": {
+    "accuracy": 0.621,
+    "log_score": -1.201,
+    "share_80plus": 0.155,
+    "accuracy_80plus": 0.749,
+    "accuracy_60_80": 0.687
+   },
+   "0.2/8": {
+    "accuracy": 0.62,
+    "log_score": -1.227,
+    "share_80plus": 0.284,
+    "accuracy_80plus": 0.759,
+    "accuracy_60_80": 0.629
+   },
+   "0.3/8": {
+    "accuracy": 0.622,
+    "log_score": -1.295,
+    "share_80plus": 0.384,
+    "accuracy_80plus": 0.714,
+    "accuracy_60_80": 0.603
+   },
+   "0.5/8": {
+    "accuracy": 0.624,
+    "log_score": -1.554,
+    "share_80plus": 0.528,
+    "accuracy_80plus": 0.624,
+    "accuracy_60_80": 0.665
+   },
+   "0.9/8": {
+    "accuracy": 0.629,
+    "log_score": -2.463,
+    "share_80plus": 0.718,
+    "accuracy_80plus": 0.603,
+    "accuracy_60_80": 0.809
+   }
+  }
+ },
+ "gate": "failed: no coupling keeps beliefs of 80%+ right at least 78% of the time on Linear B; joint propagation is not admitted, the per-word evidence store stands"
+}

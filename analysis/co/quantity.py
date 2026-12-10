@@ -4,6 +4,7 @@ large amounts go with places, groups or goods. Calibrated on Linear B (Knossos +
 words directly followed by a quantity (a number, or a goods sign and a number), classed by their median quantity
 (one / 2-9 / 10-99 / 100+), the share of each kind. Then the same classes for Linear A words, with the Linear B share as
 the factor's hit rate, and a check on Linear A's own outside labels. Writes data/quantity_factor.json."""
+# P27 W7: HANDONLY=1 drops lb_gold_series (format-defined persons) and writes *_handkey.json
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, sys, statistics
 import aegean
@@ -24,7 +25,7 @@ def cls(v):
     return "one" if m <= 1 else "2-9" if m < 10 else "10-99" if m < 100 else "100+"
 C = ["one", "2-9", "10-99", "100+"]
 if __name__ == "__main__":
-    QB = quantities("damos", lambda i: i[:2] in ("KN", "PY")); K = dict(SERIES_GOLD); K.update(GOLD)
+    QB = quantities("damos", lambda i: i[:2] in ("KN", "PY")); K = dict({} if _os.environ.get('HANDONLY') else SERIES_GOLD); K.update(GOLD)
     tab = {c: collections.Counter() for c in C}
     for w, v in QB.items():
         if w in K: tab[cls(v)][K[w]] += 1
@@ -39,4 +40,4 @@ if __name__ == "__main__":
     for c in C: print("LA labels", c, dict(ta[c]))
     out["Linear A words"] = {w: dict(quantity_class=cls(v), uses_with_quantity=len(v), median=statistics.median(v)) for w, v in QA.items()}
     print(collections.Counter(x["quantity_class"] for x in out["Linear A words"].values()))
-    json.dump(out, open(ROOT + "/data/quantity_factor.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(out, open(ROOT + "/data/quantity_factor" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1, ensure_ascii=False)

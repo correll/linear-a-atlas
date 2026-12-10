@@ -1,0 +1,261 @@
+{
+ "fit Knossos, test Pylos": {
+  "weights": {
+   "R2": 0.7,
+   "R3": 0.7
+  },
+  "results": {
+   "R1 current": {
+    "judged_per_draw": 18.9,
+    "settled_per_draw": 6.3,
+    "accuracy_settled": 0.788,
+    "accuracy_all": 0.775,
+    "log_loss": 0.867,
+    "bins": {
+     "0-0.5": {
+      "share": 0.031,
+      "claimed": 0.2,
+      "right": 0.697
+     },
+     "0.5-0.8": {
+      "share": 0.634,
+      "claimed": 0.736,
+      "right": 0.772
+     },
+     "0.8-0.9": {
+      "share": 0.312,
+      "claimed": 0.866,
+      "right": 0.845
+     },
+     "0.9-1": {
+      "share": 0.023,
+      "claimed": 0.917,
+      "right": 0.0
+     }
+    }
+   },
+   "R2 vote": {
+    "judged_per_draw": 18.9,
+    "settled_per_draw": 9.2,
+    "accuracy_settled": 0.842,
+    "accuracy_all": 0.759,
+    "log_loss": 0.937,
+    "bins": {
+     "0-0.5": {
+      "share": 0.202,
+      "claimed": 0.458,
+      "right": 0.671
+     },
+     "0.5-0.8": {
+      "share": 0.312,
+      "claimed": 0.641,
+      "right": 0.687
+     },
+     "0.8-0.9": {
+      "share": 0.085,
+      "claimed": 0.854,
+      "right": 0.867
+     },
+     "0.9-1": {
+      "share": 0.401,
+      "claimed": 0.969,
+      "right": 0.837
+     }
+    }
+   },
+   "R3 adjacent": {
+    "judged_per_draw": 13.5,
+    "settled_per_draw": 4.5,
+    "accuracy_settled": 0.726,
+    "accuracy_all": 0.79,
+    "log_loss": 1.0,
+    "bins": {
+     "0-0.5": {
+      "share": 0.452,
+      "claimed": 0.464,
+      "right": 0.814
+     },
+     "0.5-0.8": {
+      "share": 0.214,
+      "claimed": 0.689,
+      "right": 0.839
+     },
+     "0.8-0.9": {
+      "share": 0.104,
+      "claimed": 0.865,
+      "right": 0.751
+     },
+     "0.9-1": {
+      "share": 0.23,
+      "claimed": 0.987,
+      "right": 0.715
+     }
+    }
+   }
+  }
+ },
+ "fit Pylos, test Knossos": {
+  "weights": {
+   "R2": 0.3,
+   "R3": 0.5
+  },
+  "results": {
+   "R1 current": {
+    "judged_per_draw": 12.2,
+    "settled_per_draw": 5.9,
+    "accuracy_settled": 0.84,
+    "accuracy_all": 0.741,
+    "log_loss": 0.924,
+    "bins": {
+     "0-0.5": {
+      "share": 0.008,
+      "claimed": 0.247,
+      "right": 0.0
+     },
+     "0.5-0.8": {
+      "share": 0.51,
+      "claimed": 0.621,
+      "right": 0.66
+     },
+     "0.8-0.9": {
+      "share": 0.482,
+      "claimed": 0.847,
+      "right": 0.84
+     }
+    }
+   },
+   "R2 vote": {
+    "judged_per_draw": 12.2,
+    "settled_per_draw": 0.5,
+    "accuracy_settled": 1.0,
+    "accuracy_all": 0.671,
+    "log_loss": 1.252,
+    "bins": {
+     "0-0.5": {
+      "share": 0.862,
+      "claimed": 0.34,
+      "right": 0.656
+     },
+     "0.5-0.8": {
+      "share": 0.095,
+      "claimed": 0.658,
+      "right": 0.658
+     },
+     "0.8-0.9": {
+      "share": 0.016,
+      "claimed": 0.891,
+      "right": 1.0
+     },
+     "0.9-1": {
+      "share": 0.028,
+      "claimed": 0.926,
+      "right": 1.0
+     }
+    }
+   },
+   "R3 adjacent": {
+    "judged_per_draw": 10.1,
+    "settled_per_draw": 0.7,
+    "accuracy_settled": 1.0,
+    "accuracy_all": 0.625,
+    "log_loss": 1.162,
+    "bins": {
+     "0-0.5": {
+      "share": 0.596,
+      "claimed": 0.405,
+      "right": 0.485
+     },
+     "0.5-0.8": {
+      "share": 0.332,
+      "claimed": 0.63,
+      "right": 0.793
+     },
+     "0.8-0.9": {
+      "share": 0.007,
+      "claimed": 0.862,
+      "right": 1.0
+     },
+     "0.9-1": {
+      "share": 0.065,
+      "claimed": 0.986,
+      "right": 1.0
+     }
+    }
+   }
+  }
+ },
+ "G5 Linear A anchors": {
+  "R1 current": {
+   "judged": 16,
+   "accuracy": 0.875,
+   "settled": 7,
+   "accuracy_settled": 1.0,
+   "commonest_kind": "person",
+   "commonest_rate": 0.938
+  },
+  "R2 vote": {
+   "judged": 16,
+   "accuracy": 0.875,
+   "settled": 0,
+   "accuracy_settled": null,
+   "commonest_kind": "person",
+   "commonest_rate": 0.938
+  },
+  "R3 adjacent": {
+   "judged": 12,
+   "accuracy": 0.833,
+   "settled": 0,
+   "accuracy_settled": null,
+   "commonest_kind": "person",
+   "commonest_rate": 0.917
+  }
+ },
+ "fitted on all Linear B": {
+  "R2_weight": 0.3,
+  "R3_weight": 0.5,
+  "confusion_R2": [
+   [
+    0.792,
+    0.039,
+    0.0,
+    0.0,
+    0.169
+   ],
+   [
+    0.184,
+    0.779,
+    0.001,
+    0.001,
+    0.035
+   ],
+   [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+   ],
+   [
+    0.01,
+    0.01,
+    0.01,
+    0.959,
+    0.01
+   ],
+   [
+    0.437,
+    0.019,
+    0.001,
+    0.001,
+    0.543
+   ]
+  ],
+  "kinds": [
+   "person",
+   "place",
+   "transaction",
+   "religious",
+   "other"
+  ]
+ }
+}

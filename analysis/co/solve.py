@@ -8,6 +8,7 @@ Gate on Linear B (Knossos + Pylos; hand key + format key; 42 random anchors, 30 
 the final beliefs for the non-anchor words, per coupling. The coupling with the best log score that keeps the 80%+
 bin honest is used for Linear A, with Linear A's outside labels as anchors; a leave-one-out check on those labels.
 Writes data/solve_kinds.json."""
+# P27 W7: HANDONLY=1 drops lb_gold_series (format-defined persons) and writes *_handkey.json
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, collections, random, sys, statistics, math
 import numpy as np, aegean
@@ -49,7 +50,7 @@ def likelihoods(qc, K):
         if w in K: C[KS.index(k3(K[w])), c] += 1
     prior = C.sum(1) / C.sum(); return C / C.sum(1, keepdims=True), prior
 if __name__ == "__main__":
-    out = {}; K = dict(SERIES_GOLD); K.update(GOLD)
+    out = {}; K = dict({} if _os.environ.get('HANDONLY') else SERIES_GOLD); K.update(GOLD)
     docsB, qcB = load("damos", lambda i: i[:2] in ("KN", "PY")); L, prior = likelihoods(qcB, K)
     gold = sorted(w for w in qcB if w in K)
     out["Linear B"] = dict(entry_words_with_key=len(gold), prior=dict(zip(KS, map(float, prior.round(3)))), likelihood_quantity_given_kind={k: dict(zip(QC, map(float, L[i].round(3)))) for i, k in enumerate(KS)})
@@ -71,7 +72,7 @@ if __name__ == "__main__":
     out["gate"] = "passed" if ok else "failed: no coupling keeps beliefs of 80%+ right at least 78% of the time on Linear B; joint propagation is not admitted, the per-word evidence store stands"
     print(out["gate"])
     if not ok:
-        json.dump(out, open(ROOT + "/data/solve_kinds.json", "w"), indent=1, ensure_ascii=False); sys.exit()
+        json.dump(out, open(ROOT + "/data/solve_kinds" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1, ensure_ascii=False); sys.exit()
     best = max(ok, key=lambda a: res[a]["log_score"]); out["coupling_used"] = best; print("coupling used", best)
     best, brounds = float(best.split("/")[0]), int(best.split("/")[1])
     docsA, qcA = load("lineara", lambda i: True); sys.path.insert(0, ROOT + "/analysis/co"); from anchors import anchors
@@ -93,4 +94,4 @@ if __name__ == "__main__":
     out["Linear A"] = dict(entry_words=len(W), at_80=sum(x["belief"] >= .8 and not x["anchor"] for x in lex.values()), at_90=sum(x["belief"] >= .9 and not x["anchor"] for x in lex.values()),
                            kinds_at_80=dict(collections.Counter(x["kind"] for x in lex.values() if x["belief"] >= .8 and not x["anchor"])), lexicon=lex)
     print({k: v for k, v in out["Linear A"].items() if k != "lexicon"})
-    json.dump(out, open(ROOT + "/data/solve_kinds.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(out, open(ROOT + "/data/solve_kinds" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ".json", "w"), indent=1, ensure_ascii=False)

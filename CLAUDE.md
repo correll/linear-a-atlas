@@ -652,7 +652,19 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
   - Whether those calibrations use position features on format-defined persons, as S4 did, has not been checked.
   - Original: (pre-registered 09:53Z) Audit of the site: does any published finding or data file shown on the site (data/findings.json, the map layers) rest on a wide-key word-class number? grep the findings for 'wide', 'series', 'G6 REVISED', 'G12', 'S4', 'U5'; list any hits for the owner. Prediction: none, since overnight results were kept out of findings.json.
 
-- [ ] W7 (pre-registered 09:53Z) Hand-key rerun of the five older calibrations (co/factors.py, co/combine_check.py, co/quantity.py, co/list_rules.py, co/solve.py): add HANDONLY switches, rerun, and compare each headline number with its recorded value. Any number that moves by more than its stated uncertainty gets a correction note in CLAUDE.md and is flagged for the owner before the site's findings are touched (the owner decides on findings.json).
+- [x] W7 DONE - SEVERAL OLDER CALIBRATIONS MOVE; FLAGGED FOR THE OWNER (09:59Z; HANDONLY in the five scripts, outputs data/*_handkey.json beside the originals, which are untouched):
+  - co/factors.py: G5 holds. Linear A leave-one-anchor-out 0.782 -> 0.800 with all factors; shuffled-kind control 0.46 -> 0.48; majority 0.564.
+  - co/factors.py, the Linear A lexicon: words at 0.8+ go from 483 to 442. Persons 381 -> 310, places 85 -> 114. The evidence-store counts built on it shift accordingly.
+  - co/quantity.py: Linear B 'entry with 1 -> person' falls from 0.51 to 0.29. Persons after 2-9: 0.14 -> 0.07.
+  - co/combine_check.py: person shares by quantity x list vote move by up to 0.57. Example: 'no quantity / no list vote' 0.67 -> 0.10.
+  - co/list_rules.py: the Knossos -> Pylos calibration bins change shape. The 0.9-1 bin holds 52% of claims on the wide key and 2% on the hand key; 'settled per draw' drops from 13.6 to 6.3.
+  - co/solve.py: Linear B prior person 0.26 -> 0.15. Accuracy by coupling goes UP slightly (0.56 -> 0.61), but the 80%+ bin's accuracy goes down (0.88 -> 0.77).
+  - Reading: these older tools were calibrated on a key in which over half of persons were defined by tablet format. Their person-side rates are inflated.
+  - The site's evidence store, combined_kinds and the open finding 'meaningsearch' may need recomputing. That is the owner's call; nothing in findings.json or the site was changed.
+  - Also on the series key and not yet rerun: co/unit_lists.py (S1), co/people_lists_lb.py (R10), co/commodity_class_lb.py (R22-R24), co/recurring_*.py, co/series_holdout_py.py, co/u10 / u14 / u17, co/s24.
+  - Original: (pre-registered 09:53Z) Hand-key rerun of the five older calibrations (co/factors.py, co/combine_check.py, co/quantity.py, co/list_rules.py, co/solve.py): add HANDONLY switches, rerun, and compare each headline number with its recorded value. Any number that moves by more than its stated uncertainty gets a correction note in CLAUDE.md and is flagged for the owner before the site's findings are touched (the owner decides on findings.json).
+
+- [ ] W8 (pre-registered 09:59Z) Hand-key rerun of the remaining overnight scripts that use the series key (unit_lists S1, people_lists_lb R10, commodity_class_lb R22-R24, recurring_entries R34/R36, recurring_persons_lb R17, u10, u14, u17, s24, series_holdout_py R31): headline per script, wide vs hand, and a one-line verdict each (stands / weakens / reverses).
 
 ## The plan: vocabulary as constraint optimisation
 
