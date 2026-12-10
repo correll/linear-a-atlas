@@ -503,3 +503,5 @@
 - 05:10Z P10 M6: coarse classes + whole-document commodity sign, 19 Linear B splits: local 73.2% vs commonest 66.0% (p 0.0005), annealed 72.8% (no gain, p 0.24). Variant ties: 41 pairs in the key, 63% same class. Structural reason: Linear A's 60 unknown multi-context words share a document in only 38 pairs (3 with 2+ documents), mostly via KU-RO - a nearly disconnected constraint graph, so annealing has nothing to propagate.
 
 - 05:25Z P11 S1 fails at Linear A-like sparsity (90% hidden, scored on non-party words: all methods below the 'goods' baseline of ~74%). Owner (20:15 local): story-based world building from his novel set at Knossos - Plan P12 (W1-W5) with guard rails (story = hypothesis generator; gate genre assignment on Linear B series). Manuscript stays outside the repo.
+
+- 05:45Z P12 W3 Linear B gate (`co/story_genres_lb.py`): signature genres right for 68% of 4,202 documents (commonest 42%); commodity genres well recovered (metal 87%, vessels 83%, livestock 71%), social genres poorly (people 39%, offerings 28%; offerings look like ration tablets). The story's social occasions (festivals, teams) need clues beyond commodity signs.

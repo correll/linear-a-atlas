@@ -307,9 +307,9 @@ Guard rails: the story is a hypothesis generator, never evidence. Every genre ne
 (object type, findspot, commodity signs, numbers, list shape) and the genre assignment is gated on Linear B, where the
 series give the true genres (D sheep, A personnel, F rations/oil, G spices, L textiles, S chariots and armour, T and K
 vessels and furniture, U/V varia). Findings come only from what passes the gate.
-- [ ] W1 Read the manuscript for record-keeping occasions: offices, roles, goods, events, places, rituals, seals.
-- [ ] W2 Genre inventory: each occasion -> what would be written (heading, entries, numbers, commodity signs, object, findspot).
-- [ ] W3 Linear B gate: assign Linear B documents to genres from the same signature features with series labels hidden;
+- [x] W1 (9 Dec, notes/story-genres.md) Read the manuscript for record-keeping occasions: offices, roles, goods, events, places, rituals, seals.
+- [x] W2 (9 Dec, `co/story_genres.py`: 12 genres; Linear A counts in notes/story-genres.md) Genre inventory: each occasion -> what would be written (heading, entries, numbers, commodity signs, object, findspot).
+- [x] W3 (9 Dec, `co/story_genres_lb.py`: 4,202 Knossos and Pylos documents, signature genre right 68% vs 42% for the commonest; commodity genres recovered (metal 87%, vessels 83%, livestock 71%, grain 71%, cloth 62%) but the social genres poorly (people 39%, offerings 28%, mostly filed under their commodity). People lists are rarely mistaken for offerings (5 of 240), but offering tablets mostly look like ration tablets. Signatures cannot carry the story's social genres; they need extra clues.) Linear B gate: assign Linear B documents to genres from the same signature features with series labels hidden;
       accuracy vs commonest genre and shuffled.
 - [ ] W4 Place the Linear A artifacts in the genres (with probabilities); list artifacts that fit no genre.
 - [ ] W5 Joint annealing of document genres and word meanings (bipartite: documents - words), gated on Linear B as in M4.
