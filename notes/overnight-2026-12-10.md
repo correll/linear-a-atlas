@@ -382,3 +382,8 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 ### 13:33Z  How much can be settled word by word: almost nothing; tablet types help
 - Z17: of the 98 recurring unknown words, 36 never stand before a number, and 25 do once. No arithmetic or list test can settle them one at a time; only SA-RA₂ has enough uses.
 - Z18 uses Schoep's (2002) formal tablet types as a layer: recurring words stay within one type more than chance (p 0.002), as Linear B words stay within a tablet series. 17 unknown words occur in only one type; six share type III with the crib persons DI-DE-RU, PA-RA-NE and TA-NA-TI.
+
+### 13:41Z  Tablet types, a fixed group of recipients, and a data slip of mine
+- Schoep's types differ in what kind of known words they carry (p 0.007): type III, IV and Vb are mostly person lists, and II and Va mostly transaction words. What marks type III in our data is that the goods are hardly named (0.35 commodity signs per word vs 2.0).
+- KU-NI-SU, read in the literature as a grain word ('emmer'), stands on four grain tablets (HT86a/b, HT95a/b) among the same five fellow entries each time, one of them the crib person DI-DE-RU. Its grain tie is shared by all of them, so the data fit a fixed group of grain recipients as well as a grain word. Z22 will test such recurring groups systematically.
+- My slip: three of today's scripts used the uncorrected object type, which calls the Zakros tablets stone vessels. Patched; Z5-Z7 will be rerun.

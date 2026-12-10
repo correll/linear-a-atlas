@@ -10,6 +10,7 @@ leave-one-out) class vote:
 Then the 98 recurring unknown targets get a class vote from their 5 nearest known Linear A words under the chosen subset.
 Writes data/z5_context_profiles.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
+import sys as _sys; _sys.path.insert(0, ROOT + "/analysis"); from support import support as _support   # Zakros tablets fix (pyaegean calls them stone vessels)
 import json, re, sys, collections, itertools, random
 import numpy as np, aegean
 sys.path.insert(0, ROOT + "/analysis"); from lb_gold import GOLD
@@ -44,7 +45,7 @@ def profiles(docs, totals, isfrac, isunit, clean):
             f["prev_word"] = int(bool(pv) and pv[-1].kind.value == "word")
             f["prev_number"] = int(bool(pv) and pv[-1].kind.value == "numeral")
             f["first_word"] = int(i == W[0]); f["total_after"] = int(any(j > i for j in tot))
-            f["on_tablet"] = int("tablet" in (d.meta.support or "").lower())
+            f["on_tablet"] = int("tablet" in (_support(d) or "").lower())
             P[w].append([f[k] for k in FEATS]); D[w].add(d.id)
     return {w: np.mean(v, axis=0) for w, v in P.items() if len(D[w]) >= 2}, D
 def knn_acc(X, y, subset, k=5, labels=None):

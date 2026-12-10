@@ -1,0 +1,106 @@
+{
+ "typed tablets": 157,
+ "types": {
+  "IV": 11,
+  "Ia": 62,
+  "Va": 12,
+  "II": 14,
+  "III": 30,
+  "Ib": 11,
+  "I": 8,
+  "Vb": 9
+ },
+ "Z20 type III vs others": {
+  "ones": {
+   "type_III": 0.191,
+   "others": 0.233,
+   "p_two_sided": 0.5147
+  },
+  "frac": {
+   "type_III": 0.183,
+   "others": 0.189,
+   "p_two_sided": 0.9061
+  },
+  "comm_per_word": {
+   "type_III": 0.353,
+   "others": 2.043,
+   "p_two_sided": 0.0001
+  },
+  "n_numbers": {
+   "type_III": 6.267,
+   "others": 6.142,
+   "p_two_sided": 0.8839
+  }
+ },
+ "Z19 class mix": {
+  "kinds": [
+   "other",
+   "person",
+   "place",
+   "transaction"
+  ],
+  "types": [
+   "I",
+   "II",
+   "III",
+   "IV",
+   "Ia",
+   "Ib",
+   "Va",
+   "Vb"
+  ],
+  "table": [
+   [
+    4,
+    6,
+    0,
+    1
+   ],
+   [
+    1,
+    6,
+    3,
+    15
+   ],
+   [
+    1,
+    43,
+    1,
+    8
+   ],
+   [
+    0,
+    30,
+    0,
+    7
+   ],
+   [
+    2,
+    1,
+    0,
+    7
+   ],
+   [
+    0,
+    2,
+    0,
+    4
+   ],
+   [
+    0,
+    10,
+    0,
+    13
+   ],
+   [
+    0,
+    26,
+    0,
+    7
+   ]
+  ],
+  "chi2": 100.5,
+  "null_95": 75.5,
+  "p": 0.0072
+ }
+}

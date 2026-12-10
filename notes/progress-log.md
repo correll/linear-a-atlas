@@ -727,3 +727,5 @@
 - 10 Dec 2026 13:27Z: Z11 totals search: KU-RO on top (q 0.07), nothing new; only 13 words testable; Z17 queued. FIX: CLAUDE.md had been truncated by my Z12 edit at 13:1x (slice without the tail); restored from 22c5485. Lesson: after editing CLAUDE.md, check its line count did not drop.
 
 - 10 Dec 2026 13:33Z: Z17 power: only 1 of 98 targets settleable word by word. Z18 (literature: Schoep 2002 types) passes: recurring words are type-bound (p 0.0018; Linear B series p 0.0001); 17 targets in one type. Z19-Z20 queued.
+
+- 10 Dec 2026 13:41Z: Z19 passes (types differ in known-word kinds, p 0.007), Z20 half (type III = few commodity signs, not more 1s), Z10 does not single out KU-NI-SU (its list-mates share the grain tie). FIX: three of today's scripts used pyaegean's raw object type (Zakros tablets as stone vessels); patched; Z5b rerun queued. Z22 (recurring entry groups) queued.

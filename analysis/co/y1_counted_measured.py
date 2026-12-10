@@ -12,6 +12,7 @@ AMENDMENT 12:31Z, before the corrected run: only entries followed by a number co
 counted bare single signs on nodules (KU, KA, SI, *301 are mostly marks on sealings with no number), which makes
 'counted' trivially true."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
+import sys as _sys; _sys.path.insert(0, ROOT + "/analysis"); from support import support as _support   # Zakros tablets fix (pyaegean calls them stone vessels)
 import json, re, collections, random
 import numpy as np, aegean
 UNITS = {"T", "V", "Z", "S", "M", "N", "P", "Q"}
@@ -48,7 +49,7 @@ def entries_a():
                 if u.kind.value in ("word", "logogram"): break
                 if u.kind.value == "numeral": num = True
                 if u.kind.value == "numeral" and ("⁄" in u.text or "≈" in u.text): sub = True
-            if num: E.append((f, sub, d.meta.site, d.meta.support))
+            if num: E.append((f, sub, d.meta.site, _support(d)))
     return E
 def classify(E, minn=10):
     c = collections.defaultdict(lambda: [0, 0])

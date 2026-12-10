@@ -1,6 +1,7 @@
 """P30 Z12 data: per-use context features (the 12 Z5 features) for every clean word use in Linear B (Knossos, Pylos)
 and Linear A, with document ids. Cached to data/_scratch/crossword_uses.json (rebuilt on demand)."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
+import sys as _sys; _sys.path.insert(0, ROOT + "/analysis"); from support import support as _support   # Zakros tablets fix (pyaegean calls them stone vessels)
 import json, re, collections
 import aegean
 FEATS = ["next_number", "next_commodity", "number_1", "number_10plus", "subunit", "people_sign", "livestock_sign",
@@ -33,7 +34,7 @@ def uses(docs, totals, isfrac, isunit):
             pv = [t for t in T[:i] if t.kind.value in ("word", "numeral", "logogram")]
             f["prev_word"] = int(bool(pv) and pv[-1].kind.value == "word"); f["prev_number"] = int(bool(pv) and pv[-1].kind.value == "numeral")
             f["first_word"] = int(i == W[0]); f["total_after"] = int(any(j > i for j in tot))
-            f["on_tablet"] = int("tablet" in (d.meta.support or "").lower())
+            f["on_tablet"] = int("tablet" in (_support(d) or "").lower())
             U.append([w, d.id, [f[k] for k in FEATS]])
     return U
 FEATS_INV = ["num_in_entry", "number_1", "number_10plus", "subunit", "commodity_in_entry", "people_sign", "livestock_sign",
@@ -61,7 +62,7 @@ def uses_inv(docs, totals, isfrac, isunit):
             pv = [t for t in T[:i] if t.kind.value in ("word", "numeral", "logogram")]
             f["prev_word"] = int(bool(pv) and pv[-1].kind.value == "word"); f["prev_number"] = int(bool(pv) and pv[-1].kind.value == "numeral")
             f["first_word"] = int(n == 0); f["last_word"] = int(n == len(W) - 1); f["total_after"] = int(any(j > i for j in tot))
-            f["on_tablet"] = int("tablet" in (d.meta.support or "").lower())
+            f["on_tablet"] = int("tablet" in (_support(d) or "").lower())
             U.append([w, d.id, [f[k] for k in FEATS_INV]])
     return U
 FEATS_PH = ["ph_number", "ph_number_1", "ph_number_10plus", "ph_subunit", "ph_commodity", "ph_people", "ph_livestock",
@@ -87,7 +88,7 @@ def uses_ph(docs, totals, isfrac, isunit):
                 g = fam(t.text); cur["peo"] |= g in PEOPLE; cur["liv"] |= g in LIV
         phrases.append(cur); phrases = [p for p in phrases if p["words"]]
         tot_idx = [n for n, p in enumerate(phrases) if any(w in totals for w in p["words"])]
-        tab = int("tablet" in (d.meta.support or "").lower())
+        tab = int("tablet" in (_support(d) or "").lower())
         for n, p in enumerate(phrases):
             for j, w in enumerate(p["words"]):
                 if not clean(w): continue
