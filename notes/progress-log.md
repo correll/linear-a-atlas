@@ -945,3 +945,5 @@
 - 10 Dec 2026 22:55Z: JA-WA-PI / A-WA-PI looked up (no test): A-WA-PI is on a silver pin from a Knossos tomb (with crocus blossoms) and JA-WA-PI on a storage jar in the Petras magazines. The pair crosses from personal and religious objects into storage, unlike the formula words. Day schedule ends.
 
 - 10 Dec 2026 23:43Z: Z136 / Z136b, the owner's meaning tree, built (analysis/co/meaning_tree.py) and gated on Linear B. It does not beat scoring each word on its neighbours (depth 1.41 vs 1.40, p 0.39) and its claims are right 65% of the time, under the 75% bar. All methods sit just above the trivial claim 'administrative > party' (1.31). Two lessons: cooled restarts are not uncertainty (fixed in Z136b by sampling), and the per-occurrence likelihood is overconfident. Linear A not run.
+
+- 10 Dec 2026 23:43Z: Z137: the scribe predicts a tablet's goods family better than its words do, in Linear B (0.87 with both vs 0.67 words only) and in Linear A (0.48 vs 0.34, p 0.006, 82 tablets). In Linear A the words alone point to the wrong goods more often than the bare prior does. The scribe, not the vocabulary, carries the goods in Linear A.
