@@ -519,3 +519,5 @@
 - 02:15Z P14 I5 passes: on Linear B, findspot adds to the genre signature (Pylos 80.0 -> 84.6%, Knossos 70.5 -> 80.0%, bootstrap intervals above zero). The HT room prior (Villa vs Casa) can enter the joint annealing (W5). P13 T4 folded into P14. New I7 (local personnel).
 
 - 02:40Z (10 Dec) Owner asked for Heraklion-museum artifacts of the Linear A period on the map: data/artifacts.json (40 objects, own descriptions, source links) and a 'Museum artifacts' map layer (stars around their site; tooltip; tap opens the source). New I9 (raw materials vs *118) and I10 (vessel shapes vs vessel logograms).
+
+- 02:50Z P14 I9 not significant: *118 on 6.4% of documents at the copper-ingot sites (HT, Zakros) vs 2.7% elsewhere, exact p 0.11 over 36 site pairs.
