@@ -33,6 +33,7 @@ tablet rules). The tests ask whether lore-favoured matches behave differently fr
 | Z83 | Combined lore score; top vs bottom third by context fit | fail, p 0.08 (kor pairs dominate; KU-RO, KI-RO among them) |
 | Z85 | KU-PA family on CYP documents (exploratory, found by looking) | 3 of 7 documents vs 0.35 expected (p 0.0099); fits Myc ku-pa-ro (cyperus) written with CYP |
 | Z95 | KU-PA family as the word before CYP | 4 of 88 CYP signs vs 0.39 (p 0.005 after a post hoc bug fix; 0.05 before) |
+| Z98 | Do pre-fixed lore entries agree with the leading layout pairs? | fail (0 of 7, chance 0.55) |
 | Z86 | Replication of Z85 on unseen material | (b) KU-PA₃ words: 0 of 11 documents with CYP, no replication; (a) open until new documents |
 | Z84 | Lore list v2 (10 new entries fixed in advance) as a held-out replication | fail: v2 alone at chance (p 0.42 / 0.66); v1 + v2 combined score p 0.06 |
 
