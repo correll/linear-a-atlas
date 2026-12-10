@@ -731,3 +731,5 @@
 - 10 Dec 2026 13:41Z: Z19 passes (types differ in known-word kinds, p 0.007), Z20 half (type III = few commodity signs, not more 1s), Z10 does not single out KU-NI-SU (its list-mates share the grain tie). FIX: three of today's scripts used pyaegean's raw object type (Zakros tablets as stone vessels); patched; Z5b rerun queued. Z22 (recurring entry groups) queued.
 
 - 10 Dec 2026 13:47Z: Z5b rerun with the Zakros fix: checks still pass (0.804 / 0.750); 4 of the 36 stable calls change (A-JA, NU-TI no longer religious).
+
+- 10 Dec 2026 13:54Z: Z22 recurring groups: Knossos yes (p 0.005), Pylos no, Linear A no (groups mix totals with entries); Z23 entries-only: no power (all known members persons). TA-I-AROM warns that groups share slots, not kinds. Z24 (layer association search) queued.

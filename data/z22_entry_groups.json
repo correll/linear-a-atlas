@@ -1,0 +1,380 @@
+{
+ "Linear B Knossos": {
+  "groups": 45,
+  "group_pairs": 63,
+  "single_doc_pairs": 320,
+  "same_kind_in_groups": 0.381,
+  "same_kind_single_doc": 0.212,
+  "diff": 0.168,
+  "null_95": 0.1,
+  "p": 0.0051
+ },
+ "Linear B Pylos": {
+  "groups": 633,
+  "group_pairs": 542,
+  "single_doc_pairs": 672,
+  "same_kind_in_groups": 0.146,
+  "same_kind_single_doc": 0.179,
+  "diff": -0.033,
+  "null_95": 0.034,
+  "p": 0.9475
+ },
+ "Linear A": {
+  "groups": 18,
+  "group_pairs": 30,
+  "single_doc_pairs": 118,
+  "same_kind_in_groups": 0.6,
+  "same_kind_single_doc": 0.754,
+  "diff": -0.154,
+  "null_95": 0.235,
+  "p": 0.8765
+ },
+ "Linear A groups": [
+  {
+   "members": [
+    "*306-TU",
+    "*324-DI-RA",
+    "KU-RO",
+    "PA-DE"
+   ],
+   "docs": [
+    "HT122a",
+    "HT9a",
+    "HT9b"
+   ],
+   "known": {
+    "PA-DE": "person",
+    "KU-RO": "transaction",
+    "*306-TU": "person",
+    "*324-DI-RA": "person"
+   },
+   "targets": []
+  },
+  {
+   "members": [
+    "*306-TU",
+    "*324-DI-RA",
+    "DI-NA-U",
+    "KU-RO",
+    "PA-DE",
+    "QE-PU",
+    "TA-I-AROM"
+   ],
+   "docs": [
+    "HT9a",
+    "HT9b"
+   ],
+   "known": {
+    "PA-DE": "person",
+    "KU-RO": "transaction",
+    "*306-TU": "person",
+    "*324-DI-RA": "person"
+   },
+   "targets": [
+    "DI-NA-U",
+    "QE-PU",
+    "TA-I-AROM"
+   ]
+  },
+  {
+   "members": [
+    "A-DU",
+    "DA-ME",
+    "DI-DE-RU",
+    "KU-NI-SU",
+    "MI-NU-TE",
+    "SA-RU"
+   ],
+   "docs": [
+    "HT86a",
+    "HT95b"
+   ],
+   "known": {
+    "A-DU": "transaction",
+    "SA-RU": "person",
+    "DI-DE-RU": "person"
+   },
+   "targets": [
+    "DA-ME",
+    "KU-NI-SU",
+    "MI-NU-TE"
+   ]
+  },
+  {
+   "members": [
+    "DA-ME",
+    "DI-DE-RU",
+    "KU-NI-SU",
+    "MI-NU-TE",
+    "QE-RA₂-U",
+    "SA-RU"
+   ],
+   "docs": [
+    "HT95a",
+    "HT95b"
+   ],
+   "known": {
+    "SA-RU": "person",
+    "DI-DE-RU": "person"
+   },
+   "targets": [
+    "DA-ME",
+    "KU-NI-SU",
+    "MI-NU-TE",
+    "QE-RA₂-U"
+   ]
+  },
+  {
+   "members": [
+    "DA-ME",
+    "DI-DE-RU",
+    "KU-NI-SU",
+    "MI-NU-TE",
+    "SA-RU"
+   ],
+   "docs": [
+    "HT86a",
+    "HT95a"
+   ],
+   "known": {
+    "SA-RU": "person",
+    "DI-DE-RU": "person"
+   },
+   "targets": [
+    "DA-ME",
+    "KU-NI-SU",
+    "MI-NU-TE"
+   ]
+  },
+  {
+   "members": [
+    "A-TA-I-*301-WA-JA",
+    "I-PI-NA-MA",
+    "SI-RU-TE",
+    "U-NA-KA-NA-SI"
+   ],
+   "docs": [
+    "IOZa2",
+    "KOZa1"
+   ],
+   "known": {
+    "SI-RU-TE": "religious",
+    "I-PI-NA-MA": "religious",
+    "U-NA-KA-NA-SI": "religious",
+    "A-TA-I-*301-WA-JA": "religious"
+   },
+   "targets": []
+  },
+  {
+   "members": [
+    "A-TA-I-*301-WA-JA",
+    "I-PI-NA-MA",
+    "JA-SA-SA-RA-ME",
+    "SI-RU-TE"
+   ],
+   "docs": [
+    "IOZa2",
+    "TLZa1"
+   ],
+   "known": {
+    "JA-SA-SA-RA-ME": "religious",
+    "I-PI-NA-MA": "religious",
+    "SI-RU-TE": "religious",
+    "A-TA-I-*301-WA-JA": "religious"
+   },
+   "targets": []
+  },
+  {
+   "members": [
+    "DA-RE",
+    "DA-RI-DA",
+    "U-*325-ZA"
+   ],
+   "docs": [
+    "HT10a",
+    "HT85a"
+   ],
+   "known": {
+    "DA-RI-DA": "person",
+    "DA-RE": "person"
+   },
+   "targets": [
+    "U-*325-ZA"
+   ]
+  },
+  {
+   "members": [
+    "DA-SI-*118",
+    "KU-RO",
+    "KU-ZU-NI"
+   ],
+   "docs": [
+    "HT13",
+    "HT85a"
+   ],
+   "known": {
+    "KU-RO": "transaction",
+    "DA-SI-*118": "person"
+   },
+   "targets": [
+    "KU-ZU-NI"
+   ]
+  },
+  {
+   "members": [
+    "DA-SI-*118",
+    "KU-RO",
+    "TE-KI"
+   ],
+   "docs": [
+    "HT122a",
+    "HT13"
+   ],
+   "known": {
+    "KU-RO": "transaction",
+    "DA-SI-*118": "person",
+    "TE-KI": "person"
+   },
+   "targets": []
+  },
+  {
+   "members": [
+    "A-SI-JA-KA",
+    "JA-*21F",
+    "SA-RA₂"
+   ],
+   "docs": [
+    "HT28a",
+    "HT28b"
+   ],
+   "known": {},
+   "targets": [
+    "A-SI-JA-KA",
+    "JA-*21F",
+    "SA-RA₂"
+   ]
+  },
+  {
+   "members": [
+    "DA-RI-DA",
+    "DA-SI-*118",
+    "KU-RO"
+   ],
+   "docs": [
+    "HT122a",
+    "HT85a"
+   ],
+   "known": {
+    "DA-RI-DA": "person",
+    "KU-RO": "transaction",
+    "DA-SI-*118": "person"
+   },
+   "targets": []
+  },
+  {
+   "members": [
+    "A-KA-RU",
+    "KU-NI-SU",
+    "SA-RU"
+   ],
+   "docs": [
+    "HT86a",
+    "HT86b"
+   ],
+   "known": {
+    "SA-RU": "person"
+   },
+   "targets": [
+    "A-KA-RU",
+    "KU-NI-SU"
+   ]
+  },
+  {
+   "members": [
+    "KI-RO",
+    "KU-PA₃-NU",
+    "KU-RO"
+   ],
+   "docs": [
+    "HT117a",
+    "HT88"
+   ],
+   "known": {
+    "KU-RO": "transaction",
+    "KI-RO": "transaction",
+    "KU-PA₃-NU": "person"
+   },
+   "targets": []
+  },
+  {
+   "members": [
+    "KA-PA",
+    "KU-RO",
+    "SA-RA₂"
+   ],
+   "docs": [
+    "HT102",
+    "HT94a"
+   ],
+   "known": {
+    "KU-RO": "transaction"
+   },
+   "targets": [
+    "KA-PA",
+    "SA-RA₂"
+   ]
+  },
+  {
+   "members": [
+    "KI-RO",
+    "KU-RO",
+    "SA-RU"
+   ],
+   "docs": [
+    "HT123+124a",
+    "HT94b"
+   ],
+   "known": {
+    "KU-RO": "transaction",
+    "KI-RO": "transaction",
+    "SA-RU": "person"
+   },
+   "targets": []
+  },
+  {
+   "members": [
+    "A-TA-I-*301-WA-JA",
+    "I-PI-NA-MA",
+    "SI-RU-TE"
+   ],
+   "docs": [
+    "KOZa1",
+    "TLZa1"
+   ],
+   "known": {
+    "I-PI-NA-MA": "religious",
+    "SI-RU-TE": "religious",
+    "A-TA-I-*301-WA-JA": "religious"
+   },
+   "targets": []
+  },
+  {
+   "members": [
+    "*28B-NU-MA-RE",
+    "QE-SI-ZU-E",
+    "SI-PI-KI"
+   ],
+   "docs": [
+    "ZA15a",
+    "ZA4a"
+   ],
+   "known": {
+    "SI-PI-KI": "person",
+    "*28B-NU-MA-RE": "person"
+   },
+   "targets": [
+    "QE-SI-ZU-E"
+   ]
+  }
+ ]
+}
