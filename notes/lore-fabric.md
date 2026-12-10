@@ -98,3 +98,8 @@ data/sign_names_sources.json. Lore links through GRA, VIN, OLE, OLIV, NI and liv
 | Z121 | Object shape vs formula words | (a) libation tables carry formula words 45% vs 14% (p 0.002); (b) not separated from place (p 0.09); A-TA-I-*301-WA-JA on 9 tables of 11 shaped objects |
 | Z122 | Which parts of the formula each object type carries | fail (p 0.71): most objects carry one or two parts on any shape |
 | Z123 | Ritual words on administrative tablets | fail and a finding: formula words never on tablets; only I-DA twice (Zakros); religious and accounting registers share no vocabulary |
+
+## Depicted genders and animals (owner 16:26 local)
+Idea: if religious practice depicts certain genders or animals, those beings are likely named or addressed in the spoken formula. Two meeting points: votive figurines at sanctuaries with inscribed libation tables (Z124), and seal pictures beside written words on roundels (Z125; ~20 motifs at Haghia Triada in Younger 2024).
+| Z124 | Votive figure gender/animals vs formula variants by sanctuary | pre-registered |
+| Z125 | Seal motif beside a word vs the word's role | pre-registered |
