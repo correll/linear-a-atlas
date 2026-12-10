@@ -903,3 +903,5 @@
 - 10 Dec 2026 21:2xZ: Z123: the offering-formula words never occur on the 437 administrative tablets; only I-DA (Mount Ida) appears twice at Zakros. Religious and accounting texts share no vocabulary.
 
 - 10 Dec 2026 21:2xZ: owner 16:26: depicted genders and animals may be named in the formula. Z124 (votive figures by sanctuary vs formula variants) and Z125 (seal motifs beside words on roundels) pre-registered.
+
+- 10 Dec 2026 21:2xZ: owner 16:27: celestial symbols as priors for the religious texts. Z126 (religious crossword, held-out place names) and Z127 (deity-name lexicon with gender and celestial domain) pre-registered.

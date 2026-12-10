@@ -103,3 +103,8 @@ data/sign_names_sources.json. Lore links through GRA, VIN, OLE, OLIV, NI and liv
 Idea: if religious practice depicts certain genders or animals, those beings are likely named or addressed in the spoken formula. Two meeting points: votive figurines at sanctuaries with inscribed libation tables (Z124), and seal pictures beside written words on roundels (Z125; ~20 motifs at Haghia Triada in Younger 2024).
 | Z124 | Votive figure gender/animals vs formula variants by sanctuary | pre-registered |
 | Z125 | Seal motif beside a word vs the word's role | pre-registered |
+
+## Celestial symbols and the religious crossword (owner 16:27 local)
+Sun, moon and star symbols, depicted genders and animals become priors for a crossword of the religious texts (a separate board from the accounts). Known letters: the place names inside the formula.
+| Z126 | Religious crossword: recover held-out place names | pre-registered |
+| Z127 | Deity-name lexicon (with gender and celestial domain) vs formula words | pre-registered |
