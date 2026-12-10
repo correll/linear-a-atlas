@@ -120,3 +120,5 @@ Sun, moon and star symbols, depicted genders and animals become priors for a cro
 | Z133 | JA-/A- prefix alternation: more than chance, and in the religious register? | fail: 3 pairs vs 1.4 by chance (p 0.16); all on inscribed objects, but without SA-SA-RA only JA-WA-PI/A-WA-PI remains (p 0.065) |
 
 | Z134 | Celestial imagery on inscribed objects vs formula words | untestable: no inscribed object with recorded sun, moon, star or rosette imagery; needs per-object motif coding (CMS) |
+
+| Z76 | Lore-weighted dictionary (Z43 survivors in lore domains only) | fail: Semitic 0.69 survivors per word vs 0.76 shuffled (p 0.82); Anatolian p 0.96 |

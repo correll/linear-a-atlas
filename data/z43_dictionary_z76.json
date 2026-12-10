@@ -1,0 +1,606 @@
+{
+ "lexicon_entries_with_role": {
+  "semitic": 2390,
+  "hurrian": 10,
+  "anatolian": 701,
+  "bronze": 586,
+  "later": 1222,
+  "br_Akkadian": 581,
+  "br_Ugaritic": 582,
+  "br_Hebrew": 582,
+  "br_Aramaic": 582,
+  "br_Arabic": 581
+ },
+ "targets_tested": 80,
+ "BASE": 0.118,
+ "semitic": {
+  "mean_survivors": 0.688,
+  "targets_with_survivor": 26,
+  "random_mean_and_95": [
+   0.788,
+   1.025
+  ],
+  "random_targets_with_survivor": [
+   27.612,
+   34
+  ],
+  "shuffled_mean_and_95": [
+   0.759,
+   0.9
+  ],
+  "shuffled_targets_with_survivor": [
+   30.089,
+   34
+  ],
+  "p_random": 0.767,
+  "p_shuffled": 0.8181
+ },
+ "semitic_KU-RO": [],
+ "semitic_examples": {
+  "SA-RA₂": [
+   [
+    "Hebrew",
+    "śʿrh",
+    "barley",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "zēru",
+    "seed(s) (arable land; descendant(s); seed(s); seed-measure)",
+    "TRANSACTION"
+   ],
+   [
+    "Syriac",
+    "z-r-ʕ",
+    "seed, grain; semen, sperm; sowing; field; young or immature ",
+    "GOODS"
+   ]
+  ],
+  "MA-DI": [
+   [
+    "Proto-Semitic",
+    "*mtḥ",
+    "'to stretch out, be long' 1, 'a measure of length' 2",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "md",
+    "measure",
+    "TRANSACTION"
+   ]
+  ],
+  "SI-KA": [
+   [
+    "Proto-Semitic",
+    "*ḥašik-",
+    "'barley'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "śq",
+    "sack, sackcloth",
+    "GOODS"
+   ]
+  ],
+  "DA-KA": [
+   [
+    "Proto-Semitic",
+    "*dik-",
+    "'flour'",
+    "GOODS"
+   ]
+  ],
+  "SA-RO": [
+   [
+    "Akkadian",
+    "zēru",
+    "seed(s) (arable land; descendant(s); seed(s); seed-measure)",
+    "TRANSACTION"
+   ]
+  ],
+  "A-SE": [
+   [
+    "Akkadian",
+    "šeʾu",
+    "barley (barley)",
+    "GOODS"
+   ]
+  ],
+  "MI-NU-TE": [
+   [
+    "Akkadian",
+    "minītu",
+    "measure (calculation; count; limbs; proportion)",
+    "TRANSACTION"
+   ]
+  ],
+  "A-KA-RU": [
+   [
+    "Akkadian",
+    "karû",
+    "grain-heap (grain-store)",
+    "GOODS"
+   ]
+  ],
+  "DA-QE-RA": [
+   [
+    "Syriac",
+    "dəqālā",
+    "soaking or cleaning wheat",
+    "GOODS"
+   ]
+  ],
+  "A-MA": [
+   [
+    "Proto-Semitic",
+    "*māʕ-",
+    "'grain (of sand)'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "mʿh",
+    "grain",
+    "GOODS"
+   ]
+  ],
+  "DI-NA": [
+   [
+    "Akkadian",
+    "tenû",
+    "substitute (change (of clothing))",
+    "GOODS"
+   ]
+  ],
+  "MU-RU": [
+   [
+    "Proto-Semitic",
+    "*ɣumr-",
+    "'sheaf, small heap of cut grain'",
+    "GOODS"
+   ],
+   [
+    "Proto-Semitic",
+    "*ɣumar-",
+    "'small vessel; measure for grain'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "ḥmr",
+    "wine",
+    "GOODS"
+   ],
+   [
+    "Aramaic",
+    "ḥmr",
+    "wine, donkey",
+    "GOODS"
+   ],
+   [
+    "Syriac",
+    "ḥamrā",
+    "wine",
+    "GOODS"
+   ],
+   [
+    "Syriac",
+    "ʕamrā",
+    "wool; monastic garment; pith",
+    "GOODS"
+   ]
+  ],
+  "PU-RA₂": [
+   [
+    "Proto-Semitic",
+    "*ḥabl-",
+    "'rope' 1, 'bond, alliance' 2, 'vine, grapevine' 3, 'measured",
+    "GOODS"
+   ],
+   [
+    "Proto-Semitic",
+    "*ḫabur-",
+    "'kind of wine'",
+    "GOODS"
+   ],
+   [
+    "Proto-Semitic",
+    "*ʕabūr-",
+    "'harvest' 1, 'produce' 2, 'grain' 3",
+    "GOODS"
+   ],
+   [
+    "Proto-Semitic",
+    "*bḫr",
+    "'to be hot; to give off vapour, fume; incense'",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "br",
+    "grain, corn",
+    "GOODS"
+   ]
+  ],
+  "KU-RE-JU": [
+   [
+    "Proto-Semitic",
+    "*kry",
+    "'heap of grain'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "qly",
+    "parched grain",
+    "GOODS"
+   ]
+  ],
+  "KU-RE": [
+   [
+    "Hebrew",
+    "qrʿ",
+    "torn piece of garment, rag",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "karû",
+    "grain-heap (grain-store)",
+    "GOODS"
+   ]
+  ],
+  "ZU-DU": [
+   [
+    "Proto-Semitic",
+    "*sū-t-",
+    "'garment' 1, 'covering, veil' 2",
+    "GOODS"
+   ],
+   [
+    "Proto-Semitic",
+    "*sʕṭ",
+    "'sweet odour; scented oil; to perfume, season with spices'",
+    "GOODS"
+   ]
+  ],
+  "SI-RU": [
+   [
+    "Hebrew",
+    "śʿrh",
+    "barley",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "šalḫu",
+    "(a linen garment for divine statues) ((a linen garment for d",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "zēru",
+    "seed(s) (arable land; descendant(s); seed(s); seed-measure)",
+    "TRANSACTION"
+   ],
+   [
+    "Syriac",
+    "z-r-ʕ",
+    "seed, grain; semen, sperm; sowing; field; young or immature ",
+    "GOODS"
+   ]
+  ],
+  "SA-RA": [
+   [
+    "Hebrew",
+    "śʿrh",
+    "barley",
+    "GOODS"
+   ],
+   [
+    "Akkadian",
+    "zēru",
+    "seed(s) (arable land; descendant(s); seed(s); seed-measure)",
+    "TRANSACTION"
+   ],
+   [
+    "Syriac",
+    "z-r-ʕ",
+    "seed, grain; semen, sperm; sowing; field; young or immature ",
+    "GOODS"
+   ]
+  ],
+  "NU-TI": [
+   [
+    "Hebrew",
+    "ḥnṭ",
+    "spice, make spicy, embalm",
+    "GOODS"
+   ]
+  ],
+  "I-KA": [
+   [
+    "Proto-Semitic",
+    "*kaʾ-",
+    "'groats (pearl barley)'",
+    "GOODS"
+   ],
+   [
+    "Proto-Semitic",
+    "*ḳū-",
+    "'a measure of capacity'",
+    "TRANSACTION"
+   ]
+  ],
+  "KI-RI-TA₂": [
+   [
+    "Akkadian",
+    "qalītu",
+    "parched grain (parched grain)",
+    "GOODS"
+   ]
+  ],
+  "PA-RA": [
+   [
+    "Proto-Semitic",
+    "*ʕabūr-",
+    "'harvest' 1, 'produce' 2, 'grain' 3",
+    "GOODS"
+   ],
+   [
+    "Proto-Semitic",
+    "*bḫr",
+    "'to be hot; to give off vapour, fume; incense'",
+    "TRANSACTION"
+   ],
+   [
+    "Hebrew",
+    "br",
+    "grain, corn",
+    "GOODS"
+   ]
+  ],
+  "SI-TU": [
+   [
+    "Proto-Semitic",
+    "*sū-t-",
+    "'garment' 1, 'covering, veil' 2",
+    "GOODS"
+   ],
+   [
+    "Proto-Semitic",
+    "*sʕṭ",
+    "'sweet odour; scented oil; to perfume, season with spices'",
+    "GOODS"
+   ]
+  ],
+  "A-PA": [
+   [
+    "Proto-Semitic",
+    "*ʕabāʾ-",
+    "'wool cloak'",
+    "GOODS"
+   ]
+  ],
+  "A-MI": [
+   [
+    "Proto-Semitic",
+    "*māʕ-",
+    "'grain (of sand)'",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "mʿh",
+    "grain",
+    "GOODS"
+   ]
+  ],
+  "KA-DI": [
+   [
+    "Hebrew",
+    "gd",
+    "coriander",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "gt",
+    "wine-press",
+    "GOODS"
+   ],
+   [
+    "Hebrew",
+    "qdh",
+    "a spice",
+    "GOODS"
+   ]
+  ]
+ },
+ "hurrian": {
+  "mean_survivors": 0.0,
+  "targets_with_survivor": 0,
+  "random_mean_and_95": [
+   0.0,
+   0.0
+  ],
+  "random_targets_with_survivor": [
+   0.0,
+   0
+  ],
+  "shuffled_mean_and_95": [
+   0.0,
+   0.0
+  ],
+  "shuffled_targets_with_survivor": [
+   0.0,
+   0
+  ],
+  "p_random": 1.0,
+  "p_shuffled": 1.0
+ },
+ "hurrian_KU-RO": [],
+ "hurrian_examples": {},
+ "anatolian": {
+  "mean_survivors": 0.237,
+  "targets_with_survivor": 10,
+  "random_mean_and_95": [
+   0.191,
+   0.32
+  ],
+  "random_targets_with_survivor": [
+   9.225,
+   14
+  ],
+  "shuffled_mean_and_95": [
+   0.279,
+   0.325
+  ],
+  "shuffled_targets_with_survivor": [
+   12.674,
+   16
+  ],
+  "p_random": 0.2399,
+  "p_shuffled": 0.9578
+ },
+ "anatolian_KU-RO": [],
+ "anatolian_examples": {
+  "I-RA₂": [
+   [
+    "Anatolian",
+    ", á-ha+ra",
+    "(volume measure term)",
+    "TRANSACTION"
+   ],
+   [
+    "Anatolian",
+    "h2él-ii̯o",
+    "time (measure)",
+    "TRANSACTION"
+   ],
+   [
+    "Anatolian",
+    "hur(i",
+    "libation vessel",
+    "OCCASION"
+   ],
+   [
+    "Anatolian",
+    ", (*522)hu-ri+i",
+    "libation vessel",
+    "OCCASION"
+   ]
+  ],
+  "DA-KA": [
+   [
+    "Anatolian",
+    "TÚG",
+    "garment",
+    "GOODS"
+   ]
+  ],
+  "RE-ZA": [
+   [
+    "Anatolian",
+    "aruza?",
+    "(volume measure term)",
+    "TRANSACTION"
+   ]
+  ],
+  "A-RA": [
+   [
+    "Anatolian",
+    ", á-ha+ra",
+    "(volume measure term)",
+    "TRANSACTION"
+   ],
+   [
+    "Anatolian",
+    "h2él-ii̯o",
+    "time (measure)",
+    "TRANSACTION"
+   ],
+   [
+    "Anatolian",
+    "hur(i",
+    "libation vessel",
+    "OCCASION"
+   ],
+   [
+    "Anatolian",
+    ", (*522)hu-ri+i",
+    "libation vessel",
+    "OCCASION"
+   ]
+  ],
+  "MU-RU": [
+   [
+    "Anatolian",
+    "muH-ri",
+    "cluster of grapes",
+    "GOODS"
+   ]
+  ],
+  "PA-SE": [
+   [
+    "Anatolian",
+    "σεμίδᾱλις Base",
+    "the finest wheaten flour",
+    "GOODS"
+   ]
+  ],
+  "I-TI": [
+   [
+    "Anatolian",
+    "ti",
+    "in full measure (?)",
+    "TRANSACTION"
+   ]
+  ],
+  "A-RI": [
+   [
+    "Anatolian",
+    ", á-ha+ra",
+    "(volume measure term)",
+    "TRANSACTION"
+   ],
+   [
+    "Anatolian",
+    "h2él-ii̯o",
+    "time (measure)",
+    "TRANSACTION"
+   ],
+   [
+    "Anatolian",
+    "hur(i",
+    "libation vessel",
+    "OCCASION"
+   ],
+   [
+    "Anatolian",
+    ", (*522)hu-ri+i",
+    "libation vessel",
+    "OCCASION"
+   ]
+  ],
+  "A-NE": [
+   [
+    "Anatolian",
+    "u̯Ei̯ō̌n",
+    "wine",
+    "GOODS"
+   ]
+  ],
+  "RE-JA": [
+   [
+    "Anatolian",
+    "ḫūliya",
+    "wool",
+    "GOODS"
+   ]
+  ]
+ }
+}

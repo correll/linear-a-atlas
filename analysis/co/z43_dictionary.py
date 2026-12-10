@@ -128,11 +128,13 @@ if _os.environ.get("HALF"):   # Z88 (pre-registered 18:5xZ): HALF=seed:part keep
     _sd, _pt = _os.environ["HALF"].split(":"); _T = sorted(TG); random.Random(int(_sd)).shuffle(_T); TG = sorted(_T[:len(_T) // 2] if _pt == "0" else _T[len(_T) // 2:])
 WORDS = TG + ["KU-RO"]
 OK = {w: {r: share(w, r) <= BASE for r, _ in ROLEKEYS} for w in WORDS}
+LOREDOM = r"spice|aromatic|perfume|incense|cumin|coriander|saffron|myrrh|resin|cloth|garment|wool|linen|textile|grain|barley|wheat|emmer|flour|\bwine|grape|vessel|\bjar\b|\bjug|\bcup\b|\bbowl|\bpot\b|measure|weight|metal|copper|bronze|\btin\b|\bgold|silver" if _os.environ.get("Z76") else None
 def survivors(w, skel, L):
     out = []
     for (lang, form, m, r, coms) in IDX[L].get(skel, []):
         if not OK[w][r]: continue
         if coms and dom[w] and not set(coms) & dom[w]: continue
+        if LOREDOM and not re.search(LOREDOM, m, re.I): continue   # Z76 (pre-registered 16:0xZ): lore-domain meanings only
         out.append((lang, form, m, r))
     return out
 signs = collections.Counter(s for w in rec for s in w.split("-") if not re.search(r"[*₃+]", s)); pool = list(signs.elements())
