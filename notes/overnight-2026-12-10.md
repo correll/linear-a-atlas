@@ -141,3 +141,6 @@ Dropping the five least typical names from clean Linear B anchors lowers the sha
 - **S16:** non-persons turn up at two or more sites more often than predicted persons (41–47% vs 24%, within length and document-count strata, p 0.045). That only just passes, and I tried it after the stricter version missed (p 0.12).
 - **S17:** the "place" predictions travel between sites like terms, whereas real Linear B places stay home. So this model can at best split persons from non-persons, nothing finer.
 - **S18** asks the same question with a different signal: whether non-persons stand next to commodity signs more often.
+
+### 07:11Z  P24 S18b: a second, independent check agrees
+The pruned model never sees the numbers, so numbers make a fair check. The words it calls non-persons are followed by 10 or more in 38% of uses, against 28% for its persons (p 0.035). With the cross-site check (p 0.045), two independent signals agree on its person / non-person split. Both are near the line, and the model rests on tonight's choice of five names to drop. S19 repeats both checks on models with five random names dropped, to see whether that choice matters.
