@@ -47,7 +47,10 @@ def unary(U):
         s = dict.fromkeys(ROLES, 0.0)
         for u in L:
             h = u["slot"] == "head"
-            s["TOTAL"] += (-2 if (h or u["first"]) else 3 * u.get("sumhit", False) + 1 * u.get("last", False))
+            if _os.environ.get("RULES") == "v3":   # Z31: the 'last in section' bonus only together with a sum match
+                s["TOTAL"] += (-2 if (h or u["first"]) else (4 if u.get("sumhit") and u.get("last") else 3 if u.get("sumhit") else 0))
+            else:
+                s["TOTAL"] += (-2 if (h or u["first"]) else 3 * u.get("sumhit", False) + 1 * u.get("last", False))
             s["HEADING"] += 1 if h else -2
             s["PERSON"] += 0.5 if (not h and u.get("small")) else 0
             s["GOODS"] += 0.5 if (not h and (u.get("frac") or u.get("comm"))) else 0
@@ -118,7 +121,8 @@ out = dict(null=bool(_os.environ.get("NULL")), score=best[0], recovered=k, of=le
            by_truth={r: [sum(1 for w in TRUTH if TRUTH[w] == r and best[1].get(w) == r), sum(1 for w in TRUTH if TRUTH[w] == r)] for r in set(TRUTH.values())},
            role_counts=dict(collections.Counter(best[1].values())), roles=best[1])
 tag = ("_null" + _os.environ.get("SEED", "")) if out["null"] else ""
-json.dump(out, open(ROOT + f"/data/{'_scratch/' if out['null'] else ''}z27_joint{tag}.json", "w"), indent=1, ensure_ascii=False)
+V3TAG = "_v3" if _os.environ.get("RULES") == "v3" else ""
+json.dump(out, open(ROOT + f"/data/{'_scratch/' if out['null'] else ''}z27_joint{V3TAG}{tag}.json", "w"), indent=1, ensure_ascii=False)
 print({k: v for k, v in out.items() if k not in ("roles", "detail")})
 
 # ---- Z29 (pre-registered 14:12Z, after Z27 failed): crossword with given letters. Leave-one-out over the strict knowns:
@@ -132,7 +136,7 @@ if _os.environ.get("MODE") == "loo":
         hits[w] = (TRUTH[w], b[1].get(w))
     k = sum(a == b for a, b in hits.values())
     o = dict(null=bool(_os.environ.get("NULL")), recovered=k, of=len(hits), detail=hits)
-    json.dump(o, open(ROOT + f"/data/{'_scratch/' if o['null'] else ''}z29_loo{tag}.json", "w"), indent=1, ensure_ascii=False); print("LOO", k, len(hits), hits if not o["null"] else "")
+    json.dump(o, open(ROOT + f"/data/{'_scratch/' if o['null'] else ''}z29_loo{V3TAG}{tag}.json", "w"), indent=1, ensure_ascii=False); print("LOO", k, len(hits), hits if not o["null"] else "")
 
 # ---- Z30 (pre-registered 14:18Z, after Z29 passed narrowly): the fill. All strict knowns given; best joint reading
 # (20 starts); per target, the LOCAL margin = score of its role minus the best other role with everything else held;
@@ -152,6 +156,6 @@ if _os.environ.get("MODE") == "fill":
     forced = {w: m for w, m in mg.items() if m["margin"] >= 2}
     D2 = [t for t in D if len({w for p in t["phrases"] for w in p["words"]} & rec) >= 2]
     R = {t["id"]: render(t, role) for t in D2}
-    json.dump(dict(score=b[0], targets=mg, forced=forced, readings=R), open(ROOT + "/data/z30_fill.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(dict(score=b[0], targets=mg, forced=forced, readings=R), open(ROOT + f"/data/z30_fill{V3TAG}.json", "w"), indent=1, ensure_ascii=False)
     print("forced", len(forced), collections.Counter(m["role"] for m in forced.values()), {w: (m["role"], m["margin"]) for w, m in sorted(forced.items(), key=lambda x: -x[1]["margin"])})
     print("all target roles", collections.Counter(m["role"] for m in mg.values()))

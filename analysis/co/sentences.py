@@ -52,8 +52,18 @@ def tablets(min_rec=1):
 def violations(t, role):
     """role: dict word -> role (missing = UNKNOWN). Returns list of (rule, detail)."""
     V = []; P = t["phrases"]; r = lambda w: role.get(w, "UNKNOWN")
+    V3 = _os.environ.get("RULES") == "v3"   # Z31 (pre-registered 14:21Z): position-bound exemptions + R6
     for L in t["lists"]:
-        rs = {r(P[i]["entry"]) for i in L} - {"TOTAL", "DEFICIT", "UNKNOWN", "TRANSACTION", "HEADING"}
+        if V3:
+            rs = set()
+            for k, i in enumerate(L):
+                x = r(P[i]["entry"])
+                if x == "UNKNOWN" or (x in ("TOTAL", "DEFICIT") and k == len(L) - 1) or (x in ("TRANSACTION", "HEADING") and k == 0): continue
+                rs.add(x)
+            tots = [k for k, i in enumerate(L) if r(P[i]["entry"]) == "TOTAL"]
+            if len(tots) > 1 or (tots and tots[-1] != len(L) - 1): V.append(("R6", f"TOTAL not single / not last in {[P[i]['entry'] for i in L]}"))
+        else:
+            rs = {r(P[i]["entry"]) for i in L} - {"TOTAL", "DEFICIT", "UNKNOWN", "TRANSACTION", "HEADING"}
         if len(rs) > 1: V.append(("R1", f"list {[P[i]['entry'] for i in L]} mixes {sorted(rs)}"))
     for p in P:
         if p["entry"] and r(p["entry"]) == "GOODS" and p["vir"]: V.append(("R2", f"{p['entry']} GOODS with people sign"))
