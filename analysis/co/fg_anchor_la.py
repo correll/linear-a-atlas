@@ -56,7 +56,7 @@ for k, v in json.load(open(ROOT + "/data/name_cribs.json")).items():
     if isinstance(v, dict):
         for p in v.get("pairs", []): votes[p[0]][p[2] or "person"] += 1
 for l in json.load(open(ROOT + "/data/anchors_map.json"))["links"]:
-    if l["status"] == "accepted": votes[l["word"]]["place"] += 5
+    if l["status"] in (("accepted", "candidate") if _os.environ.get("CANDPLACES") else ("accepted",)): votes[l["word"]]["place"] += 5   # P23 R7: CANDPLACES adds candidate places
 for w in ("KU-RO", "PO-TO-KU-RO", "KI-RO"): votes[w]["transaction"] += 5
 ANC = {w: c.most_common(1)[0][0] for w, c in votes.items() if w in occs and c.most_common(1)[0][0] in C3}
 if _os.environ.get("ANCHOR_DROP"): ANC.pop(_os.environ["ANCHOR_DROP"], None)          # G19: one anchor left out

@@ -609,3 +609,4 @@
 - 12:15Z P22 Q1: scribal specialisation cannot be replicated at Khania (4 hands) or Zakros (5 hands): estimates -0.05 / -0.13 inside very wide matched Linear B intervals.
 - 06:10Z P23 drafted (word type without length). R1-R3 on Linear B (`co/lengthfree_cues_lb.py`): next token and heading position carry class beyond length at both sites (p 0.0001) but point opposite ways at Knossos and Pylos; carried across archives they fall below length alone (KN->PY 0.26 / 0.38 vs 0.42). Quantity passes at Pylos only. I3 seal motifs: descriptive only (one geometric seal on name-only roundels, figural seals on commodity roundels; 1 vs 7 seals).
 - 06:25Z P23 R4 passes (no length is better on Linear B); R6 3 anchors per class suffice for person/place; R5 Linear A has 1 place anchor -> chance. R7-R9 drafted.
+- 06:35Z P23 R7 fails (2 place anchors, LOO 0/2). R8: HT is a third tablet format (names before bare numbers), JS 0.71/0.69 vs KN-PY 0.67.
