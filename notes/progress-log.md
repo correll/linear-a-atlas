@@ -509,3 +509,5 @@
 - 01:25Z (10 Dec) P12 W4 (`co/story_genres_la.py`): 516 Linear A administrative documents get one signature genre each and calibrated probabilities from the Linear B confusion matrix; about 74 people lists expected (24 by signature, 20 at HT), 0 offerings by signature on tablets. New Plan P13 (T1-T6) on telling kinds of people list apart (team vs workers vs recipients vs participants), each gated on Linear B personnel series.
 
 - 01:35Z P13 T2 fails its Linear B gate: rower and worker lists (PY An) share fewer words than random length-matched Pylos documents (ratio 0.39) and fewer than festival recipients (Fn 0.79), the reverse of the prediction; word overlap tracks names vs recurring terms, not stable groups. Linear A people lists likewise below chance (0.63).
+
+- 01:45Z P13 T1 fails its Linear B gate: PY An rower/worker lists have no recurring size (modal share 0.24 vs 0.41, p 1.0); PY Aa/Ab recur (0.71) only through their fixed women/girls/boys format. Linear A people lists show no recurring size either. T2 rerun at 10,000 draws gives the same verdict.
