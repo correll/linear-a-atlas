@@ -799,3 +799,5 @@
 - 10 Dec 2026 15:5xZ: Z69 untestable (GORILA tableau gives one exemplar per variant). Z70 fails: keeping only tablets where GORILA and lineara agree exactly gives 3 of 14, random drops of the same size 4.3 on average. Z73 queued: recovery against tablet count, to put a number on 'more data'.
 
 - 10 Dec 2026 16:0xZ: owner 10:57: build a fabric of cultural lore. notes/lore-fabric.md + data/lore_fabric.json (19 travelling culture words). Z74, Z75, Z77 fail; Z78 (stem + 1 partners) passes against random Semitic words (p 0.010) but Z79 shows most of that is consonant make-up (p 0.08 against shuffled consonants). Candidate pairs carried forward as leads: KU-MI-NA-QE cumin, MI-NU-TE measure/mina, KA-DI jar (on wine tablets), A-KA-RU/QE-RA2-U kor (on grain tablets). Article: fraction-sign paragraph rewritten to explain the test (owner 11:00).
+
+- 10 Dec 2026 16:1xZ: Z73: recovery above null rises with tablet count but shallowly (rho 0.77, criterion 0.9 not met); order of magnitude ~24,000 tablets for 10 of 14. Correction: Z57's 6 of 14 was one search seed; 20 seeds give mean 4.85 (range 2-6). The pass against the null holds; the gain over Z29 does not.
