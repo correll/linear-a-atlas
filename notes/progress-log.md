@@ -527,3 +527,5 @@
 - 03:20Z P15 G1 logged (quick run; Knossos->Pylos +8 points, reverse 0) and G1b word-class layer: on 231 Linear B gold word types (5 folds), slot evidence 30.7% -> joint with document genres 36.4% (p 0.037); places, titles and religious words gain, persons lose; genres gain ~1 point. Owner asked to keep working all night.
 
 - 03:35Z P15 G2 ablation: only the document-genre factor helps the class layer; cross-site, frequency and one-each-run type features add nothing to the joint model on Linear B (G10 not supported, weak test with two sites).
+
+- 03:50Z P15 G8: at Linear A density (thinned Linear B, six draws) the joint word-class model still gains in every draw, pooled +6.0 points (29.7 -> 35.7%). Fixed a genre-list bug for thinned runs (full-data numbers unchanged). Next: G3 run on Linear A.

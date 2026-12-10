@@ -38,7 +38,14 @@ for d in aegean.load("damos"):
         L = min(len(x.text.split("-")), 4)
         occ.append((x.text, ("n:" + nx, "p:" + pv, "f:" + str(firstw), "l:" + str(L)))); firstw = False
     D.append(dict(id=d.id, site=d.id[:2], truth=t, sig=SLB.guess(d), room=room(getattr(d.meta, "findspot", None)), occ=occ, words={w for w, _ in occ}))
-GEN = sorted({x["truth"] for x in D}); CLS = sorted(set(GOLD.values()))
+GEN_ALL = sorted({x["truth"] for x in D} | {x["sig"] for x in D})
+KEEP = float(_os.environ.get("KEEP", 1.0))  # G8: keep this share of documents (random, seed SEED) to thin Linear B
+if KEEP < 1:
+    _r = random.Random(int(_os.environ.get("SEED", 1))); D = [x for x in D if _r.random() < KEEP]
+def density(docs):
+    c = collections.Counter(w for x in docs for w in x["words"]); n = len(c)
+    return dict(documents=len(docs), word_types=n, mean_docs_per_type=round(sum(c.values()) / max(1, n), 2), share_types_on_one_doc=round(sum(v == 1 for v in c.values()) / max(1, n), 3))
+GEN = GEN_ALL; CLS = sorted(set(GOLD.values()))
 # per-type features (G2/G10): sites (one or both), documents (1, 2-3, 4+), share of occurrences inside one-each runs
 _tsites = collections.defaultdict(set); _tdocs = collections.Counter(); _trun = collections.Counter(); _tocc = collections.Counter()
 for x in D:
@@ -140,7 +147,7 @@ for k, test in enumerate(folds):
     for _ in range(2):
         g = genres_all({**wc, **cur}, PGC); cur = classify(test, LS, LG, LP, g, LAM)
     preds["joint"].update(cur); G_joint_all.append(g)
-out = dict(gold_word_types=len(gold_types), lam=LAM, mu=MU, type_features=TYPEF, slot_weight=SLOTW, class_accuracy={}, per_class={}, genres={})
+out = dict(keep=KEEP, density=density(D), gold_word_types=len(gold_types), lam=LAM, mu=MU, type_features=TYPEF, slot_weight=SLOTW, class_accuracy={}, per_class={}, genres={})
 for m, p in preds.items():
     out["class_accuracy"][m] = round(sum(p[w] == GOLD[w] for w in p) / len(p), 3)
     out["per_class"][m] = {c: round(sum(1 for w in p if GOLD[w] == c and p[w] == c) / max(1, sum(GOLD[w] == c for w in p)), 3) for c in CLS}
