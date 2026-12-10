@@ -153,3 +153,6 @@ At equal size (each model's 229 least person-like words), all 20 models with fiv
 
 ### 07:24Z  P24 S21: one name at a time
 Dropping one name at a time, the numbers check rises steadily the less name-like the dropped name is (rho −0.77, p 0.0001). The cross-site check shows no such trend, so the test as I set it fails. More important: the model that keeps all 27 names already shows both signals when compared at equal size. So the person / non-person ordering doesn't depend on dropping anyone. S22 makes that unpruned model the reference and checks that the cut-off of 229 words doesn't matter.
+
+### 07:25Z  P24 S22: the honest headline
+With all 27 names kept, the person / non-person ordering points the right way at every cut-off, but none of it is significant (p 0.10–0.23). It only became significant after dropping five names that I picked using the same Linear A data. So the fair statement is: a consistent but not yet significant split. S23 tries a cleaner rule that doesn't look at Linear A usage: keep only names whose Linear B match is spelled exactly the same.
