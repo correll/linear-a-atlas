@@ -128,3 +128,5 @@ Sun, moon and star symbols, depicted genders and animals become priors for a cro
 - Batch 3 cards (wool documents): the 45-noduli room holds a wool tablet in both sources (HT 12 per BSA, HT 24 per Younger/Schoep); wool amounts are small round contributions; the ligature spans MM III to LM IB at three sites.
 
 | Z135 / Z135b | Deposit binding: same findspot, more shared words? | fail: Haghia Triada +0.002 (p 0.094); Khania + Zakros (Younger's deposits) p 0.26, 29 documents |
+
+| Z138 | Stems shared across registers after stripping A-/I-/JA- | fail: 2 vs 4.6 by chance (p 0.97) |
