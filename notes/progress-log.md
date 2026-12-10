@@ -923,3 +923,5 @@
 - 10 Dec 2026 21:5xZ: Z131 worksheet (notes/lore/formula-crossword.md): with the evening's priors, slot 3 (U-NA-KA-NA-SI) is forced to 'offering' by the oil sign fused to it at Syme; slot 1 (A-TA-I-*301-WA-JA) is act or deity; slots 2, 4, 5 open.
 
 - 10 Dec 2026 22:07Z: Z132: goods signs fused into words on inscribed objects. Only Syme table SYZa2 has fused words in the formula slots (offering and origin); without it, 0 of 3 (p 1.0). Fails as pre-registered; the slot 3 = offering constraint in the crossword rests on that single table.
+
+- 10 Dec 2026 22:13Z: Z133: JA-/A- alternation. Only 3 pairs in the corpus, no more than chance (p 0.16). All 6 pair members occur only on inscribed objects, but that rests on SA-SA-RA(-ME); without it the one remaining pair (JA-WA-PI/A-WA-PI on a Knossos object and a Petras vessel) gives p 0.065. The prefix is a feature of the religious register at most, not shown to be grammar.

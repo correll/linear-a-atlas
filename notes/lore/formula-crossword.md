@@ -51,3 +51,19 @@ Inscribed objects (Za–Zg) carry 274 word tokens. Five of these words have a go
 - Without SYZa2, which is the table that suggested the idea, the count is 0 of 3 (p 1.0). The test fails as pre-registered.
 - **What this means for the board:** the constraint slot 3 = offering still stands as a reading of SYZa2. No second object supports it, so it should be weighted as one witness, not as a rule. The fits listed above (76 and 46) depend on it.
 - The three other fused words all carry VIN (wine) and sit outside the formula, on objects other than stone libation tables.
+
+## Z133: the JA-/A- prefix (22:13Z, pre-registered)
+
+The corpus has 610 word types of three or more signs. Only three pairs of them differ just by an initial JA- against A-. No pair alternates I- or U- with JA-.
+
+| JA- form | A- form | Where |
+|---|---|---|
+| JA-SA-SA-RA-ME | A-SA-SA-RA-ME | 8 inscribed objects (formula slot 2) |
+| JA-SA-SA-RA | A-SA-SA-RA | IOZa16, PKZa4 |
+| JA-WA-PI | A-WA-PI | KNZf31, PEZb7 |
+
+- **More pairs than chance?** No. Three pairs, where reshuffling first signs gives 1.4 on average and up to 8 (p 0.16).
+- **Concentrated on religious objects?** All six words appear only on inscribed objects, never on tablets (p 0.0004). That is mostly SA-SA-RA, which suggested the idea. Without it, only JA-WA-PI/A-WA-PI is left (p 0.065), so the test fails.
+- **JA-DI-KI-TU and A-DI-KI-TE are not a pair.** They also differ at the end, so the origin-slot example does not count.
+- **What the prefix could be:** the data do not support a productive grammatical marker on slots 1, 2 and the origin slot. A- and JA- alternate on too few stems. The most this supports is a spelling or ritual-register variant seen in two stems.
+- **Lead:** JA-WA-PI/A-WA-PI is an independent second pair, on a Knossos object (KNZf31) and a Petras vessel (PEZb7). If more religious inscriptions turn up, it is the stem to watch.

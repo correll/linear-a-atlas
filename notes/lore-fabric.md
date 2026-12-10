@@ -116,3 +116,5 @@ Sun, moon and star symbols, depicted genders and animals become priors for a cro
 | Z131 | Formula crossword worksheet | slot 3 = offering forced (oil sign at Syme); slot 1 act or deity; slots 2, 4, 5 open |
 
 | Z132 | Goods signs fused into formula words (offering / origin slots) | fail: p 0.049 with SYZa2, p 1.0 without it (0 of 3); the only evidence is the table that suggested the idea |
+
+| Z133 | JA-/A- prefix alternation: more than chance, and in the religious register? | fail: 3 pairs vs 1.4 by chance (p 0.16); all on inscribed objects, but without SA-SA-RA only JA-WA-PI/A-WA-PI remains (p 0.065) |
