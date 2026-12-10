@@ -507,3 +507,5 @@
 - 05:45Z P12 W3 Linear B gate (`co/story_genres_lb.py`): signature genres right for 68% of 4,202 documents (commonest 42%); commodity genres well recovered (metal 87%, vessels 83%, livestock 71%), social genres poorly (people 39%, offerings 28%; offerings look like ration tablets). The story's social occasions (festivals, teams) need clues beyond commodity signs.
 
 - 01:25Z (10 Dec) P12 W4 (`co/story_genres_la.py`): 516 Linear A administrative documents get one signature genre each and calibrated probabilities from the Linear B confusion matrix; about 74 people lists expected (24 by signature, 20 at HT), 0 offerings by signature on tablets. New Plan P13 (T1-T6) on telling kinds of people list apart (team vs workers vs recipients vs participants), each gated on Linear B personnel series.
+
+- 01:35Z P13 T2 fails its Linear B gate: rower and worker lists (PY An) share fewer words than random length-matched Pylos documents (ratio 0.39) and fewer than festival recipients (Fn 0.79), the reverse of the prediction; word overlap tracks names vs recurring terms, not stable groups. Linear A people lists likewise below chance (0.63).
