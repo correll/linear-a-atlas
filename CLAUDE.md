@@ -365,6 +365,11 @@ owner's simulated annealing is MAP search in this model).
 - [ ] G2 Add clues one at a time and keep only those that raise the held-out Linear B score (ablation table).
 - [ ] G3 Run on Linear A with the kept clues; report words whose class is >= 0.8 and which clues carried them.
 - [ ] G4 Prediction: the gain of combined clues over the best single clue is largest for the social genres (people, offerings), where single clues failed (W3, T1-T3).
+- [ ] G6 (owner 20:54 local: "word type should also be part of it"; my hypothesis) Joint word-class + genre layer: on held-out Linear B gold words, class accuracy with slot evidence + document-genre factor (genres inferred, not given) beats slot evidence alone; the gain is largest for titles (they sit on people lists) and places (livestock and land tablets).
+- [ ] G7 Word classes feed back into genres: inferring classes jointly raises recovery of offering documents (religious-class words mark them), the genre the signature misses most (recall 0.15-0.33 now).
+- [ ] G8 Density limit: thinning Linear B to Linear A's density (documents per word, words per document) shrinks the joint gain; the gain at Linear A density is the forecast for Linear A, and if it is near zero the Linear A run is not reported as evidence.
+- [ ] G9 On Linear A, words reaching class probability >= 0.8 are mostly words on 3+ documents; words on one document stay near their prior (as G5).
+- [ ] G10 A cross-site factor (words found at several sites are rarely personal names, crosssite.json) separates titles from names better than slot evidence, on Linear B first.
 - [ ] G5 Prediction: words tied across many documents (shared-word factor) move most; words on one document stay at their prior (the sparsity limit found in P10).
 
 ## The plan: vocabulary as constraint optimisation
