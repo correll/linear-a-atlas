@@ -687,3 +687,4 @@
 - 10:17Z W12: factors lexicon feeds knowledge.json (site graph), lexicon.json (site Lexicon tab), evidence.json and ~30 downstream scripts. W13 drafted.
 - 10:17Z W13: 79 weak factor 'place' rows on offering words; 10 confident places rest on anchors/lists. KU-PA-RI conflict; W14 drafted.
 - 10:23Z W14: KU-PA-RI once, before VIR 50 at Petras; store/seed say place, crib default says person -> likely crib contaminant. W15 drafted.
+- 10:23Z W15: only 3 of 27 crib persons have a Linear B person partner; 24 assumed. W16 drafted.

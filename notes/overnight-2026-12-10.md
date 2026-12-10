@@ -305,3 +305,9 @@ Leave out the inscriptions on offering objects and no Linear A word reaches 'pla
 - The factors lexicon feeds the site's Lexicon tab, its knowledge graph and the evidence store (W12).
 - In the evidence store, 79 weak 'place' votes come from it, all on offering-object words. None of the 10 confident places (PA-I-TO, SU-KI-RI-TA, TU-RU-SA, the Dikte forms ...) depends on it (W13).
 - One conflict to look at: KU-PA-RI is a confident place in the store and a crib person in tonight's model. W14 lists its sources.
+
+### 10:23Z  W14-W15: what 'crib person' means (please read)
+- **KU-PA-RI** appears once, on PE 1 at Petras, before 50 men and GRA+PA. The evidence store and the knowledge seed call it a place. The crib match (to Linear B ku-pa-ro) only makes it a person by default.
+- **The 27 'crib persons':** only 3 have a Linear B partner known to be a person (KA-SA-RU, DI-DE-RU, A-KA-TA). The other 24 are persons by default, because their Linear B partner has no class.
+- Two partners, ma-te-re and i-ja-te, are common Linear B words that may be terms rather than names. You'll know better than I can from the data.
+- So tonight's and earlier word-type results on Linear A rest on 3 attested and 24 assumed persons.

@@ -717,7 +717,16 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
   - The owner decides; the anchor model was not changed.
   - Original: (pre-registered 10:17Z) KU-PA-RI: list every evidence row for it (data/evidence.json) and its crib source (data/name_cribs.json), and report which sources call it a place and which a person. Report only; the owner decides which stands.
 
-- [ ] W15 (pre-registered 10:23Z) The crib default: how many of the 27 crib persons have a Linear B partner with NO class (defaulted to person)? For each, its Linear A use counted in VIR/MUL (R10: counted in people -> group or place) or with 1 / small numbers. Prediction: the unclassed-partner cribs are the doubtful ones of S10 more often than the classed ones (Fisher one-sided). Report the list for the owner.
+- [x] W15 THE CRIB 'PERSONS' ARE MOSTLY ASSUMED (10:23Z; data/w15_crib_defaults.json, data/w15_crib_partner_classes.json):
+  - Only 3 of the 27 have a Linear B partner classed as a person, even on the wide key: KA-SA-RU (ka-sa-ro), DI-DE-RU (di-de-ro), A-KA-TA (a-ka-to).
+  - The other 24 (26 partner forms) are UNCLASSED in both keys and become persons only by the default in co/fg_anchor_la.py ('unlabelled partners = personal names').
+  - The pre-set Fisher test is uninformative (5 of the S10 five are among the 24 unclassed, 0 among the 3; p 0.53), because almost all are unclassed.
+  - Only KU-PA-RI is counted in people (W14).
+  - Two partners deserve a library check before they count as names: ma-te-re (MA-TE-RE) and i-ja-te (I-JA-TE) are common Linear B words that may be terms rather than names. That is the owner's knowledge to apply; no literature is used in any test here.
+  - Consequence: every Linear A word-type result that uses the cribs (tonight and G14-G23) rests on 3 attested and 24 assumed persons.
+  - Original: (pre-registered 10:23Z) The crib default: how many of the 27 crib persons have a Linear B partner with NO class (defaulted to person)? For each, its Linear A use counted in VIR/MUL (R10: counted in people -> group or place) or with 1 / small numbers. Prediction: the unclassed-partner cribs are the doubtful ones of S10 more often than the classed ones (Fisher one-sided). Report the list for the owner.
+
+- [ ] W16 (pre-registered 10:23Z) A data-only check of the 24 assumed partners: in the Linear B corpus, do the partner words stand where Linear B hand-key persons stand more than where hand-key non-persons stand? Use the hand-key slot profile (next / previous token, first word) and score each partner by log-likelihood ratio person vs non-person, with the hand-key AUC (W2, about 0.6) as the reliability of the score. Report the list with scores for the owner; no reclassification.
 
 ## The plan: vocabulary as constraint optimisation
 
