@@ -365,3 +365,7 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 - Owner's goal for the day: brute-force methods that line up several kinds of information, with hypotheses from the literature too. Only words found in two or more documents count (154 types; 98 of them unknown). Linear B checks are now evidence, not gates; the minimum is recovering Linear A's own known words.
 - Z5 searched all 4,095 combinations of 12 context features. On Linear A it recovers the known recurring words well above chance (80% vs 61% commonest, p 0.0009; with independent evidence only 72% vs 31%, p 0.0007). On Linear B it helps only a little.
 - For the 98 unknown recurring words, the calls are only partly stable (56 agree between two reference sets). The 'religious' calls mostly mean 'written on an offering object', and the 'person' calls lean on assumed crib persons. Z6 and Z7 test this next.
+
+### 12:53Z  Z6 and Z7: the context method survives both cautions; the word calls only partly
+- Without the 'written on a tablet or not' feature, and without the 27 assumed-person crib anchors, the method still recovers Linear A's known words well above chance (p 0.002 or better in all four runs).
+- Of the 98 unknown recurring words, 36 get the same class in all six runs. For example, KA-PA, KU-NI-SU and DA-ME behave like transaction words such as KU-RO, while the evidence store calls them names. Z9 tests this with the arithmetic, and Z10 checks a literature reading of KU-NI-SU.

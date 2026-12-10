@@ -713,3 +713,5 @@
 - 10 Dec 2026 12:14Z: site rebuilt from the corrected store (a9c2c79). P29 commodities vs livestock: Y1 counted/measured gate passes on Linear B (0.94/0.88, p 0.0001); Linear A livestock check fails by one fraction each on *21 and *23. Y2-Y5 queued.
 
 - 10 Dec 2026 12:44Z: owner's day goal (brute-force alignment, recurring words only, Linear B as evidence not gate). Z5 context profiles: Linear A check passes (p 0.0009 / 0.0007 with the search inside the null); targets partly stable; Z6-Z8 queued.
+
+- 10 Dec 2026 12:53Z: Z6 passes (no support feature), Z7 half (no cribs: check passes, person votes shrink); 36 of 98 targets stable over six runs. Z9-Z10 queued.

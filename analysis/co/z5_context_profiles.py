@@ -56,7 +56,10 @@ def vote(nb, y):
     for row in nb:
         c = collections.Counter(y[row]); out.append(c.most_common(1)[0][0])
     return np.array(out)
-SUBSETS = [list(s) for r in range(1, len(FEATS) + 1) for s in itertools.combinations(range(len(FEATS)), r)]
+# Z6 (DROPFEAT=on_tablet,...): features left out of the search; Z7 (NOCRIB=1): crib anchors left out of the Linear A reference
+_DROP = {FEATS.index(f) for f in _os.environ.get("DROPFEAT", "").split(",") if f}
+_KEEP = [i for i in range(len(FEATS)) if i not in _DROP]
+SUBSETS = [list(s) for r in range(1, len(_KEEP) + 1) for s in itertools.combinations(_KEEP, r)]
 def search(X, y):
     best = (-1, None, None)
     for s in SUBSETS:
@@ -89,6 +92,8 @@ INDEP = {"anchor", "logogram", "vessel name", "arithmetic", "derivation", "finds
 KNOWN = _os.environ.get("KNOWN", "all")
 KN = [w for w in PA if LEX.get(w, {}).get("colour") in ("green", "lightgreen") and LEX[w].get("kind")
       and (KNOWN == "all" or INDEP & set(LEX[w].get("evidence") or []))]
+if _os.environ.get("NOCRIB"):
+    CRIBS = set(json.load(open(ROOT + "/data/w15_crib_defaults.json"))["contexts"]); KN = [w for w in KN if w not in CRIBS]
 X = np.array([PA[w] for w in KN]); y = np.array([LEX[w]["kind"] for w in KN])
 acc, s, nb = search(X, y); nulls = []
 import time; t0 = time.time()
@@ -111,5 +116,5 @@ for w in TG:
     c = collections.Counter(y[o]); k, n = c.most_common(1)[0]
     res[w] = dict(vote=k, of5=int(n), neighbours=[KN[i] for i in o], n_docs=len(DA[w]))
 out["targets"] = res; out["target_votes"] = dict(collections.Counter(v["vote"] for v in res.values()))
-json.dump(out, open(ROOT + "/data/z5_context_profiles" + ("" if KNOWN == "all" else "_" + KNOWN) + ".json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/z5_context_profiles" + ("" if KNOWN == "all" else "_" + KNOWN) + ("_nosupport" if _DROP else "") + ("_nocrib" if _os.environ.get("NOCRIB") else "") + ".json", "w"), indent=1, ensure_ascii=False)
 print("targets", len(res), out["target_votes"])
