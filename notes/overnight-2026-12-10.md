@@ -378,3 +378,7 @@ At 06:53 my S1 script was saved under the name of an existing pipeline file (co/
 ### 13:25Z  Why the crossword failed on Linear A, and what replaces the profiles
 - Linear B writes 'to-so pe-mo GRA 10' (the total word opens a phrase), while Linear A writes 'KU-RO 97'. Three ways of describing a word's context (by next token, by entry, by phrase) all leave Linear B's 'total' far from KU-RO, so statistical profiles copied from Linear B can't fill the Linear A crossword.
 - Arithmetic is the same in both scripts. The next version (Z16) gives words functional labels (total, deficit, person, place, measured good, counted item, heading) and tests each label directly on every tablet, starting with the totals search (Z11).
+
+### 13:33Z  How much can be settled word by word: almost nothing; tablet types help
+- Z17: of the 98 recurring unknown words, 36 never stand before a number, and 25 do once. No arithmetic or list test can settle them one at a time; only SA-RA₂ has enough uses.
+- Z18 uses Schoep's (2002) formal tablet types as a layer: recurring words stay within one type more than chance (p 0.002), as Linear B words stay within a tablet series. 17 unknown words occur in only one type; six share type III with the crib persons DI-DE-RU, PA-RA-NE and TA-NA-TI.

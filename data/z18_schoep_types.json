@@ -1,0 +1,241 @@
+{
+ "Linear A (Schoep types)": {
+  "typed_docs": 157,
+  "words": 81,
+  "mean_concentration": 0.655,
+  "null_mean": 0.568,
+  "null_95": 0.614,
+  "p": 0.0018
+ },
+ "type-bound words": {
+  "*28B-NU-MA-RE": {
+   "type": "III",
+   "typed_docs": 3,
+   "target": false,
+   "kind": "person",
+   "colour": "lightgreen"
+  },
+  "A-PA-RA-NE": {
+   "type": "I",
+   "typed_docs": 2,
+   "target": true,
+   "kind": null,
+   "colour": "red"
+  },
+  "A-SI-JA-KA": {
+   "type": "Ia",
+   "typed_docs": 2,
+   "target": true,
+   "kind": null,
+   "colour": "red"
+  },
+  "AU-SI-RE": {
+   "type": "II",
+   "typed_docs": 2,
+   "target": true,
+   "kind": "name",
+   "colour": "yellow"
+  },
+  "DI-DE-RU": {
+   "type": "III",
+   "typed_docs": 3,
+   "target": false,
+   "kind": "person",
+   "colour": "lightgreen"
+  },
+  "DI-KI-SE": {
+   "type": "IV",
+   "typed_docs": 2,
+   "target": false,
+   "kind": "person",
+   "colour": "lightgreen"
+  },
+  "DI-RI-NA": {
+   "type": "II",
+   "typed_docs": 2,
+   "target": true,
+   "kind": "name",
+   "colour": "yellow"
+  },
+  "I-GRA+PA": {
+   "type": "II",
+   "typed_docs": 2,
+   "target": true,
+   "kind": "name",
+   "colour": "yellow"
+  },
+  "I-QA-*118": {
+   "type": "Ia",
+   "typed_docs": 2,
+   "target": true,
+   "kind": null,
+   "colour": "red"
+  },
+  "JA-*21F": {
+   "type": "Ia",
+   "typed_docs": 2,
+   "target": true,
+   "kind": "name",
+   "colour": "yellow"
+  },
+  "KA-DI": {
+   "type": "III",
+   "typed_docs": 2,
+   "target": true,
+   "kind": "name",
+   "colour": "yellow"
+  },
+  "KI-RA": {
+   "type": "III",
+   "typed_docs": 2,
+   "target": false,
+   "kind": "transaction",
+   "colour": "lightgreen"
+  },
+  "KI-RI-TA₂": {
+   "type": "Ia",
+   "typed_docs": 2,
+   "target": true,
+   "kind": null,
+   "colour": "red"
+  },
+  "KU-NI-SU": {
+   "type": "III",
+   "typed_docs": 5,
+   "target": true,
+   "kind": "name",
+   "colour": "yellow"
+  },
+  "MA-KA-RI-TE": {
+   "type": "IV",
+   "typed_docs": 2,
+   "target": true,
+   "kind": null,
+   "colour": "orange"
+  },
+  "PA-RA-NE": {
+   "type": "III",
+   "typed_docs": 2,
+   "target": false,
+   "kind": "person",
+   "colour": "lightgreen"
+  },
+  "PU-RA₂": {
+   "type": "Ia",
+   "typed_docs": 2,
+   "target": true,
+   "kind": "name",
+   "colour": "orange"
+  },
+  "QE-SI-ZU-E": {
+   "type": "III",
+   "typed_docs": 2,
+   "target": true,
+   "kind": "name",
+   "colour": "yellow"
+  },
+  "SA-MA": {
+   "type": "III",
+   "typed_docs": 2,
+   "target": true,
+   "kind": "name",
+   "colour": "yellow"
+  },
+  "SA-MI-DA-E": {
+   "type": "III",
+   "typed_docs": 2,
+   "target": true,
+   "kind": "name",
+   "colour": "yellow"
+  },
+  "SA-RO": {
+   "type": "III",
+   "typed_docs": 2,
+   "target": true,
+   "kind": "place",
+   "colour": "red"
+  },
+  "SI-PI-KI": {
+   "type": "III",
+   "typed_docs": 3,
+   "target": false,
+   "kind": "person",
+   "colour": "lightgreen"
+  },
+  "TA-NA-TI": {
+   "type": "III",
+   "typed_docs": 2,
+   "target": false,
+   "kind": "person",
+   "colour": "lightgreen"
+  },
+  "U-*34-SI": {
+   "type": "II",
+   "typed_docs": 2,
+   "target": true,
+   "kind": "name",
+   "colour": "orange"
+  }
+ },
+ "type-bound by type": {
+  "III": {
+   "targets": [
+    "KA-DI",
+    "KU-NI-SU",
+    "QE-SI-ZU-E",
+    "SA-MA",
+    "SA-MI-DA-E",
+    "SA-RO"
+   ],
+   "known": [
+    "*28B-NU-MA-RE",
+    "DI-DE-RU",
+    "KI-RA",
+    "PA-RA-NE",
+    "SI-PI-KI",
+    "TA-NA-TI"
+   ]
+  },
+  "I": {
+   "targets": [
+    "A-PA-RA-NE"
+   ],
+   "known": []
+  },
+  "Ia": {
+   "targets": [
+    "A-SI-JA-KA",
+    "I-QA-*118",
+    "JA-*21F",
+    "KI-RI-TA₂",
+    "PU-RA₂"
+   ],
+   "known": []
+  },
+  "II": {
+   "targets": [
+    "AU-SI-RE",
+    "DI-RI-NA",
+    "I-GRA+PA",
+    "U-*34-SI"
+   ],
+   "known": []
+  },
+  "IV": {
+   "targets": [
+    "MA-KA-RI-TE"
+   ],
+   "known": [
+    "DI-KI-SE"
+   ]
+  }
+ },
+ "Linear B Knossos (series)": {
+  "typed_docs": 4224,
+  "words": 387,
+  "mean_concentration": 0.61,
+  "null_mean": 0.427,
+  "null_95": 0.441,
+  "p": 0.0001
+ }
+}

@@ -725,3 +725,5 @@
 - 10 Dec 2026 13:25Z: Z14 (entry features) and Z15 (phrase features) fail: to-so ranks 28th / 23rd for KU-RO. Linear B profiles do not carry to Linear A at word level. Z16 queued: crossword with functional labels and script-free tests (arithmetic first, Z11).
 
 - 10 Dec 2026 13:27Z: Z11 totals search: KU-RO on top (q 0.07), nothing new; only 13 words testable; Z17 queued. FIX: CLAUDE.md had been truncated by my Z12 edit at 13:1x (slice without the tail); restored from 22c5485. Lesson: after editing CLAUDE.md, check its line count did not drop.
+
+- 10 Dec 2026 13:33Z: Z17 power: only 1 of 98 targets settleable word by word. Z18 (literature: Schoep 2002 types) passes: recurring words are type-bound (p 0.0018; Linear B series p 0.0001); 17 targets in one type. Z19-Z20 queued.
