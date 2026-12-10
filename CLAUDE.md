@@ -778,7 +778,14 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
   - The wide key has many single-use words, but its persons are format-defined (W2), so it cannot calibrate either.
   - Was: (pre-registered 11:28Z) Calibrate the lexicon by evidence: on Linear B (hand key), fit the same co/factors.py naive Bayes and measure the leave-one-word-out hit rate of 0.8+ calls separately for words with 1 use and with 2+ uses. Prediction: 0.8+ calls on 1-use words are right well under 80%; report the per-bin hit rates as the honest confidence for the Linear A lexicon.
 
-- [ ] S10b (pre-registered 11:34Z) G5's calibration of 0.8+ calls by spread: rerun the G5 leave-one-anchor-out (m = 10, hand key, offering objects excluded) and report the hit rate of 0.8+ calls on anchors with 1 document vs 2+ documents. If 1-document anchors at 0.8+ are right less often, the lexicon's hapax-heavy 0.8+ counts (S8) overstate what is known; report the per-bin rates as the honest confidence.
+- [x] S10b ROUGHLY CALIBRATED, BUT ON A PERSON-HEAVY SET (11:40Z; `co/s10b_anchor_calibration_la.py`, data/s10b_anchor_calibration_la.json; 45 anchors on administrative documents, hand key, m = 10):
+  - 1-document anchors: 22 of 24 reach 0.8+ and 82% of those are right.
+  - 2+-document anchors: 11 of 21 reach 0.8+ and 91% of those are right.
+  - Overall leave-one-out accuracy 0.78 vs a majority baseline of 0.67.
+  - The 0.8+ calls are about as right as stated, slightly worse for single-document words, as predicted. But two thirds of the anchors are persons, so a 0.8+ 'person' on a hapax is close to the base rate; the lexicon's many hapax 0.8+ calls carry little beyond 'probably a name'.
+  - Was: (pre-registered 11:34Z) G5's calibration of 0.8+ calls by spread: rerun the G5 leave-one-anchor-out (m = 10, hand key, offering objects excluded) and report the hit rate of 0.8+ calls on anchors with 1 document vs 2+ documents. If 1-document anchors at 0.8+ are right less often, the lexicon's hapax-heavy 0.8+ counts (S8) overstate what is known; report the per-bin rates as the honest confidence.
+
+- [ ] S11 (pre-registered 11:40Z) Base-rate check for the lexicon: among non-anchor Linear A words at 0.8+ in data/factors_handkey_nooffer.json, what share are 'person'? If above 90%, the 0.8+ count is mostly the person prior applied to single-use words; compare with the anchor base rate (0.67 persons) and report how many non-person 0.8+ calls remain (the informative ones).
 
 ## The plan: vocabulary as constraint optimisation
 
