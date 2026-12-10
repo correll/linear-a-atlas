@@ -751,3 +751,5 @@
 - 10 Dec 2026 14:30Z: Z38 fraction values by exhaustive search (3M sets in 2 s): fails on power; only 1/2 pinned (HT104); no value set rescues any other KU-RO section. Z39 (unmapped fraction glyphs) queued.
 
 - 10 Dec 2026 14:32Z: Z39 nothing to test; Z40 hapaxes rarely split into recurring words (3 of 231); Z41 63 of 538 hapaxes are a recurring word + one sign (p 0.001; -JA, SI-, KA-, A-). Z42 (stem families as crossings) queued.
+
+- 10 Dec 2026 14:36Z: owner 09:34: more crossings; use Kaphtor's Semitic dictionaries (not its conclusions). Fetched to ~/Downloads/linear-a-lexicons/kaphtor/ (licences recorded, author glosses and Linear A readings left out). Z43-Z44 pre-registered.
