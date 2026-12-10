@@ -601,3 +601,5 @@
 - 11:35Z 10,000-permutation tests for the Linear B genre priors: scribe (+0.115 / +0.200) and findspot (+0.072 / +0.084) gains are never reached by shuffled labels (p < 0.0001 each).
 
 - 11:45Z Overnight p-value ledger (data/pvalues_overnight.json): 29 pre-registered tests, 6 survive BH 5%, all Linear B (I5 x2, K1 x2, I7 Knossos, N1 Knossos); no Linear A test survives.
+
+- 11:55Z P21 O1: Haghia Triada scribes are about as specialised as matched Linear B scribes (0.13 vs 0.14 / 0.13), wide limits. New O2 (office size and hand mobility).

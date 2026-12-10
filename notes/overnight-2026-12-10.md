@@ -58,4 +58,4 @@ Robustness of the 13 non-names to anchor changes, their context, and a genre-swa
 
 ## Multiple testing (data/pvalues_overnight.json)
 29 pre-registered tests ran overnight; after Benjamini-Hochberg at 5%, six survive - all on Linear B: findspot genre prior (Pylos, Knossos), scribe genre prior (Pylos, Knossos), names clustering by findspot (Knossos), same-genre scribes sharing vocabulary (Knossos). No Linear A test survives. These are kept apart from the site's findings ledger until you decide what goes into the paper.
-
+- Scribal specialisation (P21 O1): Haghia Triada hands are about as specialised by kind of document as Mycenaean hands in matched samples (0.13 vs 0.14 / 0.13) - an administration organised the same way, within wide limits.

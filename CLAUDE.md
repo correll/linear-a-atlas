@@ -429,6 +429,10 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
 - [x] N1 HALF PASSES (10 Dec, `co/scribe_vocab.py`, data/scribe_vocab.json; Jaccard overlap, 10,000 genre shuffles over scribes): same-genre scribes share more vocabulary at Knossos (difference 0.006, p 0.0003, 79 scribes) but not at Pylos (0.001, p 0.24, 25 scribes). Haghia Triada (15 scribes with 3+ documents): 0.003, p 0.36; same-room pairs do not overlap more (-0.004). The effect is tiny even where significant; not usable as a tie. Scribes who write the same kind of document share more vocabulary than scribes of different kinds, beyond what document counts explain (Linear B gate with true series genres; Jaccard overlap of word sets, permutation of genre labels over scribes). If it holds, Haghia Triada scribe pairs with high overlap are candidates for one office, and word overlap becomes a scribe-level tie.
 - [x] N2 (same run): no same-room vocabulary signal at Haghia Triada. Linear A: Haghia Triada scribe pairs by vocabulary overlap vs their signature genres and rooms (archaeological partner: same room = same office?).
 
+## Plan P21: comparing the two administrations (standing rule; drafted 10 Dec 05:35Z)
+- [x] O1 (10 Dec, `co/scribe_specialisation.py`, data/scribe_specialisation.json): scribal specialisation, measured the same way in both scripts (leave-one-out: a document's signature genre predicted from the same hand's other documents, minus the site's commonest genre): Haghia Triada 0.13 (21 hands, 100 documents); Linear B subsamples matched in hands and documents per hand: Pylos 0.139 (95% 0.04 below zero to 0.33), Knossos 0.127 (-0.04 to 0.30); Haghia Triada sits at the middle of both (47% / 52% of draws below it). Minoan scribes at Haghia Triada were about as specialised as Mycenaean scribes, within wide limits.
+- [ ] O2 Office size: number of hands per findspot and documents per hand at Haghia Triada vs matched Linear B rooms; were Minoan offices smaller (fewer hands per room) or did hands move between rooms more (hands found in 2+ rooms)?
+
 ## The plan: vocabulary as constraint optimisation
 
 ### 1. Formulation
