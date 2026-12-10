@@ -28,7 +28,7 @@ for d in load_lineara():
     for i, x in enumerate(T):
         if x.kind.value != "word" or not clean(x.text): continue
         nx = kind(T[i + 1]) if i + 1 < len(T) else "end"; pv = kind(T[i - 1]) if i else "start"
-        occ.append((x.text, ("n:" + nx, "p:" + pv, "f:" + str(firstw), "l:" + str(min(len(x.text.split("-")), 4))) + _lst)); firstw = False
+        occ.append((x.text, ("n:" + nx, "p:" + pv, "f:" + str(firstw)) + ((("l:" + str(min(len(x.text.split("-")), 4))),) if not _os.environ.get("NOLEN") else ()) + _lst)); firstw = False
     if occ: A.append(dict(id=d.id, site=GLA[d.id]["site"], unary={g: math.log(max(GLA[d.id]["p"].get(g, 1e-6), 1e-6)) for g in GEN},
                           room=place_of(O.get(d.id, {}).get("findspot")), occ=occ, words={w for w, _ in occ}))
 occs = collections.defaultdict(list)
@@ -76,7 +76,8 @@ def tables(anc):
     LP = {c: math.log((pri[c] + 1) / (sum(pri.values()) + len(C3))) for c in C3}
     return LS, LG, LP
 def post(w, LS, LG, LP):
-    sc = {c: LP[c] + sum(sum(LS[c].get(f, 0) for f in fs) + LG[c][g[i]] for i, fs in occs[w]) for c in C3}
+    k = (float(_os.environ['MEANEV']) / len(occs[w])) if _os.environ.get('MEANEV') else 1.0   # G28: mean evidence per use
+    sc = {c: LP[c] + k * sum(sum(LS[c].get(f, 0) for f in fs) + LG[c][g[i]] for i, fs in occs[w]) for c in C3}
     z = max(sc.values()); e = {c: math.exp(v - z) for c, v in sc.items()}; s = sum(e.values()); return {c: v / s for c, v in e.items()}
 # G15 leave-one-anchor-out
 loo = collections.defaultdict(lambda: [0, 0])
@@ -91,7 +92,7 @@ multi = [r for r in rows.values() if r["documents"] >= 2]
 xs = {c: dict(words=n, share_2plus_sites=round(sum(len(r["sites"]) >= 2 for r in multi if r["cls"] == c) / n, 3)) for c in C3 if (n := sum(r["cls"] == c for r in multi))}
 # crosssite test, stratified by number of documents (1-word strata 2, 3, 4, 5+), 10,000 label shuffles within strata
 import random as _r
-M = [(r["cls"], min(r["documents"], 5), len(r["sites"]) >= 2) for r in multi if r["cls"] in ("person", "transaction")]
+M = [(r["cls"], (min(r["documents"], 5), min(len(w.split("-")), 4)) if _os.environ.get("STRATLEN") else min(r["documents"], 5), len(r["sites"]) >= 2) for w, r in rows.items() if r["documents"] >= 2 and r["cls"] in ("person", "transaction")]
 def _diff(lab):
     a = [x for (_, _, x), c in zip(M, lab) if c == "transaction"]; b = [x for (_, _, x), c in zip(M, lab) if c == "person"]
     return sum(a) / len(a) - sum(b) / len(b)

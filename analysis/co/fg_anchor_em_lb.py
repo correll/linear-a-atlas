@@ -13,7 +13,7 @@ ns = {"__name__": "fgw", "__file__": ROOT + "/analysis/co/factor_graph_words_lb.
 sys.path.insert(0, ROOT + "/analysis/co")
 with contextlib.redirect_stdout(io.StringIO()): exec(compile(src, "fgw", "exec"), ns)
 D, GOLD, GEN = ns["D"], ns["GOLD"], ns["GEN"]
-ALPHA = float(_os.environ.get("ALPHA", 0.2)); ITERS = int(_os.environ.get("ITERS", 6)); DRAWS = int(_os.environ.get("DRAWS", 5))
+ALPHA = float(_os.environ.get("ALPHA", 0.2)); MEANEV = float(_os.environ.get("MEANEV", 0)); ITERS = int(_os.environ.get("ITERS", 6)); DRAWS = int(_os.environ.get("DRAWS", 5))
 SHAPE = json.loads(_os.environ.get("SHAPE", '{"person": 20, "place": 10, "transaction": 3, "religious": 6}')); C4 = list(SHAPE)
 CAL = []  # (stated probability, correct, predicted class) of the anchors-only model, for G13 calibration
 by_site = collections.defaultdict(list)
@@ -51,7 +51,8 @@ def run(site, seed, em=True, genre=True):
     def estep(LS, LG, LP, words):
         out = {}
         for w in words:
-            sc = {c: LP[c] + sum(sum(LS[c].get(f, 0) for f in fs) + (LG[c][G0[i]] if genre else 0) for i, fs in occ[w]) for c in C4}
+            k = (MEANEV / len(occ[w])) if MEANEV else 1.0   # G28: mean evidence per use (times MEANEV), so frequent words do not pile up evidence
+            sc = {c: LP[c] + k * sum(sum(LS[c].get(f, 0) for f in fs) + (LG[c][G0[i]] if genre else 0) for i, fs in occ[w]) for c in C4}
             z = max(sc.values()); e = {c: math.exp(v - z) for c, v in sc.items()}; s = sum(e.values()); out[w] = {c: v / s for c, v in e.items()}
         return out
     tabs = mstep(post); unl = [w for w in occ if w not in anchors]

@@ -1,5 +1,8 @@
 # Overnight summary, 10 Dec 2026 (factor graph, Plan P15)
 
+**Correction at 07:10 (read this first):** the Linear A name/non-name result below (G14, the 13 non-names, the cross-site check) is a word-length artifact. All 13 'non-names' are two-sign words, as are the transaction anchors KU-RO and KI-RO; the model learned 'two signs = non-name'. Without the length feature the split and the cross-site check disappear (p 0.53). The Linear B results (findspot prior, genre factor inside an archive, failure of transfer between archives) are unaffected. Next: length-safe anchors (G29) and a length check on every earlier Linear A word-class result (G30).
+
+
 The owner asked (20:54) to keep working all night on the factor graph and to add word type to it.
 
 ## What works
