@@ -605,3 +605,5 @@
 - 11:55Z P21 O1: Haghia Triada scribes are about as specialised as matched Linear B scribes (0.13 vs 0.14 / 0.13), wide limits. New O2 (office size and hand mobility).
 
 - 12:05Z P21 O2 inconclusive: Haghia Triada hands work in 2+ rooms at 0.52 (tablets), between Pylos 0.75 and Knossos 0.34; findspot granularity differs too much.
+
+- 12:15Z P22 Q1: scribal specialisation cannot be replicated at Khania (4 hands) or Zakros (5 hands): estimates -0.05 / -0.13 inside very wide matched Linear B intervals.

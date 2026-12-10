@@ -1,7 +1,7 @@
 """Plan P21 O1: were Minoan scribes as specialised as Mycenaean ones? Specialisation = leave-one-out accuracy of
 predicting a document's SIGNATURE genre (the same measure in both scripts, no answer key) as the commonest signature
 genre of the same hand's other documents, minus the accuracy of predicting the site's commonest signature genre.
-Haghia Triada: documents of the genre set with a recorded scribe (hands with 2+ documents). Linear B: Pylos and
+Haghia Triada (LASITE to change): documents of the genre set with a recorded scribe (hands with 2+ documents). Linear B: Pylos and
 Knossos subsamples matched to Haghia Triada in number of hands and documents per hand (1,000 draws each).
 Writes data/scribe_specialisation.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
@@ -21,7 +21,7 @@ G = json.load(open(ROOT + "/data/story_genres_la.json"))["by_document"]; O = {o[
 ht = collections.defaultdict(list)
 for k, v in G.items():
     o = O.get(k, {})
-    if v["site"] == "Haghia Triada" and o.get("scribe"): ht[str(o["scribe"])].append(v["guessed"])
+    if v["site"] == _os.environ.get("LASITE", "Haghia Triada") and o.get("scribe"): ht[str(o["scribe"])].append(v["guessed"])
 ht = {h: g for h, g in ht.items() if len(g) >= 2}; sizes = sorted(len(g) for g in ht.values())
 obs = spec(ht); out = dict(haghia_triada=dict(hands=len(ht), documents=sum(sizes), specialisation=round(obs, 3)))
 for site in ("PY", "KN"):
@@ -35,4 +35,4 @@ for site in ("PY", "KN"):
             gs = lb[h][:]; rng.shuffle(gs); grp[h] = gs[:max(2, min(n, len(gs)))]
         vals.append(spec(grp))
     vals.sort(); out[site] = dict(matched_mean=round(sum(vals) / len(vals), 3), interval_95=[round(vals[25], 3), round(vals[974], 3)], share_below_HT=round(sum(v < obs for v in vals) / len(vals), 3))
-print(json.dumps(out, indent=1)); json.dump(out, open(ROOT + "/data/scribe_specialisation.json", "w"), indent=1)
+print(json.dumps(out, indent=1)); json.dump(out, open(ROOT + "/data/" + _os.environ.get("OUTF", "scribe_specialisation") + ".json", "w"), indent=1)
