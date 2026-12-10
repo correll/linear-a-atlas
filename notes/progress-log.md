@@ -721,3 +721,5 @@
 - 10 Dec 2026 13:14Z: Z12 crossword: Linear B evidence positive (exact 8/60 vs 1/60, classes 59% vs 26%), Linear A check fails (KU-RO -> ko-wa, names -> UNKNOWN) with Linear B-set weights. Z13 queued.
 
 - 10 Dec 2026 13:18Z: Z13 Linear A-tuned crossword fails (0.62 vs commonest 0.60, null p 0.089; KU-RO -> PERSON). Layout-bound features suspected; Z14 queued (layout-invariant features).
+
+- 10 Dec 2026 13:25Z: Z14 (entry features) and Z15 (phrase features) fail: to-so ranks 28th / 23rd for KU-RO. Linear B profiles do not carry to Linear A at word level. Z16 queued: crossword with functional labels and script-free tests (arithmetic first, Z11).
