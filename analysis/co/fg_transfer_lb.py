@@ -6,7 +6,7 @@ places + rare descriptive words). Compared with: commonest class at the test sit
 the test site on the same test words (the within-archive rate). Writes data/fg_transfer_lb.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, math, random, collections, sys, io, contextlib
-_os.environ["GOLDSET"] = "wide"; _os.environ["KEEP"] = "1"
+_os.environ["GOLDSET"] = "hand" if _os.environ.get("HANDONLY") else "wide"; _os.environ["KEEP"] = "1"   # P27 W4: HANDONLY=1 uses the hand key
 sys.path.insert(0, ROOT + "/analysis/co")
 # reuse data building and genre inference from the word-class script without running its evaluation
 src = open(ROOT + "/analysis/co/factor_graph_words_lb.py").read().split("folds = [gold_types")[0]

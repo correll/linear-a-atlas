@@ -1,0 +1,46 @@
+{
+ "KN -> PY": {
+  "train_words": 146,
+  "test_words": 85,
+  "test_class_mix": {
+   "place": 22,
+   "title": 14,
+   "person": 12,
+   "transaction": 9,
+   "function": 9,
+   "qualifier": 9,
+   "goods": 7,
+   "religious": 3
+  },
+  "commonest": [
+   "place",
+   0.259
+  ],
+  "transfer_slot": 0.106,
+  "transfer_slot_genre": 0.106,
+  "within_slot": 0.224,
+  "within_slot_genre": 0.329
+ },
+ "PY -> KN": {
+  "train_words": 161,
+  "test_words": 70,
+  "test_class_mix": {
+   "place": 30,
+   "qualifier": 14,
+   "goods": 12,
+   "person": 7,
+   "title": 2,
+   "transaction": 2,
+   "religious": 2,
+   "function": 1
+  },
+  "commonest": [
+   "place",
+   0.429
+  ],
+  "transfer_slot": 0.257,
+  "transfer_slot_genre": 0.5,
+  "within_slot": 0.514,
+  "within_slot_genre": 0.629
+ }
+}
