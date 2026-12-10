@@ -736,7 +736,15 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
   - Report only; no reclassification.
   - Original: (pre-registered 10:23Z) A data-only check of the 24 assumed partners: in the Linear B corpus, do the partner words stand where Linear B hand-key persons stand more than where hand-key non-persons stand? Use the hand-key slot profile (next / previous token, first word) and score each partner by log-likelihood ratio person vs non-person, with the hand-key AUC (W2, about 0.6) as the reliability of the score. Report the list with scores for the owner; no reclassification.
 
-- [ ] W17 (pre-registered 10:28Z) Do the crib conclusions survive on the cleaner set? Rerun U13 (fractions after crib entries on the list layout) and U9 (count of 1) with only the cribs whose Linear B partner scores above the person median in W16 (11 Linear A words: KA-TA-RE, KI-MA-RU, PA-RA-NE, KU-RU-KU, A-PA-RA-NE, A-TA-NA, A-KA-TA, DA-I-PI-TA, DI-DE-RU, QA-TI-JU, SA-MA-RO, KA-SA-RU) vs the rest; report counts (small) and whether the direction holds.
+- [x] W17 SAME PICTURE ON THE CLEANER SET (10:29Z; `co/w17_clean_cribs.py`, data/w17_clean_cribs.json). On the list layout:
+  - The 12 'clean' cribs (11 entries): followed by 1 in 36%, by a fraction in 18%.
+  - The other 15 cribs (18 entries): 33% and 22%.
+  - Non-crib entries (373): 33% and 14%.
+  - The clean cribs behave like the rest: amounts with fractions, not heads counted.
+  - The crib conclusions (U13-U14) do not depend on the doubtful partners, but rest on 11 entries.
+  - Original: (pre-registered 10:28Z) Do the crib conclusions survive on the cleaner set? Rerun U13 (fractions after crib entries on the list layout) and U9 (count of 1) with only the cribs whose Linear B partner scores above the person median in W16 (11 Linear A words: KA-TA-RE, KI-MA-RU, PA-RA-NE, KU-RU-KU, A-PA-RA-NE, A-TA-NA, A-KA-TA, DA-I-PI-TA, DI-DE-RU, QA-TI-JU, SA-MA-RO, KA-SA-RU) vs the rest; report counts (small) and whether the direction holds.
+
+- [ ] W18 (pre-registered 10:29Z) Morning hand-over: one table in notes/overnight-2026-12-10.md listing every claim from tonight that STILL STANDS after W2-W17 (with its file and number) and every claim WITHDRAWN (with the reason), so the owner can decide on paper and site in one read. Not a test; done when the table exists and matches CLAUDE.md.
 
 ## The plan: vocabulary as constraint optimisation
 
