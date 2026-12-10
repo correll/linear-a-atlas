@@ -686,3 +686,4 @@
 - 10:11Z W11: without offering objects no LA word is place@0.8 (was 85/114); all 86 published places are offering-object words. Flagged; W12 drafted.
 - 10:17Z W12: factors lexicon feeds knowledge.json (site graph), lexicon.json (site Lexicon tab), evidence.json and ~30 downstream scripts. W13 drafted.
 - 10:17Z W13: 79 weak factor 'place' rows on offering words; 10 confident places rest on anchors/lists. KU-PA-RI conflict; W14 drafted.
+- 10:23Z W14: KU-PA-RI once, before VIR 50 at Petras; store/seed say place, crib default says person -> likely crib contaminant. W15 drafted.

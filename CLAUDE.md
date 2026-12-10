@@ -705,7 +705,19 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
   - One conflict to check: KU-PA-RI is a place at 0.8+ in the store and a crib PERSON in the anchor model (and one of S10's five doubtful cribs).
   - Original: (pre-registered 10:17Z) In data/evidence.json, for each Linear A word whose recorded kind is 'place': is the place call sourced from co/factors.py (the 'factors' source the G5 note describes: words with no usage / list / anchor row) or from another source (anchors_map, cribs, derivation)? Count by source and by object type (offering vs account). Prediction: the factors-sourced places are offering-object words; the others (PA-I-TO, SU-KI-RI-TA, the derivation places) are on tablets. Report only.
 
-- [ ] W14 (pre-registered 10:17Z) KU-PA-RI: list every evidence row for it (data/evidence.json) and its crib source (data/name_cribs.json), and report which sources call it a place and which a person. Report only; the owner decides which stands.
+- [x] W14 REPORT (10:23Z):
+  - KU-PA-RI occurs once, on Petras PE 1: U-KA-RE-A-SE-SI-NA KU-PA-RI VIR+[?] 50 GRA+PA, i.e. followed by 50 men.
+  - Place sources:
+    - The evidence store's only row for it is an 'anchor' labelled place (roles3 label, 'Linear B match, place on the map or accepted reading'; ledger posterior 0.9).
+    - The knowledge seed records 'names place Kupari', proposed (Salgarella 2025), and KU-PA3-RI-JA as possibly derived from it.
+    - dictionary_build glosses it as 'a place, or the men of a place (Petras)'.
+  - Person source: the crib 'KN | last vowel -> o' matches Linear B ku-pa-ro, which has no class and so defaults to person in co/fg_anchor_la.py.
+  - Tonight's R10 (entries counted in men are places or groups at Pylos) and its single use before VIR 50 favour the place reading.
+  - So it is probably one of the crib contaminants S9-S10 estimated: the cribs' default 'unclassed partner = person' is too generous.
+  - The owner decides; the anchor model was not changed.
+  - Original: (pre-registered 10:17Z) KU-PA-RI: list every evidence row for it (data/evidence.json) and its crib source (data/name_cribs.json), and report which sources call it a place and which a person. Report only; the owner decides which stands.
+
+- [ ] W15 (pre-registered 10:23Z) The crib default: how many of the 27 crib persons have a Linear B partner with NO class (defaulted to person)? For each, its Linear A use counted in VIR/MUL (R10: counted in people -> group or place) or with 1 / small numbers. Prediction: the unclassed-partner cribs are the doubtful ones of S10 more often than the classed ones (Fisher one-sided). Report the list for the owner.
 
 ## The plan: vocabulary as constraint optimisation
 
