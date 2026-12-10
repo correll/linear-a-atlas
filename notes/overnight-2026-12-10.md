@@ -9,6 +9,8 @@ The owner asked (20:54) to keep working all night on the factor graph and to add
 - Linear A (G14): learned from Linear A's own anchors (27 persons, 1 place, 3 transaction words), the model splits names from non-names, and the split predicts something it never saw: non-names on 2+ documents are found at 2+ sites 47.5% of the time against 14.0% for names (p 0.0005 within document-count strata). Leave-one-anchor-out: persons 26/27, transaction 2/3.
 - Calibrated (G13): 13 Linear A non-name words at 0.8+: SA-RA2, A-DU, DA-RE, MA-DI, KA-PA, SA-RU, SA-MA, *306-TU, KU-PA, RE-ZA, TE-RI, *21F-*118, A-RI.
 
+- Robustness (G19, G21): the 13 non-names survive all 41 anchor-drop and relabel runs; with KU-RO held out the model still calls it a non-name (p 1.0). The Linear A split does not depend on the genre factor (removing or shuffling genres changes nothing), so in Linear A the slot patterns learned from Linear A's own anchors do the work.
+
 ## What failed
 - Tables learned on Linear B do not carry to Linear A (G3) - or even from Knossos to Pylos (G11: 10-17%, below the commonest class).
 - With a representative Linear B key the first word-class model lost accuracy; fixed by learning genre-class links on inferred genres (post hoc, G6 revised).

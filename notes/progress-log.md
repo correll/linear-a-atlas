@@ -541,3 +541,5 @@
 - 05:20Z P15 G18: Linear A name/non-name classes vs published categories: pre-registered comparison fails (47% vs 42%, p 0.17); post hoc on unambiguous categories 66% vs 52% (p 0.027). 18 confident non-name words listed (SA-RA2, A-DU, DA-RE, MA-DI, KA-PA, SA-RU ...).
 
 - 05:35Z P15 G13: calibrated (isotonic, from the Linear B anchor gate) Linear A classes: 278 of 766 types at 0.8+, 13 of them non-names; words on 3+ documents reach 0.8 at 72% vs 35% for one-document words. G16 blocked (one accepted place on administrative documents), G17 deferred (no goods/title anchors). New G19-G21.
+
+- 05:55Z P15 G21: the Linear A name/non-name split does not depend on the genre factor (removed or shuffled: unchanged, p <= 0.0007); it comes from slot patterns learned from Linear A anchors. G19: all 13 confident non-names survive every anchor drop and 10%-relabel run (41/41); KU-RO held out is still classed non-name at p 1.0. New G22 (paper statement checks), G23 (where the non-names are found).

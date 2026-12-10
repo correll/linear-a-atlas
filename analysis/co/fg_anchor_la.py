@@ -44,6 +44,10 @@ for _ in range(8):
     for i, x in enumerate(A):
         sc = {k: x["unary"][k] + 2.0 * sum(h[w] == k for w in x["words"] if w in h) + (0.5 * (rr.get(x["room"]) == k) if x["room"] else 0) for k in GEN}
         g[i] = max(sc, key=sc.get)
+if _os.environ.get("GENRE_SHUFFLE"):   # G21: documents get the genres of other documents (counts kept)
+    import random as _rr; _rr.Random(int(_os.environ["GENRE_SHUFFLE"])).shuffle(g)
+if _os.environ.get("NO_GENRE"):        # G21: genre factor removed from the class layer
+    g = ["other"] * len(g)
 # anchors
 votes = collections.defaultdict(collections.Counter)
 for k, v in json.load(open(ROOT + "/data/name_cribs.json")).items():
@@ -53,6 +57,10 @@ for l in json.load(open(ROOT + "/data/anchors_map.json"))["links"]:
     if l["status"] == "accepted": votes[l["word"]]["place"] += 5
 for w in ("KU-RO", "PO-TO-KU-RO", "KI-RO"): votes[w]["transaction"] += 5
 ANC = {w: c.most_common(1)[0][0] for w, c in votes.items() if w in occs and c.most_common(1)[0][0] in C3}
+if _os.environ.get("ANCHOR_DROP"): ANC.pop(_os.environ["ANCHOR_DROP"], None)          # G19: one anchor left out
+if _os.environ.get("RELABEL"):                                                          # G19: 10% of anchors given a wrong class
+    import random as _q; _rq = _q.Random(int(_os.environ["RELABEL"])); _ks = sorted(ANC)
+    for _w in _rq.sample(_ks, max(1, len(_ks) // 10)): ANC[_w] = _rq.choice([c for c in C3 if c != ANC[_w]])
 def tables(anc):
     slot = collections.defaultdict(collections.Counter); gen = collections.defaultdict(collections.Counter); pri = collections.Counter()
     for w, c in anc.items():
@@ -70,7 +78,7 @@ def post(w, LS, LG, LP):
     z = max(sc.values()); e = {c: math.exp(v - z) for c, v in sc.items()}; s = sum(e.values()); return {c: v / s for c, v in e.items()}
 # G15 leave-one-anchor-out
 loo = collections.defaultdict(lambda: [0, 0])
-for w, c in ANC.items():
+for w, c in ({} if _os.environ.get("FAST") else ANC).items():
     rest = {k: v for k, v in ANC.items() if k != w}; p = post(w, *tables(rest)); loo[c][0] += 1; loo[c][1] += max(p, key=p.get) == c
 TAB = tables(ANC); rows = {}
 for w in occs:
@@ -88,7 +96,7 @@ def _diff(lab):
 _obs = _diff([c for c, _, _ in M]); _st = collections.defaultdict(list)
 for i, (c, n, x) in enumerate(M): _st[n].append(i)
 _rng = _r.Random(3); _ge = 0
-for _ in range(10000):
+for _ in range(0 if _os.environ.get("FAST") else 10000):
     lab = [c for c, _, _ in M]
     for idx in _st.values():
         L = [lab[i] for i in idx]; _rng.shuffle(L)
@@ -96,8 +104,8 @@ for _ in range(10000):
     _ge += _diff(lab) >= _obs - 1e-12
 xs["stratified_test"] = dict(difference=round(_obs, 3), p=round((_ge + 1) / 10001, 4), note="non-name minus name share at 2+ sites, within document-count strata")
 out = dict(anchors=dict(collections.Counter(ANC.values())), anchor_words=ANC, genre_counts=dict(collections.Counter(g).most_common()),
-           loo={c: dict(n=n, hit=round(h / n, 3)) for c, (n, h) in loo.items()}, loo_balanced=round(sum(h / n for n, h in loo.values()) / len(loo), 3),
+           loo={c: dict(n=n, hit=round(h / n, 3)) for c, (n, h) in loo.items()}, loo_balanced=round(sum(h / n for n, h in loo.values()) / len(loo), 3) if loo else None,
            classes=dict(collections.Counter(r["cls"] for r in rows.values()).most_common()), crosssite_check=xs,
            words=dict(sorted(rows.items(), key=lambda kv: (-kv[1]["documents"], -kv[1]["p"]))))
 print(json.dumps({k: v for k, v in out.items() if k not in ("words", "anchor_words")}, indent=1))
-json.dump(out, open(ROOT + "/data/fg_anchor_la.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/" + _os.environ.get("OUTF", "fg_anchor_la") + ".json", "w"), indent=1, ensure_ascii=False)
