@@ -921,3 +921,5 @@
 - 10 Dec 2026 21:5xZ: Z130: the offering formula's five anchors are always written in the same order (43 of 43 pairs, p 0.0001). Summary headlines updated with the evening's religious findings.
 
 - 10 Dec 2026 21:5xZ: Z131 worksheet (notes/lore/formula-crossword.md): with the evening's priors, slot 3 (U-NA-KA-NA-SI) is forced to 'offering' by the oil sign fused to it at Syme; slot 1 (A-TA-I-*301-WA-JA) is act or deity; slots 2, 4, 5 open.
+
+- 10 Dec 2026 22:07Z: Z132: goods signs fused into words on inscribed objects. Only Syme table SYZa2 has fused words in the formula slots (offering and origin); without it, 0 of 3 (p 1.0). Fails as pre-registered; the slot 3 = offering constraint in the crossword rests on that single table.

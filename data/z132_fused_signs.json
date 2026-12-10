@@ -1,0 +1,217 @@
+{
+ "n_tokens": 274,
+ "fused": [
+  {
+   "doc": "PKZg22",
+   "site": "Palaikastro",
+   "word": "VIN-VIN",
+   "slot": "other",
+   "fused": true
+  },
+  {
+   "doc": "SYZa2",
+   "site": "Syme",
+   "word": "JA-SU-MA-TU-OLIV",
+   "slot": "origin",
+   "fused": true
+  },
+  {
+   "doc": "SYZa2",
+   "site": "Syme",
+   "word": "U-NA-KA-NA-SI-OLE",
+   "slot": "slot3",
+   "fused": true
+  },
+  {
+   "doc": "THEZb13",
+   "site": "Thera",
+   "word": "QI-VIN+TE",
+   "slot": "other",
+   "fused": true
+  },
+  {
+   "doc": "ARGZg1",
+   "site": "Arkhalkhori",
+   "word": "VIN-MI",
+   "slot": "other",
+   "fused": true
+  }
+ ],
+ "target_words": [
+  {
+   "doc": "IOZa2",
+   "site": "Iouktas",
+   "word": "JA-DI-KI-TU",
+   "slot": "origin",
+   "fused": false
+  },
+  {
+   "doc": "IOZa2",
+   "site": "Iouktas",
+   "word": "U-NA-KA-NA-SI",
+   "slot": "slot3",
+   "fused": false
+  },
+  {
+   "doc": "IOZa7",
+   "site": "Iouktas",
+   "word": "JA-TI-*321",
+   "slot": "origin",
+   "fused": false
+  },
+  {
+   "doc": "IOZa9",
+   "site": "Iouktas",
+   "word": "U-NA-KA-NA-SI",
+   "slot": "slot3",
+   "fused": false
+  },
+  {
+   "doc": "IOZa16",
+   "site": "Iouktas",
+   "word": "U-NA-RU-KA-NA-SI",
+   "slot": "slot3",
+   "fused": false
+  },
+  {
+   "doc": "KOZa1",
+   "site": "Kophinas",
+   "word": "TU-RU-SA",
+   "slot": "origin",
+   "fused": false
+  },
+  {
+   "doc": "KOZa1",
+   "site": "Kophinas",
+   "word": "U-NA-KA-NA-SI",
+   "slot": "slot3",
+   "fused": false
+  },
+  {
+   "doc": "PKZa8",
+   "site": "Palaikastro",
+   "word": "JA-SA-U-NA-KA-NA-SI",
+   "slot": "slot3",
+   "fused": false
+  },
+  {
+   "doc": "PKZa11",
+   "site": "Palaikastro",
+   "word": "A-DI-KI-TE-TE",
+   "slot": "origin",
+   "fused": false
+  },
+  {
+   "doc": "PKZa11",
+   "site": "Palaikastro",
+   "word": "U-NA-RU-KA-NA-TI",
+   "slot": "slot3",
+   "fused": false
+  },
+  {
+   "doc": "PKZa12",
+   "site": "Palaikastro",
+   "word": "A-DI-KI-TE",
+   "slot": "origin",
+   "fused": false
+  },
+  {
+   "doc": "SYZa1",
+   "site": "Syme",
+   "word": "I-DA-MI",
+   "slot": "origin",
+   "fused": false
+  },
+  {
+   "doc": "SYZa2",
+   "site": "Syme",
+   "word": "JA-SU-MA-TU-OLIV",
+   "slot": "origin",
+   "fused": true
+  },
+  {
+   "doc": "SYZa2",
+   "site": "Syme",
+   "word": "U-NA-KA-NA-SI-OLE",
+   "slot": "slot3",
+   "fused": true
+  },
+  {
+   "doc": "SYZa3",
+   "site": "Syme",
+   "word": "SE-KA-NA-SI",
+   "slot": "origin",
+   "fused": false
+  },
+  {
+   "doc": "SYZa4",
+   "site": "Syme",
+   "word": "JA-I-NWA-ZA",
+   "slot": "origin",
+   "fused": false
+  },
+  {
+   "doc": "SYZa8",
+   "site": "Syme",
+   "word": "JA-JA",
+   "slot": "origin",
+   "fused": false
+  },
+  {
+   "doc": "TLZa1",
+   "site": "Troullos",
+   "word": "O-SU-QA-RE",
+   "slot": "origin",
+   "fused": false
+  },
+  {
+   "doc": "TLZa1",
+   "site": "Troullos",
+   "word": "U-NA-KA-NA",
+   "slot": "slot3",
+   "fused": false
+  },
+  {
+   "doc": "ZAZb3",
+   "site": "Zakros",
+   "word": "A-RE-PI-RE-NA",
+   "slot": "origin",
+   "fused": false
+  },
+  {
+   "doc": "PKZa27",
+   "site": "Palaikastro",
+   "word": "U-NA-KA-NA-SI",
+   "slot": "slot3",
+   "fused": false
+  }
+ ],
+ "a_all": {
+  "table": [
+   [
+    2,
+    3
+   ],
+   [
+    19,
+    250
+   ]
+  ],
+  "p_fisher": 0.04868819677726783,
+  "p_perm": 0.04739526047395261
+ },
+ "b_without_SYZa2": {
+  "table": [
+   [
+    0,
+    3
+   ],
+   [
+    19,
+    248
+   ]
+  ],
+  "p_fisher": 1.0,
+  "p_perm": 1.0
+ }
+}

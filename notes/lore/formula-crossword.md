@@ -34,3 +34,20 @@ So the board as it stands fixes one slot (the offering, through the oil sign) an
 - A second object where a goods sign is fused to a formula word (as OLE to U-NA-KA-NA-SI at Syme, OLIV to JA-SU-MA-TU in the origin slot): the corpus can be searched for every ligature inside formula words.
 - Shared morphology: the JA- prefix alternates on slots 1 and 2 (JA-TA-I-, A-TA-I-; JA-SA-SA-RA-, A-SA-SA-RA-). If JA- marks one grammatical category, slots 1 and 2 share it (e.g. both nouns of address, or both verbs).
 - Celestial and deity priors (owner 16:26-16:27): the neighbours' deity names did not match (Z127); a stronger prior would come from Minoan imagery on the objects that carry each slot (sealings and rings with sun, moon, stars), not from foreign names.
+
+## Z132: fused goods signs (22:07Z, pre-registered)
+
+Inscribed objects (Za–Zg) carry 274 word tokens. Five of these words have a goods sign fused into them:
+
+| Object | Site | Word | Slot |
+|---|---|---|---|
+| SYZa2 | Syme | JA-SU-MA-TU-OLIV | origin |
+| SYZa2 | Syme | U-NA-KA-NA-SI-OLE | 3 (offering) |
+| PKZg22 | Palaikastro | VIN-VIN | outside the formula |
+| THEZb13 | Thera | QI-VIN+TE | outside the formula |
+| ARGZg1 | Arkhalkhori | VIN-MI | outside the formula |
+
+- Counting all objects, 2 of the 5 fused words sit in the offering or origin slot, against 19 of the 269 other words (Fisher p 0.049, permutation p 0.047).
+- Without SYZa2, which is the table that suggested the idea, the count is 0 of 3 (p 1.0). The test fails as pre-registered.
+- **What this means for the board:** the constraint slot 3 = offering still stands as a reading of SYZa2. No second object supports it, so it should be weighted as one witness, not as a rule. The fits listed above (76 and 46) depend on it.
+- The three other fused words all carry VIN (wine) and sit outside the formula, on objects other than stone libation tables.
