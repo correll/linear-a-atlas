@@ -905,3 +905,5 @@
 - 10 Dec 2026 21:2xZ: owner 16:26: depicted genders and animals may be named in the formula. Z124 (votive figures by sanctuary vs formula variants) and Z125 (seal motifs beside words on roundels) pre-registered.
 
 - 10 Dec 2026 21:2xZ: owner 16:27: celestial symbols as priors for the religious texts. Z126 (religious crossword, held-out place names) and Z127 (deity-name lexicon with gender and celestial domain) pre-registered.
+
+- 10 Dec 2026 21:3xZ: Z124: votive repertoires are much the same at all peak sanctuaries (web sources: Lupack 2012, Zeimbekis thesis, Penn Museum on Syme), so no gender test; but the formula's variant spellings all come from Palaikastro (east Crete): a regional tradition. Z128 queued: east Cretan spellings beyond the formula.

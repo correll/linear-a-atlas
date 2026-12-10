@@ -101,7 +101,8 @@ data/sign_names_sources.json. Lore links through GRA, VIN, OLE, OLIV, NI and liv
 
 ## Depicted genders and animals (owner 16:26 local)
 Idea: if religious practice depicts certain genders or animals, those beings are likely named or addressed in the spoken formula. Two meeting points: votive figurines at sanctuaries with inscribed libation tables (Z124), and seal pictures beside written words on roundels (Z125; ~20 motifs at Haghia Triada in Younger 2024).
-| Z124 | Votive figure gender/animals vs formula variants by sanctuary | pre-registered |
+| Z124 | Votive figure gender/animals vs formula variants by sanctuary | not testable: repertoire similar everywhere (both sexes, bovines); formula variants cluster at Palaikastro (east) = regional, not iconographic |
+| Z128 | East Cretan spelling tradition beyond the formula | pre-registered |
 | Z125 | Seal motif beside a word vs the word's role | pre-registered |
 
 ## Celestial symbols and the religious crossword (owner 16:27 local)

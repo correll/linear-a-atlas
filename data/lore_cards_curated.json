@@ -1,23 +1,133 @@
 {
  "_about": "Lore v5 L5-3(b): hand-curated fact cards, paraphrased, from the local copy of Younger 2024 (Linear A texts, a scholarly reference compilation; class 'reference' in data/lore_sources.json) and the sources it cites. Built 21:1xZ, 10 Dec 2026. No preprints.",
  "cards": [
-  {"document": "HT 24", "relation": "found_at", "object": "threshold between corridor 9 and vestibule 26, Haghia Triada Villa, with 45 noduli", "source": "Younger 2024 (HT), citing Schoep 2002, p. 196"},
-  {"document": "HT 24", "relation": "found_with", "object": "loomweights", "source": "Younger 2024 (HT), introduction"},
-  {"document": "HT 24", "relation": "records", "object": "wool (MA+RU and MA+RU+ME ligatures); side b weighed amounts with *118 (talent?)", "source": "Younger 2024 (HT)"},
-  {"document": "HT 62[+]73", "relation": "is", "object": "two non-joining fragments of one page tablet; Schoep type III (single commodity); HT Scribe 23", "source": "Younger 2024 (HT), GORILA I 116-117"},
-  {"document": "HT 62[+]73", "relation": "reads", "object": "line 1 begins with a damaged sign before SA-RA, then TE and wine; Younger marks the first sign as lost, so the SigLA alternative (SA-RO-QE) and ours (SA-RA) differ on damaged signs", "source": "Younger 2024 (HT)"},
-  {"document": "HT 95", "relation": "is", "object": "grain list with DA-DU-MA-TA heading; Younger prints it beside HT 86, which repeats the same names (DA-ME, MI-NU-TE, SA-RU, KU-NI-SU, DI-DE-RU)", "source": "Younger 2024 (HT), GORILA I 154-155"},
-  {"document": "HT Wc 3015", "relation": "reads", "object": "roundel: KA-KU-PA on side a, sign *303 on side b, 3 seal impressions; GORILA V suggests an erased *303+D", "source": "Younger 2024 (HT), GORILA II 76"},
-  {"document": "HT Wc 3016", "relation": "reads", "object": "roundel: KA-KU-PA on side a, *304+PA and *303+D on side b, 2 impressions", "source": "Younger 2024 (HT), GORILA II 77"},
-  {"document": "HT 110a", "relation": "reads", "object": "side a with *303, side b with grain (Younger's note)", "source": "Younger 2024 (HT)"},
-  {"document": "KA-KU-PA", "relation": "interpreted_as", "object": "Younger guesses the person responsible for contributions of *303", "source": "Younger 2024 (HT)"},
-  {"document": "Villa Magazine 59", "relation": "held", "object": "most well-preserved Villa tablets, in and between two pithoi against the south wall; part of a storage complex for different commodities", "source": "Younger 2024 (HT), citing Schoep 2002"},
-  {"document": "Casa del Lebete (HT 85-154A)", "relation": "stored_in", "object": "probably a wooden box", "source": "Younger 2024 (HT), citing Schoep 2002, p. 179"},
-  {"document": "Portico 11 and room 13 (HT 1-5 and others)", "relation": "found_with", "object": "over 1,000 inscribed and uninscribed nodules", "source": "Younger 2024 (HT)"},
-  {"document": "ZA 1 (tablet)", "relation": "found_at", "object": "Room VII of House A, Zakros, with 1 roundel and 554 nodules; records figs and wheat", "source": "LA_W2903163823 (classified peer_reviewed by data/lore_sources.json)"},
-  {"document": "PH 1", "relation": "found_at", "object": "Vano 8 of the Phaistos palace, near the Phaistos Disc", "source": "Younger 2024 (other sites)"},
-  {"document": "KO Za 1", "relation": "found_in", "object": "votive deposit of the Kophinas peak sanctuary", "source": "LA_W7164836868 (to be checked for source class)"},
-  {"document": "IO Za 2", "relation": "found_in", "object": "summit sanctuary of Mount Iouktas", "source": "Younger 2024; GORILA IV"}
+  {
+   "document": "HT 24",
+   "relation": "found_at",
+   "object": "threshold between corridor 9 and vestibule 26, Haghia Triada Villa, with 45 noduli",
+   "source": "Younger 2024 (HT), citing Schoep 2002, p. 196"
+  },
+  {
+   "document": "HT 24",
+   "relation": "found_with",
+   "object": "loomweights",
+   "source": "Younger 2024 (HT), introduction"
+  },
+  {
+   "document": "HT 24",
+   "relation": "records",
+   "object": "wool (MA+RU and MA+RU+ME ligatures); side b weighed amounts with *118 (talent?)",
+   "source": "Younger 2024 (HT)"
+  },
+  {
+   "document": "HT 62[+]73",
+   "relation": "is",
+   "object": "two non-joining fragments of one page tablet; Schoep type III (single commodity); HT Scribe 23",
+   "source": "Younger 2024 (HT), GORILA I 116-117"
+  },
+  {
+   "document": "HT 62[+]73",
+   "relation": "reads",
+   "object": "line 1 begins with a damaged sign before SA-RA, then TE and wine; Younger marks the first sign as lost, so the SigLA alternative (SA-RO-QE) and ours (SA-RA) differ on damaged signs",
+   "source": "Younger 2024 (HT)"
+  },
+  {
+   "document": "HT 95",
+   "relation": "is",
+   "object": "grain list with DA-DU-MA-TA heading; Younger prints it beside HT 86, which repeats the same names (DA-ME, MI-NU-TE, SA-RU, KU-NI-SU, DI-DE-RU)",
+   "source": "Younger 2024 (HT), GORILA I 154-155"
+  },
+  {
+   "document": "HT Wc 3015",
+   "relation": "reads",
+   "object": "roundel: KA-KU-PA on side a, sign *303 on side b, 3 seal impressions; GORILA V suggests an erased *303+D",
+   "source": "Younger 2024 (HT), GORILA II 76"
+  },
+  {
+   "document": "HT Wc 3016",
+   "relation": "reads",
+   "object": "roundel: KA-KU-PA on side a, *304+PA and *303+D on side b, 2 impressions",
+   "source": "Younger 2024 (HT), GORILA II 77"
+  },
+  {
+   "document": "HT 110a",
+   "relation": "reads",
+   "object": "side a with *303, side b with grain (Younger's note)",
+   "source": "Younger 2024 (HT)"
+  },
+  {
+   "document": "KA-KU-PA",
+   "relation": "interpreted_as",
+   "object": "Younger guesses the person responsible for contributions of *303",
+   "source": "Younger 2024 (HT)"
+  },
+  {
+   "document": "Villa Magazine 59",
+   "relation": "held",
+   "object": "most well-preserved Villa tablets, in and between two pithoi against the south wall; part of a storage complex for different commodities",
+   "source": "Younger 2024 (HT), citing Schoep 2002"
+  },
+  {
+   "document": "Casa del Lebete (HT 85-154A)",
+   "relation": "stored_in",
+   "object": "probably a wooden box",
+   "source": "Younger 2024 (HT), citing Schoep 2002, p. 179"
+  },
+  {
+   "document": "Portico 11 and room 13 (HT 1-5 and others)",
+   "relation": "found_with",
+   "object": "over 1,000 inscribed and uninscribed nodules",
+   "source": "Younger 2024 (HT)"
+  },
+  {
+   "document": "ZA 1 (tablet)",
+   "relation": "found_at",
+   "object": "Room VII of House A, Zakros, with 1 roundel and 554 nodules; records figs and wheat",
+   "source": "LA_W2903163823 (classified peer_reviewed by data/lore_sources.json)"
+  },
+  {
+   "document": "PH 1",
+   "relation": "found_at",
+   "object": "Vano 8 of the Phaistos palace, near the Phaistos Disc",
+   "source": "Younger 2024 (other sites)"
+  },
+  {
+   "document": "KO Za 1",
+   "relation": "found_in",
+   "object": "votive deposit of the Kophinas peak sanctuary",
+   "source": "LA_W7164836868 (to be checked for source class)"
+  },
+  {
+   "document": "IO Za 2",
+   "relation": "found_in",
+   "object": "summit sanctuary of Mount Iouktas",
+   "source": "Younger 2024; GORILA IV"
+  },
+  {
+   "document": "peak sanctuaries (general)",
+   "relation": "votives",
+   "object": "clay figurines of animals, human votaries (both sexes) and body parts; richer sites also stone vessels, Linear A inscriptions, jewellery, seals, bronze blades, double axes",
+   "source": "Lupack 2012, Oxford Handbook of the Bronze Age Aegean, ch. 19 (abstract)"
+  },
+  {
+   "document": "Iouktas and Kophinas",
+   "relation": "votives",
+   "object": "clay animal figures, the great majority bovines; also ovicaprids, pigs, agrimia, snakes",
+   "source": "Zeimbekis, PhD thesis, University of Bristol (core.ac.uk 33133647)"
+  },
+  {
+   "document": "Petsofas",
+   "relation": "votives",
+   "object": "the only Minoan site with clay weasel and tortoise figurines",
+   "source": "Wikipedia 'Minoan peak sanctuaries' (to be replaced by a primary source)"
+  },
+  {
+   "document": "Kato Syme",
+   "relation": "votives (Minoan phase)",
+   "object": "clay and bronze animal figurines, wheel-made bull figurines, stone offering tables; female figurines mainly later (Protogeometric)",
+   "source": "Penn Museum, Expedition magazine article on Kato Syme"
+  }
  ],
- "caveat_KU-PA_CYP": "Younger writes the sign on HT Wc 3015/3016 and HT 110a as *303, not CYP. Our corpus (lineara.net encoding) names it CYP. The KU-PA/CYP lead (Z85, Z95) and its Mycenaean link (ku-pa-ro beside CYP) hold only if *303 is the cyperus sign."
+ "caveat_KU-PA_CYP": "Younger writes the sign on HT Wc 3015/3016 and HT 110a as *303, not CYP. Our corpus (lineara.net encoding) names it CYP. The KU-PA/CYP lead (Z85, Z95) and its Mycenaean link (ku-pa-ro beside CYP) hold only if *303 is the cyperus sign.",
+ "_about_batch2": "Batch 2 (21:3xZ): religious practice cards from web sources found by search (owner 16:22-16:27 local); primary references to be added."
 }
