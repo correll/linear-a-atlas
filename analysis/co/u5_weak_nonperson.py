@@ -38,16 +38,22 @@ def model(O, P, N):
 def auc(pos, neg): return sum(1 if a > b else 0.5 if a == b else 0 for a in pos for b in neg) / (len(pos) * len(neg))
 out = {"gate": {}}
 LB = list(aegean.load("damos"))
+if _os.environ.get("HTLIKE"):   # P25 U7: keep only Linear B documents laid out like Haghia Triada lists - 3+ words, and at least
+    def _htlike(d):               # half of the word uses followed directly by a bare number
+        T = [x for x in d.tokens if x.kind.value != "separator"]; wi = [i for i, x in enumerate(T) if x.kind.value == "word"]
+        return len(wi) >= 3 and sum(1 for i in wi if i + 1 < len(T) and T[i + 1].kind.value == "numeral") >= len(wi) / 2
+    LB = [d for d in LB if _htlike(d)]; out["htlike_documents"] = {s: sum(d.id[:2] == s for d in LB) for s in ("KN", "PY")}
 for site in ("KN", "PY"):
     O, V = scan([d for d in LB if d.id[:2] == site]); P = [w for w in O if GOLD.get(w) == "person"]; rng = random.Random(5); A = []; nn = []
+    NA = min(27, max(3, len(P) // 2)); out.setdefault("person_anchors", {})[site] = NA; out.setdefault("persons_available", {})[site] = len(P)   # U7: fewer persons in HT-like documents
     for _ in range(20):
-        pa = set(rng.sample(P, 27)); na = {w for w in O if len(V[w]) > 1 and w not in pa}; sc = model(O, pa, na); nn.append(len(na))
+        pa = set(rng.sample(P, NA)); na = {w for w in O if len(V[w]) > 1 and w not in pa}; sc = model(O, pa, na); nn.append(len(na))
         pos = [sc(w) for w in O if GOLD.get(w) == "person" and w not in pa | na]; neg = [sc(w) for w in O if w in GOLD and GOLD[w] != "person" and w not in pa | na]
         A.append(auc(pos, neg))
     # the Linear A statistic computed on Linear B (5 draws): leave-one-person-anchor-out share above the median of non-anchor words
     lo = []
     for _ in range(5):
-        pa = rng.sample(P, 27); na = {w for w in O if len(V[w]) > 1 and w not in pa}; pool = [w for w in O if w not in pa and w not in na]; h = []
+        pa = rng.sample(P, NA); na = {w for w in O if len(V[w]) > 1 and w not in pa}; pool = [w for w in O if w not in pa and w not in na]; h = []
         for w in pa:
             sc = model(O, [x for x in pa if x != w], na); v = sc(w); h.append(sum(sc(x) < v for x in pool) / len(pool) > 0.5)
         lo.append(sum(h) / len(h))
@@ -62,4 +68,4 @@ if out["gate_passes"]:
     out["linear_a"] = dict(cribs=len(cribs), nonperson_anchors=len(na), loo_above_median=round(sum(h > 0.5 for h in hits) / len(hits), 3),
                            loo_by_crib=dict(sorted(zip(cribs, [round(h, 3) for h in hits]), key=lambda kv: kv[1])))
     print(out["linear_a"]["loo_above_median"], out["linear_a"]["nonperson_anchors"])
-json.dump(out, open(ROOT + "/data/u5_weak_nonperson.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/" + _os.environ.get("OUTF", "u5_weak_nonperson") + ".json", "w"), indent=1, ensure_ascii=False)
