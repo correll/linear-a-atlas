@@ -1,0 +1,59 @@
+{
+ "exact_anchors": [
+  "I-TA-JA",
+  "KI-DA-RO",
+  "PA-RA-NE",
+  "DA-I-PI-TA",
+  "MA-TE-RE",
+  "I-JA-TE"
+ ],
+ "dropped": [
+  "A-RA-NA-RE",
+  "TA-NA-TI",
+  "SI-KI-RA",
+  "PA-JA-RE",
+  "KA-SA-RU",
+  "DI-DE-RU",
+  "QA-QA-RU",
+  "KA-TA-RE",
+  "A-KA-TA",
+  "KU-PA-RI",
+  "A-TI-RU",
+  "A-TA-NA",
+  "TA-NA-TE",
+  "KU-RU-KU",
+  "KU-NI-TE",
+  "QA-TI-JU",
+  "SA-MA-TI",
+  "A-PA-RA-NE",
+  "A-TA-RE",
+  "KI-MA-RU",
+  "SA-MA-RO"
+ ],
+ "loo": {
+  "person": {
+   "n": 6,
+   "hit": 0.167
+  },
+  "place": {
+   "n": 2,
+   "hit": 0.0
+  },
+  "transaction": {
+   "n": 3,
+   "hit": 0.667
+  }
+ },
+ "crosssite": {
+  "difference": -0.12,
+  "p": 0.8647,
+  "note": "non-name minus name share at 2+ sites, within document-count strata"
+ },
+ "numbers": {
+  "difference": -0.122,
+  "p": 0.9992,
+  "share_10plus_nonperson": 0.234,
+  "share_10plus_person": 0.356
+ },
+ "passes": false
+}

@@ -156,3 +156,6 @@ Dropping one name at a time, the numbers check rises steadily the less name-like
 
 ### 07:25Z  P24 S22: the honest headline
 With all 27 names kept, the person / non-person ordering points the right way at every cut-off, but none of it is significant (p 0.10–0.23). It only became significant after dropping five names that I picked using the same Linear A data. So the fair statement is: a consistent but not yet significant split. S23 tries a cleaner rule that doesn't look at Linear A usage: keep only names whose Linear B match is spelled exactly the same.
+
+### 07:28Z  P24 S23: the split does not survive a clean rule
+Keeping only the 6 names whose Linear B match is spelled exactly the same, both checks point the wrong way (non-persons travel less, and carry smaller numbers). So the person / non-person ordering of S16–S22 depends on which names are used as anchors. My verdict for P24: there is no robust word-type split in Linear A built from these names. S24 checks on Linear B whether six anchors are simply too few, in which case this test says nothing either way.
