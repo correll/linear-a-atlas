@@ -557,3 +557,5 @@
 - 07:25Z P15 G30: earlier Linear A word-class results survive the length check (roles3 0.714 -> 0.690 without length, p 0.0001; evidence store and combined_kinds show no two-sign shortcut). Only the overnight anchor model was length-driven.
 
 - 07:40Z I11 acrophony: not supported, low power (Linear B control finds only O with o- words; Greek monograms do not co-occur with their full words). G29 blocked (no length-safe non-name anchors in Linear A administrative documents).
+
+- 07:50Z P15 G1 extended grid: Knossos-tuned weights stay at shared-word 2 / room 0.5 (not a grid-edge artefact); Pylos -> Knossos gains nothing with any weights. New G32 (gain by shared-word degree).

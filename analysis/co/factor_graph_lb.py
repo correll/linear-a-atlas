@@ -61,9 +61,9 @@ def infer(docs, L, a, c, e, seed):
 acc = lambda docs, g: sum(x["truth"] == k for x, k in zip(docs, g)) / len(docs)
 def recall(docs, g, genres=("people", "offerings")):
     return {k: round(sum(1 for x, y in zip(docs, g) if x["truth"] == k and y == k) / max(1, sum(x["truth"] == k for x in docs)), 3) for k in genres}
-GRID_C = [0, 0.25, 0.5, 1, 2]; GRID_E = [0, 0.5, 1, 2, 4]
+GRID_C = [float(x) for x in _os.environ.get("GRID_C", "0,0.25,0.5,1,2").split(",")]; GRID_E = [float(x) for x in _os.environ.get("GRID_E", "0,0.5,1,2,4").split(",")]
 out = {}
-for tr, te in (("KN", "PY"), ("PY", "KN")):
+for tr, te in [tuple(x.split(">")) for x in _os.environ.get("DIRS", "KN>PY,PY>KN").split(",")]:
     TR = [x for x in D if x["site"] == tr]; TE = [x for x in D if x["site"] == te]
     Ltr = calib(TR)  # tuning on the training site uses its own calibration (in-sample, as any tuning does)
     grid = {(c, e): acc(TR, infer(TR, Ltr, 1.0, c, e, 1)) for c in GRID_C for e in GRID_E}
@@ -75,4 +75,4 @@ for tr, te in (("KN", "PY"), ("PY", "KN")):
         gg = infer(TE, Lte, 1.0, c, e, 2); res[name] = dict(c=c, e=e, accuracy=round(acc(TE, gg), 3), recall=recall(TE, gg))
     out[f"{tr} -> {te}"] = dict(train_documents=len(TR), test_documents=len(TE), tuned=dict(c=cb, e=eb, train_accuracy=round(grid[(cb, eb)], 3)), test=res)
     print(tr, "->", te, json.dumps(res))
-json.dump(out, open(ROOT + "/data/factor_graph_lb.json", "w"), indent=1)
+json.dump(out, open(ROOT + "/data/" + _os.environ.get("OUTF", "factor_graph_lb") + ".json", "w"), indent=1)
