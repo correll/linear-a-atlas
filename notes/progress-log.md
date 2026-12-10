@@ -565,3 +565,5 @@
 - 08:15Z P15 G31: on Linear A the genre model mostly relabels well-connected documents as 'other' (hub words like KU-RO tie everything together); not trustworthy as it stands. New G33 (drop hub words from the tie, Linear B first).
 
 - 08:30Z P15 G33: the Pylos genre gain comes entirely from frequent genre-specific words (ko-wo, ko-wa, o-na-to, ko-to-na, pe-mo, to-so-de); without words on 20+ documents it is gone. Linear A's frequent words cross genres, hence G31's collapse to 'other'. New G34 (tie restricted to genre-concentrated words, measured on signatures).
+
+- 08:45Z P15 G34: a tie restricted to signature-genre-concentrated words keeps two thirds of the Pylos gain (60.1%); on Linear A it changes 8 of 516 genres - Linear A genres stay at their signature values.

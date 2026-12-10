@@ -35,7 +35,9 @@ def infer(docs, L, a, c, e, seed):
         for w in x["words"]: occ[w].append(i)
         if x["room"]: inroom[x["room"]].append(i)
     HUB = int(_os.environ.get("HUB", 0))  # G33: words on more than HUB documents are left out of the tie (0 = keep all)
-    occ = {w: v for w, v in occ.items() if len(v) >= 2 and (not HUB or len(v) <= HUB)}; wof = [[w for w in x["words"] if w in occ] for x in docs]
+    CONC = float(_os.environ.get("CONC", 0))  # G34: keep words whose documents concentrate in one SIGNATURE genre (share >= CONC)
+    conc = lambda v: max(collections.Counter(docs[i]["sig"] for i in v).values()) / len(v)
+    occ = {w: v for w, v in occ.items() if len(v) >= 2 and (not HUB or len(v) <= HUB) and (not CONC or conc(v) >= CONC)}; wof = [[w for w in x["words"] if w in occ] for x in docs]
     g = [max(GEN, key=lambda k: L[x["sig"]][k]) for x in docs]
     def maj(idx):
         cc = collections.Counter(g[i] for i in idx); return cc.most_common(1)[0][0]
