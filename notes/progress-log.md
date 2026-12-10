@@ -757,3 +757,5 @@
 - 10 Dec 2026 14:37Z: Z42 stem families: variants share their stem's commodity (13/16, p 0.04) and type (10/21, p 0.06); usable as flagged extra crossings.
 
 - 10 Dec 2026 14:40Z: owner 09:38: Navarre-AI/linear-a ingested (outside the repo; loader co/navarre.py; alignment data/navarre_alignment.json). Z46-Z47 queued.
+
+- 10 Dec 2026 14:41Z: Z46 SigLA sign map (95/96); real reading/division differences on target documents listed (HT95a/b, HT9a, HT97a, ZA4a, ZA15a, HT122a); Navarre-only documents add 11 word uses after de-duplication.
