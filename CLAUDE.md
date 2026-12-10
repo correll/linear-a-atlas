@@ -435,7 +435,7 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
 
 ## Plan P22: replication at the other Linear A archives (standing rule; drafted 10 Dec 05:50Z)
 - [x] Q1 Scribal specialisation (O1 method; LASITE runs of `co/scribe_specialisation.py`, data/scribe_specialisation_Khania.json and _Zakros.json; the key 'haghia_triada' in those files holds the named site): Khania -0.05 (4 hands, 42 documents), Zakros -0.13 (5 hands, 24 documents); matched Linear B intervals span about -0.3 to +0.45, so both are uninformative. Phaistos has no recorded scribes. The Haghia Triada result (O1) cannot be replicated with the hands recorded elsewhere.
-- [ ] Q2 Sealing-side replication: Khania roundels carry seals (khania_seals.json); is one seal as tied to one kind of commodity mark as one hand is to one genre at Haghia Triada (seal->mark kappa was 0.32 at Khania vs 0.85 at HT)? Compare with the scribe->genre association on the same documents where both exist.
+- [~] Q2 COVERED BY EARLIER WORK: Khania roundels carry seals but no recorded scribes, and the seal -> mark association was already measured (kappa 0.32 at Khania vs 0.85 at Haghia Triada, P7/N6); no new test possible on the same documents. Sealing-side replication: Khania roundels carry seals (khania_seals.json); is one seal as tied to one kind of commodity mark as one hand is to one genre at Haghia Triada (seal->mark kappa was 0.32 at Khania vs 0.85 at HT)? Compare with the scribe->genre association on the same documents where both exist.
 
 ## The plan: vocabulary as constraint optimisation
 

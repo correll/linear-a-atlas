@@ -59,3 +59,7 @@ Robustness of the 13 non-names to anchor changes, their context, and a genre-swa
 ## Multiple testing (data/pvalues_overnight.json)
 29 pre-registered tests ran overnight; after Benjamini-Hochberg at 5%, six survive - all on Linear B: findspot genre prior (Pylos, Knossos), scribe genre prior (Pylos, Knossos), names clustering by findspot (Knossos), same-genre scribes sharing vocabulary (Knossos). No Linear A test survives. These are kept apart from the site's findings ledger until you decide what goes into the paper.
 - Scribal specialisation (P21 O1): Haghia Triada hands are about as specialised by kind of document as Mycenaean hands in matched samples (0.13 vs 0.14 / 0.13) - an administration organised the same way, within wide limits.
+
+## Candidate figure: paper/fig_overnight_gates.pdf (script paper/fig_overnight_gates.py)
+(a) Linear B document priors: genre recovered from commodity signatures alone, with the findspot and with the scribe (leave-one-out; both priors p < 0.0001 by 10,000 label shuffles). (b) Word classes are learnable inside an archive (the genre factor adds 7-12 points) but collapse below the commonest-class rate (dashed lines) when carried to the other archive. (c) The overnight Linear A anchor model classed 316 of 766 words as non-names only through word length; without length 4 remain and the cross-site check disappears. For the owner to decide whether it belongs in the supplement.
+
