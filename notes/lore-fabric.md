@@ -30,6 +30,7 @@ tablet rules). The tests ask whether lore-favoured matches behave differently fr
 | Z80 | Lore readings as a soft prior in the crossword | fail (recovery 4.15 vs 4.85 without) |
 | Z81 | Lore v2: Mari Kaptara and Egyptian Keftiu goods as domain weights | fail (p 0.11 / 0.16); Crete's known exports (cloth, vessels, metal) are nearly absent from the tablets (TELA on 1 of 1,721 documents) |
 | Z82 | Lore v3: staple and measure entries vs prestige entries | fail but in the predicted direction (staple p 0.15 / 0.10, prestige 0 fits) |
+| Z83 | Combined lore score; top vs bottom third by context fit | fail, p 0.08 (kor pairs dominate; KU-RO, KI-RO among them) |
 
 ## Candidate pairs carried forward (leads, weighted by lore, not evidence)
 | Linear A | lore word | why it is in the fabric | tablet context |

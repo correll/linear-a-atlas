@@ -805,3 +805,5 @@
 - 10 Dec 2026 16:1xZ: Z80 fails: the lore readings as a prior lower leave-one-out recovery slightly (4.15 vs 4.85, 20 seeds). Article (owner 11:11): added 'What the machine rediscovered in a day' (KU-RO, the half, tablet types, scribes, known loans; 80+ hypotheses in a day) and 'What I think I found' (tablet grammar, joint fill above chance, words keep company, word families, leaps of faith and the lore web).
 
 - 10 Dec 2026 16:1xZ: Z81 (Mari Kaptara and Egyptian Keftiu goods as weights) fails, p 0.11; Crete's exports are almost absent from the tablets (TELA on 1 document). Z82 (staple vs prestige lore) fails in the predicted direction (p 0.10-0.15). Z83 queued: one combined lore score per pair.
+
+- 10 Dec 2026 16:2xZ: Z83: combined lore score separates context fits top vs bottom third by 28 points, p 0.08; not a pass. Next for the fabric: more lore entries fixed in advance (list v2).
