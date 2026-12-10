@@ -543,3 +543,5 @@
 - 05:35Z P15 G13: calibrated (isotonic, from the Linear B anchor gate) Linear A classes: 278 of 766 types at 0.8+, 13 of them non-names; words on 3+ documents reach 0.8 at 72% vs 35% for one-document words. G16 blocked (one accepted place on administrative documents), G17 deferred (no goods/title anchors). New G19-G21.
 
 - 05:55Z P15 G21: the Linear A name/non-name split does not depend on the genre factor (removed or shuffled: unchanged, p <= 0.0007); it comes from slot patterns learned from Linear A anchors. G19: all 13 confident non-names survive every anchor drop and 10%-relabel run (41/41); KU-RO held out is still classed non-name at p 1.0. New G22 (paper statement checks), G23 (where the non-names are found).
+
+- 06:10Z P15 G23: the 13 non-names are rarely on people lists (13.8% vs 33.1% for matched names, p 0.0001) but, against the prediction, also less often on totalled accounts (27.7% vs 40.8%, p 0.019). Literature credit: SA-RA2 (Schrijver 2014), A-DU (Pope 1958; Younger 2024; Salgarella 2025), KA-PA (Gordon 1957; Pope 1958). New G24 (commodity-like vs entry terms), G25 (totals and personnel in Linear B).

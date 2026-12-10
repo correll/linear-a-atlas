@@ -11,6 +11,8 @@ The owner asked (20:54) to keep working all night on the factor graph and to add
 
 - Robustness (G19, G21): the 13 non-names survive all 41 anchor-drop and relabel runs; with KU-RO held out the model still calls it a non-name (p 1.0). The Linear A split does not depend on the genre factor (removing or shuffling genres changes nothing), so in Linear A the slot patterns learned from Linear A's own anchors do the work.
 
+- Context (G23): the 13 non-names are rarely on people lists (13.8% vs 33.1% for names of the same frequency, p 0.0001), but also less often on accounts with KU-RO (27.7% vs 40.8%) - the opposite of what I predicted. SA-RA2 sits mostly on aromatics/dye documents. Three of the 13 were proposed before (SA-RA2 Schrijver 2014; A-DU Pope 1958, Younger 2024, Salgarella 2025; KA-PA Gordon 1957, Pope 1958); the other 10 still need a library check before calling them new.
+
 ## What failed
 - Tables learned on Linear B do not carry to Linear A (G3) - or even from Knossos to Pylos (G11: 10-17%, below the commonest class).
 - With a representative Linear B key the first word-class model lost accuracy; fixed by learning genre-class links on inferred genres (post hoc, G6 revised).
