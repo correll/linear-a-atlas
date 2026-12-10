@@ -27,6 +27,8 @@ tablet rules). The tests ask whether lore-favoured matches behave differently fr
 | Z77 | Mycenaean uptake: are the lore words also borrowed into Mycenaean more often matched in Linear A (Minoan as go-between)? | fail (p 0.82) |
 | Z78 | Stem + 1 sign partners (prefix match) | pass vs random words (13/19 vs 8.9, p 0.010) |
 | Z79 | Same, against the lore words' own consonants shuffled | fail (p 0.08): the Z78 excess is mostly consonant make-up |
+| Z80 | Lore readings as a soft prior in the crossword | fail (recovery 4.15 vs 4.85 without) |
+| Z81 | Lore v2: Mari Kaptara and Egyptian Keftiu goods as domain weights | pre-registered |
 
 ## Candidate pairs carried forward (leads, weighted by lore, not evidence)
 | Linear A | lore word | why it is in the fabric | tablet context |

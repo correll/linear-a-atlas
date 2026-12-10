@@ -66,7 +66,13 @@ def unary(U):
             s["PLACE"] += 0.25 if h else 0
             for r in ("GROUP", "TRANSACTION", "OCCASION"): s[r] += 0.25
         S[w] = s
+    if _os.environ.get("LORE"):   # Z80 (pre-registered 16:0xZ): lore candidate pairs (notes/lore-fabric.md) as a soft prior
+        for w, rs in LORE_PRIOR.items():
+            if w in S:
+                for r in rs: S[w][r] += 1.0
     return S
+LORE_PRIOR = {"KU-MI-NA-QE": ["GOODS"], "SA-MI-DA-E": ["GOODS"], "MU-RU": ["GOODS"],
+              "MI-NU-TE": ["GOODS", "TRANSACTION"], "KA-DI": ["GOODS", "TRANSACTION"], "A-KA-RU": ["GOODS", "TRANSACTION"], "QE-RA₂-U": ["GOODS", "TRANSACTION"]}
 def deficit_bonus(D, role):
     b = 0.0
     for t in D:
@@ -146,7 +152,7 @@ out = dict(null=bool(_os.environ.get("NULL")), score=best[0], recovered=k, of=le
            by_truth={r: [sum(1 for w in TRUTH if TRUTH[w] == r and best[1].get(w) == r), sum(1 for w in TRUTH if TRUTH[w] == r)] for r in set(TRUTH.values())},
            role_counts=dict(collections.Counter(best[1].values())), roles=best[1])
 tag = ("_null" + _os.environ.get("SEED", "")) if out["null"] else ""
-V3TAG = ("_v3" if _os.environ.get("RULES") == "v3" else "") + ("_scribe" if SCRIBE else "") + ("_audit" if _os.environ.get("AUDIT") else "") + (("_drop" + (("f" + _os.environ["DROPFRAC"] + "_") if _os.environ.get("DROPFRAC") else "") + _os.environ["DROPRAND"]) if _os.environ.get("DROPRAND") else "")
+V3TAG = ("_v3" if _os.environ.get("RULES") == "v3" else "") + ("_scribe" if SCRIBE else "") + ("_audit" if _os.environ.get("AUDIT") else "") + ("_lore" if _os.environ.get("LORE") else "") + (("_drop" + (("f" + _os.environ["DROPFRAC"] + "_") if _os.environ.get("DROPFRAC") else "") + _os.environ["DROPRAND"]) if _os.environ.get("DROPRAND") else "")
 json.dump(out, open(ROOT + f"/data/{'_scratch/' if out['null'] else ''}z27_joint{V3TAG}{tag}.json", "w"), indent=1, ensure_ascii=False)
 print({k: v for k, v in out.items() if k not in ("roles", "detail")})
 
