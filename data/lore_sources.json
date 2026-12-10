@@ -1,0 +1,1422 @@
+{
+ "_about": "Lore v5 L5-3(a): source-quality class for each local text file, from its first 4,000 characters (journal names,\nDOIs, publisher lines, preprint markers). Classes: peer_reviewed, reference (editions and scholarly compilations),\npreprint_or_self (Zenodo, SSRN, arXiv, Academia, 'independent researcher', protocols), unknown. Stores file, class,\nevidence keyword, year if visible; no text. Writes data/lore_sources.json.",
+ "counts": {
+  "peer_reviewed": 101,
+  "unknown": 62,
+  "unknown_with_doi": 5,
+  "reference": 9,
+  "preprint_or_self": 58
+ },
+ "files": [
+  {
+   "file": "Del_Freo_2024_Rapport_2016-2021.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Ariadne",
+   "year": "2021"
+  },
+  {
+   "file": "Del_Freo_Zurbach_Knappett_2022_PK_Za_28.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "1983"
+  },
+  {
+   "file": "Hallager_CH07.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "1985"
+  },
+  {
+   "file": "Hallager_CMS_Beiheft_roundel_seals_CH07.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "1985"
+  },
+  {
+   "file": "Kanta_Nakassis_Palaima_Perna_2024_Ariadne_Suppl5_Anetaki.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Ariadne",
+   "year": "2021"
+  },
+  {
+   "file": "Kanta_Nakassis_Palaima_Perna_Anetaki_ivory.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Ariadne",
+   "year": "2021"
+  },
+  {
+   "file": "LA_CH_appendix.txt",
+   "cls": "unknown_with_doi",
+   "evidence": "10.1017/9781009490122.013",
+   "year": "2023"
+  },
+  {
+   "file": "LA_DOI_10.1017_9781009520041.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2026"
+  },
+  {
+   "file": "LA_Hallager_sealing_without_seals.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Aegaeum",
+   "year": "1987"
+  },
+  {
+   "file": "LA_Kerameja_Birth_of_Administration.txt",
+   "cls": "peer_reviewed",
+   "evidence": "INSTAP",
+   "year": "2014"
+  },
+  {
+   "file": "LA_Schoep2002_review.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "1950"
+  },
+  {
+   "file": "LA_ThebesWu_PiterosOliverMelena1990.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Bulletin de correspondance hellénique",
+   "year": "1982"
+  },
+  {
+   "file": "LA_W140324452.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "1953"
+  },
+  {
+   "file": "LA_W141845771.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "1966"
+  },
+  {
+   "file": "LA_W1506880093.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2007"
+  },
+  {
+   "file": "LA_W1533562470.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W1542178151.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Kadmos",
+   "year": "1980"
+  },
+  {
+   "file": "LA_W1542769005.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2000"
+  },
+  {
+   "file": "LA_W157894094.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W1586768409.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2013"
+  },
+  {
+   "file": "LA_W1608725009.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Kadmos",
+   "year": "1982"
+  },
+  {
+   "file": "LA_W1813218896.txt",
+   "cls": "peer_reviewed",
+   "evidence": "ANTIQUITY",
+   "year": "1957"
+  },
+  {
+   "file": "LA_W1900605740.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "1953"
+  },
+  {
+   "file": "LA_W1916312294.txt",
+   "cls": "reference",
+   "evidence": "YOUNGER",
+   "year": "1992"
+  },
+  {
+   "file": "LA_W1982641324.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "1983"
+  },
+  {
+   "file": "LA_W1991550333.txt",
+   "cls": "peer_reviewed",
+   "evidence": "BSA",
+   "year": "1962"
+  },
+  {
+   "file": "LA_W20050764.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "2002"
+  },
+  {
+   "file": "LA_W2006728267.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "1953"
+  },
+  {
+   "file": "LA_W2010486532.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Kadmos",
+   "year": "1988"
+  },
+  {
+   "file": "LA_W2017046568.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Aegaeum",
+   "year": "1993"
+  },
+  {
+   "file": "LA_W2040985006.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Kadmos",
+   "year": "1970"
+  },
+  {
+   "file": "LA_W2056101309.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Annuario",
+   "year": "1952"
+  },
+  {
+   "file": "LA_W2060549477.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Corpus der minoischen",
+   "year": "1993"
+  },
+  {
+   "file": "LA_W2060719915.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Annuario",
+   "year": null
+  },
+  {
+   "file": "LA_W2071583508.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "1998"
+  },
+  {
+   "file": "LA_W2098009361.txt",
+   "cls": "peer_reviewed",
+   "evidence": "American Journal of Archaeology",
+   "year": "1967"
+  },
+  {
+   "file": "LA_W2098500371.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "2000"
+  },
+  {
+   "file": "LA_W2100933537.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cretan Studies",
+   "year": "1996"
+  },
+  {
+   "file": "LA_W2146255036.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Kadmos",
+   "year": "2006"
+  },
+  {
+   "file": "LA_W2170104863.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W2211472650.txt",
+   "cls": "peer_reviewed",
+   "evidence": "ANTIQUITY",
+   "year": "1959"
+  },
+  {
+   "file": "LA_W2282227516.txt",
+   "cls": "peer_reviewed",
+   "evidence": "ANTIQUITY",
+   "year": "1957"
+  },
+  {
+   "file": "LA_W2312703423.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": "1967"
+  },
+  {
+   "file": "LA_W2316780695.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "1952"
+  },
+  {
+   "file": "LA_W2316873652.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Aegaeum",
+   "year": "1976"
+  },
+  {
+   "file": "LA_W2317910360.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Kadmos",
+   "year": "1971"
+  },
+  {
+   "file": "LA_W2323836853.txt",
+   "cls": "peer_reviewed",
+   "evidence": "BSA",
+   "year": "1961"
+  },
+  {
+   "file": "LA_W2327296707.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "1961"
+  },
+  {
+   "file": "LA_W2328791358.txt",
+   "cls": "peer_reviewed",
+   "evidence": "BSA",
+   "year": "1963"
+  },
+  {
+   "file": "LA_W2330663945.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "1961"
+  },
+  {
+   "file": "LA_W2475905691.txt",
+   "cls": "peer_reviewed",
+   "evidence": "ANTIQUITY",
+   "year": "1958"
+  },
+  {
+   "file": "LA_W2501511831.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "1952"
+  },
+  {
+   "file": "LA_W2559951731.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Annual of the British School",
+   "year": null
+  },
+  {
+   "file": "LA_W2594294430.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2007"
+  },
+  {
+   "file": "LA_W2622332423.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "2002"
+  },
+  {
+   "file": "LA_W2625175541.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "1972"
+  },
+  {
+   "file": "LA_W2626027386.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": "1967"
+  },
+  {
+   "file": "LA_W2626464212.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "2016"
+  },
+  {
+   "file": "LA_W2626525825.txt",
+   "cls": "peer_reviewed",
+   "evidence": "antiquity",
+   "year": "1996"
+  },
+  {
+   "file": "LA_W2765950511.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2017"
+  },
+  {
+   "file": "LA_W2886863555.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "2002"
+  },
+  {
+   "file": "LA_W2895733421_0.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W2895733421_10.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "2008"
+  },
+  {
+   "file": "LA_W2895733421_11.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W2895733421_12.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "2000"
+  },
+  {
+   "file": "LA_W2895733421_13.txt",
+   "cls": "peer_reviewed",
+   "evidence": "INSTAP",
+   "year": "2010"
+  },
+  {
+   "file": "LA_W2895733421_14.txt",
+   "cls": "reference",
+   "evidence": "GORILA",
+   "year": null
+  },
+  {
+   "file": "LA_W2895733421_15.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W2895733421_2.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W2895733421_3.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W2895733421_4.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "1997"
+  },
+  {
+   "file": "LA_W2895733421_5.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W2895733421_6.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "2018"
+  },
+  {
+   "file": "LA_W2895733421_7.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W2895733421_8.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "1952"
+  },
+  {
+   "file": "LA_W2895733421_9.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2002"
+  },
+  {
+   "file": "LA_W2903163823.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2025"
+  },
+  {
+   "file": "LA_W2947610617.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "2016"
+  },
+  {
+   "file": "LA_W3004130714.txt",
+   "cls": "reference",
+   "evidence": "Younger",
+   "year": "2010"
+  },
+  {
+   "file": "LA_W3083124647.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Journal of Archaeological Science",
+   "year": "2021"
+  },
+  {
+   "file": "LA_W3116005127.txt",
+   "cls": "unknown_with_doi",
+   "evidence": "10.3390/su122410671",
+   "year": "2020"
+  },
+  {
+   "file": "LA_W3135473126.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Kadmos",
+   "year": "1961"
+  },
+  {
+   "file": "LA_W3172303202.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Annual of the British School",
+   "year": null
+  },
+  {
+   "file": "LA_W4251757656.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": "1989"
+  },
+  {
+   "file": "LA_W4280575331.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2022"
+  },
+  {
+   "file": "LA_W4311924456.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Preprint",
+   "year": "2021"
+  },
+  {
+   "file": "LA_W4317713622.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2022"
+  },
+  {
+   "file": "LA_W4320164481.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2011"
+  },
+  {
+   "file": "LA_W43288987.txt",
+   "cls": "unknown_with_doi",
+   "evidence": "10.3406/ktema.2001.2278",
+   "year": "2001"
+  },
+  {
+   "file": "LA_W4385393713.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2023"
+  },
+  {
+   "file": "LA_W4403457615.txt",
+   "cls": "unknown_with_doi",
+   "evidence": "10.1017/9781009490122.010",
+   "year": "2018"
+  },
+  {
+   "file": "LA_W4403457631.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": "2003"
+  },
+  {
+   "file": "LA_W4403457634.txt",
+   "cls": "unknown_with_doi",
+   "evidence": "10.1017/9781009490122.003",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W4403457647.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2012"
+  },
+  {
+   "file": "LA_W4403457653.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Journal of Hellenic Studies",
+   "year": "1952"
+  },
+  {
+   "file": "LA_W4403457656.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "1990"
+  },
+  {
+   "file": "LA_W4410443067.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Annual of the British School",
+   "year": null
+  },
+  {
+   "file": "LA_W48467450.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "1958"
+  },
+  {
+   "file": "LA_W56874613.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "1950"
+  },
+  {
+   "file": "LA_W7106305704.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent researcher",
+   "year": "2025"
+  },
+  {
+   "file": "LA_W7106327947.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent researcher",
+   "year": "2025"
+  },
+  {
+   "file": "LA_W7106332495.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Antiquity",
+   "year": "2012"
+  },
+  {
+   "file": "LA_W7106492156.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2025"
+  },
+  {
+   "file": "LA_W7115175654.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7116368843.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2025"
+  },
+  {
+   "file": "LA_W7116870955.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2025"
+  },
+  {
+   "file": "LA_W7117883661.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7118876306.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7123265636.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7124147466.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7124443986.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7124617334.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7124680053.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7124957140.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7126041333.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7133130900.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7134261688.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": "2000"
+  },
+  {
+   "file": "LA_W7138342453.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2025"
+  },
+  {
+   "file": "LA_W7138733391.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7138899230_0.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "2019"
+  },
+  {
+   "file": "LA_W7138899230_10.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W7138899230_11.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "1966"
+  },
+  {
+   "file": "LA_W7138899230_13.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "2014"
+  },
+  {
+   "file": "LA_W7138899230_14.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W7138899230_15.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "1965"
+  },
+  {
+   "file": "LA_W7138899230_16.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W7138899230_17.txt",
+   "cls": "peer_reviewed",
+   "evidence": "brill",
+   "year": "1959"
+  },
+  {
+   "file": "LA_W7138899230_18.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W7138899230_19.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "2011"
+  },
+  {
+   "file": "LA_W7138899230_2.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W7138899230_20.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "2010"
+  },
+  {
+   "file": "LA_W7138899230_21.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W7138899230_22.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": null
+  },
+  {
+   "file": "LA_W7138899230_23.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "2020"
+  },
+  {
+   "file": "LA_W7138899230_24.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W7138899230_4.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W7138899230_5.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "1971"
+  },
+  {
+   "file": "LA_W7138899230_6.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "2019"
+  },
+  {
+   "file": "LA_W7138899230_7.txt",
+   "cls": "peer_reviewed",
+   "evidence": "brill",
+   "year": "2013"
+  },
+  {
+   "file": "LA_W7138899230_8.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "1995"
+  },
+  {
+   "file": "LA_W7138899230_9.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": null
+  },
+  {
+   "file": "LA_W7138899230_ch4.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Cambridge University Press",
+   "year": "1974"
+  },
+  {
+   "file": "LA_W7140120362.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7142387508.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2025"
+  },
+  {
+   "file": "LA_W7154215497.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7154522691.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Protokoll",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7154732068.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7154913947.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7156313026.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7156313026_1.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7156313026_2.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7160059260.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": "1953"
+  },
+  {
+   "file": "LA_W7160416531.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": null
+  },
+  {
+   "file": "LA_W7161013738.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7161547676.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7162544092.txt",
+   "cls": "reference",
+   "evidence": "GORILA",
+   "year": null
+  },
+  {
+   "file": "LA_W7162767942.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7162771743.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7164034628.txt",
+   "cls": "preprint_or_self",
+   "evidence": "independent researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7164167188.txt",
+   "cls": "reference",
+   "evidence": "Olivier",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7164813649.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7164836868.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7164850013.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7164895477.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7164914302.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7165395454.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7165444420.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7165448264.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7165455114.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7165515488.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7165622131.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7167090400.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7169187431.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7169653654.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2021"
+  },
+  {
+   "file": "LA_W7169660294.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2024"
+  },
+  {
+   "file": "LA_W7169666118.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2025"
+  },
+  {
+   "file": "LA_W7169683173.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2017"
+  },
+  {
+   "file": "LA_W7171437368.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7172508368.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent researcher",
+   "year": "1974"
+  },
+  {
+   "file": "LA_W7201952752.txt",
+   "cls": "preprint_or_self",
+   "evidence": "independent researcher",
+   "year": "2018"
+  },
+  {
+   "file": "LA_W7202123643.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7202157357.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": null
+  },
+  {
+   "file": "LA_W7202297904.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Minos",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7204025438.txt",
+   "cls": "peer_reviewed",
+   "evidence": "antiquity",
+   "year": "2000"
+  },
+  {
+   "file": "LA_W7204478581.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7204947471.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Preprint",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7211962819.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Preprint",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7212169661.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Preprint",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7212229383.txt",
+   "cls": "peer_reviewed",
+   "evidence": "THESIS",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7213505027.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7213582717.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2000"
+  },
+  {
+   "file": "LA_W7213934450.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7214050193.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7214552559.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7214552559_1.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7214564090.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7214750402.txt",
+   "cls": "preprint_or_self",
+   "evidence": "academia.edu",
+   "year": null
+  },
+  {
+   "file": "LA_W7215084387.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7220440951.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7221358793.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Preprint",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7221604577.txt",
+   "cls": "reference",
+   "evidence": "RECUEIL DES INSCRIPTIONS",
+   "year": "2020"
+  },
+  {
+   "file": "LA_W7221645414.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2016"
+  },
+  {
+   "file": "LA_W7221716915.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2011"
+  },
+  {
+   "file": "LA_W7222831489.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "1996"
+  },
+  {
+   "file": "LA_W7222999587.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7223474750.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": null
+  },
+  {
+   "file": "LA_W7223655291.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Independent Researcher",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7224089305.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7225038325.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Preprint",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7225038325_1.txt",
+   "cls": "preprint_or_self",
+   "evidence": "independent researcher",
+   "year": null
+  },
+  {
+   "file": "LA_W7225077422.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2024"
+  },
+  {
+   "file": "LA_W7225333843.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Zenodo",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7225574214.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7225574214_1.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7233573013.txt",
+   "cls": "reference",
+   "evidence": "Linear A texts",
+   "year": null
+  },
+  {
+   "file": "LA_W7233586019.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": null
+  },
+  {
+   "file": "LA_W7234291944.txt",
+   "cls": "unknown",
+   "evidence": "",
+   "year": "2013"
+  },
+  {
+   "file": "LA_W7238793823.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Creta Antica",
+   "year": "1954"
+  },
+  {
+   "file": "LA_W7238872649.txt",
+   "cls": "preprint_or_self",
+   "evidence": "SSRN",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7239381624.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7239403526.txt",
+   "cls": "preprint_or_self",
+   "evidence": "PREPRINT",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7239851057.txt",
+   "cls": "preprint_or_self",
+   "evidence": "pre-registration",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7240530677.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7240534872.txt",
+   "cls": "preprint_or_self",
+   "evidence": "zenodo",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7242420212.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Not peer reviewed",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7242463684.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Not peer reviewed",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7242802819.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Not peer reviewed",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7244478233.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Not peer reviewed",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7244648272.txt",
+   "cls": "preprint_or_self",
+   "evidence": "Not peer reviewed",
+   "year": "2026"
+  },
+  {
+   "file": "LA_W7246837481.txt",
+   "cls": "preprint_or_self",
+   "evidence": "independent researcher",
+   "year": "2026"
+  },
+  {
+   "file": "Soriga_2017_Mari_purple_ATS30.txt",
+   "cls": "peer_reviewed",
+   "evidence": "thesis",
+   "year": "1973"
+  },
+  {
+   "file": "Weingarten_Ferrara_Cadogan_2024_Myrtos_Pyrgos.txt",
+   "cls": "peer_reviewed",
+   "evidence": "ANNUAL OF THE BRITISH SCHOOL",
+   "year": "2024"
+  },
+  {
+   "file": "Younger_2024_LA_texts_HT.txt",
+   "cls": "reference",
+   "evidence": "Younger",
+   "year": "2000"
+  },
+  {
+   "file": "Younger_2024_LA_texts_other.txt",
+   "cls": "reference",
+   "evidence": "Younger",
+   "year": "1994"
+  },
+  {
+   "file": "vanderPoel_2019_Leiden_BA_loanwords_Greek.txt",
+   "cls": "peer_reviewed",
+   "evidence": "Thesis",
+   "year": "2019"
+  }
+ ]
+}

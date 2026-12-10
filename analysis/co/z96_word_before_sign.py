@@ -12,12 +12,14 @@ def base(x):
     if "CYP" in x: return "CYP"
     return None
 occ = []
+WOOLRX = re.compile(r"^\*(558|560|561|562)\b|MA\+RU|^MA-RU-ME$|^KI-MA-RU$")
 for d in aegean.load("lineara"):
     last = None
     for t in d.tokens:
         b = base(t.text) if (t.kind.value == "logogram" or "CYP" in t.text) else None
+        if _os.environ.get("WOOL") and WOOLRX.search(t.text): b = "WOOL"   # Z120: MA+RU ligatures as a WOOL sign
         if b and last: occ.append((d.id, b, fam(last), last))
-        if t.kind.value == "word": last = t.text
+        if t.kind.value == "word" and b is None: last = t.text
 if _os.environ.get("DOCLEVEL"):   # Z97: one count per (document, sign, family)
     _seen = set(); _o = []
     for o in occ:
@@ -38,6 +40,6 @@ for r in rows: r["p"] = round(r["p"], 5)
 KNOWN = {"KU-RO", "KI-RO", "PO-TO-KU-RO"}
 passes = [r for r in rows if r["q"] < 0.05 and r["family"] not in KNOWN and r["sign"] not in r["family"]]
 out = dict(occurrences=N, signs=dict(S), pairs_tested=m, passes=passes, top=rows[:25])
-json.dump(out, open(ROOT + "/data/z96_word_before_sign" + ("_doclevel" if _os.environ.get("DOCLEVEL") else "") + ".json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + "/data/z96_word_before_sign" + ("_doclevel" if _os.environ.get("DOCLEVEL") else "") + ("_wool" if _os.environ.get("WOOL") else "") + ".json", "w"), indent=1, ensure_ascii=False)
 print(N, dict(S), m); [print(r["sign"], r["family"], r["n"], r["expected"], r["p"], r["q"], r["words"], r["docs"][:6]) for r in rows[:20]]
 print("PASSES:", [(r["sign"], r["family"], r["q"]) for r in passes])

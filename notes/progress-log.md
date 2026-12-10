@@ -889,3 +889,5 @@
 - 10 Dec 2026 21:0xZ: L5-2: automatic fact cards from the local texts: 71 cards, precision about 0.53 on a hand check of 30. Next: hand-curated cards from peer-reviewed editions, with a source-quality tag (no preprints in tests).
 
 - 10 Dec 2026 21:1xZ: owner 16:09: drill into HT 24 (wool, loomweights). notes/lore/HT24-wool.md written: find context, wool ligatures (MA+RU, MA+RU+ME), weighed side b (*118), wool documents elsewhere. The claude command line is not enabled on the Mac shell; descriptive text written here instead. Z120 pre-registered: wool as a commodity.
+
+- 10 Dec 2026 21:1xZ: Z120: wool too rare to test (4 occurrences). L5-3: source classes for the 235 local files (101 peer-reviewed, 58 preprint/self); 17 curated cards. Caveat: Younger writes *303 where our corpus has CYP on the KU-PA documents; the KU-PA/CYP lead depends on *303 = CYP.

@@ -84,3 +84,7 @@ Next steps: (2) Z119, the descriptive context as a crossing; (3) the same index 
 
 ## HT 24 drill (21:1xZ)
 notes/lore/HT24-wool.md. The clearest meeting of tablet, find context and lore: a wool record (MA+RU ligatures, weighed amounts with *118) found with loomweights. Wool ligatures were encoded as words or *560, so wool was invisible to commodity tests; Z120 recodes them.
+
+| Z120 | Wool recoded as a commodity | no power: 4 wool occurrences |
+| L5-3a | Source classes for 235 local files | 101 peer-reviewed, 9 reference, 58 preprint/self, 67 unknown |
+| L5-3b | Curated fact cards, batch 1 | 17 cards; caveat: Younger writes *303 where our corpus has CYP on the KU-PA documents |
