@@ -791,3 +791,5 @@
 - 10 Dec 2026 15:4xZ: Z64 fails: no single board word has tablet evidence for its role after BH (nominal: PU-VIN as TOTAL, KA-PA as TRANSACTION; chance level). Z59 moot. Z65 (pool by stem family) and Z66 (power check with KU-RO planted) queued.
 
 - 10 Dec 2026 15:4xZ: Z66: the Z64 margin test had no power (planted KU-RO p 0.81); a role-identity test does (planted KU-RO p 0.005). Z67 with it: no single word passes BH, but 6 of 40 at p < 0.05 vs 2 expected (P 0.014); five are GOODS (PU-RA2, I-QA-*118, QA-NU-MA, PI-SA, PA-SE). Z68 held-out check queued.
+
+- 10 Dec 2026 15:5xZ: owner asked for hypotheses from the added repos. Pre-registered Z69 (GORILA sign variants as handwriting crossings), Z70 (GORILA/lineara disagreement as noise), Z71 (Semitic branch-specific reflexes), Z72 (Bronze Age vs later lexica: the trade-route test for MI-NU-TE / SA-MI-DA-E).
