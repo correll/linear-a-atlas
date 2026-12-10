@@ -293,7 +293,7 @@ slots) - not to the hapax names. Plan P10 below.
       particular scribes (hands 101, 103, 117 ...) - one office keeping Minoan names? Hands as in the Linear B metadata.
 - [ ] S5 Cross-site parallels: lists with the same structure at different sites (same heading term, same commodity order)
       as aligned pairs, giving word-to-word correspondences between sites; known answer Knossos vs Pylos parallel series.
-- [ ] S6 Ethnic -ja women: sa-ma-ti-ja is a woman (MUL) - do Linear B Knossos women's names more often carry place
+- [~] S6 SEE S6b (10:41Z). Was: Ethnic -ja women: sa-ma-ti-ja is a woman (MUL) - do Linear B Knossos women's names more often carry place
       ethnics than men's, and do Linear A lists with women (if any) show -JA endings at the same rate (prior 'a-feminine')?
 
 ## Plan P12: story-based world building (owner, 9 Dec 2026, 20:15 local)
@@ -746,7 +746,9 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
 
 - [x] W18 DONE (10:29Z): the stands / withdrawn / flagged table is at the top of notes/overnight-2026-12-10.md. Original: (pre-registered 10:29Z) Morning hand-over: one table in notes/overnight-2026-12-10.md listing every claim from tonight that STILL STANDS after W2-W17 (with its file and number) and every claim WITHDRAWN (with the reason), so the owner can decide on paper and site in one read. Not a test; done when the table exists and matches CLAUDE.md.
 
-- [ ] S6b (pre-registered 10:35Z) S6 made concrete, Linear B first: on Knossos and Pylos tablets with MUL (women) vs VIR (men), the share of entries ending in -ja (the feminine / ethnic ending) among words before MUL vs before VIR, Fisher per site (prediction: -ja much more often before MUL at both sites). Then Linear A: words standing before the Linear A woman / man signs, if any are identifiable in the corpus logograms; report counts only.
+- [x] S6b LINEAR B PASSES; LINEAR A HAS NO WOMEN'S SIGN TO TEST (10:41Z; `co/s6b_ja_women.py`, data/s6b_ja_women.json): words directly before MUL end in -ja 12 of 37 at Knossos and 31 of 72 at Pylos; before VIR 5 of 158 and 9 of 245 (Fisher p < 0.0001 at both). The Linear A corpus names only VIR-type people signs (VIR+[?], VIR+KA, VIR+*313a-c, VIR+*307); the 14 words directly before them end in -JA 0 times, which fits but cannot test the pattern. Was: (pre-registered 10:35Z) S6 made concrete, Linear B first: on Knossos and Pylos tablets with MUL (women) vs VIR (men), the share of entries ending in -ja (the feminine / ethnic ending) among words before MUL vs before VIR, Fisher per site (prediction: -ja much more often before MUL at both sites). Then Linear A: words standing before the Linear A woman / man signs, if any are identifiable in the corpus logograms; report counts only.
+
+- [ ] S7 (pre-registered 10:41Z) Do the VIR+ ligatures of Linear A (VIR+KA, VIR+*313a/b/c, VIR+*307) mark kinds of men the way Linear B adds a word for the group? Words standing directly before each ligature type: do the same words recur before the same ligature across documents more than chance (word-ligature association vs shuffled ligature labels among the VIR entries, 10,000)? Report counts; few cases expected.
 
 ## The plan: vocabulary as constraint optimisation
 

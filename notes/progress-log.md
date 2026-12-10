@@ -692,3 +692,4 @@
 - 10:29Z W17: clean cribs behave like the rest (1: 36%, fraction 18%). W18 drafted (stands / withdrawn table).
 - 10:29Z W18: hand-over table at the top of the overnight notes.
 - 10:35Z G20/G24 marked moot (G14 withdrawn). S4 not supported (crib partners not concentrated by hand, p 0.16). S6b drafted.
+- 10:41Z S6b: LB -ja before MUL 32%/43% vs VIR 3%/4% (p<0.0001); LA has only VIR signs (0 of 14 -JA). S7 drafted.
