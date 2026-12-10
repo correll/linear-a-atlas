@@ -1,0 +1,51 @@
+{
+ "gate": {
+  "KN": {
+   "mean_auc": 0.898,
+   "min_auc": 0.884,
+   "nonperson_anchors": 80,
+   "loo_above_median": 0.896
+  },
+  "PY": {
+   "mean_auc": 0.817,
+   "min_auc": 0.709,
+   "nonperson_anchors": 88,
+   "loo_above_median": 0.867
+  }
+ },
+ "gate_passes": true,
+ "linear_a": {
+  "cribs": 27,
+  "nonperson_anchors": 67,
+  "loo_above_median": 0.259,
+  "loo_by_crib": {
+   "MA-TE-RE": 0.0,
+   "TA-NA-TE": 0.101,
+   "I-TA-JA": 0.102,
+   "A-PA-RA-NE": 0.224,
+   "KU-PA-RI": 0.262,
+   "A-TA-RE": 0.262,
+   "DA-I-PI-TA": 0.306,
+   "PA-JA-RE": 0.311,
+   "PA-RA-NE": 0.318,
+   "SA-MA-TI": 0.324,
+   "KI-DA-RO": 0.355,
+   "DI-DE-RU": 0.355,
+   "A-RA-NA-RE": 0.357,
+   "SI-KI-RA": 0.357,
+   "KA-SA-RU": 0.357,
+   "A-TI-RU": 0.357,
+   "KU-RU-KU": 0.357,
+   "QA-TI-JU": 0.357,
+   "SA-MA-RO": 0.357,
+   "QA-QA-RU": 0.382,
+   "TA-NA-TI": 0.572,
+   "KU-NI-TE": 0.76,
+   "KI-MA-RU": 0.76,
+   "KA-TA-RE": 0.823,
+   "I-JA-TE": 0.917,
+   "A-TA-NA": 0.935,
+   "A-KA-TA": 0.994
+  }
+ }
+}

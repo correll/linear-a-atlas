@@ -643,3 +643,4 @@
 - 07:35Z S24 fails; numbers referee invalid at Pylos (true classes -0.06). P23-P24 wrap-up written. P25 drafted (U1-U3: referee validity, cross-site referee on LB, artifacts vs genres).
 - 07:41Z U1/U2: both referees (numbers, cross-site) fail on true LB classes; S16-S23 withdrawn as evidence.
 - 07:41Z U3 infeasible (artifact selection, building-level findspots); U4 fails (validated referee shows no split, p 0.85). U5 drafted.
+- 07:47Z U5: LB gate passes (0.90/0.82, LOO 0.90/0.87); LA LOO 0.26 -> fails. U6: HT-only cribs 14%, non-HT 42%. U7 drafted (format-matched LB).

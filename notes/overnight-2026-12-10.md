@@ -179,3 +179,6 @@ In Linear B, where the answers are known, persons turn up at both Knossos and Py
 - **U4:** the one clue that does work on known Linear B words in both archives (words whose numbers change between uses are rarely persons) finds no person / non-person split in the Linear A model (7.0% vs 8.8%, p 0.85).
 
 So the honest verdict for tonight's word-type work in Linear A is negative. U5 tries using that clue to supply the non-person examples Linear A lacks.
+
+### 07:47Z  P25 U5-U6
+On Linear B, using words whose numbers change as the non-person examples works well (AUC 0.90 / 0.82). In Linear A it fails: a held-out crib name ranks above the middle only 26% of the time, against 87–90% for Linear B names. The crib names look more like the recurring-number words than an average word does. Names written only at Haghia Triada do worst (14%), and those from other sites less badly (42%). So the Haghia Triada list format is part of the story. U7 asks whether Linear B tablets laid out like Haghia Triada lists reproduce the failure, which would let the format alone explain it.
