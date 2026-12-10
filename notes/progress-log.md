@@ -479,3 +479,5 @@
 - 02:05Z P8 Q4 (`net/before_logogram.py`): Linear B gate fails - concentration on one commodity sign does not tell goods words (qualifiers, goods, functions) from parties (persons, titles, places): 69% leave-one-out vs 72% majority, 137 keyed words. Linear A placements not used.
 
 - 02:15Z P8 Q5 parked (4 Linear A words before vessel signs; HT 31 vessel words are ligatures), Q6 partly done and blocked on dedication corpora, Q8 stated (no related language passes, so cognate-model decipherment does not apply). Next: Q7 joint constraint solver.
+
+- 02:25Z P8 Q7 scoped, not built: the constraints act on separate unknowns (fraction values; kinds; spelling), and for kinds the evidence store is already the gated joint model; the message-passing solver failed G5 earlier. P8 complete: Q1 holds (namecribs), Q2 inconclusive, Q3 open (confounded), Q4 fails gate, Q5 parked, Q6 blocked on corpora, Q7 not built, Q8 stated.
