@@ -68,4 +68,5 @@ Streams, by how directly they reach the tablets: (1) objects found with each tab
 Inventory 20:1xZ: findspots for 200 of 437 tablets, 7 places, nearly all Haghia Triada; rooms alone did not bind words (Z56), but rooms described by their contents are a different test (Z113). Vessel signs named in Younger 2024: *414 squat jug, *415 pithoid jar, *416 pithos, *417 basket (Z112).
 Sources: local papers (Younger 2024, Schoep 2002 review, Hallager, Del Freo, Weingarten et al.), open museum data (Met Open Access, CC0), Wikidata, Open Context. Arachne/CMS refuses automated access: not used. Copyrighted or NC/SA material stays outside the repo.
 | Z112 | Vessel shapes vs commodity signs on the same documents | pass by the letter (p 0.007) on three documents; vessel documents are mostly vessel inventories |
+| Z114 | Libation-formula words on sanctuary objects (known-answer check) | pass: 40% vs 8%, p 3e-06 |
 | Z113 | Room contents vs tablet commodities | untestable: contents indicate a commodity for 1 of 7 findspots (HT 24 wool, with loomweights); needs excavation inventories |

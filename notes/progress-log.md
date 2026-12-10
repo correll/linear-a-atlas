@@ -867,3 +867,9 @@
 - 10 Dec 2026 20:1xZ: Z112 (lore v4): liquid vessel signs share documents with VIN/OLE more than tripods/basket (p 0.007), but on three documents only; vessel lists are mostly inventories of the vessels themselves.
 
 - 10 Dec 2026 20:2xZ: Z113 untestable: the local papers give room contents pointing to a commodity for only 1 of 7 tablet findspots (HT 24, wool, found with loomweights). Needs excavation room inventories (HT Villa and Casa, Zakros, Khania) and findspots for the 237 tablets without one.
+
+- 10 Dec 2026 20:3xZ: Y3 fails: livestock documents are not found away from Haghia Triada more than goods documents (54% vs 52%). Z114 pre-registered: libation-formula words on sanctuary objects (known-answer check for lore v4 stream 4).
+
+- 10 Dec 2026 20:3xZ: Z114 PASS (known answer): libation-formula words sit on 40% of inscribed objects from sanctuary sites vs 8% elsewhere (p 3e-06). Find context works where it exists. Z115 queued: other sanctuary words.
+
+- 10 Dec 2026 20:3xZ: Z115: beyond the formula, inscribed objects repeat only 9 words; none ties to sanctuaries (best I-DA-MA-TE on the two Arkhalkhori axes, p 0.05).
