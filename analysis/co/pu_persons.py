@@ -92,7 +92,9 @@ if out["S4_passes"]:
     for w in anc:
         s2 = scorer(O, [x for x in anc if x != w]); vals = sorted(s2(x) for x in W2) if len(O[w]) >= 2 else sorted(s2(x) for x in O)
         pool = W2 if len(O[w]) >= 2 else list(O); v = s2(w); loo.append(sum(s2(x) < v for x in pool) / len(pool))
+    LOO = dict(zip(anc, [round(q, 3) for q in loo]))   # S10: each crib's held-out percentile (share of words it outranks)
     out["S5"] = dict(words_2plus=len(W2), known_non_person_rank_from_top=known, all_known_bottom_half=all(v is not None and v > 0.5 for v in known.values()),
-                     loo_crib_above_median=round(sum(q > 0.5 for q in loo) / len(loo), 3), top30=W2[:30])
+                     loo_crib_above_median=round(sum(q > 0.5 for q in loo) / len(loo), 3), top30=W2[:30],
+                     loo_by_crib=dict(sorted(LOO.items(), key=lambda kv: kv[1])))
     print(out["S5"])
 json.dump(out, open(ROOT + "/data/" + _os.environ.get("OUTF", "pu_persons") + ".json", "w"), indent=1, ensure_ascii=False)

@@ -630,3 +630,4 @@
 - 06:53Z S4 passes (PU AUC 0.91/0.86); S5 fails (KU-RO, PA-I-TO rank person-like); S6 drafted (number size).
 - 06:54Z S6, S7 fail (known LA non-persons stay person-like); S8 drafted (anchor contamination test on LB).
 - 06:59Z S8: S5-S7 bar too strict (LB fails it too); contamination 30% collapses LB ranking. S9: cribs ~10-20% contaminated (2-5 of 27), upper bound. S10 drafted.
+- 07:00Z S10: recurring 7 are most name-like (not suspects); bottom 5 named. S11 fails low power (I-JA-TE once off-admin). S12 drafted.

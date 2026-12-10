@@ -126,3 +126,6 @@ Adding the size of the number (S6) or the word's place in the list (S7) doesn't 
 - **S8:** the Linear A check I used in S5–S7 was too strict. Even with clean names, the Linear B ranking leaves its totals near the middle and, at Pylos, most place names in the top half. Spoiling 30% of the Linear B anchor names wrecks the ranking (AUC 0.92 → 0.52 at Knossos).
 - **S9:** this gives a ruler. How often a held-out anchor name still ranks above the middle falls steadily as the anchor names get spoiled. Linear A's names score 0.74, which on the Linear B ruler means about 10–20% of the 27 (roughly 2–5 words) may not be names. It's an upper bound, since the Haghia Triada format blurs the ranking too.
 - **S10** asks which of the 27 those are.
+
+### 07:00Z  P24 S10-S11: which names are doubtful?
+The 7 names that recur with changing numbers are the most name-like by position, so the two doubts point at different words (S10). The least name-like by position are MA-TE-RE, A-PA-RA-NE, TA-NA-TE, I-JA-TE and KU-PA-RI. Only I-JA-TE ever appears off the account tablets, and once isn't enough to say anything (S11, p 0.15). S12 checks that the word-type results don't depend on these five.
