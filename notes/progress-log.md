@@ -625,3 +625,4 @@
 - 06:41Z R31 fails badly (series holdout 0.18 vs 0.82); R32 superseded; R33 sibling explained by selection (p 0.10), recurrence NOT (7 vs 1.7, p 0.0016) -> R15 stands; R34-R35 drafted.
 - 06:47Z R34 in between (LB recurring persons are flock owners); R35 n/a (7 words never before commodity, small bare numbers); R36 post hoc: LB has no analogue -> R15 is a format question; R37 drafted (KU-RO balance).
 - 06:47Z R37 fails narrowly (1 balancing doc HT88 with PA-JA-RE; HT117a KI-DA-RO in the untotalled list after KU-RO 10).
+- 06:48Z P23 closed (R1-R37). P24 drafted: S1-S3 unit lists as a person source.
