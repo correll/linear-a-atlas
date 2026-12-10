@@ -335,3 +335,6 @@ Leave out the inscriptions on offering objects and no Linear A word reaches 'pla
 - **The 27 'crib persons':** only 3 have a Linear B partner known to be a person (KA-SA-RU, DI-DE-RU, A-KA-TA). The other 24 are persons by default, because their Linear B partner has no class.
 - Two partners, ma-te-re and i-ja-te, are common Linear B words that may be terms rather than names. You'll know better than I can from the data.
 - So tonight's and earlier word-type results on Linear A rest on 3 attested and 24 assumed persons.
+
+### 11:28Z  S8: a confidence warning about the lexicon (for you)
+In the lexicon, words used only once reach 0.8+ more often (56–59%) than words on 4–9 documents (14–17%). Confidence falls as evidence grows. So most '0.8+' calls behind the site's lexicon counts rest on a single occurrence. G5 had already said to use the leave-one-out hit rate instead of the probability. S9b will measure that rate separately for one-use and multi-use words on Linear B.
