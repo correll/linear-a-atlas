@@ -623,3 +623,4 @@
 - 06:30Z R24 fails; R26 half (siblings -> fewer persons, both sites); R27 half; R28 reversed (crib persons have MORE siblings, 16 vs 6.8); R29 passes narrowly post hoc; R30-R31 drafted.
 - 06:35Z R30 crib selection artifact confirmed (LB partners 18 vs 8.9 siblings, p 0.0003); R32 post hoc: R15 shrinks to p 0.036 with stem-matched baseline (first written ~0.07, corrected); cribs stand, R15 partly open. R33 drafted.
 - 06:41Z R31 fails badly (series holdout 0.18 vs 0.82); R32 superseded; R33 sibling explained by selection (p 0.10), recurrence NOT (7 vs 1.7, p 0.0016) -> R15 stands; R34-R35 drafted.
+- 06:47Z R34 in between (LB recurring persons are flock owners); R35 n/a (7 words never before commodity, small bare numbers); R36 post hoc: LB has no analogue -> R15 is a format question; R37 drafted (KU-RO balance).
