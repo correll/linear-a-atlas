@@ -591,3 +591,5 @@
 - 10:40Z P18 L2: hand spread as a type feature in the anchor gate gives no consistent gain (Pylos 0.585 vs 0.591, Knossos 0.751 vs 0.736); most words have too few documents with a known hand.
 
 - 10:50Z P18 L3: Haghia Triada evidence-store names have higher hand spread than non-names (same direction as Linear B) but only 17-21 words qualify; n.s.
+
+- 11:00Z P19 M1: scribe-based rescue of 'other' documents is informative on Linear B (15.6% / 49.1% right vs 3.2% / 8.3% chance) but not net-positive, since most 'other' documents are truly other. 44 Haghia Triada candidates listed. M2 next (which rescues to trust).
