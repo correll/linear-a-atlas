@@ -13,6 +13,8 @@ ns = {"__name__": "fgw", "__file__": ROOT + "/analysis/co/factor_graph_words_lb.
 sys.path.insert(0, ROOT + "/analysis/co")
 with contextlib.redirect_stdout(io.StringIO()): exec(compile(src, "fgw", "exec"), ns)
 D, GOLD, GEN = ns["D"], ns["GOLD"], ns["GEN"]
+if _os.environ.get("NOLEN"):   # P23 R4: drop the word-length slot feature everywhere
+    for _x in D: _x["occ"] = [(w, tuple(f for f in fs if not f.startswith("l:"))) for w, fs in _x["occ"]]
 ALPHA = float(_os.environ.get("ALPHA", 0.2)); MEANEV = float(_os.environ.get("MEANEV", 0)); ITERS = int(_os.environ.get("ITERS", 6)); DRAWS = int(_os.environ.get("DRAWS", 5))
 SHAPE = json.loads(_os.environ.get("SHAPE", '{"person": 20, "place": 10, "transaction": 3, "religious": 6}')); C4 = list(SHAPE)
 CAL = []  # (stated probability, correct, predicted class) of the anchors-only model, for G13 calibration

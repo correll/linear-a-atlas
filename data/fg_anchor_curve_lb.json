@@ -1,0 +1,136 @@
+{
+ "note": "P23 R6: anchor-size curve on Linear B, person vs place only (the small classes run out of words at 10+ anchors), co/fg_anchor_em_lb.py with SHAPE {person: n, place: n}, 20 anchor draws, with and without the length feature (NOLEN). Balanced accuracy, chance 0.5.",
+ "curve": {
+  "3": {
+   "no_length": {
+    "PY": {
+     "anchors only": 0.784,
+     "EM": 0.54,
+     "EM, no genre factor": 0.772
+    },
+    "KN": {
+     "anchors only": 0.853,
+     "EM": 0.85,
+     "EM, no genre factor": 0.861
+    }
+   },
+   "with_length": {
+    "PY": {
+     "anchors only": 0.717,
+     "EM": 0.566,
+     "EM, no genre factor": 0.601
+    },
+    "KN": {
+     "anchors only": 0.763,
+     "EM": 0.625,
+     "EM, no genre factor": 0.61
+    }
+   }
+  },
+  "5": {
+   "no_length": {
+    "PY": {
+     "anchors only": 0.816,
+     "EM": 0.539,
+     "EM, no genre factor": 0.802
+    },
+    "KN": {
+     "anchors only": 0.864,
+     "EM": 0.845,
+     "EM, no genre factor": 0.865
+    }
+   },
+   "with_length": {
+    "PY": {
+     "anchors only": 0.777,
+     "EM": 0.559,
+     "EM, no genre factor": 0.664
+    },
+    "KN": {
+     "anchors only": 0.775,
+     "EM": 0.627,
+     "EM, no genre factor": 0.633
+    }
+   }
+  },
+  "10": {
+   "no_length": {
+    "PY": {
+     "anchors only": 0.851,
+     "EM": 0.603,
+     "EM, no genre factor": 0.861
+    },
+    "KN": {
+     "anchors only": 0.88,
+     "EM": 0.85,
+     "EM, no genre factor": 0.866
+    }
+   },
+   "with_length": {
+    "PY": {
+     "anchors only": 0.831,
+     "EM": 0.593,
+     "EM, no genre factor": 0.681
+    },
+    "KN": {
+     "anchors only": 0.811,
+     "EM": 0.708,
+     "EM, no genre factor": 0.692
+    }
+   }
+  },
+  "15": {
+   "no_length": {
+    "PY": {
+     "anchors only": 0.847,
+     "EM": 0.669,
+     "EM, no genre factor": 0.862
+    },
+    "KN": {
+     "anchors only": 0.888,
+     "EM": 0.857,
+     "EM, no genre factor": 0.873
+    }
+   },
+   "with_length": {
+    "PY": {
+     "anchors only": 0.837,
+     "EM": 0.639,
+     "EM, no genre factor": 0.706
+    },
+    "KN": {
+     "anchors only": 0.847,
+     "EM": 0.772,
+     "EM, no genre factor": 0.777
+    }
+   }
+  }
+ },
+ "linear_a_no_length": {
+  "anchors": {
+   "person": 27,
+   "place": 1,
+   "transaction": 3
+  },
+  "loo": {
+   "person": {
+    "n": 27,
+    "hit": 0.926
+   },
+   "place": {
+    "n": 1,
+    "hit": 0.0
+   },
+   "transaction": {
+    "n": 3,
+    "hit": 0.0
+   }
+  },
+  "loo_balanced": 0.309,
+  "classes": {
+   "person": 755,
+   "place": 7,
+   "transaction": 4
+  }
+ }
+}
