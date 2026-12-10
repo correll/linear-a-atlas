@@ -191,3 +191,11 @@ Restricted to Linear B tablets laid out like Haghia Triada lists (a word followe
 - **U9:** in Linear A lists of that layout, the totals are never 1 (0 of 24), as expected. But the crib names get 1 no more often than other entries (34% vs 33%).
 
 So either many crib names aren't persons, or these Linear A lists give amounts to people (rations) rather than counting heads. U10 checks how Linear B ration lists to named persons look.
+
+### 07:59Z  P25 U10-U12: counting, continued
+- **U10:** in Linear B lists that give amounts (word, commodity sign, number), persons are never counted as 1 (0 of 42).
+- **U12:** in Linear B lists laid out like Haghia Triada's (word, then a number directly), persons are counted as 1 every time, whether or not a commodity sign appears elsewhere on the tablet (26 of 26).
+- On that same layout, the Linear A crib "persons" are 1 only 10 times out of 29. So on this layout they don't behave like Linear B persons.
+- U11's way of telling list types apart (by any commodity sign on the tablet) doesn't split anything in Linear B, so it says nothing.
+- Two readings remain: many crib names aren't persons, or Linear A writes amounts to persons without a commodity sign in between.
+- **U13** uses fractions, which only measured amounts can have, to tell these apart.

@@ -646,3 +646,4 @@
 - 07:47Z U5: LB gate passes (0.90/0.82, LOO 0.90/0.87); LA LOO 0.26 -> fails. U6: HT-only cribs 14%, non-HT 42%. U7 drafted (format-matched LB).
 - 07:53Z U7: HT-like LB documents reproduce the LA failure (LOO 27%/16%; small n) -> format explains it. U8 drafted.
 - 07:54Z U8 passes (LB HT-like lists: persons always 1, both sites); U9 fails (LA cribs 1 in 34% vs 33%; totals never 1). U10 drafted.
+- 07:59Z U10: LB amount lists never give persons 1; U11 fails (reversed); U12: crude type rule invalid in LB; same-layout comparison: LB persons 26/26 vs LA cribs 10/29. U13 drafted (fractions).
