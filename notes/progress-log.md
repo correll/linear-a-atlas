@@ -607,3 +607,4 @@
 - 12:05Z P21 O2 inconclusive: Haghia Triada hands work in 2+ rooms at 0.52 (tablets), between Pylos 0.75 and Knossos 0.34; findspot granularity differs too much.
 
 - 12:15Z P22 Q1: scribal specialisation cannot be replicated at Khania (4 hands) or Zakros (5 hands): estimates -0.05 / -0.13 inside very wide matched Linear B intervals.
+- 06:10Z P23 drafted (word type without length). R1-R3 on Linear B (`co/lengthfree_cues_lb.py`): next token and heading position carry class beyond length at both sites (p 0.0001) but point opposite ways at Knossos and Pylos; carried across archives they fall below length alone (KN->PY 0.26 / 0.38 vs 0.42). Quantity passes at Pylos only. I3 seal motifs: descriptive only (one geometric seal on name-only roundels, figural seals on commodity roundels; 1 vs 7 seals).

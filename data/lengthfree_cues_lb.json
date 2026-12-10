@@ -1,0 +1,187 @@
+{
+ "nperm": 10000,
+ "sites": {
+  "KN": {
+   "word_types": 352,
+   "classes": {
+    "other": 97,
+    "place": 40,
+    "person": 215
+   },
+   "loo_length_only": 0.611,
+   "commonest": 0.611,
+   "cues": {
+    "quant": {
+     "cmi_nats": 0.0307,
+     "p": 0.2017,
+     "loo_length_plus": 0.622,
+     "table": {
+      "1": {
+       "other": 6,
+       "person": 11
+      },
+      "10+": {
+       "person": 3,
+       "other": 5,
+       "place": 1
+      },
+      "2-9": {
+       "other": 5,
+       "person": 2
+      },
+      "none": {
+       "other": 81,
+       "place": 39,
+       "person": 199
+      }
+     }
+    },
+    "next": {
+     "cmi_nats": 0.2028,
+     "p": 0.0001,
+     "loo_length_plus": 0.682,
+     "table": {
+      "end": {
+       "place": 2,
+       "person": 1
+      },
+      "logo": {
+       "other": 37,
+       "place": 14,
+       "person": 15
+      },
+      "num": {
+       "person": 9,
+       "other": 6
+      },
+      "other": {
+       "place": 19,
+       "person": 14,
+       "other": 9
+      },
+      "word": {
+       "other": 45,
+       "place": 5,
+       "person": 176
+      }
+     }
+    },
+    "head": {
+     "cmi_nats": 0.0628,
+     "p": 0.0001,
+     "loo_length_plus": 0.659,
+     "table": {
+      "no": {
+       "other": 40,
+       "person": 23,
+       "place": 3
+      },
+      "yes": {
+       "other": 57,
+       "place": 37,
+       "person": 192
+      }
+     }
+    }
+   }
+  },
+  "PY": {
+   "word_types": 304,
+   "classes": {
+    "other": 149,
+    "place": 26,
+    "person": 129
+   },
+   "loo_length_only": 0.546,
+   "commonest": 0.49,
+   "cues": {
+    "quant": {
+     "cmi_nats": 0.0766,
+     "p": 0.0001,
+     "loo_length_plus": 0.609,
+     "table": {
+      "1": {
+       "person": 8,
+       "other": 20
+      },
+      "10+": {
+       "place": 2,
+       "other": 9,
+       "person": 7
+      },
+      "2-9": {
+       "other": 16
+      },
+      "none": {
+       "place": 24,
+       "other": 104,
+       "person": 114
+      }
+     }
+    },
+    "next": {
+     "cmi_nats": 0.1266,
+     "p": 0.0001,
+     "loo_length_plus": 0.671,
+     "table": {
+      "end": {
+       "other": 1
+      },
+      "logo": {
+       "other": 43,
+       "place": 6,
+       "person": 94
+      },
+      "num": {
+       "other": 16,
+       "person": 7
+      },
+      "other": {
+       "place": 1,
+       "person": 3,
+       "other": 3
+      },
+      "word": {
+       "place": 19,
+       "other": 86,
+       "person": 25
+      }
+     }
+    },
+    "head": {
+     "cmi_nats": 0.1016,
+     "p": 0.0001,
+     "loo_length_plus": 0.609,
+     "table": {
+      "no": {
+       "other": 104,
+       "person": 119,
+       "place": 6
+      },
+      "yes": {
+       "other": 45,
+       "place": 20,
+       "person": 10
+      }
+     }
+    }
+   }
+  }
+ },
+ "transfer": {
+  "KN->PY": {
+   "length_only": 0.424,
+   "commonest_on_target": 0.49,
+   "length+quant": 0.487,
+   "length+next": 0.263,
+   "length+head": 0.375
+  },
+  "PY->KN": {
+   "length_only": 0.429,
+   "commonest_on_target": 0.611,
+   "length+quant": 0.605,
+   "length+next": 0.244,
+   "length+head": 0.247
+  }
+ }
+}
