@@ -789,3 +789,5 @@
 - 10 Dec 2026 16:0xZ: Z63 fails: the fill gives 45 of 58 board words a stable role, but shuffled text gives 40 on average (p 0.19). Stable roles reflect the search, not the tablets. Only the aggregate leave-one-out carries signal. Z64 (per-word targeted permutation) queued.
 
 - 10 Dec 2026 16:1xZ: Z64 fails: no single board word has tablet evidence for its role after BH (nominal: PU-VIN as TOTAL, KA-PA as TRANSACTION; chance level). Z59 moot. Z65 (pool by stem family) and Z66 (power check with KU-RO planted) queued.
+
+- 10 Dec 2026 16:2xZ: Z66: the Z64 margin test had no power (planted KU-RO p 0.81); a role-identity test does (planted KU-RO p 0.005). Z67 with it: no single word passes BH, but 6 of 40 at p < 0.05 vs 2 expected (P 0.014); five are GOODS (PU-RA2, I-QA-*118, QA-NU-MA, PI-SA, PA-SE). Z68 held-out check queued.

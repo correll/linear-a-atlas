@@ -14,8 +14,17 @@ D, U0, rec, ROLES, TRUTH = g["D"], None, g["rec"], g["ROLES"], g["TRUTH"]
 uses_of, unary, tab_pen, search, scribe_groups, scribe_pen = g["uses_of"], g["unary"], g["tab_pen"], g["search"], g["scribe_groups"], g["scribe_pen"]
 TAB, TD = g["TAB"], g["TD"]
 rng = random.Random(64)
+PLANT = _os.environ.get("PLANT")   # Z66 power check: a known word relabelled as a fresh unknown
+if PLANT:
+    NEW = PLANT + "*"; TRUTH.pop(PLANT, None); rec.add(NEW)
+    for t in D:
+        for p in t["phrases"]:
+            p["words"] = [NEW if x == PLANT else x for x in p["words"]]
+            p["entry"] = p["words"][-1] if p["numbered"] else None; p["heads"] = p["words"][:-1] if p["numbered"] else p["words"]
+    if PLANT in TAB: TAB[NEW] = TAB.pop(PLANT)
 U = uses_of(D); R = search(D, U, dict(TRUTH), rng, starts=int(_os.environ.get("STARTS", 5)), iters=int(_os.environ.get("ITERS", 2000)))[1]
 B = json.load(open(ROOT + "/data/z63_board_fill.json"))["board"]
+if PLANT: B = [PLANT + "*"]
 POS = collections.defaultdict(list)
 for ti, t in enumerate(D):
     for pi, p in enumerate(t["phrases"]):
@@ -30,7 +39,9 @@ def margin(w):
     sc = {}; cur = R[w]
     for r in ROLES:
         R[w] = r; sc[r] = S[w][r] + sum(tab_pen(t, R) for t in ts) + 2 * scribe_pen(w, R, MATES)
-    R[w] = cur; v = sorted(sc.values(), reverse=True); return v[0] - v[1]   # best role re-selected at the positions (fair to the null)
+    R[w] = cur; v = sorted(sc.values(), reverse=True)
+    if _os.environ.get("STAT") == "role": return max(sc, key=sc.get)   # Z67: which role wins at these positions
+    return v[0] - v[1]   # best role re-selected at the positions (fair to the null)
 def POS_now(w): return [(ti, pi, wi) for ti, t in enumerate(D) for pi, p in enumerate(t["phrases"]) for wi, x in enumerate(p["words"]) if x == w]
 pool = [(ti, pi, wi) for ti, t in enumerate(D) for pi, p in enumerate(t["phrases"]) for wi, x in enumerate(p["words"]) if x in rec and x not in TRUTH]
 NS = int(_os.environ.get("NSWAP", 200)); out = {}
@@ -44,11 +55,14 @@ for w in todo:
             wa = D[a[0]]["phrases"][a[1]]["words"][a[2]]; wb = D[b[0]]["phrases"][b[1]]["words"][b[2]]
             D[a[0]]["phrases"][a[1]]["words"][a[2]] = wb; D[b[0]]["phrases"][b[1]]["words"][b[2]] = wa; saved.append((a, b, wa, wb))
             fix(a[0], a[1]); fix(b[0], b[1])
-        m = margin(w); null.append(m if m is not None else -1e9)
+        m = margin(w); null.append(m if m is not None else (None if _os.environ.get("STAT") == "role" else -1e9))
         for a, b, wa, wb in reversed(saved):
             D[a[0]]["phrases"][a[1]]["words"][a[2]] = wa; D[b[0]]["phrases"][b[1]]["words"][b[2]] = wb; fix(a[0], a[1]); fix(b[0], b[1])
-    p = (1 + sum(x >= real for x in null)) / (1 + NS)
-    out[w] = dict(role=R[w], real_margin=real, null_mean=sum(null) / NS, p=round(p, 4))
+    if _os.environ.get("STAT") == "role":   # p = chance that random positions pick the same role as the real ones
+        p = (1 + sum(x == real for x in null)) / (1 + NS); out[w] = dict(role=real, null_roles=dict(collections.Counter(null)), p=round(p, 4))
+    else:
+        p = (1 + sum(x >= real for x in null)) / (1 + NS)
+        out[w] = dict(role=R[w], real_margin=real, null_mean=sum(null) / NS, p=round(p, 4))
     print(w, out[w], flush=True)
 tag = _os.environ.get("TAG", "")
 json.dump(dict(roles={w: R[w] for w in B if w in R}, words=out), open(ROOT + f"/data/_scratch/z64_part{tag}.json", "w"), indent=1, ensure_ascii=False)
