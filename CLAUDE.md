@@ -224,6 +224,29 @@ logged as a finding (holds / against / open). Keep 5-minute wake-ups while worki
 - [x] Q8 (9 Dec: statement for the paper - cognate-based decipherment models need a known related language; our word-shape screen finds none within the same-language distance (finding 'candidatelanguage'), so they cannot be applied; this is also why recent machine attempts on Linear A do not reach a language) (statistical decipherment; Snyder, Barzilay and Knight 2010 Ugaritic; Luo et al. on Linear B): only if a
       candidate language passes the screen; otherwise state in the paper why these models cannot apply to Linear A.
 
+## Plan P9: new hypotheses (owner, 9 Dec 2026, 20:01 local: "create more hypotheses"), done in order like P8
+Each with a known-answer control; logged as findings.
+- [ ] R1 Geography of shared names: Linear A names that recur at Knossos (namecribs) come more from central Crete (Haghia
+      Triada, Phaistos, Knossos) than Linear A names in general - continuity of central Cretan naming. Test: site mix
+      of matched vs unmatched name-class words, permutation.
+- [ ] R2 Minoan shepherds at Minoan places: in the Knossos sheep tablets (SHEPHERD / PLACE), shepherds with Linear A
+      names are tied to particular places (south-central Crete: pa-i-to, su-ki-ri-ta, da-*22-to ...) more than other
+      shepherds. Test: place distribution of matched vs other shepherds, permutation; geography where places are located.
+- [ ] R3 Stems through Greek eyes: Greek scribes kept the Minoan stem and replaced the ending, so Linear A words that
+      differ only in their last sign (TA-NA-TI / TA-NA-TE -> ta-na-to) are one stem with different endings. Test: pairs of
+      Linear A words mapping to the same Linear B form vs chance; which final signs alternate (candidate case endings).
+- [ ] R4 A Minoan ethnic suffix: if SU-KI-RI-TA -> su-ki-ri-ta-jo is Greek, the Minoan equivalent should exist on
+      Linear A place anchors (A-DI-KI-TE -> A-DI-KI-TE-TE, TU-RI-SI-TI?). Test: suffixes added to anchored places vs to
+      names; the suffixed form found away from the place (plan L1).
+- [ ] R5 Roundel words are tablet people: single words on roundels and nodules (PA-SE-JA, *805-MI ...) recur on the same
+      site's tablets as entries more than chance. Control: Thebes Wu nodule words against the Thebes tablets.
+- [ ] R6 The document-type confound: is the seal->commodity tie weaker on Haghia Triada roundels than on its nodules, as
+      at Khania (roundels)? Decides whether Khania contradicts or matches HT.
+- [ ] R7 Non-Greek sounds: Linear A names with signs Linear B rarely uses (*34, *56, *79, pu2, ra3 ...) are borrowed into
+      Linear B less often, or re-spelled. Test: share of such signs in matched vs unmatched names.
+- [ ] R8 The formula's variable slot holds personal names: its words end like list names (-RE, -RU, -JA ...) rather than like
+      places or terms. Test: ending profile of slot words vs list names vs place anchors, permutation.
+
 ## The plan: vocabulary as constraint optimisation
 
 ### 1. Formulation
