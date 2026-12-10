@@ -1,0 +1,160 @@
+{
+ "words": {
+  "SA-MA": {
+   "role": "PERSON",
+   "null_roles": {
+    "PERSON": 20,
+    "GROUP": 19,
+    "TRANSACTION": 161
+   },
+   "p": 0.1045
+  },
+  "SA-RO": {
+   "role": "GROUP",
+   "null_roles": {
+    "TRANSACTION": 156,
+    "GROUP": 21,
+    "PERSON": 17,
+    "GOODS": 1,
+    "HEADING": 4,
+    "TOTAL": 1
+   },
+   "p": 0.1095
+  },
+  "RU-MA-TA": {
+   "role": "PERSON",
+   "null_roles": {
+    "TRANSACTION": 96,
+    "TOTAL": 4,
+    "HEADING": 22,
+    "GOODS": 9,
+    "PERSON": 30,
+    "GROUP": 39
+   },
+   "p": 0.1542
+  },
+  "SA-RA₂": {
+   "role": "TRANSACTION",
+   "null_roles": {
+    "TRANSACTION": 199,
+    "PERSON": 1
+   },
+   "p": 0.995
+  },
+  "KU-PA": {
+   "role": "GOODS",
+   "null_roles": {
+    "TRANSACTION": 144,
+    "GROUP": 29,
+    "PERSON": 22,
+    "HEADING": 5
+   },
+   "p": 0.005
+  },
+  "A-RI": {
+   "role": "TRANSACTION",
+   "null_roles": {
+    "PERSON": 43,
+    "TRANSACTION": 107,
+    "GROUP": 41,
+    "HEADING": 8,
+    "GOODS": 1
+   },
+   "p": 0.5373
+  },
+  "NU-TI": {
+   "role": "TRANSACTION",
+   "null_roles": {
+    "PERSON": 35,
+    "TRANSACTION": 92,
+    "HEADING": 22,
+    "GOODS": 9,
+    "GROUP": 40,
+    "TOTAL": 2
+   },
+   "p": 0.4627
+  },
+  "A-RA": {
+   "role": "GROUP",
+   "null_roles": {
+    "PERSON": 50,
+    "TRANSACTION": 101,
+    "GOODS": 2,
+    "GROUP": 37,
+    "HEADING": 10
+   },
+   "p": 0.1891
+  },
+  "A-SE": {
+   "role": "GROUP",
+   "null_roles": {
+    "PERSON": 21,
+    "TRANSACTION": 146,
+    "GROUP": 25,
+    "HEADING": 5,
+    "GOODS": 3
+   },
+   "p": 0.1294
+  },
+  "PA₃-NI": {
+   "role": "TRANSACTION",
+   "null_roles": {
+    "PERSON": 33,
+    "TRANSACTION": 100,
+    "HEADING": 21,
+    "GOODS": 8,
+    "GROUP": 36,
+    "TOTAL": 2
+   },
+   "p": 0.5025
+  },
+  "KA-PA": {
+   "role": "TRANSACTION",
+   "null_roles": {
+    "TRANSACTION": 169,
+    "GROUP": 13,
+    "PERSON": 14,
+    "HEADING": 4
+   },
+   "p": 0.8458
+  },
+  "DI-NA": {
+   "role": "PERSON",
+   "null_roles": {
+    "PERSON": 44,
+    "TRANSACTION": 102,
+    "GROUP": 41,
+    "GOODS": 4,
+    "HEADING": 8,
+    "TOTAL": 1
+   },
+   "p": 0.2239
+  },
+  "TE-RI": {
+   "role": "GROUP",
+   "null_roles": {
+    "PERSON": 46,
+    "TRANSACTION": 104,
+    "GOODS": 3,
+    "GROUP": 36,
+    "HEADING": 11
+   },
+   "p": 0.1841
+  }
+ },
+ "q": {
+  "SA-RA₂": 0.995,
+  "KA-PA": 0.9163,
+  "A-RI": 0.635,
+  "PA₃-NI": 0.635,
+  "NU-TI": 0.635,
+  "DI-NA": 0.3638,
+  "A-RA": 0.3512,
+  "TE-RI": 0.3512,
+  "RU-MA-TA": 0.3512,
+  "A-SE": 0.3512,
+  "SA-RO": 0.3512,
+  "SA-MA": 0.3512,
+  "KU-PA": 0.065
+ }
+}

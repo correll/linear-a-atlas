@@ -14,6 +14,18 @@ D, U0, rec, ROLES, TRUTH = g["D"], None, g["rec"], g["ROLES"], g["TRUTH"]
 uses_of, unary, tab_pen, search, scribe_groups, scribe_pen = g["uses_of"], g["unary"], g["tab_pen"], g["search"], g["scribe_groups"], g["scribe_pen"]
 TAB, TD = g["TAB"], g["TD"]
 rng = random.Random(64)
+if _os.environ.get("MERGE"):   # Z65 (pre-registered 15:4xZ): Z41 stem + 1 variants read as their stem (one unit per family)
+    _V = {v: x[0][2] for v, x in json.load(open(ROOT + "/data/z40_hapax_splits.json"))["Z41"]["words"].items() if len(x) == 1}
+    _n = 0
+    for t in D:
+        for p in t["phrases"]:
+            nw = [_V.get(x, x) for x in p["words"]]; _n += sum(a != b for a, b in zip(nw, p["words"])); p["words"] = nw
+            p["entry"] = p["words"][-1] if p["numbered"] else None; p["heads"] = p["words"][:-1] if p["numbered"] else p["words"]
+    TAB.clear()
+    for t in D:
+        for p in t["phrases"]:
+            for w in p["words"]: TAB.setdefault(w, set()).add(t["id"])
+    print("merged tokens", _n, flush=True)
 PLANT = _os.environ.get("PLANT")   # Z66 power check: a known word relabelled as a fresh unknown
 if PLANT:
     NEW = PLANT + "*"; TRUTH.pop(PLANT, None); rec.add(NEW)

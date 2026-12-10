@@ -31,6 +31,8 @@ tablet rules). The tests ask whether lore-favoured matches behave differently fr
 | Z81 | Lore v2: Mari Kaptara and Egyptian Keftiu goods as domain weights | fail (p 0.11 / 0.16); Crete's known exports (cloth, vessels, metal) are nearly absent from the tablets (TELA on 1 of 1,721 documents) |
 | Z82 | Lore v3: staple and measure entries vs prestige entries | fail but in the predicted direction (staple p 0.15 / 0.10, prestige 0 fits) |
 | Z83 | Combined lore score; top vs bottom third by context fit | fail, p 0.08 (kor pairs dominate; KU-RO, KI-RO among them) |
+| Z85 | KU-PA family on CYP documents (exploratory, found by looking) | 3 of 7 documents vs 0.35 expected (p 0.0099); fits Myc ku-pa-ro (cyperus) written with CYP |
+| Z86 | Replication of Z85 on unseen material | pre-registered |
 | Z84 | Lore list v2 (10 new entries fixed in advance) as a held-out replication | fail: v2 alone at chance (p 0.42 / 0.66); v1 + v2 combined score p 0.06 |
 
 ## Candidate pairs carried forward (leads, weighted by lore, not evidence)
@@ -52,3 +54,6 @@ tablet rules). The tests ask whether lore-favoured matches behave differently fr
 ## Status after Z84 (16:2xZ)
 The fabric ranks leads but does not confirm any. Strands agree in direction; none passes; a fresh list did not replicate.
 Ranked leads (combined score, context fit): KU-MI-NA-QE cumin (2.5, no fit); KA-DI jar (2, fits VIN); A-KA-RU and QE-RA₂-U kor (2, fit GRA); SA-MI-DA-E fine flour (2, no fit); MI-NU-TE measure/mina (no predicted sign, so unscored on context).
+
+## Strongest lead so far (16:2xZ): KU-PA and the CYP sign
+Tablets: KU-PA reads as GOODS once its family is pooled (Z65, q 0.065); its family sits on CYP documents 3 times in 7 at HT and KH (Z85, exploratory p 0.01). Lore: Mycenaean ku-pa-ro, Greek kupeiros 'cyperus', is the word Linear B writes with the same CYP sign; Greek kupros 'henna' has a Semitic etymology (kōper). Two independent strands meet on one word. Found by looking: needs replication (Z86).
