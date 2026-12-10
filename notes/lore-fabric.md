@@ -112,3 +112,5 @@ Sun, moon and star symbols, depicted genders and animals become priors for a cro
 | Z127 | Deity-name lexicon (with gender and celestial domain) vs formula words | fail: one match (SI-RU-TE ~ Šaḥar, 'dawn') where chance gives 1.2 (p 0.81) |
 
 | Z130 | Order of the formula's five anchors | pass: 43/43 pairs in canonical order (p 0.0001); most objects carry one anchor |
+
+| Z131 | Formula crossword worksheet | slot 3 = offering forced (oil sign at Syme); slot 1 act or deity; slots 2, 4, 5 open |

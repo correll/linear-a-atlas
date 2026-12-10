@@ -1,0 +1,36 @@
+# Worksheet: the offering formula as a crossword (Z131, 21:5xZ, 10 Dec 2026)
+
+For the owner. Descriptive: there is no ground truth for the roles, so this shows what the constraints force and what
+they leave open. Every assumption is listed with its source; nothing here is a reading.
+
+## The board (from the texts, tested today)
+| order | slot | forms seen | where |
+|---|---|---|---|
+| 1 | A-TA-I-*301-WA-JA | -WA-JA (most), -WA-E (Palaikastro), JA-TA-I-*301-U-JA (Apodoulou), A-TA-I-*301-DE-KA (Zakros) | 11 objects |
+| 1b | origin slot | JA-DI-KI-TU, TU-RU-SA, A-DI-KI-TE(-TE) (places); at Syme a different word on each table | Z126, Z129 (exploratory) |
+| 2 | JA-SA-SA-RA-ME | A-SA-SA-RA-ME, JA-SA-SA-RA, SA-SA-RA-ME, JA-SA-SA-RA-MA | 13 objects |
+| 3 | U-NA-KA-NA-SI | U-NA-RU-KA-NA-TI (Palaikastro), U-NA-KA-NA-SI-OLE (Syme: oil sign attached) | 7 objects |
+| 4 | I-PI-NA-MA | I-PI-NA-MI-NA (Palaikastro) | 8 objects |
+| 5 | SI-RU-TE | SI-RU (Palaikastro) | 9 objects |
+The order 1 < 2 < 3 < 4 < 5 holds on every object that carries two or more slots (Z130: 43 of 43 pairs). Most objects
+carry one slot only. The formula never appears on accounting tablets (Z123).
+
+## Role classes and assumptions
+Roles: D = deity name or address; V = act (a verb of giving or pouring); O = the offering (noun); E = epithet or other.
+| assumption | source | strength |
+|---|---|---|
+| exactly one D | lore: offering texts of the neighbouring cultures name one recipient; Minoan libation practice on peak sanctuaries (Lupack 2012) | prior, not tested |
+| at least one V and one O | lore: a dedication says that something was given | prior |
+| slot 3 is O | the text itself: U-NA-KA-NA-SI-OLE at Syme carries the oil sign (OLE, edition-supported name, data/sign_names_sources.json) | internal evidence, one object |
+| slot 1 is V or D | the text itself: the origin slot follows it (Z126/Z129) | internal evidence, exploratory |
+
+## What the constraints force (data/z131_formula_roles.json)
+- Lore priors alone: 250 role assignments fit; nothing is forced.
+- Adding "slot 3 = offering": 76 fit; slot 3 forced to O.
+- Adding "slot 1 = verb or deity": 46 fit. Slot 1: verb in 27, deity in 19. Slots 2, 4, 5 stay open (each can be any role).
+So the board as it stands fixes one slot (the offering, through the oil sign) and narrows slot 1 to two readings.
+
+## What would narrow it further (next steps)
+- A second object where a goods sign is fused to a formula word (as OLE to U-NA-KA-NA-SI at Syme, OLIV to JA-SU-MA-TU in the origin slot): the corpus can be searched for every ligature inside formula words.
+- Shared morphology: the JA- prefix alternates on slots 1 and 2 (JA-TA-I-, A-TA-I-; JA-SA-SA-RA-, A-SA-SA-RA-). If JA- marks one grammatical category, slots 1 and 2 share it (e.g. both nouns of address, or both verbs).
+- Celestial and deity priors (owner 16:26-16:27): the neighbours' deity names did not match (Z127); a stronger prior would come from Minoan imagery on the objects that carry each slot (sealings and rings with sun, moon, stars), not from foreign names.

@@ -919,3 +919,5 @@
 - 10 Dec 2026 21:4xZ: Z129: the place-slot words never occur on tablets (untestable), but 5 of 8 are from Syme with a different word on each table: the slot after A-TA-I-*301-WA-JA names the origin (home place or dedicant), not the sanctuary.
 
 - 10 Dec 2026 21:5xZ: Z130: the offering formula's five anchors are always written in the same order (43 of 43 pairs, p 0.0001). Summary headlines updated with the evening's religious findings.
+
+- 10 Dec 2026 21:5xZ: Z131 worksheet (notes/lore/formula-crossword.md): with the evening's priors, slot 3 (U-NA-KA-NA-SI) is forced to 'offering' by the oil sign fused to it at Syme; slot 1 (A-TA-I-*301-WA-JA) is act or deity; slots 2, 4, 5 open.
