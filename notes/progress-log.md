@@ -929,3 +929,5 @@
 - 10 Dec 2026 22:19Z: Z134: no recorded celestial imagery on any inscribed Linear A object, so the celestial prior cannot be tested yet. The only celestial mentions near object ids in the local texts are interpretive claims (preprints, one thesis). Rosettes appear on roundel seal impressions (Hallager), which never carry the formula.
 
 - 10 Dec 2026 22:21Z: Z76 (open since 16:0xZ) run: dictionary matches restricted to lore domains (spice, cloth, grain, wine, vessel, measure, metal) do worse than shuffled-sign words (Semitic p 0.82, Anatolian p 0.96). Lore weighting does not rescue the dictionary step.
+
+- 10 Dec 2026 22:22Z: X3 (open since the corrected store) run: the six two-sign words that lost 'transaction' never stand where KU-RO stands (0 of 12 uses; p 1.0), as pre-registered. KU-RO itself meets the position rule in 17 of 37 uses, KI-RO in only 2 of 16.
