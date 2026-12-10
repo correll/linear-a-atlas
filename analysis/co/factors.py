@@ -49,6 +49,7 @@ def extract(docs, site_of, nonadmin):
                     length=str(min(len(w.split("-")), 4)).replace("4", "4+"), support="other objects" if any(o["z"] for o in oc) else "accounts only")
     return F
 FACTORS = ["quantity", "position", "spread", "sites", "length", "support"]
+if _os.environ.get("NOLENGTH"): FACTORS = [f for f in FACTORS if f != "length"]   # S12: drop word length (the G14 artifact)
 def table(F, lab):
     T = {f: collections.defaultdict(collections.Counter) for f in FACTORS}; n = collections.Counter()
     for w, k in lab.items():
@@ -157,5 +158,5 @@ if __name__ == "__main__":
     anc2 = {w: k for w, k in anc.items() if k != "religious"}
     out["ablation_without_religious_anchors"] = dict(ablation(FA, FB, gold, anc2, values), majority=round(max(collections.Counter(anc2.values()).values()) / len(anc2), 3))
     print("ablation", out["ablation"]); print("without religious anchors", out["ablation_without_religious_anchors"])
-    json.dump(out, open(ROOT + "/data/factors" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ("_nooffer" if _os.environ.get("NOOFFER") else "") + ".json", "w"), indent=1, ensure_ascii=False)
+    json.dump(out, open(ROOT + "/data/factors" + ("_handkey" if _os.environ.get("HANDONLY") else "") + ("_nooffer" if _os.environ.get("NOOFFER") else "") + ("_nolength" if _os.environ.get("NOLENGTH") else "") + ".json", "w"), indent=1, ensure_ascii=False)
 

@@ -704,3 +704,4 @@
 - 11:34Z S9b untestable (hand key has 4 hapaxes; LB-only model never reaches 0.8) -> LA 0.8 calls rest on anchor-shrunk tables only. S10b drafted.
 - 11:40Z S10b: 0.8+ calls right 82% (1 doc) / 91% (2+ docs) on anchors; person-heavy set. S11 drafted.
 - 11:41Z S11: 95% of non-anchor 0.8+ calls are 'person' (337/353); 16 transaction. S12 drafted.
+- 11:41Z S12: 16 transaction calls all two-sign (length); without length all 0.8+ calls are person and G5 gain is 2 pts -> factors lexicon nearly uninformative; flagged. S13 drafted.

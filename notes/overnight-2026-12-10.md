@@ -338,3 +338,10 @@ Leave out the inscriptions on offering objects and no Linear A word reaches 'pla
 
 ### 11:28Z  S8: a confidence warning about the lexicon (for you)
 In the lexicon, words used only once reach 0.8+ more often (56–59%) than words on 4–9 documents (14–17%). Confidence falls as evidence grows. So most '0.8+' calls behind the site's lexicon counts rest on a single occurrence. G5 had already said to use the leave-one-out hit rate instead of the probability. S9b will measure that rate separately for one-use and multi-use words on Linear B.
+
+### 11:41Z  S11-S12: the lexicon model, corrected (important, for you)
+- 95% of the cleaned lexicon's confident calls are 'person', and almost all of them are words used once (S11).
+- The 16 confident 'transaction' calls are all two-sign words: the word-length artifact again (co/factors.py has a length factor).
+- Without length, every confident call is 'person', and the model's own check (G5) beats always guessing the commonest kind by only 2 points (0.689 vs 0.667).
+- So the co/factors.py lexicon tells us little about individual Linear A words beyond 'probably a name'. The evidence store's 332 'usage (Linear A-shrunk)' rows and the site's Lexicon tab rest on it.
+- I've changed nothing on the site. S13 checks the store's other kinds of evidence the same way.

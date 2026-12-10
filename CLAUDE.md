@@ -787,7 +787,16 @@ office that manages the person. Scribes stand for offices better than rooms (K1,
 
 - [x] S11 95% PERSON (11:41Z; data/s11_lexicon_base_rate.json): of 353 non-anchor words at 0.8+ in the cleaned lexicon, 337 are 'person' (95%) and 16 'transaction'; no place, religious or other. The 0.8+ count is overwhelmingly the person prior on single-use words (S8, S10b); the 16 transaction calls (*21F-*118, A-MA, A-MI, A-PA, A-RA, A-RI, DI-NA, I-SI ...) are the only informative ones beyond 'probably a name'. Was: (pre-registered 11:40Z) Base-rate check for the lexicon: among non-anchor Linear A words at 0.8+ in data/factors_handkey_nooffer.json, what share are 'person'? If above 90%, the 0.8+ count is mostly the person prior applied to single-use words; compare with the anchor base rate (0.67 persons) and report how many non-person 0.8+ calls remain (the informative ones).
 
-- [ ] S12 (pre-registered 11:41Z) The 16 non-anchor 'transaction' calls: do they stand where KU-RO / KI-RO / PO-TO-KU-RO stand (after the entries, before a large number, near the end of the document)? Share of their uses in the last third of the document and followed by a number of 10+, vs all words; descriptive with a permutation p (10,000 draws of 16 words matched on uses).
+- [x] S12 REPLACED BEFORE RUNNING, AND THE ANSWER IS LENGTH (11:41Z):
+  - The 16 non-anchor 'transaction' calls are ALL two-sign words on 2-3 documents (DI-NA, RE-ZA, SA-RA, NU-TI, A-RA, TE-RI, PI-SA, PA-RA, A-RI, SI-TU, I-SI, *21F-*118, A-PA, A-MA, A-MI, JA-SA), and co/factors.py has a 'length' factor. This is the G14 artifact again (KU-RO / KI-RO are two-sign).
+  - Rerun without the length factor (NOLENGTH in co/factors.py, data/factors_handkey_nooffer_nolength.json; hand key, no offering objects):
+    - every one of the 422 words at 0.8+ is 'person'.
+    - G5 leave-one-anchor-out falls to 0.689 against a majority of 0.667, a 2-point gain. G5 effectively FAILS.
+  - Pulling together W7, W11, S8 and S12: the co/factors.py lexicon's non-person calls come from offering objects (places) and word length (transactions); the person calls are the base rate on single-use words. Little in it is evidence about individual Linear A words.
+  - FLAG for the owner: the evidence store's 'usage (Linear A-shrunk)' rows (332 of them) and the site's Lexicon tab rest on this model.
+  - Original plan: (pre-registered 11:41Z) The 16 non-anchor 'transaction' calls: do they stand where KU-RO / KI-RO / PO-TO-KU-RO stand (after the entries, before a large number, near the end of the document)? Share of their uses in the last third of the document and followed by a number of 10+, vs all words; descriptive with a permutation p (10,000 draws of 16 words matched on uses).
+
+- [ ] S13 (pre-registered 11:41Z) Which other evidence-store factors survive the same three corrections (hand key, no offering objects, no length)? For each factor family in data/evidence.json's by_factor list that has its own calibration script (list, unit list, entry slot, people count, findspot, bench, logogram, frequency), rerun its calibration with the corrections where the switch exists or can be added in one line, and report the hit rate before and after. Report only; the owner decides on the store.
 
 ## The plan: vocabulary as constraint optimisation
 
