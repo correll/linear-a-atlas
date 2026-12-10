@@ -909,3 +909,5 @@
 - 10 Dec 2026 21:3xZ: Z124: votive repertoires are much the same at all peak sanctuaries (web sources: Lupack 2012, Zeimbekis thesis, Penn Museum on Syme), so no gender test; but the formula's variant spellings all come from Palaikastro (east Crete): a regional tradition. Z128 queued: east Cretan spellings beyond the formula.
 
 - 10 Dec 2026 21:3xZ: Z128: no east Cretan spelling tradition beyond the formula (p 0.84).
+
+- 10 Dec 2026 21:3xZ: Z125: on 16 HT roundels, figurative seals (animals, men, a woman) go with goods signs, the talismanic 'fly' seal with names or places (p 0.006); but the fly roundels all share one seal, so this is one office's practice. Data in data/seal_motifs.json.
