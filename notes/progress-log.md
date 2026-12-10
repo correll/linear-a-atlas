@@ -585,3 +585,5 @@
 - 10:10Z P17 K5: scribe tie moves 5 Linear A documents to people lists (output only). K3 not supported (only Scribe 9 writes people lists; its other documents rarely carry KU-RO).
 
 - 10:20Z P17 K6: the scribe tie does not change within-archive word-class accuracy (Pylos 60.8 vs 61.3%, Knossos 83.3% both).
+
+- 10:30Z P18 L1: hand spread separates persons from terms at both Linear B sites, but REVERSED from the prediction (persons more hands per document: 0.65 vs 0.38-0.41, AUC 0.73-0.76). Length-free; next L2 as a confirmatory test across archives.
