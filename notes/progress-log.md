@@ -881,3 +881,5 @@
 - 10 Dec 2026 20:5xZ: Z117 via the browser (owner 15:58): 91 of 809 Met records before the API served bot-protection pages (stopped); 71 Minoan objects, mostly cups, bronze tools and gold jewellery. Museum holdings do not reach the tablets' staples; stream 3 needs excavation production evidence.
 
 - 10 Dec 2026 21:0xZ: Z118: stem + 1 variants share a scribe with their stem no more or less than chance (3 of 17, p 0.40); variants often come from other scribes and sites.
+
+- 10 Dec 2026 21:0xZ: owner 16:02: build the lore from the full descriptive text. Lore v5 step 1: mention index over 235 local text files; 1,067 of 1,721 documents are described somewhere. Z119 pre-registered (descriptive context as a crossing, independent terms only).

@@ -72,3 +72,10 @@ Sources: local papers (Younger 2024, Schoep 2002 review, Hallager, Del Freo, Wei
 | Z113 | Room contents vs tablet commodities | untestable: contents indicate a commodity for 1 of 7 findspots (HT 24 wool, with loomweights); needs excavation inventories |
 
 | Z117 | Met Open Access (CC0) Minoan objects for stream 3 | 71 Minoan records (91 of 809 fetched before bot protection); cups, bronzes, gold: collecting taste, not the tablets' staples; no test |
+
+## Lore v5: the descriptive text as data (owner 16:02 local)
+Goal: get the whole descriptive literature (papers, excavation reports, catalogues) into a searchable layer, and turn it into counted facts per document, place, object type and word, so that connections can be found and tested.
+Step 1 (21:0xZ): mention index of the 235 local text files: 1,067 of 1,721 corpus documents are described somewhere (data/lore_mentions.json; counts only). Circularity rule: commodity terms near a tablet's siglum often restate its signs; object, place and activity terms are the independent part.
+Next steps: (2) Z119, the descriptive context as a crossing; (3) the same index for words (what the literature says near each recurring word), kept apart from tests that must stay literature-free; (4) widen the body: excavation reports and catalogues from the owner, open-access papers via the browser, CC0 museum data where reachable; (5) fact cards (subject, relation, object, source, page) for the findspots and objects that matter most (HT62+73, HT95b, the KU-PA/CYP documents).
+| L5-1 | Mention index of local texts | done: 1,067 of 1,721 documents described |
+| Z119 | Descriptive context as a crossing | pre-registered |
