@@ -850,4 +850,4 @@
 
 - 10 Dec 2026 19:4xZ: Z103: the ending prior lowers the fill's recovery of knowns (4.05 vs 4.85, 20 seeds), as the lore prior did (Z80). Z104 queued: is that a scorer calibration problem?
 
-- 10 Dec 2026 19:4xZ: Z104: the priors do not move any known's unary role; the drops in Z80/Z103 are within seed noise (Mann-Whitney p 0.02 and 0.06). Priors give no improvement rather than harm.
+- 10 Dec 2026 19:4xZ: Z104: the priors do not move any known's unary role; the ending prior's drop is real (Mann-Whitney p 0.02), the lore prior's borderline (p 0.06); the harm comes through crossings, by pushing unknown neighbours into roles that break the knowns' tablets.
