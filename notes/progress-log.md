@@ -953,3 +953,5 @@
 - 10 Dec 2026 23:46Z: Z140 (owner's reading of A-KI-RO as axe, cow, cross): the 'cow' sign KI is not more frequent inside words on livestock tablets (4 of 36 tokens vs 31 of 325; p 0.47); the axe test has no metal tablets. Low power: only 36 word tokens on livestock tablets.
 
 - 11 Dec 2026 03:27Z: Z136c, the owner's tree drawn all at once (his choices: object category decides register; families commodities / food / livestock; all-at-once sampler): the joint weights collapse onto one draw in 20,000 (effective sample size 1), so it fails; the per-word version equals the other methods. Owner then redirected: a hypothesis generator, possibly on the website.
+
+- 11 Dec 2026 03:32Z: Site: hypothesis generator on every text page (owner's request): button, annealing animation, randomness dial, a reading per word with the share of runs that land on the same kind, and a log of all hypotheses generated. Data: data/generator.json (analysis/generator_build.py).

@@ -114,6 +114,7 @@
     if (o.glyphs) right.append(el('h3', { class: 'caps', text: 'The text in Linear A' }), el('div', { class: 'glyphs', 'aria-label': 'Text in Linear A signs', text: o.glyphs }));
     if (AN) right.append(el('h3', { class: 'caps', text: 'Reading, word by word' }), annotatedLine(AN), legendLine());
     top.append(right); body.append(top);
+    if (window.LAGen) body.append(window.LAGen.card(id));
     if (AN && AN.notes && AN.notes.length) body.append(el('h3', { text: 'Commentary' }), el('ul', { class: 'notes' }, ...AN.notes.map((n) => el('li', {}, n.text, n.finding ? [' ', el('a', { href: '#/evidence/findings', onclick: () => setTimeout(() => { const e = $('#f-' + n.finding); if (e) e.scrollIntoView({ behavior: 'smooth' }); }, 80), class: 'small', text: '[evidence]' })] : ''))));
     if (AN && AN.hand_checked) body.append(el('p', { class: 'small' }, el('b', { text: 'In the literature: ' }), AN.hand_checked.note));
     body.append(el('h3', { text: 'Record' }));
@@ -1174,6 +1175,7 @@
 
   /* ---------- DATA ---------- */
   const FILES = {
+    generator: 'Hypothesis generator: every text with words, its register and goods family, and candidate readings per word with prior weights (analysis/generator_build.py).',
     objects: 'One record per inscribed object: text, glyphs, findspot, scribe, museum number, size, seal, SigLA reading, meaning-map position, image links.',
     object_links: 'Pairs of objects sharing a scribe, a seal, a rare word, or cited together in Younger\'s commentary.',
     findings: 'The findings on this site, with numbers and controls.',

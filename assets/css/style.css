@@ -330,3 +330,16 @@ a.chiplink.orange, .tkc.orange { background: #f5b066; } a.chiplink.red, .tkc.red
 .wordhead h2.mono { font-size: 2rem; }
 
 ol.keyfind { max-width: 900px; padding-left: 1.3em; } ol.keyfind li { margin-bottom: 16px; line-height: 1.55; } .keylinks { display: block; margin-top: 4px; }
+
+/* hypothesis generator (text pages) */
+.card.gen { margin: 18px 0; border-left: 5px solid var(--deep); }
+.gen-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 8px 0 12px; }
+.gen-ctl input[type=range] { vertical-align: middle; width: 140px; }
+.gen-out { font-size: 1.02rem; line-height: 1.9; }
+.gen-line { display: flex; flex-wrap: wrap; gap: 4px 10px; border-bottom: 1px dotted var(--line); padding: 2px 0; }
+.gen-w { font-style: italic; transition: color .15s; }
+.gen-w.k-known { font-style: normal; font-weight: 700; }
+.gen-l { font-variant: small-caps; font-weight: 600; }
+.gen-pct { font: 600 .68rem var(--sans); color: var(--red); margin-left: 2px; font-style: normal; }
+.gen-src { font-style: normal; font-size: .78rem; color: var(--muted, #7a6e5f); }
+.gen-logbox { margin-top: 8px; } .gen-log { max-height: 220px; overflow: auto; padding-left: 1.4em; }
