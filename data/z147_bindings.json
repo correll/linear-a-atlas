@@ -1,0 +1,294 @@
+{
+ "fixed_at": "06:35Z 11 Dec 2026, before any Z147 model code or output",
+ "note": "Each unit is held out as a whole in T1 (all its statements removed from the model), refit, and scored. A word type is bound when the condition holds; 'share' = share of its occurrences on documents of the listed classes. Doc classes from the id: tablet, roundel (Wc), nodulus (We), hanging (Wa), other_sealing (Wb), stone_vessel (Za), clay_vessel (Zb), ink (Zc), plaster (Zd), architecture (Ze), metal (Zf), other_object (Zg). Statements tagged basis=linear_b_comparison are left out of the model and of T1 by default.",
+ "units": [
+  {
+   "unit": "U1 cult objects",
+   "statements": [
+    "L06",
+    "L19",
+    "L21",
+    "L37",
+    "L42",
+    "L43",
+    "L50"
+   ],
+   "grade": "secure+interpretive",
+   "condition": {
+    "doc_class": [
+     "stone_vessel",
+     "metal",
+     "other_object",
+     "plaster",
+     "architecture"
+    ],
+    "share": 0.5
+   },
+   "satisfied_by": [
+    "deity:female",
+    "deity:male",
+    "act:pour",
+    "act:give/dedicate",
+    "offering:liquid",
+    "offering:food",
+    "offering:animal",
+    "offering:figurine/object",
+    "offering:human",
+    "epithet",
+    "offerer",
+    "origin:place",
+    "origin:sanctuary"
+   ]
+  },
+  {
+   "unit": "U2 sealed documents",
+   "statements": [
+    "L05",
+    "L22",
+    "L30",
+    "L36",
+    "L40",
+    "L41"
+   ],
+   "grade": "secure",
+   "condition": {
+    "doc_class": [
+     "roundel",
+     "nodulus",
+     "hanging",
+     "other_sealing"
+    ],
+    "share": 0.5
+   },
+   "satisfied_by": [
+    "person",
+    "official",
+    "workers",
+    "place",
+    "townsfolk",
+    "food:grain",
+    "food:wine",
+    "food:oil",
+    "food:figs",
+    "animal",
+    "cloth/wool",
+    "vessel",
+    "metal",
+    "aromatic"
+   ]
+  },
+  {
+   "unit": "U3 tablet entries",
+   "statements": [
+    "L01",
+    "L39"
+   ],
+   "grade": "secure",
+   "condition": {
+    "doc_class": [
+     "tablet"
+    ],
+    "share": 0.5,
+    "slot": "entry",
+    "slot_share": 0.5
+   },
+   "satisfied_by": [
+    "person",
+    "official",
+    "workers",
+    "place",
+    "townsfolk",
+    "food:grain",
+    "food:wine",
+    "food:oil",
+    "food:figs",
+    "animal",
+    "cloth/wool",
+    "vessel",
+    "metal",
+    "aromatic"
+   ]
+  },
+  {
+   "unit": "U4 deficit and totals",
+   "statements": [
+    "L32"
+   ],
+   "grade": "secure",
+   "condition": {
+    "words": {
+     "KI-RO": [
+      "owed"
+     ],
+     "KU-RO": [
+      "total"
+     ],
+     "PO-TO-KU-RO": [
+      "total"
+     ]
+    }
+   }
+  },
+  {
+   "unit": "U5 other transaction words",
+   "statements": [
+    "L49",
+    "L46",
+    "L31"
+   ],
+   "grade": "interpretive",
+   "condition": {
+    "words": {
+     "A-DU": [
+      "assessment"
+     ],
+     "KA-I-RO": [
+      "balance"
+     ],
+     "DA-I": [
+      "total"
+     ],
+     "KU-RA": [
+      "total"
+     ],
+     "KI-RA": [
+      "balance"
+     ],
+     "U-MI-NA-SI": [
+      "owed"
+     ],
+     "SA-RA2": [
+      "received",
+      "delivered",
+      "allotted",
+      "owed",
+      "of which",
+      "contributed",
+      "total",
+      "assessment",
+      "balance"
+     ]
+    }
+   }
+  },
+  {
+   "unit": "U6 sacred mountains",
+   "statements": [
+    "L08",
+    "L23"
+   ],
+   "grade": "secure",
+   "condition": {
+    "words": {
+     "A-DI-KI-TE": [
+      "origin:place",
+      "place"
+     ],
+     "I-DA": [
+      "origin:place",
+      "place"
+     ],
+     "TU-RU-SA": [
+      "origin:place",
+      "place"
+     ]
+    }
+   }
+  },
+  {
+   "unit": "U7 the offering word",
+   "statements": [
+    "L51"
+   ],
+   "grade": "secure",
+   "condition": {
+    "words": {
+     "JA-SA-SA-RA-ME": [
+      "offering:liquid",
+      "offering:food",
+      "offering:animal",
+      "offering:figurine/object",
+      "offering:human"
+     ],
+     "A-SA-SA-RA-ME": [
+      "offering:liquid",
+      "offering:food",
+      "offering:animal",
+      "offering:figurine/object",
+      "offering:human"
+     ]
+    }
+   }
+  },
+  {
+   "unit": "U8 axe word",
+   "statements": [
+    "L17"
+   ],
+   "grade": "secure",
+   "condition": {
+    "words": {
+     "I-DA-MA-TE": [
+      "deity:female",
+      "deity:male",
+      "epithet",
+      "origin:place"
+     ]
+    }
+   }
+  },
+  {
+   "unit": "U9 fused goods signs",
+   "statements": [
+    "L07"
+   ],
+   "grade": "secure",
+   "condition": {
+    "words": {
+     "U-NA-KA-NA-SI": [
+      "offering:liquid",
+      "act:pour",
+      "offering:food"
+     ],
+     "JA-SU-MA-TU": [
+      "offering:food",
+      "offering:liquid"
+     ]
+    }
+   }
+  },
+  {
+   "unit": "U10 wool tablets",
+   "statements": [
+    "L03"
+   ],
+   "grade": "secure",
+   "condition": {
+    "next_sign_family": "wool",
+    "share": 0.5
+   },
+   "satisfied_by": [
+    "cloth/wool",
+    "person",
+    "workers",
+    "official",
+    "place"
+   ]
+  },
+  {
+   "unit": "U11 sycamore figs",
+   "statements": [
+    "L54"
+   ],
+   "grade": "interpretive",
+   "condition": {
+    "words": {
+     "KI-KI-NA": [
+      "food:figs"
+     ]
+    }
+   }
+  }
+ ],
+ "scoring": "Only bound words that are recurring (2+ documents) count; a unit with no recurring bound word is untestable and reported as such. Statistic: share of the unit's bound words whose optimal (CP-SAT) concept is in its satisfying set. Null: 1,000 random word sets of the same size drawn from all recurring word types (words-based units keep their per-word satisfying sets, assigned to the drawn words). Recovered if one-sided p < 0.05. Primary verdict on secure units only: PASS if half or more of the testable secure units are recovered. Interpretive units reported separately."
+}
