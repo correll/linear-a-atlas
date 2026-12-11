@@ -24,6 +24,7 @@ FEATS = [("slot", ["entry", "heading", "beforelogo", "last", "other"]), ("nb", [
          ("fam", ["food", "livestock", "commodities", "people", "wool", "none"]), ("cls", ["tablet", "sealing", "object"]), ("reg", ["admin", "relig"])]
 OW = np.array([WI[o["w"]] for o in D["occ"]])
 OV = [np.array([vals.index(CLS(o[f]) if f == "cls" else o[f]) for o in D["occ"]]) for f, vals in FEATS]
+NOCC = np.bincount(OW, minlength=N).astype(float)
 DOM = np.zeros((N, C), bool)
 for w, cs in F["domain"].items(): DOM[WI[w], [CI[c] for c in cs]] = True
 def log_prior():
@@ -53,7 +54,8 @@ GOODS_MASK = KOF == KI["goods"]
 def pair_gain(kindname, ci, cj):
     if kindname == "same_goods": return GOODS_MASK[ci] and ci == cj
     return ci == cj   # same_reading
-def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=300, seed=0):
+def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=300, seed=0, avg=False, gibbs=True):
+    """avg=True: exploratory M2, each word's emission log-likelihood averaged over its occurrences."""
     state = state or {"human_sacrifice": "off", "lb": "off"}
     LP = log_prior(); U, P = lore(state, holdout, geo); base = LP + U
     nbr = collections.defaultdict(list)
@@ -67,12 +69,14 @@ def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=3
         th = [t / t.sum(1, keepdims=True) for t in th]
         E = np.zeros((N, len(KINDS)))
         for f in range(len(FEATS)): np.add.at(E, OW, np.log(th[f][:, OV[f]]).T)
+        if avg: E = E / NOCC[:, None]
         S = base + E[:, KOF]
         for i, lst in nbr.items():
             for j, k, wt in lst:
                 S[i] += wt * np.array([(q[j] * np.array([pair_gain(k, ci, cj) for cj in range(C)])).sum() for ci in range(C)])
         S = np.where(DOM, S, -np.inf); q = np.exp(S - S.max(1, keepdims=True)); q /= q.sum(1, keepdims=True)
     S0 = np.where(DOM, base + E[:, KOF], -np.inf)
+    if not gibbs: return dict(W=W, concepts=CONCEPTS, q=q, marg=q, S0=S0, pairs=P, theta=th, finals=[])
     rng = np.random.default_rng(seed); marg = np.zeros((N, C)); finals = []
     for ch in range(chains):   # Gibbs with emissions fixed
         x = np.array([rng.choice(C, p=q[i]) for i in range(N)])
