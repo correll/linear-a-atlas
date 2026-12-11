@@ -1333,6 +1333,9 @@ the handful accepted today; share of 4+ word artifacts above chance; an honest B
 - Earlier directions 1–7 and the 8 Dec to-do list: `notes/directions-and-todo-until-2026-12-08.md` (all first
   passes done).
 
+## Big picture (owner, 11 Dec 2026, 00:37 local): a method paper tested on held-out lore
+A probabilistic language model of the Linear A corpus with global optimisation (exact optimum by CP-SAT, calibrated marginals by sampling) that uses lore (archaeology, iconography, find contexts) and geography as priors, so that any new tablet or artefact updates the readings. Its test is held-out lore: hide a secure statement, check whether the texts plus the rest recover it (Z147 T1). Contested questions (human sacrifice, a dominant goddess, palace vs local economy) are scenario switches scored by evidence ratios (T2). Linear B is not used. Preprints are not sources. Lore files: data/lore_statements.json (curated), data/lore_site_statements.json (site level, unverified), data/lore_iconography.json, data/lore_cards_curated.json. Work in 5-minute wake-ups: add lore, then build and dig deeper.
+
 ## Pipeline
 - Working copy: `~/Downloads/linear-a-atlas` on the Mac through `device_bash` (`~/mnt/Downloads/linear-a-atlas`
   in that shell). Python: `~/venv` (uv; pyaegean 0.80.0, numpy 2.5.3, scipy, networkx, pandas); if the session
