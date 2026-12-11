@@ -55,12 +55,14 @@ GOODS_MASK = KOF == KI["goods"]
 def pair_gain(kindname, ci, cj):
     if kindname == "same_goods": return GOODS_MASK[ci] and ci == cj
     return ci == cj   # same_reading
-def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=300, seed=0, avg=False, gibbs=True, drop_docs=frozenset(), sig=False, drop_sources=frozenset()):
+def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=300, seed=0, avg=False, gibbs=True, drop_docs=frozenset(), sig=False, drop_sources=frozenset(), clamp=None, no_pairs=False):
     """avg=True: exploratory M2, each word's emission log-likelihood averaged over its occurrences."""
     state = state or {"human_sacrifice": "off", "lb": "off"}
     keep = np.array([o["doc"] not in drop_docs for o in D["occ"]]); OWk = OW[keep]; OVk = [v[keep] for v in OV]
     NOCCk = np.maximum(np.bincount(OWk, minlength=N), 1).astype(float)
     LP = log_prior(); U, P = lore(state, holdout, geo, drop_sources); base = LP + U
+    if no_pairs: P = [x for x in P if x[2] != "same_goods"]
+    for w, k in (clamp or {}).items(): base[WI[w], KOF != KI[k]] = -np.inf
     nbr = collections.defaultdict(list)
     for i, j, k, wt in P: nbr[i].append((j, k, wt)); nbr[j].append((i, k, wt))
     q = np.where(DOM, 1.0, 0.0); q /= q.sum(1, keepdims=True)
