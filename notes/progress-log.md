@@ -983,3 +983,5 @@
 - 11 Dec 2026 05:32Z: Lore extended to 28 statements (20 secure): votive axes, inscribed pithoi in magazines, where libation tables were found (sanctuaries and houses), inscribed jewellery from tombs, ladles, sealed documents outnumbering tablets, KO Za 1, a distance-based place prior. The owner's Zenodo link (Schuemann 2026, IO Za 2) is already in the local papers with four companion preprints; under the no-preprint rule they are listed as excluded, not used. The KO Za 1 lore card relied on one of them and said 'votive deposit'; corrected to Younger's 'chance find'.
 
 - 11 Dec 2026 05:37Z: Big picture set by the owner: a method paper (probabilistic model + global optimisation + lore and geography priors), tested on held-out lore. Site-level lore compiled (105 statements from site_context/site_life/sites, unverified) and the iconography themes of 40 Heraklion objects.
+
+- 11 Dec 2026 05:45Z: Q3 part 1: lore L24 (Anetaki ivory 'sceptre' KN Zg 57-58 in a Knossos town cult building, Kanta et al. 2024) and L25 (PK Za 28, Petsophas libation table, Del Freo et al. 2022). KN Zg 57-58 and PK Za 28 are not in our corpus yet: good test cases for the update step.
