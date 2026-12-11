@@ -1,0 +1,9 @@
+{
+ "test": "Z153c: model change after Z153 and Z153b failed (owner 11 Dec: 'change the model first'); pre-registered before any Z153c fit",
+ "written": "2026-12-11T15:59Z",
+ "same_as_z153b": "corpus, answer key, concept key, features, signatures, grid (c in 0.1, 0.25, 0.5, 1.0; seeds 0-2; f in 0.1, 0.25, 0.5), document and lore draws (same seeds), scores, Linear A placement, pass rule (a), (b), (d)",
+ "change": "per_archive: the anchors-only model of Z153b with emission tables learned separately for Knossos and Pylos from the lore words' uses in that archive (G11: slot conventions do not transfer between archives). A word's evidence for a kind is the sum of its uses' log-likelihoods under the table of the archive each use is in; signature rates stay pooled (they are definitions, not layouts). Nothing else changes.",
+ "ceiling": "how far the features can go with almost every answer given: at c = 1.0, each recurring key word is held out in turn and predicted from tables learned on all other key words (leave-one-out); reported for the pooled anchors-only model (Z153b) and for per_archive. Not part of PASS; it says whether a model change can reach 0.8 at all with these features.",
+ "pass_rule": "as Z153b, for per_archive: PASS needs (a) kind accuracy >= 0.8 at c = 1.0, f = 0.1; (b) non-decreasing in c at every f; (d) at Linear A's placement (528 occurrences, f = 0.1) kind accuracy exceeds majority-kind by >= 0.15 while non-place concept accuracy does not exceed majority-concept by >= 0.1. Secondary: gain over Z153b anchors-only per cell.",
+ "prediction": "per_archive beats pooled anchors-only at c >= 0.5 (by 0.05-0.10) and loses at c = 0.1 (each archive's tables learned from half the lore); FAIL on (a) and (d). Ceiling (leave-one-out, c = 1.0): 0.6-0.7 for per_archive, lower pooled; if the ceiling is below 0.8, the features, not the fitting, are what limits kinds, and the next change has to be new features rather than a new model."
+}
