@@ -23,7 +23,8 @@ def word_features(docs, W):
     F["crosssite"] = np.array([int(len(sites[w]) == 2) for w in W]), 2
     return F
 
-def fit(B, Q0, isL, F, use, avg=True):
+def fit(B, Q0, isL, F, use, avg=True, UC=None):
+    """UC (Z153e): optional extra prior term per word and concept (class-level lore)."""
     OW, OV, NS, TR = B["OW"], B["OV"], B["NS"], B["TR"]; N = len(B["W"])
     qk = np.stack([Q0[:, Z.KOF == k].sum(1) for k in range(NK)], 1) * isL[:, None]
     E = np.zeros((N, NK))
@@ -41,7 +42,7 @@ def fit(B, Q0, isL, F, use, avg=True):
         v = NS[:, s_] * np.log(A_ / B_) + (TR[:, s_] - NS[:, s_]) * np.log((1 - A_) / (1 - B_))
         if avg: v = v / np.maximum(np.bincount(OW, minlength=N), 1)
         SIGT[:, Z.MM[s_]] += v[:, None]
-    S = Z.LP0[None, :] + E[:, Z.KOF] + SIGT
+    S = Z.LP0[None, :] + E[:, Z.KOF] + SIGT + (0 if UC is None else UC)
     q = np.exp(S - S.max(1, keepdims=True)); return q / q.sum(1, keepdims=True)
 
 def ceiling():
