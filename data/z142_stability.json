@@ -1,0 +1,39 @@
+{
+ "tablets": 4076,
+ "rho": 0.3458,
+ "p_val": 9.999000099990002e-05,
+ "overall_accuracy": 0.682,
+ "stable_tablets": 3,
+ "stable_accuracy": 1.0,
+ "unstable_tablets": 4073,
+ "unstable_accuracy": 0.682,
+ "by_stability": {
+  "0-0.5": {
+   "tablets": 2736,
+   "accuracy": 0.597
+  },
+  "0.5-0.65": {
+   "tablets": 1238,
+   "accuracy": 0.85
+  },
+  "0.65-0.8": {
+   "tablets": 99,
+   "accuracy": 0.9
+  },
+  "0.8-0.9": {
+   "tablets": 3,
+   "accuracy": 1.0
+  },
+  "0.9-1": {
+   "tablets": 0,
+   "accuracy": null
+  }
+ },
+ "linear_a": {
+  "tablets": 514,
+  "share_stable": 0.0,
+  "median_stability": 0.395
+ },
+ "linear_b_share_stable": 0.001,
+ "PASS": true
+}
