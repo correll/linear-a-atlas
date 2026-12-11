@@ -348,3 +348,15 @@ ol.keyfind { max-width: 900px; padding-left: 1.3em; } ol.keyfind li { margin-bot
 th.sortable { cursor: pointer; user-select: none; white-space: nowrap; }
 th.sortable:hover { color: var(--red); }
 .sortmark { font-size: .75em; }
+/* generator: one row of columns (Linear A over reading), then plain English */
+.gen-scroll { margin: 6px 0 2px; }
+.gen-grid { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: flex-start; padding: 6px 0 10px; border-bottom: 1px dotted var(--line); }
+.gen-col { display: inline-flex; flex-direction: column; gap: 3px; min-width: 1.2em; }
+.gen-la { font-size: .78rem; color: var(--muted, #7a6e5f); }
+.gen-c { font-style: italic; font-size: .98rem; }
+.gen-c.k-total, .gen-c.k-grandtotal, .gen-c.k-owed, .gen-c.k-knownplace { font-style: normal; font-weight: 700; }
+.gen-sep { color: var(--line); font-weight: 300; }
+.gen-lab { display: inline-flex; flex-direction: column; gap: 3px; padding-right: 10px; border-right: 1.5px solid var(--line); text-transform: uppercase; letter-spacing: .04em; font-size: .68rem; line-height: 1.75; }
+.gen-englab { margin-top: 10px; text-transform: uppercase; letter-spacing: .04em; font-size: .68rem; }
+.gen-eng { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.3rem; line-height: 1.45; margin: 2px 0 8px; }
+.gen-rate summary, .gen-logbox summary { cursor: pointer; }

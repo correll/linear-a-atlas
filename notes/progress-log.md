@@ -957,3 +957,5 @@
 - 11 Dec 2026 03:32Z: Site: hypothesis generator on every text page (owner's request): button, annealing animation, randomness dial, a reading per word with the share of runs that land on the same kind, and a log of all hypotheses generated. Data: data/generator.json (analysis/generator_build.py).
 
 - 11 Dec 2026 03:44Z: Site: the word list (lexicon) sorts by any column (click a header; click again to reverse; the 'Sort' menu still works and clears the column sort). The 'Word patterns' tables below it sort the same way. Checked in a headless browser.
+
+- 11 Dec 2026 04:10Z: Generator revised: one row (Linear A over short readings), plain English from a rule-based expert system, an English rating with its rules, and 'Maximise the rating' (re-annealing with the rating added).
