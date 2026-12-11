@@ -66,7 +66,7 @@ def doc_records(d):
         lg = fam(g) if g else "none"
         if n == 0 and i in amt and "sum" not in flags[i]: flags[i].add("head_nosum")
         slot = "entry" if v is not None else "heading" if n == 0 else "beforelogo" if lg != "none" else "last" if n == len(WI) - 1 else "other"
-        out.append(dict(w=w, doc=d.id, series=ser, slot=slot, nb=nb(v), fam=lg, goods=strip(g) if g else None, flags=sorted(flags[i])))
+        out.append(dict(w=w, doc=d.id, series=ser, slot=slot, v=v, nb=nb(v), fam=lg, goods=strip(g) if g else None, flags=sorted(flags[i])))
     return out
 
 t0 = time.time()

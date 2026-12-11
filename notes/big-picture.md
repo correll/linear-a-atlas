@@ -4,6 +4,10 @@ Last review: 9 Dec 2026, night (after the factor interface, the edition cross-ch
 `data/findings.json`, `data/hypotheses.json` and `data/pvalues.json`; rebuild with `analysis/bigpicture_build.py`).
 Every permutation test uses 10,000 draws (`data/perm10k.json`).
 
+## 0a. Update, 11 Dec 2026 afternoon: the method on a script with a known answer (Z153-Z153d)
+
+The lore-prior model behind Z147-Z152 was run on Linear B (Knossos + Pylos) with lore simulated from the answer key, at four corpus sizes and three lore densities, in four pre-registered versions. None reads word kinds at Linear A's size and lore density (528 recurring-word uses, 10% of words with lore): kind accuracy 0.22-0.34 against 0.33 for always guessing the commonest kind. With the full Linear B corpus the best version reaches 0.44-0.50 against 0.29 (Z153 as first specified: 0.17), and even with every other answer given, held-out accuracy is 0.54 (`data/z153c_lb_scaling.json`). Per-archive fits and four answer-free word features (quantity spread, final-sign sibling, document count, cross-site) do not raise that ceiling. Consequence: Linear A word-kind outputs of the Z147 family are unvalidated; Z150's 'lore pays by class' points to class-level lore as the one untested ingredient. Files: `data/z153_lb_key.json` … `data/z153d_key.json` (pre-registrations), `data/z153*_lb_scaling.json` (results).
+
 ## 0. Update, 9 Dec 2026 daytime: priors first, then tests
 
 The owner asked that all known facts be treated as priors. `notes/priors.md` (from `analysis/make_priors.py`) now lists 74
