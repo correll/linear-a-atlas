@@ -17,7 +17,7 @@
   const FSHORT = { "an act of giving or pouring": 'act', "a deity's name": 'deity', 'the offering': 'offering', 'an epithet': 'epithet', 'the offerer': 'offerer' };
   const FORMULA = /A-TA-I-\*301|SA-SA-RA|U-NA-KA-NA|U-NA-RU-KA-NA|I-PI-NA-M|^SI-RU/;
   const PARTY = new Set(['person', 'official', 'workers', 'place', 'townsfolk', 'knownplace', 'deity', 'epithet']);
-  const GOODSR = new Set(['food', 'animal', 'goods', 'offering']);
+  const GOODSR = new Set(['food', 'animal', 'goods', 'offering', 'vessel', 'signgoods']);
   const VERB = new Set(['received', 'delivered', 'allotted', 'owedv', 'ofwhich', 'contributed']);
   const knownRole = (g) => (/grand total/i.test(g) ? 'grandtotal' : /total/i.test(g) ? 'total' : /owed|deficit/i.test(g) ? 'owed' : 'knownplace');
   const shortKnown = (g) => g.split(/[,(]/)[0].trim().replace(/^(a|an|the) /i, '');
@@ -32,7 +32,10 @@
       const prevWord = slots.length ? slots[slots.length - 1] : null;
       let C = [];
       const known = G.words[tok.s];
-      if (known && known[0].k === 'known') C = [{ g: shortKnown(known[0].g), k: 'known', r: knownRole(known[0].g), p: 1, full: known[0].g }];
+      const vm = tok.s.match(/^\*(\d{3})-?VS(?:-(.+))?$|^\*(\d{3})VS(?:-(.+))?$/), gm = tok.s.match(/^\*([4-9]\d\d)[A-Z]?-(.+)$/);
+      if (vm) C = [{ g: 'vessel', k: 'known', r: 'vessel', p: 1, sign: vm[1] || vm[3], name: vm[2] || vm[4] || '' }];
+      else if (gm) C = [{ g: 'goods', k: 'known', r: 'signgoods', p: 1, sign: gm[1], name: gm[2] }];
+      else if (known && known[0].k === 'known') C = [{ g: shortKnown(known[0].g), k: 'known', r: knownRole(known[0].g), p: 1, full: known[0].g }];
       else if (T.reg === 'religious' && prevWord && /A-TA-I-\*301/.test(prevWord.word) && !FORMULA.test(tok.s)) C = ORIGIN.map(([g, r, p]) => ({ g, k: r, r, p }));
       else if (known && known[0].k === 'formula') C = known.map((c) => { const r = FSHORT[c.g] || 'epithet'; return { g: r, k: r, r, p: c.p }; });
       else if (T.reg === 'religious') C = RELIG.map(([g, r]) => ({ g, k: r, r, p: 1 / RELIG.length }));
@@ -77,7 +80,11 @@
   const nice = (w) => { const s = w.split('-').join('').toLowerCase(); return s.charAt(0).toUpperCase() + s.slice(1); };
   const lower = (w) => w.split('-').join('').toLowerCase();
   const FR = { '¹⁄₂': '½', '¹⁄₄': '¼', '³⁄₄': '¾', '¹⁄₃': '⅓', '²⁄₃': '⅔', '¹⁄₅': '⅕', '¹⁄₆': '⅙', '¹⁄₈': '⅛', '¹⁄₁₀': '⅒' };
-  const joinNums = (ns) => ns.map((x) => FR[x.replace(/^≈ ?/, '')] ? (/^≈/.test(x) ? '~' : '') + FR[x.replace(/^≈ ?/, '')] : x.replace(/≈ ?/g, '~')).join('');
+  const joinNums = (ns) => {
+    let whole = 0, hasWhole = false; const fr = [];
+    ns.forEach((x) => { if (/^\d+$/.test(x)) { whole += +x; hasWhole = true; } else { const k = x.replace(/^≈ ?/, ''); fr.push((/^≈/.test(x) ? '~' : '') + (FR[k] || k)); } });
+    return (hasWhole ? String(whole) : '') + fr.join('');
+  };
   const unitTxt = (g) => g.replace(' (unidentified)', '');
   function subject(word, c) {
     const n = nice(word);
@@ -91,6 +98,11 @@
       case 'animal': return lower(word) + ' (animals)';
       case 'goods': return lower(word) + ' (goods)';
       case 'knownplace': return c.g;
+      case 'owed': return 'owed';
+      case 'total': return 'total';
+      case 'grandtotal': return 'grand total';
+      case 'vessel': return (c.name ? lower(c.name) + ' ' : '') + 'vessels (*' + c.sign + ')';
+      case 'signgoods': return lower(c.name) + ' (*' + c.sign + ')';
       case 'deity': return 'the deity ' + n;
       case 'offering': return lower(word) + ' (an offering)';
       case 'epithet': return 'the sacred ' + n;
@@ -99,35 +111,38 @@
   }
   const VERBTXT = { received: 'received', delivered: 'delivered', allotted: 'allotted', owedv: 'owed', ofwhich: 'of which', contributed: 'contributed' };
   function englishAdmin(P, S) {
-    const items = []; let head = [], unit = null, started = false, pendingLabel = null;
+    const items = []; let head = [], unit = null, started = false;
     const F = P.flat; let i = 0;
+    const numsFrom = (j) => { const ns = []; const li = F[j] ? F[j].li : -1; while (F[j] && F[j].t === 'n' && F[j].li === li) ns.push(F[j++].s); return [ns, j]; };
+    const goodsLike = (c) => GOODSR.has(c.r);
     while (i < F.length) {
       const tok = F[i];
       if (tok.t === 'l' && !started) { if (tok.g !== tok.s) unit = unit || unitTxt(tok.g); i++; continue; }
       if (tok.t === 'w') {
         const si = P.slotAt.get(tok.ord), c = P.slots[si].C[S[si]];
-        let j = i + 1, lg = null; const nums = [];
-        if (F[j] && F[j].t === 'l') { lg = F[j].g !== F[j].s ? F[j].g : null; j++; }
-        while (F[j] && F[j].t === 'n') nums.push(F[j++].s);
+        let j = i + 1, lg = null;
+        if (F[j] && F[j].t === 'l' && F[j].li === tok.li) { lg = F[j].g !== F[j].s ? unitTxt(F[j].g) : '*' + F[j].s.replace(/^\*/, ''); j++; }
+        let [nums, j2] = F[j] && F[j].li === tok.li ? numsFrom(j) : [[], j]; j = j2;
+        if (!nums.length && F[j] && F[j].t === 'n' && F[j].li === tok.li + 1) { [nums, j2] = numsFrom(j); j = j2; }   // amount written on the next line
         if (!nums.length) {
-          if (!started) head.push(c); else pendingLabel = c;
-          if (lg && !started) unit = unit || unitTxt(lg);
+          if (!started) { head.push(c); if (lg) unit = unit || lg; }
+          else items.push({ sub: true, text: (VERB.has(c.r) ? VERBTXT[c.r] : subject(tok.s, c)) + ':' });
           i = j; continue;
         }
         started = true;
-        const amt = joinNums(nums) + (lg ? ' ' + unitTxt(lg) : '');
-        if (c.r === 'total' || c.r === 'grandtotal') items.push({ total: true, text: (c.r === 'grandtotal' ? 'Grand total ' : 'Total ') + amt });
-        else if (c.r === 'owed') items.push({ text: 'still owed ' + amt });
-        else if (VERB.has(c.r)) items.push({ text: VERBTXT[c.r] + ' ' + amt });
-        else { const lab = pendingLabel ? labelText(P, pendingLabel) : ''; items.push({ text: (lab ? lab + ' ' : '') + subject(tok.s, c) + ' ' + amt }); }
-        pendingLabel = null; i = j; continue;
+        const amt = joinNums(nums);
+        if (c.r === 'total' || c.r === 'grandtotal') items.push({ total: true, text: (c.r === 'grandtotal' ? 'Grand total ' : 'Total ') + amt + (lg ? ' ' + lg : '') });
+        else if (c.r === 'owed') items.push({ text: 'still owed ' + amt + (lg ? ' ' + lg : '') });
+        else if (VERB.has(c.r)) items.push({ text: VERBTXT[c.r] + ' ' + amt + (lg ? ' ' + lg : '') });
+        else if (goodsLike(c)) items.push({ text: amt + ' ' + subject(tok.s, c) + (lg ? ' (' + lg + ')' : '') });
+        else items.push({ text: subject(tok.s, c) + ' ' + amt + (lg ? ' ' + lg : '') });
+        i = j; continue;
       }
-      if (tok.t === 'n') { const nums = []; let j = i; while (F[j] && F[j].t === 'n') nums.push(F[j++].s); items.push({ text: joinNums(nums) }); started = true; i = j; continue; }
+      if (tok.t === 'n') { const [ns, j] = numsFrom(i); const prev = items[items.length - 1]; const txt = joinNums(ns); if (prev && !prev.total && !prev.sub) prev.text += ' + ' + txt; else items.push({ text: txt }); started = true; i = j; continue; }
       if (tok.t === 'l') {
-        const u = tok.g !== tok.s ? unitTxt(tok.g) : tok.s + ' (sign)'; const nums = []; let j = i + 1;
-        while (F[j] && F[j].t === 'n') nums.push(F[j++].s);
-        const txt = nums.length ? joinNums(nums) + ' ' + u : u; const prev = items[items.length - 1];
-        if (prev && !prev.total) prev.text += ', ' + txt; else items.push({ text: txt });
+        const u = tok.g !== tok.s ? unitTxt(tok.g) : '*' + tok.s.replace(/^\*/, ''); const [ns, j] = F[i + 1] && F[i + 1].li === tok.li ? numsFrom(i + 1) : [[], i + 1];
+        const txt = ns.length ? joinNums(ns) + ' ' + u : u; const prev = items[items.length - 1];
+        if (prev && !prev.total && !prev.sub) prev.text += ', ' + txt; else items.push({ text: txt });
         started = true; i = j; continue;
       }
       i++;
@@ -152,13 +167,12 @@
       h = parts.join(', ');
     }
     if (unit) h = unit.charAt(0).toUpperCase() + unit.slice(1) + (h ? ', ' + h : '');
-    const body = items.filter((x) => !x.total).map((x) => x.text).join('; ');
+    const body = items.filter((x) => !x.total).reduce((a, x, k, arr) => a + x.text + (k === arr.length - 1 ? '' : x.sub ? ' ' : '; '), '');
     const tot = items.filter((x) => x.total).map((x) => x.text).join('. ');
     let out = (h ? h.charAt(0).toUpperCase() + h.slice(1) + (body || tot ? ': ' : '') : '') + body + (tot ? (body ? '. ' : '') + tot : '');
     out = out.trim(); if (out) out = out.charAt(0).toUpperCase() + out.slice(1) + (/[.]$/.test(out) ? '' : '.');
     return out;
   }
-  function labelText(P, c) { return VERB.has(c.r) ? VERBTXT[c.r] + ':' : ''; }
   function englishRelig(P, S) {
     const R = {}; P.slots.forEach((s, i) => { const c = s.C[S[i]]; (R[c.r] = R[c.r] || []).push(s.word); });
     const nm = (k) => (R[k] || []).map(nice);
