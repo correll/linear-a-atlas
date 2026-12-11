@@ -1,0 +1,71 @@
+{
+ "test": "Z155: Linear B with a Mycenaean lore repository (owner 11 Dec: 'when testing the method on linear B, we will need different lore that is appropriated to mycenian culture'; 'freeze as drafted'); pre-registered before any Z155 fit",
+ "written": "2026-12-11T23:14Z",
+ "lore": {
+  "repository": "data/lore/mycenaean/ (concepts.json, statements.json, rules.json)",
+  "frozen_at_commit": "54b7526",
+  "audit": "owner chose to freeze as drafted without a provenance audit (11 Dec); the provenance marks are mine and unaudited; 36 of 38 statements unverified in the library; all enter (no switches)"
+ },
+ "same_as_z153e": "corpus (KN+PY tablets, aegean damos), answer key (analysis/lb_gold.py GOLD -> five kinds), recurring words (2+ documents), slot and number-bucket features, signature flags, grid c 0.1/0.25/0.5/1.0 x seeds 0-2, document and word-lore draws (same seeds), kind scoring, Linear A placement (528 occurrences, f = 0.1, log-occurrence interpolation), the EM model (mean-field, summed evidence, 40 iterations) and the anchors-only model",
+ "changes_from_z153e": {
+  "concepts": "the 27 Mycenaean concepts of concepts.json replace the 36 Minoan ones; prior uniform over kinds, then over the kind's concepts (as before)",
+  "signatures": "sum -> total; after_sum -> owed; head_nosum -> assessed; goodsign -> foodstuff, animal, textile, metal_object, vessel, vehicle, weapon_armour",
+  "class_rules": "rules.json, computed inside each subsample from observables; blind arm: R1, R2, R4, R5, R6, R7, R9, R10, R11, R12; informed arm: the blind rules with I3 in place of R1, plus I1, I2, I4, I5",
+  "rule_weighting": "a rule of weight w covering m of the n concepts of kind k adds log((n e^w - n + m) / m) to each covered concept, so every kind the rule covers gains the same factor e^w in prior mass (Z153e added w per concept, which tilted words to the kind with most listed concepts)",
+  "blind_features": "goods family = the blind families of rules.json (people, livestock, grain, vine, cloth, vehicle, armour, vessel, unidentified, none); NO series letter",
+  "informed_features": "goods family = the Z153 editorial families; series letter included (as Z153)",
+  "word_lore": "a lore word gets +1 on its mapped concept if it is in the concept key, else on every concept of its gold kind (as Z153)"
+ },
+ "concept_scoring_map": {
+  "_note": "Z153 concept key labels -> the one Mycenaean concept that counts as right; fixed before any fit; places score as 'settlement' but part (d) uses non-place words only",
+  "allotted": "issued",
+  "delivered": "received",
+  "contributed": "assessed",
+  "deity:female": "deity",
+  "deity:male": "deity",
+  "food:grain": "foodstuff",
+  "food:oil": "foodstuff",
+  "cloth/wool": "textile",
+  "metal": "metal_object",
+  "total": "total",
+  "owed": "owed"
+ },
+ "arms": {
+  "blind em (primary)": "EM model + word lore at density f + blind class rules + blind features",
+  "blind anchors (secondary)": "anchors-only model + blind class rules as a prior term + blind features",
+  "informed em (ceiling arm)": "EM model + word lore + informed rules + informed features"
+ },
+ "grid_f": {
+  "em arms": [
+   0.0,
+   0.1,
+   0.25,
+   0.5
+  ],
+  "anchors": [
+   0.1,
+   0.25,
+   0.5
+  ]
+ },
+ "ceilings": "at c = 1.0 for the blind and informed arms: em oracle (all key words as lore, scored on themselves); rules only (argmax of log prior + class rules, no fitting); anchors leave-one-out with rules",
+ "pass_rule": "for the primary arm: PASS needs (a) kind accuracy >= 0.8 at c = 1.0, f = 0.1; (b) non-decreasing in c at every f > 0; (d) at Linear A's placement kind accuracy exceeds the majority-kind share by >= 0.15 while non-place concept accuracy does not exceed the majority non-place concept by >= 0.1 (as Z153e)",
+ "secondary_questions": {
+  "S1": "does culture-matched lore help? blind em minus Z153e em, seed means, at every (c, f)",
+  "S2": "how much does reading the tablets add? informed em minus blind em",
+  "S3": "rules alone: blind rules-only kind accuracy vs majority, and its per-kind hits (did the person tilt go?)"
+ },
+ "prediction": {
+  "verdict": "FAIL: (a) out of reach (no Z153 variant got above 0.55 even with every answer given); (d) unlikely",
+  "blind_em_full_size": "0.25-0.35 kind accuracy at f = 0.1 (Z153e 0.19), still near or below the majority (0.28-0.30): the EM summing problem of Z153 remains",
+  "S1": "+0.05 to +0.15 over Z153e at full size; less at c = 0.1",
+  "S2": "informed arm above blind by 0.05-0.10 (bronze and land rules bind ~230 words the blind arm cannot see)",
+  "S3": "blind rules-only above the majority (0.32-0.40) with no single kind taking every bound word",
+  "linear_a_placement": "blind em below majority + 0.15"
+ },
+ "files": {
+  "script": "analysis/co/z155.py",
+  "score": "analysis/co/z155_score.py",
+  "result": "data/z155_lb_scaling.json"
+ }
+}
