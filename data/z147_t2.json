@@ -1,0 +1,66 @@
+{
+ "estimator": "normalised lore prior, plug-in EM emissions, per-word mixture likelihood; pairs omitted",
+ "results": [
+  {
+   "switch": "human_sacrifice",
+   "state_a": {
+    "human_sacrifice": "on"
+   },
+   "state_b": {
+    "human_sacrifice": "off"
+   },
+   "lml_a": -1552.675,
+   "lml_b": -1552.804,
+   "log_bf_a_vs_b": 0.129,
+   "speaks": false
+  },
+  {
+   "switch": "dominant_goddess",
+   "state_a": {
+    "dominant_goddess": "on"
+   },
+   "state_b": {},
+   "lml_a": -1551.919,
+   "lml_b": -1552.804,
+   "log_bf_a_vs_b": 0.885,
+   "speaks": false
+  },
+  {
+   "switch": "palace_central",
+   "state_a": {
+    "palace_central": "on"
+   },
+   "state_b": {
+    "palace_central": "off"
+   },
+   "lml_a": -1568.524,
+   "lml_b": -1547.267,
+   "log_bf_a_vs_b": -21.257,
+   "speaks": true
+  },
+  {
+   "switch": "palace_purpose",
+   "state_a": {
+    "palace_purpose": "redistribution"
+   },
+   "state_b": {
+    "palace_purpose": "mobilisation"
+   },
+   "lml_a": -1551.379,
+   "lml_b": -1551.379,
+   "log_bf_a_vs_b": 0.0,
+   "speaks": false
+  },
+  {
+   "switch": "quantity_direction",
+   "state_a": {
+    "quantity_direction": "on"
+   },
+   "state_b": {},
+   "lml_a": -1551.325,
+   "lml_b": -1552.804,
+   "log_bf_a_vs_b": 1.478,
+   "speaks": false
+  }
+ ]
+}
