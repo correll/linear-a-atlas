@@ -1,0 +1,17 @@
+{
+ "test": "Z153d: new word-level features after Z153c showed the feature ceiling (0.54) is the limit (owner 11 Dec: 'yes, add features'); pre-registered before any Z153d fit",
+ "written": "2026-12-11T16:06Z",
+ "same_as_z153c": "corpus, answer key, concept key, grid (c 0.1/0.25/0.5/1.0, seeds 0-2, f 0.1/0.25/0.5), document and lore draws, scores, Linear A placement, pass rule (a), (b), (d); anchors-only fitting (Z153b), pooled tables (per-archive added nothing in Z153c)",
+ "features": {
+  "qspread": "per word, inside the subsample: 'none' (never followed by an amount), 'one' (all amounts equal), 'varies' (2+ distinct amounts); R13",
+  "sibling": "per word: another word type attested in the subsample's documents (recurring or not) has the same signs except the last one; R26",
+  "ndocs": "per word: documents in the subsample, binned 2 / 3-5 / 6+; G27",
+  "crosssite": "per word: found at both Knossos and Pylos in the subsample (yes/no)",
+  "excluded": "word length (G14 trap; R4 showed it hurt on Linear B); document genre (the series letter already gives the true Linear B genre, an upper bound for the G6 genre factor)"
+ },
+ "model": "anchors-only as Z153b, with two changes fixed now: (1) the per-use evidence is averaged over a word's uses (Z153 diagnostic: summed evidence lets frequent words be set by layout and would swamp any word-level feature); (2) each word-level feature adds one log-likelihood term per word, P(value | kind) learned from the lore words with add-one smoothing; signatures as before. Secondary, reported only: the same with summed per-use evidence.",
+ "ceiling_first": "leave-one-out at c = 1.0 with all other key words as lore (as Z153c): base (averaged, no new features), base + each feature alone, base + all four; also summed + all four. Reported as kind accuracy and balanced accuracy against the Z153c ceiling 0.54.",
+ "grid": "run for the prespecified model (averaged + all four features) whatever the ceiling shows",
+ "pass_rule": "as Z153c: PASS needs (a) kind accuracy >= 0.8 at c = 1.0, f = 0.1; (b) non-decreasing in c at every f; (d) at Linear A's placement kind accuracy exceeds majority-kind by >= 0.15 while non-place concepts do not exceed majority-concept by >= 0.1.",
+ "prediction": "each feature alone raises the ceiling by 0.01-0.05 (qspread and ndocs most, for persons); all four together reach 0.60-0.65, still below 0.8; the grid FAILs (a), and at Linear A's placement kinds stay within 0.1 of the majority. If the all-feature ceiling stays below 0.7, word kinds at 0.8 are out of reach for any answer-free feature set tested so far."
+}
