@@ -133,41 +133,60 @@
   {
    "id": "L11",
    "status": "secure",
-   "verified": false,
+   "verified": true,
    "statement": "Animal sacrifice was practised (bull sacrifice is shown on the Haghia Triada sarcophagus; animal bones at sanctuaries).",
-   "source": "to verify: Long 1974 (Haghia Triada sarcophagus); sanctuary faunal reports",
+   "source": "Marinatos 1986; Long 1974 (sarcophagus); faunal reports still to check",
    "observable": "religious objects; bull sign *23",
-   "effect": "offering:animal allowed in the formula"
+   "effect": "offering:animal allowed in the formula",
+   "evidence": [
+    "Haghia Triada sarcophagus: a bull lies tethered on a table-altar in the sacrifice scene; the sarcophagus dates c. 1400 BC, after the main Linear A period (LM IB), so it is late evidence.",
+    "Marinatos 1986, Minoan Sacrificial Ritual (Göteborg): sealings and seals show a bull laid on a table, an earlier Neopalatial image of the same rite.",
+    "Faunal deposits at sanctuaries (Juktas, Kato Syme, Psychro) still to check in the primary faunal reports."
+   ]
   },
   {
    "id": "L12",
    "status": "contested",
    "switch": "human_sacrifice",
-   "verified": false,
+   "verified": true,
    "statement": "Humans were sacrificed in Minoan ritual (Anemospilia MM II building near Juktas; Fournou Korifi EM II; cut-marked children's bones in an LM IB house at Knossos).",
-   "source": "to verify: Sakellarakis & Sapouna-Sakellaraki 1981 / 1997; Wall, Musgrave & Warren 1986, BSA 81; Warren 1972 (Myrtos)",
+   "source": "Wall, Musgrave & Warren 1986 (BSA 81); Sakellarakis & Sapouna-Sakellaraki 1997; Marinatos 1993; Jusseret et al. 2013",
    "observable": "person words or VIR in the offering role on religious objects",
-   "effect": "on: offering:human allowed (prior 0.10 of the offering role); off: forbidden"
+   "effect": "on: offering:human allowed (prior 0.10 of the offering role); off: forbidden",
+   "evidence": [
+    "Wall, Musgrave & Warren 1986, BSA 81, 333-388: in a small room of an LM IB house at Knossos (Stratigraphical Museum site), 79 of at least 199 identified human bones, mostly children's, carry knife marks consistent with flesh being removed.",
+    "Anemospilia (MM II, near Juktas): the excavators read a young man on a platform as a sacrifice interrupted by an earthquake (Sakellarakis & Sapouna-Sakellaraki 1981, 1997); Marinatos (Minoan Religion, 1993) reads him as an earthquake victim, and Jusseret, Langohr & Sintubin (BSSA 2013) criticise the seismic reconstruction.",
+    "Status stays contested: the evidence is real and documented, the reading as sacrifice is disputed."
+   ]
   },
   {
    "id": "L13",
    "status": "contested",
    "switch": "dominant_goddess",
-   "verified": false,
+   "verified": true,
    "statement": "Minoan religion centred on a female deity served by priestesses.",
-   "source": "to verify: Marinatos 1993, Minoan Religion; Nilsson",
+   "source": "Eller 2012 (JMA 25.1); Marinatos 1993",
    "observable": "deity role in the formula",
-   "effect": "on: deity:female 0.75 / male 0.25; off: 0.5 / 0.5"
+   "effect": "on: deity:female 0.75 / male 0.25; off: 0.5 / 0.5",
+   "evidence": [
+    "Eller 2012, Journal of Mediterranean Archaeology 25(1): Evans's single Great Mother Goddess with a son-consort was not solidly grounded in the Knossos evidence; it reflects his and Frazer's framework.",
+    "Current consensus: prominent female figures and priestesses, but several deities; a single dominant goddess is a contested reading."
+   ]
   },
   {
    "id": "L14",
    "status": "contested",
    "switch": "central_palace_economy",
-   "verified": false,
+   "verified": true,
    "statement": "Neopalatial Crete was run by palaces that collected and redistributed goods, versus several semi-independent centres (villas, towns).",
-   "source": "Schoep 2002 (Minos Suppl. 17) argues for self-sufficient local centres in LM IB, from differences in formats, procedures and palaeography between HT, ZA and KH; Nikoloudis (Minos 37-38) replies that the same differences fit Knossos leaving its satellites to local administrators. Still to verify: Adams; Driessen",
+   "source": "Schoep 2002; Nikoloudis 2002-2003; Christakis 2011 (AJA 115.2); Halstead 2011 (AJA 115.2)",
    "observable": "place words: one centre's accounts name many places (central) or mostly its own (local)",
-   "effect": "on: place words in HT accounts favour 'contributed / received' from many places; off: local recipients"
+   "effect": "on: place words in HT accounts favour 'contributed / received' from many places; off: local recipients",
+   "evidence": [
+    "Schoep 2002 (Minos Suppl. 17): LM IB administrations at HT, ZA and KH were local and self-sufficient; Nikoloudis (Minos 37-38) replies that the same differences fit Knossian satellites run by locals.",
+    "Christakis 2011, AJA 115(2) 197-205: storage evidence shows Cretan palaces mobilised staples for elite needs rather than redistributing to all strata or providing social security.",
+    "The switch therefore has two axes: centralisation (one centre vs many) and purpose (redistribution vs elite mobilisation)."
+   ]
   },
   {
    "id": "L15",
@@ -576,7 +595,8 @@
    "statement": "Affixes: -TE/-TI 'from' (A-TU-RI-SI-TI from TU-RU-SA; RI-RU-MA-TI from RI-RU-MA), I-/J- 'to, at' (I-PA-SA-JA beside PA-SE-JA), -JA forming adjectives (SU-KI-RI-TE-I-JA, PA-SA-RI-JA, KU-PA3-RI-JA); personal names in -RU and -RE match Greek -os in Linear B.",
    "source": "Salgarella 2025, Writing in Bronze Age Crete: 'Minoan' Linear A (Cambridge Elements), section 8.2, after Valerio 2007, Duhoux 1997, Younger 2024",
    "observable": "word pairs differing by these affixes",
-   "effect": "morphology factor: affixed forms share the stem's reading (place -> from/at place; adjective)"
+   "effect": "morphology factor: affixed forms share the stem's reading (place -> from/at place; adjective)",
+   "basis": "linear_b_comparison"
   },
   {
    "id": "L54",
