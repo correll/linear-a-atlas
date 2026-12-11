@@ -290,5 +290,10 @@
    }
   }
  ],
- "scoring": "Only bound words that are recurring (2+ documents) count; a unit with no recurring bound word is untestable and reported as such. Statistic: share of the unit's bound words whose optimal (CP-SAT) concept is in its satisfying set. Null: 1,000 random word sets of the same size drawn from all recurring word types (words-based units keep their per-word satisfying sets, assigned to the drawn words). Recovered if one-sided p < 0.05. Primary verdict on secure units only: PASS if half or more of the testable secure units are recovered. Interpretive units reported separately."
+ "scoring": "Only bound words that are recurring (2+ documents) count; a unit with no recurring bound word is untestable and reported as such. Statistic: share of the unit's bound words whose optimal (CP-SAT) concept is in its satisfying set. Null: 1,000 random word sets of the same size drawn from all recurring word types (words-based units keep their per-word satisfying sets, assigned to the drawn words). Recovered if one-sided p < 0.05. Primary verdict on secure units only: PASS if half or more of the testable secure units are recovered. Interpretive units reported separately.",
+ "clarifications": [
+  "06:43Z 11 Dec, before any model code: word lists are matched with subscript digits normalised (SA-RA2 = SA-RA₂).",
+  "06:43Z 11 Dec, before any model code (replaces an earlier draft of the same minute that dropped shared words from every unit): specific word-list units take precedence; class-based units (U1, U2, U3, U10) do not bind words that a word-list unit binds, so no word is bound twice and specific lore overrides general lore (e.g. KU-RO is 'total' by U4, not a party by U3).",
+  "Fused goods signs are split only for sign names that are not syllables (OLE, OLIV, VIN, GRA, CYP); single-sign prefixes such as SI-CYP or SA-VIN then leave no word type."
+ ]
 }
