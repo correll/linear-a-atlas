@@ -230,7 +230,8 @@
    "statement": "Pithoi in magazines are inscribed with contents and measures: wine on a Zakros pithos (VIN 32) and in the Knossos West Magazine 3 (VINa+TE); wool measured in double minas on a Petras pithos; pithoi in palace magazines at Phaistos and in the Haghia Triada villa.",
    "source": "Younger 2024, Linear A texts (other sites), object headers; GORILA IV",
    "observable": "words on pithoi (Zb)",
-   "effect": "words on pithoi read as contents, owner, measure or place, not religious"
+   "effect": "words on pithoi read as contents, owner, measure or place, not religious",
+   "caveat": "The wine signs on the Knossos Magazine IX pithos (KN Zb 36a-d) may be Linear B: Christakis dates the pithos LM IIIA (Del Freo 2024, 2.2.1.2). Use the Zakros pithos as the secure case."
   },
   {
    "id": "L19",
@@ -318,7 +319,7 @@
    "status": "secure",
    "verified": true,
    "statement": "Linear A runs from MM IIA (the Knossos fragment KN 49) to the end of LM IB, with sporadic later use (a painted figurine from Poros around 1350 BC), across Crete and on Kythera, Melos, Keos, Thera and at Miletus.",
-   "source": "Perna 2014, in Nakassis, Gulizio & James (eds), KE-RA-ME-JA (INSTAP Prehistory Monographs 46)",
+   "source": "Perna 2014, in Nakassis, Gulizio & James (eds), KE-RA-ME-JA (INSTAP Prehistory Monographs 46); Del Freo 2024 (2.2.1.4) adds a possible painted Linear A cup at Khania from an LM IIIA1 context, probably Knossian, read with caution",
    "observable": "site and period of documents",
    "effect": "geography prior covers the islands; words at island sites are read with the same model"
   },
@@ -412,6 +413,33 @@
    "source": "../linear-a-papers/txt/LA_Hallager_sealing_without_seals.txt; not peer-reviewed, treated like a preprint",
    "observable": "none",
    "effect": "not a prior; its sealing typology is in Hallager 1996 (Aegaeum 14), already behind L05"
+  },
+  {
+   "id": "L36",
+   "status": "secure",
+   "verified": true,
+   "statement": "At Khania one seal (KH 13) is impressed on 21 roundels, and sign AB 61 is incised on the face of 12 roundels, 11 of them sealed with KH 13: the sign on a roundel follows the official who sealed it.",
+   "source": "Del Freo 2024, Rapport 2016-2021, in KO-RO-NO-WE-SA (Ariadne Suppl. 5) 87-124 (section 2.2.1.4), reporting Andreadaki-Vlazaki & Hallager 2018",
+   "observable": "KH roundels (Wc) by seal and by incised sign",
+   "effect": "roundel signs and words cluster by sealing official; one official handles one kind of transaction or good"
+  },
+  {
+   "id": "L37",
+   "status": "secure",
+   "verified": true,
+   "statement": "Linear A also appears on ritual objects found in cult buildings outside the libation-table class: an ivory ring and bar from a votive deposit in the Anetaki building at Knossos (possibly a sceptre, KN Zg 57-58) and a painted faience triton from a cult building at Akrotiri (THE Zg 16).",
+   "source": "Del Freo 2024, Rapport 2016-2021, in KO-RO-NO-WE-SA (Ariadne Suppl. 5) 87-124 (sections 2.2.1.2, 2.2.2.1)",
+   "observable": "find context of Zg objects",
+   "effect": "register prior: objects from cult buildings read as religious whatever their material"
+  },
+  {
+   "id": "L38",
+   "status": "secure",
+   "verified": true,
+   "statement": "Signs on a Zominthos stepped libation table (MM III-LM I, a room with bronze double axes) are masons' marks, not a Linear A inscription.",
+   "source": "Del Freo 2024, Rapport 2016-2021, in KO-RO-NO-WE-SA (Ariadne Suppl. 5) 87-124 (section 2.2.1.8)",
+   "observable": "none in our corpus",
+   "effect": "data hygiene: marks are not words; keep them out of the model"
   }
  ]
 }
