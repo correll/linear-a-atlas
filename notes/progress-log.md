@@ -951,3 +951,5 @@
 - 10 Dec 2026 23:44Z: Z138: stems shared between inscribed objects and tablets after stripping A-, I-, JA-: 2, fewer than chance (4.6; p 0.97). The registers stay separate even at the stem level.
 
 - 10 Dec 2026 23:46Z: Z140 (owner's reading of A-KI-RO as axe, cow, cross): the 'cow' sign KI is not more frequent inside words on livestock tablets (4 of 36 tokens vs 31 of 325; p 0.47); the axe test has no metal tablets. Low power: only 36 word tokens on livestock tablets.
+
+- 11 Dec 2026 03:27Z: Z136c, the owner's tree drawn all at once (his choices: object category decides register; families commodities / food / livestock; all-at-once sampler): the joint weights collapse onto one draw in 20,000 (effective sample size 1), so it fails; the per-word version equals the other methods. Owner then redirected: a hypothesis generator, possibly on the website.
