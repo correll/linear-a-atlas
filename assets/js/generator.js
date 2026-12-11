@@ -308,7 +308,8 @@
       go.addEventListener('click', () => animate(0, ''));
       best.addEventListener('click', () => animate(6, 'rating maximised'));
       box.append(mk('h3', { text: 'Hypothesis generator' }),
-        mk('p', { class: 'small muted', text: 'Each press draws a reading for every word at once and anneals it against the tablet rules (the same word reads the same, list entries tend to share a kind, a heading differs from its entries); settled words stay fixed. A small rule-based expert system turns the reading into English, and rates how well it hangs together. These are hypotheses, not translations: on Linear B, readings this model called likely were right only about 60% of the time.' }),
+        mk('p', { class: 'small muted', text: 'Each press draws a reading for every word at once and anneals it against the tablet rules (the same word reads the same, list entries tend to share a kind, a heading differs from its entries); settled words stay fixed. A small rule-based expert system turns the reading into English, and rates how well it hangs together. These are hypotheses, not translations. Tested on Linear B, a kind that comes up in half the runs or more was right about four times in five; below half, about half the time.' }),
+        mk('p', { class: 'small' }, mk('a', { class: 'gen-how', href: '#/evidence/generator', text: 'How the generator works, and how far to trust it →' })),
         mk('div', { class: 'gen-ctl' }, go, best, mk('label', { class: 'small', title: 'Low: the model sticks to its favourite readings. High: it explores unlikely ones.' }, 'Randomness ', temp, ' ', tval)),
         mk('div', { class: 'gen-scroll' }, grid), mk('div', { class: 'gen-englab small muted', text: 'In English' }), eng, meta, rate, logBox);
     }).catch(() => box.remove());

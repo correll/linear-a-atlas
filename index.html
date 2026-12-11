@@ -34,10 +34,17 @@
       <div class="maphead">
         <div>
           <div class="kicker">The undeciphered script of Bronze Age Crete</div>
-          <h1 class="maptitle">Every Linear A inscription, <em>where it was found</em></h1>
+          <h1 class="maptitle">Every Linear A inscription, <em>read, linked and tested</em></h1>
+          <p class="siteintro">The Linear A Atlas puts all 1,735 known Linear A inscriptions in one place: where each was found, what it looks like, what its words are, and what can and cannot yet be said about them. Every claim on the site is tested against shuffled data or against Linear B, whose language is known.</p>
         </div>
-        <p class="muted small mapintro">Start from a place. Tap a findspot for a summary, or its name for the full site page: what was built and found there, what its texts record, and every inscribed object. Zoom in and each findspot opens into its objects, one dot per inscription; tap a dot to read the text. Readings use Linear B sound values by convention.</p>
       </div>
+      <nav class="sitegrid" aria-label="What the site holds">
+        <a class="sitecard" href="#/"><b>Places</b><span>A map of every findspot on Crete and around the Aegean. Each site page says what was built and found there and what its texts record.</span></a>
+        <a class="sitecard" href="#/texts"><b>Texts</b><span>Each inscription with its drawing or photo, a word-by-word reading, scribe, seal and findspot, and a hypothesis generator that drafts readings in plain English.</span></a>
+        <a class="sitecard" href="#/words"><b>Words</b><span>A lexicon of 995 words: what is known about each, how sure that is, where it occurs, its Linear B parallels and its word family.</span></a>
+        <a class="sitecard" href="#/evidence"><b>Evidence</b><span>The findings with their controls, the hypotheses and their tests, statistics, seals, the literature, and how the generator works.</span></a>
+      </nav>
+      <p class="muted small mapintro">On the map below, tap a findspot for a summary, or its name for the full site page. Zoom in and each findspot opens into its objects, one dot per inscription; tap a dot to read the text. Readings use Linear B sound values by convention.</p>
       <div class="maptools">
         <input type="search" id="m-q" class="mapsearch" placeholder="Highlight a word, ID or seal (e.g. KU-RO)" autocomplete="off" spellcheck="false" aria-label="Highlight objects">
         <button class="chip" data-view="crete" type="button">Crete</button>
@@ -348,6 +355,156 @@
   </section>
 
   <!-- DATA -->
+  <!-- HOW THE GENERATOR WORKS -->
+  <section class="page" id="page-generator">
+    <div class="wrap genhow">
+      <div class="kicker">Hypothesis generator</div>
+      <h2>How the generator reads a text</h2>
+      <p class="lede">Every text page has a <b>Generate a reading</b> button. It draws a reading for every word of the text at once from prior beliefs arranged as a tree, anneals the readings against a few tablet rules, and writes the result as plain English. Each press gives one hypothesis.</p>
+      <div class="grid2">
+        <div class="card accent">
+          <h3>What a reading is</h3>
+          <p>A reading names the <b>kind</b> of each word: a person, a place, a transaction, goods, or a role in the offering formula. It never gives a word's meaning. Names stay in transliteration (RE-ZA becomes "Reza").</p>
+          <p>The only fixed points are the settled words (KU-RO "total", PO-TO-KU-RO "grand total", KI-RO "owed", ten place names), the goods and vessel signs, and the numbers.</p>
+        </div>
+        <div class="card accent">
+          <h3>How far to trust it</h3>
+          <p>The small percentage over each word is how often 300 runs land on the same kind. Tested the same way on Linear B, where the answers are known, a kind that comes up in <b>half the runs or more</b> was right about <b>four times in five</b> (78–84%). Below half it was right about half the time (49–60%).</p>
+          <p class="small muted">84 of 514 Linear A texts reach an average of 0.5. A right kind is still only a kind: "a person", not who.</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:28px">1. The prior tree</h3>
+      <p>Each word's prior is read down four levels. The first two belong to the text, the last two to the word.</p>
+      <figure class="gentree">
+        <svg viewBox="0 0 760 560" role="img" aria-label="A word's prior is read down four levels: register, goods family, kind, reading" font-size="13">
+          <defs><marker id="gt-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8b7f6e"/></marker></defs>
+          <g fill="none" stroke="#8b7f6e" stroke-width="1.25">
+            <path d="M380 70V84H210V106" marker-end="url(#gt-arrow)"/><path d="M380 70V84H588V106" marker-end="url(#gt-arrow)"/>
+            <path d="M210 162V192" marker-end="url(#gt-arrow)"/><path d="M588 162V192" marker-end="url(#gt-arrow)"/>
+            <path d="M210 248V278" marker-end="url(#gt-arrow)"/><path d="M588 248V278" marker-end="url(#gt-arrow)"/>
+            <path d="M210 334V362"/><path d="M92 362H668"/>
+            <path d="M92 362V384" marker-end="url(#gt-arrow)"/><path d="M236 362V384" marker-end="url(#gt-arrow)"/><path d="M380 362V384" marker-end="url(#gt-arrow)"/><path d="M524 362V384" marker-end="url(#gt-arrow)"/><path d="M668 362V384" marker-end="url(#gt-arrow)"/>
+          </g>
+          <g fill="#fbf6ea" stroke="#d8c7a3" stroke-width="1.25">
+            <rect x="290" y="30" width="180" height="40" rx="8"/>
+            <rect x="40" y="106" width="340" height="56" rx="8"/><rect x="440" y="106" width="296" height="56" rx="8"/>
+            <rect x="40" y="192" width="340" height="56" rx="8"/><rect x="440" y="192" width="296" height="56" rx="8"/>
+            <rect x="440" y="278" width="296" height="72" rx="8"/>
+            <rect x="24" y="384" width="136" height="120" rx="8"/><rect x="168" y="384" width="136" height="120" rx="8"/><rect x="312" y="384" width="136" height="120" rx="8"/><rect x="456" y="384" width="136" height="120" rx="8"/><rect x="600" y="384" width="136" height="120" rx="8"/>
+          </g>
+          <rect x="40" y="278" width="340" height="56" rx="8" fill="#a33a2b" fill-opacity="0.1" stroke="#a33a2b" stroke-width="2"/>
+          <g fill="#2a231c" text-anchor="middle" font-weight="600">
+            <text x="380" y="55">One text</text>
+            <text x="210" y="130">Level 0: administrative register</text><text x="588" y="130">Level 0: religious register</text>
+            <text x="210" y="216">Level 1: goods family</text><text x="588" y="216">Level 2: formula role prior</text>
+            <text x="210" y="302">Level 2: kind prior of the word</text><text x="588" y="302">Level 3: roles, each its own kind</text>
+            <text x="92" y="408">person</text><text x="236" y="408">place</text><text x="380" y="408">transaction</text><text x="524" y="408">religious</text><text x="668" y="408">goods</text>
+          </g>
+          <g fill="#6e6253" text-anchor="middle" font-size="11.5">
+            <text x="210" y="148">tablets, roundels, nodules, storage jars</text><text x="588" y="148">libation tables, stone vessels, votives</text>
+            <text x="210" y="234">food, livestock, commodities or none</text><text x="588" y="234">slot anchors, origin slot, else uniform</text>
+            <text x="210" y="320" fill="#2a231c">settled: fixed; evidence store: shrunk; else: position</text>
+            <text x="588" y="320">deity, act, offering,</text><text x="588" y="336">epithet, offerer, origin</text>
+            <text x="92" y="426">person,</text><text x="92" y="442">official,</text><text x="92" y="458">workers</text>
+            <text x="236" y="426">place,</text><text x="236" y="442">townsfolk</text>
+            <text x="380" y="426">received, delivered,</text><text x="380" y="442">allotted, owed,</text><text x="380" y="458">of which,</text><text x="380" y="474">contributed</text>
+            <text x="524" y="426">deity,</text><text x="524" y="442">offering,</text><text x="524" y="458">sacred title</text>
+            <text x="668" y="426">food, animal</text><text x="668" y="442">or goods, by the</text><text x="668" y="458">text's goods family</text>
+          </g>
+          <text x="24" y="534" font-size="11.5" fill="#6e6253">Bottom row (level 3): a reading gets its kind's prior divided by the number of readings in that kind.</text>
+        </svg>
+      </figure>
+      <ul>
+        <li><b>Level 0, register.</b> Set by the object, not by its words: libation tables, stone vessels and other votive objects are religious; tablets, roundels, nodules, sealings and storage jars are administrative.</li>
+        <li><b>Level 1, goods family.</b> The commonest family among the text's goods signs: food (grain, wine, oil, olives, figs), livestock (sheep, goats, cattle, pigs), commodities (anything else), or none.</li>
+        <li><b>Level 2, kind prior.</b> The first rule that applies: a settled word is fixed; a word built on a vessel sign is that vessel; on a religious object the formula priors below apply; a word in the evidence store takes the store's probabilities; any other word takes a prior from its position.</li>
+        <li><b>Level 3, reading.</b> The kind's prior is shared equally among its readings, so "person", "official" and "workers" are equally likely once the kind is "person".</li>
+      </ul>
+      <div class="grid2">
+        <div class="card">
+          <h3>Offering-formula priors</h3>
+          <div class="tablewrap"><table class="t">
+            <thead><tr><th>Anchor word (slot)</th><th>Prior over roles</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">A-TA-I-*301… (1)</td><td>act 0.55, deity 0.45</td></tr>
+              <tr><td class="mono">SA-SA-RA… (2)</td><td>deity 0.35, epithet 0.35, act 0.30</td></tr>
+              <tr><td class="mono">U-NA-KA-NA… (3)</td><td>offering 0.70, epithet 0.15, act 0.15</td></tr>
+              <tr><td class="mono">I-PI-NA-M… (4)</td><td>epithet 0.40, offering 0.30, deity 0.30</td></tr>
+              <tr><td class="mono">SI-RU… (5)</td><td>epithet 0.40, offerer 0.30, deity 0.30</td></tr>
+              <tr><td>The word after A-TA-I-*301…</td><td>origin 0.55, offerer 0.25, deity 0.20</td></tr>
+            </tbody></table></div>
+          <p class="small muted">Any other word on a religious object: equal odds for deity, act, offering, epithet and offerer.</p>
+        </div>
+        <div class="card">
+          <h3>Priors for words not in the evidence store</h3>
+          <div class="tablewrap"><table class="t">
+            <thead><tr><th>Position</th><th class="n">person</th><th class="n">place</th><th class="n">transaction</th><th class="n">goods</th></tr></thead>
+            <tbody>
+              <tr><td>followed by a number (entry)</td><td class="n">0.45</td><td class="n">0.25</td><td class="n">0.15</td><td class="n">0.15</td></tr>
+              <tr><td>first word, no number (heading)</td><td class="n">0.20</td><td class="n">0.30</td><td class="n">0.30</td><td class="n">0.20</td></tr>
+              <tr><td>anywhere else</td><td class="n">0.25</td><td class="n">0.25</td><td class="n">0.25</td><td class="n">0.25</td></tr>
+            </tbody></table></div>
+          <p class="small muted">Words in the evidence store take its probabilities, pulled 35% of the way toward even odds: on Linear B its confident claims were right only 58–65% of the time.</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:28px">2. Drawing all words at once</h3>
+      <p>A reading of the whole text is scored by how probable each word's reading is under its prior, plus three tablet rules:</p>
+      <pre class="genmath">score(reading) = Σ log prior(word's reading) + Σ tablet rules
+P(reading) ∝ exp( score / randomness )</pre>
+      <div class="tablewrap"><table class="t">
+        <thead><tr><th>Tablet rule</th><th>Applies to</th><th class="n">Score</th></tr></thead>
+        <tbody>
+          <tr><td>The same word reads the same</td><td>two occurrences of one word</td><td class="n">+3 / −3</td></tr>
+          <tr><td>List entries share a kind</td><td>neighbouring words followed by numbers</td><td class="n">+0.8</td></tr>
+          <tr><td>A heading differs from its entries</td><td>the heading and the first entry</td><td class="n">+0.6</td></tr>
+        </tbody></table></div>
+      <ol>
+        <li><b>Start</b> from a random reading of every word.</li>
+        <li><b>Anneal</b> for 45 sweeps (the animation): each sweep proposes a new reading for each word in turn and keeps it if the score rises, or with a chance that shrinks as the score falls. The temperature falls from 7 times the dial setting to just above it.</li>
+        <li><b>Stop near the dial's temperature</b>, not at zero, so the result is a sample, not the single best reading. Every press is a new sample, so a new hypothesis.</li>
+        <li><b>Measure support:</b> 300 more short runs from random starts. The percentage over each word is the share of runs that give it the same kind. "Model support" is the average over the text's words.</li>
+      </ol>
+      <p>The <b>randomness</b> dial sets the temperature (0.2 to 3). Low: the generator sticks to its favourite readings. High: it explores unlikely ones.</p>
+
+      <h3 style="margin-top:28px">3. From a reading to English</h3>
+      <p>A small rule-based expert system writes one English sentence. It adds no meaning; it only arranges what the reading says.</p>
+      <ul>
+        <li><b>Accounts:</b> words without a number before the list form the heading ("from Kaudeta", "for the official Puko"); a goods sign there leads ("Wine, …"). Each word with a number becomes an entry: names first for people ("the official Teki 27½"), amounts first for goods ("10 supu jars"). Extra goods on a line join their entry. Totals and owed amounts close the sentence. Whole numbers on one line are added; fractions are shown as ½, ¼, ¾ and so on.</li>
+        <li><b>Vessels</b> take their English names from Younger's sign list: *402 cup, *410 tripod cauldron, *415 jar, *416 pithos, and so on.</li>
+        <li><b>The offering formula</b> fills one sentence: [offerer] from [origin] offers the [offering] to [deity], the [epithet] one.</li>
+      </ul>
+      <p class="small muted">Example, HT 13: "Wine, from the people of Kaudeta: the official Reza 5½; Tetu 56; the Teki workers 27½; the Kuzuni workers 18; Dasi*118 19; the Idunesi workers 5. Total 130½."</p>
+
+      <h3 style="margin-top:28px">4. The English rating</h3>
+      <p>The rating (0–100) scores how well the English hangs together, not whether it is right: the weighted share of rules met. <b>Maximise the rating</b> anneals again from the current reading with the rating added to the score (weight 6, at a lower temperature). It pushes toward tidy lists of one kind: a prior about how accounts look, not evidence.</p>
+      <div class="tablewrap"><table class="t">
+        <thead><tr><th>Texts</th><th>Rule</th><th class="n">Weight</th></tr></thead>
+        <tbody>
+          <tr><td>Accounts</td><td>the heading is not a person or workers</td><td class="n">1</td></tr>
+          <tr><td>Accounts</td><td>at least 70% of list entries are people, places or goods</td><td class="n">2</td></tr>
+          <tr><td>Accounts</td><td>all list entries are of one class</td><td class="n">2</td></tr>
+          <tr><td>Accounts</td><td>at most one transaction word inside the list</td><td class="n">1</td></tr>
+          <tr><td>Accounts</td><td>no extra totals</td><td class="n">1</td></tr>
+          <tr><td>Formula</td><td>exactly one act; exactly one deity</td><td class="n">2 + 2</td></tr>
+          <tr><td>Formula</td><td>one or two offerings; an offerer or origin; at most one offerer; the act before the offering</td><td class="n">1 each</td></tr>
+        </tbody></table></div>
+
+      <h3 style="margin-top:28px">5. Tests on Linear B</h3>
+      <p>Each test was written down before it was run.</p>
+      <div class="tablewrap"><table class="t">
+        <thead><tr><th>Test</th><th>What was asked</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>Z142, Z142b</td><td>Does a stable reading tend to be right? (the site's code, run unchanged on Knossos and Pylos tablets with priors trained on 42 words in Linear A's mix)</td><td><b>Yes.</b> Kind share ≥ 0.5: right 78–84%; below: 49–60% (replicated, p 0.0001).</td></tr>
+          <tr><td>Z143</td><td>Does pooling 100 readings per tablet across all tablets improve each word?</td><td>No: prior alone 59%, per tablet 58%, pooled 57%.</td></tr>
+          <tr><td>Z136, Z136b, Z136c</td><td>Does searching the tree (step by step, or all at once) beat simpler methods?</td><td>No: equal to scoring each word on its own contexts; claims right 65%.</td></tr>
+        </tbody></table></div>
+      <p class="small muted">So the generator shows what the evidence already says, quickly and readably, with honest odds; it does not add evidence. Limits: in the Linear B tests the priors came from word usage alone; register and goods family are fixed per text; texts are drawn independently; the English rules are written for list accounts and the offering formula.</p>
+      <p class="small muted">Code: <span class="mono">assets/js/generator.js</span> (the generator and the English rules), <span class="mono">analysis/generator_build.py</span> (builds <a href="data/generator.json">data/generator.json</a>), tests in <span class="mono">analysis/co/z142_*.py</span>, <span class="mono">z142_run.js</span>, <span class="mono">z143_consensus.js</span>.</p>
+    </div>
+  </section>
+
   <section class="page" id="page-data">
     <div class="wrap">
       <div class="kicker">Data &amp; methods</div>

@@ -29,9 +29,9 @@
 
   /* ---------- router ---------- */
   /* Organising principle: place -> text -> word -> evidence. Four top tabs; every page links to the others. */
-  const pages = ['home', 'place', 'atlas', 'text', 'words', 'word', 'key', 'meaning', 'knowledge', 'seals', 'stats', 'hypotheses', 'findings', 'literature', 'data'];
+  const pages = ['home', 'place', 'atlas', 'text', 'words', 'word', 'key', 'meaning', 'knowledge', 'seals', 'stats', 'hypotheses', 'findings', 'literature', 'data', 'generator'];
   const TOP = { home: 'places', place: 'places', atlas: 'texts', text: 'texts', words: 'words', word: 'words' };
-  const EVID = [['key', 'Key findings'], ['hypotheses', 'Hypotheses'], ['findings', 'Findings'], ['stats', 'Statistics'], ['seals', 'Seals'], ['meaning', 'Meaning map'], ['knowledge', 'Knowledge graph'], ['literature', 'Literature'], ['data', 'Data & methods']];
+  const EVID = [['key', 'Key findings'], ['hypotheses', 'Hypotheses'], ['findings', 'Findings'], ['stats', 'Statistics'], ['seals', 'Seals'], ['meaning', 'Meaning map'], ['knowledge', 'Knowledge graph'], ['literature', 'Literature'], ['generator', 'Hypothesis generator'], ['data', 'Data & methods']];
   const ALIAS = { '': 'home', places: 'home', texts: 'atlas', evidence: 'key' };
   const rendered = {};
   function route() {
@@ -51,7 +51,7 @@
     if (page === 'text') { renderText(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
     if (page === 'word') { renderWordPage(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
     if (page === 'place') { renderPlace(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
-    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, key: renderKey, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, knowledge: renderKnowledge, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData })[page](); }
+    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, key: renderKey, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, knowledge: renderKnowledge, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData, generator: () => {} })[page](); }
     if (page === 'knowledge' && id) { const go = () => showEntity(decodeURIComponent(id)); if (KG) go(); else load('knowledge').then(() => setTimeout(go, 50)); }
     else window.scrollTo({ top: 0 });
   }

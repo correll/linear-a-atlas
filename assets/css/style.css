@@ -203,7 +203,7 @@ footer.site h4 { font-family: var(--serif); font-size: 1.2rem; margin: 0 0 6px; 
 .maphead { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 30px; margin-bottom: 10px; }
 .maptitle { font-size: clamp(1.9rem, 4vw, 3rem); font-weight: 700; margin: 0; }
 .maptitle em { font-style: normal; color: var(--red); }
-.mapintro { max-width: 430px; margin: 0; }
+.mapintro { max-width: 900px; margin: 0 0 10px; }
 main section.page#page-home { padding-top: 22px; }
 .maptools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0 8px; }
 .mapsearch { font: 16px var(--sans); color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; min-width: min(100%, 300px); }
@@ -360,3 +360,19 @@ th.sortable:hover { color: var(--red); }
 .gen-englab { margin-top: 10px; text-transform: uppercase; letter-spacing: .04em; font-size: .68rem; }
 .gen-eng { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.3rem; line-height: 1.45; margin: 2px 0 8px; }
 .gen-rate summary, .gen-logbox summary { cursor: pointer; }
+
+/* how the generator works */
+.genhow figure.gentree { margin: 12px 0 8px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 12px; }
+.genhow figure.gentree svg { width: 100%; height: auto; display: block; font-family: var(--sans); }
+.genhow pre.genmath { font: .95rem/1.5 var(--mono); background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 14px; overflow-x: auto; }
+.genhow h3 { font-family: var(--serif); font-size: 1.45rem; }
+.gen-how { font-size: .85rem; }
+
+/* home: what the site holds */
+.siteintro { font-size: 1.12rem; max-width: 860px; margin: 10px 0 0; }
+.sitegrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; margin: 14px 0 14px; }
+.sitecard { display: flex; flex-direction: column; gap: 4px; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--red); border-radius: var(--r); padding: 12px 14px; color: var(--ink); text-decoration: none; }
+.sitecard b { font-family: var(--serif); font-size: 1.3rem; color: var(--deep); }
+.sitecard span { font-size: .92rem; color: var(--muted); line-height: 1.45; }
+.sitecard:hover { border-color: var(--red); }
+.sitecard:hover b { color: var(--red); }
