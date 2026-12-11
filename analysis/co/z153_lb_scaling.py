@@ -119,25 +119,32 @@ def build(docs):
     TR[:, 3] = 1; NS[:, 3] = [1.0 if any(len(v) >= 2 for v in signdocs[w].values()) else 0.0 for w in W]
     return dict(W=W, WI=WI, OW=OW, OV=OV, NS=NS, TR=TR, nocc=len(occ))
 
-def fit(B, U, seed, iters=40, avg=False):
-    """avg=True: exploratory only (not pre-registered), each word's emission log-likelihood and signature term averaged over its uses."""
+def fit(B, U, seed, iters=40, avg=False, mode=None):
+    """avg=True: exploratory only (not pre-registered), each word's emission log-likelihood and signature term averaged over its uses.
+    mode (Z153b, data/z153b_key.json): None = Z153 (lore as a +1 term); 'clamp' = lore words fixed to their lore set every
+    iteration; 'anchors' = emission tables and signature rates from lore words only, no EM over unlabelled words."""
     W, OW, OV, NS, TR = B["W"], B["OW"], B["OV"], B["NS"], B["TR"]; N = len(W)
     base = LP0[None, :] + U
     rng = np.random.default_rng(seed)
     q = np.ones((N, C)) * (1 + 0.01 * rng.random((N, C))); q /= q.sum(1, keepdims=True)
+    isL = U.sum(1) > 0; Q0 = np.where(isL[:, None], U / np.maximum(U.sum(1, keepdims=True), 1e-12), 0)
+    wt = isL.astype(float) if mode == "anchors" else np.ones(N)
+    if mode in ("clamp", "anchors"): q[isL] = Q0[isL]
+    if mode == "anchors": base = LP0[None, :] + np.zeros_like(U); iters = 2
     A_, B_ = np.full(len(SN), 0.5), np.full(len(SN), 0.05)
     for it in range(iters):
-        qk = np.stack([q[:, KOF == k].sum(1) for k in range(len(KINDS))], 1)
+        if mode in ("clamp", "anchors"): q[isL] = Q0[isL]
+        qk = np.stack([q[:, KOF == k].sum(1) for k in range(len(KINDS))], 1) * wt[:, None]
         th = [np.full((len(KINDS), len(v)), 1.0) for _, v in FEATS]
         for f in range(len(FEATS)): np.add.at(th[f].T, OV[f], qk[OW])
         th = [t / t.sum(1, keepdims=True) for t in th]
         E = np.zeros((N, len(KINDS)))
         for f in range(len(FEATS)): np.add.at(E, OW, np.log(th[f][:, OV[f]]).T)
         if avg: E = E / np.maximum(np.bincount(OW, minlength=N), 1)[:, None]
-        if it > 0:
+        if it > 0 or mode == "anchors":
             for s_ in range(len(SN)):
-                qm = q[:, MM[s_]].sum(1); A_[s_] = (qm @ NS[:, s_] + 1) / (qm @ TR[:, s_] + 2)
-                B_[s_] = ((1 - qm) @ NS[:, s_] + 1) / ((1 - qm) @ TR[:, s_] + 2)
+                qm = q[:, MM[s_]].sum(1); A_[s_] = ((qm * wt) @ NS[:, s_] + 1) / ((qm * wt) @ TR[:, s_] + 2)
+                B_[s_] = (((1 - qm) * wt) @ NS[:, s_] + 1) / (((1 - qm) * wt) @ TR[:, s_] + 2)
         SIGT = np.zeros((N, C))
         for s_ in range(len(SN)):
             v = NS[:, s_] * np.log(A_[s_] / B_[s_]) + (TR[:, s_] - NS[:, s_]) * np.log((1 - A_[s_]) / (1 - B_[s_]))
@@ -147,7 +154,7 @@ def fit(B, U, seed, iters=40, avg=False):
         q = np.exp(S - S.max(1, keepdims=True)); q /= q.sum(1, keepdims=True)
     return q
 
-def cell(c, seed, f, avg=False):
+def cell(c, seed, f, avg=False, mode=None):
     rng = np.random.default_rng(1000 * seed + int(round(100 * c)))
     docs = DOC_IDS if c >= 1.0 else sorted(rng.choice(DOC_IDS, int(round(c * len(DOC_IDS))), replace=False).tolist())
     B = build(docs); W, WI = B["W"], B["WI"]
@@ -161,7 +168,7 @@ def cell(c, seed, f, avg=False):
         if w in GCON: m[CI[GCON[w]]] = True
         else: m[KOF == KI[GKIND[w]]] = True
         U[WI[w], m] += 1.0
-    q = fit(B, U, seed, avg=avg)
+    q = fit(B, U, seed, avg=avg, mode=mode)
     qk = np.stack([q[:, KOF == k].sum(1) for k in range(len(KINDS))], 1)
     ka = [KINDS[qk[WI[w]].argmax()] == GKIND[w] for w in held]
     maj = collections.Counter(GKIND[w] for w in held).most_common(1)[0][1] / len(held) if held else None
@@ -169,7 +176,7 @@ def cell(c, seed, f, avg=False):
     def cacc(L): return (float(np.mean([CONCEPTS[q[WI[w]].argmax()] == GCON[w] for w in L])) if L else None)
     def cmaj(L): return (collections.Counter(GCON[w] for w in L).most_common(1)[0][1] / len(L) if L else None)
     pred = {w: CONCEPTS[q[WI[w]].argmax()] for w in hn}
-    return dict(c=c, seed=seed, f=f, documents=len(docs), recurring=len(W), recurring_occurrences=B["nocc"],
+    return dict(c=c, seed=seed, f=f, mode=mode, documents=len(docs), recurring=len(W), recurring_occurrences=B["nocc"],
                 key_words=len(keyw), lore_words=nl, held_out=len(held), kind_accuracy=float(np.mean(ka)) if ka else None,
                 majority_kind=maj, concept_n=len(hc), concept_accuracy=cacc(hc), majority_concept=cmaj(hc),
                 concept_nonplace_n=len(hn), concept_accuracy_nonplace=cacc(hn), majority_concept_nonplace=cmaj(hn),
