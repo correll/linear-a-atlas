@@ -34,7 +34,7 @@ def log_prior():
         ks = collections.Counter(KOF[DOM[i]]); nk = len(ks)
         for c in np.where(DOM[i])[0]: lp[i, c] = -math.log(nk) - math.log(ks[KOF[c]])
     return lp
-def lore(state, holdout=frozenset(), geo=True):
+def lore(state, holdout=frozenset(), geo=True, drop_sources=frozenset()):
     U = np.zeros((N, C)); P = []
     def add(t, wt=None):
         if t["w"] not in WI: return
@@ -43,6 +43,7 @@ def lore(state, holdout=frozenset(), geo=True):
     for t in F["unary"]:
         if t.get("t1") and t["source"] in holdout: continue
         if not geo and t["source"].startswith(("G01", "G02", "G03")): continue
+        if t["source"] in drop_sources: continue
         add(t)
     for t in F["pair"]: P.append((WI[t["w1"]], WI[t["w2"]], t["kind"], t["weight"]))
     for sw, val in state.items():
@@ -54,12 +55,12 @@ GOODS_MASK = KOF == KI["goods"]
 def pair_gain(kindname, ci, cj):
     if kindname == "same_goods": return GOODS_MASK[ci] and ci == cj
     return ci == cj   # same_reading
-def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=300, seed=0, avg=False, gibbs=True, drop_docs=frozenset(), sig=False):
+def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=300, seed=0, avg=False, gibbs=True, drop_docs=frozenset(), sig=False, drop_sources=frozenset()):
     """avg=True: exploratory M2, each word's emission log-likelihood averaged over its occurrences."""
     state = state or {"human_sacrifice": "off", "lb": "off"}
     keep = np.array([o["doc"] not in drop_docs for o in D["occ"]]); OWk = OW[keep]; OVk = [v[keep] for v in OV]
     NOCCk = np.maximum(np.bincount(OWk, minlength=N), 1).astype(float)
-    LP = log_prior(); U, P = lore(state, holdout, geo); base = LP + U
+    LP = log_prior(); U, P = lore(state, holdout, geo, drop_sources); base = LP + U
     nbr = collections.defaultdict(list)
     for i, j, k, wt in P: nbr[i].append((j, k, wt)); nbr[j].append((i, k, wt))
     q = np.where(DOM, 1.0, 0.0); q /= q.sum(1, keepdims=True)
