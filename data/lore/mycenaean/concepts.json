@@ -1,0 +1,251 @@
+{
+ "_about": "DRAFT for the owner's audit (11 Dec 2026), not frozen. Mycenaean concept inventory for Z155, built from what the logograms depict (P), excavated archive contents (A) and practice in read Near Eastern palace archives (N). Not built from Linear B glossaries or from the answer key. Every concept maps to one of the five fixed kinds so scores compare with Linear A and Z153. 'basis' gives the statements each concept rests on.",
+ "kinds": [
+  "person",
+  "place",
+  "transaction",
+  "religious",
+  "goods"
+ ],
+ "concepts": [
+  {
+   "id": "person",
+   "kind": "person",
+   "basis": [
+    "N01"
+   ],
+   "note": "an individual named in a list"
+  },
+  {
+   "id": "official",
+   "kind": "person",
+   "basis": [
+    "N01",
+    "N08"
+   ],
+   "note": "a title or office holder who heads or supervises an operation"
+  },
+  {
+   "id": "craftsman",
+   "kind": "person",
+   "basis": [
+    "A05",
+    "N04"
+   ],
+   "note": "a worker named or titled by craft (smith, weaver, chariot-maker)"
+  },
+  {
+   "id": "herder",
+   "kind": "person",
+   "basis": [
+    "A08",
+    "N03"
+   ],
+   "note": "a person responsible for a flock or herd"
+  },
+  {
+   "id": "worker_group",
+   "kind": "person",
+   "basis": [
+    "P01",
+    "N02"
+   ],
+   "note": "a group of dependent workers, counted by men, women and children"
+  },
+  {
+   "id": "settlement",
+   "kind": "place",
+   "basis": [
+    "A12",
+    "N01"
+   ],
+   "note": "a town, village or district from which goods or people come"
+  },
+  {
+   "id": "workplace",
+   "kind": "place",
+   "basis": [
+    "A05",
+    "N02"
+   ],
+   "note": "a named workshop, estate or storeroom"
+  },
+  {
+   "id": "sanctuary",
+   "kind": "place",
+   "basis": [
+    "A07",
+    "N06"
+   ],
+   "note": "a cult place receiving offerings"
+  },
+  {
+   "id": "received",
+   "kind": "transaction",
+   "basis": [
+    "N01"
+   ],
+   "note": "goods or people coming in"
+  },
+  {
+   "id": "issued",
+   "kind": "transaction",
+   "basis": [
+    "N01",
+    "N02"
+   ],
+   "note": "goods going out: rations, allocations, materials for work"
+  },
+  {
+   "id": "owed",
+   "kind": "transaction",
+   "basis": [
+    "N03",
+    "N04"
+   ],
+   "note": "a shortfall or amount still due"
+  },
+  {
+   "id": "assessed",
+   "kind": "transaction",
+   "basis": [
+    "N03",
+    "N07"
+   ],
+   "note": "an amount expected or levied"
+  },
+  {
+   "id": "held",
+   "kind": "transaction",
+   "basis": [
+    "N07"
+   ],
+   "note": "land or goods held under some tenure"
+  },
+  {
+   "id": "total",
+   "kind": "transaction",
+   "basis": [
+    "N01"
+   ],
+   "note": "the sum of a list"
+  },
+  {
+   "id": "heading_term",
+   "kind": "transaction",
+   "basis": [
+    "N01"
+   ],
+   "note": "a word naming the operation a list records"
+  },
+  {
+   "id": "deity",
+   "kind": "religious",
+   "basis": [
+    "A06",
+    "A07",
+    "N06"
+   ],
+   "note": "a god or goddess receiving offerings"
+  },
+  {
+   "id": "festival",
+   "kind": "religious",
+   "basis": [
+    "N06"
+   ],
+   "note": "a festival, month or ritual occasion under which offerings are listed"
+  },
+  {
+   "id": "cult_term",
+   "kind": "religious",
+   "basis": [
+    "N06"
+   ],
+   "note": "a word for an offering act or cult service"
+  },
+  {
+   "id": "foodstuff",
+   "kind": "goods",
+   "basis": [
+    "P06",
+    "A02"
+   ],
+   "note": "grain, wine, oil, figs, spices named in words"
+  },
+  {
+   "id": "animal",
+   "kind": "goods",
+   "basis": [
+    "P02",
+    "A08"
+   ],
+   "note": "a kind, sex or age class of livestock"
+  },
+  {
+   "id": "textile",
+   "kind": "goods",
+   "basis": [
+    "P07",
+    "A08",
+    "N02"
+   ],
+   "note": "a cloth, garment or fibre type"
+  },
+  {
+   "id": "metal_object",
+   "kind": "goods",
+   "basis": [
+    "A10",
+    "N04"
+   ],
+   "note": "metal, ingots and metal objects"
+  },
+  {
+   "id": "vessel",
+   "kind": "goods",
+   "basis": [
+    "P04",
+    "A02"
+   ],
+   "note": "a vessel type"
+  },
+  {
+   "id": "vehicle",
+   "kind": "goods",
+   "basis": [
+    "P03",
+    "A09",
+    "N05"
+   ],
+   "note": "a chariot, chariot frame or wheel"
+  },
+  {
+   "id": "weapon_armour",
+   "kind": "goods",
+   "basis": [
+    "P05",
+    "A04",
+    "N05"
+   ],
+   "note": "a weapon or piece of armour"
+  },
+  {
+   "id": "material_qualifier",
+   "kind": "goods",
+   "basis": [
+    "N05"
+   ],
+   "note": "a word describing what an object is made of or decorated with"
+  },
+  {
+   "id": "condition_qualifier",
+   "kind": "goods",
+   "basis": [
+    "N05"
+   ],
+   "note": "a word describing an object's state (new, old, unusable, complete)"
+  }
+ ],
+ "audit_note": "5 person, 3 place, 7 transaction, 3 religious, 9 goods concepts. The Z153 prior is uniform over kinds first, so the count per kind does not tilt the prior; rules (rules.json) carry per-concept weights that the Z155 model must normalise per kind (the cause of Z153e's person tilt)."
+}

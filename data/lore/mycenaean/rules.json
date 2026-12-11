@@ -1,0 +1,269 @@
+{
+ "_about": "DRAFT for the owner's audit (11 Dec 2026), not frozen. Class rules for Z155 in the Linear A form (condition on observables -> concept set, weight), computed in each subsample. Blind arm: R rules, with goods signs grouped by 'blind_families' (pictographic identifications only; non-pictographic signs pooled as 'unidentified') and no series letters. Informed arm: the R rules with I3 in place of R1, plus I1-I5, editorial goods families and series letters. The model must spread a rule's weight equally over the KINDS its concepts cover, then over concepts within a kind (Z153e's rules added the weight per concept, so sets with several person concepts pulled words to 'person'). R3 and R8 are deliberately absent: metal (N04) and land (N07) have no blind observable, because neither the metal sign nor the land measure is pictographic.",
+ "blind_families": {
+  "people": [
+   "VIR",
+   "MUL"
+  ],
+  "livestock": [
+   "OVIS",
+   "CAP",
+   "SUS",
+   "BOS",
+   "EQU",
+   "CERV"
+  ],
+  "grain": [
+   "GRA",
+   "HORD"
+  ],
+  "vine": [
+   "VIN"
+  ],
+  "cloth": [
+   "TELA"
+  ],
+  "vehicle": [
+   "BIG",
+   "CUR",
+   "CAPS",
+   "ROTA"
+  ],
+  "armour": [
+   "TUN",
+   "GAL",
+   "PUG"
+  ],
+  "vessel": "any sign whose label ends in VAS",
+  "unidentified": "every other non-measure sign (AES, AUR, LANA, OLE, OLIV, AROM, NI, CROC, FAR, *nnn, syllabic commodity signs ...)"
+ },
+ "rules": [
+  {
+   "id": "R1_people_count",
+   "arm": "blind",
+   "statements": [
+    "P01",
+    "N01",
+    "N02"
+   ],
+   "condition": "share >= 0.5 of the word's occurrences stand directly before a people sign",
+   "concepts": [
+    "person",
+    "worker_group",
+    "settlement"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R2_livestock",
+   "arm": "blind",
+   "statements": [
+    "P02",
+    "A08",
+    "N03"
+   ],
+   "condition": "share >= 0.5 directly before a livestock sign",
+   "concepts": [
+    "herder",
+    "settlement"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R4_equipment",
+   "arm": "blind",
+   "statements": [
+    "P03",
+    "P05",
+    "A04",
+    "A09",
+    "N05"
+   ],
+   "condition": "share >= 0.5 directly before a vehicle or armour sign",
+   "concepts": [
+    "vehicle",
+    "weapon_armour",
+    "material_qualifier",
+    "condition_qualifier",
+    "person"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R5_vessels",
+   "arm": "blind",
+   "statements": [
+    "P04",
+    "A02",
+    "A11"
+   ],
+   "condition": "share >= 0.5 directly before a vessel sign",
+   "concepts": [
+    "vessel",
+    "material_qualifier",
+    "condition_qualifier"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R6_heading",
+   "arm": "blind",
+   "statements": [
+    "N01"
+   ],
+   "condition": "share >= 0.5 of occurrences are the document's first word with no amount",
+   "concepts": [
+    "settlement",
+    "official",
+    "heading_term"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R7_total",
+   "arm": "blind",
+   "statements": [
+    "N01",
+    "P09"
+   ],
+   "condition": "share >= 0.5 of occurrences carry an amount equal to the sum of the amounts before it (the 'sum' flag)",
+   "concepts": [
+    "total"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "R9_cloth",
+   "arm": "blind",
+   "statements": [
+    "P07",
+    "A08",
+    "N02"
+   ],
+   "condition": "share >= 0.5 directly before the cloth sign",
+   "concepts": [
+    "textile",
+    "worker_group",
+    "workplace"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R10_offerings",
+   "arm": "blind",
+   "statements": [
+    "A06",
+    "A07",
+    "N06"
+   ],
+   "condition": "share >= 0.5 of occurrences are entries on documents with 3+ different blind goods families and no amount above 10",
+   "concepts": [
+    "deity",
+    "sanctuary",
+    "festival"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R11_both_archives",
+   "arm": "blind",
+   "statements": [
+    "G01",
+    "A12",
+    "N08"
+   ],
+   "condition": "the word is written in both archives (in the current subsample)",
+   "concepts": [
+    "official",
+    "heading_term",
+    "issued",
+    "received",
+    "material_qualifier"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R12_many_goods",
+   "arm": "blind",
+   "statements": [
+    "G02"
+   ],
+   "condition": "the word stands directly before signs of 3+ different blind goods families",
+   "concepts": [
+    "heading_term",
+    "issued",
+    "received",
+    "assessed"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "I1_bronze",
+   "arm": "informed",
+   "statements": [
+    "T01",
+    "T02"
+   ],
+   "condition": "share >= 0.5 directly before AES",
+   "concepts": [
+    "craftsman",
+    "settlement",
+    "owed"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "I2_land",
+   "arm": "informed",
+   "statements": [
+    "T03"
+   ],
+   "condition": "share >= 0.5 of occurrences on documents whose only non-measure signs are GRA",
+   "concepts": [
+    "person",
+    "held"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "I3_people_groups",
+   "arm": "informed",
+   "statements": [
+    "T04"
+   ],
+   "condition": "replaces R1: share >= 0.5 directly before a people sign",
+   "concepts": [
+    "worker_group",
+    "settlement"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "I4_offerings",
+   "arm": "informed",
+   "statements": [
+    "T05"
+   ],
+   "condition": "share >= 0.5 entries on documents with 3+ editorial goods families and no amount above 10",
+   "concepts": [
+    "deity",
+    "sanctuary",
+    "festival"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "I5_perfume",
+   "arm": "informed",
+   "statements": [
+    "T06"
+   ],
+   "condition": "share >= 0.5 on documents carrying both OLE and AROM",
+   "concepts": [
+    "craftsman",
+    "issued"
+   ],
+   "weight": 0.5
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "_about": "DRAFT for the owner's audit (11 Dec 2026), not frozen. Mycenaean lore for Z155, same fields as data/lore_statements.json plus 'provenance': A archaeology, P what a sign depicts, N practice in a read neighbouring archive, assumption (modelling choice), T known only from reading the Linear B tablets. Blind arm = A + P + N + assumption; informed arm adds T. verified=false: from general knowledge, not yet checked in a text in ../linear-a-papers; the library holds almost none of these sources (list in SOURCES.md). Statements name no word of the corpus.",
+ "statements": [
+  {
+   "id": "A01",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "At Pylos most tablets were found in two small rooms beside the palace entrance; others lay in workshops, magazines and a separate storage building.",
+   "source": "Blegen and Rawson 1966, The Palace of Nestor I",
+   "observable": "findspot",
+   "effect": "findspot is a document-level prior (cf. I5); no word-level effect"
+  },
+  {
+   "id": "A02",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Palace storerooms held rows of large jars set in benches (liquid storage) and pantries held thousands of plain drinking cups; storage, not only reception, was a palace function.",
+   "source": "Blegen and Rawson 1966",
+   "observable": "goods families on documents",
+   "effect": "foodstuff and vessel concepts are expected; documents on stored liquids exist"
+  },
+  {
+   "id": "A03",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "A separate storage building at Pylos with large jars yielded clay sealings stamped with the vine-like sign; sealed goods were checked by sign.",
+   "source": "Blegen and Rawson 1966; sealing studies",
+   "observable": "sealings, vine-like sign",
+   "effect": "the vine-like sign marks a stored liquid (P06)",
+   "note": "the identification of that sign as wine rests on this find plus its shape; audit whether it is A+P or T"
+  },
+  {
+   "id": "A04",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "At Knossos tablets were found in many deposits; one deposit (the Room of the Chariot Tablets) held tablets with chariot and armour signs, another area (the 'Arsenal') held arrowheads and tablets with chariot signs.",
+   "source": "Evans 1935, Palace of Minos IV; Driessen 2000 (cited in library texts)",
+   "observable": "findspot, logograms",
+   "effect": "entries on chariot and armour documents relate to vehicles and equipment (R4)"
+  },
+  {
+   "id": "A05",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Palace workshops are attested by working debris (metal, stone, ivory, leather) in rooms near the archives.",
+   "source": "Blegen and Rawson 1966",
+   "observable": "findspot",
+   "effect": "craftsman and workplace concepts"
+  },
+  {
+   "id": "A06",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Wall paintings at Mycenaean palaces show processions of people carrying vessels and leading animals.",
+   "source": "Lang 1969, The Palace of Nestor II (frescoes); Immerwahr 1990",
+   "observable": "none directly",
+   "effect": "offerings of goods and animals to recipients existed; deity concept"
+  },
+  {
+   "id": "A07",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Cult rooms with figurines, altars and offering vessels exist inside Mycenaean citadels (Mycenae Cult Centre; a shrine at Pylos).",
+   "source": "Taylour 1981 on the Mycenae Cult Centre; Blegen and Rawson 1966",
+   "observable": "none directly",
+   "effect": "sanctuary, deity and cult_term concepts; the religious register is present but small"
+  },
+  {
+   "id": "A08",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Animal bones from Mycenaean sites are dominated by sheep and goat, with cattle and pig; loomweights and spindle whorls show textile production on a large scale.",
+   "source": "Halstead (faunal studies; cited in library texts)",
+   "observable": "livestock signs",
+   "effect": "animal and herder concepts; livestock and textile documents expected to be common"
+  },
+  {
+   "id": "A09",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Chariots are shown on frescoes, stelae and vases; horse bits and chariot fittings are found.",
+   "source": "Crouwel 1981, Chariots and other means of land transport in Bronze Age Greece",
+   "observable": "chariot and wheel signs",
+   "effect": "vehicle concept; chariots are high-value equipment managed by the palace"
+  },
+  {
+   "id": "A10",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Copper and bronze came in oxhide-shaped ingots by sea (shipwrecks at Uluburun and Cape Gelidonya); bronze objects were recycled.",
+   "source": "Bass 1967; Pulak 1998",
+   "observable": "ingot-shaped sign",
+   "effect": "metal_object concept; metal is imported and handed out by weight",
+   "note": "'by weight' rests on N04, not on the tablets"
+  },
+  {
+   "id": "A11",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Stirrup jars, many with painted inscriptions, were the standard container for transported liquids; many come from Crete.",
+   "source": "Haskell et al. 2011, Transport Stirrup Jars",
+   "observable": "vessel signs",
+   "effect": "vessel concept"
+  },
+  {
+   "id": "A12",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Knossos and Pylos were two separate palace states, on different islands and some 300 km apart, destroyed at different times.",
+   "source": "site chronologies (Driessen 2000; Blegen and Rawson 1966)",
+   "observable": "archive of each occurrence",
+   "effect": "G01: words shared by both archives are less likely local personal names"
+  },
+  {
+   "id": "P01",
+   "provenance": "P",
+   "status": "secure",
+   "verified": false,
+   "statement": "Two signs depict a standing man and a woman; a number follows them.",
+   "source": "shape of the signs (any sign list)",
+   "observable": "people signs (VIR, MUL)",
+   "effect": "entries counted with people signs are persons or groups of workers (R1)"
+  },
+  {
+   "id": "P02",
+   "provenance": "P",
+   "status": "secure",
+   "verified": false,
+   "statement": "Signs depict the heads or bodies of sheep, goat, pig, cattle, horse and deer, some with marks for sex.",
+   "source": "shape of the signs",
+   "observable": "livestock signs",
+   "effect": "animal concept; entries before them are herders or places (R2)"
+  },
+  {
+   "id": "P03",
+   "provenance": "P",
+   "status": "secure",
+   "verified": false,
+   "statement": "Signs depict a chariot with and without wheels, a chariot frame, and a wheel.",
+   "source": "shape of the signs",
+   "observable": "BIG, CUR, ROTA",
+   "effect": "vehicle concept; words before them describe or hold vehicles (R4)"
+  },
+  {
+   "id": "P04",
+   "provenance": "P",
+   "status": "secure",
+   "verified": false,
+   "statement": "Many signs depict vessels of distinct shapes (tripods, jugs, jars, bowls, cups).",
+   "source": "shape of the signs",
+   "observable": "*2xxVAS signs",
+   "effect": "vessel concept; words before them name or describe vessels (R5)"
+  },
+  {
+   "id": "P05",
+   "provenance": "P",
+   "status": "secure",
+   "verified": false,
+   "statement": "Signs depict a corselet, a helmet, a sword and arrows.",
+   "source": "shape of the signs",
+   "observable": "armour and weapon signs",
+   "effect": "weapon_armour concept (R4)",
+   "note": "check which of the corpus's labels (TUN etc.) are corselets by shape"
+  },
+  {
+   "id": "P06",
+   "provenance": "P",
+   "status": "secure",
+   "verified": false,
+   "statement": "Two signs depict ears of grain of different shapes; a vine-like sign stands for a plant product.",
+   "source": "shape of the signs",
+   "observable": "GRA, HORD, VIN",
+   "effect": "foodstuff concept"
+  },
+  {
+   "id": "P07",
+   "provenance": "P",
+   "status": "secure",
+   "verified": false,
+   "statement": "A sign depicts a piece of cloth with a fringe.",
+   "source": "shape of the sign",
+   "observable": "TELA",
+   "effect": "textile concept (R9)"
+  },
+  {
+   "id": "P08",
+   "provenance": "P",
+   "status": "contested",
+   "verified": false,
+   "statement": "Several commodity signs are not pictures of anything recognisable (the signs labelled AES, AUR, LANA, OLE, AROM, NI and the syllabic signs used as commodity marks). Their meanings were fixed by reading the words written next to them.",
+   "source": "editors' sign lists",
+   "observable": "these signs",
+   "effect": "BLIND ARM: treated as 'unidentified goods sign', one family, no meaning; INFORMED ARM: their editorial meanings (T01)",
+   "note": "the Z153 'fam' feature used editorial labels (LANA, OLE): a second leak alongside series letters"
+  },
+  {
+   "id": "P09",
+   "provenance": "P",
+   "status": "secure",
+   "verified": false,
+   "statement": "Numbers are written in a decimal system; separate small signs follow some numbers in a fixed descending order (fractional measures).",
+   "source": "the numerals",
+   "observable": "numbers, measure signs",
+   "effect": "a total is recognisable as a number at least as large as the others, at the end (R7); what each measure measures is NOT known in the blind arm"
+  },
+  {
+   "id": "N01",
+   "provenance": "N",
+   "status": "secure",
+   "verified": false,
+   "statement": "Palace archives that can be read (Ugarit, Alalakh, Nuzi) keep lists: a heading names the place, office or operation; entries name persons, occupations or villages with an amount; a total closes the list.",
+   "source": "Wiseman 1953, The Alalakh Tablets; Heltzer 1982, The Internal Organization of the Kingdom of Ugarit; Postgate 1992, Early Mesopotamia",
+   "observable": "slot (heading, entry, last)",
+   "effect": "heading -> settlement, official, heading_term (R6); entries -> person, settlement, worker_group; last word with the largest number -> total (R7)"
+  },
+  {
+   "id": "N02",
+   "provenance": "N",
+   "status": "secure",
+   "verified": false,
+   "statement": "Near Eastern palaces fed dependent workers (women and children above all) on fixed rations and organised textile work in women's groups.",
+   "source": "Postgate 1992; Waetzoldt 1972 (Ur III textiles)",
+   "observable": "people signs with grain",
+   "effect": "worker_group, workplace, issued; textile documents with groups (R1, R9)"
+  },
+  {
+   "id": "N03",
+   "provenance": "N",
+   "status": "secure",
+   "verified": false,
+   "statement": "Herding records list a herder and the animals entrusted, with expected yield and shortfalls.",
+   "source": "Postgate 1992; Nuzi and Ur III herding contracts",
+   "observable": "livestock signs",
+   "effect": "herder, settlement; assessed and owed (R2)"
+  },
+  {
+   "id": "N04",
+   "provenance": "N",
+   "status": "secure",
+   "verified": false,
+   "statement": "Metal was issued to smiths by weight and their output accounted for later.",
+   "source": "Heltzer 1982 (Ugarit); Postgate 1992",
+   "observable": "metal and weight signs (informed arm only)",
+   "effect": "craftsman, owed (T02 in the informed arm; no blind rule because the metal sign is not pictographic)"
+  },
+  {
+   "id": "N05",
+   "provenance": "N",
+   "status": "secure",
+   "verified": false,
+   "statement": "Chariot inventories (Nuzi, Alalakh, Ugarit) list chariots and wheels with words for their materials, fittings and state of repair, and sometimes the holder.",
+   "source": "Kendall 1975 (Nuzi chariot texts); Wiseman 1953",
+   "observable": "vehicle and armour signs",
+   "effect": "material_qualifier, condition_qualifier, person (R4)"
+  },
+  {
+   "id": "N06",
+   "provenance": "N",
+   "status": "secure",
+   "verified": false,
+   "statement": "Offering lists at Ugarit name deities with small amounts of animals, oil, wine and cloth, arranged by month or festival.",
+   "source": "del Olmo Lete 1999, Canaanite Religion according to the liturgical texts of Ugarit",
+   "observable": "documents with small amounts of several goods",
+   "effect": "deity, festival, sanctuary (R10)"
+  },
+  {
+   "id": "N07",
+   "provenance": "N",
+   "status": "secure",
+   "verified": false,
+   "statement": "Land registers list holders with plot sizes in a measure unit and the kind of tenure.",
+   "source": "Postgate 1992; Alalakh land texts (Wiseman 1953)",
+   "observable": "grain-measure documents without other goods",
+   "effect": "person, held (informed arm only: which measure is a land measure is not known blind)"
+  },
+  {
+   "id": "N08",
+   "provenance": "N",
+   "status": "secure",
+   "verified": false,
+   "statement": "Palace administrations had a small set of high offices whose titles recur across lists and across sites.",
+   "source": "Heltzer 1982; Postgate 1992",
+   "observable": "archive of occurrence",
+   "effect": "official concept; G01"
+  },
+  {
+   "id": "G01",
+   "provenance": "assumption",
+   "status": "assumption",
+   "verified": true,
+   "statement": "A word written in both the Knossos and the Pylos archives is more likely an office, a transaction term or a goods word than a personal name or a local place.",
+   "source": "modelling assumption from A12, N08 (the Linear A G02 in its Linear B form, with the 'local' half dropped)",
+   "observable": "archive of occurrence",
+   "effect": "R11"
+  },
+  {
+   "id": "G02",
+   "provenance": "assumption",
+   "status": "assumption",
+   "verified": true,
+   "statement": "A word written directly before signs of three or more different goods families describes an operation, not a recipient.",
+   "source": "modelling assumption",
+   "observable": "goods families after the word",
+   "effect": "R12"
+  },
+  {
+   "id": "T01",
+   "provenance": "T",
+   "status": "secure",
+   "verified": false,
+   "statement": "The non-pictographic commodity signs mean bronze, gold, wool, oil, aromatics, figs and others as the editors give them.",
+   "source": "Ventris and Chadwick 1973, Documents in Mycenaean Greek",
+   "observable": "these signs",
+   "effect": "informed arm: editorial goods families (as in Z153)"
+  },
+  {
+   "id": "T02",
+   "provenance": "T",
+   "status": "secure",
+   "verified": false,
+   "statement": "Bronze is issued to smiths by weight, with amounts owed.",
+   "source": "Ventris and Chadwick 1973; Smith 1992-93 on Pylos smiths",
+   "observable": "entries before the bronze sign",
+   "effect": "craftsman, settlement, owed"
+  },
+  {
+   "id": "T03",
+   "provenance": "T",
+   "status": "secure",
+   "verified": false,
+   "statement": "Many documents with grain amounts and no other goods record land holdings.",
+   "source": "Ventris and Chadwick 1973; Bennet; Nakassis",
+   "observable": "grain-only documents",
+   "effect": "person, held"
+  },
+  {
+   "id": "T04",
+   "provenance": "T",
+   "status": "secure",
+   "verified": false,
+   "statement": "Lists that count men and women usually name groups by trade or place, not individuals.",
+   "source": "this project's R10 (a finding on the Linear B key)",
+   "observable": "entries before people signs",
+   "effect": "worker_group, settlement over person"
+  },
+  {
+   "id": "T05",
+   "provenance": "T",
+   "status": "secure",
+   "verified": false,
+   "statement": "Offerings of oil, honey, cloth and animals go to named deities and sanctuaries; some lists are headed by a month or festival.",
+   "source": "Ventris and Chadwick 1973; Palaima 2004",
+   "observable": "documents with small amounts of several goods",
+   "effect": "deity, sanctuary, festival"
+  },
+  {
+   "id": "T06",
+   "provenance": "T",
+   "status": "secure",
+   "verified": false,
+   "statement": "Perfumed oil was made in the palace: oil and aromatics are issued to perfumers.",
+   "source": "Shelmerdine 1985, The Perfume Industry of Mycenaean Pylos",
+   "observable": "oil and aromatic signs",
+   "effect": "craftsman, issued"
+  },
+  {
+   "id": "T07",
+   "provenance": "T",
+   "status": "secure",
+   "verified": false,
+   "statement": "The series letters of the editions group documents by subject (sheep, land, personnel, chariots, vessels...).",
+   "source": "Bennett's series system; the editions",
+   "observable": "series letter",
+   "effect": "informed arm: series as a document feature (as in Z153)"
+  }
+ ]
+}
