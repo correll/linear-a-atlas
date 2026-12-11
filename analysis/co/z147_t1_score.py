@@ -5,7 +5,7 @@ p = (1 + #null >= observed) / 1001; recovered if p < 0.05. PASS if half or more 
 import sys, json, numpy as np
 D = json.load(open(sys.argv[1])); MAPDIR = sys.argv[2]; rng = np.random.default_rng(147)
 res = {}
-for V in ["main", "geo_off", "m2"]:
+for V in (sys.argv[4].split(",") if len(sys.argv) > 4 else ["main", "geo_off", "m2"]):
     rows = []
     for u in D["units"]:
         name = u["unit"].split()[0]; R = json.load(open(f"{MAPDIR}/{V}_{name}.json"))["readings"]; Wall = sorted(R)

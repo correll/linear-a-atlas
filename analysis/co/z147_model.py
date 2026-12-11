@@ -54,7 +54,7 @@ GOODS_MASK = KOF == KI["goods"]
 def pair_gain(kindname, ci, cj):
     if kindname == "same_goods": return GOODS_MASK[ci] and ci == cj
     return ci == cj   # same_reading
-def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=300, seed=0, avg=False, gibbs=True, drop_docs=frozenset()):
+def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=300, seed=0, avg=False, gibbs=True, drop_docs=frozenset(), sig=False):
     """avg=True: exploratory M2, each word's emission log-likelihood averaged over its occurrences."""
     state = state or {"human_sacrifice": "off", "lb": "off"}
     keep = np.array([o["doc"] not in drop_docs for o in D["occ"]]); OWk = OW[keep]; OVk = [v[keep] for v in OV]
@@ -63,6 +63,15 @@ def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=3
     nbr = collections.defaultdict(list)
     for i, j, k, wt in P: nbr[i].append((j, k, wt)); nbr[j].append((i, k, wt))
     q = np.where(DOM, 1.0, 0.0); q /= q.sum(1, keepdims=True)
+    if sig:   # Z148: signature counts per word and the concepts each signature matches
+        SG = json.load(open(ROOT + "/data/_scratch/z148_signatures.json")); SN = list(SG["match"])
+        NS = np.zeros((N, len(SN))); TR = np.zeros((N, len(SN))); MM = np.zeros((len(SN), C), bool)
+        for s_, nm in enumerate(SN):
+            MM[s_, [CI[c] for c in SG["match"][nm]]] = True
+            for w in W:
+                NS[WI[w], s_] = SG["counts"].get(w, {}).get(nm, 0)
+                TR[WI[w], s_] = 1 if nm == "goodsign" else SG["nocc"].get(w, 0)
+        A_, B_ = np.full(len(SN), 0.5), np.full(len(SN), 0.05)   # first iteration: the definition (matching concepts show it)
     for it in range(iters):   # mean-field EM
         qk = np.zeros((N, len(KINDS)))
         for k in range(len(KINDS)): qk[:, k] = q[:, KOF == k].sum(1)
@@ -73,11 +82,21 @@ def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=3
         for f in range(len(FEATS)): np.add.at(E, OWk, np.log(th[f][:, OVk[f]]).T)
         if avg: E = E / NOCCk[:, None]
         S = base + E[:, KOF]
+        if sig:
+            if it > 0:
+                for s_ in range(len(SN)):
+                    qm = q[:, MM[s_]].sum(1); A_[s_] = (qm @ NS[:, s_] + 1) / (qm @ TR[:, s_] + 2)
+                    B_[s_] = ((1 - qm) @ NS[:, s_] + 1) / ((1 - qm) @ TR[:, s_] + 2)
+            SIGT = np.zeros((N, C))
+            for s_ in range(len(SN)):
+                v = NS[:, s_] * np.log(A_[s_] / B_[s_]) + (TR[:, s_] - NS[:, s_]) * np.log((1 - A_[s_]) / (1 - B_[s_]))
+                SIGT[:, MM[s_]] += v[:, None]
+            S = S + SIGT
         for i, lst in nbr.items():
             for j, k, wt in lst:
                 S[i] += wt * np.array([(q[j] * np.array([pair_gain(k, ci, cj) for cj in range(C)])).sum() for ci in range(C)])
         S = np.where(DOM, S, -np.inf); q = np.exp(S - S.max(1, keepdims=True)); q /= q.sum(1, keepdims=True)
-    S0 = np.where(DOM, base + E[:, KOF], -np.inf)
+    S0 = np.where(DOM, base + E[:, KOF] + (SIGT if sig else 0), -np.inf)
     if not gibbs: return dict(W=W, concepts=CONCEPTS, q=q, marg=q, S0=S0, pairs=P, theta=th, finals=[])
     rng = np.random.default_rng(seed); marg = np.zeros((N, C)); finals = []
     for ch in range(chains):   # Gibbs with emissions fixed

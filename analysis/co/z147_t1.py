@@ -6,6 +6,6 @@ sys.path.insert(0, os.path.dirname(__file__)); import z147_model as M
 ROOT = M.ROOT; V = os.environ.get("VARIANT", "main"); out = ROOT + "/data/_scratch/z147_t1"; os.makedirs(out, exist_ok=True)
 B = json.load(open(ROOT + "/data/z147_bindings.json"))
 for u in [None] + [x["unit"] for x in B["units"]]:
-    r = M.fit(holdout=frozenset([u]) if u else frozenset(), geo=(V != "geo_off"), avg=(V == "m2"), gibbs=False)
+    r = M.fit(holdout=frozenset([u]) if u else frozenset(), geo=(V != "geo_off"), avg=(V == "m2"), gibbs=False, sig=(V == "sig"))
     name = (u or "U0 none").split()[0]
     M.export_map(r, f"{out}/{V}_{name}.json"); print(V, name, flush=True)

@@ -1,0 +1,175 @@
+{
+ "sig": {
+  "units": [
+   {
+    "unit": "U1 cult objects",
+    "grade": "secure+interpretive",
+    "testable": true,
+    "n": 11,
+    "observed": 1.0,
+    "null_mean": 0.133,
+    "p_value": 0.001,
+    "recovered": true,
+    "readings": {
+     "A-NE": "offering:liquid",
+     "A-TA-I-*301-WA-JA": "offering:liquid",
+     "I-JA": "offering:liquid",
+     "I-PI-NA-MA": "deity:female",
+     "I-PI-NA-MI-NA": "offering:liquid",
+     "I-TI": "offering:liquid",
+     "JA-JA": "offering:liquid",
+     "RE-JA": "offering:liquid",
+     "SA-SA-RA-ME": "deity:female",
+     "SI-RU": "offering:liquid",
+     "SI-RU-TE": "deity:female"
+    }
+   },
+   {
+    "unit": "U2 sealed documents",
+    "grade": "secure",
+    "testable": true,
+    "n": 20,
+    "observed": 1.0,
+    "null_mean": 0.707,
+    "p_value": 0.001,
+    "recovered": true,
+    "readings": {
+     "*301-*301": "place",
+     "*304+PA-CYP+D": "place",
+     "*408-VS": "place",
+     "*409-VS": "place",
+     "*411-VS": "place",
+     "*417-VS": "place",
+     "*805-MI": "place",
+     "*86-RO": "place",
+     "DA-KA": "place",
+     "I-RA₂": "place",
+     "I-SI": "food:grain",
+     "KA-KU-PA": "place"
+    }
+   },
+   {
+    "unit": "U3 tablet entries",
+    "grade": "secure",
+    "testable": true,
+    "n": 82,
+    "observed": 0.415,
+    "null_mean": 0.538,
+    "p_value": 1.0,
+    "recovered": false,
+    "readings": {
+     "*21F-*118": "food:grain",
+     "*28B-NU-MA-RE": "assessment",
+     "*306-TU": "owed",
+     "*324-DI-RA": "owed",
+     "A-RI-NI-TA": "received",
+     "A-RU": "total",
+     "AU-SI-RE": "person",
+     "DA-I-PI-TA": "received",
+     "DA-ME": "aromatic",
+     "DA-RE": "received",
+     "DA-RI-DA": "owed",
+     "DA-SI-*118": "received"
+    }
+   },
+   {
+    "unit": "U4 deficit and totals",
+    "grade": "secure",
+    "testable": true,
+    "n": 3,
+    "observed": 0.333,
+    "null_mean": 0.012,
+    "p_value": 0.036,
+    "recovered": true,
+    "readings": {
+     "KI-RO": "received",
+     "KU-RO": "total",
+     "PO-TO-KU-RO": "assessment"
+    }
+   },
+   {
+    "unit": "U5 other transaction words",
+    "grade": "interpretive",
+    "testable": true,
+    "n": 6,
+    "observed": 0.167,
+    "null_mean": 0.037,
+    "p_value": 0.2158,
+    "recovered": false,
+    "readings": {
+     "A-DU": "assessment",
+     "DA-I": "official",
+     "KI-RA": "received",
+     "KU-RA": "official",
+     "SA-RA₂": "vessel",
+     "U-MI-NA-SI": "received"
+    }
+   },
+   {
+    "unit": "U6 sacred mountains",
+    "grade": "secure",
+    "testable": true,
+    "n": 1,
+    "observed": 0.0,
+    "null_mean": 0.183,
+    "p_value": 1.0,
+    "recovered": false,
+    "readings": {
+     "I-DA": "offering:liquid"
+    }
+   },
+   {
+    "unit": "U7 the offering word",
+    "grade": "secure",
+    "testable": true,
+    "n": 1,
+    "observed": 1.0,
+    "null_mean": 0.083,
+    "p_value": 0.0839,
+    "recovered": false,
+    "readings": {
+     "JA-SA-SA-RA-ME": "offering:liquid"
+    }
+   },
+   {
+    "unit": "U8 axe word",
+    "grade": "secure",
+    "testable": true,
+    "n": 1,
+    "observed": 0.0,
+    "null_mean": 0.022,
+    "p_value": 1.0,
+    "recovered": false,
+    "readings": {
+     "I-DA-MA-TE": "offering:liquid"
+    }
+   },
+   {
+    "unit": "U9 fused goods signs",
+    "grade": "secure",
+    "testable": true,
+    "n": 1,
+    "observed": 1.0,
+    "null_mean": 0.081,
+    "p_value": 0.0819,
+    "recovered": false,
+    "readings": {
+     "U-NA-KA-NA-SI": "offering:liquid"
+    }
+   },
+   {
+    "unit": "U10 wool tablets",
+    "grade": "secure",
+    "testable": false
+   },
+   {
+    "unit": "U11 sycamore figs",
+    "grade": "interpretive",
+    "testable": false
+   }
+  ],
+  "secure_testable": 8,
+  "secure_recovered": 3,
+  "verdict": "FAIL"
+ }
+}
