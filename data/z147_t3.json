@@ -1,0 +1,170 @@
+{
+ "words": 151,
+ "base_status": "OPTIMAL",
+ "results": [
+  {
+   "state": "central_off",
+   "status": "OPTIMAL",
+   "concept_changed": 18,
+   "concept_share": 0.119,
+   "kind_changed": 3,
+   "kind_share": 0.02,
+   "hostage": false,
+   "examples": {
+    "DI-DE-RU": [
+     "food:grain",
+     "person"
+    ],
+    "DU-RE-ZA-SE": [
+     "food:grain",
+     "person"
+    ],
+    "I-KA": [
+     "vessel",
+     "person"
+    ]
+   }
+  },
+  {
+   "state": "central_on",
+   "status": "OPTIMAL",
+   "concept_changed": 2,
+   "concept_share": 0.013,
+   "kind_changed": 0,
+   "kind_share": 0.0,
+   "hostage": false,
+   "examples": {
+    "I-KA": [
+     "vessel",
+     "food:grain"
+    ],
+    "PI-SA": [
+     "vessel",
+     "food:figs"
+    ]
+   }
+  },
+  {
+   "state": "goddess_on",
+   "status": "OPTIMAL",
+   "concept_changed": 3,
+   "concept_share": 0.02,
+   "kind_changed": 2,
+   "kind_share": 0.013,
+   "hostage": false,
+   "examples": {
+    "I-TI": [
+     "act:pour",
+     "deity:female"
+    ],
+    "SI-RU": [
+     "act:pour",
+     "deity:female"
+    ]
+   }
+  },
+  {
+   "state": "human_sacrifice_on",
+   "status": "OPTIMAL",
+   "concept_changed": 17,
+   "concept_share": 0.113,
+   "kind_changed": 1,
+   "kind_share": 0.007,
+   "hostage": false,
+   "examples": {
+    "I-TI": [
+     "act:pour",
+     "deity:female"
+    ]
+   }
+  },
+  {
+   "state": "lb_on",
+   "status": "OPTIMAL",
+   "concept_changed": 20,
+   "concept_share": 0.132,
+   "kind_changed": 2,
+   "kind_share": 0.013,
+   "hostage": false,
+   "examples": {
+    "I-TI": [
+     "act:pour",
+     "deity:female"
+    ],
+    "SI-RU": [
+     "act:pour",
+     "epithet"
+    ]
+   }
+  },
+  {
+   "state": "purpose_mobilisation",
+   "status": "OPTIMAL",
+   "concept_changed": 5,
+   "concept_share": 0.033,
+   "kind_changed": 3,
+   "kind_share": 0.02,
+   "hostage": false,
+   "examples": {
+    "A-SI-JA-KA": [
+     "place",
+     "received"
+    ],
+    "I-KA": [
+     "vessel",
+     "received"
+    ],
+    "SI-TE": [
+     "place",
+     "received"
+    ]
+   }
+  },
+  {
+   "state": "purpose_redistribution",
+   "status": "OPTIMAL",
+   "concept_changed": 27,
+   "concept_share": 0.179,
+   "kind_changed": 3,
+   "kind_share": 0.02,
+   "hostage": false,
+   "examples": {
+    "A-SI-JA-KA": [
+     "place",
+     "delivered"
+    ],
+    "I-KA": [
+     "vessel",
+     "delivered"
+    ],
+    "SI-TE": [
+     "place",
+     "delivered"
+    ]
+   }
+  },
+  {
+   "state": "quantity_on",
+   "status": "OPTIMAL",
+   "concept_changed": 25,
+   "concept_share": 0.166,
+   "kind_changed": 3,
+   "kind_share": 0.02,
+   "hostage": false,
+   "examples": {
+    "A-SI-JA-KA": [
+     "place",
+     "delivered"
+    ],
+    "I-TI": [
+     "act:pour",
+     "deity:female"
+    ],
+    "RE-ZA": [
+     "official",
+     "food:grain"
+    ]
+   }
+  }
+ ]
+}

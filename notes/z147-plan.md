@@ -13,6 +13,6 @@ wake-up; tick a step when done (with commit hash); pre-register in CLAUDE.md bef
 - [x] Q6 (done 11 Dec 07:06Z: z147_model.py, z147_map_cpsat.py) Model (analysis/co/z147_model.py): score = emission through kinds (Z145) + lore factors (1 log-unit each, fixed) + geography (G01, G02, G04); Gibbs marginals; MAP by CP-SAT (cloud, OR-Tools).
 - [x] Q7 T1 held-out lore: FAIL, 2 of 8 secure units (U1 cult objects, U2 sealed documents); concepts inside a kind tie when lore is held out (data/z147_t1.json).
 - [x] Q8 T2: silent for human sacrifice, goddess, palace purpose, quantity direction (|log BF| < 1.5); palace centralisation -21 (entries do not behave like the lore's place names; narrow reading) - data/z147_t2.json
-- [ ] Q9 T3 sensitivity of the readings to each switch and to the unverified site lore.
+- [x] Q9 T3: no switch hostage (concept changes 1-18%, kind changes 0-2%); site lore unused - data/z147_t3.json
 - [ ] Q10 T4 update demonstration (remove and re-add documents).
 - [ ] Q11 Methods write-up for the paper (a doc), with the held-out-lore results as the main table.
