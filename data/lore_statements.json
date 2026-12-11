@@ -440,6 +440,69 @@
    "source": "Del Freo 2024, Rapport 2016-2021, in KO-RO-NO-WE-SA (Ariadne Suppl. 5) 87-124 (section 2.2.1.8)",
    "observable": "none in our corpus",
    "effect": "data hygiene: marks are not words; keep them out of the model"
+  },
+  {
+   "id": "L39",
+   "status": "secure",
+   "verified": true,
+   "statement": "On tablets a heading opens a section whose entries are one or two words, probably personal or place names, followed by a goods sign, numbers and fractions; transaction words such as KI-RO (deficit) and A-DU (assessment) also occur. Tablet layout varies from site to site with no single standard format.",
+   "source": "Salgarella 2025, Writing in Bronze Age Crete: 'Minoan' Linear A (Cambridge Elements, Writing in the Ancient World), section 6.1.1",
+   "observable": "tablet entries: word(s) + goods sign + number",
+   "effect": "entry words favour person or place readings; A-DU joins KI-RO and KU-RO as a transaction word"
+  },
+  {
+   "id": "L40",
+   "status": "secure",
+   "verified": true,
+   "statement": "Roundels and noduli are free-standing documents that authorise transactions inside a palatial system. On a roundel, each seal impression on the rim may stand for one unit of the good named on its face, and the sealer is probably the recipient; a nodulus has one impression and may be a receipt for work done or a token exchanged for goods or services.",
+   "source": "Salgarella 2025, Writing in Bronze Age Crete: 'Minoan' Linear A (Cambridge Elements, Writing in the Ancient World), section 6.1.2, after Hallager 1996 and Weingarten 1986, 1990",
+   "observable": "roundels (Wc) and noduli (We): sign, number of impressions",
+   "effect": "roundel word or sign is the good or the recipient; nodulus word is a person, service or token"
+  },
+  {
+   "id": "L41",
+   "status": "secure",
+   "verified": true,
+   "statement": "Hanging nodules were tied to goods moving between the centre and outside parties; their one or two signs label the contents, the parties or the place of production or destination. Flat-based nodules sealed folded parchment documents.",
+   "source": "Salgarella 2025, Writing in Bronze Age Crete: 'Minoan' Linear A (Cambridge Elements, Writing in the Ancient World), section 6.1.2, after Krzyszkowska 2005, Montecchi 2017, Hallager 1996",
+   "observable": "hanging nodules (Wa)",
+   "effect": "signs on hanging nodules favour goods, place or party readings; links to the outside world (geography prior)"
+  },
+  {
+   "id": "L42",
+   "status": "secure",
+   "verified": true,
+   "statement": "About 90% of Linear A is on clay and mostly administrative; the other 10% (stone, metal, ivory, plaster) is mostly cultic or dedicatory. Most inscribed clay vessels come from cult contexts and were inscribed before firing, though some pithoi name their contents (wine).",
+   "source": "Salgarella 2025, Writing in Bronze Age Crete: 'Minoan' Linear A (Cambridge Elements, Writing in the Ancient World), sections 6.1, 6.1.3, 6.2",
+   "observable": "support material and object type",
+   "effect": "register prior by material: clay -> accounts unless a vessel from a cult context; other materials -> religious"
+  },
+  {
+   "id": "L43",
+   "status": "secure",
+   "verified": true,
+   "statement": "Only about fifty stone vessels are inscribed, mostly libation tables and ladles with the offering formula, a small minority of all such vessels: the dedicants were a restricted group. Most come from peak sanctuaries, caves and the Syme shrine, fewer from towns.",
+   "source": "Salgarella 2025, Writing in Bronze Age Crete: 'Minoan' Linear A (Cambridge Elements, Writing in the Ancient World), section 6.2.1, after Davis 2014 and Flouda 2013",
+   "observable": "formula words on stone vessels and their findspots",
+   "effect": "words varying between formula objects favour dedicant or community names of a small elite"
+  },
+  {
+   "id": "L44",
+   "status": "secure",
+   "verified": true,
+   "statement": "Which grain sign is wheat and which barley is unsettled: AB 120 is probably barley and A 303 probably wheat, but both are best read just as 'grain'. Other secure goods signs: spelt (AB 65), olives, oil (A 302), figs, wine, vessels (A 400-418), wool (A 556-563), cloth (AB 54, AB 164), cattle, sheep, goats, pigs, and the man sign for rations to personnel.",
+   "source": "Salgarella 2025, Writing in Bronze Age Crete: 'Minoan' Linear A (Cambridge Elements, Writing in the Ancient World), section 6.1.1 and note 51",
+   "observable": "goods signs on tablets",
+   "effect": "goods vocabulary: keep 'grain' generic; A 303 is a second grain"
+  },
+  {
+   "id": "L45",
+   "status": "secure",
+   "verified": true,
+   "statement": "Inscribed copper ingots come from Haghia Triada (HT Zf 163-168) and an inscribed metal weight from Mochlos (MO Zf 1); wall-plaster graffiti at Haghia Triada show writing outside strictly administrative or cultic use.",
+   "source": "Salgarella 2025, Writing in Bronze Age Crete: 'Minoan' Linear A (Cambridge Elements, Writing in the Ancient World), sections 6.2.2-6.2.3",
+   "observable": "Zf ingots, Zd graffiti",
+   "effect": "marks on ingots and weights read as metal or weight marks, not offerings"
   }
  ]
 }
