@@ -1,0 +1,196 @@
+{
+ "corpus": "la",
+ "types": 154,
+ "occurrences": 533,
+ "list_mate_pairs": 92,
+ "labelled": 22,
+ "acc_model": 0.5909090909090909,
+ "acc_beta0": 0.6363636363636364,
+ "acc_B0_majority": 0.36363636363636365,
+ "acc_B1_position": 0.36363636363636365,
+ "starts_all_agree": 0.6818181818181818,
+ "better_baseline": "B0",
+ "model_only_right": 10,
+ "baseline_only_right": 5,
+ "p_mcnemar": 0.15087890624999997,
+ "PASS": false,
+ "per_word": [
+  {
+   "word": "KU-RO",
+   "truth": "transaction",
+   "model": "person",
+   "beta0": "transaction",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "PO-TO-KU-RO",
+   "truth": "transaction",
+   "model": "transaction",
+   "beta0": "transaction",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "KU-RA",
+   "truth": "transaction",
+   "model": "transaction",
+   "beta0": "transaction",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "DA-I",
+   "truth": "transaction",
+   "model": "person",
+   "beta0": "person",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "KI-RO",
+   "truth": "transaction",
+   "model": "transaction",
+   "beta0": "place",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "U-MI-NA-SI",
+   "truth": "transaction",
+   "model": "goods",
+   "beta0": "goods",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "A-DU",
+   "truth": "transaction",
+   "model": "place",
+   "beta0": "place",
+   "majority": "transaction",
+   "position": "place"
+  },
+  {
+   "word": "KI-RA",
+   "truth": "transaction",
+   "model": "place",
+   "beta0": "place",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "PA-I-TO",
+   "truth": "place",
+   "model": "person",
+   "beta0": "person",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "I-DA",
+   "truth": "place",
+   "model": "religious",
+   "beta0": "religious",
+   "majority": "transaction",
+   "position": "place"
+  },
+  {
+   "word": "PA-SE-JA",
+   "truth": "place",
+   "model": "goods",
+   "beta0": "goods",
+   "majority": "transaction",
+   "position": "place"
+  },
+  {
+   "word": "DI-DE-RU",
+   "truth": "person",
+   "model": "transaction",
+   "beta0": "person",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "PA-JA-RE",
+   "truth": "person",
+   "model": "person",
+   "beta0": "person",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "A-TA-I-*301-WA-JA",
+   "truth": "religious",
+   "model": "religious",
+   "beta0": "religious",
+   "majority": "transaction",
+   "position": "place"
+  },
+  {
+   "word": "JA-SA-SA-RA-ME",
+   "truth": "religious",
+   "model": "religious",
+   "beta0": "religious",
+   "majority": "transaction",
+   "position": "place"
+  },
+  {
+   "word": "U-NA-KA-NA-SI",
+   "truth": "religious",
+   "model": "religious",
+   "beta0": "religious",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "I-PI-NA-MA",
+   "truth": "religious",
+   "model": "religious",
+   "beta0": "religious",
+   "majority": "transaction",
+   "position": "place"
+  },
+  {
+   "word": "SI-RU-TE",
+   "truth": "religious",
+   "model": "religious",
+   "beta0": "religious",
+   "majority": "transaction",
+   "position": "place"
+  },
+  {
+   "word": "DA-I-PI-TA",
+   "truth": "person",
+   "model": "person",
+   "beta0": "person",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "PA-RA-NE",
+   "truth": "person",
+   "model": "person",
+   "beta0": "person",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "QA-QA-RU",
+   "truth": "person",
+   "model": "person",
+   "beta0": "person",
+   "majority": "transaction",
+   "position": "person"
+  },
+  {
+   "word": "TA-NA-TI",
+   "truth": "person",
+   "model": "person",
+   "beta0": "person",
+   "majority": "transaction",
+   "position": "person"
+  }
+ ],
+ "roles3_loo_on_same_words": 0.773
+}

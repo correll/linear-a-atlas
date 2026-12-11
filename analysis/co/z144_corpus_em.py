@@ -57,6 +57,10 @@ for d in docs:
         if entry and prev_entry is not None and prev_entry != w: pairs[tuple(sorted((prev_entry, w)))] += 1
         prev_entry = w if entry else None
         tdocs[w].add(d.id); tsites[w].add(d.meta.site); (tscr[w].add(d.meta.scribe) if d.meta.scribe else None)
+if os.environ.get("REPEATED"):   # Z145: only word types on 2+ documents
+    keep = {w for w in tdocs if len(tdocs[w]) >= 2}
+    occ = [o for o in occ if o[0] in keep]; pairs = collections.Counter({p: c for p, c in pairs.items() if p[0] in keep and p[1] in keep})
+    tdocs = {w: v for w, v in tdocs.items() if w in keep}
 TYPES = sorted(tdocs); TI = {w: i for i, w in enumerate(TYPES)}; N = len(TYPES)
 OF = [("slot", ["entry", "heading", "beforelogo", "last", "other"]), ("nb", ["none", "1", "2-9", "10-99", "100+"]),
       ("fam", ["food", "livestock", "commodities", "people", "none"]), ("reg", ["admin", "relig"])]
@@ -123,11 +127,11 @@ b = sum(m == t and x != t for m, x, t in zip(res["beta0.8"], BB, truth)); c = su
 out.update(better_baseline=better, model_only_right=b, baseline_only_right=c, p_mcnemar=float(binomtest(b, b + c, .5, alternative="greater").pvalue) if b + c else 1.0)
 out["PASS"] = out["acc_model"] >= max(out["acc_B0_majority"], out["acc_B1_position"]) + .05 and out["p_mcnemar"] < .05 and out["starts_all_agree"] >= .8
 out["per_word"] = [dict(word=w, truth=t, model=m, beta0=z, majority=x0, position=x1) for w, t, m, z, x0, x1 in zip(LOOW, truth, res["beta0.8"], res["beta0"], B0, B1)]
-json.dump(out, open(ROOT + (f"/data/_scratch/z144_{CORPUS}_slice_{SL.replace(':','_')}.json" if SL else f"/data/z144_corpus_em_{CORPUS}.json"), "w"), indent=1)
+json.dump(out, open(ROOT + (f"/data/_scratch/z144_{CORPUS}_slice_{SL.replace(':','_')}.json" if SL else (f"/data/z145_recurring_em_{CORPUS}.json" if os.environ.get("REPEATED") else f"/data/z144_corpus_em_{CORPUS}.json")), "w"), indent=1)
 print(json.dumps({k: v for k, v in out.items() if k != "per_word"}, indent=1))
 if SL: sys.exit(0)
 # full fit with every label clamped: marginals and the MAP input for CP-SAT
 clamp = {**{w: LABEL[w] for w in LABW}, **{w: k for w, k in SETTLED.items() if w in TI}}
 outs = [run(clamp, 0.8, 1440 + s) for s in range(5)]; q, elbo, LL = max(outs, key=lambda o: o[1])
 json.dump(dict(kinds=K, types=TYPES, unary=LL.round(4).tolist(), beta=0.8, pairs=[[TI[a], TI[b], c] for (a, b), c in pairs.items()],
-               clamp={TI[w]: KI[k] for w, k in clamp.items()}, q=q.round(4).tolist()), open(ROOT + f"/data/_scratch/z144_map_input_{CORPUS}.json", "w"))
+               clamp={TI[w]: KI[k] for w, k in clamp.items()}, q=q.round(4).tolist()), open(ROOT + (f"/data/_scratch/z145_map_input_{CORPUS}.json" if os.environ.get("REPEATED") else f"/data/_scratch/z144_map_input_{CORPUS}.json"), "w"))
