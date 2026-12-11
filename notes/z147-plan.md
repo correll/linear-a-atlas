@@ -15,4 +15,5 @@ wake-up; tick a step when done (with commit hash); pre-register in CLAUDE.md bef
 - [x] Q8 T2: silent for human sacrifice, goddess, palace purpose, quantity direction (|log BF| < 1.5); palace centralisation -21 (entries do not behave like the lore's place names; narrow reading) - data/z147_t2.json
 - [x] Q9 T3: no switch hostage (concept changes 1-18%, kind changes 0-2%); site lore unused - data/z147_t3.json
 - [x] Q10 T4: one document removed changes 2-21 concepts and 1-5 kinds; flips concentrate on a few boundary words - data/z147_t4.json
-- [ ] Q11 Methods write-up for the paper (a doc), with the held-out-lore results as the main table.
+- [x] Q11 Methods write-up: Claude Doc 'A lore-prior model of the Linear A corpus: methods and held-out-lore tests' https://claude.ai/artifact/RRFNdjikgeBXrjnyxchsLS
+- [ ] Q12 Z148 concept signatures (pre-registered): extend z147_data with per-occurrence signatures (sum, smaller-after-total, formula slots, fused goods sign, same-goods-sign), add per-concept signature emissions to z147_model, rerun T1 exactly.
