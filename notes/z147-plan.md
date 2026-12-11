@@ -18,3 +18,8 @@ wake-up; tick a step when done (with commit hash); pre-register in CLAUDE.md bef
 - [x] Q11 Methods write-up: Claude Doc 'A lore-prior model of the Linear A corpus: methods and held-out-lore tests' https://claude.ai/artifact/RRFNdjikgeBXrjnyxchsLS
 - [x] Q13 Z149 held-out L47 headings: PASS at the kind level (10-11 of 22 transaction words vs 3.5 by chance) - data/z149_heading.json.
 - [x] Q12 Z148 FAIL 3/8 (U4 recovered: KU-RO = total from sums with its lore held out) - data/z148_t1.json. concept signatures (pre-registered): extend z147_data with per-occurrence signatures (sum, smaller-after-total, formula slots, fused goods sign, same-goods-sign), add per-concept signature emissions to z147_model, rerun T1 exactly.
+
+- [x] Q14 Z151 research agenda: archive 15.3 nats > contexts 12.7 > five words 3.9 > seals 0.06; ration signature small - data/z151_agenda.json
+- [ ] Q15 check Z150/Z151 with Gibbs marginals on a subsample
+- [ ] Q16 reframe the methods doc around the holistic method and value of lore
+- [ ] Q17 research-agenda table for the paper
