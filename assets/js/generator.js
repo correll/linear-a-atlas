@@ -18,6 +18,11 @@
   const FORMULA = /A-TA-I-\*301|SA-SA-RA|U-NA-KA-NA|U-NA-RU-KA-NA|I-PI-NA-M|^SI-RU/;
   const PARTY = new Set(['person', 'official', 'workers', 'place', 'townsfolk', 'knownplace', 'deity', 'epithet']);
   const GOODSR = new Set(['food', 'animal', 'goods', 'offering', 'vessel', 'signgoods']);
+  const VESSEL = { 400: ['cup', 'cups'], 401: ['two-handled cup', 'two-handled cups'], 402: ['cup', 'cups'], 403: ['chalice', 'chalices'], 404: ['one-handled cup', 'one-handled cups'],
+    405: ['bucket', 'buckets'], 406: ['lidded bucket', 'lidded buckets'], 407: ['basin', 'basins'], 408: ['tripod cauldron', 'tripod cauldrons'], 409: ['tripod cauldron', 'tripod cauldrons'],
+    410: ['tripod cauldron', 'tripod cauldrons'], 411: ['tripod cauldron', 'tripod cauldrons'], 412: ['ewer', 'ewers'], 413: ['jug', 'jugs'], 414: ['squat jug', 'squat jugs'],
+    415: ['jar', 'jars'], 416: ['pithos', 'pithoi'], 417: ['basket', 'baskets'], 418: ['bull-head rhyton', 'bull-head rhyta'], 815: ['cup', 'cups'] };
+  const vesselOf = (num, n) => { const v = VESSEL[+num]; return v ? (n === 1 ? v[0] : v[1]) : 'vessels (*' + num + ')'; };
   const VERB = new Set(['received', 'delivered', 'allotted', 'owedv', 'ofwhich', 'contributed']);
   const knownRole = (g) => (/grand total/i.test(g) ? 'grandtotal' : /total/i.test(g) ? 'total' : /owed|deficit/i.test(g) ? 'owed' : 'knownplace');
   const shortKnown = (g) => g.split(/[,(]/)[0].trim().replace(/^(a|an|the) /i, '');
@@ -32,8 +37,8 @@
       const prevWord = slots.length ? slots[slots.length - 1] : null;
       let C = [];
       const known = G.words[tok.s];
-      const vm = tok.s.match(/^\*(\d{3})-?VS(?:-(.+))?$|^\*(\d{3})VS(?:-(.+))?$/), gm = tok.s.match(/^\*([4-9]\d\d)[A-Z]?-(.+)$/);
-      if (vm) C = [{ g: 'vessel', k: 'known', r: 'vessel', p: 1, sign: vm[1] || vm[3], name: vm[2] || vm[4] || '' }];
+      const vm = tok.s.match(/^\*(\d{3})-?VS(?:-(.+))?$|^\*(\d{3})VS(?:-(.+))?$|^\*(815|4[01]\d)-(.+)$/), gm = tok.s.match(/^\*([5-9]\d\d)[A-Z]?-(.+)$/);
+      if (vm) { const num = vm[1] || vm[3] || vm[5]; C = [{ g: vesselOf(num, 2), k: 'known', r: 'vessel', p: 1, sign: num, name: vm[2] || vm[4] || vm[6] || '' }]; }
       else if (gm) C = [{ g: 'goods', k: 'known', r: 'signgoods', p: 1, sign: gm[1], name: gm[2] }];
       else if (known && known[0].k === 'known') C = [{ g: shortKnown(known[0].g), k: 'known', r: knownRole(known[0].g), p: 1, full: known[0].g }];
       else if (T.reg === 'religious' && prevWord && /A-TA-I-\*301/.test(prevWord.word) && !FORMULA.test(tok.s)) C = ORIGIN.map(([g, r, p]) => ({ g, k: r, r, p }));
@@ -101,7 +106,7 @@
       case 'owed': return 'owed';
       case 'total': return 'total';
       case 'grandtotal': return 'grand total';
-      case 'vessel': return (c.name ? lower(c.name) + ' ' : '') + 'vessels (*' + c.sign + ')';
+      case 'vessel': return (c.name ? lower(c.name) + ' ' : '') + vesselOf(c.sign, 2);
       case 'signgoods': return lower(c.name) + ' (*' + c.sign + ')';
       case 'deity': return 'the deity ' + n;
       case 'offering': return lower(word) + ' (an offering)';
@@ -134,13 +139,14 @@
         if (c.r === 'total' || c.r === 'grandtotal') items.push({ total: true, text: (c.r === 'grandtotal' ? 'Grand total ' : 'Total ') + amt + (lg ? ' ' + lg : '') });
         else if (c.r === 'owed') items.push({ text: 'still owed ' + amt + (lg ? ' ' + lg : '') });
         else if (VERB.has(c.r)) items.push({ text: VERBTXT[c.r] + ' ' + amt + (lg ? ' ' + lg : '') });
-        else if (goodsLike(c)) items.push({ text: amt + ' ' + subject(tok.s, c) + (lg ? ' (' + lg + ')' : '') });
+        else if (goodsLike(c)) items.push({ text: amt + ' ' + (c.r === 'vessel' && amt === '1' ? (c.name ? lower(c.name) + ' ' : '') + vesselOf(c.sign, 1) : subject(tok.s, c)) + (lg ? ' (' + lg + ')' : '') });
         else items.push({ text: subject(tok.s, c) + ' ' + amt + (lg ? ' ' + lg : '') });
         i = j; continue;
       }
       if (tok.t === 'n') { const [ns, j] = numsFrom(i); const prev = items[items.length - 1]; const txt = joinNums(ns); if (prev && !prev.total && !prev.sub) prev.text += ' + ' + txt; else items.push({ text: txt }); started = true; i = j; continue; }
       if (tok.t === 'l') {
-        const u = tok.g !== tok.s ? unitTxt(tok.g) : '*' + tok.s.replace(/^\*/, ''); const [ns, j] = F[i + 1] && F[i + 1].li === tok.li ? numsFrom(i + 1) : [[], i + 1];
+        const vn = tok.s.match(/^\*(815|4[01]\d)(?:VAS|-?VS)?(?:\+.*)?$/); const [ns, j] = F[i + 1] && F[i + 1].li === tok.li ? numsFrom(i + 1) : [[], i + 1];
+        const u = vn ? vesselOf(vn[1], ns.length && joinNums(ns) === '1' ? 1 : 2) : tok.g !== tok.s ? unitTxt(tok.g) : '*' + tok.s.replace(/^\*/, '');
         const txt = ns.length ? joinNums(ns) + ' ' + u : u; const prev = items[items.length - 1];
         if (prev && !prev.total && !prev.sub) prev.text += ', ' + txt; else items.push({ text: txt });
         started = true; i = j; continue;
@@ -272,7 +278,7 @@
           if (tok.t === 'w') {
             const si = P.slotAt.get(tok.ord), c = P.slots[si].C[S[si]], pct = M ? Math.round(100 * kindShare(P, M, si, S[si])) : null;
             cols.push(mk('div', { class: 'gen-col' }, mk('span', { class: 'gen-la mono', text: tok.s }), mk('span', { class: 'gen-c k-' + c.r }, c.g, pct != null ? mk('sup', { class: 'gen-pct', text: pct + '%' }) : '')));
-          } else if (tok.t === 'l') cols.push(mk('div', { class: 'gen-col' }, mk('span', { class: 'gen-la mono', text: tok.s }), mk('span', { class: 'gen-l', text: tok.g !== tok.s ? tok.g : 'sign' })));
+          } else if (tok.t === 'l') { const vn = tok.s.match(/^\*(815|4[01]\d)/); cols.push(mk('div', { class: 'gen-col' }, mk('span', { class: 'gen-la mono', text: tok.s }), mk('span', { class: 'gen-l', text: vn ? vesselOf(vn[1], 2) : tok.g !== tok.s ? tok.g : 'sign' }))); }
           else cols.push(mk('div', { class: 'gen-col' }, mk('span', { class: 'gen-la mono', text: tok.s }), mk('span', { class: 'gen-n mono', text: tok.s })));
         });
         grid.replaceChildren(mk('div', { class: 'gen-lab small muted' }, mk('span', { text: 'Linear A' }), mk('span', { text: 'Reading' })), ...cols);
