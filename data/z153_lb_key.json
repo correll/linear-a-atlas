@@ -1,0 +1,44 @@
+{
+ "test": "Z153 Linear B scaling test (pre-registered in CLAUDE.md, 13:11Z 11 Dec 2026)",
+ "written": "2026-12-11T13:42Z, before any data assembly or fit",
+ "use": "Linear B is a test bed for the METHOD only; nothing from it is evidence about Linear A readings.",
+ "corpus": {
+  "source": "aegean.load('damos') (pyaegean 0.80.0)",
+  "keep": "meta.site in {Knossos, Pylos} and meta.support == 'tablet'",
+  "series": "regex ^(KN|PY)\\s+([A-Z]) on the document id; the letter is the document-class feature (replaces Linear A's cls); 'none' if no match. Register is constant in Linear B and is dropped.",
+  "tokens": "keep word, logogram, numeral; drop separator and unknown (damaged numerals such as '1[' are unknown and are ignored). A word counts if it contains '-' and none of [ ] ?.",
+  "measure_signs": ["V", "T", "Z", "S", "M", "N", "P", "Q", "L", "X"],
+  "goods_sign": "first logogram after the word that is not a measure sign (logograms read until the next word or numeral)",
+  "amount": "after the word, skip logograms (goods and measure signs), then sum the run of numerals that follows (first unit only when measure signs split the amount)",
+  "family": {"strip": "text before the first of : ; + [", "food": ["GRA","HORD","VIN","OLE","OLIV","NI","FAR"], "livestock": ["OVIS","CAP","SUS","BOS","EQU"], "people": ["VIR","MUL"], "wool": ["LANA"], "commodities": "any other non-measure logogram", "none": "no goods sign"},
+  "slot_and_number_bin": "as in analysis/co/z147_data.py (entry / heading / beforelogo / last / other; none, 1, 2-9, 10-99, 100+)",
+  "recurring": "word types on 2+ documents, recomputed inside each corpus subsample"
+ },
+ "key": {
+  "kinds_from": "analysis/lb_gold.py GOLD",
+  "kind_map": {"person": "person", "title": "person", "place": "place", "goods": "goods", "qualifier": "goods", "transaction": "transaction", "function": "transaction", "religious": "religious"},
+  "concept_key": {"to-so": "total", "to-sa": "total", "o-pe-ro": "owed", "a-pu-do-si": "delivered", "do-so-mo": "contributed", "ta-ra-si-ja": "allotted", "po-ti-ni-ja": "deity:female", "po-se-da-o-ne": "deity:male", "di-we": "deity:male", "e-ra3-wo": "food:oil", "pe-mo": "food:grain", "ka-ko": "metal", "ri-no": "cloth/wool"},
+  "concept_key_places": "every GOLD word of kind place -> concept 'place'",
+  "kind_only": "to-so-de and to-sa-de are not in the pre-registered concept list: scored for kind only"
+ },
+ "model": {
+  "concepts": "all 36 concepts of data/lore_statements.json (accounts + religious) for every word; concept -> kind as kind() in analysis/co/z147_model.py",
+  "prior": "uniform over kinds, then uniform over the concepts of the kind (z147 log_prior with the full domain)",
+  "features": ["slot", "nb", "fam", "series"],
+  "signatures": "Z148 definitions ported: sum, after_sum, head_nosum, goodsign (match lists as in analysis/co/z148_signatures.py); slot2-5 and fused dropped (they hang on Linear A's I-*301 and on fused signs)",
+  "pairs": "none",
+  "fit": "mean-field EM only (no Gibbs), 40 iterations",
+  "start": "q = uniform over concepts times (1 + 0.01 * U(0,1)) noise, seeded, renormalised: with f = 0 and an exactly uniform start the person/place/religious clusters never separate; at f = 0 labels are not identifiable, so chance-level kinds are expected there",
+  "lore": "a seeded share f of the key words that recur in the subsample gets +1 on its concept (concept key) or on every concept of its mapped gold kind (no concept key); the remaining key words are held out and scored"
+ },
+ "grid": {"c": [0.1, 0.25, 0.5, 1.0], "seeds": [0, 1, 2], "f": [0.0, 0.1, 0.25, 0.5], "note": "documents sampled per (c, seed) without replacement; at c = 1.0 the seeds differ only in the lore draw and the start noise"},
+ "scores": {
+  "kind_accuracy": "share of held-out recurring key words whose argmax kind (q summed over the kind's concepts) equals the mapped gold kind",
+  "majority_kind": "share of the commonest gold kind among the same held-out words",
+  "concept_accuracy": "share of held-out recurring words with a concept key whose argmax concept equals the key; reported over all such words and over the non-place ones (the standard readings) separately",
+  "majority_concept": "share of the commonest key concept among the same words (all; non-place)"
+ },
+ "linear_a_placement": "interpolate kind and concept accuracy at f = 0.10 against log(recurring-word occurrences) at 528 occurrences (Linear A's value)",
+ "prediction": "kind accuracy rises with c and passes 0.8 near full Linear B; concept accuracy near chance below f = 0.25 at any c; Linear A sits where kinds are readable and meanings are not.",
+ "pass_rule": "descriptive test; the prediction is scored part by part: (a) kind accuracy at c = 1.0, f = 0.1 (seed mean) >= 0.8; (b) kind accuracy increases with c at every f > 0 (seed means, monotone); (c) non-place concept accuracy at f = 0 and 0.1 is within 0.1 of the majority-concept share at every c; (d) at Linear A's placement kind accuracy exceeds majority-kind by >= 0.15 while non-place concept accuracy does not exceed majority-concept by >= 0.1"
+}
