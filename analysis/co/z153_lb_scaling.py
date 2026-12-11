@@ -117,7 +117,8 @@ def build(docs):
             TR[i, s_] += 1; NS[i, s_] += nm in r["flags"]
         if r["goods"]: signdocs[r["w"]][r["goods"]].add(r["doc"])
     TR[:, 3] = 1; NS[:, 3] = [1.0 if any(len(v) >= 2 for v in signdocs[w].values()) else 0.0 for w in W]
-    return dict(W=W, WI=WI, OW=OW, OV=OV, NS=NS, TR=TR, nocc=len(occ))
+    OA = np.array([0 if r["doc"].startswith("KN") else 1 for r in occ])   # archive of each use (Z153c)
+    return dict(W=W, WI=WI, OW=OW, OV=OV, OA=OA, NS=NS, TR=TR, nocc=len(occ))
 
 def fit(B, U, seed, iters=40, avg=False, mode=None):
     """avg=True: exploratory only (not pre-registered), each word's emission log-likelihood and signature term averaged over its uses.

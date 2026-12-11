@@ -1,0 +1,146 @@
+{
+ "test": "Z153c",
+ "key": "data/z153c_key.json (commit 7ee75b9, before any fit)",
+ "script": "analysis/co/z153c.py",
+ "grid_means": {
+  "c=0.1 f=0.1": {
+   "recurring_occurrences": 349.0,
+   "kind_accuracy": 0.255,
+   "majority_kind": 0.345,
+   "concept_accuracy_nonplace": 0.083,
+   "majority_concept_nonplace": 0.25
+  },
+  "c=0.1 f=0.25": {
+   "recurring_occurrences": 349.0,
+   "kind_accuracy": 0.449,
+   "majority_kind": 0.366,
+   "concept_accuracy_nonplace": 0.0,
+   "majority_concept_nonplace": 0.356
+  },
+  "c=0.1 f=0.5": {
+   "recurring_occurrences": 349.0,
+   "kind_accuracy": 0.593,
+   "majority_kind": 0.387,
+   "concept_accuracy_nonplace": 0.111,
+   "majority_concept_nonplace": 0.722
+  },
+  "c=0.25 f=0.1": {
+   "recurring_occurrences": 1282.667,
+   "kind_accuracy": 0.351,
+   "majority_kind": 0.29,
+   "concept_accuracy_nonplace": 0.0,
+   "majority_concept_nonplace": 0.243
+  },
+  "c=0.25 f=0.25": {
+   "recurring_occurrences": 1282.667,
+   "kind_accuracy": 0.35,
+   "majority_kind": 0.296,
+   "concept_accuracy_nonplace": 0.042,
+   "majority_concept_nonplace": 0.176
+  },
+  "c=0.25 f=0.5": {
+   "recurring_occurrences": 1282.667,
+   "kind_accuracy": 0.405,
+   "majority_kind": 0.279,
+   "concept_accuracy_nonplace": 0.0,
+   "majority_concept_nonplace": 0.236
+  },
+  "c=0.5 f=0.1": {
+   "recurring_occurrences": 2789.333,
+   "kind_accuracy": 0.415,
+   "majority_kind": 0.293,
+   "concept_accuracy_nonplace": 0.059,
+   "majority_concept_nonplace": 0.179
+  },
+  "c=0.5 f=0.25": {
+   "recurring_occurrences": 2789.333,
+   "kind_accuracy": 0.412,
+   "majority_kind": 0.292,
+   "concept_accuracy_nonplace": 0.178,
+   "majority_concept_nonplace": 0.178
+  },
+  "c=0.5 f=0.5": {
+   "recurring_occurrences": 2789.333,
+   "kind_accuracy": 0.429,
+   "majority_kind": 0.286,
+   "concept_accuracy_nonplace": 0.153,
+   "majority_concept_nonplace": 0.242
+  },
+  "c=1.0 f=0.1": {
+   "recurring_occurrences": 6234.0,
+   "kind_accuracy": 0.441,
+   "majority_kind": 0.289,
+   "concept_accuracy_nonplace": 0.112,
+   "majority_concept_nonplace": 0.174
+  },
+  "c=1.0 f=0.25": {
+   "recurring_occurrences": 6234.0,
+   "kind_accuracy": 0.427,
+   "majority_kind": 0.278,
+   "concept_accuracy_nonplace": 0.117,
+   "majority_concept_nonplace": 0.178
+  },
+  "c=1.0 f=0.5": {
+   "recurring_occurrences": 6234.0,
+   "kind_accuracy": 0.493,
+   "majority_kind": 0.304,
+   "concept_accuracy_nonplace": 0.192,
+   "majority_concept_nonplace": 0.15
+  }
+ },
+ "linear_a_placement": {
+  "occurrences": 528,
+  "f": 0.1,
+  "kind_accuracy": 0.286,
+  "majority_kind": 0.328,
+  "concept_accuracy_nonplace": 0.057,
+  "majority_concept_nonplace": 0.248
+ },
+ "parts": {
+  "a": false,
+  "b": false,
+  "d": false
+ },
+ "verdict": "FAIL",
+ "gain_over_z153b_anchors": {
+  "c=0.1 f=0.1": -0.019,
+  "c=0.1 f=0.25": -0.047,
+  "c=0.1 f=0.5": 0.074,
+  "c=0.25 f=0.1": 0.016,
+  "c=0.25 f=0.25": -0.074,
+  "c=0.25 f=0.5": 0.009,
+  "c=0.5 f=0.1": 0.028,
+  "c=0.5 f=0.25": -0.006,
+  "c=0.5 f=0.5": -0.037,
+  "c=1.0 f=0.1": 0.01,
+  "c=1.0 f=0.25": -0.012,
+  "c=1.0 f=0.5": -0.008
+ },
+ "ceiling_leave_one_out_c1": {
+  "pooled": {
+   "kind_accuracy": 0.542,
+   "n": 227,
+   "by_kind": {
+    "person": "30/62",
+    "place": "31/53",
+    "transaction": "19/36",
+    "religious": "6/12",
+    "goods": "37/64"
+   },
+   "balanced": 0.535
+  },
+  "per_archive": {
+   "kind_accuracy": 0.537,
+   "n": 227,
+   "by_kind": {
+    "person": "28/62",
+    "place": "35/53",
+    "transaction": "18/36",
+    "religious": "6/12",
+    "goods": "35/64"
+   },
+   "balanced": 0.532
+  },
+  "majority_kind": 0.282
+ }
+}
