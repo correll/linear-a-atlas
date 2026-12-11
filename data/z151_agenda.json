@@ -149,5 +149,45 @@
   ],
   "mean_dHk": -0.394,
   "mean_dHc": 0.929
+ },
+ "gibbs_check": {
+  "c": {
+   "scenario": "c",
+   "H0_kind": 34.45,
+   "H0_concept": 252.67,
+   "reps": [
+    {
+     "rep": 0,
+     "dHk": 16.928,
+     "dHc": 16.502
+    },
+    {
+     "rep": 1,
+     "dHk": 16.379,
+     "dHc": 20.217
+    }
+   ],
+   "mean_dHk": 16.654,
+   "mean_dHc": 18.359
+  },
+  "d": {
+   "scenario": "d",
+   "H0_kind": 34.45,
+   "H0_concept": 252.67,
+   "reps": [
+    {
+     "rep": 0,
+     "dHk": 3.212,
+     "dHc": 2.495
+    },
+    {
+     "rep": 1,
+     "dHk": 3.699,
+     "dHc": 8.568
+    }
+   ],
+   "mean_dHk": 3.455,
+   "mean_dHc": 5.531
+  }
  }
 }

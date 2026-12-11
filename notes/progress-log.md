@@ -1007,3 +1007,4 @@
 - 12:13Z 11 Dec: Z149 added to the methods doc; morning section in notes/summary-2026-12-10.md. Loop stopped.
 - 12:18Z 11 Dec: Z150 value of lore (owner 12:14Z reframing). Class-level lore (concept signatures, locality, object classes) carries the model; a single word's kind spreads almost nothing to other words (<= 0.045 nats; 2% of kind entropy in total), all of it through Haghia Triada and Zakros tablets.
 - 12:25Z 11 Dec: Z151 research agenda (preposterior simulation, 5 replicates): second HT-sized archive -15.3 nats kind entropy (of 34.5), find contexts for all tablets -12.7, five fixed words -3.9, seal owners -0.06, ration signature -0.4/+0.9.
+- 12:33Z 11 Dec: Q15 Gibbs check of Z151: ranking holds; Gibbs entropies equal mean-field (words nearly independent given emissions); parameter uncertainty is the open issue.

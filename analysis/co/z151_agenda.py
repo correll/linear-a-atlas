@@ -6,13 +6,14 @@ sys.path.insert(0, os.path.dirname(__file__)); import z147_model as M
 SCEN = os.environ.get("SCEN", "base")
 def H(q): return float(-(np.where(q > 0, q * np.log(np.where(q > 0, q, 1)), 0)).sum())
 def Hk(q): return H(np.stack([q[:, M.KOF == k].sum(1) for k in range(len(M.KINDS))], 1))
+GIBBS = os.environ.get("GIBBS") == "1"; NREP = int(os.environ.get("NREP", "5"))
 def run(**kw):
-    r = M.fit(gibbs=False, sig=True, **kw); return Hk(r["q"]), H(r["q"])
-r0 = M.fit(gibbs=False, sig=True); q0 = r0["q"]; qk0 = np.stack([q0[:, M.KOF == k].sum(1) for k in range(len(M.KINDS))], 1)
+    r = M.fit(gibbs=GIBBS, sig=True, **kw); m = r["marg"] if GIBBS else r["q"]; return Hk(m), H(m)
+r0 = M.fit(gibbs=GIBBS, sig=True); q0 = r0["marg"] if GIBBS else r0["q"]; qk0 = np.stack([q0[:, M.KOF == k].sum(1) for k in range(len(M.KINDS))], 1)
 H0k, H0c = Hk(q0), H(q0); res = []
 _pg = M.pair_gain
 def pair_gain(kind, ci, cj): return M.KOF[ci] == M.KOF[cj] if kind == "same_kind" else _pg(kind, ci, cj)
-for rep in range(5 if SCEN in "abcd" else 1):
+for rep in range(NREP if SCEN in "abcd" else 1):
     importlib.reload(M); rng = np.random.default_rng(151 + rep)
     truth = np.array([rng.choice(len(M.KINDS), p=qk0[i] / qk0[i].sum()) for i in range(M.N)])
     kw = {}
@@ -56,4 +57,4 @@ for rep in range(5 if SCEN in "abcd" else 1):
     hk, hc = run(**kw); res.append(dict(rep=rep, dHk=round(H0k - hk, 3), dHc=round(H0c - hc, 3))); print(res[-1], flush=True)
 out = dict(scenario=SCEN, H0_kind=round(H0k, 2), H0_concept=round(H0c, 2), reps=res,
            mean_dHk=round(float(np.mean([r["dHk"] for r in res])), 3), mean_dHc=round(float(np.mean([r["dHc"] for r in res])), 3))
-json.dump(out, open(M.ROOT + f"/data/_scratch/z151_{SCEN}.json", "w"), indent=1); print(out)
+json.dump(out, open(M.ROOT + f"/data/_scratch/z151{'g' if GIBBS else ''}_{SCEN}.json", "w"), indent=1); print(out)

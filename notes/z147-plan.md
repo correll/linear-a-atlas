@@ -20,6 +20,7 @@ wake-up; tick a step when done (with commit hash); pre-register in CLAUDE.md bef
 - [x] Q12 Z148 FAIL 3/8 (U4 recovered: KU-RO = total from sums with its lore held out) - data/z148_t1.json. concept signatures (pre-registered): extend z147_data with per-occurrence signatures (sum, smaller-after-total, formula slots, fused goods sign, same-goods-sign), add per-concept signature emissions to z147_model, rerun T1 exactly.
 
 - [x] Q14 Z151 research agenda: archive 15.3 nats > contexts 12.7 > five words 3.9 > seals 0.06; ration signature small - data/z151_agenda.json
-- [ ] Q15 check Z150/Z151 with Gibbs marginals on a subsample
+- [x] Q15 Gibbs check: ranking holds (archive 16.4-16.9, words 3.2-3.7); Gibbs = mean-field here; remaining overconfidence is parameter uncertainty (bootstrap next)
+- [ ] Q15b bootstrap over documents for the Z151 ranking (parameter uncertainty)
 - [ ] Q16 reframe the methods doc around the holistic method and value of lore
 - [ ] Q17 research-agenda table for the paper
