@@ -959,3 +959,5 @@
 - 11 Dec 2026 03:44Z: Site: the word list (lexicon) sorts by any column (click a header; click again to reverse; the 'Sort' menu still works and clears the column sort). The 'Word patterns' tables below it sort the same way. Checked in a headless browser.
 
 - 11 Dec 2026 04:10Z: Generator revised: one row (Linear A over short readings), plain English from a rule-based expert system, an English rating with its rules, and 'Maximise the rating' (re-annealing with the rating added).
+
+- 11 Dec 2026 04:13Z: Generator: the vague 'formula word' reading for offering-formula words found on tablets is replaced by three concrete candidates: deity ('the deity Jasa'), offering ('jasa (an offering)') and sacred title ('the sacred Jasa'). Deities and titles count as recipients and offerings as goods in the English rating. A heading with no entries no longer ends in a dangling colon.

@@ -10,14 +10,14 @@
     place: [['place', 'place'], ['townsfolk', 'townsfolk']],
     transaction: [['received', 'received'], ['delivered', 'delivered'], ['allotted', 'allotted'], ['owed', 'owedv'], ['of which', 'ofwhich'], ['contributed', 'contributed']],
     other: { food: [['food', 'food']], livestock: [['animal', 'animal']], commodities: [['goods', 'goods']], none: [['goods', 'goods']] },
-    religious: [['formula word', 'formula']],
+    religious: [['deity', 'deity'], ['offering', 'offering'], ['sacred title', 'epithet']],
   };
   const RELIG = [['deity', 'deity'], ['act', 'act'], ['offering', 'offering'], ['epithet', 'epithet'], ['offerer', 'offerer']];
   const ORIGIN = [['origin', 'origin', .55], ['offerer', 'offerer', .25], ['deity', 'deity', .2]];
   const FSHORT = { "an act of giving or pouring": 'act', "a deity's name": 'deity', 'the offering': 'offering', 'an epithet': 'epithet', 'the offerer': 'offerer' };
   const FORMULA = /A-TA-I-\*301|SA-SA-RA|U-NA-KA-NA|U-NA-RU-KA-NA|I-PI-NA-M|^SI-RU/;
-  const PARTY = new Set(['person', 'official', 'workers', 'place', 'townsfolk', 'knownplace']);
-  const GOODSR = new Set(['food', 'animal', 'goods']);
+  const PARTY = new Set(['person', 'official', 'workers', 'place', 'townsfolk', 'knownplace', 'deity', 'epithet']);
+  const GOODSR = new Set(['food', 'animal', 'goods', 'offering']);
   const VERB = new Set(['received', 'delivered', 'allotted', 'owedv', 'ofwhich', 'contributed']);
   const knownRole = (g) => (/grand total/i.test(g) ? 'grandtotal' : /total/i.test(g) ? 'total' : /owed|deficit/i.test(g) ? 'owed' : 'knownplace');
   const shortKnown = (g) => g.split(/[,(]/)[0].trim().replace(/^(a|an|the) /i, '');
@@ -91,7 +91,9 @@
       case 'animal': return lower(word) + ' (animals)';
       case 'goods': return lower(word) + ' (goods)';
       case 'knownplace': return c.g;
-      case 'formula': return lower(word);
+      case 'deity': return 'the deity ' + n;
+      case 'offering': return lower(word) + ' (an offering)';
+      case 'epithet': return 'the sacred ' + n;
       default: return n;
     }
   }
@@ -142,6 +144,8 @@
         if (c.r === 'official') return 'for the official ' + nice(w);
         if (c.r === 'person') return 'for ' + nice(w);
         if (c.r === 'workers') return 'for the ' + nice(w) + ' workers';
+        if (c.r === 'deity') return 'for the deity ' + nice(w);
+        if (c.r === 'epithet') return 'for the sacred ' + nice(w);
         if (c.r === 'owed') return 'owed';
         return subject(w, c);
       });
@@ -150,7 +154,7 @@
     if (unit) h = unit.charAt(0).toUpperCase() + unit.slice(1) + (h ? ', ' + h : '');
     const body = items.filter((x) => !x.total).map((x) => x.text).join('; ');
     const tot = items.filter((x) => x.total).map((x) => x.text).join('. ');
-    let out = (h ? h.charAt(0).toUpperCase() + h.slice(1) + ': ' : '') + body + (tot ? (body ? '. ' : '') + tot : '');
+    let out = (h ? h.charAt(0).toUpperCase() + h.slice(1) + (body || tot ? ': ' : '') : '') + body + (tot ? (body ? '. ' : '') + tot : '');
     out = out.trim(); if (out) out = out.charAt(0).toUpperCase() + out.slice(1) + (/[.]$/.test(out) ? '' : '.');
     return out;
   }
