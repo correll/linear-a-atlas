@@ -987,3 +987,5 @@
 - 11 Dec 2026 05:45Z: Q3 part 1: lore L24 (Anetaki ivory 'sceptre' KN Zg 57-58 in a Knossos town cult building, Kanta et al. 2024) and L25 (PK Za 28, Petsophas libation table, Del Freo et al. 2022). KN Zg 58 and PK Za 28 are in our corpus; KN Zg 57 is not (a test case for the update step).
 
 - 11 Dec 2026 05:52Z: Q3 part 2: lore L26-L29 from Perna 2014 (KE-RA-ME-JA): Linear A's span and spread, survival by fire and discard after a cycle (a snapshot corpus), pictorial seals without words, Hieroglyphic alongside Linear A in the Protopalatial period. Curated lore: 34 statements.
+
+- 06:00Z 11 Dec: Q3 part 3. Schoep 2002 (via Nikoloudis, Minos 37-38) gives L30 (tablets = staples, sealed documents = other goods), L31 (TE vs SA-RA2), L32 (KI-RO deficit, PO-TO-KU-RO), L33 (wine+figs apart from barley), L34 (word+integer lists = people, interpretive), L35 (new contested switch: quantity_direction). L14 source updated with both sides. Hallager working paper excluded (P02). 41 statements.

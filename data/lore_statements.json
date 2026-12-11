@@ -165,7 +165,7 @@
    "switch": "central_palace_economy",
    "verified": false,
    "statement": "Neopalatial Crete was run by palaces that collected and redistributed goods, versus several semi-independent centres (villas, towns).",
-   "source": "to verify: Schoep 2002; Adams; Driessen",
+   "source": "Schoep 2002 (Minos Suppl. 17) argues for self-sufficient local centres in LM IB, from differences in formats, procedures and palaeography between HT, ZA and KH; Nikoloudis (Minos 37-38) replies that the same differences fit Knossos leaving its satellites to local administrators. Still to verify: Adams; Driessen",
    "observable": "place words: one centre's accounts name many places (central) or mostly its own (local)",
    "effect": "on: place words in HT accounts favour 'contributed / received' from many places; off: local recipients"
   },
@@ -348,6 +348,70 @@
    "source": "Perna 2014, in Nakassis, Gulizio & James (eds), KE-RA-ME-JA (INSTAP Prehistory Monographs 46)",
    "observable": "MM documents",
    "effect": "context only; early documents come mostly from Phaistos"
+  },
+  {
+   "id": "L30",
+   "status": "secure",
+   "verified": true,
+   "statement": "Linear A tablets deal mostly with agricultural staples (grain, wine, figs, oil, olives), while vase, cloth and wool signs are rare on them; sealed documents (hanging nodules on craft goods, Khania roundels with sheep and craft goods) carry the non-agricultural and wider-reaching transactions. Tablets and sealed documents look parallel rather than successive stages of one process.",
+   "source": "Schoep 2002, The Administration of Neopalatial Crete (Minos Suppl. 17), as reported in Nikoloudis's review, Minos 37-38 (2002-2003) 461-466 (Schoep pp. 26, 196-198)",
+   "observable": "goods signs by document type: tablets vs roundels and nodules",
+   "effect": "document-type prior: tablet entries favour staples; roundel and nodule words favour livestock, craft goods, persons"
+  },
+  {
+   "id": "L31",
+   "status": "secure",
+   "verified": true,
+   "statement": "TE (AB 04), set off by word dividers, usually opens a list and always comes with goods signs; at Haghia Triada SA-RA2 occurs on mixed-commodity tablets only where TE does not, so the two probably mark different or opposite kinds of transaction.",
+   "source": "Schoep 2002, The Administration of Neopalatial Crete (Minos Suppl. 17), as reported in Nikoloudis's review, Minos 37-38 (2002-2003) 461-466 (Schoep ch. 3)",
+   "observable": "HT tablets with TE and with SA-RA2; their co-occurrence",
+   "effect": "TE and SA-RA2 are heading words with different transaction readings (e.g. contribution vs allocation)"
+  },
+  {
+   "id": "L32",
+   "status": "secure",
+   "verified": true,
+   "statement": "KI-RO occurs only at Haghia Triada; when it follows a KU-RO total its number is always smaller, which suits a deficit or amount still owed. PO-TO-KU-RO is a grand total.",
+   "source": "Schoep 2002, The Administration of Neopalatial Crete (Minos Suppl. 17), as reported in Nikoloudis's review, Minos 37-38 (2002-2003) 461-466 (Schoep ch. 3); also Younger 2024",
+   "observable": "KI-RO after KU-RO on HT tablets (HT 15, 118, 123 among them)",
+   "effect": "KI-RO reads as owed/deficit; PO-TO-KU-RO as grand total"
+  },
+  {
+   "id": "L33",
+   "status": "secure",
+   "verified": true,
+   "statement": "At Haghia Triada wine and figs pattern together (with TE on single-commodity tablets, rarely with it on mixed lists) and differently from barley (AB 120), suggesting they reached the administration by a different route.",
+   "source": "Schoep 2002, The Administration of Neopalatial Crete (Minos Suppl. 17), as reported in Nikoloudis's review, Minos 37-38 (2002-2003) 461-466 (Schoep ch. 4)",
+   "observable": "co-occurrence of VIN, FIC, GRA with TE by tablet format at HT",
+   "effect": "goods-family prior: wine and figs grouped apart from grain"
+  },
+  {
+   "id": "L34",
+   "status": "interpretive",
+   "verified": true,
+   "statement": "Tablets with words followed by whole numbers and no goods sign (Schoep's Type IV), cross-referenced with tablets carrying the man sign (VIR), probably list people; tablet format reflects the parties or uses involved rather than the type of transaction.",
+   "source": "Schoep 2002, The Administration of Neopalatial Crete (Minos Suppl. 17), as reported in Nikoloudis's review, Minos 37-38 (2002-2003) 461-466 (Schoep ch. 2-3); the reviewer calls it an acceptable pre-decipherment hypothesis",
+   "observable": "lists of word + integer without goods signs",
+   "effect": "words on such lists favour person or place readings"
+  },
+  {
+   "id": "L35",
+   "status": "contested",
+   "switch": "quantity_direction",
+   "verified": true,
+   "statement": "Small quantities are outgoing allocations and large quantities incoming contributions.",
+   "source": "Schoep 2002, The Administration of Neopalatial Crete (Minos Suppl. 17), as reported in Nikoloudis's review, Minos 37-38 (2002-2003) 461-466 (Schoep pp. 96, 126, 132); the reviewer treats it as an assumption",
+   "observable": "entry size on accounts",
+   "effect": "on: entries with large numbers read as 'contributed by', small as 'given to'; off: no link between size and direction"
+  },
+  {
+   "id": "P02",
+   "status": "excluded",
+   "verified": false,
+   "statement": "Hallager, 'Sealing without seals', a 1987 conference paper posted in 2001 as an Aarhus working paper (Khania clay stoppers and seal-less sealings).",
+   "source": "../linear-a-papers/txt/LA_Hallager_sealing_without_seals.txt; not peer-reviewed, treated like a preprint",
+   "observable": "none",
+   "effect": "not a prior; its sealing typology is in Hallager 1996 (Aegaeum 14), already behind L05"
   }
  ]
 }
