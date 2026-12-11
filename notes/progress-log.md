@@ -985,3 +985,5 @@
 - 11 Dec 2026 05:37Z: Big picture set by the owner: a method paper (probabilistic model + global optimisation + lore and geography priors), tested on held-out lore. Site-level lore compiled (105 statements from site_context/site_life/sites, unverified) and the iconography themes of 40 Heraklion objects.
 
 - 11 Dec 2026 05:45Z: Q3 part 1: lore L24 (Anetaki ivory 'sceptre' KN Zg 57-58 in a Knossos town cult building, Kanta et al. 2024) and L25 (PK Za 28, Petsophas libation table, Del Freo et al. 2022). KN Zg 58 and PK Za 28 are in our corpus; KN Zg 57 is not (a test case for the update step).
+
+- 11 Dec 2026 05:52Z: Q3 part 2: lore L26-L29 from Perna 2014 (KE-RA-ME-JA): Linear A's span and spread, survival by fire and discard after a cycle (a snapshot corpus), pictorial seals without words, Hieroglyphic alongside Linear A in the Protopalatial period. Curated lore: 34 statements.
