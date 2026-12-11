@@ -1,0 +1,22 @@
+{
+ "test": "Z153e: class-level lore on Linear B (owner 11 Dec: 'test class-level lore'); pre-registered before any Z153e fit",
+ "written": "2026-12-11T16:09Z",
+ "same_as_z153": "corpus, answer key, concept key, occurrence features, signatures, grid (c 0.1/0.25/0.5/1.0, seeds 0-2), document and lore draws, scores, Linear A placement, pass rule (a), (b), (d) as in Z153b-d",
+ "grid_f": [0.0, 0.1, 0.25, 0.5],
+ "class_lore": {
+  "source": "the Linear A class-level statements of analysis/co/z147_factors.py, ported unchanged in condition, concept set and weight; computed inside each subsample from observables only (no answer key)",
+  "U3_entries": "word with >= 50% of its uses on tablets and >= 50% in the entry slot: +1.0 on person, official, workers, place, townsfolk and the goods concepts",
+  "L47_heading": "word with >= 50% of its uses in the heading slot: +0.5 on the transaction concepts (received, delivered, allotted, owed, of which, contributed, total, assessment, balance)",
+  "G02_travels": "word found at both Knossos and Pylos: +0.5 on official + transaction concepts",
+  "G02_local": "word found at one site: +0.5 on person, place, townsfolk",
+  "U10_wool": "word with >= 50% of its uses directly before a wool sign: +1.0 on cloth/wool, person, workers, official, place",
+  "not_ported": "U1 cult objects and U2 sealed documents (the corpus is tablets only); G01/G04 distances (two sites); G03 (no dedication verb); L15 scribe pairs (pairs were dropped in Z153); switches off as in Linear A defaults"
+ },
+ "models": {
+  "em (primary)": "the Z153 model (lore as soft terms, mean-field EM, summed evidence) with word lore at density f plus the class lore: this is the Linear A model's own way of using class lore, so it is the test of Z147-Z152",
+  "anchors (secondary)": "the Z153b anchors-only model (pooled, summed evidence) with the class lore added as a prior term for every word; word lore as anchors"
+ },
+ "ceilings": "at c = 1.0: (i) em oracle: all key words as word lore + class lore, scored on themselves (Z153 oracle was 0.39); (ii) anchors leave-one-out with class lore (Z153c was 0.54); (iii) class lore alone, no word lore, no fitting (argmax of log prior + class lore) as the 'rules only' baseline",
+ "pass_rule": "for the primary model: PASS needs (a) kind accuracy >= 0.8 at c = 1.0, f = 0.1; (b) non-decreasing in c at every f; (d) at Linear A's placement (528 occurrences, f = 0.1) kind accuracy exceeds majority-kind by >= 0.15 while non-place concepts do not exceed majority-concept by >= 0.1",
+ "prediction": "class lore lifts the em model from below the majority (Z153 0.17 at full size) to 0.05-0.10 above it, and the em oracle above 0.5; the rules-only baseline already beats the majority (G02 separates places, U3 entries); anchors + class lore ceiling 0.55-0.62. Verdict FAIL on (a); (d) fails narrowly at Linear A's placement."
+}
