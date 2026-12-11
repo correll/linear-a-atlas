@@ -343,3 +343,8 @@ ol.keyfind { max-width: 900px; padding-left: 1.3em; } ol.keyfind li { margin-bot
 .gen-pct { font: 600 .68rem var(--sans); color: var(--red); margin-left: 2px; font-style: normal; }
 .gen-src { font-style: normal; font-size: .78rem; color: var(--muted, #7a6e5f); }
 .gen-logbox { margin-top: 8px; } .gen-log { max-height: 220px; overflow: auto; padding-left: 1.4em; }
+
+/* sortable table headers (word list) */
+th.sortable { cursor: pointer; user-select: none; white-space: nowrap; }
+th.sortable:hover { color: var(--red); }
+.sortmark { font-size: .75em; }

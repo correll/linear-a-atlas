@@ -501,14 +501,16 @@
   async function renderWords() {
     WORDS = await load('words');
     const LEX = await load('lexicon');
-    const L = { q: '', col: '', sort: 'known', limit: 200 };
+    const L = { q: '', col: '', sort: 'known', limit: 200, key: null, dir: 1 };
+    const LCOLS = [['Linear A', 0, (r) => r.word], ['Word', 0, (r) => r.word], ['What it is', 0, (r) => (r.gloss || '').toLowerCase()], ['Sure', 1, (r) => r.p ?? -1], ['Texts', 1, (r) => r.n_docs], ['Where', 0, (r) => (r.sites || '').toLowerCase()]];
     const drawLex = () => {
       const q = L.q.toLowerCase();
       let R = LEX.filter((r) => (!L.col || r.colour === L.col) && (!q || r.word.toLowerCase().includes(q) || (r.gloss || '').toLowerCase().includes(q) || r.published.some((p) => p.reading.toLowerCase().includes(q))));
-      R = R.slice().sort(L.sort === 'freq' ? (a, b) => b.n_docs - a.n_docs || natural(a.word, b.word) : L.sort === 'az' ? (a, b) => natural(a.word, b.word) : (a, b) => (RANKC[b.colour] ?? 0) - (RANKC[a.colour] ?? 0) || (b.p || 0) - (a.p || 0) || b.n_docs - a.n_docs);
+      if (L.key != null) { const f = LCOLS[L.key][2]; R = R.slice().sort((a, b) => { const x = f(a), y = f(b); return L.dir * (typeof x === 'number' && typeof y === 'number' ? x - y : natural(String(x), String(y))) || natural(a.word, b.word); }); }
+      else R = R.slice().sort(L.sort === 'freq' ? (a, b) => b.n_docs - a.n_docs || natural(a.word, b.word) : L.sort === 'az' ? (a, b) => natural(a.word, b.word) : (a, b) => (RANKC[b.colour] ?? 0) - (RANKC[a.colour] ?? 0) || (b.p || 0) - (a.p || 0) || b.n_docs - a.n_docs);
       $('#w-count').textContent = `${fmt(R.length)} words`;
       $('#w-more').hidden = R.length <= L.limit;
-      $('#lex').replaceChildren(el('thead', {}, el('tr', {}, ...[['Linear A'], ['Word'], ['What it is'], ['Sure', 1], ['Texts', 1], ['Where']].map(([h, n]) => el('th', { class: n ? 'n' : null, text: h })))),
+      $('#lex').replaceChildren(el('thead', {}, el('tr', {}, ...LCOLS.map(([h, n], i) => el('th', { class: 'sortable' + (n ? ' n' : ''), 'aria-sort': L.key === i ? (L.dir > 0 ? 'ascending' : 'descending') : 'none', title: 'Sort by ' + h.toLowerCase(), onclick: () => { if (L.key === i) L.dir = -L.dir; else { L.key = i; L.dir = n ? -1 : 1; } drawLex(); } }, h, el('span', { class: 'sortmark', text: L.key === i ? (L.dir > 0 ? ' ▲' : ' ▼') : '' }))))),
         el('tbody', {}, ...R.slice(0, L.limit).map((r) => el('tr', { class: 'click', onclick: () => { location.hash = '#/word/' + encodeURIComponent(r.word); } },
           el('td', { class: 'lina', text: r.glyphs }), el('td', {}, el('a', { class: 'mono', href: '#/word/' + encodeURIComponent(r.word), text: r.word })),
           el('td', {}, el('span', { class: 'tkc ' + r.colour, text: r.published.find((p) => p.strength === 'secure') ? r.published.find((p) => p.strength === 'secure').reading : r.gloss }), r.cls && !(r.gloss || '').includes(r.cls.split(' ')[0]) ? el('span', { class: 'small muted', text: ' · ' + r.cls }) : ''),
@@ -516,7 +518,7 @@
     };
     $('#w-q').addEventListener('input', debounce((e) => { L.q = e.target.value.trim(); L.limit = 200; WSTATE.q = e.target.value.trim().toUpperCase(); drawLex(); drawTab(); }, 200));
     $('#w-col').addEventListener('change', (e) => { L.col = e.target.value; L.limit = 200; drawLex(); });
-    $('#w-sort').addEventListener('change', (e) => { L.sort = e.target.value; drawLex(); });
+    $('#w-sort').addEventListener('change', (e) => { L.sort = e.target.value; L.key = null; drawLex(); });
     $('#w-more').addEventListener('click', () => { L.limit += 400; drawLex(); });
     drawLex();
     const tabs = [['contexts', 'What words go with'], ['linearb', 'Also in Linear B'], ['morph', 'Prefixes & suffixes'], ['formula', 'Libation formula']];
@@ -525,6 +527,21 @@
   }
   const wbtn = (w) => el('button', { class: 'wordlink', type: 'button', text: w, onclick: () => { location.hash = '#/words/' + encodeURIComponent(w); } });
   const qmatch = (w) => !WSTATE.q || w.toUpperCase().includes(WSTATE.q);
+  function sortableTable(T) {
+    const ths = [...T.querySelectorAll('thead th')];
+    ths.forEach((th, i) => {
+      th.classList.add('sortable'); th.title = 'Sort by ' + th.textContent.toLowerCase(); th.setAttribute('aria-sort', 'none');
+      th.addEventListener('click', () => {
+        const dir = th.getAttribute('aria-sort') === 'ascending' ? -1 : 1;
+        ths.forEach((h) => { h.setAttribute('aria-sort', 'none'); const m = h.querySelector('.sortmark'); if (m) m.remove(); });
+        th.setAttribute('aria-sort', dir > 0 ? 'ascending' : 'descending'); th.append(el('span', { class: 'sortmark', text: dir > 0 ? ' ▲' : ' ▼' }));
+        const tb = T.querySelector('tbody'); if (!tb) return;
+        const val = (tr) => { const t = (tr.children[i] ? tr.children[i].textContent : '').trim(); const n = parseFloat(t.replace(/[,%]/g, '')); return /^[-+]?[\d.,]+(e[-+]?\d+)?%?$/i.test(t) && !isNaN(n) ? n : t; };
+        [...tb.children].sort((a, b) => { const x = val(a), y = val(b); return dir * (typeof x === 'number' && typeof y === 'number' ? x - y : typeof x === 'number' ? -1 : typeof y === 'number' ? 1 : natural(x, y)); }).forEach((tr) => tb.append(tr));
+      });
+    });
+    return T;
+  }
   async function drawTab() {
     const box = $('#wtab'); const T = el('table', { class: 't' });
     const head = (cols) => el('thead', {}, el('tr', {}, ...cols.map(([h, n]) => el('th', { class: n ? 'n' : null, text: h }))));
@@ -553,6 +570,7 @@
       T.append(head([['Inscription'], ['Site'], ['Region'], ['Standard form'], ['Form here'], ['Signs differing', 1]]), el('tbody', {}, ...R.map((r) => el('tr', {}, el('td', {}, el('button', { class: 'wordlink', type: 'button', text: r.id, onclick: () => openObject(r.id) })), el('td', { text: r.site }), el('td', { text: r.region }), el('td', { class: 'mono', text: r.canon }), el('td', { class: 'mono', text: r.form }), el('td', { class: 'n', text: r.dist })))));
       box.replaceChildren(el('p', { class: 'muted small', text: 'Every occurrence of a libation-formula word, with how far its spelling is from the standard form. Palaikastro departs from the standard more often (word by word p = 0.0075; one inscription at a time p = 0.13).' }), el('div', { class: 'tablewrap' }, T));
     }
+    box.querySelectorAll('table.t').forEach(sortableTable);
   }
   async function showWord(w) { location.hash = '#/word/' + encodeURIComponent(w); }
   async function showWordOld(w) {
