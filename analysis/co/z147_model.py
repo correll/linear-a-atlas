@@ -54,9 +54,11 @@ GOODS_MASK = KOF == KI["goods"]
 def pair_gain(kindname, ci, cj):
     if kindname == "same_goods": return GOODS_MASK[ci] and ci == cj
     return ci == cj   # same_reading
-def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=300, seed=0, avg=False, gibbs=True):
+def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=300, seed=0, avg=False, gibbs=True, drop_docs=frozenset()):
     """avg=True: exploratory M2, each word's emission log-likelihood averaged over its occurrences."""
     state = state or {"human_sacrifice": "off", "lb": "off"}
+    keep = np.array([o["doc"] not in drop_docs for o in D["occ"]]); OWk = OW[keep]; OVk = [v[keep] for v in OV]
+    NOCCk = np.maximum(np.bincount(OWk, minlength=N), 1).astype(float)
     LP = log_prior(); U, P = lore(state, holdout, geo); base = LP + U
     nbr = collections.defaultdict(list)
     for i, j, k, wt in P: nbr[i].append((j, k, wt)); nbr[j].append((i, k, wt))
@@ -65,11 +67,11 @@ def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=3
         qk = np.zeros((N, len(KINDS)))
         for k in range(len(KINDS)): qk[:, k] = q[:, KOF == k].sum(1)
         th = [np.full((len(KINDS), len(v)), 1.0) for _, v in FEATS]
-        for f in range(len(FEATS)): np.add.at(th[f].T, OV[f], qk[OW])
+        for f in range(len(FEATS)): np.add.at(th[f].T, OVk[f], qk[OWk])
         th = [t / t.sum(1, keepdims=True) for t in th]
         E = np.zeros((N, len(KINDS)))
-        for f in range(len(FEATS)): np.add.at(E, OW, np.log(th[f][:, OV[f]]).T)
-        if avg: E = E / NOCC[:, None]
+        for f in range(len(FEATS)): np.add.at(E, OWk, np.log(th[f][:, OVk[f]]).T)
+        if avg: E = E / NOCCk[:, None]
         S = base + E[:, KOF]
         for i, lst in nbr.items():
             for j, k, wt in lst:

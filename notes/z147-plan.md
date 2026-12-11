@@ -14,5 +14,5 @@ wake-up; tick a step when done (with commit hash); pre-register in CLAUDE.md bef
 - [x] Q7 T1 held-out lore: FAIL, 2 of 8 secure units (U1 cult objects, U2 sealed documents); concepts inside a kind tie when lore is held out (data/z147_t1.json).
 - [x] Q8 T2: silent for human sacrifice, goddess, palace purpose, quantity direction (|log BF| < 1.5); palace centralisation -21 (entries do not behave like the lore's place names; narrow reading) - data/z147_t2.json
 - [x] Q9 T3: no switch hostage (concept changes 1-18%, kind changes 0-2%); site lore unused - data/z147_t3.json
-- [ ] Q10 T4 update demonstration (remove and re-add documents).
+- [x] Q10 T4: one document removed changes 2-21 concepts and 1-5 kinds; flips concentrate on a few boundary words - data/z147_t4.json
 - [ ] Q11 Methods write-up for the paper (a doc), with the held-out-lore results as the main table.
