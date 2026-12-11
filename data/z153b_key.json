@@ -1,0 +1,13 @@
+{
+ "test": "Z153b: retry of Z153 after its FAIL (owner 11 Dec: 'try again'), pre-registered before any Z153b fit",
+ "written": "2026-12-11T15:29Z",
+ "same_as_z153": "corpus, answer key, concept key, features, signatures, grid of c and seeds, document and lore draws (same seeds), scores, Linear A placement: all as data/z153_lb_key.json",
+ "why": "Z153 diagnostic: with lore as a +1 soft term and emissions summed over uses, the five latent clusters follow tablet format; even all key words as lore put only 39-42% of them in the right kind. The retry changes only how lore enters.",
+ "variants": {
+  "clamp": "EM as Z153, but each lore word's q is fixed every iteration to its lore set (one-hot on the key concept, or uniform over its gold kind's concepts); lore words still enter the M-step; held-out words are free",
+  "anchors_only": "no EM over unlabelled words: emission tables and signature rates are estimated from the lore words alone (q fixed as in clamp, all other words weight 0), then every word gets q = softmax(log prior + summed emissions + signature term); no lore term on held-out words"
+ },
+ "grid": {"c": [0.1, 0.25, 0.5, 1.0], "seeds": [0, 1, 2], "f": [0.1, 0.25, 0.5], "note": "f = 0 dropped: with no lore both variants are undefined"},
+ "pass_rule": "per variant, the Z153 parts with f = 0 removed: (a) kind accuracy at c = 1.0, f = 0.1 (seed mean) >= 0.8; (b) kind accuracy non-decreasing in c at every f; (c) non-place concept accuracy within 0.1 of the majority-concept share at f = 0.1 at every c; (d) at Linear A's placement (528 occurrences, f = 0.1) kind accuracy exceeds majority-kind by >= 0.15 while non-place concept accuracy does not exceed majority-concept by >= 0.1. PASS needs (a), (b) and (d). Secondary (reported, not part of PASS): kind accuracy minus majority-kind at every cell.",
+ "prediction": "anchors_only beats the majority-kind share by >= 0.1 at c >= 0.5 for f >= 0.25 (as G12 did inside one archive), but not by 0.15 at Linear A's placement, and (a) fails (0.8 is out of reach when Knossos and Pylos formats are pooled, G11); clamp lies between Z153 and anchors_only. Expected verdict: FAIL for both, with anchors_only clearly above the majority at large c."
+}
