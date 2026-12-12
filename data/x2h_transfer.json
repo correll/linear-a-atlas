@@ -1,0 +1,58 @@
+{
+ "rates": {
+  "KN": {
+   "list in UL | 1 vote, unanimous": 1.0,
+   "unit list | with vote": 0.856,
+   "unit list | no vote": 0.795,
+   "list in UL | 2 votes, unanimous": 1.0,
+   "list out UL | 1 vote, unanimous": 0.748,
+   "list in UL | 3+ votes, unanimous": 1.0,
+   "entry slot 6+": 0.515,
+   "list in UL | 3+ votes, mixed": 1.0,
+   "list out UL | 2 votes, unanimous": 0.0
+  },
+  "PY": {
+   "list in UL | 1 vote, mixed": 1.0,
+   "unit list | with vote": 1.0,
+   "list out UL | 3+ votes, mixed": 1.0,
+   "unit list | no vote": 0.732,
+   "entry slot 6+": 0.697,
+   "list out UL | 3+ votes, unanimous": 0.873,
+   "list in UL | 1 vote, unanimous": 1.0,
+   "list in UL | 3+ votes, unanimous": 1.0,
+   "list in UL | 2 votes, unanimous": 1.0,
+   "list out UL | 2 votes, unanimous": 0.895,
+   "list out UL | 1 vote, unanimous": 0.699,
+   "list out UL | 1 vote, mixed": 1.0,
+   "list in UL | 3+ votes, mixed": 1.0,
+   "list in UL | 2 votes, mixed": 1.0,
+   "list out UL | 2 votes, mixed": 1.0
+  }
+ },
+ "KN -> PY": {
+  "pairs_80": 1300,
+  "observed_80": 1.0,
+  "mean_stated_80": 0.986,
+  "pairs": 3294
+ },
+ "PY -> KN": {
+  "pairs_80": 1249,
+  "observed_80": 0.829,
+  "mean_stated_80": 0.996,
+  "pairs": 3080
+ },
+ "KN -> KN": {
+  "pairs_80": 1209,
+  "observed_80": 0.856,
+  "mean_stated_80": 0.974,
+  "pairs": 3069
+ },
+ "PY -> PY": {
+  "pairs_80": 2872,
+  "observed_80": 0.951,
+  "mean_stated_80": 0.949,
+  "pairs": 4494
+ },
+ "verdict": "TRANSFERS",
+ "reading": "TRANSFERS (prediction wrong). Corrected clue rates measured at one Linear B site and applied at the other: words stated at 80%+ are 'name' 1.00 of the time at Pylos (Knossos rates) and 0.83 at Knossos (Pylos rates); same-site reference 0.95 / 0.86. Both above 0.75, so by the fixed reading the corrected store's 80%+ may be offered for Linear A with Linear B rates. Caveats: (1) the combined statements are overconfident (stated 0.97-0.99 against observed 0.83-1.00), because list votes inside unit lists are right 1.00 at both sites and multiply to near-certainty; the 80% threshold holds, the stated percentages do not; (2) rates for rare bins are unstable (Knossos 'list outside unit lists, 2 votes' 0.0 vs Pylos 0.90, few words); (3) Linear A is a third list format (R8), which no Linear B pair can stand in for. Entry slot without other clues 0.52 / 0.70: below 0.8 at both sites, as X2d found."
+}
