@@ -3,7 +3,7 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z177_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z178_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z175 | Linear B and A signs: right good once the kind is right ('oil rather than wine') | hand lore, held-out lore | same | hand lore 2.4x chance at Pylos, 1.55x at Knossos; lore measured in the records 3.5-3.9x |
 | Z176 | same | hand lore with / without / only abundance | same | 'how much was traded' helps find the kind, not the good (alone: 2.3x Pylos, 0.67x Knossos) |
 | Z177 | same, Linear A-like observables | with / without sizes, sex marks | same | typical quantities choose within a kind (+0.8-1.0x chance); sex marks only find the kind |
+| Z178 | six crop signs, Linear A and B, no lore | - (ceiling: how different the records are) | sign meanings | Linear A 0.275, Linear B 0.31-0.36 balanced (chance 0.17): the records barely tell crops apart |
 
 ## What the numbers say
 
@@ -60,6 +61,12 @@ which is wine. And the 5 of 10 itself is fragile: it comes entirely from my hand
 by one size bucket give a median of 2 of 10 (Z166, Z167). Even the kind-level sorting is not the lore's doing: a rule
 with no lore (sex marks mean animal, fractions mean crop, otherwise people) gets 9 of 11 known signs, the lore 4 (Z168). Linear A's fractions do not clearly separate dry from liquid goods (Z161), which is the observable that
 made the difference in Linear B.
+
+## The ceiling, without any lore (Z178)
+Even a perfect description of each crop cannot do better than the records allow. From what a Linear A tablet records
+for each use (a fraction or a count, and the size of the number), wheat, figs, olives, oil, wine and cyperus can be told
+apart at a balanced accuracy of 0.275 (chance 0.17); Linear B with the same view is at 0.31-0.36. So 'oil rather than
+wine' is possible at best for about one use in three or four, in either script.
 
 ## Open for the owner
 - A further known-answer script where meanings were recovered from number systems: proto-cuneiform (CDLI/ORACC) or
