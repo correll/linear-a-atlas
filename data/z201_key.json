@@ -1,0 +1,5 @@
+{"test": "Z201: Z200 refitted with the literature's smooth criterion: rho chosen on Knossos by the mean log probability of the true sign per good (softmax over signs), finer grid; tested unchanged on Pylos (full, 20 halves), Thebes, Mycenae+Tiryns by exact and by log score. Pre-registered before running analysis/co/z201.py.",
+ "written": "2026-12-12T18:43Z",
+ "pass_rule": "GENERALISES if the fitted rho has the best LOG SCORE of (rho, sum, mean) on at least 3 of the 3 test archives' full corpora minus one (i.e. >= 2 of Pylos, Thebes, Mycenae+Tiryns) AND exact >= the better of sum and mean in >= 2 of the 4 Z200 settings",
+ "prediction": "the log-score fit chooses a larger rho (0.05-0.2) than Z200; it passes on log score, and on exact at Pylos and one small archive",
+ "reading_fixed_in_advance": "a pass makes a log-score-fitted rho the tree's default join; a fail means the per-corpus power must be chosen on the target by an unsupervised rule (e.g. the dispersion of uses within signs), which then needs its own known-answer test"}
