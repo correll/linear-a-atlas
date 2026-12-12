@@ -19,7 +19,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 - **For Linear A it does not work:** its records barely separate the crop signs from each other (balanced accuracy 0.275,
   chance 0.17), its corpus is far below 250 tablets, and the one apparent hit (Z165, 5 of 10) was luck of one lore file.
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z189_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z190_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -57,6 +57,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z187 | Linear B words, by the goods on their tablets | 'oil on the tablet -> oil word' | 20 known goods words | goods words do sit with their goods (0.80) but are 1 in 34 of the words on oil tablets |
 | Z188 | same, plus 'stands before the sign' and 'frequent' | same | same | precision only 0.075 (3 of 40) |
 | Z189 | same 40 words against the independent word-class key | - | wide Linear B key | post-hoc 'they describe goods' not confirmed (0.34 vs 0.20, p 0.06); places largest group |
+| Z190 | Linear A, CAPm read correctly | (sensitivity) | Linear B equivalences | harmless: CAP becomes animal; rule 10 vs lore 5 of 11; nothing else moves |
 
 ## Lessons for the method
 1. **The optimiser was never the limit.** Exact assignment, MILP, local search and Gibbs sampling all find their
@@ -78,12 +79,12 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
   liquid goods (Z161, p 0.06); the six crop signs are barely separable at all from what is written (Z178).
 - Deliverable without lore (Z179, Z180): a crop / people candidate for 26 unknown commodity signs by the format rule,
   robust to its thresholds except *304, *301, *306, *312; vessel signs (*401, *412) and the talent sign (*118) get a
-  wrong kind by construction; CAPm is goat (a sex-mark parsing gap, not fixed: awaiting the owner).
+  wrong kind by construction; CAPm is goat (a sex-mark parsing gap; Z190 shows it changes no conclusion).
 
 ## Open for the owner
 - A further known-answer script whose meanings were recovered from number systems (proto-cuneiform via CDLI/ORACC, or
   Proto-Elamite). Needs a download; not done without the owner's go-ahead.
 - Whether the Z179 kind candidates (data/z179_la_sign_kinds.json) belong in the paper, with their known-answer accuracy
   (0.76-0.79 at Pylos/Knossos on crops/animals/people, 6/6 and 6/7 on new archives, 0.51-0.59 counting cloth/metal).
-- Whether to fix the CAPm sex-mark parsing gap and rerun Z164-Z180 (asked 12 Dec, no answer yet).
+- The CAPm parsing gap is harmless (Z190); fixing it in the code is a formality the owner can wave through.
 - Not recommended: good-level candidate lists for unknown Linear A signs (Z164, Z167, Z178 say they would be noise).

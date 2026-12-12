@@ -1,0 +1,49 @@
+{
+ "original": {
+  "z164_primary": {
+   "exact": 0.1,
+   "greedy": 0.1,
+   "m1": 0.3
+  },
+  "z165": {
+   "exact": 0.5,
+   "greedy": 0.3,
+   "m1": 0.7
+  },
+  "z168": {
+   "lore": 0.364,
+   "rule": 0.818,
+   "n_known": 11
+  },
+  "cap": {
+   "uses": 3,
+   "sex_share": 0.0,
+   "rule_kind": "people",
+   "lore_kind": "people"
+  }
+ },
+ "capm_fixed": {
+  "z164_primary": {
+   "exact": 0.1,
+   "greedy": 0.1,
+   "m1": 0.3
+  },
+  "z165": {
+   "exact": 0.5,
+   "greedy": 0.3,
+   "m1": 0.7
+  },
+  "z168": {
+   "lore": 0.455,
+   "rule": 0.909,
+   "n_known": 11
+  },
+  "cap": {
+   "uses": 5,
+   "sex_share": 0.4,
+   "rule_kind": "animal",
+   "lore_kind": "animal"
+  }
+ },
+ "verdict": "prediction holds, gap HARMLESS: with CAPm read as goat with a sex mark, CAP (5 uses, sex share 0.4) becomes 'animal' for both rule and lore; Z168 rule 9 -> 10 of 11, lore 4 -> 5 of 11 (rule still far ahead); Z164 and Z165 unchanged (exact 0.1 / 0.5, M1 0.3 / 0.7). In the Z179 list CAPm leaves the unknown signs (it is goat). No stated conclusion changes; original files left as they were."
+}

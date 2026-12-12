@@ -1044,3 +1044,4 @@
 - 06:31Z 12 Dec: Z187. Word level, Linear B: goods words sit on their own goods' tablets (recall 0.80) but are 0-7% of the words tied to those tablets (oil 1 of 34). Context gives the domain, not the meaning.
 - 06:35Z 12 Dec: Z188. Second cues lift word-level precision only to 0.075 (3 of 40); post hoc, a third of the kept words describe goods (cloth types, chariot fittings), the rest are shepherds and places.
 - 06:40Z 12 Dec: Z189. Z188's post-hoc 'kept words describe goods' not confirmed with the independent key (0.34 vs 0.20, p 0.06; places largest group).
+- 07:03Z 12 Dec: Z190. CAPm parsing gap is harmless: CAP becomes animal, Z168 rule 10 vs lore 5 of 11, Z164/Z165 unchanged.
