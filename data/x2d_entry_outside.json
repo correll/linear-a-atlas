@@ -1,0 +1,66 @@
+{
+ "list vote or unit list": {
+  "cases": 4837,
+  "words": 50,
+  "name_class_share": 0.866,
+  "kinds": {
+   "place": 13,
+   "transaction": 3,
+   "title": 12,
+   "person": 18,
+   "qualifier": 1,
+   "goods": 3
+  }
+ },
+ "no list vote, no unit list": {
+  "cases": 543,
+  "words": 20,
+  "name_class_share": 0.494,
+  "kinds": {
+   "transaction": 3,
+   "place": 7,
+   "title": 3,
+   "person": 3,
+   "qualifier": 2,
+   "goods": 2
+  }
+ },
+ "verdict": "FAILS",
+ "store_recount": {
+  "default": 315,
+  "evidence_entryout": {
+   "at80": 269,
+   "labels": {
+    "transaction": 9,
+    "person": 90,
+    "name": 129,
+    "other": 25,
+    "place": 10,
+    "religious": 6
+   }
+  },
+  "evidence_listout": {
+   "at80": 239,
+   "labels": {
+    "transaction": 9,
+    "person": 90,
+    "name": 99,
+    "other": 25,
+    "place": 10,
+    "religious": 6
+   }
+  },
+  "evidence_listout_entryout": {
+   "at80": 193,
+   "labels": {
+    "transaction": 9,
+    "person": 90,
+    "name": 53,
+    "other": 25,
+    "place": 10,
+    "religious": 6
+   }
+  }
+ },
+ "reading": "FAILS, beyond the prediction. On Linear B, entries in lists of 6+ that have no list vote and no unit list (the only words the store gives this clue to) are person, title or place 0.494 of the time (20 words, 543 anchor draws), against 0.866 for entries that do have a list vote or a unit list and 0.83 stated. With the restricted rate (ENTRYOUT=1 in co/evidence.py; default store verified unchanged) the 44 entry-slot words fall below 0.8 (+2 more): 80%+ words 315 -> 269; with LISTOUT too, 315 -> 193 ('name' 175 -> 53; fine kinds untouched: person 90, other 25, place 10, transaction 9, religious 6). Lesson for the method: a clue's hit rate must be measured on the words the store actually gives it to (conditional on the other clues being absent), not on all words. Store and site not rebuilt (owner)."
+}

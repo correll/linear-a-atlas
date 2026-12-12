@@ -101,7 +101,7 @@ for w, x in PC.items():
 # anchor row (those rates were measured on entry words and already contain this)
 ES = J("entry_slot"); _has = {r["word"] for r in rows if r["factor"] in ("list", "unit list", "anchor")}
 for w in ES["linear_a_words"]:
-    if w in n and w not in _has: rows.append(dict(word=w, factor="entry slot", kind="name", value="entry in a list of " + ("6 or more" if ES["linear_a_longest_list"][w] >= 6 else "5"), hit_rate=ES["rates"]["6+" if ES["linear_a_longest_list"][w] >= 6 else "5"], bits=None, assumed=False, coarse_only=True, note="weak: the only evidence at sites without anchors (co/entry_slot.py)"))
+    if w in n and w not in _has: rows.append(dict(word=w, factor="entry slot", kind="name", value="entry in a list of " + ("6 or more" if ES["linear_a_longest_list"][w] >= 6 else "5"), hit_rate=(min(ES["rates"]["6+"], J("x2d_entry_outside")["no list vote, no unit list"]["name_class_share"]) if _os.environ.get("ENTRYOUT") else ES["rates"]["6+"]) if ES["linear_a_longest_list"][w] >= 6 else ES["rates"]["5"], bits=None, assumed=False, coarse_only=True, note="weak: the only evidence at sites without anchors (co/entry_slot.py)"))
 # step 48 (9 Dec, plan P0): the factor interface (co/factors.py): six usage factors with Linear B likelihoods shrunk
 # toward Linear A's own anchors (m = 10, fixed in advance); passes G5 (leave-one-out 78% vs 56% commonest kind; 76% vs
 # 62% without the religious anchors; shuffled kinds 47%). Used only for words with no usage, list, unit-list or anchor

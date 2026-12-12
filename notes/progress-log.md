@@ -1067,3 +1067,4 @@
 - 12 Dec: X2b the unit-list 'name' rate counts titles (0.854 vs person-or-place 0.561); counted as defined, 80%+ words 315 -> 288 (27 names). Owner decides; store/site not rebuilt.
 - 12 Dec: X2b CORRECTED: 'person' includes titles throughout the store (k5), so 0.854 is consistent; the fix is the site's wording of 'name', not the rate.
 - 12 Dec: X2c list votes outside unit lists right 0.72 (stated 0.864); with outside rates 80%+ words 315 -> 239. Owner decides rebuild.
+- 12 Dec: X2d entry slot without other clues right 0.49 on Linear B (stated 0.83); with LISTOUT+ENTRYOUT 80%+ words 315 -> 193 (names 175 -> 53). Owner decides rebuild.

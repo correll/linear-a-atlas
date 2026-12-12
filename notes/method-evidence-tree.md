@@ -177,6 +177,10 @@ priors for the undeciphered script. They are used to show what perfect lore woul
   and its whole lead comes from general knowledge (crops measured, animals counted with sex marks); its size brackets
   add nothing. Use the general-knowledge rungs only.
 
+- A clue's hit rate must be measured on the words the model actually gives it to. A rate measured on all
+  words overstates a clue used only when stronger clues are absent (X2c-X2d: list votes outside unit lists 0.72
+  vs 0.86 stated; entry slot without other clues 0.49 vs 0.83).
+
 ## 9. Applying it to a new script
 
 1. Write the lore as statements (one fact, source, status, observable), with the root of each.
