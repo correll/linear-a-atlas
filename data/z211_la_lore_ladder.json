@@ -1,0 +1,81 @@
+{
+ "rung0_flat": {
+  "logscore": -4.207,
+  "m1": 0.0,
+  "exact": 0.011,
+  "n_goods": 10,
+  "n_signs": 72,
+  "top_choice": {
+   "cattle": "*118",
+   "cyperus": "*118",
+   "figs": "*118",
+   "goat": "*118",
+   "man": "*118",
+   "oil": "*118",
+   "olives": "*118",
+   "sheep": "*118",
+   "wheat": "*118",
+   "wine": "*118"
+  }
+ },
+ "rung1_measured": {
+  "logscore": -4.002,
+  "m1": 0.1,
+  "exact": 0.061,
+  "n_goods": 10,
+  "n_signs": 72,
+  "top_choice": {
+   "cattle": "*22",
+   "cyperus": "*308",
+   "figs": "*118",
+   "goat": "*22",
+   "man": "*22",
+   "oil": "*118",
+   "olives": "*118",
+   "sheep": "*22",
+   "wheat": "*308",
+   "wine": "*118"
+  }
+ },
+ "rung2_plus_sex": {
+  "logscore": -3.004,
+  "m1": 0.6,
+  "exact": 0.212,
+  "n_goods": 10,
+  "n_signs": 72,
+  "top_choice": {
+   "cattle": "*22",
+   "cyperus": "CYP",
+   "figs": "OLE",
+   "goat": "*22",
+   "man": "KI",
+   "oil": "OLE",
+   "olives": "OLE",
+   "sheep": "*22",
+   "wheat": "CYP",
+   "wine": "OLE"
+  }
+ },
+ "rung3_plus_sizes": {
+  "logscore": -3.086,
+  "m1": 0.5,
+  "exact": 0.223,
+  "n_goods": 10,
+  "n_signs": 72,
+  "top_choice": {
+   "cattle": "*22",
+   "cyperus": "CYP",
+   "figs": "NI",
+   "goat": "*22",
+   "man": "KI",
+   "oil": "TA",
+   "olives": "TA",
+   "sheep": "*22",
+   "wheat": "CYP",
+   "wine": "NI"
+  }
+ },
+ "share_of_gain_rung2": 1.073,
+ "verdict": "GENERAL KNOWLEDGE CARRIES IT",
+ "reading": "PASSES, beyond the prediction: measured/counted + sex marks alone (rung 2, general knowledge) score -3.00, BETTER than the full Minoan lore with its size buckets (-3.09); 107% of the gain over the flat rung (-4.21). Measured/counted alone gains little (-4.00); the sex mark is the big step. The size buckets, the one place where knowledge of Linear A counts could have leaked in, add nothing (slightly worse). So the Z209 provenance caveat shrinks to nothing that matters: the lore's lead over Linear B counts is knowledge anyone has. Decision: the Linear A goods prior is measured/counted + sex marks; size buckets are dropped (no gain, possible leakage). Same content as the Z168 no-lore rule, now as a scored prior."
+}

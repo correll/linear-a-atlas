@@ -173,6 +173,10 @@ priors for the undeciphered script. They are used to show what perfect lore woul
   between palaces. At the word layer, lore supplies the label inventory only; kinds come from within-archive
   statistics learned from anchors.
 
+- Linear A goods (Z209-Z211): the Minoan lore beats every Linear B-counted prior on the 10 known goods, robustly (Z210),
+  and its whole lead comes from general knowledge (crops measured, animals counted with sex marks); its size brackets
+  add nothing. Use the general-knowledge rungs only.
+
 ## 9. Applying it to a new script
 
 1. Write the lore as statements (one fact, source, status, observable), with the root of each.
