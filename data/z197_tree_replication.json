@@ -1,0 +1,185 @@
+{
+ "pylos_halves": [
+  {
+   "full": 0.15,
+   "W_only": 0.25,
+   "minus_C": 0.25,
+   "minus_R": 0.1
+  },
+  {
+   "full": 0.286,
+   "W_only": 0.19,
+   "minus_C": 0.143,
+   "minus_R": 0.286
+  },
+  {
+   "full": 0.35,
+   "W_only": 0.35,
+   "minus_C": 0.35,
+   "minus_R": 0.4
+  },
+  {
+   "full": 0.286,
+   "W_only": 0.095,
+   "minus_C": 0.238,
+   "minus_R": 0.286
+  },
+  {
+   "full": 0.15,
+   "W_only": 0.2,
+   "minus_C": 0.2,
+   "minus_R": 0.15
+  },
+  {
+   "full": 0.211,
+   "W_only": 0.263,
+   "minus_C": 0.211,
+   "minus_R": 0.316
+  },
+  {
+   "full": 0.15,
+   "W_only": 0.2,
+   "minus_C": 0.2,
+   "minus_R": 0.15
+  },
+  {
+   "full": 0.25,
+   "W_only": 0.3,
+   "minus_C": 0.35,
+   "minus_R": 0.25
+  },
+  {
+   "full": 0.3,
+   "W_only": 0.35,
+   "minus_C": 0.3,
+   "minus_R": 0.3
+  },
+  {
+   "full": 0.2,
+   "W_only": 0.2,
+   "minus_C": 0.25,
+   "minus_R": 0.2
+  },
+  {
+   "full": 0.2,
+   "W_only": 0.1,
+   "minus_C": 0.15,
+   "minus_R": 0.2
+  },
+  {
+   "full": 0.2,
+   "W_only": 0.3,
+   "minus_C": 0.25,
+   "minus_R": 0.25
+  },
+  {
+   "full": 0.333,
+   "W_only": 0.238,
+   "minus_C": 0.143,
+   "minus_R": 0.238
+  },
+  {
+   "full": 0.15,
+   "W_only": 0.4,
+   "minus_C": 0.25,
+   "minus_R": 0.3
+  },
+  {
+   "full": 0.333,
+   "W_only": 0.333,
+   "minus_C": 0.286,
+   "minus_R": 0.381
+  },
+  {
+   "full": 0.25,
+   "W_only": 0.2,
+   "minus_C": 0.2,
+   "minus_R": 0.15
+  },
+  {
+   "full": 0.25,
+   "W_only": 0.25,
+   "minus_C": 0.25,
+   "minus_R": 0.3
+  },
+  {
+   "full": 0.333,
+   "W_only": 0.286,
+   "minus_C": 0.238,
+   "minus_R": 0.238
+  },
+  {
+   "full": 0.25,
+   "W_only": 0.25,
+   "minus_C": 0.3,
+   "minus_R": 0.35
+  },
+  {
+   "full": 0.2,
+   "W_only": 0.25,
+   "minus_C": 0.15,
+   "minus_R": 0.2
+  }
+ ],
+ "pylos_summary": {
+  "W_only": 0.3,
+  "minus_C": 0.4,
+  "minus_R": 0.2,
+  "W_only_ge": 0.55,
+  "minus_C_ge": 0.6,
+  "minus_R_ge": 0.65
+ },
+ "Thebes": {
+  "W_A_C": {
+   "exact": 0.286,
+   "m1": 0.714,
+   "right": [
+    "flour",
+    "man"
+   ]
+  },
+  "W_A": {
+   "exact": 0.286,
+   "m1": 0.857,
+   "right": [
+    "barley",
+    "man"
+   ]
+  },
+  "W_only": {
+   "exact": 0.143,
+   "m1": 0.857,
+   "right": [
+    "man"
+   ]
+  }
+ },
+ "Mycenae+Tiryns": {
+  "W_A_C": {
+   "exact": 0.375,
+   "m1": 0.625,
+   "right": [
+    "figs",
+    "man",
+    "wheat"
+   ]
+  },
+  "W_A": {
+   "exact": 0.375,
+   "m1": 0.375,
+   "right": [
+    "man",
+    "wheat",
+    "wine"
+   ]
+  },
+  "W_only": {
+   "exact": 0.125,
+   "m1": 0.25,
+   "right": [
+    "wine"
+   ]
+  }
+ },
+ "verdict": "DOES NOT REPLICATE (prediction wrong on the first part): on 20 Pylos halves the full tree beats writing alone in 30% (ties or better 55%), is >= minus co-occurrence in 60% and >= minus rooms in 65%. On Thebes and Mycenae+Tiryns the co-occurrence layer adds nothing (exact 0.286 = 0.286, 0.375 = 0.375); abundance does help there (writing alone 0.143 and 0.125). Z195's Pylos gain was the luck of the whole-corpus configuration; abundance is the only layer that holds everywhere."
+}
