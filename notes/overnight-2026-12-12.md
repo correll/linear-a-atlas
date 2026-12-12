@@ -3,7 +3,7 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z180_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z181_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z178 | six crop signs, Linear A and B, no lore | - (ceiling: how different the records are) | sign meanings | Linear A 0.275, Linear B 0.31-0.36 balanced (chance 0.17): the records barely tell crops apart |
 | Z179 | 26 Linear A signs of unknown meaning | none (format rule) | (candidate list) | crop 14 (*304, *308, *301, *306, *904 ...), people 12; vessel and talent signs flagged |
 | Z180 | same rule, 15 threshold pairs | none | LA known, LB | robust (LB 0.72-0.83); *304, *301, *306, *312 flip with the threshold |
+| Z181 | Sumerian words, kind only | lore vs a no-lore unit rule | ORACC lemmas | lore 0.66, rule 0.59: a small edge (bread, beer, reed are counted but not animals) |
 
 ## What the numbers say
 
