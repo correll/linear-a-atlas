@@ -1060,3 +1060,4 @@
 - 12 Dec: Minoan lore statements (22, images/finds/channel) frozen and added to the factor map (86 statements x 7 layers); method doc: images enter by presence only, genre priors times the record channel P(clay | topic).
 - 12 Dec: Z207 word layer FAILS (lore rules with the other palace's accuracies at/below chance; joint = shuffled); Z208 rules ceiling FAILS (0.30/0.27 balanced with in-archive accuracies). Word-layer lore = label inventory only.
 - 12 Dec: Z209 Linear B counted goods tables on Linear A's 10 known signs FAILS: Minoan lore best (log -3.09 vs counted size+sex -3.53, counted -3.68); possible leakage caveat; Linear A keeps the Minoan lore.
+- 12 Dec: Z210 Z209 ranking robust (96% of perturbed lore files beat Linear B counted size+sex); descriptive: Linear A writes known goods at different scales good by good (VIR groups, small sheep counts, few sex marks).

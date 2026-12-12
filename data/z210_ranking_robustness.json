@@ -1,0 +1,184 @@
+{
+ "real": {
+  "L": -3.086,
+  "SX": -3.528
+ },
+ "lore_perturbed": {
+  "q": [
+   -3.519,
+   -3.314,
+   -3.162,
+   -3.072,
+   -2.913
+  ],
+  "share_above_real_SX": 0.957
+ },
+ "sx_perturbed": {
+  "q": [
+   -4.002,
+   -3.702,
+   -3.577,
+   -3.463,
+   -3.306
+  ],
+  "share_above_real_L": 0.003
+ },
+ "verdict": "LORE LEAD ROBUST",
+ "reading": "LORE LEAD ROBUST; prediction wrong. 96% of 300 perturbed Minoan lore files score above the real counted size+sex arm (median -3.16 vs SX -3.53); perturbed counted size mixes score below the real lore 99.7% of the time (median -3.58). Unlike its exact hits (Z167), the lore's log-score lead does not rest on its exact size buckets. Descriptive, after the test (not pre-registered): the known goods are written at different scales in the two scripts, good by good, although the overall share of numbers 10+ is the same (0.40 vs 0.41): sheep LA 7 uses all under 10 vs Linear B mostly 10-99 and 100+; man (VIR) LA mostly 10-99 vs Linear B mostly 1; wheat LA mostly 10-99 vs Linear B mostly 2-9; sex marks on 7% of LA known-good uses vs 34% in Linear B. Linear B tables carry Linear B's recording habits, which Linear A does not share; this is the between-palace failure of Z202-Z204 again, larger. Provenance caveat of Z209 stands. As fixed in advance: the Minoan lore is the goods prior for Linear A.",
+ "size_profiles_descriptive": {
+  "order": [
+   "1",
+   "2-9",
+   "10-99",
+   "100+"
+  ],
+  "cattle": {
+   "LA": [
+    3,
+    3,
+    0,
+    0
+   ],
+   "LB": [
+    27,
+    19,
+    6,
+    0
+   ]
+  },
+  "cyperus": {
+   "LA": [
+    6,
+    21,
+    3,
+    0
+   ],
+   "LB": [
+    3,
+    17,
+    20,
+    0
+   ]
+  },
+  "figs": {
+   "LA": [
+    8,
+    19,
+    14,
+    0
+   ],
+   "LB": [
+    6,
+    35,
+    12,
+    1
+   ]
+  },
+  "goat": {
+   "LA": [
+    6,
+    8,
+    4,
+    1
+   ],
+   "LB": [
+    21,
+    7,
+    48,
+    13
+   ]
+  },
+  "man": {
+   "LA": [
+    1,
+    5,
+    21,
+    4
+   ],
+   "LB": [
+    259,
+    110,
+    88,
+    5
+   ]
+  },
+  "oil": {
+   "LA": [
+    14,
+    52,
+    19,
+    2
+   ],
+   "LB": [
+    47,
+    46,
+    13,
+    4
+   ]
+  },
+  "olives": {
+   "LA": [
+    3,
+    6,
+    11,
+    0
+   ],
+   "LB": [
+    7,
+    9,
+    14,
+    1
+   ]
+  },
+  "sheep": {
+   "LA": [
+    4,
+    3,
+    0,
+    0
+   ],
+   "LB": [
+    41,
+    128,
+    584,
+    224
+   ]
+  },
+  "wheat": {
+   "LA": [
+    10,
+    21,
+    43,
+    10
+   ],
+   "LB": [
+    83,
+    272,
+    43,
+    12
+   ]
+  },
+  "wine": {
+   "LA": [
+    4,
+    14,
+    9,
+    2
+   ],
+   "LB": [
+    6,
+    17,
+    7,
+    2
+   ]
+  },
+  "share_10plus": {
+   "LA": 0.4,
+   "LB": 0.41
+  },
+  "sexed_share": {
+   "LA": 0.07,
+   "LB": 0.34
+  }
+ }
+}
