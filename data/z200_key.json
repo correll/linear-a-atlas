@@ -1,0 +1,5 @@
+{"test": "Z200: tempered join (n_eff = n / (1 + (n-1) rho), from the coarsened-posterior / correlated-uses theory in the literature review) for the writing layer + abundance. rho fitted on Knossos full corpus over a fixed grid, then tested unchanged on Pylos (full, 20 halves seed 197), Thebes, Mycenae+Tiryns against summing (rho 0) and averaging (rho 1). Pre-registered before running analysis/co/z200.py.",
+ "written": "2026-12-12T18:42Z",
+ "pass_rule": "the tempered join GENERALISES if it is >= the better of sum and mean in at least 3 of the 4 test settings (Pylos full, Pylos halves mean, Thebes, Mycenae+Tiryns)",
+ "prediction": "passes: a small rho (0.01-0.1) keeps the palace gain of summing and limits the damage at the small archives",
+ "reading_fixed_in_advance": "a pass makes the tempered join the tree's default, with rho fitted on a known archive and carried to the target; a fail means the best power depends on the archive and must be chosen per corpus by a calibration rule, not carried"}
