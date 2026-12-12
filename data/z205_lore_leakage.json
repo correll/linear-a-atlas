@@ -1,0 +1,89 @@
+{
+ "goods_compared": [
+  "barley",
+  "bronze",
+  "cattle",
+  "cloth",
+  "figs",
+  "goat",
+  "man",
+  "oil",
+  "olives",
+  "pig",
+  "sheep",
+  "spice",
+  "vessel",
+  "wheat",
+  "wheel",
+  "wine",
+  "woman",
+  "wool"
+ ],
+ "js": {
+  "pm": {
+   "lore_knossos": 0.113,
+   "lore_pylos": 0.082,
+   "lore_pooled": 0.08,
+   "knossos_pylos": 0.087
+  },
+  "ps": {
+   "lore_knossos": 0.12,
+   "lore_pylos": 0.099,
+   "lore_pooled": 0.101,
+   "knossos_pylos": 0.145
+  }
+ },
+ "Pylos": {
+  "lore": [
+   -2.714,
+   0.334
+  ],
+  "other_palace": [
+   -4.821,
+   0.229
+  ],
+  "pooled_leak": [
+   -2.529,
+   0.591
+  ],
+  "halves_lore": [
+   -2.902,
+   0.318
+  ],
+  "halves_same_palace_counts": [
+   -3.063,
+   0.462
+  ],
+  "halves_counts_beat_lore_logscore": 0.35
+ },
+ "Knossos": {
+  "lore": [
+   -2.677,
+   0.329
+  ],
+  "other_palace": [
+   -4.445,
+   0.132
+  ],
+  "pooled_leak": [
+   -2.472,
+   0.391
+  ],
+  "halves_lore": [
+   -2.678,
+   0.314
+  ],
+  "halves_same_palace_counts": [
+   -2.849,
+   0.409
+  ],
+  "halves_counts_beat_lore_logscore": 0.35
+ },
+ "verdict": {
+  "js_lore_closer_to_pooled": true,
+  "pooled_within_0_3": true,
+  "heldout_counts_beat_lore": false,
+  "leakage": "PARTLY"
+ },
+ "reading": "PARTLY (2 of 3 pre-set signs). (1) The lore is closer to the pooled counts of both palaces than the palaces are to each other (Jensen-Shannon: measure mix 0.080 vs 0.087, a hair; size mix 0.101 vs 0.145), and closer to Pylos than to Knossos. (2) Pooled counts, which include the test palace, score close to the lore on log score (Pylos -2.53 vs -2.71, Knossos -2.47 vs -2.68) and far better on tie-aware exact (0.59 vs 0.33; 0.39 vs 0.33). (3) Counts from the test palace's other half read more signs than the lore (exact 0.46 vs 0.32; 0.41 vs 0.31) but have a WORSE log score (-3.06 vs -2.90; -2.85 vs -2.68): counted tables smoothed with one pseudo-use are overconfident. Reading: the lore's Z202 win over the other palace's counts is partly that it resembles both palaces' counts (it was written after seeing them) and partly that it is smoother; Z202's lore arm is an upper bound, not a fair competitor. The smoothing half is a missing control in Z202-Z204 (the 'data' arm used one pseudo-use): Z206."
+}
