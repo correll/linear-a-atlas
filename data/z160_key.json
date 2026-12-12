@@ -1,0 +1,9 @@
+{
+  "test": "Z160: does global coupling (lore pairs: goods of one family, goods recorded together) improve the candidate lists of Z159? Probabilistic version of the owner's global optimisation, without the hard one-to-one rule (Z158: it turned confusions into double errors). Pre-registered before any Z160 run.",
+  "written": "2026-12-12T04:43Z",
+  "model": "analysis/co/z160.py: unary = Z159 'la' scores (Linear A-like observables, informed Mycenaean lore); pair term lam x positive cosine of tablet-context vectors (z158.embed, 20 dims) for family and 'together' pairs; marginals by Gibbs sampling (1,500 sweeps, 300 burn-in, start at the unary argmax); lam = 1 fixed here, compared with lam = 0 (unary alone).",
+  "metrics": "M1 (good -> top-3 signs by marginal), M2 (sign -> top-3 goods by marginal normalised per sign); control: lore permuted (20 per cell, lam 1)",
+  "grid": "Pylos, Knossos; all tablets and 250 tablets (5 draws)",
+  "pass_rule": {"a": "250 tablets, both sites, mean of draws: M1(lam 1) - M1(lam 0) >= 0.10", "b": "M1(lam 1) >= 0.5 at both sites (250)", "c": "M1(lam 1) above the shuffled 95th percentile", "verdict": "PASS if a-c hold"},
+  "prediction": "a fails: the Z158 relational gain at Pylos (0.23 -> 0.41) was one cell and Knossos did not gain; context vectors from 250 tablets are thin"
+}
