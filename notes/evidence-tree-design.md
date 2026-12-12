@@ -51,6 +51,7 @@ The find-context layer needs room-by-room find lists for Linear A sites before i
 | Z201 tempered join, rho fitted on log score | carries: rho 0.2 (~5 effective uses per sign); Pylos 0.364 (0.327 tie-aware, Z202), best calibration at Pylos and Thebes; plain sum grossly overconfident |
 | Z202-Z204 lore vs tables counted on another archive | counts from the other palace hurt at the palaces (measure mix does not transfer), size mix helps small archives; no single weight carries; Linear A keeps the lore tables |
 | Z205-Z206 leakage and smoothing controls | the lore resembles both palaces' pooled counts (written after seeing them): an upper bound; smoothed palace counts match it at small archives, not between palaces |
+| Z209 Linear B counts on Linear A known signs | Minoan lore best (log -3.09), counted size+sex -3.53, all counted -3.68; counts informative (p 0.005) but weaker; Linear A keeps the lore |
 
 Reading: joined, the layers help where each has something to say (Pylos: oil rooms, goods recorded together); each
 alone is weak. The gain is 1-2 goods per layer at Pylos and did NOT replicate (Z197): of the new layers, none yet

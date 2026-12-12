@@ -1,0 +1,106 @@
+{
+ "lb_uses_per_good": {
+  "barley": 161,
+  "cattle": 83,
+  "cloth": 212,
+  "copper": 214,
+  "cyperus": 57,
+  "figs": 65,
+  "goat": 120,
+  "gold": 39,
+  "honey": 36,
+  "man": 689,
+  "oil": 150,
+  "olives": 41,
+  "pig": 50,
+  "saffron": 29,
+  "sheep": 1392,
+  "vessel": 86,
+  "wheat": 521,
+  "wine": 39,
+  "woman": 212,
+  "wool": 257
+ },
+ "L": {
+  "logscore": -3.086,
+  "m1": 0.5,
+  "exact": 0.223,
+  "n_goods": 10,
+  "n_signs": 72,
+  "top_choice": {
+   "cattle": "*22",
+   "cyperus": "CYP",
+   "figs": "NI",
+   "goat": "*22",
+   "man": "KI",
+   "oil": "TA",
+   "olives": "TA",
+   "sheep": "*22",
+   "wheat": "CYP",
+   "wine": "NI"
+  }
+ },
+ "C": {
+  "logscore": -3.676,
+  "m1": 0.3,
+  "exact": 0.1,
+  "n_goods": 10,
+  "n_signs": 72,
+  "top_choice": {
+   "cattle": "*22",
+   "cyperus": "VIR",
+   "figs": "*308",
+   "goat": "*22",
+   "man": "KI",
+   "oil": "*308",
+   "olives": "VIR",
+   "sheep": "*22",
+   "wheat": "*308",
+   "wine": "TA"
+  },
+  "shuffle_logscore_mean": -5.403,
+  "p_logscore": 0.004975124378109453
+ },
+ "M": {
+  "logscore": -3.973,
+  "m1": 0.3,
+  "exact": 0.1,
+  "n_goods": 10,
+  "n_signs": 72,
+  "top_choice": {
+   "cattle": "*22",
+   "cyperus": "*305",
+   "figs": "*308",
+   "goat": "*22",
+   "man": "KI",
+   "oil": "*308",
+   "olives": "KI",
+   "sheep": "*22",
+   "wheat": "*308",
+   "wine": "TA"
+  }
+ },
+ "SX": {
+  "logscore": -3.528,
+  "m1": 0.6,
+  "exact": 0.2,
+  "n_goods": 10,
+  "n_signs": 72,
+  "top_choice": {
+   "cattle": "*22",
+   "cyperus": "*308",
+   "figs": "TA",
+   "goat": "*22",
+   "man": "KI",
+   "oil": "TA",
+   "olives": "VIR",
+   "sheep": "*22",
+   "wheat": "*308",
+   "wine": "TA"
+  },
+  "shuffle_logscore_mean": -4.861,
+  "p_logscore": 0.004975124378109453
+ },
+ "verdict": "FAILS",
+ "reading": "FAILS. On Linear A's 10 known goods (72 candidate signs; a uniform guess scores log(1/72) = -4.28) the Minoan hand lore has the best log score (-3.09; tie-aware exact 0.22, M1 0.5). The Z204 candidate (lore for measured vs counted, Linear B counts for sizes and sex marks) is second (-3.53; exact 0.2, M1 0.6), the fully counted tables third (-3.68), the kappa-10 merge last (-3.97). Counted tables carry real information (shuffled among goods p 0.005) but less than the lore, so Z204's post hoc idea is not confirmed on a fifth archive. Caveat: the Minoan goods lore was written by an author who had seen Linear A sign counts (its _about), so its lead may be the Z205 leakage again. As fixed in advance: Linear A keeps the Minoan hand lore; counted Linear B tables are not used for Linear A."
+}
