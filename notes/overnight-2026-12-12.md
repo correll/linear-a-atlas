@@ -3,7 +3,7 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z175_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z176_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z173 | Linear B signs, kind only | lore vs a no-lore rule | same | lore wins only by naming cloth, metal, equipment; on crops / animals / people the rule wins (post hoc) |
 | Z174 | Thebes, Mycenae + Tiryns (new archives) | same | same | confirmed: rule 6/6 and 6/7, lore 4/6 and 1/7 |
 | Z175 | Linear B and A signs: right good once the kind is right ('oil rather than wine') | hand lore, held-out lore | same | hand lore 2.4x chance at Pylos, 1.55x at Knossos; lore measured in the records 3.5-3.9x |
+| Z176 | same | hand lore with / without / only abundance | same | 'how much was traded' helps find the kind, not the good (alone: 2.3x Pylos, 0.67x Knossos) |
 
 ## What the numbers say
 

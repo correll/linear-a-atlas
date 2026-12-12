@@ -1,0 +1,59 @@
+{
+ "rows": [
+  {
+   "site": "Pylos",
+   "lore": "L5_all",
+   "kind_right": 0.735,
+   "good_given_kind": 0.441,
+   "chance_given_kind": 0.186,
+   "exact": 0.324,
+   "ratio": 2.37
+  },
+  {
+   "site": "Pylos",
+   "lore": "L4_no_abundance",
+   "kind_right": 0.616,
+   "good_given_kind": 0.436,
+   "chance_given_kind": 0.167,
+   "exact": 0.266,
+   "ratio": 2.61
+  },
+  {
+   "site": "Pylos",
+   "lore": "abundance_only",
+   "kind_right": 0.429,
+   "good_given_kind": 0.35,
+   "chance_given_kind": 0.154,
+   "exact": 0.15,
+   "ratio": 2.27
+  },
+  {
+   "site": "Knossos",
+   "lore": "L5_all",
+   "kind_right": 0.623,
+   "good_given_kind": 0.272,
+   "chance_given_kind": 0.175,
+   "exact": 0.17,
+   "ratio": 1.55
+  },
+  {
+   "site": "Knossos",
+   "lore": "L4_no_abundance",
+   "kind_right": 0.572,
+   "good_given_kind": 0.241,
+   "chance_given_kind": 0.151,
+   "exact": 0.138,
+   "ratio": 1.6
+  },
+  {
+   "site": "Knossos",
+   "lore": "abundance_only",
+   "kind_right": 0.26,
+   "good_given_kind": 0.097,
+   "chance_given_kind": 0.144,
+   "exact": 0.03,
+   "ratio": 0.67
+  }
+ ],
+ "verdict": "both predictions WRONG. Without abundance the within-kind ratio stays (Pylos 2.61x, Knossos 1.60x vs 2.37x / 1.55x with it); abundance mainly helps find the KIND (kind right Pylos 0.62 -> 0.74, Knossos 0.57 -> 0.62). Abundance alone picks within kinds at Pylos (2.27x) but BELOW chance at Knossos (0.67x): the hand-written abundance bands fit Pylos, not Knossos. 'How much of it they traded' is not what tells oil from wine in hand lore; measure, sizes and sex marks are, and those are the Linear B observables Linear A lacks or (sizes) cannot be known (Z167)."
+}
