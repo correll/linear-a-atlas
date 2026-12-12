@@ -47,8 +47,8 @@
   },
   "CAP": {
    "truth": "animal",
-   "lore": "people",
-   "rule": "people"
+   "lore": "animal",
+   "rule": "animal"
   },
   "*23": {
    "truth": "animal",
@@ -57,27 +57,28 @@
   }
  },
  "n_known": 11,
- "lore_acc": 0.36363636363636365,
- "rule_acc": 0.8181818181818182,
+ "lore_acc": 0.45454545454545453,
+ "rule_acc": 0.9090909090909091,
  "perturbed": {
-  "mean": 0.569,
-  "q05": 0.36363636363636365,
-  "q50": 0.5454545454545454,
+  "mean": 0.66,
+  "q05": 0.45454545454545453,
+  "q50": 0.6363636363636364,
   "share_ge_rule": 0.173,
   "share_gt_rule": 0.0
  },
- "lore_rule_agreement_all_signs": 0.548,
- "n_signs": 73,
+ "lore_rule_agreement_all_signs": 0.556,
+ "n_signs": 72,
  "lore_kind_counts": {
   "crop": 14,
-  "other": 32,
-  "people": 24,
-  "animal": 3
+  "other": 31,
+  "people": 23,
+  "animal": 4
  },
  "rule_kind_counts": {
   "crop": 35,
-  "people": 35,
-  "animal": 3
+  "people": 33,
+  "animal": 4
  },
- "verdict": "DOES NOT ADD (prediction right): the no-lore format rule gets the kind of 9 of 11 known signs (0.82), the Z165 lore 4 of 11 (0.36); over 300 perturbed lore files the lore never beats the rule (ties it in 17%). The lore's best good for NI, OLIV, OLE, VIN, CYP is a metal, wool or vessel ('other'): the lore describes copper, gold and wool the way it describes crops (measured, small amounts), so it cannot even keep crops apart from metals. Both miss GRA (rarely written with fractions in Linear A) and CAP (no sex mark)."
+ "verdict": "DOES NOT ADD (prediction right): the no-lore format rule gets the kind of 9 of 11 known signs (0.82), the Z165 lore 4 of 11 (0.36); over 300 perturbed lore files the lore never beats the rule (ties it in 17%). The lore's best good for NI, OLIV, OLE, VIN, CYP is a metal, wool or vessel ('other'): the lore describes copper, gold and wool the way it describes crops (measured, small amounts), so it cannot even keep crops apart from metals. Both miss GRA (rarely written with fractions in Linear A) and CAP (no sex mark).",
+ "z191": "Z191 rerun: CAP is animal for rule and lore; rule 10 of 11, lore 5 of 11 (was 9 vs 4)."
 }

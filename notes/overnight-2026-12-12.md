@@ -19,7 +19,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 - **For Linear A it does not work:** its records barely separate the crop signs from each other (balanced accuracy 0.275,
   chance 0.17), its corpus is far below 250 tablets, and the one apparent hit (Z165, 5 of 10) was luck of one lore file.
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z190_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z191_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z188 | same, plus 'stands before the sign' and 'frequent' | same | same | precision only 0.075 (3 of 40) |
 | Z189 | same 40 words against the independent word-class key | - | wide Linear B key | post-hoc 'they describe goods' not confirmed (0.34 vs 0.20, p 0.06); places largest group |
 | Z190 | Linear A, CAPm read correctly | (sensitivity) | Linear B equivalences | harmless: CAP becomes animal; rule 10 vs lore 5 of 11; nothing else moves |
+| Z191 | parser fixed, Z164-Z180 rerun | - | - | as Z190: no conclusion changes; Z166 R4 0.4, Z179 25 unknown signs |
 
 ## Lessons for the method
 1. **The optimiser was never the limit.** Exact assignment, MILP, local search and Gibbs sampling all find their
@@ -79,12 +80,13 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
   liquid goods (Z161, p 0.06); the six crop signs are barely separable at all from what is written (Z178).
 - Deliverable without lore (Z179, Z180): a crop / people candidate for 26 unknown commodity signs by the format rule,
   robust to its thresholds except *304, *301, *306, *312; vessel signs (*401, *412) and the talent sign (*118) get a
-  wrong kind by construction; CAPm is goat (a sex-mark parsing gap; Z190 shows it changes no conclusion).
+  wrong kind by construction; CAPm is goat (parsing fixed and all Linear A tests rerun in Z191; no conclusion changed).
 
-## Open for the owner
-- A further known-answer script whose meanings were recovered from number systems (proto-cuneiform via CDLI/ORACC, or
-  Proto-Elamite). Needs a download; not done without the owner's go-ahead.
-- Whether the Z179 kind candidates (data/z179_la_sign_kinds.json) belong in the paper, with their known-answer accuracy
-  (0.76-0.79 at Pylos/Knossos on crops/animals/people, 6/6 and 6/7 on new archives, 0.51-0.59 counting cloth/metal).
-- The CAPm parsing gap is harmless (Z190); fixing it in the code is a formality the owner can wave through.
-- Not recommended: good-level candidate lists for unknown Linear A signs (Z164, Z167, Z178 say they would be noise).
+## Decisions (12 Dec morning, made by the agent at the owner's request)
+- **CAPm:** fixed in the parser; Z164-Z180 rerun (Z191); no conclusion changed.
+- **Paper:** the Z179 sign kinds and the lore thread stay out of the paper. The paper is about word structure; the kinds
+  come from a format rule, not from meaning, and the lore thread produced no Linear A result. Both stay in the repository.
+- **No good-level candidate lists** for unknown Linear A signs: Z164, Z167 and Z178 say they would be noise.
+- **Next test: proto-cuneiform** (meanings recovered from number systems, the closest known-answer case to Linear A).
+  Only one file is needed: cdliatf_unblocked.atf from github.com/cdli-gh/data (86.9 MB), filtered to proto-cuneiform
+  ('#atf: lang qpc') and Proto-Elamite ('qpe'). Waiting only on the download go-ahead.

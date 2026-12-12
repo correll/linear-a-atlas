@@ -1045,3 +1045,4 @@
 - 06:35Z 12 Dec: Z188. Second cues lift word-level precision only to 0.075 (3 of 40); post hoc, a third of the kept words describe goods (cloth types, chariot fittings), the rest are shepherds and places.
 - 06:40Z 12 Dec: Z189. Z188's post-hoc 'kept words describe goods' not confirmed with the independent key (0.34 vs 0.20, p 0.06; places largest group).
 - 07:03Z 12 Dec: Z190. CAPm parsing gap is harmless: CAP becomes animal, Z168 rule 10 vs lore 5 of 11, Z164/Z165 unchanged.
+- 18:08Z 12 Dec: Z191 CAPm fixed and Linear A tests rerun: no conclusion changes (Z168 rule 10 vs lore 5 of 11). Decisions made: Z179 kinds and the lore thread stay out of the paper; no good-level lists; proto-cuneiform next (87 MB CDLI file, download go-ahead pending).

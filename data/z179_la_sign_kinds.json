@@ -15,7 +15,7 @@
    ],
    [
     "people",
-    12
+    11
    ]
   ],
   "syllabic name (abbreviation?)": [
@@ -346,6 +346,15 @@
    "status": "syllabic name (abbreviation?)"
   },
   {
+   "sign": "CAP",
+   "uses": 5,
+   "documents": 3,
+   "fraction_share": 0.0,
+   "sex_share": 0.4,
+   "kind": "animal",
+   "status": "known: goat"
+  },
+  {
    "sign": "I",
    "uses": 5,
    "documents": 5,
@@ -452,15 +461,6 @@
    "sex_share": 0.0,
    "kind": "crop",
    "status": "unknown"
-  },
-  {
-   "sign": "CAP",
-   "uses": 3,
-   "documents": 2,
-   "fraction_share": 0.0,
-   "sex_share": 0.0,
-   "kind": "people",
-   "status": "known: goat"
   },
   {
    "sign": "*OLIV",
@@ -643,15 +643,6 @@
    "status": "unknown"
   },
   {
-   "sign": "CAPm",
-   "uses": 2,
-   "documents": 1,
-   "fraction_share": 0.0,
-   "sex_share": 0.0,
-   "kind": "people",
-   "status": "unknown"
-  },
-  {
    "sign": "*171",
    "uses": 2,
    "documents": 2,
@@ -688,7 +679,7 @@
    "status": "unknown"
   }
  ],
- "check": "passes: the rule reproduces Z168 on the known signs (9 of 11; misses GRA, rarely written with fractions, and CAP, no sex mark)",
+ "check": "passes: the rule reproduces Z168 on the known signs (10 of 11; misses GRA, rarely written with fractions)",
  "flags_after_run": {
   "CAPm": "the goat sign with a lowercase male mark; z164.build reads sex marks only in the *21F form, so the rule calls it 'people' - parsing gap, it is goat",
   "*401, *412": "vessel series by numbering (*4xx, cf. plan I10); the rule has no 'vessel' answer, so their kind is wrong by construction",
@@ -703,5 +694,5 @@
   "*306",
   "*312"
  ],
- "capm_note": "Z190: CAPm is CAP (goat) with a male mark; read correctly it is 'animal' and not an unknown sign. Harmless to all conclusions."
+ "z191": "Z191 rerun: CAP (with CAPm) is goat, animal; unknown signs 25 (crop 14, people 11)."
 }

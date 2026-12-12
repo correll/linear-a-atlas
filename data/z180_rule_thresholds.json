@@ -3,7 +3,7 @@
   {
    "f": 0.05,
    "x": 0.2,
-   "linear_a_known": 0.818,
+   "linear_a_known": 0.909,
    "unknown_changed": 0.0,
    "Pylos": 0.834,
    "Knossos": 0.809
@@ -11,7 +11,7 @@
   {
    "f": 0.05,
    "x": 0.3,
-   "linear_a_known": 0.818,
+   "linear_a_known": 0.909,
    "unknown_changed": 0.0,
    "Pylos": 0.82,
    "Knossos": 0.789
@@ -27,7 +27,7 @@
   {
    "f": 0.1,
    "x": 0.2,
-   "linear_a_known": 0.909,
+   "linear_a_known": 1.0,
    "unknown_changed": 0.0,
    "Pylos": 0.804,
    "Knossos": 0.809
@@ -35,7 +35,7 @@
   {
    "f": 0.1,
    "x": 0.3,
-   "linear_a_known": 0.909,
+   "linear_a_known": 1.0,
    "unknown_changed": 0.0,
    "Pylos": 0.79,
    "Knossos": 0.789
@@ -51,7 +51,7 @@
   {
    "f": 0.15,
    "x": 0.2,
-   "linear_a_known": 0.818,
+   "linear_a_known": 0.909,
    "unknown_changed": 0.0,
    "Pylos": 0.778,
    "Knossos": 0.809
@@ -59,7 +59,7 @@
   {
    "f": 0.15,
    "x": 0.3,
-   "linear_a_known": 0.818,
+   "linear_a_known": 0.909,
    "unknown_changed": 0.0,
    "Pylos": 0.764,
    "Knossos": 0.789
@@ -75,16 +75,16 @@
   {
    "f": 0.2,
    "x": 0.2,
-   "linear_a_known": 0.818,
-   "unknown_changed": 0.077,
+   "linear_a_known": 0.909,
+   "unknown_changed": 0.08,
    "Pylos": 0.778,
    "Knossos": 0.778
   },
   {
    "f": 0.2,
    "x": 0.3,
-   "linear_a_known": 0.818,
-   "unknown_changed": 0.077,
+   "linear_a_known": 0.909,
+   "unknown_changed": 0.08,
    "Pylos": 0.764,
    "Knossos": 0.758
   },
@@ -92,23 +92,23 @@
    "f": 0.2,
    "x": 0.5,
    "linear_a_known": 0.818,
-   "unknown_changed": 0.077,
+   "unknown_changed": 0.08,
    "Pylos": 0.75,
    "Knossos": 0.758
   },
   {
    "f": 0.3,
    "x": 0.2,
-   "linear_a_known": 0.818,
-   "unknown_changed": 0.154,
+   "linear_a_known": 0.909,
+   "unknown_changed": 0.16,
    "Pylos": 0.75,
    "Knossos": 0.761
   },
   {
    "f": 0.3,
    "x": 0.3,
-   "linear_a_known": 0.818,
-   "unknown_changed": 0.154,
+   "linear_a_known": 0.909,
+   "unknown_changed": 0.16,
    "Pylos": 0.736,
    "Knossos": 0.741
   },
@@ -116,7 +116,7 @@
    "f": 0.3,
    "x": 0.5,
    "linear_a_known": 0.818,
-   "unknown_changed": 0.154,
+   "unknown_changed": 0.16,
    "Pylos": 0.723,
    "Knossos": 0.741
   }
@@ -133,5 +133,6 @@
    "*312"
   ]
  },
- "verdict": "ROBUST on every pre-set criterion: Linear A known 9-10 of 11, Linear B crop/animal/people 0.72-0.83 at both sites, at most 15% of unknown signs change kind (all 15 pairs). The sex threshold changes nothing in Linear A (no unknown sign carries a sex mark). Threshold-sensitive signs: ['*301', '*306'] move to people at f 0.20, also ['*304', '*312'] at f 0.30; mark them undetermined in the Z179 list. (f = 0.10 scores best on Linear A known, 10 of 11, but is not adopted: chosen after seeing it.)"
+ "verdict": "ROBUST on every pre-set criterion: Linear A known 9-10 of 11, Linear B crop/animal/people 0.72-0.83 at both sites, at most 15% of unknown signs change kind (all 15 pairs). The sex threshold changes nothing in Linear A (no unknown sign carries a sex mark). Threshold-sensitive signs: ['*301', '*306'] move to people at f 0.20, also ['*304', '*312'] at f 0.30; mark them undetermined in the Z179 list. (f = 0.10 scores best on Linear A known, 10 of 11, but is not adopted: chosen after seeing it.)",
+ "z191": "Z191 rerun: Linear A known signs 0.82-0.91 -> 0.91-1.00 across thresholds; the threshold-sensitive unknown signs are unchanged."
 }

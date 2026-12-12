@@ -18,7 +18,7 @@ def build():
         T = [(t.kind.value, t.text) for t in d.tokens]; did = str(getattr(d.meta, "name", None) or id(d))
         for i, (k, x) in enumerate(T):
             if k != "logogram": continue
-            b0 = re.split(r"[+\[ ]", x)[0]; sexed = bool(re.match(r"^\*\d+[FM]$", b0)); b = b0[:-1] if sexed else b0
+            b0 = re.split(r"[+\[ ]", x)[0]; sexed = bool(re.match(r"^(\*\d+[FM]|[A-Z]{2,}[mf])$", b0)); b = b0[:-1] if sexed else b0
             j = i + 1; v = 0.0; frac = False
             while j < len(T) and T[j][0] == "numeral":
                 t = T[j][1].replace("≈ ", "")
