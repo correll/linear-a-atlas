@@ -1,0 +1,6 @@
+{"test": "Z164: the goods-inventory idea inside Linear A, on Linear A's own format: commodity signs whose meanings are secure from Linear B (GRA, NI, OLIV, OLE, VIN, CYP, VIR, *21, *22/CAP, *23) hidden among all Linear A signs written before a numeral 2+ times; Minoan lore (data/lore/minoan/goods_inventory.json, 20 goods, general knowledge) must find them. Pre-registered before running analysis/co/z164.py.",
+ "written": "2026-12-12T04:47Z",
+ "observables": "measured (a fraction follows) vs counted; size of the whole-number part; sex mark (F/M in the sign name)",
+ "arms": {"primary": "no abundance (the author saw Linear A sign counts before writing the lore)", "secondary": "with abundance bands (contaminated)", "control": "lore permuted among goods, 500 permutations"},
+ "pass_rule": "primary arm: M1 top-3 >= 0.6 AND greedy exact >= 0.4 over goods with a secure sign, both above the shuffled 95th percentile. Only if it passes: candidate lists for Linear A commodity signs of unknown meaning.",
+ "prediction": "FAIL: the measured goods (grain, figs, olives, oil, wine, cyperus) look alike when only fractions and sizes are visible; animals separate by sex marks, men by counting"}

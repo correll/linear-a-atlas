@@ -1,0 +1,25 @@
+{
+  "_about": "Z164 goods inventory for Neopalatial Crete (Linear A administrations), from general archaeological knowledge: storage of grain, olive oil and wine in pithoi; figs and olives; aromatics (cyperus) and saffron (frescoes of saffron gathering); sheep, goats, pigs, cattle; textile production (loom weights) and wool; copper ingots; gold; stone and clay vessels. Same schema as data/lore/mycenaean/goods_inventory.json, reduced to what Linear A shows: measured (written with fractions) vs counted, sizes, sex marks. Abundance bands are given but used only in a secondary arm: the author saw Linear A sign counts before writing this file.",
+  "present": {
+    "wheat":   {"family": "grain",     "measured": {"measured": 0.6, "count": 0.4}, "sizes": ["1", "2-9", "10-99"], "abundance": "common", "sexed": false},
+    "barley":  {"family": "grain",     "measured": {"measured": 0.6, "count": 0.4}, "sizes": ["1", "2-9", "10-99"], "abundance": "rare", "sexed": false},
+    "figs":    {"family": "food",      "measured": {"measured": 0.5, "count": 0.5}, "sizes": ["1", "2-9", "10-99"], "abundance": "common", "sexed": false},
+    "olives":  {"family": "food",      "measured": {"measured": 0.5, "count": 0.5}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "oil":     {"family": "liquid",    "measured": {"measured": 0.5, "count": 0.5}, "sizes": ["1", "2-9"], "abundance": "common", "sexed": false},
+    "wine":    {"family": "liquid",    "measured": {"measured": 0.5, "count": 0.5}, "sizes": ["1", "2-9", "10-99"], "abundance": "common", "sexed": false},
+    "honey":   {"family": "liquid",    "measured": {"measured": 0.5, "count": 0.5}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "cyperus": {"family": "aromatic",  "measured": {"measured": 0.6, "count": 0.4}, "sizes": ["1", "2-9"], "abundance": "common", "sexed": false},
+    "saffron": {"family": "aromatic",  "measured": {"measured": 0.6, "count": 0.4}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "sheep":   {"family": "livestock", "measured": {"count": 1.0}, "sizes": ["2-9", "10-99", "100+"], "abundance": "common", "sexed": true},
+    "goat":    {"family": "livestock", "measured": {"count": 1.0}, "sizes": ["1", "2-9", "10-99"], "abundance": "rare", "sexed": true},
+    "pig":     {"family": "livestock", "measured": {"count": 1.0}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": true},
+    "cattle":  {"family": "livestock", "measured": {"count": 1.0}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": true},
+    "man":     {"family": "people",    "measured": {"count": 1.0}, "sizes": ["1", "2-9", "10-99"], "abundance": "common", "sexed": false},
+    "woman":   {"family": "people",    "measured": {"count": 1.0}, "sizes": ["1", "2-9", "10-99"], "abundance": "rare", "sexed": false},
+    "wool":    {"family": "textile",   "measured": {"measured": 0.4, "count": 0.6}, "sizes": ["1", "2-9", "10-99"], "abundance": "rare", "sexed": false},
+    "cloth":   {"family": "textile",   "measured": {"count": 1.0}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "copper":  {"family": "metal",     "measured": {"measured": 0.6, "count": 0.4}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "gold":    {"family": "metal",     "measured": {"measured": 0.6, "count": 0.4}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "vessel":  {"family": "equipment", "measured": {"count": 1.0}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false}
+  }
+}
