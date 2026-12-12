@@ -1053,3 +1053,4 @@
 - 18:28Z 12 Dec: Z197: the tree's Pylos gain does not replicate on halves (30% of halves, bar 70%); co-occurrence adds nothing at Thebes or Mycenae+Tiryns; abundance helps everywhere.
 - 18:33Z 12 Dec: Z198-Z199: joining the writing evidence as a proper likelihood (summed over a sign's uses) + abundance reads 0.30-0.33 of signs at both palaces (Knossos halves 0.328 vs 0.198 averaged, confirmed); the room layer still cannot name oil (family-level), and small archives do not gain.
 - 18:43Z 12 Dec: Z200: tempered join (one dependence parameter, fitted on Knossos) does not carry to the small archives; fitting on exact accuracy is too noisy.
+- 18:43Z 12 Dec: Z201: a dependence parameter fitted on Knossos by log score (rho 0.2, at most ~5 effective uses per sign) carries: Pylos 0.364 exact, best log score at Pylos and Thebes; summing is grossly overconfident. New default join.
