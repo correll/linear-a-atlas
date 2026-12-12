@@ -1034,3 +1034,4 @@
 - 05:37Z 12 Dec: Z177. With Linear A-like observables the size lists carry the within-kind choice; sex marks only the kind. Next list Y1-Y4 drafted in CLAUDE.md (Y1: lore-free separability ceiling of Linear A's known crop signs).
 - 05:42Z 12 Dec: Z178 (Y1, Y2). Lore-free ceiling: six crop signs separable from what each use records at balanced accuracy 0.275 in Linear A (bar 0.30, missed narrowly; above chance p 0.003), 0.31-0.36 in Linear B. Any lore of this form can choose oil rather than wine in about one use in three to four, at best.
 - 05:47Z 12 Dec: Z179 (Y3). No-lore kind candidates for 26 unknown Linear A commodity signs (crop 14, people 12), with flags for signs whose kind the rule cannot name (vessels, talent) and one parsing gap (CAPm).
+- 05:52Z 12 Dec: Z180. No-lore kind rule robust to its thresholds (LB 0.72-0.83, LA 9-10 of 11); threshold-sensitive unknown signs: *304, *301, *306, *312.
