@@ -1,0 +1,88 @@
+{
+ "selection_on_linear_b": {
+  "0": {
+   "exact": 0.21990000000000004,
+   "greedy": 0.23149999999999998,
+   "m1": 0.42356725146198826,
+   "criterion": 0.3275336257309941
+  },
+  "2": {
+   "exact": 0.2479,
+   "greedy": 0.2193,
+   "m1": 0.45573099415204676,
+   "criterion": 0.33751549707602335
+  },
+  "5": {
+   "exact": 0.23859999999999998,
+   "greedy": 0.24220000000000003,
+   "m1": 0.4487719298245613,
+   "criterion": 0.3454859649122807
+  },
+  "10": {
+   "exact": 0.21060000000000004,
+   "greedy": 0.242,
+   "m1": 0.4487719298245613,
+   "criterion": 0.3453859649122807
+  },
+  "20": {
+   "exact": 0.1883,
+   "greedy": 0.2312,
+   "m1": 0.4609941520467835,
+   "criterion": 0.34609707602339174
+  }
+ },
+ "k": 20,
+ "linear_a": {
+  "exact": 0.5,
+  "greedy": 0.3,
+  "m1": 0.7,
+  "n_goods": 10,
+  "n_signs": 73,
+  "greedy_choice": {
+   "cattle": "*22",
+   "cyperus": "CYP",
+   "figs": "OLE",
+   "goat": "*22",
+   "man": "GRA",
+   "oil": "OLE",
+   "olives": "OLE",
+   "sheep": "*22",
+   "wheat": "CYP",
+   "wine": "OLE"
+  },
+  "shuffled": {
+   "exact": {
+    "mean": 0.055,
+    "q95": 0.2
+   },
+   "greedy": {
+    "mean": 0.087,
+    "q95": 0.2
+   },
+   "m1": {
+    "mean": 0.239,
+    "q95": 0.4
+   }
+  }
+ },
+ "verdict": "FAIL by the pre-set rule (greedy exact 0.3 < 0.4); M1 0.7 passes; exact assignment 0.5",
+ "assignment_right": [
+  "cattle=*23",
+  "figs=NI",
+  "goat=*22",
+  "man=VIR",
+  "oil=OLE"
+ ],
+ "assignment_wrong": {
+  "wheat": "OLIV",
+  "wine": "*304",
+  "olives": "*306",
+  "cyperus": "*308",
+  "sheep": "HIDE (and *21 to pig)"
+ },
+ "p_vs_shuffled_2000": {
+  "exact>=0.5": 0.0005,
+  "m1>=0.7": 0.0005
+ },
+ "caveat": "the top-3 lists are the same for all six measured goods (OLE, NI, CYP) and for all three animals (*22, *21, *23): the lore sorts Linear A signs into kinds (crop or liquid / animal / people), and which crop is decided by frequency and luck. Not a reading."
+}
