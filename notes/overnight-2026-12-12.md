@@ -1,0 +1,49 @@
+# Overnight 11-12 Dec 2026: the owner's goods-inventory idea
+
+Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
+... you can try other languages to learn how to optimize."
+
+## What was tested (all pre-registered before any fit; keys in data/z157-z160_key.json)
+
+| Test | Unknowns | Lore | Known answer | Result |
+|---|---|---|---|---|
+| Z157 | Sumerian written forms (no goods signs) | 29 traded goods: measure, size, abundance; 8 absent look-alikes | ORACC lemmas | 0.14 of 28 goods found (bar 0.5); 0.04 at Linear A size |
+| Z157 it. 2 | same, tuned on Girsu | + goods recorded together, context vectors, goods-word pool | held-out archives | 0.14 again |
+| Z158 | Linear B commodity signs (measure signs visible) | 26 goods, informed (best case) | standard sign meanings | 0.23 Pylos, 0.17 Knossos (bar 0.5) |
+| Z159 | same, top-3 lists, Linear A-like observables | same | same | 0.36-0.49 of goods have the right sign in their top 3 (bar 0.5; chance 0.10) |
+| Z160 | same, coupled model, Gibbs marginals | + family / together pairs | same | coupling lowers the lists (0.47 -> 0.38) |
+| Z161 | Linear A fractions | - | dry vs liquid known signs | no clear measure class (p 0.06) |
+| Z162 | Linear B signs, lore built up rung by rung | presence ... oracle | same | presence alone 0.03; my lore 0.32; oracle lore 0.75 exact |
+| Z163 | Linear B signs | lore measured at the other palace | same | 0.11-0.23: does not carry |
+| Z164 | Linear A's 10 secure commodity signs hidden among 73 | Minoan inventory | Linear B equivalences | 1 of 10; rare unknown signs take the crops |
+| Z165 | same, small-sample shrinkage chosen on Linear B | same | same | 5 of 10 (p 0.0005), top-3 0.7, but only at the level of kinds |
+
+## What the numbers say
+
+1. **The optimiser was never the limit.** Exact assignment, MILP and local search all find their optimum; the optimum
+   is wrong because the evidence that ties a particular form to a particular good is thin.
+2. **Presence alone barely helps.** Adding absent look-alikes (iron, camel, rice ...) to the inventory costs only
+   0.02-0.07 in the candidate lists: absent goods have no form in the texts, so ruling them out removes meanings no
+   word would have taken anyway. The hard choice is among the goods that WERE traded.
+3. **Lore must distinguish, not only list.** Goods that the lore describes alike (barley and figs; goat and pig;
+   lamb, cattle, donkey) swap places. What separates them in the data: how they are measured (dry / liquid / weight,
+   which Linear A does not write), relative abundance, and which goods are recorded together.
+4. **A hard one-to-one rule hurts** when the scores cannot tell goods apart (greedy beat the exact assignment in every
+   Z158 cell): one confusion becomes two errors.
+5. **There is real signal**: every arm beats shuffled lore by a wide margin (top-3 0.36-0.49 vs 0.10). Lore narrows a
+   commodity sign to a short list; it does not read it.
+
+## The one positive result, and its limit
+Z162 shows the idea is sound in principle: if the lore described each good's behaviour in the records precisely
+(measure, sizes, sex marks, abundance), the optimum would read 52-75% of Linear B's commodity signs exactly. Everything
+short of that oracle falls far below: hand-written lore 0.17-0.32, lore measured at the neighbouring palace 0.11-0.23,
+presence alone 0.00-0.03. Inside Linear A (Z165) the lore sorts signs into kinds (crops and liquids, animals, people) and
+gets 5 of 10 known signs, but all six crops and liquids share one candidate list: it cannot say which sign is oil and
+which is wine. Linear A's fractions do not clearly separate dry from liquid goods (Z161), which is the observable that
+made the difference in Linear B.
+
+## Open for the owner
+- A further known-answer script where meanings were recovered from number systems: proto-cuneiform (CDLI/ORACC) or
+  Proto-Elamite. Needs a download; not done without the owner's go-ahead.
+- Whether to apply the candidate-list method to Linear A's commodity signs of unknown meaning even though Z159 missed its
+  bar narrowly (it would be reported with the Linear B hit rate attached, as candidate lists, not readings).
