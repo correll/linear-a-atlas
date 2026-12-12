@@ -1,0 +1,5 @@
+{"test": "Z175: within-kind choice (oil rather than wine). Lore's best good per known sign split into P(kind right) and P(good right | kind right) vs chance within the kind. Linear B (Pylos, Knossos, 250 x 5; hand lore and held-out oracle; 'la' and 'full') and Linear A (Z165 set-up). Pre-registered before running analysis/co/z175.py.",
+ "written": "2026-12-12T05:28Z",
+ "pass_rule": "lore CHOOSES within kinds if P(good | kind right) >= 2 x chance at BOTH Linear B sites for hand lore with Linear A-like observables",
+ "predictions": {"1": "hand lore, 'la': fails (within-kind about 1-1.5 x chance)", "2": "held-out oracle, 'full': passes (>= 2 x chance at both sites)", "3": "Linear A: within-kind at or below chance"},
+ "reading_fixed_in_advance": "the owner's idea is about choosing within a kind (which crop); if hand lore fails here it gives no 'oil rather than wine' information beyond the kind, which Z168/Z174 show the sign format already gives"}
