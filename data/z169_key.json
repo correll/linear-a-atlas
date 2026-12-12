@@ -1,0 +1,4 @@
+{"test": "Z169: error tolerance of the goods-inventory idea. Oracle lore (Z162 L6, reads 0.75 / 0.52 of Linear B signs exactly at 250 tablets) corrupted at error rate e in {0, 0.1, 0.2, 0.3, 0.5}; where along this curve does hand-written lore (Z162 L5: 0.32 Pylos, 0.18 Knossos) sit? Descriptive; pre-registered before running analysis/co/z169.py.",
+ "written": "2026-12-12T04:59Z",
+ "predictions": {"1": "exact accuracy falls below 0.4 at Pylos by e = 0.2: the method needs lore with under ~20% error in every detail", "2": "M1 (top-3) degrades more slowly than exact", "3": "hand-written lore sits at about e = 0.3"},
+ "use": "the e at which exact accuracy halves is the lore precision the idea needs; compare with what any source (texts, archaeology) can give for Linear A"}
