@@ -14,10 +14,12 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
   archives. In Sumerian, where goods are words with units, the lore adds a little (+7 points at kind level).
 - **Choosing the good within a kind ('oil rather than wine')** works modestly in Sumerian (about 3x chance on the test
   archives, 2.6x and p 0.06 on Girsu) and at one of two Linear B palaces with hand lore; it needs ~250 tablets to show.
+- **At word level the sentence itself fails** (Z187, Linear B): goods words sit on their own goods' tablets, but among
+  the words most tied to oil tablets only 1 in 34 means oil; the rest are the names and terms of the oil office.
 - **For Linear A it does not work:** its records barely separate the crop signs from each other (balanced accuracy 0.275,
   chance 0.17), its corpus is far below 250 tablets, and the one apparent hit (Z165, 5 of 10) was luck of one lore file.
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z186_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z187_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -52,6 +54,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z184 | same, 34 / 100 / 250 tablets | same | same | shows only at 250 tablets; at Linear A's 34 too few words |
 | Z185 | Sumerian words, lore details removed one at a time | ablations | same | the measuring units carry it; abundance nothing; my size lists seemed to hurt (post hoc) |
 | Z186 | Girsu archive | full vs no size lists | same | not confirmed (level); full lore within kind 2.6x, p 0.06: weaker than on the test archives |
+| Z187 | Linear B words, by the goods on their tablets | 'oil on the tablet -> oil word' | 20 known goods words | goods words do sit with their goods (0.80) but are 1 in 34 of the words on oil tablets |
 
 ## Lessons for the method
 1. **The optimiser was never the limit.** Exact assignment, MILP, local search and Gibbs sampling all find their

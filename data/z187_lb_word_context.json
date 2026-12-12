@@ -1,0 +1,153 @@
+{
+ "tablets_with_goods": 2086,
+ "key_found": 20,
+ "recall": 0.8,
+ "null_mean": 0.152,
+ "null_q95": 0.3,
+ "p": 9.999000099990002e-05,
+ "key_detail": {
+  "e-ra3-wo": {
+   "truth": "liquid",
+   "top": "liquid",
+   "tablets": 5
+  },
+  "e-ra-wo": {
+   "truth": "liquid",
+   "top": "liquid",
+   "tablets": 1
+  },
+  "me-ri": {
+   "truth": "liquid",
+   "top": "equipment",
+   "tablets": 5
+  },
+  "ko-ri-ja-do-no": {
+   "truth": "food",
+   "top": "food",
+   "tablets": 6
+  },
+  "ko-ri-a2-da-na": {
+   "truth": "food",
+   "top": "food",
+   "tablets": 1
+  },
+  "ku-pa-ro": {
+   "truth": "food",
+   "top": "food",
+   "tablets": 1
+  },
+  "ku-pa-ro2": {
+   "truth": "food",
+   "top": "food",
+   "tablets": 2
+  },
+  "si-to": {
+   "truth": "grain",
+   "top": "grain",
+   "tablets": 1
+  },
+  "pe-mo": {
+   "truth": "grain",
+   "top": "grain",
+   "tablets": 65
+  },
+  "pe-ma": {
+   "truth": "grain",
+   "top": "food",
+   "tablets": 6
+  },
+  "ka-ko": {
+   "truth": "metal",
+   "top": "metal",
+   "tablets": 13
+  },
+  "ku-ru-so": {
+   "truth": "metal",
+   "top": "equipment",
+   "tablets": 1
+  },
+  "pa-we-a": {
+   "truth": "textile",
+   "top": "textile",
+   "tablets": 19
+  },
+  "pa-we-a2": {
+   "truth": "textile",
+   "top": "textile",
+   "tablets": 1
+  },
+  "i-qo": {
+   "truth": "livestock",
+   "top": "food",
+   "tablets": 2
+  },
+  "i-qi-ja": {
+   "truth": "equipment",
+   "top": "equipment",
+   "tablets": 3
+  },
+  "di-pa": {
+   "truth": "equipment",
+   "top": "equipment",
+   "tablets": 2
+  },
+  "ti-ri-po": {
+   "truth": "equipment",
+   "top": "equipment",
+   "tablets": 2
+  },
+  "ko-wo": {
+   "truth": "people",
+   "top": "people",
+   "tablets": 127
+  },
+  "ko-wa": {
+   "truth": "people",
+   "top": "people",
+   "tablets": 76
+  }
+ },
+ "precision": {
+  "equipment": {
+   "words_with_top": 38,
+   "key_words": 1,
+   "precision": 0.026
+  },
+  "food": {
+   "words_with_top": 14,
+   "key_words": 1,
+   "precision": 0.071
+  },
+  "grain": {
+   "words_with_top": 133,
+   "key_words": 1,
+   "precision": 0.008
+  },
+  "liquid": {
+   "words_with_top": 34,
+   "key_words": 1,
+   "precision": 0.029
+  },
+  "livestock": {
+   "words_with_top": 57,
+   "key_words": 0,
+   "precision": 0.0
+  },
+  "metal": {
+   "words_with_top": 62,
+   "key_words": 1,
+   "precision": 0.016
+  },
+  "people": {
+   "words_with_top": 74,
+   "key_words": 2,
+   "precision": 0.027
+  },
+  "textile": {
+   "words_with_top": 26,
+   "key_words": 1,
+   "precision": 0.038
+  }
+ },
+ "verdict": "as predicted: RECALL PASSES (16 of 20 key goods words have their own family as top tablet context; 0.80 vs null 0.15, p 0.0001), PRECISION FAILS everywhere (0.00-0.07): of the 34 word types most tied to oil/liquid tablets 1 is an oil word, of 133 tied to grain tablets 1 is a grain word, of 62 tied to metal 1. Tablet context gives a word's domain, not its meaning: 'oil on the tablet' does not make a word likely to mean oil, it makes it likely to be a name or term on an oil tablet."
+}
