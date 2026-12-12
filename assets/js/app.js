@@ -29,9 +29,9 @@
 
   /* ---------- router ---------- */
   /* Organising principle: place -> text -> word -> evidence. Four top tabs; every page links to the others. */
-  const pages = ['home', 'place', 'atlas', 'text', 'words', 'word', 'key', 'meaning', 'knowledge', 'seals', 'stats', 'hypotheses', 'findings', 'literature', 'data', 'generator'];
+  const pages = ['home', 'place', 'atlas', 'text', 'words', 'word', 'key', 'meaning', 'knowledge', 'seals', 'clues', 'stats', 'hypotheses', 'findings', 'literature', 'data', 'generator'];
   const TOP = { home: 'places', place: 'places', atlas: 'texts', text: 'texts', words: 'words', word: 'words' };
-  const EVID = [['key', 'Key findings'], ['hypotheses', 'Hypotheses'], ['findings', 'Findings'], ['stats', 'Statistics'], ['seals', 'Seals'], ['meaning', 'Meaning map'], ['knowledge', 'Knowledge graph'], ['literature', 'Literature'], ['generator', 'Hypothesis generator'], ['data', 'Data & methods']];
+  const EVID = [['key', 'Key findings'], ['hypotheses', 'Hypotheses'], ['findings', 'Findings'], ['stats', 'Statistics'], ['seals', 'Seals'], ['clues', 'Archaeology clues'], ['meaning', 'Meaning map'], ['knowledge', 'Knowledge graph'], ['literature', 'Literature'], ['generator', 'Hypothesis generator'], ['data', 'Data & methods']];
   const ALIAS = { '': 'home', places: 'home', texts: 'atlas', evidence: 'key' };
   const rendered = {};
   function route() {
@@ -51,6 +51,7 @@
     if (page === 'text') { renderText(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
     if (page === 'word') { renderWordPage(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
     if (page === 'place') { renderPlace(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
+    if (page === 'clues') { renderClues(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
     if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, key: renderKey, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, knowledge: renderKnowledge, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData, generator: () => {} })[page](); }
     if (page === 'knowledge' && id) { const go = () => showEntity(decodeURIComponent(id)); if (KG) go(); else load('knowledge').then(() => setTimeout(go, 50)); }
     else window.scrollTo({ top: 0 });
@@ -630,6 +631,40 @@
     table('#sealsites', [['Seal', 'seal'], ['Motif', 'motif'], ['CMS', 'cms'], ['Sites (nodules)', 'sites'], ['Inscribed documents', (r) => el('span', { class: 'mono', text: r.inscribed })], ['Signs', 'signs'], ['Source', (r) => (safeUrl(r.source_url) ? el('a', { href: r.source_url, target: '_blank', rel: 'noopener', text: (r.source || 'source').split(',')[0] }) : r.source)]], SS);
   }
 
+  /* ---------- ARCHAEOLOGY CLUES ---------- */
+  let CLUES = null;
+  async function renderClues(site) {
+    const first = !CLUES; if (first) CLUES = await load('clues');
+    const C = CLUES.clues, tagOf = (c) => c.kind === 'finds' ? (c.goods || []) : [c.concept_class].filter(Boolean);
+    const fill = (sel, vals) => $(sel).append(...vals.map((v) => el('option', { value: v, text: v })));
+    if (first) {
+      fill('#c-cat', [...new Set(C.map((c) => c.catalogue))]);
+      fill('#c-site', [...new Set(C.map((c) => c.site).filter(Boolean))].sort(natural));
+      fill('#c-tag', [...new Set(C.flatMap(tagOf))].sort());
+      const T = CLUES.tests || {};
+      $('#clue-tests').replaceChildren(el('h3', { text: 'What the tests found' }),
+        ...[['z213_clues_test', 'Finds vs tablets (Z213)'], ['z214_result', 'Concepts vs the Linear B vocabulary (Z214)']].map(([k, t]) =>
+          el('p', {}, el('b', { text: t + ': ' }), T[k] ? (T[k].verdict || '') + '. ' : 'not yet run. ', T[k] ? el('span', { class: 'small muted', text: (T[k].reading || '').split('. Post hoc')[0] + '.' }) : '')));
+      ['#c-q', '#c-kind', '#c-culture', '#c-cat', '#c-site', '#c-tag'].forEach((x) => $(x).addEventListener('input', draw));
+      $('#c-clear').addEventListener('click', () => { ['#c-q', '#c-kind', '#c-culture', '#c-cat', '#c-site', '#c-tag'].forEach((x) => { $(x).value = ''; }); draw(); });
+    }
+    if (site) $('#c-site').value = site;
+    function draw() {
+      const q = $('#c-q').value.trim().toLowerCase(), k = $('#c-kind').value, cu = $('#c-culture').value, ca = $('#c-cat').value, si = $('#c-site').value, tg = $('#c-tag').value;
+      const R = C.filter((c) => (!k || c.kind === k) && (!cu || c.culture === cu) && (!ca || c.catalogue === ca) && (!si || c.site === si) && (!tg || tagOf(c).includes(tg)) &&
+        (!q || [c.statement, c.concept, c.site, c.building, c.room, c.source, (c.goods || []).join(' ')].join(' ').toLowerCase().includes(q)));
+      const shown = R.slice(0, 300);
+      $('#c-count').textContent = `${R.length} of ${C.length} clues` + (R.length > shown.length ? ` (first ${shown.length} shown; narrow the filters to see the rest)` : '');
+      const where = (c) => el('div', {}, el('b', { text: c.site || '' }), c.building ? el('div', { class: 'small', text: c.building }) : '', c.room ? el('div', { class: 'small muted', text: c.room }) : '');
+      const what = (c) => el('div', {}, c.concept ? el('b', { text: c.concept + ' ' }) : '', el('span', { text: c.statement || '' }), c.note ? el('div', { class: 'small muted', text: c.note }) : '');
+      const tags = (c) => el('div', { class: 'small' }, tagOf(c).join(', '), c.medium ? el('div', { class: 'muted', text: c.medium }) : '', c.evidence_type ? el('div', { class: 'muted', text: c.evidence_type + (c.strength ? ', ' + c.strength : '') }) : '');
+      const src = (c) => el('div', { class: 'small' }, safeUrl(c.url) ? el('a', { href: c.url, target: '_blank', rel: 'noopener', text: c.source || 'source' }) : (c.source || ''));
+      $('#c-table').replaceChildren(el('thead', {}, el('tr', {}, ...['Place', 'Date', 'What', 'Goods / type', 'Source'].map((h) => el('th', { text: h })))),
+        el('tbody', {}, ...shown.map((c) => el('tr', { id: 'clue-' + c.id }, el('td', {}, where(c)), el('td', { class: 'small', text: (c.period || '') + (c.contemporaneous === 'yes' ? ' (tablet level)' : '') }), el('td', {}, what(c)), el('td', {}, tags(c)), el('td', {}, src(c))))));
+    }
+    draw();
+  }
+
   /* ---------- STATISTICS ---------- */
   async function renderStats() {
     const [AM, SP, NET, Q, G, SC] = await Promise.all([load('assoc_matrix'), load('sign_position'), load('word_network'), load('quantities'), load('commodity_pairs'), load('scribe_commodity')]);
@@ -1193,6 +1228,7 @@
 
   /* ---------- DATA ---------- */
   const FILES = {
+    clues: 'Archaeological clue catalogues (Z213, Z214): 1,129 cited finds, installations and images from Minoan and Mycenaean sites, frozen before testing, in our own words (analysis/co/clues_build.py).',
     generator: 'Hypothesis generator: every text with words, its register and goods family, and candidate readings per word with prior weights (analysis/generator_build.py).',
     objects: 'One record per inscribed object: text, glyphs, findspot, scribe, museum number, size, seal, SigLA reading, meaning-map position, image links.',
     object_links: 'Pairs of objects sharing a scribe, a seal, a rare word, or cited together in Younger\'s commentary.',
@@ -1347,8 +1383,16 @@
           el('p', {}, `${objs.length} inscribed objects: `, d3.rollups(objs, (v) => v.length, (o) => o.object).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(', '), '.'),
           words.length ? el('div', {}, el('p', { class: 'small muted', text: 'Its commonest words' }), el('div', { class: 'rel' }, ...words.map((w) => el('a', { class: 'chiplink tkc ' + w.colour, href: wordHref(w.word), title: w.gloss }, el('span', { class: 'lina', text: w.glyphs }), ' ', w.word)))) : '',
           PAP.filter((p) => p.site === site).length ? el('div', {}, el('p', { class: 'small muted', text: 'Papers on this site' }), el('ul', {}, ...PAP.filter((p) => p.site === site).map((p) => el('li', {}, safeUrl(p.url) ? el('a', { href: p.url, target: '_blank', rel: 'noopener', text: p.paper }) : p.paper, p.topic ? ` (${p.topic})` : '')))) : '')),
+      el('p', { id: 'place-clues', class: 'small' }),
       el('h3', { style: 'margin-top:22px', text: 'Inscribed objects found here' }),
       el('div', { class: 'tiles' }, ...objs.map(tileFor)));
+    placeClues(site);
+  }
+  async function placeClues(site) {
+    const box = $('#place-clues'); if (!box) return;
+    const D = await load('clues').catch(() => null); if (!D) return;
+    const n = D.clues.filter((c) => c.site === site).length;
+    if (n) box.replaceChildren(el('a', { href: '#/evidence/clues/' + encodeURIComponent(site), text: `${n} archaeological clue${n === 1 ? '' : 's'} recorded for ${site}` }), ' (finds, installations and images, with sources).');
   }
   function tileFor(o) {
     const src = o.drawing || o.photo;

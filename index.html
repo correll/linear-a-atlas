@@ -217,6 +217,31 @@
     </div>
   </section>
 
+  <!-- CLUES -->
+  <section class="page" id="page-clues">
+    <div class="wrap">
+      <div class="kicker">Archaeology clues</div>
+      <h2>What was found, and what people cared about</h2>
+      <p class="lede">Over a thousand published finds, installations and images from Minoan Crete and the Mycenaean mainland, each tied to a place and cited. They were collected without looking at any inscription, then frozen and used as test evidence. Descriptions are in our own words; follow the source link for the original publication.</p>
+      <div class="card" id="clue-tests"></div>
+      <div class="atlas">
+        <aside class="side" aria-label="Clue filters">
+          <label>Search<input type="search" id="c-q" placeholder="saffron, bull-leaping, pithos, Room 7" autocomplete="off" spellcheck="false"></label>
+          <label>Kind<select id="c-kind"><option value="">Finds and concepts</option><option value="finds">Finds at a site or room</option><option value="concepts">Concepts people cared about</option></select></label>
+          <label>Culture<select id="c-culture"><option value="">Minoan and Mycenaean</option><option>Minoan</option><option>Mycenaean</option></select></label>
+          <label>Catalogue<select id="c-cat"><option value="">All catalogues</option></select></label>
+          <label>Site<select id="c-site"><option value="">All sites</option></select></label>
+          <label>Goods or concept type<select id="c-tag"><option value="">Any</option></select></label>
+          <button class="btn ghost" id="c-clear" type="button">Clear filters</button>
+        </aside>
+        <div>
+          <p class="muted small" id="c-count"></p>
+          <div class="tablewrap"><table class="t" id="c-table"></table></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- STATISTICS -->
   <section class="page" id="page-stats">
     <div class="wrap">
