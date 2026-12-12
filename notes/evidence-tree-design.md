@@ -36,3 +36,14 @@ For one unknown sign or word w with hidden meaning g (a good, or a word class):
 
 The find-context layer needs room-by-room find lists for Linear A sites before it can help Linear A; the gate on Pylos
 (Z193) says whether it is worth getting them.
+
+## Results so far (12 Dec)
+| Test | Result |
+|---|---|
+| Z193 room finds added to the writing layer, Pylos | no gain; oil magazines exactly right (36 of 41 OLE uses); NE Workshop lore wrong for its tablets |
+| Z194 room finds in place of the writing layer | fails: oil goes to a rare sign that sits only in oil rooms |
+| Z195 full tree, one layer dropped at a time | Pylos 0.318 vs writing alone 0.182, every layer earns its place; Knossos no better than writing alone |
+| Z196 shuffled lore per layer, Pylos | rooms p 0.050, co-occurrence p 0.065: right direction, edge of chance |
+
+Reading: joined, the layers help where each has something to say (Pylos: oil rooms, goods recorded together); each
+alone is weak. The gain is 1-2 goods per layer at Pylos and not yet replicated at a second site.

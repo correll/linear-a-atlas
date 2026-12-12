@@ -1049,3 +1049,4 @@
 - 18:10Z 12 Dec: Z192 pre-registered: proto-cuneiform test (15 goods, Uruk lore written blind, parser self-tested). Waits only on the 87 MB CDLI download.
 - 18:16Z 12 Dec: X4 done: the site already reflects the corrected store (lexicon rebuild byte-identical; knowledge graph differs only in 16 Louvain word-group facts, environment-dependent). No rebuild. `python -I` ignores PYTHONHASHSEED; seven overnight scripts checked under two hash seeds: identical.
 - 18:22Z 12 Dec: Evidence tree designed (notes/evidence-tree-design.md). Z193: Pylos room finds add nothing (oil already right; oil magazines exactly right, NE Workshop lore wrong). Z194: rooms alone send oil to a rare sign (PO) in the oil rooms, not OLE; layers only work joined.
+- 18:24Z 12 Dec: Z195-Z196 full evidence tree on Linear B: at Pylos all four layers help (0.318 vs 0.182 for writing alone), each new layer at the edge of chance (p 0.05 / 0.065); at Knossos the tree is no better than writing alone.

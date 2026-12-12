@@ -1,0 +1,113 @@
+{
+ "Pylos": {
+  "full": {
+   "exact": 0.318,
+   "m1": 0.455,
+   "right": [
+    "armour",
+    "bronze",
+    "figs",
+    "flour",
+    "man",
+    "olives",
+    "sheep"
+   ]
+  },
+  "W_only": {
+   "exact": 0.182,
+   "m1": 0.364,
+   "right": [
+    "bronze",
+    "gold",
+    "sheep",
+    "wine"
+   ]
+  },
+  "minus_A": {
+   "exact": 0.136,
+   "m1": 0.364,
+   "right": [
+    "armour",
+    "bronze",
+    "sheep"
+   ]
+  },
+  "minus_C": {
+   "exact": 0.227,
+   "m1": 0.5,
+   "right": [
+    "bronze",
+    "flour",
+    "man",
+    "oil",
+    "sheep"
+   ]
+  },
+  "minus_R": {
+   "exact": 0.273,
+   "m1": 0.455,
+   "right": [
+    "bronze",
+    "figs",
+    "flour",
+    "man",
+    "olives",
+    "sheep"
+   ]
+  },
+  "minus_W": {
+   "exact": 0.0,
+   "m1": 0.136,
+   "right": []
+  }
+ },
+ "Knossos": {
+  "full": {
+   "exact": 0.174,
+   "m1": 0.304,
+   "right": [
+    "cattle",
+    "goat",
+    "oil",
+    "sheep"
+   ]
+  },
+  "W_only": {
+   "exact": 0.174,
+   "m1": 0.391,
+   "right": [
+    "cattle",
+    "figs",
+    "flour",
+    "pig"
+   ]
+  },
+  "minus_A": {
+   "exact": 0.087,
+   "m1": 0.304,
+   "right": [
+    "cattle",
+    "pig"
+   ]
+  },
+  "minus_C": {
+   "exact": 0.174,
+   "m1": 0.348,
+   "right": [
+    "flour",
+    "goat",
+    "sheep",
+    "wool"
+   ]
+  },
+  "minus_W": {
+   "exact": 0.087,
+   "m1": 0.043,
+   "right": [
+    "oil",
+    "sheep"
+   ]
+  }
+ },
+ "verdict": "PASS AT PYLOS ONLY (rule needs both sites: FAIL). Pylos: full tree 0.318 (7 of 22 goods) beats W only 0.182 and every one-layer drop (minus R 0.273, minus C 0.227, minus A 0.136, minus W 0.0): all four layers earn their place, R and C against my prediction. Knossos (no room layer): full 0.174 = W only = minus C; abundance earns its place (minus A 0.087). The joined tree loses oil at Pylos (oil right in minus C)."
+}

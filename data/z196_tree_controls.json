@@ -1,0 +1,14 @@
+{
+ "real": 0.318,
+ "C_shuffled": {
+  "mean": 0.179,
+  "q95": 0.318,
+  "p": 0.06467661691542288
+ },
+ "R_shuffled": {
+  "mean": 0.214,
+  "q95": 0.273,
+  "p": 0.04975124378109453
+ },
+ "verdict": "MARGINAL, prediction wrong way round: rooms shuffled p 0.050 (just under the bar), co-occurrence lore shuffled p 0.065 (just over). Both layers point the right way (shuffled means 0.214 and 0.179 fall BELOW the ablated values 0.273 and 0.227, so wrong lore hurts), but at Pylos each adds 1-2 goods of 22, at the edge of chance, and C does not replicate at Knossos (Z195)."
+}
