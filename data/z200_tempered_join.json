@@ -1,0 +1,34 @@
+{
+ "knossos_fit": {
+  "0.0": 0.304,
+  "0.003": 0.391,
+  "0.01": 0.435,
+  "0.03": 0.261,
+  "0.1": 0.391,
+  "0.3": 0.304,
+  "1.0": 0.174
+ },
+ "rho": 0.01,
+ "pylos_full": {
+  "rho": 0.273,
+  "sum": 0.273,
+  "mean": 0.227
+ },
+ "pylos_halves_mean": {
+  "rho": 0.297,
+  "sum": 0.302,
+  "mean": 0.238
+ },
+ "pylos_halves_rho_ge_best_other": 0.8,
+ "Thebes": {
+  "rho": 0.143,
+  "sum": 0.143,
+  "mean": 0.286
+ },
+ "Mycenae+Tiryns": {
+  "rho": 0.25,
+  "sum": 0.25,
+  "mean": 0.375
+ },
+ "verdict": "FAIL (1 of 4; prediction wrong): rho fitted on Knossos = 0.01 (exact 0.435, but the grid is non-monotone: 0.391 at 0.003, 0.261 at 0.03, 0.391 at 0.1, so exact accuracy over ~23 goods is too noisy a criterion to fit on). Tested: Pylos full 0.273 = sum (>= best, the one pass); Pylos halves 0.297 vs sum 0.302 (>= best other in 80% of halves); Thebes 0.143 vs mean 0.286; Mycenae+Tiryns 0.25 vs mean 0.375. Small archives prefer averaging, palaces summing: the power is corpus-dependent and cannot be carried at this rho. Next per the literature: fit on a smooth criterion (log score of the true good's marginal, or a calibration rule) instead of exact accuracy."
+}
