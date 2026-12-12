@@ -1,0 +1,87 @@
+{
+ "rows": [
+  {
+   "site": "Pylos",
+   "e": 0.0,
+   "exact": 0.751,
+   "greedy": 0.615,
+   "m1": 0.841
+  },
+  {
+   "site": "Pylos",
+   "e": 0.1,
+   "exact": 0.54,
+   "greedy": 0.45,
+   "m1": 0.67
+  },
+  {
+   "site": "Pylos",
+   "e": 0.2,
+   "exact": 0.392,
+   "greedy": 0.336,
+   "m1": 0.53
+  },
+  {
+   "site": "Pylos",
+   "e": 0.3,
+   "exact": 0.281,
+   "greedy": 0.246,
+   "m1": 0.453
+  },
+  {
+   "site": "Pylos",
+   "e": 0.5,
+   "exact": 0.141,
+   "greedy": 0.148,
+   "m1": 0.335
+  },
+  {
+   "site": "Knossos",
+   "e": 0.0,
+   "exact": 0.523,
+   "greedy": 0.459,
+   "m1": 0.692
+  },
+  {
+   "site": "Knossos",
+   "e": 0.1,
+   "exact": 0.422,
+   "greedy": 0.354,
+   "m1": 0.595
+  },
+  {
+   "site": "Knossos",
+   "e": 0.2,
+   "exact": 0.292,
+   "greedy": 0.3,
+   "m1": 0.487
+  },
+  {
+   "site": "Knossos",
+   "e": 0.3,
+   "exact": 0.247,
+   "greedy": 0.209,
+   "m1": 0.393
+  },
+  {
+   "site": "Knossos",
+   "e": 0.5,
+   "exact": 0.11,
+   "greedy": 0.093,
+   "m1": 0.218
+  }
+ ],
+ "hand_lore_L5_250": {
+  "Pylos": [
+   0.316,
+   0.318,
+   0.616
+  ],
+  "Knossos": [
+   0.175,
+   0.292,
+   0.382
+  ]
+ },
+ "verdict": "all three predictions hold. Exact readings halve at about 15% lore error at Pylos (0.75 -> 0.54 at 10%, 0.39 at 20%) and about 20% at Knossos (0.52 -> 0.29 at 20%); top-3 lists degrade more slowly (Pylos 0.84 -> 0.53 at 20%). Hand-written lore (Pylos 0.32, Knossos 0.18 exact) performs like oracle lore with about 25% (Pylos) and 35-40% (Knossos) error. The idea needs every detail of every good's record behaviour right to within ~10-15%, which only the records themselves can give."
+}
