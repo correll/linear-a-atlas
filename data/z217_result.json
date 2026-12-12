@@ -804,5 +804,261 @@
     "KI-TA-I"
    ]
   }
- }
+ },
+ "amendment_2": {
+  "HELDOUT_K1B": {
+   "n": 99,
+   "accuracy": 0.556,
+   "commonest_kind_rate": 0.394,
+   "balanced": 0.457,
+   "by_kind": {
+    "person": "27/39",
+    "place": "5/21",
+    "religious": "21/22",
+    "transaction": "0/12",
+    "goods": "2/5"
+   }
+  },
+  "COVERAGE_KB": {
+   "covered": 98,
+   "of": 102,
+   "score_gap_KB_minus_NORELB": 923.2,
+   "words_changed_by_forbidding": 187
+  },
+  "VOCAB_EFFECT_KB_vs_KB0": {
+   "concept": 209,
+   "kind": 110
+  },
+  "defects": {
+   "SA-RA₂": {
+    "KB": "food:grain",
+    "K1B": "food:grain"
+   },
+   "PO-TO-KU-RO": {
+    "KB": "total",
+    "K1B": "person"
+   },
+   "KI-RO": {
+    "KB": "owed",
+    "K1B": "contributed"
+   },
+   "KU-RO": {
+    "KB": "total",
+    "K1B": "vessel"
+   },
+   "A-DU": {
+    "KB": "assessment",
+    "K1B": "assessment"
+   },
+   "DA-ME": {
+    "KB": "food:grain",
+    "K1B": "food:grain"
+   },
+   "KU-NI-SU": {
+    "KB": "food:grain",
+    "K1B": "food:grain"
+   },
+   "KI-KI-NA": {
+    "KB": "person",
+    "K1B": "person"
+   }
+  },
+  "goods_KB": {
+   "food:grain": 35,
+   "food:oil": 10,
+   "food:wine": 9,
+   "aromatic": 6,
+   "animal": 5,
+   "good:fish": 3,
+   "food:figs": 3,
+   "good:olives": 3,
+   "metal": 3,
+   "cloth/wool": 3,
+   "vessel": 3
+  },
+  "religious_KB": {
+   "rite:bull-leaping": 50,
+   "deity:female": 31,
+   "offering:figurine/object": 18,
+   "rite:procession": 3,
+   "offering:animal": 3,
+   "being:genius/griffin": 3,
+   "symbol:double axe": 3,
+   "rite:feast": 3,
+   "rite:tree/stone cult": 3,
+   "offering:food": 3,
+   "symbol:horns/knot": 3,
+   "rite:music/dance": 3,
+   "rite:contest": 3,
+   "offering:liquid": 2
+  },
+  "goods_K1B": {
+   "food:grain": 40,
+   "food:oil": 12,
+   "food:wine": 9,
+   "animal": 4,
+   "vessel": 3,
+   "food:figs": 3,
+   "good:olives": 3,
+   "metal": 3,
+   "cloth/wool": 3,
+   "good:fish": 3,
+   "aromatic": 3
+  },
+  "religious_K1B": {
+   "rite:bull-leaping": 48,
+   "deity:female": 43,
+   "offering:figurine/object": 18,
+   "symbol:horns/knot": 3,
+   "symbol:double axe": 3,
+   "rite:procession": 3,
+   "offering:animal": 3,
+   "offering:food": 3,
+   "rite:feast": 3,
+   "rite:contest": 3,
+   "rite:tree/stone cult": 3,
+   "rite:music/dance": 3,
+   "being:genius/griffin": 3,
+   "offering:liquid": 2
+  },
+  "goods_KB0": {
+   "food:grain": 42,
+   "vessel": 23,
+   "aromatic": 14,
+   "food:oil": 13,
+   "food:wine": 12,
+   "animal": 9,
+   "good:olives": 6,
+   "food:figs": 4,
+   "cloth/wool": 1
+  },
+  "religious_KB0": {
+   "rite:bull-leaping": 106,
+   "offering:figurine/object": 22,
+   "deity:female": 3,
+   "symbol:double axe": 1
+  },
+  "kinds_KB": {
+   "person": 380,
+   "religious": 131,
+   "place": 345,
+   "goods": 83,
+   "transaction": 37
+  },
+  "KB_new_concepts": {
+   "being:genius/griffin": [
+    "A-PA-DU-PA",
+    "JA-SA-SA-RA",
+    "PU₂-RE"
+   ],
+   "good:fish": [
+    "*21F-*118",
+    "KA-KI",
+    "MA-TE-RE"
+   ],
+   "good:olives": [
+    "DA-TU",
+    "I-SE",
+    "KI-TA-I"
+   ],
+   "rite:bull-leaping": [
+    "*301-WA",
+    "A-NA-TI-*301-WA-JA",
+    "A-TA-I-*301-WA-JA",
+    "DA-*118",
+    "DA-DA",
+    "DA-DU-*301",
+    "DA-WA",
+    "DU-*314-RE",
+    "DU-MI-TA-TI-RA₂",
+    "I-JA-RE-DI-JA",
+    "I-KI-RU-QE",
+    "I-NA-TA-I-ZU-DI-SI-KA",
+    "I-WA-JA",
+    "JA-DI-KI-TE-TE-*307-PU₂-RE",
+    "JA-DI-KI-TE-TE-DU-PU₂-RE",
+    "JA-PA-QA",
+    "JA-QE",
+    "JA-SA-JA",
+    "JA-SA-SA",
+    "JA-SA-SA-RA-MA",
+    "JA-TA-I-*301-U-JA",
+    "JA-TI-*321",
+    "JA-WA",
+    "JA-WA-PA₃",
+    "KA-SI-A-TE",
+    "KE-JU-MI",
+    "MA-I",
+    "MA-RU-A",
+    "MI-JA",
+    "NA-SI",
+    "O-DA",
+    "O-SU-QA-RE",
+    "PI-TE-RI",
+    "QA-SA-RA-KU",
+    "QE-SI-TE",
+    "RA-ME",
+    "RE-I-KE",
+    "SA-RA-ME",
+    "SE-JE",
+    "SE-KA-NA-SI",
+    "TA-NA-I-*301-U-TI-NU",
+    "TA-NA-MA-JE",
+    "TA-NA-RA-TE-U-TI-NU",
+    "TA-NU-MU-TI",
+    "TU-ME-I",
+    "U-NA-KA-NA",
+    "U-NA-RU-KA-JA-SI",
+    "U-NA-RU-KA-NA-TI",
+    "U-TI-NU",
+    "𐄌-JA-TI"
+   ],
+   "rite:contest": [
+    "I-NA-JA-PA-QA",
+    "I-NA-JA-RE-TA",
+    "I-PI-NA-MI-NA"
+   ],
+   "rite:feast": [
+    "A-RE-PI-RE-NA",
+    "A-SA-MU-NE",
+    "KA-NI-JA-MI"
+   ],
+   "rite:music/dance": [
+    "I-NA",
+    "JA-U-PA-MA-I-DA",
+    "TU-ME"
+   ],
+   "rite:procession": [
+    "*188-DU-SE",
+    "A-SA-SA-RA",
+    "DA-SE-RA-TE"
+   ],
+   "rite:tree/stone cult": [
+    "A-TA-I-*301-DE-KA",
+    "A-TA-I-*301-WA-E",
+    "JA-I-NWA-ZA"
+   ],
+   "symbol:double axe": [
+    "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU",
+    "A-WA-PI",
+    "I-DA-MA-TE"
+   ],
+   "symbol:horns/knot": [
+    "I-JA",
+    "PA₃-NI-WI",
+    "TO-SA"
+   ]
+  },
+  "sample_formula_words": {
+   "A-TA-I-*301-WA-JA": "rite:bull-leaping",
+   "JA-SA-SA-RA-ME": "offering:animal",
+   "I-PI-NA-MA": "deity:female",
+   "SI-RU-TE": "deity:female",
+   "U-NA-KA-NA-SI": "offering:liquid",
+   "I-DA-MA-TE": "symbol:double axe",
+   "A-DI-KI-TE": "origin:place",
+   "TA-NA-I-*301-TI": "deity:female"
+  }
+ },
+ "reading": "Whole vocabulary (976 types) read jointly; exact optima. (1) Known words as priors: as soft priors (first run) the tier-1 words lost to the summed word-use evidence (KU-RO read as metal); clamped (amendment 1) they hold. HELD-OUT CHECK without any known prior (K1B): kind right for 55.6% of 99 known words (commonest kind 39.4%; balanced 0.46, chance 0.2): religious 21/22 (from the votive register), persons 27/39, places 5/21, transaction words 0/12, goods 2/5. Without being told, the model does not find KU-RO (vessel), PO-TO-KU-RO (person) or KI-RO (contributed). (2) Sacred sites: 98 of 102 sacred documents carry a religious reading (87 without the coverage term); the best reading that leaves them without religious words scores 923 log units lower (187 words change). (3) Defects: KU-RO, PO-TO-KU-RO, KI-RO fixed only by the clamp; SA-RA2 still grain (its averaged sign evidence is small against its slot evidence). BUG found and fixed (amendment 2): the human-sacrifice switch had blocked every new Minoan religious concept, here and in Z215 and Z216. After the fix the religious words collapse again, now onto bull-leaping (50 of 131; 106 without the vocabulary term), because the vocabulary term fills every closed concept to 3 and the overflow goes to the prior's mode. The concept inventory (60 concepts) is far smaller than the vocabulary: 131 religious words cannot have 22 meanings. The single-best reading is the wrong summary of the posterior for a vocabulary; a larger inventory (the 271 Minoan concepts) with open classes for divine names, epithets and cult places is needed before the reading means anything word by word. Predictions: clamp fixes yes; SA-RA2 no; religious spread in prior proportions no; goddess under 40 yes; held-out within 5 points of K1 yes (0.556 vs 0.505)."
 }
