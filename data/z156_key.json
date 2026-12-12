@@ -1,0 +1,78 @@
+{
+ "test": "Z156: the Z155 method on a second script with a known answer, Early Dynastic IIIb Sumerian administrative tablets, with a Sumerian lore repository (owner 11 Dec: 'Try Sumerian (Z156)'; download of epsd2-admin-ed3b.zip approved). Pre-registered before any Z156 fit.",
+ "written": "2026-12-12T01:28Z",
+ "corpus": {
+  "source": "ORACC epsd2/admin/ed3b JSON (CC0), downloaded 11 Dec 2026 to ~/Downloads/linear-a-corpora/oracc/ (not in this repo); object_type 'tablet' only: 3,362 tablets",
+  "builder": "analysis/co/z156_sux_corpus.py (records with the Z153 fields; word = written form; numerals = amounts with the counting multipliers in MULT, other units 1; measure units skipped; LOGO = commodity nouns treated as goods signs)",
+  "slots": "heading (before the first amount line), entry_line (on an amount line), goods_adjacent (directly after a goods sign on an amount line), attached (on a later line of the same entry), last (the document's last word, not on an amount line)",
+  "archive": "provenience (Girsu 1,683, Umma 379, Zabalam 364, Adab 360, Nippur 292, uncertain 202, ...)",
+  "size": "recurring words (2+ tablets) at c = 1: 4,745 types, 100,968 occurrences (Linear B 983 types; Linear A 528 occurrences)"
+ },
+ "answer_key": {
+  "builder": "analysis/sux_gold.py (lists fixed in that file at this commit)",
+  "rule": "a written form is keyed when 80%+ of its lemmatised occurrences map to one kind; proper-noun tags PN/RN person, SN/GN/FN/WN/TN/AN place, DN/MN religious; AJ and quality verbs goods; listed nouns and verbs as in the file",
+  "composition_c1": "2,856 keyed of 4,745 recurring: person 2,113 (74%), place 265, religious 179, transaction 170, goods 129; concept-keyed non-place: deity 117, festival 58, received 27, issued 23, total 6, cult_term 4, owed 2"
+ },
+ "lore": {
+  "repository": "data/lore/sumerian/ (27 concepts, the Mycenaean ids; 26 statements: 10 A, 5 P, 5 N, 3 assumption, 3 T; 10 blind rules, 3 informed)",
+  "audit": "none; frozen as drafted, like Z155"
+ },
+ "model": "the Z155 code path: Z153 EM (mean-field, summed evidence, 40 iterations) and anchors-only; concepts, signatures (sum -> total, after_sum -> owed, head_nosum -> assessed, goodsign -> goods concepts) and kind-normalised rule weights as Z155; features slot (5 Sumerian slots), number bucket, goods family; no series letters exist",
+ "arms": {
+  "blind em (primary)": "EM + word lore at f + blind rules",
+  "blind anchors (secondary)": "anchors-only + blind rules",
+  "informed em (ceiling arm)": "EM + word lore + blind and informed rules"
+ },
+ "grid": {
+  "c": [
+   0.01,
+   0.02,
+   0.05,
+   0.1,
+   0.25,
+   1.0
+  ],
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f_em": [
+   0.0,
+   0.1,
+   0.25,
+   0.5
+  ],
+  "f_anchors": [
+   0.1,
+   0.25,
+   0.5
+  ],
+  "draws": "documents: rng(1000*seed + round(1000*c)), at least 2 tablets; word lore: rng(10000 + 100000*seed + 7*round(1000*c) + round(1000*f))",
+  "note": "c = 0.01 (34 tablets) holds 413-779 recurring occurrences, Linear A's size"
+ },
+ "scores": "kind accuracy and majority-kind share on held-out key words; balanced accuracy (mean recall over the five kinds present); non-place concept accuracy and majority non-place concept",
+ "ceilings_c1": "em oracle (all key words as lore, scored on themselves); rules only on the key words the rules bind (kind and balanced accuracy); anchors leave-one-out on 300 key words drawn with rng(156)",
+ "pass_rule": {
+  "why_changed": "74% of key words are personal names, so the Z153 test 'kind accuracy exceeds the majority share by 0.15' cannot be met at all; balanced accuracy (chance 0.2) carries that part instead",
+  "a": "kind accuracy >= 0.8 AND balanced accuracy >= 0.5 at c = 1.0, f = 0.1",
+  "b": "kind accuracy non-decreasing in c at every f > 0 (seed means)",
+  "d": "at Linear A's placement (528 recurring occurrences, f = 0.1; log-occurrence interpolation of seed means, clamped at the grid ends): balanced accuracy >= 0.35 AND kind accuracy >= the majority-kind share, while non-place concept accuracy does not exceed the majority non-place concept by >= 0.1",
+  "verdict": "PASS needs (a), (b) and (d) for the primary arm"
+ },
+ "prediction": {
+  "verdict": "FAIL",
+  "blind_em_c1": "kind accuracy below the majority (0.74) because summed evidence makes clusters follow line format; balanced accuracy 0.25-0.40",
+  "linear_a_placement": "balanced accuracy below 0.35",
+  "informed_minus_blind": "0 to +0.05",
+  "rules_only": "balanced accuracy 0.25-0.35 on bound words",
+  "anchors": "anchors-only better than EM, as on Linear B (Z153b): balanced 0.4-0.6 at c = 1"
+ },
+ "files": {
+  "script": "analysis/co/z156.py",
+  "score": "analysis/co/z156_score.py",
+  "result": "data/z156_sux_scaling.json"
+ }
+}

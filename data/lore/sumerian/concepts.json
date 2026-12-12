@@ -1,0 +1,243 @@
+{
+ "_about": "FROZEN WITH Z156 (owner 11 Dec: 'Try Sumerian (Z156)'; drafted and frozen without a provenance audit, as for the Mycenaean lore). Sumerian (ED IIIb) concept inventory: the same 27 concept ids as data/lore/mycenaean so the model code and scoring are shared; the basis points to the Sumerian statements. Built from archaeology (A), proto-cuneiform pictographs (P) and read neighbouring archives (N: Egyptian Old Kingdom and Mycenaean Linear B), not from Sumerian glossaries or the answer key.",
+ "kinds": [
+  "person",
+  "place",
+  "transaction",
+  "religious",
+  "goods"
+ ],
+ "concepts": [
+  {
+   "id": "person",
+   "kind": "person",
+   "basis": [
+    "N01"
+   ],
+   "note": "an individual named in a list"
+  },
+  {
+   "id": "official",
+   "kind": "person",
+   "basis": [
+    "N01",
+    "A02"
+   ],
+   "note": "a title or office holder who heads or supervises an operation"
+  },
+  {
+   "id": "craftsman",
+   "kind": "person",
+   "basis": [
+    "A02",
+    "A09"
+   ],
+   "note": "a worker named or titled by craft (smith, weaver, chariot-maker)"
+  },
+  {
+   "id": "herder",
+   "kind": "person",
+   "basis": [
+    "A04",
+    "N03"
+   ],
+   "note": "a person responsible for a flock or herd"
+  },
+  {
+   "id": "worker_group",
+   "kind": "person",
+   "basis": [
+    "P01",
+    "A03",
+    "N02"
+   ],
+   "note": "a group of dependent workers, counted by men, women and children"
+  },
+  {
+   "id": "settlement",
+   "kind": "place",
+   "basis": [
+    "A08",
+    "N01"
+   ],
+   "note": "a town, village or district from which goods or people come"
+  },
+  {
+   "id": "workplace",
+   "kind": "place",
+   "basis": [
+    "A02",
+    "N01"
+   ],
+   "note": "a named workshop, estate or storeroom"
+  },
+  {
+   "id": "sanctuary",
+   "kind": "place",
+   "basis": [
+    "A02",
+    "A06"
+   ],
+   "note": "a cult place receiving offerings"
+  },
+  {
+   "id": "received",
+   "kind": "transaction",
+   "basis": [
+    "N01"
+   ],
+   "note": "goods or people coming in"
+  },
+  {
+   "id": "issued",
+   "kind": "transaction",
+   "basis": [
+    "A03",
+    "N02"
+   ],
+   "note": "goods going out: rations, allocations, materials for work"
+  },
+  {
+   "id": "owed",
+   "kind": "transaction",
+   "basis": [
+    "N03"
+   ],
+   "note": "a shortfall or amount still due"
+  },
+  {
+   "id": "assessed",
+   "kind": "transaction",
+   "basis": [
+    "N03"
+   ],
+   "note": "an amount expected or levied"
+  },
+  {
+   "id": "held",
+   "kind": "transaction",
+   "basis": [
+    "N05"
+   ],
+   "note": "land or goods held under some tenure"
+  },
+  {
+   "id": "total",
+   "kind": "transaction",
+   "basis": [
+    "N01"
+   ],
+   "note": "the sum of a list"
+  },
+  {
+   "id": "heading_term",
+   "kind": "transaction",
+   "basis": [
+    "N01"
+   ],
+   "note": "a word naming the operation a list records"
+  },
+  {
+   "id": "deity",
+   "kind": "religious",
+   "basis": [
+    "A06",
+    "N04"
+   ],
+   "note": "a god or goddess receiving offerings"
+  },
+  {
+   "id": "festival",
+   "kind": "religious",
+   "basis": [
+    "N04"
+   ],
+   "note": "a festival, month or ritual occasion under which offerings are listed"
+  },
+  {
+   "id": "cult_term",
+   "kind": "religious",
+   "basis": [
+    "A06",
+    "N04"
+   ],
+   "note": "a word for an offering act or cult service"
+  },
+  {
+   "id": "foodstuff",
+   "kind": "goods",
+   "basis": [
+    "P03",
+    "A04"
+   ],
+   "note": "grain, wine, oil, figs, spices named in words"
+  },
+  {
+   "id": "animal",
+   "kind": "goods",
+   "basis": [
+    "P02",
+    "A04"
+   ],
+   "note": "a kind, sex or age class of livestock"
+  },
+  {
+   "id": "textile",
+   "kind": "goods",
+   "basis": [
+    "P04",
+    "A09"
+   ],
+   "note": "a cloth, garment or fibre type"
+  },
+  {
+   "id": "metal_object",
+   "kind": "goods",
+   "basis": [
+    "A10"
+   ],
+   "note": "metal, ingots and metal objects"
+  },
+  {
+   "id": "vessel",
+   "kind": "goods",
+   "basis": [
+    "P04",
+    "A02"
+   ],
+   "note": "a vessel type"
+  },
+  {
+   "id": "vehicle",
+   "kind": "goods",
+   "basis": [
+    "A05"
+   ],
+   "note": "a chariot, chariot frame or wheel"
+  },
+  {
+   "id": "weapon_armour",
+   "kind": "goods",
+   "basis": [
+    "A05"
+   ],
+   "note": "a weapon or piece of armour"
+  },
+  {
+   "id": "material_qualifier",
+   "kind": "goods",
+   "basis": [
+    "N01"
+   ],
+   "note": "a word describing what an object is made of or decorated with"
+  },
+  {
+   "id": "condition_qualifier",
+   "kind": "goods",
+   "basis": [
+    "N03"
+   ],
+   "note": "a word describing an object's state (new, old, unusable, complete)"
+  }
+ ]
+}

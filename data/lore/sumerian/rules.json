@@ -1,0 +1,196 @@
+{
+ "_about": "FROZEN WITH Z156. Class rules for the Sumerian corpus in the Mycenaean form, kind-normalised weights (Z155). Blind arm: R1, R2, R5, R6, R7, R9, R10, R11, R12, R13. Informed arm: the blind rules plus I1, I3, I4. Goods families come from the pictographic goods signs of analysis/co/z156_sux_corpus.py LOGO (grain, food, livestock, people, wool, cloth, metal, vessel, wood, reed).",
+ "rules": [
+  {
+   "id": "R1_people_count",
+   "arm": "blind",
+   "statements": [
+    "P01",
+    "N02"
+   ],
+   "condition": "share >= 0.5 of the word's uses belong to an entry whose goods sign is a people sign",
+   "concepts": [
+    "person",
+    "worker_group",
+    "settlement"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R2_livestock",
+   "arm": "blind",
+   "statements": [
+    "P02",
+    "A04",
+    "N03"
+   ],
+   "condition": "share >= 0.5 in entries with a livestock sign",
+   "concepts": [
+    "herder",
+    "settlement"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R5_vessels",
+   "arm": "blind",
+   "statements": [
+    "P04",
+    "A02"
+   ],
+   "condition": "share >= 0.5 in entries with a vessel sign",
+   "concepts": [
+    "vessel",
+    "material_qualifier",
+    "condition_qualifier"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R6_heading",
+   "arm": "blind",
+   "statements": [
+    "N01"
+   ],
+   "condition": "share >= 0.5 of uses before the first amount of the document",
+   "concepts": [
+    "settlement",
+    "official",
+    "heading_term"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R7_total",
+   "arm": "blind",
+   "statements": [
+    "N01",
+    "P05"
+   ],
+   "condition": "share >= 0.5 of uses in an entry whose amount is the sum of the preceding ones (the 'sum' flag)",
+   "concepts": [
+    "total"
+   ],
+   "weight": 1.0
+  },
+  {
+   "id": "R9_cloth",
+   "arm": "blind",
+   "statements": [
+    "P04",
+    "A09",
+    "N02"
+   ],
+   "condition": "share >= 0.5 in entries with a cloth or wool sign",
+   "concepts": [
+    "textile",
+    "worker_group",
+    "workplace"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R10_offerings",
+   "arm": "blind",
+   "statements": [
+    "A06",
+    "N04"
+   ],
+   "condition": "share >= 0.5 of uses in entries on documents with 3+ different goods families and no amount above 10",
+   "concepts": [
+    "deity",
+    "sanctuary",
+    "festival"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R11_several_archives",
+   "arm": "blind",
+   "statements": [
+    "G01",
+    "A08"
+   ],
+   "condition": "the word is written in 2+ city archives (provenience 'uncertain' not counted) in the current subsample",
+   "concepts": [
+    "official",
+    "heading_term",
+    "issued",
+    "received",
+    "material_qualifier"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R12_many_goods",
+   "arm": "blind",
+   "statements": [
+    "G02"
+   ],
+   "condition": "the word's entries carry 3+ different goods families",
+   "concepts": [
+    "heading_term",
+    "issued",
+    "received",
+    "assessed"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "R13_after_goods",
+   "arm": "blind",
+   "statements": [
+    "G03",
+    "N01"
+   ],
+   "condition": "share >= 0.5 of uses directly after a goods sign on the amount line",
+   "concepts": [
+    "material_qualifier",
+    "condition_qualifier",
+    "animal",
+    "foodstuff"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "I1_closing_line",
+   "arm": "informed",
+   "statements": [
+    "T02"
+   ],
+   "condition": "share >= 0.5 of uses are the document's last word on a line without an amount",
+   "concepts": [
+    "issued",
+    "received",
+    "official"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "I3_rations",
+   "arm": "informed",
+   "statements": [
+    "T01"
+   ],
+   "condition": "share >= 0.5 in grain or food entries on documents that also carry a people sign",
+   "concepts": [
+    "person",
+    "worker_group"
+   ],
+   "weight": 0.5
+  },
+  {
+   "id": "I4_offerings",
+   "arm": "informed",
+   "statements": [
+    "T03"
+   ],
+   "condition": "as R10 but for documents with livestock and food signs and no amount above 10",
+   "concepts": [
+    "deity",
+    "festival"
+   ],
+   "weight": 0.5
+  }
+ ]
+}
