@@ -1,0 +1,120 @@
+{
+ "kappa": 10.0,
+ "rho": 0.2,
+ "Pylos": {
+  "train": "Knossos",
+  "lore": [
+   0.318,
+   -2.714,
+   0.327
+  ],
+  "data": [
+   0.227,
+   -4.821,
+   0.229
+  ],
+  "joint_merged": [
+   0.273,
+   -3.605,
+   0.273
+  ],
+  "joint_summed": [
+   0.364,
+   -4.225,
+   0.364
+  ],
+  "shuffle_logscore_mean": -7.214,
+  "shuffle_exact_mean": 0.093,
+  "p_logscore": 0.004975124378109453,
+  "p_exact": 0.004975124378109453
+ },
+ "Knossos": {
+  "train": "Pylos",
+  "lore": [
+   0.348,
+   -2.677,
+   0.324
+  ],
+  "data": [
+   0.13,
+   -4.445,
+   0.131
+  ],
+  "joint_merged": [
+   0.304,
+   -3.18,
+   0.325
+  ],
+  "joint_summed": [
+   0.261,
+   -4.301,
+   0.283
+  ],
+  "shuffle_logscore_mean": -5.884,
+  "shuffle_exact_mean": 0.106,
+  "p_logscore": 0.004975124378109453,
+  "p_exact": 0.01990049751243781
+ },
+ "Thebes": {
+  "train": "Knossos+Pylos",
+  "lore": [
+   0.143,
+   -1.49,
+   0.133
+  ],
+  "data": [
+   0.143,
+   -1.582,
+   0.143
+  ],
+  "joint_merged": [
+   0.143,
+   -1.485,
+   0.143
+  ],
+  "joint_summed": [
+   0.286,
+   -1.331,
+   0.286
+  ],
+  "shuffle_logscore_mean": -5.591,
+  "shuffle_exact_mean": 0.05,
+  "p_logscore": 0.004975124378109453,
+  "p_exact": 0.30845771144278605
+ },
+ "Mycenae+Tiryns": {
+  "train": "Knossos+Pylos",
+  "lore": [
+   0.25,
+   -2.42,
+   0.216
+  ],
+  "data": [
+   0.375,
+   -1.979,
+   0.375
+  ],
+  "joint_merged": [
+   0.375,
+   -1.945,
+   0.375
+  ],
+  "joint_summed": [
+   0.375,
+   -2.178,
+   0.375
+  ],
+  "shuffle_logscore_mean": -3.595,
+  "shuffle_exact_mean": 0.1,
+  "p_logscore": 0.004975124378109453,
+  "p_exact": 0.04477611940298507
+ },
+ "pass": {
+  "a_logscore_beats_both": 2,
+  "b_exact_ge_both": 2,
+  "c_merged_ge_summed": 3,
+  "verdict": "FAILS"
+ },
+ "verdict": "FAILS (pre-registered rule: (a) 2 of 4, (b) 2 of 4, (c) 3 of 4). Prediction wrong at the palaces: tables counted on the OTHER palace are worse than the hand lore (log score Pylos -4.82 vs -2.71, Knossos -4.45 vs -2.68), and merging them in (kappa 10) lowers the lore's log score (-3.61, -3.18). At the small archives the counted tables (both palaces) help: Mycenae+Tiryns merged -1.95 vs lore -2.42 (exact 0.375 vs 0.25), Thebes merged = lore. The counted tables carry real information (shuffled among goods: p 0.005 on log score at all four), but the two palaces write the same goods differently, so a palace's counts do not transfer to the other palace (the G11 lesson at the goods layer). The merge rule earns its place on calibration (merged >= summed log score at 3 of 4), though summing gives higher exact at Pylos and Thebes.",
+ "tie_note": "POST HOC (TIES=1 run, data/z202_lore_vs_counted_ties.json): exact accuracy depends on tie-breaks. Goods with identical lore (counted goods: armour, cloth, tunic, vessel, wheel) give exactly equal totals under permutation, so Hungarian picks one arbitrarily. Expected exact over 100 random tie-breaks: Pylos lore 0.327 (not 0.318 or Z201's 0.364), Knossos lore 0.324. Z201's Pylos 0.364 was a favourable tie-break; its log score (-2.714) is unaffected. Exact accuracy should be reported tie-aware from now on."
+}
