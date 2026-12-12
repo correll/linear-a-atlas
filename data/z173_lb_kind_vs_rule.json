@@ -1,0 +1,103 @@
+{
+ "rows": [
+  {
+   "site": "Pylos",
+   "obs": "la",
+   "method": "hand_lore",
+   "kind_acc": 0.735
+  },
+  {
+   "site": "Pylos",
+   "obs": "la",
+   "method": "heldout_oracle",
+   "kind_acc": 0.779
+  },
+  {
+   "site": "Pylos",
+   "obs": "la",
+   "method": "no_lore_rule",
+   "kind_acc": 0.593
+  },
+  {
+   "site": "Pylos",
+   "obs": "full",
+   "method": "hand_lore",
+   "kind_acc": 0.786
+  },
+  {
+   "site": "Pylos",
+   "obs": "full",
+   "method": "heldout_oracle",
+   "kind_acc": 0.841
+  },
+  {
+   "site": "Pylos",
+   "obs": "full",
+   "method": "no_lore_rule",
+   "kind_acc": 0.616
+  },
+  {
+   "site": "Pylos",
+   "obs": "n_known",
+   "method": "",
+   "kind_acc": 18.6
+  },
+  {
+   "site": "Knossos",
+   "obs": "la",
+   "method": "hand_lore",
+   "kind_acc": 0.623
+  },
+  {
+   "site": "Knossos",
+   "obs": "la",
+   "method": "heldout_oracle",
+   "kind_acc": 0.67
+  },
+  {
+   "site": "Knossos",
+   "obs": "la",
+   "method": "no_lore_rule",
+   "kind_acc": 0.505
+  },
+  {
+   "site": "Knossos",
+   "obs": "full",
+   "method": "hand_lore",
+   "kind_acc": 0.665
+  },
+  {
+   "site": "Knossos",
+   "obs": "full",
+   "method": "heldout_oracle",
+   "kind_acc": 0.667
+  },
+  {
+   "site": "Knossos",
+   "obs": "full",
+   "method": "no_lore_rule",
+   "kind_acc": 0.402
+  },
+  {
+   "site": "Knossos",
+   "obs": "n_known",
+   "method": "",
+   "kind_acc": 19.0
+  }
+ ],
+ "posthoc_no_other_la": {
+  "Pylos": {
+   "hand_lore": 0.668,
+   "heldout_oracle": 0.754,
+   "no_lore_rule": 0.764,
+   "n_known": 14.4
+  },
+  "Knossos": {
+   "hand_lore": 0.529,
+   "heldout_oracle": 0.602,
+   "no_lore_rule": 0.789,
+   "n_known": 12.2
+  }
+ },
+ "verdict": "pre-registered rule PASSES (prediction wrong): hand lore beats the no-lore rule at kind level on Linear B by 0.14 (Pylos) / 0.12 (Knossos) with Linear A-like observables, 0.17 / 0.26 with full ones. POST HOC (run after seeing this, because the Linear A-style rule cannot answer 'other' and Z168's Linear A set had no such signs): restricted to crop / animal / people signs, the rule beats hand lore at both sites (0.76 vs 0.67 Pylos; 0.79 vs 0.53 Knossos) and equals or beats the held-out oracle (0.75 / 0.60). The lore's kind-level gain is entirely in naming textiles, metals and equipment, the kind the rule has no answer for; Z168 stands."
+}

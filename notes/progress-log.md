@@ -1027,3 +1027,4 @@
 - 05:04Z 12 Dec: Z170. Per-component lore error: typical quantity sizes matter most, measure mix least (predictions wrong).
 - 05:09Z 12 Dec: Z171. Equal-change control for Z170: each lore detail permuted among goods costs 0.16-0.41 exact; measure mix leads at Pylos, abundance at Knossos. Z170's 'sizes matter most' corrected.
 - 05:14Z 12 Dec: Z172. Held-out oracle: lore from the same archive's other tablets reads 0.44 / 0.35 exact (in-sample oracle 0.75 / 0.52 was overfitted). Honest ceiling 0.35-0.44.
+- 05:19Z 12 Dec: Z173. Linear B kind level: lore beats the no-lore rule (+0.12-0.26) only by naming textiles/metals/equipment; on crops/animals/people the rule wins (post hoc), as in Linear A (Z168).

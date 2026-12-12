@@ -3,7 +3,7 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z172_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z173_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z170 | same | 30% error in one detail at a time | same | (corrected by Z171: unequal noise) |
 | Z171 | same | one detail shuffled among goods | same | every detail costs 0.16-0.41; measuring unit leads at Pylos, abundance at Knossos |
 | Z172 | same | 'oracle' lore measured on the palace's OTHER tablets | same | 0.44 Pylos, 0.35 Knossos: the in-sample oracle (0.75 / 0.52) was overfitted |
+| Z173 | Linear B signs, kind only | lore vs a no-lore rule | same | lore wins only by naming cloth, metal, equipment; on crops / animals / people the rule wins (post hoc) |
 
 ## What the numbers say
 
