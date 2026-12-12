@@ -1,0 +1,50 @@
+{
+ "key_classes_among_candidates": {
+  "qualifier": 26,
+  "place": 54,
+  "religious": 12,
+  "transaction": 17,
+  "function": 16,
+  "person": 51,
+  "title": 31,
+  "goods": 25
+ },
+ "before": {
+  "kept_keyed": 44,
+  "describes": 11,
+  "share": 0.25,
+  "share_rest": 0.213,
+  "fisher_p": 0.36123859675283504,
+  "classes": {
+   "religious": 2,
+   "place": 16,
+   "title": 5,
+   "goods": 7,
+   "person": 9,
+   "qualifier": 4,
+   "transaction": 1
+  }
+ },
+ "both": {
+  "kept_keyed": 32,
+  "describes": 11,
+  "share": 0.344,
+  "share_rest": 0.2,
+  "fisher_p": 0.0597253756635651,
+  "classes": {
+   "religious": 2,
+   "place": 13,
+   "title": 2,
+   "goods": 7,
+   "person": 3,
+   "qualifier": 4,
+   "transaction": 1
+  }
+ },
+ "none": {
+  "keyed": 232,
+  "describes": 51,
+  "share": 0.22
+ },
+ "verdict": "NOT CONFIRMED (prediction wrong): with the independent key, words kept by both cues describe goods 0.34 (11 of 32) vs 0.20 of other keyed candidates (1.7x, Fisher p 0.06); by 'before' alone 0.25 vs 0.21 (p 0.36). The largest class among kept words is places (13 of 32), then goods 7, qualifiers 4, persons 3. Z188's post-hoc 'they describe goods' overstated it: the words beside a goods sign are a mix of descriptors, places and holders."
+}
