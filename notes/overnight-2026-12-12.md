@@ -3,6 +3,20 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
+## In short
+- **Knowing what was traded is not enough.** Presence lore alone reads 0-3% of signs; ruling out goods that were not
+  traded removes meanings no word would have taken anyway.
+- **What works is knowing how each good behaves in the records** (its unit, typical quantities, sex marks, abundance), and
+  only if that description is accurate to ~10-15%. Measured on other tablets of an already-read archive it reads 35-44%
+  of Linear B commodity signs exactly; hand-written lore 17-32%; lore from a neighbouring archive 11-23%.
+- **Kinds come from the format, not the lore**, wherever the format marks them: a no-lore rule (sex marks -> animal,
+  fractions -> crop, else people) beats or equals the lore on crops / animals / people in Linear A and four Linear B
+  archives. In Sumerian, where goods are words with units, the lore adds a little (+7 points at kind level).
+- **Choosing the good within a kind ('oil rather than wine')** works modestly in Sumerian (about 3x chance on the test
+  archives, 2.6x and p 0.06 on Girsu) and at one of two Linear B palaces with hand lore; it needs ~250 tablets to show.
+- **For Linear A it does not work:** its records barely separate the crop signs from each other (balanced accuracy 0.275,
+  chance 0.17), its corpus is far below 250 tablets, and the one apparent hit (Z165, 5 of 10) was luck of one lore file.
+
 ## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z186_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
@@ -39,56 +53,32 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z185 | Sumerian words, lore details removed one at a time | ablations | same | the measuring units carry it; abundance nothing; my size lists seemed to hurt (post hoc) |
 | Z186 | Girsu archive | full vs no size lists | same | not confirmed (level); full lore within kind 2.6x, p 0.06: weaker than on the test archives |
 
-## What the numbers say
+## Lessons for the method
+1. **The optimiser was never the limit.** Exact assignment, MILP, local search and Gibbs sampling all find their
+   optimum; the optimum is wrong when the evidence tying a form to a good is thin. A hard one-to-one rule hurts when
+   goods look alike (one confusion becomes two errors); coupling goods recorded together hurt too (Z160).
+2. **Presence is the weakest kind of lore** (Z159, Z162): the hard choice is among goods that WERE traded.
+3. **The useful lore detail is whatever the script writes next to the goods** (Z171, Z177, Z185): units in Sumerian,
+   typical quantities in Linear B; abundance mostly helps find the kind, not the good (Z176). Every detail matters, and
+   errors in any of them cost a lot (Z169-Z171).
+4. **In-sample checks flatter.** The 'oracle' that read 52-75% had seen the tablets it read; held out, 35-44% (Z172).
+   Two post-hoc findings did not survive confirmation (Z170 ranking, Z185 size lists).
+5. **Small corpora hide real signals** (Z184): even where the idea works, ~250 tablets are needed to tell it from
+   shuffled lore.
 
-1. **The optimiser was never the limit.** Exact assignment, MILP and local search all find their optimum; the optimum
-   is wrong because the evidence that ties a particular form to a particular good is thin.
-2. **Presence alone barely helps.** Adding absent look-alikes (iron, camel, rice ...) to the inventory costs only
-   0.02-0.07 in the candidate lists: absent goods have no form in the texts, so ruling them out removes meanings no
-   word would have taken anyway. The hard choice is among the goods that WERE traded.
-3. **Lore must distinguish, not only list.** Goods that the lore describes alike (barley and figs; goat and pig;
-   lamb, cattle, donkey) swap places. What separates them in the data: how they are measured (dry / liquid / weight,
-   which Linear A does not write), relative abundance, and which goods are recorded together.
-4. **A hard one-to-one rule hurts** when the scores cannot tell goods apart (greedy beat the exact assignment in every
-   Z158 cell): one confusion becomes two errors.
-5. **There is real signal**: every arm beats shuffled lore by a wide margin (top-3 0.36-0.49 vs 0.10). Lore narrows a
-   commodity sign to a short list; it does not read it.
-
-## The one positive result, and its limit
-Z162 suggested the idea is sound in principle: lore describing each good's behaviour in the records precisely
-(measure, sizes, sex marks, abundance) read 52-75% of Linear B's commodity signs exactly. But that lore was measured on
-the very tablets it read; measured on the same palace's other tablets it reads 35-44% (Z172). That is the honest
-ceiling, and it needs an archive that is already read. Everything
-short of that oracle falls far below: hand-written lore 0.17-0.32, lore measured at the neighbouring palace 0.11-0.23,
-presence alone 0.00-0.03. How precise is precise enough (Z169): with 10% error in the lore
-(measure mix, sizes, sex, abundance) Pylos drops from 0.75 to 0.54, with 20% to 0.39; my hand-written lore behaves
-like 25-40% error. Lore accurate to about 10% can only be measured from the records being read. No single detail is the key: shuffling
-any one of them among the goods (measuring unit, typical quantities, abundance, sex marks) costs 0.16-0.41 (Z171). Inside Linear A (Z165) the lore sorts signs into kinds (crops and liquids, animals, people) and
-gets 5 of 10 known signs, but all six crops and liquids share one candidate list: it cannot say which sign is oil and
-which is wine. And the 5 of 10 itself is fragile: it comes entirely from my hand-written size lists, and lists that differ
-by one size bucket give a median of 2 of 10 (Z166, Z167). Even the kind-level sorting is not the lore's doing: a rule
-with no lore (sex marks mean animal, fractions mean crop, otherwise people) gets 9 of 11 known signs, the lore 4 (Z168). Linear A's fractions do not clearly separate dry from liquid goods (Z161), which is the observable that
-made the difference in Linear B.
-
-## Where the idea does work (Z181-Z183)
-On Sumerian words (test archives, never used to write or tune the lore) the lore beats every unit rule at sorting words
-into kinds (0.66 vs 0.59; shuffled lore 0.28), and once the kind is right it picks the right good at about 3 times
-chance (cheese, beer, malt, garlic, silver, wool; p 0.02-0.04; on the Girsu archive 2.6 times, p 0.06). It still misses oil (taken as cheese) and cannot tell
-sheep, lamb, pig and donkey apart. In a script that writes goods as words with units, the owner's idea gives a real but
-modest signal, but it needs about 250 tablets to show (Z184; at Linear A's 34 it is lost among too few words). In
-Linear A, whose records show only fractions and counts, the same lore gives nothing beyond the format.
-
-## The ceiling, without any lore (Z178)
-Even a perfect description of each crop cannot do better than the records allow. From what a Linear A tablet records
-for each use (a fraction or a count, and the size of the number), wheat, figs, olives, oil, wine and cyperus can be told
-apart at a balanced accuracy of 0.275 (chance 0.17); Linear B with the same view is at 0.31-0.36. So 'oil rather than
-wine' is possible at best for about one use in three or four, in either script.
+## Linear A specifically
+- Known signs hidden among 73 (Z164-Z167): rare unknown signs take the crops; with shrinkage 5 of 10, but only at kind
+  level and only for one lore file (median 2 of 10 over small changes).
+- The lore sorts kinds worse than the format rule (4 vs 9 of 11, Z168); Linear A fractions barely separate dry from
+  liquid goods (Z161, p 0.06); the six crop signs are barely separable at all from what is written (Z178).
+- Deliverable without lore (Z179, Z180): a crop / people candidate for 26 unknown commodity signs by the format rule,
+  robust to its thresholds except *304, *301, *306, *312; vessel signs (*401, *412) and the talent sign (*118) get a
+  wrong kind by construction; CAPm is goat (a sex-mark parsing gap, not fixed: awaiting the owner).
 
 ## Open for the owner
-- A further known-answer script where meanings were recovered from number systems: proto-cuneiform (CDLI/ORACC) or
-  Proto-Elamite. Needs a download; not done without the owner's go-ahead.
-- Z179 gives a no-lore crop / people candidate for 26 unknown Linear A commodity signs (data/z179_la_sign_kinds.json),
-  with its known-answer accuracy; whether any of it belongs in the paper is the owner's call.
-- Whether to apply the candidate-list method to Linear A's commodity signs of unknown meaning (*304, *305, *308 ...).
-  Not recommended as it stands: Z164 shows rare unknown signs win the crops by chance, and Z165 shows the lists separate
-  kinds, not goods. At most: 'this unknown sign behaves like a crop / an animal / people', with the Z165 hit rate.
+- A further known-answer script whose meanings were recovered from number systems (proto-cuneiform via CDLI/ORACC, or
+  Proto-Elamite). Needs a download; not done without the owner's go-ahead.
+- Whether the Z179 kind candidates (data/z179_la_sign_kinds.json) belong in the paper, with their known-answer accuracy
+  (0.76-0.79 at Pylos/Knossos on crops/animals/people, 6/6 and 6/7 on new archives, 0.51-0.59 counting cloth/metal).
+- Whether to fix the CAPm sex-mark parsing gap and rerun Z164-Z180 (asked 12 Dec, no answer yet).
+- Not recommended: good-level candidate lists for unknown Linear A signs (Z164, Z167, Z178 say they would be noise).
