@@ -1,0 +1,5 @@
+{"test": "Z193: first join of the owner's evidence tree on Pylos (known answer): hand lore on how goods are written (Z162 rung 5) plus the find-context layer (room -> excavated finds -> family of goods; data/lore/mycenaean/pylos_rooms.json written before counting signs per room). Design: notes/evidence-tree-design.md. Pre-registered before running analysis/co/z193.py; LAM = 1.0 fixed.",
+ "written": "2026-12-12T18:20Z",
+ "pass_rule": "the room layer HELPS if, in the strict arm, exact assignment rises by at least one good over the unary arm AND exact is above the 95th percentile of 1,000 shuffles of tablets' rooms",
+ "prediction": "small gain or none: only ~90 of 961 Pylos tablets lie in informative rooms; oil should be helped (if not already right) and equipment / metal signs from the Northeast Workshop may move; expected change 0 to +2 goods of ~25",
+ "reading_fixed_in_advance": "a pass makes the find layer a real branch of the tree, worth room-by-room find lists for Linear A sites; a fail with oil moved in the right direction says the layer is right but too thin at Pylos; a fail with nothing moved says rooms are too coarse for the good level"}

@@ -1,0 +1,38 @@
+# The evidence tree: joining the priors (owner, 12 Dec: "the challenge is to correctly connect all these priors")
+
+## The tree
+For one unknown sign or word w with hidden meaning g (a good, or a word class):
+
+    culture lore ............ P(g)            what was traded at all (presence; weak alone, Z159/Z162)
+      |
+      g --- how g is written ... P(unit, size, sex mark, abundance | g)        Z158-Z177 (sign level)
+      |
+      g --- family F(g) --- what the room held ... P(finds in room | F)       Z193 (this step)
+      |                        (pithoi, stirrup jars, loomweights, bronze)
+      |
+      g --- goods on the same tablet ... P(other signs on the tablet | g)     Z160 (hurt as a hard coupling)
+      |
+      g --- words beside it ... P(words | domain of g)                        Z187 (gives the domain, not the good)
+
+## How the layers join
+- Each layer is a likelihood of what we SEE given the hidden meaning, so independent layers multiply (add in log),
+  and a layer that sees nothing (a tablet from the archive room, no finds) adds exactly 0. This is what lets weak
+  layers be stacked without drowning the strong ones.
+- Layers that act on the KIND of good (room finds, word context, abundance) enter through the family F(g); layers that
+  act on the GOOD (units, sizes) enter directly. The kind layers can only choose among kinds; within a kind, only the
+  writing layer and quantities choose (Z175-Z177).
+- Hidden room functions: a room's function is itself uncertain (a magazine of pithoi may be oil or wine), so it is a
+  distribution, summed out per tablet: P(F | room finds).
+- One weight per layer, fixed in advance (1.0 = trust the lore's probabilities as written); never tuned on the test.
+- Every layer gets its own control (its lore shuffled) and every join gets an ablation (drop one layer).
+
+## Where each layer can be tested on a known answer
+| Layer | Linear B (Pylos, Knossos) | Sumerian (ED IIIb) | Proto-cuneiform | Linear A |
+|---|---|---|---|---|
+| writing (unit, size, sex) | yes | yes (units on words) | yes (Z192, awaiting download) | yes, weak (Z164-Z178) |
+| room finds | Pylos: ~90 tablets in storerooms / workshop; Knossos room codes not yet mapped | no (no find contexts in ORACC) | no (Uruk dump contexts) | only 1 of 7 findspots has contents in our papers (Z113); needs excavation reports (Haghia Triada Villa / Casa, Zakros, Khania) |
+| goods on the same tablet | yes | yes | yes | yes |
+| words beside it | yes (Z187) | yes | no | yes |
+
+The find-context layer needs room-by-room find lists for Linear A sites before it can help Linear A; the gate on Pylos
+(Z193) says whether it is worth getting them.

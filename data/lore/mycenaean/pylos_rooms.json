@@ -1,0 +1,13 @@
+{
+ "_about": "Z193 evidence-tree layer 'what was found where the tablets lay' for the Palace of Nestor at Pylos, from general knowledge of the excavation (Blegen and Rawson 1966), written 12 Dec 2026 BEFORE counting which commodity signs the tablets of each room carry. Each informative room gets its finds (vessels, tools) and a distribution over the lore families (grain, food, liquid, livestock, people, textile, metal, equipment) implied by those finds. Rooms without goods-specific finds (the Archives Complex, Rooms 7 and 8, the Chasm, the propylon Room 2, courts, the SW area) are uninformative and contribute nothing. CONTAMINATION NOTE: the author knows from the literature that oil (Fr) tablets were found in the magazines; the strict arm uses only rooms whose function rests on excavated finds the author is confident about (23 and 32: pithoi magazines with intense burning of oil; 92-100: the Northeast Workshop). Room 38 is added only in the inclusive arm because the author's recollection of its finds is weaker and may be coloured by the tablets.",
+ "families": ["grain", "food", "liquid", "livestock", "people", "textile", "metal", "equipment"],
+ "rooms": {
+  "Room 23": {"finds": "magazine of pithoi set in stucco stands; very intense burning attributed to stored oil", "arm": "strict", "family": {"liquid": 0.8, "food": 0.1, "grain": 0.1}},
+  "Room 24": {"finds": "magazine of pithoi (oil), next to Room 23", "arm": "strict", "family": {"liquid": 0.8, "food": 0.1, "grain": 0.1}},
+  "Room 32": {"finds": "storeroom with pithoi in stands (oil magazine)", "arm": "strict", "family": {"liquid": 0.7, "food": 0.15, "grain": 0.15}},
+  "Room 99": {"finds": "Northeast Workshop: bronze objects and fittings, workshop debris (repair of equipment, possibly leather and chariots)", "arm": "strict", "family": {"equipment": 0.4, "metal": 0.4, "textile": 0.1, "livestock": 0.1}},
+  "Room 92": {"finds": "Northeast Workshop building", "arm": "strict", "family": {"equipment": 0.4, "metal": 0.4, "textile": 0.1, "livestock": 0.1}},
+  "Room 97": {"finds": "Northeast Workshop building", "arm": "strict", "family": {"equipment": 0.4, "metal": 0.4, "textile": 0.1, "livestock": 0.1}},
+  "Room 38": {"finds": "storeroom with storage jars (weaker recollection)", "arm": "inclusive", "family": {"liquid": 0.5, "grain": 0.25, "food": 0.25}}
+ }
+}
