@@ -1077,3 +1077,4 @@
 - 12 Dec: index.html 'How sure' note and '130 / 27' counts updated to the rebuilt store.
 - 12 Dec: Z192 proto-cuneiform VOID by its validity gate (barley measured 14% < 30%; parsing artefacts). CDLI file in ~/Downloads/cdli-data.
 - 12 Dec: Z213 archaeological clue catalogues (462 clues, blind) - Linear B gate FAILS; finds at a site or room do not predict its tablets' goods.
+- 12 Dec: Z214 word-level lore gate PASSES: Linear B words exist for 39% of find-attested Mycenaean concepts vs 16% image-only; images predict nothing in either culture.
