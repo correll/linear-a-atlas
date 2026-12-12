@@ -3,7 +3,7 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z170_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z171_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -21,7 +21,8 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z167 | same, 300 lore files differing by one size bucket | perturbed | same | median 2 of 10; 5 of 10 was luck of one lore file |
 | Z168 | kind of each known sign (crop / animal / people) | lore vs a no-lore rule | same | rule 9 of 11, lore 4 of 11; lore never better |
 | Z169 | Linear B signs | oracle lore with e% errors | standard sign meanings | halves at ~15-20% error; my lore = 25-40% error |
-| Z170 | same | 30% error in one detail at a time | same | the typical quantities matter most (0.75 -> 0.44); measuring unit least |
+| Z170 | same | 30% error in one detail at a time | same | (corrected by Z171: unequal noise) |
+| Z171 | same | one detail shuffled among goods | same | every detail costs 0.16-0.41; measuring unit leads at Pylos, abundance at Knossos |
 
 ## What the numbers say
 
@@ -44,8 +45,8 @@ Z162 shows the idea is sound in principle: if the lore described each good's beh
 short of that oracle falls far below: hand-written lore 0.17-0.32, lore measured at the neighbouring palace 0.11-0.23,
 presence alone 0.00-0.03. How precise is precise enough (Z169): with 10% error in the lore
 (measure mix, sizes, sex, abundance) Pylos drops from 0.75 to 0.54, with 20% to 0.39; my hand-written lore behaves
-like 25-40% error. Lore accurate to about 10% can only be measured from the records being read. The detail that matters most is the
-typical size of the quantities written with each good (Z170), not what was traded or how it was measured. Inside Linear A (Z165) the lore sorts signs into kinds (crops and liquids, animals, people) and
+like 25-40% error. Lore accurate to about 10% can only be measured from the records being read. No single detail is the key: shuffling
+any one of them among the goods (measuring unit, typical quantities, abundance, sex marks) costs 0.16-0.41 (Z171). Inside Linear A (Z165) the lore sorts signs into kinds (crops and liquids, animals, people) and
 gets 5 of 10 known signs, but all six crops and liquids share one candidate list: it cannot say which sign is oil and
 which is wine. And the 5 of 10 itself is fragile: it comes entirely from my hand-written size lists, and lists that differ
 by one size bucket give a median of 2 of 10 (Z166, Z167). Even the kind-level sorting is not the lore's doing: a rule
