@@ -1,0 +1,484 @@
+{
+ "n_words": 976,
+ "COLLAPSE_L": {
+  "distinct_concepts": 95,
+  "largest_closed": [
+   [
+    "vessel",
+    228
+   ],
+   [
+    "m:sealing",
+    85
+   ],
+   [
+    "m:bull-leaping",
+    56
+   ],
+   [
+    "food:grain",
+    43
+   ],
+   [
+    "food:wine",
+    24
+   ],
+   [
+    "food:oil",
+    17
+   ]
+  ],
+  "closed_over_3": 9
+ },
+ "COLLAPSE_L0": {
+  "distinct_concepts": 24,
+  "largest_closed": [
+   [
+    "vessel",
+    233
+   ],
+   [
+    "m:beekeeping",
+    158
+   ],
+   [
+    "m:sealing",
+    141
+   ],
+   [
+    "m:bull-leaping",
+    133
+   ],
+   [
+    "m:peak sanctuary",
+    113
+   ],
+   [
+    "food:grain",
+    43
+   ]
+  ],
+  "closed_over_3": 14
+ },
+ "HELDOUT_L1": {
+  "n": 99,
+  "accuracy": 0.404,
+  "commonest": 0.394,
+  "balanced": 0.445,
+  "by_kind": {
+   "person": "7/39",
+   "place": "4/21",
+   "religious": "21/22",
+   "transaction": "6/12",
+   "goods": "2/5"
+  }
+ },
+ "COVERAGE": {
+  "L": 85,
+  "of": 102,
+  "gap_L_minus_LNOREL": 1171.4
+ },
+ "TEXT_EFFECT": {
+  "concept": 836,
+  "kind": 720
+ },
+ "CLUE_EFFECT": {
+  "concept": 650,
+  "kind": 80
+ },
+ "VOCAB_EFFECT": {
+  "concept": 433,
+  "kind": 53
+ },
+ "kinds_L": {
+  "goods": 360,
+  "religious": 138,
+  "place": 124,
+  "person": 230,
+  "transaction": 124
+ },
+ "religious_L": {
+  "m:bull-leaping": 56,
+  "m:altar": 3,
+  "m:offering of precious vessels": 3,
+  "m:dance": 3,
+  "m:baetyl (sacred stone)": 3,
+  "m:initiation / rite of passage": 3,
+  "offering:liquid": 3,
+  "m:monkey in cult scene": 3,
+  "m:sacred garment": 3,
+  "m:boxing": 3,
+  "m:griffin": 3,
+  "m:double axe": 3,
+  "m:ossuary": 3,
+  "m:genius (minoan daemon)": 3,
+  "m:epiphany of a deity": 3,
+  "m:bull capture (roping / netting)": 3,
+  "m:adoration gesture / adorant": 3,
+  "m:double axe carried in procession": 3,
+  "m:seated woman (figure)": 3,
+  "m:tree-shaking (tree cult)": 3,
+  "epithet": 3,
+  "m:ceremonial drinking / toast": 3,
+  "m:sacral knot": 3,
+  "m:horns of consecration": 3,
+  "m:jar burial": 3,
+  "m:anatomical votive": 3,
+  "m:single combat / sword fighting": 3,
+  "m:procession": 3,
+  "offering:food": 1
+ },
+ "goods_L_top": [
+  [
+   "vessel",
+   228
+  ],
+  [
+   "food:grain",
+   43
+  ],
+  [
+   "food:wine",
+   24
+  ],
+  [
+   "food:oil",
+   17
+  ],
+  [
+   "food:figs",
+   15
+  ],
+  [
+   "m:bull",
+   3
+  ],
+  [
+   "m:goat suckling kid",
+   3
+  ],
+  [
+   "m:coriander",
+   3
+  ],
+  [
+   "animal",
+   3
+  ],
+  [
+   "m:rose",
+   3
+  ],
+  [
+   "m:agrimi (wild goat)",
+   3
+  ],
+  [
+   "cloth/wool",
+   3
+  ],
+  [
+   "m:wormwood",
+   3
+  ],
+  [
+   "metal",
+   3
+  ],
+  [
+   "aromatic",
+   3
+  ]
+ ],
+ "sample": {
+  "A-TA-I-*301-WA-JA": {
+   "L": "m:baetyl (sacred stone)",
+   "L1": "m:bull-leaping",
+   "marg": {
+    "m:bull-leaping": 0.063,
+    "m:double axe": 0.038,
+    "m:seated woman (figure)": 0.031
+   }
+  },
+  "JA-SA-SA-RA-ME": {
+   "L": "m:sacral knot",
+   "L1": "m:double axe",
+   "marg": {
+    "m:bull-leaping": 0.062,
+    "m:double axe": 0.037,
+    "m:seated woman (figure)": 0.031
+   }
+  },
+  "I-PI-NA-MA": {
+   "L": "epithet",
+   "L1": "epithet",
+   "marg": {
+    "epithet": 0.333,
+    "deity:male": 0.333,
+    "deity:female": 0.333
+   }
+  },
+  "SI-RU-TE": {
+   "L": "epithet",
+   "L1": "epithet",
+   "marg": {
+    "epithet": 0.322,
+    "deity:male": 0.322,
+    "deity:female": 0.322
+   }
+  },
+  "U-NA-KA-NA-SI": {
+   "L": "offering:liquid",
+   "L1": "offering:liquid",
+   "marg": {
+    "offering:liquid": 0.475,
+    "offering:food": 0.238,
+    "offering:figurine/object": 0.087
+   }
+  },
+  "I-DA-MA-TE": {
+   "L": "m:bull-leaping",
+   "L1": "m:bull-leaping",
+   "marg": {
+    "m:bull-leaping": 0.061,
+    "m:double axe": 0.037,
+    "m:seated woman (figure)": 0.03
+   }
+  },
+  "A-DI-KI-TE": {
+   "L": "place",
+   "L1": "m:sacred garment",
+   "marg": {
+    "place": 0.366,
+    "origin:place": 0.366,
+    "origin:sanctuary": 0.269
+   }
+  },
+  "TA-NA-I-*301-TI": {
+   "L": "m:bull-leaping",
+   "L1": "m:bull-leaping",
+   "marg": {
+    "m:bull-leaping": 0.06,
+    "m:double axe": 0.036,
+    "m:seated woman (figure)": 0.03
+   }
+  },
+  "JA-DI-KI-TU": {
+   "L": "origin:sanctuary",
+   "L1": "m:bull-leaping",
+   "marg": {
+    "origin:sanctuary": 0.594,
+    "origin:place": 0.297,
+    "place": 0.109
+   }
+  },
+  "I-PI-NA-MI-NA": {
+   "L": "m:bull-leaping",
+   "L1": "m:double axe",
+   "marg": {
+    "m:bull-leaping": 0.062,
+    "m:double axe": 0.037,
+    "m:seated woman (figure)": 0.031
+   }
+  },
+  "A-SA-SA-RA-ME": {
+   "L": "offering:food",
+   "L1": "m:latrine",
+   "marg": {
+    "m:peak sanctuary": 0.052,
+    "m:lustral basin": 0.048,
+    "m:bronze-working / smithing": 0.036
+   }
+  },
+  "TU-RU-SA": {
+   "L": "place",
+   "L1": "m:bull-leaping",
+   "marg": {
+    "place": 0.366,
+    "origin:place": 0.366,
+    "origin:sanctuary": 0.269
+   }
+  },
+  "PA-JA-RE": {
+   "L": "vessel",
+   "L1": "vessel",
+   "marg": {
+    "vessel": 0.08,
+    "food:wine": 0.058,
+    "metal": 0.036
+   }
+  },
+  "SA-RA₂": {
+   "L": "delivered",
+   "L1": "contributed",
+   "marg": {
+    "m:sealing": 0.155,
+    "received": 0.14,
+    "delivered": 0.14
+   }
+  },
+  "KU-RO": {
+   "L": "total",
+   "L1": "total",
+   "marg": {
+    "total": 1.0,
+    "person": 0.0,
+    "m:ossuary": 0.0
+   }
+  },
+  "KI-RO": {
+   "L": "person",
+   "L1": "person",
+   "marg": {
+    "person": 1.0,
+    "contributed": 0.0,
+    "of which": 0.0
+   }
+  },
+  "DA-ME": {
+   "L": "m:sealing",
+   "L1": "m:sealing",
+   "marg": {
+    "m:sealing": 0.228,
+    "food:grain": 0.104,
+    "act:give/dedicate": 0.076
+   }
+  },
+  "KU-NI-SU": {
+   "L": "owed",
+   "L1": "owed",
+   "marg": {
+    "owed": 0.263,
+    "m:sealing": 0.206,
+    "act:give/dedicate": 0.069
+   }
+  },
+  "KI-KI-NA": {
+   "L": "food:figs",
+   "L1": "food:figs",
+   "marg": {
+    "food:figs": 0.404,
+    "m:sealing": 0.042,
+    "vessel": 0.032
+   }
+  }
+ },
+ "RATING_DEMO": {
+  "words_read_bull_leaping": [
+   "*333-SA-MU",
+   "A-DA-RA",
+   "A-KO-A-NE",
+   "A-NA-TI-*301-WA-JA",
+   "A-PA-DU-PA",
+   "A-PI",
+   "A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA",
+   "A-RE-PI-RE-NA",
+   "A-SA-SA-*802-ME",
+   "A-SA-SA-RA",
+   "A-WA-PI",
+   "DA-DA",
+   "DA-DU-*301",
+   "DA-SE-RA-TE",
+   "DA-WA",
+   "DU-*314-RE",
+   "DU-WA-TO",
+   "I-DA-DA",
+   "I-DA-MA-TE",
+   "I-DI",
+   "I-NA-I-DA",
+   "I-PI",
+   "I-PI-NA-MI-NA",
+   "JA-DI-KI-TE-TE-*307-PU₂-RE",
+   "JA-PA-QA",
+   "JA-QE",
+   "JA-SA-SA-RA",
+   "JA-SA-SA-RA-MA",
+   "JA-TA-I-*301-U-JA",
+   "JA-TI-*321",
+   "JA-WA",
+   "JA-WA-PA₃",
+   "KE-JU-MI",
+   "KO-MU",
+   "MA-I",
+   "MI-DA-MA-RA₂",
+   "MI-JA",
+   "NI-NU-NI",
+   "PA₃-NI-WI",
+   "QE-SI-TE",
+   "RA-ME",
+   "RE-I-KE",
+   "RE-JA",
+   "RI-DA-U",
+   "RO-QA",
+   "SI-SI-ZA-NE-*310",
+   "TA-NA-I-*301-TI",
+   "TA-NA-MA-JE",
+   "TA-NA-RA-TE-U-TI-NU",
+   "TA-NU-NI-KI-NA",
+   "TA-TE-I-KE-ZA-RE",
+   "TE-SU-DE-SE-KE-I",
+   "TU-NU",
+   "U-NA-KA",
+   "U-NA-RU-KA-NA-TI",
+   "U-QE-TI"
+  ],
+  "score_change_if_read_as_boxing": {
+   "*333-SA-MU": -0.916,
+   "A-DA-RA": -0.916,
+   "A-KO-A-NE": -0.916,
+   "A-NA-TI-*301-WA-JA": -0.916,
+   "A-PA-DU-PA": -0.916,
+   "A-PI": -0.916,
+   "A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA": -0.916,
+   "A-RE-PI-RE-NA": -0.916,
+   "A-SA-SA-*802-ME": -0.916,
+   "A-SA-SA-RA": -0.916,
+   "A-WA-PI": -0.916,
+   "DA-DA": -0.916,
+   "DA-DU-*301": -0.916,
+   "DA-SE-RA-TE": -0.916,
+   "DA-WA": -0.916,
+   "DU-*314-RE": -0.916,
+   "DU-WA-TO": -0.916,
+   "I-DA-DA": -0.916,
+   "I-DA-MA-TE": -0.916,
+   "I-DI": -0.916,
+   "I-NA-I-DA": -0.916,
+   "I-PI": -0.916,
+   "I-PI-NA-MI-NA": -0.916,
+   "JA-DI-KI-TE-TE-*307-PU₂-RE": -0.916,
+   "JA-PA-QA": -0.916,
+   "JA-QE": -0.916,
+   "JA-SA-SA-RA": -0.916,
+   "JA-SA-SA-RA-MA": -0.916,
+   "JA-TA-I-*301-U-JA": -0.916,
+   "JA-TI-*321": -0.916,
+   "JA-WA": -0.916,
+   "JA-WA-PA₃": -0.916,
+   "KE-JU-MI": -0.916,
+   "KO-MU": -0.916,
+   "MA-I": -0.916,
+   "MI-DA-MA-RA₂": -0.916,
+   "MI-JA": -0.916,
+   "NI-NU-NI": -0.916,
+   "PA₃-NI-WI": -0.916,
+   "QE-SI-TE": -0.916,
+   "RA-ME": -0.916,
+   "RE-I-KE": -0.916,
+   "RE-JA": -0.916,
+   "RI-DA-U": -0.916,
+   "RO-QA": -0.916,
+   "SI-SI-ZA-NE-*310": -0.916,
+   "TA-NA-I-*301-TI": -0.916,
+   "TA-NA-MA-JE": -0.916,
+   "TA-NA-RA-TE-U-TI-NU": -0.916,
+   "TA-NU-NI-KI-NA": -0.916,
+   "TA-TE-I-KE-ZA-RE": -0.916,
+   "TE-SU-DE-SE-KE-I": -0.916,
+   "TU-NU": -0.916,
+   "U-NA-KA": -0.916,
+   "U-NA-RU-KA-NA-TI": -0.916,
+   "U-QE-TI": -0.916
+  }
+ }
+}

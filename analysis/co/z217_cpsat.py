@@ -27,6 +27,7 @@ if V:
         if P["concepts"][c] in V["open"]: continue
         xs = [x[i, c] for i in range(N) if (i, c) in x]
         if len(xs) <= V["cap"]: continue
+        if V["mu"] is None: md.Add(sum(xs) <= V["cap"]); continue   # Z218 amendment 1: hard cap
         e = md.NewIntVar(0, len(xs), ""); md.Add(e >= sum(xs) - V["cap"]); obj.append(-int(round(S * V["mu"])) * e)
 md.Maximize(sum(obj)); sv = cp_model.CpSolver(); sv.parameters.max_time_in_seconds = 120; sv.parameters.num_workers = 8
 st = sv.Solve(md)

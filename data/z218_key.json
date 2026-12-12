@@ -1,5 +1,28 @@
-{"test": "Z218: Z217 (amended) with the full Minoan concept inventory: 36 Z147 concepts + 271 Minoan concepts (143 goods, 56 religious, 40 place, 31 person, 1 transaction), open classes for persons, places, cult places, divine names and epithets (analysis/co/z218_model.py, z218_run.py). Owner 12 Dec: 'Yes, enlarge it'. Weights and kinds fixed in z218_model.py before any run; no run made before this key.",
+{
+ "test": "Z218: Z217 (amended) with the full Minoan concept inventory: 36 Z147 concepts + 271 Minoan concepts (143 goods, 56 religious, 40 place, 31 person, 1 transaction), open classes for persons, places, cult places, divine names and epithets (analysis/co/z218_model.py, z218_run.py). Owner 12 Dec: 'Yes, enlarge it'. Weights and kinds fixed in z218_model.py before any run; no run made before this key.",
  "written": "2026-12-12T23:28Z",
- "arms": {"L": "THE READING", "L1": "no known priors (held-out check)", "LNOREL": "religious readings forbidden on sacred documents", "L0": "no vocabulary cap", "L2": "no word-use text", "L3": "flat concept prior"},
- "reports": ["COLLAPSE: largest number of words on one closed concept in L, L0 (Z217: 50 on bull-leaping); number of distinct concepts used", "religious readings in L by concept; readings of the libation-formula words", "HELD-OUT kind accuracy in L1 on the known words (Z217: 0.556, balanced 0.457)", "COVERAGE and score gap L minus LNOREL", "TEXT EFFECT L vs L2, CLUE EFFECT L vs L3", "goods readings in L; SA-RA2", "CORPUS RATING demo (owner: a corpus mentioning bull-leaping should beat one mentioning fist fights): for the words L reads as bull-leaping, the score change if each were read as boxing instead"],
- "prediction": "no closed concept above 3 words in L except by overflow of under 10; religious words spread over 30+ concepts, most formula words on divine names / epithets / cult places (open classes); held-out kind accuracy within 5 points of Z217; the bull-leaping -> boxing swap costs about log(10/4) = 0.9 per word, i.e. the prior ratio, since no evidence separates them"}
+ "arms": {
+  "L": "THE READING",
+  "L1": "no known priors (held-out check)",
+  "LNOREL": "religious readings forbidden on sacred documents",
+  "L0": "no vocabulary cap",
+  "L2": "no word-use text",
+  "L3": "flat concept prior"
+ },
+ "reports": [
+  "COLLAPSE: largest number of words on one closed concept in L, L0 (Z217: 50 on bull-leaping); number of distinct concepts used",
+  "religious readings in L by concept; readings of the libation-formula words",
+  "HELD-OUT kind accuracy in L1 on the known words (Z217: 0.556, balanced 0.457)",
+  "COVERAGE and score gap L minus LNOREL",
+  "TEXT EFFECT L vs L2, CLUE EFFECT L vs L3",
+  "goods readings in L; SA-RA2",
+  "CORPUS RATING demo (owner: a corpus mentioning bull-leaping should beat one mentioning fist fights): for the words L reads as bull-leaping, the score change if each were read as boxing instead"
+ ],
+ "prediction": "no closed concept above 3 words in L except by overflow of under 10; religious words spread over 30+ concepts, most formula words on divine names / epithets / cult places (open classes); held-out kind accuracy within 5 points of Z217; the bull-leaping -> boxing swap costs about log(10/4) = 0.9 per word, i.e. the prior ratio, since no evidence separates them",
+ "amendment_1": {
+  "written": "2026-12-12T23:29Z",
+  "why": "First run (data/z218_result.json, kept): with a soft cost of log 4 per extra word, overflow onto the prior's top concept is cheaper than moving to a weaker concept or an open class (vessel 228 words, sealing 85, bull-leaping 56; the top prior ratios exceed 4). A vocabulary is closer to a matching: a closed concept is expressed by a few words, and the rest of the words must be names.",
+  "change": "the cap is hard: every closed concept holds at most 3 words; words beyond go to the open classes (persons, places, cult places, divine names, epithets). Nothing else changes. Arms L, L1, LNOREL, L2, L3 rerun as LH, LH1, LHNOREL, LH2, LH3.",
+  "prediction": "no closed concept above 3 by construction; 400-600 words in open classes; held-out kind accuracy back near Z217 (0.55); most formula words on divine names, epithets or cult places"
+ }
+}
