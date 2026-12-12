@@ -7,7 +7,7 @@ import os, sys, json, math, collections
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import z158 as B, z187 as C
-if __name__ == "__main__":
+def candidates():
     import aegean
     docs = [d for d in aegean.load("damos") if d.meta.site in ("Knossos", "Pylos") and d.meta.support == "tablet"]
     tabs, before, uses = [], collections.defaultdict(collections.Counter), collections.Counter()
@@ -28,7 +28,10 @@ if __name__ == "__main__":
             nw[w] += 1
             for f in F: cnt[w][f] += 1
     top = lambda w: max(fams, key=lambda f: math.log((cnt[w][f] + 0.5) / (nw[w] * base[f] / N + 0.5)))
-    cands = {w: top(w) for w in nw if nw[w] >= 3}; keyk = [w for w in C.KEY if w in cands]
+    cands = {w: top(w) for w in nw if nw[w] >= 3}
+    return cands, before, uses, nw
+if __name__ == "__main__":
+    cands, before, uses, nw = candidates(); keyk = [w for w in C.KEY if w in cands]
     cue = {"none": lambda w, f: True, "before": lambda w, f: before[w][f] >= 0.5 * uses[w], "frequent": lambda w, f: nw[w] >= 5,
            "both": lambda w, f: before[w][f] >= 0.5 * uses[w] and nw[w] >= 5}
     out = {}
