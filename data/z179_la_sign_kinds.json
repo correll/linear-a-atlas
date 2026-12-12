@@ -1,0 +1,700 @@
+{
+ "rule": "sex share >= 0.3 -> animal; else fraction share >= 0.15 -> crop; else people (Z168)",
+ "accuracy": {
+  "Linear A known signs (Z168)": "9 of 11",
+  "Linear B crop/animal/people, 250 tablets (Z173 post hoc)": "Pylos 0.76, Knossos 0.79",
+  "Linear B new archives (Z174)": "Thebes 6 of 6, Mycenae + Tiryns 6 of 7",
+  "Linear B all kinds incl. cloth/metal/equipment (Z173)": "Pylos 0.59, Knossos 0.51 - the rule has no 'other' answer"
+ },
+ "caveat": "the rule cannot answer 'cloth', 'metal', 'vessel' or 'equipment'; an unknown sign of those kinds always gets a wrong kind. A kind is a candidate, not a reading.",
+ "counts": {
+  "unknown": [
+   [
+    "crop",
+    14
+   ],
+   [
+    "people",
+    12
+   ]
+  ],
+  "syllabic name (abbreviation?)": [
+   [
+    "people",
+    20
+   ],
+   [
+    "crop",
+    16
+   ]
+  ]
+ },
+ "signs": [
+  {
+   "sign": "OLE",
+   "uses": 107,
+   "documents": 43,
+   "fraction_share": 0.32,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "known: oil"
+  },
+  {
+   "sign": "GRA",
+   "uses": 91,
+   "documents": 59,
+   "fraction_share": 0.13,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "known: wheat"
+  },
+  {
+   "sign": "CYP",
+   "uses": 65,
+   "documents": 41,
+   "fraction_share": 0.63,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "known: cyperus"
+  },
+  {
+   "sign": "NI",
+   "uses": 51,
+   "documents": 45,
+   "fraction_share": 0.37,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "known: figs"
+  },
+  {
+   "sign": "VIN",
+   "uses": 36,
+   "documents": 28,
+   "fraction_share": 0.36,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "known: wine"
+  },
+  {
+   "sign": "VIR",
+   "uses": 32,
+   "documents": 23,
+   "fraction_share": 0.06,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "known: man"
+  },
+  {
+   "sign": "*304",
+   "uses": 26,
+   "documents": 23,
+   "fraction_share": 0.27,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "OLIV",
+   "uses": 22,
+   "documents": 15,
+   "fraction_share": 0.32,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "known: olives"
+  },
+  {
+   "sign": "DI",
+   "uses": 14,
+   "documents": 12,
+   "fraction_share": 0.14,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*22",
+   "uses": 14,
+   "documents": 8,
+   "fraction_share": 0.0,
+   "sex_share": 1.0,
+   "kind": "animal",
+   "status": "known: goat"
+  },
+  {
+   "sign": "QA2",
+   "uses": 13,
+   "documents": 9,
+   "fraction_share": 0.54,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "SI",
+   "uses": 13,
+   "documents": 10,
+   "fraction_share": 0.23,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "KI",
+   "uses": 13,
+   "documents": 8,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "RE",
+   "uses": 12,
+   "documents": 10,
+   "fraction_share": 0.08,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "MI",
+   "uses": 11,
+   "documents": 11,
+   "fraction_share": 0.45,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "HIDE",
+   "uses": 11,
+   "documents": 6,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "unknown"
+  },
+  {
+   "sign": "KA",
+   "uses": 10,
+   "documents": 5,
+   "fraction_share": 0.1,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "TI",
+   "uses": 10,
+   "documents": 10,
+   "fraction_share": 0.1,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "PA",
+   "uses": 9,
+   "documents": 9,
+   "fraction_share": 0.11,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "E",
+   "uses": 9,
+   "documents": 8,
+   "fraction_share": 0.11,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*308",
+   "uses": 9,
+   "documents": 6,
+   "fraction_share": 1.0,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "*305",
+   "uses": 9,
+   "documents": 8,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "unknown"
+  },
+  {
+   "sign": "KU",
+   "uses": 9,
+   "documents": 7,
+   "fraction_share": 0.33,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*21",
+   "uses": 8,
+   "documents": 5,
+   "fraction_share": 0.12,
+   "sex_share": 1.0,
+   "kind": "animal",
+   "status": "known: sheep"
+  },
+  {
+   "sign": "TE",
+   "uses": 8,
+   "documents": 8,
+   "fraction_share": 0.12,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "TA",
+   "uses": 8,
+   "documents": 8,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*301",
+   "uses": 6,
+   "documents": 6,
+   "fraction_share": 0.17,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "SA",
+   "uses": 6,
+   "documents": 3,
+   "fraction_share": 0.17,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*23",
+   "uses": 6,
+   "documents": 5,
+   "fraction_share": 0.17,
+   "sex_share": 1.0,
+   "kind": "animal",
+   "status": "known: cattle"
+  },
+  {
+   "sign": "TU",
+   "uses": 6,
+   "documents": 6,
+   "fraction_share": 0.17,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "MA",
+   "uses": 6,
+   "documents": 5,
+   "fraction_share": 0.33,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "SU",
+   "uses": 6,
+   "documents": 6,
+   "fraction_share": 0.17,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*306",
+   "uses": 6,
+   "documents": 5,
+   "fraction_share": 0.17,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "QE",
+   "uses": 5,
+   "documents": 5,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "A",
+   "uses": 5,
+   "documents": 5,
+   "fraction_share": 0.4,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "I",
+   "uses": 5,
+   "documents": 5,
+   "fraction_share": 0.2,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*904",
+   "uses": 5,
+   "documents": 2,
+   "fraction_share": 0.6,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "WA",
+   "uses": 4,
+   "documents": 4,
+   "fraction_share": 0.75,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*188",
+   "uses": 4,
+   "documents": 4,
+   "fraction_share": 0.5,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "DU",
+   "uses": 4,
+   "documents": 4,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*312",
+   "uses": 4,
+   "documents": 4,
+   "fraction_share": 0.25,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "ZU",
+   "uses": 4,
+   "documents": 4,
+   "fraction_share": 0.25,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "NA",
+   "uses": 4,
+   "documents": 4,
+   "fraction_share": 0.25,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*401",
+   "uses": 4,
+   "documents": 4,
+   "fraction_share": 0.75,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "*131B",
+   "uses": 4,
+   "documents": 4,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "unknown"
+  },
+  {
+   "sign": "*86",
+   "uses": 3,
+   "documents": 3,
+   "fraction_share": 0.33,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "*118",
+   "uses": 3,
+   "documents": 3,
+   "fraction_share": 0.33,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "CAP",
+   "uses": 3,
+   "documents": 2,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "known: goat"
+  },
+  {
+   "sign": "*OLIV",
+   "uses": 3,
+   "documents": 3,
+   "fraction_share": 0.33,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "SE",
+   "uses": 3,
+   "documents": 3,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "JU",
+   "uses": 3,
+   "documents": 3,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "NE",
+   "uses": 3,
+   "documents": 3,
+   "fraction_share": 0.33,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*131C",
+   "uses": 3,
+   "documents": 2,
+   "fraction_share": 0.33,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "*316",
+   "uses": 3,
+   "documents": 3,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "unknown"
+  },
+  {
+   "sign": "*412",
+   "uses": 3,
+   "documents": 3,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "unknown"
+  },
+  {
+   "sign": "QI",
+   "uses": 3,
+   "documents": 1,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "TA₂",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*330",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.5,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "PU",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.5,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "TELA",
+   "uses": 2,
+   "documents": 1,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "PI",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "NU",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*327",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "unknown"
+  },
+  {
+   "sign": "*307",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.5,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "unknown"
+  },
+  {
+   "sign": "RA",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.5,
+   "sex_share": 0.0,
+   "kind": "crop",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*334",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "unknown"
+  },
+  {
+   "sign": "ZO",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*659",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "unknown"
+  },
+  {
+   "sign": "CAPm",
+   "uses": 2,
+   "documents": 1,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "unknown"
+  },
+  {
+   "sign": "*171",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "unknown"
+  },
+  {
+   "sign": "*309",
+   "uses": 2,
+   "documents": 1,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "unknown"
+  },
+  {
+   "sign": "RU",
+   "uses": 2,
+   "documents": 2,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "syllabic name (abbreviation?)"
+  },
+  {
+   "sign": "*317",
+   "uses": 2,
+   "documents": 1,
+   "fraction_share": 0.0,
+   "sex_share": 0.0,
+   "kind": "people",
+   "status": "unknown"
+  }
+ ],
+ "check": "passes: the rule reproduces Z168 on the known signs (9 of 11; misses GRA, rarely written with fractions, and CAP, no sex mark)",
+ "flags_after_run": {
+  "CAPm": "the goat sign with a lowercase male mark; z164.build reads sex marks only in the *21F form, so the rule calls it 'people' - parsing gap, it is goat",
+  "*401, *412": "vessel series by numbering (*4xx, cf. plan I10); the rule has no 'vessel' answer, so their kind is wrong by construction",
+  "*118": "published as the talent (weight) sign; the rule has no 'metal' answer",
+  "HIDE": "a hide sign by its conventional name; not a crop, animal or person as counted",
+  "syllabic names": "36 signs with plain syllabic names (KU, KA, SI, ...) stand before numerals; most are abbreviations or transaction marks, kinds for them are not meaningful"
+ },
+ "summary": "26 signs of unknown meaning with 2+ uses: rule says crop 14, people 12, animal 0. Of the crops, those with many uses: *304 (26 uses, fraction share 0.27), *308 (9, 1.0), *301 (6), *306 (6), *904 (5). The people side mixes real counted goods (vessels, hides, CAPm) with persons, since the rule cannot say 'other'. Candidate list only; Linear B accuracy on crop/animal/people 0.76-0.79 (higher on Thebes / Argolid), 0.51-0.59 when cloth, metal and equipment are included."
+}

@@ -3,7 +3,7 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z178_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z179_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z176 | same | hand lore with / without / only abundance | same | 'how much was traded' helps find the kind, not the good (alone: 2.3x Pylos, 0.67x Knossos) |
 | Z177 | same, Linear A-like observables | with / without sizes, sex marks | same | typical quantities choose within a kind (+0.8-1.0x chance); sex marks only find the kind |
 | Z178 | six crop signs, Linear A and B, no lore | - (ceiling: how different the records are) | sign meanings | Linear A 0.275, Linear B 0.31-0.36 balanced (chance 0.17): the records barely tell crops apart |
+| Z179 | 26 Linear A signs of unknown meaning | none (format rule) | (candidate list) | crop 14 (*304, *308, *301, *306, *904 ...), people 12; vessel and talent signs flagged |
 
 ## What the numbers say
 
@@ -71,6 +72,8 @@ wine' is possible at best for about one use in three or four, in either script.
 ## Open for the owner
 - A further known-answer script where meanings were recovered from number systems: proto-cuneiform (CDLI/ORACC) or
   Proto-Elamite. Needs a download; not done without the owner's go-ahead.
+- Z179 gives a no-lore crop / people candidate for 26 unknown Linear A commodity signs (data/z179_la_sign_kinds.json),
+  with its known-answer accuracy; whether any of it belongs in the paper is the owner's call.
 - Whether to apply the candidate-list method to Linear A's commodity signs of unknown meaning (*304, *305, *308 ...).
   Not recommended as it stands: Z164 shows rare unknown signs win the crops by chance, and Z165 shows the lists separate
   kinds, not goods. At most: 'this unknown sign behaves like a crop / an animal / people', with the Z165 hit rate.
