@@ -1,0 +1,86 @@
+{
+ "rows": [
+  {
+   "arm": "full",
+   "kind_right": 0.661,
+   "ratio": 4.19,
+   "shuffled_q95": 3.62,
+   "p": 0.04,
+   "right": [
+    "beer",
+    "cattle",
+    "cheese",
+    "field",
+    "garlic",
+    "goat",
+    "malt",
+    "silver",
+    "wool"
+   ]
+  },
+  {
+   "arm": "no_abundance",
+   "kind_right": 0.644,
+   "ratio": 4.47,
+   "shuffled_q95": 3.41,
+   "p": 0.02,
+   "right": [
+    "beer",
+    "cattle",
+    "cheese",
+    "field",
+    "flour",
+    "garlic",
+    "goat",
+    "malt",
+    "silver",
+    "wool"
+   ]
+  },
+  {
+   "arm": "flat_sizes",
+   "kind_right": 0.61,
+   "ratio": 4.8,
+   "shuffled_q95": 2.82,
+   "p": 0.02,
+   "right": [
+    "barley",
+    "beer",
+    "cattle",
+    "field",
+    "fish",
+    "flour",
+    "garlic",
+    "oil",
+    "silver",
+    "wool"
+   ]
+  },
+  {
+   "arm": "flat_measure",
+   "kind_right": 0.356,
+   "ratio": 2.3,
+   "shuffled_q95": 2.65,
+   "p": 0.1,
+   "right": [
+    "cattle",
+    "cheese",
+    "garlic",
+    "silver"
+   ]
+  },
+  {
+   "arm": "abundance_only",
+   "kind_right": 0.322,
+   "ratio": 2.32,
+   "shuffled_q95": 2.32,
+   "p": 0.09,
+   "right": [
+    "barley",
+    "beer",
+    "cheese"
+   ]
+  }
+ ],
+ "verdict": "all three predictions hold. Measuring units carry the Sumerian result: flat measure drops kind accuracy 0.66 -> 0.36 and the within-kind ratio below its shuffled control (2.3x vs q95 2.65). Abundance adds nothing (without it 4.5x, p 0.02; alone 2.3x, at its shuffled q95). Unexpected: flat sizes do BETTER within kinds (4.8x, p 0.02) and get oil and barley right; the hand-written size lists hurt in Sumerian. Not adopted (found after seeing it). Contrast with Linear B (Z177), where sizes chose within kinds: which lore detail matters depends on what the script records."
+}

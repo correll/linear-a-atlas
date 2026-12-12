@@ -1039,3 +1039,4 @@
 - 06:02Z 12 Dec: Z182. Controls confirm Z181's small edge is lore content (shuffled 0.28, best unit rule 0.59, lore 0.66).
 - 06:09Z 12 Dec: Z183. Sumerian words: lore picks the right good within a kind at 2.8-4.2x chance (p 0.02-0.04, incl. post hoc checks without 'field' and per concept). Oil itself goes to cheese.
 - 06:11Z 12 Dec: Z184. Sumerian within-kind signal passes only at 250 tablets (11/20 draws); 34 and 100 fail (8/20, 5/20).
+- 06:17Z 12 Dec: Z185. Sumerian ablation: measuring units carry kind and within-kind; abundance nothing; hand-written size lists hurt (flat sizes get oil right, post hoc).

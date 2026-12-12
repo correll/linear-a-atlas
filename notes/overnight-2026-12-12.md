@@ -3,7 +3,7 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z184_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z185_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z182 | same, controls | shuffled lore; best possible unit rule | same | edge is real: shuffled 0.28, best unit rule 0.59 |
 | Z183 | Sumerian words, right good once the kind is right | lore vs shuffled lore | same | 2.8-4.2x chance (p 0.02-0.04): cheese, beer, malt, garlic, silver, wool right; oil -> cheese |
 | Z184 | same, 34 / 100 / 250 tablets | same | same | shows only at 250 tablets; at Linear A's 34 too few words |
+| Z185 | Sumerian words, lore details removed one at a time | ablations | same | the measuring units carry it; abundance nothing; my size lists hurt (without them oil is right) |
 
 ## What the numbers say
 
