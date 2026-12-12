@@ -1,0 +1,113 @@
+{
+ "Thebes": {
+  "primary_crop_animal_people": {
+   "n": 6,
+   "hand_lore": 0.667,
+   "no_lore_rule": 1.0
+  },
+  "secondary_all_kinds": {
+   "n": 7,
+   "hand_lore": 0.571,
+   "no_lore_rule": 0.857
+  },
+  "detail": {
+   "VIR": {
+    "truth": "people",
+    "lore": "people",
+    "rule": "people"
+   },
+   "OLIV": {
+    "truth": "crop",
+    "lore": "other",
+    "rule": "crop"
+   },
+   "FAR": {
+    "truth": "crop",
+    "lore": "crop",
+    "rule": "crop"
+   },
+   "LANA": {
+    "truth": "other",
+    "lore": "people",
+    "rule": "people"
+   },
+   "HORD": {
+    "truth": "crop",
+    "lore": "crop",
+    "rule": "crop"
+   },
+   "VIN": {
+    "truth": "crop",
+    "lore": "crop",
+    "rule": "crop"
+   },
+   "GRA": {
+    "truth": "crop",
+    "lore": "people",
+    "rule": "crop"
+   }
+  },
+  "documents": 90
+ },
+ "Argolid": {
+  "primary_crop_animal_people": {
+   "n": 7,
+   "hand_lore": 0.143,
+   "no_lore_rule": 0.857
+  },
+  "secondary_all_kinds": {
+   "n": 9,
+   "hand_lore": 0.222,
+   "no_lore_rule": 0.667
+  },
+  "detail": {
+   "VIR": {
+    "truth": "people",
+    "lore": "people",
+    "rule": "people"
+   },
+   "OLIV": {
+    "truth": "crop",
+    "lore": "other",
+    "rule": "people"
+   },
+   "NI": {
+    "truth": "crop",
+    "lore": "other",
+    "rule": "crop"
+   },
+   "LANA": {
+    "truth": "other",
+    "lore": "people",
+    "rule": "people"
+   },
+   "VIN": {
+    "truth": "crop",
+    "lore": "other",
+    "rule": "crop"
+   },
+   "AROM": {
+    "truth": "crop",
+    "lore": "other",
+    "rule": "crop"
+   },
+   "CYP": {
+    "truth": "crop",
+    "lore": "people",
+    "rule": "crop"
+   },
+   "*155VAS": {
+    "truth": "other",
+    "lore": "other",
+    "rule": "people"
+   },
+   "GRA": {
+    "truth": "crop",
+    "lore": "other",
+    "rule": "crop"
+   }
+  },
+  "documents": 54
+ },
+ "verdict": "CONFIRMED at both archives (pre-set rule): crop / animal / people signs, no-lore rule vs hand lore: Thebes 6 of 6 vs 4 of 6 (90 documents with commodity signs), Argolid 6 of 7 vs 1 of 7 (54 documents). With all kinds the rule also wins (0.86 vs 0.57; 0.67 vs 0.22). Small samples; the Mycenaean lore was written with Pylos and Knossos in mind, so its abundance bands fit these archives poorly, which is itself the Z163 lesson."
+}
