@@ -1,0 +1,104 @@
+{
+ "rows": [
+  {
+   "script": "Linear B",
+   "site": "Pylos",
+   "lore": "hand",
+   "obs": "la",
+   "n": 18.6,
+   "kind_right": 0.735,
+   "good_given_kind": 0.441,
+   "chance_given_kind": 0.186,
+   "exact": 0.324
+  },
+  {
+   "script": "Linear B",
+   "site": "Pylos",
+   "lore": "hand",
+   "obs": "full",
+   "n": 18.6,
+   "kind_right": 0.786,
+   "good_given_kind": 0.426,
+   "chance_given_kind": 0.181,
+   "exact": 0.333
+  },
+  {
+   "script": "Linear B",
+   "site": "Pylos",
+   "lore": "heldout_oracle",
+   "obs": "la",
+   "n": 18.6,
+   "kind_right": 0.779,
+   "good_given_kind": 0.639,
+   "chance_given_kind": 0.182,
+   "exact": 0.496
+  },
+  {
+   "script": "Linear B",
+   "site": "Pylos",
+   "lore": "heldout_oracle",
+   "obs": "full",
+   "n": 18.6,
+   "kind_right": 0.841,
+   "good_given_kind": 0.693,
+   "chance_given_kind": 0.176,
+   "exact": 0.578
+  },
+  {
+   "script": "Linear B",
+   "site": "Knossos",
+   "lore": "hand",
+   "obs": "la",
+   "n": 19.0,
+   "kind_right": 0.623,
+   "good_given_kind": 0.272,
+   "chance_given_kind": 0.175,
+   "exact": 0.17
+  },
+  {
+   "script": "Linear B",
+   "site": "Knossos",
+   "lore": "hand",
+   "obs": "full",
+   "n": 19.0,
+   "kind_right": 0.665,
+   "good_given_kind": 0.273,
+   "chance_given_kind": 0.17,
+   "exact": 0.18
+  },
+  {
+   "script": "Linear B",
+   "site": "Knossos",
+   "lore": "heldout_oracle",
+   "obs": "la",
+   "n": 19.0,
+   "kind_right": 0.67,
+   "good_given_kind": 0.429,
+   "chance_given_kind": 0.132,
+   "exact": 0.29
+  },
+  {
+   "script": "Linear B",
+   "site": "Knossos",
+   "lore": "heldout_oracle",
+   "obs": "full",
+   "n": 19.0,
+   "kind_right": 0.667,
+   "good_given_kind": 0.465,
+   "chance_given_kind": 0.132,
+   "exact": 0.312
+  },
+  {
+   "script": "Linear A",
+   "site": "all",
+   "lore": "minoan_Z165",
+   "obs": "la",
+   "n": 11.0,
+   "kind_right": 0.364,
+   "good_given_kind": 0.75,
+   "chance_given_kind": 0.312,
+   "exact": 0.273
+  }
+ ],
+ "verdict": "pass rule FAILS: hand lore with Linear A-like observables picks the right good, once the kind is right, at 0.44 vs chance 0.19 at Pylos (2.4x) but 0.27 vs 0.18 at Knossos (1.55x). Held-out oracle (lore measured on the same archive's other tablets) passes easily: 0.64-0.69 vs 0.18 at Pylos, 0.43-0.47 vs 0.13 at Knossos (3.5-3.9x). Linear A: kind right for 4 of 11 known signs; within them 3 of 4 exact (VIR, *22 goat, *23 cattle; chance 0.31, P(>=3 of 4) = 0.09); tiny and fragile (Z167). Predictions: 1 right in verdict (Pylos stronger than predicted), 2 right, 3 not testable at n = 4."
+}

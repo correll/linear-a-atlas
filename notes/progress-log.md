@@ -1029,3 +1029,4 @@
 - 05:14Z 12 Dec: Z172. Held-out oracle: lore from the same archive's other tablets reads 0.44 / 0.35 exact (in-sample oracle 0.75 / 0.52 was overfitted). Honest ceiling 0.35-0.44.
 - 05:19Z 12 Dec: Z173. Linear B kind level: lore beats the no-lore rule (+0.12-0.26) only by naming textiles/metals/equipment; on crops/animals/people the rule wins (post hoc), as in Linear A (Z168).
 - 05:23Z 12 Dec: Z174. Z173's post-hoc finding confirmed at Thebes (rule 6/6 vs lore 4/6) and the Argolid (6/7 vs 1/7).
+- 05:28Z 12 Dec: Z175. Within-kind choice: hand lore 2.4x chance at Pylos, 1.55x at Knossos (fails 2x at both); held-out oracle 3.5-3.9x; Linear A 3 of 4 (n too small).
