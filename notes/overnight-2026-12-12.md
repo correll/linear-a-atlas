@@ -3,7 +3,7 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
-## What was tested (all pre-registered before any fit; keys in data/z157-z160_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z165_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -45,5 +45,6 @@ made the difference in Linear B.
 ## Open for the owner
 - A further known-answer script where meanings were recovered from number systems: proto-cuneiform (CDLI/ORACC) or
   Proto-Elamite. Needs a download; not done without the owner's go-ahead.
-- Whether to apply the candidate-list method to Linear A's commodity signs of unknown meaning even though Z159 missed its
-  bar narrowly (it would be reported with the Linear B hit rate attached, as candidate lists, not readings).
+- Whether to apply the candidate-list method to Linear A's commodity signs of unknown meaning (*304, *305, *308 ...).
+  Not recommended as it stands: Z164 shows rare unknown signs win the crops by chance, and Z165 shows the lists separate
+  kinds, not goods. At most: 'this unknown sign behaves like a crop / an animal / people', with the Z165 hit rate.
