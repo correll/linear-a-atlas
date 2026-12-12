@@ -1,0 +1,139 @@
+{
+ "note": "X2g (12 Dec, descriptive): what the corrected store (LISTOUT+ENTRYOUT+FINEOUT, data/evidence_all_out.json) would change in the per-artifact coverage metric (co/artifact_coverage.py run on each store; data/artifact_coverage.json untouched). For the owner's rebuild decision.",
+ "current": {
+  "mean_read": 0.472,
+  "power_mean_m2": 0.051,
+  "none_read": 24,
+  "half_or_more_read": 52
+ },
+ "corrected": {
+  "mean_read": 0.293,
+  "power_mean_m2": 0.043,
+  "none_read": 28,
+  "half_or_more_read": 25
+ },
+ "words_at_80": {
+  "current": 315,
+  "corrected": 157
+ },
+ "by_group": {
+  "current": {
+   "Administrative clay": {
+    "artifacts": 89,
+    "mean_read": 0.512,
+    "none_read": 18
+   },
+   "Pottery & graffiti": {
+    "artifacts": 1,
+    "mean_read": 0.0,
+    "none_read": 1
+   },
+   "Religious / votive": {
+    "artifacts": 14,
+    "mean_read": 0.25,
+    "none_read": 5
+   }
+  },
+  "corrected": {
+   "Administrative clay": {
+    "artifacts": 89,
+    "mean_read": 0.303,
+    "none_read": 22
+   },
+   "Pottery & graffiti": {
+    "artifacts": 1,
+    "mean_read": 0.0,
+    "none_read": 1
+   },
+   "Religious / votive": {
+    "artifacts": 14,
+    "mean_read": 0.25,
+    "none_read": 5
+   }
+  }
+ },
+ "best_corrected": [
+  [
+   "HT118",
+   5,
+   1.0
+  ],
+  [
+   "HT85",
+   18,
+   0.944
+  ],
+  [
+   "HT88",
+   11,
+   0.909
+  ],
+  [
+   "HT122",
+   23,
+   0.826
+  ],
+  [
+   "HT117",
+   23,
+   0.783
+  ],
+  [
+   "HT10",
+   14,
+   0.714
+  ],
+  [
+   "IOZa2",
+   7,
+   0.714
+  ],
+  [
+   "KOZa1",
+   7,
+   0.714
+  ]
+ ],
+ "darkest_corrected": [
+  [
+   "PK1",
+   13
+  ],
+  [
+   "TY2",
+   10
+  ],
+  [
+   "ZA11",
+   10
+  ],
+  [
+   "KNZf31",
+   9
+  ],
+  [
+   "ZA6",
+   9
+  ],
+  [
+   "ARKH4",
+   8
+  ],
+  [
+   "HT128",
+   6
+  ],
+  [
+   "KH5",
+   6
+  ],
+  [
+   "KH6",
+   6
+  ],
+  [
+   "PE2",
+   6
+  ]
+ ]
+}

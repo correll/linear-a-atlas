@@ -1070,3 +1070,4 @@
 - 12 Dec: X2d entry slot without other clues right 0.49 on Linear B (stated 0.83); with LISTOUT+ENTRYOUT 80%+ words 315 -> 193 (names 175 -> 53). Owner decides rebuild.
 - 12 Dec: X2e fine list votes outside unit lists 0.55 (stated 0.844), unit list alone 0.73 (0.854); all three corrections: 80%+ words 315 -> 157. Owner decides rebuild.
 - 12 Dec: X2f 34 of the 157 corrected 80%+ words rest on an anchor alone (assumed 0.90); they stay at 80%+ for any rate >= 0.80, and S9's estimate (0.81-0.93) is above that. X2 audit complete.
+- 12 Dec: X2g corrected store would lower artifact coverage 0.47 -> 0.29 (half-read artifacts 52 -> 25, dark 24 -> 28). For the owner's rebuild decision.
