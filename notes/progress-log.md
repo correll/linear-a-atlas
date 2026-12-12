@@ -1065,3 +1065,4 @@
 - 12 Dec: Z212 calibrated kind posteriors FAILS (Linear B: 'other' goods called people, ECE 0.3); Z179 labels stay.
 - 12 Dec: X2 (scoped) list vote + unit list combination calibrated on Linear B (stated 0.935, persons 0.858, person or title 1.0); flag on unit-list-only 'name' 0.854 (titles in or out?).
 - 12 Dec: X2b the unit-list 'name' rate counts titles (0.854 vs person-or-place 0.561); counted as defined, 80%+ words 315 -> 288 (27 names). Owner decides; store/site not rebuilt.
+- 12 Dec: X2b CORRECTED: 'person' includes titles throughout the store (k5), so 0.854 is consistent; the fix is the site's wording of 'name', not the rate.
