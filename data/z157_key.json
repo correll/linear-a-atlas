@@ -1,0 +1,27 @@
+{
+  "test": "Z157: lore as a concept inventory; written forms matched to concepts by integer programming. Owner 11 Dec 2026 (~21:55 local): 'The idea should work and you can try other languages to learn how to optimize. it is very simple: if I know that they traded oil, then oil is a likely word. If there is no oil, then not.' Pre-registered before any Z157 fit.",
+  "written": "2026-12-12T04:03Z",
+  "difference_from_z153_z156": "Those tests asked for five coarse kinds per word, with lore as soft class rules. Z157 asks for single meanings (which written form means oil, barley, sheep ...) and uses lore the way the owner states it: a list of the goods that were traded (each must get a word), how each was measured and how common it was. The global constraint (every traded good gets a word, a word has one meaning, a good at most K forms) couples the words, which the kind models never did.",
+  "corpus": "ORACC epsd2/admin/ed3b (CC0), tablets only; every lemmatised word (nouns, verbs, names) is an unknown written form; no goods signs. Builder analysis/co/z157.py build(): goods slot = first word on a line that carries an amount; measure class from a unit word on the line (UNIT map) or else from the numeral's own system (ban2, barig capacity; iku, ese3, bur3 area; NSYS map; added after a look at numeral names, before any fit), otherwise counted; size bucket of the line's amount (lt1, 1, 2-9, 10-99, 100+). Dev = Girsu (1,682 tablets), test = all other archives (1,675 tablets). Candidate words: on 2+ tablets and 2+ goods-slot uses (dev 1,365, test 1,214).",
+  "lore": "data/lore/sumerian/goods_inventory.json: 29 traded goods with family, measure mix, size buckets, abundance band (staple 2%+ of goods-slot tokens, common 0.2-2%, rare under 0.2%); 8 absent look-alikes (iron, horse, camel, chicken, rice, cotton, olive oil, silk) for the no-lore arm. Written from general knowledge; disclosed: the author had seen a lemma frequency table of this corpus before writing it. Copper has no gold form among the candidates in either set.",
+  "answer_key": "ORACC lemma of each written form (majority citation form + guide word at 50%+), mapped to the 29 concepts by GOLD_CF / GOLD_CFGW in analysis/co/z157.py; read only for scoring.",
+  "model": "score(w,c) = sum over goods-slot uses of log[P_c(measure) P_c(size) / P_bg(measure,size)] (P_c = 0.85 x lore mix + 0.15 flat; sizes 0.6 on the lore buckets + 0.4 flat; P_bg = word-blind corpus distribution, add-one) + slot term (goods words in the goods slot 60% of uses vs the corpus share) + abundance term (log 0.7 / 0.25 / 0.05 for 0 / 1 / 2 bands off). Integer program (scipy milp, HiGHS): maximise the summed score; each word at most one good; each good at most K = 3 words; unassigned words score 0.",
+  "arms": {
+    "full": "present goods only; every good must get at least one word; profile + abundance",
+    "profile_only": "as full without abundance",
+    "abund_only": "as full without the measure/size profile (slot + abundance only)",
+    "nopres": "no lore on what was traded: present + absent look-alikes, no good required, no abundance",
+    "greedy": "full scores, each good takes its best word independently (no exclusivity): what the global optimisation adds",
+    "shuffled (control)": "lore profiles and abundance permuted among the present goods; 100 permutations at full size, 20 per subsample"
+  },
+  "metrics": "hit = share of present goods (with a gold form among the candidates) whose highest-scoring assigned word is the right one; family hit (grain, food, livestock, textile, metal, material, land, people); precision over all assigned words",
+  "grid": "test and dev archives separately; sizes 34 tablets (Linear A's recurring-word size), 100, 300, all; 5 random tablet draws per subsample",
+  "pass_rule": {
+    "a": "test archives, all tablets: full hit >= 0.5",
+    "b": "full hit above the 95th percentile of the shuffled control",
+    "c": "full - nopres >= 0.15 (what knowing what was traded buys: the owner's claim)",
+    "d": "Linear A size (34 tablets), mean of 5 draws: full hit >= 0.3 and above the mean shuffled hit",
+    "verdict": "PASS if a-d hold; the method then moves to Linear B (logograms hidden) and Linear A (signs of unknown commodity)"
+  },
+  "iteration_rule": "Later model changes are developed on dev (Girsu) only; each changed model is run on the test archives once and labelled with its iteration number. The first run of this key is the confirmatory one."
+}
