@@ -1,0 +1,103 @@
+{
+ "gate_sze_measured_share": 0.144,
+ "n_occurrences": 26725,
+ "n_signs": 508,
+ "gold_found": [
+  "GAR",
+  "GU4",
+  "KASZ",
+  "KU6",
+  "KUR",
+  "SAL",
+  "SIG2",
+  "SZAH2",
+  "SZE",
+  "TUG2",
+  "U8",
+  "UD5",
+  "UDU",
+  "UDUNITA"
+ ],
+ "with_abundance": {
+  "exact": 0.0,
+  "greedy": 0.071,
+  "m1": 0.143,
+  "n_goods": 14,
+  "n_signs": 508,
+  "greedy_choice": {
+   "barley": "...",
+   "beer": "DUG",
+   "bread": "UDU",
+   "cattle": "3(N57).SZUBUR",
+   "cloth": "ZATU644",
+   "ewe": "UDU",
+   "fish": "UDU",
+   "goat": "ZATU644",
+   "man": "DUG",
+   "pig": "ZATU644",
+   "ram": "DUG",
+   "sheep": "UDU",
+   "woman": "DUG",
+   "wool": "1(N57).SZAH2"
+  },
+  "shuffled": {
+   "exact": {
+    "mean": 0.016,
+    "q95": 0.071,
+    "p": 1.0
+   },
+   "greedy": {
+    "mean": 0.018,
+    "q95": 0.071,
+    "p": 0.249500998003992
+   },
+   "m1": {
+    "mean": 0.041,
+    "q95": 0.143,
+    "p": 0.08383233532934131
+   }
+  }
+ },
+ "no_abundance": {
+  "exact": 0.0,
+  "greedy": 0.0,
+  "m1": 0.0,
+  "n_goods": 14,
+  "n_signs": 508,
+  "greedy_choice": {
+   "barley": "ZATU722",
+   "beer": "1(N57).SZAH2",
+   "bread": "5(N57).KU3",
+   "cattle": "3(N57).SZUBUR",
+   "cloth": "ZATU644",
+   "ewe": "3(N57).EN2",
+   "fish": "3(N57).EN2",
+   "goat": "ZATU644",
+   "man": "ZATU644",
+   "pig": "ZATU644",
+   "ram": "ZATU644",
+   "sheep": "3(N57).EN2",
+   "woman": "ZATU644",
+   "wool": "1(N57).SZAH2"
+  },
+  "shuffled": {
+   "exact": {
+    "mean": 0.0,
+    "q95": 0.0,
+    "p": 1.0
+   },
+   "greedy": {
+    "mean": 0.0,
+    "q95": 0.0,
+    "p": 1.0
+   },
+   "m1": {
+    "mean": 0.0,
+    "q95": 0.0,
+    "p": 1.0
+   }
+  }
+ },
+ "verdict": "VOID",
+ "reading": "VOID by the pre-registered validity gate: SZE (barley) is 'measured' in 14.4% of its occurrences (gate >= 30%), so the measured/counted observable is not defined right on these data; 14 of 15 gold signs occur. The candidate list also holds parsing artefacts (numeral blocks fused with signs such as 3(N57).SZUBUR, and '...' for broken signs). As fixed in advance, no re-tuning on these data: the scores (exact 0.0, M1 0.14 with abundance) are not a result. A parser crash on empty '#atf: lang' lines (2 texts) was fixed before the run; it does not touch the observable. Any Z192b with a corrected observable is post hoc (its author has now seen these outputs) and must be labelled so. File: ~/Downloads/cdli-data/cdliatf_unblocked.atf (86,897,831 bytes, downloaded 12 Dec with the owner's go-ahead; not in the repository)."
+}

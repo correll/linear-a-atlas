@@ -1075,3 +1075,4 @@
 - 12 Dec: REBUILT store and site with corrected clue rates (owner's yes): 157 words at 80%+, coverage 0.47 -> 0.29, 'at least 80%' wording, 'name' includes titles. Browser check not possible (preview server stalled).
 - 12 Dec: after the rebuild, findings 'totalentries' (18 not anchored, was 6) and 'wordspread' (p 0.043, fails FDR) updated; paper checker 38/38.
 - 12 Dec: index.html 'How sure' note and '130 / 27' counts updated to the rebuilt store.
+- 12 Dec: Z192 proto-cuneiform VOID by its validity gate (barley measured 14% < 30%; parsing artefacts). CDLI file in ~/Downloads/cdli-data.

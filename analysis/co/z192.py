@@ -24,7 +24,7 @@ def texts(path):
         if line.startswith("&"):
             if cur and lang == "qpc": yield cur
             cur, lang = [], None
-        elif line.startswith("#atf:") and "lang" in line: lang = line.split("lang", 1)[1].strip().split()[0]
+        elif line.startswith("#atf:") and "lang" in line: lang = (line.split("lang", 1)[1].strip().split() or [""])[0]   # parser fix 12 Dec: some CDLI texts have an empty "#atf: lang" line
         elif re.match(r"^\d+[\.\w']*\.\s", line): cur.append(line.split(".", 1)[1] if False else re.sub(r"^\S+\s+", "", line))
     if cur and lang == "qpc": yield cur
 def build(path):
