@@ -1,0 +1,4 @@
+{"test": "Z183: within-kind choice on Sumerian words (the owner's 'oil rather than wine' on a script whose goods are written as words). Test archives, Z157 lore: P(good right | kind right) vs chance within the kind, and vs shuffled lore (500). Pre-registered before running analysis/co/z183.py.",
+ "written": "2026-12-12T06:06Z",
+ "pass_rule": "lore CHOOSES within kinds if the within-kind ratio is >= 2x chance AND above the shuffled-lore 95th percentile",
+ "prediction": "fails: about 1-1.5x chance (Z157 found 0.14 exact on goods; the lore gives 20 distinct signatures for 29 goods, with whole groups identical)"}
