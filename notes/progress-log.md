@@ -1047,3 +1047,4 @@
 - 07:03Z 12 Dec: Z190. CAPm parsing gap is harmless: CAP becomes animal, Z168 rule 10 vs lore 5 of 11, Z164/Z165 unchanged.
 - 18:08Z 12 Dec: Z191 CAPm fixed and Linear A tests rerun: no conclusion changes (Z168 rule 10 vs lore 5 of 11). Decisions made: Z179 kinds and the lore thread stay out of the paper; no good-level lists; proto-cuneiform next (87 MB CDLI file, download go-ahead pending).
 - 18:10Z 12 Dec: Z192 pre-registered: proto-cuneiform test (15 goods, Uruk lore written blind, parser self-tested). Waits only on the 87 MB CDLI download.
+- 18:16Z 12 Dec: X4 done: the site already reflects the corrected store (lexicon rebuild byte-identical; knowledge graph differs only in 16 Louvain word-group facts, environment-dependent). No rebuild. `python -I` ignores PYTHONHASHSEED; seven overnight scripts checked under two hash seeds: identical.
