@@ -1,0 +1,5 @@
+{"test": "Z196: shuffled-lore controls for Z195's Pylos result (full tree exact 0.318). C lore shuffled (linked relation relabelled by a random permutation of goods) and R lore shuffled (rooms permuted among tablets), 200 draws each, other layers intact. Pre-registered before running analysis/co/z196.py.",
+ "written": "2026-12-12T18:24Z",
+ "pass_rule": "a layer's Z195 gain is REAL if the full tree's exact is above the 95th percentile with that layer's lore shuffled (p < 0.05)",
+ "prediction": "C real (p < 0.05), R not (p > 0.05): only the oil rooms are informative and oil is not among the full tree's hits",
+ "reading_fixed_in_advance": "a layer whose gain is not real is kept in the tree at weight 1 only if it is neutral under shuffling (mean shuffled exact >= its ablated value); otherwise it is marked mis-specified"}
