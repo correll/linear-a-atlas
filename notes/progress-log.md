@@ -1024,3 +1024,4 @@
 - 04:50Z 12 Dec: Z166-Z167. Z165's Linear A hits come entirely from the hand-written size lists and vanish when those lists change by one bucket (median 2 of 10). The Linear A result is withdrawn to kind level only.
 - 04:55Z 12 Dec: Z168. Kind level: a no-lore format rule (sex marks, fractions) 9 of 11 known signs vs lore 4 of 11; the lore never beats the rule under 300 perturbations. The idea adds nothing in Linear A beyond the format.
 - 04:59Z 12 Dec: Z169. Lore error tolerance on Linear B: exact readings halve at ~15-20% error in the lore; hand-written lore behaves like 25-40% error.
+- 05:04Z 12 Dec: Z170. Per-component lore error: typical quantity sizes matter most, measure mix least (predictions wrong).

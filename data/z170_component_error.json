@@ -1,0 +1,89 @@
+{
+ "rows": [
+  {
+   "site": "Pylos",
+   "corrupted": "none",
+   "exact": 0.751,
+   "greedy": 0.615,
+   "m1": 0.841
+  },
+  {
+   "site": "Pylos",
+   "corrupted": "measured",
+   "exact": 0.696,
+   "greedy": 0.602,
+   "m1": 0.847
+  },
+  {
+   "site": "Pylos",
+   "corrupted": "sizes",
+   "exact": 0.44,
+   "greedy": 0.377,
+   "m1": 0.625
+  },
+  {
+   "site": "Pylos",
+   "corrupted": "sexed",
+   "exact": 0.653,
+   "greedy": 0.507,
+   "m1": 0.736
+  },
+  {
+   "site": "Pylos",
+   "corrupted": "abundance",
+   "exact": 0.612,
+   "greedy": 0.52,
+   "m1": 0.728
+  },
+  {
+   "site": "Pylos",
+   "corrupted": "all",
+   "exact": 0.281,
+   "greedy": 0.246,
+   "m1": 0.453
+  },
+  {
+   "site": "Knossos",
+   "corrupted": "none",
+   "exact": 0.523,
+   "greedy": 0.459,
+   "m1": 0.692
+  },
+  {
+   "site": "Knossos",
+   "corrupted": "measured",
+   "exact": 0.501,
+   "greedy": 0.45,
+   "m1": 0.695
+  },
+  {
+   "site": "Knossos",
+   "corrupted": "sizes",
+   "exact": 0.381,
+   "greedy": 0.34,
+   "m1": 0.528
+  },
+  {
+   "site": "Knossos",
+   "corrupted": "sexed",
+   "exact": 0.457,
+   "greedy": 0.35,
+   "m1": 0.608
+  },
+  {
+   "site": "Knossos",
+   "corrupted": "abundance",
+   "exact": 0.474,
+   "greedy": 0.384,
+   "m1": 0.601
+  },
+  {
+   "site": "Knossos",
+   "corrupted": "all",
+   "exact": 0.247,
+   "greedy": 0.209,
+   "m1": 0.393
+  }
+ ],
+ "verdict": "all three predictions WRONG. Size errors cost most (exact Pylos 0.75 -> 0.44, Knossos 0.52 -> 0.38; 66% and 51% of the all-component loss), then sex flag (-0.10 / -0.07) and abundance (-0.14 / -0.05); measure-mix errors cost least (-0.06 / -0.02). Caveat: 'e = 0.3' is not the same amount of change per component (sizes: each of 5 buckets toggled, about 1.5 changes per good; measure: 30% blend, which rarely moves the commonest unit). Agrees with Z166: in Linear A too, the size lists carried the hits."
+}
