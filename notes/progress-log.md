@@ -1026,3 +1026,4 @@
 - 04:59Z 12 Dec: Z169. Lore error tolerance on Linear B: exact readings halve at ~15-20% error in the lore; hand-written lore behaves like 25-40% error.
 - 05:04Z 12 Dec: Z170. Per-component lore error: typical quantity sizes matter most, measure mix least (predictions wrong).
 - 05:09Z 12 Dec: Z171. Equal-change control for Z170: each lore detail permuted among goods costs 0.16-0.41 exact; measure mix leads at Pylos, abundance at Knossos. Z170's 'sizes matter most' corrected.
+- 05:14Z 12 Dec: Z172. Held-out oracle: lore from the same archive's other tablets reads 0.44 / 0.35 exact (in-sample oracle 0.75 / 0.52 was overfitted). Honest ceiling 0.35-0.44.

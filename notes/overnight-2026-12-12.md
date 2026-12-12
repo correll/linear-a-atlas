@@ -3,7 +3,7 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z171_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z172_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z169 | Linear B signs | oracle lore with e% errors | standard sign meanings | halves at ~15-20% error; my lore = 25-40% error |
 | Z170 | same | 30% error in one detail at a time | same | (corrected by Z171: unequal noise) |
 | Z171 | same | one detail shuffled among goods | same | every detail costs 0.16-0.41; measuring unit leads at Pylos, abundance at Knossos |
+| Z172 | same | 'oracle' lore measured on the palace's OTHER tablets | same | 0.44 Pylos, 0.35 Knossos: the in-sample oracle (0.75 / 0.52) was overfitted |
 
 ## What the numbers say
 
@@ -40,8 +41,10 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
    commodity sign to a short list; it does not read it.
 
 ## The one positive result, and its limit
-Z162 shows the idea is sound in principle: if the lore described each good's behaviour in the records precisely
-(measure, sizes, sex marks, abundance), the optimum would read 52-75% of Linear B's commodity signs exactly. Everything
+Z162 suggested the idea is sound in principle: lore describing each good's behaviour in the records precisely
+(measure, sizes, sex marks, abundance) read 52-75% of Linear B's commodity signs exactly. But that lore was measured on
+the very tablets it read; measured on the same palace's other tablets it reads 35-44% (Z172). That is the honest
+ceiling, and it needs an archive that is already read. Everything
 short of that oracle falls far below: hand-written lore 0.17-0.32, lore measured at the neighbouring palace 0.11-0.23,
 presence alone 0.00-0.03. How precise is precise enough (Z169): with 10% error in the lore
 (measure mix, sizes, sex, abundance) Pylos drops from 0.75 to 0.54, with 20% to 0.39; my hand-written lore behaves

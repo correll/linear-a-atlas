@@ -1,0 +1,69 @@
+{
+ "rows": [
+  {
+   "site": "Pylos",
+   "oracle": "in_sample",
+   "obs": "full",
+   "exact": 0.751,
+   "greedy": 0.615,
+   "m1": 0.841
+  },
+  {
+   "site": "Pylos",
+   "oracle": "in_sample",
+   "obs": "la",
+   "exact": 0.622,
+   "greedy": 0.517,
+   "m1": 0.814
+  },
+  {
+   "site": "Pylos",
+   "oracle": "held_out",
+   "obs": "full",
+   "exact": 0.435,
+   "greedy": 0.452,
+   "m1": 0.752
+  },
+  {
+   "site": "Pylos",
+   "oracle": "held_out",
+   "obs": "la",
+   "exact": 0.398,
+   "greedy": 0.386,
+   "m1": 0.647
+  },
+  {
+   "site": "Knossos",
+   "oracle": "in_sample",
+   "obs": "full",
+   "exact": 0.523,
+   "greedy": 0.459,
+   "m1": 0.692
+  },
+  {
+   "site": "Knossos",
+   "oracle": "in_sample",
+   "obs": "la",
+   "exact": 0.401,
+   "greedy": 0.427,
+   "m1": 0.681
+  },
+  {
+   "site": "Knossos",
+   "oracle": "held_out",
+   "obs": "full",
+   "exact": 0.352,
+   "greedy": 0.192,
+   "m1": 0.358
+  },
+  {
+   "site": "Knossos",
+   "oracle": "held_out",
+   "obs": "la",
+   "exact": 0.275,
+   "greedy": 0.227,
+   "m1": 0.428
+  }
+ ],
+ "verdict": "in-sample oracle was inflated: lore measured on the same archive's OTHER tablets reads 0.435 (Pylos) / 0.352 (Knossos) exact at 250 tablets, against 0.751 / 0.523 in-sample; Linear A-like observables 0.398 / 0.275. Prediction 1 right (above hand lore 0.32 / 0.18 for exact), prediction 2 wrong (Pylos below 0.5). Top-3 lists at Knossos: held-out 0.36, no better than hand lore 0.38. Honest ceiling for the idea: about 0.35-0.44 of commodity signs read exactly, with lore measured inside the same, already-read archive."
+}
