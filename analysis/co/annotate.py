@@ -4,7 +4,7 @@ with the literature, and what is not known; one colour per token and per object,
 Levels: 4 green        meaning known (totals, 'owed', identified places; goods signs of known meaning; numbers)
         3 light green  kind known at 80%+ (a person, a place, an accounting or formula word), or a known good with an
                        unread qualifier
-        2 yellow       class known: a name (person or place) at 80%+; a mark on a sealing (function known, sense not)
+        2 yellow       class known: a name (person, including titles, or place) at 80%+; a mark on a sealing (function known, sense not)
         1 orange       probable only (50-80%), or a sign used as an abbreviation whose sense is unknown
         0 red          unknown word or undeciphered sign
         grey           damaged or illegible (not counted)
@@ -22,7 +22,7 @@ GOODS = {"*559": "wool (the monogram MA+RU; Greek mallos)", "*560": "wool (MA+RU
 MEAN = {"KU-RO": "total", "PO-TO-KU-RO": "grand total", "KI-RO": "owed / outstanding", "PA-I-TO": "Phaistos", "SU-KI-RI-TA": "Sybrita", "I-DA": "Mount Ida", "A-DI-KI-TE": "Dikte", "A-DI-KI-TE-TE": "Dikte (a form of)", "SE-TO-I-JA": "Setoia"}
 FACTOR_FINDING = {"anchor": "knossosnames", "usage": "roles3", "list": "meaningsearch", "unit list": "kiro", "arithmetic": "accounts", "findspot": "formula", "derivation": "network", "logogram": "meaningsearch", "vessel name": "vocabbench",
                   "frequency": "meaningsearch", "people count": "meaningsearch", "entry slot": "meaningsearch"}
-LABEL = {"name": "a name (person or place)", "person": "a person (name or designation)", "place": "a place", "transaction": "an accounting word", "religious": "a word of the offering formula", "other": "a goods or vessel sign written out"}
+LABEL = {"name": "a name (person, including titles and designations, or place)", "person": "a person (name or designation)", "place": "a place", "transaction": "an accounting word", "religious": "a word of the offering formula", "other": "a goods or vessel sign written out"}
 COL = ["red", "orange", "yellow", "lightgreen", "green"]
 import sys as _sys; _sys.path.insert(0, ROOT + '/analysis/co'); from hand_checks import HAND
 from glyphs import glyphs as GLY

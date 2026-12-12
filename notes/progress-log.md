@@ -1072,3 +1072,4 @@
 - 12 Dec: X2f 34 of the 157 corrected 80%+ words rest on an anchor alone (assumed 0.90); they stay at 80%+ for any rate >= 0.80, and S9's estimate (0.81-0.93) is above that. X2 audit complete.
 - 12 Dec: X2g corrected store would lower artifact coverage 0.47 -> 0.29 (half-read artifacts 52 -> 25, dark 24 -> 28). For the owner's rebuild decision.
 - 12 Dec: X2h corrected rates transfer between Knossos and Pylos at the 80% line (1.00 / 0.83) but stated values 0.97-0.99 are too high; show 'at least 80%'.
+- 12 Dec: REBUILT store and site with corrected clue rates (owner's yes): 157 words at 80%+, coverage 0.47 -> 0.29, 'at least 80%' wording, 'name' includes titles. Browser check not possible (preview server stalled).

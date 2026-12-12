@@ -28,6 +28,10 @@ J = lambda f: json.load(open(ROOT + "/data/" + f + ".json"))
 # format, which made position-based rates circular), the usage model without word length (G14 / S12), and co/factors.py
 # also without offering-object inscriptions (W11). LEGACY=1 rebuilds the store exactly as before from the old inputs.
 LEGACY = bool(_os.environ.get("LEGACY"))
+# X2 (owner, 12 Dec: "Yes, rebuild"): by default the store uses clue rates measured on the words each clue is given to
+# (X2c list votes outside unit lists, X2d entry slot without other clues, X2e fine list votes and unit list without a
+# list vote). X2OLD=1 (or LEGACY=1) rebuilds the store with the pooled rates of 10 Dec.
+_X2ON = lambda k: (not LEGACY and not _os.environ.get("X2OLD")) or bool(_os.environ.get(k))
 _NL = "" if LEGACY else "_nolen"; _HK = "" if LEGACY else "_handkey"
 if LEGACY: _PCRATE = .81
 else:
@@ -101,7 +105,7 @@ for w, x in PC.items():
 # anchor row (those rates were measured on entry words and already contain this)
 ES = J("entry_slot"); _has = {r["word"] for r in rows if r["factor"] in ("list", "unit list", "anchor")}
 for w in ES["linear_a_words"]:
-    if w in n and w not in _has: rows.append(dict(word=w, factor="entry slot", kind="name", value="entry in a list of " + ("6 or more" if ES["linear_a_longest_list"][w] >= 6 else "5"), hit_rate=(min(ES["rates"]["6+"], J("x2d_entry_outside")["no list vote, no unit list"]["name_class_share"]) if _os.environ.get("ENTRYOUT") else ES["rates"]["6+"]) if ES["linear_a_longest_list"][w] >= 6 else ES["rates"]["5"], bits=None, assumed=False, coarse_only=True, note="weak: the only evidence at sites without anchors (co/entry_slot.py)"))
+    if w in n and w not in _has: rows.append(dict(word=w, factor="entry slot", kind="name", value="entry in a list of " + ("6 or more" if ES["linear_a_longest_list"][w] >= 6 else "5"), hit_rate=(min(ES["rates"]["6+"], J("x2d_entry_outside")["no list vote, no unit list"]["name_class_share"]) if _X2ON("ENTRYOUT") else ES["rates"]["6+"]) if ES["linear_a_longest_list"][w] >= 6 else ES["rates"]["5"], bits=None, assumed=False, coarse_only=True, note="weak: the only evidence at sites without anchors (co/entry_slot.py)"))
 # step 48 (9 Dec, plan P0): the factor interface (co/factors.py): six usage factors with Linear B likelihoods shrunk
 # toward Linear A's own anchors (m = 10, fixed in advance); passes G5 (leave-one-out 78% vs 56% commonest kind; 76% vs
 # 62% without the religious anchors; shuffled kinds 47%). Used only for words with no usage, list, unit-list or anchor
@@ -116,8 +120,8 @@ FX = J("factors" + ("" if LEGACY else "_handkey_nooffer_nolength")); _has2 = {r[
 for w, x in (FX["lexicon"].items() if LEGACY else []):
     if w in n and w not in _has2 and not x["anchor"] and x["p"] >= .8 and x["kind"] in KINDS:
         add(w, "usage (Linear A-shrunk)", x["kind"], FX["G5"]["hit_rate_80plus"], f"naive Bayes {x['p']:.2f} on six usage factors", "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors")
-_XO = J("x2c_list_outside") if _os.environ.get("LISTOUT") else {}
-_XE = J("x2e_fine_outside") if _os.environ.get("FINEOUT") else {}
+_XO = J("x2c_list_outside") if _X2ON("LISTOUT") else {}
+_XE = J("x2e_fine_outside") if _X2ON("FINEOUT") else {}
 _ULW = {r["word"] for r in rows if r["factor"] == "unit list"}
 led = {}
 K1 = len(KINDS) - 1
@@ -126,7 +130,7 @@ for w in n:
     for r in rows:   # evidence 'kind = k' with hit rate h: likelihood h if the word is a k, (1 - h) spread over the other kinds
         if r["word"] != w or r["hit_rate"] is None or r.get("coarse_only"): continue
         h = r["hit_rate"]
-        if _os.environ.get("FINEOUT") and r["factor"] == "list" and w not in _ULW:   # X2e (12 Dec): fine list rates outside unit lists
+        if _X2ON("FINEOUT") and r["factor"] == "list" and w not in _ULW:   # X2e (12 Dec): fine list rates outside unit lists
             _b = r["value"].replace(" (second round)", ""); _k = ("outside | round 2 raised: " if "second round" in r["value"] else "outside | round 1 ") + _b
             h = min(h, _XE.get(_k, {}).get("share", h))
         h = min(max(h, .01), .99); used[r["kind"]].append(r["factor"])
@@ -143,9 +147,9 @@ for w in n:
         if c == "name" and r["factor"] == "list": h = SE["coarse_rates"]["list"].get(r["value"].replace(" (second round)", ""), h)
         if c == "name" and r["factor"] == "list" and n[w] <= 2 and SL:   # seen once or twice: one-list calibration (co/single_list_votes.py, 9 Dec)
             h = SL.get(r["value"].replace(" (second round)", ""), h)
-        if c == "name" and r["factor"] == "list" and _os.environ.get("LISTOUT") and not any(x["word"] == w and x["factor"] == "unit list" for x in rows):   # X2c (12 Dec): class rate outside unit lists
+        if c == "name" and r["factor"] == "list" and _X2ON("LISTOUT") and not any(x["word"] == w and x["factor"] == "unit list" for x in rows):   # X2c (12 Dec): class rate outside unit lists
             h = min(h, _XO.get("outside | " + r["value"].replace(" (second round)", ""), {}).get("name_class_share", h))
-        if c == "name" and r["factor"] == "unit list" and _os.environ.get("FINEOUT") and not any(x["word"] == w and x["factor"] == "list" for x in rows):   # X2e (B)
+        if c == "name" and r["factor"] == "unit list" and _X2ON("FINEOUT") and not any(x["word"] == w and x["factor"] == "list" for x in rows):   # X2e (B)
             h = min(SE["coarse_rates"]["unit_list"], _XE["unit list, no list vote | person, title or place"]["share"])
         elif c == "name" and r["factor"] == "unit list": h = SE["coarse_rates"]["unit_list"] if not _os.environ.get("ULSTRICT") else round(sum(UL["Linear B"]["in_unit_lists"]["kinds"].get(k, 0) for k in ("person", "place")) / UL["Linear B"]["in_unit_lists"]["words"], 3)   # X2b (12 Dec): person or place only, as the class is defined
         if r["factor"] == "frequency": continue

@@ -514,7 +514,7 @@
         el('tbody', {}, ...R.slice(0, L.limit).map((r) => el('tr', { class: 'click', onclick: () => { location.hash = '#/word/' + encodeURIComponent(r.word); } },
           el('td', { class: 'lina', text: r.glyphs }), el('td', {}, el('a', { class: 'mono', href: '#/word/' + encodeURIComponent(r.word), text: r.word })),
           el('td', {}, el('span', { class: 'tkc ' + r.colour, text: r.published.find((p) => p.strength === 'secure') ? r.published.find((p) => p.strength === 'secure').reading : r.gloss }), r.cls && !(r.gloss || '').includes(r.cls.split(' ')[0]) ? el('span', { class: 'small muted', text: ' · ' + r.cls }) : ''),
-          el('td', { class: 'n', text: r.p != null ? Math.round(r.p * 100) + '%' : '' }), el('td', { class: 'n', text: r.n_docs }), el('td', { class: 'small', text: r.sites.replace(/ \(\d+\)/g, '') })))));
+          el('td', { class: 'n', text: r.p != null ? sureText(r.p) : '' }), el('td', { class: 'n', text: r.n_docs }), el('td', { class: 'small', text: r.sites.replace(/ \(\d+\)/g, '') })))));
     };
     $('#w-q').addEventListener('input', debounce((e) => { L.q = e.target.value.trim(); L.limit = 200; WSTATE.q = e.target.value.trim().toUpperCase(); drawLex(); drawTab(); }, 200));
     $('#w-col').addEventListener('change', (e) => { L.col = e.target.value; L.limit = 200; drawLex(); });
@@ -1295,9 +1295,12 @@
   function legendLine() {
     return el('p', { class: 'small muted legendline' }, ...Object.entries(COLNAME).map(([k, v]) => el('span', {}, el('i', { class: 'sw ' + k }), v)));
   }
+  // X2 (12 Dec): combined clue probabilities above 0.8 are overconfident (stated 0.97-0.99, right 0.83-1.00 across
+  // Linear B archives), so the site shows only that they clear the 80% line.
+  function sureText(p) { return p >= 0.8 ? 'at least 80%' : Math.round(p * 100) + '%'; }
   function tokenTip(t) {
     const L = [];
-    if (t.p) L.push(`${Math.round(t.p * 100)}% sure of its kind`);
+    if (t.p) L.push(`${sureText(t.p)} sure of its kind`);
     if (t.n && t.g) L.push(t.n);
     if (t.cls) L.push('Class: ' + t.cls);
     if (t.spread) L.push('Where: ' + t.spread);
@@ -1377,7 +1380,7 @@
     P.replaceChildren(
       el('div', { class: 'kicker' }, el('a', { href: '#/words', text: 'Words' })),
       el('div', { class: 'wordhead' }, el('span', { class: 'lina big', text: x ? x.glyphs : '' }), el('h2', { class: 'mono', text: w })),
-      x ? el('p', { class: 'lede' }, el('span', { class: 'tkc ' + x.colour, text: x.gloss }), x.p != null ? ` · ${Math.round(x.p * 100)}% sure of its kind` : '', x.cls ? ` · class: ${x.cls}` : '') : '',
+      x ? el('p', { class: 'lede' }, el('span', { class: 'tkc ' + x.colour, text: x.gloss }), x.p != null ? ` · ${sureText(x.p)} sure of its kind` : '', x.cls ? ` · class: ${x.cls}` : '') : '',
       x && x.published.length ? el('div', { class: 'card' }, el('h3', { text: 'Published readings' }), el('ul', {}, ...x.published.map((r) => el('li', {}, el('b', { text: r.reading }), ` (${r.source}; ${r.strength})`)))) : '',
       el('div', { class: 'grid2' },
         el('div', { class: 'card' }, el('h3', { text: `In ${docs.length} text${docs.length === 1 ? '' : 's'}` }), el('ul', { class: 'occ' }, ...docs.map((d) => el('li', {}, el('a', { href: '#/text/' + encodeURIComponent(d), text: d }), ' ', snippet(d))))),
