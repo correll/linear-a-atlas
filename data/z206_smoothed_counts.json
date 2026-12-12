@@ -1,0 +1,159 @@
+{
+ "knossos_fit": {
+  "1": [
+   -4.445,
+   0.132
+  ],
+  "3": [
+   -4.05,
+   0.132
+  ],
+  "10": [
+   -3.738,
+   0.089
+  ],
+  "30": [
+   -3.589,
+   0.133
+  ],
+  "100": [
+   -3.559,
+   0.133
+  ],
+  "300": [
+   -3.653,
+   0.133
+  ],
+  "lore": [
+   -2.677,
+   0.329
+  ]
+ },
+ "alpha": 100,
+ "Pylos": {
+  "lore": [
+   -2.714,
+   0.334
+  ],
+  "alpha1": [
+   -4.821,
+   0.229
+  ],
+  "fitted": [
+   -3.77,
+   0.182
+  ],
+  "all_alpha": {
+   "1": [
+    -4.821,
+    0.229
+   ],
+   "3": [
+    -4.541,
+    0.138
+   ],
+   "10": [
+    -4.227,
+    0.137
+   ],
+   "30": [
+    -3.969,
+    0.137
+   ],
+   "100": [
+    -3.77,
+    0.182
+   ],
+   "300": [
+    -3.691,
+    0.136
+   ]
+  },
+  "passes": false
+ },
+ "Thebes": {
+  "lore": [
+   -1.49,
+   0.114
+  ],
+  "alpha1": [
+   -1.582,
+   0.143
+  ],
+  "fitted": [
+   -1.624,
+   0.143
+  ],
+  "all_alpha": {
+   "1": [
+    -1.582,
+    0.143
+   ],
+   "3": [
+    -1.55,
+    0.143
+   ],
+   "10": [
+    -1.53,
+    0.143
+   ],
+   "30": [
+    -1.549,
+    0.143
+   ],
+   "100": [
+    -1.624,
+    0.143
+   ],
+   "300": [
+    -1.731,
+    0.143
+   ]
+  },
+  "passes": true
+ },
+ "Mycenae+Tiryns": {
+  "lore": [
+   -2.42,
+   0.215
+  ],
+  "alpha1": [
+   -1.979,
+   0.375
+  ],
+  "fitted": [
+   -1.676,
+   0.25
+  ],
+  "all_alpha": {
+   "1": [
+    -1.979,
+    0.375
+   ],
+   "3": [
+    -1.967,
+    0.25
+   ],
+   "10": [
+    -1.903,
+    0.25
+   ],
+   "30": [
+    -1.786,
+    0.25
+   ],
+   "100": [
+    -1.676,
+    0.25
+   ],
+   "300": [
+    -1.738,
+    0.25
+   ]
+  },
+  "passes": true
+ },
+ "verdict": "MATCH",
+ "wins": 2,
+ "reading": "MATCH as pre-set (2 of 3), but not for the reason predicted. Knossos picks alpha 100. At the small archives counted palace tables smoothed toward uniform do as well as or better than the hand lore (Mycenae+Tiryns -1.68 vs -2.42; Thebes -1.62 vs -1.49, within 0.3). At Pylos they stay far behind (-3.77 vs -2.71) at every alpha: smoothing does not close the palace gap. With Z205 (counts pooled WITH the test palace beat the lore, -2.53) the palace gap is information about the test palace itself, which the lore's author had seen: leakage, not smoothing. Readings: (1) for a small archive, a statistical prior counted on related deciphered archives with fitted smoothing replaces hand lore at the writing layer; (2) between two large archives with different recording habits it does not transfer at all, which is the realistic case for Linear B -> Linear A; (3) the Mycenaean hand lore is an upper bound and must not be used to judge the method's real performance."
+}

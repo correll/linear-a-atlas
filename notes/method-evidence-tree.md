@@ -149,6 +149,11 @@ priors for the undeciphered script. They are used to show what perfect lore woul
   help the small archives; a single fitted weight for the counts does not carry (Z203). So the statistical prior is
   combined table by table, each table checked for transfer between known archives before it is used, not with one
   global weight.
+- Lore written after seeing the answers is an upper bound (Z205: the Mycenaean goods lore resembles the pooled counts of
+  both palaces, and counts that include the test palace beat it). Rule: lore must be written, frozen and committed
+  before its author sees the target archive's counts; lore that fails this is reported as an informed arm only.
+- Smoothed counts from related archives (alpha fitted by log score, Z206) replace hand lore at the writing layer for
+  small archives, but not between large archives with different recording habits.
 
 ## 9. Applying it to a new script
 
