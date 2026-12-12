@@ -1,0 +1,51 @@
+{
+ "tablets_in_informative_rooms": {
+  "strict": 87,
+  "inclusive": 96
+ },
+ "unary": {
+  "exact": 0.227,
+  "greedy": 0.318,
+  "m1": 0.545,
+  "right": [
+   "bronze",
+   "flour",
+   "man",
+   "oil",
+   "sheep"
+  ]
+ },
+ "strict": {
+  "exact": 0.227,
+  "greedy": 0.318,
+  "m1": 0.5,
+  "right": [
+   "bronze",
+   "flour",
+   "man",
+   "oil",
+   "sheep"
+  ],
+  "null_exact_mean": 0.233,
+  "null_exact_q95": 0.273,
+  "p_exact": 0.7752247752247752,
+  "null_m1_q95": 0.591
+ },
+ "inclusive": {
+  "exact": 0.227,
+  "greedy": 0.318,
+  "m1": 0.5,
+  "right": [
+   "bronze",
+   "flour",
+   "man",
+   "oil",
+   "sheep"
+  ],
+  "null_exact_mean": 0.228,
+  "null_exact_q95": 0.273,
+  "p_exact": 0.7332667332667333,
+  "null_m1_q95": 0.591
+ },
+ "verdict": "FAIL (no gain): exact 0.227 with and without rooms (strict and inclusive), p 0.78. Oil was already right from the writing layer. POST HOC: the oil magazines are exactly right (Rooms 23, 32, 38 hold 36 of the 41 OLE uses, and almost nothing else), but the Northeast Workshop lore is wrong for its tablets (they record men, *189, goats and grain, not metal or equipment): finds describe the room's craft, not always what its tablets count. Only 87 of 961 tablets lie in informative rooms."
+}

@@ -1,0 +1,15 @@
+{
+ "presence": {
+  "exact": 0.0,
+  "oil_sign": "CAP"
+ },
+ "presence_rooms": {
+  "exact": 0.045,
+  "oil_sign": "PO",
+  "null_exact_q95": 0.045,
+  "null_exact_mean": 0.013,
+  "p_exact": 0.25574425574425574,
+  "null_oil_right_share": 0.014
+ },
+ "verdict": "FAIL: with presence lore only, rooms lift exact 0.0 -> 0.045 (null 95th 0.045, p 0.26) and oil goes to PO, a rare sign whose 3 uses all lie in oil rooms, not to OLE (36 of 41 there). The room layer says 'a liquid good was here' but cannot say which sign is the good: that needs a layer that prefers the sign carrying most of the room's records (abundance / quantity), i.e. the layers only work joined."
+}
