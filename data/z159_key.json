@@ -1,0 +1,9 @@
+{
+  "test": "Z159: after Z157 and Z158 failed as one-to-one readings, the weaker claim that matters for Linear A: lore narrows each good to a short list of candidate signs, and each sign to a short list of goods, with Linear A-like observables. Pre-registered before any Z159 run. Motivated by Z158's diagnostics (at Pylos the true sign was in its good's top 3 for 15 of 22 goods, full observables, seen before this key); Knossos and the Linear A-like observables were not looked at.",
+  "written": "2026-12-12T04:42Z",
+  "corpus_lore_gold": "as Z158 (analysis/co/z158.py; data/lore/mycenaean/goods_inventory.json, informed lore)",
+  "observables": {"full": "as Z158", "la": "measure reduced to measured vs counted (Linear A has fractions, not separate dry/liquid/weight units); size and sex marks kept"},
+  "metrics": {"M1": "good -> signs: true sign among the good's 3 best-scored signs", "M2": "sign -> goods: true good among the sign's 3 best-scored goods; present goods only (M2_present) vs present + absent look-alikes without abundance (M2_with_absent)", "control": "lore permuted among present goods, 100 permutations per cell"},
+  "grid": "Pylos and Knossos; all tablets and 250 tablets (Linear A's size; 5 draws)",
+  "pass_rule": {"a": "obs 'la', 250 tablets, both sites, mean of draws: M1 >= 0.5 and M2_present >= 0.5", "b": "both above the shuffled 95th percentile (mean over draws)", "c": "owner's claim: M2_present - M2_with_absent >= 0.10 at both sites (obs 'la', 250)", "verdict": "PASS if a-c hold: then candidate lists (not readings) for Linear A's commodity signs of unknown meaning, with a Minoan goods inventory written before looking at their contexts"}
+}

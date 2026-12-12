@@ -1,0 +1,345 @@
+{
+ "test": "Z158 (data/z158_key.json)",
+ "verdict": "FAIL",
+ "cells": {
+  "Pylos_759": {
+   "full": {
+    "hit": 0.227,
+    "fam_hit": 0.409
+   },
+   "nopres": {
+    "hit": 0.182,
+    "fam_hit": 0.409
+   },
+   "greedy": {
+    "hit": 0.318,
+    "fam_hit": 0.545
+   },
+   "relational": {
+    "hit": 0.409,
+    "fam_hit": 0.455
+   },
+   "shuffled_mean": 0.023,
+   "shuffled_q95_first": 0.091,
+   "p_first": 0.005
+  },
+  "Pylos_250": {
+   "full": {
+    "hit": 0.223,
+    "fam_hit": 0.377
+   },
+   "nopres": {
+    "hit": 0.177,
+    "fam_hit": 0.301
+   },
+   "greedy": {
+    "hit": 0.345,
+    "fam_hit": 0.562
+   },
+   "relational": {
+    "hit": 0.261,
+    "fam_hit": 0.394
+   },
+   "shuffled_mean": 0.03,
+   "shuffled_q95_first": 0.1,
+   "p_first": 0.0244
+  },
+  "Pylos_100": {
+   "full": {
+    "hit": 0.312,
+    "fam_hit": 0.383
+   },
+   "nopres": {
+    "hit": 0.103,
+    "fam_hit": 0.158
+   },
+   "greedy": {
+    "hit": 0.417,
+    "fam_hit": 0.559
+   },
+   "relational": {
+    "hit": 0.312,
+    "fam_hit": 0.383
+   },
+   "shuffled_mean": 0.038,
+   "shuffled_q95_first": 0.182,
+   "p_first": 0.0244
+  },
+  "Knossos_1694": {
+   "full": {
+    "hit": 0.174,
+    "fam_hit": 0.478
+   },
+   "nopres": {
+    "hit": 0.174,
+    "fam_hit": 0.261
+   },
+   "greedy": {
+    "hit": 0.261,
+    "fam_hit": 0.435
+   },
+   "relational": {
+    "hit": 0.217,
+    "fam_hit": 0.304
+   },
+   "shuffled_mean": 0.026,
+   "shuffled_q95_first": 0.087,
+   "p_first": 0.005
+  },
+  "Knossos_250": {
+   "full": {
+    "hit": 0.242,
+    "fam_hit": 0.467
+   },
+   "nopres": {
+    "hit": 0.215,
+    "fam_hit": 0.328
+   },
+   "greedy": {
+    "hit": 0.261,
+    "fam_hit": 0.506
+   },
+   "relational": {
+    "hit": 0.208,
+    "fam_hit": 0.359
+   },
+   "shuffled_mean": 0.032,
+   "shuffled_q95_first": 0.1,
+   "p_first": 0.0244
+  },
+  "Knossos_100": {
+   "full": {
+    "hit": 0.302,
+    "fam_hit": 0.403
+   },
+   "nopres": {
+    "hit": 0.103,
+    "fam_hit": 0.226
+   },
+   "greedy": {
+    "hit": 0.357,
+    "fam_hit": 0.543
+   },
+   "relational": {
+    "hit": 0.302,
+    "fam_hit": 0.403
+   },
+   "shuffled_mean": 0.044,
+   "shuffled_q95_first": 0.081,
+   "p_first": 0.0244
+  }
+ },
+ "assignments_Pylos_all": {
+  "armour": [
+   "*201VAS",
+   "vessel"
+  ],
+  "barley": [
+   "NI",
+   "figs"
+  ],
+  "bronze": [
+   "AES",
+   "bronze"
+  ],
+  "cattle": [
+   "TA",
+   null
+  ],
+  "cloth": [
+   "ZE",
+   null
+  ],
+  "figs": [
+   "HORD",
+   "barley"
+  ],
+  "flour": [
+   "FAR",
+   "flour"
+  ],
+  "goat": [
+   "SUS",
+   "pig"
+  ],
+  "gold": [
+   "ARM",
+   "armour"
+  ],
+  "honey": [
+   "PO",
+   null
+  ],
+  "man": [
+   "VIR",
+   "man"
+  ],
+  "oil": [
+   "OLE",
+   "oil"
+  ],
+  "olives": [
+   "CYP",
+   "spice"
+  ],
+  "pig": [
+   "CAP",
+   "goat"
+  ],
+  "sheep": [
+   "OVIS",
+   "sheep"
+  ],
+  "spice": [
+   "MO",
+   null
+  ],
+  "vessel": [
+   "PE",
+   null
+  ],
+  "wheat": [
+   "AROM",
+   "spice"
+  ],
+  "wheel": [
+   "E",
+   null
+  ],
+  "wine": [
+   "MUL",
+   "woman"
+  ],
+  "woman": [
+   "SA",
+   null
+  ],
+  "wool": [
+   "RI",
+   null
+  ]
+ },
+ "assignments_Knossos_all": {
+  "barley": [
+   "GRA",
+   "wheat"
+  ],
+  "bronze": [
+   "*142",
+   null
+  ],
+  "cattle": [
+   "EQU",
+   "horse"
+  ],
+  "chariot": [
+   "*253",
+   null
+  ],
+  "cloth": [
+   "ZE",
+   null
+  ],
+  "figs": [
+   "VIR",
+   "man"
+  ],
+  "flour": [
+   "FAR",
+   "flour"
+  ],
+  "goat": [
+   "CAP",
+   "goat"
+  ],
+  "horse": [
+   "SUS",
+   "pig"
+  ],
+  "man": [
+   "MUL",
+   "woman"
+  ],
+  "oil": [
+   "DA",
+   null
+  ],
+  "olives": [
+   "HORD",
+   "barley"
+  ],
+  "pig": [
+   "BOS",
+   "cattle"
+  ],
+  "saffron": [
+   "SA",
+   null
+  ],
+  "sheep": [
+   "OVIS",
+   "sheep"
+  ],
+  "spice": [
+   "*258",
+   null
+  ],
+  "tunic": [
+   "GAL",
+   null
+  ],
+  "vessel": [
+   "MA",
+   null
+  ],
+  "wheat": [
+   "KO",
+   "spice"
+  ],
+  "wheel": [
+   "*213VAS",
+   "vessel"
+  ],
+  "wine": [
+   "OLE",
+   "oil"
+  ],
+  "woman": [
+   "TUN",
+   "tunic"
+  ],
+  "wool": [
+   "LANA",
+   "wool"
+  ]
+ },
+ "pass_rule": {
+  "a Pylos full >= 0.5": [
+   0.227,
+   false
+  ],
+  "b above shuffled q95": [
+   0.227,
+   0.091,
+   true
+  ],
+  "c LA size mean >= 0.4": [
+   0.223,
+   false
+  ],
+  "d full - nopres >= 0.10": [
+   0.045,
+   false
+  ],
+  "replication Knossos a,b": [
+   0.174,
+   0.087,
+   "a fails, b holds"
+  ]
+ },
+ "observations": {
+  "greedy_beats_assignment": "greedy (each good its best sign, signs may repeat) beats the exact one-to-one assignment in every cell (Pylos 0.32 vs 0.23): goods the lore describes alike (barley/figs, goat/pig, wheat/barley) swap, and a forced one-to-one matching turns one confusion into two errors",
+  "relational_secondary": "Pylos all 0.41, Knossos 0.22, subsamples no better than full",
+  "gold_ranks_pylos_unary": "true sign in the top 3 of its good's column for 15 of 22 goods (oil, sheep, goat, man, flour, bronze first); far down: cloth 30, honey 34, wool 33, wheel 25, gold 20, wine 14"
+ }
+}
