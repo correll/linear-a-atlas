@@ -1040,3 +1040,4 @@
 - 06:09Z 12 Dec: Z183. Sumerian words: lore picks the right good within a kind at 2.8-4.2x chance (p 0.02-0.04, incl. post hoc checks without 'field' and per concept). Oil itself goes to cheese.
 - 06:11Z 12 Dec: Z184. Sumerian within-kind signal passes only at 250 tablets (11/20 draws); 34 and 100 fail (8/20, 5/20).
 - 06:17Z 12 Dec: Z185. Sumerian ablation: measuring units carry kind and within-kind; abundance nothing; hand-written size lists hurt (flat sizes get oil right, post hoc).
+- 06:22Z 12 Dec: Z186. Girsu: size lists neither help nor hurt (Z185 post hoc not confirmed); full lore within-kind 2.6x, p 0.06 (Z183 weaker here).

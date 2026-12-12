@@ -1,0 +1,40 @@
+{
+ "rows": [
+  {
+   "arm": "full",
+   "n": 58,
+   "kind_right": 0.621,
+   "ratio": 2.61,
+   "per_concept_ratio": 2.06,
+   "shuffled_q95": 2.9,
+   "p": 0.06,
+   "right": [
+    "cattle",
+    "cheese",
+    "field",
+    "goat",
+    "silver",
+    "wool"
+   ]
+  },
+  {
+   "arm": "flat_sizes",
+   "n": 58,
+   "kind_right": 0.603,
+   "ratio": 2.55,
+   "per_concept_ratio": 2.12,
+   "shuffled_q95": 2.23,
+   "p": 0.05,
+   "right": [
+    "cattle",
+    "field",
+    "garlic",
+    "oil",
+    "reed",
+    "silver",
+    "wool"
+   ]
+  }
+ ],
+ "verdict": "NOT CONFIRMED (prediction wrong): on Girsu flat sizes vs full lore 2.55x vs 2.61x by words, 2.12x vs 2.06x by concepts - no difference; the size lists stay, and Z185's 'size lists hurt' was test-archive noise. Also: Z183's within-kind result is weaker on Girsu: full lore 2.6x chance, p 0.06 vs its shuffled control (kind right 0.62, as on the test archives). Flat sizes again get oil right (and reed, garlic), full lore does not."
+}
