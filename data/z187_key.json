@@ -1,0 +1,5 @@
+{"test": "Z187: word-level form of the owner's idea through tablet context on Linear B (Knossos + Pylos): does a goods word's tablet-commodity profile point to its own family (recall over 23 key goods words listed in analysis/co/z187.py), and how likely is a word on, say, oil tablets to be an oil word (precision among all word types on 3+ tablets)? Pre-registered before running analysis/co/z187.py.",
+ "written": "2026-12-12T06:30Z",
+ "pass_rule": "context POINTS TO MEANING if recall >= 0.6 and above the permutation 95th percentile; it IDENTIFIES words only if precision >= 0.2 in at least half the families with 10+ words",
+ "prediction": "recall passes (goods words sit on tablets of their own goods), precision fails everywhere (< 0.1): most words on oil tablets are persons, places and terms, so 'oil on the tablet' does not make a word likely to mean oil",
+ "reading_fixed_in_advance": "if so, tablet context gives a word's DOMAIN, not its meaning; a Linear A run would rank words by domain, and the ranking would be mostly names"}
