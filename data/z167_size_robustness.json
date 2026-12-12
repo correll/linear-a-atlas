@@ -1,0 +1,25 @@
+{
+ "n": 300,
+ "exact_mean": 0.225,
+ "exact_quantiles": {
+  "0.05": 0.0,
+  "0.25": 0.1,
+  "0.5": 0.2,
+  "0.75": 0.3,
+  "0.95": 0.4
+ },
+ "share_exact_ge_0_4": 0.167,
+ "m1_mean": 0.605,
+ "share_m1_ge_0_6": 0.727,
+ "how_often_each_good_right": {
+  "man": 156,
+  "goat": 149,
+  "cattle": 127,
+  "oil": 81,
+  "cyperus": 58,
+  "wine": 55,
+  "figs": 49,
+  "sheep": 1
+ },
+ "verdict": "NOT ROBUST (prediction right): exact >= 0.4 in 16.7% of perturbations (bar 80%), median 0.2; M1 >= 0.6 in 72.7% (bar 80%). Right most often: man 52%, goat 50%, cattle 42%; oil 27%, figs 16%, sheep 0.3%."
+}

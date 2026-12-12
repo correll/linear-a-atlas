@@ -3,7 +3,7 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z165_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z167_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -17,6 +17,8 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z163 | Linear B signs | lore measured at the other palace | same | 0.11-0.23: does not carry |
 | Z164 | Linear A's 10 secure commodity signs hidden among 73 | Minoan inventory | Linear B equivalences | 1 of 10; rare unknown signs take the crops |
 | Z165 | same, small-sample shrinkage chosen on Linear B | same | same | 5 of 10 (p 0.0005), top-3 0.7, but only at the level of kinds |
+| Z166 | same, lore built up rung by rung | Minoan inventory | same | all 5 hits come from the size lists; abundance drops them to 3 |
+| Z167 | same, 300 lore files differing by one size bucket | perturbed | same | median 2 of 10; 5 of 10 was luck of one lore file |
 
 ## What the numbers say
 
@@ -39,7 +41,8 @@ Z162 shows the idea is sound in principle: if the lore described each good's beh
 short of that oracle falls far below: hand-written lore 0.17-0.32, lore measured at the neighbouring palace 0.11-0.23,
 presence alone 0.00-0.03. Inside Linear A (Z165) the lore sorts signs into kinds (crops and liquids, animals, people) and
 gets 5 of 10 known signs, but all six crops and liquids share one candidate list: it cannot say which sign is oil and
-which is wine. Linear A's fractions do not clearly separate dry from liquid goods (Z161), which is the observable that
+which is wine. And the 5 of 10 itself is fragile: it comes entirely from my hand-written size lists, and lists that differ
+by one size bucket give a median of 2 of 10 (Z166, Z167). Linear A's fractions do not clearly separate dry from liquid goods (Z161), which is the observable that
 made the difference in Linear B.
 
 ## Open for the owner
