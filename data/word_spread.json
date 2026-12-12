@@ -1,28 +1,28 @@
 {
  "groups": {
   "kind: name": {
-   "n_words": 29,
-   "mean_sites": 1.24,
-   "mean_sites_chance": 2.4,
-   "share_multi_site": 0.24,
-   "share_multi_site_chance": 0.87,
+   "n_words": 15,
+   "mean_sites": 1.27,
+   "mean_sites_chance": 2.97,
+   "share_multi_site": 0.27,
+   "share_multi_site_chance": 0.92,
    "p_more_spread": 1.0,
    "p_less_spread": 0.0001
   },
   "kind: other": {
-   "n_words": 4,
-   "mean_sites": 1.25,
-   "mean_sites_chance": 4.13,
-   "share_multi_site": 0.25,
+   "n_words": 5,
+   "mean_sites": 1.2,
+   "mean_sites_chance": 3.81,
+   "share_multi_site": 0.2,
    "share_multi_site_chance": 0.95,
    "p_more_spread": 1.0,
    "p_less_spread": 0.0001
   },
   "kind: person": {
-   "n_words": 37,
-   "mean_sites": 1.24,
-   "mean_sites_chance": 2.41,
-   "share_multi_site": 0.22,
+   "n_words": 30,
+   "mean_sites": 1.23,
+   "mean_sites_chance": 2.38,
+   "share_multi_site": 0.2,
    "share_multi_site_chance": 0.89,
    "p_more_spread": 1.0,
    "p_less_spread": 0.0001
@@ -33,17 +33,17 @@
    "mean_sites_chance": 2.7,
    "share_multi_site": 0.33,
    "share_multi_site_chance": 0.93,
-   "p_more_spread": 0.9992,
-   "p_less_spread": 0.0134
+   "p_more_spread": 0.9986,
+   "p_less_spread": 0.0132
   },
   "kind: religious": {
-   "n_words": 5,
-   "mean_sites": 4.6,
-   "mean_sites_chance": 4.63,
-   "share_multi_site": 1.0,
-   "share_multi_site_chance": 1.0,
-   "p_more_spread": 0.5811,
-   "p_less_spread": 0.5236
+   "n_words": 6,
+   "mean_sites": 4.0,
+   "mean_sites_chance": 4.18,
+   "share_multi_site": 0.83,
+   "share_multi_site_chance": 0.97,
+   "p_more_spread": 0.676,
+   "p_less_spread": 0.4197
   },
   "kind: transaction": {
    "n_words": 8,
@@ -55,11 +55,11 @@
    "p_less_spread": 0.0001
   },
   "kind: unlabelled": {
-   "n_words": 63,
-   "mean_sites": 1.6,
-   "mean_sites_chance": 2.15,
-   "share_multi_site": 0.49,
-   "share_multi_site_chance": 0.87,
+   "n_words": 83,
+   "mean_sites": 1.52,
+   "mean_sites_chance": 2.12,
+   "share_multi_site": 0.43,
+   "share_multi_site_chance": 0.86,
    "p_more_spread": 1.0,
    "p_less_spread": 0.0001
   },
@@ -73,10 +73,10 @@
    "p_less_spread": 0.0001
   },
   "script: uses Linear A-only signs": {
-   "n_words": 28,
-   "mean_sites": 1.36,
-   "mean_sites_chance": 2.59,
-   "share_multi_site": 0.25,
+   "n_words": 29,
+   "mean_sites": 1.34,
+   "mean_sites_chance": 2.57,
+   "share_multi_site": 0.24,
    "share_multi_site_chance": 0.89,
    "p_more_spread": 1.0,
    "p_less_spread": 0.0001
@@ -86,7 +86,7 @@
   "I-PI-NA-MA": {
    "n_docs": 6,
    "n_sites": 5,
-   "sites_by_chance": 4.22,
+   "sites_by_chance": 4.26,
    "kind": "religious",
    "script": "shared signs only",
    "sites": [
@@ -97,27 +97,27 @@
     "Vrysinas"
    ]
   },
-  "A-PA": {
-   "n_docs": 2,
-   "n_sites": 2,
-   "sites_by_chance": 1.83,
-   "kind": "unlabelled",
-   "script": "shared signs only",
-   "sites": [
-    "Arkhalkhori",
-    "Knossos"
-   ]
-  },
   "A-RA": {
    "n_docs": 3,
    "n_sites": 3,
-   "sites_by_chance": 2.54,
+   "sites_by_chance": 2.55,
    "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Arkhalkhori",
     "Haghia Triada",
     "Khania"
+   ]
+  },
+  "A-PA": {
+   "n_docs": 2,
+   "n_sites": 2,
+   "sites_by_chance": 1.84,
+   "kind": "unlabelled",
+   "script": "shared signs only",
+   "sites": [
+    "Arkhalkhori",
+    "Knossos"
    ]
   },
   "KU-RA": {
@@ -187,27 +187,6 @@
     "Zakros"
    ]
   },
-  "KU-PA₃-NU": {
-   "n_docs": 7,
-   "n_sites": 2,
-   "sites_by_chance": 4.72,
-   "kind": "person",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada",
-    "Phaistos"
-   ]
-  },
-  "KI-RO": {
-   "n_docs": 11,
-   "n_sites": 1,
-   "sites_by_chance": 6.41,
-   "kind": "transaction",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
   "QE-RA₂-U": {
    "n_docs": 2,
    "n_sites": 1,
@@ -218,54 +197,22 @@
     "Haghia Triada"
    ]
   },
-  "SA-MA": {
-   "n_docs": 4,
+  "KU-PA₃-NU": {
+   "n_docs": 7,
    "n_sites": 2,
-   "sites_by_chance": 3.17,
-   "kind": "name",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada",
-    "Zakros"
-   ]
-  },
-  "DA-RE": {
-   "n_docs": 6,
-   "n_sites": 3,
-   "sites_by_chance": 4.27,
+   "sites_by_chance": 4.73,
    "kind": "person",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada",
-    "Khania",
-    "Palaikastro"
+    "Phaistos"
    ]
   },
-  "U-*325-ZA": {
-   "n_docs": 2,
+  "KI-RO": {
+   "n_docs": 11,
    "n_sites": 1,
-   "sites_by_chance": 1.83,
-   "kind": "name",
-   "script": "uses Linear A-only signs",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "ME-ZA": {
-   "n_docs": 2,
-   "n_sites": 1,
-   "sites_by_chance": 1.83,
-   "kind": "person",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "DA-RI-DA": {
-   "n_docs": 4,
-   "n_sites": 1,
-   "sites_by_chance": 3.19,
-   "kind": "person",
+   "sites_by_chance": 6.4,
+   "kind": "transaction",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada"
@@ -275,6 +222,38 @@
    "n_docs": 4,
    "n_sites": 1,
    "sites_by_chance": 3.16,
+   "kind": "person",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DA-RE": {
+   "n_docs": 6,
+   "n_sites": 3,
+   "sites_by_chance": 4.24,
+   "kind": "person",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada",
+    "Khania",
+    "Palaikastro"
+   ]
+  },
+  "DA-RI-DA": {
+   "n_docs": 4,
+   "n_sites": 1,
+   "sites_by_chance": 3.18,
+   "kind": "person",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "ME-ZA": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.83,
    "kind": "person",
    "script": "shared signs only",
    "sites": [
@@ -291,10 +270,41 @@
     "Haghia Triada"
    ]
   },
+  "U-*325-ZA": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.83,
+   "kind": "name",
+   "script": "uses Linear A-only signs",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "SA-MA": {
+   "n_docs": 4,
+   "n_sites": 2,
+   "sites_by_chance": 3.16,
+   "kind": "name",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ]
+  },
+  "SA-RA₂": {
+   "n_docs": 19,
+   "n_sites": 1,
+   "sites_by_chance": 9.04,
+   "kind": "name",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
   "KU-RO": {
    "n_docs": 29,
    "n_sites": 3,
-   "sites_by_chance": 11.6,
+   "sites_by_chance": 11.64,
    "kind": "transaction",
    "script": "shared signs only",
    "sites": [
@@ -303,40 +313,10 @@
     "Zakros"
    ]
   },
-  "SA-RA₂": {
-   "n_docs": 19,
-   "n_sites": 1,
-   "sites_by_chance": 9.09,
-   "kind": "name",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
   "PA₃-NI": {
    "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 1.83,
-   "kind": "name",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "DI-RI-NA": {
-   "n_docs": 2,
-   "n_sites": 1,
-   "sites_by_chance": 1.84,
-   "kind": "name",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "I-KA": {
-   "n_docs": 2,
-   "n_sites": 1,
-   "sites_by_chance": 1.83,
+   "sites_by_chance": 1.82,
    "kind": "name",
    "script": "shared signs only",
    "sites": [
@@ -346,8 +326,28 @@
   "KA-PA": {
    "n_docs": 6,
    "n_sites": 1,
-   "sites_by_chance": 4.24,
-   "kind": "name",
+   "sites_by_chance": 4.23,
+   "kind": "unlabelled",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "I-KA": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.83,
+   "kind": "unlabelled",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "DI-RI-NA": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.83,
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada"
@@ -368,7 +368,7 @@
    "n_docs": 3,
    "n_sites": 1,
    "sites_by_chance": 2.55,
-   "kind": "name",
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada"
@@ -399,7 +399,7 @@
   "QE-KA": {
    "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 1.84,
+   "sites_by_chance": 1.83,
    "kind": "person",
    "script": "shared signs only",
    "sites": [
@@ -431,7 +431,7 @@
    "n_docs": 2,
    "n_sites": 1,
    "sites_by_chance": 1.83,
-   "kind": "name",
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada"
@@ -458,41 +458,11 @@
     "Haghia Triada"
    ]
   },
-  "U-MI-NA-SI": {
-   "n_docs": 2,
-   "n_sites": 1,
-   "sites_by_chance": 1.83,
-   "kind": "transaction",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "KU-RE-JU": {
-   "n_docs": 2,
-   "n_sites": 1,
-   "sites_by_chance": 1.82,
-   "kind": "unlabelled",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
   "MA-KA-RI-TE": {
    "n_docs": 2,
    "n_sites": 1,
    "sites_by_chance": 1.83,
    "kind": "unlabelled",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "KI-DA-RO": {
-   "n_docs": 2,
-   "n_sites": 1,
-   "sites_by_chance": 1.83,
-   "kind": "person",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada"
@@ -508,7 +478,37 @@
     "Haghia Triada"
    ]
   },
+  "KU-RE-JU": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.82,
+   "kind": "unlabelled",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "U-MI-NA-SI": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.83,
+   "kind": "transaction",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
   "MI-TU": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.83,
+   "kind": "person",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "KI-DA-RO": {
    "n_docs": 2,
    "n_sites": 1,
    "sites_by_chance": 1.83,
@@ -531,8 +531,8 @@
   "MA-DI": {
    "n_docs": 6,
    "n_sites": 2,
-   "sites_by_chance": 4.26,
-   "kind": "person",
+   "sites_by_chance": 4.24,
+   "kind": "name",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada",
@@ -549,22 +549,22 @@
     "Haghia Triada"
    ]
   },
+  "*306-TU": {
+   "n_docs": 3,
+   "n_sites": 1,
+   "sites_by_chance": 2.55,
+   "kind": "person",
+   "script": "uses Linear A-only signs",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
   "KU-PA₃-NA-TU": {
    "n_docs": 2,
    "n_sites": 1,
    "sites_by_chance": 1.83,
    "kind": "person",
    "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "*306-TU": {
-   "n_docs": 3,
-   "n_sites": 1,
-   "sites_by_chance": 2.54,
-   "kind": "person",
-   "script": "uses Linear A-only signs",
    "sites": [
     "Haghia Triada"
    ]
@@ -580,30 +580,10 @@
     "Khania"
    ]
   },
-  "I-GRA+PA": {
-   "n_docs": 2,
-   "n_sites": 1,
-   "sites_by_chance": 1.83,
-   "kind": "name",
-   "script": "uses Linear A-only signs",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "DA-ME": {
-   "n_docs": 3,
-   "n_sites": 1,
-   "sites_by_chance": 2.54,
-   "kind": "name",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
   "PA-I-TO": {
    "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 1.84,
+   "sites_by_chance": 1.83,
    "kind": "place",
    "script": "shared signs only",
    "sites": [
@@ -620,50 +600,20 @@
     "Haghia Triada"
    ]
   },
-  "*324-DI-RA": {
+  "I-GRA+PA": {
    "n_docs": 2,
    "n_sites": 1,
    "sites_by_chance": 1.83,
-   "kind": "person",
+   "kind": "name",
    "script": "uses Linear A-only signs",
    "sites": [
     "Haghia Triada"
    ]
   },
-  "PA-TA-NE": {
-   "n_docs": 3,
-   "n_sites": 1,
-   "sites_by_chance": 2.54,
-   "kind": "person",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "TE-KI": {
-   "n_docs": 2,
-   "n_sites": 1,
-   "sites_by_chance": 1.82,
-   "kind": "person",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "QA-*310-I": {
+  "DA-ME": {
    "n_docs": 3,
    "n_sites": 1,
    "sites_by_chance": 2.55,
-   "kind": "person",
-   "script": "uses Linear A-only signs",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "JE-DI": {
-   "n_docs": 4,
-   "n_sites": 1,
-   "sites_by_chance": 3.18,
    "kind": "name",
    "script": "shared signs only",
    "sites": [
@@ -674,18 +624,8 @@
    "n_docs": 4,
    "n_sites": 1,
    "sites_by_chance": 3.17,
-   "kind": "person",
+   "kind": "name",
    "script": "uses Linear A-only signs",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "SI-DA-RE": {
-   "n_docs": 2,
-   "n_sites": 1,
-   "sites_by_chance": 1.83,
-   "kind": "person",
-   "script": "shared signs only",
    "sites": [
     "Haghia Triada"
    ]
@@ -710,12 +650,103 @@
     "Haghia Triada"
    ]
   },
+  "SI-DA-RE": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.83,
+   "kind": "person",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "JE-DI": {
+   "n_docs": 4,
+   "n_sites": 1,
+   "sites_by_chance": 3.16,
+   "kind": "name",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "QA-*310-I": {
+   "n_docs": 3,
+   "n_sites": 1,
+   "sites_by_chance": 2.55,
+   "kind": "person",
+   "script": "uses Linear A-only signs",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "TE-KI": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.83,
+   "kind": "unlabelled",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PA-TA-NE": {
+   "n_docs": 3,
+   "n_sites": 1,
+   "sites_by_chance": 2.54,
+   "kind": "person",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*324-DI-RA": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.83,
+   "kind": "person",
+   "script": "uses Linear A-only signs",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PI-SA": {
+   "n_docs": 2,
+   "n_sites": 2,
+   "sites_by_chance": 1.83,
+   "kind": "unlabelled",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada",
+    "Khania"
+   ]
+  },
   "SA-RU": {
    "n_docs": 4,
    "n_sites": 1,
-   "sites_by_chance": 3.18,
+   "sites_by_chance": 3.17,
    "kind": "person",
    "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "PU-VIN": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.83,
+   "kind": "unlabelled",
+   "script": "uses Linear A-only signs",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
+  "*188-DU": {
+   "n_docs": 3,
+   "n_sites": 1,
+   "sites_by_chance": 2.54,
+   "kind": "unlabelled",
+   "script": "uses Linear A-only signs",
    "sites": [
     "Haghia Triada"
    ]
@@ -730,41 +761,10 @@
     "Haghia Triada"
    ]
   },
-  "PU-VIN": {
-   "n_docs": 2,
-   "n_sites": 1,
-   "sites_by_chance": 1.84,
-   "kind": "name",
-   "script": "uses Linear A-only signs",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
-  "PI-SA": {
-   "n_docs": 2,
-   "n_sites": 2,
-   "sites_by_chance": 1.84,
-   "kind": "name",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada",
-    "Khania"
-   ]
-  },
-  "*188-DU": {
-   "n_docs": 3,
-   "n_sites": 1,
-   "sites_by_chance": 2.53,
-   "kind": "unlabelled",
-   "script": "uses Linear A-only signs",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
   "U-*49": {
    "n_docs": 2,
    "n_sites": 2,
-   "sites_by_chance": 1.83,
+   "sites_by_chance": 1.84,
    "kind": "person",
    "script": "uses Linear A-only signs",
    "sites": [
@@ -793,16 +793,6 @@
     "Haghia Triada"
    ]
   },
-  "KU-ZU-NI": {
-   "n_docs": 2,
-   "n_sites": 1,
-   "sites_by_chance": 1.82,
-   "kind": "name",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada"
-   ]
-  },
   "TE-TU": {
    "n_docs": 3,
    "n_sites": 1,
@@ -822,6 +812,16 @@
    "sites": [
     "Haghia Triada",
     "Khania"
+   ]
+  },
+  "KU-ZU-NI": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.83,
+   "kind": "name",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
    ]
   },
   "SI-CYP": {
@@ -848,7 +848,7 @@
   "A-SE": {
    "n_docs": 4,
    "n_sites": 2,
-   "sites_by_chance": 3.17,
+   "sites_by_chance": 3.16,
    "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
@@ -881,7 +881,7 @@
   "RU-DI": {
    "n_docs": 2,
    "n_sites": 2,
-   "sites_by_chance": 1.83,
+   "sites_by_chance": 1.84,
    "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
@@ -900,23 +900,33 @@
     "Phaistos"
    ]
   },
+  "KA-KU-PA": {
+   "n_docs": 3,
+   "n_sites": 1,
+   "sites_by_chance": 2.55,
+   "kind": "unlabelled",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada"
+   ]
+  },
   "DI-NA-U": {
    "n_docs": 4,
    "n_sites": 2,
-   "sites_by_chance": 3.16,
-   "kind": "person",
+   "sites_by_chance": 3.17,
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada",
     "Knossos"
    ]
   },
-  "KA-KU-PA": {
-   "n_docs": 3,
+  "RA-*164-TI": {
+   "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 2.54,
+   "sites_by_chance": 1.83,
    "kind": "unlabelled",
-   "script": "shared signs only",
+   "script": "uses Linear A-only signs",
    "sites": [
     "Haghia Triada"
    ]
@@ -924,7 +934,7 @@
   "SA-RO": {
    "n_docs": 4,
    "n_sites": 1,
-   "sites_by_chance": 3.17,
+   "sites_by_chance": 3.16,
    "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
@@ -951,6 +961,17 @@
     "Haghia Triada"
    ]
   },
+  "A-RI-NI-TA": {
+   "n_docs": 2,
+   "n_sites": 2,
+   "sites_by_chance": 1.82,
+   "kind": "person",
+   "script": "shared signs only",
+   "sites": [
+    "Haghia Triada",
+    "Zakros"
+   ]
+  },
   "I-TI": {
    "n_docs": 2,
    "n_sites": 2,
@@ -962,22 +983,11 @@
     "Iouktas"
    ]
   },
-  "A-RI-NI-TA": {
-   "n_docs": 2,
-   "n_sites": 2,
-   "sites_by_chance": 1.83,
-   "kind": "person",
-   "script": "shared signs only",
-   "sites": [
-    "Haghia Triada",
-    "Zakros"
-   ]
-  },
   "TA-TI": {
    "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 1.84,
-   "kind": "name",
+   "sites_by_chance": 1.83,
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada"
@@ -986,7 +996,7 @@
   "PA-JA-RE": {
    "n_docs": 4,
    "n_sites": 2,
-   "sites_by_chance": 3.17,
+   "sites_by_chance": 3.16,
    "kind": "person",
    "script": "shared signs only",
    "sites": [
@@ -998,7 +1008,7 @@
    "n_docs": 2,
    "n_sites": 1,
    "sites_by_chance": 1.83,
-   "kind": "person",
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada"
@@ -1008,7 +1018,7 @@
    "n_docs": 2,
    "n_sites": 1,
    "sites_by_chance": 1.83,
-   "kind": "name",
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada"
@@ -1018,7 +1028,7 @@
    "n_docs": 2,
    "n_sites": 2,
    "sites_by_chance": 1.83,
-   "kind": "name",
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada",
@@ -1040,7 +1050,7 @@
    "n_docs": 2,
    "n_sites": 1,
    "sites_by_chance": 1.83,
-   "kind": "name",
+   "kind": "unlabelled",
    "script": "uses Linear A-only signs",
    "sites": [
     "Haghia Triada"
@@ -1097,21 +1107,21 @@
     "Palaikastro"
    ]
   },
-  "PA₃-NI-NA": {
+  "WA-DU-NI-MI": {
    "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 1.84,
+   "sites_by_chance": 1.83,
    "kind": "person",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada"
    ]
   },
-  "WA-DU-NI-MI": {
+  "PA₃-NI-NA": {
    "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 1.84,
-   "kind": "person",
+   "sites_by_chance": 1.83,
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada"
@@ -1142,7 +1152,7 @@
    "n_docs": 2,
    "n_sites": 1,
    "sites_by_chance": 1.83,
-   "kind": "person",
+   "kind": "unlabelled",
    "script": "uses Linear A-only signs",
    "sites": [
     "Haghia Triada"
@@ -1151,7 +1161,7 @@
   "NU-TI": {
    "n_docs": 2,
    "n_sites": 2,
-   "sites_by_chance": 1.83,
+   "sites_by_chance": 1.84,
    "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
@@ -1172,7 +1182,7 @@
   "PA-SE-JA": {
    "n_docs": 3,
    "n_sites": 1,
-   "sites_by_chance": 2.55,
+   "sites_by_chance": 2.54,
    "kind": "place",
    "script": "shared signs only",
    "sites": [
@@ -1182,7 +1192,7 @@
   "DA-KA": {
    "n_docs": 5,
    "n_sites": 1,
-   "sites_by_chance": 3.74,
+   "sites_by_chance": 3.75,
    "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
@@ -1192,7 +1202,7 @@
   "I-RA₂": {
    "n_docs": 8,
    "n_sites": 1,
-   "sites_by_chance": 5.18,
+   "sites_by_chance": 5.19,
    "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
@@ -1202,7 +1212,7 @@
   "SI-KA": {
    "n_docs": 6,
    "n_sites": 1,
-   "sites_by_chance": 4.24,
+   "sites_by_chance": 4.26,
    "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
@@ -1213,7 +1223,7 @@
    "n_docs": 2,
    "n_sites": 2,
    "sites_by_chance": 1.83,
-   "kind": "name",
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Haghia Triada",
@@ -1224,7 +1234,7 @@
    "n_docs": 3,
    "n_sites": 1,
    "sites_by_chance": 2.55,
-   "kind": "unlabelled",
+   "kind": "other",
    "script": "uses Linear A-only signs",
    "sites": [
     "Haghia Triada"
@@ -1233,7 +1243,7 @@
   "*301-*301": {
    "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 1.83,
+   "sites_by_chance": 1.84,
    "kind": "unlabelled",
    "script": "uses Linear A-only signs",
    "sites": [
@@ -1297,7 +1307,7 @@
   "SI-RU-TE": {
    "n_docs": 7,
    "n_sites": 5,
-   "sites_by_chance": 4.7,
+   "sites_by_chance": 4.73,
    "kind": "religious",
    "script": "shared signs only",
    "sites": [
@@ -1311,7 +1321,7 @@
   "JA-SA-SA-RA-ME": {
    "n_docs": 7,
    "n_sites": 5,
-   "sites_by_chance": 4.71,
+   "sites_by_chance": 4.72,
    "kind": "religious",
    "script": "shared signs only",
    "sites": [
@@ -1322,22 +1332,10 @@
     "Troullos"
    ]
   },
-  "U-NA-KA-NA-SI": {
-   "n_docs": 4,
-   "n_sites": 3,
-   "sites_by_chance": 3.16,
-   "kind": "religious",
-   "script": "shared signs only",
-   "sites": [
-    "Iouktas",
-    "Kophinas",
-    "Palaikastro"
-   ]
-  },
   "A-TA-I-*301-WA-JA": {
    "n_docs": 11,
    "n_sites": 5,
-   "sites_by_chance": 6.37,
+   "sites_by_chance": 6.39,
    "kind": "religious",
    "script": "uses Linear A-only signs",
    "sites": [
@@ -1346,6 +1344,18 @@
     "Palaikastro",
     "Syme",
     "Troullos"
+   ]
+  },
+  "U-NA-KA-NA-SI": {
+   "n_docs": 4,
+   "n_sites": 3,
+   "sites_by_chance": 3.17,
+   "kind": "religious",
+   "script": "shared signs only",
+   "sites": [
+    "Iouktas",
+    "Kophinas",
+    "Palaikastro"
    ]
   },
   "A-SA-SA-RA-ME": {
@@ -1373,7 +1383,7 @@
   "*21F-*118": {
    "n_docs": 3,
    "n_sites": 2,
-   "sites_by_chance": 2.53,
+   "sites_by_chance": 2.54,
    "kind": "person",
    "script": "uses Linear A-only signs",
    "sites": [
@@ -1395,7 +1405,7 @@
   "*86-RO": {
    "n_docs": 4,
    "n_sites": 1,
-   "sites_by_chance": 3.18,
+   "sites_by_chance": 3.15,
    "kind": "unlabelled",
    "script": "uses Linear A-only signs",
    "sites": [
@@ -1415,7 +1425,7 @@
   "*411-VS": {
    "n_docs": 15,
    "n_sites": 1,
-   "sites_by_chance": 7.8,
+   "sites_by_chance": 7.79,
    "kind": "other",
    "script": "uses Linear A-only signs",
    "sites": [
@@ -1425,7 +1435,7 @@
   "*409-VS": {
    "n_docs": 5,
    "n_sites": 2,
-   "sites_by_chance": 3.72,
+   "sites_by_chance": 3.73,
    "kind": "other",
    "script": "uses Linear A-only signs",
    "sites": [
@@ -1436,7 +1446,7 @@
   "*805-MI": {
    "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 1.82,
+   "sites_by_chance": 1.84,
    "kind": "unlabelled",
    "script": "uses Linear A-only signs",
    "sites": [
@@ -1478,7 +1488,7 @@
   "RE-TI": {
    "n_docs": 2,
    "n_sites": 2,
-   "sites_by_chance": 1.83,
+   "sites_by_chance": 1.82,
    "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
@@ -1524,8 +1534,8 @@
   "MA-KA-I-TA": {
    "n_docs": 2,
    "n_sites": 2,
-   "sites_by_chance": 1.83,
-   "kind": "name",
+   "sites_by_chance": 1.84,
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Palaikastro",
@@ -1535,8 +1545,8 @@
   "I-PI-NA-MI-NA": {
    "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 1.84,
-   "kind": "unlabelled",
+   "sites_by_chance": 1.83,
+   "kind": "religious",
    "script": "shared signs only",
    "sites": [
     "Palaikastro"
@@ -1556,7 +1566,7 @@
   "RE-JA": {
    "n_docs": 2,
    "n_sites": 2,
-   "sites_by_chance": 1.82,
+   "sites_by_chance": 1.84,
    "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
@@ -1588,7 +1598,7 @@
   "DA-I-PI-TA": {
    "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 1.84,
+   "sites_by_chance": 1.83,
    "kind": "person",
    "script": "shared signs only",
    "sites": [
@@ -1605,11 +1615,11 @@
     "Zakros"
    ]
   },
-  "SI-PI-KI": {
-   "n_docs": 3,
+  "QE-SI-ZU-E": {
+   "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 2.54,
-   "kind": "person",
+   "sites_by_chance": 1.83,
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Zakros"
@@ -1618,28 +1628,8 @@
   "KA-DI": {
    "n_docs": 2,
    "n_sites": 1,
-   "sites_by_chance": 1.82,
-   "kind": "name",
-   "script": "shared signs only",
-   "sites": [
-    "Zakros"
-   ]
-  },
-  "QE-SI-ZU-E": {
-   "n_docs": 2,
-   "n_sites": 1,
-   "sites_by_chance": 1.82,
-   "kind": "name",
-   "script": "shared signs only",
-   "sites": [
-    "Zakros"
-   ]
-  },
-  "SA-MI-DA-E": {
-   "n_docs": 2,
-   "n_sites": 1,
    "sites_by_chance": 1.83,
-   "kind": "name",
+   "kind": "unlabelled",
    "script": "shared signs only",
    "sites": [
     "Zakros"
@@ -1654,24 +1644,44 @@
    "sites": [
     "Zakros"
    ]
+  },
+  "SA-MI-DA-E": {
+   "n_docs": 2,
+   "n_sites": 1,
+   "sites_by_chance": 1.83,
+   "kind": "unlabelled",
+   "script": "shared signs only",
+   "sites": [
+    "Zakros"
+   ]
+  },
+  "SI-PI-KI": {
+   "n_docs": 3,
+   "n_sites": 1,
+   "sites_by_chance": 2.54,
+   "kind": "person",
+   "script": "shared signs only",
+   "sites": [
+    "Zakros"
+   ]
   }
  },
  "relative_tests": {
   "shared-sign words more spread than words with Linear A-only signs": {
-   "difference_in_multi_site_share": 0.17,
-   "p": 0.0808
+   "difference_in_multi_site_share": 0.18,
+   "p": 0.0657
   },
   "transaction + religious words more spread than person/name words": {
-   "difference_in_multi_site_share": 0.54,
-   "p": 0.0166
+   "difference_in_multi_site_share": 0.49,
+   "p": 0.0431
   },
   "transaction words more spread than person/name words": {
    "difference_in_multi_site_share": 0.4,
-   "p": 0.0846
+   "p": 0.1196
   },
   "religious words more spread than person/name words": {
-   "difference_in_multi_site_share": 0.77,
-   "p": 0.1131
+   "difference_in_multi_site_share": 0.61,
+   "p": 0.2286
   }
  }
 }

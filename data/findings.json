@@ -3288,23 +3288,23 @@
   "status": "holds",
   "added": "2026-12-09",
   "title": "Formula and account terms are Crete-wide; names are local",
-  "claim": "Words of each kind were counted by the number of sites where they occur, against the same words placed at random documents. Formula, transaction and religious words are spread across sites; personal names and other names stay at one site far more than chance (mean 1.2 sites vs 2.4). Transaction and religious words are more widely spread than person and name words (p 0.017).",
+  "claim": "Words of each kind were counted by the number of sites where they occur, against the same words placed at random documents. Formula, transaction and religious words are spread across sites; personal names and other names stay at one site far more than chance (mean 1.3 sites vs 3.0). Transaction and religious words are more widely spread than person and name words (p 0.043).",
   "numbers": [
    {
     "label": "names: mean sites",
-    "observed": "1.24",
-    "control": "2.40 at random, p 0.0001 (less spread)",
+    "observed": "1.27",
+    "control": "2.97 at random, p 0.0001 (less spread)",
     "kind": "permutation"
    },
    {
     "label": "transaction + religious vs person + name spread",
     "observed": "more spread",
-    "control": "p 0.017",
+    "control": "p 0.043",
     "kind": "permutation"
    }
   ],
   "detail": "Same pattern as in Linear B (names local, terms shared): a shared administrative vocabulary across Crete with local populations.",
-  "caveat": "Kinds come from the evidence store, which uses site spread as one of its factors for some words; formula words are defined by their objects.",
+  "caveat": "Kinds come from the evidence store, which uses site spread as one of its factors for some words; formula words are defined by their objects. The comparison of terms with names (p 0.043) does not survive the false-discovery correction across all findings; the names-stay-local result (p 0.0001) does.",
   "data": [
    "word_spread"
   ],
@@ -3710,7 +3710,13 @@
    "affix_kn_subsets"
   ],
   "sigla_replication": "partly",
-  "updated": "2026-12-08"
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "partly published",
+   "prior": "Duhoux (1978) on Minoan prefixes; Davis (2026, Undeciphered Aegean Scripts) on Minoan morphology.",
+   "ours": "The every-sign affix test against reshuffled vocabularies is unpublished.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "specialisation",
@@ -4278,7 +4284,13 @@
    "vowel_position"
   ],
   "sigla_replication": "yes",
-  "updated": "2026-12-08"
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "partly published",
+   "prior": "The rarity of o-series signs in Linear A is long known (Packard 1974; later discussions of the o-series gap in Minos). Davis (2026, hyp. 19) takes a, i and u as the primary vowels and e and o as secondary, mostly near word ends; his phonology chapter counts five vowels in all, which fits.",
+   "ours": "The measured position profile of e and o against Greek, on two transcriptions, is unpublished as far as found.",
+   "checked": "2026-12-08"
+  }
  },
  {
   "id": "cypriottransfer",
@@ -4519,12 +4531,12 @@
   "area": "Accounting",
   "status": "open",
   "added": "2026-12-09",
-  "title": "Arithmetic anchors are nearly used up: the entries summed by checked KU-RO totals are already in the ledger as persons",
-  "claim": "Opportunity item 6 asked whether more totals that check could fix more word roles. Priors: KU-RO total and KI-RO deficit (Bennett; Schoep 2002; Salgarella 2024); our accounts and totals tests. On the 9 Haghia Triada documents whose KU-RO total checks (data/totals_solve.json), 45 word types carry the summed numbers. The evidence ledger already labels 39 of them persons, 3 names, 1 place and 1 transaction term; only 6 lack a kind at 80% (*86-KA, DA-KU-SE-NE-TI, I-DU-TI, MA-I-MI, PA-DA-SU-TI, TA-RA). Linear B key: on Knossos and Pylos documents with a total word, the entries before the total that have a gold kind are persons (76%) or titles (24%), so these 6 are most likely persons or occupational titles. The arithmetic route adds a handful of words, not enough to move word-class confidence; more anchors must come from other evidence (new texts, seals, Linear B names).",
+  "title": "Arithmetic anchors add a modest number of words: 18 of the 45 entries summed by checked KU-RO totals lack a kind at 80%",
+  "claim": "Opportunity item 6 asked whether more totals that check could fix more word roles. Priors: KU-RO total and KI-RO deficit (Bennett; Schoep 2002; Salgarella 2024); our accounts and totals tests. On the 9 Haghia Triada documents whose KU-RO total checks (data/totals_solve.json), 45 word types carry the summed numbers. The evidence ledger gives 27 of them a kind at 80% or better; 18 lack one (*86-KA, A-SI, DA-KU-SE-NE-TI, DE-DI, DI-NA-U, DI-RI-NA, I-DU-TI, I-KA, KE-KI-RU, KI-KI-NA, MA-I-MI, MA-RU, MA-ZU, PA-DA-SU-TI, QE-PU, TA-I-AROM, TA-RA, TU-MA). Linear B key: on Knossos and Pylos documents with a total word, the entries before the total that have a gold kind are persons (76%) or titles (24%), so these 18 are most likely persons or occupational titles. The arithmetic route adds a modest number of words; more anchors must come from other evidence (new texts, seals, Linear B names).",
   "numbers": [
    {
     "label": "Entries before checked totals",
-    "observed": "45 types on 9 documents; 39 already persons in the ledger, 6 new",
+    "observed": "45 types on 9 documents; 27 with a kind at 80%+ in the ledger, 18 new",
     "control": "Linear B entries before totals: persons 76%, titles 24% (21 with gold kinds)",
     "kind": "count"
    }

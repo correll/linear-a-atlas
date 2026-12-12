@@ -1073,3 +1073,4 @@
 - 12 Dec: X2g corrected store would lower artifact coverage 0.47 -> 0.29 (half-read artifacts 52 -> 25, dark 24 -> 28). For the owner's rebuild decision.
 - 12 Dec: X2h corrected rates transfer between Knossos and Pylos at the 80% line (1.00 / 0.83) but stated values 0.97-0.99 are too high; show 'at least 80%'.
 - 12 Dec: REBUILT store and site with corrected clue rates (owner's yes): 157 words at 80%+, coverage 0.47 -> 0.29, 'at least 80%' wording, 'name' includes titles. Browser check not possible (preview server stalled).
+- 12 Dec: after the rebuild, findings 'totalentries' (18 not anchored, was 6) and 'wordspread' (p 0.043, fails FDR) updated; paper checker 38/38.

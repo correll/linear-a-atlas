@@ -1,6 +1,6 @@
 {
  "n": 202,
- "survive": 118,
+ "survive": 117,
  "rows": [
   {
    "finding": "sealcontrol",
@@ -883,19 +883,11 @@
    "survives_bh": true
   },
   {
-   "finding": "wordspread",
-   "status": "holds",
-   "label": "transaction + religious vs person + name spread",
-   "p": 0.017,
-   "bh_threshold": 0.02748,
-   "survives_bh": true
-  },
-  {
    "finding": "siteeconomy",
    "status": "holds",
    "label": "Median people entry: Haghia Triada vs Khania",
    "p": 0.018,
-   "bh_threshold": 0.02772,
+   "bh_threshold": 0.02748,
    "survives_bh": true
   },
   {
@@ -903,7 +895,7 @@
    "status": "open",
    "label": "Persons ending in any -A sign",
    "p": 0.018,
-   "bh_threshold": 0.02797,
+   "bh_threshold": 0.02772,
    "survives_bh": true
   },
   {
@@ -911,7 +903,7 @@
    "status": "holds",
    "label": "Replication on SigLA (508 words): final-sign pairs sharing a consonant",
    "p": 0.019,
-   "bh_threshold": 0.02822,
+   "bh_threshold": 0.02797,
    "survives_bh": true
   },
   {
@@ -919,7 +911,7 @@
    "status": "open",
    "label": "Nodule marks among the 8 commonest one-sign abbreviations before a number on Haghia Triada tablets",
    "p": 0.02,
-   "bh_threshold": 0.02847,
+   "bh_threshold": 0.02822,
    "survives_bh": true
   },
   {
@@ -927,7 +919,7 @@
    "status": "holds",
    "label": "Khania without Scribe 1",
    "p": 0.02,
-   "bh_threshold": 0.02871,
+   "bh_threshold": 0.02847,
    "survives_bh": true
   },
   {
@@ -935,7 +927,7 @@
    "status": "holds",
    "label": "Haghia Triada tablet pairs by the same hand that share a word, minus pairs by different hands (two faces of one tablet not counted as a pair)",
    "p": 0.022,
-   "bh_threshold": 0.02896,
+   "bh_threshold": 0.02871,
    "survives_bh": true
   },
   {
@@ -943,7 +935,7 @@
    "status": "open",
    "label": "Values shuffled among the 14 signs",
    "p": 0.027,
-   "bh_threshold": 0.02921,
+   "bh_threshold": 0.02896,
    "survives_bh": true
   },
   {
@@ -951,7 +943,7 @@
    "status": "open",
    "label": "D~R word pairs, Linear A (768 words)",
    "p": 0.03,
-   "bh_threshold": 0.02946,
+   "bh_threshold": 0.02921,
    "survives_bh": false
   },
   {
@@ -959,7 +951,7 @@
    "status": "open",
    "label": "Same site, other genre minus same genre, other site (rarefied JSD)",
    "p": 0.03,
-   "bh_threshold": 0.0297,
+   "bh_threshold": 0.02946,
    "survives_bh": false
   },
   {
@@ -967,7 +959,7 @@
    "status": "against",
    "label": "Values shuffled among the 21 signs (Davis's control)",
    "p": 0.034,
-   "bh_threshold": 0.02995,
+   "bh_threshold": 0.0297,
    "survives_bh": false
   },
   {
@@ -975,7 +967,7 @@
    "status": "open",
    "label": "Ligatures on 3+ administrative documents found at 2+ sites",
    "p": 0.037,
-   "bh_threshold": 0.0302,
+   "bh_threshold": 0.02995,
    "survives_bh": false
   },
   {
@@ -983,7 +975,7 @@
    "status": "open",
    "label": "Only slot whose variant follows region: I-PI-NA-MA / I-PI-NA-MI-NA",
    "p": 0.04,
-   "bh_threshold": 0.03045,
+   "bh_threshold": 0.0302,
    "survives_bh": false
   },
   {
@@ -991,7 +983,7 @@
    "status": "open",
    "label": "Same, shuffling whole tablets between hands (faces merged, 60 tablets)",
    "p": 0.04,
-   "bh_threshold": 0.03069,
+   "bh_threshold": 0.03045,
    "survives_bh": false
   },
   {
@@ -999,13 +991,21 @@
    "status": "holds",
    "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
    "p": 0.04,
-   "bh_threshold": 0.03094,
+   "bh_threshold": 0.03069,
    "survives_bh": false
   },
   {
    "finding": "discdavis",
    "status": "open",
    "label": "Frequency-matched random values",
+   "p": 0.043,
+   "bh_threshold": 0.03094,
+   "survives_bh": false
+  },
+  {
+   "finding": "wordspread",
+   "status": "holds",
+   "label": "transaction + religious vs person + name spread",
    "p": 0.043,
    "bh_threshold": 0.03119,
    "survives_bh": false
