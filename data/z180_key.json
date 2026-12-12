@@ -1,0 +1,5 @@
+{"test": "Z180: threshold sensitivity of the no-lore kind rule behind Z168, Z173, Z174 and the Z179 list. Grid: fraction threshold 0.05-0.30, sex threshold 0.2-0.5. Pre-registered before running analysis/co/z180.py.",
+ "written": "2026-12-12T05:51Z",
+ "pass_rule": "ROBUST if, over all 15 threshold pairs, Linear A known accuracy stays >= 7 of 11, Linear B crop/animal/people accuracy stays >= 0.65 at both sites, and at most 20% of the 26 unknown signs change kind in every pair",
+ "prediction": "robust for the sex threshold (no unknown sign has any sex mark); the fraction threshold moves a few unknown signs with 1 fractional use in 3-6 (fraction share 0.17-0.33) between crop and people at f >= 0.20",
+ "reading_fixed_in_advance": "if not robust, the Z179 list is reported with the signs that change kind marked as undetermined"}
