@@ -1,0 +1,5 @@
+{"test": "Z181: does the hand-written lore sort WORDS into kinds better than a no-lore unit rule? Sumerian ED IIIb test archives (not Girsu), Z157 lore and score. Rule (fixed here): commonest unit of the word's goods-slot uses; capacity -> crop, count -> animal, anything else -> other. Primary: 4 kinds; secondary: 3 classes (count -> counted = animal or people). All test tablets, and 34 tablets x 20 draws. Pre-registered before running analysis/co/z181.py.",
+ "written": "2026-12-12T05:56Z",
+ "pass_rule": "lore ADDS if it beats the rule by >= 0.10 kind accuracy on all test tablets in the primary comparison",
+ "prediction": "lore does not add (rule >= lore - 0.05), as in Linear A and four Linear B archives",
+ "reading_fixed_in_advance": "if the rule matches or beats the lore here too, 'format sorts kinds, lore does not add' holds across three scripts and for words as well as signs"}
