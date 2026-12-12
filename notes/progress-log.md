@@ -1083,3 +1083,4 @@
 - 12 Dec: Z217 whole vocabulary with known words clamped and sacred-site coverage; bug in the L12 switch (blocked Minoan religious concepts in Z215-Z217) found and fixed; religious words then collapse onto bull-leaping: the concept inventory is too small.
 - 12 Dec: Z218 full Minoan inventory (307 concepts, hard cap 3): readings spread over 239 concepts, no collapse; word-kind check falls below the commonest-kind guess (36% vs 39%): the prior must say how many words each kind holds.
 - 12 Dec: Z219 vocabulary prior: best word-kind check so far (58-61% vs 39% commonest), but the joint optimum turns almost every word into a name; per-concept candidate ranking proposed.
+- 12 Dec: Z220 candidate words per concept: held-out known words rank at the 60th percentile (p 0.0001); only concepts with their own Linear A evidence (signed commodities, totals, liquid offerings) get distinct lists.
