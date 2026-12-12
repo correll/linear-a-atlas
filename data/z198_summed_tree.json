@@ -1,0 +1,244 @@
+{
+ "presence": {
+  "exact": 0.0,
+  "m1": 0.045,
+  "oil": "CAP",
+  "right": []
+ },
+ "presence_rooms": {
+  "exact": 0.045,
+  "m1": 0.045,
+  "oil": "PO",
+  "right": [
+   "spice"
+  ]
+ },
+ "full": {
+  "exact": 0.227,
+  "m1": 0.364,
+  "oil": "*220",
+  "right": [
+   "bronze",
+   "figs",
+   "flour",
+   "sheep",
+   "wheat"
+  ]
+ },
+ "W_only": {
+  "exact": 0.318,
+  "m1": 0.318,
+  "oil": "*189",
+  "right": [
+   "bronze",
+   "cattle",
+   "flour",
+   "gold",
+   "man",
+   "sheep",
+   "wine"
+  ]
+ },
+ "W_A": {
+  "exact": 0.273,
+  "m1": 0.318,
+  "oil": "*189",
+  "right": [
+   "bronze",
+   "flour",
+   "gold",
+   "man",
+   "sheep",
+   "wine"
+  ]
+ },
+ "minus_R": {
+  "exact": 0.182,
+  "m1": 0.273,
+  "oil": "*220",
+  "right": [
+   "bronze",
+   "flour",
+   "gold",
+   "sheep"
+  ]
+ },
+ "minus_C": {
+  "exact": 0.227,
+  "m1": 0.318,
+  "oil": "ARM",
+  "right": [
+   "bronze",
+   "flour",
+   "gold",
+   "sheep",
+   "wine"
+  ]
+ },
+ "halves": [
+  {
+   "full": 0.4,
+   "W_only": 0.3,
+   "W_A": 0.4
+  },
+  {
+   "full": 0.238,
+   "W_only": 0.286,
+   "W_A": 0.333
+  },
+  {
+   "full": 0.25,
+   "W_only": 0.4,
+   "W_A": 0.45
+  },
+  {
+   "full": 0.143,
+   "W_only": 0.143,
+   "W_A": 0.238
+  },
+  {
+   "full": 0.15,
+   "W_only": 0.25,
+   "W_A": 0.3
+  },
+  {
+   "full": 0.211,
+   "W_only": 0.211,
+   "W_A": 0.211
+  },
+  {
+   "full": 0.1,
+   "W_only": 0.15,
+   "W_A": 0.15
+  },
+  {
+   "full": 0.3,
+   "W_only": 0.25,
+   "W_A": 0.4
+  },
+  {
+   "full": 0.25,
+   "W_only": 0.3,
+   "W_A": 0.3
+  },
+  {
+   "full": 0.2,
+   "W_only": 0.2,
+   "W_A": 0.3
+  },
+  {
+   "full": 0.15,
+   "W_only": 0.25,
+   "W_A": 0.35
+  },
+  {
+   "full": 0.25,
+   "W_only": 0.3,
+   "W_A": 0.3
+  },
+  {
+   "full": 0.048,
+   "W_only": 0.143,
+   "W_A": 0.19
+  },
+  {
+   "full": 0.15,
+   "W_only": 0.1,
+   "W_A": 0.2
+  },
+  {
+   "full": 0.286,
+   "W_only": 0.333,
+   "W_A": 0.429
+  },
+  {
+   "full": 0.1,
+   "W_only": 0.2,
+   "W_A": 0.25
+  },
+  {
+   "full": 0.3,
+   "W_only": 0.15,
+   "W_A": 0.25
+  },
+  {
+   "full": 0.238,
+   "W_only": 0.333,
+   "W_A": 0.381
+  },
+  {
+   "full": 0.3,
+   "W_only": 0.3,
+   "W_A": 0.35
+  },
+  {
+   "full": 0.1,
+   "W_only": 0.15,
+   "W_A": 0.25
+  }
+ ],
+ "halves_summary": {
+  "full_gt_W_only": 0.2,
+  "full_gt_W_A": 0.05,
+  "full_ge_W_A": 0.15,
+  "mean": {
+   "full": 0.208,
+   "W_only": 0.237,
+   "W_A": 0.302
+  }
+ },
+ "Thebes": {
+  "W_A_C": {
+   "exact": 0.286,
+   "m1": 0.714,
+   "oil": null,
+   "right": [
+    "man",
+    "wine"
+   ]
+  },
+  "W_A": {
+   "exact": 0.143,
+   "m1": 0.857,
+   "oil": null,
+   "right": [
+    "man"
+   ]
+  },
+  "W_only": {
+   "exact": 0.0,
+   "m1": 0.857,
+   "oil": null,
+   "right": []
+  }
+ },
+ "Mycenae+Tiryns": {
+  "W_A_C": {
+   "exact": 0.25,
+   "m1": 0.5,
+   "oil": null,
+   "right": [
+    "man",
+    "wine"
+   ]
+  },
+  "W_A": {
+   "exact": 0.25,
+   "m1": 0.375,
+   "oil": null,
+   "right": [
+    "man",
+    "wine"
+   ]
+  },
+  "W_only": {
+   "exact": 0.125,
+   "m1": 0.375,
+   "oil": null,
+   "right": [
+    "wine"
+   ]
+  }
+ },
+ "verdict": "(1) FAILS: with presence lore + summed rooms oil still goes to PO; the room layer acts on the family, so OLE scores the same for oil, wine and honey and the one-to-one assignment gives it to another liquid good. A kind-level layer cannot name the good, however it is joined. (2) FAILS as predicted: the summed full tree does worse on Pylos halves (0.208) than summed writing + abundance (0.302). POST HOC: summed writing + abundance (0.302) beats every averaged arm on the same halves (full 0.242, writing alone 0.25) and summed writing alone in 16 of 20; at Thebes and Mycenae+Tiryns it does worse (0.143, 0.25 vs 0.286, 0.375). Confirmatory test on Knossos: Z199."
+}

@@ -1,0 +1,119 @@
+{
+ "full_corpus": {
+  "sum_WA": 0.304,
+  "mean_WA": 0.174,
+  "mean_W": 0.174
+ },
+ "halves": [
+  {
+   "sum_WA": 0.318,
+   "mean_WA": 0.182,
+   "mean_W": 0.136
+  },
+  {
+   "sum_WA": 0.261,
+   "mean_WA": 0.217,
+   "mean_W": 0.174
+  },
+  {
+   "sum_WA": 0.455,
+   "mean_WA": 0.136,
+   "mean_W": 0.182
+  },
+  {
+   "sum_WA": 0.409,
+   "mean_WA": 0.227,
+   "mean_W": 0.227
+  },
+  {
+   "sum_WA": 0.455,
+   "mean_WA": 0.273,
+   "mean_W": 0.273
+  },
+  {
+   "sum_WA": 0.304,
+   "mean_WA": 0.174,
+   "mean_W": 0.174
+  },
+  {
+   "sum_WA": 0.174,
+   "mean_WA": 0.174,
+   "mean_W": 0.217
+  },
+  {
+   "sum_WA": 0.227,
+   "mean_WA": 0.227,
+   "mean_W": 0.136
+  },
+  {
+   "sum_WA": 0.435,
+   "mean_WA": 0.261,
+   "mean_W": 0.304
+  },
+  {
+   "sum_WA": 0.348,
+   "mean_WA": 0.174,
+   "mean_W": 0.13
+  },
+  {
+   "sum_WA": 0.304,
+   "mean_WA": 0.174,
+   "mean_W": 0.217
+  },
+  {
+   "sum_WA": 0.261,
+   "mean_WA": 0.261,
+   "mean_W": 0.261
+  },
+  {
+   "sum_WA": 0.391,
+   "mean_WA": 0.174,
+   "mean_W": 0.174
+  },
+  {
+   "sum_WA": 0.304,
+   "mean_WA": 0.217,
+   "mean_W": 0.261
+  },
+  {
+   "sum_WA": 0.348,
+   "mean_WA": 0.13,
+   "mean_W": 0.261
+  },
+  {
+   "sum_WA": 0.217,
+   "mean_WA": 0.261,
+   "mean_W": 0.304
+  },
+  {
+   "sum_WA": 0.348,
+   "mean_WA": 0.217,
+   "mean_W": 0.13
+  },
+  {
+   "sum_WA": 0.261,
+   "mean_WA": 0.13,
+   "mean_W": 0.217
+  },
+  {
+   "sum_WA": 0.304,
+   "mean_WA": 0.174,
+   "mean_W": 0.261
+  },
+  {
+   "sum_WA": 0.435,
+   "mean_WA": 0.174,
+   "mean_W": 0.174
+  }
+ ],
+ "summary": {
+  "sum_gt_mean_WA": 0.8,
+  "sum_ge_mean_WA": 0.95,
+  "mean": {
+   "sum_WA": 0.328,
+   "mean_WA": 0.198,
+   "mean_W": 0.211
+  }
+ },
+ "verdict": "CONFIRMED (prediction wrong): on Knossos summed writing + abundance beats the averaged join in 80% of halves (ties or better 95%), mean exact 0.328 vs 0.198 (averaged writing alone 0.211); full corpus 0.304 vs 0.174. With both palaces, the proper likelihood join (evidence multiplied over a sign's uses) is better than averaging; at the small archives (Thebes, Mycenae+Tiryns, few uses per sign) it is not."
+}

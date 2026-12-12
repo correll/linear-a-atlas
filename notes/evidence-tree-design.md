@@ -45,7 +45,15 @@ The find-context layer needs room-by-room find lists for Linear A sites before i
 | Z195 full tree, one layer dropped at a time | Pylos 0.318 vs writing alone 0.182, every layer earns its place; Knossos no better than writing alone |
 | Z196 shuffled lore per layer, Pylos | rooms p 0.050, co-occurrence p 0.065: right direction, edge of chance |
 | Z197 replication: Pylos halves; Thebes, Mycenae+Tiryns | does not replicate: full beats writing alone in 30% of halves; co-occurrence adds nothing elsewhere; abundance helps everywhere |
+| Z198 join as a proper likelihood (sum over uses) | room layer still cannot name oil (it acts on the family); post hoc, summed writing + abundance best at Pylos (0.302) |
+| Z199 confirmation at Knossos | confirmed: summed writing + abundance 0.328 vs 0.198 averaged (80% of halves); small archives do not gain |
 
 Reading: joined, the layers help where each has something to say (Pylos: oil rooms, goods recorded together); each
 alone is weak. The gain is 1-2 goods per layer at Pylos and did NOT replicate (Z197): of the new layers, none yet
 holds beyond one palace; abundance is the only layer that helps at every archive.
+
+Update after Z198-Z199: **how the layers are joined matters more than which layers are added.** Multiplying the
+writing evidence over a sign's uses (a proper likelihood) lifts both palaces to about 0.30-0.33 exact; adding the room
+and co-occurrence layers on top does not help yet. Kind-level layers (room finds, goods recorded together) cannot tell
+oil from wine: they need a good-level partner, and joining them with one-to-one assignment gives the kind's best sign
+to whichever good of that kind the assignment prefers.
