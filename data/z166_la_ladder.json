@@ -1,0 +1,79 @@
+{
+ "R0": {
+  "exact": 0.1,
+  "greedy": 0.0,
+  "m1": 0.0,
+  "n_goods": 10,
+  "n_signs": 73,
+  "assignment_right": [
+   "goat"
+  ]
+ },
+ "R1": {
+  "exact": 0.0,
+  "greedy": 0.1,
+  "m1": 0.3,
+  "n_goods": 10,
+  "n_signs": 73,
+  "assignment_right": []
+ },
+ "R2": {
+  "exact": 0.0,
+  "greedy": 0.3,
+  "m1": 0.6,
+  "n_goods": 10,
+  "n_signs": 73,
+  "assignment_right": [],
+  "shuffled": {
+   "exact": {
+    "mean": 0.058,
+    "q95": 0.2,
+    "p": 1.0
+   },
+   "m1": {
+    "mean": 0.291,
+    "q95": 0.5,
+    "p": 0.029940119760479042
+   }
+  }
+ },
+ "R3": {
+  "exact": 0.5,
+  "greedy": 0.3,
+  "m1": 0.7,
+  "n_goods": 10,
+  "n_signs": 73,
+  "assignment_right": [
+   "cattle",
+   "figs",
+   "goat",
+   "man",
+   "oil"
+  ],
+  "shuffled": {
+   "exact": {
+    "mean": 0.054,
+    "q95": 0.2,
+    "p": 0.001996007984031936
+   },
+   "m1": {
+    "mean": 0.236,
+    "q95": 0.4,
+    "p": 0.001996007984031936
+   }
+  }
+ },
+ "R4": {
+  "exact": 0.3,
+  "greedy": 0.3,
+  "m1": 0.6,
+  "n_goods": 10,
+  "n_signs": 73,
+  "assignment_right": [
+   "cattle",
+   "cyperus",
+   "figs"
+  ]
+ },
+ "verdict": "prediction 1 WRONG: R2 (measured/counted + sex marks) gives 0 exact hits; the size lore (R3) carries all 5 of Z165's hits; abundance (R4) drops them to 3. Exact readings jump 0 -> 5 -> 3 with single lore items: fragile (see Z167)."
+}

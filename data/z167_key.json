@@ -1,0 +1,5 @@
+{"test": "Z167: is Z165's Linear A result (5 of 10 known signs, carried by the size lore per Z166) robust to small changes in that lore? 300 perturbations: each good, with probability 0.5, gains or loses one size bucket. Pre-registered before running analysis/co/z167.py.",
+ "written": "2026-12-12T04:50Z",
+ "pass_rule": "ROBUST if exact >= 0.4 in at least 80% of perturbations and M1 >= 0.6 in at least 80%",
+ "prediction": "NOT robust: median exact 0.2-0.3; animals and man stay right most often (sex marks, counting), oil and figs least",
+ "reading_fixed_in_advance": "if not robust, Z165's exact readings are an accident of one lore file, and only the kind-level sorting can be reported"}
