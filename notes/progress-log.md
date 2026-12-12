@@ -1069,3 +1069,4 @@
 - 12 Dec: X2c list votes outside unit lists right 0.72 (stated 0.864); with outside rates 80%+ words 315 -> 239. Owner decides rebuild.
 - 12 Dec: X2d entry slot without other clues right 0.49 on Linear B (stated 0.83); with LISTOUT+ENTRYOUT 80%+ words 315 -> 193 (names 175 -> 53). Owner decides rebuild.
 - 12 Dec: X2e fine list votes outside unit lists 0.55 (stated 0.844), unit list alone 0.73 (0.854); all three corrections: 80%+ words 315 -> 157. Owner decides rebuild.
+- 12 Dec: X2f 34 of the 157 corrected 80%+ words rest on an anchor alone (assumed 0.90); they stay at 80%+ for any rate >= 0.80, and S9's estimate (0.81-0.93) is above that. X2 audit complete.
