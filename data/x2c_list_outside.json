@@ -1,0 +1,155 @@
+{
+ "inside | 1 vote, mixed": {
+  "cases": 36,
+  "words": 3,
+  "name_class_share": 1.0
+ },
+ "inside | 1 vote, unanimous": {
+  "cases": 730,
+  "words": 25,
+  "name_class_share": 1.0
+ },
+ "inside | 2 votes, mixed": {
+  "cases": 66,
+  "words": 6,
+  "name_class_share": 1.0
+ },
+ "inside | 2 votes, unanimous": {
+  "cases": 438,
+  "words": 17,
+  "name_class_share": 1.0
+ },
+ "inside | 3+ votes, mixed": {
+  "cases": 249,
+  "words": 10,
+  "name_class_share": 1.0
+ },
+ "inside | 3+ votes, unanimous": {
+  "cases": 706,
+  "words": 24,
+  "name_class_share": 1.0
+ },
+ "outside | 1 vote, mixed": {
+  "cases": 34,
+  "words": 5,
+  "name_class_share": 0.941
+ },
+ "outside | 1 vote, unanimous": {
+  "cases": 1045,
+  "words": 32,
+  "name_class_share": 0.723
+ },
+ "outside | 2 votes, mixed": {
+  "cases": 55,
+  "words": 6,
+  "name_class_share": 0.764
+ },
+ "outside | 2 votes, unanimous": {
+  "cases": 331,
+  "words": 19,
+  "name_class_share": 0.782
+ },
+ "outside | 3+ votes, mixed": {
+  "cases": 274,
+  "words": 7,
+  "name_class_share": 1.0
+ },
+ "outside | 3+ votes, unanimous": {
+  "cases": 741,
+  "words": 15,
+  "name_class_share": 0.856
+ },
+ "verdict": "FAILS",
+ "store_recount": {
+  "at80_before": 315,
+  "at80_after": 239,
+  "lost": 76,
+  "lost_words": [
+   "*306-TU-JA",
+   "*327-JU",
+   "A-DE",
+   "A-I",
+   "A-MI-TA",
+   "A-RE-DA-I",
+   "A-RU-DA-RA",
+   "A-TA-RE",
+   "DA-KI",
+   "DE-JU-KU",
+   "DI-JA-I",
+   "DI-NA",
+   "DI-RE-DI-NA",
+   "DI-RI-NA",
+   "DU-DA-MA",
+   "DU-PA₃-NA",
+   "E-*82",
+   "GRA-PA₃",
+   "JA-*21F",
+   "JA-*345",
+   "JA-PA",
+   "JA-TO-JA",
+   "KA-DI",
+   "KA-DU-MA-NE",
+   "KA-KU-NE-TE",
+   "KA-NU-TI",
+   "KA-PA",
+   "KA-PO-RU",
+   "KA-RI-*310-I",
+   "KI-DI-NI",
+   "KI-TA",
+   "KO-JA",
+   "KU-MA-JU",
+   "KU-PI",
+   "KU-RU-MA",
+   "MA-JU",
+   "MA-KA-I-SE",
+   "MA-KI-DE-TE",
+   "MA-RI-RE-I",
+   "MA-ZA",
+   "ME-KI-DI",
+   "MI-NU-TE",
+   "MU-RU",
+   "NA-*21F-NE-MI-NA",
+   "NA-KI",
+   "NA-TI",
+   "NU-WI",
+   "O-TI",
+   "PA-NU-QE",
+   "PA₃-*188",
+   "PA₃-KA-RA-TI",
+   "PA₃-NI-NA",
+   "PU-NI-KA-*363",
+   "QE-RA₂-JA",
+   "QE-SI-ZU-E",
+   "RA-TI-SE",
+   "RA₂-RO-RE",
+   "RI-MI-SI",
+   "RI-SU-MA",
+   "RI-TA-MA-NU-WI",
+   "RO-KE",
+   "RO-SI-RA",
+   "RU-MA-TA",
+   "RU-SA",
+   "SA-*323-MI",
+   "SA-RE-JU",
+   "SE-KU-TU",
+   "SI-TU-RA₂-RE",
+   "SU-PU₂-*188",
+   "TA-I-NU-MA-PA",
+   "TA-TI",
+   "TE-NI",
+   "TU-ME-SE",
+   "TU-MI-TI-ZA-SE",
+   "VIR+[?]-I",
+   "WA-*362"
+  ],
+  "labels_after": {
+   "transaction": 9,
+   "person": 90,
+   "name": 99,
+   "other": 25,
+   "place": 10,
+   "religious": 6
+  }
+ },
+ "reading": "FAILS, as predicted. On Linear B (hand key, 'person' includes titles), a single unanimous list vote for person or place is right about the class 'name' 1.00 of the time for words inside unit lists but 0.723 for words outside them (32 words, 1,045 anchor draws); 2 unanimous votes 0.782 outside; 3+ unanimous 0.856. The store's pooled rates mix the two, and the Linear A list-only words are all outside unit lists. Recomputed with the outside rates (LISTOUT=1 in co/evidence.py, data/evidence_listout.json; default store verified unchanged): words at 80%+ fall from 315 to 239; 76 'name' labels drop (57 at 0.864 and 16 at 0.912 among them), fine kinds untouched. Approximation: second-round votes get the first-round outside rate of the same bin. As fixed in advance: store and site not rebuilt; the owner decides. Together with X2a: the store's '80%+' holds for list + unit list, and is too high for list votes alone."
+}

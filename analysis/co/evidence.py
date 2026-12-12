@@ -116,6 +116,7 @@ FX = J("factors" + ("" if LEGACY else "_handkey_nooffer_nolength")); _has2 = {r[
 for w, x in (FX["lexicon"].items() if LEGACY else []):
     if w in n and w not in _has2 and not x["anchor"] and x["p"] >= .8 and x["kind"] in KINDS:
         add(w, "usage (Linear A-shrunk)", x["kind"], FX["G5"]["hit_rate_80plus"], f"naive Bayes {x['p']:.2f} on six usage factors", "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors")
+_XO = J("x2c_list_outside") if _os.environ.get("LISTOUT") else {}
 led = {}
 K1 = len(KINDS) - 1
 for w in n:
@@ -136,6 +137,8 @@ for w in n:
         if c == "name" and r["factor"] == "list": h = SE["coarse_rates"]["list"].get(r["value"].replace(" (second round)", ""), h)
         if c == "name" and r["factor"] == "list" and n[w] <= 2 and SL:   # seen once or twice: one-list calibration (co/single_list_votes.py, 9 Dec)
             h = SL.get(r["value"].replace(" (second round)", ""), h)
+        if c == "name" and r["factor"] == "list" and _os.environ.get("LISTOUT") and not any(x["word"] == w and x["factor"] == "unit list" for x in rows):   # X2c (12 Dec): class rate outside unit lists
+            h = min(h, _XO.get("outside | " + r["value"].replace(" (second round)", ""), {}).get("name_class_share", h))
         if c == "name" and r["factor"] == "unit list": h = SE["coarse_rates"]["unit_list"] if not _os.environ.get("ULSTRICT") else round(sum(UL["Linear B"]["in_unit_lists"]["kinds"].get(k, 0) for k in ("person", "place")) / UL["Linear B"]["in_unit_lists"]["words"], 3)   # X2b (12 Dec): person or place only, as the class is defined
         if r["factor"] == "frequency": continue
         h = min(max(h, .01), .99)
