@@ -1,0 +1,832 @@
+{
+ "n_words": 976,
+ "HELDOUT_P1": {
+  "n": 99,
+  "accuracy": 0.576,
+  "commonest": 0.394,
+  "balanced": 0.412,
+  "by_kind": {
+   "person": "31/39",
+   "place": "3/21",
+   "religious": "21/22",
+   "transaction": "2/12",
+   "goods": "0/5"
+  },
+  "misses": {
+   "A-DA-RA": [
+    "person",
+    "epithet"
+   ],
+   "A-DI-KI-TE": [
+    "place",
+    "epithet"
+   ],
+   "A-DI-KI-TE-TE": [
+    "place",
+    "epithet"
+   ],
+   "A-RI-NI-TA": [
+    "person",
+    "food:figs"
+   ],
+   "A-SA-SA-RA-ME": [
+    "religious",
+    "place"
+   ],
+   "DA-DU-MA-TA": [
+    "transaction",
+    "person"
+   ],
+   "DA-I": [
+    "transaction",
+    "food:oil"
+   ],
+   "DA-KU-SE-NE-TI": [
+    "place",
+    "person"
+   ],
+   "DA-ME": [
+    "goods",
+    "m:sealing"
+   ],
+   "DA-MI-NU": [
+    "transaction",
+    "person"
+   ],
+   "DI-DE-RU": [
+    "person",
+    "owed"
+   ],
+   "E-KA": [
+    "place",
+    "person"
+   ],
+   "I-DA": [
+    "place",
+    "epithet"
+   ],
+   "I-DA-MI": [
+    "place",
+    "epithet"
+   ],
+   "I-NA-TA-I-ZU-DI-SI-KA": [
+    "place",
+    "epithet"
+   ],
+   "I-ZU-RI-NI-TA": [
+    "place",
+    "person"
+   ],
+   "JA-DI-KI-TU": [
+    "place",
+    "epithet"
+   ],
+   "KA-I-RO": [
+    "transaction",
+    "person"
+   ],
+   "KI-KI-NA": [
+    "goods",
+    "person"
+   ],
+   "KI-RA": [
+    "transaction",
+    "person"
+   ],
+   "KI-RE-ZA": [
+    "transaction",
+    "person"
+   ],
+   "KI-RI-SI": [
+    "transaction",
+    "person"
+   ],
+   "KI-RU": [
+    "transaction",
+    "place"
+   ],
+   "KO-RU": [
+    "transaction",
+    "person"
+   ],
+   "KU-NI-SU": [
+    "goods",
+    "owed"
+   ],
+   "KU-PA₃-NU": [
+    "person",
+    "food:oil"
+   ],
+   "KU-PA₃-RI-JA": [
+    "place",
+    "person"
+   ],
+   "PA-I-TO": [
+    "place",
+    "person"
+   ],
+   "PA-JA-RE": [
+    "person",
+    "food:figs"
+   ],
+   "PA-SA-RI-JA": [
+    "place",
+    "person"
+   ],
+   "PA-SE-JA": [
+    "place",
+    "person"
+   ],
+   "PU-RA₂": [
+    "person",
+    "total"
+   ],
+   "QA-SA-RA-KU": [
+    "person",
+    "epithet"
+   ],
+   "QE-DE-MI-NU": [
+    "transaction",
+    "person"
+   ],
+   "QE-RA₂-U": [
+    "goods",
+    "person"
+   ],
+   "RI-KA-TA": [
+    "place",
+    "person"
+   ],
+   "RI-RU-MA": [
+    "place",
+    "person"
+   ],
+   "SE-TO-I-JA": [
+    "place",
+    "epithet"
+   ],
+   "TU-RU-SA": [
+    "place",
+    "epithet"
+   ],
+   "U-TI": [
+    "goods",
+    "person"
+   ],
+   "WI-JA-SU-MA-TI-TI": [
+    "place",
+    "offerer"
+   ],
+   "WI-RA-RE-MI-TE": [
+    "person",
+    "m:agrimi (wild goat)"
+   ]
+  }
+ },
+ "HELDOUT_PH1": {
+  "n": 99,
+  "accuracy": 0.606,
+  "commonest": 0.394,
+  "balanced": 0.468,
+  "by_kind": {
+   "person": "30/39",
+   "place": "7/21",
+   "religious": "21/22",
+   "transaction": "1/12",
+   "goods": "1/5"
+  },
+  "misses": {
+   "A-DA-RA": [
+    "person",
+    "epithet"
+   ],
+   "A-DI-KI-TE": [
+    "place",
+    "epithet"
+   ],
+   "A-DI-KI-TE-TE": [
+    "place",
+    "epithet"
+   ],
+   "A-KA-TA": [
+    "person",
+    "place"
+   ],
+   "A-PA-RA-NE": [
+    "person",
+    "place"
+   ],
+   "A-SA-SA-RA-ME": [
+    "religious",
+    "place"
+   ],
+   "DA-I": [
+    "transaction",
+    "person"
+   ],
+   "DA-KU-SE-NE-TI": [
+    "place",
+    "person"
+   ],
+   "DA-MI-NU": [
+    "transaction",
+    "person"
+   ],
+   "E-KA": [
+    "place",
+    "person"
+   ],
+   "I-DA": [
+    "place",
+    "epithet"
+   ],
+   "I-DA-MI": [
+    "place",
+    "epithet"
+   ],
+   "I-NA-TA-I-ZU-DI-SI-KA": [
+    "place",
+    "epithet"
+   ],
+   "JA-DI-KI-TU": [
+    "place",
+    "epithet"
+   ],
+   "KA-I-RO": [
+    "transaction",
+    "person"
+   ],
+   "KA-TA-RE": [
+    "person",
+    "place"
+   ],
+   "KI-KI-NA": [
+    "goods",
+    "person"
+   ],
+   "KI-RA": [
+    "transaction",
+    "person"
+   ],
+   "KI-RE-ZA": [
+    "transaction",
+    "food:figs"
+   ],
+   "KI-RI-SI": [
+    "transaction",
+    "person"
+   ],
+   "KI-RU": [
+    "transaction",
+    "place"
+   ],
+   "KO-RU": [
+    "transaction",
+    "person"
+   ],
+   "KU-NI-SU": [
+    "goods",
+    "person"
+   ],
+   "KU-RO": [
+    "transaction",
+    "vessel"
+   ],
+   "PA-I-TO": [
+    "place",
+    "person"
+   ],
+   "PO-TO-KU-RO": [
+    "transaction",
+    "person"
+   ],
+   "QA-SA-RA-KU": [
+    "person",
+    "epithet"
+   ],
+   "QE-DE-MI-NU": [
+    "transaction",
+    "place"
+   ],
+   "QE-KU-RE": [
+    "person",
+    "act:pour"
+   ],
+   "QE-RA₂-U": [
+    "goods",
+    "person"
+   ],
+   "RI-KA-TA": [
+    "place",
+    "person"
+   ],
+   "RI-RU-MA": [
+    "place",
+    "person"
+   ],
+   "RI-RU-MA-TI": [
+    "person",
+    "delivered"
+   ],
+   "SE-TO-I-JA": [
+    "place",
+    "epithet"
+   ],
+   "SI-KI-RA": [
+    "person",
+    "place"
+   ],
+   "TU-RU-SA": [
+    "place",
+    "epithet"
+   ],
+   "U-TI": [
+    "goods",
+    "person"
+   ],
+   "WI-JA-SU-MA-TI-TI": [
+    "place",
+    "offerer"
+   ],
+   "WI-RA-RE-MI-TE": [
+    "person",
+    "animal"
+   ]
+  }
+ },
+ "HELDOUT_PE1": {
+  "n": 99,
+  "accuracy": 0.485,
+  "commonest": 0.394,
+  "balanced": 0.366,
+  "by_kind": {
+   "person": "22/39",
+   "place": "3/21",
+   "religious": "21/22",
+   "transaction": "2/12",
+   "goods": "0/5"
+  },
+  "misses": {
+   "A-DA-RA": [
+    "person",
+    "epithet"
+   ],
+   "A-DI-KI-TE": [
+    "place",
+    "epithet"
+   ],
+   "A-DI-KI-TE-TE": [
+    "place",
+    "epithet"
+   ],
+   "A-RI-NI-TA": [
+    "person",
+    "m:shipwreck"
+   ],
+   "A-SA-SA-RA-ME": [
+    "religious",
+    "place"
+   ],
+   "DA-DU-MA-TA": [
+    "transaction",
+    "person"
+   ],
+   "DA-I": [
+    "transaction",
+    "m:lily"
+   ],
+   "DA-I-PI-TA": [
+    "person",
+    "m:offering table"
+   ],
+   "DA-KU-SE-NE-TI": [
+    "place",
+    "person"
+   ],
+   "DA-ME": [
+    "goods",
+    "received"
+   ],
+   "DA-MI-NU": [
+    "transaction",
+    "person"
+   ],
+   "DI-DE-RU": [
+    "person",
+    "owed"
+   ],
+   "E-KA": [
+    "place",
+    "person"
+   ],
+   "I-DA": [
+    "place",
+    "epithet"
+   ],
+   "I-DA-MI": [
+    "place",
+    "epithet"
+   ],
+   "I-NA-TA-I-ZU-DI-SI-KA": [
+    "place",
+    "epithet"
+   ],
+   "I-TA-JA": [
+    "person",
+    "act:pour"
+   ],
+   "I-ZU-RI-NI-TA": [
+    "place",
+    "person"
+   ],
+   "JA-*21F": [
+    "person",
+    "food:wine"
+   ],
+   "JA-DI-KI-TU": [
+    "place",
+    "epithet"
+   ],
+   "KA-I-RO": [
+    "transaction",
+    "person"
+   ],
+   "KI-DA-RO": [
+    "person",
+    "m:earring"
+   ],
+   "KI-KI-NA": [
+    "goods",
+    "person"
+   ],
+   "KI-RA": [
+    "transaction",
+    "person"
+   ],
+   "KI-RE-ZA": [
+    "transaction",
+    "food:figs"
+   ],
+   "KI-RI-SI": [
+    "transaction",
+    "person"
+   ],
+   "KI-RU": [
+    "transaction",
+    "place"
+   ],
+   "KO-RU": [
+    "transaction",
+    "person"
+   ],
+   "KU-NI-SU": [
+    "goods",
+    "owed"
+   ],
+   "KU-PA₃-NA-TU": [
+    "person",
+    "m:balance weight"
+   ],
+   "KU-PA₃-NU": [
+    "person",
+    "m:ox hide"
+   ],
+   "KU-PA₃-RI-JA": [
+    "place",
+    "person"
+   ],
+   "PA-I-TO": [
+    "place",
+    "m:crocus / saffron"
+   ],
+   "PA-JA-RE": [
+    "person",
+    "m:purple dye (murex)"
+   ],
+   "PA-SA-RI-JA": [
+    "place",
+    "person"
+   ],
+   "PA-SE-JA": [
+    "place",
+    "person"
+   ],
+   "PU-RA₂": [
+    "person",
+    "total"
+   ],
+   "QA-SA-RA-KU": [
+    "person",
+    "epithet"
+   ],
+   "QE-DE-MI-NU": [
+    "transaction",
+    "person"
+   ],
+   "QE-RA₂-U": [
+    "goods",
+    "person"
+   ],
+   "RI-KA-TA": [
+    "place",
+    "person"
+   ],
+   "RI-RU-MA": [
+    "place",
+    "person"
+   ],
+   "SA-MA-TI": [
+    "person",
+    "vessel"
+   ],
+   "SE-TO-I-JA": [
+    "place",
+    "epithet"
+   ],
+   "SI-MI-TA": [
+    "person",
+    "m:barley"
+   ],
+   "TA-NA-TI": [
+    "person",
+    "m:balance weight"
+   ],
+   "TU-RU-SA": [
+    "place",
+    "epithet"
+   ],
+   "U-TI": [
+    "goods",
+    "person"
+   ],
+   "WA-DU-NI-MI": [
+    "person",
+    "m:earring"
+   ],
+   "WI-JA-SU-MA-TI-TI": [
+    "place",
+    "offerer"
+   ],
+   "WI-RA-RE-MI-TE": [
+    "person",
+    "animal"
+   ]
+  }
+ },
+ "kinds_P": {
+  "person": 685,
+  "religious": 138,
+  "place": 120,
+  "goods": 24,
+  "transaction": 9
+ },
+ "open_P": {
+  "origin:sanctuary": 8,
+  "deity:male": 0,
+  "person": 684,
+  "deity:female": 0,
+  "epithet": 136,
+  "place": 106,
+  "origin:place": 6,
+  "offerer": 1
+ },
+ "distinct_concepts_P": 20,
+ "COVERAGE": {
+  "P": 84,
+  "of": 102,
+  "gap_P_minus_PNOREL": 1136.8
+ },
+ "TEXT_EFFECT": {
+  "concept": 148,
+  "kind": 148
+ },
+ "religious_P": {
+  "words": 138,
+  "concepts": 3,
+  "top": [
+   [
+    "epithet",
+    136
+   ],
+   [
+    "offering:liquid",
+    1
+   ],
+   [
+    "m:bull-leaping",
+    1
+   ]
+  ]
+ },
+ "sample": {
+  "A-TA-I-*301-WA-JA": {
+   "P": "m:bull-leaping",
+   "P1": "epithet",
+   "P_marg": {
+    "m:bull-leaping": 0.056,
+    "epithet": 0.037,
+    "deity:male": 0.037
+   }
+  },
+  "JA-SA-SA-RA-ME": {
+   "P": "epithet",
+   "P1": "epithet",
+   "P_marg": {
+    "epithet": 0.107,
+    "deity:male": 0.107,
+    "deity:female": 0.107
+   }
+  },
+  "I-PI-NA-MA": {
+   "P": "epithet",
+   "P1": "epithet",
+   "P_marg": {
+    "epithet": 0.333,
+    "deity:male": 0.333,
+    "deity:female": 0.333
+   }
+  },
+  "SI-RU-TE": {
+   "P": "epithet",
+   "P1": "epithet",
+   "P_marg": {
+    "epithet": 0.333,
+    "deity:male": 0.333,
+    "deity:female": 0.333
+   }
+  },
+  "U-NA-KA-NA-SI": {
+   "P": "epithet",
+   "P1": "epithet",
+   "P_marg": {
+    "deity:female": 0.325,
+    "epithet": 0.325,
+    "deity:male": 0.325
+   }
+  },
+  "I-DA-MA-TE": {
+   "P": "epithet",
+   "P1": "epithet",
+   "P_marg": {
+    "epithet": 0.203,
+    "deity:male": 0.203,
+    "deity:female": 0.203
+   }
+  },
+  "A-DI-KI-TE": {
+   "P": "place",
+   "P1": "epithet",
+   "P_marg": {
+    "place": 0.366,
+    "origin:place": 0.366,
+    "origin:sanctuary": 0.269
+   }
+  },
+  "TA-NA-I-*301-TI": {
+   "P": "epithet",
+   "P1": "epithet",
+   "P_marg": {
+    "deity:female": 0.167,
+    "deity:male": 0.167,
+    "epithet": 0.167
+   }
+  },
+  "I-PI-NA-MI-NA": {
+   "P": "epithet",
+   "P1": "epithet",
+   "P_marg": {
+    "epithet": 0.122,
+    "deity:male": 0.122,
+    "deity:female": 0.122
+   }
+  },
+  "TU-RU-SA": {
+   "P": "place",
+   "P1": "epithet",
+   "P_marg": {
+    "place": 0.366,
+    "origin:place": 0.366,
+    "origin:sanctuary": 0.269
+   }
+  },
+  "SA-RA₂": {
+   "P": "delivered",
+   "P1": "delivered",
+   "P_marg": {
+    "m:sealing": 0.157,
+    "received": 0.143,
+    "delivered": 0.143
+   }
+  },
+  "KU-RO": {
+   "P": "total",
+   "P1": "total",
+   "P_marg": {
+    "total": 1.0,
+    "person": 0.0,
+    "m:ossuary": 0.0
+   }
+  },
+  "KI-RO": {
+   "P": "person",
+   "P1": "person",
+   "P_marg": {
+    "person": 1.0,
+    "contributed": 0.0,
+    "of which": 0.0
+   }
+  },
+  "PO-TO-KU-RO": {
+   "P": "total",
+   "P1": "assessment",
+   "P_marg": {
+    "total": 1.0,
+    "person": 0.0,
+    "m:ossuary": 0.0
+   }
+  },
+  "DA-ME": {
+   "P": "m:sealing",
+   "P1": "m:sealing",
+   "P_marg": {
+    "m:sealing": 0.261,
+    "act:give/dedicate": 0.087,
+    "contributed": 0.087
+   }
+  },
+  "KU-NI-SU": {
+   "P": "owed",
+   "P1": "owed",
+   "P_marg": {
+    "m:sealing": 0.22,
+    "owed": 0.216,
+    "act:pour": 0.073
+   }
+  },
+  "A-DU": {
+   "P": "person",
+   "P1": "person",
+   "P_marg": {
+    "person": 0.897,
+    "offerer": 0.074,
+    "official": 0.005
+   }
+  },
+  "KA-PA": {
+   "P": "person",
+   "P1": "person",
+   "P_marg": {
+    "person": 0.598,
+    "offerer": 0.328,
+    "m:beekeeping": 0.004
+   }
+  },
+  "DA-RE": {
+   "P": "person",
+   "P1": "food:grain",
+   "P_marg": {
+    "person": 0.096,
+    "vessel": 0.068,
+    "food:grain": 0.067
+   }
+  },
+  "SA-RU": {
+   "P": "m:sealing",
+   "P1": "total",
+   "P_marg": {
+    "total": 0.082,
+    "food:grain": 0.062,
+    "m:sealing": 0.061
+   }
+  }
+ },
+ "swap_cost_bull_leaping_to_boxing": {
+  "A-TA-I-*301-WA-JA": -0.916
+ },
+ "em_history_PE": {
+  "admin": {
+   "person": 0.34825301699703404,
+   "place": 0.1408530461324941,
+   "transaction": 0.03320403349960134,
+   "religious": 0.0027301287973505125,
+   "goods": 0.47495977457351873
+  },
+  "relig": {
+   "person": 0.010010729372564652,
+   "place": 0.052240711618424425,
+   "transaction": 0.00022752948398139885,
+   "religious": 0.9375149182474976,
+   "goods": 6.1112775324140836e-06
+  }
+ },
+ "predictions_checked": {
+  "P1 accuracy above 0.55, persons 30+/39": "YES: 0.576, persons 31/39",
+  "P1 balanced above 0.45": "NO: 0.412",
+  "places under 8/21": "YES: 3/21",
+  "PH1 worse on persons, better on places": "YES, slightly: persons 30/39, places 7/21 (accuracy 0.606, balanced 0.468, the best of all runs)",
+  "EM drifts toward persons": "NO: toward goods (accounts register 0.47 goods)",
+  "formula words on divine names or epithets": "YES (all religious words but two on 'epithet'; the three open religious classes tie, the solver picks one)"
+ },
+ "code_note": "within_kind() sizes each kind with the wide-key shares in every arm (PH and PE change only the kind prior, not the within-kind split); recorded, not changed after the run.",
+ "reading": "The vocabulary prior restores the word-kind check: without known priors the kind is right for 57.6% of 99 known words (hand-key shares 60.6%, the best of any run; commonest kind 39.4%; Z217 55.6%, Z218 36.4%); persons 31/39, but places 3/21, transaction words 2/12, goods 0/5. The single best reading of the whole corpus now makes almost every word a name: 684 persons, 106 places, 136 epithets, 24 goods words, 9 transaction words, only 20 concepts used, one Minoan concept (bull-leaping, one word). That is what the prior says word by word: for any one word, 'a name' is more probable than any single Minoan concept, which can hold at most 3 of 976 words. So the joint optimum is not a vocabulary guess: the Minoan clues act on the corpus score (bull-leaping over boxing still +0.92 per word; no religious words at sacred sites -1,137) but no longer choose readings. A full vocabulary needs a different output: for each concept, the words that are its best candidates (posterior lift), not one reading per word."
+}
