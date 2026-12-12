@@ -1079,3 +1079,4 @@
 - 12 Dec: Z213 archaeological clue catalogues (462 clues, blind) - Linear B gate FAILS; finds at a site or room do not predict its tablets' goods.
 - 12 Dec: Z214 word-level lore gate PASSES: Linear B words exist for 39% of find-attested Mycenaean concepts vs 16% image-only; images predict nothing in either culture.
 - 12 Dec: Z215 clue prior in the corpus model: text sets kinds (120/151), prior sets concepts within kinds; goods words all collapse onto one concept; concept-level evidence needed.
+- 12 Dec: Z216 concept-level evidence (sign, document commodity, object) in the corpus model: goods words over 5 concepts instead of 1, flat marginals; no Minoan concepts reached.

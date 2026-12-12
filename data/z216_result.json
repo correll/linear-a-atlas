@@ -1,0 +1,580 @@
+{
+ "n_words": 151,
+ "goods_B2": {
+  "vessel": 22
+ },
+ "goods_E": {
+  "food:grain": 13,
+  "vessel": 3,
+  "aromatic": 2,
+  "food:oil": 1,
+  "food:wine": 1
+ },
+ "goods_F": {
+  "vessel": 7,
+  "food:grain": 13,
+  "food:wine": 2,
+  "aromatic": 1,
+  "food:oil": 1
+ },
+ "goods_G": {
+  "food:grain": 1,
+  "vessel": 1
+ },
+ "goods_H": {
+  "food:grain": 13,
+  "food:oil": 3,
+  "aromatic": 2,
+  "food:wine": 2
+ },
+ "COLLAPSE": {
+  "B2": 1,
+  "E": 5,
+  "F": 5,
+  "G": 2,
+  "H": 4
+ },
+ "goods_words_E": {
+  "DA-ME": {
+   "concept": "food:grain",
+   "signs": [
+    "GRA+B",
+    "GRA+K+L"
+   ],
+   "marg": {
+    "food:grain": 0.381,
+    "metal": 0.098,
+    "vessel": 0.092,
+    "good:fish": 0.049
+   }
+  },
+  "DI-RI-NA": {
+   "concept": "food:grain",
+   "signs": [
+    "DA+RE+SE"
+   ],
+   "marg": {
+    "vessel": 0.104,
+    "food:grain": 0.098,
+    "townsfolk": 0.09,
+    "person": 0.088
+   }
+  },
+  "I-KA": {
+   "concept": "vessel",
+   "signs": [
+    "*326"
+   ],
+   "marg": {
+    "vessel": 0.087,
+    "contributed": 0.063,
+    "metal": 0.056,
+    "allotted": 0.055
+   }
+  },
+  "I-QA-*118": {
+   "concept": "food:grain",
+   "signs": [
+    "GRA",
+    "GRA"
+   ],
+   "marg": {
+    "food:grain": 0.312,
+    "metal": 0.128,
+    "vessel": 0.066,
+    "good:fish": 0.06
+   }
+  },
+  "I-SI": {
+   "concept": "aromatic",
+   "signs": [
+    "CYP+D"
+   ],
+   "marg": {
+    "aromatic": 0.15,
+    "metal": 0.093,
+    "vessel": 0.083,
+    "place": 0.081
+   }
+  },
+  "JA-*21F": {
+   "concept": "food:grain",
+   "signs": [
+    "GRA+QE",
+    "VIN"
+   ],
+   "marg": {
+    "food:wine": 0.174,
+    "metal": 0.109,
+    "vessel": 0.076,
+    "food:grain": 0.075
+   }
+  },
+  "JE-DI": {
+   "concept": "food:grain",
+   "signs": [
+    "OLE+KI",
+    "*346",
+    "OLE+KI"
+   ],
+   "marg": {
+    "food:oil": 0.218,
+    "vessel": 0.146,
+    "metal": 0.118,
+    "good:fish": 0.068
+   }
+  },
+  "KI-RE-TA-NA": {
+   "concept": "food:grain",
+   "signs": [
+    "OLE+U",
+    "VIR+[?]",
+    "GRA+B"
+   ],
+   "marg": {
+    "food:grain": 0.175,
+    "food:oil": 0.117,
+    "metal": 0.116,
+    "vessel": 0.098
+   }
+  },
+  "KI-RI-TA₂": {
+   "concept": "food:oil",
+   "signs": [
+    "OLE+QE+DI"
+   ],
+   "marg": {
+    "food:oil": 0.103,
+    "metal": 0.086,
+    "balance": 0.081,
+    "assessment": 0.058
+   }
+  },
+  "KU-NI-SU": {
+   "concept": "food:grain",
+   "signs": [
+    "GRA+K+L",
+    "GRA+K+L"
+   ],
+   "marg": {
+    "food:grain": 0.313,
+    "vessel": 0.119,
+    "metal": 0.114,
+    "good:fish": 0.046
+   }
+  },
+  "PA-SE": {
+   "concept": "food:grain",
+   "signs": [
+    "GRA+QE",
+    "VIN+WA"
+   ],
+   "marg": {
+    "food:grain": 0.194,
+    "food:wine": 0.155,
+    "metal": 0.111,
+    "good:fish": 0.071
+   }
+  },
+  "PA₃-NI": {
+   "concept": "food:grain",
+   "signs": [
+    "GRA+PA"
+   ],
+   "marg": {
+    "food:grain": 0.194,
+    "person": 0.103,
+    "townsfolk": 0.091,
+    "metal": 0.078
+   }
+  },
+  "PI-SA": {
+   "concept": "aromatic",
+   "signs": [
+    "CYP+D"
+   ],
+   "marg": {
+    "aromatic": 0.134,
+    "vessel": 0.095,
+    "metal": 0.093,
+    "good:fish": 0.058
+   }
+  },
+  "PU-RA₂": {
+   "concept": "food:grain",
+   "signs": [
+    "NI",
+    "GRA"
+   ],
+   "marg": {
+    "food:grain": 0.174,
+    "metal": 0.144,
+    "vessel": 0.06,
+    "food:wine": 0.058
+   }
+  },
+  "QA-NU-MA": {
+   "concept": "food:grain",
+   "signs": [
+    "GRA"
+   ],
+   "marg": {
+    "food:grain": 0.18,
+    "metal": 0.075,
+    "vessel": 0.051,
+    "received": 0.044
+   }
+  },
+  "RI-SU-MA": {
+   "concept": "food:grain",
+   "signs": [
+    "KI",
+    "SU"
+   ],
+   "marg": {
+    "vessel": 0.169,
+    "food:grain": 0.106,
+    "metal": 0.103,
+    "cloth/wool": 0.075
+   }
+  },
+  "SA-RA": {
+   "concept": "vessel",
+   "signs": [
+    "TE",
+    "TE"
+   ],
+   "marg": {
+    "vessel": 0.165,
+    "food:wine": 0.133,
+    "metal": 0.107,
+    "cloth/wool": 0.076
+   }
+  },
+  "SA-RA₂": {
+   "concept": "food:grain",
+   "signs": [
+    "GRA",
+    "OLE+DI",
+    "GRA",
+    "CYP",
+    "*308",
+    "*401+*304",
+    "MI+JA+KA",
+    "GRA",
+    "CYP",
+    "CYP",
+    "CYP",
+    "GRA",
+    "GRA",
+    "VIR+[?]",
+    "GRA",
+    "GRA",
+    "GRA",
+    "CYP"
+   ],
+   "marg": {
+    "food:grain": 0.167,
+    "metal": 0.163,
+    "vessel": 0.147,
+    "good:fish": 0.066
+   }
+  },
+  "SA-RO": {
+   "concept": "food:wine",
+   "signs": [
+    "TE",
+    "OLE+KI"
+   ],
+   "marg": {
+    "food:wine": 0.114,
+    "metal": 0.104,
+    "food:oil": 0.097,
+    "vessel": 0.092
+   }
+  },
+  "TE-RI": {
+   "concept": "vessel",
+   "signs": [
+    "OLE+MI",
+    "*21M"
+   ],
+   "marg": {
+    "animal": 0.119,
+    "metal": 0.093,
+    "vessel": 0.09,
+    "food:oil": 0.09
+   }
+  }
+ },
+ "CONCEPT_EFFECT_E_vs_B2": {
+  "concept_differs": 20,
+  "kind_differs": 3,
+  "words": {
+   "*21F-*118": [
+    "vessel",
+    "official"
+   ],
+   "DA-ME": [
+    "vessel",
+    "food:grain"
+   ],
+   "DI-RI-NA": [
+    "vessel",
+    "food:grain"
+   ],
+   "I-QA-*118": [
+    "vessel",
+    "food:grain"
+   ],
+   "I-SI": [
+    "vessel",
+    "aromatic"
+   ],
+   "JA-*21F": [
+    "vessel",
+    "food:grain"
+   ],
+   "JE-DI": [
+    "vessel",
+    "food:grain"
+   ],
+   "KI-RE-TA-NA": [
+    "vessel",
+    "food:grain"
+   ],
+   "KI-RI-TA₂": [
+    "vessel",
+    "food:oil"
+   ],
+   "KU-NI-SU": [
+    "vessel",
+    "food:grain"
+   ],
+   "PA-SE": [
+    "vessel",
+    "food:grain"
+   ],
+   "PA₃-NI": [
+    "vessel",
+    "food:grain"
+   ],
+   "PI-SA": [
+    "vessel",
+    "aromatic"
+   ],
+   "PU-RA₂": [
+    "vessel",
+    "food:grain"
+   ],
+   "QA-NU-MA": [
+    "vessel",
+    "food:grain"
+   ],
+   "RE-ZA": [
+    "vessel",
+    "official"
+   ],
+   "RI-SU-MA": [
+    "vessel",
+    "food:grain"
+   ],
+   "SA-RA₂": [
+    "vessel",
+    "food:grain"
+   ],
+   "SA-RO": [
+    "vessel",
+    "food:wine"
+   ],
+   "SI-RU": [
+    "deity:female",
+    "act:pour"
+   ]
+  }
+ },
+ "TEXT_EFFECT_E_vs_G": {
+  "concept_differs": 109,
+  "kind_differs": 109
+ },
+ "CLUE_EFFECT_E_vs_H": {
+  "concept_differs": 18,
+  "kind_differs": 2,
+  "words": {
+   "A-JA": [
+    "offering:liquid",
+    "offering:figurine/object"
+   ],
+   "A-NE": [
+    "offering:liquid",
+    "offering:figurine/object"
+   ],
+   "A-TA-I-*301-WA-JA": [
+    "offering:liquid",
+    "offering:figurine/object"
+   ],
+   "I-DA": [
+    "offering:liquid",
+    "offering:figurine/object"
+   ],
+   "I-DA-MA-TE": [
+    "offering:figurine/object",
+    "deity:female"
+   ],
+   "I-JA": [
+    "offering:liquid",
+    "deity:female"
+   ],
+   "I-KA": [
+    "food:oil",
+    "vessel"
+   ],
+   "I-PI-NA-MI-NA": [
+    "offering:liquid",
+    "deity:female"
+   ],
+   "JA-JA": [
+    "offering:liquid",
+    "deity:female"
+   ],
+   "JA-SA-SA-RA-ME": [
+    "offering:liquid",
+    "offering:figurine/object"
+   ],
+   "PO-TO-KU-RO": [
+    "assessment",
+    "person"
+   ],
+   "RE-JA": [
+    "offering:liquid",
+    "deity:female"
+   ],
+   "RU-DI": [
+    "offering:liquid",
+    "deity:female"
+   ],
+   "SA-RA": [
+    "food:wine",
+    "vessel"
+   ],
+   "SI-RU": [
+    "offering:liquid",
+    "act:pour"
+   ],
+   "TE-RI": [
+    "food:oil",
+    "vessel"
+   ],
+   "TI-TI-KU": [
+    "offering:liquid",
+    "deity:female"
+   ],
+   "U-NA-KA-NA-SI": [
+    "offering:liquid",
+    "offering:figurine/object"
+   ]
+  }
+ },
+ "SITE_FIND_EFFECT_F_vs_E": {
+  "concept_differs": 6,
+  "kind_differs": 4,
+  "words": {
+   "*21F-*118": [
+    "official",
+    "vessel"
+   ],
+   "DU-RE-ZA-SE": [
+    "person",
+    "food:wine"
+   ],
+   "KU-RA": [
+    "total",
+    "food:wine"
+   ],
+   "PI-SA": [
+    "aromatic",
+    "vessel"
+   ],
+   "RE-ZA": [
+    "official",
+    "vessel"
+   ],
+   "SA-RO": [
+    "food:wine",
+    "vessel"
+   ]
+  }
+ },
+ "known_terms_E": {
+  "KU-RO": "total",
+  "PO-TO-KU-RO": "person",
+  "KI-RO": "received",
+  "SA-RA₂": "food:grain",
+  "A-DU": "assessment"
+ },
+ "E_words_on_new_concepts": {},
+ "kinds": {
+  "B2": {
+   "place": 28,
+   "goods": 22,
+   "transaction": 24,
+   "person": 60,
+   "religious": 17
+  },
+  "E": {
+   "place": 28,
+   "person": 62,
+   "transaction": 25,
+   "religious": 16,
+   "goods": 20
+  },
+  "F": {
+   "place": 28,
+   "goods": 24,
+   "transaction": 24,
+   "person": 59,
+   "religious": 16
+  },
+  "G": {
+   "place": 117,
+   "person": 17,
+   "transaction": 10,
+   "religious": 5,
+   "goods": 2
+  },
+  "H": {
+   "place": 28,
+   "person": 61,
+   "transaction": 25,
+   "religious": 17,
+   "goods": 20
+  }
+ },
+ "concepts_E": {
+  "person": 47,
+  "place": 26,
+  "official": 15,
+  "food:grain": 13,
+  "received": 10,
+  "deity:female": 10,
+  "assessment": 9,
+  "offering:figurine/object": 6,
+  "vessel": 3,
+  "origin:sanctuary": 2,
+  "aromatic": 2,
+  "act:pour": 2,
+  "total": 2,
+  "balance": 1,
+  "food:oil": 1,
+  "food:wine": 1,
+  "owed": 1
+ },
+ "predictions_checked": {
+  "goods spread over 4+ concepts": "YES: 5 (grain 13, vessel 3, aromatic 2, oil 1, wine 1) against 1 in B2",
+  "most E vs B2 changes within kind (>70%)": "YES: 17 of 20",
+  "SA-RA2 stays a transaction word": "NO: read as grain (its signs: grain 8, cyperus 5, oil 1, others)",
+  "site finds change under 5 words": "NO: 6 words, 4 of them change kind, all towards vessel or wine",
+  "no word on a Minoan rite concept": "YES: none on any new concept"
+ },
+ "reading": "Concept-level evidence breaks the Z215 collapse: goods words now spread over five concepts, mostly following the commodity sign written after them (DA-ME, KU-NI-SU, I-QA-*118 before grain; PI-SA, I-SI before cyperus; KI-RI-TA2 before oil). Grain still dominates (13 of 20): the 'same goods' pair term pulls list-mates onto one good, so the exact optimum puts JE-DI (marginal: oil 0.22) and JA-*21F (marginal: wine 0.17) on grain with their neighbours. The marginals are flat (top concept 0.10-0.38): none of these readings is firm. Defects: SA-RA2 read as grain though it stands before grain, cyperus and oil alike (the model has no 'qualifier of many goods' concept); PO-TO-KU-RO read as a person and KI-RO as 'received' (sig=True did not settle them). The text still sets the kinds (109 of 151 change without it). The clue prior moves 18 words, nearly all religious (liquid offering vs object offering, offering vs goddess). Site finds move 6, towards vessel and wine, the commonest goods in the site catalogues. No word lands on a Minoan concept: religious words have no concept-level evidence beyond object type, and no Minoan goods concept has its own sign in Linear A."
+}
