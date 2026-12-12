@@ -1,0 +1,70 @@
+{
+ "columns": [
+  "exact assignment hit",
+  "greedy hit",
+  "M1 top-3"
+ ],
+ "rows": [
+  {
+   "source": "Knossos",
+   "target": "Pylos",
+   "size": 759,
+   "la": [
+    0.091,
+    0.136,
+    0.182
+   ],
+   "full": [
+    0.136,
+    0.091,
+    0.136
+   ]
+  },
+  {
+   "source": "Knossos",
+   "target": "Pylos",
+   "size": 250,
+   "la": [
+    0.113,
+    0.144,
+    0.28
+   ],
+   "full": [
+    0.091,
+    0.111,
+    0.247
+   ]
+  },
+  {
+   "source": "Pylos",
+   "target": "Knossos",
+   "size": 1694,
+   "la": [
+    0.174,
+    0.13,
+    0.261
+   ],
+   "full": [
+    0.217,
+    0.043,
+    0.261
+   ]
+  },
+  {
+   "source": "Pylos",
+   "target": "Knossos",
+   "size": 250,
+   "la": [
+    0.168,
+    0.175,
+    0.328
+   ],
+   "full": [
+    0.229,
+    0.195,
+    0.277
+   ]
+  }
+ ],
+ "verdict": "FAIL both directions (prediction right; worse than hand-written informed lore)"
+}
