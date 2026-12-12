@@ -1,0 +1,5 @@
+{"test": "Z178 (plans Y1 + Y2): lore-free ceiling for choosing within crops. Are crop / liquid signs separable by what Linear A records per use (fraction vs counted, size of the whole part)? Naive Bayes, leave-one-document-out, balanced accuracy, 1,000 label permutations. Linear A: GRA NI OLIV OLE VIN CYP. Linear B known-answer comparison: the signs of wheat, barley, figs, olives, oil, wine, all tablets and 250 x 5. Pre-registered before running analysis/co/z178.py.",
+ "written": "2026-12-12T05:42Z",
+ "pass_rule": "SEPARABLE if balanced accuracy >= 0.30 (chance 0.167) AND above the permutation 95th percentile",
+ "predictions": {"1": "Linear A: NOT separable (Z161: fractions barely differ between dry and liquid)", "2": "Linear B at 250 tablets with Linear A-like observables: separable in at least 3 of 5 draws at Pylos"},
+ "reading_fixed_in_advance": "if Linear A's own crops are not separable, no lore of this form, from any source, can choose oil rather than wine in Linear A: the information is not in what the tablets record"}
