@@ -1063,3 +1063,4 @@
 - 12 Dec: Z210 Z209 ranking robust (96% of perturbed lore files beat Linear B counted size+sex); descriptive: Linear A writes known goods at different scales good by good (VIR groups, small sheep counts, few sex marks).
 - 12 Dec: Z211 Linear A lore ladder: measured/counted + sex marks carry all of the lore's lead (-3.00 vs full -3.09); size buckets dropped from the Linear A goods prior.
 - 12 Dec: Z212 calibrated kind posteriors FAILS (Linear B: 'other' goods called people, ECE 0.3); Z179 labels stay.
+- 12 Dec: X2 (scoped) list vote + unit list combination calibrated on Linear B (stated 0.935, persons 0.858, person or title 1.0); flag on unit-list-only 'name' 0.854 (titles in or out?).

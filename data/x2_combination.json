@@ -1,0 +1,55 @@
+{
+ "list+unit": {
+  "pairs": 155,
+  "words": 14,
+  "stated_mean": 0.935,
+  "observed": 0.858,
+  "pairs_80": 155,
+  "words_80": 14,
+  "stated_mean_80": 0.935,
+  "observed_80": 0.858,
+  "observed_80_ci95": [
+   0.636,
+   1.0
+  ],
+  "perm_mean": 0.148,
+  "p": 9.999000099990002e-05,
+  "kinds_80": {
+   "person": 12,
+   "title": 2
+  }
+ },
+ "unit only": {
+  "pairs": 554,
+  "words": 40,
+  "stated_mean": 0.634,
+  "observed": 0.282
+ },
+ "list only": {
+  "pairs": 87,
+  "words": 11,
+  "stated_mean": 0.653,
+  "observed": 0.437,
+  "pairs_80": 9,
+  "words_80": 3,
+  "stated_mean_80": 0.833,
+  "observed_80": 0.667,
+  "observed_80_ci95": [
+   0.0,
+   1.0
+  ],
+  "perm_mean": 0.149,
+  "p": 0.0030996900309969004,
+  "kinds_80": {
+   "person": 2,
+   "goods": 1
+  }
+ },
+ "verdict": "CALIBRATED",
+ "person_or_title_share_post_hoc": {
+  "list+unit": 1.0,
+  "unit only": 0.569,
+  "list only": 0.46
+ },
+ "reading": "CALIBRATED (as pre-registered, persons only). On Linear B, words with a 'person' list vote that also stand in a unit list are stated at 0.935 by the store's rule and are persons 0.858 of the time (14 words, 155 word-draw pairs; 95% interval 0.64-1.00; 10,000 label permutations 0.15, p 0.0001); the 2 misses are titles, which the store's 'person' includes (person or title 1.00, post hoc). So the 37 Linear A words resting on list + unit list keep their 80%+. Descriptive, after the test: the single factors are stated too high where their Linear B rates were measured on a different set of words: list vote 'person' alone (outside unit lists) stated 0.65, persons 0.44, person or title 0.46; unit list with no list vote stated 0.634 (person or title), observed 0.57 person or title. And the 25 Linear A words resting on the unit list alone are shown as 'name' at 0.854 (the coarse rate); among Linear B unit-list words with no list vote, person or place is 0.54 and person, title or place 0.83, so whether that 0.854 holds depends on whether the class 'name' counts titles. Flag for the owner: check the definition of 'name' before the site repeats 'four times in five' for those 25 words. X2 is answered for the commonest combination only; a full Linear B store would be needed for the rest."
+}
