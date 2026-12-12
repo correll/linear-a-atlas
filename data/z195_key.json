@@ -1,0 +1,5 @@
+{"test": "Z195: the full evidence tree (writing W, abundance A, room finds R at Pylos, goods on the same tablet C as a mean-field layer) with each layer dropped in turn, Pylos and Knossos, full corpora. Design notes/evidence-tree-design.md; lore files unchanged (Mycenaean goods inventory incl. its 'together' pairs; Pylos rooms). Pre-registered before running analysis/co/z195.py.",
+ "written": "2026-12-12T18:23Z",
+ "pass_rule": "the tree is MORE THAN ITS BEST LAYER if full exact > max(W_only, every minus_X) at both sites; a layer EARNS ITS PLACE at a site if dropping it lowers exact by >= 1 good",
+ "prediction": "abundance earns its place at both sites (Z171, Z176); R earns nothing at Pylos (Z193); C costs a little (Z160: coupling hurt); full is NOT more than its best ablation",
+ "reading_fixed_in_advance": "layers that cost when joined are mis-specified (their lore is wrong, as the NE Workshop in Z193) or double-count evidence already in another layer; the next step then fixes the specification on one site and checks on the other"}
