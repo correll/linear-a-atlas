@@ -1,0 +1,38 @@
+[
+ {
+  "id": "loremodel",
+  "area": "Corrections",
+  "status": "correction",
+  "added": "2026-12-11",
+  "title": "Word kinds from the lore-prior language model are withdrawn",
+  "claim": "A probabilistic model of the Linear A vocabulary (tests Z147-Z152) gave each recurring word a kind (person, place, transaction, religious, goods) from its contexts and from archaeological lore. Tested the same way on two scripts whose answers are known, it does not recover word kinds: on Linear B it stays below the share of the commonest kind at every corpus size, with Minoan or with Mycenaean lore; on Early Dynastic Sumerian accounts it stays below chance even when told every answer. Its Linear A word kinds, and the rankings of lore built on them, are therefore not evidence.",
+  "numbers": [
+   {
+    "label": "Linear B, full corpus, kind accuracy (Z153, Z155 blind lore)",
+    "observed": "0.17-0.24",
+    "control": "commonest kind 0.28-0.30"
+   },
+   {
+    "label": "Linear B, best variant at any size (anchors only, leave-one-out)",
+    "observed": "0.54",
+    "control": "0.40 without reader-assigned series letters"
+   },
+   {
+    "label": "Sumerian ED IIIb, balanced accuracy (Z156 blind lore, full corpus)",
+    "observed": "0.15-0.21",
+    "control": "chance 0.20"
+   },
+   {
+    "label": "Sumerian, model given every answer (oracle), balanced accuracy",
+    "observed": "0.15",
+    "control": "chance 0.20"
+   }
+  ],
+  "caveat": "All tests pre-registered before any fit (keys data/z153_lb_key.json, z153b-e, z155, z156). The lore repositories for Linear B and Sumerian were frozen without an independent provenance audit.",
+  "data": [
+   "data/z153_lb_scaling.json",
+   "data/z155_lb_scaling.json",
+   "data/z156_sux_scaling.json"
+  ]
+ }
+]
