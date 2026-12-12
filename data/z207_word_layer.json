@@ -1,0 +1,205 @@
+{
+ "KN": {
+  "lore": [
+   0.236,
+   -1.643
+  ],
+  "data": [
+   0.369,
+   -1.976
+  ],
+  "joint": [
+   0.38,
+   -1.918
+  ],
+  "shuffled_lore_joint_balanced_q95": 0.453,
+  "shuffled_lore_joint_balanced_mean": 0.38,
+  "n_test_words": 145,
+  "lore_fires_on": 120,
+  "kinds": {
+   "place": 33,
+   "goods": 49,
+   "person": 36,
+   "transaction": 18,
+   "religious": 9
+  },
+  "rule_tables": {
+   "R1_people_count": [
+    0.5,
+    -0.48,
+    -0.83,
+    0.3,
+    -0.3
+   ],
+   "R2_livestock": [
+    -0.1,
+    0.31,
+    -0.04,
+    0.39,
+    -0.2
+   ],
+   "R4_equipment": [
+    -0.5,
+    0.31,
+    -0.04,
+    1.09,
+    -0.2
+   ],
+   "R5_vessels": [
+    -0.5,
+    0.31,
+    -0.04,
+    1.09,
+    -0.2
+   ],
+   "R6_heading": [
+    -0.33,
+    0.82,
+    -1.48,
+    0.75,
+    -0.03
+   ],
+   "R7_total": [
+    -0.5,
+    0.31,
+    -0.04,
+    1.09,
+    -0.2
+   ],
+   "R9_cloth": [
+    -0.69,
+    0.12,
+    -0.22,
+    0.9,
+    0.31
+   ],
+   "R10_offerings": [
+    -0.5,
+    0.31,
+    -0.04,
+    1.09,
+    -0.2
+   ],
+   "R11_both_archives": [
+    0.04,
+    -1.09,
+    -0.05,
+    0.38,
+    0.23
+   ],
+   "R12_many_goods": [
+    -0.5,
+    1.15,
+    -0.45,
+    -0.01,
+    -0.61
+   ]
+  }
+ },
+ "PY": {
+  "lore": [
+   0.159,
+   -1.617
+  ],
+  "data": [
+   0.298,
+   -3.511
+  ],
+  "joint": [
+   0.305,
+   -3.476
+  ],
+  "shuffled_lore_joint_balanced_q95": 0.375,
+  "shuffled_lore_joint_balanced_mean": 0.3,
+  "n_test_words": 158,
+  "lore_fires_on": 97,
+  "kinds": {
+   "goods": 39,
+   "person": 53,
+   "place": 23,
+   "transaction": 33,
+   "religious": 10
+  },
+  "rule_tables": {
+   "R1_people_count": [
+    0.3,
+    -0.31,
+    0.27,
+    0.92,
+    -0.69
+   ],
+   "R2_livestock": [
+    0.15,
+    0.86,
+    -1.27,
+    0.07,
+    -1.54
+   ],
+   "R4_equipment": [
+    -1.0,
+    -0.91,
+    0.36,
+    0.31,
+    0.49
+   ],
+   "R5_vessels": [
+    -0.21,
+    -0.13,
+    0.46,
+    1.1,
+    -0.51
+   ],
+   "R6_heading": [
+    -0.08,
+    -0.22,
+    0.48,
+    0.02,
+    -0.05
+   ],
+   "R7_total": [
+    0.15,
+    -0.46,
+    0.12,
+    1.46,
+    -0.85
+   ],
+   "R9_cloth": [
+    -0.68,
+    -0.6,
+    -0.01,
+    0.63,
+    0.41
+   ],
+   "R10_offerings": [
+    -0.21,
+    -0.13,
+    0.46,
+    1.1,
+    -0.51
+   ],
+   "R11_both_archives": [
+    0.34,
+    -1.52,
+    0.44,
+    0.39,
+    -0.08
+   ],
+   "R12_many_goods": [
+    -1.37,
+    0.66,
+    0.9,
+    -0.06,
+    -0.98
+   ]
+  }
+ },
+ "kinds_order": [
+  "person",
+  "place",
+  "transaction",
+  "religious",
+  "goods"
+ ],
+ "verdict": "FAILS",
+ "reading": "FAILS. The blind Mycenaean rules, weighted by accuracies learned on the other palace, read word kinds at or below chance (balanced Knossos 0.24, Pylos 0.16; chance 0.20; log score -1.64 / -1.62 vs -1.61 for a uniform guess), although they fire on 120 of 145 and 97 of 158 test words. Five anchors per kind give 0.37 / 0.30 (overconfident log score). The joint is +0.01 over the anchors and equal to the joint with shuffled rule accuracies (0.38 vs 0.38; 0.305 vs 0.30). As fixed in advance: the rules' accuracies do not transfer between the palaces (the G11 lesson holds for lore rules too), so lore rules must not be weighted by another archive's accuracies. Z208 asks whether the rules carry kind information at all, even with accuracies from the test archive itself."
+}

@@ -1,0 +1,5 @@
+{"test": "Z208: ceiling for the Z207 lore arm. Same rules and join, but each rule's accuracy P(kind | rule fires) estimated on the TEST archive's own keyed words, leaving the scored word out (leave-one-out). No anchors, no word statistics. Also: each rule's own kind table (fires on n words, kind counts) on both archives, to see which rules point the same way at both palaces. Pre-registered before writing analysis/co/z208.py.",
+ "written": "2026-12-12T19:07Z",
+ "pass_rule": "RULES CARRY KIND INFORMATION if the leave-one-out lore balanced accuracy is >= 0.35 at both palaces (chance 0.20)",
+ "prediction": "about 0.30-0.40: the rules separate goods-adjacent words (R1, R2, R9 bind words before goods) from headings, but not place from person; passes at one palace at most",
+ "reading_fixed_in_advance": "a pass means the rules carry information whose direction is archive-specific (learnable only inside an archive, as the slot cues); a fail means the blind Mycenaean rules carry almost no word-kind information even in the best case, and the word layer of the method rests on within-archive statistics and anchors alone"}
