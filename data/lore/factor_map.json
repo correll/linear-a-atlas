@@ -1,0 +1,3441 @@
+{
+ "_about": "Every lore statement encoded at every layer of the evidence tree. Built by analysis/co/factor_map.py; method in notes/method-evidence-tree.md. Cells with form 'none' give the reason the statement predicts nothing on that layer.",
+ "layers": {
+  "L1_inventory": "label set and prior P(g): which goods / word classes exist and how common they are",
+  "L2_sign": "how a good is written, per use: pictograph, unit / measure system, sex mark, size of number",
+  "L3_document": "what the document's context says about the KIND of good or text: room finds, archive, object, genre",
+  "L4_together": "which goods are recorded on the same document (pairwise between signs)",
+  "L5_slot": "where a word stands in an entry: heading, entry before an amount, total, after a goods sign",
+  "L6_word": "word-type evidence over all uses of a word: goods families it precedes, archives it occurs in",
+  "L7_global": "constraints over the whole assignment: one-to-one capacity, arithmetic, definitions"
+ },
+ "forms": {
+  "hard": "definitional constraint: assignments violating it have probability 0",
+  "capacity": "one-to-one / at-most-c assignment constraint (sum_i z_il <= c_l); soft as a penalty where allographs are possible",
+  "label_set": "adds a label (good, kind or word class) to the inventory, or removes an absent one; changes no score",
+  "prior": "unary log prior on the label, log P(g) (e.g. abundance band -> expected share of uses)",
+  "likelihood": "per-use log P(observation | label), summed over uses with tempered n_eff = n/(1+(n-1)rho), rho 0.2",
+  "group": "coarse factor s*1[F(g) in G] entering through the kind; summed over documents like a likelihood; cannot separate goods inside G",
+  "pairwise": "log P(h on the same document | g) between two hidden labels (mean-field or ILP)",
+  "lf": "labelling function on a word type: votes a class set when its condition holds, abstains otherwise; accuracy learned on a known archive",
+  "expectation": "posterior-regularisation / GE constraint on an aggregate: E_q[phi] >= b - slack",
+  "none": "the statement predicts nothing observable at this layer"
+ },
+ "roots": {
+  "excavation": "find contexts of tablets and goods (rooms, buildings, deposits)",
+  "zooarch": "animal bones, plant remains, tools of production",
+  "iconography": "frescoes, seals, reliefs, vessels showing activities",
+  "pictograph": "what a sign depicts (read off the script itself)",
+  "numerals": "structure of the number and measure systems (read off the script)",
+  "neighbour_archives": "read archives of other states (Ugarit, Nuzi, Alalakh, Egypt)",
+  "geography": "how far apart archives and states were",
+  "assumption": "our own working assumption, not a published fact",
+  "reading": "the decipherment of the script itself (circular for that script; informed arm only)"
+ },
+ "rows": [
+  {
+   "id": "A01",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "findspot",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "group",
+     "target": "room -> P(kind | room finds); archive rooms carry no kind",
+     "how": "a tablet from the archive rooms adds 0; a tablet from a magazine or workshop adds s*1[F(g) in room kinds]",
+     "implemented_in": "Z193 (pylos_rooms.json)",
+     "weight": 1.0,
+     "factor_id": "M_room"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A02",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "goods families on documents",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "kinds liquid, foodstuff, vessel",
+     "how": "liquid and vessel kinds exist"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "liquids share one measure system",
+     "how": "a tie, not a known unit: signs of liquids should carry the same measure sign (the blind arm does not know which measure is liquid)",
+     "implemented_in": "W layer",
+     "weight": 1.0,
+     "factor_id": "M_writing"
+    },
+    "L3_document": {
+     "form": "group",
+     "target": "rooms with pithos benches -> liquid",
+     "how": "merged into the room factor",
+     "implemented_in": "Z193",
+     "weight": 1.0,
+     "factor_id": "M_room"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "liquids with vessel signs",
+     "how": "storage jars and liquids recorded together",
+     "implemented_in": "Z195",
+     "weight": 0.7,
+     "factor_id": "M_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before vessel signs -> vessel name / qualifier",
+     "how": "rule R5 (P04, A02, A11)",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R5_vessels"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A03",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "sealings, vine-like sign",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "VIN stamped on sealings from a jar store",
+     "how": "P(sign on a sealing from a liquid store | g liquid) high; independent of A10 (different sign, different target)",
+     "factor_id": "M_sealing"
+    },
+    "L3_document": {
+     "form": "group",
+     "target": "Wine Magazine -> liquid",
+     "how": "merged into the room factor",
+     "implemented_in": "Z193",
+     "weight": 1.0,
+     "factor_id": "M_room"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A04",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "findspot, logograms",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "group",
+     "target": "Knossos deposits (RCT, Arsenal) -> vehicle/armour kind",
+     "how": "room factor at Knossos; area codes not mapped yet (Z197)",
+     "weight": 1.0,
+     "factor_id": "M_room"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "chariot, wheel and armour signs together",
+     "how": "equipment documents",
+     "implemented_in": "Z195",
+     "weight": 0.7,
+     "factor_id": "M_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before vehicle/armour signs",
+     "how": "rule R4",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R4_equipment"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A05",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "findspot",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "word classes craftsman, workplace",
+     "how": "classes exist"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "group",
+     "target": "workshop rooms -> metal/equipment kind",
+     "how": "merged into the room factor; wrong for the NE Workshop tablets (Z193, post hoc)",
+     "implemented_in": "Z193",
+     "weight": 1.0,
+     "factor_id": "M_room"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A06",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "none directly",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "word classes deity, recipient; offering genre",
+     "how": "offering texts exist"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "offering genre exists, small",
+     "how": "genre prior",
+     "implemented_in": "W3-W4",
+     "factor_id": "M_genre"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "animals with vessels / liquids",
+     "how": "processions combine animals and vessels",
+     "weight": 0.5,
+     "factor_id": "M_offer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "entries on offering-like documents -> deity/sanctuary",
+     "how": "rule R10 (A06, A07, N06)",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R10_offerings"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A07",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "none directly",
+   "layers": {
+    "L1_inventory": {
+     "form": "expectation",
+     "target": "share of religious words",
+     "how": "religious register present but small: E_q[share religious] <= 0.1 + slack"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "offering genre small",
+     "how": "genre prior",
+     "implemented_in": "W3-W4",
+     "factor_id": "M_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "offering entries",
+     "how": "rule R10",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R10_offerings"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A08",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "zooarch",
+   "arm": "blind",
+   "observable": "livestock signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "prior",
+     "target": "abundance: OVIS/CAP staple, BOS/SUS common, cloth staple",
+     "how": "log prior from the band (goods_inventory.json)",
+     "implemented_in": "Z164-Z201 (A layer)",
+     "weight": 1.0,
+     "factor_id": "M_abund"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "staples carry large numbers; livestock carry sex marks",
+     "how": "number-size and sex-mark terms of the writing layer",
+     "implemented_in": "Z164, Z191",
+     "weight": 1.0,
+     "factor_id": "M_writing"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "livestock and textile documents common",
+     "how": "genre prior",
+     "implemented_in": "W3-W4",
+     "factor_id": "M_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before livestock / cloth",
+     "how": "rules R2, R9",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R2_livestock"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A09",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "chariot and wheel signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "kind vehicle",
+     "how": "vehicles exist"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "chariots with wheels",
+     "how": "equipment documents",
+     "implemented_in": "Z195",
+     "weight": 0.7,
+     "factor_id": "M_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before vehicle signs",
+     "how": "rule R4",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R4_equipment"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A10",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "ingot-shaped sign",
+   "layers": {
+    "L1_inventory": {
+     "form": "prior",
+     "target": "metal rare by count of entries",
+     "how": "abundance band rare",
+     "implemented_in": "A layer",
+     "weight": 1.0,
+     "factor_id": "M_abund"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "metal is weighed",
+     "how": "P(weight measure after the sign | metal); merged with N04",
+     "implemented_in": "W layer",
+     "weight": 1.0,
+     "factor_id": "M_writing"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "metal-issue documents exist",
+     "how": "genre prior",
+     "implemented_in": "W3-W4",
+     "factor_id": "M_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A11",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "vessel signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "kind vessel (stirrup jar)",
+     "how": "vessels exist"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "stirrup jars with liquids",
+     "how": "positive pair term",
+     "implemented_in": "Z195",
+     "weight": 0.7,
+     "factor_id": "M_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before vessel signs",
+     "how": "rule R5",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R5_vessels"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A12",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "geography",
+   "arm": "blind",
+   "observable": "archive of each occurrence",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "group",
+     "target": "archive is a document variable; tables are learned per archive",
+     "how": "structural: no pooling of slot tables across archives (G11)",
+     "implemented_in": "G11"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "word in both archives -> not a local name",
+     "how": "rule R11 (G01, A12, N08)",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R11_both_archives"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P01",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "pictograph",
+   "arm": "blind",
+   "observable": "people signs (VIR, MUL)",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "hard",
+     "target": "VIR, MUL = people",
+     "how": "pictograph read directly; definitional in the blind arm"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "entry counted with a people sign -> person/worker group",
+     "how": "rule R1",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R1_people_count"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P02",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "pictograph",
+   "arm": "blind",
+   "observable": "livestock signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "hard",
+     "target": "livestock signs = their animals; sex marks",
+     "how": "pictographs are definitional; the sex mark also enters the writing likelihood (M_writing via A08)"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before livestock",
+     "how": "rule R2",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R2_livestock"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P03",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "pictograph",
+   "arm": "blind",
+   "observable": "BIG, CUR, ROTA",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "hard",
+     "target": "BIG, CUR, ROTA = vehicle family",
+     "how": "definitional"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "chariot with wheel",
+     "how": "merged pair term",
+     "implemented_in": "Z195",
+     "weight": 0.7,
+     "factor_id": "M_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before vehicle signs",
+     "how": "rule R4",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R4_equipment"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P04",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "pictograph",
+   "arm": "blind",
+   "observable": "*2xxVAS signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "hard",
+     "target": "*2xxVAS = vessel family",
+     "how": "definitional"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before vessel signs",
+     "how": "rule R5",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R5_vessels"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P05",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "pictograph",
+   "arm": "blind",
+   "observable": "armour and weapon signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "hard",
+     "target": "armour and weapon signs = equipment family",
+     "how": "definitional"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before armour signs",
+     "how": "rule R4",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R4_equipment"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P06",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "pictograph",
+   "arm": "blind",
+   "observable": "GRA, HORD, VIN",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "hard",
+     "target": "GRA, HORD = grain family; VIN = plant product",
+     "how": "definitional at family level; which grain is which is not"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P07",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "pictograph",
+   "arm": "blind",
+   "observable": "TELA",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "hard",
+     "target": "TELA = cloth",
+     "how": "definitional"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before cloth",
+     "how": "rule R9",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R9_cloth"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P08",
+   "culture": "mycenaean",
+   "status": "contested",
+   "root": "pictograph",
+   "arm": "blind",
+   "observable": "these signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "blind arm: one family 'unidentified goods sign'",
+     "how": "these signs are the unknowns g"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L7_global": {
+     "form": "capacity",
+     "target": "one good per unknown sign, at most one sign per good",
+     "how": "the rows of the assignment",
+     "implemented_in": "Z158-Z201",
+     "factor_id": "M_onetoone"
+    }
+   }
+  },
+  {
+   "id": "P09",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "numerals",
+   "arm": "blind",
+   "observable": "numbers, measure signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "measure signs after numbers",
+     "how": "P(measure | g), the writing layer W",
+     "implemented_in": "Z158-Z201 (W)",
+     "weight": 1.0,
+     "factor_id": "M_writing"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "word with the sum of preceding amounts -> total",
+     "how": "rule R7 (N01, P09)",
+     "implemented_in": "Z179",
+     "weight": 1.0,
+     "factor_id": "R7_total"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L7_global": {
+     "form": "hard",
+     "target": "numerals and measure signs are not commodity words; total = sum of entries",
+     "how": "definitional"
+    }
+   }
+  },
+  {
+   "id": "N01",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "slot (heading, entry, last)",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "classes person, settlement, official, total",
+     "how": "the list format implies them"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "heading -> settlement/official/heading term; last with sum -> total",
+     "how": "rules R6, R7",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R6_heading"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "N02",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "people signs with grain",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "ration genre exists and is common",
+     "how": "genre prior",
+     "implemented_in": "W3-W4",
+     "factor_id": "M_genre"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "people signs with grain/food signs",
+     "how": "rations: people and staples on one document",
+     "implemented_in": "Z195",
+     "weight": 0.7,
+     "factor_id": "M_tog"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "entries counted in people -> worker groups",
+     "how": "rule R1",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R1_people_count"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before cloth with groups",
+     "how": "rule R9",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R9_cloth"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "N03",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "livestock signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "herding genre exists",
+     "how": "genre prior",
+     "implemented_in": "W3-W4",
+     "factor_id": "M_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before livestock -> herder/settlement",
+     "how": "rule R2",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R2_livestock"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "N04",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "metal and weight signs (informed arm only)",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "metal goes with weight units",
+     "how": "merged with A10 (two roots agree; the table is learned from data, the lore only sets the direction)",
+     "implemented_in": "W layer",
+     "weight": 1.0,
+     "factor_id": "M_writing"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "metal-issue genre",
+     "how": "genre prior",
+     "implemented_in": "W3-W4",
+     "factor_id": "M_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "N05",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "vehicle and armour signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "equipment inventory genre",
+     "how": "genre prior",
+     "implemented_in": "W3-W4",
+     "factor_id": "M_genre"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "chariots with wheels",
+     "how": "merged pair term",
+     "implemented_in": "Z195",
+     "weight": 0.7,
+     "factor_id": "M_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before vehicle/armour -> material/condition qualifier, holder",
+     "how": "rule R4",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R4_equipment"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "N06",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "documents with small amounts of several goods",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "small amounts of 3+ families -> offering genre",
+     "how": "genre signature",
+     "implemented_in": "W3-W4",
+     "factor_id": "M_genre"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "animals, oil, wine, cloth together in small amounts",
+     "how": "offering pair term",
+     "weight": 0.5,
+     "factor_id": "M_offer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "entries on such documents -> deity/sanctuary/festival",
+     "how": "rule R10",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R10_offerings"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "N07",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "grain-measure documents without other goods",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "grain-only documents with holders -> land genre",
+     "how": "informed arm only in practice: which measure is land is not known blind",
+     "implemented_in": "W3-W4",
+     "factor_id": "M_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "N08",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "archive of occurrence",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "titles recur across lists and sites -> official",
+     "how": "rule R11",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R11_both_archives"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "G01",
+   "culture": "mycenaean",
+   "status": "assumption",
+   "root": "assumption",
+   "arm": "blind",
+   "observable": "archive of occurrence",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "word in both archives -> office/term/goods",
+     "how": "rule R11",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R11_both_archives"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "G02",
+   "culture": "mycenaean",
+   "status": "assumption",
+   "root": "assumption",
+   "arm": "blind",
+   "observable": "goods families after the word",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "word before 3+ goods families -> operation",
+     "how": "rule R12",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "R12_many_goods"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "T01",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "reading",
+   "arm": "informed",
+   "observable": "these signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "informed arm: editorial goods families",
+     "how": "the answer key; never a prior for Linear A",
+     "implemented_in": "Z153"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "T02",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "reading",
+   "arm": "informed",
+   "observable": "entries before the bronze sign",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before AES -> craftsman/owed",
+     "how": "informed rule I1",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "I1_bronze"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "T03",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "reading",
+   "arm": "informed",
+   "observable": "grain-only documents",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "grain-only documents -> land genre",
+     "how": "informed rule I2",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "I2_land"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "T04",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "reading",
+   "arm": "informed",
+   "observable": "entries before people signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "people-counted entries -> groups not individuals",
+     "how": "informed rule I3 replaces R1",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "I3_people_groups"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "T05",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "reading",
+   "arm": "informed",
+   "observable": "documents with small amounts of several goods",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "offering entries -> deity/sanctuary/festival",
+     "how": "informed rule I4",
+     "implemented_in": "Z179",
+     "weight": 0.5,
+     "factor_id": "I4_offerings"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "T06",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "reading",
+   "arm": "informed",
+   "observable": "oil and aromatic signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "OLE with AROM",
+     "how": "informed pair; TOG in goods_inventory",
+     "implemented_in": "Z195",
+     "weight": 0.7,
+     "factor_id": "M_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "T07",
+   "culture": "mycenaean",
+   "status": "secure",
+   "root": "reading",
+   "arm": "informed",
+   "observable": "series letter",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "series letter as genre",
+     "how": "informed arm only (series were assigned after reading)",
+     "implemented_in": "Z153",
+     "factor_id": "M_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A01",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "archive (provenience)",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "group",
+     "target": "archive = provenience; no rooms",
+     "how": "document-level archive variable only; the room layer is empty for Sumerian",
+     "factor_id": "S_archive"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A02",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "none directly",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "classes workplace, sanctuary, craftsman",
+     "how": "temple household accounts expected"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "household account genres",
+     "how": "genre prior",
+     "factor_id": "S_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A03",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "none directly",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "rations measured in a capacity system",
+     "how": "bread/grain carry the capacity system (merged with P05)",
+     "implemented_in": "Z156",
+     "weight": 1.0,
+     "factor_id": "S_writing"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "ration genre common",
+     "how": "genre prior",
+     "factor_id": "S_genre"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "people signs with grain/bread",
+     "how": "rations to groups",
+     "weight": 0.7,
+     "factor_id": "S_tog"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "entries counted in people -> worker groups",
+     "how": "rule R1",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R1_people_count"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A04",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "zooarch",
+   "arm": "blind",
+   "observable": "goods signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "prior",
+     "target": "barley staple; sheep/goat staple; fish common",
+     "how": "abundance bands",
+     "implemented_in": "Z156 (A layer)",
+     "weight": 1.0,
+     "factor_id": "S_abund"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "staples carry large numbers",
+     "how": "number-size term of the writing layer",
+     "implemented_in": "Z156",
+     "weight": 1.0,
+     "factor_id": "S_writing"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "livestock documents common",
+     "how": "genre prior",
+     "factor_id": "S_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words with livestock entries",
+     "how": "rule R2",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R2_livestock"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A05",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "none directly",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "kinds vehicle, weapon; delivery transaction",
+     "how": "these exist"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A06",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "none directly",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "classes deity, cult term",
+     "how": "religious register exists"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "offering genre",
+     "how": "genre prior",
+     "factor_id": "S_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "entries on small-amount mixed documents -> deity",
+     "how": "rule R10",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R10_offerings"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A07",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "none directly",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "transaction classes received/issued",
+     "how": "these exist"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A08",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "geography",
+   "arm": "blind",
+   "observable": "archive (provenience)",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "group",
+     "target": "city archive as document variable",
+     "how": "per-archive tables",
+     "factor_id": "S_archive"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "word in 2+ city archives -> not a local name",
+     "how": "rule R11",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R11_several_archives"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A09",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "zooarch",
+   "arm": "blind",
+   "observable": "wool and cloth signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "prior",
+     "target": "wool and cloth staple",
+     "how": "abundance band",
+     "implemented_in": "Z156",
+     "weight": 1.0,
+     "factor_id": "S_abund"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "textile documents common",
+     "how": "genre prior",
+     "factor_id": "S_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words with cloth entries",
+     "how": "rule R9",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R9_cloth"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A10",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "metal sign",
+   "layers": {
+    "L1_inventory": {
+     "form": "prior",
+     "target": "metal rare by count",
+     "how": "abundance band rare",
+     "implemented_in": "Z156",
+     "weight": 1.0,
+     "factor_id": "S_abund"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "metal is weighed",
+     "how": "weight system (merged with P05)",
+     "implemented_in": "Z156",
+     "weight": 1.0,
+     "factor_id": "S_writing"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P01",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "pictograph",
+   "arm": "blind",
+   "observable": "people goods signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "hard",
+     "target": "SAL, SAG = people",
+     "how": "definitional"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "entries with people signs",
+     "how": "rule R1",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R1_people_count"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P02",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "pictograph",
+   "arm": "blind",
+   "observable": "livestock goods signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "hard",
+     "target": "livestock pictographs",
+     "how": "definitional"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words with livestock entries",
+     "how": "rule R2",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R2_livestock"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P03",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "pictograph",
+   "arm": "blind",
+   "observable": "grain and food goods signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "hard",
+     "target": "grain, bread bowl, beer jar, oil jar, fish",
+     "how": "definitional at family level"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "bread with beer",
+     "how": "ration pair",
+     "weight": 0.7,
+     "factor_id": "S_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P04",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "pictograph",
+   "arm": "blind",
+   "observable": "cloth, wool, vessel, reed, wood goods signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "hard",
+     "target": "cloth, fleece, vessel, reed, tree",
+     "how": "definitional"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words with vessel/cloth entries",
+     "how": "rules R5, R9",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R5_vessels"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "P05",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "numerals",
+   "arm": "blind",
+   "observable": "numerals, measure units",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "counting system per use (discrete, capacity, area, weight)",
+     "how": "the writing layer W: P(system | g); the strongest good-level evidence here and in proto-cuneiform",
+     "implemented_in": "Z156, Z192",
+     "weight": 1.0,
+     "factor_id": "S_writing"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "entry with the sum -> total",
+     "how": "rule R7",
+     "implemented_in": "Z156",
+     "weight": 1.0,
+     "factor_id": "R7_total"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a pictograph fixes the sign it depicts; its other effects run through rules on other layers"
+    },
+    "L7_global": {
+     "form": "hard",
+     "target": "numerals and units are not commodity words; total = sum",
+     "how": "definitional"
+    }
+   }
+  },
+  {
+   "id": "N01",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "slot (heading, entry, last)",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "classes person, settlement, official, total",
+     "how": "list format"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "heading -> institution/place/operation; last with sum -> total",
+     "how": "rules R6, R7",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R6_heading"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "N02",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "people signs with grain/food signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "ration genre",
+     "how": "genre prior",
+     "factor_id": "S_genre"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "people with bread/beer",
+     "how": "rations",
+     "weight": 0.7,
+     "factor_id": "S_tog"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "people-counted entries -> worker groups",
+     "how": "rule R1",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R1_people_count"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "N03",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "livestock signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "herding genre",
+     "how": "genre prior",
+     "factor_id": "S_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words with livestock -> herder",
+     "how": "rule R2",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R2_livestock"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "N04",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "documents with small amounts of several goods",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "small amounts of animals and food -> offering genre",
+     "how": "genre signature",
+     "factor_id": "S_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "entries on offering documents -> deity/festival",
+     "how": "rule R10",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R10_offerings"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "N05",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "neighbour_archives",
+   "arm": "blind",
+   "observable": "none blind",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "class held (land tenure)",
+     "how": "no blind rule: which unit is area is known only through P05"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a neighbour-archive pattern constrains document format and word classes, not this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "G01",
+   "culture": "sumerian",
+   "status": "assumption",
+   "root": "assumption",
+   "arm": "blind",
+   "observable": "archive of occurrence",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "word in 2+ archives -> not a name",
+     "how": "rule R11",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R11_several_archives"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "G02",
+   "culture": "sumerian",
+   "status": "assumption",
+   "root": "assumption",
+   "arm": "blind",
+   "observable": "goods families of the word's entries",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "word with 3+ goods families -> operation",
+     "how": "rule R12",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R12_many_goods"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "G03",
+   "culture": "sumerian",
+   "status": "assumption",
+   "root": "assumption",
+   "arm": "blind",
+   "observable": "slot goods_adjacent",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "word right after a goods sign -> qualifier",
+     "how": "rule R13",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "R13_after_goods"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a working assumption about word types only"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "T01",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "reading",
+   "arm": "informed",
+   "observable": "grain entries with people signs",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "Bau household rations",
+     "how": "informed genre prior",
+     "factor_id": "S_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "grain entries on documents with people -> persons",
+     "how": "informed rule I3",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "I3_rations"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "T02",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "reading",
+   "arm": "informed",
+   "observable": "slot 'last'",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "last word without amount -> transaction/official",
+     "how": "informed rule I1",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "I1_closing_line"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "T03",
+   "culture": "sumerian",
+   "status": "secure",
+   "root": "reading",
+   "arm": "informed",
+   "observable": "entries on documents with small amounts of several goods",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "offering entries -> deity/festival",
+     "how": "informed rule I4",
+     "implemented_in": "Z156",
+     "weight": 0.5,
+     "factor_id": "I4_offerings"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  }
+ ],
+ "errors": [],
+ "merged_factors": {
+  "mycenaean:L1_inventory:M_abund": {
+   "statements": [
+    "A08",
+    "A10"
+   ],
+   "roots": [
+    "excavation",
+    "zooarch"
+   ]
+  },
+  "mycenaean:L2_sign:M_sealing": {
+   "statements": [
+    "A03"
+   ],
+   "roots": [
+    "excavation"
+   ]
+  },
+  "mycenaean:L2_sign:M_writing": {
+   "statements": [
+    "A02",
+    "A08",
+    "A10",
+    "P09",
+    "N04"
+   ],
+   "roots": [
+    "excavation",
+    "neighbour_archives",
+    "numerals",
+    "zooarch"
+   ]
+  },
+  "mycenaean:L3_document:I2_land": {
+   "statements": [
+    "T03"
+   ],
+   "roots": [
+    "reading"
+   ]
+  },
+  "mycenaean:L3_document:M_genre": {
+   "statements": [
+    "A06",
+    "A07",
+    "A08",
+    "A10",
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N06",
+    "N07",
+    "T07"
+   ],
+   "roots": [
+    "excavation",
+    "iconography",
+    "neighbour_archives",
+    "reading",
+    "zooarch"
+   ]
+  },
+  "mycenaean:L3_document:M_room": {
+   "statements": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05"
+   ],
+   "roots": [
+    "excavation"
+   ]
+  },
+  "mycenaean:L4_together:M_offer": {
+   "statements": [
+    "A06",
+    "N06"
+   ],
+   "roots": [
+    "iconography",
+    "neighbour_archives"
+   ]
+  },
+  "mycenaean:L4_together:M_tog": {
+   "statements": [
+    "A02",
+    "A04",
+    "A09",
+    "A11",
+    "P03",
+    "N02",
+    "N05",
+    "T06"
+   ],
+   "roots": [
+    "excavation",
+    "iconography",
+    "neighbour_archives",
+    "pictograph",
+    "reading"
+   ]
+  },
+  "mycenaean:L5_slot:I3_people_groups": {
+   "statements": [
+    "T04"
+   ],
+   "roots": [
+    "reading"
+   ]
+  },
+  "mycenaean:L5_slot:R1_people_count": {
+   "statements": [
+    "P01",
+    "N02"
+   ],
+   "roots": [
+    "neighbour_archives",
+    "pictograph"
+   ]
+  },
+  "mycenaean:L5_slot:R6_heading": {
+   "statements": [
+    "N01"
+   ],
+   "roots": [
+    "neighbour_archives"
+   ]
+  },
+  "mycenaean:L5_slot:R7_total": {
+   "statements": [
+    "P09"
+   ],
+   "roots": [
+    "numerals"
+   ]
+  },
+  "mycenaean:L6_word:I1_bronze": {
+   "statements": [
+    "T02"
+   ],
+   "roots": [
+    "reading"
+   ]
+  },
+  "mycenaean:L6_word:I4_offerings": {
+   "statements": [
+    "T05"
+   ],
+   "roots": [
+    "reading"
+   ]
+  },
+  "mycenaean:L6_word:R10_offerings": {
+   "statements": [
+    "A06",
+    "A07",
+    "N06"
+   ],
+   "roots": [
+    "excavation",
+    "iconography",
+    "neighbour_archives"
+   ]
+  },
+  "mycenaean:L6_word:R11_both_archives": {
+   "statements": [
+    "A12",
+    "N08",
+    "G01"
+   ],
+   "roots": [
+    "assumption",
+    "geography",
+    "neighbour_archives"
+   ]
+  },
+  "mycenaean:L6_word:R12_many_goods": {
+   "statements": [
+    "G02"
+   ],
+   "roots": [
+    "assumption"
+   ]
+  },
+  "mycenaean:L6_word:R2_livestock": {
+   "statements": [
+    "A08",
+    "P02",
+    "N03"
+   ],
+   "roots": [
+    "neighbour_archives",
+    "pictograph",
+    "zooarch"
+   ]
+  },
+  "mycenaean:L6_word:R4_equipment": {
+   "statements": [
+    "A04",
+    "A09",
+    "P03",
+    "P05",
+    "N05"
+   ],
+   "roots": [
+    "excavation",
+    "iconography",
+    "neighbour_archives",
+    "pictograph"
+   ]
+  },
+  "mycenaean:L6_word:R5_vessels": {
+   "statements": [
+    "A02",
+    "A11",
+    "P04"
+   ],
+   "roots": [
+    "excavation",
+    "pictograph"
+   ]
+  },
+  "mycenaean:L6_word:R9_cloth": {
+   "statements": [
+    "P07",
+    "N02"
+   ],
+   "roots": [
+    "neighbour_archives",
+    "pictograph"
+   ]
+  },
+  "mycenaean:L7_global:M_onetoone": {
+   "statements": [
+    "P08"
+   ],
+   "roots": [
+    "pictograph"
+   ]
+  },
+  "sumerian:L1_inventory:S_abund": {
+   "statements": [
+    "A04",
+    "A09",
+    "A10"
+   ],
+   "roots": [
+    "excavation",
+    "zooarch"
+   ]
+  },
+  "sumerian:L2_sign:S_writing": {
+   "statements": [
+    "A03",
+    "A04",
+    "A10",
+    "P05"
+   ],
+   "roots": [
+    "excavation",
+    "numerals",
+    "zooarch"
+   ]
+  },
+  "sumerian:L3_document:S_archive": {
+   "statements": [
+    "A01",
+    "A08"
+   ],
+   "roots": [
+    "excavation",
+    "geography"
+   ]
+  },
+  "sumerian:L3_document:S_genre": {
+   "statements": [
+    "A02",
+    "A03",
+    "A04",
+    "A06",
+    "A09",
+    "N02",
+    "N03",
+    "N04",
+    "T01"
+   ],
+   "roots": [
+    "excavation",
+    "iconography",
+    "neighbour_archives",
+    "reading",
+    "zooarch"
+   ]
+  },
+  "sumerian:L4_together:S_tog": {
+   "statements": [
+    "A03",
+    "P03",
+    "N02"
+   ],
+   "roots": [
+    "excavation",
+    "neighbour_archives",
+    "pictograph"
+   ]
+  },
+  "sumerian:L5_slot:I1_closing_line": {
+   "statements": [
+    "T02"
+   ],
+   "roots": [
+    "reading"
+   ]
+  },
+  "sumerian:L5_slot:I3_rations": {
+   "statements": [
+    "T01"
+   ],
+   "roots": [
+    "reading"
+   ]
+  },
+  "sumerian:L5_slot:R13_after_goods": {
+   "statements": [
+    "G03"
+   ],
+   "roots": [
+    "assumption"
+   ]
+  },
+  "sumerian:L5_slot:R1_people_count": {
+   "statements": [
+    "A03",
+    "P01",
+    "N02"
+   ],
+   "roots": [
+    "excavation",
+    "neighbour_archives",
+    "pictograph"
+   ]
+  },
+  "sumerian:L5_slot:R6_heading": {
+   "statements": [
+    "N01"
+   ],
+   "roots": [
+    "neighbour_archives"
+   ]
+  },
+  "sumerian:L5_slot:R7_total": {
+   "statements": [
+    "P05"
+   ],
+   "roots": [
+    "numerals"
+   ]
+  },
+  "sumerian:L6_word:I4_offerings": {
+   "statements": [
+    "T03"
+   ],
+   "roots": [
+    "reading"
+   ]
+  },
+  "sumerian:L6_word:R10_offerings": {
+   "statements": [
+    "A06",
+    "N04"
+   ],
+   "roots": [
+    "iconography",
+    "neighbour_archives"
+   ]
+  },
+  "sumerian:L6_word:R11_several_archives": {
+   "statements": [
+    "A08",
+    "G01"
+   ],
+   "roots": [
+    "assumption",
+    "geography"
+   ]
+  },
+  "sumerian:L6_word:R12_many_goods": {
+   "statements": [
+    "G02"
+   ],
+   "roots": [
+    "assumption"
+   ]
+  },
+  "sumerian:L6_word:R2_livestock": {
+   "statements": [
+    "A04",
+    "P02",
+    "N03"
+   ],
+   "roots": [
+    "neighbour_archives",
+    "pictograph",
+    "zooarch"
+   ]
+  },
+  "sumerian:L6_word:R5_vessels": {
+   "statements": [
+    "P04"
+   ],
+   "roots": [
+    "pictograph"
+   ]
+  },
+  "sumerian:L6_word:R9_cloth": {
+   "statements": [
+    "A09"
+   ],
+   "roots": [
+    "zooarch"
+   ]
+  }
+ },
+ "double_count_flags": [],
+ "other_sources": {
+  "goods_inventory.present/absent": {
+   "form": "label_set",
+   "target": "L1_inventory",
+   "how": "present goods are labels; absent goods are removed (hard only if the absence is definitional, else prior -inf replaced by a strong negative prior)",
+   "implemented_in": "Z159-Z162"
+  },
+  "goods_inventory.abundance": {
+   "form": "prior",
+   "target": "L1_inventory",
+   "how": "band rare/common/staple -> expected share of uses; enters as log prior per sign use (A layer)",
+   "implemented_in": "Z164-Z201",
+   "weight": 1.0
+  },
+  "goods_inventory.together / goods_relations": {
+   "form": "pairwise",
+   "target": "L4_together",
+   "how": "pair term 0.7 vs share (C layer); dropped by Z197 outside Pylos",
+   "implemented_in": "Z195-Z197",
+   "weight": 0.7
+  },
+  "pylos_rooms.json": {
+   "form": "group",
+   "target": "L3_document",
+   "how": "P(kind | room) summed over the room's tablets; inclusive arm for room 38",
+   "implemented_in": "Z193-Z198",
+   "weight": 1.0
+  },
+  "rules.json": {
+   "form": "lf",
+   "target": "L5_slot / L6_word",
+   "how": "each rule is one labelling function over word types; statements it lists are merged into it",
+   "implemented_in": "Z179",
+   "weight": 0.5
+  },
+  "concepts.json": {
+   "form": "label_set",
+   "target": "L1_inventory",
+   "how": "word-class inventory (person/place/transaction/religious/goods and sub-concepts)"
+  },
+  "evidence_store (linguistic priors)": {
+   "list": {
+    "form": "likelihood",
+    "target": "L5_slot",
+    "how": "word in a list entry before an amount: P(slot | class), learned inside the archive (G11)"
+   },
+   "unit list": {
+    "form": "likelihood",
+    "target": "L5_slot",
+    "how": "entry counted 1 in a list of single units: persons in head-count lists (U8)"
+   },
+   "entry slot": {
+    "form": "likelihood",
+    "target": "L5_slot",
+    "how": "heading / entry / last: P(slot | class)"
+   },
+   "bench": {
+    "form": "likelihood",
+    "target": "L6_word",
+    "how": "calibrated bench rate for the word's pattern"
+   },
+   "anchor": {
+    "form": "hard",
+    "target": "L6_word",
+    "how": "known-answer words (anchors) fixed; never literature anchors in the paper"
+   },
+   "usage": {
+    "form": "likelihood",
+    "target": "L6_word",
+    "how": "usage profile over documents"
+   },
+   "findspot": {
+    "form": "group",
+    "target": "L3_document",
+    "how": "findspot -> document genre (I5, K1)"
+   },
+   "people count": {
+    "form": "likelihood",
+    "target": "L5_slot",
+    "how": "word counted with a people sign"
+   },
+   "logogram": {
+    "form": "likelihood",
+    "target": "L6_word",
+    "how": "goods family the word precedes"
+   },
+   "frequency": {
+    "form": "likelihood",
+    "target": "L6_word",
+    "how": "document count (persons on fewer documents, G27)"
+   },
+   "vessel name": {
+    "form": "likelihood",
+    "target": "L6_word",
+    "how": "word ligatured or before a vessel sign"
+   },
+   "arithmetic": {
+    "form": "hard",
+    "target": "L7_global",
+    "how": "total = sum of entries"
+   },
+   "derivation": {
+    "form": "pairwise",
+    "target": "L6_word",
+    "how": "final-sign siblings share a stem class (R26)"
+   }
+  }
+ },
+ "counts": {
+  "L1_inventory": {
+   "none": 44,
+   "label_set": 14,
+   "expectation": 1,
+   "prior": 5
+  },
+  "L2_sign": {
+   "none": 43,
+   "likelihood": 10,
+   "hard": 11
+  },
+  "L3_document": {
+   "group": 8,
+   "prior": 21,
+   "none": 35
+  },
+  "L4_together": {
+   "none": 51,
+   "pairwise": 13
+  },
+  "L5_slot": {
+   "none": 51,
+   "lf": 13
+  },
+  "L6_word": {
+   "none": 31,
+   "lf": 33
+  },
+  "L7_global": {
+   "none": 61,
+   "capacity": 1,
+   "hard": 2
+  }
+ }
+}

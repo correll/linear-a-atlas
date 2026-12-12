@@ -59,3 +59,9 @@ writing evidence over a sign's uses (a proper likelihood) lifts both palaces to 
 and co-occurrence layers on top does not help yet. Kind-level layers (room finds, goods recorded together) cannot tell
 oil from wine: they need a good-level partner, and joining them with one-to-one assignment gives the kind's best sign
 to whichever good of that kind the assignment prefers.
+
+## Method and full map (12 Dec)
+The replicable method is notes/method-evidence-tree.md; every lore statement is encoded at every layer in
+data/lore/factor_map.json (built and checked by analysis/co/factor_map.py). The layers above map onto its seven layers:
+culture lore -> L1 inventory; how g is written -> L2 sign; room finds -> L3 document; goods on the same tablet -> L4 together;
+words beside it -> L5 slot and L6 word; one-to-one -> L7 global.
