@@ -31,8 +31,12 @@ t1, p1 = tab(myc, mino)
 fnd = [l for l in myc if any(c["medium"] in ("find", "installation") for c in C[l]["myc"])]; img = [l for l in myc if l not in fnd]
 t2, p2 = tab(fnd, img)
 x = np.array([math.log(1 + len({(site_name(c.get("site") or "?"), c["medium"]) for c in C[l]["myc"]})) for l in myc]); y = np.array([has(l) for l in myc], float)
-import statsmodels.api as sm
-fit = sm.Logit(y, sm.add_constant(x)).fit(disp=0); b, se = fit.params[1], fit.bse[1]; p3 = float(1 - __import__("scipy").stats.norm.cdf(b / se))
+def logit(x, y):
+    X = np.column_stack([np.ones_like(x), x]); w = np.zeros(2)
+    for _ in range(50):
+        pr = 1 / (1 + np.exp(-X @ w)); H = X.T @ (X * (pr * (1 - pr))[:, None]); w = w + np.linalg.solve(H, X.T @ (y - pr))
+    pr = 1 / (1 + np.exp(-X @ w)); H = X.T @ (X * (pr * (1 - pr))[:, None]); return w[1], math.sqrt(np.linalg.inv(H)[1, 1])
+b, se = logit(x, y); p3 = float(1 - __import__("scipy").stats.norm.cdf(b / se))
 out = {"concepts": len(C), "mycenaean": len(myc), "minoan_only": len(mino),
  "H1": {"mycenaean_with_word": t1[0][0], "mycenaean_n": len(myc), "minoan_only_with_word": t1[1][0], "minoan_only_n": len(mino), "p": p1},
  "H2": {"find_with_word": t2[0][0], "find_n": len(fnd), "image_only_with_word": t2[1][0], "image_only_n": len(img), "p": p2},
