@@ -1,0 +1,47 @@
+{
+  "_about": "Z158 goods inventory for the Mycenaean palaces (Knossos, Pylos), written 12 Dec 2026 for the sign-level test: which commodity sign means which good. NOT blind: the author knows the standard meanings of the Linear B logograms and had just seen their counts and the measure signs that follow them; the entries describe each good from general Aegean Bronze Age knowledge (grain is a dry good, oil a liquid, metals are weighed, animals counted and recorded by sex), but the test is an informed-lore test: if the method fails here it fails with the best lore one could write. Measures: dry (the large dry unit), liquid (the large liquid unit), weight, vol_small (only the small volume units shared by dry and liquid), count (no measure sign). 'sexed': recorded with male/female marks.",
+  "abundance": {"staple": "10%+ of commodity-sign tokens", "common": "1-10%", "rare": "under 1%"},
+  "present": {
+    "wheat":   {"family": "grain",     "measured": {"dry": 0.7, "vol_small": 0.2, "count": 0.1}, "sizes": ["1", "2-9", "10-99"], "abundance": "common", "sexed": false},
+    "barley":  {"family": "grain",     "measured": {"dry": 0.7, "vol_small": 0.2, "count": 0.1}, "sizes": ["1", "2-9", "10-99"], "abundance": "common", "sexed": false},
+    "flour":   {"family": "grain",     "measured": {"dry": 0.4, "vol_small": 0.5, "count": 0.1}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "figs":    {"family": "food",      "measured": {"dry": 0.6, "vol_small": 0.3, "count": 0.1}, "sizes": ["1", "2-9", "10-99"], "abundance": "common", "sexed": false},
+    "olives":  {"family": "food",      "measured": {"dry": 0.6, "vol_small": 0.3, "count": 0.1}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "spice":   {"family": "food",      "measured": {"dry": 0.4, "vol_small": 0.3, "count": 0.3}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "saffron": {"family": "food",      "measured": {"weight": 0.8, "count": 0.2}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "oil":     {"family": "liquid",    "measured": {"liquid": 0.5, "vol_small": 0.3, "count": 0.2}, "sizes": ["1", "2-9"], "abundance": "common", "sexed": false},
+    "wine":    {"family": "liquid",    "measured": {"liquid": 0.5, "vol_small": 0.3, "count": 0.2}, "sizes": ["1", "2-9", "10-99"], "abundance": "common", "sexed": false},
+    "honey":   {"family": "liquid",    "measured": {"liquid": 0.3, "vol_small": 0.5, "count": 0.2}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "sheep":   {"family": "livestock", "measured": {"count": 1.0}, "sizes": ["10-99", "100+"], "abundance": "staple", "sexed": true},
+    "goat":    {"family": "livestock", "measured": {"count": 1.0}, "sizes": ["2-9", "10-99"], "abundance": "common", "sexed": true},
+    "pig":     {"family": "livestock", "measured": {"count": 1.0}, "sizes": ["1", "2-9", "10-99"], "abundance": "common", "sexed": true},
+    "cattle":  {"family": "livestock", "measured": {"count": 1.0}, "sizes": ["1", "2-9"], "abundance": "common", "sexed": true},
+    "horse":   {"family": "livestock", "measured": {"count": 1.0}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": true},
+    "man":     {"family": "people",    "measured": {"count": 1.0}, "sizes": ["1", "2-9", "10-99"], "abundance": "staple", "sexed": false},
+    "woman":   {"family": "people",    "measured": {"count": 1.0}, "sizes": ["2-9", "10-99"], "abundance": "common", "sexed": false},
+    "wool":    {"family": "textile",   "measured": {"weight": 0.5, "count": 0.5}, "sizes": ["1", "2-9", "10-99"], "abundance": "common", "sexed": false},
+    "cloth":   {"family": "textile",   "measured": {"count": 1.0}, "sizes": ["1", "2-9", "10-99"], "abundance": "common", "sexed": false},
+    "tunic":   {"family": "textile",   "measured": {"count": 1.0}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "bronze":  {"family": "metal",     "measured": {"weight": 0.9, "count": 0.1}, "sizes": ["1", "2-9"], "abundance": "common", "sexed": false},
+    "gold":    {"family": "metal",     "measured": {"weight": 0.6, "count": 0.4}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "wheel":   {"family": "equipment", "measured": {"count": 1.0}, "sizes": ["1", "2-9", "10-99"], "abundance": "rare", "sexed": false},
+    "chariot": {"family": "equipment", "measured": {"count": 1.0}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "vessel":  {"family": "equipment", "measured": {"count": 1.0}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false},
+    "armour":  {"family": "equipment", "measured": {"count": 1.0}, "sizes": ["1", "2-9"], "abundance": "rare", "sexed": false}
+  },
+  "absent": {
+    "_about": "look-alike goods not recorded in Mycenaean Crete or Messenia (general knowledge); only for the no-lore arm",
+    "rice":    {"family": "grain",     "measured": {"dry": 0.7, "vol_small": 0.2, "count": 0.1}, "sizes": ["1", "2-9", "10-99"], "sexed": false},
+    "camel":   {"family": "livestock", "measured": {"count": 1.0}, "sizes": ["1", "2-9"], "sexed": true},
+    "chicken": {"family": "livestock", "measured": {"count": 1.0}, "sizes": ["2-9", "10-99"], "sexed": true},
+    "iron":    {"family": "metal",     "measured": {"weight": 0.9, "count": 0.1}, "sizes": ["1", "2-9"], "sexed": false},
+    "cotton":  {"family": "textile",   "measured": {"weight": 0.5, "count": 0.5}, "sizes": ["1", "2-9", "10-99"], "sexed": false},
+    "beer":    {"family": "liquid",    "measured": {"liquid": 0.5, "vol_small": 0.3, "count": 0.2}, "sizes": ["1", "2-9", "10-99"], "sexed": false}
+  },
+  "together": [
+    ["wheat", "barley"], ["wheat", "figs"], ["barley", "figs"], ["wheat", "flour"], ["oil", "wine"], ["wine", "figs"], ["honey", "oil"],
+    ["spice", "honey"], ["oil", "spice"], ["sheep", "goat"], ["sheep", "pig"], ["goat", "pig"], ["pig", "cattle"], ["sheep", "wool"],
+    ["wool", "cloth"], ["cloth", "tunic"], ["man", "woman"], ["wheat", "man"], ["wheat", "woman"], ["figs", "woman"], ["bronze", "gold"],
+    ["wheel", "chariot"], ["chariot", "horse"], ["armour", "chariot"], ["bronze", "man"], ["vessel", "gold"], ["olives", "oil"], ["saffron", "spice"]
+  ]
+}

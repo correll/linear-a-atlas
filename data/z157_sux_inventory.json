@@ -1,0 +1,413 @@
+{
+ "test": "Z157 (data/z157_key.json, pre-registered 2026-12-12T04:03Z, commit 8611c9f)",
+ "verdict": "FAIL",
+ "by_set": {
+  "test": {
+   "34": {
+    "full": {
+     "hit": 0.04,
+     "fam_hit": 0.04,
+     "prec": 0.012
+    },
+    "profile_only": {
+     "hit": 0.04,
+     "fam_hit": 0.04,
+     "prec": 0.011
+    },
+    "abund_only": {
+     "hit": 0.0,
+     "fam_hit": 0.0,
+     "prec": 0.006
+    },
+    "nopres": {
+     "hit": 0.194,
+     "fam_hit": 0.217,
+     "prec": 0.084
+    },
+    "greedy": {
+     "hit": 0.328,
+     "fam_hit": 0.46,
+     "prec": 0.103
+    },
+    "shuffled": {
+     "mean": 0.004,
+     "q95_first_draw": 0.0,
+     "n_perm": 20
+    },
+    "n_goods_with_gold_form": 9.2
+   },
+   "100": {
+    "full": {
+     "hit": 0.168,
+     "fam_hit": 0.262,
+     "prec": 0.072
+    },
+    "profile_only": {
+     "hit": 0.168,
+     "fam_hit": 0.251,
+     "prec": 0.072
+    },
+    "abund_only": {
+     "hit": 0.054,
+     "fam_hit": 0.065,
+     "prec": 0.033
+    },
+    "nopres": {
+     "hit": 0.183,
+     "fam_hit": 0.22,
+     "prec": 0.079
+    },
+    "greedy": {
+     "hit": 0.328,
+     "fam_hit": 0.472,
+     "prec": 0.179
+    },
+    "shuffled": {
+     "mean": 0.024,
+     "q95_first_draw": 0.062,
+     "n_perm": 20
+    },
+    "n_goods_with_gold_form": 15.8
+   },
+   "300": {
+    "full": {
+     "hit": 0.168,
+     "fam_hit": 0.32,
+     "prec": 0.07
+    },
+    "profile_only": {
+     "hit": 0.151,
+     "fam_hit": 0.319,
+     "prec": 0.056
+    },
+    "abund_only": {
+     "hit": 0.034,
+     "fam_hit": 0.068,
+     "prec": 0.019
+    },
+    "nopres": {
+     "hit": 0.109,
+     "fam_hit": 0.235,
+     "prec": 0.029
+    },
+    "greedy": {
+     "hit": 0.201,
+     "fam_hit": 0.495,
+     "prec": 0.165
+    },
+    "shuffled": {
+     "mean": 0.02,
+     "q95_first_draw": 0.087,
+     "n_perm": 20
+    },
+    "n_goods_with_gold_form": 23.8
+   },
+   "1675": {
+    "full": {
+     "hit": 0.143,
+     "fam_hit": 0.321,
+     "prec": 0.057
+    },
+    "profile_only": {
+     "hit": 0.179,
+     "fam_hit": 0.357,
+     "prec": 0.069
+    },
+    "abund_only": {
+     "hit": 0.0,
+     "fam_hit": 0.0,
+     "prec": 0.011
+    },
+    "nopres": {
+     "hit": 0.107,
+     "fam_hit": 0.214,
+     "prec": 0.047
+    },
+    "greedy": {
+     "hit": 0.179,
+     "fam_hit": 0.536,
+     "prec": 0.172
+    },
+    "shuffled": {
+     "mean": 0.021,
+     "q95_first_draw": 0.071,
+     "n_perm": 100
+    },
+    "n_goods_with_gold_form": 28.0
+   }
+  },
+  "dev": {
+   "34": {
+    "full": {
+     "hit": 0.122,
+     "fam_hit": 0.186,
+     "prec": 0.064
+    },
+    "profile_only": {
+     "hit": 0.122,
+     "fam_hit": 0.186,
+     "prec": 0.063
+    },
+    "abund_only": {
+     "hit": 0.011,
+     "fam_hit": 0.065,
+     "prec": 0.008
+    },
+    "nopres": {
+     "hit": 0.089,
+     "fam_hit": 0.138,
+     "prec": 0.053
+    },
+    "greedy": {
+     "hit": 0.181,
+     "fam_hit": 0.364,
+     "prec": 0.096
+    },
+    "shuffled": {
+     "mean": 0.014,
+     "q95_first_draw": 0.062,
+     "n_perm": 20
+    },
+    "n_goods_with_gold_form": 16.0
+   },
+   "100": {
+    "full": {
+     "hit": 0.094,
+     "fam_hit": 0.182,
+     "prec": 0.047
+    },
+    "profile_only": {
+     "hit": 0.078,
+     "fam_hit": 0.142,
+     "prec": 0.045
+    },
+    "abund_only": {
+     "hit": 0.032,
+     "fam_hit": 0.08,
+     "prec": 0.023
+    },
+    "nopres": {
+     "hit": 0.055,
+     "fam_hit": 0.166,
+     "prec": 0.029
+    },
+    "greedy": {
+     "hit": 0.102,
+     "fam_hit": 0.274,
+     "prec": 0.09
+    },
+    "shuffled": {
+     "mean": 0.015,
+     "q95_first_draw": 0.042,
+     "n_perm": 20
+    },
+    "n_goods_with_gold_form": 25.4
+   },
+   "300": {
+    "full": {
+     "hit": 0.101,
+     "fam_hit": 0.216,
+     "prec": 0.053
+    },
+    "profile_only": {
+     "hit": 0.094,
+     "fam_hit": 0.201,
+     "prec": 0.052
+    },
+    "abund_only": {
+     "hit": 0.036,
+     "fam_hit": 0.051,
+     "prec": 0.014
+    },
+    "nopres": {
+     "hit": 0.094,
+     "fam_hit": 0.202,
+     "prec": 0.045
+    },
+    "greedy": {
+     "hit": 0.087,
+     "fam_hit": 0.238,
+     "prec": 0.083
+    },
+    "shuffled": {
+     "mean": 0.014,
+     "q95_first_draw": 0.039,
+     "n_perm": 20
+    },
+    "n_goods_with_gold_form": 27.8
+   },
+   "1682": {
+    "full": {
+     "hit": 0.071,
+     "fam_hit": 0.214,
+     "prec": 0.057
+    },
+    "profile_only": {
+     "hit": 0.071,
+     "fam_hit": 0.214,
+     "prec": 0.057
+    },
+    "abund_only": {
+     "hit": 0.036,
+     "fam_hit": 0.071,
+     "prec": 0.023
+    },
+    "nopres": {
+     "hit": 0.071,
+     "fam_hit": 0.214,
+     "prec": 0.027
+    },
+    "greedy": {
+     "hit": 0.107,
+     "fam_hit": 0.214,
+     "prec": 0.103
+    },
+    "shuffled": {
+     "mean": 0.01,
+     "q95_first_draw": 0.036,
+     "n_perm": 100
+    },
+    "n_goods_with_gold_form": 28.0
+   }
+  }
+ },
+ "full_assignments_test_all": {
+  "barley": [
+   "gu₂-an-še₃",
+   null
+  ],
+  "beer": [
+   "kaš",
+   "beer"
+  ],
+  "bread": [
+   "ur-pisan",
+   null
+  ],
+  "cattle": [
+   "udu-nita",
+   null
+  ],
+  "cheese": [
+   "i₃",
+   "oil"
+  ],
+  "child": [
+   "banšur",
+   null
+  ],
+  "dates": [
+   "dabin",
+   "flour"
+  ],
+  "donkey": [
+   "ku₃-babbar",
+   null
+  ],
+  "emmer": [
+   "zi₃",
+   "flour"
+  ],
+  "field": [
+   "GAN₂",
+   "field"
+  ],
+  "fish": [
+   "ninda",
+   "bread"
+  ],
+  "flour": [
+   "ur-{d}ba-ba₆",
+   null
+  ],
+  "garlic": [
+   "šu-nigin₂",
+   null
+  ],
+  "garment": [
+   "maš₂",
+   "goat"
+  ],
+  "goat": [
+   "kuš",
+   "hide"
+  ],
+  "hide": [
+   "{tug₂}aktumₓ(SU)",
+   null
+  ],
+  "lamb": [
+   "aktum{tug₂}",
+   null
+  ],
+  "malt": [
+   "še",
+   "barley"
+  ],
+  "man": [
+   "sila₄",
+   "lamb"
+  ],
+  "oil": [
+   "tu₇",
+   null
+  ],
+  "pig": [
+   "udu",
+   "sheep"
+  ],
+  "pot": [
+   "amar",
+   null
+  ],
+  "reed": [
+   "{geš}e₂-me-sig",
+   null
+  ],
+  "sheep": [
+   "maš₂-nita",
+   null
+  ],
+  "silver": [
+   "ku₃",
+   "silver"
+  ],
+  "timber": [
+   "{ninda}nindaₓ(DU)",
+   null
+  ],
+  "woman": [
+   "mu",
+   null
+  ],
+  "wool": [
+   "siki",
+   "wool"
+  ]
+ },
+ "pass_rule": {
+  "a full hit >= 0.5": [
+   0.143,
+   false
+  ],
+  "b above shuffled q95": [
+   0.143,
+   0.071,
+   true
+  ],
+  "c full - nopres >= 0.15": [
+   0.036,
+   false
+  ],
+  "d Linear A size full >= 0.3": [
+   0.04,
+   false
+  ]
+ },
+ "note_on_run_order": "A timing run with 5 shuffles was made on the test archives before the full grid; the arms are deterministic, so it gave the same numbers as the confirmatory grid.",
+ "diagnosis_dev": {
+  "gold_rank_lore_profiles": "right words mostly far down (barley 1245th, emmer 868th, fish 1313th; oil 1st, silver 1st, field 1st, goat 2nd, beer 3rd)",
+  "oracle_profiles_ceiling": "measure/size profiles taken from the answer words themselves: hit 0.32, family 0.46-0.50 (IP), greedy 0.18-0.25: these observables cannot pick out the words even with perfect lore",
+  "relations": "tablet co-occurrence relations (data/lore/sumerian/goods_relations.json, written before any relational run) in a tight one-word-per-good program: hit 0.04-0.11 on dev for every weight tried"
+ }
+}
