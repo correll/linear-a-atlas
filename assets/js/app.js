@@ -641,10 +641,6 @@
       fill('#c-cat', [...new Set(C.map((c) => c.catalogue))]);
       fill('#c-site', [...new Set(C.map((c) => c.site).filter(Boolean))].sort(natural));
       fill('#c-tag', [...new Set(C.flatMap(tagOf))].sort());
-      const T = CLUES.tests || {};
-      $('#clue-tests').replaceChildren(el('h3', { text: 'What the tests found' }),
-        ...[['z213_clues_test', 'Finds vs tablets (Z213)'], ['z214_result', 'Concepts vs the Linear B vocabulary (Z214)']].map(([k, t]) =>
-          el('p', {}, el('b', { text: t + ': ' }), T[k] ? (T[k].verdict || '') + '. ' : 'not yet run. ', T[k] ? el('span', { class: 'small muted', text: (T[k].reading || '').split('. Post hoc')[0] + '.' }) : '')));
       ['#c-q', '#c-kind', '#c-culture', '#c-cat', '#c-site', '#c-tag'].forEach((x) => $(x).addEventListener('input', draw));
       $('#c-clear').addEventListener('click', () => { ['#c-q', '#c-kind', '#c-culture', '#c-cat', '#c-site', '#c-tag'].forEach((x) => { $(x).value = ''; }); draw(); });
     }
@@ -1228,7 +1224,7 @@
 
   /* ---------- DATA ---------- */
   const FILES = {
-    clues: 'Archaeological clue catalogues (Z213, Z214): 1,129 cited finds, installations and images from Minoan and Mycenaean sites, frozen before testing, in our own words (analysis/co/clues_build.py).',
+    clues: 'Archaeological clue catalogues: 1,129 cited finds, installations and images from Minoan and Mycenaean sites, in our own words (analysis/co/clues_build.py).',
     generator: 'Hypothesis generator: every text with words, its register and goods family, and candidate readings per word with prior weights (analysis/generator_build.py).',
     objects: 'One record per inscribed object: text, glyphs, findspot, scribe, museum number, size, seal, SigLA reading, meaning-map position, image links.',
     object_links: 'Pairs of objects sharing a scribe, a seal, a rare word, or cited together in Younger\'s commentary.',

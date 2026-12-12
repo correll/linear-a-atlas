@@ -28,13 +28,8 @@ for d in ("frozen", "frozen_words"):
             if r.get("site"): r["site"] = site_name(r["site"])
             if not str(r.get("url", "")).startswith(("http://", "https://")): r.pop("url", None)
             r.update(catalogue=title, culture=culture, kind=kind); out.append(r)
-res = {}
-for t in ("z213_clues_test", "z214_result"):
-    p = f"{ROOT}/data/{t}.json"
-    if os.path.exists(p):
-        d = json.load(open(p)); res[t] = {"verdict": d.get("verdict"), "reading": d.get("reading")}
-json.dump({"about": "Archaeological clue catalogues, frozen 12 Dec 2026 before testing. Each clue is one published find, installation or image, "
-           "described in our own words with its citation. 'finds' clues list goods found at a site or room (test Z213); 'concepts' clues name "
-           "things people demonstrably cared about (test Z214). Compiled blind to all inscriptions.", "tests": res, "clues": out},
+json.dump({"about": "Archaeological clue catalogues, frozen 12 Dec 2026. Each clue is one published find, installation or image, "
+           "described in our own words with its citation. 'finds' clues list goods found at a site or room; 'concepts' clues name "
+           "things people demonstrably cared about. Compiled blind to all inscriptions.", "clues": out},
           open(f"{ROOT}/data/clues.json", "w"), ensure_ascii=False)
 print(len(out))
