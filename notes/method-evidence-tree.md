@@ -79,6 +79,18 @@ Choose the **weakest form the statement supports** (Ganchev et al. 2010; Mann an
    class set when its condition holds and **abstains** otherwise; its accuracy is learned on a known archive
    (data programming, Ratner et al. 2016/2019; Dawid and Skene 1979).
 
+### Images and other evidence that an activity existed (added 12 Dec)
+An image or find shows that an activity existed (bull sports, boxing, processions, saffron gathering). It enters:
+- L1 as a label (genre, word class, good) by **presence only**: how many works survive measures preservation and museum
+  selection, not frequency (Minoan G02). An 'other/unattested' label keeps reserved mass, because lack of lore is not
+  absence (G01). Boxing (two works) is therefore exactly as likely as bull sports (three works).
+- L3 as a genre prior **multiplied by the record channel**: P(topic on a clay account) = P(topic) x P(clay | topic).
+  Each statement carries a `channel` field (clay, perishable, votive, unknown). Bull and cult imagery went to sealings
+  of perishable documents (finding I2), and dedicatory texts to stone and metal votives, so their topics get little
+  weight on clay accounts. Without this factor the tree would look for bull words in grain accounts.
+- L4-L6 through the merged pair and word-rule factors (people with grain, vessels with people, role words heading
+  participant lists, persons counted one each).
+
 ## 4. Double counting: one source, one factor
 
 Every statement carries an **evidential root** (excavation, zooarchaeology, iconography, pictograph, numerals,

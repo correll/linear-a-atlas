@@ -1367,23 +1367,23 @@
    "layers": {
     "L1_inventory": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L2_sign": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L3_document": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L4_together": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L5_slot": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L6_word": {
      "form": "lf",
@@ -1409,23 +1409,23 @@
    "layers": {
     "L1_inventory": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L2_sign": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L3_document": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L4_together": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L5_slot": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L6_word": {
      "form": "lf",
@@ -2622,23 +2622,23 @@
    "layers": {
     "L1_inventory": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L2_sign": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L3_document": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L4_together": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L5_slot": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L6_word": {
      "form": "lf",
@@ -2664,23 +2664,23 @@
    "layers": {
     "L1_inventory": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L2_sign": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L3_document": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L4_together": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L5_slot": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L6_word": {
      "form": "lf",
@@ -2706,19 +2706,19 @@
    "layers": {
     "L1_inventory": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L2_sign": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L3_document": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L4_together": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L5_slot": {
      "form": "lf",
@@ -2730,7 +2730,7 @@
     },
     "L6_word": {
      "form": "none",
-     "reason": "a working assumption about word types only"
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
     },
     "L7_global": {
      "form": "none",
@@ -2865,10 +2865,1082 @@
      "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
     }
    }
+  },
+  {
+   "id": "I01",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "cattle sign; lists of persons counted one each; document genre",
+   "channel": "perishable",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "genre festival/participants; class athlete/participant; bulls (male cattle)",
+     "how": "presence only (G02)"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "cattle recorded with a male mark",
+     "how": "sex mark term of the writing layer",
+     "weight": 1.0,
+     "factor_id": "N_writing"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "festival genre x P(clay | festival), channel perishable",
+     "how": "small on clay: T01 says bull imagery went to the perishable archive",
+     "factor_id": "N_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "persons counted one each in a list -> participants",
+     "how": "the unit-list cue (U8), shared with I02",
+     "weight": 0.5,
+     "factor_id": "N_unitlist"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words heading participant lists -> role/group words",
+     "how": "role-word rule",
+     "weight": 0.5,
+     "factor_id": "N_roles"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "I02",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "lists of persons counted one each",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "genre contests; class athlete",
+     "how": "presence only; as likely as I01"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "contest genre x P(clay | contest), channel unknown",
+     "how": "merged genre factor",
+     "factor_id": "N_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L5_slot": {
+     "form": "lf",
+     "target": "persons counted one each",
+     "how": "unit-list cue",
+     "weight": 0.5,
+     "factor_id": "N_unitlist"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "I03",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "vessel signs; people signs; offering genre",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "classes officiant, bearer; offering genre",
+     "how": "presence only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "offering genre",
+     "how": "merged genre factor",
+     "factor_id": "N_genre"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "vessels with people",
+     "how": "procession pair",
+     "weight": 0.5,
+     "factor_id": "N_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words before vessel signs on people documents -> bearer/officiant",
+     "how": "role-word rule",
+     "weight": 0.5,
+     "factor_id": "N_roles"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "I04",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "document genre",
+   "channel": "perishable",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "festival genre",
+     "how": "presence only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "festival genre x channel perishable",
+     "how": "merged genre factor",
+     "factor_id": "N_genre"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "I05",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "vessel signs; liquids",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "libation: liquids given to cult; ritual vessels",
+     "how": "presence only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "offering genre",
+     "how": "merged genre factor",
+     "factor_id": "N_genre"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "liquids with vessel signs",
+     "how": "libation pair",
+     "weight": 0.5,
+     "factor_id": "N_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words ligatured with or before vessel signs -> vessel names",
+     "how": "vessel-word rule",
+     "weight": 0.5,
+     "factor_id": "N_vessels"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "I06",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "goat sign; offering genre",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "sanctuary place class; votive offerings",
+     "how": "presence only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "offering genre",
+     "how": "merged genre factor",
+     "factor_id": "N_genre"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "goats with offerings",
+     "how": "peak-shrine pair",
+     "weight": 0.5,
+     "factor_id": "N_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words on offering documents and votives -> sanctuary/deity",
+     "how": "place-word rule",
+     "weight": 0.5,
+     "factor_id": "N_places"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "I07",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "aromatic/dye signs",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "good saffron; women's work groups",
+     "how": "presence only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "saffron with women",
+     "how": "work-group pair",
+     "weight": 0.5,
+     "factor_id": "N_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "I08",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "people signs with grain",
+   "channel": "clay",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "work gang with leader",
+     "how": "presence only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "rations genre, channel clay",
+     "how": "merged genre factor",
+     "factor_id": "N_genre"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "people with grain",
+     "how": "rations pair",
+     "weight": 0.5,
+     "factor_id": "N_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "words heading people-with-grain documents -> work group / leader",
+     "how": "role-word rule",
+     "weight": 0.5,
+     "factor_id": "N_roles"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "I09",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "hides/cloth signs; heading words",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "title class; transaction 'received/delivered'",
+     "how": "presence only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L6_word": {
+     "form": "lf",
+     "target": "heading words of delivery documents -> transaction/title",
+     "how": "transaction-word rule",
+     "weight": 0.5,
+     "factor_id": "N_trans"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "I10",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "cloth signs",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "fine cloth, dress",
+     "how": "presence only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "I11",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "none directly",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "fish possible; sea trade",
+     "how": "presence only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "I12",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "vessel signs; liquids; foodstuff",
+   "channel": "clay",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "feasting",
+     "how": "presence only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "feasting issues, channel clay",
+     "how": "merged genre factor",
+     "factor_id": "N_genre"
+    },
+    "L4_together": {
+     "form": "pairwise",
+     "target": "food and drink with vessels",
+     "how": "feasting pair",
+     "weight": 0.5,
+     "factor_id": "N_tog"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "I13",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "iconography",
+   "arm": "blind",
+   "observable": "none directly",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "honey possible",
+     "how": "presence only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "an image shows that an activity existed; it says nothing observable on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A01",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "metal and weight signs",
+   "channel": "clay",
+   "layers": {
+    "L1_inventory": {
+     "form": "prior",
+     "target": "metal rare by count; ivory possible",
+     "how": "abundance band rare",
+     "weight": 1.0,
+     "factor_id": "N_abund"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "metal is weighed",
+     "how": "weight measure after the sign (Linear A: talent sign *118, I9)",
+     "weight": 1.0,
+     "factor_id": "N_writing"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A02",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "metal signs",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "label_set",
+     "target": "metal objects, double axes",
+     "how": "presence only"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A03",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "livestock signs, sex/young marks",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L2_sign": {
+     "form": "likelihood",
+     "target": "livestock with young/sex distinctions",
+     "how": "merged with A01 into the writing factor (same root, same layer)",
+     "weight": 1.0,
+     "factor_id": "N_writing"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A04",
+   "culture": "minoan",
+   "status": "contested",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "none directly",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "expectation",
+     "target": "share of religious words",
+     "how": "religious register present, small: E_q[share religious] <= 0.1 + slack"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "A05",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "excavation",
+   "arm": "blind",
+   "observable": "object type",
+   "channel": "votive",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a find says nothing about how a sign is written"
+    },
+    "L3_document": {
+     "form": "group",
+     "target": "object type: stone/metal votive -> religious words",
+     "how": "dedicatory texts on votive objects, not clay accounts (cf. W4: the formula is on votive objects)",
+     "weight": 1.0,
+     "factor_id": "N_object"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a find says nothing about where a word stands in an entry"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "this find has no observable consequence on this layer"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "T01",
+   "culture": "minoan",
+   "status": "secure",
+   "root": "reading",
+   "arm": "informed",
+   "observable": "seal on inscribed vs uninscribed objects",
+   "channel": "perishable",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "record channel: bull/cult topics perishable",
+     "how": "target-derived; informed arm only",
+     "implemented_in": "I2",
+     "factor_id": "N_channel"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "text-derived; encoded only where its informed rule acts"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "G01",
+   "culture": "minoan",
+   "status": "assumption",
+   "root": "assumption",
+   "arm": "blind",
+   "observable": "none",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "prior",
+     "target": "'other/unattested' label with reserved mass",
+     "how": "open world: lack of lore is not absence",
+     "factor_id": "N_reserve"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "G02",
+   "culture": "minoan",
+   "status": "assumption",
+   "root": "assumption",
+   "arm": "blind",
+   "observable": "none",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "prior",
+     "target": "image themes attested-or-not",
+     "how": "number of works does not raise the prior",
+     "factor_id": "N_reserve"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L3_document": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
+  },
+  {
+   "id": "G03",
+   "culture": "minoan",
+   "status": "assumption",
+   "root": "assumption",
+   "arm": "blind",
+   "observable": "object type of documents",
+   "channel": "unknown",
+   "layers": {
+    "L1_inventory": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L2_sign": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L3_document": {
+     "form": "prior",
+     "target": "P(topic on clay) = P(topic) x P(clay | topic)",
+     "how": "channel field of each statement",
+     "factor_id": "N_channel"
+    },
+    "L4_together": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L5_slot": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L6_word": {
+     "form": "none",
+     "reason": "a working assumption; it acts only on the layers where it is encoded"
+    },
+    "L7_global": {
+     "form": "none",
+     "reason": "adds no constraint on the whole assignment; one-to-one comes from P08/P05 (the unknowns) and is shared by all"
+    }
+   }
   }
  ],
  "errors": [],
  "merged_factors": {
+  "minoan:L1_inventory:N_abund": {
+   "statements": [
+    "A01"
+   ],
+   "roots": [
+    "excavation"
+   ]
+  },
+  "minoan:L1_inventory:N_reserve": {
+   "statements": [
+    "G01",
+    "G02"
+   ],
+   "roots": [
+    "assumption"
+   ]
+  },
+  "minoan:L2_sign:N_writing": {
+   "statements": [
+    "I01",
+    "A01",
+    "A03"
+   ],
+   "roots": [
+    "excavation",
+    "iconography"
+   ]
+  },
+  "minoan:L3_document:N_channel": {
+   "statements": [
+    "T01",
+    "G03"
+   ],
+   "roots": [
+    "assumption",
+    "reading"
+   ]
+  },
+  "minoan:L3_document:N_genre": {
+   "statements": [
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I08",
+    "I12"
+   ],
+   "roots": [
+    "iconography"
+   ]
+  },
+  "minoan:L3_document:N_object": {
+   "statements": [
+    "A05"
+   ],
+   "roots": [
+    "excavation"
+   ]
+  },
+  "minoan:L4_together:N_tog": {
+   "statements": [
+    "I03",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "I12"
+   ],
+   "roots": [
+    "iconography"
+   ]
+  },
+  "minoan:L5_slot:N_unitlist": {
+   "statements": [
+    "I01",
+    "I02"
+   ],
+   "roots": [
+    "iconography"
+   ]
+  },
+  "minoan:L6_word:N_places": {
+   "statements": [
+    "I06"
+   ],
+   "roots": [
+    "iconography"
+   ]
+  },
+  "minoan:L6_word:N_roles": {
+   "statements": [
+    "I01",
+    "I03",
+    "I08"
+   ],
+   "roots": [
+    "iconography"
+   ]
+  },
+  "minoan:L6_word:N_trans": {
+   "statements": [
+    "I09"
+   ],
+   "roots": [
+    "iconography"
+   ]
+  },
+  "minoan:L6_word:N_vessels": {
+   "statements": [
+    "I05"
+   ],
+   "roots": [
+    "iconography"
+   ]
+  },
   "mycenaean:L1_inventory:M_abund": {
    "statements": [
     "A08",
@@ -3405,35 +4477,35 @@
  },
  "counts": {
   "L1_inventory": {
-   "none": 44,
-   "label_set": 14,
-   "expectation": 1,
-   "prior": 5
+   "none": 48,
+   "label_set": 28,
+   "expectation": 2,
+   "prior": 8
   },
   "L2_sign": {
-   "none": 43,
-   "likelihood": 10,
+   "none": 62,
+   "likelihood": 13,
    "hard": 11
   },
   "L3_document": {
-   "group": 8,
-   "prior": 21,
-   "none": 35
+   "group": 9,
+   "prior": 31,
+   "none": 46
   },
   "L4_together": {
-   "none": 51,
-   "pairwise": 13
+   "none": 67,
+   "pairwise": 19
   },
   "L5_slot": {
-   "none": 51,
-   "lf": 13
+   "none": 71,
+   "lf": 15
   },
   "L6_word": {
-   "none": 31,
-   "lf": 33
+   "none": 47,
+   "lf": 39
   },
   "L7_global": {
-   "none": 61,
+   "none": 83,
    "capacity": 1,
    "hard": 2
   }

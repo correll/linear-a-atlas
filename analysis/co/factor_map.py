@@ -256,6 +256,72 @@ SUM = {
  "T03": ("reading", {"L6_word": c("lf", "offering entries -> deity/festival", "informed rule I4", "Z156", 0.5, "I4_offerings")}),
 }
 
+# ---------------------------------------------------------------- Minoan (Linear A target; no known answers)
+# Shared factors: N_genre (document genre prior x record channel, L3), N_writing (L2), N_tog (L4), N_unitlist (L5),
+# N_roles / N_trans / N_places / N_vessels (L6 word rules), N_object (L3 object type), N_reserve (L1).
+# Image-derived genre priors enter as attested-or-not (G02) and are multiplied by P(clay | topic) (G03).
+MIN = {
+ "I01": ("iconography", {
+    "L1_inventory": c("label_set", "genre festival/participants; class athlete/participant; bulls (male cattle)", "presence only (G02)"),
+    "L2_sign": c("likelihood", "cattle recorded with a male mark", "sex mark term of the writing layer", None, 1.0, "N_writing"),
+    "L3_document": c("prior", "festival genre x P(clay | festival), channel perishable", "small on clay: T01 says bull imagery went to the perishable archive", None, None, "N_genre"),
+    "L5_slot": c("lf", "persons counted one each in a list -> participants", "the unit-list cue (U8), shared with I02", None, 0.5, "N_unitlist"),
+    "L6_word": c("lf", "words heading participant lists -> role/group words", "role-word rule", None, 0.5, "N_roles")}),
+ "I02": ("iconography", {
+    "L1_inventory": c("label_set", "genre contests; class athlete", "presence only; as likely as I01"),
+    "L3_document": c("prior", "contest genre x P(clay | contest), channel unknown", "merged genre factor", None, None, "N_genre"),
+    "L5_slot": c("lf", "persons counted one each", "unit-list cue", None, 0.5, "N_unitlist")}),
+ "I03": ("iconography", {
+    "L1_inventory": c("label_set", "classes officiant, bearer; offering genre", "presence only"),
+    "L3_document": c("prior", "offering genre", "merged genre factor", None, None, "N_genre"),
+    "L4_together": c("pairwise", "vessels with people", "procession pair", None, 0.5, "N_tog"),
+    "L6_word": c("lf", "words before vessel signs on people documents -> bearer/officiant", "role-word rule", None, 0.5, "N_roles")}),
+ "I04": ("iconography", {
+    "L1_inventory": c("label_set", "festival genre", "presence only"),
+    "L3_document": c("prior", "festival genre x channel perishable", "merged genre factor", None, None, "N_genre")}),
+ "I05": ("iconography", {
+    "L1_inventory": c("label_set", "libation: liquids given to cult; ritual vessels", "presence only"),
+    "L3_document": c("prior", "offering genre", "merged genre factor", None, None, "N_genre"),
+    "L4_together": c("pairwise", "liquids with vessel signs", "libation pair", None, 0.5, "N_tog"),
+    "L6_word": c("lf", "words ligatured with or before vessel signs -> vessel names", "vessel-word rule", None, 0.5, "N_vessels")}),
+ "I06": ("iconography", {
+    "L1_inventory": c("label_set", "sanctuary place class; votive offerings", "presence only"),
+    "L3_document": c("prior", "offering genre", "merged genre factor", None, None, "N_genre"),
+    "L4_together": c("pairwise", "goats with offerings", "peak-shrine pair", None, 0.5, "N_tog"),
+    "L6_word": c("lf", "words on offering documents and votives -> sanctuary/deity", "place-word rule", None, 0.5, "N_places")}),
+ "I07": ("iconography", {
+    "L1_inventory": c("label_set", "good saffron; women's work groups", "presence only"),
+    "L4_together": c("pairwise", "saffron with women", "work-group pair", None, 0.5, "N_tog")}),
+ "I08": ("iconography", {
+    "L1_inventory": c("label_set", "work gang with leader", "presence only"),
+    "L3_document": c("prior", "rations genre, channel clay", "merged genre factor", None, None, "N_genre"),
+    "L4_together": c("pairwise", "people with grain", "rations pair", None, 0.5, "N_tog"),
+    "L6_word": c("lf", "words heading people-with-grain documents -> work group / leader", "role-word rule", None, 0.5, "N_roles")}),
+ "I09": ("iconography", {
+    "L1_inventory": c("label_set", "title class; transaction 'received/delivered'", "presence only"),
+    "L6_word": c("lf", "heading words of delivery documents -> transaction/title", "transaction-word rule", None, 0.5, "N_trans")}),
+ "I10": ("iconography", {"L1_inventory": c("label_set", "fine cloth, dress", "presence only")}),
+ "I11": ("iconography", {"L1_inventory": c("label_set", "fish possible; sea trade", "presence only")}),
+ "I12": ("iconography", {
+    "L1_inventory": c("label_set", "feasting", "presence only"),
+    "L3_document": c("prior", "feasting issues, channel clay", "merged genre factor", None, None, "N_genre"),
+    "L4_together": c("pairwise", "food and drink with vessels", "feasting pair", None, 0.5, "N_tog")}),
+ "I13": ("iconography", {"L1_inventory": c("label_set", "honey possible", "presence only")}),
+ "A01": ("excavation", {
+    "L1_inventory": c("prior", "metal rare by count; ivory possible", "abundance band rare", None, 1.0, "N_abund"),
+    "L2_sign": c("likelihood", "metal is weighed", "weight measure after the sign (Linear A: talent sign *118, I9)", None, 1.0, "N_writing")}),
+ "A02": ("excavation", {"L1_inventory": c("label_set", "metal objects, double axes", "presence only")}),
+ "A03": ("excavation", {
+    "L2_sign": c("likelihood", "livestock with young/sex distinctions", "merged with A01 into the writing factor (same root, same layer)", None, 1.0, "N_writing")}),
+ "A04": ("excavation", {"L1_inventory": c("expectation", "share of religious words", "religious register present, small: E_q[share religious] <= 0.1 + slack")}),
+ "A05": ("excavation", {
+    "L3_document": c("group", "object type: stone/metal votive -> religious words", "dedicatory texts on votive objects, not clay accounts (cf. W4: the formula is on votive objects)", None, 1.0, "N_object")}),
+ "T01": ("reading", {"L3_document": c("prior", "record channel: bull/cult topics perishable", "target-derived; informed arm only", "I2", None, "N_channel")}),
+ "G01": ("assumption", {"L1_inventory": c("prior", "'other/unattested' label with reserved mass", "open world: lack of lore is not absence", None, None, "N_reserve")}),
+ "G02": ("assumption", {"L1_inventory": c("prior", "image themes attested-or-not", "number of works does not raise the prior", None, None, "N_reserve")}),
+ "G03": ("assumption", {"L3_document": c("prior", "P(topic on clay) = P(topic) x P(clay | topic)", "channel field of each statement", None, None, "N_channel")}),
+}
+
 # What a statement of each kind says about layers it does not encode (the 'none' reasons).
 def none_reason(sid, layer):
     p = sid[0]
@@ -270,9 +336,11 @@ def none_reason(sid, layer):
     if p == "N":
         return "a neighbour-archive pattern constrains document format and word classes, not this layer"
     if p == "G":
-        return "a working assumption about word types only"
+        return "a working assumption; it acts only on the layers where it is encoded"
     if p == "T":
         return "text-derived; encoded only where its informed rule acts"
+    if p == "I":
+        return "an image shows that an activity existed; it says nothing observable on this layer"
     return "no observable"
 
 def build(stmts, table, culture):
@@ -293,7 +361,7 @@ def build(stmts, table, culture):
                 full[L] = n(none_reason(s["id"], L))
         arm = "informed" if s["id"].startswith("T") or root == "reading" else "blind"
         rows.append({"id": s["id"], "culture": culture, "status": s["status"], "root": root, "arm": arm,
-                     "observable": s.get("observable"), "layers": full})
+                     "observable": s.get("observable"), **({"channel": s["channel"]} if "channel" in s else {}), "layers": full})
     for k in table:
         if k not in ids: errors.append(f"{culture} {k}: encoded but not a statement")
     return rows, errors
@@ -353,7 +421,7 @@ def other_sources():
 def main():
     out = {"_about": "Every lore statement encoded at every layer of the evidence tree. Built by analysis/co/factor_map.py; method in notes/method-evidence-tree.md. Cells with form 'none' give the reason the statement predicts nothing on that layer.",
            "layers": LAYERS, "forms": FORMS, "roots": ROOTS, "rows": [], "errors": []}
-    for culture, table in (("mycenaean", MYC), ("sumerian", SUM)):
+    for culture, table in (("mycenaean", MYC), ("sumerian", SUM), ("minoan", MIN)):
         stmts = json.load(open(os.path.join(D, culture, "statements.json")))["statements"]
         rows, errs = build(stmts, table, culture)
         out["rows"] += rows; out["errors"] += errs
