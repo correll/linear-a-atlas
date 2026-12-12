@@ -167,6 +167,12 @@ priors for the undeciphered script. They are used to show what perfect lore woul
 - Smoothed counts from related archives (alpha fitted by log score, Z206) replace hand lore at the writing layer for
   small archives, but not between large archives with different recording habits.
 
+- Word layer (Z207-Z208): lore rules about word kinds ('a word before a people sign is a person or a group', 'a word
+  in both archives is not a name', 'a heading names a place or office') carry almost no information on Linear B, even
+  with accuracies learned inside the archive (balanced 0.27-0.30, chance 0.20), and their accuracies do not transfer
+  between palaces. At the word layer, lore supplies the label inventory only; kinds come from within-archive
+  statistics learned from anchors.
+
 ## 9. Applying it to a new script
 
 1. Write the lore as statements (one fact, source, status, observable), with the root of each.

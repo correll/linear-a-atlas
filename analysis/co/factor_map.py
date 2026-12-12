@@ -76,14 +76,14 @@ MYC = {
     "L2_sign": c("likelihood", "liquids share one measure system", "a tie, not a known unit: signs of liquids should carry the same measure sign (the blind arm does not know which measure is liquid)", "W layer", 1.0, "M_writing"),
     "L3_document": c("group", "rooms with pithos benches -> liquid", "merged into the room factor", "Z193", 1.0, "M_room"),
     "L4_together": c("pairwise", "liquids with vessel signs", "storage jars and liquids recorded together", "Z195", 0.7, "M_tog"),
-    "L6_word": c("lf", "words before vessel signs -> vessel name / qualifier", "rule R5 (P04, A02, A11)", "Z179", 0.5, "R5_vessels")}),
+    "L6_word": c("lf", "words before vessel signs -> vessel name / qualifier", "rule R5 (P04, A02, A11)", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R5_vessels")}),
  "A03": ("excavation", {
     "L2_sign": c("likelihood", "VIN stamped on sealings from a jar store", "P(sign on a sealing from a liquid store | g liquid) high; independent of A10 (different sign, different target)", None, None, "M_sealing"),
     "L3_document": c("group", "Wine Magazine -> liquid", "merged into the room factor", "Z193", 1.0, "M_room")}),
  "A04": ("excavation", {
     "L3_document": c("group", "Knossos deposits (RCT, Arsenal) -> vehicle/armour kind", "room factor at Knossos; area codes not mapped yet (Z197)", None, 1.0, "M_room"),
     "L4_together": c("pairwise", "chariot, wheel and armour signs together", "equipment documents", "Z195", 0.7, "M_tog"),
-    "L6_word": c("lf", "words before vehicle/armour signs", "rule R4", "Z179", 0.5, "R4_equipment")}),
+    "L6_word": c("lf", "words before vehicle/armour signs", "rule R4", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R4_equipment")}),
  "A05": ("excavation", {
     "L1_inventory": c("label_set", "word classes craftsman, workplace", "classes exist"),
     "L3_document": c("group", "workshop rooms -> metal/equipment kind", "merged into the room factor; wrong for the NE Workshop tablets (Z193, post hoc)", "Z193", 1.0, "M_room")}),
@@ -91,20 +91,20 @@ MYC = {
     "L1_inventory": c("label_set", "word classes deity, recipient; offering genre", "offering texts exist"),
     "L3_document": c("prior", "offering genre exists, small", "genre prior", "W3-W4", None, "M_genre"),
     "L4_together": c("pairwise", "animals with vessels / liquids", "processions combine animals and vessels", None, 0.5, "M_offer"),
-    "L6_word": c("lf", "entries on offering-like documents -> deity/sanctuary", "rule R10 (A06, A07, N06)", "Z179", 0.5, "R10_offerings")}),
+    "L6_word": c("lf", "entries on offering-like documents -> deity/sanctuary", "rule R10 (A06, A07, N06)", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R10_offerings")}),
  "A07": ("excavation", {
     "L1_inventory": c("expectation", "share of religious words", "religious register present but small: E_q[share religious] <= 0.1 + slack"),
     "L3_document": c("prior", "offering genre small", "genre prior", "W3-W4", None, "M_genre"),
-    "L6_word": c("lf", "offering entries", "rule R10", "Z179", 0.5, "R10_offerings")}),
+    "L6_word": c("lf", "offering entries", "rule R10", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R10_offerings")}),
  "A08": ("zooarch", {
     "L1_inventory": c("prior", "abundance: OVIS/CAP staple, BOS/SUS common, cloth staple", "log prior from the band (goods_inventory.json)", "Z164-Z201 (A layer)", 1.0, "M_abund"),
     "L2_sign": c("likelihood", "staples carry large numbers; livestock carry sex marks", "number-size and sex-mark terms of the writing layer", "Z164, Z191", 1.0, "M_writing"),
     "L3_document": c("prior", "livestock and textile documents common", "genre prior", "W3-W4", None, "M_genre"),
-    "L6_word": c("lf", "words before livestock / cloth", "rules R2, R9", "Z179", 0.5, "R2_livestock")}),
+    "L6_word": c("lf", "words before livestock / cloth", "rules R2, R9", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R2_livestock")}),
  "A09": ("iconography", {
     "L1_inventory": c("label_set", "kind vehicle", "vehicles exist"),
     "L4_together": c("pairwise", "chariots with wheels", "equipment documents", "Z195", 0.7, "M_tog"),
-    "L6_word": c("lf", "words before vehicle signs", "rule R4", "Z179", 0.5, "R4_equipment")}),
+    "L6_word": c("lf", "words before vehicle signs", "rule R4", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R4_equipment")}),
  "A10": ("excavation", {
     "L1_inventory": c("prior", "metal rare by count of entries", "abundance band rare", "A layer", 1.0, "M_abund"),
     "L2_sign": c("likelihood", "metal is weighed", "P(weight measure after the sign | metal); merged with N04", "W layer", 1.0, "M_writing"),
@@ -112,73 +112,73 @@ MYC = {
  "A11": ("excavation", {
     "L1_inventory": c("label_set", "kind vessel (stirrup jar)", "vessels exist"),
     "L4_together": c("pairwise", "stirrup jars with liquids", "positive pair term", "Z195", 0.7, "M_tog"),
-    "L6_word": c("lf", "words before vessel signs", "rule R5", "Z179", 0.5, "R5_vessels")}),
+    "L6_word": c("lf", "words before vessel signs", "rule R5", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R5_vessels")}),
  "A12": ("geography", {
     "L3_document": c("group", "archive is a document variable; tables are learned per archive", "structural: no pooling of slot tables across archives (G11)", "G11"),
-    "L6_word": c("lf", "word in both archives -> not a local name", "rule R11 (G01, A12, N08)", "Z179", 0.5, "R11_both_archives")}),
+    "L6_word": c("lf", "word in both archives -> not a local name", "rule R11 (G01, A12, N08)", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R11_both_archives")}),
  "P01": ("pictograph", {
     "L2_sign": c("hard", "VIR, MUL = people", "pictograph read directly; definitional in the blind arm"),
-    "L5_slot": c("lf", "entry counted with a people sign -> person/worker group", "rule R1", "Z179", 0.5, "R1_people_count")}),
+    "L5_slot": c("lf", "entry counted with a people sign -> person/worker group", "rule R1", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R1_people_count")}),
  "P02": ("pictograph", {
     "L2_sign": c("hard", "livestock signs = their animals; sex marks", "pictographs are definitional; the sex mark also enters the writing likelihood (M_writing via A08)"),
-    "L6_word": c("lf", "words before livestock", "rule R2", "Z179", 0.5, "R2_livestock")}),
+    "L6_word": c("lf", "words before livestock", "rule R2", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R2_livestock")}),
  "P03": ("pictograph", {
     "L2_sign": c("hard", "BIG, CUR, ROTA = vehicle family", "definitional"),
     "L4_together": c("pairwise", "chariot with wheel", "merged pair term", "Z195", 0.7, "M_tog"),
-    "L6_word": c("lf", "words before vehicle signs", "rule R4", "Z179", 0.5, "R4_equipment")}),
+    "L6_word": c("lf", "words before vehicle signs", "rule R4", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R4_equipment")}),
  "P04": ("pictograph", {
     "L2_sign": c("hard", "*2xxVAS = vessel family", "definitional"),
-    "L6_word": c("lf", "words before vessel signs", "rule R5", "Z179", 0.5, "R5_vessels")}),
+    "L6_word": c("lf", "words before vessel signs", "rule R5", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R5_vessels")}),
  "P05": ("pictograph", {
     "L2_sign": c("hard", "armour and weapon signs = equipment family", "definitional"),
-    "L6_word": c("lf", "words before armour signs", "rule R4", "Z179", 0.5, "R4_equipment")}),
+    "L6_word": c("lf", "words before armour signs", "rule R4", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R4_equipment")}),
  "P06": ("pictograph", {
     "L2_sign": c("hard", "GRA, HORD = grain family; VIN = plant product", "definitional at family level; which grain is which is not")}),
  "P07": ("pictograph", {
     "L2_sign": c("hard", "TELA = cloth", "definitional"),
-    "L6_word": c("lf", "words before cloth", "rule R9", "Z179", 0.5, "R9_cloth")}),
+    "L6_word": c("lf", "words before cloth", "rule R9", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R9_cloth")}),
  "P08": ("pictograph", {
     "L1_inventory": c("label_set", "blind arm: one family 'unidentified goods sign'", "these signs are the unknowns g"),
     "L7_global": c("capacity", "one good per unknown sign, at most one sign per good", "the rows of the assignment", "Z158-Z201", None, "M_onetoone")}),
  "P09": ("numerals", {
     "L2_sign": c("likelihood", "measure signs after numbers", "P(measure | g), the writing layer W", "Z158-Z201 (W)", 1.0, "M_writing"),
-    "L5_slot": c("lf", "word with the sum of preceding amounts -> total", "rule R7 (N01, P09)", "Z179", 1.0, "R7_total"),
+    "L5_slot": c("lf", "word with the sum of preceding amounts -> total", "rule R7 (N01, P09)", "Z155, Z207", 1.0, "R7_total"),
     "L7_global": c("hard", "numerals and measure signs are not commodity words; total = sum of entries", "definitional")}),
  "N01": ("neighbour_archives", {
     "L1_inventory": c("label_set", "classes person, settlement, official, total", "the list format implies them"),
-    "L5_slot": c("lf", "heading -> settlement/official/heading term; last with sum -> total", "rules R6, R7", "Z179", 0.5, "R6_heading")}),
+    "L5_slot": c("lf", "heading -> settlement/official/heading term; last with sum -> total", "rules R6, R7", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R6_heading")}),
  "N02": ("neighbour_archives", {
     "L3_document": c("prior", "ration genre exists and is common", "genre prior", "W3-W4", None, "M_genre"),
     "L4_together": c("pairwise", "people signs with grain/food signs", "rations: people and staples on one document", "Z195", 0.7, "M_tog"),
-    "L5_slot": c("lf", "entries counted in people -> worker groups", "rule R1", "Z179", 0.5, "R1_people_count"),
-    "L6_word": c("lf", "words before cloth with groups", "rule R9", "Z179", 0.5, "R9_cloth")}),
+    "L5_slot": c("lf", "entries counted in people -> worker groups", "rule R1", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R1_people_count"),
+    "L6_word": c("lf", "words before cloth with groups", "rule R9", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R9_cloth")}),
  "N03": ("neighbour_archives", {
     "L3_document": c("prior", "herding genre exists", "genre prior", "W3-W4", None, "M_genre"),
-    "L6_word": c("lf", "words before livestock -> herder/settlement", "rule R2", "Z179", 0.5, "R2_livestock")}),
+    "L6_word": c("lf", "words before livestock -> herder/settlement", "rule R2", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R2_livestock")}),
  "N04": ("neighbour_archives", {
     "L2_sign": c("likelihood", "metal goes with weight units", "merged with A10 (two roots agree; the table is learned from data, the lore only sets the direction)", "W layer", 1.0, "M_writing"),
     "L3_document": c("prior", "metal-issue genre", "genre prior", "W3-W4", None, "M_genre")}),
  "N05": ("neighbour_archives", {
     "L3_document": c("prior", "equipment inventory genre", "genre prior", "W3-W4", None, "M_genre"),
     "L4_together": c("pairwise", "chariots with wheels", "merged pair term", "Z195", 0.7, "M_tog"),
-    "L6_word": c("lf", "words before vehicle/armour -> material/condition qualifier, holder", "rule R4", "Z179", 0.5, "R4_equipment")}),
+    "L6_word": c("lf", "words before vehicle/armour -> material/condition qualifier, holder", "rule R4", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R4_equipment")}),
  "N06": ("neighbour_archives", {
     "L3_document": c("prior", "small amounts of 3+ families -> offering genre", "genre signature", "W3-W4", None, "M_genre"),
     "L4_together": c("pairwise", "animals, oil, wine, cloth together in small amounts", "offering pair term", None, 0.5, "M_offer"),
-    "L6_word": c("lf", "entries on such documents -> deity/sanctuary/festival", "rule R10", "Z179", 0.5, "R10_offerings")}),
+    "L6_word": c("lf", "entries on such documents -> deity/sanctuary/festival", "rule R10", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R10_offerings")}),
  "N07": ("neighbour_archives", {
     "L3_document": c("prior", "grain-only documents with holders -> land genre", "informed arm only in practice: which measure is land is not known blind", "W3-W4", None, "M_genre")}),
  "N08": ("neighbour_archives", {
-    "L6_word": c("lf", "titles recur across lists and sites -> official", "rule R11", "Z179", 0.5, "R11_both_archives")}),
+    "L6_word": c("lf", "titles recur across lists and sites -> official", "rule R11", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R11_both_archives")}),
  "G01": ("assumption", {
-    "L6_word": c("lf", "word in both archives -> office/term/goods", "rule R11", "Z179", 0.5, "R11_both_archives")}),
+    "L6_word": c("lf", "word in both archives -> office/term/goods", "rule R11", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R11_both_archives")}),
  "G02": ("assumption", {
-    "L6_word": c("lf", "word before 3+ goods families -> operation", "rule R12", "Z179", 0.5, "R12_many_goods")}),
+    "L6_word": c("lf", "word before 3+ goods families -> operation", "rule R12", "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)", 0.5, "R12_many_goods")}),
  "T01": ("reading", {"L1_inventory": c("label_set", "informed arm: editorial goods families", "the answer key; never a prior for Linear A", "Z153")}),
- "T02": ("reading", {"L6_word": c("lf", "words before AES -> craftsman/owed", "informed rule I1", "Z179", 0.5, "I1_bronze")}),
- "T03": ("reading", {"L3_document": c("prior", "grain-only documents -> land genre", "informed rule I2", "Z179", 0.5, "I2_land")}),
- "T04": ("reading", {"L5_slot": c("lf", "people-counted entries -> groups not individuals", "informed rule I3 replaces R1", "Z179", 0.5, "I3_people_groups")}),
- "T05": ("reading", {"L6_word": c("lf", "offering entries -> deity/sanctuary/festival", "informed rule I4", "Z179", 0.5, "I4_offerings")}),
+ "T02": ("reading", {"L6_word": c("lf", "words before AES -> craftsman/owed", "informed rule I1", "Z155", 0.5, "I1_bronze")}),
+ "T03": ("reading", {"L3_document": c("prior", "grain-only documents -> land genre", "informed rule I2", "Z155", 0.5, "I2_land")}),
+ "T04": ("reading", {"L5_slot": c("lf", "people-counted entries -> groups not individuals", "informed rule I3 replaces R1", "Z155", 0.5, "I3_people_groups")}),
+ "T05": ("reading", {"L6_word": c("lf", "offering entries -> deity/sanctuary/festival", "informed rule I4", "Z155", 0.5, "I4_offerings")}),
  "T06": ("reading", {"L4_together": c("pairwise", "OLE with AROM", "informed pair; TOG in goods_inventory", "Z195", 0.7, "M_tog")}),
  "T07": ("reading", {"L3_document": c("prior", "series letter as genre", "informed arm only (series were assigned after reading)", "Z153", None, "M_genre")}),
 }
@@ -399,7 +399,7 @@ def other_sources():
      "goods_inventory.abundance": c("prior", "L1_inventory", "band rare/common/staple -> expected share of uses; enters as log prior per sign use (A layer)", "Z164-Z201", 1.0),
      "goods_inventory.together / goods_relations": c("pairwise", "L4_together", "pair term 0.7 vs share (C layer); dropped by Z197 outside Pylos", "Z195-Z197", 0.7),
      "pylos_rooms.json": c("group", "L3_document", "P(kind | room) summed over the room's tablets; inclusive arm for room 38", "Z193-Z198", 1.0),
-     "rules.json": c("lf", "L5_slot / L6_word", "each rule is one labelling function over word types; statements it lists are merged into it", "Z179", 0.5),
+     "rules.json": c("lf", "L5_slot / L6_word", "each rule is one labelling function over word types; statements it lists are merged into it", "Z155, Z207-Z208", 0.5),
      "concepts.json": c("label_set", "L1_inventory", "word-class inventory (person/place/transaction/religious/goods and sub-concepts)"),
      "evidence_store (linguistic priors)": {
         "list": c("likelihood", "L5_slot", "word in a list entry before an amount: P(slot | class), learned inside the archive (G11)"),

@@ -120,7 +120,7 @@
      "form": "lf",
      "target": "words before vessel signs -> vessel name / qualifier",
      "how": "rule R5 (P04, A02, A11)",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R5_vessels"
     },
@@ -213,7 +213,7 @@
      "form": "lf",
      "target": "words before vehicle/armour signs",
      "how": "rule R4",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R4_equipment"
     },
@@ -305,7 +305,7 @@
      "form": "lf",
      "target": "entries on offering-like documents -> deity/sanctuary",
      "how": "rule R10 (A06, A07, N06)",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R10_offerings"
     },
@@ -351,7 +351,7 @@
      "form": "lf",
      "target": "offering entries",
      "how": "rule R10",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R10_offerings"
     },
@@ -404,7 +404,7 @@
      "form": "lf",
      "target": "words before livestock / cloth",
      "how": "rules R2, R9",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R2_livestock"
     },
@@ -451,7 +451,7 @@
      "form": "lf",
      "target": "words before vehicle signs",
      "how": "rule R4",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R4_equipment"
     },
@@ -547,7 +547,7 @@
      "form": "lf",
      "target": "words before vessel signs",
      "how": "rule R5",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R5_vessels"
     },
@@ -591,7 +591,7 @@
      "form": "lf",
      "target": "word in both archives -> not a local name",
      "how": "rule R11 (G01, A12, N08)",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R11_both_archives"
     },
@@ -630,7 +630,7 @@
      "form": "lf",
      "target": "entry counted with a people sign -> person/worker group",
      "how": "rule R1",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R1_people_count"
     },
@@ -677,7 +677,7 @@
      "form": "lf",
      "target": "words before livestock",
      "how": "rule R2",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R2_livestock"
     },
@@ -724,7 +724,7 @@
      "form": "lf",
      "target": "words before vehicle signs",
      "how": "rule R4",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R4_equipment"
     },
@@ -767,7 +767,7 @@
      "form": "lf",
      "target": "words before vessel signs",
      "how": "rule R5",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R5_vessels"
     },
@@ -810,7 +810,7 @@
      "form": "lf",
      "target": "words before armour signs",
      "how": "rule R4",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R4_equipment"
     },
@@ -892,7 +892,7 @@
      "form": "lf",
      "target": "words before cloth",
      "how": "rule R9",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R9_cloth"
     },
@@ -976,7 +976,7 @@
      "form": "lf",
      "target": "word with the sum of preceding amounts -> total",
      "how": "rule R7 (N01, P09)",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207",
      "weight": 1.0,
      "factor_id": "R7_total"
     },
@@ -1020,7 +1020,7 @@
      "form": "lf",
      "target": "heading -> settlement/official/heading term; last with sum -> total",
      "how": "rules R6, R7",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R6_heading"
     },
@@ -1069,7 +1069,7 @@
      "form": "lf",
      "target": "entries counted in people -> worker groups",
      "how": "rule R1",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R1_people_count"
     },
@@ -1077,7 +1077,7 @@
      "form": "lf",
      "target": "words before cloth with groups",
      "how": "rule R9",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R9_cloth"
     },
@@ -1122,7 +1122,7 @@
      "form": "lf",
      "target": "words before livestock -> herder/settlement",
      "how": "rule R2",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R2_livestock"
     },
@@ -1216,7 +1216,7 @@
      "form": "lf",
      "target": "words before vehicle/armour -> material/condition qualifier, holder",
      "how": "rule R4",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R4_equipment"
     },
@@ -1264,7 +1264,7 @@
      "form": "lf",
      "target": "entries on such documents -> deity/sanctuary/festival",
      "how": "rule R10",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R10_offerings"
     },
@@ -1347,7 +1347,7 @@
      "form": "lf",
      "target": "titles recur across lists and sites -> official",
      "how": "rule R11",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R11_both_archives"
     },
@@ -1389,7 +1389,7 @@
      "form": "lf",
      "target": "word in both archives -> office/term/goods",
      "how": "rule R11",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R11_both_archives"
     },
@@ -1431,7 +1431,7 @@
      "form": "lf",
      "target": "word before 3+ goods families -> operation",
      "how": "rule R12",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155, Z207-Z208 (no transfer; ceiling 0.27-0.30)",
      "weight": 0.5,
      "factor_id": "R12_many_goods"
     },
@@ -1513,7 +1513,7 @@
      "form": "lf",
      "target": "words before AES -> craftsman/owed",
      "how": "informed rule I1",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155",
      "weight": 0.5,
      "factor_id": "I1_bronze"
     },
@@ -1543,7 +1543,7 @@
      "form": "prior",
      "target": "grain-only documents -> land genre",
      "how": "informed rule I2",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155",
      "weight": 0.5,
      "factor_id": "I2_land"
     },
@@ -1593,7 +1593,7 @@
      "form": "lf",
      "target": "people-counted entries -> groups not individuals",
      "how": "informed rule I3 replaces R1",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155",
      "weight": 0.5,
      "factor_id": "I3_people_groups"
     },
@@ -1639,7 +1639,7 @@
      "form": "lf",
      "target": "offering entries -> deity/sanctuary/festival",
      "how": "informed rule I4",
-     "implemented_in": "Z179",
+     "implemented_in": "Z155",
      "weight": 0.5,
      "factor_id": "I4_offerings"
     },
@@ -4399,7 +4399,7 @@
    "form": "lf",
    "target": "L5_slot / L6_word",
    "how": "each rule is one labelling function over word types; statements it lists are merged into it",
-   "implemented_in": "Z179",
+   "implemented_in": "Z155, Z207-Z208",
    "weight": 0.5
   },
   "concepts.json": {

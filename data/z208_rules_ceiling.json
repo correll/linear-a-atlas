@@ -1,0 +1,99 @@
+{
+ "KN": {
+  "loo": [
+   0.296,
+   -1.525
+  ],
+  "fired_on": 120,
+  "rule_kinds": {
+   "R1_people_count": {
+    "person": 1
+   },
+   "R2_livestock": {
+    "place": 14,
+    "goods": 1,
+    "person": 7,
+    "religious": 1
+   },
+   "R4_equipment": {
+    "transaction": 1,
+    "goods": 5
+   },
+   "R5_vessels": {},
+   "R6_heading": {
+    "place": 7,
+    "transaction": 8,
+    "goods": 13,
+    "person": 9,
+    "religious": 2
+   },
+   "R7_total": {
+    "religious": 1,
+    "person": 1
+   },
+   "R9_cloth": {
+    "goods": 3
+   },
+   "R10_offerings": {},
+   "R11_both_archives": {
+    "goods": 24,
+    "religious": 7,
+    "place": 3,
+    "transaction": 15,
+    "person": 27
+   },
+   "R12_many_goods": {
+    "transaction": 4,
+    "place": 6,
+    "goods": 1
+   }
+  }
+ },
+ "PY": {
+  "loo": [
+   0.268,
+   -1.598
+  ],
+  "fired_on": 97,
+  "rule_kinds": {
+   "R1_people_count": {
+    "person": 5,
+    "goods": 1
+   },
+   "R2_livestock": {
+    "place": 1,
+    "goods": 1,
+    "person": 2,
+    "transaction": 1
+   },
+   "R4_equipment": {},
+   "R5_vessels": {},
+   "R6_heading": {
+    "place": 6,
+    "goods": 4,
+    "person": 4,
+    "religious": 2
+   },
+   "R7_total": {},
+   "R9_cloth": {
+    "goods": 1
+   },
+   "R10_offerings": {},
+   "R11_both_archives": {
+    "goods": 24,
+    "religious": 7,
+    "place": 3,
+    "transaction": 15,
+    "person": 27
+   },
+   "R12_many_goods": {
+    "transaction": 1,
+    "place": 6,
+    "person": 2,
+    "goods": 1
+   }
+  }
+ },
+ "verdict": "FAILS",
+ "reading": "FAILS: even with accuracies learned on the test palace itself (leave-one-out), the blind Mycenaean rules read word kinds at 0.30 (Knossos) and 0.27 (Pylos) balanced, chance 0.20. The rules bind mixed kinds: R11 'in both archives' binds 27 persons of 76 words (the G01 assumption fails on Linear B as on Sumerian, Z156); R6 'heading' binds all five kinds about equally; R2 'before livestock' binds places (14) more than persons (7) at Knossos. As fixed in advance: the blind rules carry almost no word-kind information even in the best case; the word layer rests on within-archive statistics and anchors. Lore at the word layer is useful only as a label inventory (which kinds exist), not as rules."
+}
