@@ -1,0 +1,55 @@
+{
+ "at80_before": 315,
+ "at80_after": 288,
+ "labels_before": {
+  "transaction": 9,
+  "person": 90,
+  "name": 175,
+  "other": 25,
+  "place": 10,
+  "religious": 6
+ },
+ "labels_after": {
+  "transaction": 9,
+  "person": 90,
+  "name": 148,
+  "other": 25,
+  "place": 10,
+  "religious": 6
+ },
+ "lost": 27,
+ "lost_by_factors": {
+  "unit list+usage": 2,
+  "unit list": 25
+ },
+ "lost_words": [
+  "A-DU-ZA",
+  "A-MI-DA-O",
+  "A-NA",
+  "AU-SI-RE",
+  "DE-DI",
+  "DI-NA-U",
+  "DU-RI",
+  "I-KI-RA",
+  "KE-KI-RU",
+  "MA-KA-I-TA",
+  "MA-TE-TI",
+  "MA-TI-ZA-I-TE",
+  "NE-*22M",
+  "NI-MI",
+  "O-KA-MI-ZA-SI-I-NA",
+  "O-TE-JA",
+  "PA-TA-DA",
+  "RA-NA-TU-SU",
+  "RU-NI",
+  "SI-DI-JA",
+  "TA₂-TA-RE",
+  "TA₂-TI-TE",
+  "TE-RI",
+  "TU-MA",
+  "TU-SU",
+  "U-RE-WI",
+  "ZU-JU-PU₂"
+ ],
+ "reading": "PREDICTION HELD. With the unit-list rate for the class 'name' counted as the class is defined (person or place, 0.561 instead of person, title or place 0.854), words at 80%+ fall from 315 to 288: 27 'name' labels drop below 0.8 (25 resting on the unit list alone, 2 on unit list + usage); no label changes kind; the fine kinds (person 90, other 25, place 10, transaction 9, religious 6) are untouched. Alternative fix, owner's call: keep 0.854 and define the class as 'person, title or place' on the site. data/evidence.json and the site are not rebuilt (owner's decision); ULSTRICT=1 in co/evidence.py reproduces the strict store in data/evidence_ulstrict.json."
+}

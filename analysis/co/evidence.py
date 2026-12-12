@@ -136,7 +136,7 @@ for w in n:
         if c == "name" and r["factor"] == "list": h = SE["coarse_rates"]["list"].get(r["value"].replace(" (second round)", ""), h)
         if c == "name" and r["factor"] == "list" and n[w] <= 2 and SL:   # seen once or twice: one-list calibration (co/single_list_votes.py, 9 Dec)
             h = SL.get(r["value"].replace(" (second round)", ""), h)
-        if c == "name" and r["factor"] == "unit list": h = SE["coarse_rates"]["unit_list"]
+        if c == "name" and r["factor"] == "unit list": h = SE["coarse_rates"]["unit_list"] if not _os.environ.get("ULSTRICT") else round(sum(UL["Linear B"]["in_unit_lists"]["kinds"].get(k, 0) for k in ("person", "place")) / UL["Linear B"]["in_unit_lists"]["words"], 3)   # X2b (12 Dec): person or place only, as the class is defined
         if r["factor"] == "frequency": continue
         h = min(max(h, .01), .99)
         for c2 in cl: cl[c2] += math.log2(h if c2 == c else (1 - h) / 3)
