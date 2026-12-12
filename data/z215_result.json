@@ -1,0 +1,238 @@
+{
+ "n_words": 151,
+ "TEXT_EFFECT_B_vs_C": {
+  "concept_differs": 120,
+  "kind_differs": 120
+ },
+ "CLUE_EFFECT_B_vs_D": {
+  "concept_differs": 34,
+  "kind_differs": 10,
+  "words": {
+   "*21F-*118": [
+    "official",
+    "vessel"
+   ],
+   "DA-ME": [
+    "good:weapons",
+    "vessel"
+   ],
+   "DI-DE-RU": [
+    "person",
+    "vessel"
+   ],
+   "DI-RI-NA": [
+    "good:weapons",
+    "vessel"
+   ],
+   "DU-RE-ZA-SE": [
+    "person",
+    "vessel"
+   ],
+   "I-DA": [
+    "deity:female",
+    "received"
+   ],
+   "I-KA": [
+    "received",
+    "vessel"
+   ],
+   "I-QA-*118": [
+    "food:grain",
+    "vessel"
+   ],
+   "JA-*21F": [
+    "good:weapons",
+    "vessel"
+   ],
+   "JA-SA-SA-RA-ME": [
+    "offering:liquid",
+    "offering:figurine/object"
+   ],
+   "JA-SI": [
+    "place",
+    "received"
+   ],
+   "JE-DI": [
+    "good:weapons",
+    "vessel"
+   ],
+   "KI-RE-TA-NA": [
+    "good:weapons",
+    "vessel"
+   ],
+   "KI-RE-TA₂": [
+    "person",
+    "vessel"
+   ],
+   "KI-RI-TA₂": [
+    "good:weapons",
+    "vessel"
+   ],
+   "KU-NI-SU": [
+    "good:weapons",
+    "vessel"
+   ],
+   "KU-RA": [
+    "food:grain",
+    "vessel"
+   ],
+   "KU-RO": [
+    "good:weapons",
+    "vessel"
+   ],
+   "MI-NU-TE": [
+    "good:weapons",
+    "vessel"
+   ],
+   "PA-SE": [
+    "good:weapons",
+    "vessel"
+   ],
+   "PA₃-NI": [
+    "good:weapons",
+    "vessel"
+   ],
+   "PI-SA": [
+    "good:ivory",
+    "vessel"
+   ],
+   "PO-TO-KU-RO": [
+    "food:grain",
+    "vessel"
+   ],
+   "PU-RA₂": [
+    "good:weapons",
+    "vessel"
+   ],
+   "QA-NU-MA": [
+    "food:grain",
+    "vessel"
+   ],
+   "RE-ZA": [
+    "official",
+    "vessel"
+   ],
+   "RI-SU-MA": [
+    "good:weapons",
+    "vessel"
+   ],
+   "SA-RA": [
+    "food:grain",
+    "vessel"
+   ],
+   "SA-RA₂": [
+    "good:weapons",
+    "vessel"
+   ],
+   "SA-RO": [
+    "food:grain",
+    "vessel"
+   ],
+   "SA-RU": [
+    "good:weapons",
+    "vessel"
+   ],
+   "SI-TE": [
+    "place",
+    "received"
+   ],
+   "TI-TI-KU": [
+    "deity:female",
+    "received"
+   ],
+   "U-NA-KA-NA-SI": [
+    "offering:liquid",
+    "deity:female"
+   ]
+  }
+ },
+ "NEW_CONCEPTS_D_vs_A": {
+  "concept_differs": 20,
+  "kind_differs": 4
+ },
+ "gibbs_vs_cpsat_B": 101,
+ "kinds_A": {
+  "place": 25,
+  "person": 57,
+  "transaction": 28,
+  "religious": 16,
+  "goods": 25
+ },
+ "concepts_A": {
+  "person": 42,
+  "place": 24,
+  "received": 22,
+  "official": 15,
+  "metal": 15,
+  "deity:female": 14,
+  "food:grain": 9,
+  "act:pour": 2,
+  "offering:liquid": 2,
+  "owed": 2,
+  "assessment": 1,
+  "origin:sanctuary": 1,
+  "balance": 1,
+  "vessel": 1
+ },
+ "kinds_B": {
+  "place": 23,
+  "goods": 28,
+  "transaction": 33,
+  "person": 54,
+  "religious": 13
+ },
+ "concepts_B": {
+  "person": 41,
+  "vessel": 28,
+  "received": 27,
+  "place": 22,
+  "official": 13,
+  "deity:female": 12,
+  "act:pour": 2,
+  "owed": 2,
+  "assessment": 1,
+  "origin:sanctuary": 1,
+  "offering:figurine/object": 1,
+  "balance": 1
+ },
+ "kinds_C": {
+  "place": 123,
+  "person": 23,
+  "transaction": 5
+ },
+ "concepts_C": {
+  "place": 110,
+  "official": 15,
+  "origin:sanctuary": 12,
+  "offerer": 8,
+  "total": 3,
+  "assessment": 1,
+  "origin:place": 1,
+  "balance": 1
+ },
+ "kinds_D": {
+  "place": 25,
+  "person": 59,
+  "transaction": 30,
+  "religious": 15,
+  "goods": 22
+ },
+ "concepts_D": {
+  "person": 44,
+  "place": 24,
+  "received": 24,
+  "official": 15,
+  "good:weapons": 15,
+  "deity:female": 13,
+  "food:grain": 6,
+  "act:pour": 2,
+  "offering:liquid": 2,
+  "owed": 2,
+  "assessment": 1,
+  "origin:sanctuary": 1,
+  "balance": 1,
+  "good:ivory": 1
+ },
+ "B_words_on_new_concepts": {},
+ "reading": "Clue prior added to the Z147 corpus model (151 recurring words, 56 concepts, exact CP-SAT optima in all four runs). TEXT EFFECT: without the word-use evidence 120 of 151 words change concept, all of them change kind (prior + lore alone read 110 words as places): the text sets the kinds, as predicted. CLUE EFFECT: 34 words change concept, only 10 change kind. No word takes a new Minoan concept (none bull-leaping, purple dye, saffron). Why: the model's text evidence is per KIND (slot, number size, commodity family, object type, register), so within a kind the concept is set by the prior alone, and the 'same goods' pair term pulls all goods words onto one concept - the prior's top goods concept (vessel with clue weights, weapons with a flat prior over 56 concepts, metal in Z147's original 36). The clue prior therefore rates whole corpora (a corpus of vessels and sanctuaries scores higher than one of linen and contests) but cannot pick out which word is which concept. Needed: concept-level observables (the logogram written next to the word, the object type, the site's own finds). Model defects visible here and not new: KU-RO read as goods (sig=False default; Z148's sum signature reads it as total). Gibbs mode agrees with the CP-SAT optimum on 101 of 151 words in run B."
+}
