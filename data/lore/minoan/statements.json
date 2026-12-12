@@ -1,0 +1,247 @@
+{
+ "_about": "Minoan lore statements for the evidence tree (12 Dec 2026), written from the image and object catalogues (data/iconography.json, data/artifacts.json) in our own words. FROZEN at commit before any use in a fit. Not blind to Linear A in general: the author has seen Linear A sign and word counts during this project; no statement uses them, except T01, which is target-derived and informed-arm only. Fields as data/lore/mycenaean/statements.json plus 'channel': where the topic would be written (clay accounts, perishable documents, votive objects, unknown).",
+ "statements": [
+  {
+   "id": "I01",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "Young athletes vaulted or grappled charging bulls in front of spectators; the theme is shown on a wall painting, an ivory figurine and a carved stone vessel.",
+   "source": "data/iconography.json: Bull-Leaping Fresco (Knossos, LM II, partly later), Ivory bull-leaper (Knossos, MM IIIB), Boxer Rhyton (Haghia Triada, LM I)",
+   "observable": "cattle sign; lists of persons counted one each; document genre",
+   "effect": "bull sports existed: genre 'festival/participants', word class 'athlete/participant', bulls (male cattle) among goods",
+   "channel": "perishable"
+  },
+  {
+   "id": "I02",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "Boxing and other contests between athletes (boxers with helmets and gloves, an acrobat bending backwards) were shown on painted walls, stone vessels and a sword pommel.",
+   "source": "data/iconography.json: Boxer Rhyton (Haghia Triada, LM I), Boxers fresco (Tylissos, LM IA), Acrobat sword pommel (Malia, MM)",
+   "observable": "lists of persons counted one each",
+   "effect": "contests existed: same genre and word class as I01; equally likely as bull sports (two attested works each counts the same: G02)",
+   "channel": "unknown"
+  },
+  {
+   "id": "I03",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "Processions of men, some in long robes, carried vessels and walked to music.",
+   "source": "data/iconography.json: Procession Fresco and Cup-bearer (Knossos, LM I), Harvester Vase (Haghia Triada, LM I)",
+   "observable": "vessel signs; people signs; offering genre",
+   "effect": "processions with vessels: offering genre; word classes officiant, bearer; vessels with people",
+   "channel": "unknown"
+  },
+  {
+   "id": "I04",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "Large crowds gathered at shrines in the palace courts and watched dances in groves of trees.",
+   "source": "data/iconography.json: Grandstand (Temple) Fresco, Sacred Grove and Dance (Knossos, LM I)",
+   "observable": "document genre",
+   "effect": "festivals with many people existed: festival genre",
+   "channel": "perishable"
+  },
+  {
+   "id": "I05",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "Liquids were poured from special vessels (bull's-head and other rhyta, stone chalices, rock-crystal vessels) in rites.",
+   "source": "data/artifacts.json: Bull's head rhyta (Knossos; Zakros, LM IB), Rock-crystal rhyton and Stone ritual vessels (Zakros), Lion's head rhyton (Knossos)",
+   "observable": "vessel signs; liquids",
+   "effect": "libation: liquids (wine, oil) given to cult; vessel words; offering genre",
+   "channel": "unknown"
+  },
+  {
+   "id": "I06",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "Mountain-top sanctuaries received offerings; goats appear at a peak shrine and clay figurines of people and animals were left there.",
+   "source": "data/iconography.json: Peak Sanctuary Rhyton (Zakros, LM IB); data/artifacts.json: Clay votive figurines (Iouktas), Bronze votive figurines and offering tables (Syme)",
+   "observable": "goat sign; offering genre",
+   "effect": "offerings of animals and objects to sanctuaries: offering genre; place class for sanctuaries",
+   "channel": "unknown"
+  },
+  {
+   "id": "I07",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "Women gathered crocus flowers (saffron), shown on wall paintings at Knossos and Akrotiri.",
+   "source": "data/iconography.json: Crocus panel (Knossos, LM IA), Saffron Gatherers and goddess (Thera, LM IA)",
+   "observable": "aromatic/dye signs",
+   "effect": "saffron collected: good 'saffron' present; women's work groups",
+   "channel": "unknown"
+  },
+  {
+   "id": "I08",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "A gang of men with tools and a leader marched to harvest or sowing, singing to a sistrum.",
+   "source": "data/iconography.json: Harvester Vase (Haghia Triada, LM I)",
+   "observable": "people signs with grain",
+   "effect": "organised work gangs: people counted with grain (rations); word class work group, leader",
+   "channel": "clay"
+  },
+  {
+   "id": "I09",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "A leader holding a staff received a man carrying hides; a figure stands on a town with a staff on a sealing.",
+   "source": "data/iconography.json: Chieftain Cup (Haghia Triada, MM III-LM I), Master Impression (Khania, LM IB)",
+   "observable": "hides/cloth signs; heading words",
+   "effect": "deliveries to a leader: transaction words (received, delivered); title class",
+   "channel": "unknown"
+  },
+  {
+   "id": "I10",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "Elite women wore elaborate flounced dresses and jewellery.",
+   "source": "data/iconography.json: Ladies in Blue (Knossos, MM IIIB); data/artifacts.json: Snake goddess figurines (dress), jewellery (Poros)",
+   "observable": "cloth signs",
+   "effect": "fine cloth and dress: cloth goods present; no word-level effect",
+   "channel": "unknown"
+  },
+  {
+   "id": "I11",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "Ships with oars and a flotilla arriving at a town are painted at Akrotiri; dolphins and sea life decorate Knossos.",
+   "source": "data/iconography.json: Flotilla and Fishermen (West House, Thera, LM IA), Dolphin Fresco (Knossos)",
+   "observable": "none directly",
+   "effect": "seafaring and fish: goods by sea; fish possible",
+   "channel": "unknown"
+  },
+  {
+   "id": "I12",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "Sets of fine drinking and serving vessels and giant bronze cauldrons point to feasts.",
+   "source": "data/artifacts.json: Kamares ware royal service (Phaistos), Giant bronze cauldrons (Tylissos)",
+   "observable": "vessel signs; liquids; foodstuff",
+   "effect": "feasting: food and drink issued in quantity; vessels",
+   "channel": "clay"
+  },
+  {
+   "id": "I13",
+   "provenance": "I",
+   "status": "secure",
+   "verified": false,
+   "statement": "A gold pendant shows bees (or wasps) around a honeycomb.",
+   "source": "data/iconography.json: Malia pendant (Malia, MM)",
+   "observable": "none directly",
+   "effect": "honey possible among goods",
+   "channel": "unknown"
+  },
+  {
+   "id": "A01",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Copper came as oxhide-shaped ingots, found at Haghia Triada and Zakros; elephant tusks were found at Zakros.",
+   "source": "data/artifacts.json: Copper oxhide ingots (Haghia Triada), Elephant tusks and copper ingots (Zakros)",
+   "observable": "metal and weight signs",
+   "effect": "metal imported and weighed: metal good, weight measures; ivory possible",
+   "channel": "clay"
+  },
+  {
+   "id": "A02",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Long swords, ceremonial axes and many bronze double axes were made; double axes were also left as votives in caves.",
+   "source": "data/artifacts.json: Leopard axe and long sword (Malia), Gold and bronze double axes (Arkhalkhori), Votive bronzes (Psykhro)",
+   "observable": "metal signs",
+   "effect": "metal objects; double axe as cult object",
+   "channel": "unknown"
+  },
+  {
+   "id": "A03",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Faience plaques and clay figurines show cows with calves and goats with kids.",
+   "source": "data/artifacts.json: Faience plaques cow and calf, goat and kids (Knossos), Clay votive figurines (Iouktas)",
+   "observable": "livestock signs, sex/young marks",
+   "effect": "young animals recorded: livestock with age or sex distinctions",
+   "channel": "unknown"
+  },
+  {
+   "id": "A04",
+   "provenance": "A",
+   "status": "contested",
+   "verified": false,
+   "statement": "A small shrine at Anemospilia, destroyed by earthquake, held the remains of a person on an altar-like platform; read by its excavators as sacrifice, by others differently.",
+   "source": "data/artifacts.json: Shrine of Anemospilia (Archanes, MM)",
+   "observable": "none directly",
+   "effect": "religious register; no word-level effect",
+   "channel": "unknown"
+  },
+  {
+   "id": "A05",
+   "provenance": "A",
+   "status": "secure",
+   "verified": false,
+   "statement": "Writing was also cut or painted on non-clay objects: stone offering tables, a bronze double axe, gold and silver pins.",
+   "source": "data/artifacts.json: Inscribed bronze double axe (Arkhalkhori); offering tables (Syme)",
+   "observable": "object type",
+   "effect": "religious and dedicatory texts are on stone and metal, not on clay accounts: the offering genre's words appear on votive objects",
+   "channel": "votive"
+  },
+  {
+   "id": "T01",
+   "provenance": "T",
+   "status": "secure",
+   "verified": false,
+   "statement": "Gold rings showing bull-leaping and cult scenes sealed only uninscribed parcel and document sealings at Khania, not the clay accounts.",
+   "source": "project finding I2 (P14), from SigLA and CMS V Suppl. 1A, crediting Rehak and Younger 1998, Hallager, Weingarten",
+   "observable": "seal on inscribed vs uninscribed objects",
+   "effect": "record channel: bull and cult topics went to the perishable archive; target-derived (Linear A record), informed arm only",
+   "channel": "perishable"
+  },
+  {
+   "id": "G01",
+   "provenance": "G",
+   "status": "assumption",
+   "verified": false,
+   "statement": "An activity with no picture or find may still have been recorded; lack of lore is not evidence of absence.",
+   "source": "our working assumption",
+   "observable": "none",
+   "effect": "keep an 'other/unattested' label with reserved prior mass in every inventory",
+   "channel": "unknown"
+  },
+  {
+   "id": "G02",
+   "provenance": "G",
+   "status": "assumption",
+   "verified": false,
+   "statement": "How many pictures of a theme survive and are displayed measures preservation and museum selection, not how often the activity happened.",
+   "source": "our working assumption (the catalogues are selections of famous pieces)",
+   "observable": "none",
+   "effect": "themes enter as attested or not; the number of works does not raise the prior",
+   "channel": "unknown"
+  },
+  {
+   "id": "G03",
+   "provenance": "G",
+   "status": "assumption",
+   "verified": false,
+   "statement": "A topic is written on clay tablets only if it was accounted on clay; topics of the perishable or votive record leave few words in the accounts.",
+   "source": "our working assumption, motivated by T01 and A05",
+   "observable": "object type of documents",
+   "effect": "topic prior on clay = P(topic) x P(clay | topic); channel taken from each statement's 'channel' field",
+   "channel": "unknown"
+  }
+ ]
+}
