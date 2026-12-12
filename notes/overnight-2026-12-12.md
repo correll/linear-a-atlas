@@ -3,7 +3,7 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z183_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z184_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -35,6 +35,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z181 | Sumerian words, kind only | lore vs a no-lore unit rule | ORACC lemmas | lore 0.66, rule 0.59: a small edge (bread, beer, reed are counted but not animals) |
 | Z182 | same, controls | shuffled lore; best possible unit rule | same | edge is real: shuffled 0.28, best unit rule 0.59 |
 | Z183 | Sumerian words, right good once the kind is right | lore vs shuffled lore | same | 2.8-4.2x chance (p 0.02-0.04): cheese, beer, malt, garlic, silver, wool right; oil -> cheese |
+| Z184 | same, 34 / 100 / 250 tablets | same | same | shows only at 250 tablets; at Linear A's 34 too few words |
 
 ## What the numbers say
 
@@ -72,7 +73,8 @@ On Sumerian words (test archives, never used to write or tune the lore) the lore
 into kinds (0.66 vs 0.59; shuffled lore 0.28), and once the kind is right it picks the right good at about 3 times
 chance (cheese, beer, malt, garlic, silver, wool; p 0.02-0.04). It still misses oil (taken as cheese) and cannot tell
 sheep, lamb, pig and donkey apart. In a script that writes goods as words with units, the owner's idea gives a real but
-modest signal; in Linear A, whose records show only fractions and counts, the same lore gives nothing beyond the format.
+modest signal, but it needs about 250 tablets to show (Z184; at Linear A's 34 it is lost among too few words). In
+Linear A, whose records show only fractions and counts, the same lore gives nothing beyond the format.
 
 ## The ceiling, without any lore (Z178)
 Even a perfect description of each crop cannot do better than the records allow. From what a Linear A tablet records

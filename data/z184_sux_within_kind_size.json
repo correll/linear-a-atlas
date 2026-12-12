@@ -1,0 +1,29 @@
+{
+ "rows": [
+  {
+   "size": 34,
+   "mean_gold_words": 8.6,
+   "mean_ratio": 3.73,
+   "kind_right": 0.654,
+   "draws_passing": 8,
+   "draws": 20
+  },
+  {
+   "size": 100,
+   "mean_gold_words": 20.1,
+   "mean_ratio": 2.97,
+   "kind_right": 0.621,
+   "draws_passing": 5,
+   "draws": 20
+  },
+  {
+   "size": 250,
+   "mean_gold_words": 33.1,
+   "mean_ratio": 2.88,
+   "kind_right": 0.62,
+   "draws_passing": 11,
+   "draws": 20
+  }
+ ],
+ "verdict": "prediction holds: fails at 34 tablets (8 of 20 draws pass; mean ratio 3.7x on ~9 gold words) and at 100 (5 of 20), passes at 250 (11 of 20; ratio 2.9x on ~33 words). The mean ratio stays near 3x at every size, so the signal is there but too few scorable words below ~250 tablets separate it from shuffled lore. Even with Sumerian-quality records, a Linear A-sized word corpus could not show it."
+}
