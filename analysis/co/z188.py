@@ -36,6 +36,7 @@ if __name__ == "__main__":
         kept = [w for w, f in cands.items() if c(w, f)]; hits = [w for w in kept if C.KEY.get(w) == cands[w]]
         out[name] = dict(kept=len(kept), key_right=len(hits), precision=round(len(hits) / max(1, len(kept)), 3),
                          recall=round(len([w for w in keyk if w in hits]) / max(1, len(keyk)), 3), key_kept=hits)
-        print(name, {k: v for k, v in out[name].items() if k != "key_kept"}, hits, flush=True)
+        out[name]["all_kept"] = sorted((w, cands[w]) for w in kept) if name == "both" else None
+        print(name, {k: v for k, v in out[name].items() if k not in ("key_kept", "all_kept")}, hits, flush=True)
     out["key_words_on_3plus_tablets"] = keyk
     json.dump(out, open(B.ROOT + "/data/z188_lb_context_precision.json", "w"), indent=1, ensure_ascii=False)

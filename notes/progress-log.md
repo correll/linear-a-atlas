@@ -1042,3 +1042,4 @@
 - 06:17Z 12 Dec: Z185. Sumerian ablation: measuring units carry kind and within-kind; abundance nothing; hand-written size lists hurt (flat sizes get oil right, post hoc).
 - 06:22Z 12 Dec: Z186. Girsu: size lists neither help nor hurt (Z185 post hoc not confirmed); full lore within-kind 2.6x, p 0.06 (Z183 weaker here).
 - 06:31Z 12 Dec: Z187. Word level, Linear B: goods words sit on their own goods' tablets (recall 0.80) but are 0-7% of the words tied to those tablets (oil 1 of 34). Context gives the domain, not the meaning.
+- 06:35Z 12 Dec: Z188. Second cues lift word-level precision only to 0.075 (3 of 40); post hoc, a third of the kept words describe goods (cloth types, chariot fittings), the rest are shepherds and places.

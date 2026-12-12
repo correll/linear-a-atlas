@@ -1,0 +1,233 @@
+{
+ "none": {
+  "kept": 438,
+  "key_right": 8,
+  "precision": 0.018,
+  "recall": 0.8,
+  "key_kept": [
+   "ko-wo",
+   "ko-wa",
+   "ko-ri-ja-do-no",
+   "pa-we-a",
+   "i-qi-ja",
+   "pe-mo",
+   "e-ra3-wo",
+   "ka-ko"
+  ],
+  "all_kept": null
+ },
+ "before": {
+  "kept": 83,
+  "key_right": 3,
+  "precision": 0.036,
+  "recall": 0.3,
+  "key_kept": [
+   "ko-ri-ja-do-no",
+   "pe-mo",
+   "ka-ko"
+  ],
+  "all_kept": null
+ },
+ "frequent": {
+  "kept": 176,
+  "key_right": 7,
+  "precision": 0.04,
+  "recall": 0.7,
+  "key_kept": [
+   "ko-wo",
+   "ko-wa",
+   "ko-ri-ja-do-no",
+   "pa-we-a",
+   "pe-mo",
+   "e-ra3-wo",
+   "ka-ko"
+  ],
+  "all_kept": null
+ },
+ "both": {
+  "kept": 40,
+  "key_right": 3,
+  "precision": 0.075,
+  "recall": 0.3,
+  "key_kept": [
+   "ko-ri-ja-do-no",
+   "pe-mo",
+   "ka-ko"
+  ],
+  "all_kept": [
+   [
+    "*56-ko-we",
+    "livestock"
+   ],
+   [
+    "a-ke-o-jo",
+    "livestock"
+   ],
+   [
+    "a-ma",
+    "grain"
+   ],
+   [
+    "a-te-jo",
+    "livestock"
+   ],
+   [
+    "a3-mi-re-we",
+    "livestock"
+   ],
+   [
+    "da-*22-to",
+    "livestock"
+   ],
+   [
+    "da-mi-ni-jo",
+    "livestock"
+   ],
+   [
+    "da-ra-ko",
+    "livestock"
+   ],
+   [
+    "do-so-mo",
+    "grain"
+   ],
+   [
+    "e-ka-ra-e-we",
+    "livestock"
+   ],
+   [
+    "e-ko-so",
+    "livestock"
+   ],
+   [
+    "ka-ko",
+    "metal"
+   ],
+   [
+    "ko-ri-ja-do-no",
+    "food"
+   ],
+   [
+    "ko-u-ra",
+    "textile"
+   ],
+   [
+    "ku-re-we",
+    "people"
+   ],
+   [
+    "ku-ta-to",
+    "livestock"
+   ],
+   [
+    "me-ri",
+    "equipment"
+   ],
+   [
+    "o-da-twe-ta",
+    "equipment"
+   ],
+   [
+    "o-pi-i-ja-pi",
+    "equipment"
+   ],
+   [
+    "pa-ra-jo",
+    "livestock"
+   ],
+   [
+    "pe-mo",
+    "grain"
+   ],
+   [
+    "pe-ṃọ",
+    "grain"
+   ],
+   [
+    "po-ku-ta",
+    "people"
+   ],
+   [
+    "po-se-da-o-ne",
+    "grain"
+   ],
+   [
+    "pu-na-so",
+    "livestock"
+   ],
+   [
+    "pu-so",
+    "livestock"
+   ],
+   [
+    "qe-ra-si-ja",
+    "liquid"
+   ],
+   [
+    "ra-ja",
+    "livestock"
+   ],
+   [
+    "ra-su-to",
+    "livestock"
+   ],
+   [
+    "ra-to",
+    "livestock"
+   ],
+   [
+    "re-u-ko-nu-ka",
+    "textile"
+   ],
+   [
+    "ri-jo-no",
+    "livestock"
+   ],
+   [
+    "ru-ki-to",
+    "livestock"
+   ],
+   [
+    "te-mi-dwe-ta",
+    "equipment"
+   ],
+   [
+    "tu-na-no",
+    "textile"
+   ],
+   [
+    "u-ta-jo-jo",
+    "livestock"
+   ],
+   [
+    "we-je-ke-e",
+    "equipment"
+   ],
+   [
+    "we-we-si-jo-jo",
+    "livestock"
+   ],
+   [
+    "zo-a",
+    "liquid"
+   ],
+   [
+    "⌟pe-mo",
+    "grain"
+   ]
+  ]
+ },
+ "key_words_on_3plus_tablets": [
+  "e-ra3-wo",
+  "me-ri",
+  "ko-ri-ja-do-no",
+  "pe-mo",
+  "pe-ma",
+  "ka-ko",
+  "pa-we-a",
+  "i-qi-ja",
+  "ko-wo",
+  "ko-wa"
+ ],
+ "verdict": "FAILS (prediction right): pooled precision none 0.018 (recall 0.8), 'before' 0.036 (0.3), 'frequent' 0.040 (0.7), both 0.075 (0.3); no cue reaches 0.2. POST HOC reading of the 40 words kept by both cues: about 12 are descriptions of goods rather than their names (cloth types ko-u-ra, re-u-ko-nu-ka, tu-na-no; wheel and chariot fittings o-da-twe-ta, te-mi-dwe-ta, o-pi-i-ja-pi, we-je-ke-e; pe-mo variants), about 0.3; the livestock-tied words are shepherds and places. In Linear B the logogram names the good and the words beside it describe it or name who holds it; the name of a good is rarely written as a word at all."
+}

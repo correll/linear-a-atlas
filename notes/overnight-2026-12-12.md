@@ -19,7 +19,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 - **For Linear A it does not work:** its records barely separate the crop signs from each other (balanced accuracy 0.275,
   chance 0.17), its corpus is far below 250 tablets, and the one apparent hit (Z165, 5 of 10) was luck of one lore file.
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z187_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z188_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -55,6 +55,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z185 | Sumerian words, lore details removed one at a time | ablations | same | the measuring units carry it; abundance nothing; my size lists seemed to hurt (post hoc) |
 | Z186 | Girsu archive | full vs no size lists | same | not confirmed (level); full lore within kind 2.6x, p 0.06: weaker than on the test archives |
 | Z187 | Linear B words, by the goods on their tablets | 'oil on the tablet -> oil word' | 20 known goods words | goods words do sit with their goods (0.80) but are 1 in 34 of the words on oil tablets |
+| Z188 | same, plus 'stands before the sign' and 'frequent' | same | same | precision only 0.075; kept words describe goods (cloth types, fittings) or are shepherds and places |
 
 ## Lessons for the method
 1. **The optimiser was never the limit.** Exact assignment, MILP, local search and Gibbs sampling all find their
