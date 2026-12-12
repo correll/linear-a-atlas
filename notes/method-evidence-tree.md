@@ -100,6 +100,9 @@ priors for the undeciphered script. They are used to show what perfect lore woul
   out-of-fold on one archive and apply them to another, non-negative, shrunk toward the a-priori values.
 - With few known answers (goods: ~10-25 per archive), fit **only** ρ (and at most one temperature) on held-out
   archives by log score. Report the weights used and their sensitivity.
+- Tables counted on a known archive enter as a Dirichlet update of the lore table, P = (κ·P_lore + counts)/(κ + n),
+  one table at a time, and only tables that pass a transfer check between two known archives (Z204: measure mix
+  fails, size mix passes for small archives). Lore and counts on the same table are ONE factor, never two.
 
 ## 6. Inference and output
 
@@ -139,6 +142,13 @@ priors for the undeciphered script. They are used to show what perfect lore woul
   partner.
 - Small archives still prefer averaging on exact accuracy (Thebes, Mycenae+Tiryns, Z201): with few uses the
   tempering parameter is poorly determined.
+- Exact accuracy has ties: goods with identical lore tie under permutation, so a single Hungarian run reports an
+  arbitrary tie-break (Z202). Report exact as the mean over random tie-breaks (Pylos lore 0.327, not 0.364).
+- Statistical priors from another archive (Z202-Z204): tables counted on one palace are WORSE than the hand lore at
+  the other palace, because which measure sign follows a good does not transfer between archives; counted size mixes
+  help the small archives; a single fitted weight for the counts does not carry (Z203). So the statistical prior is
+  combined table by table, each table checked for transfer between known archives before it is used, not with one
+  global weight.
 
 ## 9. Applying it to a new script
 

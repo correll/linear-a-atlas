@@ -1,0 +1,107 @@
+{
+ "Pylos": {
+  "lore": [
+   -2.714,
+   0.327
+  ],
+  "all": [
+   -3.605,
+   0.273
+  ],
+  "only_m": [
+   -3.397,
+   0.203
+  ],
+  "only_s": [
+   -2.888,
+   0.409
+  ],
+  "only_x": [
+   -2.698,
+   0.453
+  ],
+  "only_b": [
+   -2.793,
+   0.273
+  ]
+ },
+ "Knossos": {
+  "lore": [
+   -2.677,
+   0.324
+  ],
+  "all": [
+   -3.18,
+   0.325
+  ],
+  "only_m": [
+   -3.153,
+   0.329
+  ],
+  "only_s": [
+   -2.702,
+   0.371
+  ],
+  "only_x": [
+   -2.674,
+   0.348
+  ],
+  "only_b": [
+   -2.694,
+   0.332
+  ]
+ },
+ "Thebes": {
+  "lore": [
+   -1.49,
+   0.133
+  ],
+  "all": [
+   -1.485,
+   0.143
+  ],
+  "only_m": [
+   -1.748,
+   0.143
+  ],
+  "only_s": [
+   -1.369,
+   0.286
+  ],
+  "only_x": [
+   -1.489,
+   0.133
+  ],
+  "only_b": [
+   -1.489,
+   0.133
+  ]
+ },
+ "Mycenae+Tiryns": {
+  "lore": [
+   -2.42,
+   0.216
+  ],
+  "all": [
+   -1.945,
+   0.375
+  ],
+  "only_m": [
+   -2.278,
+   0.375
+  ],
+  "only_s": [
+   -1.984,
+   0.25
+  ],
+  "only_x": [
+   -2.422,
+   0.216
+  ],
+  "only_b": [
+   -2.454,
+   0.199
+  ]
+ },
+ "reading": "Prediction wrong. The palace loss comes from the counted MEASURE mix (log score Pylos -3.40 vs lore -2.71, Knossos -3.15 vs -2.68, Thebes -1.75 vs -1.49): which measure sign follows a good does not transfer between archives. The counted SIZE mix helps the small archives (Thebes -1.37 vs -1.49, Mycenae+Tiryns -1.98 vs -2.42) at a small cost at the palaces (-2.89 vs -2.71, -2.70 vs -2.68; exact up). The counted SEX share helps the palaces slightly (-2.70, -2.67; tie-aware exact Pylos 0.45 vs 0.33) and is neutral elsewhere. The band helps nowhere. By the reading fixed in advance no component helps the small archives without hurting the palaces, so Linear A gets the lore tables alone. Post hoc: size + sex counted, measure and band from lore, may help everywhere, but with only four Linear B archives there is none left to confirm it on."
+}

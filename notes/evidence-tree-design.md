@@ -48,7 +48,8 @@ The find-context layer needs room-by-room find lists for Linear A sites before i
 | Z198 join as a proper likelihood (sum over uses) | room layer still cannot name oil (it acts on the family); post hoc, summed writing + abundance best at Pylos (0.302) |
 | Z199 confirmation at Knossos | confirmed: summed writing + abundance 0.328 vs 0.198 averaged (80% of halves); small archives do not gain |
 | Z200 tempered join, rho fitted on exact accuracy | does not carry: exact is too noisy to fit on |
-| Z201 tempered join, rho fitted on log score | carries: rho 0.2 (~5 effective uses per sign); Pylos 0.364, best calibration at Pylos and Thebes; plain sum grossly overconfident |
+| Z201 tempered join, rho fitted on log score | carries: rho 0.2 (~5 effective uses per sign); Pylos 0.364 (0.327 tie-aware, Z202), best calibration at Pylos and Thebes; plain sum grossly overconfident |
+| Z202-Z204 lore vs tables counted on another archive | counts from the other palace hurt at the palaces (measure mix does not transfer), size mix helps small archives; no single weight carries; Linear A keeps the lore tables |
 
 Reading: joined, the layers help where each has something to say (Pylos: oil rooms, goods recorded together); each
 alone is weak. The gain is 1-2 goods per layer at Pylos and did NOT replicate (Z197): of the new layers, none yet
