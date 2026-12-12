@@ -7,7 +7,7 @@ Use: fit(state, holdout=set(), geo=True) -> dict. Switch state: dict switch -> v
 import os, json, math, collections
 import numpy as np
 ROOT = os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
-D = json.load(open(ROOT + "/data/_scratch/z147_data.json")); F = json.load(open(ROOT + "/data/_scratch/z147_factors.json"))
+D = json.load(open(ROOT + os.environ.get("Z147_DATA", "/data/_scratch/z147_data.json"))); F = json.load(open(ROOT + os.environ.get("Z147_FACTORS", "/data/_scratch/z147_factors.json")))
 CON = json.load(open(ROOT + "/data/lore_statements.json"))["concepts"]
 CONCEPTS = CON["accounts"] + CON["religious"]; CI = {c: i for i, c in enumerate(CONCEPTS)}; C = len(CONCEPTS)
 def kind(c):

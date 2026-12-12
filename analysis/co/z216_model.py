@@ -17,6 +17,7 @@ import z215_model as Z, z147_model as m
 FAMS = {"grain": "food:grain", "wine": "food:wine", "oil": "food:oil", "olives": "good:olives", "figs": "food:figs", "cyperus": "aromatic",
         "livestock": "animal", "wool": "cloth/wool", "vessel": "vessel", "people": None}
 F = len(FAMS)
+P_OWN, SKIP_PEOPLE = 0.6, True   # Z217 sets 0.9, False (people signs count against goods readings)
 def family(t):
     b = re.split(r"[+:;\[\]]", t)[0].strip()
     if re.match(r"^\*(55[6-9]|56[0-3])", b): return "wool"
@@ -52,13 +53,13 @@ def site_goods():
 def tilt(f):
     v = np.zeros(m.C)
     for c, i in m.CI.items():
-        if Z.kind2(c) == "goods" and c in OWN: v[i] = math.log((0.6 if OWN[c] == f else 0.4 / (F - 1)) * F)
+        if Z.kind2(c) == "goods" and c in OWN: v[i] = math.log((P_OWN if OWN[c] == f else (1 - P_OWN) / (F - 1)) * F)
     return v
 def evidence(sign=True, doc=True, obj=True, site=False):
     X = np.zeros((m.N, m.C)); DF = doc_families() if doc else {}; SG = site_goods() if site else {}
     for o in m.D["occ"]:
         i = m.WI[o["w"]]; n = m.NOCC[i]
-        if sign and o["sign"] and family(o["sign"]) not in (None, "people"): X[i] += tilt(family(o["sign"])) / n
+        if sign and o["sign"] and family(o["sign"]) not in ((None, "people") if SKIP_PEOPLE else (None,)): X[i] += tilt(family(o["sign"])) / n
         if doc and o["doc"] in DF: X[i] += 0.5 * tilt(DF[o["doc"]]) / n
         if obj and o["cls"] in OBJ:
             for c in OBJ[o["cls"]]:

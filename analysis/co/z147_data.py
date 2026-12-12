@@ -60,7 +60,7 @@ for d in docs:
         if entry and prev_entry is not None and prev_entry != w: pairs[tuple(sorted((prev_entry, w)))] += 1
         prev_entry = w if entry else None
         tdocs[w].add(d.id); tsites[w].add(d.meta.site); (tscr[w].add(d.meta.scribe) if d.meta.scribe else None)
-REC = sorted(w for w in tdocs if len(tdocs[w]) >= 2)
+REC = sorted(w for w in tdocs if len(tdocs[w]) >= int(os.environ.get("MINDOCS", 2)))   # Z217: MINDOCS=1 for the whole vocabulary
 B = json.load(open(ROOT + "/data/z147_bindings.json"))
 byw = collections.defaultdict(list)
 for o in occ: byw[o["w"]].append(o)
@@ -96,10 +96,10 @@ out = dict(documents=len(docs), occurrences=len(occ), types=len(tdocs), recurrin
            class_counts=collections.Counter(o["cls"] for o in occ),
            types_info={w: dict(docs=sorted(tdocs[w]), sites=sorted(tsites[w]), scribes=sorted(tscr[w])) for w in REC},
            occ=[o for o in occ if o["w"] in set(REC)],
-           list_mate_pairs=[[a, b, c] for (a, b), c in pairs.items() if a in tdocs and b in tdocs and len(tdocs[a]) >= 2 and len(tdocs[b]) >= 2],
+           list_mate_pairs=[[a, b, c] for (a, b), c in pairs.items() if a in tdocs and b in tdocs and len(tdocs[a]) >= int(os.environ.get("MINDOCS", 2)) and len(tdocs[b]) >= int(os.environ.get("MINDOCS", 2))],
            units=units)
 os.makedirs(ROOT + "/data/_scratch", exist_ok=True)
-json.dump(out, open(ROOT + "/data/_scratch/z147_data.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + os.environ.get("Z147_DATA", "/data/_scratch/z147_data.json"), "w"), indent=1, ensure_ascii=False)
 print(json.dumps({k: out[k] for k in ("documents", "occurrences", "types", "recurring", "recurring_occurrences", "class_counts")}))
 print("fused:", fused)
 for u in units: print(u["unit"], u["grade"], "bound", u["n_bound"], "scored", len(u["scored"]), u["scored"][:10], "absent", u["not_recurring"])

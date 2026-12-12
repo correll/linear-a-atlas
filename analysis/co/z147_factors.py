@@ -8,7 +8,7 @@ Term types:
 Concept domain: a word whose occurrences are all in one register may only take that register's concepts (L56)."""
 import os, re, json, math, itertools, collections
 ROOT = os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
-D = json.load(open(ROOT + "/data/_scratch/z147_data.json"))
+D = json.load(open(ROOT + os.environ.get("Z147_DATA", "/data/_scratch/z147_data.json")))
 B = json.load(open(ROOT + "/data/z147_bindings.json"))
 LS = json.load(open(ROOT + "/data/lore_statements.json")); CON = LS["concepts"]
 SITES = {s["site"]: (s["lat"], s["lon"]) for s in json.load(open(ROOT + "/data/sites.json")) if s.get("lat") is not None}
@@ -112,5 +112,5 @@ out = dict(weights_fixed="before any model run", domain=domain, unary=unary, pai
                          "U10": "no recurring word stands before wool signs"},
            counts=dict(unary=len(unary), unary_t1=sum(u["t1"] for u in unary), pair=len(pair),
                        switches={k: len(v) for k, v in switches.items()}))
-json.dump(out, open(ROOT + "/data/_scratch/z147_factors.json", "w"), indent=1, ensure_ascii=False)
+json.dump(out, open(ROOT + os.environ.get("Z147_FACTORS", "/data/_scratch/z147_factors.json"), "w"), indent=1, ensure_ascii=False)
 print(json.dumps(out["counts"], indent=1)); print(collections.Counter(u["source"] for u in unary))
