@@ -9,26 +9,32 @@ K = json.load(open(ROOT + "/data/z213_key.json")); G2S = K["goods_to_signs"]
 S2G = {s: g for g, ss in G2S.items() for s in ss}
 LA_GOOD = {"wheat": "grain", "oil": "olive_oil", "wine": "wine", "figs": "figs", "olives": "olives", "cyperus": "aromatics",
            "man": "people_labour", "sheep": "sheep", "goat": "goat", "cattle": "cattle"}
-STOP = {"room", "rooms", "house", "the", "of", "building", "area", "py", "kn", "th", "my", "ti", "kh", "and", "on", "floor"}
-def norm(x): return " ".join(w for w in re.sub(r"[^a-z0-9 ]", " ", (x or "").lower()).split() if w not in STOP)
-def nums(x): return set(re.findall(r"\b\d+\b", (x or "").lower()))
+STOP = {"room", "rooms", "house", "houses", "the", "of", "and", "on", "floor", "building", "buildings", "area", "py", "kn", "th", "my", "ti", "kh",
+        "palace", "main", "magazine", "magazines", "storeroom", "space", "corridor", "court", "deposit", "quarter", "lower", "upper",
+        "odos", "street", "plot", "excavation", "trench", "north", "south", "east", "west", "western", "eastern", "northern", "southern"}
+ROMAN = re.compile(r"^[ivxl]+$")
+def _toks(x):
+    x = re.sub(r"(\d+)\s*-\s*(\d+)", lambda m: " ".join(str(i) for i in range(int(m.group(1)), int(m.group(2)) + 1)) if int(m.group(2)) - int(m.group(1)) < 15 else m.group(0), (x or "").lower())
+    return re.sub(r"[^a-z0-9 ]", " ", x).split()
+def words(x): return {w for w in _toks(x) if len(w) >= 3 and w not in STOP and not w.isdigit() and not ROMAN.match(w)}
+def nums(x): return {w for w in _toks(x) if w.isdigit() or (ROMAN.match(w) and len(w) <= 4 and w not in ("i",))}
 def fs_key(site, f):
     f = (f or "").split(" — ")[0]; f = re.sub(r"^[A-Z]{2}, ", "", f); return f.strip()
 def matches(clue, fs):
-    """Fixed before the catalogues existed: same site, and equal room number, or building/room text contained either way."""
-    fn, cr, cb = norm(fs), clue.get("room", ""), clue.get("building", "")
-    if cr and nums(cr) and nums(fs) and nums(cr) & nums(fs): return True
-    for t in (cr, cb if not cr else ""):
-        t = norm(t)
-        if len(t) >= 4 and fn and (t in fn or fn in t): return True
-    return False
+    """Amendment 2 (written before freezing or scoring): the findspot's distinctive words must all occur in the clue's building + room
+    text, and if both carry room numbers (ranges expanded, roman numerals counted) they must share one; a findspot with no
+    distinctive word matches only on a shared number."""
+    fw, fn = words(fs), nums(fs); t = (clue.get("building") or "") + " " + (clue.get("room") or ""); cw, cn = words(t), nums(t)
+    if fw: return fw <= cw and (not fn or not cn or bool(fn & cn))
+    return bool(fn & cn)
+MYC = {"pylos", "mycenaean_sites"}
 def load_clues():
     C = []
-    for f in sorted(glob.glob(os.environ.get("CLUEDIR", ROOT + "/data/lore/clues/frozen") + "/*.jsonl")):
+    for f in sorted([f for f in glob.glob(os.environ.get("CLUEDIR", ROOT + "/data/lore/clues/frozen") + "/*.jsonl") if not os.path.basename(f).startswith("words_")]):
         for line in open(f):
             line = line.strip()
             if line:
-                c = json.loads(line)
+                c = json.loads(line); c["_script"] = "Linear B" if os.path.basename(f)[:-6] in MYC else "Linear A"
                 if c.get("contemporaneous", "unclear") != "no": C.append(c)
     return C
 SITE_ALIAS = {"hagia triada": "Haghia Triada", "ayia triada": "Haghia Triada", "agia triada": "Haghia Triada", "chania": "Khania", "kato zakros": "Zakros",
@@ -49,7 +55,7 @@ def occurrences():
         ob = O.get(o["doc"], {}); site = ob.get("site", ""); fs = ob.get("findspot") or ""
         la.append(dict(s=o["s"], site=site, fs=fs, good=LA_GOOD.get(A.GOLD.get(o["s"]))))
     return lb, la
-def units(occ, clues, level):
+def units(occ, clues, level, script=None):
     """unit -> (uses of mapped goods Counter, set of clue goods)"""
     U = collections.defaultdict(collections.Counter)
     for o in occ:
@@ -62,7 +68,7 @@ def units(occ, clues, level):
     for u in U:
         gs = set()
         for c in clues:
-            if site_of(c) != u[0]: continue
+            if site_of(c) != u[0] or (script and c["_script"] != script): continue
             if level == "findspot" and not matches(c, u[1]): continue
             gs |= set(c.get("goods", []))
         Acl[u] = gs
@@ -109,7 +115,7 @@ if __name__ == "__main__":
         if LA_GOOD.get(g): ta[LA_GOOD[g]].add(s)
     for script, occ, goods, truth in (("Linear B", lb, gl, tb), ("Linear A", la, ga, ta)):
         for level in ("site", "findspot"):
-            U, Acl = units(occ, clues, level)
+            U, Acl = units(occ, clues, level, script)
             if len(U) < 3: out[f"{script} {level}"] = dict(units=len(U), note="fewer than 3 units"); continue
             r = S1(U, Acl, goods)
             try: r["S2"] = S2(occ, U, Acl, goods, truth)
