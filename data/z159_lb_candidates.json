@@ -1,0 +1,120 @@
+{
+ "test": "Z159 (data/z159_key.json)",
+ "cells": {
+  "Pylos_759_full": {
+   "m1": 0.545,
+   "m2_present": 0.667,
+   "m2_with_absent": 0.542,
+   "m2_present_noabund": 0.542,
+   "sh_m1_mean": 0.085,
+   "sh_m1_q95": 0.139,
+   "sh_m2_mean": 0.11,
+   "sh_m2_q95": 0.25
+  },
+  "Pylos_759_la": {
+   "m1": 0.455,
+   "m2_present": 0.458,
+   "m2_with_absent": 0.5,
+   "m2_present_noabund": 0.5,
+   "sh_m1_mean": 0.09,
+   "sh_m1_q95": 0.182,
+   "sh_m2_mean": 0.13,
+   "sh_m2_q95": 0.25
+  },
+  "Pylos_250_full": {
+   "m1": 0.616,
+   "m2_present": 0.623,
+   "m2_with_absent": 0.481,
+   "m2_present_noabund": 0.525,
+   "sh_m1_mean": 0.091,
+   "sh_m1_q95": 0.194,
+   "sh_m2_mean": 0.123,
+   "sh_m2_q95": 0.248
+  },
+  "Pylos_250_la": {
+   "m1": 0.486,
+   "m2_present": 0.463,
+   "m2_with_absent": 0.46,
+   "m2_present_noabund": 0.481,
+   "sh_m1_mean": 0.096,
+   "sh_m1_q95": 0.194,
+   "sh_m2_mean": 0.127,
+   "sh_m2_q95": 0.259
+  },
+  "Knossos_1694_full": {
+   "m1": 0.348,
+   "m2_present": 0.548,
+   "m2_with_absent": 0.29,
+   "m2_present_noabund": 0.387,
+   "sh_m1_mean": 0.062,
+   "sh_m1_q95": 0.13,
+   "sh_m2_mean": 0.121,
+   "sh_m2_q95": 0.26
+  },
+  "Knossos_1694_la": {
+   "m1": 0.217,
+   "m2_present": 0.548,
+   "m2_with_absent": 0.226,
+   "m2_present_noabund": 0.258,
+   "sh_m1_mean": 0.084,
+   "sh_m1_q95": 0.174,
+   "sh_m2_mean": 0.134,
+   "sh_m2_q95": 0.323
+  },
+  "Knossos_250_full": {
+   "m1": 0.382,
+   "m2_present": 0.527,
+   "m2_with_absent": 0.369,
+   "m2_present_noabund": 0.494,
+   "sh_m1_mean": 0.084,
+   "sh_m1_q95": 0.203,
+   "sh_m2_mean": 0.115,
+   "sh_m2_q95": 0.242
+  },
+  "Knossos_250_la": {
+   "m1": 0.361,
+   "m2_present": 0.441,
+   "m2_with_absent": 0.309,
+   "m2_present_noabund": 0.375,
+   "sh_m1_mean": 0.102,
+   "sh_m1_q95": 0.213,
+   "sh_m2_mean": 0.123,
+   "sh_m2_q95": 0.244
+  }
+ },
+ "pass_rule": {
+  "a M1 and M2 >= 0.5 (la, 250)": {
+   "Pylos": [
+    0.486,
+    0.463
+   ],
+   "Knossos": [
+    0.361,
+    0.441
+   ],
+   "holds": false
+  },
+  "b above shuffled q95": {
+   "Pylos": [
+    0.194,
+    0.259
+   ],
+   "Knossos": [
+    0.213,
+    0.244
+   ],
+   "holds": true
+  },
+  "c M2_present - M2_with_absent >= 0.10": {
+   "Pylos": 0.003,
+   "Knossos": 0.132,
+   "holds": false
+  }
+ },
+ "verdict": "FAIL (narrowly on a; c holds at Knossos only)",
+ "presence_alone": {
+  "note": "absent look-alikes added, abundance off in both: M2_present_noabund - M2_with_absent",
+  "Pylos": 0.021,
+  "Knossos": 0.066
+ }
+}
