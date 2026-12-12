@@ -1081,3 +1081,4 @@
 - 12 Dec: Z215 clue prior in the corpus model: text sets kinds (120/151), prior sets concepts within kinds; goods words all collapse onto one concept; concept-level evidence needed.
 - 12 Dec: Z216 concept-level evidence (sign, document commodity, object) in the corpus model: goods words over 5 concepts instead of 1, flat marginals; no Minoan concepts reached.
 - 12 Dec: Z217 whole vocabulary with known words clamped and sacred-site coverage; bug in the L12 switch (blocked Minoan religious concepts in Z215-Z217) found and fixed; religious words then collapse onto bull-leaping: the concept inventory is too small.
+- 12 Dec: Z218 full Minoan inventory (307 concepts, hard cap 3): readings spread over 239 concepts, no collapse; word-kind check falls below the commonest-kind guess (36% vs 39%): the prior must say how many words each kind holds.

@@ -480,5 +480,256 @@
    "U-NA-RU-KA-NA-TI": -0.916,
    "U-QE-TI": -0.916
   }
- }
+ },
+ "amendment_1": {
+  "inventory_use": {
+   "distinct_concepts": 239,
+   "words_in_open_classes": 338,
+   "open_class_counts": {
+    "offerer": 2,
+    "person": 241,
+    "workers": 0,
+    "deity:female": 0,
+    "official": 19,
+    "townsfolk": 0,
+    "origin:sanctuary": 9,
+    "deity:male": 0,
+    "epithet": 3,
+    "place": 58,
+    "origin:place": 6
+   }
+  },
+  "HELDOUT_LH1": {
+   "n": 99,
+   "accuracy": 0.364,
+   "commonest": 0.394,
+   "balanced": 0.378,
+   "by_kind": {
+    "person": "7/39",
+    "place": "4/21",
+    "religious": "21/22",
+    "transaction": "2/12",
+    "goods": "2/5"
+   }
+  },
+  "COVERAGE": {
+   "LH": 85,
+   "of": 102,
+   "gap_LH_minus_LHNOREL": 1163.1
+  },
+  "TEXT_EFFECT": {
+   "concept": 750,
+   "kind": 557
+  },
+  "CLUE_EFFECT": {
+   "concept": 611,
+   "kind": 19
+  },
+  "kinds_LH": {
+   "goods": 383,
+   "religious": 138,
+   "place": 124,
+   "person": 295,
+   "transaction": 36
+  },
+  "religious_LH": {
+   "words": 138,
+   "concepts": 52,
+   "counts": {
+    "m:epiphany of a deity": 3,
+    "m:bull hunt": 3,
+    "m:genius (minoan daemon)": 3,
+    "m:double axe carried in procession": 3,
+    "m:ceremonial drinking / toast": 3,
+    "m:procession": 3,
+    "m:seated woman (figure)": 3,
+    "offering:liquid": 3,
+    "m:goddess with upraised arms": 3,
+    "m:procession of women": 3,
+    "m:mistress of animals": 3,
+    "m:altar": 3,
+    "m:bull sacrifice": 3,
+    "m:monkey in cult scene": 3,
+    "m:initiation / rite of passage": 3,
+    "m:bird-woman hybrid": 3,
+    "m:jar burial": 3,
+    "m:double axe": 3,
+    "m:tree-shaking (tree cult)": 3,
+    "m:sacred garment": 3,
+    "m:burnt offering": 3,
+    "m:anatomical votive": 3,
+    "m:composite creature": 3,
+    "m:dance": 3,
+    "m:cult statue": 3,
+    "m:adoration gesture / adorant": 3,
+    "m:foot race": 3,
+    "m:griffin": 3,
+    "m:bull capture (roping / netting)": 3,
+    "m:baetyl (sacred stone)": 3,
+    "m:ossuary": 3,
+    "m:single combat / sword fighting": 3,
+    "m:sacral knot": 3,
+    "epithet": 3,
+    "m:horns of consecration": 3,
+    "m:boxing": 3,
+    "m:bull-leaping": 3,
+    "m:offering of precious vessels": 3,
+    "m:feast": 3,
+    "m:offering-bearers (procession)": 3,
+    "m:snake goddess": 3,
+    "m:tripartite shrine": 3,
+    "m:shrine with horns of consecration": 2,
+    "m:mother of the mountains": 2,
+    "m:votive wild-goat figurine": 1,
+    "offering:food": 1,
+    "m:zoomorphic rhyton": 1,
+    "m:injured foot": 1,
+    "m:griffin-drawn chariot": 1,
+    "m:sacrifice (ritual killing)": 1,
+    "offering:figurine/object": 1,
+    "m:singing (chorus)": 1
+   }
+  },
+  "goods_LH": {
+   "words": 383,
+   "concepts": 137
+  },
+  "sample": {
+   "A-TA-I-*301-WA-JA": {
+    "LH": "m:tree-shaking (tree cult)",
+    "LH1": "m:seated woman (figure)"
+   },
+   "JA-SA-SA-RA-ME": {
+    "LH": "m:tree-shaking (tree cult)",
+    "LH1": "m:double axe"
+   },
+   "I-PI-NA-MA": {
+    "LH": "epithet",
+    "LH1": "epithet"
+   },
+   "SI-RU-TE": {
+    "LH": "epithet",
+    "LH1": "epithet"
+   },
+   "U-NA-KA-NA-SI": {
+    "LH": "offering:liquid",
+    "LH1": "offering:liquid"
+   },
+   "I-DA-MA-TE": {
+    "LH": "m:altar",
+    "LH1": "m:genius (minoan daemon)"
+   },
+   "A-DI-KI-TE": {
+    "LH": "place",
+    "LH1": "m:jar burial"
+   },
+   "TA-NA-I-*301-TI": {
+    "LH": "m:tripartite shrine",
+    "LH1": "m:cult statue"
+   },
+   "I-PI-NA-MI-NA": {
+    "LH": "m:sacred garment",
+    "LH1": "m:double axe"
+   },
+   "TU-RU-SA": {
+    "LH": "place",
+    "LH1": "m:offering of precious vessels"
+   },
+   "SA-RA₂": {
+    "LH": "contributed",
+    "LH1": "contributed"
+   },
+   "KU-RO": {
+    "LH": "total",
+    "LH1": "total"
+   },
+   "KI-RO": {
+    "LH": "person",
+    "LH1": "person"
+   },
+   "PO-TO-KU-RO": {
+    "LH": "total",
+    "LH1": "m:tiered platform / throne-base"
+   },
+   "DA-ME": {
+    "LH": "act:pour",
+    "LH1": "m:sealing"
+   },
+   "KU-NI-SU": {
+    "LH": "owed",
+    "LH1": "owed"
+   },
+   "KI-KI-NA": {
+    "LH": "food:figs",
+    "LH1": "food:figs"
+   },
+   "A-DU": {
+    "LH": "assessment",
+    "LH1": "official"
+   },
+   "KA-PA": {
+    "LH": "person",
+    "LH1": "person"
+   }
+  },
+  "minoan_highlights": {
+   "m:bull-leaping": [
+    "JA-QE",
+    "TA-SA-ZA",
+    "TU-NU"
+   ],
+   "m:crocus / saffron": [
+    "*306-VIR+*307",
+    "O-RA₂-DI-NE",
+    "U-SU"
+   ],
+   "m:saffron gathering": [],
+   "m:double axe": [
+    "A-TA-I-*301-DE-KA",
+    "JA-I-NWA-ZA",
+    "U-NA-RU-KA-NA-TI"
+   ],
+   "m:purple dye (murex)": [
+    "*306-TU",
+    "*307+*387-GRA+QE",
+    "*309-DA-PU"
+   ],
+   "m:peak sanctuary": [
+    "*405-VS-*906",
+    "NA-A-PA₃",
+    "SI-MA"
+   ],
+   "m:boxing": [
+    "JA-JA",
+    "MI-DA-MA-RA₂",
+    "U-NA-RU-KA-NA-SI"
+   ],
+   "m:copper oxhide ingot": [
+    "KA-SA-RU",
+    "QA-TI-JU",
+    "SI-TU-RA₂-RE"
+   ],
+   "m:olive": [
+    "DA-TU",
+    "KI-TA-I",
+    "PI-*310-A"
+   ],
+   "m:barley": [
+    "A-SA-DA-KA",
+    "SA-*301-RI",
+    "SI-MI-TA"
+   ],
+   "m:perfumed oil": [
+    "KA-TI",
+    "SU-KI",
+    "TA-MA-PI"
+   ],
+   "m:wine pressing": [
+    "I-KU-RI-NA",
+    "JA-SA-RA-A-NA-NE",
+    "RU-RA₂"
+   ]
+  }
+ },
+ "reading": "Full Minoan inventory (307 concepts), whole vocabulary, exact optima. Soft cap (first run): overflow onto the prior's top concepts (vessel 228, sealing 85, bull-leaping 56). Hard cap 3 (amendment 1): no collapse by construction; the reading uses 239 concepts, 138 religious words spread over 52 religious concepts, 383 goods words over 137 goods concepts; 338 words in open classes (241 persons, 58 places, 9 cult places, 3 epithets, 0 divine names). Sacred coverage 85 of 102; a reading without religious words at sacred sites scores 1,163 log units lower. CORPUS RATING: reading a word as boxing instead of bull-leaping costs log(10/4) = 0.92 per word, exactly the clue-prior ratio: no Linear A evidence separates the two. But the word-level check FAILS: without known priors the kind is right for 36.4% of the 99 known words, below always guessing the commonest kind (39.4%; balanced 0.38; Z217 0.556). Persons fall from 27/39 to 7/39. Cause: the 31 Minoan role and craft concepts split the person kind's prior, so a single person-name concept carries 1/36 of it, while 137 goods concepts with free slots absorb words. The per-concept prior has to say how many words each kind holds in a vocabulary (most words of an archive are personal names), not just which concepts Minoans depicted. Individual readings (A-TA-I-*301-WA-JA as tree cult, DA-ME as pouring, KI-RO as a person) are arbitrary fills, not hypotheses. Predictions: no collapse yes; 400-600 in open classes no (338); held-out near 0.55 no; formula words on divine names no (0 divine names)."
 }
