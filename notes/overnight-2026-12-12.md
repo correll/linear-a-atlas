@@ -3,7 +3,7 @@
 Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a likely word. If there is no oil, then not.
 ... you can try other languages to learn how to optimize."
 
-## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z182_key.json)
+## What was tested (all pre-registered before any fit; keys in data/z157_key.json ... data/z183_key.json)
 
 | Test | Unknowns | Lore | Known answer | Result |
 |---|---|---|---|---|
@@ -34,6 +34,7 @@ Owner, 11 Dec (~21:55 local): "if I know that they traded oil, then oil is a lik
 | Z180 | same rule, 15 threshold pairs | none | LA known, LB | robust (LB 0.72-0.83); *304, *301, *306, *312 flip with the threshold |
 | Z181 | Sumerian words, kind only | lore vs a no-lore unit rule | ORACC lemmas | lore 0.66, rule 0.59: a small edge (bread, beer, reed are counted but not animals) |
 | Z182 | same, controls | shuffled lore; best possible unit rule | same | edge is real: shuffled 0.28, best unit rule 0.59 |
+| Z183 | Sumerian words, right good once the kind is right | lore vs shuffled lore | same | 2.8-4.2x chance (p 0.02-0.04): cheese, beer, malt, garlic, silver, wool right; oil -> cheese |
 
 ## What the numbers say
 
@@ -65,6 +66,13 @@ which is wine. And the 5 of 10 itself is fragile: it comes entirely from my hand
 by one size bucket give a median of 2 of 10 (Z166, Z167). Even the kind-level sorting is not the lore's doing: a rule
 with no lore (sex marks mean animal, fractions mean crop, otherwise people) gets 9 of 11 known signs, the lore 4 (Z168). Linear A's fractions do not clearly separate dry from liquid goods (Z161), which is the observable that
 made the difference in Linear B.
+
+## Where the idea does work (Z181-Z183)
+On Sumerian words (test archives, never used to write or tune the lore) the lore beats every unit rule at sorting words
+into kinds (0.66 vs 0.59; shuffled lore 0.28), and once the kind is right it picks the right good at about 3 times
+chance (cheese, beer, malt, garlic, silver, wool; p 0.02-0.04). It still misses oil (taken as cheese) and cannot tell
+sheep, lamb, pig and donkey apart. In a script that writes goods as words with units, the owner's idea gives a real but
+modest signal; in Linear A, whose records show only fractions and counts, the same lore gives nothing beyond the format.
 
 ## The ceiling, without any lore (Z178)
 Even a perfect description of each crop cannot do better than the records allow. From what a Linear A tablet records

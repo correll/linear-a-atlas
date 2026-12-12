@@ -1,0 +1,230 @@
+{
+ "n": 59,
+ "kind_right": 0.661,
+ "good_given_kind": 0.487,
+ "chance": 0.116,
+ "ratio": 4.194,
+ "per": [
+  [
+   "GAN₂",
+   "field",
+   "field"
+  ],
+  [
+   "GAN₂-be₆",
+   "field",
+   "field"
+  ],
+  [
+   "GAN₂-bi",
+   "field",
+   "field"
+  ],
+  [
+   "GAN₂-ta",
+   "field",
+   "field"
+  ],
+  [
+   "a-ša₃",
+   "field",
+   "field"
+  ],
+  [
+   "a-ša₃-bi",
+   "field",
+   "field"
+  ],
+  [
+   "a-ša₃-ta",
+   "field",
+   "field"
+  ],
+  [
+   "ab₂",
+   "cattle",
+   "goat"
+  ],
+  [
+   "anše",
+   "donkey",
+   "goat"
+  ],
+  [
+   "aša₅",
+   "field",
+   "field"
+  ],
+  [
+   "aša₅-bi",
+   "field",
+   "field"
+  ],
+  [
+   "dabin",
+   "flour",
+   "dates"
+  ],
+  [
+   "ga-ar₃",
+   "cheese",
+   "cheese"
+  ],
+  [
+   "geš",
+   "timber",
+   "hide"
+  ],
+  [
+   "gi",
+   "reed",
+   "hide"
+  ],
+  [
+   "gu₄",
+   "cattle",
+   "cattle"
+  ],
+  [
+   "i₃",
+   "oil",
+   "cheese"
+  ],
+  [
+   "kaš",
+   "beer",
+   "beer"
+  ],
+  [
+   "ku₃",
+   "silver",
+   "silver"
+  ],
+  [
+   "ku₃-bi",
+   "silver",
+   "silver"
+  ],
+  [
+   "maš",
+   "goat",
+   "cattle"
+  ],
+  [
+   "maš₂",
+   "goat",
+   "cattle"
+  ],
+  [
+   "munu₄",
+   "malt",
+   "malt"
+  ],
+  [
+   "ninda",
+   "bread",
+   "fish"
+  ],
+  [
+   "siki",
+   "wool",
+   "wool"
+  ],
+  [
+   "siki-be₆",
+   "wool",
+   "wool"
+  ],
+  [
+   "sila₄",
+   "lamb",
+   "goat"
+  ],
+  [
+   "udu",
+   "sheep",
+   "goat"
+  ],
+  [
+   "ud₅",
+   "goat",
+   "goat"
+  ],
+  [
+   "ziz₂",
+   "emmer",
+   "cheese"
+  ],
+  [
+   "zi₃",
+   "flour",
+   "dates"
+  ],
+  [
+   "zi₃-ta",
+   "flour",
+   "cheese"
+  ],
+  [
+   "zi₃@t",
+   "flour",
+   "malt"
+  ],
+  [
+   "zu₂-lum",
+   "dates",
+   "malt"
+  ],
+  [
+   "šah₂",
+   "pig",
+   "goat"
+  ],
+  [
+   "še",
+   "barley",
+   "malt"
+  ],
+  [
+   "še-be₆",
+   "barley",
+   "garlic"
+  ],
+  [
+   "še-bi",
+   "barley",
+   "cheese"
+  ],
+  [
+   "šum₂-ma",
+   "garlic",
+   "garlic"
+  ]
+ ],
+ "shuffled_ratio": {
+  "mean": 1.06,
+  "q95": 3.42,
+  "p": 0.027944111776447105
+ },
+ "posthoc": {
+  "no_field": {
+   "ratio": 2.77,
+   "n": 30,
+   "shuffled_q95": 2.49,
+   "p": 0.04
+  },
+  "by_concept": {
+   "ratio": 3.18,
+   "n": 21,
+   "shuffled_q95": 2.5,
+   "p": 0.02
+  },
+  "no_field_by_concept": {
+   "ratio": 2.84,
+   "n": 20,
+   "shuffled_q95": 2.44,
+   "p": 0.04
+  }
+ },
+ "verdict": "PASSES (prediction wrong): given the right kind, Sumerian lore picks the right good at 0.49 vs chance 0.12 (4.2x; shuffled lore q95 3.4x, p 0.03). POST HOC (both added after seeing that 9 of 19 hits are spellings of 'field', the only area good, and that spelling variants count separately): without field 2.8x (p 0.04); one vote per concept 3.2x (p 0.02); both 2.8x (p 0.04). Right within kind: field, cheese, beer, malt, garlic, silver, wool, cattle (gu4), goat (ud5). Wrong: oil -> cheese, flour -> dates, barley -> malt, sheep/lamb/pig/donkey -> goat, bread -> fish."
+}

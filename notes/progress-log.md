@@ -1037,3 +1037,4 @@
 - 05:52Z 12 Dec: Z180. No-lore kind rule robust to its thresholds (LB 0.72-0.83, LA 9-10 of 11); threshold-sensitive unknown signs: *304, *301, *306, *312.
 - 05:57Z 12 Dec: Z181. Sumerian words: lore 0.66 vs unit rule 0.59 at kind level (+0.07, below the 0.10 bar); lore knows bread, beer, garlic, reed, timber are counted yet not animals.
 - 06:02Z 12 Dec: Z182. Controls confirm Z181's small edge is lore content (shuffled 0.28, best unit rule 0.59, lore 0.66).
+- 06:09Z 12 Dec: Z183. Sumerian words: lore picks the right good within a kind at 2.8-4.2x chance (p 0.02-0.04, incl. post hoc checks without 'field' and per concept). Oil itself goes to cheese.
