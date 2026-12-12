@@ -117,13 +117,19 @@ for w, x in (FX["lexicon"].items() if LEGACY else []):
     if w in n and w not in _has2 and not x["anchor"] and x["p"] >= .8 and x["kind"] in KINDS:
         add(w, "usage (Linear A-shrunk)", x["kind"], FX["G5"]["hit_rate_80plus"], f"naive Bayes {x['p']:.2f} on six usage factors", "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors")
 _XO = J("x2c_list_outside") if _os.environ.get("LISTOUT") else {}
+_XE = J("x2e_fine_outside") if _os.environ.get("FINEOUT") else {}
+_ULW = {r["word"] for r in rows if r["factor"] == "unit list"}
 led = {}
 K1 = len(KINDS) - 1
 for w in n:
     pr = prior(w); ll = {k: math.log2(pr[k]) for k in KINDS}; used = collections.defaultdict(list)
     for r in rows:   # evidence 'kind = k' with hit rate h: likelihood h if the word is a k, (1 - h) spread over the other kinds
         if r["word"] != w or r["hit_rate"] is None or r.get("coarse_only"): continue
-        h = min(max(r["hit_rate"], .01), .99); used[r["kind"]].append(r["factor"])
+        h = r["hit_rate"]
+        if _os.environ.get("FINEOUT") and r["factor"] == "list" and w not in _ULW:   # X2e (12 Dec): fine list rates outside unit lists
+            _b = r["value"].replace(" (second round)", ""); _k = ("outside | round 2 raised: " if "second round" in r["value"] else "outside | round 1 ") + _b
+            h = min(h, _XE.get(_k, {}).get("share", h))
+        h = min(max(h, .01), .99); used[r["kind"]].append(r["factor"])
         for k in KINDS: ll[k] += math.log2(h if k == r["kind"] else (1 - h) / K1)
     crows = [r for r in rows if r["word"] == w and r.get("coarse_only")]
     if not used and not crows: continue
@@ -139,7 +145,9 @@ for w in n:
             h = SL.get(r["value"].replace(" (second round)", ""), h)
         if c == "name" and r["factor"] == "list" and _os.environ.get("LISTOUT") and not any(x["word"] == w and x["factor"] == "unit list" for x in rows):   # X2c (12 Dec): class rate outside unit lists
             h = min(h, _XO.get("outside | " + r["value"].replace(" (second round)", ""), {}).get("name_class_share", h))
-        if c == "name" and r["factor"] == "unit list": h = SE["coarse_rates"]["unit_list"] if not _os.environ.get("ULSTRICT") else round(sum(UL["Linear B"]["in_unit_lists"]["kinds"].get(k, 0) for k in ("person", "place")) / UL["Linear B"]["in_unit_lists"]["words"], 3)   # X2b (12 Dec): person or place only, as the class is defined
+        if c == "name" and r["factor"] == "unit list" and _os.environ.get("FINEOUT") and not any(x["word"] == w and x["factor"] == "list" for x in rows):   # X2e (B)
+            h = min(SE["coarse_rates"]["unit_list"], _XE["unit list, no list vote | person, title or place"]["share"])
+        elif c == "name" and r["factor"] == "unit list": h = SE["coarse_rates"]["unit_list"] if not _os.environ.get("ULSTRICT") else round(sum(UL["Linear B"]["in_unit_lists"]["kinds"].get(k, 0) for k in ("person", "place")) / UL["Linear B"]["in_unit_lists"]["words"], 3)   # X2b (12 Dec): person or place only, as the class is defined
         if r["factor"] == "frequency": continue
         h = min(max(h, .01), .99)
         for c2 in cl: cl[c2] += math.log2(h if c2 == c else (1 - h) / 3)
