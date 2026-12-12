@@ -20,7 +20,8 @@ import z215_model as Z, z147_model as m, z216_model as E
 SACRED_SITES = {"Iouktas", "Syme", "Kophinas", "Troullos", "Psykhro", "Arkhalkhori", "Vrysinas", "Skoteino Cave", "Traostalos", "Kythera"}
 KNOWN = json.load(open(ROOT + "/data/lore/known_words_z217.json"))["words"]
 TIERW = {1: math.log(20), 2: math.log(4)}
-def setup(prior="clues", known=True, text=True, evidence=True):
+OPEN = ["person", "official", "workers", "townsfolk", "offerer", "place", "origin:place"]
+def setup(prior="clues", known=True, text=True, evidence=True, amend=False):
     Z.setup(prior, True); Z.text(text)
     m.DOM[:] = True
     acc = [c for c in m.CONCEPTS if c in Z.OLD_ACC or c in Z.MAP["new_accounts_concepts"]]; rel = [c for c in m.CONCEPTS if c not in acc]
@@ -31,9 +32,10 @@ def setup(prior="clues", known=True, text=True, evidence=True):
         for w, e in KNOWN.items():
             if w not in m.WI: continue
             cs = rel if e["concepts"] == ["RELIGIOUS"] or "RELIGIOUS" in e["concepts"] else [c for c in e["concepts"] if c in m.CI]
-            X[m.WI[w], [m.CI[c] for c in cs]] += TIERW[e["tier"]]
+            if amend and e["tier"] == 1: X[m.WI[w], [c for c in range(m.C) if m.CONCEPTS[c] not in cs]] = -np.inf   # amendment 1: clamp
+            else: X[m.WI[w], [m.CI[c] for c in cs]] += TIERW[e["tier"]]
     if evidence:
-        E.P_OWN, E.SKIP_PEOPLE = 0.9, False; X += E.evidence(site=False)
+        E.P_OWN, E.SKIP_PEOPLE, E.NO_OWN_MISMATCH = 0.9, False, amend; X += E.evidence(site=False)
     E.install(X)
     return dict(acc=acc, rel=rel)
 def sacred_docs():

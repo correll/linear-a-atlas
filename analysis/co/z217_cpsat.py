@@ -21,6 +21,13 @@ for d, ws in CV["docs"].items():
     if rel: md.Add(sum(rel) >= 1).OnlyEnforceIf(y)
     else: md.Add(y == 0)
     obj.append(lam * y)
+V = CV.get("vocab")   # amendment 1: closed concepts hold up to cap words; each extra word costs mu
+if V:
+    for c in range(C):
+        if P["concepts"][c] in V["open"]: continue
+        xs = [x[i, c] for i in range(N) if (i, c) in x]
+        if len(xs) <= V["cap"]: continue
+        e = md.NewIntVar(0, len(xs), ""); md.Add(e >= sum(xs) - V["cap"]); obj.append(-int(round(S * V["mu"])) * e)
 md.Maximize(sum(obj)); sv = cp_model.CpSolver(); sv.parameters.max_time_in_seconds = 120; sv.parameters.num_workers = 8
 st = sv.Solve(md)
 read = {P["W"][i]: P["concepts"][c] for (i, c), v in x.items() if sv.Value(v)}
