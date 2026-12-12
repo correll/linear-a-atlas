@@ -1,0 +1,20 @@
+{
+ "_about": "Z192 goods inventory for the late Uruk / Jemdet Nasr administrations (proto-cuneiform), from general knowledge of the period: barley economy with rations of bread and beer, emmer and malt; herds of sheep and goats and some cattle and pigs; fishing in the marshes; textile production from wool; dependent workers counted by sex. Written 12 Dec 2026 BEFORE any proto-cuneiform text was downloaded or seen, so abundance is uncontaminated (unlike the Minoan file). Same schema as data/lore/minoan/goods_inventory.json; 'measured' = written with sub-units of the grain capacity system; sizes are in counted units (N01 = 1, N14 = 10, N34 = 60, N45 = 600, N48 = 3600); sex marks do not exist in this script (sex is part of the sign), so 'sexed' is false throughout.",
+ "present": {
+  "barley": {"family": "grain",     "measured": {"measured": 0.7, "count": 0.3}, "sizes": ["2-9", "10-99", "100+"], "abundance": "staple", "sexed": false},
+  "emmer":  {"family": "grain",     "measured": {"measured": 0.6, "count": 0.4}, "sizes": ["1", "2-9", "10-99"],   "abundance": "rare",   "sexed": false},
+  "bread":  {"family": "food",      "measured": {"measured": 0.1, "count": 0.9}, "sizes": ["2-9", "10-99", "100+"], "abundance": "common", "sexed": false},
+  "beer":   {"family": "liquid",    "measured": {"measured": 0.1, "count": 0.9}, "sizes": ["1", "2-9", "10-99"],   "abundance": "common", "sexed": false},
+  "fish":   {"family": "food",      "measured": {"measured": 0.05, "count": 0.95}, "sizes": ["10-99", "100+"],     "abundance": "common", "sexed": false},
+  "sheep":  {"family": "livestock", "measured": {"measured": 0.05, "count": 0.95}, "sizes": ["2-9", "10-99", "100+"], "abundance": "common", "sexed": false},
+  "ewe":    {"family": "livestock", "measured": {"measured": 0.05, "count": 0.95}, "sizes": ["2-9", "10-99", "100+"], "abundance": "common", "sexed": false},
+  "ram":    {"family": "livestock", "measured": {"measured": 0.05, "count": 0.95}, "sizes": ["1", "2-9", "10-99"],   "abundance": "common", "sexed": false},
+  "goat":   {"family": "livestock", "measured": {"measured": 0.05, "count": 0.95}, "sizes": ["1", "2-9", "10-99"],   "abundance": "rare",   "sexed": false},
+  "cattle": {"family": "livestock", "measured": {"measured": 0.05, "count": 0.95}, "sizes": ["1", "2-9"],           "abundance": "rare",   "sexed": false},
+  "pig":    {"family": "livestock", "measured": {"measured": 0.05, "count": 0.95}, "sizes": ["1", "2-9", "10-99"],   "abundance": "rare",   "sexed": false},
+  "woman":  {"family": "people",    "measured": {"measured": 0.05, "count": 0.95}, "sizes": ["1", "2-9", "10-99"],   "abundance": "common", "sexed": false},
+  "man":    {"family": "people",    "measured": {"measured": 0.05, "count": 0.95}, "sizes": ["1", "2-9", "10-99"],   "abundance": "common", "sexed": false},
+  "cloth":  {"family": "textile",   "measured": {"measured": 0.05, "count": 0.95}, "sizes": ["1", "2-9", "10-99"],   "abundance": "rare",   "sexed": false},
+  "wool":   {"family": "textile",   "measured": {"measured": 0.1, "count": 0.9},   "sizes": ["1", "2-9", "10-99"],   "abundance": "rare",   "sexed": false}
+ }
+}
