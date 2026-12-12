@@ -1,0 +1,6 @@
+{"test": "Z161: Linear A fraction values differ between dry goods (GRA, NI, OLIV, CYP) and liquids (VIN, OLE), i.e. Linear A carries a measure class. Motivation: Z159 passes at Linear A size with Linear B's dry/liquid/weight classes (Pylos about 0.59) and misses with measured-vs-counted only. Pre-registered before running analysis/co/z161.py.",
+ "written": "2026-12-12T04:44Z",
+ "statistic": "total variation distance between the fraction-value distributions of dry and liquid entries (entries with 1+ fraction token after the logogram); null: labels shuffled among those entries, 10,000; secondary: share of entries with any fraction (Fisher)",
+ "pass_rule": "p < 0.05 for the TV distance. If it passes, a fraction-profile observable can stand in for Linear B's measure classes in a Linear A sign test; if not, Linear A gives only measured vs counted.",
+ "prediction": "passes weakly: wine and oil in Linear A are often counted in whole vessels, grain in fractions",
+ "caveat": "published work discusses commodity-specific fraction use (e.g. Bennett, Schrijver on fractions); this is a check on our data, not a new claim"}
