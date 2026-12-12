@@ -35,5 +35,11 @@
    "KB0": "KB without the vocabulary term"
   },
   "prediction": "KU-RO, PO-TO-KU-RO, KI-RO correct by clamp; SA-RA2 a transaction or party word in K1B; religious words spread over 10+ concepts, some on Minoan rite and symbol concepts through the clue prior; goods words over 8+ concepts; held-out kind accuracy in K1B within 5 points of K1 (0.505)"
+ },
+ "amendment_2": {
+  "written": "2026-12-12T23:18Z",
+  "why": "BUG found after the amendment-1 run (kept in data/z217_result.json): the L12 'human sacrifice off' switch adds +50 to every concept a religious-register word may take except offering:human, but z215_model's extension of lore terms to the new concepts did not reach it (its list lacks offering:human, so the superset test failed). The +50 therefore went only to the 12 original religious concepts and in effect forbade every new Minoan religious concept (rites, symbols, beings) for those words. This also holds for Z215 and Z216: their 'no word on a Minoan concept' is partly this bug. It also inflated the NOREL score gaps (hence the 'without switch' correction).",
+  "change": "the L12 switch covers every concept but offering:human (z215_model.FIX_L12, on in the Z217 amended arms). Nothing else changes; arms KB, K1B, NORELB, KB0 rerun.",
+  "prediction": "religious words spread over the Minoan rite, symbol and being concepts in about the proportions of the clue prior, at most 3 per concept before the vocabulary cost; goddess no longer above 40 words"
  }
 }

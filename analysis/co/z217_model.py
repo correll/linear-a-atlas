@@ -22,7 +22,7 @@ KNOWN = json.load(open(ROOT + "/data/lore/known_words_z217.json"))["words"]
 TIERW = {1: math.log(20), 2: math.log(4)}
 OPEN = ["person", "official", "workers", "townsfolk", "offerer", "place", "origin:place"]
 def setup(prior="clues", known=True, text=True, evidence=True, amend=False):
-    Z.setup(prior, True); Z.text(text)
+    Z.FIX_L12 = amend; Z.setup(prior, True); Z.text(text)
     m.DOM[:] = True
     acc = [c for c in m.CONCEPTS if c in Z.OLD_ACC or c in Z.MAP["new_accounts_concepts"]]; rel = [c for c in m.CONCEPTS if c not in acc]
     X = np.zeros((m.N, m.C)); ia = [m.CI[c] for c in acc]; ir = [m.CI[c] for c in rel]

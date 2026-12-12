@@ -660,5 +660,149 @@
  "religious_K": {
   "deity:female": 107,
   "offering:figurine/object": 27
+ },
+ "amendment_1": {
+  "HELDOUT_K1B": {
+   "n": 99,
+   "accuracy": 0.566,
+   "commonest_kind_rate": 0.394,
+   "balanced": 0.467,
+   "by_kind": {
+    "person": "27/39",
+    "place": "6/21",
+    "religious": "21/22",
+    "transaction": "0/12",
+    "goods": "2/5"
+   }
+  },
+  "COVERAGE_KB": {
+   "covered": 98,
+   "of": 102,
+   "score_gap_raw": 7801.3,
+   "score_gap_without_human_sacrifice_switch": 1651.3
+  },
+  "VOCAB_EFFECT_KB_vs_KB0": {
+   "concept": 166,
+   "kind": 111
+  },
+  "defects": {
+   "SA-RA₂": {
+    "KB": "food:grain",
+    "K1B": "food:grain"
+   },
+   "PO-TO-KU-RO": {
+    "KB": "total",
+    "K1B": "person"
+   },
+   "KI-RO": {
+    "KB": "owed",
+    "K1B": "received"
+   },
+   "KU-RO": {
+    "KB": "total",
+    "K1B": "vessel"
+   },
+   "A-DU": {
+    "KB": "assessment",
+    "K1B": "assessment"
+   },
+   "DA-ME": {
+    "KB": "food:grain",
+    "K1B": "food:grain"
+   },
+   "KU-NI-SU": {
+    "KB": "food:grain",
+    "K1B": "food:grain"
+   },
+   "KI-KI-NA": {
+    "KB": "person",
+    "K1B": "person"
+   }
+  },
+  "goods_KB": {
+   "food:grain": 36,
+   "food:oil": 11,
+   "food:wine": 10,
+   "aromatic": 6,
+   "animal": 5,
+   "good:fish": 3,
+   "food:figs": 3,
+   "good:olives": 3,
+   "vessel": 3,
+   "cloth/wool": 3,
+   "metal": 3
+  },
+  "religious_KB": {
+   "deity:female": 93,
+   "offering:figurine/object": 21,
+   "offering:food": 3,
+   "offering:animal": 3,
+   "offering:liquid": 3
+  },
+  "transaction_KB": {
+   "assessment": 7,
+   "balance": 3,
+   "act:give/dedicate": 3,
+   "allotted": 3,
+   "delivered": 3,
+   "owed": 3,
+   "act:pour": 3,
+   "received": 3,
+   "of which": 3,
+   "total": 3,
+   "contributed": 3
+  },
+  "goods_K1B": {
+   "food:grain": 38,
+   "food:oil": 12,
+   "food:wine": 7,
+   "vessel": 3,
+   "food:figs": 3,
+   "good:olives": 3,
+   "animal": 3,
+   "good:fish": 3,
+   "cloth/wool": 3,
+   "metal": 3,
+   "aromatic": 3
+  },
+  "religious_K1B": {
+   "deity:female": 107,
+   "offering:figurine/object": 21,
+   "offering:food": 3,
+   "offering:liquid": 3,
+   "offering:animal": 3
+  },
+  "transaction_K1B": {
+   "balance": 47,
+   "assessment": 11,
+   "allotted": 6,
+   "delivered": 6,
+   "total": 6,
+   "received": 5,
+   "of which": 3,
+   "contributed": 3,
+   "owed": 3,
+   "act:pour": 3,
+   "act:give/dedicate": 2
+  },
+  "kinds_KB": {
+   "person": 380,
+   "religious": 123,
+   "place": 350,
+   "goods": 86,
+   "transaction": 37
+  },
+  "KB_new_concepts": {
+   "good:fish": [
+    "*21F-*118",
+    "JA-DU-RA-TI",
+    "KI-DE-MA-*323-NA"
+   ],
+   "good:olives": [
+    "DA-TU",
+    "I-SE",
+    "KI-TA-I"
+   ]
+  }
  }
 }

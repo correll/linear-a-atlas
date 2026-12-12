@@ -12,6 +12,7 @@ import z147_model as m
 MAP = json.load(open(ROOT + "/data/lore/clues/z215_concept_map.json")); MARKS = json.load(open(ROOT + "/data/z214_marks.json"))
 IMAGE = {"fresco", "seal", "relief_vessel", "figurine", "painted_pottery", "larnax", "other"}; IMG_W_ACC = 0.41
 OLD_ACC, OLD_REL = list(m.CON["accounts"]), list(m.CON["religious"])
+FIX_L12 = False   # Z217 amendment 2: the human-sacrifice switch (+50 to every concept but offering:human) must cover the new concepts too
 OLD_GOODS = [c for c in OLD_ACC if m.kind(c) == "goods"]
 def kind2(c):
     if c.startswith("good:"): return "goods"
@@ -48,6 +49,7 @@ def setup(prior="clues", new_concepts=True):
     def ext(t):
         cs = set(t.get("concepts", []))
         if not cs: return t
+        if FIX_L12 and t.get("source", "").startswith("L12"): return dict(t, concepts=[c for c in m.CONCEPTS if c != "offering:human"])
         if new_concepts and set(OLD_GOODS) <= cs: cs |= {c for c in acc if kind2(c) == "goods"}
         if new_concepts and set(OLD_REL) <= cs: cs |= set(rel)
         return dict(t, concepts=sorted(cs))
