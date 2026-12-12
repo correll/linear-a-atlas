@@ -1036,3 +1036,4 @@
 - 05:47Z 12 Dec: Z179 (Y3). No-lore kind candidates for 26 unknown Linear A commodity signs (crop 14, people 12), with flags for signs whose kind the rule cannot name (vessels, talent) and one parsing gap (CAPm).
 - 05:52Z 12 Dec: Z180. No-lore kind rule robust to its thresholds (LB 0.72-0.83, LA 9-10 of 11); threshold-sensitive unknown signs: *304, *301, *306, *312.
 - 05:57Z 12 Dec: Z181. Sumerian words: lore 0.66 vs unit rule 0.59 at kind level (+0.07, below the 0.10 bar); lore knows bread, beer, garlic, reed, timber are counted yet not animals.
+- 06:02Z 12 Dec: Z182. Controls confirm Z181's small edge is lore content (shuffled 0.28, best unit rule 0.59, lore 0.66).
