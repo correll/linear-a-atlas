@@ -1092,3 +1092,4 @@
 - 13 Dec: Z226 five-fold held-out known words: clean and Z220 setups score the same (balanced 0.405 vs 0.400); Z225's gain was an unanchored EM mode; KU-RO held out reads total in both.
 - 13 Dec: Z227 accounts kind shares from Linear A anchors instead of Linear B: held-out balanced kind accuracy 0.405 -> 0.529, persons 29/39; transaction words still 2/12.
 - 13 Dec: Z228 averaged word-use evidence fixes KU-RO but loses goods words (balanced 0.445 vs 0.529); not adopted.
+- 13 Dec: Z229 a fixed sum weight cannot out-vote summed emissions (KU-RO still goods); by tier, the surest known words are read right 4/14 vs 58/85 for published proposals.
