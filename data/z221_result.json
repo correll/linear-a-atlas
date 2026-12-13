@@ -1,0 +1,151 @@
+{
+ "P1": {
+  "rel": {
+   "A-TA-I-*301-WA-JA": 1.0,
+   "JA-SA-SA-RA-ME": 1.0,
+   "U-NA-KA-NA-SI": 1.0,
+   "I-PI-NA-MA": 1.0,
+   "SI-RU-TE": 1.0
+  },
+  "holds": true
+ },
+ "P2": {
+  "rel": {
+   "A-TA-I-*301-WA-JA": 1.0,
+   "JA-SA-SA-RA-ME": 1.0,
+   "U-NA-KA-NA-SI": 1.0,
+   "I-PI-NA-MA": 1.0,
+   "SI-RU-TE": 1.0
+  },
+  "holds": true
+ },
+ "P3": {
+  "evidence_backed_families": 5,
+  "detail": {
+   "A-TA-I-*301-WA-JA": [
+    "EVIDENCE"
+   ],
+   "JA-SA-SA-RA-ME": [
+    "EVIDENCE",
+    "prior-only"
+   ],
+   "U-NA-KA-NA-SI": [
+    "EVIDENCE"
+   ],
+   "I-PI-NA-MA": [
+    "EVIDENCE"
+   ],
+   "SI-RU-TE": [
+    "EVIDENCE"
+   ]
+  },
+  "top_concepts": {
+   "A-TA-I-*301-WA-JA": [
+    "m:bull-leaping"
+   ],
+   "JA-SA-SA-RA-ME": [
+    "epithet"
+   ],
+   "U-NA-KA-NA-SI": [
+    "deity:female"
+   ],
+   "I-PI-NA-MA": [
+    "epithet"
+   ],
+   "SI-RU-TE": [
+    "epithet"
+   ]
+  },
+  "holds": false
+ },
+ "P4_check": {
+  "slot2": [
+   [
+    "A-DI-KI-TE-TE",
+    0.0
+   ],
+   [
+    "JA-DI-KI-TU",
+    0.0
+   ],
+   [
+    "TU-RU-SA",
+    0.0
+   ],
+   [
+    "A-DI-KI-TE",
+    0.0
+   ],
+   [
+    "O-SU-QA-RE",
+    0.0
+   ],
+   [
+    "A-RE-PI-RE-NA",
+    0.0
+   ]
+  ],
+  "other_mean": 0.002,
+  "n_other": 29,
+  "slot2_mean": 0.0,
+  "p": 0.2607734205345751,
+  "holds": false
+ },
+ "P5": {
+  "non_formula_words": 35,
+  "same_kind": 30,
+  "holds": false,
+  "changes": [
+   [
+    "PKZa11",
+    "A-DI-KI-TE-TE",
+    "place",
+    "religious"
+   ],
+   [
+    "IOZa2",
+    "JA-DI-KI-TU",
+    "place",
+    "religious"
+   ],
+   [
+    "KOZa1",
+    "TU-RU-SA",
+    "place",
+    "religious"
+   ],
+   [
+    "PKZa12",
+    "A-DI-KI-TE",
+    "place",
+    "religious"
+   ],
+   [
+    "ZAZb3",
+    "TI-TI-KU",
+    "place",
+    "religious"
+   ]
+  ]
+ },
+ "predictions_checked": {
+  "P1": "holds (all five fixed families religious 1.0)",
+  "P2": "holds (1.0 without known priors: the votive register alone)",
+  "P3": "fails as scored, but the 'EVIDENCE' flags are a pooling artefact: pooling variants multiplies likelihood ratios that move mass from closed religious concepts onto the three open classes (deity:female / deity:male / epithet at 0.33 each), which counts as within-kind lift. No fixed family gets a specific concept. The one concept with real evidence is A-NE -> liquid offering (lift 4.3 in both arms).",
+  "P4_check": "fails as expected: without known priors no word on these objects gets any place probability (all 0.00); the model has no cue for position inside a dedication, and the votive register makes every word religious.",
+  "P5": "fails: 30 of 35 non-formula words keep their kind, because all are religious in both arms; the 5 changes are exactly the literature place priors (A-DI-KI-TE, A-DI-KI-TE-TE, JA-DI-KI-TU, TU-RU-SA, TI-TI-KU) - the only non-religious kinds come from the literature or, for A-SE (person in both arms), from its use on accounts."
+ },
+ "reading": "The corpus model cannot read these inscriptions beyond 'a religious word'. Every unknown word splits evenly over the open classes deity / epithet; the k-best 'readings' (bull-leaping, double axe, seated woman) are the within-kind prior's ranking, not evidence. What the model adds: A-NE (PKZa12) as a liquid offering, A-SE (ZAZb3) as a person. Places in slot 2 come only from known-word (literature) priors. The usable hypotheses come from structure measured earlier (fixed order, z130; slot 2 names a place, R8) and from aligning each inscription to the canonical order: see 'template_alignment'.",
+ "template_alignment": {
+  "IOZa2": "OPEN A-TA-I-*301-WA-JA | PLACE JA-DI-KI-TU | F2 JA-SA-SA-RA-ME | F3 U-NA-KA-NA-SI | F4 I-PI-NA-MA | F5 SI-RU-TE | EXTRA TA-NA-RA-TE-U-TI-NU (closing word)",
+  "TLZa1": "OPEN | PLACE O-SU-QA-RE | F2 | F3 U-NA-KA-NA | F4 | F5 - the bare canonical formula",
+  "KOZa1": "OPEN | PLACE TU-RU-SA | EXTRA DU-*314-RE, I-DA-A (I-DA- stem: Ida?) | F3 | F4 | F5 (F2 absent)",
+  "PKZa11": "OPEN -WA-E | PLACE-derived A-DI-KI-TE-TE | EXTRA PI-TE-RI, A-KO-A-NE | F2 SA-SA-RA-ME | F3 U-NA-RU-KA-NA-TI | F4 I-PI-NA-MI-NA | F5 SI-RU | EXTRA I-NA-JA-PA-QA (endings changed on three formula words: Q2)",
+  "PKZa12": "OPEN | PLACE A-DI-KI-TE | F2 damaged (RA-ME) | A-NE (liquid offering: the only model-backed concept) | F3 U-NA-RU-KA-JA-SI | EXTRA A-PA-DU-PA, JA-PA-QA (closing; cf. I-NA-JA-PA-QA closing PKZa11 at the same site)",
+  "PKZa8": "PA3-E | JA-DI-KI-TE-TE-*307-PU2-RE (Dikte-derived compound) | TU-ME-I | F2+F3 fused JA-SA-U-NA-KA-NA-SI | F4 begun I-PI - the formula's second half, in order",
+  "APZa2": "NA-SI (= end of F3 U-NA-KA-NA-SI if the start is lost; our conjecture from the fixed order) | F4 I-PI-NA-MA | EXTRA I-KU-PA3-NA-TU-NA-TE, PI-MI-NA-TE, I-NA-JA-RE-TA (new closing words, -TE endings)",
+  "KNZa10": "TA-NU-MU-TI | F2 JA-SA-SA-RA-MA | DA-WA, DU-WA-TO, I-JA - no opener; F2 in second position, where other inscriptions have the place",
+  "PLZf1": "WI-TE-JA-MU | U-QE-TI | F2 JA-SA-SA-RA-ME | TA-NU-NI-KI-NA | NI-NU-NI - metal object; F2 is the only formula word",
+  "ZAZb3": "DI-DI-KA-SE | A-SA-MU-NE | A-SE (person in both arms) | wine 32 | OPEN -DE-KA | PLACE? A-RE-PI-RE-NA | TI-TI-KU - an account-like heading with a commodity amount before a formula opening"
+ }
+}
