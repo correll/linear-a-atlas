@@ -1,0 +1,78 @@
+{
+ "P1": {
+  "texts": 12,
+  "unbroken": 8,
+  "expected": 4.8043,
+  "p": 0.0578,
+  "holds": false
+ },
+ "P2": {
+  "texts": 29,
+  "with_an_end": 17,
+  "expected": 15.4687,
+  "p": 0.3442,
+  "holds": false
+ },
+ "P3": {
+  "role_counts": {
+   "0": 17,
+   "2": 13,
+   "3": 11,
+   "4": 9,
+   "5": 8
+  },
+  "patterns": {
+   "0": 8,
+   "4": 2,
+   "5": 1,
+   "4-5": 2,
+   "2-3": 3,
+   "0-2-3-4-5": 3,
+   "0-2": 2,
+   "2": 5,
+   "0-3-4-5": 1,
+   "0-3": 2,
+   "3": 1,
+   "3-4": 1,
+   "0-5": 1
+  },
+  "broken": [
+   [
+    "KOZa1",
+    [
+     0,
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    "PKZa12",
+    [
+     0,
+     3
+    ]
+   ],
+   [
+    "SYZa2",
+    [
+     0,
+     3
+    ]
+   ],
+   [
+    "SYZa3",
+    [
+     0,
+     5
+    ]
+   ]
+  ],
+  "full": [
+   "IOZa2",
+   "PKZa11",
+   "TLZa1"
+  ]
+ },
+ "reading": "Both predictions fail. Texts with 2-4 fixed roles keep an unbroken run 8 of 12 times against 4.8 by chance (p 0.058, just short); texts with 1-4 roles contain an end of the sentence (opener or SI-RU-TE) 17 of 29 against 15.5 (p 0.34). Only 3 texts carry all five fixed words (IO Za 2, PK Za 11, TL Za 1). The opener alone is the commonest short text (8). Post hoc: all 4 broken runs keep the opener and skip JA-SA-SA-RA-ME (KO Za 1, PK Za 12, SY Za 2, SY Za 3), and in three of them other words stand where JA-SA-SA-RA-ME would be (KO Za 1 DU-*314-RE I-DA-A; PK Za 12 RA-ME A-NE; SY Za 2 JA-SU-MA-TU): the JA-SA-SA-RA-ME position may be a slot with several fillers rather than a fixed word. To test (Z238)."
+}
