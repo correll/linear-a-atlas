@@ -1,0 +1,15 @@
+{
+ "test": "Z234 the strongest simple alternative: rules vs the corpus model on the same held-out words",
+ "date": "2026-12-13",
+ "why": "Z225-Z233 compared configurations with each other and with the commonest-kind rule (0.39). A stronger alternative needs no model: the register says most of it.",
+ "rules": {
+  "R1": "a word used mostly on votive objects is religious; otherwise a person",
+  "R2": "R1, except that a word directly after the formula opener (Z222 role PLACE, any inscription) is a place"
+ },
+ "compare": "R1, R2 against the model arms T05 and TF on the held-out rows of both splits (z231/z232 = seed 226, z233 = seed 233), pooled over the two splits: accuracy, balanced accuracy over five kinds, tier-1 hits; paired McNemar (exact binomial on discordant words) TF vs R2.",
+ "predictions": {
+  "P1": "R2 plain accuracy is within 0.03 of TF's (the rules carry most of the plain score).",
+  "P2": "TF beats R2 in balanced accuracy by >= 0.05 (the model's added value is in the small kinds: goods, transaction, accounts places).",
+  "P3": "TF vs R2 McNemar not significant (p > 0.05)."
+ }
+}
