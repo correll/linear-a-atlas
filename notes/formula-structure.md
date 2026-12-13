@@ -1,0 +1,53 @@
+# The libation formula as a sentence: what the record supports (13 Dec 2026)
+
+Built from Z235-Z246. The table is in `data/z246_structure.json` (`analysis/co/z246_structure.py`).
+No meanings are claimed here, only positions, and how they behave.
+
+## The skeleton
+
+    OPENER   PLACE   [slot]   SA-SA-RA-ME   U-NA-KA-NA-SI   [slot]   I-PI-NA-MA   SI-RU-TE   [TAIL]
+    A-TA-I-*301-WA-JA  A-DI-KI-TE ...
+
+- **Order is fixed.** All 20 texts with two or more known parts keep this order: 0 inversions, against 37.5 expected by chance (Z235). Without the place slot, 15 texts and 0 inversions against 23.5 (Z236).
+- **Every part is optional.** Only three texts carry all five fixed words: IO Za 2, PK Za 11 and TL Za 1. The commonest short text is the opener alone (8 copies).
+- **Shortening is not a clean cut from either end** (Z237: unbroken runs 8 of 12, p 0.058; end-anchoring p 0.34).
+- **The SA-SA-RA-ME position also holds other words.** In KO Za 1 it holds DU-*314-RE I-DA-A, in PK Za 12 RA-ME A-NE, and PK Za 11 has PI-TE-RI A-KO-A-NE before SA-SA-RA-ME. This is post hoc, from 3-4 texts.
+- **The place slot holds known place-name families:**
+  - A-DI-KI-TE(-TE) and JA-DI-KI-TU (the Dikte forms);
+  - TU-RU-SA;
+  - I-DA-MI (the Ida forms; SY Za 1 has only the opener and I-DA-MI).
+  - These are published readings (R8 and the priors). They are not our finding.
+
+## Spelling
+
+- **Spelling does not follow the site overall** (Z236 p 0.19).
+- **East Crete varies (post hoc).**
+  - Palaikastro departs from the standard form in all five fixed words: -WA-E, SA-SA-RA-ME, U-NA-RU-KA-NA-TI, I-PI-NA-MI-NA, SI-RU.
+  - Zakros writes A-TA-I-*301-DE-KA.
+- **No detachable A-/JA- prefix** and **no glide at word joins** (Z235 P3 and P4 fail).
+
+## The tail (post hoc, 13 Dec)
+
+The words after the last fixed word are:
+
+| Text | Tail word |
+|---|---|
+| PK Za 11 | I-NA-JA-PA-QA |
+| PK Za 12 | JA-PA-QA |
+| AP Za 2 | I-NA-JA-RE-TA |
+| IO Za 2 | TA-NA-RA-TE-U-TI-NU |
+| SY Za 2 | A-JA |
+
+Two pairs among these five share a 3-sign run: JA-PA-QA, and I-NA-JA. By chance, same-length random words give 0.045 such pairs; 1 of 20,000 draws reached 2 (p 0.0001). The tail reuses its own elements at Palaikastro, and at Apodoulou at the other end of Crete. We saw the pattern before we tested it, so it needs new texts to confirm.
+
+TA-NA-RA-TE-U-TI-NU shares U-TI-NU with the Iouktas opener variant TA-NA-I-*301-U-TI-NU and with IO Za 11 U-TI-NU.
+
+## The other non-accounting texts
+
+The gold pin KN Zf 31 and the ink cups KN Zc 6 and Zc 7 behave differently from the formula:
+
+- Their words echo no other Linear A word, and none of the three echoes another (Z239, Z240, Z244, Z245).
+- They use ordinary signs (Z241).
+- Their words are long, at the top of the non-accounting range (Z242, Z243).
+
+Three unrelated texts, each with its own vocabulary. Their words are formula-length, not name-length.
