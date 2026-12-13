@@ -1,0 +1,11 @@
+{
+ "test": "Z245 do the gold pin and the two ink cups echo each other?",
+ "date": "2026-12-13",
+ "why": "Z239 excluded all 17 pin/cup words from each other's echo search, so it could not see links among the three texts. Two ink cups from Knossos, written in the same technique, may carry one text tradition; the pin may share it.",
+ "design": "Cross-text word pairs (one word from each text). Statistic: pairs sharing a 2-sign run (anywhere); 3-sign shared runs reported. Null: replace each text's words by random Linear A word types of the same lengths (Z239 pool), 10,000 draws.",
+ "predictions": {
+  "P1": "KN Zc 6 x KN Zc 7: more word pairs sharing a 2-sign run than the null, p < 0.05.",
+  "P2": "KN Zf 31 x the cups: more than the null, p < 0.05.",
+  "P3": "Descriptive: the shared runs, and any 3-sign shared run."
+ }
+}
