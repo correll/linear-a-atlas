@@ -1,0 +1,45 @@
+{
+ "P1": {
+  "mean_logfreq": -3.982,
+  "null": -3.991,
+  "p_lower": 0.5177,
+  "holds": false
+ },
+ "P2": {
+  "outside_top40": 0.16,
+  "null": 0.139,
+  "p_higher": 0.3018,
+  "holds": false
+ },
+ "P3": {
+  "formula_variable": [
+   -3.903,
+   0.084
+  ],
+  "formula_fixed": [
+   -3.667,
+   0.007
+  ]
+ },
+ "rare_signs_used": [
+  "*47",
+  "*34",
+  "*310",
+  "KE",
+  "WI",
+  "ZU",
+  "JU",
+  "ZA"
+ ],
+ "rare_counts": {
+  "ZA": 31,
+  "*310": 8,
+  "*47": 6,
+  "KE": 13,
+  "*34": 7,
+  "JU": 29,
+  "ZU": 25,
+  "WI": 19
+ },
+ "reading": "Both predictions fail. The gold pin and ink cups use the ordinary signs of Linear A: mean log sign frequency -3.98 vs -3.99 for same-length random words (p 0.52); 16% of their sign tokens fall outside the 40 commonest signs vs 14% (p 0.30). Their rarer signs (*47, *34, *310, KE, WI, ZU, JU, ZA) all occur elsewhere. So the isolation of Z239-Z240 is in the words, not in the sign inventory: no sign of another script use or sound system. Rare words in the ordinary sign stock fit names or an unrecorded vocabulary of the same language better than a different language. Reference: fixed formula words use the commonest signs (0.7% outside the top 40)."
+}
