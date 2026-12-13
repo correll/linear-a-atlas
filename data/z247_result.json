@@ -1,0 +1,56 @@
+{
+ "PLACE": {
+  "words": 11,
+  "pairs": 1,
+  "null_mean": 0.127,
+  "p": 0.1202,
+  "shared": [
+   [
+    "A-DI-KI-TE-TE",
+    "A-DI-KI-TE"
+   ]
+  ]
+ },
+ "MID": {
+  "words": 19,
+  "pairs": 0,
+  "null_mean": 0.221,
+  "p": 1.0,
+  "shared": []
+ },
+ "TAIL": {
+  "words": 6,
+  "pairs": 2,
+  "null_mean": 0.042,
+  "p": 0.00035,
+  "shared": [
+   [
+    "I-NA-JA-PA-QA",
+    "JA-PA-QA"
+   ],
+   [
+    "I-NA-JA-PA-QA",
+    "I-NA-JA-RE-TA"
+   ]
+  ]
+ },
+ "PRE": {
+  "words": 25,
+  "pairs": 1,
+  "null_mean": 0.459,
+  "p": 0.3646,
+  "shared": [
+   [
+    "I-DA-MA-TE",
+    "DA-MA-TE"
+   ]
+  ]
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": true
+ },
+ "reading": "Both predictions hold. The other open positions do not reuse their own pieces: before the opener 1 sharing pair in 25 words (I-DA-MA-TE / DA-MA-TE; 0.46 expected, p 0.36), between fixed words 0 in 19 (0.22 expected); the place slot 1 in 11 (A-DI-KI-TE / A-DI-KI-TE-TE, p 0.12). The tail, recomputed over all 41 texts (6 words), keeps 2 pairs vs 0.04 (p 0.0004). The tail is the only open position whose words recur in pieces: an element I-NA-JA- / -JA-PA-QA closes the sentence at Palaikastro and Apodoulou. Still post hoc for the tail itself; the control is pre-registered."
+}

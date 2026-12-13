@@ -1110,3 +1110,4 @@
 - 13 Dec: Z244 other non-accounting words are not isolated (0.18 vs 0.22 random echo rate); the isolation is special to the gold pin and the ink cups.
 - 13 Dec: Z245 the gold pin and the two ink cups share no sign runs even with each other: three unrelated isolated texts.
 - 13 Dec: Z246 structural reading of the formula (notes/formula-structure.md); post hoc: the tail after SI-RU-TE reuses I-NA-JA- and JA-PA-QA across Palaikastro and Apodoulou (p 0.0001).
+- 13 Dec: Z247 only the formula's tail reuses its own pieces (other open slots at chance); I-NA-JA- / -JA-PA-QA closes the sentence at Palaikastro and Apodoulou.
