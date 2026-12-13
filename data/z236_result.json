@@ -1,0 +1,158 @@
+{
+ "P1": {
+  "texts": 15,
+  "inversions": 0,
+  "null_mean": 23.462,
+  "p": 0.0,
+  "holds": true
+ },
+ "P2": {
+  "diff": 0.054,
+  "same_site_identical": "22/53",
+  "cross_site_identical": "101/280",
+  "p": 0.1853,
+  "holds": false
+ },
+ "P3": {
+  "opener": {
+   "Apodoulou": {
+    "JA-TA-I-*301-U-JA": 1
+   },
+   "Iouktas": {
+    "A-TA-I-*301-WA-JA": 3,
+    "TA-NA-I-*301-U-TI-NU": 1,
+    "A-NA-TI-*301-WA-JA": 1
+   },
+   "Kophinas": {
+    "A-TA-I-*301-WA-JA": 1
+   },
+   "Palaikastro": {
+    "A-TA-I-*301-WA-E": 1,
+    "A-TA-I-*301-WA-JA": 1
+   },
+   "Psykhro": {
+    "TA-NA-I-*301-TI": 1
+   },
+   "Syme": {
+    "A-TA-I-*301-WA-JA": 5
+   },
+   "Troullos": {
+    "A-TA-I-*301-WA-JA": 1
+   },
+   "Zakros": {
+    "A-TA-I-*301-DE-KA": 1
+   },
+   "_diff_p": [
+    0.254,
+    0.077
+   ]
+  },
+  "F2 SA-SA-RA-ME": {
+   "Iouktas": {
+    "JA-SA-SA-RA": 1,
+    "JA-SA-SA-RA-ME": 3
+   },
+   "Knossos": {
+    "JA-SA-SA-RA-MA": 1
+   },
+   "Palaikastro": {
+    "SA-SA-RA-ME": 1,
+    "JA-SA-SA": 1,
+    "JA-SA-SA-RA-ME": 1,
+    "A-SA-SA-RA": 1
+   },
+   "Platanos": {
+    "JA-SA-SA-RA-ME": 1
+   },
+   "Prassa": {
+    "A-SA-SA-*802-ME": 1
+   },
+   "Psykhro": {
+    "JA-SA-SA-RA-ME": 1
+   },
+   "Troullos": {
+    "JA-SA-SA-RA-ME": 1
+   },
+   "_diff_p": [
+    -0.023,
+    0.6365
+   ]
+  },
+  "F3 U-NA-KA-NA-SI": {
+   "Iouktas": {
+    "U-NA-RU-KA-NA-SI": 1,
+    "U-NA-KA-NA-SI": 2
+   },
+   "Kophinas": {
+    "U-NA-KA-NA-SI": 1
+   },
+   "Palaikastro": {
+    "U-NA-RU-KA-NA-TI": 1,
+    "U-NA-RU-KA-JA-SI": 1,
+    "U-NA-KA": 1,
+    "U-NA-KA-NA-SI": 1,
+    "JA-SA-U-NA-KA-NA-SI": 1
+   },
+   "Syme": {
+    "U-NA-KA-NA-SI": 1
+   },
+   "Troullos": {
+    "U-NA-KA-NA": 1
+   },
+   "_diff_p": [
+    -0.137,
+    0.9695
+   ]
+  },
+  "F4 I-PI-NA-MA": {
+   "Apodoulou": {
+    "I-PI-NA-MA": 1
+   },
+   "Iouktas": {
+    "I-PI-NA-MA": 2
+   },
+   "Kophinas": {
+    "I-PI-NA-MA": 1
+   },
+   "Palaikastro": {
+    "I-PI-NA-MI-NA": 2,
+    "I-PI": 1
+   },
+   "Troullos": {
+    "I-PI-NA-MA": 1
+   },
+   "Vrysinas": {
+    "I-PI-NA-MA": 1
+   },
+   "_diff_p": [
+    0.062,
+    0.5245
+   ]
+  },
+  "F5 SI-RU-TE": {
+   "Iouktas": {
+    "SI-RU-TE": 3
+   },
+   "Kophinas": {
+    "SI-RU-TE": 1
+   },
+   "Palaikastro": {
+    "SI-RU": 1
+   },
+   "Syme": {
+    "SI-RU-TE": 1
+   },
+   "Troullos": {
+    "SI-RU-TE": 1
+   },
+   "Vrysinas": {
+    "SI-RU-TE": 1
+   },
+   "_diff_p": [
+    0.28,
+    0.626
+   ]
+  }
+ },
+ "reading": "P1 holds without the place slot: in the 15 texts with 2+ of the opener and the four fixed words, 0 inversions against 23.5 by chance (none of 10,000 shuffles). The fixed order is not an artefact of defining the place slot. P2 fails: tokens from the same site share the exact spelling only slightly more than tokens from different sites (22/53 vs 101/280, p 0.19); no family alone reaches p 0.05. Descriptive (post hoc, P3): the standard forms (A-TA-I-*301-WA-JA, JA-SA-SA-RA-ME, U-NA-KA-NA-SI, I-PI-NA-MA, SI-RU-TE) dominate at Iouktas, Syme, Kophinas, Troullos, Vrysinas and Apodoulou; Palaikastro departs in every family (A-TA-I-*301-WA-E, SA-SA-RA-ME / A-SA-SA-RA, U-NA-RU-KA-NA-TI / U-NA-RU-KA-JA-SI, I-PI-NA-MI-NA, SI-RU) and Zakros writes A-TA-I-*301-DE-KA: the east-Cretan texts vary, in line with the earlier east-Crete spelling split (dialect_geo). Too few east texts to test separately."
+}
