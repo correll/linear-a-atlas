@@ -1,0 +1,11 @@
+{
+ "test": "Z237 how the formula is shortened",
+ "date": "2026-12-13",
+ "why": "Z235-Z236: the formula has a fixed order with optional parts. Shortened copies either keep an unbroken stretch of the full sentence (truncation from the start or end, as when a dedication is abbreviated to its head or tail) or drop words anywhere (a set of optional phrases).",
+ "data": "Non-accounting texts; fixed roles opener, F2-F5 by family (z235.role); the place slot is left out (it is defined by position).",
+ "predictions": {
+  "P1": "Among texts with 2-4 of the five fixed roles, the roles form an unbroken run in the canonical order (no skipped role between the first and last present) more often than random subsets of the same size; 10,000 draws, p < 0.05.",
+  "P2": "Single-role texts and runs are anchored at an end: texts with 1-4 roles more often contain the opener or SI-RU-TE (an end of the sentence) than random subsets of the same size, p < 0.05.",
+  "P3": "Descriptive: how often each role appears, and the list of role patterns."
+ }
+}
