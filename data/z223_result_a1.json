@@ -1,0 +1,362 @@
+{
+ "dropped_documents": 86,
+ "P1_check": {
+  "mean_logscore_R": -0.851,
+  "mean_logscore_RT": -0.597,
+  "wilcoxon_p": 0.00776709738674897,
+  "places_top_R": 2,
+  "places_top_RT": 5,
+  "place_slot": [
+   [
+    "IOZa2",
+    "JA-DI-KI-TU",
+    0.2413,
+    0.601
+   ],
+   [
+    "KOZa1",
+    "TU-RU-SA",
+    0.3728,
+    0.7581
+   ],
+   [
+    "PKZa11",
+    "A-DI-KI-TE-TE",
+    0.2413,
+    0.601
+   ],
+   [
+    "PKZa12",
+    "A-DI-KI-TE",
+    0.3728,
+    0.7581
+   ],
+   [
+    "SYZa1",
+    "I-DA-MI",
+    0.2413,
+    0.601
+   ]
+  ],
+  "holds": true
+ },
+ "P2": {
+  "n_votive_only": 140,
+  "mean_abs_diff": 0.1017,
+  "max": 0.8,
+  "holds": false
+ },
+ "P3": {
+  "total": {
+   "person": 39,
+   "place": 21,
+   "religious": 22,
+   "transaction": 12,
+   "goods": 5
+  },
+  "R": {
+   "person": 27,
+   "place": 6,
+   "religious": 19,
+   "transaction": 1,
+   "goods": 2
+  },
+  "Z220": {
+   "person": 13,
+   "place": 3,
+   "religious": 21,
+   "transaction": 3,
+   "goods": 1
+  },
+  "holds": false
+ },
+ "P4_control": {
+  "true_gain": 0.253,
+  "shuffled_mean": 0.13,
+  "share_below_true": 0.938,
+  "holds": false
+ },
+ "P5_consistency": {
+  "n_words": 68,
+  "mean_abs_diff": 0.0053,
+  "max": 0.213,
+  "holds": true
+ },
+ "items": [
+  {
+   "ins": "APZa1",
+   "word": "JA-TA-I-*301-U-JA",
+   "role": "PRE",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.5782,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.6246,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "IOZa2",
+   "word": "JA-DI-KI-TU",
+   "role": "PLACE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.2413,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.601,
+    "top": "place"
+   }
+  },
+  {
+   "ins": "IOZa2",
+   "word": "TA-NA-RA-TE-U-TI-NU",
+   "role": "END",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.5782,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.8044,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "IOZa6",
+   "word": "TA-NA-I-*301-U-TI-NU",
+   "role": "PRE",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.5782,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.7185,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "IOZa6",
+   "word": "I-NA-TA-I-ZU-DI-SI-KA",
+   "role": "PRE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.2413,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.2717,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "KOZa1",
+   "word": "TU-RU-SA",
+   "role": "PLACE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.3728,
+    "top": "place"
+   },
+   "RT": {
+    "p_true": 0.7581,
+    "top": "place"
+   }
+  },
+  {
+   "ins": "KOZa1",
+   "word": "I-DA-A",
+   "role": "MID",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.5782,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.8044,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PKZa11",
+   "word": "A-DI-KI-TE-TE",
+   "role": "PLACE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.2413,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.601,
+    "top": "place"
+   }
+  },
+  {
+   "ins": "PKZa11",
+   "word": "PI-TE-RI",
+   "role": "MID",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.5782,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.7327,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PKZa11",
+   "word": "A-KO-A-NE",
+   "role": "MID",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.5782,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.7327,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PKZa11",
+   "word": "I-NA-JA-PA-QA",
+   "role": "END",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.5782,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.8044,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PKZa12",
+   "word": "A-DI-KI-TE",
+   "role": "PLACE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.3728,
+    "top": "place"
+   },
+   "RT": {
+    "p_true": 0.7581,
+    "top": "place"
+   }
+  },
+  {
+   "ins": "PKZa8",
+   "word": "TU-ME-I",
+   "role": "PRE",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.5782,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.6246,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PRZa1",
+   "word": "SE-TO-I-JA",
+   "role": "PRE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.1936,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.1785,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PSZa2",
+   "word": "TA-NA-I-*301-TI",
+   "role": "PRE",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.5782,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.6246,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "SYZa1",
+   "word": "I-DA-MI",
+   "role": "PLACE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.2413,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.601,
+    "top": "place"
+   }
+  },
+  {
+   "ins": "SYZa4",
+   "word": "JA-I-NWA-ZA",
+   "role": "PLACE",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.5017,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.2221,
+    "top": "place"
+   }
+  },
+  {
+   "ins": "SYZa4",
+   "word": "PA₃-NI-WI",
+   "role": "END",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.5782,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.8044,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "TLZa1",
+   "word": "O-SU-QA-RE",
+   "role": "PLACE",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.5017,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.2221,
+    "top": "place"
+   }
+  }
+ ],
+ "predictions_checked": {
+  "A1": "holds: held-out log score -0.85 -> -0.60 (p 0.008); all 5 known places in the place slot become 'place' (0.60-0.76; 2 of 5 without the template).",
+  "A2": "holds: vs run 1 persons 27 = 27, places 6 vs 4, transaction 1 = 1, goods 2 = 2; religious 19 of 22.",
+  "A3": "fails narrowly: true roles beat 93.8% of shuffles (needed 95%).",
+  "P2": "fails (0.10): remaining lore terms and the Z148 signatures still inform votive-only words.",
+  "P5_consistency": "holds (0.005): the post-hoc template equals a full refit with it."
+ },
+ "side_effects": "Dropping the votive emissions changes the accounts side: known persons read as persons 27 of 39 (Z220: 13), places 6 of 21 (3), transaction 1 of 12 (3), goods 2 of 5 (1). Once the votive emissions are gone, the fixed formula words are decided by the Z148 slot signatures, an assumed template (slot 2 origin:place, slot 3 offerer, slot 4 offering, slot 5 deity/epithet): JA-SA-SA-RA-ME reads 'offerer' at 1.00 from 4 slot-3 uses. That template was never tested held-out; its slot-3 role conflicts with the lore unary U7 (JA-SA-SA-RA-ME = the offering word).",
+ "reading": "After the refit (votive emissions dropped, register counted once) the template places the word after A-TA-I-*301-WA-JA as a place, held out, 5 of 5 (0.60-0.76), but the role-shuffle control misses narrowly (93.8%). The long inscriptions read 'OPEN [place] F2...F5 [closing words]', with closing and middle words religious (0.73-0.86) and A-NE a liquid offering."
+}
