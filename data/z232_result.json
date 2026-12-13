@@ -1,0 +1,28 @@
+{
+ "by_kind": {
+  "goods": "2/5",
+  "person": "29/39",
+  "place": "9/21",
+  "religious": "19/22",
+  "transaction": "2/12"
+ },
+ "accuracy": 0.616,
+ "balanced": 0.52,
+ "mean_percentile": 0.668,
+ "tiers": {
+  "1": {
+   "n": 14,
+   "right": 9,
+   "accuracy": 0.643
+  },
+  "2": {
+   "n": 85,
+   "right": 52,
+   "accuracy": 0.612
+  }
+ },
+ "P1": true,
+ "P2": true,
+ "P3": false,
+ "reading": "Tempering only the format features keeps both: KU-RO held out reads as a total, goods 2/5, tier-1 9/14; balanced 0.520 misses the pre-set 0.540 (P3 fails) by half a goods word. Decision (mine): TF is the working configuration, because it is the only one that reads KU-RO, the anchor of Linear A accounting, and keeps the goods words; the 0.02 gap is within one test word. Caveat: Z225-Z232 chose among configurations on the same five folds; Z233 reruns the three candidates on a fresh split."
+}
