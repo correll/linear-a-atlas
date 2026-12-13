@@ -1,0 +1,16 @@
+{
+ "test": "Z223 refit without votive word-use evidence, then the formula template",
+ "date": "2026-12-13",
+ "request": "owner: 'Yes, refit' (drop the circular votive emissions, refit the full model, rerun the template test)",
+ "why": "Z222: inside the full model the per-kind emissions (object class, register, slot ... learned by EM) keep every votive word religious (P(place) ~1e-4 for slot-2 words). The emissions for votive uses are circular: EM first put votive words in 'religious', then learned that religious words sit on stone vessels.",
+ "refit": "Z220 setup without known priors (z218 setup known=False, text on, clue prior; z219 vocabulary prior 'wide'; sig=True, no_pairs=True, mean-field), with fit(drop_docs = every document that has a use in the religious register: 86 documents, 189 uses). Dropped uses are removed from both the emission learning and the word's likelihood. Priors kept: clue prior, concept-level evidence incl. object type (Z216), soft register term, vocabulary prior with the votive register shares (religious 0.5, place 0.2, person 0.2, goods 0.05, transaction 0.05), Z148 signatures.",
+ "arms": {"R": "the refit", "RT": "R x template factor (Z222 roles and theta, leave-one-inscription-out, applied post hoc per occurrence)", "RTF": "a second refit with the full-data template installed as a unary lore term for the variable words of all 41 formula inscriptions (consistency check of the post-hoc update)"},
+ "predictions": {
+  "P1_check": "RT beats R on the held-out log score of the known kind over the Z222 test items (19), Wilcoxon one-sided p < 0.05, and at least 3 of the 5 known places in the place slot get 'place' as their most probable kind in RT (expected 0 of 5 in R).",
+  "P2": "For words used only on votive objects, R equals the Z222 prior-only base within 0.05 mean absolute difference in kind probabilities (nothing else informs them once their uses are dropped).",
+  "P3": "Known-kind accuracy (argmax kind = known kind, the 122 known words, no known priors) on R vs the Z220 fit: persons, places, transaction and goods each within 2 words; religious known words drop from 21 of 22 but stay at 15 or more (the votive register prior still favours religious).",
+  "P4_control": "Role shuffle as Z222 (1,000 draws) on base R: the true RT-minus-R gain beats at least 95% of draws.",
+  "P5_consistency": "RTF vs post-hoc R x full-data template on the 69 variable words: mean absolute difference in kind probabilities < 0.05."
+ },
+ "output": "readings of the 10 long inscriptions under RT; hypotheses, not findings (test labels are published readings)."
+}
