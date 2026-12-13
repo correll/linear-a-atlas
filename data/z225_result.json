@@ -1,0 +1,143 @@
+{
+ "C1_ranking": {
+  "clean": {
+   "all": {
+    "n": 122,
+    "mean": 0.63,
+    "p": 4.020817168471521e-07
+   },
+   "within_kind": {
+    "n": 92,
+    "mean": 0.57,
+    "p": 0.003197389693376348
+   },
+   "by_kind": {
+    "goods": {
+     "n": 5,
+     "mean": 0.829,
+     "p": 0.0625
+    },
+    "mixed": {
+     "n": 23,
+     "mean": 0.557,
+     "p": 0.03251814842224121
+    },
+    "person": {
+     "n": 39,
+     "mean": 0.691,
+     "p": 9.703253782861575e-05
+    },
+    "place": {
+     "n": 21,
+     "mean": 0.592,
+     "p": 0.13644311828303496
+    },
+    "religious": {
+     "n": 22,
+     "mean": 0.75,
+     "p": 1.4090664725867509e-05
+    },
+    "transaction": {
+     "n": 12,
+     "mean": 0.332,
+     "p": 0.978759765625
+    }
+   }
+  },
+  "z220_reference": "all 0.603, within kind 0.576, religious 0.876, person 0.50"
+ },
+ "C2_kinds": {
+  "clean": {
+   "by_kind": {
+    "person": "28/39",
+    "place": "8/21",
+    "religious": "21/22",
+    "transaction": "1/12",
+    "goods": "2/5"
+   },
+   "accuracy": 0.606,
+   "balanced": 0.507,
+   "commonest_rule": 0.394,
+   "commonest_balanced": 0.2
+  },
+  "z220_noknown": {
+   "by_kind": {
+    "person": "13/39",
+    "place": "3/21",
+    "religious": "21/22",
+    "transaction": "3/12",
+    "goods": "1/5"
+   },
+   "accuracy": 0.414,
+   "balanced": 0.376,
+   "commonest_rule": 0.394,
+   "commonest_balanced": 0.2
+  },
+  "z223_R_a1": {
+   "by_kind": {
+    "person": "27/39",
+    "place": "6/21",
+    "religious": "19/22",
+    "transaction": "1/12",
+    "goods": "2/5"
+   },
+   "accuracy": 0.556,
+   "balanced": 0.465,
+   "commonest_rule": 0.394,
+   "commonest_balanced": 0.2
+  }
+ },
+ "C3_template": {
+  "logscore": -0.85,
+  "logscore_template": -0.597,
+  "p": 0.00776709738674897,
+  "places": [
+   [
+    "IOZa2",
+    "JA-DI-KI-TU",
+    0.241,
+    0.601,
+    "place"
+   ],
+   [
+    "KOZa1",
+    "TU-RU-SA",
+    0.373,
+    0.758,
+    "place"
+   ],
+   [
+    "PKZa11",
+    "A-DI-KI-TE-TE",
+    0.241,
+    0.601,
+    "place"
+   ],
+   [
+    "PKZa12",
+    "A-DI-KI-TE",
+    0.373,
+    0.758,
+    "place"
+   ],
+   [
+    "SYZa1",
+    "I-DA-MI",
+    0.241,
+    0.601,
+    "place"
+   ]
+  ],
+  "places_top": 5
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": true
+ },
+ "P3": {
+  "holds": true
+ },
+ "reading": "All three predictions hold. The cleaned model (no votive word-use evidence, register counted once, no assumed dedication slots) is the best so far on held-out known words: ranking 0.63 (Z220 0.603), persons 0.69 (0.50), kinds right 60.6% vs commonest 39.4%, balanced 0.507 vs Z220 0.376; the place-slot template still makes 5 of 5 slot places places (p 0.008). Weak spot: transaction words rank BELOW chance (0.33) and only 1 of 12 is read as a transaction."
+}
