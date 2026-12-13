@@ -1093,3 +1093,4 @@
 - 13 Dec: Z227 accounts kind shares from Linear A anchors instead of Linear B: held-out balanced kind accuracy 0.405 -> 0.529, persons 29/39; transaction words still 2/12.
 - 13 Dec: Z228 averaged word-use evidence fixes KU-RO but loses goods words (balanced 0.445 vs 0.529); not adopted.
 - 13 Dec: Z229 a fixed sum weight cannot out-vote summed emissions (KU-RO still goods); by tier, the surest known words are read right 4/14 vs 58/85 for published proposals.
+- 13 Dec: Z230 tempered evidence (n_uses^-0.5) fixes KU-RO and doubles tier-1 hits (7/14) but loses the goods words (balanced 0.476); not adopted by rule.

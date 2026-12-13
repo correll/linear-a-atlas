@@ -1,0 +1,110 @@
+{
+ "arms": {
+  "0.5": {
+   "by_kind": {
+    "goods": "0/5",
+    "person": "31/39",
+    "place": "8/21",
+    "religious": "21/22",
+    "transaction": "3/12"
+   },
+   "accuracy": 0.636,
+   "balanced": 0.476,
+   "mean_percentile": 0.657,
+   "tiers_SUMFIX": {
+    "1": {
+     "n": 14,
+     "right": 7,
+     "accuracy": 0.5
+    },
+    "2": {
+     "n": 85,
+     "right": 56,
+     "accuracy": 0.659
+    }
+   },
+   "P1": {
+    "KU_RO": "transaction",
+    "PO_TO_KU_RO": "person",
+    "holds": true
+   },
+   "P2": {
+    "holds": false
+   },
+   "P3": {
+    "holds": true
+   }
+  },
+  "0.25": {
+   "by_kind": {
+    "goods": "1/5",
+    "person": "29/39",
+    "place": "8/21",
+    "religious": "21/22",
+    "transaction": "3/12"
+   },
+   "accuracy": 0.626,
+   "balanced": 0.506,
+   "mean_percentile": 0.646,
+   "tiers_SUMFIX": {
+    "1": {
+     "n": 14,
+     "right": 5,
+     "accuracy": 0.357
+    },
+    "2": {
+     "n": 85,
+     "right": 57,
+     "accuracy": 0.671
+    }
+   },
+   "P1": {
+    "KU_RO": "transaction",
+    "PO_TO_KU_RO": "person",
+    "holds": true
+   },
+   "P2": {
+    "holds": false
+   },
+   "P3": {
+    "holds": true
+   }
+  },
+  "0.75": {
+   "by_kind": {
+    "goods": "0/5",
+    "person": "29/39",
+    "place": "7/21",
+    "religious": "21/22",
+    "transaction": "3/12"
+   },
+   "accuracy": 0.606,
+   "balanced": 0.456,
+   "mean_percentile": 0.666,
+   "tiers_SUMFIX": {
+    "1": {
+     "n": 14,
+     "right": 7,
+     "accuracy": 0.5
+    },
+    "2": {
+     "n": 85,
+     "right": 53,
+     "accuracy": 0.624
+    }
+   },
+   "P1": {
+    "KU_RO": "transaction",
+    "PO_TO_KU_RO": "person",
+    "holds": true
+   },
+   "P2": {
+    "holds": false
+   },
+   "P3": {
+    "holds": true
+   }
+  }
+ },
+ "reading": "Tempering fixes KU-RO at every level tried (held out, read as transaction); PO-TO-KU-RO stays person. At a = 0.5 tier-1 words are right 7 of 14 (Z229: 4), plain accuracy is the best so far (0.636; persons 31/39), but the five goods words are all lost (0/5), so balanced accuracy falls to 0.476 and P2 fails; a = 0.25 keeps 1 goods word (balanced 0.506, tier-1 5/14). With 5 goods and 12 transaction test words, balanced accuracy swings by 0.04 per goods word. By the pre-set rule no tempered arm is adopted; a = 0.5 is the better reader of the surest words, Z227 of the goods words."
+}
