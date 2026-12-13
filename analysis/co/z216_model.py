@@ -77,5 +77,9 @@ def install(X):
     m.lore = lore
     SG = json.load(open(ROOT + "/data/_scratch/z148_signatures.json")); goods = [c for c in m.CONCEPTS if Z.kind2(c) == "goods"]
     SG["match"]["goodsign"] = goods; SG["match"]["fused"] = sorted(set(SG["match"]["fused"]) | set(goods))
+    if os.environ.get("NO_SLOT35") == "1":   # Z224: the assumed dedication slots 3-5 are not supported; default unchanged
+        for s_ in ("slot3", "slot4", "slot5"):
+            SG["match"].pop(s_, None)
+            for w_ in SG["counts"]: SG["counts"][w_].pop(s_, None)
     tmp = tempfile.mkdtemp(); os.makedirs(tmp + "/data/_scratch"); json.dump(SG, open(tmp + "/data/_scratch/z148_signatures.json", "w"))
     m.ROOT = tmp

@@ -1087,3 +1087,4 @@
 - 12 Dec: Z221 readings of the 10 long votive inscriptions: the corpus model only says 'religious word' (A-NE liquid offering, A-SE person); hypotheses come from the formula's fixed order and the place slot.
 - 12 Dec: Z222 formula template as a factor: on the prior-only base the place slot predicts held-out places (p 0.004, 5 of 5); inside the full model the circular votive emissions overrule it.
 - 13 Dec: Z223 refit without votive emissions (and, amended, without the double-counted register term): the template makes 5 of 5 held-out slot places places (p 0.008), shuffle control misses narrowly (93.8%); known persons 27/39 vs 13/39 before.
+- 13 Dec: Z224 the Z148 dedication-slot template (slot 3 offerer, 4 offering, 5 deity) is not supported: positions do not keep one word per role, the 'offerer' word is at 6 sites (no name is at more than 2); off switch NO_SLOT35 added.
