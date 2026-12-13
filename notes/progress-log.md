@@ -1085,3 +1085,4 @@
 - 12 Dec: Z219 vocabulary prior: best word-kind check so far (58-61% vs 39% commonest), but the joint optimum turns almost every word into a name; per-concept candidate ranking proposed.
 - 12 Dec: Z220 candidate words per concept: held-out known words rank at the 60th percentile (p 0.0001); only concepts with their own Linear A evidence (signed commodities, totals, liquid offerings) get distinct lists.
 - 12 Dec: Z221 readings of the 10 long votive inscriptions: the corpus model only says 'religious word' (A-NE liquid offering, A-SE person); hypotheses come from the formula's fixed order and the place slot.
+- 12 Dec: Z222 formula template as a factor: on the prior-only base the place slot predicts held-out places (p 0.004, 5 of 5); inside the full model the circular votive emissions overrule it.

@@ -1,0 +1,623 @@
+{
+ "n_inscriptions": 41,
+ "n_variable_words": 69,
+ "n_items": 19,
+ "items_by_kind": {
+  "religious": 12,
+  "place": 7
+ },
+ "items_by_role": {
+  "PRE": 6,
+  "PLACE": 7,
+  "END": 3,
+  "MID": 3
+ },
+ "P1": {
+  "place_role_known_places": [
+   [
+    "IOZa2",
+    "JA-DI-KI-TU",
+    0.0001
+   ],
+   [
+    "KOZa1",
+    "TU-RU-SA",
+    0.0002
+   ],
+   [
+    "PKZa11",
+    "A-DI-KI-TE-TE",
+    0.0002
+   ],
+   [
+    "PKZa12",
+    "A-DI-KI-TE",
+    0.0004
+   ],
+   [
+    "SYZa1",
+    "I-DA-MI",
+    0.0002
+   ]
+  ],
+  "holds": true
+ },
+ "P2_check": {
+  "mean_logscore": {
+   "B": -3.695,
+   "BT": -3.379,
+   "P": -1.031,
+   "PT": -0.677
+  },
+  "gain_PT_minus_P": 0.353,
+  "wilcoxon_p": 0.0040597182098408464,
+  "places_top_PT": 5,
+  "places_top_P": 0,
+  "non_place_items_hurt": [
+   [
+    "SYZa4",
+    "JA-I-NWA-ZA",
+    "PLACE",
+    "religious",
+    0.5,
+    0.25
+   ],
+   [
+    "TLZa1",
+    "O-SU-QA-RE",
+    "PLACE",
+    "religious",
+    0.5,
+    0.25
+   ]
+  ],
+  "holds": true
+ },
+ "theta_full": {
+  "PLACE": {
+   "person": 0.044,
+   "place": 0.6,
+   "transaction": 0.011,
+   "religious": 0.333,
+   "goods": 0.011
+  },
+  "PRE": {
+   "person": 0.05,
+   "place": 0.3,
+   "transaction": 0.013,
+   "religious": 0.625,
+   "goods": 0.013
+  },
+  "MID": {
+   "person": 0.08,
+   "place": 0.08,
+   "transaction": 0.02,
+   "religious": 0.8,
+   "goods": 0.02
+  },
+  "END": {
+   "person": 0.08,
+   "place": 0.08,
+   "transaction": 0.02,
+   "religious": 0.8,
+   "goods": 0.02
+  }
+ },
+ "P3": {
+  "max_dev": {
+   "PRE": 0.15,
+   "MID": 0.3,
+   "END": 0.3
+  },
+  "holds": false
+ },
+ "P4_control": {
+  "true_gain": 0.353,
+  "shuffled_mean": 0.186,
+  "share_below_true": 0.965,
+  "holds": true
+ },
+ "items": [
+  {
+   "ins": "APZa1",
+   "word": "JA-TA-I-*301-U-JA",
+   "role": "PRE",
+   "kind": "religious",
+   "B": {
+    "p_true": 0.999,
+    "top": "religious",
+    "p_place": 0.001
+   },
+   "BT": {
+    "p_true": 0.9985,
+    "top": "religious",
+    "p_place": 0.0015
+   },
+   "P": {
+    "p_true": 0.5,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.5714,
+    "top": "religious",
+    "p_place": 0.3429
+   }
+  },
+  {
+   "ins": "IOZa2",
+   "word": "JA-DI-KI-TU",
+   "role": "PLACE",
+   "kind": "place",
+   "B": {
+    "p_true": 0.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "BT": {
+    "p_true": 0.0001,
+    "top": "religious",
+    "p_place": 0.0001
+   },
+   "P": {
+    "p_true": 0.2,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.55,
+    "top": "place",
+    "p_place": 0.55
+   }
+  },
+  {
+   "ins": "IOZa2",
+   "word": "TA-NA-RA-TE-U-TI-NU",
+   "role": "END",
+   "kind": "religious",
+   "B": {
+    "p_true": 0.9999,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "BT": {
+    "p_true": 1.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "P": {
+    "p_true": 0.5,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.75,
+    "top": "religious",
+    "p_place": 0.1
+   }
+  },
+  {
+   "ins": "IOZa6",
+   "word": "TA-NA-I-*301-U-TI-NU",
+   "role": "PRE",
+   "kind": "religious",
+   "B": {
+    "p_true": 0.999,
+    "top": "religious",
+    "p_place": 0.001
+   },
+   "BT": {
+    "p_true": 0.9991,
+    "top": "religious",
+    "p_place": 0.0008
+   },
+   "P": {
+    "p_true": 0.5,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.6667,
+    "top": "religious",
+    "p_place": 0.2333
+   }
+  },
+  {
+   "ins": "IOZa6",
+   "word": "I-NA-TA-I-ZU-DI-SI-KA",
+   "role": "PRE",
+   "kind": "place",
+   "B": {
+    "p_true": 0.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "BT": {
+    "p_true": 0.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "P": {
+    "p_true": 0.2,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.2333,
+    "top": "religious",
+    "p_place": 0.2333
+   }
+  },
+  {
+   "ins": "KOZa1",
+   "word": "TU-RU-SA",
+   "role": "PLACE",
+   "kind": "place",
+   "B": {
+    "p_true": 0.0001,
+    "top": "religious",
+    "p_place": 0.0001
+   },
+   "BT": {
+    "p_true": 0.0002,
+    "top": "religious",
+    "p_place": 0.0002
+   },
+   "P": {
+    "p_true": 0.2,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.55,
+    "top": "place",
+    "p_place": 0.55
+   }
+  },
+  {
+   "ins": "KOZa1",
+   "word": "I-DA-A",
+   "role": "MID",
+   "kind": "religious",
+   "B": {
+    "p_true": 1.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "BT": {
+    "p_true": 1.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "P": {
+    "p_true": 0.5,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.75,
+    "top": "religious",
+    "p_place": 0.1
+   }
+  },
+  {
+   "ins": "PKZa11",
+   "word": "A-DI-KI-TE-TE",
+   "role": "PLACE",
+   "kind": "place",
+   "B": {
+    "p_true": 0.0001,
+    "top": "religious",
+    "p_place": 0.0001
+   },
+   "BT": {
+    "p_true": 0.0002,
+    "top": "religious",
+    "p_place": 0.0002
+   },
+   "P": {
+    "p_true": 0.2,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.55,
+    "top": "place",
+    "p_place": 0.55
+   }
+  },
+  {
+   "ins": "PKZa11",
+   "word": "PI-TE-RI",
+   "role": "MID",
+   "kind": "religious",
+   "B": {
+    "p_true": 1.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "BT": {
+    "p_true": 1.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "P": {
+    "p_true": 0.5,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.6667,
+    "top": "religious",
+    "p_place": 0.1333
+   }
+  },
+  {
+   "ins": "PKZa11",
+   "word": "A-KO-A-NE",
+   "role": "MID",
+   "kind": "religious",
+   "B": {
+    "p_true": 0.9999,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "BT": {
+    "p_true": 1.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "P": {
+    "p_true": 0.5,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.6667,
+    "top": "religious",
+    "p_place": 0.1333
+   }
+  },
+  {
+   "ins": "PKZa11",
+   "word": "I-NA-JA-PA-QA",
+   "role": "END",
+   "kind": "religious",
+   "B": {
+    "p_true": 0.9997,
+    "top": "religious",
+    "p_place": 0.0003
+   },
+   "BT": {
+    "p_true": 0.9999,
+    "top": "religious",
+    "p_place": 0.0001
+   },
+   "P": {
+    "p_true": 0.5,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.75,
+    "top": "religious",
+    "p_place": 0.1
+   }
+  },
+  {
+   "ins": "PKZa12",
+   "word": "A-DI-KI-TE",
+   "role": "PLACE",
+   "kind": "place",
+   "B": {
+    "p_true": 0.0001,
+    "top": "religious",
+    "p_place": 0.0001
+   },
+   "BT": {
+    "p_true": 0.0004,
+    "top": "religious",
+    "p_place": 0.0004
+   },
+   "P": {
+    "p_true": 0.2,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.55,
+    "top": "place",
+    "p_place": 0.55
+   }
+  },
+  {
+   "ins": "PKZa8",
+   "word": "TU-ME-I",
+   "role": "PRE",
+   "kind": "religious",
+   "B": {
+    "p_true": 1.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "BT": {
+    "p_true": 1.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "P": {
+    "p_true": 0.5,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.5714,
+    "top": "religious",
+    "p_place": 0.3429
+   }
+  },
+  {
+   "ins": "PRZa1",
+   "word": "SE-TO-I-JA",
+   "role": "PRE",
+   "kind": "place",
+   "B": {
+    "p_true": 0.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "BT": {
+    "p_true": 0.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "P": {
+    "p_true": 0.2,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.2,
+    "top": "religious",
+    "p_place": 0.2
+   }
+  },
+  {
+   "ins": "PSZa2",
+   "word": "TA-NA-I-*301-TI",
+   "role": "PRE",
+   "kind": "religious",
+   "B": {
+    "p_true": 1.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "BT": {
+    "p_true": 1.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "P": {
+    "p_true": 0.5,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.5714,
+    "top": "religious",
+    "p_place": 0.3429
+   }
+  },
+  {
+   "ins": "SYZa1",
+   "word": "I-DA-MI",
+   "role": "PLACE",
+   "kind": "place",
+   "B": {
+    "p_true": 0.0001,
+    "top": "religious",
+    "p_place": 0.0001
+   },
+   "BT": {
+    "p_true": 0.0002,
+    "top": "religious",
+    "p_place": 0.0002
+   },
+   "P": {
+    "p_true": 0.2,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.55,
+    "top": "place",
+    "p_place": 0.55
+   }
+  },
+  {
+   "ins": "SYZa4",
+   "word": "JA-I-NWA-ZA",
+   "role": "PLACE",
+   "kind": "religious",
+   "B": {
+    "p_true": 1.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "BT": {
+    "p_true": 0.9998,
+    "top": "religious",
+    "p_place": 0.0002
+   },
+   "P": {
+    "p_true": 0.5,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.25,
+    "top": "place",
+    "p_place": 0.675
+   }
+  },
+  {
+   "ins": "SYZa4",
+   "word": "PA₃-NI-WI",
+   "role": "END",
+   "kind": "religious",
+   "B": {
+    "p_true": 0.9997,
+    "top": "religious",
+    "p_place": 0.0003
+   },
+   "BT": {
+    "p_true": 0.9999,
+    "top": "religious",
+    "p_place": 0.0001
+   },
+   "P": {
+    "p_true": 0.5,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.75,
+    "top": "religious",
+    "p_place": 0.1
+   }
+  },
+  {
+   "ins": "TLZa1",
+   "word": "O-SU-QA-RE",
+   "role": "PLACE",
+   "kind": "religious",
+   "B": {
+    "p_true": 1.0,
+    "top": "religious",
+    "p_place": 0.0
+   },
+   "BT": {
+    "p_true": 0.9998,
+    "top": "religious",
+    "p_place": 0.0002
+   },
+   "P": {
+    "p_true": 0.5,
+    "top": "religious",
+    "p_place": 0.2
+   },
+   "PT": {
+    "p_true": 0.25,
+    "top": "place",
+    "p_place": 0.675
+   }
+  }
+ ],
+ "predictions_checked": {
+  "P1": "holds: inside the full model the template cannot move slot-2 words (P(place) 0.0001-0.0004); the votive emissions dominate.",
+  "P2_check": "holds: on the prior-only base the template raises the held-out log score of the known kind (mean -1.03 -> -0.68, Wilcoxon p 0.004, 19 items) and all 5 known places in the place slot become 'place' (0.55; 0 of 5 without).",
+  "P3": "fails: MID and END lean religious (0.8 vs 0.5 register prior), PRE leans to places (0.3). The religious labels are weak (published 'word of the libation formula'), so this partly restates how they were labelled.",
+  "P4_control": "holds narrowly: true roles beat 96.5% of role shuffles (gain 0.35 vs 0.19)."
+ },
+ "reading": "The template works only as a position rule, not inside the full model: the votive emissions (learned by EM after it had put every votive word in 'religious') overrule it. On the prior-only base, the word right after A-TA-I-*301-WA-JA is a place with probability 0.55, held out inscription by inscription; this is R8 in factor form, and the word's own evidence adds nothing (all slot-2 words have the same place prior). Two words in the place slot labelled religious in the literature (O-SU-QA-RE, JA-I-NWA-ZA) lose; the template predicts they are places. Lesson for the model: the votive emissions are circular and should be dropped or learned with the template."
+}
