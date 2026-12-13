@@ -1,0 +1,27 @@
+{
+ "test": "Z221 readings of the long votive inscriptions",
+ "date": "2026-12-12",
+ "request": "owner: 'lets focus on the inscriptions with five or more words. Can we use all the priors to create hypotheses for those? what would they say?' (I said 12; the count is 10: 41 formula inscriptions, 4 with 5 words, 6 with 6+)",
+ "inscriptions": ["PKZa11","IOZa2","KOZa1","PKZa12","TLZa1","ZAZb3","KNZa10","PKZa8","PLZf1","APZa2"],
+ "model": "Z219/Z220 corpus model (976 types, 307 concepts; clue prior, concept-level evidence incl. object type, soft registers, vocabulary prior). Posteriors already saved by Z220: data/_scratch/z220_known.npz (with known-word priors) and z220_noknown.npz (without). No refit.",
+ "variant_families": {
+  "A-TA-I-*301-WA-JA": ["A-TA-I-*301-WA-JA","A-TA-I-*301-WA-E","A-TA-I-*301-DE-KA"],
+  "JA-SA-SA-RA-ME": ["JA-SA-SA-RA-ME","SA-SA-RA-ME","JA-SA-SA-RA-MA","RA-ME"],
+  "U-NA-KA-NA-SI": ["U-NA-KA-NA-SI","U-NA-RU-KA-NA-TI","U-NA-RU-KA-JA-SI","JA-SA-U-NA-KA-NA-SI","U-NA-KA-NA"],
+  "I-PI-NA-MA": ["I-PI-NA-MA","I-PI-NA-MI-NA"],
+  "SI-RU-TE": ["SI-RU-TE","SI-RU"],
+  "note": "taken from data/formula_slots.json restricted to forms on the 10 inscriptions; TU-RU-SA and I-DA-A are NOT pooled (slot-2 / place words); SI-RU (PKZa11) and RA-ME (PKZa12, damaged) are added by hand from position in the canonical order (z130: order is fixed, 43 of 43 pairs)."
+ },
+ "pooling": "family log posterior = log q(canonical form, given arm) + sum over other members of [log q_noknown(member) - log prior(member)], renormalised: the known prior counts once, the variants add their own evidence.",
+ "joint_reading": "per inscription, k-best (k=5) assignments maximising the sum of log posteriors over its word positions, with the constraint that different word families on one inscription take different concepts (a sentence does not repeat one role); beam search over each word's top 15 concepts. A family repeated within an inscription takes one concept.",
+ "arms": {"K": "with known-word priors (literature proposals, tier 2, and the formula words as RELIGIOUS)", "N": "without known-word priors (what the corpus, objects, sites and lore give alone)"},
+ "reported_per_word": "kind probabilities; top 3 concepts with posterior; within-kind lift of the top concept (log posterior - log prior, relative to the kind); known flag; whether the concept is EVIDENCE-backed (within-kind lift >= 0.5) or PRIOR-only.",
+ "predictions": {
+  "P1": "Arm K: all five fixed formula families are religious with P >= 0.8.",
+  "P2": "Arm N: at least 4 of the 5 fixed families are religious with P >= 0.5 (votive register and object type alone).",
+  "P3": "Within the religious kind, the top concept of at most one fixed family is evidence-backed (within-kind lift >= 0.5), i.e. which religious concept a formula word gets is set by the prior, except possibly a pouring / liquid-offering reading from the stone-vessel evidence.",
+  "P4_check": "Held-out check against an independent result (R8: the word after A-TA-I-*301-WA-JA names a place, from anchors and Fisher test, not from this model). Arm N: slot-2 words on these inscriptions (JA-DI-KI-TU, TU-RU-SA, A-DI-KI-TE-TE, A-DI-KI-TE, O-SU-QA-RE, A-RE-PI-RE-NA) have higher P(place) than the other non-formula words on the same 10 inscriptions; Mann-Whitney one-sided p < 0.05. Expected to FAIL: the model has no cue for position within a dedication.",
+  "P5": "Arms K and N give the same most probable kind for at most half of the non-formula words: the readings of the variable words lean on literature priors."
+ },
+ "status_of_output": "Hypotheses generated from model priors; NOT findings, not for the paper (literature rule: arm K contains published proposals as priors), not for the website."
+}
