@@ -1,0 +1,11 @@
+{
+ "test": "Z236 formula word order without the place slot; site-specific spellings of the fixed words",
+ "date": "2026-12-13",
+ "why": "Z235 P1 counted the place slot, which is defined as the word after the opener, so part of its order is true by definition. The missing control drops it. Then: the fixed words come in several spellings (JA-SA-SA-RA-ME / A-SA-SA-RA-ME / SA-SA-RA-ME; U-NA-KA-NA-SI / U-NA-RU-KA-NA-TI; I-PI-NA-MA / I-PI-NA-MI-NA; opener -WA-JA / -WA-E / -U-JA ...). If a sanctuary or workshop had its own spelling, form follows site.",
+ "families": "As z235.role(): opener (*301 with TA-I / TA-NA-I / A-NA-TI), F2 (*SA-SA-RA*), F3 (U-NA-*KA*), F4 (I-PI-NA-M*, I-PI), F5 (SI-RU*). Tokens on the 41 formula texts and on the other non-accounting texts.",
+ "predictions": {
+  "P1": "Order without the place slot: 0 inversions among opener and F2-F5 in texts with 2+ of them, p < 0.01 against shuffling within texts (10,000).",
+  "P2": "Site spelling: within each family, pairs of tokens from the same site have the identical form more often than pairs from different sites; statistic pooled over families (same-site identical share minus cross-site identical share), site labels permuted among a family's tokens (10,000), p < 0.05. Families or sites with one token do not count.",
+  "P3": "Descriptive: per site, the forms used, and which sites write the long forms (U-NA-RU-KA-..., I-PI-NA-MI-NA)."
+ }
+}
