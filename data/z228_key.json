@@ -1,0 +1,12 @@
+{
+ "test": "Z228 averaged word-use evidence (CLEAN + anchor shares)",
+ "date": "2026-12-13",
+ "why": "Z227: held out, KU-RO (37 uses, 8 arithmetic sums) and PO-TO-KU-RO read as persons: the emissions are summed over uses, and 37 'entry + number' uses outweigh the sum signature. Z153 found the same in Linear B (frequent words set by slot patterns). The model has an option avg=True (emission log-likelihood averaged over a word's uses, exploratory in Z153).",
+ "design": "As Z227 (Z226 folds, CLEAN setup, accounts shares from training-fold anchors) with fit(avg=True). Arm AVG.",
+ "predictions": {
+  "P1": "KU-RO and PO-TO-KU-RO held out read as transaction.",
+  "P2": "Transaction words held out: >= 4 of 12 (Z227: 2).",
+  "P3": "Balanced kind accuracy not lower than Z227's 0.529 by more than 0.03.",
+  "P4": "Persons held out >= 25 of 39."
+ }
+}
