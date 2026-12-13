@@ -1,0 +1,12 @@
+{
+ "test": "Z247 do the formula's other open positions reuse their own pieces?",
+ "date": "2026-12-13",
+ "why": "Z246 (post hoc): the 5 tail words share 3-sign runs in 2 pairs vs 0.045 by chance. If the other open positions of the formula show the same, open slots are formulaic in general and the tail is not special; if they do not, the tail stands out.",
+ "data": "Slots from data/z246_structure.json (all 41 formula texts): PRE = 'before opener/fixed words'; MID = 'in slot after ...' (not PLACE); PLACE; TAIL (for reference). Word types, pairs across different texts only.",
+ "null": "Per slot, 20,000 draws of the same number of Linear A word types with the same lengths (Z239 pool); statistic = pairs sharing a 3-sign run.",
+ "predictions": {
+  "P1": "PRE words do not share 3-sign runs beyond chance (p > 0.05).",
+  "P2": "MID words do not share 3-sign runs beyond chance (p > 0.05).",
+  "P3": "Reported: PLACE (expected to share, Dikte/Ida families) and TAIL recomputed with all texts."
+ }
+}
