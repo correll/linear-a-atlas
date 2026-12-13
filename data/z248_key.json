@@ -1,0 +1,11 @@
+{
+ "test": "Z248 is word-initial I-NA- a mark of the non-accounting register?",
+ "date": "2026-12-13",
+ "why": "Z246-Z247: the formula's tail reuses I-NA-JA- (I-NA-JA-PA-QA, I-NA-JA-RE-TA). Other votive words also begin with I-NA- (seen in the Z235 listing: I-NA-TA-I-ZU-DI-SI-KA, I-NA-I-DA), so the hypothesis was suggested by the data; the test uses only words other than the two tail words.",
+ "design": "Word types of 3+ signs. Register: non-accounting (Z235 NONACC) vs accounts. Exclude I-NA-JA-PA-QA and I-NA-JA-RE-TA. Statistic: share beginning with I-NA-. Fisher one-sided. Control for the commonness of I- and NA: also report the share beginning with I-X- for any X (I- words in general) in both registers, and test I-NA- within I- words.",
+ "predictions": {
+  "P1": "I-NA- initial types are commoner among non-accounting types than account types, Fisher p < 0.05.",
+  "P2": "Within types beginning with I-, the share with NA as second sign is higher in the non-accounting register, Fisher p < 0.05 (not just a general I- excess).",
+  "P3": "Descriptive: all I-NA- words and words containing -JA-PA-QA or PA-QA, with register and site."
+ }
+}
