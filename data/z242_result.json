@@ -1,0 +1,50 @@
+{
+ "P1": {
+  "mean_len": 4.76,
+  "account_types_mean": 2.89,
+  "p_longer": 0.0,
+  "fixed_formula_mean": 4.81,
+  "known_persons_mean": 3.27,
+  "holds": true
+ },
+ "P2": {
+  "pairs_sharing": 1,
+  "null_mean": 1.0,
+  "p": 0.6455,
+  "holds": false,
+  "formula_long_texts": {
+   "pairs_sharing": 2,
+   "null_mean": 2.48,
+   "p": 0.7
+  }
+ },
+ "P3": {
+  "pin_cups": [
+   [
+    "*34-TI-RI-A-DI-DA-KI-TI-PA-KU",
+    "JU-KU-NA-PA-KU-NU-U-I-ZU",
+    [
+     "PA-KU"
+    ]
+   ]
+  ],
+  "formula": [
+   [
+    "TA-NU-NI-KI-NA",
+    "NI-NU-NI",
+    [
+     "NU-NI"
+    ]
+   ],
+   [
+    "I-KU-PA₃-NA-TU-NA-TE",
+    "PI-MI-NA-TE",
+    [
+     "NA-TE"
+    ]
+   ]
+  ]
+ },
+ "code_fix": "Reference 'known persons' first read a 'kind' field the file does not have; fixed to concepts == ['person'] (reference only, no prediction).",
+ "reading": "P1 holds: the 17 words average 4.8 signs, against 2.9 for account word types (none of 10,000 draws as long) and 3.3 for known-word persons; as long as the fixed formula words (4.8). That argues against the 'rare names' reading of Z241: they are as long as the formula's words, not name-length. P2 fails: only one pair of words inside the three texts shares a 2-sign run (PA-KU in the two long words of KN Zc 6), as expected by chance (1.0); the long formula texts also share no more than chance (2 vs 2.5). No inflection signal inside a text at this size. One pin word, A-DA-RA, is in the known-word list as a person (a published comparison with a Linear B man's name, tier 2)."
+}

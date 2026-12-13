@@ -1105,3 +1105,4 @@
 - 13 Dec: Z239 the gold pin and ink cups use words found nowhere else in Linear A (0 of 17 echo vs 5.1 expected, p 0.0005); next control: Knossos as a site.
 - 13 Dec: Z240 the gold pin / ink cup isolation holds against other Knossos words (0 vs 3.9 of 17, p 0.005).
 - 13 Dec: Z241 the gold pin and ink cups use ordinary Linear A signs (p 0.52); their isolation is in the words, not the sign stock.
+- 13 Dec: Z242 the gold pin and ink cup words are formula-length (4.8 signs), not name-length (account types 2.9, p < 1e-4); no internal echoes beyond chance.
