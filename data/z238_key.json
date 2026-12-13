@@ -1,0 +1,12 @@
+{
+ "test": "Z238 echoes: do the non-formula non-accounting texts reuse formula or account sign sequences?",
+ "date": "2026-12-13",
+ "why": "Z235's first/last-sign classifier was too weak (sanity 46%). A direct measure: a word 'echoes' a vocabulary if a run of 3+ consecutive signs of it occurs inside a word of that vocabulary. Formula echoes would mark religious language (e.g. KN Zc 7 JA-SA-RA-A-NA-NE vs JA-SA-SA-RA-ME); account echoes would mark names and terms of the lists.",
+ "data": "Target words: word types of 3+ signs on the 52 non-accounting texts without formula words (Z235 'other'), the gold pin KN Zf 31 and the ink cups KN Zc 6 / Zc 7 reported separately. Vocabularies: formula = word types of the 41 formula texts; accounts = word types of the account register. A target word's own type is excluded from both.",
+ "null": "10,000 draws of the same number of Linear A word types with the same lengths, from words that are in neither the target set nor the formula texts.",
+ "predictions": {
+  "P1": "Target words echo the formula vocabulary more often than the null words, p < 0.05.",
+  "P2": "Strongest alternative: target words echo the account vocabulary no more than the null words (p > 0.05); if P1 fails and P2's excess holds, the texts speak the accounts' vocabulary.",
+  "P3": "Descriptive: every echo of the gold pin and ink cups, with the matching words."
+ }
+}
