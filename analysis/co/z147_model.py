@@ -84,6 +84,10 @@ def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=3
         E = np.zeros((N, len(KINDS)))
         for f in range(len(FEATS)): np.add.at(E, OWk, np.log(th[f][:, OVk[f]]).T)
         if avg: E = E / NOCCk[:, None]
+        elif os.environ.get("Z147_EPOW") and os.environ.get("Z147_EPOW_FEATS"):   # Z232: temper only the named features, default off
+            tf = set(os.environ["Z147_EPOW_FEATS"].split(",")); E = np.zeros((N, len(KINDS))); Et = np.zeros((N, len(KINDS)))
+            for f in range(len(FEATS)): np.add.at(Et if FEATS[f][0] in tf else E, OWk, np.log(th[f][:, OVk[f]]).T)
+            E = E + Et / NOCCk[:, None] ** float(os.environ["Z147_EPOW"])
         elif os.environ.get("Z147_EPOW"): E = E / NOCCk[:, None] ** float(os.environ["Z147_EPOW"])   # Z230: tempered emissions, default off
         S = base + E[:, KOF]
         if sig:

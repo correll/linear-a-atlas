@@ -1,0 +1,11 @@
+{
+ "test": "Z232 temper only the format features",
+ "date": "2026-12-13",
+ "why": "Z231: tempering all word-use evidence (a = 0.5) reads the surest known words best (tier-1 10/14, KU-RO total) but loses all goods words; summed evidence keeps goods (2/5) but loses KU-RO. The goods signal is the commodity-sign feature (fam); KU-RO's problem is format features summed over 37 uses.",
+ "design": "As Z231 arm T05 (CLEAN, anchor shares, fixed sum weight, place-slot template from training folds) but only the format features slot, nb, cls, reg are divided by n_uses^0.5; fam (commodity sign family after the word) stays summed. Switch Z147_EPOW_FEATS in z147_model.fit (default off). Arm TF.",
+ "predictions": {
+  "P1": "KU-RO held out reads transaction.",
+  "P2": "Goods held out >= 2 of 5.",
+  "P3": "Tier-1 >= 9 of 14 and balanced accuracy >= 0.540 (best so far, Z231 T0)."
+ }
+}
