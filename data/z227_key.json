@@ -1,0 +1,12 @@
+{
+ "test": "Z227 accounts kind shares from Linear A anchors instead of Linear B",
+ "date": "2026-12-13",
+ "why": "Z226: held out, 20 of 39 known persons are read as goods; the goods cluster's emissions are 'list entry followed by a number' (slot entry 0.96, numbers 10-99), which at Haghia Triada is the name format. The vocabulary prior gives goods 0.182 of the accounts vocabulary, a Linear B share; Linear A writes commodities mostly as logograms, so goods words should be rarer.",
+ "design": "Same five folds and CLEAN configuration as Z226. In each fold the accounts-register kind shares are estimated from the TRAINING-fold known words used mostly on accounts (share of admin uses > 0.5, single kind), add-one smoothed over the five kinds; votive-register shares unchanged. Everything else as Z226 CLEAN. Arm ANCH.",
+ "predictions": {
+  "P1": "ANCH beats Z226 CLEAN in balanced kind accuracy on held-out words by >= 0.05.",
+  "P2": "Held-out persons read as persons: >= 25 of 39 (Z226 CLEAN 15).",
+  "P3": "Goods words do not collapse: >= 1 of 5 held-out goods words still read as goods (Z226 CLEAN 1).",
+  "P4": "Mean percentile >= Z226 CLEAN's 0.579."
+ }
+}
