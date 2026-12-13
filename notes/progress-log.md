@@ -1089,3 +1089,4 @@
 - 13 Dec: Z223 refit without votive emissions (and, amended, without the double-counted register term): the template makes 5 of 5 held-out slot places places (p 0.008), shuffle control misses narrowly (93.8%); known persons 27/39 vs 13/39 before.
 - 13 Dec: Z224 the Z148 dedication-slot template (slot 3 offerer, 4 offering, 5 deity) is not supported: positions do not keep one word per role, the 'offerer' word is at 6 sites (no name is at more than 2); off switch NO_SLOT35 added.
 - 13 Dec: Z225 cleaned model (no votive emissions, register once, no assumed slots) is the best on held-out known words (ranking 0.63, balanced kinds 0.507 vs 0.376); transaction words fail (0.33, 1 of 12).
+- 13 Dec: Z226 five-fold held-out known words: clean and Z220 setups score the same (balanced 0.405 vs 0.400); Z225's gain was an unanchored EM mode; KU-RO held out reads total in both.
