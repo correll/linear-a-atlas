@@ -84,6 +84,7 @@ def fit(state=None, holdout=frozenset(), geo=True, iters=40, chains=10, sweeps=3
         E = np.zeros((N, len(KINDS)))
         for f in range(len(FEATS)): np.add.at(E, OWk, np.log(th[f][:, OVk[f]]).T)
         if avg: E = E / NOCCk[:, None]
+        elif os.environ.get("Z147_EPOW"): E = E / NOCCk[:, None] ** float(os.environ["Z147_EPOW"])   # Z230: tempered emissions, default off
         S = base + E[:, KOF]
         if sig:
             if it > 0:

@@ -1,0 +1,11 @@
+{
+ "test": "Z230 tempered word-use evidence (emission log-likelihood divided by n_uses^a)",
+ "date": "2026-12-13",
+ "why": "Z229: summed emissions over a word's uses (a = 0) out-vote any fixed per-use lore weight for frequent words (KU-RO); averaging (a = 1, Z228) fixes KU-RO but loses the goods words. A tempered likelihood (power posterior / safe-Bayes style) between the two is the standard remedy for dependent repeated observations.",
+ "design": "As Z229 (Z226 folds, CLEAN setup, anchor shares, fixed sum weight) with env Z147_EPOW = a (new switch in z147_model.fit, default off). Primary arm a = 0.5 (TEMP). Descriptive arms a = 0.25 and 0.75. Scores as Z229 (pooled and by tier).",
+ "predictions": {
+  "P1": "TEMP: KU-RO held out reads transaction.",
+  "P2": "TEMP balanced kind accuracy >= Z227's 0.529 - 0.01.",
+  "P3": "TEMP tier-1 accuracy > 0.29 (Z229)."
+ }
+}
