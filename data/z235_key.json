@@ -1,0 +1,12 @@
+{
+ "test": "Z235 the non-accounting sentences: structure without meanings",
+ "date": "2026-12-13",
+ "why": "Owner, 13 Dec: focus on the few texts that are not accounting. Z234 showed the corpus model adds nothing on them beyond 'votive register -> religious' and 'word after the opener -> place', so the next questions are structural: word order, which register the non-formula texts belong to, and what the variable word beginnings (A-/JA-/I-/U-) are.",
+ "corpus": "Non-accounting texts = documents of the votive register (86: stone vessels, metal objects, architecture, other objects; 41 carry formula words, data from formula_template.INS) plus inscriptions in ink, on plaster and on other objects filed under the accounts register (KN Zc 6, KN Zc 7, SKO Zc 1, PE Zc 4, HT Zd 155, HT Zd 157+156, ZA Zg 35). 'Formula texts' = the 41; 'other non-accounting texts' = the rest.",
+ "predictions": {
+  "P1": "Fixed word order: in every formula text with 2+ words of known role (OPEN, PLACE, F2-F5; F2-F5 identified by family: *SA-SA-RA-M*, *U-NA-*-KA-*, I-PI-NA-M*, SI-RU*), the roles appear in the order OPEN < PLACE < F2 < F3 < F4 < F5; zero inversions, and p < 0.01 against shuffling the word order within each text (10,000).",
+  "P2": "Register: a classifier on first and last sign (naive Bayes, add-one), trained on formula-text words vs account words, classes the words of the OTHER non-accounting texts as formula-like more often than account words not used in training (10,000 draws of the same number of account words), p < 0.05. Sanity: held-out formula words are classed formula-like > 70%.",
+  "P3": "Detachable beginnings: among word types of 3+ signs that begin with A, JA, I or U, those in non-accounting texts more often have their remainder (first sign removed) attested as a word anywhere in Linear A than those in the accounts, within length strata, p < 0.05 (10,000 shuffles of the register label within strata).",
+  "P4": "Glide at word boundaries (formed after seeing a few examples - PR Za 1 SE-TO-I-JA A-SA-SA-*802-ME, PL Zf 1 U-QE-TI JA-SA-SA-RA-ME - so weaker): inside non-accounting texts, a word beginning with JA- follows a word ending in an I- or E-vowel sign more often than a word beginning with A- does; Fisher one-sided p < 0.05. Words at the start of a text are reported separately."
+ }
+}
