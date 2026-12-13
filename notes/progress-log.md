@@ -1096,3 +1096,4 @@
 - 13 Dec: Z230 tempered evidence (n_uses^-0.5) fixes KU-RO and doubles tier-1 hits (7/14) but loses the goods words (balanced 0.476); not adopted by rule.
 - 13 Dec: Z231 the place-slot template inside the fold fits: all 5 held-out slot places read as places; with tempering the surest known words are right 10/14 (accuracy 0.646), without it balanced accuracy is best (0.540).
 - 13 Dec: Z232 tempering only the format features keeps KU-RO (total) and the goods words; balanced 0.520; adopted as the working configuration pending a fresh-split check.
+- 13 Dec: Z233 fresh split: the place template and tempering replicate (KU-RO reads total only with tempering; surest words 5 -> 8 -> 9-10 of 14); TF and T05 tie overall.
