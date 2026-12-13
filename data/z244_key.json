@@ -1,0 +1,10 @@
+{
+ "test": "Z244 is isolation a property of all non-accounting texts?",
+ "date": "2026-12-13",
+ "why": "Z239: the 17 pin/cup words echo no other Linear A word (3-sign run), p 0.0005 against same-length words. Z243: non-accounting words are longer in general; Z238 found the other non-accounting words rarely echo formula or account words. Strongest alternative: isolation is register-wide and the pin and cups are just its longest members.",
+ "design": "Echo as Z239 (3-sign run shared with any other Linear A word type, words of the same document excluded). O = word types of 3+ signs on non-accounting texts with no formula word, except the pin and cups (one occurrence per type, its first document). Null for P1: same-length random Linear A types (Z239 pool). Null for P2: 17 draws from O with the pin/cup lengths matched as closely as O allows (nearest length).",
+ "predictions": {
+  "P1": "O words echo less than same-length random words, p < 0.05 (register-wide isolation).",
+  "P2": "The pin and cups echo less than same-length O words, p < 0.05 (isolated beyond their register)."
+ }
+}
