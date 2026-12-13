@@ -1,0 +1,11 @@
+{
+ "test": "Z239 is the gold pin / ink cup vocabulary unusually isolated?",
+ "date": "2026-12-13",
+ "why": "Z238: none of the 17 words of KN Zf 31, KN Zc 6 and KN Zc 7 shares a 3-sign run with any other Linear A word. Missing control: how often do 17 Linear A words of the same lengths share none?",
+ "design": "Echo = a 3+ sign run shared with any other Linear A word type (any register; the word's own type and the other words of the same document excluded). Null: 10,000 draws of documents' worth of words: for each of the three texts, a random other document... too few long documents, so instead: random word types with the same lengths (2-sign words cannot echo and count as non-echoing in both), drawn from all Linear A types outside the three texts; statistic = number of echoing words.",
+ "predictions": {
+  "P1": "The three texts together have fewer echoing words (0 of 17) than random same-length words, p < 0.05.",
+  "P2": "Separately: KN Zf 31 (9 words) p < 0.05; ink cups KN Zc 6 + Zc 7 (8 words) p < 0.05.",
+  "P3": "Same statistic for the 10 long formula texts' variable words (not opener or F2-F5) as a comparison: reported, no prediction."
+ }
+}
