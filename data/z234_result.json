@@ -1,0 +1,201 @@
+{
+ "226": {
+  "R1": {
+   "n": 99,
+   "right": 58,
+   "accuracy": 0.586,
+   "balanced": 0.381,
+   "by_kind": {
+    "goods": "0/5",
+    "person": "37/39",
+    "place": "0/21",
+    "religious": "21/22",
+    "transaction": "0/12"
+   },
+   "tier1": "4/14"
+  },
+  "R2": {
+   "n": 99,
+   "right": 61,
+   "accuracy": 0.616,
+   "balanced": 0.41,
+   "by_kind": {
+    "goods": "0/5",
+    "person": "37/39",
+    "place": "5/21",
+    "religious": "19/22",
+    "transaction": "0/12"
+   },
+   "tier1": "9/14"
+  },
+  "T05": {
+   "n": 99,
+   "right": 64,
+   "accuracy": 0.646,
+   "balanced": 0.486,
+   "by_kind": {
+    "goods": "0/5",
+    "person": "31/39",
+    "place": "11/21",
+    "religious": "19/22",
+    "transaction": "3/12"
+   },
+   "tier1": "10/14"
+  },
+  "TF": {
+   "n": 99,
+   "right": 61,
+   "accuracy": 0.616,
+   "balanced": 0.52,
+   "by_kind": {
+    "goods": "2/5",
+    "person": "29/39",
+    "place": "9/21",
+    "religious": "19/22",
+    "transaction": "2/12"
+   },
+   "tier1": "9/14"
+  }
+ },
+ "233": {
+  "R1": {
+   "n": 99,
+   "right": 58,
+   "accuracy": 0.586,
+   "balanced": 0.381,
+   "by_kind": {
+    "goods": "0/5",
+    "person": "37/39",
+    "place": "0/21",
+    "religious": "21/22",
+    "transaction": "0/12"
+   },
+   "tier1": "4/14"
+  },
+  "R2": {
+   "n": 99,
+   "right": 61,
+   "accuracy": 0.616,
+   "balanced": 0.41,
+   "by_kind": {
+    "goods": "0/5",
+    "person": "37/39",
+    "place": "5/21",
+    "religious": "19/22",
+    "transaction": "0/12"
+   },
+   "tier1": "9/14"
+  },
+  "T05": {
+   "n": 99,
+   "right": 64,
+   "accuracy": 0.646,
+   "balanced": 0.521,
+   "by_kind": {
+    "goods": "1/5",
+    "person": "30/39",
+    "place": "11/21",
+    "religious": "19/22",
+    "transaction": "3/12"
+   },
+   "tier1": "10/14"
+  },
+  "TF": {
+   "n": 99,
+   "right": 62,
+   "accuracy": 0.626,
+   "balanced": 0.5,
+   "by_kind": {
+    "goods": "1/5",
+    "person": "29/39",
+    "place": "11/21",
+    "religious": "19/22",
+    "transaction": "2/12"
+   },
+   "tier1": "9/14"
+  }
+ },
+ "pooled": {
+  "T05": {
+   "n": 198,
+   "right": 128,
+   "accuracy": 0.646,
+   "balanced": 0.504,
+   "by_kind": {
+    "goods": "1/10",
+    "person": "61/78",
+    "place": "22/42",
+    "religious": "38/44",
+    "transaction": "6/24"
+   },
+   "tier1": "20/28"
+  },
+  "TF": {
+   "n": 198,
+   "right": 123,
+   "accuracy": 0.621,
+   "balanced": 0.51,
+   "by_kind": {
+    "goods": "3/10",
+    "person": "58/78",
+    "place": "20/42",
+    "religious": "38/44",
+    "transaction": "4/24"
+   },
+   "tier1": "18/28"
+  },
+  "R1": {
+   "n": 198,
+   "right": 116,
+   "accuracy": 0.586,
+   "balanced": 0.381,
+   "by_kind": {
+    "goods": "0/10",
+    "person": "74/78",
+    "place": "0/42",
+    "religious": "42/44",
+    "transaction": "0/24"
+   },
+   "tier1": "8/28"
+  },
+  "R2": {
+   "n": 198,
+   "right": 122,
+   "accuracy": 0.616,
+   "balanced": 0.41,
+   "by_kind": {
+    "goods": "0/10",
+    "person": "74/78",
+    "place": "10/42",
+    "religious": "38/44",
+    "transaction": "0/24"
+   },
+   "tier1": "18/28"
+  }
+ },
+ "mcnemar_TF_vs_R2": {
+  "tf_only": 17,
+  "r2_only": 16,
+  "p": 1.0
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": true
+ },
+ "P3": {
+  "holds": true
+ },
+ "mcnemar_T05_vs_R2": {
+  "t05_only": 19,
+  "r2_only": 13,
+  "p": 0.37708558747544885,
+  "t05_only_by_kind": {
+   "place": 12,
+   "transaction": 6,
+   "goods": 1
+  }
+ },
+ "reading": "All three predictions hold. Two rules with no model, 'votive -> religious, else person' plus 'the word after the formula opener is a place', read 0.616 of the held-out known words right, the working configuration TF 0.621 (McNemar 17 vs 16 words, p 1.0) and T05 0.646; the surest (tier-1) words: rules 18/28, TF 18/28, T05 20/28. The model's added value is in the small kinds the rules never produce: places on accounts, goods, transaction words (balanced accuracy TF 0.51 vs rules 0.41), at the cost of persons (58-61/78 vs 74/78). Most of the corpus model's held-out accuracy is the register and the formula's place slot."
+}

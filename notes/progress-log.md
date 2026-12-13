@@ -1097,3 +1097,4 @@
 - 13 Dec: Z231 the place-slot template inside the fold fits: all 5 held-out slot places read as places; with tempering the surest known words are right 10/14 (accuracy 0.646), without it balanced accuracy is best (0.540).
 - 13 Dec: Z232 tempering only the format features keeps KU-RO (total) and the goods words; balanced 0.520; adopted as the working configuration pending a fresh-split check.
 - 13 Dec: Z233 fresh split: the place template and tempering replicate (KU-RO reads total only with tempering; surest words 5 -> 8 -> 9-10 of 14); TF and T05 tie overall.
+- 13 Dec: Z234 two simple rules (register; word after the formula opener is a place) match the model's held-out accuracy (0.616 vs 0.621); the model adds only the small kinds (balanced 0.51 vs 0.41).
