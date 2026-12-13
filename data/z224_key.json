@@ -1,0 +1,18 @@
+{
+ "test": "Z224 the Z148 dedication-slot template (slot 3 offerer, slot 4 offering, slot 5+ deity/epithet)",
+ "date": "2026-12-13",
+ "request": "owner: 'Yes, test it' (test the old Z148 slot template held-out, as the place slot was)",
+ "problem_stated_first": "No fixed formula word has a known role: the known-word list only says 'word of the libation formula' (RELIGIOUS). So the Z222-style held-out score against known kinds cannot be run for slots 3-5. Instead the template is tested by its consequences in the record and by ablation.",
+ "slots": "as analysis/co/z148_signatures.py: in an inscription, the first word containing I-*301 is slot 1; the next words are slots 2, 3, 4, 5 (5 = 5th and 6th). Recomputed on the 41 formula inscriptions (data/formula.json) from data/objects.json word lists.",
+ "tests": {
+  "T1_consistency": "Does a slot hold the same formula word across inscriptions? For slots 3, 4, 5: share of inscriptions with a word in that slot whose word belongs to the expected family (slot 3 JA-SA-SA-RA-ME, slot 4 U-NA-KA-NA-SI, slot 5 I-PI-NA-MA or SI-RU-TE; Z222 families). The template is coherent only if each share >= 0.8.",
+  "T2_offerer_spread": "A dedicant's personal name varies between objects. If slot 3 names the offerer, its words should not recur across sanctuaries more than personal names recur across sites. Statistic: number of sites of the commonest slot-3 word family, against the distribution of site counts of Linear A personal-name candidates (the 27 crib persons and evidence-store names at 0.8+, data/fg_calibrated_la.json if present, else crib persons): share of names at that many sites or more. Offerer-as-personal-name is contradicted if that share is below 0.05. (A title or collective dedicant is not excluded by this.)",
+  "T3_ablation": "Refit the Z223 amended model (no votive emissions, NO_SOFTREG=1, no known priors) with the slot3, slot4 and slot5 signatures removed (slot2 and all other signatures kept). Report the top concept and its probability for the four fixed families and the slot-2 places, with and without."
+ },
+ "predictions": {
+  "P1": "T1: at least one of slots 3-5 has share < 0.8 (extra words between the place and the fixed words shift positions, e.g. KO Za 1, PK Za 11).",
+  "P2": "T2: offerer-as-personal-name is contradicted (share < 0.05).",
+  "P3": "T3: without slots 3-5 no fixed family keeps a single concept above 0.5 (their readings come from the assumed signatures), and the slot-2 places change by less than 0.05 in P(place)."
+ },
+ "decision_rule": "If P1 or P2 hold, the slot 3-5 signatures are not supported; they get an off switch (env NO_SLOT35=1, default unchanged for reproducibility) and readings of the fixed words from models with them are marked as assumption-driven."
+}
