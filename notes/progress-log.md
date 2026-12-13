@@ -1103,3 +1103,4 @@
 - 13 Dec: Z237 shortened formula copies are not clean truncations (p 0.058) nor end-anchored; the skipped word is always JA-SA-SA-RA-ME, often replaced by other words.
 - 13 Dec: Z238 the gold pin and ink cups share no 3-sign run with any other Linear A word; other non-accounting texts echo the formula only through place names and formula families (p 0.28).
 - 13 Dec: Z239 the gold pin and ink cups use words found nowhere else in Linear A (0 of 17 echo vs 5.1 expected, p 0.0005); next control: Knossos as a site.
+- 13 Dec: Z240 the gold pin / ink cup isolation holds against other Knossos words (0 vs 3.9 of 17, p 0.005).
