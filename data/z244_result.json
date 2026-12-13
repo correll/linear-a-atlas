@@ -1,0 +1,36 @@
+{
+ "O_words": 39,
+ "O_echoing": 7,
+ "O_rate": 0.179,
+ "random_mean": 8.53,
+ "random_rate": 0.219,
+ "P1": {
+  "p_fewer": 0.3391,
+  "holds": false
+ },
+ "O_by_length": {
+  "3": 18,
+  "4": 10,
+  "5": 5,
+  "6": 3,
+  "8": 1,
+  "16": 1,
+  "19": 1
+ },
+ "P2": {
+  "pin_cups_echoing": 0,
+  "O_matched_mean": 6.26,
+  "p_fewer": 0.0,
+  "holds": true
+ },
+ "O_echoing_words": [
+  "DU-MI-TA-TI-RA₂",
+  "I-JA-PA",
+  "JA-DI-KI-TE-TE-DU-PU₂-RE",
+  "NA-MA-MA-TI-TI-*904",
+  "PI-MI-TA-TI-RA₂",
+  "U-TI-NU",
+  "WI-JA-SU-MA-TI-TI"
+ ],
+ "reading": "P1 fails: the other non-accounting words are not isolated; 7 of 39 echo another Linear A word (0.18), about the random same-length rate (0.22, p 0.34). Their echoes are place-name and formula families and the Troy pair DU-/PI-MI-TA-TI-RA2. P2 holds: the pin and cups (0 of 17) echo less than length-matched words from the other non-accounting texts (6.3 expected, none of 10,000 draws at 0). Caveat: O has few long words, so the 8-10-sign pin/cup words were matched mostly to one 8-sign word (JA-DI-KI-TE-TE-DU-PU2-RE, which echoes), inflating the P2 null; P1's rate comparison does not have this problem and gives the same conclusion. Isolation is special to the pin and the ink cups, not a property of non-accounting writing."
+}
