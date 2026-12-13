@@ -1,0 +1,11 @@
+{
+ "test": "Z241 sign profile of the gold pin and ink cups",
+ "date": "2026-12-13",
+ "why": "Z239-Z240: the 17 words of KN Zf 31, KN Zc 6, KN Zc 7 share no 3-sign run with any other Linear A word. Isolated words could be rare names in the ordinary language, or words of another register or language; the second should also change which signs are used.",
+ "design": "Sign tokens of the 17 words against the sign frequencies of all other Linear A word tokens. Null: 10,000 draws of 17 word types from the rest of Linear A with the same lengths (as Z239). Statistics: (a) mean log frequency of the signs used (lower = rarer signs); (b) share of sign tokens that are outside the 40 commonest signs of the rest.",
+ "predictions": {
+  "P1": "The three texts use rarer signs than same-length random words: mean log frequency lower, p < 0.05.",
+  "P2": "Share outside the top 40 higher, p < 0.05.",
+  "P3": "Reference, no prediction: the same two statistics for the formula texts' variable words (35 words, Z239) and for the fixed formula words."
+ }
+}
