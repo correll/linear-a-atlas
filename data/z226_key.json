@@ -1,0 +1,13 @@
+{
+ "test": "Z226 five-fold held-out known words (clean model vs Z220 configuration)",
+ "date": "2026-12-13",
+ "why": "Z225 diagnosis: without any known priors, KU-RO ('total', 37 uses, 8 arithmetic sums) is read as goods (vessel 0.09) by the clean model and by the Z220 setup with NO_SOFTREG/NO_SLOT35 even with votive documents kept; the Z220 no-known fit read it as total 1.0. The per-kind emission clusters are unanchored when every known word is removed, so kinds can label-switch between configurations (Z153 lesson: clusters form along tablet format). The fair held-out test keeps the other known words as priors and hides one fold at a time.",
+ "design": "The 122 known words in the vocabulary (data/lore/known_words_z217.json) split into 5 folds at random (seed 226, stratified by kind label where single). For each fold: fit with known priors for all other known words (K.KNOWN with the fold removed before setup), score the fold's words. Two configurations: CLEAN (z225 setup_clean: votive documents dropped from emissions, NO_SOFTREG=1, NO_SLOT35=1) and Z220 (z218 setup known, clues; z219 wide; no drops; soft register on; slots 3-5 on).",
+ "scores": "per held-out word: argmax kind vs known kind (single-kind words), and the Z220 lift percentile (mean over the word's concepts; RELIGIOUS = all religious concepts). Pooled over folds: accuracy, balanced accuracy over kinds, mean percentile, by kind.",
+ "predictions": {
+  "P1": "CLEAN beats Z220 in balanced kind accuracy on held-out words (pooled over folds).",
+  "P2": "With other anchors present, KU-RO is read as a transaction word when held out in both configurations (PO-TO-KU-RO and KI-RO anchor the cluster).",
+  "P3": "Transaction words held out: at least 6 of 12 read as transaction in CLEAN (vs 1 of 12 without any anchors in Z225).",
+  "P4": "Mean percentile in CLEAN >= 0.63 (the Z225 no-anchor value)."
+ }
+}
