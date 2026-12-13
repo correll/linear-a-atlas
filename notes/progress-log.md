@@ -1090,3 +1090,4 @@
 - 13 Dec: Z224 the Z148 dedication-slot template (slot 3 offerer, 4 offering, 5 deity) is not supported: positions do not keep one word per role, the 'offerer' word is at 6 sites (no name is at more than 2); off switch NO_SLOT35 added.
 - 13 Dec: Z225 cleaned model (no votive emissions, register once, no assumed slots) is the best on held-out known words (ranking 0.63, balanced kinds 0.507 vs 0.376); transaction words fail (0.33, 1 of 12).
 - 13 Dec: Z226 five-fold held-out known words: clean and Z220 setups score the same (balanced 0.405 vs 0.400); Z225's gain was an unanchored EM mode; KU-RO held out reads total in both.
+- 13 Dec: Z227 accounts kind shares from Linear A anchors instead of Linear B: held-out balanced kind accuracy 0.405 -> 0.529, persons 29/39; transaction words still 2/12.
