@@ -1,0 +1,16 @@
+{
+ "test": "Z225 the cleaned corpus model on the main held-out checks",
+ "date": "2026-12-13",
+ "request": "owner 13 Dec: 'keep going without asking questions'. Decision (mine): the cleaned model is saved as a named configuration rather than changing defaults, so earlier tests stay reproducible.",
+ "clean_model": "Z220 setup without known priors (z218 setup known=False, clues; z219 vocabulary prior 'wide'; sig=True; no_pairs; mean-field) with (1) fit(drop_docs = the 86 votive documents) [Z223], (2) NO_SOFTREG=1 [Z223 amendment 1], (3) NO_SLOT35=1 [Z224]. A second fit with known priors (arm KC) for the reading.",
+ "checks": {
+  "C1_ranking": "Z220 held-out ranking check unchanged in method: for the 122 known words, mean percentile of each in its concepts' lift ranking (log posterior - log prior) over 976 words, and within kind; Wilcoxon one-sided against 0.5. Z220 reference: all 0.603 (p 7.6e-5), within kind 0.576.",
+  "C2_kinds": "argmax kind vs known kind for known words with a single kind (as z223 P3): accuracy and balanced accuracy over the five kinds, against the commonest-kind rule. References: Z220 no-known fit and Z223 amended fit R_a1.",
+  "C3_template": "Z222/Z223 place-slot template on the clean fit, leave-one-inscription-out (formula_template.py): held-out log score gain and the number of the 5 slot places read as places."
+ },
+ "predictions": {
+  "P1": "C1 overall mean percentile >= 0.58 but religious lower than Z220's 0.876 (votive evidence removed); persons higher than Z220's 0.50.",
+  "P2": "C2 balanced accuracy higher than the Z220 no-known fit's (persons gain, as in Z223), and above the commonest-kind rule's 0.2.",
+  "P3": "C3: 5 of 5 places with the template, log-score gain p < 0.05 (no change from Z223 amended, since slots 3-5 did not touch slot-2 words)."
+ }
+}
