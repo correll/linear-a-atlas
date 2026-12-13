@@ -1,0 +1,11 @@
+{
+ "test": "Z243 is long-word writing a register effect?",
+ "date": "2026-12-13",
+ "why": "Z242: the gold pin / ink cup words average 4.8 signs like the fixed formula words, against 2.9 for account types. Missing control: the other non-accounting texts (labels and dedications on vessels, metal, architecture, without formula words). If they too write long words, length marks the register, and the pin and cups are not special.",
+ "groups": "A = account word types; O = word types of the non-accounting texts with no formula word, except KN Zf 31, KN Zc 6, KN Zc 7; P = the pin and cups (17 words); F = variable (non-fixed) words of the formula texts.",
+ "predictions": {
+  "P1": "Register effect: O words are longer than A words (mean signs; 10,000 draws of |O| account types), p < 0.05.",
+  "P2": "P is not longer than O: P's mean length lies inside the central 95% of draws of 17 O types.",
+  "P3": "Descriptive: mean length of F."
+ }
+}
