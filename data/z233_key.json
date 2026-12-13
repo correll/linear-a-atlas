@@ -1,0 +1,12 @@
+{
+ "test": "Z233 fresh split: the candidate configurations on new folds",
+ "date": "2026-12-13",
+ "why": "Z225-Z232 chose among configurations on one five-fold split (seed 226). A fresh split (seed 233, same stratification) checks that the choice is not tuned to that split.",
+ "arms": {"ANCH": "Z229 (CLEAN + anchor shares + sum weight, summed evidence, no template)", "T0": "ANCH + place template", "T05": "T0 + all evidence tempered a = 0.5", "TF": "T0 + format features tempered a = 0.5 (working configuration)"},
+ "predictions": {
+  "P1": "KU-RO held out reads transaction in T05 and TF, not in ANCH and T0.",
+  "P2": "Tier-1 hits: TF >= T0 and T05 >= T0.",
+  "P3": "Balanced accuracy of TF within 0.03 of the best arm.",
+  "P4": "Every arm's held-out accuracy beats the commonest-kind rule (0.39)."
+ }
+}
