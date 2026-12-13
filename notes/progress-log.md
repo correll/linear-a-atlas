@@ -1094,3 +1094,4 @@
 - 13 Dec: Z228 averaged word-use evidence fixes KU-RO but loses goods words (balanced 0.445 vs 0.529); not adopted.
 - 13 Dec: Z229 a fixed sum weight cannot out-vote summed emissions (KU-RO still goods); by tier, the surest known words are read right 4/14 vs 58/85 for published proposals.
 - 13 Dec: Z230 tempered evidence (n_uses^-0.5) fixes KU-RO and doubles tier-1 hits (7/14) but loses the goods words (balanced 0.476); not adopted by rule.
+- 13 Dec: Z231 the place-slot template inside the fold fits: all 5 held-out slot places read as places; with tempering the surest known words are right 10/14 (accuracy 0.646), without it balanced accuracy is best (0.540).

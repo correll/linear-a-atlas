@@ -1,0 +1,846 @@
+{
+ "shares_by_fold": {
+  "0": {
+   "person": 0.526,
+   "place": 0.193,
+   "transaction": 0.175,
+   "religious": 0.018,
+   "goods": 0.088
+  },
+  "1": {
+   "person": 0.525,
+   "place": 0.197,
+   "transaction": 0.164,
+   "religious": 0.033,
+   "goods": 0.082
+  },
+  "2": {
+   "person": 0.508,
+   "place": 0.197,
+   "transaction": 0.18,
+   "religious": 0.033,
+   "goods": 0.082
+  },
+  "3": {
+   "person": 0.5,
+   "place": 0.2,
+   "transaction": 0.183,
+   "religious": 0.033,
+   "goods": 0.083
+  },
+  "4": {
+   "person": 0.517,
+   "place": 0.172,
+   "transaction": 0.19,
+   "religious": 0.034,
+   "goods": 0.086
+  }
+ },
+ "by_kind": {
+  "goods": "0/5",
+  "person": "31/39",
+  "place": "11/21",
+  "religious": "19/22",
+  "transaction": "3/12"
+ },
+ "accuracy": 0.646,
+ "balanced": 0.486,
+ "mean_percentile": 0.667,
+ "percentile_p": 1.5696595274853783e-10,
+ "confusion": {
+  "religious->religious": 19,
+  "person->person": 31,
+  "religious->place": 3,
+  "transaction->person": 7,
+  "place->person": 6,
+  "place->religious": 3,
+  "person->place": 3,
+  "goods->person": 5,
+  "place->transaction": 1,
+  "place->place": 11,
+  "person->transaction": 2,
+  "person->religious": 2,
+  "transaction->place": 2,
+  "transaction->transaction": 3,
+  "person->goods": 1
+ },
+ "z227": {
+  "balanced": 0.529,
+  "by_kind": {
+   "goods": "2/5",
+   "person": "29/39",
+   "place": "8/21",
+   "religious": "21/22",
+   "transaction": "2/12"
+  }
+ },
+ "tiers_SUMFIX": {
+  "1": {
+   "n": 14,
+   "right": 10,
+   "accuracy": 0.714
+  },
+  "2": {
+   "n": 85,
+   "right": 54,
+   "accuracy": 0.635
+  }
+ },
+ "tiers_Z227": {
+  "1": {
+   "n": 14,
+   "right": 4,
+   "accuracy": 0.286
+  },
+  "2": {
+   "n": 85,
+   "right": 58,
+   "accuracy": 0.682
+  }
+ },
+ "P1": {
+  "KU_RO": "transaction",
+  "PO_TO_KU_RO": "person",
+  "holds": true
+ },
+ "P2": {
+  "holds": false
+ },
+ "P3": {
+  "holds": true
+ },
+ "rows": [
+  {
+   "word": "A-KA-RU",
+   "kind": "mixed",
+   "pred": "transaction",
+   "percentile": 0.758
+  },
+  {
+   "word": "A-KO-A-NE",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.886
+  },
+  {
+   "word": "A-RA-NA-RE",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.617
+  },
+  {
+   "word": "A-SA-SA-RA-ME",
+   "kind": "religious",
+   "pred": "place",
+   "percentile": 0.515
+  },
+  {
+   "word": "DA-I",
+   "kind": "transaction",
+   "pred": "person",
+   "percentile": 0.603
+  },
+  {
+   "word": "DA-RI-DA",
+   "kind": "mixed",
+   "pred": "person",
+   "percentile": 0.611
+  },
+  {
+   "word": "E-KA",
+   "kind": "place",
+   "pred": "person",
+   "percentile": 0.126
+  },
+  {
+   "word": "I-DA",
+   "kind": "place",
+   "pred": "religious",
+   "percentile": 0.458
+  },
+  {
+   "word": "I-DA-A",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.886
+  },
+  {
+   "word": "I-PI-NA-MI-NA",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.826
+  },
+  {
+   "word": "KA-TA-RE",
+   "kind": "person",
+   "pred": "place",
+   "percentile": 0.254
+  },
+  {
+   "word": "KI-KI-NA",
+   "kind": "goods",
+   "pred": "person",
+   "percentile": 0.933
+  },
+  {
+   "word": "KI-RE-ZA",
+   "kind": "transaction",
+   "pred": "person",
+   "percentile": 0.412
+  },
+  {
+   "word": "KI-RI-SI",
+   "kind": "transaction",
+   "pred": "person",
+   "percentile": 0.099
+  },
+  {
+   "word": "KU-NI-TE",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.68
+  },
+  {
+   "word": "KU-PA-RI",
+   "kind": "mixed",
+   "pred": "person",
+   "percentile": 0.27
+  },
+  {
+   "word": "KU-PA₃-NA-TU",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.8
+  },
+  {
+   "word": "PA-SA-RI-JA",
+   "kind": "place",
+   "pred": "transaction",
+   "percentile": 0.56
+  },
+  {
+   "word": "PA-SE-JA",
+   "kind": "place",
+   "pred": "place",
+   "percentile": 0.858
+  },
+  {
+   "word": "PA₃-NI",
+   "kind": "mixed",
+   "pred": "person",
+   "percentile": 0.54
+  },
+  {
+   "word": "SA-MA-RO",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.945
+  },
+  {
+   "word": "SA-MA-TI",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.71
+  },
+  {
+   "word": "SI-KI-RA",
+   "kind": "person",
+   "pred": "transaction",
+   "percentile": 0.374
+  },
+  {
+   "word": "TI-TI-KU",
+   "kind": "mixed",
+   "pred": "religious",
+   "percentile": 0.526
+  },
+  {
+   "word": "WI-RA-RE-MI-TE",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.653
+  },
+  {
+   "word": "*21F-TU-NE",
+   "kind": "mixed",
+   "pred": "transaction",
+   "percentile": 0.767
+  },
+  {
+   "word": "A-DA-RA",
+   "kind": "person",
+   "pred": "religious",
+   "percentile": 0.505
+  },
+  {
+   "word": "A-DU",
+   "kind": "mixed",
+   "pred": "transaction",
+   "percentile": 0.032
+  },
+  {
+   "word": "A-RU-DA-RA",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.712
+  },
+  {
+   "word": "A-SI-JA-KA",
+   "kind": "mixed",
+   "pred": "place",
+   "percentile": 0.629
+  },
+  {
+   "word": "A-TA-I-*301-DE-KA",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.768
+  },
+  {
+   "word": "A-TA-NA",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.64
+  },
+  {
+   "word": "DA-I-PI-TA",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.956
+  },
+  {
+   "word": "I-NA-JA-PA-QA",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.867
+  },
+  {
+   "word": "JA-DI-KI-TU",
+   "kind": "place",
+   "pred": "place",
+   "percentile": 0.873
+  },
+  {
+   "word": "JA-I-NWA-ZA",
+   "kind": "religious",
+   "pred": "place",
+   "percentile": 0.747
+  },
+  {
+   "word": "KA-I-RO",
+   "kind": "transaction",
+   "pred": "person",
+   "percentile": 0.39
+  },
+  {
+   "word": "KI-DA-RO",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.947
+  },
+  {
+   "word": "KI-RU",
+   "kind": "transaction",
+   "pred": "place",
+   "percentile": 0.436
+  },
+  {
+   "word": "KI-TA-NI-TE",
+   "kind": "place",
+   "pred": "place",
+   "percentile": 0.899
+  },
+  {
+   "word": "KU-KU-DA-RA",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.873
+  },
+  {
+   "word": "KU-RO",
+   "kind": "transaction",
+   "pred": "transaction",
+   "percentile": 0.998
+  },
+  {
+   "word": "KU-ZU-NI",
+   "kind": "mixed",
+   "pred": "person",
+   "percentile": 0.754
+  },
+  {
+   "word": "PI-TE-RI",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.867
+  },
+  {
+   "word": "QA-SA-RA-KU",
+   "kind": "person",
+   "pred": "religious",
+   "percentile": 0.482
+  },
+  {
+   "word": "TA-NA-TI",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.796
+  },
+  {
+   "word": "TU-RU-SA",
+   "kind": "place",
+   "pred": "place",
+   "percentile": 0.942
+  },
+  {
+   "word": "U-*34-SI",
+   "kind": "mixed",
+   "pred": "place",
+   "percentile": 0.651
+  },
+  {
+   "word": "U-TI",
+   "kind": "goods",
+   "pred": "person",
+   "percentile": 0.405
+  },
+  {
+   "word": "WI-JA-SU-MA-TI-TI",
+   "kind": "place",
+   "pred": "person",
+   "percentile": 0.469
+  },
+  {
+   "word": "A-DI-KI-TE",
+   "kind": "place",
+   "pred": "place",
+   "percentile": 0.923
+  },
+  {
+   "word": "A-DI-KI-TE-TE",
+   "kind": "place",
+   "pred": "place",
+   "percentile": 0.88
+  },
+  {
+   "word": "A-TU-RI-SI-TI",
+   "kind": "place",
+   "pred": "place",
+   "percentile": 0.904
+  },
+  {
+   "word": "DA-DU-MA-TA",
+   "kind": "transaction",
+   "pred": "transaction",
+   "percentile": 0.983
+  },
+  {
+   "word": "DA-SI-*118",
+   "kind": "mixed",
+   "pred": "person",
+   "percentile": 0.785
+  },
+  {
+   "word": "I-PI-NA-MA",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.76
+  },
+  {
+   "word": "JE-DI",
+   "kind": "mixed",
+   "pred": "transaction",
+   "percentile": 0.76
+  },
+  {
+   "word": "KA-SA-RU",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.768
+  },
+  {
+   "word": "KI-RI-TA₂",
+   "kind": "mixed",
+   "pred": "transaction",
+   "percentile": 0.765
+  },
+  {
+   "word": "KU-NI-SU",
+   "kind": "goods",
+   "pred": "person",
+   "percentile": 0.924
+  },
+  {
+   "word": "KU-RU-KU",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.669
+  },
+  {
+   "word": "MA-SI-DU",
+   "kind": "mixed",
+   "pred": "place",
+   "percentile": 0.682
+  },
+  {
+   "word": "O-SU-QA-RE",
+   "kind": "religious",
+   "pred": "place",
+   "percentile": 0.745
+  },
+  {
+   "word": "PA-JA-RE",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.967
+  },
+  {
+   "word": "PA-RA-NE",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.55
+  },
+  {
+   "word": "QA-QA-RU",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.607
+  },
+  {
+   "word": "QE-DE-MI-NU",
+   "kind": "transaction",
+   "pred": "place",
+   "percentile": 0.418
+  },
+  {
+   "word": "QE-KU-RE",
+   "kind": "person",
+   "pred": "transaction",
+   "percentile": 0.15
+  },
+  {
+   "word": "SE-TO-I-JA",
+   "kind": "place",
+   "pred": "religious",
+   "percentile": 0.68
+  },
+  {
+   "word": "SI-DA-TE",
+   "kind": "mixed",
+   "pred": "place",
+   "percentile": 0.676
+  },
+  {
+   "word": "SI-RU-TE",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.759
+  },
+  {
+   "word": "SU-KI-RI-TE-I-JA",
+   "kind": "place",
+   "pred": "place",
+   "percentile": 0.904
+  },
+  {
+   "word": "TA-NA-I-*301-U-TI-NU",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.843
+  },
+  {
+   "word": "TE-JA-RE",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.669
+  },
+  {
+   "word": "A-PA-RA-NE",
+   "kind": "person",
+   "pred": "place",
+   "percentile": 0.143
+  },
+  {
+   "word": "A-RI-NI-TA",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.966
+  },
+  {
+   "word": "A-TA-I-*301-WA-E",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.788
+  },
+  {
+   "word": "DA-ME",
+   "kind": "goods",
+   "pred": "person",
+   "percentile": 0.815
+  },
+  {
+   "word": "DI-DE-RU",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.963
+  },
+  {
+   "word": "DI-NA-U",
+   "kind": "mixed",
+   "pred": "person",
+   "percentile": 0.492
+  },
+  {
+   "word": "I-DA-MI",
+   "kind": "place",
+   "pred": "place",
+   "percentile": 0.868
+  },
+  {
+   "word": "I-NA-TA-I-ZU-DI-SI-KA",
+   "kind": "place",
+   "pred": "religious",
+   "percentile": 0.702
+  },
+  {
+   "word": "I-TA-JA",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.724
+  },
+  {
+   "word": "I-ZU-RI-NI-TA",
+   "kind": "place",
+   "pred": "place",
+   "percentile": 0.845
+  },
+  {
+   "word": "JA-TA-I-*301-U-JA",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.847
+  },
+  {
+   "word": "KO-RU",
+   "kind": "transaction",
+   "pred": "person",
+   "percentile": 0.19
+  },
+  {
+   "word": "KU-PA₃-RI-JA",
+   "kind": "place",
+   "pred": "place",
+   "percentile": 0.77
+  },
+  {
+   "word": "MA-KA-RI-TE",
+   "kind": "mixed",
+   "pred": "place",
+   "percentile": 0.602
+  },
+  {
+   "word": "PO-TO-KU-RO",
+   "kind": "transaction",
+   "pred": "person",
+   "percentile": 0.736
+  },
+  {
+   "word": "PU-RA₂",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.8
+  },
+  {
+   "word": "QA-TI-JU",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.761
+  },
+  {
+   "word": "SA-TA",
+   "kind": "mixed",
+   "pred": "place",
+   "percentile": 0.63
+  },
+  {
+   "word": "SI-MI-TA",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.719
+  },
+  {
+   "word": "TA-NA-RA-TE-U-TI-NU",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.87
+  },
+  {
+   "word": "U-MI-NA-SI",
+   "kind": "mixed",
+   "pred": "place",
+   "percentile": 0.522
+  },
+  {
+   "word": "U-NA-KA-NA-SI",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.698
+  },
+  {
+   "word": "U-NA-RU-KA-NA-TI",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.788
+  },
+  {
+   "word": "WI-DI-NA",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.945
+  },
+  {
+   "word": "A-KA-TA",
+   "kind": "person",
+   "pred": "place",
+   "percentile": 0.306
+  },
+  {
+   "word": "A-TA-I-*301-WA-JA",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.679
+  },
+  {
+   "word": "A-TI-RU",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.762
+  },
+  {
+   "word": "DA-KU-SE-NE-TI",
+   "kind": "place",
+   "pred": "person",
+   "percentile": 0.372
+  },
+  {
+   "word": "DA-MI-NU",
+   "kind": "transaction",
+   "pred": "person",
+   "percentile": 0.151
+  },
+  {
+   "word": "JA-*21F",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.727
+  },
+  {
+   "word": "JA-SA-SA-RA-ME",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.607
+  },
+  {
+   "word": "KI-RA",
+   "kind": "transaction",
+   "pred": "transaction",
+   "percentile": 0.953
+  },
+  {
+   "word": "KI-RO",
+   "kind": "mixed",
+   "pred": "transaction",
+   "percentile": 0.785
+  },
+  {
+   "word": "KU-PA₃-NU",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.612
+  },
+  {
+   "word": "MA-I-MI",
+   "kind": "mixed",
+   "pred": "person",
+   "percentile": 0.667
+  },
+  {
+   "word": "PA-I-TO",
+   "kind": "place",
+   "pred": "person",
+   "percentile": 0.055
+  },
+  {
+   "word": "PA₃-NI-WI",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.864
+  },
+  {
+   "word": "QA-RA₂-WA",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.71
+  },
+  {
+   "word": "QE-RA₂-U",
+   "kind": "goods",
+   "pred": "person",
+   "percentile": 0.892
+  },
+  {
+   "word": "RI-KA-TA",
+   "kind": "place",
+   "pred": "person",
+   "percentile": 0.372
+  },
+  {
+   "word": "RI-RU-MA",
+   "kind": "place",
+   "pred": "person",
+   "percentile": 0.372
+  },
+  {
+   "word": "RI-RU-MA-TI",
+   "kind": "person",
+   "pred": "goods",
+   "percentile": 0.207
+  },
+  {
+   "word": "SA-RA₂",
+   "kind": "mixed",
+   "pred": "goods",
+   "percentile": 0.112
+  },
+  {
+   "word": "SU-KI-RI-TA",
+   "kind": "mixed",
+   "pred": "place",
+   "percentile": 0.71
+  },
+  {
+   "word": "TA-NA-I-*301-TI",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.734
+  },
+  {
+   "word": "TA-NA-TE",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.762
+  },
+  {
+   "word": "TU-ME-I",
+   "kind": "religious",
+   "pred": "religious",
+   "percentile": 0.734
+  },
+  {
+   "word": "WA-DU-NI-MI",
+   "kind": "person",
+   "pred": "person",
+   "percentile": 0.947
+  }
+ ]
+}

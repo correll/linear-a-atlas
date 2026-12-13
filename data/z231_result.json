@@ -1,0 +1,104 @@
+{
+ "T05": {
+  "slot_places": {
+   "JA-DI-KI-TU": "place",
+   "A-DI-KI-TE": "place",
+   "A-DI-KI-TE-TE": "place",
+   "I-DA-MI": "place",
+   "TU-RU-SA": "place"
+  },
+  "n_place": 5,
+  "tier1": {
+   "I-DA": "religious",
+   "DA-I-PI-TA": "person",
+   "JA-DI-KI-TU": "place",
+   "KI-DA-RO": "person",
+   "KU-RO": "transaction",
+   "TU-RU-SA": "place",
+   "A-DI-KI-TE": "place",
+   "A-DI-KI-TE-TE": "place",
+   "PA-RA-NE": "person",
+   "SE-TO-I-JA": "religious",
+   "I-DA-MI": "place",
+   "I-TA-JA": "person",
+   "PO-TO-KU-RO": "person",
+   "KI-RO": "transaction",
+   "PA-I-TO": "person",
+   "SU-KI-RI-TA": "place"
+  },
+  "balanced": 0.486,
+  "accuracy": 0.646,
+  "by_kind": {
+   "goods": "0/5",
+   "person": "31/39",
+   "place": "11/21",
+   "religious": "19/22",
+   "transaction": "3/12"
+  },
+  "tiers": {
+   "1": {
+    "n": 14,
+    "right": 10,
+    "accuracy": 0.714
+   },
+   "2": {
+    "n": 85,
+    "right": 54,
+    "accuracy": 0.635
+   }
+  }
+ },
+ "T0": {
+  "slot_places": {
+   "JA-DI-KI-TU": "place",
+   "A-DI-KI-TE": "place",
+   "A-DI-KI-TE-TE": "place",
+   "I-DA-MI": "place",
+   "TU-RU-SA": "place"
+  },
+  "n_place": 5,
+  "tier1": {
+   "I-DA": "transaction",
+   "DA-I-PI-TA": "person",
+   "JA-DI-KI-TU": "place",
+   "KI-DA-RO": "person",
+   "KU-RO": "goods",
+   "TU-RU-SA": "place",
+   "A-DI-KI-TE": "place",
+   "A-DI-KI-TE-TE": "place",
+   "PA-RA-NE": "transaction",
+   "SE-TO-I-JA": "religious",
+   "I-DA-MI": "place",
+   "I-TA-JA": "goods",
+   "PO-TO-KU-RO": "person",
+   "KI-RO": "transaction",
+   "PA-I-TO": "person",
+   "SU-KI-RI-TA": "religious"
+  },
+  "balanced": 0.54,
+  "accuracy": 0.636,
+  "by_kind": {
+   "goods": "2/5",
+   "person": "29/39",
+   "place": "11/21",
+   "religious": "19/22",
+   "transaction": "2/12"
+  },
+  "tiers": {
+   "1": {
+    "n": 14,
+    "right": 7,
+    "accuracy": 0.5
+   },
+   "2": {
+    "n": 85,
+    "right": 56,
+    "accuracy": 0.659
+   }
+  }
+ },
+ "P1": true,
+ "P2": true,
+ "P3": true,
+ "reading": "The place-slot template inside the fold fits works: in both arms the held-out tier-1 slot places read as places, and places overall rise from 8 to 11 of 21. With tempering (T05) the surest known words are right 10 of 14 (Z229: 4, Z230: 7), KU-RO reads as a total, accuracy 0.646 (best so far), but the goods words stay lost (0/5, balanced 0.486). Without tempering (T0) balanced accuracy is the best so far (0.540; goods 2/5) but KU-RO reads goods and tier-1 is 7/14. The two arms trade the surest words against the goods words."
+}
