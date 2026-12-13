@@ -1,0 +1,24 @@
+{
+ "test": "Z222 the libation-formula template as a factor",
+ "date": "2026-12-12",
+ "request": "owner: 'Yes, add the template' (add the formula's fixed order and place slot as a factor and test it on held-out inscriptions)",
+ "observation_before_key": "In the Z220 model (no known priors) slot-2 words have prior P(place) 0.2 but posterior ~1e-4: the per-kind emissions learned by EM (object class 'stone_vessel', register 'relig') send every votive word to 'religious'. The emissions are circular for votive words (EM labelled them religious, then learned that religious words sit on stone vessels). So the template is tested on two bases.",
+ "data": "all 41 inscriptions with formula words (data/formula.json).",
+ "alignment": "fixed families = forms in data/formula.json with dist <= 1 plus the Z221 hand families (SI-RU, RA-ME, U-NA-RU-KA-NA-TI, U-NA-RU-KA-JA-SI, JA-SA-U-NA-KA-NA-SI, A-TA-I-*301-DE-KA, I-PI-NA-MI-NA); roles OPEN (A-TA-I-*301-WA-JA family), F2-F5 (JA-SA-SA-RA-ME, U-NA-KA-NA-SI, I-PI-NA-MA, SI-RU-TE families). Variable words get a role by position: PLACE = the word directly after OPEN; PRE = before the first fixed word; MID = between fixed words (not PLACE); END = after the last fixed word.",
+ "factor": "per role r, a kind distribution theta_r = (counts of known kinds of anchored variable words in role r + 2 x votive register prior) / (n_r + 2); the factor on a word in role r is theta_r(kind) / register prior(kind), spread over the concepts of the kind. Anchored kinds come from data/lore/known_words_z217.json (RELIGIOUS -> religious; otherwise the kind of the listed concepts if single). Applied as a unary update of the word's posterior (the words occur once or twice, nearly all on these objects).",
+ "held_out": "leave one inscription out: theta is learned from the other 40 inscriptions, excluding every occurrence of the held-out inscription's word types.",
+ "arms": {
+  "B": "Z220 posterior without known priors (the full model, emissions included)",
+  "BT": "B x template factor",
+  "P": "prior only for these words (Z220 log prior without known priors: clue prior, concept evidence, vocabulary prior with votive register shares; no emissions)",
+  "PT": "P x template factor"
+ },
+ "test_items": "variable-role words on the 41 inscriptions that have a known kind (23 found when drafting); score = log posterior probability of the known kind.",
+ "predictions": {
+  "P1": "Arm BT: no held-out PLACE-role word reaches P(place) >= 0.5 (emissions dominate the template).",
+  "P2_check": "Arm PT beats arm P on the held-out log score of the known kind over the test items (Wilcoxon one-sided p < 0.05), and at least 3 known places in the PLACE role get 'place' as their most probable kind in PT (none in P, where religious 0.5 > place 0.2).",
+  "P3": "Roles PRE, MID and END carry no kind information: their theta stays within 0.1 of the register prior for every kind.",
+  "P4_control": "Role shuffle: permuting role labels among the variable words of all inscriptions (1,000 draws, LOO repeated) gives a smaller PT-minus-P gain than the true roles in at least 95% of draws."
+ },
+ "status_of_output": "test labels are published readings (literature); a template that passes is a model component and the readings remain hypotheses, not findings."
+}
