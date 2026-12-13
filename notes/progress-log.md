@@ -1101,3 +1101,4 @@
 - 13 Dec: Z235 the libation formula keeps one fixed word order in all 20 testable texts (p < 1e-4); the gold pin KN Zf 31 and ink cup KN Zc 7 use account-like words; no detachable A-/JA- prefix, no boundary glide.
 - 13 Dec: Z236 the formula's fixed order holds without the place slot (15 texts, 0 inversions); spelling does not follow site overall, but Palaikastro and Zakros (east) depart from the standard forms.
 - 13 Dec: Z237 shortened formula copies are not clean truncations (p 0.058) nor end-anchored; the skipped word is always JA-SA-SA-RA-ME, often replaced by other words.
+- 13 Dec: Z238 the gold pin and ink cups share no 3-sign run with any other Linear A word; other non-accounting texts echo the formula only through place names and formula families (p 0.28).
