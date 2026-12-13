@@ -4,7 +4,11 @@
  "request": "owner: 'Yes, refit' (drop the circular votive emissions, refit the full model, rerun the template test)",
  "why": "Z222: inside the full model the per-kind emissions (object class, register, slot ... learned by EM) keep every votive word religious (P(place) ~1e-4 for slot-2 words). The emissions for votive uses are circular: EM first put votive words in 'religious', then learned that religious words sit on stone vessels.",
  "refit": "Z220 setup without known priors (z218 setup known=False, text on, clue prior; z219 vocabulary prior 'wide'; sig=True, no_pairs=True, mean-field), with fit(drop_docs = every document that has a use in the religious register: 86 documents, 189 uses). Dropped uses are removed from both the emission learning and the word's likelihood. Priors kept: clue prior, concept-level evidence incl. object type (Z216), soft register term, vocabulary prior with the votive register shares (religious 0.5, place 0.2, person 0.2, goods 0.05, transaction 0.05), Z148 signatures.",
- "arms": {"R": "the refit", "RT": "R x template factor (Z222 roles and theta, leave-one-inscription-out, applied post hoc per occurrence)", "RTF": "a second refit with the full-data template installed as a unary lore term for the variable words of all 41 formula inscriptions (consistency check of the post-hoc update)"},
+ "arms": {
+  "R": "the refit",
+  "RT": "R x template factor (Z222 roles and theta, leave-one-inscription-out, applied post hoc per occurrence)",
+  "RTF": "a second refit with the full-data template installed as a unary lore term for the variable words of all 41 formula inscriptions (consistency check of the post-hoc update)"
+ },
  "predictions": {
   "P1_check": "RT beats R on the held-out log score of the known kind over the Z222 test items (19), Wilcoxon one-sided p < 0.05, and at least 3 of the 5 known places in the place slot get 'place' as their most probable kind in RT (expected 0 of 5 in R).",
   "P2": "For words used only on votive objects, R equals the Z222 prior-only base within 0.05 mean absolute difference in kind probabilities (nothing else informs them once their uses are dropped).",
@@ -12,5 +16,15 @@
   "P4_control": "Role shuffle as Z222 (1,000 draws) on base R: the true RT-minus-R gain beats at least 95% of draws.",
   "P5_consistency": "RTF vs post-hoc R x full-data template on the 69 variable words: mean absolute difference in kind probabilities < 0.05."
  },
- "output": "readings of the 10 long inscriptions under RT; hypotheses, not findings (test labels are published readings)."
+ "output": "readings of the 10 long inscriptions under RT; hypotheses, not findings (test labels are published readings).",
+ "amendment_1": {
+  "date": "2026-12-13",
+  "reason": "Run 1 (data/z223_result_run1.json): P1 log score gain p 0.018 but only 2 of 5 slot places top; P2 fails (votive-only words differ from the Z222 'prior-only' base by 0.34) because the lore terms still push them to religious (JA-DI-KI-TU: 0.5 -> 0.80). The main push is the Z217 soft register term (+log 4 per use toward the register's concepts), which double counts the register: the Z219 vocabulary prior already sets kind shares per register (votive: religious 0.5, place 0.2). Run 1 also showed the Z222 'prior-only' base lacked the lore terms (it was m.log_prior only).",
+  "change": "env NO_SOFTREG=1 in analysis/co/z218_model.py skips the soft register term for all uses (both registers; the Z219 shares carry the register). Default unchanged. Refit R and RTF with it; report as arms R2/RT2.",
+  "predictions": {
+   "A1": "P1 on R2: log score gain p < 0.05 and at least 3 of 5 slot places top 'place' in RT2.",
+   "A2": "Known-kind accuracy on R2 within 2 words of run-1 R for every kind except religious; religious known words at 15 or more of 22.",
+   "A3": "Role shuffle on R2: true gain beats at least 95% of draws."
+  }
+ }
 }

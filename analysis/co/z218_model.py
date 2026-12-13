@@ -71,7 +71,7 @@ def setup(known=True, text=True, prior="clues"):
     # registers, known words, evidence (as Z217 amended)
     acc = [c for c in m.CONCEPTS if kind3(c) != "religious"]
     X = np.zeros((m.N, m.C)); ia = [m.CI[c] for c in acc]; ir = [m.CI[c] for c in rel]
-    for o in m.D["occ"]:
+    for o in ([] if os.environ.get("NO_SOFTREG") == "1" else m.D["occ"]):   # Z223 amendment 1: NO_SOFTREG=1 drops the soft register term
         i = m.WI[o["w"]]; X[i, ia if o["reg"] == "admin" else ir] += math.log(4) / m.NOCC[i]
     if known:
         for w, e in K.KNOWN.items():

@@ -1,0 +1,353 @@
+{
+ "dropped_documents": 86,
+ "P1_check": {
+  "mean_logscore_R": -0.922,
+  "mean_logscore_RT": -0.661,
+  "wilcoxon_p": 0.017994331022867377,
+  "places_top_R": 0,
+  "places_top_RT": 2,
+  "place_slot": [
+   [
+    "IOZa2",
+    "JA-DI-KI-TU",
+    0.0963,
+    0.2972
+   ],
+   [
+    "KOZa1",
+    "TU-RU-SA",
+    0.1844,
+    0.4839
+   ],
+   [
+    "PKZa11",
+    "A-DI-KI-TE-TE",
+    0.0963,
+    0.2972
+   ],
+   [
+    "PKZa12",
+    "A-DI-KI-TE",
+    0.1844,
+    0.4839
+   ],
+   [
+    "SYZa1",
+    "I-DA-MI",
+    0.0963,
+    0.2972
+   ]
+  ],
+  "holds": false
+ },
+ "P2": {
+  "n_votive_only": 140,
+  "mean_abs_diff": 0.3421,
+  "max": 0.8,
+  "holds": false
+ },
+ "P3": {
+  "total": {
+   "person": 39,
+   "place": 21,
+   "religious": 22,
+   "transaction": 12,
+   "goods": 5
+  },
+  "R": {
+   "person": 27,
+   "place": 4,
+   "religious": 20,
+   "transaction": 1,
+   "goods": 2
+  },
+  "Z220": {
+   "person": 13,
+   "place": 3,
+   "religious": 21,
+   "transaction": 3,
+   "goods": 1
+  },
+  "holds": false
+ },
+ "P4_control": {
+  "true_gain": 0.26,
+  "shuffled_mean": 0.074,
+  "share_below_true": 0.972,
+  "holds": true
+ },
+ "P5_consistency": {
+  "n_words": 68,
+  "mean_abs_diff": 0.0089,
+  "max": 0.306,
+  "holds": true
+ },
+ "items": [
+  {
+   "ins": "APZa1",
+   "word": "JA-TA-I-*301-U-JA",
+   "role": "PRE",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.8457,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.8694,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "IOZa2",
+   "word": "JA-DI-KI-TU",
+   "role": "PLACE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.0963,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.2972,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "IOZa2",
+   "word": "TA-NA-RA-TE-U-TI-NU",
+   "role": "END",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.8457,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.9427,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "IOZa6",
+   "word": "TA-NA-I-*301-U-TI-NU",
+   "role": "PRE",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.8457,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.9108,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "IOZa6",
+   "word": "I-NA-TA-I-ZU-DI-SI-KA",
+   "role": "PRE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.0963,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.0925,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "KOZa1",
+   "word": "TU-RU-SA",
+   "role": "PLACE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.1844,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.4839,
+    "top": "place"
+   }
+  },
+  {
+   "ins": "KOZa1",
+   "word": "I-DA-A",
+   "role": "MID",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.8457,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.9427,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PKZa11",
+   "word": "A-DI-KI-TE-TE",
+   "role": "PLACE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.0963,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.2972,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PKZa11",
+   "word": "PI-TE-RI",
+   "role": "MID",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.8457,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.9164,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PKZa11",
+   "word": "A-KO-A-NE",
+   "role": "MID",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.8457,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.9164,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PKZa11",
+   "word": "I-NA-JA-PA-QA",
+   "role": "END",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.8457,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.9427,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PKZa12",
+   "word": "A-DI-KI-TE",
+   "role": "PLACE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.1844,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.4839,
+    "top": "place"
+   }
+  },
+  {
+   "ins": "PKZa8",
+   "word": "TU-ME-I",
+   "role": "PRE",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.8457,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.8694,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PRZa1",
+   "word": "SE-TO-I-JA",
+   "role": "PRE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.0708,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.0544,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "PSZa2",
+   "word": "TA-NA-I-*301-TI",
+   "role": "PRE",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.8457,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.8694,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "SYZa1",
+   "word": "I-DA-MI",
+   "role": "PLACE",
+   "kind": "place",
+   "R": {
+    "p_true": 0.0963,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.2972,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "SYZa4",
+   "word": "JA-I-NWA-ZA",
+   "role": "PLACE",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.801,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.5331,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "SYZa4",
+   "word": "PA₃-NI-WI",
+   "role": "END",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.8457,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.9427,
+    "top": "religious"
+   }
+  },
+  {
+   "ins": "TLZa1",
+   "word": "O-SU-QA-RE",
+   "role": "PLACE",
+   "kind": "religious",
+   "R": {
+    "p_true": 0.801,
+    "top": "religious"
+   },
+   "RT": {
+    "p_true": 0.5331,
+    "top": "religious"
+   }
+  }
+ ]
+}
