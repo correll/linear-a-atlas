@@ -1,0 +1,11 @@
+{
+ "test": "Z229 a fixed weight for the arithmetic sum, and held-out scores by label tier",
+ "date": "2026-12-13",
+ "why": "Z227 (best configuration: CLEAN + anchor shares) reads held-out KU-RO and PO-TO-KU-RO as persons: 37 summed 'entry + number' uses out-vote the learned sum-signature rate. Z228 (averaging) fixed KU-RO but lost the goods words. Arithmetic is a definition, not a corpus pattern, so it gets a fixed weight that EM cannot shrink.",
+ "design": "As Z227 (Z226 folds, CLEAN setup, accounts shares from training-fold anchors, summed evidence) plus a unary lore term: + log 4 toward the concept 'total' for each use whose amount equals the sum of the entries before it (Z148 'sum' signature counts; KU-RO 8 of 37 uses; eight other words have one). Arm SUMFIX. Scores also reported by label tier (tier 1: arithmetic, Linear B place names, sacred mountains, exact cribs; tier 2: published proposals and looser cribs) for Z227 and SUMFIX.",
+ "predictions": {
+  "P1": "KU-RO held out reads as transaction in SUMFIX; PO-TO-KU-RO (no sum use) is not fixed.",
+  "P2": "Balanced kind accuracy within 0.01 of Z227 (0.529) or higher.",
+  "P3": "Tier-1 held-out words are read right more often than tier-2 words in both arms; SUMFIX tier-1 accuracy >= 0.75."
+ }
+}
