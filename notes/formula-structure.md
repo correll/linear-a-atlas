@@ -54,3 +54,4 @@ Three unrelated texts, each with its own vocabulary. Their words are formula-len
 
 ## Place-name families by site (Z249)
 Dikte forms: 4 of 5 tokens at Palaikastro (p 0.01), in line with the published Diktaian sanctuary there. Ida forms: 7 findspots across Crete (p 0.62). One local holy place, one Crete-wide.
+Z250 control: per text 4 of 5 at Palaikastro (p 0.007); of 14 recurring 3-sign families only the Dikte one clusters by site, while the fixed formula words spread over 5-7 sites each.
