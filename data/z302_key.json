@@ -1,0 +1,11 @@
+{
+ "test": "Z302 Linear B gate: are first entries that break the larger-first rule a different kind of word?",
+ "date": "2026-12-14",
+ "why": "Lists run from larger to smaller entries (Z298-Z299). A first entry that is small against the rest may not be an ordinary entry but a heading, place or term carrying its own number. If that holds on Linear B, where the kinds of words are known, rule-breaking first entries in Linear A are candidates for such words.",
+ "design": "Linear B lists as in Z298 (Knossos and Pylos together), keeping the words. A first entry is a rule-breaker when its amount is below the median of the other entries of its list, a rule-keeper otherwise. Word kinds from the hand key (analysis/lb_gold.py): 'person' against every other class. Statistic: share of non-person words among classed rule-breakers minus the share among classed rule-keepers; Fisher exact test, one-sided. Also the same comparison between first entries and later entries. Minimum: 8 classed words in each group; below that the gate is untestable.",
+ "predictions": {
+  "P1": "Rule-breaking first entries are non-person words more often than rule-keeping ones, p < 0.05.",
+  "P2": "First entries are non-person words more often than later entries, p < 0.05."
+ },
+ "consequence": "P1 holds: apply to Linear A next round. P1 untestable or fails: the size rule is not used to find headings; go on to step (2) of the thread."
+}
