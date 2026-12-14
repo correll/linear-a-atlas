@@ -1,0 +1,11 @@
+{
+ "test": "Z297 do words that recur on several tablets stay with one hand at Haghia Triada, and as much as in Linear B?",
+ "date": "2026-12-13",
+ "why": "An unreviewed analysis of the same corpus states that a word recurring as an entry is by the same scribe 18% of the time against 4% by chance, 'so scribes kept their own people or sections'. The paper says Haghia Triada hands share people about as Knossos hands do. Both can be true; the size against matched Linear B decides what it means.",
+ "design": "Tablets with faces merged and a recorded hand (analysis/net/specialisation.py). Words as there; the six transaction and totals words (SA-RA2, KA-PA, A-DU, KI-RO, KU-RO, PO-TO-KU-RO) left out at Haghia Triada, the hand key's transaction words left out in Linear B. Statistic: over every word type on 2+ tablets and every pair of its tablets, the share of pairs written by one hand. Null: hands shuffled over tablets, 2,000 shuffles, seed 297. Excess = observed share minus shuffled mean. Linear B: Knossos and Pylos sampled to Haghia Triada's hand profile, 200 samples each, the same excess in each sample (200 shuffles).",
+ "predictions": {
+  "P1": "Haghia Triada: same-hand share above shuffled hands, p < 0.05.",
+  "P2": "Haghia Triada's excess lies inside the 5-95% range of at least one matched Linear B archive (hands keep their words as Mycenaean hands do)."
+ },
+ "consequence": "P1 and P2 hold: recurring words follow the hand at Haghia Triada as in Linear B; this agrees with the paper (hands share people, not goods or terms) and the paper's sentence is checked against the numbers. P1 holds, P2 fails low: weaker than Linear B. P1 holds, P2 fails high: Haghia Triada hands keep their own words more than Mycenaean ones; the paper should say so. P1 fails: the rival figure is not reproduced."
+}
