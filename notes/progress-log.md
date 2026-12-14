@@ -1153,3 +1153,4 @@
 - 13 Dec: paper audits 8-9: channel_ablation exact; answerability 6 of 7 points identical (territory x2 0.35 vs 0.40). All nine paper scripts audited, no verdict changes.
 - 13 Dec: paper audits 10-13 reproduce; paper text corrected: Khania/Zakros 2-10% of matched draws as low (was 2-6%).
 - 13 Dec: Z280 site type does not explain HT: Mycenae houses 0.52 vs HT 0.02 at a common hand profile (0 of 2,000 draws); hand and house not separable at Mycenae.
+- 13 Dec: Mycenae comparison (Z280) added to the paper with a checker entry (39/39); administrative-contrast thread status written.

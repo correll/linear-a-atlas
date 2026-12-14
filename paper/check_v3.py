@@ -28,6 +28,7 @@ checks = {
  "rooms HT -0.01": abs(S["rooms_HT"]["room_commodity"]["minoan"] + 0.01) < 0.01,
  "rooms/raw in text": all(f"{v:.2f}" in T for v in (S["rooms_HT"]["room_commodity"]["KN"]["mean"], S["rooms_HT"]["room_commodity"]["PY"]["mean"], S["raw_logograms_HT"]["KN"]["mean"])),
  "seal 0.76": abs(S["HT_seal_vs_mark_family"]["kappa"] - 0.76) < 0.01,
+ "Mycenae houses": (lambda Z: f'give {Z["MY"]["mean"]:.2f} against {Z["HT"]["mean"]:.2f} for Haghia Triada' in T and Z["share_HT_at_or_above_MY"] == 0 and Z["draws"] == 2000 and len(Z["common_profile"]) == 9)(J("z280_result")),
  "seal-scribe 0.24": abs(S["HT_seal_vs_mark_family"]["seal_vs_nodule_scribe_kappa"] - 0.24) < 0.01,
  "ring 23 hands": S["HT_seal_vs_mark_family"]["ring_CMS_II_6_11"]["scribes"] == 23,
  "771 nodules": S["HT_seal_vs_mark_family"]["nodules"] == 771,
@@ -49,7 +50,7 @@ checks = {
 # provenance: every number in Results, Discussion, Methods, figure captions and supplement text must match a value in
 # the paper's data files (within rounding), apart from method constants listed in ALLOW
 import re as _re
-PFILES = "spelling_convention cypriot_transfer answerability_KN answerability_PY persons_labeller persons_labeller_strict specialisation answerability channel_ablation affix_matched affix_inventory grammar_matched seal_control office_test desk_test litfree cypriot_profiles position_entropy sign_position vowel_position factors language_test".split()
+PFILES = "spelling_convention cypriot_transfer answerability_KN answerability_PY persons_labeller persons_labeller_strict specialisation answerability channel_ablation affix_matched affix_inventory grammar_matched seal_control office_test desk_test z280_result litfree cypriot_profiles position_entropy sign_position vowel_position factors language_test".split()
 ALLOW = {"1,735", "500", "400", "100", "93", "10,000", "1,700", "1,381"}  # objects, draws, pseudo-vocabularies, Thebes share (own check), permutations, intro count, tokens (own check)
 _vals = set()
 def _walk(x):
