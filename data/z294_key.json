@@ -1,0 +1,12 @@
+{
+ "test": "Z294 Linear B gate: on documents that share three or more words, do the same words carry equal or proportional numbers?",
+ "date": "2026-12-13",
+ "why": "Z293 found eight parallel pairs of Linear A accounts. Pylos has known double records (the land registers En/Eo and Eb/Ep list the same holdings twice), so the measure can be checked where the answer is known.",
+ "design": "Knossos and Pylos separately. Words: 2+ signs, no damage marks. A word's amount on a document = the numerals between it and the next word (all of them, as written); only words that occur exactly once on the document and carry at least one numeral. Parallels = document pairs sharing 3+ word types, of which 2+ carry an amount on both. For each parallel the shared amount-bearing words give pairs of first numerals; the modal ratio is the commonest ratio between the two documents. Statistic: summed over parallels, the number of shared words at the modal ratio, divided by the number of shared amount-bearing words. Also: share with identical amounts (all numerals equal). Null: within each parallel the amounts of one document are permuted among the shared words, 10,000 draws, seed 294.",
+ "predictions": {
+  "P1": "Pylos: modal-ratio share beyond the null, p < 0.01.",
+  "P2": "Pylos En-Eo and Eb-Ep parallels: at least half of the shared words carry identical amounts.",
+  "P3": "Knossos: reported; beyond the null (p < 0.05) counts as a second site, absence does not fail the gate."
+ },
+ "consequence": "P1 and P2 hold: the measure recovers known double records; apply it to the eight Linear A parallels (Z295). P1 fails: the measure does not see known copies; Linear A amounts are only described, not tested."
+}
