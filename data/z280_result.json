@@ -1,0 +1,62 @@
+{
+ "common_profile": [
+  6,
+  5,
+  5,
+  3,
+  3,
+  3,
+  3,
+  1,
+  1
+ ],
+ "tablets": 30,
+ "draws": 2000,
+ "HT": {
+  "mean": 0.023,
+  "p5": -0.024,
+  "p95": 0.085
+ },
+ "MY": {
+  "mean": 0.519,
+  "p5": 0.508,
+  "p95": 0.551
+ },
+ "share_HT_at_or_above_MY": 0.0,
+ "MY_whole": {
+  "tablets": 33,
+  "hands": 9,
+  "kappa": 0.533,
+  "p_shuffled_hands": 0.001
+ },
+ "oil_merchant": {
+  "tablets": 21,
+  "hands": 5,
+  "profile": [
+   6,
+   4,
+   4,
+   4,
+   3
+  ],
+  "classes": [
+   [
+    "textiles",
+    20
+   ],
+   [
+    "people",
+    1
+   ]
+  ],
+  "kappa": 0.147
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "testable": true,
+  "holds": true
+ },
+ "reading": "P1 holds. At a common hand profile (9 hands, 30 tablets) the houses at Mycenae give kappa 0.52 (0.51-0.55) and Haghia Triada 0.02 (-0.02 to 0.09); in none of 2,000 paired draws does Haghia Triada reach Mycenae. Mycenae whole: 0.53, p 0.001 against shuffled hands. So a small non-palatial Mycenaean archive is departmentalised too: site type does not explain Haghia Triada's generalist hands. P2 holds by the letter but is not informative: the House of the Oil Merchant's tablets with goods are almost all textiles (20 of 21), so kappa there (0.15) rests on one tablet. At Mycenae hand and house cannot be separated: each house keeps its own goods and its own hands. That is still the Mycenaean pattern the paper describes (goods divided by hand and by room); at Haghia Triada neither hands (0.06) nor rooms (-0.01) divide the goods. Caveats: 33 tablets, textiles dominate (20), 9 hands. Candidate sentence for the paper (owner decides): the non-palatial houses at Mycenae, cut to the same hands, give 0.52 against 0.02."
+}
