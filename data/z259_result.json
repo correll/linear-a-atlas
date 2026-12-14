@@ -1,0 +1,94 @@
+{
+ "real_all_rules": {
+  "consonant": 19,
+  "exact": 8,
+  "signs": 49
+ },
+ "real_exact_rule": {
+  "consonant": 13,
+  "exact": 7,
+  "signs": 43
+ },
+ "synthetic_all_rules": {
+  "consonant": [
+   6,
+   4,
+   10,
+   6,
+   7,
+   8,
+   7,
+   7,
+   9,
+   8,
+   6,
+   6,
+   5,
+   7,
+   6,
+   10,
+   8,
+   6,
+   11,
+   9
+  ],
+  "mean": 7.3,
+  "p95": 10.05,
+  "signs": [
+   50,
+   47,
+   47,
+   45,
+   49,
+   49,
+   48,
+   49,
+   49,
+   47,
+   50,
+   47,
+   51,
+   48,
+   50,
+   48,
+   48,
+   47,
+   49,
+   47
+  ],
+  "exact_mean": 1.4
+ },
+ "synthetic_exact_rule": {
+  "consonant": [
+   5,
+   3,
+   6,
+   3,
+   7,
+   9,
+   6,
+   4,
+   7,
+   5,
+   4,
+   4,
+   2,
+   4,
+   5,
+   5,
+   4,
+   4,
+   8,
+   7
+  ],
+  "mean": 5.1,
+  "p95": 8.05
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": true
+ },
+ "reading": "Both hold. Synthetic Linear A corpora that keep the real sign-to-sign statistics but contain no real words recover 7.3 hidden consonants on average (4-11 over 20 corpora) against 19 for the real corpus, and 1.4 exact values against 8. So most of the crib gate's success comes from real Linear A words that recur in Knossos Linear B, not from shared sound patterns. Phonotactics alone carries a little (7.3 vs 5.2 for renamed signs), enough to justify testing cross-script sign company (a Linear A sign's neighbours compared with each Linear B sign's neighbours), which would cover every sign, not only those in crib words (Z260)."
+}
