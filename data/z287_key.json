@@ -1,0 +1,13 @@
+{
+ "test": "Z287 do Linear A accounts list goods in one fixed order, across tablets, scribes and sites?",
+ "date": "2026-12-13",
+ "why": "By-product of Z284: among goods lists after words other than SA-RA2 the held-out pairwise order was right 56 of 61 times. If scribes at different sites follow one order it is a convention of the administration, not a habit of one hand.",
+ "design": "Goods lists exactly as in analysis/co/z284.py (after each word of 2+ signs, the distinct families GRA, OLE, NI, VIN, CYP up to the next word; totals words skipped; one list per tablet and word, faces merged), all words including SA-RA2, lists of 2+ goods. Statistic: share of ordered pairs in the test tablets whose order agrees with the majority order of the same pair in the training tablets (ties and unseen pairs left out). (a) leave one tablet out; (b) leave one scribe out: test = tablets of one hand (data/objects.json), training = tablets of other hands and unattributed tablets; (c) training = Haghia Triada, test = all other sites. Null, 10,000 draws, seed 287: for each tablet a random order of the five goods is drawn and every list on that tablet is re-sorted by it (keeps what is listed and that a tablet is consistent with itself). Rival: 'the commoner good first', commonness = number of training tablets listing the good.",
+ "predictions": {
+  "P1": "Leave one tablet out: agreement above the null, p < 0.01.",
+  "P2": "Leave one scribe out: agreement at least 0.75 and above the null, p < 0.05.",
+  "P3": "Haghia Triada to other sites: agreement at least 0.75 on at least 8 decided pairs; reported as untestable with fewer.",
+  "P4": "On held-out pairs (leave one tablet out) where the learned order and 'commoner first' disagree, the learned order is right more often (binomial p < 0.05); otherwise the rival is not excluded."
+ },
+ "consequence": "P1 and P2 hold: new finding 'goodsorder' (holds), then Z288 compares with Linear B. P1 holds, P2 fails: the order is a habit of hands, finding open. P1 fails: no finding; thread closed."
+}
