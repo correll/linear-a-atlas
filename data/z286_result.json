@@ -1,0 +1,45 @@
+{
+ "sites": [
+  "Haghia Triada",
+  "Khania",
+  "Tylissos",
+  "Zakros",
+  "Arkhalkhori"
+ ],
+ "entries": 266,
+ "tablets": 86,
+ "tablets_by_site": {
+  "Haghia Triada": 61,
+  "Khania": 15,
+  "Tylissos": 2,
+  "Zakros": 6,
+  "Arkhalkhori": 2
+ },
+ "chi2": 145.4,
+ "null_mean": 47.3,
+ "null_95": 87.1,
+ "p": 0.0157,
+ "scale": {
+  "cyperus": {
+   "HT_tablets": 11,
+   "KH_tablets": 12,
+   "HT_median": 5.0,
+   "KH_median": 0.88,
+   "p": 0.0209
+  },
+  "people": {
+   "HT_tablets": 11,
+   "KH_tablets": 3,
+   "HT_median": 24.0,
+   "KH_median": 2.0,
+   "p": 0.0192
+  }
+ },
+ "P1": {
+  "holds": false
+ },
+ "P2": {
+  "holds": true
+ },
+ "reading": "P1 misses its threshold, P2 holds. With site labels shuffled over the 86 tablets instead of the 266 entries, the mix of goods still differs between sites (chi-square 145 against 47 on average, 95th percentile 87) but at p 0.016, not 0.0001 and not below the 0.01 set in advance; two of the five sites have two tablets each. The scale difference stands by tablet: cyperus 5 against 0.9 (11 and 12 tablets, p 0.02), people 24 against 2 (11 and 3 tablets, p 0.02). 'siteeconomy' set to open for the mix, as the key required."
+}

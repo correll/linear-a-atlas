@@ -1167,3 +1167,4 @@
 - 13 Dec: Z284 / findings audit 4: SA-RA2 takes several goods at once (11 of 15 vs 41 of 151), but the goods order is general (other words 56 of 61 held-out); finding rewritten.
 - 13 Dec: findings audit 5: sign34 set to open (four words, three scribes: p 0.11 / 0.26); tabletsize reproduces; siglahands not re-verified (needs PIL).
 - 13 Dec: Z285 / findings audit 6: HT agreement 0.06 is at the edge of shuffled hands (p 0.052), 0.03 without Scribe 9; scribegoods set to open; clause added to the paper.
+- 13 Dec: Z286 / findings audit 7: siteeconomy set to open (mix by tablet p 0.016; scale HT > Khania holds); onelanguage reproduces; sealmarks, sealpractice unchanged.

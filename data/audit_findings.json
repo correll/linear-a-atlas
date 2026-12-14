@@ -209,22 +209,50 @@
      "null": "Goods shuffled within site over tablets, faces merged: appropriate. But the finding ('scribes lean towards particular goods, like departments') sits beside the paper's 'no commodity departments', and the paper gave no test of 0.06 against zero. Re-test Z285 (pre-registered) on the paper's statistic.",
      "rerun": "Z285: 0.06 against shuffled hands mean 0.00, 95th percentile 0.06, p 0.052 (P1 fails narrowly); without Scribe 9 0.03, p 0.18 (P2 holds).",
      "outcome": "set to OPEN and retitled; one clause added to the paper"
-    },
-    {
-     "id": "sealmarks",
-     "outcome": "not checked this round"
-    },
-    {
-     "id": "sealpractice",
-     "outcome": "not checked this round"
-    },
+    }
+   ]
+  },
+  {
+   "round": 7,
+   "date": "2026-12-13",
+   "findings": [
     {
      "id": "siteeconomy",
-     "outcome": "not checked this round"
+     "scripts": [
+      "analysis/site_economy.py",
+      "analysis/co/z286.py"
+     ],
+     "null": "Site labels shuffled over entries; entries of a tablet belong together. Re-test Z286 (pre-registered) shuffles tablets. site_economy.py also reads a path that no longer exists (anchors/ratios.py).",
+     "rerun": "Z286: chi-square 145 vs 47 (95th percentile 87), p 0.016 over 86 tablets (P1 threshold 0.01 missed); scale HT vs Khania by tablet p 0.02 for cyperus and people (P2 holds).",
+     "outcome": "set to OPEN and retitled"
     },
     {
      "id": "onelanguage",
-     "outcome": "not checked this round"
+     "scripts": [
+      "analysis/company_regions.py"
+     ],
+     "null": "Each regional split against random regroupings of the same documents, with Knossos/Pylos and Linear A/Linear B as yardsticks: appropriate.",
+     "rerun": "0 differences",
+     "outcome": "unchanged"
+    },
+    {
+     "id": "sealmarks",
+     "scripts": [
+      "analysis/enrich/sealmarks2.py",
+      "analysis/net/specialisation.py"
+     ],
+     "null": "Marks shuffled over nodules. The same association is the paper's seal-against-mark-family value (0.77, shuffled 95th percentile 0.04), which reproduced in the paper audit. The finding is about Haghia Triada; at Khania the tie is weaker (0.32 against 0.85 matched).",
+     "rerun": "covered by the paper audit; sealmarks2.py reads out/ and was not rerun",
+     "outcome": "unchanged"
+    },
+    {
+     "id": "sealpractice",
+     "scripts": [
+      "analysis/robust/rb_sealpractice.py"
+     ],
+     "null": "Chi-square over nodules; the finding's caveat already says batches make it overstate, and rests the claim on the count of seals (17 always written, 6 never, of 25).",
+     "rerun": "not rerun",
+     "outcome": "unchanged"
     }
    ]
   }
