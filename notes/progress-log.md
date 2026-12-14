@@ -1187,3 +1187,4 @@
 - 13 Dec: Z296: HT hands do not specialise in transaction terms (-0.02, p 0.55; Knossos 0.29, Pylos 0.39 matched); rival claim not supported.
 - 13 Dec: Z297: recurring words are by one hand 24% vs 5% shuffled at HT, but excess 0.19 vs 0.60 (KN) and 0.40 (PY) matched; one sentence added to the paper (checker 39/39). Rival-claims thread settled; next: what orders the entries.
 - 13 Dec: Z298: Linear A lists put larger entries first (65% of pairs, p 0.0005; first entry largest 25/50), as Pylos does (65%); new finding amountorder.
+- 13 Dec: Z299: size order holds without first entries (65%, p 0.0005); fractional entries later (65%, p 0.03); Pylos without first entries 58% (p 0.16).
