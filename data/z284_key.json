@@ -1,0 +1,12 @@
+{
+ "test": "Z284 are the SA-RA2 bundles special, or do all Linear A lists order and combine goods this way?",
+ "date": "2026-12-13",
+ "why": "Findings audit 4: finding 'sara' quotes '38 of 46' order pairs with no control and faces counted separately. A robustness check already exists (analysis/robust/rb_sara.py: 11 tablets with faces merged, 40 of 43 pairs against 26.5 in random order, p 0.0002; order learned from the other tablets 29 of 39, p 0.0017). What is missing is specificity: all Linear A documents with these goods follow a common order (bundle_order_lb.json: 67%), so a fixed order may be general bookkeeping, not a SA-RA2 bundle.",
+ "design": "Linear A, faces merged. An entry list = the distinct goods (GRA, OLE, NI, VIN, CYP; family rule of rb_sara.py) written after a word and before the next word; per tablet and word the longest list. (a) Composition: unit = (tablet, word); share of units with 2+ goods, SA-RA2 against all other words of 2+ signs (KU-RO, PO-TO-KU-RO, KI-RO left out). (b) Order: for lists of 2+ goods, each pair's order is learned from the other tablets' lists of the SAME group (SA-RA2 lists; other words' lists), ties and unseen pairs skipped; share of pairs on the held-out tablet that follow it.",
+ "predictions": {
+  "P1": "Composition: SA-RA2 units have 2+ goods more often than other words' units; Fisher exact one-sided p < 0.01.",
+  "P2": "Order: the held-out share for SA-RA2 lists is higher than for other words' lists; Fisher exact one-sided p < 0.05.",
+  "P3": "Reported: counts, and the held-out share when the order for SA-RA2 lists is learned from the other words' lists only."
+ },
+ "consequence": "P1 and P2 hold: finding unchanged, rows replaced by the controlled numbers. P1 only: retitled to 'SA-RA2 takes several goods at once' with order as general practice. Neither: set to open."
+}
