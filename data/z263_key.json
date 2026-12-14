@@ -1,0 +1,12 @@
+{
+ "test": "Z263 Minoan words in Knossos Linear B: is the last sign replaced (an ending) more than the first?",
+ "date": "2026-12-13",
+ "why": "Owner thread (13 Dec): Minoan names inside Linear B. Finding 'namecribs' used fixed spelling rules. A rule-free question: if Minoan words are stem + ending and Greek scribes kept stems and replaced endings, Linear A words should match Knossos Linear B words that differ only in the last sign more often than words that differ only in the first sign, beyond chance look-alikes (shuffled values) and beyond Pylos (Greek names, few Minoan).",
+ "design": "Linear A word types of 3+ signs, all plain CV/V (aegean 'lineara'). Linear B word types from DAMOS by site. END match: a Linear B word of the same length equal in every sign except the last, which differs. START match: equal except the first, which differs. Count Linear A types with at least one END (START) match, at Knossos (KN) and Pylos (PY). Null: 2,000 permutations of plain-sign values among themselves applied to the Linear A words. Excess = observed minus null mean.",
+ "predictions": {
+  "P1": "KN END excess significant (p < 0.01) and larger than KN START excess.",
+  "P2": "KN START not significant (p > 0.05): the first sign is kept.",
+  "P3": "PY END not significant (p > 0.05): the effect lives where Minoan names do.",
+  "P4": "Reported: Linear A last signs and Linear B replacement signs in the KN END matches, with their counts against the null."
+ }
+}
