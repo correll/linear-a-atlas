@@ -1,0 +1,11 @@
+{
+ "test": "Z278 dependencies between the formula's fixed words: does one word need another?",
+ "date": "2026-12-13",
+ "why": "Formula-grammar thread. Our known-word source labels the four words after the place with a published slot model (Thomas 2020: head noun, qualifier, verb, object, in the formula's order; the mapping is taken from our source note and not checked against the paper here). Any phrase-structure reading of that kind predicts dependencies: a qualifier should not stand without its head (U-NA-KA-NA-SI needs SA-SA-RA-ME), an object not without its verb (SI-RU-TE needs I-PI-NA-MA). A list of independent optional words predicts none. Z237 only tested unbroken runs overall (p 0.058).",
+ "design": "Texts: the formula inscriptions (analysis/co/z235.py FORM) with at least one of the five fixed roles (0 opener, 2 SA-SA-RA-ME family, 3 U-NA-KA-NA-SI family, 4 I-PI-NA-MA family, 5 SI-RU family). Presence matrix texts x roles. Violations V(a needs b) = texts with a present and b absent. Null: 10,000 matrices with the same row sums (words per text) and column sums (texts per word), by checkerboard swaps (2,000 swaps between draws), seed 278. One-sided: fewer violations than the null. Broken texts cannot be told from short ones; the fixed row sums absorb text length.",
+ "predictions": {
+  "P1": "U-NA-KA-NA-SI needs SA-SA-RA-ME: fewer violations than the null, p < 0.05.",
+  "P2": "SI-RU-TE needs I-PI-NA-MA: fewer violations, p < 0.05.",
+  "P3": "Reported: all 20 ordered pairs (a needs b), to see which dependencies the texts favour; with 20 pairs only p < 0.0025 counts."
+ }
+}
