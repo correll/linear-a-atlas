@@ -5227,5 +5227,39 @@
   ],
   "caveat": "The registered baseline for one-tablet words (a prior from token counts) was weak; the commonest-class comparison was added after the run. Document kinds were inferred with the withheld tablet present. The Linear A evidence store does not sum slot evidence; its rates per clue were checked separately (x2_combination).",
   "updated": "2026-12-14"
+ },
+ {
+  "id": "updatetempered",
+  "area": "Method",
+  "status": "holds",
+  "title": "Averaging a word's uses makes an update honest on Linear B, at a small cost in exact hits",
+  "claim": "With the tempered join (evidence of n uses weighted n/(1+(n-1)rho) times its mean), the log score picks rho = 1, the plain mean, at both Knossos and Pylos. One more tablet then raises the log probability of a word's true class instead of lowering it, and the log score over all held-out words is far better than under summing; 2 to 3 points fewer words are exactly right.",
+  "numbers": [
+   {
+    "label": "Change in log probability of the true class with one more tablet, words on 2+ tablets (rho from the other site)",
+    "observed": "Knossos +0.12 (0.03 to 0.22); Pylos +0.11 (0.02 to 0.20)",
+    "control": "sum: -0.69; -1.46 (Z310); paired difference intervals above 0",
+    "kind": "bootstrap"
+   },
+   {
+    "label": "Log probability of the true class, all held-out words",
+    "observed": "Knossos -1.01; Pylos -1.43",
+    "control": "sum: -2.34; -10.01",
+    "kind": "held-out"
+   },
+   {
+    "label": "Share right, all held-out words",
+    "observed": "Knossos 67.9%; Pylos 53.0%",
+    "control": "sum: 70.7%; 54.9% (allowed loss 1 point: fails)",
+    "kind": "held-out"
+   }
+  ],
+  "data": [
+   "data/z311_key.json",
+   "data/z311_result.json",
+   "data/z310_result.json"
+  ],
+  "caveat": "rho = 1 here against 0.2 for the goods of commodity signs (Z201): the dependence between uses differs by layer and has to be fitted per layer. Third prediction (no more than 1 point fewer right) failed.",
+  "updated": "2026-12-14"
  }
 ]

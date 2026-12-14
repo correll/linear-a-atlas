@@ -118,6 +118,12 @@ if os.path.exists(ROOT + "/data/z310_result.json"):
         put("upOneCommon" + n_, f"{100 * _c.Counter(r['true'] for r in one).most_common(1)[0][1] / len(one):.1f}", "z310")
         two = [r for r in z[s_]["rows"] if r["docs"] >= 2]; w = [r["dlog"] for r in two if r["after"] != r["true"]]
         put("upWrongDlog" + n_, f"{sum(w) / len(w):.1f}".replace("-", "$-$"), "z310")
+if os.path.exists(ROOT + "/data/z311_result.json"):
+    z = J("z311_result"); m_ = lambda v, d=2: f"{v:.{d}f}".replace("-", "$-$")
+    put("tuRho", f"{z['rho_fitted_at']['KN']:g}", "z311"); put("tuRhoSame", "yes" if z["rho_fitted_at"]["KN"] == z["rho_fitted_at"]["PY"] else "no", "z311")
+    for s_, n_ in (("KN", "Kn"), ("PY", "Py")):
+        t = z["sites"][s_]; put("tuDlog" + n_, "+" + m_(t["mean_dlog"]), "z311"); put("tuLo" + n_, m_(t["ci"][0]), "z311"); put("tuHi" + n_, m_(t["ci"][1]), "z311")
+        put("tuLog" + n_, m_(t["log_true_all"]), "z311"); put("tuLogSum" + n_, m_(t["log_true_all_sum"]), "z311"); put("tuRight" + n_, f"{100 * t['right_all']:.1f}", "z311"); put("tuRightSum" + n_, f"{100 * t['right_all_sum']:.1f}", "z311")
 if os.path.exists(ROOT + "/data/z309_result.json"):
     z = J("z309_result"); put("repDocs", z["documents"], "z309"); put("repPool", z["sample_pool"], "z309"); put("repMedianNew", f"{z['median_newly_at_80']:g}", "z309"); put("repMaxNew", z["max_newly_at_80"], "z309")
     put("repNone", z["documents_bringing_none"], "z309"); put("repMedianBits", f1(z["median_bits"]), "z309"); put("repMeanBits", f1(z["mean_bits"]), "z309"); put("repKept", z["stability"]["kept"], "z309"); put("repOf", z["stability"]["of"], "z309")
