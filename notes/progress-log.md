@@ -1143,3 +1143,4 @@
 - 13 Dec: Z275 knossosnames/values against the phonotactic null: hold at 4-5x chance (not 20x); Pylos also above chance in the main transcription (p 0.02). Findings amended.
 - 13 Dec: Z276 CORRECTION: lorenames at chance under the phonotactic null (14 vs 11.7); kober set to open; namecribs and greekadaptation titles narrowed.
 - 13 Dec: Z277 lyktos unchanged under the phonotactic null (RI-KA-TA in 0.65% of synthetic corpora).
+- 13 Dec: re-test series closed (status in CLAUDE.md): 3 findings hold at smaller size, 1 narrowed, 2 downgraded, 1 unchanged.
