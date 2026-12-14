@@ -61,3 +61,5 @@ The formula is a vessel inscription: opener on 17 of 55 vessel texts, 0 of 38 ot
 
 ## Vessel shape (Z252)
 The opener is as common on cups, a ladle and a pithos (4 of 9) as on libation tables (12 of 38), p 0.87: a formula for liquid vessels in general.
+
+Z254: with a broader tail (every word after the last fixed word: 9 words) the same 2 pairs give p 0.015; the tail lead weakens.

@@ -1,0 +1,59 @@
+{
+ "texts_with_sigla": [
+  "KNZa10",
+  "SYZa4",
+  "PSZa2"
+ ],
+ "P1": {
+  "texts": 15,
+  "inversions": 0,
+  "null_mean": 23.55,
+  "p": 0.0,
+  "holds": true
+ },
+ "P2": {
+  "tail_words": [
+   [
+    "A-JA",
+    "SYZa2"
+   ],
+   [
+    "TA-NA-RA-TE-U-TI-NU",
+    "IOZa2"
+   ],
+   [
+    "I-KU-PA₃-NA-TU-NA-TE",
+    "APZa2"
+   ],
+   [
+    "PI-MI-NA-TE",
+    "APZa2"
+   ],
+   [
+    "I-NA-JA-RE-TA",
+    "APZa2"
+   ],
+   [
+    "I-NA-JA-PA-QA",
+    "PKZa11"
+   ],
+   [
+    "A-PA-DU-PA",
+    "PKZa12"
+   ],
+   [
+    "JA-PA-QA",
+    "PKZa12"
+   ],
+   [
+    "I-DI",
+    "IOZa14"
+   ]
+  ],
+  "pairs": 2,
+  "null_mean": 0.274,
+  "p": 0.01465,
+  "holds": false
+ },
+ "reading": "Our data hold SigLA readings for only 3 formula texts (KN Za 10, SY Za 4, PS Za 2), none of them a tail text, so this is a weak check. P1 holds: 0 inversions in 15 texts (23.6 expected). P2 fails narrowly, for a reason other than SigLA: the pre-registered tail definition here (every word after the last fixed word, in texts that reach U-NA-KA-NA-SI or later) gives 9 tail words instead of Z246's 5-6, and the same 2 sharing pairs now have p 0.015 against the 0.01 bar. The tail lead weakens when the tail is defined more broadly; it stays a lead."
+}
