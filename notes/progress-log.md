@@ -1124,3 +1124,4 @@
 - 13 Dec: Z257 weighting the channels does worse than the crib channel alone held out; only cribs carry sound values, and their coverage is the limit.
 - 13 Dec: Z258 Greek spelling rules raise the crib gate to 19/49 hidden consonants (5.2 by chance); undeciphered signs still have only ~2 matching words each (about 1-in-4 reliable): *301 K?, *34 R/W?.
 - 13 Dec: Z259 synthetic corpora with real sign transitions but no real words recover 7.3 hidden consonants vs 19 real: the crib gate rests on shared words.
+- 13 Dec: Z260 cross-script sign company recovers 18/49 known consonants (4.6 by chance), as strong as cribs, but only for frequent signs.
