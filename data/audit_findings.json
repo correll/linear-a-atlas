@@ -83,6 +83,59 @@
      "outcome": "set to OPEN and retitled: A- and I- stand (q 0.05, 0.002); -TI p 0.017 (q 0.13), -TE p 0.08, -JA p 0.07 do not"
     }
    ]
+  },
+  {
+   "round": 3,
+   "date": "2026-12-13",
+   "findings": [
+    {
+     "id": "quantities",
+     "scripts": [
+      "analysis/stats_more.py",
+      "analysis/co/z283.py"
+     ],
+     "null": "Entry-level shares and a Kruskal-Wallis test over entries; entries of one tablet are not independent. Re-test Z283 (pre-registered) counts tablets.",
+     "rerun": "Z283: people 2 of 26 tablets with a fraction; cyperus 28 of 40, wine 16 of 27, oil 20 of 39, figs 19 of 42; P1 holds. P2 (within tablets with both) 4 against 0 of 8, p 0.06.",
+     "outcome": "unchanged; tablet-level row added"
+    },
+    {
+     "id": "wordspread",
+     "scripts": [
+      "analysis/word_spread.py"
+     ],
+     "null": "Site labels shuffled across documents with faces merged: appropriate as a null, but every word group falls below it, so it cannot support a claim about names in particular.",
+     "rerun": "reproduces (one p value 0.066 -> 0.068)",
+     "outcome": "set to OPEN and retitled"
+    },
+    {
+     "id": "morph",
+     "scripts": [
+      "analysis/morph.py",
+      "analysis/prefix_lb.py"
+     ],
+     "null": "The decisive rows use position-keeping shuffles with Knossos and Pylos as controls: appropriate. The first two rows (11 vs 0.65, 9 vs 0.37) use a looser expectation and are superseded by the rows below them.",
+     "rerun": "not rerun: prefix_lb.py is the module behind affix_inventory.json, which reproduced exactly in the paper audit",
+     "outcome": "unchanged"
+    },
+    {
+     "id": "kiro",
+     "scripts": [
+      "analysis/kiro.py"
+     ],
+     "null": "Entry-level Fisher tests, but the finding also gives the per-tablet count (2 of 7 against 6 of 58, p 0.20) and a leave-one-tablet-out check (p 0.009 or less). The claim is about three named tablets.",
+     "rerun": "0 differences",
+     "outcome": "unchanged"
+    },
+    {
+     "id": "sara",
+     "scripts": [
+      "analysis/genre.py"
+     ],
+     "null": "No control at all ('38 of 46' order pairs), and faces counted separately. A later test (P8 Q3) found the order no better explained by the bundles than by 'the commoner good first'.",
+     "rerun": "not rerun; genre.py writes to out/",
+     "outcome": "deferred to the next round: needs a pre-registered test"
+    }
+   ]
   }
  ]
 }

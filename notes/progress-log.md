@@ -1163,3 +1163,4 @@
 - 13 Dec: after the read: seal-vs-hand result (0.24 / 0.44 / 1.0) added to the seals section; political-units method sentence split; 'specialisation' title scoped. Next thread: audit of 'holds' findings outside the paper.
 - 13 Dec: findings audit 1 (formula, accounts, rations): all reproduce; formula order row now cites the within-inscription shuffle (Z235); no status changes.
 - 13 Dec: findings audit 2: roles3 and phonotactics stand (Z282 bootstrap); recipients and affixes9 set to open (classifier does not say 'recipients'; -TI/-TE/-JA fail the position-keeping null).
+- 13 Dec: findings audit 3: quantities stands by tablet (Z283); wordspread set to open (all word groups below the null); morph, kiro unchanged; sara has no control, test next round.

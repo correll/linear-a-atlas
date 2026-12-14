@@ -1,0 +1,26 @@
+{
+ "tablets_with_fraction_of_tablets": {
+  "people": "2 of 26",
+  "cyperus": "28 of 40",
+  "wine": "16 of 27",
+  "oil": "20 of 39",
+  "figs": "19 of 42",
+  "grain": "18 of 55",
+  "olives": "7 of 15"
+ },
+ "P1": {
+  "cyperus": 0.0,
+  "wine": 7e-05,
+  "oil": 0.0002,
+  "figs": 0.00085,
+  "holds": true
+ },
+ "P2": {
+  "tablets_with_both": 8,
+  "goods_fraction_people_whole": 4,
+  "people_fraction_goods_whole": 0,
+  "p": 0.0625,
+  "holds": false
+ },
+ "reading": "P1 holds: counted by tablet, 2 of 26 tablets carry a fraction on a people entry, against 28 of 40 for cyperus, 16 of 27 for wine, 20 of 39 for oil and 19 of 42 for figs (Fisher p from 0.0009 to below 0.00001). P2 does not reach its threshold: only 8 tablets record both people and one of those goods; on 4 the goods carry a fraction and the people do not, on none the reverse (p 0.06). Finding 'quantities' unchanged; tablet-level row added."
+}
