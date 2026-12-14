@@ -340,6 +340,49 @@
      "outcome": "unchanged"
     }
    ]
+  },
+  {
+   "round": 10,
+   "date": "2026-12-13",
+   "findings": [
+    {
+     "id": "cypriotbed",
+     "scripts": [
+      "analysis/co/cypriot_bed.py",
+      "analysis/co/cypriot_profiles.py"
+     ],
+     "null": "Bootstrap over word types for the vowel profiles. One row counts Greek-lexicon matches against shuffled syllables (the null the project's rule says not to use for cross-script matches), but it reports no significant excess for Linear A (p 0.24), so nothing rests on it.",
+     "rerun": "0 differences",
+     "outcome": "unchanged"
+    },
+    {
+     "id": "grammarrobust",
+     "scripts": [
+      "analysis/net/grammar_robust.py"
+     ],
+     "null": "Bootstrap over signs plus Pylos matched to Linear A's vocabulary size, by genre: appropriate.",
+     "rerun": "0 differences",
+     "outcome": "unchanged"
+    },
+    {
+     "id": "genrecheck",
+     "scripts": [
+      "analysis/net/genre_check.py"
+     ],
+     "null": "Account vocabularies drawn down to the formula vocabulary's size; Linear B matched for the balance; the formula balance is already labelled uninformative.",
+     "rerun": "0 differences",
+     "outcome": "unchanged"
+    },
+    {
+     "id": "knossosnames",
+     "scripts": [
+      "analysis/co/z275.py"
+     ],
+     "null": "Re-tested against the phonotactic null on 13 Dec (Z275); the finding already carries those numbers and says the Knossos-specific part rests on what the matched words are, not on the counts.",
+     "rerun": "not rerun this round (Z275 is from today)",
+     "outcome": "unchanged"
+    }
+   ]
   }
  ]
 }
