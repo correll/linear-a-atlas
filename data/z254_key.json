@@ -1,0 +1,10 @@
+{
+ "test": "Z254 formula order and tail under SigLA readings",
+ "date": "2026-12-13",
+ "why": "Z253 showed the pin/cup isolation survives SigLA's readings. The formula results (fixed order Z235/Z236; tail pieces Z246/Z247) rest on one edition's readings too.",
+ "design": "For each non-accounting text whose data/objects.json record has a sigla_reading, replace its words with the SigLA words (split on spaces); others unchanged. Recompute: (a) Z236 order test (opener + F2-F5 roles, place slot excluded): inversions and shuffle p; (b) tail words (words after the last fixed word in texts with F3+ present) and the number of tail pairs sharing a 3-sign run, with the Z247 same-length null.",
+ "predictions": {
+  "P1": "0 inversions, shuffle p < 0.01.",
+  "P2": "Tail pairs sharing a 3-sign run >= 2, null p < 0.01."
+ }
+}
