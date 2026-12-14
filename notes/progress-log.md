@@ -1137,3 +1137,4 @@
 - 13 Dec: Z270 Linear A consonant-keeping final alternations sit at the phonotactic null once two-sign words are included (8.3% vs 8.5%); Linear B passes. Series leads R, J, P only.
 - 13 Dec: AUDIT Z255-Z270: no verdict changes; 11 scripts not digit-reproducible (set order), now run with PYTHONHASHSEED=0; Z269 LA Kober p 0.080 with 2,000 corpora; leak check leaves Z265/Z266 standing.
 - 13 Dec: Z271 -RE/-RU -> -ro replicates on SigLA readings (7 vs 0.93, p 0.005; Pylos 1 vs 0.27).
+- 13 Dec: Z272 the -ro adaptation is specific to -RU (4/11 words vs 0.45) and -RE (3/22 vs 0.57); -RA/-RI at chance; T series a lead.
