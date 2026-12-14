@@ -75,6 +75,7 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | sealing-without-seals | administration | At LM I Khania households sealed objects with clay mostly without seal impressions; seals in LM I may authenticate rather than secure, and sealing practice changed from object sealing (MM IIB Phaistos) to documents. | Hallager 1987/2001 (Sealing without seals) | sealpractice |  |
 | tablets-autonomous | administration | Linear A tablets formed a largely self-contained record kept apart from the sealed documents; at the end of a cycle their contents were probably copied onto perishable documents with single-hole hanging nodules; roundels and flat-based nodules (mostly ring impressions, travelling clay) recorded other, perhaps wider-scale or higher-status matters. | Schoep 2001 (Ktema 26); Schoep 2002; Hallager 1996 | sealcontrol, roundels, rings |  |
 | malia-roundels | administration | Five MM III roundels from Malia show unusual inscriptions and sealing procedures, implying an administration still experimenting before LM I. | Weingarten and Hallager 1993 (BCH 117) |  |  |
+| ht86-ht95 | administration | HT 86 and HT 95 record the same group of entries in a different arrangement. | Word 15 (1959), on Furumark; Montecchi 2010 (Kadmos 49) | parallels | Ours: eight such pairs of accounts against 2.2 expected; amounts not clearly related. Sources known from search summaries only. |
 
 ## Contested
 
@@ -91,6 +92,7 @@ library texts, data/hypotheses.json, and a second pass over 19 further Linear A 
 | metrology | numbers | Minoan weights and dry and liquid measures can be reconstructed from fractions; at HT a quarter unit of wool was one fleece. | Was 1971-1974 | rations, scribefractions | Superseded in part by Schrijver 2014 and Corazza et al. 2020 |
 | ht31-semitic | language | The vessel names on HT 31 have Semitic etymologies. | Gordon 1976 | loanwords |  |
 | kunisu | language | KU-NI-SU is a Semitic loanword for emmer wheat. | Gordon 1966; Best 1972 | loanwords | Ours: KU-NI-SU sits with grain; the other proposed loans are too rare to test |
+| fixed-order-toponyms | administration | Minoan place names can be recognised by their fixed order in lists (Facchetti); a fixed order of places is a Pylos habit that Crete did not share (Uchitel). | Facchetti (toponym criterion); Uchitel 2016 (Minos 39) | rosterorder | Ours: Linear A account words keep no order; in Linear B places keep order no more than other words. Sources known from search summaries only. |
 
 ## Open questions
 

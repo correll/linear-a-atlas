@@ -1,0 +1,210 @@
+{
+ "haghia_triada": {
+  "tablets": 41,
+  "hands": 12,
+  "profile": [
+   8,
+   6,
+   5,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "log_entries": {
+   "eta2": 0.427,
+   "shuffled_mean": 0.275,
+   "shuffled_95": 0.446,
+   "p": 0.0665
+  },
+  "has_total": {
+   "eta2": 0.316,
+   "shuffled_mean": 0.271,
+   "shuffled_95": 0.438,
+   "p": 0.3003
+  },
+  "mean_log2_amount": {
+   "eta2": 0.664,
+   "shuffled_mean": 0.273,
+   "shuffled_95": 0.45,
+   "p": 0.001
+  },
+  "fraction_share": {
+   "eta2": 0.579,
+   "shuffled_mean": 0.277,
+   "shuffled_95": 0.487,
+   "p": 0.016
+  },
+  "by_hand": {
+   "HT Scribe 9": {
+    "tablets": 8,
+    "entries": 9.8,
+    "with_total": 0.62,
+    "mean_log2_amount": 1.13,
+    "fraction_share": 0.04
+   },
+   "HT Scribe 2": {
+    "tablets": 6,
+    "entries": 4.2,
+    "with_total": 0.17,
+    "mean_log2_amount": 2.18,
+    "fraction_share": 0.11
+   },
+   "HT Scribe 8": {
+    "tablets": 5,
+    "entries": 5.6,
+    "with_total": 0.2,
+    "mean_log2_amount": 1.13,
+    "fraction_share": 0.24
+   },
+   "HT Scribe 11": {
+    "tablets": 3,
+    "entries": 4.0,
+    "with_total": 0.33,
+    "mean_log2_amount": 2.39,
+    "fraction_share": 0.0
+   },
+   "HT Scribe 3": {
+    "tablets": 3,
+    "entries": 4.7,
+    "with_total": 0.33,
+    "mean_log2_amount": 2.54,
+    "fraction_share": 0.13
+   },
+   "HT Scribe 6": {
+    "tablets": 3,
+    "entries": 6.7,
+    "with_total": 0.33,
+    "mean_log2_amount": 3.63,
+    "fraction_share": 0.22
+   },
+   "HT Scribe 5": {
+    "tablets": 3,
+    "entries": 5.7,
+    "with_total": 1.0,
+    "mean_log2_amount": 4.15,
+    "fraction_share": 0.33
+   },
+   "HT Scribe 10": {
+    "tablets": 2,
+    "entries": 2.5,
+    "with_total": 0.0,
+    "mean_log2_amount": -2.75,
+    "fraction_share": 1.0
+   },
+   "HT Scribe 18": {
+    "tablets": 2,
+    "entries": 2.0,
+    "with_total": 0.0,
+    "mean_log2_amount": 3.39,
+    "fraction_share": 0.5
+   },
+   "HT Scribe 12": {
+    "tablets": 2,
+    "entries": 5.0,
+    "with_total": 0.5,
+    "mean_log2_amount": 4.73,
+    "fraction_share": 0.0
+   },
+   "HT Scribe 7": {
+    "tablets": 2,
+    "entries": 6.5,
+    "with_total": 0.5,
+    "mean_log2_amount": 1.98,
+    "fraction_share": 0.0
+   },
+   "HT Scribe 4": {
+    "tablets": 2,
+    "entries": 2.0,
+    "with_total": 0.0,
+    "mean_log2_amount": 3.03,
+    "fraction_share": 0.0
+   }
+  }
+ },
+ "KN": {
+  "tablets": 70,
+  "samples": 200,
+  "log_entries": {
+   "mean": 0.443,
+   "p5": 0.308,
+   "p95": 0.59
+  },
+  "has_total": {
+   "mean": 0.308,
+   "p5": 0.193,
+   "p95": 0.497
+  },
+  "mean_log2_amount": {
+   "mean": 0.656,
+   "p5": 0.545,
+   "p95": 0.774
+  },
+  "fraction_share": {
+   "mean": 0.525,
+   "p5": 0.417,
+   "p95": 0.664
+  }
+ },
+ "PY": {
+  "tablets": 212,
+  "samples": 200,
+  "log_entries": {
+   "mean": 0.475,
+   "p5": 0.31,
+   "p95": 0.663
+  },
+  "has_total": {
+   "mean": 0.536,
+   "p5": 0.266,
+   "p95": 0.81
+  },
+  "mean_log2_amount": {
+   "mean": 0.581,
+   "p5": 0.413,
+   "p95": 0.742
+  },
+  "fraction_share": {
+   "mean": 0.606,
+   "p5": 0.298,
+   "p95": 0.864
+  }
+ },
+ "P1": {
+  "holds": true,
+  "features": [
+   "mean_log2_amount"
+  ]
+ },
+ "P2": {
+  "holds": false
+ },
+ "reading": "P1 holds on one feature, P2 fails. Over 41 Haghia Triada tablets by 12 hands with two or more such tablets, the hands differ in the typical size of the amounts they write (share of variance between hands 0.66; shuffled hands mean 0.27, 95th percentile 0.45; p 0.001), as much as matched Knossos (0.66) and Pylos (0.58) hands do. The share of fractional entries leans the same way (0.58, p 0.016, short of the threshold for four tests). List length (0.43, p 0.07) and the use of a totals word (0.32, p 0.30) do not separate the hands. Post hoc: without Scribe 10, whose two tablets carry only fractions, the amount figure is 0.50 (p 0.015) and the fraction share falls to chance (p 0.28), so the result leans on that hand and is suggestive, not settled. Amount size is tied to what is counted, so this may be the one sense in which Haghia Triada hands did different work: at different scales.",
+ "post_hoc": {
+  "without_scribe_10": {
+   "tablets": 39,
+   "hands": 11,
+   "mean_log2_amount": {
+    "eta2": 0.501,
+    "p": 0.0145
+   },
+   "fraction_share": {
+    "eta2": 0.312,
+    "p": 0.2754
+   },
+   "log_entries": {
+    "eta2": 0.401,
+    "p": 0.0855
+   },
+   "has_total": {
+    "eta2": 0.295,
+    "p": 0.3458
+   }
+  }
+ }
+}

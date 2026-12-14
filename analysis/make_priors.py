@@ -117,6 +117,9 @@ p("tablets-autonomous", "administration", "Linear A tablets formed a largely sel
 p("malia-roundels", "administration", "Five MM III roundels from Malia show unusual inscriptions and sealing procedures, implying an administration still experimenting before LM I.", ["Weingarten and Hallager 1993 (BCH 117)"], "supported", [], False, True)
 p("la-lb-religion", "administration", "Linear A and Linear B administrations handled religious matters differently.", ["Tomas 2010"], "open", ["votiveinitials", "lorenames"], False, True)
 p("birth-of-administration", "administration", "Administration and writing on Crete arose together, with Cretan Hieroglyphic and Linear A as successive solutions.", ["Perna 2016 (KE-RA-ME-JA)"], "open", [], False, False)
+# --- web search 13 Dec 2026 (summaries and abstracts only; not read in full)
+p("fixed-order-toponyms", "administration", "Minoan place names can be recognised by their fixed order in lists (Facchetti); a fixed order of places is a Pylos habit that Crete did not share (Uchitel).", ["Facchetti (toponym criterion)", "Uchitel 2016 (Minos 39)"], "contested", ["rosterorder"], False, True, "Ours: Linear A account words keep no order; in Linear B places keep order no more than other words. Sources known from search summaries only.")
+p("ht86-ht95", "administration", "HT 86 and HT 95 record the same group of entries in a different arrangement.", ["Word 15 (1959), on Furumark", "Montecchi 2010 (Kadmos 49)"], "supported", ["parallels"], False, True, "Ours: eight such pairs of accounts against 2.2 expected; amounts not clearly related. Sources known from search summaries only.")
 json.dump(P, open("data/priors.json", "w"), indent=1, ensure_ascii=False)
 print(len(P), "priors;", sum(x["rediscovered"] for x in P), "marked as rediscovered by this project")
 # notes/priors.md: the same list for reading, grouped by status

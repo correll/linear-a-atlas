@@ -5035,5 +5035,39 @@
   "caveat": "Roughly, not strictly: the last entry is the smallest no more often than chance. Outside Haghia Triada the pairwise share (59%, 14 lists) is not significant on its own, though the first entry is the largest there too (7 of 14). Knossos has too few such lists to compare. Fraction signs without an agreed value are ignored. A heading with its own number would count as a first entry. Linear B scribes listing largest-first is noted on an unreviewed web page; no search of the reviewed literature has been made for the Linear A statement.",
   "updated": "2026-12-13",
   "publication": {}
+ },
+ {
+  "id": "handscale",
+  "area": "Accounting",
+  "status": "open",
+  "title": "Haghia Triada hands may differ in the scale of the amounts they record, though not in goods, terms or list layout",
+  "claim": "Tablets by one Haghia Triada hand carry amounts of similar size: two thirds of the variance in a tablet's typical amount lies between hands (0.66, against 0.27 with hands shuffled), as much as between Mycenaean hands. List length and the use of a totals word do not separate the hands.",
+  "numbers": [
+   {
+    "label": "Variance in a tablet's mean log amount between hands (41 tablets, 12 hands)",
+    "observed": "0.66",
+    "control": "shuffled hands 0.27 (95th percentile 0.45), p 0.001; Knossos 0.66, Pylos 0.58 at the same hand profile",
+    "kind": "matched"
+   },
+   {
+    "label": "Same without Scribe 10 (post hoc)",
+    "observed": "0.50",
+    "control": "p 0.015",
+    "kind": "permutation"
+   },
+   {
+    "label": "Share of fractional entries / list length / totals word",
+    "observed": "0.58 / 0.43 / 0.32",
+    "control": "p 0.016 / 0.07 / 0.30",
+    "kind": "permutation"
+   }
+  ],
+  "data": [
+   "data/z300_key.json",
+   "data/z300_result.json"
+  ],
+  "caveat": "Leans on one hand: without Scribe 10, whose two tablets carry only fractions, the figure is 0.50 (p 0.015), short of the threshold set for four tests. Not yet controlled for commodity: amounts of wine and counts of people are on different scales, and although hands do not keep to goods overall, a within-commodity test is needed. In Linear B the same figure partly repeats commodity specialisation.",
+  "updated": "2026-12-13",
+  "publication": {}
  }
 ]
