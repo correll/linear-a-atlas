@@ -1176,3 +1176,4 @@
 - 13 Dec: Z288: Linear B orders goods as firmly (88%) but only partly as Linear A (62% of pairs; oil placed differently). Goods-order thread settled; next: the whole sequence, placing unidentified commodity signs.
 - 13 Dec: Z289: Linear B gate fails (kinds adjacent 50 vs 49.7, p 0.52; Knossos yes, Pylos reversed); unidentified Linear A signs are not placed by neighbours.
 - 13 Dec: Z290: oil-sign forms keep a preferred order across hands (77%, p 0.002); cyperus forms at Khania do not. Whole-sequence thread settled; next: roster order of words.
+- 13 Dec: Z291: Linear B word pairs keep their order across documents (74-81% vs 50%), entries too; places no more than persons and terms. Linear A test may run; chains carry no class.
