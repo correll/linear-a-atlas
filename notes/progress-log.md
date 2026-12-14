@@ -1164,3 +1164,4 @@
 - 13 Dec: findings audit 1 (formula, accounts, rations): all reproduce; formula order row now cites the within-inscription shuffle (Z235); no status changes.
 - 13 Dec: findings audit 2: roles3 and phonotactics stand (Z282 bootstrap); recipients and affixes9 set to open (classifier does not say 'recipients'; -TI/-TE/-JA fail the position-keeping null).
 - 13 Dec: findings audit 3: quantities stands by tablet (Z283); wordspread set to open (all word groups below the null); morph, kiro unchanged; sara has no control, test next round.
+- 13 Dec: Z284 / findings audit 4: SA-RA2 takes several goods at once (11 of 15 vs 41 of 151), but the goods order is general (other words 56 of 61 held-out); finding rewritten.

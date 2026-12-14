@@ -136,6 +136,23 @@
      "outcome": "deferred to the next round: needs a pre-registered test"
     }
    ]
+  },
+  {
+   "round": 4,
+   "date": "2026-12-13",
+   "findings": [
+    {
+     "id": "sara",
+     "scripts": [
+      "analysis/genre.py",
+      "analysis/robust/rb_sara.py",
+      "analysis/co/z284.py"
+     ],
+     "null": "The finding's own row had no control and counted faces separately; a robustness check with faces merged and within-tablet random order existed (40 of 43 vs 26.5, p 0.0002) but was not in the finding. Missing: whether the order is specific to SA-RA₂. Re-test Z284 (pre-registered).",
+     "rerun": "Z284: composition 11 of 15 vs 41 of 151 (p 0.0006; P1 holds); held-out order SA-RA₂ 29 of 39 vs other words 56 of 61 (P2 fails).",
+     "outcome": "status stays 'holds' for the narrower claim; retitled, claim and numbers rewritten: SA-RA₂ takes several goods at once, the order is general bookkeeping"
+    }
+   ]
   }
  ]
 }

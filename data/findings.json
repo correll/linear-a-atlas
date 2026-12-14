@@ -389,31 +389,6 @@
   }
  },
  {
-  "id": "sara",
-  "area": "Accounting",
-  "status": "holds",
-  "title": "SA-RA₂ opens two fixed bundles of goods",
-  "claim": "SA-RA₂ heads a grain-oil-NI-wine bundle on 8 tablets and a cyperus-NI-wine-oil bundle on 4, behaving like a central store.",
-  "numbers": [
-   {
-    "label": "Commodity order pairs that fit the two bundles",
-    "observed": "38 of 46",
-    "control": ""
-   }
-  ],
-  "data": [
-   "genre"
-  ],
-  "caveat": "Counts are of documents; the two faces of one tablet (e.g. HT 28a and 28b) count separately.",
-  "updated": "2026-12-07",
-  "publication": {
-   "status": "partly published",
-   "prior": "SA-RA₂ is long recognised as an accounting term at Haghia Triada (Schoep 2002; Younger's lexicon).",
-   "ours": "The two fixed goods bundles are our count.",
-   "checked": "2026-12-08"
-  }
- },
- {
   "id": "morph",
   "area": "Script and language",
   "status": "holds",
@@ -4751,6 +4726,43 @@
    "prior": "The pan-Cretan spread of the libation formula and of KU-RO is long noted (Davis 2014; Schoep 2002).",
    "ours": "The spread test by kind against random placement is ours.",
    "checked": "2026-12-09"
+  }
+ },
+ {
+  "id": "sara",
+  "area": "Accounting",
+  "status": "holds",
+  "title": "SA-RA₂ takes several goods at once; the order of the goods is general bookkeeping, not its own",
+  "claim": "SA-RA₂ is followed by two or more of grain, oil, figs, wine and cyperus on 11 of its 15 tablets, far more often than other words (41 of 151). The goods come in a steady order (grain, oil, figs, wine; or cyperus, figs, wine, oil), but lists after other words keep that order at least as strictly, so the order is not a mark of SA-RA₂.",
+  "numbers": [
+   {
+    "label": "Tablets (faces merged) where the word is followed by 2+ of the five goods (Z284)",
+    "observed": "SA-RA₂ 11 of 15",
+    "control": "other words 41 of 151 tablet-word units; Fisher p 0.0006"
+   },
+   {
+    "label": "Ordered pairs that fit the two sequences, 11 tablets, faces merged",
+    "observed": "40 of 43",
+    "control": "26.5 expected with each tablet's goods in random order (p 0.0002)"
+   },
+   {
+    "label": "Pair order learned from the other tablets, scored on the held-out tablet (Z284)",
+    "observed": "SA-RA₂ lists 29 of 39 (74%)",
+    "control": "other words' lists 56 of 61 (92%): the order is not specific to SA-RA₂"
+   }
+  ],
+  "data": [
+   "z284_result",
+   "bundle_order_lb",
+   "robustness"
+  ],
+  "caveat": "Tablet faces are merged. 'Central store' is an interpretation, not tested. A few comparison 'words' are a sign joined to a commodity sign.",
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "partly published",
+   "prior": "SA-RA₂ is long recognised as an accounting term at Haghia Triada (Schoep 2002; Younger's lexicon).",
+   "ours": "The two fixed goods bundles are our count.",
+   "checked": "2026-12-08"
   }
  }
 ]
