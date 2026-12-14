@@ -1,0 +1,11 @@
+{
+ "test": "Z276 finding 'lorenames' (cult and myth names among Linear A words) against the phonotactic null",
+ "date": "2026-12-13",
+ "why": "Finding 'lorenames': 14 Linear A words match one of 74 cult or myth names (same; last vowel differs; name + one sign; prefix A-/JA-/I- + name), against 3.6 with shuffled sign values and 5.7 with random Linear B words in place of the names. Shuffled values overstate (Z265, Z275).",
+ "design": "analysis/co/lore_names.py's lists (cult and myth layers only, places left out as there) and match rules, on Linear A word types of 2+ signs (lower-case alphanumeric signs, as there). Statistics: number of matching types (all), and matches of three or more signs (strict, as there). Null: 1,000 synthetic corpora, same number of types and lengths, first-order Markov chain fitted on the real types; PYTHONHASHSEED=0, seed 276. One-sided empirical p with +1 correction. The split by object type cannot be made for synthetic words and is not re-tested.",
+ "predictions": {
+  "P1": "All matches above the synthetic corpora, p < 0.01.",
+  "P2": "Strict matches (3+ signs) above, p < 0.01.",
+  "P3": "Reported: observed / expected for both."
+ }
+}

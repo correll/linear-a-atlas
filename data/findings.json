@@ -589,59 +589,6 @@
   }
  },
  {
-  "id": "kober",
-  "area": "Script and language",
-  "status": "holds",
-  "title": "Kober-style alternations: only at word ends, and weaker than in Greek",
-  "claim": "Taken over all positions, pairs of words that differ in one sign share a vowel or consonant only a little more than chance. Split by position, the picture changes: where two words differ only in their last sign, the two signs share a consonant more often than chance (SA-RA / SA-RO / SA-RU / SA-RI, KI-RA / KI-RO / KI-RU, A-RA / A-RE / A-RI / A-RU, TI-NA / TI-NI), the pattern Alice Kober used on Linear B. At the start of words there is no such effect. Greek Linear B at the same vocabulary size shows the same final-position effect about twice as strongly.",
-  "numbers": [
-   {
-    "label": "Shared vowel / consonant, all positions (frequency-matched null)",
-    "observed": "497 / 154",
-    "control": "469 / 140 expected; p = 0.06 / 0.07"
-   },
-   {
-    "label": "Final-sign pairs sharing a consonant, Linear A (1,182 pairs)",
-    "observed": "106",
-    "control": "83 expected (1.28×; p 0.0015, 10,000 draws)"
-   },
-   {
-    "label": "Initial-sign pairs sharing a consonant",
-    "observed": "66 of 948",
-    "control": "65 expected (p 0.46)"
-   },
-   {
-    "label": "Replication on SigLA (508 words): final-sign pairs sharing a consonant",
-    "observed": "57",
-    "control": "43.4 expected (p 0.019, 10,000 draws); initial 32 vs 33.3"
-   },
-   {
-    "label": "Final-sign pairs sharing a consonant, Knossos tablets drawn to Linear A's size (3 draws)",
-    "observed": "38–45",
-    "control": "16–19 expected (about 2.2×; p ≤ 0.002)",
-    "kind": "control"
-   },
-   {
-    "label": "Commonest consonant-keeping swaps in Linear A",
-    "observed": "R: -A/-E 7, -A/-U 6, -A/-O 5; P: -A/-I 7; N, T: -A/-I 4",
-    "control": "R-series words alternate on every vowel"
-   }
-  ],
-  "data": [
-   "kober3"
-  ],
-  "detail": "Shared vowels do not rise above chance at any position. The final-position effect fits words that keep a stem and change a final vowel, or a final syllable, which could be inflection, derivation or spelling. That it is weaker than in Greek fits the other results that Linear A has no small set of favourite endings.",
-  "caveat": "Many pairs are two-sign words, where 'stem' is a single sign; special signs (PA₃, RA₂, TA₂) are counted with the consonant Linear B gives them. Frequency-matched null: values permuted only among signs of similar frequency. Knossos comparison uses whole tablets, not random words. Status 'holds' for the word-end effect after SigLA replication, a Linear B positive control and split-half replication (see robustness checks); the all-positions test stays weak.",
-  "updated": "2026-12-07",
-  "sigla_replication": "yes",
-  "publication": {
-   "status": "published",
-   "prior": "Linear A has almost nothing like Kober's inflectional trios (Davis 2026, introduction).",
-   "ours": "The measured comparison with Greek is ours.",
-   "checked": "2026-12-08"
-  }
- },
- {
   "id": "keftiu",
   "area": "Script and language",
   "status": "open",
@@ -4506,115 +4453,6 @@
   ]
  },
  {
-  "id": "namecribs",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-09",
-  "title": "Linear A names reappear at Knossos under Greek spelling rules (-o, -a, ethnic -jo); the shared words are names, and only at Knossos",
-  "claim": "Plan P8 Q1, names as cribs (analysis/net/name_cribs.py; Linear A words of 3+ signs, 444 types, Linear B sound values; 1,990 shuffles of the Linear A sign values). At Knossos every adaptation rule finds more Linear A words than chance: exact 7 (0.48 expected, p 0.0005), last vowel to -o 14 (1.6, p 0.0005; the known pattern, finding greekadaptation), last vowel to another vowel 4 (0.9, p 0.016), with a Greek suffix -jo/-ja 2 (0.17, p 0.015), initial A- dropped 1 (0.0, p 0.005). 27 of the 28 matches are words the evidence store classes as names or places (against 67% of the 444 words; binomial p 0.00002): what Linear A shares with Knossos is names. New beyond the -o rule: Minoan names also appear with a final -a (KA-TA-RE: ka-ta-ro and ka-ta-ra; KU-NI-TE / ku-ni-ta, QA-TI-JU / qa-ti-ja, KU-RU-KU / ku-ru-ka). This is not a gender pair: in their Linear B contexts qa-ti-ja is one man (KN As 1519, VIR 1) and ku-ni-ta a group of men (KN B 798, VIR 3), ka-ta-ra goes with saffron (KN Np 85); the -a forms fit the Greek masculine -a stems, not feminine marking; a Greek ethnic suffix is added to a Minoan place (SU-KI-RI-TA / su-ki-ri-ta-jo 'of Sybrita'; SA-MA-TI / sa-ma-ti-ja, a woman on KN Ap 639 (MUL 1), the feminine ethnic of a likely place SA-MA-TI); and A-PA-RA-NE stands beside pa-ra-ne (also PA-RA-NE in both scripts), a further case of the removable prefix A-. At Pylos only exact matches exceed chance (4 against 0.46), and they are Greek look-alikes, not names (DA-MA-TE, MA-TE-RE, I-JA-TE, A-RO-TE). Calibration: two archives of one language and administration share far more: 12.4% of Knossos words (a sample of Linear A's size) occur exactly at Pylos (10.4-14.0%), against 1.6% of Linear A words at Knossos (about 6% under all rules). The Linear A and Knossos name pools overlap, but as two populations or periods, not one. Where the Linear B forms stand (analysis/net/namecribs_contexts.py): 79 Knossos tablets, mostly the sheep tablets (D series, 40) and personnel lists (As, Ap, B); 13% of those with a findspot come from the early deposits (Room of the Chariot Tablets, North Entrance Passage), as for Knossos personal and place names generally (12.6%, p 0.44 over 10,000 draws): the Minoan names are spread through the later archive, not a feature of its earliest phase. Correction (13 Dec, Z265): shuffled sign values also destroy the sound patterns Linear A shares with Linear B; against synthetic Linear A that keeps them, the Knossos excess halves (25 vs 12 expected, still p 0.005) and only exact matches pass on their own: the -o, -jo/-ja and A- rules are not established individually.",
-  "caveat": "Pairs are look-alikes in sign values; meanings are not involved. Most -o pairs were published (Lejeune; Steele and Meissner 2017; Younger's lexicon); the -a and -jo adaptations and the names-only and Knossos-only tests are what is new here, as far as the library read shows.",
-  "numbers": [
-   {
-    "label": "Linear A words found at Knossos under the five rules",
-    "observed": "28 matches (exact 7, -o 14, other vowel 4, -jo/-ja 2, A- dropped 1)",
-    "control": "about 3.2 expected with shuffled sign values",
-    "kind": "permutation (1,990)"
-   },
-   {
-    "label": "Matches that are names or places",
-    "observed": "27 of 28",
-    "control": "67% of Linear A words of 3+ signs (p 0.00002)",
-    "kind": "binomial"
-   },
-   {
-    "label": "Pylos",
-    "observed": "4 exact matches, all Greek look-alikes; no adaptation rule above chance",
-    "control": "0.46 expected",
-    "kind": "permutation (1,990)"
-   },
-   {
-    "label": "Shared vocabulary, calibration",
-    "observed": "Linear A at Knossos 1.6% exact",
-    "control": "Knossos at Pylos 12.4% (10.4-14.0%)",
-    "kind": "resampling (200)"
-   },
-   {
-    "label": "Against synthetic Linear A with the real sign-to-sign patterns (Z265, 200 corpora): all rules together at Knossos",
-    "observed": "25 Linear A words",
-    "control": "12.1 expected (p 0.005); exact 7 vs 1.7 (p 0.005); -o 14 vs 8.2 (p 0.04); -jo/-ja 2 vs 0.8 (p 0.20); Pylos exact 4 vs 1.1 (p 0.045)",
-    "kind": "phonotactic null (13 Dec)"
-   }
-  ],
-  "sources": [
-   "analysis/net/name_cribs.py",
-   "data/name_cribs.json"
-  ],
-  "updated": "2026-12-09"
- },
- {
-  "id": "greekadaptation",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-08",
-  "title": "Knossos Linear B writes Minoan names with a Greek -o: thirteen pairs, eight times chance",
-  "claim": "Take every Linear A word of three or more signs, change the vowel of its last sign to -o, and look for the result in the Linear B tablets. At Knossos 13 such forms exist, against 1.6 expected with Linear A sign values shuffled; at Pylos, far from Crete, 2 against 1.1. More than half of the Linear A forms end in -RE or -RU (7 of 13, against 8% of eligible words), the endings that persons in Linear A lists favour. The Linear B forms stand almost all in personnel and shepherd lists (As, B, Dc, De, Dv): Minoan personal names, given the Greek masculine ending -o(s). Most of the pairs were already known: Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro), and eight of the fourteen pairs below are in published or online lists (A-RA-NA-RE: Gordon 1966; DI-DE-RU, PA-JA-RE, QA-QA-RU, SI-KI-RA, TA-NA-TI, KU-PA-RI: Younger's Linear A Lexicon; KA-SA-RU: later compilations). New here are the test against chance and six candidates: A-TI-RU, KA-TA-RE, TA-NA-TE (beside the known TA-NA-TI), A-KA-TA, A-TA-NA and QA-TI-JU. Refinement (13 Dec, Z265-Z266): against synthetic Linear A that keeps its sound patterns, the -o excess lies entirely in words ending -RE/-RU (7 vs 0.9 expected); the -o forms from other endings (7 vs 6.9) are look-alikes. The adaptation is specific: Minoan names in -RE/-RU appear at Knossos as -ro.",
-  "numbers": [
-   {
-    "label": "Linear A words (3+ signs) whose -o form is a Knossos word",
-    "observed": "13",
-    "control": "1.57 with shuffled sign values (p 0.0001: none of 10,000 shuffles reached 13)"
-   },
-   {
-    "label": "Same with -a and -e instead of -o",
-    "observed": "4 and 0",
-    "control": "0.53 and 0.20 expected (-a p 0.002, 10,000 shuffles): -a forms also exceed chance, but a third as often as -o; -e never",
-    "kind": "control"
-   },
-   {
-    "label": "Same search at Pylos",
-    "observed": "2 (-o), 2 (-a)",
-    "control": "1.06 and 0.51 expected (p 0.29 and 0.10, 10,000 shuffles): no effect away from Crete",
-    "kind": "control"
-   },
-   {
-    "label": "Linear A forms ending in -RE or -RU",
-    "observed": "7 of 13",
-    "control": "33 of 427 eligible words (8%); binomial p 2×10⁻⁵"
-   },
-   {
-    "label": "Replication on SigLA",
-    "observed": "11 at Knossos",
-    "control": "1.30 expected (p 0.0002, 10,000 shuffles); Pylos 1 vs 0.86"
-   },
-   {
-    "label": "Words of 2+ signs (short stems included)",
-    "observed": "48 at Knossos",
-    "control": "24.6 expected (p 0.0001, 10,000 shuffles): about twice chance, many short coincidences"
-   },
-   {
-    "label": "Against synthetic Linear A keeping its sign-to-sign patterns (Z265-Z266, 200 corpora): -o forms at Knossos from words ending -RE/-RU, and from all other endings",
-    "observed": "7 and 7",
-    "control": "0.94 (p 0.005; no corpus reached 7) and 6.9 (p 0.53)",
-    "kind": "phonotactic null (13 Dec)"
-   }
-  ],
-  "detail": "Pairs: A-RA-NA-RE / a-ra-na-ro (KN As, before VIR), A-TI-RU / a-ti-ro (KN Dc, a shepherd), KA-SA-RU / ka-sa-ro (KN Dv), KA-TA-RE / ka-ta-ro, QA-QA-RU / qa-qa-ro (KN As), SI-KI-RA / si-ki-ro, TA-NA-TE and TA-NA-TI / ta-na-to (KN De, a shepherd), A-KA-TA / a-ka-to (KN Dv), A-TA-NA / a-ta-no (KN As). The -a forms are probably women's names (QA-TI-JU / qa-ti-ja before VIR is an exception). One pair is not a name: KU-PA-RI (Petras) / ku-pa-ro, the Linear B word for cyperus (Greek kypeiros), a lead that the Linear A word may be the source of the Greek one, or a coincidence.",
-  "caveat": "A match is a resemblance of three-sign strings, not proof of identity; the shuffle control says how many to expect by chance, not which pairs are right. Exact matches (same spelling in both scripts) are counted in 'Knossos Linear B kept Minoan names' and left out here. Prior work: Steele and Meissner (2017) on the names written in both scripts; Salgarella (2025) on -RU and -RE as Greek -os.",
-  "data": [
-   "greek_adaptation",
-   "greek_adaptation_3plus",
-   "greek_adaptation_sigla"
-  ],
-  "sigla_replication": "yes",
-  "updated": "2026-12-08",
-  "publication": {
-   "status": "partly published",
-   "prior": "Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro, DI-DE-RU / di-de-ro); eight of our fourteen pairs are already listed (Gordon 1966; Younger's Linear A Lexicon; KA-SA-RU, discussed by Gordon in Antiquity, 'Notes on Minoan Linear A', is paired with ka-sa-ro in later compilations); Salgarella (2025) on -RU and -RE as Greek -os; Steele and Meissner (2017).",
-   "ours": "The shuffle test (13 against 1.6), the -RE/-RU excess and six candidate pairs (A-TI-RU, KA-TA-RE, TA-NA-TE, A-KA-TA, A-TA-NA, QA-TI-JU) are unpublished.",
-   "checked": "2026-12-08"
-  }
- },
- {
   "id": "knossosnames",
   "area": "Script and language",
   "status": "holds",
@@ -4705,6 +4543,174 @@
    "status": "published",
    "prior": "Reading Linear A with Linear B values goes back to Furumark (1956); Packard (1974) tested it statistically and Raison (1978) found the result stronger once context is used; Steele and Meissner (2017) argue it is legitimate as an approximation.",
    "ours": "The count of Cretan place names against shuffled sign values is our replication.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "kober",
+  "area": "Script and language",
+  "status": "open",
+  "title": "Kober-style alternations: only at word ends, and weaker than in Greek",
+  "claim": "Taken over all positions, pairs of words that differ in one sign share a vowel or consonant only a little more than chance. Split by position, the picture changes: where two words differ only in their last sign, the two signs share a consonant more often than chance (SA-RA / SA-RO / SA-RU / SA-RI, KI-RA / KI-RO / KI-RU, A-RA / A-RE / A-RI / A-RU, TI-NA / TI-NI), the pattern Alice Kober used on Linear B. At the start of words there is no such effect. Greek Linear B at the same vocabulary size shows the same final-position effect about twice as strongly. Caution (13 Dec, Z269-Z270 and audit): against synthetic Linear A that keeps its sign-to-sign patterns, the final-position effect is not significant: words of 3+ signs 13.3% of final-sign pairs share a consonant vs 8.5% expected (60 pairs, p 0.08, 2,000 corpora); with two-sign words 8.3% vs 8.5%. The same control detects Greek inflection in Linear B samples of this size (27% vs 9%; 36 of 40 samples). The Linear A pattern is in the Greek direction but may be sound patterning rather than endings.",
+  "numbers": [
+   {
+    "label": "Shared vowel / consonant, all positions (frequency-matched null)",
+    "observed": "497 / 154",
+    "control": "469 / 140 expected; p = 0.06 / 0.07"
+   },
+   {
+    "label": "Final-sign pairs sharing a consonant, Linear A (1,182 pairs)",
+    "observed": "106",
+    "control": "83 expected (1.28×; p 0.0015, 10,000 draws)"
+   },
+   {
+    "label": "Initial-sign pairs sharing a consonant",
+    "observed": "66 of 948",
+    "control": "65 expected (p 0.46)"
+   },
+   {
+    "label": "Replication on SigLA (508 words): final-sign pairs sharing a consonant",
+    "observed": "57",
+    "control": "43.4 expected (p 0.019, 10,000 draws); initial 32 vs 33.3"
+   },
+   {
+    "label": "Final-sign pairs sharing a consonant, Knossos tablets drawn to Linear A's size (3 draws)",
+    "observed": "38–45",
+    "control": "16–19 expected (about 2.2×; p ≤ 0.002)",
+    "kind": "control"
+   },
+   {
+    "label": "Commonest consonant-keeping swaps in Linear A",
+    "observed": "R: -A/-E 7, -A/-U 6, -A/-O 5; P: -A/-I 7; N, T: -A/-I 4",
+    "control": "R-series words alternate on every vowel"
+   },
+   {
+    "label": "Final-sign pairs sharing a consonant, against synthetic Linear A keeping its sign-to-sign patterns (words of 3+ signs)",
+    "observed": "13.3% of 60 pairs",
+    "control": "8.5% expected (p 0.08; 2,000 corpora); Linear B samples 27% vs 9% (36 of 40 pass)",
+    "kind": "phonotactic null (13 Dec)"
+   }
+  ],
+  "data": [
+   "kober3"
+  ],
+  "detail": "Shared vowels do not rise above chance at any position. The final-position effect fits words that keep a stem and change a final vowel, or a final syllable, which could be inflection, derivation or spelling. That it is weaker than in Greek fits the other results that Linear A has no small set of favourite endings.",
+  "caveat": "Many pairs are two-sign words, where 'stem' is a single sign; special signs (PA₃, RA₂, TA₂) are counted with the consonant Linear B gives them. Frequency-matched null: values permuted only among signs of similar frequency. Knossos comparison uses whole tablets, not random words. Status 'holds' for the word-end effect after SigLA replication, a Linear B positive control and split-half replication (see robustness checks); the all-positions test stays weak.",
+  "updated": "2026-12-07",
+  "sigla_replication": "yes",
+  "publication": {
+   "status": "published",
+   "prior": "Linear A has almost nothing like Kober's inflectional trios (Davis 2026, introduction).",
+   "ours": "The measured comparison with Greek is ours.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "namecribs",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Linear A words reappear at Knossos about twice as often as their sound patterns predict; the specific Greek spelling rules are not established",
+  "claim": "Plan P8 Q1, names as cribs (analysis/net/name_cribs.py; Linear A words of 3+ signs, 444 types, Linear B sound values; 1,990 shuffles of the Linear A sign values). At Knossos every adaptation rule finds more Linear A words than chance: exact 7 (0.48 expected, p 0.0005), last vowel to -o 14 (1.6, p 0.0005; the known pattern, finding greekadaptation), last vowel to another vowel 4 (0.9, p 0.016), with a Greek suffix -jo/-ja 2 (0.17, p 0.015), initial A- dropped 1 (0.0, p 0.005). 27 of the 28 matches are words the evidence store classes as names or places (against 67% of the 444 words; binomial p 0.00002): what Linear A shares with Knossos is names. New beyond the -o rule: Minoan names also appear with a final -a (KA-TA-RE: ka-ta-ro and ka-ta-ra; KU-NI-TE / ku-ni-ta, QA-TI-JU / qa-ti-ja, KU-RU-KU / ku-ru-ka). This is not a gender pair: in their Linear B contexts qa-ti-ja is one man (KN As 1519, VIR 1) and ku-ni-ta a group of men (KN B 798, VIR 3), ka-ta-ra goes with saffron (KN Np 85); the -a forms fit the Greek masculine -a stems, not feminine marking; a Greek ethnic suffix is added to a Minoan place (SU-KI-RI-TA / su-ki-ri-ta-jo 'of Sybrita'; SA-MA-TI / sa-ma-ti-ja, a woman on KN Ap 639 (MUL 1), the feminine ethnic of a likely place SA-MA-TI); and A-PA-RA-NE stands beside pa-ra-ne (also PA-RA-NE in both scripts), a further case of the removable prefix A-. At Pylos only exact matches exceed chance (4 against 0.46), and they are Greek look-alikes, not names (DA-MA-TE, MA-TE-RE, I-JA-TE, A-RO-TE). Calibration: two archives of one language and administration share far more: 12.4% of Knossos words (a sample of Linear A's size) occur exactly at Pylos (10.4-14.0%), against 1.6% of Linear A words at Knossos (about 6% under all rules). The Linear A and Knossos name pools overlap, but as two populations or periods, not one. Where the Linear B forms stand (analysis/net/namecribs_contexts.py): 79 Knossos tablets, mostly the sheep tablets (D series, 40) and personnel lists (As, Ap, B); 13% of those with a findspot come from the early deposits (Room of the Chariot Tablets, North Entrance Passage), as for Knossos personal and place names generally (12.6%, p 0.44 over 10,000 draws): the Minoan names are spread through the later archive, not a feature of its earliest phase. Correction (13 Dec, Z265): shuffled sign values also destroy the sound patterns Linear A shares with Linear B; against synthetic Linear A that keeps them, the Knossos excess halves (25 vs 12 expected, still p 0.005) and only exact matches pass on their own: the -o, -jo/-ja and A- rules are not established individually.",
+  "caveat": "Pairs are look-alikes in sign values; meanings are not involved. Most -o pairs were published (Lejeune; Steele and Meissner 2017; Younger's lexicon); the -a and -jo adaptations and the names-only and Knossos-only tests are what is new here, as far as the library read shows.",
+  "numbers": [
+   {
+    "label": "Linear A words found at Knossos under the five rules",
+    "observed": "28 matches (exact 7, -o 14, other vowel 4, -jo/-ja 2, A- dropped 1)",
+    "control": "about 3.2 expected with shuffled sign values",
+    "kind": "permutation (1,990)"
+   },
+   {
+    "label": "Matches that are names or places",
+    "observed": "27 of 28",
+    "control": "67% of Linear A words of 3+ signs (p 0.00002)",
+    "kind": "binomial"
+   },
+   {
+    "label": "Pylos",
+    "observed": "4 exact matches, all Greek look-alikes; no adaptation rule above chance",
+    "control": "0.46 expected",
+    "kind": "permutation (1,990)"
+   },
+   {
+    "label": "Shared vocabulary, calibration",
+    "observed": "Linear A at Knossos 1.6% exact",
+    "control": "Knossos at Pylos 12.4% (10.4-14.0%)",
+    "kind": "resampling (200)"
+   },
+   {
+    "label": "Against synthetic Linear A with the real sign-to-sign patterns (Z265, 200 corpora): all rules together at Knossos",
+    "observed": "25 Linear A words",
+    "control": "12.1 expected (p 0.005); exact 7 vs 1.7 (p 0.005); -o 14 vs 8.2 (p 0.04); -jo/-ja 2 vs 0.8 (p 0.20); Pylos exact 4 vs 1.1 (p 0.045)",
+    "kind": "phonotactic null (13 Dec)"
+   }
+  ],
+  "sources": [
+   "analysis/net/name_cribs.py",
+   "data/name_cribs.json"
+  ],
+  "updated": "2026-12-09"
+ },
+ {
+  "id": "greekadaptation",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-08",
+  "title": "Knossos Linear B writes Minoan names in -RU and -RE as -ro: seven pairs, eight times chance",
+  "claim": "Take every Linear A word of three or more signs, change the vowel of its last sign to -o, and look for the result in the Linear B tablets. At Knossos 13 such forms exist, against 1.6 expected with Linear A sign values shuffled; at Pylos, far from Crete, 2 against 1.1. More than half of the Linear A forms end in -RE or -RU (7 of 13, against 8% of eligible words), the endings that persons in Linear A lists favour. The Linear B forms stand almost all in personnel and shepherd lists (As, B, Dc, De, Dv): Minoan personal names, given the Greek masculine ending -o(s). Most of the pairs were already known: Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro), and eight of the fourteen pairs below are in published or online lists (A-RA-NA-RE: Gordon 1966; DI-DE-RU, PA-JA-RE, QA-QA-RU, SI-KI-RA, TA-NA-TI, KU-PA-RI: Younger's Linear A Lexicon; KA-SA-RU: later compilations). New here are the test against chance and six candidates: A-TI-RU, KA-TA-RE, TA-NA-TE (beside the known TA-NA-TI), A-KA-TA, A-TA-NA and QA-TI-JU. Refinement (13 Dec, Z265-Z266): against synthetic Linear A that keeps its sound patterns, the -o excess lies entirely in words ending -RE/-RU (7 vs 0.9 expected); the -o forms from other endings (7 vs 6.9) are look-alikes. The adaptation is specific: Minoan names in -RE/-RU appear at Knossos as -ro.",
+  "numbers": [
+   {
+    "label": "Linear A words (3+ signs) whose -o form is a Knossos word",
+    "observed": "13",
+    "control": "1.57 with shuffled sign values (p 0.0001: none of 10,000 shuffles reached 13)"
+   },
+   {
+    "label": "Same with -a and -e instead of -o",
+    "observed": "4 and 0",
+    "control": "0.53 and 0.20 expected (-a p 0.002, 10,000 shuffles): -a forms also exceed chance, but a third as often as -o; -e never",
+    "kind": "control"
+   },
+   {
+    "label": "Same search at Pylos",
+    "observed": "2 (-o), 2 (-a)",
+    "control": "1.06 and 0.51 expected (p 0.29 and 0.10, 10,000 shuffles): no effect away from Crete",
+    "kind": "control"
+   },
+   {
+    "label": "Linear A forms ending in -RE or -RU",
+    "observed": "7 of 13",
+    "control": "33 of 427 eligible words (8%); binomial p 2×10⁻⁵"
+   },
+   {
+    "label": "Replication on SigLA",
+    "observed": "11 at Knossos",
+    "control": "1.30 expected (p 0.0002, 10,000 shuffles); Pylos 1 vs 0.86"
+   },
+   {
+    "label": "Words of 2+ signs (short stems included)",
+    "observed": "48 at Knossos",
+    "control": "24.6 expected (p 0.0001, 10,000 shuffles): about twice chance, many short coincidences"
+   },
+   {
+    "label": "Against synthetic Linear A keeping its sign-to-sign patterns (Z265-Z266, 200 corpora): -o forms at Knossos from words ending -RE/-RU, and from all other endings",
+    "observed": "7 and 7",
+    "control": "0.94 (p 0.005; no corpus reached 7) and 6.9 (p 0.53)",
+    "kind": "phonotactic null (13 Dec)"
+   }
+  ],
+  "detail": "Pairs: A-RA-NA-RE / a-ra-na-ro (KN As, before VIR), A-TI-RU / a-ti-ro (KN Dc, a shepherd), KA-SA-RU / ka-sa-ro (KN Dv), KA-TA-RE / ka-ta-ro, QA-QA-RU / qa-qa-ro (KN As), SI-KI-RA / si-ki-ro, TA-NA-TE and TA-NA-TI / ta-na-to (KN De, a shepherd), A-KA-TA / a-ka-to (KN Dv), A-TA-NA / a-ta-no (KN As). The -a forms are probably women's names (QA-TI-JU / qa-ti-ja before VIR is an exception). One pair is not a name: KU-PA-RI (Petras) / ku-pa-ro, the Linear B word for cyperus (Greek kypeiros), a lead that the Linear A word may be the source of the Greek one, or a coincidence.",
+  "caveat": "A match is a resemblance of three-sign strings, not proof of identity; the shuffle control says how many to expect by chance, not which pairs are right. Exact matches (same spelling in both scripts) are counted in 'Knossos Linear B kept Minoan names' and left out here. Prior work: Steele and Meissner (2017) on the names written in both scripts; Salgarella (2025) on -RU and -RE as Greek -os.",
+  "data": [
+   "greek_adaptation",
+   "greek_adaptation_3plus",
+   "greek_adaptation_sigla"
+  ],
+  "sigla_replication": "yes",
+  "updated": "2026-12-08",
+  "publication": {
+   "status": "partly published",
+   "prior": "Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro, DI-DE-RU / di-de-ro); eight of our fourteen pairs are already listed (Gordon 1966; Younger's Linear A Lexicon; KA-SA-RU, discussed by Gordon in Antiquity, 'Notes on Minoan Linear A', is paired with ka-sa-ro in later compilations); Salgarella (2025) on -RU and -RE as Greek -os; Steele and Meissner (2017).",
+   "ours": "The shuffle test (13 against 1.6), the -RE/-RU excess and six candidate pairs (A-TI-RU, KA-TA-RE, TA-NA-TE, A-KA-TA, A-TA-NA, QA-TI-JU) are unpublished.",
    "checked": "2026-12-08"
   }
  }
