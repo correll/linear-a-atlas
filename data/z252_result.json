@@ -1,0 +1,68 @@
+{
+ "vessel_texts_with_shape": 47,
+ "without_shape": 8,
+ "P1": {
+  "table": [
+   [
+    12,
+    26
+   ],
+   [
+    4,
+    5
+   ]
+  ],
+  "p": 0.8685170789139562,
+  "holds": false
+ },
+ "P2": {
+  "libation table": {
+   "texts": 38,
+   "4+words": 6,
+   "opener": 12,
+   "SI-RU-TE": 6,
+   "I-PI-NA-MA": 6,
+   "SA-SA-RA-ME": 6,
+   "U-NA-KA-NA-SI": 8
+  },
+  "ladle": {
+   "texts": 3,
+   "4+words": 1,
+   "opener": 1,
+   "SA-SA-RA-ME": 1,
+   "U-NA-KA-NA-SI": 1,
+   "I-PI-NA-MA": 1,
+   "SI-RU-TE": 1
+  },
+  "cup": {
+   "texts": 3,
+   "4+words": 1,
+   "opener": 2,
+   "SA-SA-RA-ME": 3
+  },
+  "pithos": {
+   "texts": 3,
+   "4+words": 1,
+   "opener": 1
+  }
+ },
+ "opener_off_tables": [
+  [
+   "IOZa6",
+   "cup"
+  ],
+  [
+   "PSZa2",
+   "cup"
+  ],
+  [
+   "TLZa1",
+   "ladle"
+  ],
+  [
+   "ZAZb3",
+   "pithos"
+  ]
+ ],
+ "reading": "P1 fails: the opener is on 12 of 38 libation tables and on 4 of 9 other vessels (cups IO Za 6 and PS Za 2, the ladle TL Za 1, the Zakros pithos ZA Zb 3); p 0.87. The formula belongs to vessels used for liquids in general, not to libation tables alone; a full copy sits on a ladle (TL Za 1). Correction found while checking: data/objects.json gives KN Zf 31 as a silver pin (HM 540) and PL Zf 1 as a silver pin too; 'gold pin' (owner's wording, kept in earlier entries) and 'Platanos axe' (Z251) were wrong. The two inscribed silver pins are the longest non-vessel texts; one (PL Zf 1) carries JA-SA-SA-RA-ME, the other (KN Zf 31) only isolated words."
+}

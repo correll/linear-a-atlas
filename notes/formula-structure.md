@@ -44,7 +44,7 @@ TA-NA-RA-TE-U-TI-NU shares U-TI-NU with the Iouktas opener variant TA-NA-I-*301-
 
 ## The other non-accounting texts
 
-The gold pin KN Zf 31 and the ink cups KN Zc 6 and Zc 7 behave differently from the formula:
+The silver pin KN Zf 31 (HM 540; 'gold' in earlier notes was wrong) and the ink cups KN Zc 6 and Zc 7 behave differently from the formula:
 
 - Their words echo no other Linear A word, and none of the three echoes another (Z239, Z240, Z244, Z245).
 - They use ordinary signs (Z241).
@@ -57,4 +57,7 @@ Dikte forms: 4 of 5 tokens at Palaikastro (p 0.01), in line with the published D
 Z250 control: per text 4 of 5 at Palaikastro (p 0.007); of 14 recurring 3-sign families only the Dikte one clusters by site, while the fixed formula words spread over 5-7 sites each.
 
 ## Objects (Z251)
-The formula is a vessel inscription: opener on 17 of 55 vessel texts, 0 of 38 other objects (p 4e-5). On metal objects only name-like parts appear: JA-SA-SA-RA-ME on the Platanos axe (no opener), I-DA-MA-TE on two Arkhalkhori axes.
+The formula is a vessel inscription: opener on 17 of 55 vessel texts, 0 of 38 other objects (p 4e-5). On metal objects only name-like parts appear: JA-SA-SA-RA-ME on the Platanos silver pin PL Zf 1 (no opener), I-DA-MA-TE on two Arkhalkhori axes.
+
+## Vessel shape (Z252)
+The opener is as common on cups, a ladle and a pithos (4 of 9) as on libation tables (12 of 38), p 0.87: a formula for liquid vessels in general.
