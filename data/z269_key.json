@@ -1,0 +1,11 @@
+{
+ "test": "Z269 can a phonotactic (Markov) null detect real inflection? Calibration on Linear B, then Linear A",
+ "date": "2026-12-13",
+ "why": "Z264-Z268 use synthetic corpora from a first-order Markov chain fitted on the real words. Such a chain may absorb real endings, making the null too conservative to detect morphology (Z268 caveat). Linear B is Greek with known inflection (-o/-a/-e, -jo/-ja, -ro/-ra), so it is the known answer.",
+ "design": "Corpus words: types of 3+ plain CV/V signs. Linear B: Knossos types (DAMOS, no brackets), 20 random samples of 444 types (Linear A's size). Linear A: the 444 types of Z265. For each corpus, a first-order Markov chain fitted on its own all-plain types of 2+ signs gives 100 synthetic corpora of the same size and lengths. Statistics: (a) share of types with a final-sign sibling (identical except a different last sign); (b) among sibling pairs, share whose last signs share the consonant (Kober pattern, finding 'kober'). Excess = real minus synthetic mean, with one-sided empirical p.",
+ "predictions": {
+  "P1": "Linear B: (b) above its own synthetic corpora with p < 0.05 in at least 15 of 20 samples (the null can detect real inflection).",
+  "P2": "Only if P1 holds: Linear A (b) above its synthetic corpora, p < 0.05.",
+  "P3": "Reported: (a) for both scripts, real vs synthetic."
+ }
+}
