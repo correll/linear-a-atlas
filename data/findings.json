@@ -1006,40 +1006,6 @@
   }
  },
  {
-  "id": "lyktos",
-  "area": "Script and language",
-  "status": "open",
-  "title": "RI-KA-TA: Lyktos as the Egyptians wrote it?",
-  "claim": "An Egyptian list of Aegean places from the reign of Amenhotep III (Kom el-Hetan, about 1350 BC) writes Lyktos as ri-ka-ta. The same three signs, RI-KA-TA, head an entry on tablet HT 146 from Haghia Triada.",
-  "numbers": [
-   {
-    "label": "Egyptian Cretan place names with an exact Linear A match",
-    "observed": "1 of 5",
-    "control": "chance of any exact match with shuffled sign values: 0.006"
-   },
-   {
-    "label": "Non-Cretan names on the same Egyptian list with an exact Linear A match",
-    "observed": "0 of 8",
-    "control": "Mycenae, Thebes, Messana, Nauplion, Kythera, Ilios, Danaoi, Keftiu"
-   },
-   {
-    "label": "Distance Haghia Triada – Lyktos",
-    "observed": "55 km"
-   }
-  ],
-  "detail": "HT 146 lists four entries of 30 units each: QE, RI-*305, MA, RI-KA-TA. Linear B spells the town ru-ki-to (Greek Lyktos), so the Egyptian form is closer to the Linear A word than to the Greek one, which is what we would expect if Egyptian scribes heard a Minoan name. A related candidate: U-MI-NA-SI (HT 28, HT 117) against Amnisos (a-mi-ni-so), with an extra U-.",
-  "caveat": "One tablet, no commodity sign, and Egyptian group writing is uncertain about vowels. A candidate anchor, not a reading. Of the 105 papers read in full, only Davis 2026 mentions the Egyptian ri-ka-ta, and none links it to HT 146.",
-  "data": [
-   "anchor_tests"
-  ],
-  "publication": {
-   "status": "partly published",
-   "prior": "The Kom el-Hetan list of Aegean places (Amenhotep III) and its reading of Lyktos are published (Egyptological literature).",
-   "ours": "The link to RI-KA-TA on HT 146 was not found in print.",
-   "checked": "2026-12-08"
-  }
- },
- {
   "id": "keftiunames",
   "area": "Script and language",
   "status": "open",
@@ -4717,6 +4683,46 @@
    "status": "partly published",
    "prior": "The individual resemblances are published: DA-MA-TE and I-DA-MA-TE (Duhoux 1997; Owens; Davis 2026), A-TA-NA and PA-DE (Younger's lexicon and commentary).",
    "ours": "The test of a whole cult-and-myth name list against shuffled sign values and against random Linear B words, split by administrative and other objects.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "lyktos",
+  "area": "Script and language",
+  "status": "open",
+  "title": "RI-KA-TA: Lyktos as the Egyptians wrote it?",
+  "claim": "An Egyptian list of Aegean places from the reign of Amenhotep III (Kom el-Hetan, about 1350 BC) writes Lyktos as ri-ka-ta. The same three signs, RI-KA-TA, head an entry on tablet HT 146 from Haghia Triada.",
+  "numbers": [
+   {
+    "label": "Egyptian Cretan place names with an exact Linear A match",
+    "observed": "1 of 5",
+    "control": "chance of any exact match with shuffled sign values: 0.006"
+   },
+   {
+    "label": "Non-Cretan names on the same Egyptian list with an exact Linear A match",
+    "observed": "0 of 8",
+    "control": "Mycenae, Thebes, Messana, Nauplion, Kythera, Ilios, Danaoi, Keftiu"
+   },
+   {
+    "label": "Distance Haghia Triada – Lyktos",
+    "observed": "55 km"
+   },
+   {
+    "label": "Synthetic Linear A keeping its sign-to-sign patterns that contains RI-KA-TA (Z277)",
+    "observed": "13 of 2,000 corpora (0.65%)",
+    "control": "agrees with the 0.006 from shuffled values: RI-KA-TA is not a string Linear A's sound patterns make likely (rank 10,806 of 148,877 three-sign strings)",
+    "kind": "phonotactic null (13 Dec)"
+   }
+  ],
+  "detail": "HT 146 lists four entries of 30 units each: QE, RI-*305, MA, RI-KA-TA. Linear B spells the town ru-ki-to (Greek Lyktos), so the Egyptian form is closer to the Linear A word than to the Greek one, which is what we would expect if Egyptian scribes heard a Minoan name. A related candidate: U-MI-NA-SI (HT 28, HT 117) against Amnisos (a-mi-ni-so), with an extra U-.",
+  "caveat": "One tablet, no commodity sign, and Egyptian group writing is uncertain about vowels. A candidate anchor, not a reading. Of the 105 papers read in full, only Davis 2026 mentions the Egyptian ri-ka-ta, and none links it to HT 146.",
+  "data": [
+   "anchor_tests"
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "The Kom el-Hetan list of Aegean places (Amenhotep III) and its reading of Lyktos are published (Egyptological literature).",
+   "ours": "The link to RI-KA-TA on HT 146 was not found in print.",
    "checked": "2026-12-08"
   }
  }

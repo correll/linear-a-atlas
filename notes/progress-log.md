@@ -1142,3 +1142,4 @@
 - 13 Dec: Z274 -RU/-RE words are account entries no more than other words (58% vs 56%). Names thread status written to CLAUDE.md.
 - 13 Dec: Z275 knossosnames/values against the phonotactic null: hold at 4-5x chance (not 20x); Pylos also above chance in the main transcription (p 0.02). Findings amended.
 - 13 Dec: Z276 CORRECTION: lorenames at chance under the phonotactic null (14 vs 11.7); kober set to open; namecribs and greekadaptation titles narrowed.
+- 13 Dec: Z277 lyktos unchanged under the phonotactic null (RI-KA-TA in 0.65% of synthetic corpora).
