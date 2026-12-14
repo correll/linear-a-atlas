@@ -1182,3 +1182,4 @@
 - 13 Dec: Z294: Linear B gate on amounts passes at Pylos (62% at modal ratio vs 51%, identical 25% vs 10%, p 0.0001); En/Eo not visible to the definition; Knossos too few.
 - 13 Dec: Z295: amounts on Linear A parallels not demonstrably related (62% vs 58%, p 0.05; power 0.6); HT86/95 flat 20 vs 10; finding parallels (open). Thread settled; next: literature check of today's findings.
 - 13 Dec: literature check 1 (goodsorder): no reviewed prior found (Schoep 2002, Montecchi 2010 unread); an unreviewed web analysis reports the same order independently and also claims HT scribes specialise.
+- 13 Dec: literature check 2 (rosterorder): fixed order as a toponym criterion is Facchetti's proposal (Uchitel, Minos 39, 2016); HT 86/95 rearrangement known since 1959; our tests measure it.

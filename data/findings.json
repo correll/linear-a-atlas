@@ -4794,45 +4794,6 @@
   }
  },
  {
-  "id": "rosterorder",
-  "area": "Accounting",
-  "status": "against",
-  "updated": "2026-12-13",
-  "publication": {},
-  "title": "Linear A accounts keep no standing order of words, unlike Linear B: the goods are in a fixed order, the names are not",
-  "claim": "When two words stand together on two or more Linear B tablets they come in the same order three times out of four: a series has a fixed vocabulary and fixed lists. In the Linear A accounts they do not. Words that recur together (the same names on HT 86 and HT 95, or on HT 10, HT 85 and HT 122) come in a different order each time, at chance level, whether headings are included or not and whether the comparison is within or across hands. The offering formula, by contrast, keeps its order every time, so the method sees order where there is one. The same accounts list their goods in a fixed order ('Linear A accounts list goods in one order'). The scribes had a convention for goods and none for people: no roster was copied from tablet to tablet.",
-  "numbers": [
-   {
-    "label": "Linear A accounts: word pairs on 2+ tablets, share in the order of the pair's other tablets (Z292; 54 pairs, 24 tablets)",
-    "observed": "52 of 109 (48%)",
-    "control": "order shuffled within tablet 50%, 95th percentile 63% (p 0.58)",
-    "kind": "permutation"
-   },
-   {
-    "label": "Entries only / first word removed / learned from other hands",
-    "observed": "35 of 78 / 39 of 90 / 31 of 63",
-    "control": "all at chance (p 0.69, 0.75, 0.53)"
-   },
-   {
-    "label": "Linear A inscriptions without numerals (offering formula)",
-    "observed": "27 of 27",
-    "control": "p 0.0001",
-    "kind": "control"
-   },
-   {
-    "label": "Linear B, same measure (Z291)",
-    "observed": "Knossos 479 of 595 (81%), Pylos 4,083 of 5,532 (74%)",
-    "control": "shuffled 50% (p 0.0002); cut to 54 pairs, above Linear A's chance band in 96-100% of draws",
-    "kind": "control"
-   }
-  ],
-  "caveat": "Linear B's order comes largely from fixed terms of a series (girls before boys, larger before smaller, land-tenure words), not only from rosters; Linear A accounts have few such terms, so part of the contrast restates that Linear A accounts are bare lists. The power check was added after the result. Faces of a tablet were joined in the order of their letters.",
-  "data": [
-   "z292_result",
-   "z291_result"
-  ]
- },
- {
   "id": "parallels",
   "area": "Accounting",
   "status": "open",
@@ -4953,5 +4914,49 @@
    "ours": "The held-out tests across hands and sites, the test against 'commoner good first', the comparison with Linear B by pair (oil placed differently), and the order of the oil forms.",
    "checked": "2026-12-13"
   }
+ },
+ {
+  "id": "rosterorder",
+  "area": "Accounting",
+  "status": "against",
+  "updated": "2026-12-13",
+  "publication": {
+   "status": "tests a published idea; the single cases are known",
+   "prior": "Facchetti proposed recognising Minoan place names by their fixed order in lists; A. Uchitel, 'River' and 'Earth': two 'provinces' of the Minoan principality of Phaistos - Hagia Triada, Minos 39 (2016) 17-26 (https://revistas.usal.es/dos/index.php/0544-3733/issue/current) discusses the proposal and, as reported in search summaries, holds that a fixed order of place names is a Pylos habit that Mycenaean Crete did not share, and notes that the words of HT 86 recur on HT 95 under different headings. That HT 86 and HT 95 list the same items in a different arrangement was already remarked in 1959 (Word 15, 'Recent interpretations of Minoan (Linear A)', https://www.tandfonline.com/doi/pdf/10.1080/00437956.1959.11659701). B. Davis and M. Valerio, Names and designations of people in Linear A: a contextual study of tablets 85, 117 and 122 (2020; https://cris.unibo.it/handle/11585/795936) study the lists of words counted one each on three of the tablets concerned. Known from search summaries and abstracts only; none of the three was read in full.",
+   "ours": "The measurement over all word pairs with a chance level; the Linear B figures by class (places keep their order no more than persons and terms, at Pylos and at Knossos); the Linear A result that account words keep no order (48%) while the formula does; the power check.",
+   "checked": "2026-12-13"
+  },
+  "title": "Linear A accounts keep no standing order of words, unlike Linear B: the goods are in a fixed order, the names are not",
+  "claim": "When two words stand together on two or more Linear B tablets they come in the same order three times out of four: a series has a fixed vocabulary and fixed lists. In the Linear A accounts they do not. Words that recur together (the same names on HT 86 and HT 95, or on HT 10, HT 85 and HT 122) come in a different order each time, at chance level, whether headings are included or not and whether the comparison is within or across hands. The offering formula, by contrast, keeps its order every time, so the method sees order where there is one. The same accounts list their goods in a fixed order ('Linear A accounts list goods in one order'). The scribes had a convention for goods and none for people: no roster was copied from tablet to tablet.",
+  "numbers": [
+   {
+    "label": "Linear A accounts: word pairs on 2+ tablets, share in the order of the pair's other tablets (Z292; 54 pairs, 24 tablets)",
+    "observed": "52 of 109 (48%)",
+    "control": "order shuffled within tablet 50%, 95th percentile 63% (p 0.58)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Entries only / first word removed / learned from other hands",
+    "observed": "35 of 78 / 39 of 90 / 31 of 63",
+    "control": "all at chance (p 0.69, 0.75, 0.53)"
+   },
+   {
+    "label": "Linear A inscriptions without numerals (offering formula)",
+    "observed": "27 of 27",
+    "control": "p 0.0001",
+    "kind": "control"
+   },
+   {
+    "label": "Linear B, same measure (Z291)",
+    "observed": "Knossos 479 of 595 (81%), Pylos 4,083 of 5,532 (74%)",
+    "control": "shuffled 50% (p 0.0002); cut to 54 pairs, above Linear A's chance band in 96-100% of draws",
+    "kind": "control"
+   }
+  ],
+  "caveat": "Linear B's order comes largely from fixed terms of a series (girls before boys, larger before smaller, land-tenure words), not only from rosters; Linear A accounts have few such terms, so part of the contrast restates that Linear A accounts are bare lists. The power check was added after the result. Faces of a tablet were joined in the order of their letters. The fixed-order criterion for place names is a published proposal (Facchetti; discussed by Uchitel 2016), and the differing order of HT 86 and HT 95 is long known; what is new here is the measurement.",
+  "data": [
+   "z292_result",
+   "z291_result"
+  ]
  }
 ]
