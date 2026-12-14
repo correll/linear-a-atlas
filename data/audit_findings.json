@@ -153,6 +153,48 @@
      "outcome": "status stays 'holds' for the narrower claim; retitled, claim and numbers rewritten: SA-RA₂ takes several goods at once, the order is general bookkeeping"
     }
    ]
+  },
+  {
+   "round": 5,
+   "date": "2026-12-13",
+   "findings": [
+    {
+     "id": "sign34",
+     "scripts": [
+      "analysis/net/sign34_deposits.py"
+     ],
+     "null": "Exact binomial over tablets. The six tablets hold four words by three scribes: two NEP tablets are the same word by hand 114, two RCT tablets probably the same word by hand 124.",
+     "rerun": "0 differences (OUT=). Post hoc recount: 3 of 4 words early, p 0.11; 2 of 3 scribes, p 0.26.",
+     "outcome": "set to OPEN and retitled"
+    },
+    {
+     "id": "siglahands",
+     "scripts": [
+      "analysis/net/sigla_hands.py"
+     ],
+     "null": "Label permutations over documents, pairs of faces of one tablet excluded, repeated within findspot: appropriate. The attribution-free check (nearest neighbour 11% vs 7%, p 0.11) is weak and the finding says so.",
+     "rerun": "NOT rerun: the script needs the PIL image library, which is not installed here, and no saved distance matrix exists. Installing it would be a download.",
+     "outcome": "unchanged, marked not re-verified"
+    },
+    {
+     "id": "signpos",
+     "scripts": [
+      "analysis/net/sign_position.py"
+     ],
+     "null": "Covered by the paper audit (sign_position.json, one corpus correction behind: rho 0.676 -> 0.677).",
+     "rerun": "see paper audit",
+     "outcome": "unchanged"
+    },
+    {
+     "id": "tabletsize",
+     "scripts": [
+      "analysis/size_measured.py"
+     ],
+     "null": "Group labels shuffled over tablets, 10,000 times; a faces-merged version is in the caveat. The scribe result is a negative (p 0.18-0.21) with only fifteen scribes of 3+ measured tablets: its power is unknown.",
+     "rerun": "reproduces within shuffle noise (largest p change 0.02; site results p 0.0001). The script reads out/objects.json and indexes fields that many objects now lack; run from a patched scratch copy.",
+     "outcome": "unchanged; the scribe half is a low-power negative"
+    }
+   ]
   }
  ]
 }
