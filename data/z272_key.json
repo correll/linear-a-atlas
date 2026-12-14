@@ -1,0 +1,11 @@
+{
+ "test": "Z272 the -o adaptation at Knossos by the consonant series and vowel of the Linear A final sign",
+ "date": "2026-12-13",
+ "why": "Z266/Z271: Linear A -RE/-RU words appear at Knossos as -ro. Post hoc in Z271: KU-PA-RI and SI-KI-RA also match (-ri, -ra -> -ro). Is the rule 'any final r-sign', and does any other series show it?",
+ "design": "Main corpus (as Z265: 444 types of 3+ plain signs) and rule 'last vowel -> o' against Knossos words. Counts by final sign's consonant series, and within R by sign (RA, RE, RI, RU). Null: 500 synthetic corpora (Markov chain as Z265), PYTHONHASHSEED=0, seed 272. One-sided empirical p with +1 correction. -RA/-RI were seen in Z271 (SigLA), so their test here is weak replication on overlapping inscriptions, flagged as such.",
+ "predictions": {
+  "P1": "Final -RA or -RI: -o forms above the synthetic corpora, p < 0.05.",
+  "P2": "No series other than R is above its null at p < 0.01.",
+  "P3": "Reported: rate per eligible word, by series and by R-sign."
+ }
+}
