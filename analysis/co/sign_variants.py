@@ -29,7 +29,8 @@ if __name__ == "__main__":
     for s in known:
         c = collections.Counter({o: k for o, k in sub[s].items() if cv(o)})
         if not c: continue
-        o = c.most_common(1)[0][0]; n += 1; hitc += cv(o)[0] == cv(s)[0]; hitv += cv(o)[1] == cv(s)[1]
+        o = min(c.items(), key=lambda x: (-x[1], x[0]))[0];   # ties by sign name, not by hash order
+        n += 1; hitc += cv(o)[0] == cv(s)[0]; hitv += cv(o)[1] == cv(s)[1]
         expc += sum(freq[x] for x in freq if cv(x) and x != s and cv(x)[0] == cv(s)[0]) / tot; expv += sum(freq[x] for x in freq if cv(x) and x != s and cv(x)[1] == cv(s)[1]) / tot
     out = {"calibration on known signs": dict(signs=n, top_substitute_same_consonant=f"{hitc} of {n}", expected_by_frequency=round(expc, 1), top_substitute_same_vowel=f"{hitv} of {n}", expected_vowel=round(expv, 1))}
     print(out["calibration on known signs"])

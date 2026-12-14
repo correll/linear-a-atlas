@@ -1208,3 +1208,4 @@
 - 14 Dec: stale audit 1: list of stored results older than the evidence store / corpus fix they read (data/audit_stale.json); 'holds' findings first.
 - 14 Dec: stale audit 2: ten files behind holding findings - 7 unchanged, 2 stale and refreshed (SigLA replications), affix_ti_ja.py hash-dependent and fixed; no conclusion changed. Note on ciphers.jic.io for the owner.
 - 14 Dec: stale audit 3: eleven scripts behind open findings - 7 unchanged; nameendings_lists and prosopography stale against list_calibration.json and refreshed (name-ending check p 0.24 -> 0.02; 40 recurring names, 9 cross sites); site_economy.py broken (old path).
+- 14 Dec: stale audit 4: meaning-search batch - 6 derived tables refreshed on the current evidence store; sign_variants and voi_anchors had hash-order tie-breaks (fixed; step 33 consonant match now at chance, 3 of 44).

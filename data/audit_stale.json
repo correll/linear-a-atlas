@@ -126,7 +126,7 @@
    "findings": [
     "meaningsearch:open"
    ],
-   "checked": null
+   "checked": "STALE against the evidence store of 12 Dec, refreshed (identical under two seeds)"
   },
   {
    "script": "analysis/co/crosssite.py",
@@ -135,7 +135,7 @@
    "findings": [
     "meaningsearch:open"
    ],
-   "checked": null
+   "checked": "STALE against the evidence store of 12 Dec, refreshed (identical under two seeds)"
   },
   {
    "script": "analysis/co/edition_check.py",
@@ -153,7 +153,7 @@
    "findings": [
     "meaningsearch:open"
    ],
-   "checked": null
+   "checked": "STALE against the evidence store of 12 Dec, refreshed (identical under two seeds): distance 0.549 -> 0.525 (shuffled 0.562, p 0.74); same conclusion"
   },
   {
    "script": "analysis/co/frequency_prior.py",
@@ -162,7 +162,7 @@
    "findings": [
     "meaningsearch:open"
    ],
-   "checked": null
+   "checked": "STALE against the evidence store of 12 Dec, refreshed (identical under two seeds)"
   },
   {
    "script": "analysis/co/language_hyp.py",
@@ -172,7 +172,7 @@
     "meaningsearch:open",
     "langnull9:open"
    ],
-   "checked": null
+   "checked": "NOT CHECKABLE in the scratch copy (word lists kept outside data/)"
   },
   {
    "script": "analysis/co/language_test.py",
@@ -226,7 +226,7 @@
    "findings": [
     "meaningsearch:open"
    ],
-   "checked": null
+   "checked": "identical"
   },
   {
    "script": "analysis/co/sign_variants.py",
@@ -235,7 +235,7 @@
    "findings": [
     "meaningsearch:open"
    ],
-   "checked": null
+   "checked": "HASH-ORDER DEPENDENT (ties between equally common substitutes), fixed and refreshed: same consonant 6 -> 3 of 44 (2.9 expected), same vowel 6 -> 9 (10.1 expected); the earlier consonant excess was a tie artefact"
   },
   {
    "script": "analysis/co/transaction_fields.py",
@@ -244,7 +244,7 @@
    "findings": [
     "meaningsearch:open"
    ],
-   "checked": null
+   "checked": "STALE against the evidence store of 12 Dec, refreshed (identical under two seeds): A-MA and JA-SA now 'religious'"
   },
   {
    "script": "analysis/co/voi_anchors.py",
@@ -253,7 +253,7 @@
    "findings": [
     "meaningsearch:open"
    ],
-   "checked": null
+   "checked": "HASH-ORDER DEPENDENT (ties between anchors that reach equally many words) and stale, fixed and refreshed: counts of words with evidence updated; the named 'best anchor' at small sites is one of several equal ones"
   },
   {
    "script": "analysis/co/voi_signs.py",
@@ -262,7 +262,7 @@
    "findings": [
     "meaningsearch:open"
    ],
-   "checked": null
+   "checked": "STALE against the evidence store of 12 Dec, refreshed (identical under two seeds)"
   },
   {
    "script": "analysis/combined_kinds.py",
@@ -271,7 +271,7 @@
    "findings": [
     "meaningsearch:open"
    ],
-   "checked": null
+   "checked": "identical"
   },
   {
    "script": "analysis/disc_rank.py",
@@ -734,6 +734,28 @@
    ],
    "conclusions_changed": 0,
    "note": "nameendings stays open: the list-neighbour check now leans toward the finding instead of against it, but Haghia Triada alone and the other sites alone are not significant."
+  },
+  {
+   "round": 4,
+   "scope": "the eleven scripts behind the meaning-search finding",
+   "results": {
+    "data/offering_classes.json": "identical",
+    "data/combined_kinds.json": "identical",
+    "data/concept_prior.json": "STALE against the evidence store of 12 Dec, refreshed (identical under two seeds)",
+    "data/frequency_prior.json": "STALE against the evidence store of 12 Dec, refreshed (identical under two seeds)",
+    "data/crosssite.json": "STALE against the evidence store of 12 Dec, refreshed (identical under two seeds)",
+    "data/transaction_fields.json": "STALE against the evidence store of 12 Dec, refreshed (identical under two seeds): A-MA and JA-SA now 'religious'",
+    "data/voi_signs.json": "STALE against the evidence store of 12 Dec, refreshed (identical under two seeds)",
+    "data/ending_classes.json": "STALE against the evidence store of 12 Dec, refreshed (identical under two seeds): distance 0.549 -> 0.525 (shuffled 0.562, p 0.74); same conclusion",
+    "data/sign_variants.json": "HASH-ORDER DEPENDENT (ties between equally common substitutes), fixed and refreshed: same consonant 6 -> 3 of 44 (2.9 expected), same vowel 6 -> 9 (10.1 expected); the earlier consonant excess was a tie artefact",
+    "data/voi_anchors.json": "HASH-ORDER DEPENDENT (ties between anchors that reach equally many words) and stale, fixed and refreshed: counts of words with evidence updated; the named 'best anchor' at small sites is one of several equal ones",
+    "data/language_hyp.json": "NOT CHECKABLE in the scratch copy (word lists kept outside data/)"
+   },
+   "findings_amended": [
+    "meaningsearch (steps 29 and 33 restated; dated caveat)"
+   ],
+   "conclusions_changed": 0,
+   "own_error": "While fixing voi_anchors.py I put a comment in the middle of a one-line loop body, which cut off the rest of the line and made the loop endless in the scratch copy; found from the slow run and repaired before anything was stored."
   }
  ]
 }

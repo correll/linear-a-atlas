@@ -1962,449 +1962,6 @@
   }
  },
  {
-  "id": "meaningsearch",
-  "area": "Script and language",
-  "status": "open",
-  "added": "2026-12-08",
-  "title": "Assigning meanings by search: usage alone recovers word kinds only weakly, even in Greek",
-  "claim": "The owner's proposal — give Linear A words meanings, score the whole corpus, improve the score by local search — was first tested blind on Greek. Word-kind prototypes were learned on one Linear B archive (Pylos) and words of the other (Knossos, cut to Linear A's number of documents) were assigned the nearest kind, then improved by local search on how kinds follow each other on documents. Of 8 kinds, 21% came out right at first and 28% after search, against 18% with the answers shuffled; the other direction (Knossos → Pylos) gave 15% and 16% against 12%. Linear B kinds carried over to Linear A did better on the 22 Linear A words with outside labels (41–50%, against 11–14%; persons and places right, totals and formula words not).",
-  "numbers": [
-   {
-    "label": "Pylos → Knossos, 8 kinds, 20 draws of Linear A's document count (76 scored words)",
-    "observed": "21% nearest prototype; 28% after local search",
-    "control": "18% with answers shuffled; 14 of 20 draws p < 0.05 after search",
-    "kind": "control"
-   },
-   {
-    "label": "Knossos → Pylos (125 scored words)",
-    "observed": "15%; 16% after search",
-    "control": "12% shuffled; 0 of 20 draws p < 0.05 (coarse 5 kinds: 24% vs 20%)",
-    "kind": "control"
-   },
-   {
-    "label": "Linear B → Linear A, 22 words with outside labels (≥2 uses)",
-    "observed": "50% nearest prototype; 41% after search (coarse kinds 55%)",
-    "control": "11–18% with predictions shuffled (p 0.0002, 10,000 draws)"
-   },
-   {
-    "label": "Which Linear A words transfer",
-    "observed": "persons (DI-DE-RU, DA-I-PI-TA, PA-RA-NE) and places (I-DA, PA-SE-JA) come out right",
-    "control": "totals (KU-RO, KU-RA, DA-I) come out as qualifiers or places: Greek to-so heads lines, Minoan KU-RO closes lists"
-   },
-   {
-    "label": "Step 2: Linear A's own outside labels, plus Linear B prototypes, plus local search (leave-one-out, 42 words)",
-    "observed": "67% labels only; 62% with Linear B prototypes; 60% after local search",
-    "control": "27–28% with predictions shuffled (p 0.0001 each): Greek priors and the kind-sequence search do not help, they cost a little"
-   },
-   {
-    "label": "Step 3: words followed by the sum of the entries before them (162 checkable positions on undamaged documents)",
-    "observed": "KU-RO 4 of 12 (p 0.002); no other word more than once",
-    "control": "any entry equals the running sum 4.9% of the time; DU-PA₃-NA, A-I and *86-SI-*118-KA match once each (HT 115b, HT 140), as chance allows: arithmetic finds no second 'total'"
-   },
-   {
-    "label": "Step 4: kind of every frequent unlabelled word with its uncertainty (55 words, 2,000 bootstrap fits)",
-    "observed": "6 words get one kind in ≥90% of fits, 34 in ≥70% (median 75%): SA-RU, *28B-NU-MA-RE, *324-DI-RA, SI-PI-KI, QA-*310-I person; DU-RE-ZA-SE, KI-RE-TA-NA place",
-    "control": "scrambled corpus (words shuffled among slots): 0 at ≥90%, 19 at ≥70% (median 65%)"
-   },
-   {
-    "label": "Step 5: are lists one kind of word? Pairs of labelled entries on the same document",
-    "observed": "Linear A 71% same kind (31 pairs, 11 documents)",
-    "control": "51% with kinds shuffled (p 0.05); Linear B gold 79% vs 27% (151 documents, p 0.0001)"
-   },
-   {
-    "label": "Kind spread along lists (a word takes the commonest kind of the labelled entries beside it; totals and debts left out)",
-    "observed": "Linear B, leave-one-out: 72% right (68 words)",
-    "control": "34% by always guessing the commonest kind; Linear A: 4 of 6 checkable words right. 111 Linear A entry words, mostly used once, get a kind this way: 98 persons, 13 places",
-    "kind": "exploratory"
-   },
-   {
-    "label": "Step 6: one combined score (usage fit + list fit), improved by local search over all 953 word types (leave-one-out on 42 labelled words)",
-    "observed": "74% with usage alone; 67% once the list term is added (weights 0.5–2)",
-    "control": "31–33% shuffled (p 0.0001); scrambled corpus 45% (usage; word length and ending survive scrambling) and 31% (with lists, p 0.26)"
-   },
-   {
-    "label": "What the combined score assigns",
-    "observed": "393 words with evidence (2+ uses or list mates): 322 persons, 37 places, 33 transaction terms, 1 formula word",
-    "control": "560 words stay open, 129 of them used once on offering objects",
-    "kind": "exploratory"
-   },
-   {
-    "label": "Step 7, offering texts (replicates published work): the word right after the formula's first word (A-TA-I-*301-WA-JA)",
-    "observed": "13 different words in 14 inscriptions, each used once at one sanctuary (JA-DI-KI-TU at Iouktas, A-DI-KI-TE(-TE) at Palaikastro, TU-RU-SA at Kophinas, I-DA-MI at Syme…)",
-    "control": "the fixed formula words recur at 3–5 sites each: the second slot is the variable one — place, deity or dedicant. Known before: Facchetti 1999 calls it the 'dedicating position' (ja-di-ki-tu, ja-su-ma-tu), Thomas 2020 lists these words as the subject slot under the verb-first hypothesis, Davis 2014/2026 reads them as dedicants or places. Our addition is only the count: one word per sanctuary, against fixed words at 3–5 sites",
-    "kind": "exploratory"
-   },
-   {
-    "label": "Step 8: a per-artifact sense score (slot fit learned from the labelled words) and a global score that one gibberish artifact pulls down (power mean, exponent −2), artifacts of 4+ words",
-    "observed": "Linear A with the combined kinds: global 0.463, 6% of 95 artifacts below chance",
-    "control": "kinds shuffled among words: 0.217 (p 0.001); Linear B gold kinds 0.493 vs shuffled 0.414 (p 0.005); same with 3, 5 or 6+ words"
-   },
-   {
-    "label": "Step 9: local search on that score, blind on Greek (Pylos slot fit, Knossos words)",
-    "observed": "the search raises the score to 0.57 — above the true kinds' 0.38 — while recovering 14% of kinds (chance level)",
-    "control": "anchored by each word's usage fit and the expected kind mix: 21% → 24%, score 0.50: the score can be gamed, and the true reading is not its optimum"
-   },
-   {
-    "label": "Step 10, acceptance test on Linear B: do the true kinds predict held-out documents better than kinds found by search? (10 half-splits; slot, next token, goods sign and number size)",
-    "observed": "search kinds -3.196, true kinds -3.635 (log-likelihood per occurrence); search wins 10 of 10",
-    "control": "shuffled kinds -3.995; the search moves 72% of words away from their true kind: usage classes predict usage better than meanings do"
-   },
-   {
-    "label": "How many words must be fixed (anchors) before the search recovers the rest? Linear B, 8 kinds",
-    "observed": "10% anchors: 20%; 50%: 26%; 90%: 31% of free words right",
-    "control": "guessing the commonest kind: 25%, 24%, 29%: usage-based search does not recover kinds even with most words anchored"
-   },
-   {
-    "label": "Step 11, positive control: Knossos Linear B words (cut to Linear A's vocabulary size) against Greek forms, strict match (consonants and vowels as the syllabary writes them), 10,000 pseudo-vocabularies",
-    "observed": "80 matches (Greek list built from Linear B itself); 15 with the Greek forms of the sampled words held out",
-    "control": "16.0 and 11.6 expected; excess 5.0 (p 0.0001) and 1.30 (p 0.16)",
-    "kind": "control"
-   },
-   {
-    "label": "Step 11, Linear A words read with Linear B values against 14 candidate word lists (Hittite, Luwian, Hurrian, Urartian, Hattic, Ugaritic, Phoenician, Eblaite, Proto-Semitic, Etruscan, Lycian, Lydian, Elamite, Greek), strict match",
-    "observed": "Largest excesses: Greek 1.51 (22 vs 14.6, p 0.02), Hattic 1.46 (34 vs 23.3, p 0.004), Hurrian 1.29 (p 0.09); others 0.97–1.24",
-    "control": "Held-out Greek gives 1.30 on Knossos words (name-heavy) and 2.15 on words from all Linear B sites; Linear A's best (1.51) sits between, so no language stands out; Hattic p × 14 lists = 0.06; an independent 2,000-word Ancient Greek list (not drawn from Linear B) gives Linear A 1.13 (p 0.27), and Linear B itself only 1.39 (all sites, p 0.07) and 1.28 (Knossos, p 0.10)",
-    "kind": "control"
-   },
-   {
-    "label": "Step 11, loose match (consonant skeleton only)",
-    "observed": "Every list shows excess on both scripts (Linear A 0.78–1.26, Linear B 1.06–1.50)",
-    "control": "Real words share sound patterns with any language more than shuffled words do; loose matching cannot tell languages apart",
-    "kind": "control"
-   },
-   {
-    "label": "Step 11, power: held-out Greek on Linear B words from all sites (Knossos, Pylos and others), strict match, 10,000 draws",
-    "observed": "Linear A's size: 20 matches, excess 2.15 (p 0.0004); 1.5×, 2×, 3× that size: 2.21, 2.27, 2.63 (2,000 draws each, all p 0.0005)",
-    "control": "Knossos words alone at Linear A's size: 1.30 (p 0.16); the method works only when most words are ordinary vocabulary, and Linear A's words are mostly names",
-    "kind": "control"
-   },
-   {
-    "label": "Step 12, positive control: sound profile (vowels, consonant classes, final vowel, length, vowel-initial words) of Linear B words at Linear A's vocabulary size against 15 word lists, 1,000 resamples",
-    "observed": "A Greek list is closest in every resample (all sites and Knossos); the independent Greek list is second only to the Linear-B-derived one (distance 0.12 and 0.17; next language 0.63)",
-    "control": "Holds with o and u merged and with structural features only; on sounds alone Hattic is closest for Knossos in 38% of resamples",
-    "kind": "control"
-   },
-   {
-    "label": "Step 12, Linear A against the same 15 lists",
-    "observed": "All features: Lycian (0.20) and Hittite (0.22) closest, Greek 9th (0.39), Semitic lists last; o and u merged: Lycian, Hittite, then Greek 3rd (0.24); sounds only: Hurrian (0.04); structure only: Lycian, Hittite, Etruscan, Greek",
-    "control": "No list fits Linear A as closely as Greek fits Linear B, and the closest list changes with the features used; length and final-vowel shares depend on how each list was compiled (stems, citation forms)",
-    "kind": "control"
-   },
-   {
-    "label": "Step 13, personal names: sound-profile distance of Linear A persons (246) to Linear B persons (Pylos 123, Knossos 87) and Hittite-archive names (2,137, Laroche's list via BONUS_SCRIBA), 1,000 resamples at equal size",
-    "observed": "All features: Hittite-archive 0.30, Knossos 0.68, Pylos 0.76; o and u merged: 0.28, 0.37, 0.51; without vowels: Knossos 0.09, Hittite-archive 0.14, Pylos 0.29",
-    "control": "Pylos vs Knossos names 0.19 (0.14 without vowels); split halves 0.02–0.08. The vowels (many a and i, almost no o) put Linear A names beside cuneiform names; consonants and length put them beside Knossos names, which include Minoan names. A cuneiform name list of a non-Anatolian language is needed before the Hittite-archive closeness means anything",
-    "kind": "control"
-   },
-   {
-    "label": "Step 13b, Linear A persons against names of 9 languages in one cuneiform transcription (Neo-Assyrian prosopography, Jauhiainen & Alstola 2022), plus Hittite-archive and Pylos names; all sets resampled to 40 names, 1,000 draws",
-    "observed": "Closest: Egyptian 0.25 (closest in 36% of draws), Iranian 0.29, Anatolian 0.29, West Semitic 0.30, Elamite 0.32, Aramaic 0.32, Hittite-archive 0.33; far: Phoenician 0.46, Akkadian 0.52, Pylos (Greek) 0.75; o and u merged: same order, Pylos 0.53",
-    "control": "Power at 40 names is weak: half of a set finds its own other half first in 96% (Akkadian), 94% (Hittite archive), 100% (Pylos) but only 0–59% for the smaller sets; Knossos Linear B names pick Pylos in 100%. Linear A names look like non-Greek, non-Akkadian names in cuneiform spelling generally, not like any one language",
-    "kind": "control"
-   },
-   {
-    "label": "Step 14, are the kind confidences honest? Leave-one-out ensembles (500 fits each); accuracy by the share of fits agreeing",
-    "observed": "Linear A (42 labelled words): share ≥0.9 right 13 of 13, 0.7–0.9 73%, 0.5–0.7 62%, <0.5 40%. Linear B at Linear A's size and mix (30 subsets, 1,260 calls): ≥0.9 90%, 0.7–0.9 69%, 0.5–0.7 42%, <0.5 29%",
-    "control": "Labels shuffled (Linear A): 23% right overall, and a share ≥0.9 came up once in 420 calls (wrong). Shares of 0.9+ can be trusted; 0.7–0.9 overstate by about 10 points; below 0.7 they overstate by 15–20 points",
-    "kind": "control"
-   },
-   {
-    "label": "Step 15, how far a kind spread along a list can be trusted: Linear B leave-one-out with 42 known neighbours (30 draws), split by evidence",
-    "observed": "One labelled neighbour: 61% right (unanimous) and 27% (mixed); two: 89–95%; three or more: 72–78%",
-    "control": "Linear A: 89 of the 111 list-spread words rest on a single neighbour (about 60% on Linear B), 18 on two or more (about 80%); Linear A's own leave-one-out has only 6 testable words (4 right)",
-    "kind": "control"
-   },
-   {
-    "label": "Step 16 (constraint-optimisation plan, P0–P1): size of the quantity after a word, calibrated on Linear B (hand key + Knossos sheep-tablet key)",
-    "observed": "Median quantity 1: persons 51% of 49 words; 100+: places 73% of 15; 2–9 and 10–99: persons 14–19%",
-    "control": "Combination gate on Linear B: quantity 1 and list neighbours both saying 'person' → 85% persons (naive product of the two rates predicts 86%); quantity 1 but list says otherwise → 41%",
-    "kind": "control"
-   },
-   {
-    "label": "Step 16: evidence store, all calibrated factors combined per word (flat prior)",
-    "observed": "283 of 995 word types have evidence; 90 have a kind at 80%+ (10 transaction, 64 person, 11 place, 5 religious); 57 at 90%+",
-    "control": "Before the quantity factor: 191 with evidence, 61 at 80%+. Idea of name lists with 1 each goes back to the early Linear A literature; new here is the measured rate and the combination check",
-    "kind": "count"
-   },
-   {
-    "label": "Step 17: joint solve for kinds (beliefs passed along lists, quantity likelihoods from Linear B), gate on Linear B with 42 anchors, 30 draws",
-    "observed": "No propagation 56% right; weak coupling (0.2) 59%, beliefs of 80%+ right 90% (11% of words); strong coupling (0.5–0.9) 59–60% but beliefs of 80%+ right only 64–69%",
-    "control": "Transfer check on Linear A's 27 labelled entry words, leave-one-out: 30% with Linear B's likelihoods, 41% with Linear A's own, against 52% for the commonest kind. The joint solve passes its Linear B gate and still fails on Linear A: labelled Linear A persons mostly carry amounts above 1 (named recipients of goods), unlike Linear B",
-    "kind": "control"
-   },
-   {
-    "label": "Step 18: 13 more anchors (names that Younger's lexicon matches to Linear B names), first used as a blind check of the evidence store",
-    "observed": "6 of the 13 already had evidence (9 rows: quantity, list, usage): all 9 said 'person'. With them as anchors: 156 words get a kind from their lists (111 before; 53 with 2+ neighbours, 18 before); evidence store 312 words, 129 at 80%+ (104 persons, 10 transaction terms, 10 places, 5 religious), 79 at 90%+",
-    "control": "Transfer gate on Linear A's own anchors, leave-one-out: list factor 14 of 16 right; joint solver still below the commonest kind (62% vs 65%), so it stays unused. 'Person' here means an entry that receives a quantity in a list of such entries: it includes recipient designations and the grain-linked words (KU-NI-SU, DA-ME, QE-RA₂-U), which Semitic readings take as goods",
-    "kind": "control"
-   },
-   {
-    "label": "Step 19 (plan P2, first cut): what Linear B accounts talk about — the hand key's 231 words in 15 semantic fields, share of running words",
-    "observed": "Documents like Linear A's (farm goods and people, 4321 running words, key covers 53%): land holding 26%, function words 19%, age/status groups 15%, totals 8%, places 7%, deity/cult 6%, officials 5%, personal names 4%, occupations 3%, deliveries 3%, owed 0.5%",
-    "control": "Of the 25 commonest words in those documents, 23 are terms and 2 are names (1 person, 1 place). In Linear A's commonest 25 the evidence store calls 9 'person' (KU-PA₃-NU, DA-RE, SA-RU, TA-NA-TI …): by the Linear B rate, words that recur this often are more likely designations or terms than individual names. The key leaves about half the running words uncovered (mostly rare names), so shares are among known words only",
-    "kind": "control"
-   },
-   {
-    "label": "Step 20: frequency prior, gated. Linear B words by number of tablets (hand key nearly complete from 6 tablets up)",
-    "observed": "Persons among labelled words: 6–9 tablets 14% of 65, 10–19 tablets 9%, 20+ tablets 8% (at most 27%, 16%, 8% if every unlabelled word were a person)",
-    "control": "Transfer gate: Linear A's own anchors on 6+ tablets are 1 person, 4 formula words, 3 transaction terms. Admitted as a factor against 'person' for words on 6+ tablets; it touches only two Linear A 'persons' (KU-PA₃-NU on 7 tablets, mostly with 1; DA-RE on 6). Four frequent 'persons' carry goods-sized amounts under different headings (DA-RE 1/16/2/4/2/72, SA-RU 20/20/1/20/10/16, DA-RI-DA 8/12/1, DA-SI-*118 19/24/2/2): recipients of allocations rather than men counted one by one; whether individual or group stays open",
-    "kind": "control"
-   },
-   {
-    "label": "Step 21 (plan P2, offering texts): words on offering objects by how widely they occur",
-    "observed": "87 objects, 154 word types: 5 at 3+ sanctuaries (A-TA-I-*301-WA-JA, JA-SA-SA-RA-ME, U-NA-KA-NA-SI, I-PI-NA-MA, SI-RU-TE), 5 on two objects, 144 on one object only",
-    "control": "A word used at 3+ sanctuaries cannot be a dedicant or a local place; this agrees with Davis 2014, Thomas 2020 and Facchetti 1999, who reach it from word order. The words on one object each cannot be sorted by spread; only position (the variable second slot, step 7) says anything about them",
-    "kind": "count"
-   },
-   {
-    "label": "Step 22 (plan P3, power first): meaning-constrained matching — a form match counts only if the gloss falls in the word's semantic field. Linear B terms against later Greek (Dodson's New Testament lexicon, 5,408 lemmas)",
-    "observed": "24 of 60 form-matched terms have a fitting Greek gloss (to-so-de/τοσοῦτος, o-pe-ro/ὀφείλω, pe-ma/σπέρμα, ka-ke-u/χαλκεύς, po-me/ποιμήν, do-e-ro/δοῦλος, ri-no/λίνον, e-re-u-te-ra/ἐλεύθερος …)",
-    "control": "10.59 with the fields shuffled among the terms (p 0.0001); power with fewer terms: 20 terms 36%, 40 terms 74%, 80 terms 97%. The field keywords were written knowing the Linear B meanings, which favours the test; the shuffle keeps them fixed",
-    "kind": "control"
-   },
-   {
-    "label": "Step 22: the same test for Linear A against Greek (15 transaction and religious words at 80%+, coarse fields only)",
-    "observed": "1 fitting match of 8 form matches",
-    "control": "1.26 shuffled (p 0.89); with 15 terms and coarse fields the test would find the true language less than a third of the time",
-    "kind": "control"
-   },
-   {
-    "label": "Step 23 (plan P3): one run per language hypothesis with meaning-constrained matching. Control: Linear B terms (fine fields) against each lexicon",
-    "observed": "Greek (Dodson, 5,408 lemmas): 24 fits vs 10.59 shuffled (p 0.0001); Hebrew (Strong, 8,674 lemmas, standing in for West Semitic): 11 vs 7.94 (p 0.11); Hittite, Hurrian, Ugaritic, Proto-Semitic, Etruscan, Elamite lists (139–503 glossed entries): 0–1 fits",
-    "control": "The control behaves: Linear B stands out against Greek only. The small lists give Linear B terms 3–19 form matches, so they cannot show anything for any script",
-    "kind": "control"
-   },
-   {
-    "label": "Step 23: Linear A terms (transaction, religious and place words at 80%+, coarse fields) against the same lexicons",
-    "observed": "Greek 4 fits vs 4.56 shuffled (p 0.85); Hebrew 2 vs 2.83 (p 0.89); the small lists 0–1",
-    "control": "13 Linear A terms have a form match in the large lexicons; with so few and with coarse fields the test cannot decide. Neither Greek nor a Hebrew-like West Semitic vocabulary shows through; neither is excluded by this test alone",
-    "kind": "control"
-   },
-   {
-    "label": "Step 23b: Akkadian added (7,570 Oracc lemmas with translations, ANEE Lexical Portal dataset)",
-    "observed": "Linear A terms: 2 fits vs 1.33 shuffled (p 0.33): SI-RU-TE beside a word for a votive offering, KU-PA-RI beside the word for village",
-    "control": "Linear B terms against Akkadian: 2 vs 3.23 (p 0.89), as it should be. Two fits among 12 form matches is what chance gives; noted as leads only",
-    "kind": "control"
-   },
-   {
-    "label": "Step 24: language hypotheses with a wide Linear A term set fixed in advance (203 terms: adds all words found only on offering objects as 'religious' and all model-called transaction terms)",
-    "observed": "Greek 17 fits vs 13.29 shuffled (p 0.049); Akkadian 11 vs 8.4 (p 0.073); Hebrew 12 vs 12.93 (p 0.79)",
-    "control": "Three large lexicons tested, so the Greek 0.049 is 0.15 after correction; its fits are loose consonant look-alikes among once-used offering words, not readings. With coarse fields (most terms 'religious') the shuffle changes little, so this null is weak. No language is supported",
-    "kind": "control"
-   },
-   {
-    "label": "Step 24 (plan P4, the per-artifact metric at the level of kinds): share of each artifact's words with a kind at 80%+, artifacts with 4+ words, faces merged",
-    "observed": "104 artifacts: mean share read 24%; 19 artifacts half or more read (best: HT 117 87%, HT 1 83%, HT 122 83%, HT 88 82%); 36 with no word read (PK 1, HT 31, TY 2, ZA 11 …)",
-    "control": "Global score with the harsh mean (power mean, exponent −2): 0.033, held down by the 36 dark artifacts; accounts and offering texts are equally dark (24% each). This is the baseline the optimisation has to raise",
-    "kind": "count"
-   },
-   {
-    "label": "Step 25: where the 'quantity 1' signal lives — words in unit lists (runs of 3+ entries with 1 each) against words with 1 elsewhere, Linear B",
-    "observed": "In unit lists: persons 26 of 53 (49%), persons or titles 72%; quantity 1 elsewhere: persons 3 of 31 (10%)",
-    "control": "Linear A anchors in unit lists: 10 persons of 11. The step-16 factor is replaced: only unit lists count (72%), a lone 1 does not. Evidence store now 267 words, 118 at 80%+ (93 persons), 105 at 90%+ (79 before); artifacts: mean share read 24%, 34 dark",
-    "kind": "control"
-   },
-   {
-    "label": "Step 26: why artifacts stay dark, and token hygiene",
-    "observed": "Dark artifacts (no word with a kind at 80%+): 33 of 104; at Haghia Triada 8 of 56, at all other sites 25 of 48. 17 'word' types are goods or vessel signs tokenised as words (*411-VS 15 times) and 6 are vessel signs with their names written out (HT 31): now classed as such instead of counting as unknown words or, wrongly, as transaction terms",
-    "control": "Evidence store after the clean-up: 284 word types with evidence, 139 with a kind at 80%+, 122 at 90%+. The anchors (Linear B name matches, published readings) are almost all Haghia Triada words, so lists at Khania, Zakros, Phaistos, Arkhanes and Tylissos have no labelled neighbour to start from",
-    "kind": "count"
-   },
-   {
-    "label": "Step 27 (plan P5, value of information): what one new anchor would reach, per site (entry words in lists)",
-    "observed": "Zakros: 73 entry words, 18 with a kind at 80%+; one anchor (DU-RE-ZA-SE) would give 21 words a labelled neighbour, two anchors reach half the site. Palaikastro: one anchor in PK 1 reaches 12 of 13. Tylissos: one reaches 8 of 17. Khania: lists are short, the best anchor reaches 2 words, five are needed for half",
-    "control": "Haghia Triada for comparison: 304 entry words, 93 at 80%+. A handful of identified names from Zakros or Palaikastro (for example in a new Linear B text from east Crete) would do more for the dark artifacts than any further statistics",
-    "kind": "count"
-   },
-   {
-    "label": "Step 28 (gate G2): the evidence store's combination run blind on Linear B — 55 random key words as anchors, the rest judged from list neighbours, unit lists and frequency, 30 draws",
-    "observed": "Winning kind by stated probability: 90%+ → right 92%; 80–90% → 73% (few words); 70–80% → 85%; 50–70% → 51%",
-    "control": "The combined probabilities are honest at 90%+ and roughly so from 70% up; the 80–90% band is slightly optimistic. The Linear A count to quote is therefore the 122 words at 90%+. The usage ensemble is not part of this run (calibrated separately in step 14)",
-    "kind": "control"
-   },
-   {
-    "label": "Step 29: personal name or designation, by ending. Linear B: guess 'title' when a word's last sign is commoner among the other titles than among the other names, leave-one-out",
-    "observed": "Balanced accuracy 73% (33 titles, 208 names)",
-    "control": "49% with labels shuffled (p 0.0001): unlike slot features (step 19), endings do separate Greek titles from names",
-    "kind": "control"
-   },
-   {
-    "label": "Step 29: Linear A, last signs of anchored names (Linear B matches) against other persons known from lists and anchors' neighbours only (no ending-based evidence)",
-    "observed": "Distance between the two ending distributions 0.549 (31 names, 48 others); both are led by -RE",
-    "control": "0.573 when the words are mixed (p 0.66): the list persons end like the anchored names. No separate class of designations shows in the endings; either they are names too, or Linear A designations do not differ in form",
-    "kind": "control"
-   },
-   {
-    "label": "Step 30 (gate G3 as far as the data allow): the borrowed Linear B rates, Knossos and Pylos apart",
-    "observed": "Unit lists → person or title: Knossos 24 of 34 (71%), Pylos 17 of 22 (77%). List neighbours right: 81% and 81% (2+ votes 88% and 87%). Persons among words on 6+ tablets: 7% and 10%",
-    "control": "The rates agree between the two archives, so they are not an artefact of one. A test bed outside them is not available: Thebes, Mycenae, Tiryns and Khania share 24 words with the key, and the Cypriot corpus has no lists with numbers",
-    "kind": "control"
-   },
-   {
-    "label": "Step 31 (plan P5): undeciphered signs ranked by the words a value would unlock",
-    "observed": "*301: 22 word types, 36 uses; *118: 17 word types, 23 uses; *21F: 13 word types, 18 uses; *306: 11 word types, 15 uses; 52 such signs touch 182 word types in all (18% of the vocabulary)",
-    "control": "*301 stands in the first word of the libation formula and mostly inside words; *118 is word-final 18 times in 23 (it behaves like an attached sign, as the 'talent' reading in Younger's lexicon implies); *306 is word-initial 12 times in 15",
-    "kind": "count"
-   },
-   {
-    "label": "Step 31: accounting words by position in Linear A's own accounts (no Linear B template)",
-    "observed": "Total: KU-RO (sums check 4 of 12). In-list amount words (after an entry's quantity, with their own): KI-RO, KU-RA, PO-TO-KU-RO, DA-I, KI-RA, KA-I-RO. Heading terms on 2+ tablets: U-MI-NA-SI, MA-KA-RI-TE; A-DU is split between heading and list",
-    "control": "Correction: 7 words the usage model called transaction terms at about 70% (A-RI, DA-KA, I-RA₂, SI-KA, JA-SA …) stand only on documents without any quantities (sealings): they are not accounting words, and the evidence store's 'transaction' below 80% should not be trusted. The real inventory of accounting terms is about ten words",
-    "kind": "count"
-   },
-   {
-    "label": "Step 32: words standing alone on sealings (nodules, roundels) — the sealer's name, or something else?",
-    "observed": "7 of 16 seals with words carry two or more different words (CMS II.6 142 carries 11; CMS II.6 11 carries I-RA₂ 7 times, DA-KA 5, SI-KA 5); only 4 of 32 words go with more than one seal",
-    "control": "So the word does not name the seal's owner: one seal-holder wrote several words. Linear B sealings: of the 26 running words the key covers, 81% are transaction terms (o-pa, a-pu-do-si), but the key covers only 26 of 161. This softens step 31's correction: the usage model's 'transaction' for I-RA₂, SI-KA and DA-KA may be right in the sense of a term written by one office on what it sealed; they are not list-accounting words. Fits the finding that seals stand for offices (H9)",
-    "kind": "count"
-   },
-   {
-    "label": "Step 33: can spelling variants fix an undeciphered sign's value? Words differing only at the sign's position; calibration on 44 signs of known value",
-    "observed": "Commonest substitute shares the consonant 6 of 44 (2.9 expected by frequency) and the vowel 6 of 44 (10.1 expected)",
-    "control": "Too weak to use. *301 has one such pair (SA-*301-RI / SA-QE-RI), *118 one, *21F one (with QE), *306 one. The earlier company method put *301 near ZU/DU/SE at 23% accuracy. No value can be fixed from the present corpus",
-    "kind": "control"
-   },
-   {
-    "label": "Step 33: more lexicons for the language test (Wiktionary lists via kaikki.org: Hittite 429 usable entries, Ugaritic 844)",
-    "observed": "Hittite: 0 fitting matches for Linear B or Linear A; Ugaritic: written without vowels, so it cannot be matched to a syllabary at all",
-    "control": "The Luwian list (eDiAna, 1,900 glossed entries) has still not arrived through the browser. The language test remains limited by lexicon size for Anatolian and Hurrian",
-    "kind": "control"
-   },
-   {
-    "label": "Step 34 (plan P4): a structured reading of every artifact with 4+ words, from the evidence store alone",
-    "observed": "104 artifacts, each word shown by its kind (person, place, formula word, sign) or its position (total, amount word, heading term) when known, bare otherwise; e.g. HT 88: accounting word A-DU, goods sign 20 …, amount word KI-RO, six persons with 1 each, total KU-RO 6 = sum above",
-    "control": "KU-RO's number equals the sum of the section above it in 10 of 22 checkable cases with this simple sectioning (damaged tablets included). Readings claim kinds and positions only, no translations. On lexicon.html",
-    "kind": "count"
-   },
-   {
-    "label": "Step 35 (plan P4): the KU-RO totals as a constraint problem — which entries does a total cover?",
-    "observed": "32 KU-RO totals with a number; 20 candidate rules (5 scopes × 4 filters). Best single rule (everything since the previous KU-RO, or since KI-RO where there is one; all numbers): 9 exact, 13 within 1 or 1%. Any rule: 11 exact, 15 near. On the 21 undamaged totals: 7 exact, 11 near under the one rule",
-    "control": "Totals permuted among tablets 10,000 times: 0.7 agree by chance under the best rule (p 0.0001). Letting each tablet choose its rule adds only 2 totals, so the failures are not a sectioning problem: they are damage (11 totals) and small mismatches already listed in the commentaries (HT 9a, 13, 94a, 102, 119). Fraction values: only the sign read 1/2 is decided by the totals (1/2 is the unique best of 14 values); 1/4, 3/4, ≈1/6 and the rest touch 1–5 totals each and no value changes the count, so totals cannot test the fraction values of Corazza et al. 2021, which rest on the whole corpus",
-    "kind": "count"
-   },
-   {
-    "label": "Step 36 (plan P2/P3): does the goods sign a word stands with tell what the word means? (negative)",
-    "observed": "Linear B, Knossos + Pylos: 280 words are tied to one goods sign (60%+ of 3+ documents, 3x the sign's usual share); of the 123 in the key, 30 are goods words (commodity, equipment, quality) = 24%, against 22% of keyed words in general. The tied words are places, persons, land terms, occupations and function words as often as goods",
-    "control": "Ties themselves are real (0.9 goods words tied when the signs are shuffled among documents, 10,000 times), but being tied does not make a word a goods word, so the rule is not admitted as a factor. In Linear A only 10 words are tied at 3+ documents, 9 of them persons in the evidence store. The language test therefore still lacks terms with a field; goods signs are no shortcut",
-    "kind": "count"
-   },
-   {
-    "label": "Step 37 (plan P5): what one more unit of evidence is worth, measured on Linear B at Linear A's size",
-    "observed": "148 account lists (as Linear A has), about 78 key words in them, 26 as anchors: 8.3 other key words reach 80%+, 88% of them right. Ten more identified words settle 1.3 more (71% of the gain right); fifty more tablets settle 1.5 more (93% right); one more unit list 0.2 (all right); ten anchors chosen for having the most list neighbours add 0.3",
-    "control": "200 paired draws; intervals are wide (ten anchors: -4 to +5, because a new anchor can also split a vote that was unanimous). Only key words are counted, so absolute gains are understated; the comparison between kinds of evidence is the result: at this size fifty ordinary tablets are worth about as much as ten identified words and are more reliable. The value of a sign reading cannot be measured this way",
-    "kind": "count"
-   },
-   {
-    "label": "Step 38: how list neighbours are combined — the current rule stays (negative for the alternatives)",
-    "observed": "Fitted on one Linear B archive, tested on the other, 55 anchors, 200 draws. Current rule (commonest neighbour kind, hit rate by votes and unanimity): Knossos→Pylos 13.6 words at 80%+ per draw, 83% right, log-loss 0.86; Pylos→Knossos 7.9, 88%, 0.91. Each neighbour as an independent weak vote: 9.6 (81%) and 1.3 (85%), log-loss 1.02 and 1.14. Only neighbours within two entries: 5.0 (72%) and 0.7, log-loss 1.01 and 1.17",
-    "control": "The current rule settles more words at equal or better accuracy and predicts better in both directions, so it stays. Vote splitting (step 37) is real but cheaper to live with than the alternatives; neighbours on one tablet are not independent votes, and close neighbours are not more alike than distant ones. G5 on Linear A's anchors (leave-one-out): all three rules 83-88% right against 94% for always saying 'person' — Linear A's anchors are almost all persons, so this check has little power",
-    "kind": "count"
-   },
-   {
-    "label": "Step 39 (plan P3): a large Hittite lexicon — 11,779 attested word forms with German meanings from 7,099 glossed texts (Hethitologie Portal Mainz via Zenodo 14266302, CC BY 4.0)",
-    "observed": "Linear B control: 2 meaning-fitting matches out of 44 form matches against 1.8 with fields shuffled (p 0.58), so Hittite correctly does not look like Greek. Linear A: 1 of 11 against 1.4 (core terms, p 0.86); wide term set 6 of 58 against 7.0 (p 0.81)",
-    "control": "10,000 field shuffles. The size excuse is gone for Hittite: with twenty times the earlier list, Linear A shows no Hittite signal. The limit is now on the Linear A side (about a dozen terms with a field, where about forty are needed). German meanings are mapped to the English field keywords by a fixed list (DE_EN in co/language_hyp.py)",
-    "kind": "count"
-   },
-   {
-    "label": "Step 40: can more Linear A terms get a semantic field? (negative)",
-    "observed": "(a) Linear A words whose own or Greek-ending (-o/-a/-e) form is a Linear B word with a known non-name meaning: 8 two-sign words (PA-RE/pa-ro, KA-KI and KA-KU/ka-ko, DA-ME/da-mo, TO-SA/to-so ...) against 3.8 with shuffled sign values (p 0.06), and none of three or more signs. (b) Qualifiers of goods are written as ligatures inside the goods sign, not as words, so they add no words. (c) The five formula words already carry the religious field; the 154 words found only on offering objects are already in the wide set",
-    "control": "2,000 shuffles of sign values. At most about four of the eight short matches are more than chance, and which four cannot be told. The core set stays at about a dozen terms (power under one third; about 40 needed), so the language test cannot decide for Linear A with the texts we have. It becomes decisive only with new texts or a bilingual",
-    "kind": "count"
-   },
-   {
-    "label": "Step 41: second evidence for words at 50-80% — a second round of list votes, and the coarser class 'name (person or place)'",
-    "observed": "Linear B: a word raised to 2 or 3+ unanimous votes by first-round words is right 82-84% (Linear A anchors, leave-one-out: 9 of 9). When neighbours say person or place, the exact kind is right 74% on one vote but 'person, title or place' 85%; in unit lists 89%. Linear A: words with a kind at 80%+ rise from 139 to 158, and 109 more are known to be a name (person or place) at 80%+",
-    "control": "200 draws of 55 anchors. Not admitted: first-time votes from second-round words (39-65% right) and kinds inherited from a word differing in its last sign (68% against 40% for random pairs, 28 pairs)",
-    "kind": "count"
-   },
-   {
-    "label": "Step 42: one person or a group? A word counted with two or more people cannot be one person's name",
-    "observed": "Linear B: of key words standing before the man or woman sign with a number of 2+, 12% are personal names (3 of 26; the rest titles, places, classes); with 1, 60%. Linear A: 21 words are counted with 2+ people (DA-RI-DA 12, DA-SI-*118 24, PA₃-NI 12, KU-ZU-NI 5, I-TI 28 ...) and are entered as groups; 2 as individuals",
-    "control": "One counter-example among Linear A anchors: QA-QA-RU, a Linear B personal name (qa-qa-ro), is counted 2 on HT 122b. Some 'groups' with very large numbers (SA-RA₂ 235, E-KA 72) are section headings or places",
-    "kind": "count"
-   },
-   {
-    "label": "Step 43 (dark sites): an entry in a list of five or more entries",
-    "observed": "Linear B hand key: 78% of such entry words are a person, a title or a place (62% in lists of 2+, 83% in lists of 6+). Used as weak class evidence only where a word has no list, unit-list or anchor row: 77 Linear A words, labelled 'probable name' (78%, below the 80% line)",
-    "control": "The hand key is the conservative choice (it holds goods words and adjectives that Linear A writes as signs). Linear A anchors in such lists: 26 of 33 are persons or places; the other 7 are the known accounting words",
-    "kind": "count"
-   },
-   {
-    "label": "Dictionary and per-artifact score after steps 41-43",
-    "observed": "359 of 995 word types have an entry (was 284); 267 are settled at 80%+ on kind or class (was 139); 83 more are probable. Artifacts with 4+ words: share of words read 42% on average (was 25%); none read 28 (was 33); half or more read 47 (was 18)",
-    "control": "'Read' now counts the class 'name (person or place)' at 80%+ as well as a fine kind; with fine kinds alone the figure is 158 words. The harsh global score (mean of squares) moves from 0.036 to 0.044: dark artifacts still dominate it",
-    "kind": "count"
-   },
-   {
-    "label": "Step 44: inside 'name', person or place? (negative)",
-    "observed": "Linear B: places are 21% of names; 41% of names that stand in a heading and recur, 3% of names on a single tablet, 5% of names never in a heading. Linear A anchors: 24% places, and no feature moves it (single tablet 24%, heading 30%, recurring 33%, on 3 to 10 words)",
-    "control": "None of the features passes the transfer gate on Linear A's own anchors, so the 109 'name' words stay undivided. Linear A's place anchors come from matching later place names and are mostly single uses, which may be why. Nine recurring heading words (KA-PA, SA-RA₂, DA-ME, KI-RE-TA-NA, MI-NU-TE, JE-DI, SA-MA, KU-NI-SU, RE-ZA) are the likeliest places or institutions, at Linear B's 41%: a lead, not an entry",
-    "kind": "count"
-   },
-   {
-    "label": "Step 47: the entry-slot evidence by the longest list a word stands in",
-    "observed": "Linear B hand key: words whose longest list has exactly 5 entries are a person, title or place 57% of the time (14 words); 6 or more, 83% (53 words; lower 80% bound 78%). The earlier single rate of 78% for '5 or more' hid this. Applied to Linear A: 44 words in lists of 6+ move to 'name (person or place)' at 83%; 22 words in lists of exactly 5 fall to 57%",
-    "control": "Dictionary now: 311 words settled at 80%+ on kind or class (was 267), 39 probable (was 83). Artifacts: 47% of words read (was 42%), 25 with none read (was 28). The 83% rests on 53 Linear B words, so these 44 are the least secure of the settled entries. Linear A anchors in lists of 6+: 22 of 28 are persons or places, the other 6 the known accounting words",
-    "kind": "count"
-   }
-  ],
-  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Steps 8–9 built the per-artifact score the owner asked for and showed its central danger: free search makes every artifact 'make sense' better than the true reading does. A usable score must rank the true Greek reading above everything the search finds; that is now the acceptance test for any new score. Step 10 settles it for usage-based scores: on Greek, kinds chosen by search predict even held-out documents better than the true kinds, and anchoring 90% of words does not let the search recover the rest. 'Making sense' measured by usage cannot single out the true reading; the score needs evidence that only true meanings carry (names found in other archives, places on the map, goods signs, arithmetic, cognates). Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings). Step 11 tried cognate matching (Luo, Cao & Barzilay 2019; Luo et al. 2021 used neural versions): Linear A words read with Linear B values were matched to 14 public word lists of candidate languages. Calibrated on Linear B, the method only finds Greek when the Greek list is built from the very words tested; with those held out, Greek's excess falls to 1.30 on Knossos words (p 0.16) and 2.15 on words from all sites (p 0.0004); Knossos Linear B is rich in Minoan names, as is Linear A. At Linear A's size and with lists of a few hundred to two thousand words, matching by written form has no power to identify a language, so the Linear A results (nothing above 1.5×) neither support nor exclude any candidate. Larger lists (a full Greek, Akkadian or Hittite dictionary) would add chance matches as fast as true ones unless meanings are checked too: next, match only where the gloss fits the word's kind and slot. Prior work: the ancient-scripts-datasets repository (Nacryos 2026) ran a reimplementation of Luo et al.'s phonetic-prior model on Linear A against 18 languages (Phrygian ranked first, Hittite last); its own validation run on known languages ranks Latin last of five for Oscan, so that ranking carries no weight either. Step 12 pooled the evidence instead: whole sound profiles of the vocabularies. This works on Linear B (an independent Greek list is closer than any other language by a wide margin, even for name-heavy Knossos). On Linear A it gives no stable answer: Anatolian lists (Lycian, Hittite) are closest on all features, Hurrian on sounds alone, and Greek moves from 9th to 3rd once o and u are merged — the scarcity of o is most of what separates Linear A from Greek. Lists compiled as stems or citation forms distort length and endings, so the next comparison should use material compiled the same way in every language: personal names, which are also Linear A's largest word class. Step 13 compared personal names. Linear A names sit closest to the Hittite-archive names on vowels (a- and i-rich, almost no o) and closest to Knossos Linear B names on consonants and length — the latter fits finding that Knossos Linear B keeps Minoan names. Whether the vowel closeness is Anatolian or just 'non-Greek written in cuneiform' needs names of other languages in the same transcription (Akkadian, Aramaic, Hurrian, Urartian, Elamite): the Neo-Assyrian prosopography network data (Jauhiainen & Alstola 2022) labels each name's language. Step 13b answered that: against nine languages in one cuneiform transcription, Linear A names sit about equally close to Egyptian, Iranian, Anatolian, West Semitic, Elamite and Aramaic names (0.25–0.32), far from Akkadian and Phoenician, and farthest from Greek. The Hittite-archive closeness is therefore not specifically Anatolian; name profiles separate Greek from non-Greek and little else at Linear A's size. Step 14 checked whether the confidence attached to each kind can be believed: on Linear B at Linear A's size, words given 90%+ were right 90% of the time and words given 70–90% about 70%; lower shares overstate. The site now shows a calibrated 'is probably a …' for the 34 Linear A words with 70%+ agreement, with the Linear B hit rate for that level. Step 15 did the same for kinds spread along lists: one labelled neighbour gives about 60% on Linear B, two or more about 80%; each list-spread Linear A word now carries the rate for its evidence. Step 16 began the constraint-optimisation plan (CLAUDE.md): an evidence store with one row per word and factor (data/evidence.json), a larger Linear B key, and a new factor — a word whose quantity is 1 is a person about half the time on Linear B, and four times in five when its list neighbours agree. That raises the Linear A words with a kind at 80%+ from 61 to 87. Step 17: passing beliefs along lists helps a little on Linear B when the coupling is weak and makes the solver overconfident when it is strong; on Linear A's own labelled words it does worse than guessing the commonest kind, because the quantity pattern of each kind differs between the scripts. Consequences: a new gate (a factor must also beat the commonest kind on Linear A's own labels, leave-one-out), the '100+ means place' half of the quantity factor is withdrawn, and the per-word evidence store stays the result of record. Step 18 added anchors from published Linear B name matches; they agreed with what the evidence store already said (9 of 9 rows) and, used as anchors, lift the words with a kind at 80%+ to 129. Step 19 began the concept inventory: 15 semantic fields with their Linear B frequencies. Its first use is a warning: very frequent words are almost never personal names in Linear B, so Linear A's frequent 'persons' need a second look (designation, recipient group or term) before the frequency prior is admitted as a factor (it must pass the transfer gate first). Step 22: unlike form matching alone, matching that also requires the meaning to fit does identify Greek in Linear B, even with a lexicon of Greek a thousand years younger. This is the usable form of the language prior. For Linear A it needs two things we do not yet have: glossed lexicons of the candidate languages on the working machine, and more Linear A words with a field finer than 'transaction' or 'religious' (40 terms give 74% power, 15 give under a third). Step 23 ran the language hypotheses. The method separates Greek from Hebrew for Linear B, as it should. For Linear A nothing shows, and the bottleneck is now explicit: lexicons of a few hundred glossed words are useless (large Akkadian, Hittite and Luwian glossaries are needed), and Linear A has about 15 terms with a field where 40 or more are needed. Step 35 treated the totals as constraints: one plain rule (a total covers everything since the previous total, or since KI-RO) explains the totals about as well as any per-tablet choice of rule, far above chance. KU-RO as a sum line is solid; the totals hold no further information about sections or about fraction values other than 1/2. Step 39 removed the lexicon bottleneck for Hittite: a lexicon of 11,779 attested forms finds nothing for Linear A, while correctly finding nothing Greek-like in Linear B. Steps 41-43 grew the dictionary without new texts: a second round of list votes, the coarser but safer class 'name (person or place)', groups told from individuals by counts of people, and a weak entry-slot rate for sites without anchors. KU-PA-RI (Petras) was rechecked: it is counted with 50 men and grain, so the published reading as a place (or the men of a place) stands and 'cyperus' does not fit.",
-  "caveat": "Exploratory design: two feature sets were tried (the second adds 'closes a list of 3+' and 'in a list of 3+'); both are reported here and the second is the one in the script. Knossos and Pylos archives hold different series, which itself makes transfer hard; Linear A's outside labels are few (22 words with 2+ uses).",
-  "data": [
-   "meaning_search",
-   "meaning_search_semi",
-   "total_words",
-   "kind_ensemble",
-   "list_homogeneity",
-   "combined_kinds",
-   "formula_slot2",
-   "doc_score_min4",
-   "score_search",
-   "score_search_prior",
-   "truth_test",
-   "cognate_scan.json",
-   "cognate_scan_strict.json",
-   "cognate_scan_lb.json",
-   "cognate_scan_lb_strict.json",
-   "profile_match.json",
-   "profile_match_ou.json",
-   "name_profiles.json",
-   "name_profiles_pna.json",
-   "name_profiles_pna_ou.json",
-   "kind_calibration.json",
-   "list_calibration.json",
-   "evidence.json",
-   "quantity_factor.json",
-   "combine_check.json",
-   "crosssite.json",
-   "solve_kinds.json",
-   "concept_prior.json",
-   "name_vs_group.json",
-   "frequency_prior.json",
-   "offering_classes.json",
-   "language_test.json",
-   "language_hyp.json",
-   "artifact_coverage.json",
-   "unit_lists.json",
-   "voi_anchors.json",
-   "gate_blind_lb.json",
-   "ending_classes.json",
-   "gate_cross_archive.json",
-   "voi_signs.json",
-   "transaction_fields.json",
-   "sealing_words.json",
-   "sign_variants.json",
-   "readings.json"
-  ],
-  "publication": {
-   "status": "unpublished",
-   "prior": "Related: cognate-matching methods of Luo, Cao and Barzilay (2019) and Luo et al. (2021); ancient-scripts-datasets (Nacryos 2026).",
-   "ours": "The evidence store, its Linear B calibration and gates, meaning-constrained language matching, the per-artifact score and the KU-RO constraint solve.",
-   "checked": "2026-12-08"
-  }
- },
- {
   "id": "signsites",
   "area": "Script and language",
   "status": "holds",
@@ -5156,6 +4713,450 @@
    "status": "partly published",
    "prior": "Hogan (2025, in Salgarella and Petrakis eds, The Wor(l)ds of Linear A, ch. 4) built a network of Linear A tablets at lineara.xyz/network: entities (persons, places, centres) linked by proposed movements of goods.",
    "ours": "Our network links words by account structure (heading, entries, total) and tests its inferences on Linear B first.",
+   "checked": "2026-12-08"
+  },
+  "updated": "2026-12-14"
+ },
+ {
+  "id": "meaningsearch",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-08",
+  "title": "Assigning meanings by search: usage alone recovers word kinds only weakly, even in Greek",
+  "claim": "The owner's proposal — give Linear A words meanings, score the whole corpus, improve the score by local search — was first tested blind on Greek. Word-kind prototypes were learned on one Linear B archive (Pylos) and words of the other (Knossos, cut to Linear A's number of documents) were assigned the nearest kind, then improved by local search on how kinds follow each other on documents. Of 8 kinds, 21% came out right at first and 28% after search, against 18% with the answers shuffled; the other direction (Knossos → Pylos) gave 15% and 16% against 12%. Linear B kinds carried over to Linear A did better on the 22 Linear A words with outside labels (41–50%, against 11–14%; persons and places right, totals and formula words not).",
+  "numbers": [
+   {
+    "label": "Pylos → Knossos, 8 kinds, 20 draws of Linear A's document count (76 scored words)",
+    "observed": "21% nearest prototype; 28% after local search",
+    "control": "18% with answers shuffled; 14 of 20 draws p < 0.05 after search",
+    "kind": "control"
+   },
+   {
+    "label": "Knossos → Pylos (125 scored words)",
+    "observed": "15%; 16% after search",
+    "control": "12% shuffled; 0 of 20 draws p < 0.05 (coarse 5 kinds: 24% vs 20%)",
+    "kind": "control"
+   },
+   {
+    "label": "Linear B → Linear A, 22 words with outside labels (≥2 uses)",
+    "observed": "50% nearest prototype; 41% after search (coarse kinds 55%)",
+    "control": "11–18% with predictions shuffled (p 0.0002, 10,000 draws)"
+   },
+   {
+    "label": "Which Linear A words transfer",
+    "observed": "persons (DI-DE-RU, DA-I-PI-TA, PA-RA-NE) and places (I-DA, PA-SE-JA) come out right",
+    "control": "totals (KU-RO, KU-RA, DA-I) come out as qualifiers or places: Greek to-so heads lines, Minoan KU-RO closes lists"
+   },
+   {
+    "label": "Step 2: Linear A's own outside labels, plus Linear B prototypes, plus local search (leave-one-out, 42 words)",
+    "observed": "67% labels only; 62% with Linear B prototypes; 60% after local search",
+    "control": "27–28% with predictions shuffled (p 0.0001 each): Greek priors and the kind-sequence search do not help, they cost a little"
+   },
+   {
+    "label": "Step 3: words followed by the sum of the entries before them (162 checkable positions on undamaged documents)",
+    "observed": "KU-RO 4 of 12 (p 0.002); no other word more than once",
+    "control": "any entry equals the running sum 4.9% of the time; DU-PA₃-NA, A-I and *86-SI-*118-KA match once each (HT 115b, HT 140), as chance allows: arithmetic finds no second 'total'"
+   },
+   {
+    "label": "Step 4: kind of every frequent unlabelled word with its uncertainty (55 words, 2,000 bootstrap fits)",
+    "observed": "6 words get one kind in ≥90% of fits, 34 in ≥70% (median 75%): SA-RU, *28B-NU-MA-RE, *324-DI-RA, SI-PI-KI, QA-*310-I person; DU-RE-ZA-SE, KI-RE-TA-NA place",
+    "control": "scrambled corpus (words shuffled among slots): 0 at ≥90%, 19 at ≥70% (median 65%)"
+   },
+   {
+    "label": "Step 5: are lists one kind of word? Pairs of labelled entries on the same document",
+    "observed": "Linear A 71% same kind (31 pairs, 11 documents)",
+    "control": "51% with kinds shuffled (p 0.05); Linear B gold 79% vs 27% (151 documents, p 0.0001)"
+   },
+   {
+    "label": "Kind spread along lists (a word takes the commonest kind of the labelled entries beside it; totals and debts left out)",
+    "observed": "Linear B, leave-one-out: 72% right (68 words)",
+    "control": "34% by always guessing the commonest kind; Linear A: 4 of 6 checkable words right. 111 Linear A entry words, mostly used once, get a kind this way: 98 persons, 13 places",
+    "kind": "exploratory"
+   },
+   {
+    "label": "Step 6: one combined score (usage fit + list fit), improved by local search over all 953 word types (leave-one-out on 42 labelled words)",
+    "observed": "74% with usage alone; 67% once the list term is added (weights 0.5–2)",
+    "control": "31–33% shuffled (p 0.0001); scrambled corpus 45% (usage; word length and ending survive scrambling) and 31% (with lists, p 0.26)"
+   },
+   {
+    "label": "What the combined score assigns",
+    "observed": "393 words with evidence (2+ uses or list mates): 322 persons, 37 places, 33 transaction terms, 1 formula word",
+    "control": "560 words stay open, 129 of them used once on offering objects",
+    "kind": "exploratory"
+   },
+   {
+    "label": "Step 7, offering texts (replicates published work): the word right after the formula's first word (A-TA-I-*301-WA-JA)",
+    "observed": "13 different words in 14 inscriptions, each used once at one sanctuary (JA-DI-KI-TU at Iouktas, A-DI-KI-TE(-TE) at Palaikastro, TU-RU-SA at Kophinas, I-DA-MI at Syme…)",
+    "control": "the fixed formula words recur at 3–5 sites each: the second slot is the variable one — place, deity or dedicant. Known before: Facchetti 1999 calls it the 'dedicating position' (ja-di-ki-tu, ja-su-ma-tu), Thomas 2020 lists these words as the subject slot under the verb-first hypothesis, Davis 2014/2026 reads them as dedicants or places. Our addition is only the count: one word per sanctuary, against fixed words at 3–5 sites",
+    "kind": "exploratory"
+   },
+   {
+    "label": "Step 8: a per-artifact sense score (slot fit learned from the labelled words) and a global score that one gibberish artifact pulls down (power mean, exponent −2), artifacts of 4+ words",
+    "observed": "Linear A with the combined kinds: global 0.463, 6% of 95 artifacts below chance",
+    "control": "kinds shuffled among words: 0.217 (p 0.001); Linear B gold kinds 0.493 vs shuffled 0.414 (p 0.005); same with 3, 5 or 6+ words"
+   },
+   {
+    "label": "Step 9: local search on that score, blind on Greek (Pylos slot fit, Knossos words)",
+    "observed": "the search raises the score to 0.57 — above the true kinds' 0.38 — while recovering 14% of kinds (chance level)",
+    "control": "anchored by each word's usage fit and the expected kind mix: 21% → 24%, score 0.50: the score can be gamed, and the true reading is not its optimum"
+   },
+   {
+    "label": "Step 10, acceptance test on Linear B: do the true kinds predict held-out documents better than kinds found by search? (10 half-splits; slot, next token, goods sign and number size)",
+    "observed": "search kinds -3.196, true kinds -3.635 (log-likelihood per occurrence); search wins 10 of 10",
+    "control": "shuffled kinds -3.995; the search moves 72% of words away from their true kind: usage classes predict usage better than meanings do"
+   },
+   {
+    "label": "How many words must be fixed (anchors) before the search recovers the rest? Linear B, 8 kinds",
+    "observed": "10% anchors: 20%; 50%: 26%; 90%: 31% of free words right",
+    "control": "guessing the commonest kind: 25%, 24%, 29%: usage-based search does not recover kinds even with most words anchored"
+   },
+   {
+    "label": "Step 11, positive control: Knossos Linear B words (cut to Linear A's vocabulary size) against Greek forms, strict match (consonants and vowels as the syllabary writes them), 10,000 pseudo-vocabularies",
+    "observed": "80 matches (Greek list built from Linear B itself); 15 with the Greek forms of the sampled words held out",
+    "control": "16.0 and 11.6 expected; excess 5.0 (p 0.0001) and 1.30 (p 0.16)",
+    "kind": "control"
+   },
+   {
+    "label": "Step 11, Linear A words read with Linear B values against 14 candidate word lists (Hittite, Luwian, Hurrian, Urartian, Hattic, Ugaritic, Phoenician, Eblaite, Proto-Semitic, Etruscan, Lycian, Lydian, Elamite, Greek), strict match",
+    "observed": "Largest excesses: Greek 1.51 (22 vs 14.6, p 0.02), Hattic 1.46 (34 vs 23.3, p 0.004), Hurrian 1.29 (p 0.09); others 0.97–1.24",
+    "control": "Held-out Greek gives 1.30 on Knossos words (name-heavy) and 2.15 on words from all Linear B sites; Linear A's best (1.51) sits between, so no language stands out; Hattic p × 14 lists = 0.06; an independent 2,000-word Ancient Greek list (not drawn from Linear B) gives Linear A 1.13 (p 0.27), and Linear B itself only 1.39 (all sites, p 0.07) and 1.28 (Knossos, p 0.10)",
+    "kind": "control"
+   },
+   {
+    "label": "Step 11, loose match (consonant skeleton only)",
+    "observed": "Every list shows excess on both scripts (Linear A 0.78–1.26, Linear B 1.06–1.50)",
+    "control": "Real words share sound patterns with any language more than shuffled words do; loose matching cannot tell languages apart",
+    "kind": "control"
+   },
+   {
+    "label": "Step 11, power: held-out Greek on Linear B words from all sites (Knossos, Pylos and others), strict match, 10,000 draws",
+    "observed": "Linear A's size: 20 matches, excess 2.15 (p 0.0004); 1.5×, 2×, 3× that size: 2.21, 2.27, 2.63 (2,000 draws each, all p 0.0005)",
+    "control": "Knossos words alone at Linear A's size: 1.30 (p 0.16); the method works only when most words are ordinary vocabulary, and Linear A's words are mostly names",
+    "kind": "control"
+   },
+   {
+    "label": "Step 12, positive control: sound profile (vowels, consonant classes, final vowel, length, vowel-initial words) of Linear B words at Linear A's vocabulary size against 15 word lists, 1,000 resamples",
+    "observed": "A Greek list is closest in every resample (all sites and Knossos); the independent Greek list is second only to the Linear-B-derived one (distance 0.12 and 0.17; next language 0.63)",
+    "control": "Holds with o and u merged and with structural features only; on sounds alone Hattic is closest for Knossos in 38% of resamples",
+    "kind": "control"
+   },
+   {
+    "label": "Step 12, Linear A against the same 15 lists",
+    "observed": "All features: Lycian (0.20) and Hittite (0.22) closest, Greek 9th (0.39), Semitic lists last; o and u merged: Lycian, Hittite, then Greek 3rd (0.24); sounds only: Hurrian (0.04); structure only: Lycian, Hittite, Etruscan, Greek",
+    "control": "No list fits Linear A as closely as Greek fits Linear B, and the closest list changes with the features used; length and final-vowel shares depend on how each list was compiled (stems, citation forms)",
+    "kind": "control"
+   },
+   {
+    "label": "Step 13, personal names: sound-profile distance of Linear A persons (246) to Linear B persons (Pylos 123, Knossos 87) and Hittite-archive names (2,137, Laroche's list via BONUS_SCRIBA), 1,000 resamples at equal size",
+    "observed": "All features: Hittite-archive 0.30, Knossos 0.68, Pylos 0.76; o and u merged: 0.28, 0.37, 0.51; without vowels: Knossos 0.09, Hittite-archive 0.14, Pylos 0.29",
+    "control": "Pylos vs Knossos names 0.19 (0.14 without vowels); split halves 0.02–0.08. The vowels (many a and i, almost no o) put Linear A names beside cuneiform names; consonants and length put them beside Knossos names, which include Minoan names. A cuneiform name list of a non-Anatolian language is needed before the Hittite-archive closeness means anything",
+    "kind": "control"
+   },
+   {
+    "label": "Step 13b, Linear A persons against names of 9 languages in one cuneiform transcription (Neo-Assyrian prosopography, Jauhiainen & Alstola 2022), plus Hittite-archive and Pylos names; all sets resampled to 40 names, 1,000 draws",
+    "observed": "Closest: Egyptian 0.25 (closest in 36% of draws), Iranian 0.29, Anatolian 0.29, West Semitic 0.30, Elamite 0.32, Aramaic 0.32, Hittite-archive 0.33; far: Phoenician 0.46, Akkadian 0.52, Pylos (Greek) 0.75; o and u merged: same order, Pylos 0.53",
+    "control": "Power at 40 names is weak: half of a set finds its own other half first in 96% (Akkadian), 94% (Hittite archive), 100% (Pylos) but only 0–59% for the smaller sets; Knossos Linear B names pick Pylos in 100%. Linear A names look like non-Greek, non-Akkadian names in cuneiform spelling generally, not like any one language",
+    "kind": "control"
+   },
+   {
+    "label": "Step 14, are the kind confidences honest? Leave-one-out ensembles (500 fits each); accuracy by the share of fits agreeing",
+    "observed": "Linear A (42 labelled words): share ≥0.9 right 13 of 13, 0.7–0.9 73%, 0.5–0.7 62%, <0.5 40%. Linear B at Linear A's size and mix (30 subsets, 1,260 calls): ≥0.9 90%, 0.7–0.9 69%, 0.5–0.7 42%, <0.5 29%",
+    "control": "Labels shuffled (Linear A): 23% right overall, and a share ≥0.9 came up once in 420 calls (wrong). Shares of 0.9+ can be trusted; 0.7–0.9 overstate by about 10 points; below 0.7 they overstate by 15–20 points",
+    "kind": "control"
+   },
+   {
+    "label": "Step 15, how far a kind spread along a list can be trusted: Linear B leave-one-out with 42 known neighbours (30 draws), split by evidence",
+    "observed": "One labelled neighbour: 61% right (unanimous) and 27% (mixed); two: 89–95%; three or more: 72–78%",
+    "control": "Linear A: 89 of the 111 list-spread words rest on a single neighbour (about 60% on Linear B), 18 on two or more (about 80%); Linear A's own leave-one-out has only 6 testable words (4 right)",
+    "kind": "control"
+   },
+   {
+    "label": "Step 16 (constraint-optimisation plan, P0–P1): size of the quantity after a word, calibrated on Linear B (hand key + Knossos sheep-tablet key)",
+    "observed": "Median quantity 1: persons 51% of 49 words; 100+: places 73% of 15; 2–9 and 10–99: persons 14–19%",
+    "control": "Combination gate on Linear B: quantity 1 and list neighbours both saying 'person' → 85% persons (naive product of the two rates predicts 86%); quantity 1 but list says otherwise → 41%",
+    "kind": "control"
+   },
+   {
+    "label": "Step 16: evidence store, all calibrated factors combined per word (flat prior)",
+    "observed": "283 of 995 word types have evidence; 90 have a kind at 80%+ (10 transaction, 64 person, 11 place, 5 religious); 57 at 90%+",
+    "control": "Before the quantity factor: 191 with evidence, 61 at 80%+. Idea of name lists with 1 each goes back to the early Linear A literature; new here is the measured rate and the combination check",
+    "kind": "count"
+   },
+   {
+    "label": "Step 17: joint solve for kinds (beliefs passed along lists, quantity likelihoods from Linear B), gate on Linear B with 42 anchors, 30 draws",
+    "observed": "No propagation 56% right; weak coupling (0.2) 59%, beliefs of 80%+ right 90% (11% of words); strong coupling (0.5–0.9) 59–60% but beliefs of 80%+ right only 64–69%",
+    "control": "Transfer check on Linear A's 27 labelled entry words, leave-one-out: 30% with Linear B's likelihoods, 41% with Linear A's own, against 52% for the commonest kind. The joint solve passes its Linear B gate and still fails on Linear A: labelled Linear A persons mostly carry amounts above 1 (named recipients of goods), unlike Linear B",
+    "kind": "control"
+   },
+   {
+    "label": "Step 18: 13 more anchors (names that Younger's lexicon matches to Linear B names), first used as a blind check of the evidence store",
+    "observed": "6 of the 13 already had evidence (9 rows: quantity, list, usage): all 9 said 'person'. With them as anchors: 156 words get a kind from their lists (111 before; 53 with 2+ neighbours, 18 before); evidence store 312 words, 129 at 80%+ (104 persons, 10 transaction terms, 10 places, 5 religious), 79 at 90%+",
+    "control": "Transfer gate on Linear A's own anchors, leave-one-out: list factor 14 of 16 right; joint solver still below the commonest kind (62% vs 65%), so it stays unused. 'Person' here means an entry that receives a quantity in a list of such entries: it includes recipient designations and the grain-linked words (KU-NI-SU, DA-ME, QE-RA₂-U), which Semitic readings take as goods",
+    "kind": "control"
+   },
+   {
+    "label": "Step 19 (plan P2, first cut): what Linear B accounts talk about — the hand key's 231 words in 15 semantic fields, share of running words",
+    "observed": "Documents like Linear A's (farm goods and people, 4321 running words, key covers 53%): land holding 26%, function words 19%, age/status groups 15%, totals 8%, places 7%, deity/cult 6%, officials 5%, personal names 4%, occupations 3%, deliveries 3%, owed 0.5%",
+    "control": "Of the 25 commonest words in those documents, 23 are terms and 2 are names (1 person, 1 place). In Linear A's commonest 25 the evidence store calls 9 'person' (KU-PA₃-NU, DA-RE, SA-RU, TA-NA-TI …): by the Linear B rate, words that recur this often are more likely designations or terms than individual names. The key leaves about half the running words uncovered (mostly rare names), so shares are among known words only",
+    "kind": "control"
+   },
+   {
+    "label": "Step 20: frequency prior, gated. Linear B words by number of tablets (hand key nearly complete from 6 tablets up)",
+    "observed": "Persons among labelled words: 6–9 tablets 14% of 65, 10–19 tablets 9%, 20+ tablets 8% (at most 27%, 16%, 8% if every unlabelled word were a person)",
+    "control": "Transfer gate: Linear A's own anchors on 6+ tablets are 1 person, 4 formula words, 3 transaction terms. Admitted as a factor against 'person' for words on 6+ tablets; it touches only two Linear A 'persons' (KU-PA₃-NU on 7 tablets, mostly with 1; DA-RE on 6). Four frequent 'persons' carry goods-sized amounts under different headings (DA-RE 1/16/2/4/2/72, SA-RU 20/20/1/20/10/16, DA-RI-DA 8/12/1, DA-SI-*118 19/24/2/2): recipients of allocations rather than men counted one by one; whether individual or group stays open",
+    "kind": "control"
+   },
+   {
+    "label": "Step 21 (plan P2, offering texts): words on offering objects by how widely they occur",
+    "observed": "87 objects, 154 word types: 5 at 3+ sanctuaries (A-TA-I-*301-WA-JA, JA-SA-SA-RA-ME, U-NA-KA-NA-SI, I-PI-NA-MA, SI-RU-TE), 5 on two objects, 144 on one object only",
+    "control": "A word used at 3+ sanctuaries cannot be a dedicant or a local place; this agrees with Davis 2014, Thomas 2020 and Facchetti 1999, who reach it from word order. The words on one object each cannot be sorted by spread; only position (the variable second slot, step 7) says anything about them",
+    "kind": "count"
+   },
+   {
+    "label": "Step 22 (plan P3, power first): meaning-constrained matching — a form match counts only if the gloss falls in the word's semantic field. Linear B terms against later Greek (Dodson's New Testament lexicon, 5,408 lemmas)",
+    "observed": "24 of 60 form-matched terms have a fitting Greek gloss (to-so-de/τοσοῦτος, o-pe-ro/ὀφείλω, pe-ma/σπέρμα, ka-ke-u/χαλκεύς, po-me/ποιμήν, do-e-ro/δοῦλος, ri-no/λίνον, e-re-u-te-ra/ἐλεύθερος …)",
+    "control": "10.59 with the fields shuffled among the terms (p 0.0001); power with fewer terms: 20 terms 36%, 40 terms 74%, 80 terms 97%. The field keywords were written knowing the Linear B meanings, which favours the test; the shuffle keeps them fixed",
+    "kind": "control"
+   },
+   {
+    "label": "Step 22: the same test for Linear A against Greek (15 transaction and religious words at 80%+, coarse fields only)",
+    "observed": "1 fitting match of 8 form matches",
+    "control": "1.26 shuffled (p 0.89); with 15 terms and coarse fields the test would find the true language less than a third of the time",
+    "kind": "control"
+   },
+   {
+    "label": "Step 23 (plan P3): one run per language hypothesis with meaning-constrained matching. Control: Linear B terms (fine fields) against each lexicon",
+    "observed": "Greek (Dodson, 5,408 lemmas): 24 fits vs 10.59 shuffled (p 0.0001); Hebrew (Strong, 8,674 lemmas, standing in for West Semitic): 11 vs 7.94 (p 0.11); Hittite, Hurrian, Ugaritic, Proto-Semitic, Etruscan, Elamite lists (139–503 glossed entries): 0–1 fits",
+    "control": "The control behaves: Linear B stands out against Greek only. The small lists give Linear B terms 3–19 form matches, so they cannot show anything for any script",
+    "kind": "control"
+   },
+   {
+    "label": "Step 23: Linear A terms (transaction, religious and place words at 80%+, coarse fields) against the same lexicons",
+    "observed": "Greek 4 fits vs 4.56 shuffled (p 0.85); Hebrew 2 vs 2.83 (p 0.89); the small lists 0–1",
+    "control": "13 Linear A terms have a form match in the large lexicons; with so few and with coarse fields the test cannot decide. Neither Greek nor a Hebrew-like West Semitic vocabulary shows through; neither is excluded by this test alone",
+    "kind": "control"
+   },
+   {
+    "label": "Step 23b: Akkadian added (7,570 Oracc lemmas with translations, ANEE Lexical Portal dataset)",
+    "observed": "Linear A terms: 2 fits vs 1.33 shuffled (p 0.33): SI-RU-TE beside a word for a votive offering, KU-PA-RI beside the word for village",
+    "control": "Linear B terms against Akkadian: 2 vs 3.23 (p 0.89), as it should be. Two fits among 12 form matches is what chance gives; noted as leads only",
+    "kind": "control"
+   },
+   {
+    "label": "Step 24: language hypotheses with a wide Linear A term set fixed in advance (203 terms: adds all words found only on offering objects as 'religious' and all model-called transaction terms)",
+    "observed": "Greek 17 fits vs 13.29 shuffled (p 0.049); Akkadian 11 vs 8.4 (p 0.073); Hebrew 12 vs 12.93 (p 0.79)",
+    "control": "Three large lexicons tested, so the Greek 0.049 is 0.15 after correction; its fits are loose consonant look-alikes among once-used offering words, not readings. With coarse fields (most terms 'religious') the shuffle changes little, so this null is weak. No language is supported",
+    "kind": "control"
+   },
+   {
+    "label": "Step 24 (plan P4, the per-artifact metric at the level of kinds): share of each artifact's words with a kind at 80%+, artifacts with 4+ words, faces merged",
+    "observed": "104 artifacts: mean share read 24%; 19 artifacts half or more read (best: HT 117 87%, HT 1 83%, HT 122 83%, HT 88 82%); 36 with no word read (PK 1, HT 31, TY 2, ZA 11 …)",
+    "control": "Global score with the harsh mean (power mean, exponent −2): 0.033, held down by the 36 dark artifacts; accounts and offering texts are equally dark (24% each). This is the baseline the optimisation has to raise",
+    "kind": "count"
+   },
+   {
+    "label": "Step 25: where the 'quantity 1' signal lives — words in unit lists (runs of 3+ entries with 1 each) against words with 1 elsewhere, Linear B",
+    "observed": "In unit lists: persons 26 of 53 (49%), persons or titles 72%; quantity 1 elsewhere: persons 3 of 31 (10%)",
+    "control": "Linear A anchors in unit lists: 10 persons of 11. The step-16 factor is replaced: only unit lists count (72%), a lone 1 does not. Evidence store now 267 words, 118 at 80%+ (93 persons), 105 at 90%+ (79 before); artifacts: mean share read 24%, 34 dark",
+    "kind": "control"
+   },
+   {
+    "label": "Step 26: why artifacts stay dark, and token hygiene",
+    "observed": "Dark artifacts (no word with a kind at 80%+): 33 of 104; at Haghia Triada 8 of 56, at all other sites 25 of 48. 17 'word' types are goods or vessel signs tokenised as words (*411-VS 15 times) and 6 are vessel signs with their names written out (HT 31): now classed as such instead of counting as unknown words or, wrongly, as transaction terms",
+    "control": "Evidence store after the clean-up: 284 word types with evidence, 139 with a kind at 80%+, 122 at 90%+. The anchors (Linear B name matches, published readings) are almost all Haghia Triada words, so lists at Khania, Zakros, Phaistos, Arkhanes and Tylissos have no labelled neighbour to start from",
+    "kind": "count"
+   },
+   {
+    "label": "Step 27 (plan P5, value of information): what one new anchor would reach, per site (entry words in lists)",
+    "observed": "Zakros: 73 entry words, 18 with a kind at 80%+; one anchor (DU-RE-ZA-SE) would give 21 words a labelled neighbour, two anchors reach half the site. Palaikastro: one anchor in PK 1 reaches 12 of 13. Tylissos: one reaches 8 of 17. Khania: lists are short, the best anchor reaches 2 words, five are needed for half",
+    "control": "Haghia Triada for comparison: 304 entry words, 93 at 80%+. A handful of identified names from Zakros or Palaikastro (for example in a new Linear B text from east Crete) would do more for the dark artifacts than any further statistics",
+    "kind": "count"
+   },
+   {
+    "label": "Step 28 (gate G2): the evidence store's combination run blind on Linear B — 55 random key words as anchors, the rest judged from list neighbours, unit lists and frequency, 30 draws",
+    "observed": "Winning kind by stated probability: 90%+ → right 92%; 80–90% → 73% (few words); 70–80% → 85%; 50–70% → 51%",
+    "control": "The combined probabilities are honest at 90%+ and roughly so from 70% up; the 80–90% band is slightly optimistic. The Linear A count to quote is therefore the 122 words at 90%+. The usage ensemble is not part of this run (calibrated separately in step 14)",
+    "kind": "control"
+   },
+   {
+    "label": "Step 29: personal name or designation, by ending. Linear B: guess 'title' when a word's last sign is commoner among the other titles than among the other names, leave-one-out",
+    "observed": "Balanced accuracy 73% (33 titles, 208 names)",
+    "control": "49% with labels shuffled (p 0.0001): unlike slot features (step 19), endings do separate Greek titles from names",
+    "kind": "control"
+   },
+   {
+    "label": "Step 29: Linear A, last signs of anchored names (Linear B matches) against other persons known from lists and anchors' neighbours only (no ending-based evidence)",
+    "observed": "Distance between the two ending distributions 0.525 (31 names, 37 others; rerun 14 Dec on the current evidence store); both are led by -RE",
+    "control": "0.562 when the words are mixed (p 0.74): the list persons end like the anchored names. No separate class of designations shows in the endings; either they are names too, or Linear A designations do not differ in form",
+    "kind": "control"
+   },
+   {
+    "label": "Step 30 (gate G3 as far as the data allow): the borrowed Linear B rates, Knossos and Pylos apart",
+    "observed": "Unit lists → person or title: Knossos 24 of 34 (71%), Pylos 17 of 22 (77%). List neighbours right: 81% and 81% (2+ votes 88% and 87%). Persons among words on 6+ tablets: 7% and 10%",
+    "control": "The rates agree between the two archives, so they are not an artefact of one. A test bed outside them is not available: Thebes, Mycenae, Tiryns and Khania share 24 words with the key, and the Cypriot corpus has no lists with numbers",
+    "kind": "control"
+   },
+   {
+    "label": "Step 31 (plan P5): undeciphered signs ranked by the words a value would unlock",
+    "observed": "*301: 22 word types, 36 uses; *118: 17 word types, 23 uses; *21F: 13 word types, 18 uses; *306: 11 word types, 15 uses; 52 such signs touch 182 word types in all (18% of the vocabulary)",
+    "control": "*301 stands in the first word of the libation formula and mostly inside words; *118 is word-final 18 times in 23 (it behaves like an attached sign, as the 'talent' reading in Younger's lexicon implies); *306 is word-initial 12 times in 15",
+    "kind": "count"
+   },
+   {
+    "label": "Step 31: accounting words by position in Linear A's own accounts (no Linear B template)",
+    "observed": "Total: KU-RO (sums check 4 of 12). In-list amount words (after an entry's quantity, with their own): KI-RO, KU-RA, PO-TO-KU-RO, DA-I, KI-RA, KA-I-RO. Heading terms on 2+ tablets: U-MI-NA-SI, MA-KA-RI-TE; A-DU is split between heading and list",
+    "control": "Correction: 7 words the usage model called transaction terms at about 70% (A-RI, DA-KA, I-RA₂, SI-KA, JA-SA …) stand only on documents without any quantities (sealings): they are not accounting words, and the evidence store's 'transaction' below 80% should not be trusted. The real inventory of accounting terms is about ten words",
+    "kind": "count"
+   },
+   {
+    "label": "Step 32: words standing alone on sealings (nodules, roundels) — the sealer's name, or something else?",
+    "observed": "7 of 16 seals with words carry two or more different words (CMS II.6 142 carries 11; CMS II.6 11 carries I-RA₂ 7 times, DA-KA 5, SI-KA 5); only 4 of 32 words go with more than one seal",
+    "control": "So the word does not name the seal's owner: one seal-holder wrote several words. Linear B sealings: of the 26 running words the key covers, 81% are transaction terms (o-pa, a-pu-do-si), but the key covers only 26 of 161. This softens step 31's correction: the usage model's 'transaction' for I-RA₂, SI-KA and DA-KA may be right in the sense of a term written by one office on what it sealed; they are not list-accounting words. Fits the finding that seals stand for offices (H9)",
+    "kind": "count"
+   },
+   {
+    "label": "Step 33: can spelling variants fix an undeciphered sign's value? Words differing only at the sign's position; calibration on 44 signs of known value",
+    "observed": "Commonest substitute shares the consonant 3 of 44 (2.9 expected by frequency) and the vowel 9 of 44 (10.1 expected)",
+    "control": "At chance on both: not usable. (The first run gave 6 of 44 for the consonant; that depended on how ties between equally common substitutes fell and is withdrawn, 14 Dec.) *301 has one such pair (SA-*301-RI / SA-QE-RI), *118 one, *21F one (with QE), *306 one. The earlier company method put *301 near ZU/DU/SE at 23% accuracy. No value can be fixed from the present corpus",
+    "kind": "control"
+   },
+   {
+    "label": "Step 33: more lexicons for the language test (Wiktionary lists via kaikki.org: Hittite 429 usable entries, Ugaritic 844)",
+    "observed": "Hittite: 0 fitting matches for Linear B or Linear A; Ugaritic: written without vowels, so it cannot be matched to a syllabary at all",
+    "control": "The Luwian list (eDiAna, 1,900 glossed entries) has still not arrived through the browser. The language test remains limited by lexicon size for Anatolian and Hurrian",
+    "kind": "control"
+   },
+   {
+    "label": "Step 34 (plan P4): a structured reading of every artifact with 4+ words, from the evidence store alone",
+    "observed": "104 artifacts, each word shown by its kind (person, place, formula word, sign) or its position (total, amount word, heading term) when known, bare otherwise; e.g. HT 88: accounting word A-DU, goods sign 20 …, amount word KI-RO, six persons with 1 each, total KU-RO 6 = sum above",
+    "control": "KU-RO's number equals the sum of the section above it in 10 of 22 checkable cases with this simple sectioning (damaged tablets included). Readings claim kinds and positions only, no translations. On lexicon.html",
+    "kind": "count"
+   },
+   {
+    "label": "Step 35 (plan P4): the KU-RO totals as a constraint problem — which entries does a total cover?",
+    "observed": "32 KU-RO totals with a number; 20 candidate rules (5 scopes × 4 filters). Best single rule (everything since the previous KU-RO, or since KI-RO where there is one; all numbers): 9 exact, 13 within 1 or 1%. Any rule: 11 exact, 15 near. On the 21 undamaged totals: 7 exact, 11 near under the one rule",
+    "control": "Totals permuted among tablets 10,000 times: 0.7 agree by chance under the best rule (p 0.0001). Letting each tablet choose its rule adds only 2 totals, so the failures are not a sectioning problem: they are damage (11 totals) and small mismatches already listed in the commentaries (HT 9a, 13, 94a, 102, 119). Fraction values: only the sign read 1/2 is decided by the totals (1/2 is the unique best of 14 values); 1/4, 3/4, ≈1/6 and the rest touch 1–5 totals each and no value changes the count, so totals cannot test the fraction values of Corazza et al. 2021, which rest on the whole corpus",
+    "kind": "count"
+   },
+   {
+    "label": "Step 36 (plan P2/P3): does the goods sign a word stands with tell what the word means? (negative)",
+    "observed": "Linear B, Knossos + Pylos: 280 words are tied to one goods sign (60%+ of 3+ documents, 3x the sign's usual share); of the 123 in the key, 30 are goods words (commodity, equipment, quality) = 24%, against 22% of keyed words in general. The tied words are places, persons, land terms, occupations and function words as often as goods",
+    "control": "Ties themselves are real (0.9 goods words tied when the signs are shuffled among documents, 10,000 times), but being tied does not make a word a goods word, so the rule is not admitted as a factor. In Linear A only 10 words are tied at 3+ documents, 9 of them persons in the evidence store. The language test therefore still lacks terms with a field; goods signs are no shortcut",
+    "kind": "count"
+   },
+   {
+    "label": "Step 37 (plan P5): what one more unit of evidence is worth, measured on Linear B at Linear A's size",
+    "observed": "148 account lists (as Linear A has), about 78 key words in them, 26 as anchors: 8.3 other key words reach 80%+, 88% of them right. Ten more identified words settle 1.3 more (71% of the gain right); fifty more tablets settle 1.5 more (93% right); one more unit list 0.2 (all right); ten anchors chosen for having the most list neighbours add 0.3",
+    "control": "200 paired draws; intervals are wide (ten anchors: -4 to +5, because a new anchor can also split a vote that was unanimous). Only key words are counted, so absolute gains are understated; the comparison between kinds of evidence is the result: at this size fifty ordinary tablets are worth about as much as ten identified words and are more reliable. The value of a sign reading cannot be measured this way",
+    "kind": "count"
+   },
+   {
+    "label": "Step 38: how list neighbours are combined — the current rule stays (negative for the alternatives)",
+    "observed": "Fitted on one Linear B archive, tested on the other, 55 anchors, 200 draws. Current rule (commonest neighbour kind, hit rate by votes and unanimity): Knossos→Pylos 13.6 words at 80%+ per draw, 83% right, log-loss 0.86; Pylos→Knossos 7.9, 88%, 0.91. Each neighbour as an independent weak vote: 9.6 (81%) and 1.3 (85%), log-loss 1.02 and 1.14. Only neighbours within two entries: 5.0 (72%) and 0.7, log-loss 1.01 and 1.17",
+    "control": "The current rule settles more words at equal or better accuracy and predicts better in both directions, so it stays. Vote splitting (step 37) is real but cheaper to live with than the alternatives; neighbours on one tablet are not independent votes, and close neighbours are not more alike than distant ones. G5 on Linear A's anchors (leave-one-out): all three rules 83-88% right against 94% for always saying 'person' — Linear A's anchors are almost all persons, so this check has little power",
+    "kind": "count"
+   },
+   {
+    "label": "Step 39 (plan P3): a large Hittite lexicon — 11,779 attested word forms with German meanings from 7,099 glossed texts (Hethitologie Portal Mainz via Zenodo 14266302, CC BY 4.0)",
+    "observed": "Linear B control: 2 meaning-fitting matches out of 44 form matches against 1.8 with fields shuffled (p 0.58), so Hittite correctly does not look like Greek. Linear A: 1 of 11 against 1.4 (core terms, p 0.86); wide term set 6 of 58 against 7.0 (p 0.81)",
+    "control": "10,000 field shuffles. The size excuse is gone for Hittite: with twenty times the earlier list, Linear A shows no Hittite signal. The limit is now on the Linear A side (about a dozen terms with a field, where about forty are needed). German meanings are mapped to the English field keywords by a fixed list (DE_EN in co/language_hyp.py)",
+    "kind": "count"
+   },
+   {
+    "label": "Step 40: can more Linear A terms get a semantic field? (negative)",
+    "observed": "(a) Linear A words whose own or Greek-ending (-o/-a/-e) form is a Linear B word with a known non-name meaning: 8 two-sign words (PA-RE/pa-ro, KA-KI and KA-KU/ka-ko, DA-ME/da-mo, TO-SA/to-so ...) against 3.8 with shuffled sign values (p 0.06), and none of three or more signs. (b) Qualifiers of goods are written as ligatures inside the goods sign, not as words, so they add no words. (c) The five formula words already carry the religious field; the 154 words found only on offering objects are already in the wide set",
+    "control": "2,000 shuffles of sign values. At most about four of the eight short matches are more than chance, and which four cannot be told. The core set stays at about a dozen terms (power under one third; about 40 needed), so the language test cannot decide for Linear A with the texts we have. It becomes decisive only with new texts or a bilingual",
+    "kind": "count"
+   },
+   {
+    "label": "Step 41: second evidence for words at 50-80% — a second round of list votes, and the coarser class 'name (person or place)'",
+    "observed": "Linear B: a word raised to 2 or 3+ unanimous votes by first-round words is right 82-84% (Linear A anchors, leave-one-out: 9 of 9). When neighbours say person or place, the exact kind is right 74% on one vote but 'person, title or place' 85%; in unit lists 89%. Linear A: words with a kind at 80%+ rise from 139 to 158, and 109 more are known to be a name (person or place) at 80%+",
+    "control": "200 draws of 55 anchors. Not admitted: first-time votes from second-round words (39-65% right) and kinds inherited from a word differing in its last sign (68% against 40% for random pairs, 28 pairs)",
+    "kind": "count"
+   },
+   {
+    "label": "Step 42: one person or a group? A word counted with two or more people cannot be one person's name",
+    "observed": "Linear B: of key words standing before the man or woman sign with a number of 2+, 12% are personal names (3 of 26; the rest titles, places, classes); with 1, 60%. Linear A: 21 words are counted with 2+ people (DA-RI-DA 12, DA-SI-*118 24, PA₃-NI 12, KU-ZU-NI 5, I-TI 28 ...) and are entered as groups; 2 as individuals",
+    "control": "One counter-example among Linear A anchors: QA-QA-RU, a Linear B personal name (qa-qa-ro), is counted 2 on HT 122b. Some 'groups' with very large numbers (SA-RA₂ 235, E-KA 72) are section headings or places",
+    "kind": "count"
+   },
+   {
+    "label": "Step 43 (dark sites): an entry in a list of five or more entries",
+    "observed": "Linear B hand key: 78% of such entry words are a person, a title or a place (62% in lists of 2+, 83% in lists of 6+). Used as weak class evidence only where a word has no list, unit-list or anchor row: 77 Linear A words, labelled 'probable name' (78%, below the 80% line)",
+    "control": "The hand key is the conservative choice (it holds goods words and adjectives that Linear A writes as signs). Linear A anchors in such lists: 26 of 33 are persons or places; the other 7 are the known accounting words",
+    "kind": "count"
+   },
+   {
+    "label": "Dictionary and per-artifact score after steps 41-43",
+    "observed": "359 of 995 word types have an entry (was 284); 267 are settled at 80%+ on kind or class (was 139); 83 more are probable. Artifacts with 4+ words: share of words read 42% on average (was 25%); none read 28 (was 33); half or more read 47 (was 18)",
+    "control": "'Read' now counts the class 'name (person or place)' at 80%+ as well as a fine kind; with fine kinds alone the figure is 158 words. The harsh global score (mean of squares) moves from 0.036 to 0.044: dark artifacts still dominate it",
+    "kind": "count"
+   },
+   {
+    "label": "Step 44: inside 'name', person or place? (negative)",
+    "observed": "Linear B: places are 21% of names; 41% of names that stand in a heading and recur, 3% of names on a single tablet, 5% of names never in a heading. Linear A anchors: 24% places, and no feature moves it (single tablet 24%, heading 30%, recurring 33%, on 3 to 10 words)",
+    "control": "None of the features passes the transfer gate on Linear A's own anchors, so the 109 'name' words stay undivided. Linear A's place anchors come from matching later place names and are mostly single uses, which may be why. Nine recurring heading words (KA-PA, SA-RA₂, DA-ME, KI-RE-TA-NA, MI-NU-TE, JE-DI, SA-MA, KU-NI-SU, RE-ZA) are the likeliest places or institutions, at Linear B's 41%: a lead, not an entry",
+    "kind": "count"
+   },
+   {
+    "label": "Step 47: the entry-slot evidence by the longest list a word stands in",
+    "observed": "Linear B hand key: words whose longest list has exactly 5 entries are a person, title or place 57% of the time (14 words); 6 or more, 83% (53 words; lower 80% bound 78%). The earlier single rate of 78% for '5 or more' hid this. Applied to Linear A: 44 words in lists of 6+ move to 'name (person or place)' at 83%; 22 words in lists of exactly 5 fall to 57%",
+    "control": "Dictionary now: 311 words settled at 80%+ on kind or class (was 267), 39 probable (was 83). Artifacts: 47% of words read (was 42%), 25 with none read (was 28). The 83% rests on 53 Linear B words, so these 44 are the least secure of the settled entries. Linear A anchors in lists of 6+: 22 of 28 are persons or places, the other 6 the known accounting words",
+    "kind": "count"
+   }
+  ],
+  "detail": "This is the calibration the proposal needs before any Linear A output can be trusted. With usage profiles and kind-to-kind transitions as the only score, recovery is weak even between two Greek archives, and local search adds little (0–7 points). The score therefore needs hard constraints where Linear A has signal: arithmetic for totals, goods signs for goods words, geography for places, findspot for formula words, quantities for persons. Step 2 confirmed it: adding Linear B prototypes and the Greek kind-to-kind transitions to Linear A's own labels lowers accuracy (67% → 62% → 60%), because Linear A accounts are bare lists and Greek documents are not. Step 6 combined usage and lists into one score with local search: the list term does not raise accuracy on the labelled (mostly frequent) words — it lowers it from 74% to 67% — but it is the only evidence for words used once, and the Linear B check of list spreading (72%) supports using it there. Steps 8–9 built the per-artifact score the owner asked for and showed its central danger: free search makes every artifact 'make sense' better than the true reading does. A usable score must rank the true Greek reading above everything the search finds; that is now the acceptance test for any new score. Step 10 settles it for usage-based scores: on Greek, kinds chosen by search predict even held-out documents better than the true kinds, and anchoring 90% of words does not let the search recover the rest. 'Making sense' measured by usage cannot single out the true reading; the score needs evidence that only true meanings carry (names found in other archives, places on the map, goods signs, arithmetic, cognates). Next: add those to the score and repeat the blind Greek test; then add meanings within kinds where a check exists. Gold kinds for 191 Linear B words are in analysis/lb_gold.py (coarse classes from standard Mycenaean readings). Step 11 tried cognate matching (Luo, Cao & Barzilay 2019; Luo et al. 2021 used neural versions): Linear A words read with Linear B values were matched to 14 public word lists of candidate languages. Calibrated on Linear B, the method only finds Greek when the Greek list is built from the very words tested; with those held out, Greek's excess falls to 1.30 on Knossos words (p 0.16) and 2.15 on words from all sites (p 0.0004); Knossos Linear B is rich in Minoan names, as is Linear A. At Linear A's size and with lists of a few hundred to two thousand words, matching by written form has no power to identify a language, so the Linear A results (nothing above 1.5×) neither support nor exclude any candidate. Larger lists (a full Greek, Akkadian or Hittite dictionary) would add chance matches as fast as true ones unless meanings are checked too: next, match only where the gloss fits the word's kind and slot. Prior work: the ancient-scripts-datasets repository (Nacryos 2026) ran a reimplementation of Luo et al.'s phonetic-prior model on Linear A against 18 languages (Phrygian ranked first, Hittite last); its own validation run on known languages ranks Latin last of five for Oscan, so that ranking carries no weight either. Step 12 pooled the evidence instead: whole sound profiles of the vocabularies. This works on Linear B (an independent Greek list is closer than any other language by a wide margin, even for name-heavy Knossos). On Linear A it gives no stable answer: Anatolian lists (Lycian, Hittite) are closest on all features, Hurrian on sounds alone, and Greek moves from 9th to 3rd once o and u are merged — the scarcity of o is most of what separates Linear A from Greek. Lists compiled as stems or citation forms distort length and endings, so the next comparison should use material compiled the same way in every language: personal names, which are also Linear A's largest word class. Step 13 compared personal names. Linear A names sit closest to the Hittite-archive names on vowels (a- and i-rich, almost no o) and closest to Knossos Linear B names on consonants and length — the latter fits finding that Knossos Linear B keeps Minoan names. Whether the vowel closeness is Anatolian or just 'non-Greek written in cuneiform' needs names of other languages in the same transcription (Akkadian, Aramaic, Hurrian, Urartian, Elamite): the Neo-Assyrian prosopography network data (Jauhiainen & Alstola 2022) labels each name's language. Step 13b answered that: against nine languages in one cuneiform transcription, Linear A names sit about equally close to Egyptian, Iranian, Anatolian, West Semitic, Elamite and Aramaic names (0.25–0.32), far from Akkadian and Phoenician, and farthest from Greek. The Hittite-archive closeness is therefore not specifically Anatolian; name profiles separate Greek from non-Greek and little else at Linear A's size. Step 14 checked whether the confidence attached to each kind can be believed: on Linear B at Linear A's size, words given 90%+ were right 90% of the time and words given 70–90% about 70%; lower shares overstate. The site now shows a calibrated 'is probably a …' for the 34 Linear A words with 70%+ agreement, with the Linear B hit rate for that level. Step 15 did the same for kinds spread along lists: one labelled neighbour gives about 60% on Linear B, two or more about 80%; each list-spread Linear A word now carries the rate for its evidence. Step 16 began the constraint-optimisation plan (CLAUDE.md): an evidence store with one row per word and factor (data/evidence.json), a larger Linear B key, and a new factor — a word whose quantity is 1 is a person about half the time on Linear B, and four times in five when its list neighbours agree. That raises the Linear A words with a kind at 80%+ from 61 to 87. Step 17: passing beliefs along lists helps a little on Linear B when the coupling is weak and makes the solver overconfident when it is strong; on Linear A's own labelled words it does worse than guessing the commonest kind, because the quantity pattern of each kind differs between the scripts. Consequences: a new gate (a factor must also beat the commonest kind on Linear A's own labels, leave-one-out), the '100+ means place' half of the quantity factor is withdrawn, and the per-word evidence store stays the result of record. Step 18 added anchors from published Linear B name matches; they agreed with what the evidence store already said (9 of 9 rows) and, used as anchors, lift the words with a kind at 80%+ to 129. Step 19 began the concept inventory: 15 semantic fields with their Linear B frequencies. Its first use is a warning: very frequent words are almost never personal names in Linear B, so Linear A's frequent 'persons' need a second look (designation, recipient group or term) before the frequency prior is admitted as a factor (it must pass the transfer gate first). Step 22: unlike form matching alone, matching that also requires the meaning to fit does identify Greek in Linear B, even with a lexicon of Greek a thousand years younger. This is the usable form of the language prior. For Linear A it needs two things we do not yet have: glossed lexicons of the candidate languages on the working machine, and more Linear A words with a field finer than 'transaction' or 'religious' (40 terms give 74% power, 15 give under a third). Step 23 ran the language hypotheses. The method separates Greek from Hebrew for Linear B, as it should. For Linear A nothing shows, and the bottleneck is now explicit: lexicons of a few hundred glossed words are useless (large Akkadian, Hittite and Luwian glossaries are needed), and Linear A has about 15 terms with a field where 40 or more are needed. Step 35 treated the totals as constraints: one plain rule (a total covers everything since the previous total, or since KI-RO) explains the totals about as well as any per-tablet choice of rule, far above chance. KU-RO as a sum line is solid; the totals hold no further information about sections or about fraction values other than 1/2. Step 39 removed the lexicon bottleneck for Hittite: a lexicon of 11,779 attested forms finds nothing for Linear A, while correctly finding nothing Greek-like in Linear B. Steps 41-43 grew the dictionary without new texts: a second round of list votes, the coarser but safer class 'name (person or place)', groups told from individuals by counts of people, and a weak entry-slot rate for sites without anchors. KU-PA-RI (Petras) was rechecked: it is counted with 50 men and grain, so the published reading as a place (or the men of a place) stands and 'cyperus' does not fit.",
+  "caveat": "Exploratory design: two feature sets were tried (the second adds 'closes a list of 3+' and 'in a list of 3+'); both are reported here and the second is the one in the script. Knossos and Pylos archives hold different series, which itself makes transfer hard; Linear A's outside labels are few (22 words with 2+ uses). Audit 14 Dec: each step quotes the numbers as they stood on its date. The derived tables (concept_prior, frequency_prior, crosssite, ending_classes, transaction_fields, voi_signs, voi_anchors, sign_variants) were regenerated on the evidence store of 12 Dec; steps 29 and 33 are restated from them, the other step rows are left as dated.",
+  "data": [
+   "meaning_search",
+   "meaning_search_semi",
+   "total_words",
+   "kind_ensemble",
+   "list_homogeneity",
+   "combined_kinds",
+   "formula_slot2",
+   "doc_score_min4",
+   "score_search",
+   "score_search_prior",
+   "truth_test",
+   "cognate_scan.json",
+   "cognate_scan_strict.json",
+   "cognate_scan_lb.json",
+   "cognate_scan_lb_strict.json",
+   "profile_match.json",
+   "profile_match_ou.json",
+   "name_profiles.json",
+   "name_profiles_pna.json",
+   "name_profiles_pna_ou.json",
+   "kind_calibration.json",
+   "list_calibration.json",
+   "evidence.json",
+   "quantity_factor.json",
+   "combine_check.json",
+   "crosssite.json",
+   "solve_kinds.json",
+   "concept_prior.json",
+   "name_vs_group.json",
+   "frequency_prior.json",
+   "offering_classes.json",
+   "language_test.json",
+   "language_hyp.json",
+   "artifact_coverage.json",
+   "unit_lists.json",
+   "voi_anchors.json",
+   "gate_blind_lb.json",
+   "ending_classes.json",
+   "gate_cross_archive.json",
+   "voi_signs.json",
+   "transaction_fields.json",
+   "sealing_words.json",
+   "sign_variants.json",
+   "readings.json"
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Related: cognate-matching methods of Luo, Cao and Barzilay (2019) and Luo et al. (2021); ancient-scripts-datasets (Nacryos 2026).",
+   "ours": "The evidence store, its Linear B calibration and gates, meaning-constrained language matching, the per-artifact score and the KU-RO constraint solve.",
    "checked": "2026-12-08"
   },
   "updated": "2026-12-14"

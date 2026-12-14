@@ -20,9 +20,9 @@ if __name__ == "__main__":
     out = {}
     for site, D in docs.items():
         W = set().union(*D); reach = {w: set().union(*[E for E in D if w in E]) - {w} for w in W}
-        best = max(reach, key=lambda w: len(reach[w])); covered = set(); picks = []
+        best = max(sorted(reach), key=lambda w: len(reach[w])); covered = set(); picks = []
         while len(covered) < len(W) / 2 and len(picks) < len(W):
-            w = max(reach, key=lambda x: len(reach[x] - covered)); picks.append(w); covered |= reach[w] | {w}
+            w = max(sorted(reach), key=lambda x: len(reach[x] - covered)); picks.append(w); covered |= reach[w] | {w}   # sorted: ties by word, not by hash order
         out[site] = dict(lists=len(D), entry_words=len(W), with_evidence_now=sum(1 for w in W if w in led), kind_at_80_now=sum(1 for w in W if led.get(w, {}).get("posterior", 0) >= .8),
                          best_single_anchor=best, words_it_reaches=len(reach[best]), anchors_to_reach_half=len(picks), those_anchors=picks[:8])
     for s, x in sorted(out.items(), key=lambda x: -x[1]["entry_words"])[:10]: print(s, x)
