@@ -100,6 +100,7 @@ for q, n in (("grammar", "ansGrammar"), ("classes", "ansClasses"), ("polity", "a
     for s, m in (("1.0", "One"), ("2.0", "Two"), ("4.0", "Four")): put(n + m, pc(Q[q][s]["power"]), "answerability")
 put("ansDeptQuarter", pc(Q["departments"]["0.25"]["power"]), "answerability")
 P = J("specialisation"); g = P["HT"]["goods_kappa_one_class_per_tablet"]
+put("specHtTablets", P["HT"]["tablets"], "specialisation"); put("specHtHands", P["HT"]["hands"], "specialisation"); put("specKnLo", f2(g["KN"]["p5"]), "specialisation"); put("specKnHi", f2(g["KN"]["p95"]), "specialisation"); put("specPyLo", f2(g["PY"]["p5"]), "specialisation"); put("specPyHi", f2(g["PY"]["p95"]), "specialisation"); assert g["KN"]["share_at_or_below_minoan"] == 0 and g["PY"]["share_at_or_below_minoan"] == 0
 put("specHt", f2(g["minoan"]), "specialisation"); put("specKn", f2(g["KN"]["mean"]), "specialisation"); put("specPy", f2(g["PY"]["mean"]), "specialisation")
 put("specRoomEight", f2(g["PY Room 8"]["mean"]), "specialisation"); put("specKnOffice", f2(g["KN I3"]["mean"]), "specialisation")
 s = P["HT_seal_vs_mark_family"]; put("sealNodules", s["nodules_with_scribe"], "specialisation"); put("sealHand", f2(s["seal_vs_nodule_scribe_kappa"]), "specialisation"); put("sealMark", f2(s["kappa"]), "specialisation")
