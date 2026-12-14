@@ -1,22 +1,60 @@
-{
- "audit": "paper scripts, 1: analysis/net/specialisation.py",
- "date": "2026-12-13",
- "run": "PYTHONHASHSEED=0, default DRAWS; 25 s; output compared with the committed data/specialisation.json, which was then restored",
- "reproducible_to_the_digit": false,
- "why": "one seeded generator runs through all the matched draws, so any change in draw order shifts every later sample",
- "observed_values": "all Minoan observed values identical except those that use random draws themselves (Zakros kappa -0.084 vs -0.095; Khania 0.026 vs 0.028)",
- "headline_checks": {
-  "HT goods kappa": "0.062 both runs; Knossos matched 0.713 vs 0.723, Pylos 0.535 both; no matched draw at or below HT in either run",
-  "single-commodity tablets": "0.115; KN 0.81 vs 0.80, PY 0.65 vs 0.69; 0-1% of draws at or below",
-  "rooms": "-0.01; KN 0.42 vs 0.41, PY 0.21 vs 0.23",
-  "raw logograms": "0.057 vs 0.058",
-  "seal vs mark family": "0.767 both, shuffled p 0.002 both",
-  "words by 3+ hands": "11 at HT both; KN 0.84 vs 0.75, PY 4.2 vs 4.0"
+[
+ {
+  "audit": "paper scripts, 1: analysis/net/specialisation.py",
+  "date": "2026-12-13",
+  "run": "PYTHONHASHSEED=0, default DRAWS; 25 s; output compared with the committed data/specialisation.json, which was then restored",
+  "reproducible_to_the_digit": false,
+  "why": "one seeded generator runs through all the matched draws, so any change in draw order shifts every later sample",
+  "observed_values": "all Minoan observed values identical except those that use random draws themselves (Zakros kappa -0.084 vs -0.095; Khania 0.026 vs 0.028)",
+  "headline_checks": {
+   "HT goods kappa": "0.062 both runs; Knossos matched 0.713 vs 0.723, Pylos 0.535 both; no matched draw at or below HT in either run",
+   "single-commodity tablets": "0.115; KN 0.81 vs 0.80, PY 0.65 vs 0.69; 0-1% of draws at or below",
+   "rooms": "-0.01; KN 0.42 vs 0.41, PY 0.21 vs 0.23",
+   "raw logograms": "0.057 vs 0.058",
+   "seal vs mark family": "0.767 both, shuffled p 0.002 both",
+   "words by 3+ hands": "11 at HT both; KN 0.84 vs 0.75, PY 4.2 vs 4.0"
+  },
+  "weaker_than_stated": {
+   "Khania vs Knossos": "share of matched Knossos draws at or below Khania 0.02 vs 0.12 between runs; Khania was already recorded as not decisive",
+   "Zakros": "its own kappa moves by 0.01 between runs; the paper prints one value"
+  },
+  "logic_review": "commodity classes cover the archives comparably (documents with a classed sign: HT 64%, KN 79%, PY 65%; unclassed signs are measures and syllabic abbreviations). Matched sampling draws hands without replacement with at least as many tablets as the slot. No error that changes a verdict.",
+  "verdict": "Haghia Triada result reproduces; null means vary by 0.01-0.05 between runs. Small-archive comparisons (Khania, Zakros) vary more and should be quoted as ranges."
  },
- "weaker_than_stated": {
-  "Khania vs Knossos": "share of matched Knossos draws at or below Khania 0.02 vs 0.12 between runs; Khania was already recorded as not decisive",
-  "Zakros": "its own kappa moves by 0.01 between runs; the paper prints one value"
+ {
+  "audit": "paper scripts, 2: analysis/net/seal_control.py",
+  "date": "2026-12-13",
+  "run": "PYTHONHASHSEED=0, defaults; 11 s",
+  "reproducible_to_the_digit": true,
+  "differences": 0,
+  "logic_review": "pair-count kappa (same-actor pairs agreeing on the target, chance-corrected by different-actor pairs) is computed correctly; Thebes seal letters, scribes and logograms are read from the same nodules. The permutation p for objects with several words fixes one draw while the observed value averages over draws: a small mismatch that cannot move p values of 0.0001-0.002.",
+  "verdict": "reproduces exactly; no verdict-changing error"
  },
- "logic_review": "commodity classes cover the archives comparably (documents with a classed sign: HT 64%, KN 79%, PY 65%; unclassed signs are measures and syllabic abbreviations). Matched sampling draws hands without replacement with at least as many tablets as the slot. No error that changes a verdict.",
- "verdict": "Haghia Triada result reproduces; null means vary by 0.01-0.05 between runs. Small-archive comparisons (Khania, Zakros) vary more and should be quoted as ranges."
-}
+ {
+  "audit": "paper scripts, 3: analysis/net/office_test.py",
+  "date": "2026-12-13",
+  "run": "PYTHONHASHSEED=0, DRAWS=10000 as committed (the script's default is 2,000); 59 s",
+  "reproducible_to_the_digit": false,
+  "headline_checks": {
+   "Khania minor hands": "kappa 0.520 vs 0.524, p 0.023 vs 0.018",
+   "Haghia Triada": "all values within 0.003",
+   "Zakros": "kappa_minor -0.016 vs -0.068, p 0.42 vs 0.54 (not significant either way)"
+  },
+  "logic_review": "reuses specialisation.py's functions; the largest hand is dropped on both sides before matching. No error found.",
+  "note": "the committed file needs DRAWS=10000; the default would give 2,000 draws",
+  "verdict": "reproduces within noise; verdicts unchanged"
+ },
+ {
+  "audit": "paper scripts, 4: analysis/net/desk_test.py",
+  "date": "2026-12-13",
+  "run": "PYTHONHASHSEED=0, both variants; 10 s each",
+  "reproducible_to_the_digit": true,
+  "differences": 0,
+  "headline_checks": {
+   "all words": "HT 0.143 vs 0.43-0.60 in Mycenaean archives and offices, at most 3% of draws as low",
+   "goods-bound words removed": "HT 0.03 vs KN 0.31 (17% as low), PY 0.21 (15%), PY Room 8 -0.09 (79%): no separation"
+  },
+  "logic_review": "links are built from words only; goods never enter the links. The second variant shows the separation rests on commodity-specific words; the paper says so in the same sentence. The community version (kappa_desk) does not separate either (HT -0.01 vs PY 0.22, 12% as low) and is not quoted.",
+  "verdict": "reproduces exactly; the paper's wording matches both variants"
+ }
+]

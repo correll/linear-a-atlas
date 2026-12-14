@@ -1148,3 +1148,4 @@
 - 13 Dec: Z279 corrects Z278: each fixed formula word is followed directly by the next at the same rate (17 of 22 transitions); one contiguous four-word chain, last pair not special.
 - 13 Dec: formula-grammar thread closed (status in CLAUDE.md): a contiguous chain is neutral between the published role models.
 - 13 Dec: paper audit 1, specialisation.py: Haghia Triada headline numbers reproduce; nulls vary 0.01-0.05 between runs; Khania/Zakros comparisons vary more.
+- 13 Dec: paper audits 2-4: seal_control and desk_test reproduce exactly, office_test within noise (needs DRAWS=10000); no verdict changes.
