@@ -2800,43 +2800,6 @@
   }
  },
  {
-  "id": "sitechannels",
-  "area": "Places and administration",
-  "status": "against",
-  "added": "2026-12-09",
-  "title": "No two Linear A sites share more words, names, signs or goods than chance: the text network cannot map Minoan polities",
-  "claim": "Fifteen Cretan sites with 3+ inscribed documents were compared pair by pair on five text channels (shared word types, shared personal names, shared terms, shared signs weighted by rarity, commodity profiles), each against 10,000 shuffles of the documents' site labels within object type, plus two fixed channels (sealing rings impressed at both sites; overlap of production evidence in the site archaeology). With the Zakros tablets correctly typed as tablets, no pair stands out once the 105 pairs are allowed for (best pair: words Malia–Syme, any pair this high by chance 0.24; signs Haghia Triada–Tylissos, 0.77); on tablets alone the best pair has z 0.02. Haghia Triada and Zakros share 13 word types (KU-RO, KI-RA, SI-TU and the names A-RI-NI-TA, PA-JA-RE, SA-MA, U-*49) and three sealing rings, but no more words than two archives of their size share by chance. Linear B behaves the same way: no pair of archives (Knossos, Pylos, Thebes, Mycenae, Tiryns, Khania) shares more words than chance. The ring links (Haghia Triada, Zakros, Knossos, Gournia) are therefore not echoed in the texts, and the site network is too thin to decide between Knossian control and independent polities. Prior work: Palmer 1995 and Schoep 1999 (administrative differences between sites, read as independent administrations), Kyriakidis 2003 (comparison of LM IB archives).",
-  "numbers": [
-   {
-    "label": "Best site pair, shared word types (15 sites, 105 pairs)",
-    "observed": "Malia–Syme z 5.4 (one shared word)",
-    "control": "any pair this high by chance 0.24 (10,000 shuffles within object type)",
-    "kind": "control"
-   },
-   {
-    "label": "Haghia Triada–Zakros (3 shared sealing rings)",
-    "observed": "13 shared word types",
-    "control": "no more than chance (z < 1 on every text channel)",
-    "kind": "control"
-   },
-   {
-    "label": "Tablets only (9 sites)",
-    "observed": "best pair z 0.02 (words), 1.8 (signs)",
-    "control": "any pair this high 1.0 and 0.64"
-   },
-   {
-    "label": "Linear B archives (6 sites, same test)",
-    "observed": "no pair shares more words than chance (all z < 0); goods profiles overlap (Thebes–Tiryns, Mycenae–Thebes)",
-    "control": "2,000 shuffles within series letter"
-   }
-  ],
-  "sources": [
-   "data/site_channels.json",
-   "data/site_channels_lb.json",
-   "analysis/net/site_channels.py"
-  ]
- },
- {
   "id": "distancedecay",
   "area": "Places and administration",
   "status": "against",
@@ -5126,14 +5089,22 @@
     "observed": "3 of 20",
     "control": "15.0 expected (words 15 of 28): no excess, fewer",
     "kind": "matched"
+   },
+   {
+    "label": "Ligature types shared by a pair of sites against shuffled site labels (Z308)",
+    "observed": "Haghia Triada / Khania 13",
+    "control": "28.6 expected (z -5.4): fewer than free mixing would give; Knossos / Pylos 3 against 23.7",
+    "kind": "control"
    }
   ],
   "detail": "Shared ligatures include OLE+KI, OLE+MI, OLE+NE, OLE+RI, OLE+TA, OLE+TU, OLE+U, GRA+PA, GRA+F, CYP+E, *304+PA, MI+JA+RU and MI+JA+I. Linear B words on 3+ documents are about as local (34% at 2+ sites) as Linear A's (31%), in line with 'Vocabulary is local, but so is Linear B's'. What stands out is the Linear A ligatures: 58% shared, against 36% for Linear B ligatures.",
-  "caveat": "Haghia Triada supplies most documents; only ligatures and words without damage marks counted. With the faces of one tablet merged into one document: 14 of 21 ligatures vs 11 of 29 words (p 0.04). Prior work: Salgarella (2020) tabulates the wine (VIN) ligatures by site; this finding extends the comparison to all commodity ligatures and sets them against words. Z307 (14 Dec): the excess holds against words on exactly as many documents, but 15 of the 17 shared ligatures involve Haghia Triada (with Khania or Tylissos); 'shared across Crete' in the claim should be read as 'shared between Haghia Triada and each of the others'.",
+  "caveat": "Haghia Triada supplies most documents; only ligatures and words without damage marks counted. With the faces of one tablet merged into one document: 14 of 21 ligatures vs 11 of 29 words (p 0.04). Prior work: Salgarella (2020) tabulates the wine (VIN) ligatures by site; this finding extends the comparison to all commodity ligatures and sets them against words. Z307 (14 Dec): the excess holds against words on exactly as many documents, but 15 of the 17 shared ligatures involve Haghia Triada (with Khania or Tylissos); 'shared across Crete' in the claim should be read as 'shared between Haghia Triada and each of the others'. Z308: against documents' site labels shuffled, every pair of sites shares fewer ligatures than expected, so ligatures are local too - only less local than words. No channel between particular sites is shown.",
   "data": [
    "ligatures_sites",
    "data/z307_key.json",
-   "data/z307_result.json"
+   "data/z307_result.json",
+   "data/z308_key.json",
+   "data/z308_result.json"
   ],
   "publication": {
    "status": "partly published",
@@ -5141,6 +5112,50 @@
    "ours": "The extension to all commodity ligatures, set against words.",
    "checked": "2026-12-08"
   },
+  "updated": "2026-12-14"
+ },
+ {
+  "id": "sitechannels",
+  "area": "Places and administration",
+  "status": "against",
+  "added": "2026-12-09",
+  "title": "No two Linear A sites share more words, names, signs or goods than chance: the text network cannot map Minoan polities",
+  "claim": "Fifteen Cretan sites with 3+ inscribed documents were compared pair by pair on five text channels (shared word types, shared personal names, shared terms, shared signs weighted by rarity, commodity profiles), each against 10,000 shuffles of the documents' site labels within object type, plus two fixed channels (sealing rings impressed at both sites; overlap of production evidence in the site archaeology). With the Zakros tablets correctly typed as tablets, no pair stands out once the 105 pairs are allowed for (best pair: words Malia–Syme, any pair this high by chance 0.24; signs Haghia Triada–Tylissos, 0.77); on tablets alone the best pair has z 0.02. Haghia Triada and Zakros share 13 word types (KU-RO, KI-RA, SI-TU and the names A-RI-NI-TA, PA-JA-RE, SA-MA, U-*49) and three sealing rings, but no more words than two archives of their size share by chance. Linear B behaves the same way: no pair of archives (Knossos, Pylos, Thebes, Mycenae, Tiryns, Khania) shares more words than chance. The ring links (Haghia Triada, Zakros, Knossos, Gournia) are therefore not echoed in the texts, and the site network is too thin to decide between Knossian control and independent polities. Prior work: Palmer 1995 and Schoep 1999 (administrative differences between sites, read as independent administrations), Kyriakidis 2003 (comparison of LM IB archives).",
+  "numbers": [
+   {
+    "label": "Best site pair, shared word types (15 sites, 105 pairs)",
+    "observed": "Malia–Syme z 5.4 (one shared word)",
+    "control": "any pair this high by chance 0.24 (10,000 shuffles within object type)",
+    "kind": "control"
+   },
+   {
+    "label": "Haghia Triada–Zakros (3 shared sealing rings)",
+    "observed": "13 shared word types",
+    "control": "no more than chance (z < 1 on every text channel)",
+    "kind": "control"
+   },
+   {
+    "label": "Tablets only (9 sites)",
+    "observed": "best pair z 0.02 (words), 1.8 (signs)",
+    "control": "any pair this high 1.0 and 0.64"
+   },
+   {
+    "label": "Linear B archives (6 sites, same test)",
+    "observed": "no pair shares more words than chance (all z < 0); goods profiles overlap (Thebes–Tiryns, Mycenae–Thebes)",
+    "control": "2,000 shuffles within series letter"
+   },
+   {
+    "label": "Ligature types shared, 4 sites with 3+ ligature documents (Z308)",
+    "observed": "no pair above chance (best z -1.0; Haghia Triada / Khania 13 against 28.6 expected)",
+    "control": "5,000 shuffles of site labels; family-wise p 1.0",
+    "kind": "control"
+   }
+  ],
+  "sources": [
+   "data/site_channels.json",
+   "data/site_channels_lb.json",
+   "analysis/net/site_channels.py"
+  ],
   "updated": "2026-12-14"
  }
 ]

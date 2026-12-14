@@ -1,0 +1,111 @@
+{
+ "linear_a": {
+  "testable": true,
+  "sites": {
+   "Haghia Triada": 65,
+   "Khania": 65,
+   "Malia": 4,
+   "Zakros": 6
+  },
+  "documents": 140,
+  "pairs": {
+   "Haghia Triada / Khania": {
+    "shared": 13,
+    "expected": 28.61,
+    "z": -5.44,
+    "p": 1.0
+   },
+   "Haghia Triada / Malia": {
+    "shared": 0,
+    "expected": 4.29,
+    "z": -2.21,
+    "p": 1.0
+   },
+   "Haghia Triada / Zakros": {
+    "shared": 2,
+    "expected": 6.13,
+    "z": -1.85,
+    "p": 0.9966
+   },
+   "Khania / Malia": {
+    "shared": 0,
+    "expected": 4.28,
+    "z": -2.22,
+    "p": 1.0
+   },
+   "Khania / Zakros": {
+    "shared": 1,
+    "expected": 6.12,
+    "z": -2.31,
+    "p": 0.9998
+   },
+   "Malia / Zakros": {
+    "shared": 0,
+    "expected": 1.14,
+    "z": -1.01,
+    "p": 1.0
+   }
+  },
+  "best": "Malia / Zakros",
+  "best_z": -1.01,
+  "family_p": 0.9998
+ },
+ "linear_b": {
+  "testable": true,
+  "sites": {
+   "KN": 105,
+   "MY": 6,
+   "PY": 66,
+   "TH": 7
+  },
+  "documents": 184,
+  "pairs": {
+   "KN / MY": {
+    "shared": 2,
+    "expected": 4.9,
+    "z": -2.37,
+    "p": 0.999
+   },
+   "KN / PY": {
+    "shared": 3,
+    "expected": 23.71,
+    "z": -9.55,
+    "p": 1.0
+   },
+   "KN / TH": {
+    "shared": 2,
+    "expected": 5.61,
+    "z": -2.73,
+    "p": 0.9994
+   },
+   "MY / PY": {
+    "shared": 2,
+    "expected": 4.43,
+    "z": -1.92,
+    "p": 0.9936
+   },
+   "MY / TH": {
+    "shared": 1,
+    "expected": 1.34,
+    "z": -0.36,
+    "p": 0.81
+   },
+   "PY / TH": {
+    "shared": 2,
+    "expected": 5.05,
+    "z": -2.3,
+    "p": 0.9984
+   }
+  },
+  "best": "MY / TH",
+  "best_z": -0.36,
+  "family_p": 0.9956
+ },
+ "P1": {
+  "holds": false
+ },
+ "P2": {
+  "holds": false
+ },
+ "reading": "P1 and P2 fail: no pair of sites shares more ligature types than their sizes give - every pair shares fewer. Four sites have three or more documents with a ligature (Haghia Triada 65, Khania 65, Zakros 6, Malia 4; Tylissos has too few to enter). Haghia Triada and Khania share 13 ligature types where shuffled site labels give 28.6 (z -5.4); Haghia Triada and Zakros 2 against 6.1. Linear B is the same and stronger: Knossos and Pylos share 3 against 23.7. So each archive keeps largely its own ligatures, as it keeps its own words; Z307 says only that ligatures are less local than words. There is no Haghia Triada-Khania or Haghia Triada-Tylissos channel to claim, and 'sitechannels' extends to the notation for goods."
+}
