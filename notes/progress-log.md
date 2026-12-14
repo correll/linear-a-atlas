@@ -1126,3 +1126,4 @@
 - 13 Dec: Z259 synthetic corpora with real sign transitions but no real words recover 7.3 hidden consonants vs 19 real: the crib gate rests on shared words.
 - 13 Dec: Z260 cross-script sign company recovers 18/49 known consonants (4.6 by chance), as strong as cribs, but only for frequent signs.
 - 13 Dec: Z261 crib and company channels agree on 13 known signs (8 right, 0.7 by chance) but never on an undeciphered sign; leads *301 ~ Z, *34 ~ R.
+- 13 Dec: Z262 at 10 uses the company channel is right ~1 in 5 and pooling/smoothing do not help. Sound-value thread closed at the corpus-size floor (status in CLAUDE.md).

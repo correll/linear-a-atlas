@@ -1,0 +1,323 @@
+{
+ "signs": 30,
+ "mean_acc_10_uses": {
+  "A": 0.19833333333333333,
+  "B": 0.1883333333333333,
+  "C": 0.10666666666666666
+ },
+ "best": "B",
+ "p_signflip": 0.6781,
+ "null_mean": 0.076,
+ "p_null": 0.03,
+ "per_sign": {
+  "A": {
+   "A": 0.45,
+   "B": 0.4,
+   "C": 0.0
+  },
+  "DA": {
+   "A": 0.1,
+   "B": 0.0,
+   "C": 0.0
+  },
+  "DI": {
+   "A": 0.1,
+   "B": 0.1,
+   "C": 0.0
+  },
+  "DU": {
+   "A": 0.1,
+   "B": 0.0,
+   "C": 0.0
+  },
+  "I": {
+   "A": 0.55,
+   "B": 0.55,
+   "C": 0.0
+  },
+  "JA": {
+   "A": 0.1,
+   "B": 0.1,
+   "C": 0.0
+  },
+  "KA": {
+   "A": 0.6,
+   "B": 0.6,
+   "C": 0.8
+  },
+  "KI": {
+   "A": 0.15,
+   "B": 0.4,
+   "C": 0.8
+  },
+  "KU": {
+   "A": 0.15,
+   "B": 0.15,
+   "C": 0.85
+  },
+  "MA": {
+   "A": 0.25,
+   "B": 0.05,
+   "C": 0.0
+  },
+  "MI": {
+   "A": 0.4,
+   "B": 0.1,
+   "C": 0.0
+  },
+  "NA": {
+   "A": 0.1,
+   "B": 0.0,
+   "C": 0.0
+  },
+  "NE": {
+   "A": 0.1,
+   "B": 0.15,
+   "C": 0.0
+  },
+  "NI": {
+   "A": 0.0,
+   "B": 0.0,
+   "C": 0.0
+  },
+  "NU": {
+   "A": 0.0,
+   "B": 0.0,
+   "C": 0.0
+  },
+  "PA": {
+   "A": 0.6,
+   "B": 0.6,
+   "C": 0.15
+  },
+  "PI": {
+   "A": 0.2,
+   "B": 0.45,
+   "C": 0.0
+  },
+  "RA": {
+   "A": 0.2,
+   "B": 0.05,
+   "C": 0.3
+  },
+  "RE": {
+   "A": 0.3,
+   "B": 0.2,
+   "C": 0.05
+  },
+  "RI": {
+   "A": 0.35,
+   "B": 0.3,
+   "C": 0.1
+  },
+  "RU": {
+   "A": 0.15,
+   "B": 0.35,
+   "C": 0.1
+  },
+  "SA": {
+   "A": 0.1,
+   "B": 0.0,
+   "C": 0.0
+  },
+  "SE": {
+   "A": 0.05,
+   "B": 0.0,
+   "C": 0.0
+  },
+  "SI": {
+   "A": 0.1,
+   "B": 0.0,
+   "C": 0.0
+  },
+  "SU": {
+   "A": 0.0,
+   "B": 0.0,
+   "C": 0.0
+  },
+  "TA": {
+   "A": 0.05,
+   "B": 0.35,
+   "C": 0.0
+  },
+  "TE": {
+   "A": 0.15,
+   "B": 0.2,
+   "C": 0.05
+  },
+  "TI": {
+   "A": 0.0,
+   "B": 0.1,
+   "C": 0.0
+  },
+  "TU": {
+   "A": 0.25,
+   "B": 0.35,
+   "C": 0.0
+  },
+  "U": {
+   "A": 0.3,
+   "B": 0.1,
+   "C": 0.0
+  }
+ },
+ "P1": {
+  "holds": false
+ },
+ "P2": {
+  "holds": false
+ },
+ "P3": {
+  "*118": {
+   "uses": 17,
+   "top3": [
+    "T",
+    "W",
+    "R"
+   ],
+   "method_A": "Z",
+   "method_B": "NW"
+  },
+  "*188": {
+   "uses": 6,
+   "top3": [
+    "W",
+    "K",
+    "V"
+   ],
+   "method_A": "V",
+   "method_B": "V"
+  },
+  "*21F": {
+   "uses": 13,
+   "top3": [
+    "W",
+    "K",
+    "T"
+   ],
+   "method_A": "W",
+   "method_B": "W"
+  },
+  "*301": {
+   "uses": 23,
+   "top3": [
+    "K",
+    "R",
+    "W"
+   ],
+   "method_A": "Z",
+   "method_B": "R"
+  },
+  "*305": {
+   "uses": 8,
+   "top3": [
+    "T",
+    "K",
+    "R"
+   ],
+   "method_A": "Z",
+   "method_B": "T"
+  },
+  "*306": {
+   "uses": 11,
+   "top3": [
+    "W",
+    "K",
+    "P"
+   ],
+   "method_A": "Z",
+   "method_B": "Z"
+  },
+  "*310": {
+   "uses": 6,
+   "top3": [
+    "W",
+    "K",
+    "T"
+   ],
+   "method_A": "J",
+   "method_B": "J"
+  },
+  "*314": {
+   "uses": 5,
+   "top3": [
+    "K",
+    "W",
+    "P"
+   ],
+   "method_A": "PT",
+   "method_B": "PT"
+  },
+  "*34": {
+   "uses": 6,
+   "top3": [
+    "K",
+    "P",
+    "R"
+   ],
+   "method_A": "P",
+   "method_B": "P"
+  },
+  "*47": {
+   "uses": 7,
+   "top3": [
+    "K",
+    "W",
+    "P"
+   ],
+   "method_A": "DW",
+   "method_B": "DW"
+  },
+  "*86": {
+   "uses": 6,
+   "top3": [
+    "W",
+    "K",
+    "P"
+   ],
+   "method_A": "P",
+   "method_B": "V"
+  },
+  "PA3": {
+   "uses": 30,
+   "top3": [
+    "W",
+    "T",
+    "K"
+   ],
+   "method_A": "T",
+   "method_B": "T"
+  },
+  "PU2": {
+   "uses": 12,
+   "top3": [
+    "K",
+    "P",
+    "T"
+   ],
+   "method_A": "PT",
+   "method_B": "PT"
+  },
+  "RA2": {
+   "uses": 20,
+   "top3": [
+    "T",
+    "W",
+    "K"
+   ],
+   "method_A": "T",
+   "method_B": "T"
+  },
+  "TA2": {
+   "uses": 12,
+   "top3": [
+    "W",
+    "K",
+    "T"
+   ],
+   "method_A": "V",
+   "method_B": "W"
+  }
+ },
+ "reading": "Both fail. Thinned to 10 uses (the frequency of the undeciphered signs), 30 frequent known signs get the right consonant 20% of the time with the nearest Linear B sign, 19% with vowels pooled and 11% with smoothing; pooling does not beat the nearest sign (p 0.68), and the pooled method's 19% against 7.6% for renamed values has p 0.03, short of the 0.01 bar. Smoothing pulls every sign toward the commonest series (W, K), as the undeciphered top-3 lists show. So at the undeciphered signs' frequency the company channel is right about one time in five. With Z255-Z261: both value channels are valid on frequent signs and fall to one-in-four or one-in-five at 5-20 uses. The sound-value route has reached the floor set by the corpus size: no undeciphered value can be fixed without more text. The thread is closed here; leads only (*301 ~ Z or K, *34 ~ R)."
+}
