@@ -1,0 +1,10 @@
+{
+ "test": "Z274 Linear A words ending -RU/-RE as account entries",
+ "date": "2026-12-13",
+ "why": "Z266-Z273: seven Linear A words in -RU/-RE recur at Knossos as personal names in -ro. Their Linear A occurrences were inspected before this key (13 of 15 are entries followed by a number, at Haghia Triada, Zakros and Khania), so the seven are left out of the test. Question for the class: do the other -RU/-RE words also stand as entries, as names in lists would?",
+ "design": "Occurrences in data/_scratch/z217_data.json on administrative documents (reg 'admin'); word types of 3+ plain CV/V signs. Group R: types ending -RU or -RE, excluding the seven partners (A-RA-NA-RE, A-TI-RU, DI-DE-RU, KA-SA-RU, KA-TA-RE, PA-JA-RE, QA-QA-RU). Group O: all other such types. Statistic: mean over types of the share of the type's occurrences in slot 'entry'. Null: 10,000 permutations of group labels over types. One-sided (R higher).",
+ "predictions": {
+  "P1": "R's entry share above O's, p < 0.05.",
+  "P2": "Reported: the same with the seven included; site mix of R vs O; share of entries with number 1."
+ }
+}
