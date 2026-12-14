@@ -1,0 +1,88 @@
+{
+ "n_LA_types": 444,
+ "KN | exact": {
+  "real": 7,
+  "synth_mean": 1.73,
+  "synth_p95": 4.0,
+  "p": 0.005
+ },
+ "KN | last vowel -> o": {
+  "real": 14,
+  "synth_mean": 8.2,
+  "synth_p95": 13.0,
+  "p": 0.0398
+ },
+ "KN | last vowel -> other": {
+  "real": 4,
+  "synth_mean": 1.85,
+  "synth_p95": 4.0,
+  "p": 0.1194
+ },
+ "KN | + -jo / -ja": {
+  "real": 2,
+  "synth_mean": 0.81,
+  "synth_p95": 2.0,
+  "p": 0.199
+ },
+ "KN | initial A- dropped": {
+  "real": 1,
+  "synth_mean": 0.06,
+  "synth_p95": 1.0,
+  "p": 0.0597
+ },
+ "KN | union": {
+  "real": 25,
+  "synth_mean": 12.05,
+  "synth_p95": 18.0,
+  "p": 0.005
+ },
+ "PY | exact": {
+  "real": 4,
+  "synth_mean": 1.11,
+  "synth_p95": 3.0,
+  "p": 0.0448
+ },
+ "PY | last vowel -> o": {
+  "real": 2,
+  "synth_mean": 2.75,
+  "synth_p95": 6.0,
+  "p": 0.796
+ },
+ "PY | last vowel -> other": {
+  "real": 2,
+  "synth_mean": 2.28,
+  "synth_p95": 5.0,
+  "p": 0.7114
+ },
+ "PY | + -jo / -ja": {
+  "real": 1,
+  "synth_mean": 0.7,
+  "synth_p95": 2.0,
+  "p": 0.5124
+ },
+ "PY | initial A- dropped": {
+  "real": 0,
+  "synth_mean": 0.04,
+  "synth_p95": 0.0,
+  "p": 1.0
+ },
+ "PY | union": {
+  "real": 9,
+  "synth_mean": 6.46,
+  "synth_p95": 11.0,
+  "p": 0.2189
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": false
+ },
+ "P3": {
+  "holds": false
+ },
+ "P4": {
+  "holds": false
+ },
+ "reading": "P1 holds; P2, P3 and P4 fail. Against synthetic Linear A that keeps its sign-to-sign patterns, exact Knossos matches stay real (7 vs 1.7, p 0.005), and all rules together give 25 matches against 12.1 (p 0.005). But the -o rule (14 vs 8.2, p 0.04), -jo/-ja (2 vs 0.8, p 0.20), another vowel (4 vs 1.9) and A- dropped (1 vs 0.06, p 0.06) are not established one by one, and Pylos exact matches also beat this null (4 vs 1.1, p 0.045). Correction to finding 'namecribs': its 28 vs 3.2 used renamed values; the fair expectation is about 12, so roughly half of the Knossos matches are what Linear A-like syllable strings produce anyway. Minoan words in Knossos Linear B remain beyond chance, but the specific Greek adaptation rules (-o, -a, -jo) cannot be told apart from look-alikes with this corpus. Finding updated in data/findings.json."
+}
