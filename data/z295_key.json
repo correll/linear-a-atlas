@@ -1,0 +1,12 @@
+{
+ "test": "Z295 on Linear A lists that share three or more words, are the numbers after the same words equal, proportional or unrelated?",
+ "date": "2026-12-13",
+ "why": "Z293: eight pairs of account tablets share 3+ words beyond chance. Z294: at Pylos the same words on parallel documents carry related amounts (62% at the pair's commonest ratio against 51%; identical 25% against 10%).",
+ "design": "Unit = one face (a document of the corpus), because a tablet can carry the same list on both faces (HT 95a and b); pairs of faces sharing 3+ word types (2+ signs, no damage, KU-RO, KI-RO, PO-TO-KU-RO left out), of which 2+ carry an amount on both; inscriptions without numerals drop out by construction. A word's amount = the sum of the numerals and fractions between it and the next word; only words occurring once on the face. Statistic as Z294: summed over pairs, shared words at the pair's commonest ratio, over all shared amount-bearing words; and the share with identical amounts. Null: amounts of one face permuted among the shared words, 10,000 draws, seed 295. Power: 2,000 random sets of the same number of Pylos parallels (Z294 data), share of sets whose modal-ratio share exceeds the 95th percentile of the Linear A null. Every pair is listed with its amounts.",
+ "predictions": {
+  "P1": "Shared words at the commonest ratio: beyond the null, p < 0.05.",
+  "P2": "Identical amounts: beyond the null, p < 0.05.",
+  "P3": "At least one pair of 3+ shared amounts not on the same tablet has all its amounts at one ratio other than 1 (a rate); reported, not tested."
+ },
+ "consequence": "P1 or P2 holds: finding 'parallels' (holds) describing copies and rates. Neither holds and the power is 0.8 or more: the parallels are separate transactions with the same parties (finding says so). Neither and low power: open."
+}
