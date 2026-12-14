@@ -1156,3 +1156,4 @@
 - 13 Dec: Mycenae comparison (Z280) added to the paper with a checker entry (39/39); administrative-contrast thread status written.
 - 13 Dec: referee read 1 (front matter): numbers confirmed; abstract scoped to Haghia Triada; title scope and seal-holder wording flagged.
 - 13 Dec: referee read 2 (scribes): five text fixes; Z281 post hoc: Scribe 9 mostly lists people (kappa 0.50 on totalled tablets, p 0.004); upper bound a third, not a quarter.
+- 13 Dec: referee read 3 (seals): seal-holder claim scoped to Haghia Triada in section, abstract and discussion; Khania's weaker tie (0.32 vs 0.85) added.
