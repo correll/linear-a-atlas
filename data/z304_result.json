@@ -1,0 +1,66 @@
+{
+ "linear_a": {
+  "tablets": 30,
+  "pairs": 65,
+  "learned_right": 63,
+  "learned_share": 0.969,
+  "size_right": 56,
+  "size_share": 0.862,
+  "disagree": 11,
+  "learned_right_when_disagree": 9,
+  "p": 0.0327,
+  "later_good_larger": 9,
+  "learned_right_there": 9
+ },
+ "linear_b": {
+  "tablets": 41,
+  "pairs": 66,
+  "learned_right": 57,
+  "learned_share": 0.864,
+  "size_right": 35,
+  "size_share": 0.53,
+  "disagree": 24,
+  "learned_right_when_disagree": 23,
+  "p": 0.0,
+  "later_good_larger": 31,
+  "learned_right_there": 23
+ },
+ "KN": {
+  "tablets": 12,
+  "pairs": 51,
+  "learned_right": 47,
+  "learned_share": 0.922,
+  "size_right": 30,
+  "size_share": 0.588,
+  "disagree": 17,
+  "learned_right_when_disagree": 17,
+  "p": 0.0,
+  "later_good_larger": 21,
+  "learned_right_there": 17
+ },
+ "PY": {
+  "tablets": 29,
+  "pairs": 16,
+  "learned_right": 9,
+  "learned_share": 0.562,
+  "size_right": 6,
+  "size_share": 0.375,
+  "disagree": 7,
+  "learned_right_when_disagree": 5,
+  "p": 0.2266,
+  "later_good_larger": 10,
+  "learned_right_there": 5
+ },
+ "P1": {
+  "testable": true,
+  "holds": true
+ },
+ "P2": {
+  "holds": false
+ },
+ "P3": {
+  "testable": true,
+  "holds": true
+ },
+ "reading": "P1 and P3 hold, P2 fails. In Linear A the two rules mostly coincide: over 65 pairs of goods on 30 tablets the good listed first also has the larger amount in 56 (86%), while the sequence learned from the other tablets is right in 63 (97%). Where the two disagree (11 pairs) the learned sequence is right 9 times (p 0.03), and in all 9 pairs where the later good has the larger amount the sequence still holds. So the order of goods is a rule of its own, but in Linear A it cannot be cleanly separated from size: grain, listed first, is nearly always the largest amount. Linear B separates them: the first good is the larger in only 35 of 66 pairs (53%) while the learned sequence is right in 57 (86%), and wins 23 of 24 disagreements (Knossos 17 of 17; Pylos too few, 5 of 7). The margin in Linear A (9 of 11) is thin."
+}

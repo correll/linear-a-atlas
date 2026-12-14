@@ -1193,3 +1193,4 @@
 - 13 Dec: literature check 4 (amountorder, handscale): no reviewed prior found; Montecchi 2019 unread. Scale-by-hand thread settled as open. Next: use the layout rules on non-accounting and unclear words.
 - 14 Dec: Z302: Linear B gate on rule-breaking first entries untestable (7 cases, 2 classed); step dropped.
 - 14 Dec: Z303: non-vessel texts without numerals share no word pairs (untestable); layout-rules thread settled with nothing gained. Next: is the goods order just the size order?
+- 14 Dec: Z304: goods sequence vs larger-first: LA sequence 97%, size 86%, sequence wins 9 of 11 disagreements (p 0.03); LB sequence 86%, size 53%, 23 of 24. Next: fixed ratios between goods.
