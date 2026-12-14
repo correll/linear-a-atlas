@@ -26,7 +26,7 @@ def counts(S):
     return c, sh
 obs, sh = counts(W); rng = random.Random(293); S = {t: set(W[t]) for t in tabs}; bysite = collections.defaultdict(list)
 for t in tabs:
-    for w in S[t]: bysite[site[t]].append((t, w))
+    for w in sorted(S[t]): bysite[site[t]].append((t, w))   # sorted: python -I ignores PYTHONHASHSEED, set order must not matter
 E = {s: v for s, v in bysite.items() if len(v) >= 4}; null = {2: [], 3: [], 4: []}; NP = int(os.environ.get("NPERM", 2000))
 def sweep(k):
     for s, edges in E.items():

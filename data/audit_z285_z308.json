@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-14",
+ "scope": "analysis/co/z285.py to z308.py (24 pre-registered tests of 13-14 Dec)",
+ "method": "each script rerun to a scratch file and compared field by field with the stored result (readings and hand notes left out)",
+ "identical": [
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  295,
+  296,
+  297,
+  298,
+  299,
+  300,
+  301,
+  302,
+  303,
+  304,
+  305,
+  306,
+  307,
+  308
+ ],
+ "differences": {
+  "z291": "P3 fields were hand-added from printed counts; computed fields identical",
+  "z292": "post hoc power block hand-added; computed fields identical",
+  "z294": "P2 hand-set to untested; computed fields identical",
+  "z293": "non-deterministic null (set order; python -I ignores PYTHONHASHSEED): fixed by sorting; headline unchanged (11 pairs against 2.23, p 0.0005); the 2+ row is now 39 against 22.66, p 0.0005 (stored before: 22.83, p 0.003)"
+ },
+ "general": [
+  "PYTHONHASHSEED=0 has no effect with python -I (isolated mode ignores PYTHON* variables). Twenty reruns under different hash seeds are identical, so those scripts do not depend on set or dict hash order; from now on scripts must sort any set they iterate, not rely on the variable.",
+  "The entry parser of Z298-Z302 drops words with brackets or question marks but not Linear B words with underdotted (damaged) signs; Linear A is unaffected. Not rerun; noted.",
+  "Behind the paper: z285 and z297 rerun identically; paper/check_v3.py passes."
+ ],
+ "not_done": "A line-by-line second read of every script by someone other than their author; the scripts were written and read in the same session."
+}

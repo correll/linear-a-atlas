@@ -1201,3 +1201,4 @@
 - 14 Dec: Z306: SA-RA2/TE exclusion (0 shared vs 3.7, p 0.01) is explained by hands (within hand p 0.27); post hoc only 1 hand writes both vs 4.2 (p 0.016).
 - 14 Dec: Z307: ligatures at 2+ sites 17 of 24 vs 6.8 frequency-matched (p 0.0001), but 15 involve HT; ligaturesites holds, restated. Triage class (a) exhausted. Next: Haghia Triada as the hub.
 - 14 Dec: Z308: no pair of sites shares ligatures beyond size (HT/Khania 13 vs 28.6 expected); no hub. Next: audit of Z285-Z308.
+- 14 Dec: audit of Z285-Z308: 20 of 24 reruns identical; z293 non-deterministic (set order; python -I ignores PYTHONHASHSEED), fixed, headline unchanged; three files had hand-added fields (noted). Next: hash-order audit of the paper's scripts.
