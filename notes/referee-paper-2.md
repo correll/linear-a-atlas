@@ -34,3 +34,9 @@ with tablets, clues or models as actors reworded; why layout clues stay although
    are assigned on single-sign nodules; which accepted readings feed the anchors.
 9. Section 5 shows no record schema and no command output; the replay leaves out existing tablets and never
    adds a new find; a new kind of clue gets one paragraph and no example.
+
+## Status, end of 14 Dec
+
+Items 1 to 9 are answered in paper.tex (see CLAUDE.md entries of 14 Dec) except the title in item 6, which is
+the owner's decision. Not done because no data exist: a test of the hand gain without series-attributed
+hands (item 7), and a run with a truly new find (item 9; KN Zg 57-58 awaits its edition).
