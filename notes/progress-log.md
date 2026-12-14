@@ -1206,3 +1206,4 @@
 - 14 Dec: hash audit 2 (corrects 1): the three changed paper outputs were stale files, not hash order; refreshed (no quoted number moves; Fig. 1A one point 0.40 -> 0.35); Khania seal step fixed and reproduces its stored block; check 39/39.
 - 14 Dec: hash audit 3: all 11 slow rebuild steps reproduce; lexicon_cv.py was hash-order dependent, fixed (LA 22 of 100 splits, LB 89). Hash audit done. Next: files stale against the evidence store.
 - 14 Dec: stale audit 1: list of stored results older than the evidence store / corpus fix they read (data/audit_stale.json); 'holds' findings first.
+- 14 Dec: stale audit 2: ten files behind holding findings - 7 unchanged, 2 stale and refreshed (SigLA replications), affix_ti_ja.py hash-dependent and fixed; no conclusion changed. Note on ciphers.jic.io for the owner.

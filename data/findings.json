@@ -2789,74 +2789,6 @@
   ]
  },
  {
-  "id": "affixinventory",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-07",
-  "title": "Prefix signs stand out in Linear A as much as suffix signs; in Greek, suffixes dominate",
-  "claim": "For every sign, count the words that are another attested word plus that sign in front (prefix) or behind (suffix), against vocabularies reshuffled position by position, with a correction for testing every sign. In Linear B the added-at-the-end signs (-jo, -qe, -de, -o, -e, -ja …) stand out by the dozen and no prefix sign does. In Linear A, prefix and suffix pairs are enriched to the same degree, and only a few signs stand out: prefixes A- and I- and the suffix -ME on lineara.xyz, prefixes A-, SI- and KA- on SigLA. A- stands out on both transcriptions; KA- and SI- are near the line on lineara.xyz.",
-  "numbers": [
-   {
-    "label": "Prefix pairs / suffix pairs over chance, Linear A (782 words)",
-    "observed": "2.2× / 2.3×",
-    "control": "Knossos 2.2× / 3.4×; Pylos 2.6× / 5.6×"
-   },
-   {
-    "label": "Signs that stand out (corrected q < 0.05), Linear A",
-    "observed": "prefixes I- (p 0.0003) and A- (p 0.004, q 0.04); suffix -ME (p 0.0001); 10,000 shuffles",
-    "control": "Knossos: 0 prefixes, 16 suffixes; Pylos: 1 prefix (E-), 19 suffixes"
-   },
-   {
-    "label": "Knossos tablets drawn to Linear A's vocabulary size (782), five draws",
-    "observed": "4–10 suffix signs stand out; 0–2 prefix signs",
-    "control": "suffix pairs 3.8–4.8× chance; prefix pairs 2.3–3.2×",
-    "kind": "control"
-   },
-   {
-    "label": "Replication on SigLA (508 words)",
-    "observed": "prefixes A- (9 vs 2.3), SI- (6 vs 0.9), KA- (4 vs 1.0) stand out; no suffix does",
-    "control": "I- 3 vs 0.9 (q 0.10); -TI 4 vs 0.9 (q 0.06)"
-   },
-   {
-    "label": "KA- and SI- as prefixes on lineara.xyz",
-    "observed": "KA- 5 vs 1.5 (p 0.011); SI- 5 vs 1.6 (p 0.015)",
-    "control": "q 0.06 each after correction"
-   },
-   {
-    "label": "Are the pairs related words? Word and word-plus-one-sign at the same site",
-    "observed": "prefix pairs 46%, suffix pairs 41%",
-    "control": "28–29% for random pairs with the same document counts (p 0.0003, 0.006; 10,000 draws); 22% for pairs that merely share two signs"
-   },
-   {
-    "label": "Matched design: prefix enrichment / suffix enrichment against Linear B drawn to the same number of word types (200 draws, 100 shuffled pseudo-vocabularies each)",
-    "observed": "Linear A 0.94 (all, 785 types); 1.14 (accounts and sealings, 596 types)",
-    "control": "Linear B 0.42 (0.28-0.58); accounts-matched 0.39; no draw as high",
-    "kind": "control"
-   },
-   {
-    "label": "Robustness and known pair (matched balance)",
-    "observed": "without any one prefix sign 0.90-0.97",
-    "control": "Cypriot Greek 0.38 (like Linear B); Eteocypriot 2.50 but on 3 prefix / 1 suffix pairs",
-    "kind": "robustness"
-   }
-  ],
-  "detail": "Examples: I-DA-MA-TE / DA-MA-TE, I-KI-RA / KI-RA; SI-DA-RE / DA-RE, SI-KI-RA / KI-RA, SI-MI-TA / MI-TA; KA-KU-PA / KU-PA, KA-SA-RU / SA-RU, KA-NU-TI / NU-TI. KI-RA takes both I- and SI-. This extends 'Prefix I- is real' and 'Linear A adds endings to words less than Greek does' to every sign at once, and gives SI- and KA- as new prefix candidates. The two members of a pair turn up at the same site and in the same kind of text more often than chance, so most pairs are related words rather than accidents of spelling.",
-  "caveat": "Pairs can arise from unrelated words; the shuffle control accounts for chance on average, not for any one pair. Whole-site vocabularies for Linear A and Linear B; the size-matched Knossos draws take whole tablets. The two Linear A transcriptions agree on A- (10,000 shuffles each) but not on I- or -ME, which rest on libation texts that SigLA mostly lacks. Status raised to 'holds' on 8 Dec for the general pattern (prefixes as strong as suffixes, unlike Greek): it survives split halves (19 of 20 below Knossos), Knossos drawn to the same size, and both transcriptions. Prior work: Duhoux (1978) on Minoan prefixes; Davis (2026, hyp. 23) lists a- and i- as prefixes and -re, -ro, -te, -ti as suffixes.",
-  "data": [
-   "affix_inventory",
-   "affix_inventory_sigla",
-   "affix_kn_subsets"
-  ],
-  "sigla_replication": "partly",
-  "updated": "2026-12-08",
-  "publication": {
-   "status": "partly published",
-   "prior": "Duhoux (1978) on Minoan prefixes; Davis (2026, Undeciphered Aegean Scripts) on Minoan morphology.",
-   "ours": "The every-sign affix test against reshuffled vocabularies is unpublished.",
-   "checked": "2026-12-08"
-  }
- },
- {
   "id": "officetest",
   "area": "Places and administration",
   "status": "holds",
@@ -3756,69 +3688,6 @@
    "data/name_cribs.json"
   ],
   "updated": "2026-12-09"
- },
- {
-  "id": "greekadaptation",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-08",
-  "title": "Knossos Linear B writes Minoan names in -RU and -RE as -ro: seven pairs, eight times chance",
-  "claim": "Take every Linear A word of three or more signs, change the vowel of its last sign to -o, and look for the result in the Linear B tablets. At Knossos 13 such forms exist, against 1.6 expected with Linear A sign values shuffled; at Pylos, far from Crete, 2 against 1.1. More than half of the Linear A forms end in -RE or -RU (7 of 13, against 8% of eligible words), the endings that persons in Linear A lists favour. The Linear B forms stand almost all in personnel and shepherd lists (As, B, Dc, De, Dv): Minoan personal names, given the Greek masculine ending -o(s). Most of the pairs were already known: Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro), and eight of the fourteen pairs below are in published or online lists (A-RA-NA-RE: Gordon 1966; DI-DE-RU, PA-JA-RE, QA-QA-RU, SI-KI-RA, TA-NA-TI, KU-PA-RI: Younger's Linear A Lexicon; KA-SA-RU: later compilations). New here are the test against chance and six candidates: A-TI-RU, KA-TA-RE, TA-NA-TE (beside the known TA-NA-TI), A-KA-TA, A-TA-NA and QA-TI-JU. Refinement (13 Dec, Z265-Z266): against synthetic Linear A that keeps its sound patterns, the -o excess lies entirely in words ending -RE/-RU (7 vs 0.9 expected); the -o forms from other endings (7 vs 6.9) are look-alikes. The adaptation is specific: Minoan names in -RE/-RU appear at Knossos as -ro.",
-  "numbers": [
-   {
-    "label": "Linear A words (3+ signs) whose -o form is a Knossos word",
-    "observed": "13",
-    "control": "1.57 with shuffled sign values (p 0.0001: none of 10,000 shuffles reached 13)"
-   },
-   {
-    "label": "Same with -a and -e instead of -o",
-    "observed": "4 and 0",
-    "control": "0.53 and 0.20 expected (-a p 0.002, 10,000 shuffles): -a forms also exceed chance, but a third as often as -o; -e never",
-    "kind": "control"
-   },
-   {
-    "label": "Same search at Pylos",
-    "observed": "2 (-o), 2 (-a)",
-    "control": "1.06 and 0.51 expected (p 0.29 and 0.10, 10,000 shuffles): no effect away from Crete",
-    "kind": "control"
-   },
-   {
-    "label": "Linear A forms ending in -RE or -RU",
-    "observed": "7 of 13",
-    "control": "33 of 427 eligible words (8%); binomial p 2×10⁻⁵"
-   },
-   {
-    "label": "Replication on SigLA",
-    "observed": "11 at Knossos",
-    "control": "1.30 expected (p 0.0002, 10,000 shuffles); Pylos 1 vs 0.86"
-   },
-   {
-    "label": "Words of 2+ signs (short stems included)",
-    "observed": "48 at Knossos",
-    "control": "24.6 expected (p 0.0001, 10,000 shuffles): about twice chance, many short coincidences"
-   },
-   {
-    "label": "Against synthetic Linear A keeping its sign-to-sign patterns (Z265-Z266, 200 corpora): -o forms at Knossos from words ending -RE/-RU, and from all other endings",
-    "observed": "7 and 7",
-    "control": "0.94 (p 0.005; no corpus reached 7) and 6.9 (p 0.53)",
-    "kind": "phonotactic null (13 Dec)"
-   }
-  ],
-  "detail": "Pairs: A-RA-NA-RE / a-ra-na-ro (KN As, before VIR), A-TI-RU / a-ti-ro (KN Dc, a shepherd), KA-SA-RU / ka-sa-ro (KN Dv), KA-TA-RE / ka-ta-ro, QA-QA-RU / qa-qa-ro (KN As), SI-KI-RA / si-ki-ro, TA-NA-TE and TA-NA-TI / ta-na-to (KN De, a shepherd), A-KA-TA / a-ka-to (KN Dv), A-TA-NA / a-ta-no (KN As). The -a forms are probably women's names (QA-TI-JU / qa-ti-ja before VIR is an exception). One pair is not a name: KU-PA-RI (Petras) / ku-pa-ro, the Linear B word for cyperus (Greek kypeiros), a lead that the Linear A word may be the source of the Greek one, or a coincidence.",
-  "caveat": "A match is a resemblance of three-sign strings, not proof of identity; the shuffle control says how many to expect by chance, not which pairs are right. Exact matches (same spelling in both scripts) are counted in 'Knossos Linear B kept Minoan names' and left out here. Prior work: Steele and Meissner (2017) on the names written in both scripts; Salgarella (2025) on -RU and -RE as Greek -os.",
-  "data": [
-   "greek_adaptation",
-   "greek_adaptation_3plus",
-   "greek_adaptation_sigla"
-  ],
-  "sigla_replication": "yes",
-  "updated": "2026-12-08",
-  "publication": {
-   "status": "partly published",
-   "prior": "Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro, DI-DE-RU / di-de-ro); eight of our fourteen pairs are already listed (Gordon 1966; Younger's Linear A Lexicon; KA-SA-RU, discussed by Gordon in Antiquity, 'Notes on Minoan Linear A', is paired with ka-sa-ro in later compilations); Salgarella (2025) on -RU and -RE as Greek -os; Steele and Meissner (2017).",
-   "ours": "The shuffle test (13 against 1.6), the -RE/-RU excess and six candidate pairs (A-TI-RU, KA-TA-RE, TA-NA-TE, A-KA-TA, A-TA-NA, QA-TI-JU) are unpublished.",
-   "checked": "2026-12-08"
-  }
  },
  {
   "id": "lorenames",
@@ -4877,51 +4746,6 @@
   "updated": "2026-12-14"
  },
  {
-  "id": "affixes9",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-09",
-  "title": "Prefix I- is a real affix and A- probably one (q 0.05); the endings -TI, -TE and -JA are not established once signs keep their positions; JA- only in the formula",
-  "claim": "For each candidate affix, pairs of words differing only by it were counted against reshuffled vocabularies. -TI (5 vs 1.7, p 0.03), -TE (6 vs 1.5, p 0.003), -JA (8 vs 2.3, p 0.002), A- (11 vs 2.5) and I- (9 vs 2.0) exceed chance; JA- does not (1 vs 2.3) outside the offering formula. Words in -TI do not hold a special position on documents (p 0.30).",
-  "numbers": [
-   {
-    "label": "-TE pairs",
-    "observed": "6",
-    "control": "1.5, p 0.003",
-    "kind": "permutation"
-   },
-   {
-    "label": "-JA pairs",
-    "observed": "8",
-    "control": "2.3, p 0.002",
-    "kind": "permutation"
-   },
-   {
-    "label": "JA- pairs",
-    "observed": "1",
-    "control": "2.3",
-    "kind": "permutation"
-   },
-   {
-    "label": "Same pairs against vocabularies whose signs keep their position (data/affix_inventory.json)",
-    "observed": "I- 8 vs 2.0 (q 0.002), A- 11 vs 4.8 (q 0.05)",
-    "control": "-TI 5 vs 1.8 (p 0.017, q 0.13), -TE 6 vs 3.2 (p 0.08), -JA 7 vs 3.8 (p 0.07)"
-   }
-  ],
-  "detail": "Fits Salgarella's 2025 summary (-JA adjectival, -TI/-TE 'from'), Duhoux on prefixes. Example pairs: SI-RU / SI-RU-TE, A-DI-KI-TE / A-DI-KI-TE-TE, DA-KU-SE-NE / DA-KU-SE-NE-TI.",
-  "caveat": "Pair counts are small; the test shows the affixes exist, not what they mean. Audit 13 Dec: the counts above come from a null that shuffles all signs over all positions, which understates how often a common final sign such as -JA or -TE pairs up by chance. With signs kept in their positions the two prefixes stand and the three endings do not reach significance. Triage 14 Dec: the title now states the position-kept result, which is the test that stands; the first three rows (all-position shuffle) are kept for the record only. The paper's prefix/suffix balance (data/affix_matched.json) is a separate, vocabulary-wide measure and agrees in direction.",
-  "data": [
-   "affix_ti_ja"
-  ],
-  "publication": {
-   "status": "partly published",
-   "prior": "Duhoux (1978; 1997) on prefixes; Salgarella (2025 talk) on -JA and -TI.",
-   "ours": "The pair test against reshuffled vocabularies is ours.",
-   "checked": "2026-12-09"
-  },
-  "updated": "2026-12-14"
- },
- {
   "id": "scribefractions",
   "area": "Accounting",
   "status": "open",
@@ -5158,5 +4982,181 @@
    "checked": "2026-12-08"
   },
   "updated": "2026-12-14"
+ },
+ {
+  "id": "affixes9",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Prefix I- is a real affix and A- probably one (q 0.05); the endings -TI, -TE and -JA are not established once signs keep their positions; JA- only in the formula",
+  "claim": "For each candidate affix, pairs of words differing only by it were counted against reshuffled vocabularies. -TI (5 vs 1.7, p 0.03), -TE (6 vs 1.5, p 0.003), -JA (8 vs 2.3, p 0.002), A- (11 vs 2.5) and I- (9 vs 2.0) exceed chance; JA- does not (1 vs 2.3) outside the offering formula. Words in -TI do not hold a special position on documents (p 0.30).",
+  "numbers": [
+   {
+    "label": "-TE pairs",
+    "observed": "6",
+    "control": "1.5, p 0.004",
+    "kind": "permutation"
+   },
+   {
+    "label": "-JA pairs",
+    "observed": "8",
+    "control": "2.3, p 0.002",
+    "kind": "permutation"
+   },
+   {
+    "label": "JA- pairs",
+    "observed": "1",
+    "control": "2.3",
+    "kind": "permutation"
+   },
+   {
+    "label": "Same pairs against vocabularies whose signs keep their position (data/affix_inventory.json)",
+    "observed": "I- 8 vs 2.0 (q 0.002), A- 11 vs 4.8 (q 0.05)",
+    "control": "-TI 5 vs 1.8 (p 0.017, q 0.13), -TE 6 vs 3.2 (p 0.08), -JA 7 vs 3.8 (p 0.07)"
+   }
+  ],
+  "detail": "Fits Salgarella's 2025 summary (-JA adjectival, -TI/-TE 'from'), Duhoux on prefixes. Example pairs: SI-RU / SI-RU-TE, A-DI-KI-TE / A-DI-KI-TE-TE, DA-KU-SE-NE / DA-KU-SE-NE-TI.",
+  "caveat": "Pair counts are small; the test shows the affixes exist, not what they mean. Audit 13 Dec: the counts above come from a null that shuffles all signs over all positions, which understates how often a common final sign such as -JA or -TE pairs up by chance. With signs kept in their positions the two prefixes stand and the three endings do not reach significance. Triage 14 Dec: the title now states the position-kept result, which is the test that stands; the first three rows (all-position shuffle) are kept for the record only. The paper's prefix/suffix balance (data/affix_matched.json) is a separate, vocabulary-wide measure and agrees in direction. Audit 14 Dec: the pair-count script depended on set order (p values moved in the third decimal between runs); now deterministic, figures from that run.",
+  "data": [
+   "affix_ti_ja"
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "Duhoux (1978; 1997) on prefixes; Salgarella (2025 talk) on -JA and -TI.",
+   "ours": "The pair test against reshuffled vocabularies is ours.",
+   "checked": "2026-12-09"
+  },
+  "updated": "2026-12-14"
+ },
+ {
+  "id": "affixinventory",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-07",
+  "title": "Prefix signs stand out in Linear A as much as suffix signs; in Greek, suffixes dominate",
+  "claim": "For every sign, count the words that are another attested word plus that sign in front (prefix) or behind (suffix), against vocabularies reshuffled position by position, with a correction for testing every sign. In Linear B the added-at-the-end signs (-jo, -qe, -de, -o, -e, -ja …) stand out by the dozen and no prefix sign does. In Linear A, prefix and suffix pairs are enriched to the same degree, and only a few signs stand out: prefixes A- and I- and the suffix -ME on lineara.xyz, prefixes A-, SI- and KA- on SigLA. A- stands out on both transcriptions; KA- and SI- are near the line on lineara.xyz.",
+  "numbers": [
+   {
+    "label": "Prefix pairs / suffix pairs over chance, Linear A (782 words)",
+    "observed": "2.2× / 2.3×",
+    "control": "Knossos 2.2× / 3.4×; Pylos 2.6× / 5.6×"
+   },
+   {
+    "label": "Signs that stand out (corrected q < 0.05), Linear A",
+    "observed": "prefixes I- (p 0.0003) and A- (p 0.004, q 0.04); suffix -ME (p 0.0001); 10,000 shuffles",
+    "control": "Knossos: 0 prefixes, 16 suffixes; Pylos: 1 prefix (E-), 19 suffixes"
+   },
+   {
+    "label": "Knossos tablets drawn to Linear A's vocabulary size (782), five draws",
+    "observed": "4–10 suffix signs stand out; 0–2 prefix signs",
+    "control": "suffix pairs 3.8–4.8× chance; prefix pairs 2.3–3.2×",
+    "kind": "control"
+   },
+   {
+    "label": "Replication on SigLA (521 words)",
+    "observed": "prefixes A- (9 vs 2.4), SI- (6 vs 1.0), KA- (4 vs 1.1) stand out; no suffix does",
+    "control": "I- 3 vs 0.9 (q 0.09); -TI 4 vs 1.0 (q 0.12)"
+   },
+   {
+    "label": "KA- and SI- as prefixes on lineara.xyz",
+    "observed": "KA- 5 vs 1.5 (p 0.011); SI- 5 vs 1.6 (p 0.015)",
+    "control": "q 0.06 each after correction"
+   },
+   {
+    "label": "Are the pairs related words? Word and word-plus-one-sign at the same site",
+    "observed": "prefix pairs 46%, suffix pairs 41%",
+    "control": "28–29% for random pairs with the same document counts (p 0.0003, 0.006; 10,000 draws); 22% for pairs that merely share two signs"
+   },
+   {
+    "label": "Matched design: prefix enrichment / suffix enrichment against Linear B drawn to the same number of word types (200 draws, 100 shuffled pseudo-vocabularies each)",
+    "observed": "Linear A 0.94 (all, 785 types); 1.14 (accounts and sealings, 596 types)",
+    "control": "Linear B 0.42 (0.28-0.58); accounts-matched 0.39; no draw as high",
+    "kind": "control"
+   },
+   {
+    "label": "Robustness and known pair (matched balance)",
+    "observed": "without any one prefix sign 0.90-0.97",
+    "control": "Cypriot Greek 0.38 (like Linear B); Eteocypriot 2.50 but on 3 prefix / 1 suffix pairs",
+    "kind": "robustness"
+   }
+  ],
+  "detail": "Examples: I-DA-MA-TE / DA-MA-TE, I-KI-RA / KI-RA; SI-DA-RE / DA-RE, SI-KI-RA / KI-RA, SI-MI-TA / MI-TA; KA-KU-PA / KU-PA, KA-SA-RU / SA-RU, KA-NU-TI / NU-TI. KI-RA takes both I- and SI-. This extends 'Prefix I- is real' and 'Linear A adds endings to words less than Greek does' to every sign at once, and gives SI- and KA- as new prefix candidates. The two members of a pair turn up at the same site and in the same kind of text more often than chance, so most pairs are related words rather than accidents of spelling.",
+  "caveat": "Pairs can arise from unrelated words; the shuffle control accounts for chance on average, not for any one pair. Whole-site vocabularies for Linear A and Linear B; the size-matched Knossos draws take whole tablets. The two Linear A transcriptions agree on A- (10,000 shuffles each) but not on I- or -ME, which rest on libation texts that SigLA mostly lacks. Status raised to 'holds' on 8 Dec for the general pattern (prefixes as strong as suffixes, unlike Greek): it survives split halves (19 of 20 below Knossos), Knossos drawn to the same size, and both transcriptions. Prior work: Duhoux (1978) on Minoan prefixes; Davis (2026, hyp. 23) lists a- and i- as prefixes and -re, -ro, -te, -ti as suffixes.",
+  "data": [
+   "affix_inventory",
+   "affix_inventory_sigla",
+   "affix_kn_subsets"
+  ],
+  "sigla_replication": "partly",
+  "updated": "2026-12-14",
+  "publication": {
+   "status": "partly published",
+   "prior": "Duhoux (1978) on Minoan prefixes; Davis (2026, Undeciphered Aegean Scripts) on Minoan morphology.",
+   "ours": "The every-sign affix test against reshuffled vocabularies is unpublished.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "greekadaptation",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-08",
+  "title": "Knossos Linear B writes Minoan names in -RU and -RE as -ro: seven pairs, eight times chance",
+  "claim": "Take every Linear A word of three or more signs, change the vowel of its last sign to -o, and look for the result in the Linear B tablets. At Knossos 13 such forms exist, against 1.6 expected with Linear A sign values shuffled; at Pylos, far from Crete, 2 against 1.1. More than half of the Linear A forms end in -RE or -RU (7 of 13, against 8% of eligible words), the endings that persons in Linear A lists favour. The Linear B forms stand almost all in personnel and shepherd lists (As, B, Dc, De, Dv): Minoan personal names, given the Greek masculine ending -o(s). Most of the pairs were already known: Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro), and eight of the fourteen pairs below are in published or online lists (A-RA-NA-RE: Gordon 1966; DI-DE-RU, PA-JA-RE, QA-QA-RU, SI-KI-RA, TA-NA-TI, KU-PA-RI: Younger's Linear A Lexicon; KA-SA-RU: later compilations). New here are the test against chance and six candidates: A-TI-RU, KA-TA-RE, TA-NA-TE (beside the known TA-NA-TI), A-KA-TA, A-TA-NA and QA-TI-JU. Refinement (13 Dec, Z265-Z266): against synthetic Linear A that keeps its sound patterns, the -o excess lies entirely in words ending -RE/-RU (7 vs 0.9 expected); the -o forms from other endings (7 vs 6.9) are look-alikes. The adaptation is specific: Minoan names in -RE/-RU appear at Knossos as -ro.",
+  "numbers": [
+   {
+    "label": "Linear A words (3+ signs) whose -o form is a Knossos word",
+    "observed": "13",
+    "control": "1.57 with shuffled sign values (p 0.0001: none of 10,000 shuffles reached 13)"
+   },
+   {
+    "label": "Same with -a and -e instead of -o",
+    "observed": "4 and 0",
+    "control": "0.53 and 0.20 expected (-a p 0.002, 10,000 shuffles): -a forms also exceed chance, but a third as often as -o; -e never",
+    "kind": "control"
+   },
+   {
+    "label": "Same search at Pylos",
+    "observed": "2 (-o), 2 (-a)",
+    "control": "1.06 and 0.51 expected (p 0.29 and 0.10, 10,000 shuffles): no effect away from Crete",
+    "kind": "control"
+   },
+   {
+    "label": "Linear A forms ending in -RE or -RU",
+    "observed": "7 of 13",
+    "control": "33 of 427 eligible words (8%); binomial p 2×10⁻⁵"
+   },
+   {
+    "label": "Replication on SigLA",
+    "observed": "11 at Knossos",
+    "control": "1.32 expected (p 0.0002, 10,000 shuffles); Pylos 1 vs 0.88"
+   },
+   {
+    "label": "Words of 2+ signs (short stems included)",
+    "observed": "48 at Knossos",
+    "control": "24.6 expected (p 0.0001, 10,000 shuffles): about twice chance, many short coincidences"
+   },
+   {
+    "label": "Against synthetic Linear A keeping its sign-to-sign patterns (Z265-Z266, 200 corpora): -o forms at Knossos from words ending -RE/-RU, and from all other endings",
+    "observed": "7 and 7",
+    "control": "0.94 (p 0.005; no corpus reached 7) and 6.9 (p 0.53)",
+    "kind": "phonotactic null (13 Dec)"
+   }
+  ],
+  "detail": "Pairs: A-RA-NA-RE / a-ra-na-ro (KN As, before VIR), A-TI-RU / a-ti-ro (KN Dc, a shepherd), KA-SA-RU / ka-sa-ro (KN Dv), KA-TA-RE / ka-ta-ro, QA-QA-RU / qa-qa-ro (KN As), SI-KI-RA / si-ki-ro, TA-NA-TE and TA-NA-TI / ta-na-to (KN De, a shepherd), A-KA-TA / a-ka-to (KN Dv), A-TA-NA / a-ta-no (KN As). The -a forms are probably women's names (QA-TI-JU / qa-ti-ja before VIR is an exception). One pair is not a name: KU-PA-RI (Petras) / ku-pa-ro, the Linear B word for cyperus (Greek kypeiros), a lead that the Linear A word may be the source of the Greek one, or a coincidence.",
+  "caveat": "A match is a resemblance of three-sign strings, not proof of identity; the shuffle control says how many to expect by chance, not which pairs are right. Exact matches (same spelling in both scripts) are counted in 'Knossos Linear B kept Minoan names' and left out here. Prior work: Steele and Meissner (2017) on the names written in both scripts; Salgarella (2025) on -RU and -RE as Greek -os.",
+  "data": [
+   "greek_adaptation",
+   "greek_adaptation_3plus",
+   "greek_adaptation_sigla"
+  ],
+  "sigla_replication": "yes",
+  "updated": "2026-12-14",
+  "publication": {
+   "status": "partly published",
+   "prior": "Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro, DI-DE-RU / di-de-ro); eight of our fourteen pairs are already listed (Gordon 1966; Younger's Linear A Lexicon; KA-SA-RU, discussed by Gordon in Antiquity, 'Notes on Minoan Linear A', is paired with ka-sa-ro in later compilations); Salgarella (2025) on -RU and -RE as Greek -os; Steele and Meissner (2017).",
+   "ours": "The shuffle test (13 against 1.6), the -RE/-RU excess and six candidate pairs (A-TI-RU, KA-TA-RE, TA-NA-TE, A-KA-TA, A-TA-NA, QA-TI-JU) are unpublished.",
+   "checked": "2026-12-08"
+  }
  }
 ]

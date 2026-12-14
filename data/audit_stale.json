@@ -18,7 +18,7 @@
    "findings": [
     "affixinventory:holds"
    ],
-   "checked": null
+   "checked": "STALE, refreshed: SigLA vocabulary 508 -> 521 words; same signs stand out; -TI q 0.05 -> 0.12"
   },
   {
    "script": "analysis/affix_ti_ja.py",
@@ -27,7 +27,7 @@
    "findings": [
     "affixes9:holds"
    ],
-   "checked": null
+   "checked": "HASH-ORDER DEPENDENT, fixed (vocabulary walked as a set in the shuffle; ties in the rank) and refreshed: p values move in the third decimal, pair counts unchanged; one more word in the position count"
   },
   {
    "script": "analysis/doc_frame.py",
@@ -36,7 +36,7 @@
    "findings": [
     "docframe:holds"
    ],
-   "checked": null
+   "checked": "identical"
   },
   {
    "script": "analysis/greek_adaptation_sigla.py",
@@ -45,7 +45,7 @@
    "findings": [
     "greekadaptation:holds"
    ],
-   "checked": null
+   "checked": "STALE, refreshed: shuffled means by 0.01-0.02; counts unchanged"
   },
   {
    "script": "analysis/kiro.py",
@@ -54,7 +54,7 @@
    "findings": [
     "kiro:holds"
    ],
-   "checked": null
+   "checked": "identical"
   },
   {
    "script": "analysis/ratios.py",
@@ -63,7 +63,7 @@
    "findings": [
     "rations:holds"
    ],
-   "checked": null
+   "checked": "identical"
   },
   {
    "script": "analysis/role_cv.py",
@@ -72,7 +72,7 @@
    "findings": [
     "goodslexicon:holds"
    ],
-   "checked": null
+   "checked": "identical"
   },
   {
    "script": "analysis/sign_configurations.py",
@@ -81,7 +81,7 @@
    "findings": [
     "signsites:holds"
    ],
-   "checked": null
+   "checked": "identical"
   },
   {
    "script": "analysis/sign_sites.py",
@@ -90,7 +90,7 @@
    "findings": [
     "signsites:holds"
    ],
-   "checked": null
+   "checked": "same values; the order of rows in the file follows hash order (not fixed, no number affected)"
   },
   {
    "script": "analysis/stats_more.py",
@@ -99,7 +99,7 @@
    "findings": [
     "quantities:holds"
    ],
-   "checked": null
+   "checked": "same to rounding (one p value differs in its last digits); not refreshed"
   },
   {
    "script": "analysis/vowel_position.py",
@@ -352,7 +352,7 @@
    "findings": [
     "matrix:open"
    ],
-   "checked": null
+   "checked": "stale (documents 1,723 -> 1,735); not refreshed yet - stats_more.py needs a second-seed run first"
   },
   {
    "script": "analysis/stats_more.py",
@@ -361,7 +361,7 @@
    "findings": [
     "goods:open"
    ],
-   "checked": null
+   "checked": "stale, as assoc_matrix; not refreshed yet"
   },
   {
    "script": "analysis/stats_more.py",
@@ -371,7 +371,7 @@
     "wordnet:open",
     "network:open"
    ],
-   "checked": null
+   "checked": "FALSE ENTRY: the file is owned by analysis/word_network.py; stats_more.py would overwrite it with a different table"
   },
   {
    "script": "analysis/vocab_bench.py",
@@ -684,5 +684,32 @@
    "checked": null
   }
  ],
- "rounds": []
+ "rounds": [
+  {
+   "round": 2,
+   "scope": "the ten files behind 'holds' findings",
+   "results": {
+    "data/doc_frame.json": "identical",
+    "data/kiro.json": "identical",
+    "data/ration_ratios.json": "identical",
+    "data/role_cv.json": "identical",
+    "data/sign_configurations.json": "identical",
+    "data/sign_sites.json": "same values; the order of rows in the file follows hash order (not fixed, no number affected)",
+    "data/quantities.json": "same to rounding (one p value differs in its last digits); not refreshed",
+    "data/affix_inventory_sigla.json": "STALE, refreshed: SigLA vocabulary 508 -> 521 words; same signs stand out; -TI q 0.05 -> 0.12",
+    "data/greek_adaptation_sigla.json": "STALE, refreshed: shuffled means by 0.01-0.02; counts unchanged",
+    "data/affix_ti_ja.json": "HASH-ORDER DEPENDENT, fixed (vocabulary walked as a set in the shuffle; ties in the rank) and refreshed: p values move in the third decimal, pair counts unchanged; one more word in the position count",
+    "data/assoc_matrix.json": "stale (documents 1,723 -> 1,735); not refreshed yet - stats_more.py needs a second-seed run first",
+    "data/commodity_pairs.json": "stale, as assoc_matrix; not refreshed yet",
+    "data/word_network.json": "FALSE ENTRY: the file is owned by analysis/word_network.py; stats_more.py would overwrite it with a different table"
+   },
+   "warning": "analysis/stats_more.py writes data/word_network.json and data/sign_position.json, which newer scripts (word_network.py, net/sign_position.py) now own with different contents. Do not run stats_more.py inside the repository until those two writes are removed.",
+   "findings_amended": [
+    "affixes9 (-TE p 0.003 -> 0.004)",
+    "affixinventory (SigLA row: 521 words, -TI q 0.12)",
+    "greekadaptation (SigLA row: expected 1.32)"
+   ],
+   "conclusions_changed": 0
+  }
+ ]
 }

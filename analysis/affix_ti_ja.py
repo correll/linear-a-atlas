@@ -32,7 +32,7 @@ def pairs(V, aff, where):
         if where == "prefix" and s[0] == aff:
             b = "-".join(s[1:])
             if b in V: n += 1; ex.append((b, w))
-    return n, ex
+    return n, sorted(ex)                     # sorted: the examples must not depend on set (hash) order
 def table(V):
     syl = collections.Counter(x for w in V for x in w.split("-"))
     res = {}
@@ -41,11 +41,12 @@ def table(V):
     return res, syl
 def shuffle_null(V, aff, where, N=10000, seed=11):
     rng = random.Random(seed); bylen = collections.defaultdict(list)
-    for w in V: bylen[len(w.split("-"))].append(w.split("-"))
-    pool = [x for w in V for x in w.split("-")]; obs = pairs(V, aff, where)[0]; ge = 0; tot = 0
+    Vs = sorted(V)
+    for w in Vs: bylen[len(w.split("-"))].append(w.split("-"))
+    pool = [x for w in Vs for x in w.split("-")]; obs = pairs(V, aff, where)[0]; ge = 0; tot = 0
     for _ in range(N):
         rng.shuffle(pool); i = 0; V2 = set()
-        for w in V:
+        for w in Vs:
             k = len(w.split("-")); V2.add("-".join(pool[i:i + k])); i += k
         c = pairs(V2, aff, where)[0]; tot += c; ge += c >= obs
     return obs, round(tot / N, 2), round((ge + 1) / (N + 1), 4)
@@ -54,7 +55,7 @@ if __name__ == "__main__":
     for name, seqs in (("Linear A", vocab_la()), ("Linear B Knossos", vocab_lb())):
         V = {w for s in seqs for w in s}; T, syl = table(V); r = {}
         for where, affs in (("suffix", ["TI", "TE", "JA", "NA", "RE"]), ("prefix", ["JA", "A", "I", "U", "DA"])):
-            ranked = sorted(T[where].items(), key=lambda x: -x[1])
+            ranked = sorted(T[where].items(), key=lambda x: (-x[1], x[0]))   # ties by sign name, not by hash order
             for a in affs:
                 if a not in syl: continue
                 obs, exp, p = shuffle_null(V, a, where, N=2000 if name != "Linear A" else 10000)
