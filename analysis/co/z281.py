@@ -14,4 +14,6 @@ res = dict(with_total=test(K), with_total_without_that_hand=test([t for t in K i
            hand_tablets_with_total=[sorted(t[2]) for t in K if t[0] == big], hand_all_tablets_with_goods=[sorted(t[2]) for t in HTg if t[0] == big],
            without_total=dict(tablets=len(HTg) - len(K), kappa=round(float(kappa([t for t in HTg if "KU-RO" not in t[1]], 2000)), 2)))
 res["hand_people_share"] = round(sum("people" in x for x in res["hand_all_tablets_with_goods"]) / len(res["hand_all_tablets_with_goods"]), 2)
-json.dump(res, open(ROOT + "/data/z281_result.json", "w"), indent=1); print(json.dumps(res, indent=1))
+_p = ROOT + "/data/z281_result.json"
+if os.path.exists(_p) and "reading" in json.load(open(_p)): res["reading"] = json.load(open(_p))["reading"]   # keep the written reading on a rebuild
+json.dump(res, open(_p, "w"), indent=1, ensure_ascii=False); print(json.dumps(res, indent=1))

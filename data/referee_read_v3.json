@@ -85,5 +85,29 @@
    "Eteocypriot's balance moves between 2.5 and 3.3 with the number of draws (audit 5); the text already says it rests on too few pairs."
   ],
   "no_data_file": []
+ },
+ {
+  "section": "Discussion, limits, Materials and Methods",
+  "date": "2026-12-13",
+  "confirmed": [
+   "79% and 19 anchors; two to four times more text for political units, more than four for territories",
+   "spelling alternative: Cypriot Greek -1.96 bits at 100 word types; Linear A -0.24 (-0.54 to 0.06); consonant+e signs 2.2 times commoner at word ends",
+   "Thebes 50 nodules",
+   "methods: kappa averaged over 400 class draws; 100 draws per size, 40 for political units; noise 40-60 draws per step",
+   "paper/rebuild_v3.sh already sets the non-default draw counts found in the audit (office test 10,000; affix 200; Cypriot 10,000)"
+  ],
+  "fixed": [
+   "Discussion said 'The Minoan centres ... did not. Their scribes recorded every kind of good'; the results section says the finding is Haghia Triada's. Now 'The largest Minoan archive, written at Haghia Triada ..., was not organised so. Its scribes ...'.",
+   "'tablets from one room' was given the same weight as hands for both palaces; Pylos rooms give 0.21 (8% of matched draws as low as Haghia Triada). Now 'less sharply tablets from one room'.",
+   "Methods: hand-profile sampling '40-500 draws' did not cover the office test (10,000) or the Mycenae comparison (2,000); now 40-10,000.",
+   "Use of AI: 'over two days' is out of date (8-13 Dec); now six days.",
+   "rebuild_v3.sh gained the three scripts the paper now cites (Z280, Z281, Khania seals); z280.py and z281.py keep their written reading when rerun."
+  ],
+  "for_the_owner": [
+   "Methods, political units: the text says pair z-scores against 10,000 shuffles of documents' sites within object type; the answerability question for political units uses 200 shuffles within series per draw. The 10,000 figure is the Linear A site test. One sentence covers both and should be split.",
+   "'survives the controls we could devise' stands next to a control that does not separate the scripts (the word-link test without goods-bound words); the results section says so.",
+   "Three \\todo placeholders remain (co-author debate, AI policy, author block)."
+  ],
+  "no_data_file": []
  }
 ]

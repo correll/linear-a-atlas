@@ -24,4 +24,6 @@ res["oil_merchant"] = dict(tablets=len(OM), hands=len({t[0] for t in OM}), profi
                            kappa=round(float(kappa(OM, 200)), 3) if len(OM) >= 10 and len({t[0] for t in OM}) >= 3 else None)
 res["P1"] = dict(holds=bool(res["share_HT_at_or_above_MY"] < 0.05))
 res["P2"] = dict(testable=res["oil_merchant"]["kappa"] is not None, holds=bool(res["oil_merchant"]["kappa"] is not None and res["oil_merchant"]["kappa"] > res["HT"]["p95"]))
-json.dump(res, open(ROOT + "/data/z280_result.json", "w"), indent=1); print(json.dumps(res, indent=1))
+_p = ROOT + "/data/z280_result.json"
+if os.path.exists(_p) and "reading" in json.load(open(_p)): res["reading"] = json.load(open(_p))["reading"]   # keep the written reading on a rebuild
+json.dump(res, open(_p, "w"), indent=1, ensure_ascii=False); print(json.dumps(res, indent=1))
