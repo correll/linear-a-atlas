@@ -1,0 +1,13 @@
+{
+ "test": "Z275 findings 'knossosnames' and 'values' against the phonotactic null",
+ "date": "2026-12-13",
+ "why": "Both findings count Linear A words of 3+ signs found letter for letter in Linear B (Knossos 7, Pylos 4, all sites 11) against shuffled sign values (0.3-0.7 expected). Z265 showed that null is too weak; its 200-corpus run gave Knossos 7 vs about 1.6 (p 0.005-0.01) and Pylos 4 vs 1.1 (p 0.015-0.045). This run fixes the numbers with 1,000 corpora and adds all sites and SigLA.",
+ "design": "Linear A types of 3+ plain CV/V signs: main corpus (aegean 'lineara') and SigLA (data/sigla_words.json). Linear B word types without brackets or '?': Knossos, Pylos, and all DAMOS sites. Count Linear A types found exactly. Null: 1,000 synthetic corpora per transcription (first-order Markov chain fitted on that transcription's all-plain types of 2+ signs, same size and lengths); PYTHONHASHSEED=0, seed 275. One-sided empirical p with +1 correction.",
+ "predictions": {
+  "P1": "Knossos exact matches above the synthetic corpora, p < 0.01, in the main corpus.",
+  "P2": "Same on SigLA, p < 0.01.",
+  "P3": "All-sites exact matches above, p < 0.01 (finding 'values').",
+  "P4": "Pylos not above, p > 0.05 (the finding's 'not about Linear B in general').",
+  "P5": "Reported: the ratio observed / expected, to replace '20 times'."
+ }
+}
