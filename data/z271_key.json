@@ -1,0 +1,11 @@
+{
+ "test": "Z271 replication of Z266 (-RE/-RU -> -ro at Knossos) on SigLA's readings",
+ "date": "2026-12-13",
+ "why": "Z266 rests on one transcription (GORILA via aegean). SigLA is an independent reading and word division of the same inscriptions (data/sigla_words.json). The names thread's one surviving adaptation result should replicate there.",
+ "design": "Linear A types of 3+ plain CV/V signs from SigLA (subscripts to digits; words with any other sign left out). Rule and Knossos / Pylos vocabularies as Z265-Z267. Null: 200 synthetic corpora from a first-order Markov chain fitted on SigLA's own all-plain types of 2+ signs, same size and lengths. Run with PYTHONHASHSEED=0, seed 271. One-sided empirical p with +1 correction.",
+ "predictions": {
+  "P1": "Knossos: SigLA words ending -RE/-RU with an -o form above the synthetic corpora, p < 0.05.",
+  "P2": "Knossos: other endings not above, p > 0.05.",
+  "P3": "Pylos: -RE/-RU not above, p > 0.05."
+ }
+}
