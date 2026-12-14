@@ -1130,3 +1130,4 @@
 - 13 Dec: Z263 Linear A words match Knossos Linear B with the last sign replaced (68 vs 31 renamed), mostly by -o; but Pylos and first-sign counts also beat the renamed null, so the null is too weak (P2/P3 fail).
 - 13 Dec: Z264 against a phonotactic null the Knossos last-sign matches are ordinary (68 vs 64.6): Z263 was shared sound patterns; namecribs needs the same check.
 - 13 Dec: Z265 CORRECTION: namecribs against a phonotactic null: 25 Knossos matches vs 12 expected (was 28 vs 3.2); exact matches hold, the -o/-jo/A- rules do not individually. Finding amended.
+- 13 Dec: Z266 the -o adaptation survives the phonotactic null only for Linear A words ending -RE/-RU (7 vs 0.94, p 0.005); other endings are look-alikes (7 vs 6.9). Minoan -RE/-RU names -> Knossos -ro.

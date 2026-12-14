@@ -1,0 +1,39 @@
+{
+ "real": {
+  "RE_RU": 7,
+  "other": 7,
+  "matches": [
+   "A-TA-NA",
+   "A-RA-NA-RE",
+   "SI-KI-RA",
+   "QA-QA-RU",
+   "PA-JA-RE",
+   "DI-DE-RU",
+   "TA-NA-TE",
+   "SU-KI-RI-TA",
+   "KA-TA-RE",
+   "KU-PA-RI",
+   "A-KA-TA",
+   "A-TI-RU",
+   "KA-SA-RU",
+   "TA-NA-TI"
+  ]
+ },
+ "synth": {
+  "RE_RU_mean": 0.94,
+  "other_mean": 6.88,
+  "share_RE_RU_mean": 0.116
+ },
+ "p_RE_RU": 0.005,
+ "p_other": 0.5274,
+ "real_share": 0.5,
+ "eligible_RE_RU": 33,
+ "eligible": 427,
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": true
+ },
+ "reading": "Both hold. Against synthetic Linear A with the real sign patterns, Linear A words ending -RE or -RU whose -o form is a Knossos word number 7 (QA-QA-RU, PA-JA-RE, DI-DE-RU, A-RA-NA-RE, KA-TA-RE, A-TI-RU, KA-SA-RU) against 0.94 expected (no synthetic corpus reached 7; p 0.005), while -o forms from all other endings are at chance (7 vs 6.9, p 0.53). So the whole -o adaptation signal sits in one Linear A ending class: Minoan -RE/-RU names appear at Knossos as -ro forms. This survives the null that halved the name-crib count (Z265) and is a specific, testable statement about Minoan name morphology: -RE and -RU behave as one final element (r + vowel) that Greek scribes rendered as the o-stem -ro. Finding 'greekadaptation' refined."
+}
