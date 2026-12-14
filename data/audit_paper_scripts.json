@@ -56,5 +56,33 @@
   },
   "logic_review": "links are built from words only; goods never enter the links. The second variant shows the separation rests on commodity-specific words; the paper says so in the same sentence. The community version (kappa_desk) does not separate either (HT -0.01 vs PY 0.22, 12% as low) and is not quoted.",
   "verdict": "reproduces exactly; the paper's wording matches both variants"
+ },
+ {
+  "audit": "paper scripts, 5: analysis/net/affix_matched.py",
+  "date": "2026-12-13",
+  "run": "PYTHONHASHSEED=0, DRAWS=200 as committed (default 100); 31 s; output written to a scratch file",
+  "reproducible_to_the_digit": true,
+  "differences": 0,
+  "note": "at the default of 100 draws the small Cypriot corpora move (Eteocypriot, 106 word types: balance 2.5 vs 3.3); the Linear A and matched Linear B values move by 0.05 at most",
+  "logic_review": "pairs are counted as word / word minus first sign and word / word minus last sign among types of 3+ signs; the null shuffles signs within each position and word length, which keeps length and positional sign frequencies. No error found.",
+  "verdict": "reproduces exactly at the committed setting"
+ },
+ {
+  "audit": "paper scripts, 6: analysis/net/grammar_matched.py",
+  "date": "2026-12-13",
+  "run": "PYTHONHASHSEED=0, defaults; 6 s; scratch output",
+  "reproducible_to_the_digit": true,
+  "differences": 0,
+  "logic_review": "ending entropy = entropy of last signs minus entropy of middle signs; e/o shares read the vowel correctly for numbered signs (RA2, PA3); Linear B is drawn by whole documents to Linear A's vocabulary size. No error found.",
+  "verdict": "reproduces exactly"
+ },
+ {
+  "audit": "paper scripts, 7: analysis/net/sign_position.py",
+  "date": "2026-12-13",
+  "run": "PYTHONHASHSEED=0 and 7, defaults; 3 s; OUT to scratch",
+  "reproducible_to_the_digit": "yes on the current corpus; hash-seed independent",
+  "differences": "8 numbers differ from the committed file because one Linear A word changed after it was written (corpus correction of HT 17 RA-*164-TI, 9 Dec): RA and TI each lose one use; initial rho 0.676 -> 0.677, final rho 0.16 and both p values unchanged",
+  "logic_review": "shared signs sorted; permutation of the Linear B values; no error found.",
+  "verdict": "stands; the committed file is one corpus correction behind (rounds to the same printed value)"
  }
 ]
