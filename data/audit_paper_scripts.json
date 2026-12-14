@@ -84,5 +84,34 @@
   "differences": "8 numbers differ from the committed file because one Linear A word changed after it was written (corpus correction of HT 17 RA-*164-TI, 9 Dec): RA and TI each lose one use; initial rho 0.676 -> 0.677, final rho 0.16 and both p values unchanged",
   "logic_review": "shared signs sorted; permutation of the Linear B values; no error found.",
   "verdict": "stands; the committed file is one corpus correction behind (rounds to the same printed value)"
+ },
+ {
+  "audit": "paper scripts, 8: analysis/net/channel_ablation.py",
+  "date": "2026-12-13",
+  "run": "PYTHONHASHSEED=0; 5 s; patched copy writing to scratch",
+  "reproducible_to_the_digit": true,
+  "differences": 0,
+  "logic_review": "five folds over sorted key words; neighbour-label features are rebuilt from the training labels of each fold, so test labels do not leak; the paired bootstrap compares the combination with the best single channel chosen on the same data, which works against the combination. No error found.",
+  "verdict": "reproduces exactly (Linear B combined vs best single p 0.0085; Linear A p 0.37)"
+ },
+ {
+  "audit": "paper scripts, 9: analysis/answer/answerability.py",
+  "date": "2026-12-13",
+  "run": "PYTHONHASHSEED=0, DRAWS=100, OUTF to scratch; seven points of four questions (the polity points, 20-40 draws, were not rerun)",
+  "points": {
+   "grammar 0.5": "0.74 = 0.74",
+   "grammar 1": "1.0 = 1.0",
+   "departments 0.125": "0.94 = 0.94",
+   "departments 0.25": "1.0 = 1.0",
+   "classes 1": "0.79 = 0.79",
+   "territory 4": "0.62 = 0.62",
+   "territory 2": "committed 0.40, rerun 0.35 (three identical reruns)"
+  },
+  "difference": "territory at twice Linear A's size gives 0.35 here against 0.40 committed, with the same first draw. The rerun is stable on this machine; the likely cause is the eigenvector split (ties at the median, or a different linear-algebra build where the committed file was made). The paper prints no number for this point and the figure shows it below the 80% line either way.",
+  "logic_review": "each question x size has its own seeded stream; samples are whole documents drawn to a token target; success criteria are fixed in the code. No error found.",
+  "verdict": "reproduces on six of seven points; the seventh differs by 5 draws in 100 and changes no statement"
+ },
+ {
+  "summary": "All nine scripts behind science-v3.tex audited 13 Dec. Exact: seal_control, desk_test, affix_matched (DRAWS=200), grammar_matched, channel_ablation. Within noise: specialisation, office_test (DRAWS=10000), answerability (one point), sign_position (one corpus correction behind). No verdict changes. To quote as ranges rather than single values: Khania and Zakros matched comparisons. Settings needed to regenerate the committed files: office_test DRAWS=10000, affix_matched DRAWS=200, answerability DRAWS=100."
  }
 ]
