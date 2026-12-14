@@ -1,0 +1,1396 @@
+{
+ "summary_before": {
+  "word_types": 991,
+  "with_evidence": 380,
+  "something_at_80": 155,
+  "posterior_80": 128,
+  "probable_50_80": 168,
+  "two_or_more_factors": 72,
+  "conflicts": 34
+ },
+ "summary_after": {
+  "word_types": 994,
+  "with_evidence": 381,
+  "something_at_80": 157,
+  "posterior_80": 130,
+  "probable_50_80": 168,
+  "two_or_more_factors": 72,
+  "conflicts": 34
+ },
+ "bits_before": 1369.4,
+ "bits_after": 1361.5,
+ "words_moved": 42,
+ "newly_at_80": [
+  "SE-TO-I-JA",
+  "TU-RU-SA"
+ ],
+ "no_longer_at_80": [],
+ "relabelled": [
+  "*21F-*118",
+  "A-JA",
+  "A-MA",
+  "DA-SI-*118",
+  "TU-RU-SA"
+ ],
+ "clue_rows_gained": {
+  "anchor": 1,
+  "usage": 55
+ },
+ "clue_rows_lost": {
+  "usage": 55
+ },
+ "totals_changed": {},
+ "moved": [
+  {
+   "word": "*21F-*118",
+   "before": {
+    "label": "name",
+    "p": 0.843,
+    "kind": "person",
+    "posterior": 0.735,
+    "name_class": 0.843,
+    "bits": 3.47,
+    "factors": [
+     "list",
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "person",
+    "p": 0.892,
+    "kind": "person",
+    "posterior": 0.892,
+    "name_class": 0.941,
+    "bits": 5.04,
+    "factors": [
+     "list",
+     "usage"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: person (0.711)"
+   ],
+   "clues_lost": [
+    "usage: person (0.682)"
+   ],
+   "d_bits": 1.57
+  },
+  {
+   "word": "A-JA",
+   "before": {
+    "label": "place",
+    "p": 0.303,
+    "kind": "place",
+    "posterior": 0.303,
+    "name_class": 0.303,
+    "bits": 0.8,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "transaction",
+    "p": 0.303,
+    "kind": "transaction",
+    "posterior": 0.303,
+    "name_class": 0.232,
+    "bits": 0.8,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: transaction (0.358)"
+   ],
+   "clues_lost": [
+    "usage: place (0.391)"
+   ],
+   "d_bits": 0.0
+  },
+  {
+   "word": "A-MA",
+   "before": {
+    "label": "place",
+    "p": 0.303,
+    "kind": "place",
+    "posterior": 0.303,
+    "name_class": 0.303,
+    "bits": 0.8,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.303,
+    "kind": "religious",
+    "posterior": 0.303,
+    "name_class": 0.232,
+    "bits": 0.8,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: religious (0.362)"
+   ],
+   "clues_lost": [
+    "usage: place (0.387)"
+   ],
+   "d_bits": 0.0
+  },
+  {
+   "word": "A-NA-TI-*301-WA-JA",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "A-SA-SA-RA",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "A-TA-I-*301-DE-KA",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "A-TA-I-*301-WA-E",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "A-TA-I-*301-WA-JA",
+   "before": {
+    "label": "religious",
+    "p": 0.985,
+    "kind": "religious",
+    "posterior": 0.985,
+    "name_class": 0.007,
+    "bits": 8.04,
+    "factors": [
+     "anchor",
+     "findspot"
+    ],
+    "uses": 11
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.98,
+    "kind": "religious",
+    "posterior": 0.98,
+    "name_class": 0.01,
+    "bits": 7.63,
+    "factors": [
+     "anchor",
+     "findspot"
+    ],
+    "uses": 11
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.41
+  },
+  {
+   "word": "DA-MA-TE",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "DA-SI-*118",
+   "before": {
+    "label": "person",
+    "p": 0.909,
+    "kind": "person",
+    "posterior": 0.909,
+    "name_class": 0.998,
+    "bits": 5.33,
+    "factors": [
+     "list",
+     "usage"
+    ],
+    "uses": 4
+   },
+   "after": {
+    "label": "name",
+    "p": 0.993,
+    "kind": "person",
+    "posterior": 0.773,
+    "name_class": 0.993,
+    "bits": 3.76,
+    "factors": [
+     "list",
+     "usage"
+    ],
+    "uses": 4
+   },
+   "clues_gained": [
+    "usage: person (0.68)"
+   ],
+   "clues_lost": [
+    "usage: person (0.701)"
+   ],
+   "d_bits": -1.57
+  },
+  {
+   "word": "DU-RE-ZA-SE",
+   "before": {
+    "label": "name",
+    "p": 0.973,
+    "kind": "place",
+    "posterior": 0.436,
+    "name_class": 0.973,
+    "bits": 1.63,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "name",
+    "p": 0.924,
+    "kind": "person",
+    "posterior": 0.566,
+    "name_class": 0.924,
+    "bits": 2.38,
+    "factors": [
+     "list"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: place (0.677)"
+   ],
+   "clues_lost": [
+    "usage: place (0.75)"
+   ],
+   "d_bits": 0.75
+  },
+  {
+   "word": "I-DA-A",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "I-DA-MA-TE",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 2
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 2
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "I-DA-MI",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "I-GRA+PA",
+   "before": {
+    "label": "name",
+    "p": 0.973,
+    "kind": "person",
+    "posterior": 0.436,
+    "name_class": 0.973,
+    "bits": 1.63,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "name",
+    "p": 0.924,
+    "kind": "place",
+    "posterior": 0.566,
+    "name_class": 0.924,
+    "bits": 2.38,
+    "factors": [
+     "list"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: person (0.68)"
+   ],
+   "clues_lost": [
+    "usage: person (0.701)"
+   ],
+   "d_bits": 0.75
+  },
+  {
+   "word": "I-JA",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 2
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 2
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "I-PI-NA-MA",
+   "before": {
+    "label": "religious",
+    "p": 0.985,
+    "kind": "religious",
+    "posterior": 0.985,
+    "name_class": 0.007,
+    "bits": 8.04,
+    "factors": [
+     "anchor",
+     "findspot"
+    ],
+    "uses": 6
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.98,
+    "kind": "religious",
+    "posterior": 0.98,
+    "name_class": 0.01,
+    "bits": 7.63,
+    "factors": [
+     "anchor",
+     "findspot"
+    ],
+    "uses": 6
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.41
+  },
+  {
+   "word": "I-PI-NA-MI-NA",
+   "before": {
+    "label": "religious",
+    "p": 0.917,
+    "kind": "religious",
+    "posterior": 0.917,
+    "name_class": 0.036,
+    "bits": 5.47,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 2
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.862,
+    "kind": "religious",
+    "posterior": 0.862,
+    "name_class": 0.058,
+    "bits": 4.65,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 2
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.82
+  },
+  {
+   "word": "JA-JA",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 2
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 2
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "JA-SA",
+   "before": {
+    "label": "religious",
+    "p": 0.407,
+    "kind": "religious",
+    "posterior": 0.407,
+    "name_class": 0.198,
+    "bits": 1.46,
+    "factors": [
+     "usage"
+    ],
+    "uses": 4
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.67,
+    "kind": "religious",
+    "posterior": 0.67,
+    "name_class": 0.11,
+    "bits": 3.02,
+    "factors": [
+     "usage"
+    ],
+    "uses": 4
+   },
+   "clues_gained": [
+    "usage: religious (0.705)"
+   ],
+   "clues_lost": [
+    "usage: religious (0.685)"
+   ],
+   "d_bits": 1.56
+  },
+  {
+   "word": "JA-SA-SA-RA",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "JA-SA-SA-RA-MA",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "JA-SA-SA-RA-ME",
+   "before": {
+    "label": "religious",
+    "p": 0.985,
+    "kind": "religious",
+    "posterior": 0.985,
+    "name_class": 0.007,
+    "bits": 8.04,
+    "factors": [
+     "anchor",
+     "findspot"
+    ],
+    "uses": 7
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.98,
+    "kind": "religious",
+    "posterior": 0.98,
+    "name_class": 0.01,
+    "bits": 7.63,
+    "factors": [
+     "anchor",
+     "findspot"
+    ],
+    "uses": 7
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.41
+  },
+  {
+   "word": "JA-SA-U-NA-KA-NA-SI",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "JA-TA-I-*301-U-JA",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "KA-SI-A-TE",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "KE-SI-TE",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "KI-RE-TA-NA",
+   "before": {
+    "label": "name",
+    "p": 0.99,
+    "kind": "place",
+    "posterior": 0.589,
+    "name_class": 0.99,
+    "bits": 2.52,
+    "factors": [
+     "usage"
+    ],
+    "uses": 4
+   },
+   "after": {
+    "label": "name",
+    "p": 0.97,
+    "kind": "place",
+    "posterior": 0.326,
+    "name_class": 0.97,
+    "bits": 0.95,
+    "factors": [
+     "usage"
+    ],
+    "uses": 4
+   },
+   "clues_gained": [
+    "usage: place (0.665)"
+   ],
+   "clues_lost": [
+    "usage: place (0.74)"
+   ],
+   "d_bits": -1.57
+  },
+  {
+   "word": "MA-RU-A",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "MI-DA-MA-RA₂",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "PA₃-NI-NA",
+   "before": {
+    "label": "name",
+    "p": 0.765,
+    "kind": "person",
+    "posterior": 0.491,
+    "name_class": 0.765,
+    "bits": 1.95,
+    "factors": [
+     "list"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "name",
+    "p": 0.726,
+    "kind": "person",
+    "posterior": 0.443,
+    "name_class": 0.726,
+    "bits": 1.67,
+    "factors": [
+     "list"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: transaction (0.517)"
+   ],
+   "clues_lost": [
+    "usage: transaction (0.499)"
+   ],
+   "d_bits": -0.28
+  },
+  {
+   "word": "QE-SI-TE",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "SA-RA-ME",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "SE-TO-I-JA",
+   "before": null,
+   "after": {
+    "label": "place",
+    "p": 0.9,
+    "kind": "place",
+    "posterior": 0.9,
+    "name_class": 0.9,
+    "bits": 5.17,
+    "factors": [
+     "anchor"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [
+    "anchor: place (roles3 label)"
+   ],
+   "clues_lost": [],
+   "d_bits": 5.17
+  },
+  {
+   "word": "SI-RU-TE",
+   "before": {
+    "label": "religious",
+    "p": 0.985,
+    "kind": "religious",
+    "posterior": 0.985,
+    "name_class": 0.007,
+    "bits": 8.04,
+    "factors": [
+     "anchor",
+     "findspot"
+    ],
+    "uses": 7
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.98,
+    "kind": "religious",
+    "posterior": 0.98,
+    "name_class": 0.01,
+    "bits": 7.63,
+    "factors": [
+     "anchor",
+     "findspot"
+    ],
+    "uses": 7
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.41
+  },
+  {
+   "word": "TU-RU-SA",
+   "before": {
+    "label": "name",
+    "p": 0.794,
+    "kind": "place",
+    "posterior": 0.788,
+    "name_class": 0.794,
+    "bits": 3.9,
+    "factors": [
+     "anchor"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "place",
+    "p": 0.818,
+    "kind": "place",
+    "posterior": 0.818,
+    "name_class": 0.824,
+    "bits": 4.17,
+    "factors": [
+     "anchor"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": 0.27
+  },
+  {
+   "word": "U-*325-ZA",
+   "before": {
+    "label": "name",
+    "p": 0.986,
+    "kind": "person",
+    "posterior": 0.67,
+    "name_class": 0.986,
+    "bits": 3.02,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "name",
+    "p": 0.96,
+    "kind": "person",
+    "posterior": 0.407,
+    "name_class": 0.96,
+    "bits": 1.46,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: person (0.68)"
+   ],
+   "clues_lost": [
+    "usage: person (0.701)"
+   ],
+   "d_bits": -1.56
+  },
+  {
+   "word": "U-NA-KA",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "U-NA-KA-NA-SI",
+   "before": {
+    "label": "religious",
+    "p": 0.984,
+    "kind": "religious",
+    "posterior": 0.984,
+    "name_class": 0.007,
+    "bits": 7.91,
+    "factors": [
+     "anchor",
+     "findspot"
+    ],
+    "uses": 4
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.978,
+    "kind": "religious",
+    "posterior": 0.978,
+    "name_class": 0.01,
+    "bits": 7.49,
+    "factors": [
+     "anchor",
+     "findspot"
+    ],
+    "uses": 4
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "U-NA-RU-KA-JA-SI",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "U-NA-RU-KA-NA-SI",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  },
+  {
+   "word": "U-NA-RU-KA-NA-TI",
+   "before": {
+    "label": "religious",
+    "p": 0.625,
+    "kind": "religious",
+    "posterior": 0.625,
+    "name_class": 0.125,
+    "bits": 2.74,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [],
+   "clues_lost": [],
+   "d_bits": -0.42
+  }
+ ],
+ "documents": [
+  {
+   "id": "PRZa1",
+   "word_tokens": 3,
+   "word_types": 3,
+   "new_word_types": [
+    "A-SA-SA-*802-ME",
+    "SE-TO-I-JA",
+    "TA-NA-SU-TE-KE"
+   ],
+   "tokens_read_at_80_before": 0,
+   "tokens_read_at_80_after": 1,
+   "words": [
+    {
+     "word": "TA-NA-SU-TE-KE",
+     "before": null,
+     "after": null
+    },
+    {
+     "word": "SE-TO-I-JA",
+     "before": null,
+     "after": {
+      "label": "place",
+      "p": 0.9,
+      "kind": "place",
+      "posterior": 0.9,
+      "name_class": 0.9,
+      "bits": 5.17,
+      "factors": [
+       "anchor"
+      ],
+      "uses": 1
+     }
+    },
+    {
+     "word": "A-SA-SA-*802-ME",
+     "before": null,
+     "after": null
+    }
+   ]
+  }
+ ],
+ "stability": {
+  "words": [],
+  "kept": []
+ }
+}

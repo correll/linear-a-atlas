@@ -1,0 +1,127 @@
+{
+ "summary_before": {
+  "word_types": 993,
+  "with_evidence": 381,
+  "something_at_80": 157,
+  "posterior_80": 130,
+  "probable_50_80": 169,
+  "two_or_more_factors": 72,
+  "conflicts": 34
+ },
+ "summary_after": {
+  "word_types": 994,
+  "with_evidence": 381,
+  "something_at_80": 157,
+  "posterior_80": 130,
+  "probable_50_80": 168,
+  "two_or_more_factors": 72,
+  "conflicts": 34
+ },
+ "bits_before": 1363.1,
+ "bits_after": 1361.5,
+ "words_moved": 1,
+ "newly_at_80": [],
+ "no_longer_at_80": [],
+ "relabelled": [
+  "SA-RO"
+ ],
+ "clue_rows_gained": {
+  "usage": 1
+ },
+ "clue_rows_lost": {
+  "usage": 1
+ },
+ "totals_changed": {},
+ "moved": [
+  {
+   "word": "SA-RO",
+   "before": {
+    "label": "name",
+    "p": 0.67,
+    "kind": "place",
+    "posterior": 0.67,
+    "name_class": 0.67,
+    "bits": 3.02,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "place",
+    "p": 0.407,
+    "kind": "place",
+    "posterior": 0.407,
+    "name_class": 0.407,
+    "bits": 1.46,
+    "factors": [
+     "usage"
+    ],
+    "uses": 4
+   },
+   "clues_gained": [
+    "usage: place (0.621)"
+   ],
+   "clues_lost": [
+    "usage: place (0.745)"
+   ],
+   "d_bits": -1.56
+  }
+ ],
+ "documents": [
+  {
+   "id": "HT19",
+   "word_tokens": 3,
+   "word_types": 3,
+   "new_word_types": [
+    "DU-ME-DI",
+    "RA-*164-TI"
+   ],
+   "tokens_read_at_80_before": 0,
+   "tokens_read_at_80_after": 0,
+   "words": [
+    {
+     "word": "RA-*164-TI",
+     "before": null,
+     "after": null
+    },
+    {
+     "word": "SA-RO",
+     "before": {
+      "label": "name",
+      "p": 0.67,
+      "kind": "place",
+      "posterior": 0.67,
+      "name_class": 0.67,
+      "bits": 3.02,
+      "factors": [
+       "usage"
+      ],
+      "uses": 3
+     },
+     "after": {
+      "label": "place",
+      "p": 0.407,
+      "kind": "place",
+      "posterior": 0.407,
+      "name_class": 0.407,
+      "bits": 1.46,
+      "factors": [
+       "usage"
+      ],
+      "uses": 4
+     }
+    },
+    {
+     "word": "DU-ME-DI",
+     "before": null,
+     "after": null
+    }
+   ]
+  }
+ ],
+ "stability": {
+  "words": [],
+  "kept": []
+ }
+}

@@ -5160,5 +5160,39 @@
    "checked": "2026-12-08"
   },
   "updated": "2026-12-14"
+ },
+ {
+  "id": "artifactworth",
+  "area": "Method",
+  "status": "holds",
+  "title": "One more tablet usually moves little, and settled word classes stay settled",
+  "claim": "Leaving one document out of the corpus and adding it back (analysis/add_artifact.py) shows what it contributes to the evidence store. Of 40 sampled documents with three or more words, 27 bring no word to 80% or better; the median adds 0.9 bits and the best (HT 87) 48 bits and six words. Of 37 words that stand at 80%+ without a document and also occur on it, 35 keep their class when it is added.",
+  "numbers": [
+   {
+    "label": "Words at 80%+ without the document that keep their class with it",
+    "obs": "35 of 37 (0.95)",
+    "null": "pre-set bar 0.90",
+    "p": ""
+   },
+   {
+    "label": "Words newly at 80%+ per document (median; maximum)",
+    "obs": "0; 6",
+    "null": "pre-set: median 3 or fewer",
+    "p": ""
+   },
+   {
+    "label": "Bits added against words on the document (Spearman)",
+    "obs": "0.41",
+    "null": "shuffled",
+    "p": "0.004"
+   }
+  ],
+  "data": [
+   "data/z309_key.json",
+   "data/z309_result.json",
+   "data/artifact_updates/HT88.json"
+  ],
+  "caveat": "The store's pipeline exists for Linear A only, so this is a stability check inside Linear A, not a known-answer test; the clue rates behind new labels were gated on Linear B (x2_combination). A document can move words it does not contain (usage clue refitted on the whole corpus; find-context rate counted on Linear A's own offering objects).",
+  "updated": "2026-12-14"
  }
 ]

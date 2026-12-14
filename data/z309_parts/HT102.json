@@ -1,0 +1,315 @@
+{
+ "summary_before": {
+  "word_types": 993,
+  "with_evidence": 379,
+  "something_at_80": 157,
+  "posterior_80": 130,
+  "probable_50_80": 168,
+  "two_or_more_factors": 71,
+  "conflicts": 34
+ },
+ "summary_after": {
+  "word_types": 994,
+  "with_evidence": 381,
+  "something_at_80": 157,
+  "posterior_80": 130,
+  "probable_50_80": 168,
+  "two_or_more_factors": 72,
+  "conflicts": 34
+ },
+ "bits_before": 1359.0,
+ "bits_after": 1361.5,
+ "words_moved": 3,
+ "newly_at_80": [],
+ "no_longer_at_80": [],
+ "relabelled": [],
+ "clue_rows_gained": {
+  "entry slot": 2,
+  "frequency": 3,
+  "usage": 27
+ },
+ "clue_rows_lost": {
+  "frequency": 2,
+  "usage": 27
+ },
+ "totals_changed": {},
+ "moved": [
+  {
+   "word": "I-KA",
+   "before": null,
+   "after": {
+    "label": "name",
+    "p": 0.494,
+    "kind": "name",
+    "posterior": 0.494,
+    "name_class": 0.494,
+    "bits": 1.55,
+    "factors": [
+     "entry slot"
+    ],
+    "uses": 2
+   },
+   "clues_gained": [
+    "entry slot: name (entry in a list of 6 or more)"
+   ],
+   "clues_lost": [],
+   "d_bits": 1.55
+  },
+  {
+   "word": "KA-PA",
+   "before": {
+    "label": "name",
+    "p": 0.703,
+    "kind": "person",
+    "posterior": 0.461,
+    "name_class": 0.703,
+    "bits": 1.77,
+    "factors": [
+     "list"
+    ],
+    "uses": 5
+   },
+   "after": {
+    "label": "name",
+    "p": 0.773,
+    "kind": "person",
+    "posterior": 0.354,
+    "name_class": 0.773,
+    "bits": 1.13,
+    "factors": [
+     "frequency",
+     "list"
+    ],
+    "uses": 6
+   },
+   "clues_gained": [
+    "frequency: person (on 6 tablets)",
+    "usage: place (0.451)"
+   ],
+   "clues_lost": [
+    "usage: transaction (0.427)"
+   ],
+   "d_bits": -0.64
+  },
+  {
+   "word": "MA-ZU",
+   "before": null,
+   "after": {
+    "label": "name",
+    "p": 0.494,
+    "kind": "name",
+    "posterior": 0.494,
+    "name_class": 0.494,
+    "bits": 1.55,
+    "factors": [
+     "entry slot"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [
+    "entry slot: name (entry in a list of 6 or more)"
+   ],
+   "clues_lost": [],
+   "d_bits": 1.55
+  }
+ ],
+ "documents": [
+  {
+   "id": "HT102",
+   "word_tokens": 7,
+   "word_types": 7,
+   "new_word_types": [
+    "I-KA",
+    "MA-ZU"
+   ],
+   "tokens_read_at_80_before": 3,
+   "tokens_read_at_80_after": 3,
+   "words": [
+    {
+     "word": "KA-PA",
+     "before": {
+      "label": "name",
+      "p": 0.703,
+      "kind": "person",
+      "posterior": 0.461,
+      "name_class": 0.703,
+      "bits": 1.77,
+      "factors": [
+       "list"
+      ],
+      "uses": 5
+     },
+     "after": {
+      "label": "name",
+      "p": 0.773,
+      "kind": "person",
+      "posterior": 0.354,
+      "name_class": 0.773,
+      "bits": 1.13,
+      "factors": [
+       "frequency",
+       "list"
+      ],
+      "uses": 6
+     }
+    },
+    {
+     "word": "SA-RA₂",
+     "before": {
+      "label": "name",
+      "p": 0.999,
+      "kind": "place",
+      "posterior": 0.633,
+      "name_class": 0.999,
+      "bits": 2.79,
+      "factors": [
+       "usage"
+      ],
+      "uses": 19
+     },
+     "after": {
+      "label": "name",
+      "p": 0.999,
+      "kind": "place",
+      "posterior": 0.633,
+      "name_class": 0.999,
+      "bits": 2.79,
+      "factors": [
+       "usage"
+      ],
+      "uses": 20
+     }
+    },
+    {
+     "word": "PA₃-NI",
+     "before": {
+      "label": "name",
+      "p": 0.921,
+      "kind": "name",
+      "posterior": 0.921,
+      "name_class": 0.921,
+      "bits": 5.14,
+      "factors": [
+       "entry slot",
+       "people count"
+      ],
+      "uses": 1
+     },
+     "after": {
+      "label": "name",
+      "p": 0.921,
+      "kind": "name",
+      "posterior": 0.921,
+      "name_class": 0.921,
+      "bits": 5.14,
+      "factors": [
+       "entry slot",
+       "people count"
+      ],
+      "uses": 2
+     }
+    },
+    {
+     "word": "DI-RI-NA",
+     "before": {
+      "label": "name",
+      "p": 0.723,
+      "kind": "place",
+      "posterior": 0.503,
+      "name_class": 0.723,
+      "bits": 2.02,
+      "factors": [
+       "list"
+      ],
+      "uses": 1
+     },
+     "after": {
+      "label": "name",
+      "p": 0.723,
+      "kind": "place",
+      "posterior": 0.503,
+      "name_class": 0.723,
+      "bits": 2.02,
+      "factors": [
+       "list"
+      ],
+      "uses": 2
+     }
+    },
+    {
+     "word": "MA-ZU",
+     "before": null,
+     "after": {
+      "label": "name",
+      "p": 0.494,
+      "kind": "name",
+      "posterior": 0.494,
+      "name_class": 0.494,
+      "bits": 1.55,
+      "factors": [
+       "entry slot"
+      ],
+      "uses": 1
+     }
+    },
+    {
+     "word": "I-KA",
+     "before": null,
+     "after": {
+      "label": "name",
+      "p": 0.494,
+      "kind": "name",
+      "posterior": 0.494,
+      "name_class": 0.494,
+      "bits": 1.55,
+      "factors": [
+       "entry slot"
+      ],
+      "uses": 2
+     }
+    },
+    {
+     "word": "KU-RO",
+     "before": {
+      "label": "transaction",
+      "p": 0.997,
+      "kind": "transaction",
+      "posterior": 0.997,
+      "name_class": 0.005,
+      "bits": 10.52,
+      "factors": [
+       "anchor",
+       "arithmetic"
+      ],
+      "uses": 36
+     },
+     "after": {
+      "label": "transaction",
+      "p": 0.997,
+      "kind": "transaction",
+      "posterior": 0.997,
+      "name_class": 0.005,
+      "bits": 10.52,
+      "factors": [
+       "anchor",
+       "arithmetic"
+      ],
+      "uses": 37
+     }
+    }
+   ]
+  }
+ ],
+ "stability": {
+  "words": [
+   "KU-RO",
+   "PA₃-NI",
+   "SA-RA₂"
+  ],
+  "kept": [
+   "KU-RO",
+   "PA₃-NI",
+   "SA-RA₂"
+  ]
+ }
+}

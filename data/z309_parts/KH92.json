@@ -1,0 +1,284 @@
+{
+ "summary_before": {
+  "word_types": 991,
+  "with_evidence": 379,
+  "something_at_80": 156,
+  "posterior_80": 128,
+  "probable_50_80": 167,
+  "two_or_more_factors": 72,
+  "conflicts": 34
+ },
+ "summary_after": {
+  "word_types": 994,
+  "with_evidence": 381,
+  "something_at_80": 157,
+  "posterior_80": 130,
+  "probable_50_80": 168,
+  "two_or_more_factors": 72,
+  "conflicts": 34
+ },
+ "bits_before": 1343.6,
+ "bits_after": 1361.5,
+ "words_moved": 6,
+ "newly_at_80": [
+  "KU-NI-TE"
+ ],
+ "no_longer_at_80": [],
+ "relabelled": [
+  "*21F-*118"
+ ],
+ "clue_rows_gained": {
+  "anchor": 1,
+  "list": 1,
+  "usage": 54
+ },
+ "clue_rows_lost": {
+  "usage": 54
+ },
+ "totals_changed": {},
+ "moved": [
+  {
+   "word": "*21F-*118",
+   "before": {
+    "label": "name",
+    "p": 0.843,
+    "kind": "person",
+    "posterior": 0.735,
+    "name_class": 0.843,
+    "bits": 3.47,
+    "factors": [
+     "list",
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "person",
+    "p": 0.892,
+    "kind": "person",
+    "posterior": 0.892,
+    "name_class": 0.941,
+    "bits": 5.04,
+    "factors": [
+     "list",
+     "usage"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: person (0.711)"
+   ],
+   "clues_lost": [
+    "usage: person (0.689)"
+   ],
+   "d_bits": 1.57
+  },
+  {
+   "word": "A-RA",
+   "before": {
+    "label": "transaction",
+    "p": 0.303,
+    "kind": "transaction",
+    "posterior": 0.303,
+    "name_class": 0.232,
+    "bits": 0.8,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "transaction",
+    "p": 0.407,
+    "kind": "transaction",
+    "posterior": 0.407,
+    "name_class": 0.198,
+    "bits": 1.46,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: transaction (0.509)"
+   ],
+   "clues_lost": [
+    "usage: transaction (0.499)"
+   ],
+   "d_bits": 0.66
+  },
+  {
+   "word": "KU-NI-TE",
+   "before": null,
+   "after": {
+    "label": "person",
+    "p": 0.9,
+    "kind": "person",
+    "posterior": 0.9,
+    "name_class": 0.9,
+    "bits": 5.17,
+    "factors": [
+     "anchor"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [
+    "anchor: person (roles3 label)"
+   ],
+   "clues_lost": [],
+   "d_bits": 5.17
+  },
+  {
+   "word": "NA-KI",
+   "before": null,
+   "after": {
+    "label": "name",
+    "p": 0.723,
+    "kind": "person",
+    "posterior": 0.503,
+    "name_class": 0.723,
+    "bits": 2.02,
+    "factors": [
+     "list"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [
+    "list: person (1 vote, unanimous)"
+   ],
+   "clues_lost": [],
+   "d_bits": 2.02
+  },
+  {
+   "word": "QA-*310-I",
+   "before": {
+    "label": "person",
+    "p": 0.991,
+    "kind": "person",
+    "posterior": 0.991,
+    "name_class": 0.999,
+    "bits": 8.72,
+    "factors": [
+     "list",
+     "unit list",
+     "usage"
+    ],
+    "uses": 4
+   },
+   "after": {
+    "label": "person",
+    "p": 0.998,
+    "kind": "person",
+    "posterior": 0.998,
+    "name_class": 1.0,
+    "bits": 10.85,
+    "factors": [
+     "list",
+     "unit list",
+     "usage"
+    ],
+    "uses": 4
+   },
+   "clues_gained": [
+    "usage: person (0.909)"
+   ],
+   "clues_lost": [
+    "usage: person (0.887)"
+   ],
+   "d_bits": 2.13
+  },
+  {
+   "word": "SI-PI-KI",
+   "before": {
+    "label": "person",
+    "p": 0.892,
+    "kind": "person",
+    "posterior": 0.892,
+    "name_class": 0.941,
+    "bits": 5.04,
+    "factors": [
+     "list",
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "person",
+    "p": 0.973,
+    "kind": "person",
+    "posterior": 0.973,
+    "name_class": 0.986,
+    "bits": 7.17,
+    "factors": [
+     "list",
+     "usage"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: person (0.904)"
+   ],
+   "clues_lost": [
+    "usage: person (0.891)"
+   ],
+   "d_bits": 2.13
+  }
+ ],
+ "documents": [
+  {
+   "id": "KH92",
+   "word_tokens": 3,
+   "word_types": 3,
+   "new_word_types": [
+    "A-DA-*21F-RI",
+    "KU-NI-TE",
+    "NA-KI"
+   ],
+   "tokens_read_at_80_before": 0,
+   "tokens_read_at_80_after": 1,
+   "words": [
+    {
+     "word": "A-DA-*21F-RI",
+     "before": null,
+     "after": null
+    },
+    {
+     "word": "KU-NI-TE",
+     "before": null,
+     "after": {
+      "label": "person",
+      "p": 0.9,
+      "kind": "person",
+      "posterior": 0.9,
+      "name_class": 0.9,
+      "bits": 5.17,
+      "factors": [
+       "anchor"
+      ],
+      "uses": 1
+     }
+    },
+    {
+     "word": "NA-KI",
+     "before": null,
+     "after": {
+      "label": "name",
+      "p": 0.723,
+      "kind": "person",
+      "posterior": 0.503,
+      "name_class": 0.723,
+      "bits": 2.02,
+      "factors": [
+       "list"
+      ],
+      "uses": 1
+     }
+    }
+   ]
+  }
+ ],
+ "stability": {
+  "words": [],
+  "kept": []
+ }
+}

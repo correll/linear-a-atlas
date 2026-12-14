@@ -1,0 +1,112 @@
+{
+ "summary_before": {
+  "word_types": 990,
+  "with_evidence": 380,
+  "something_at_80": 157,
+  "posterior_80": 130,
+  "probable_50_80": 167,
+  "two_or_more_factors": 72,
+  "conflicts": 34
+ },
+ "summary_after": {
+  "word_types": 994,
+  "with_evidence": 381,
+  "something_at_80": 157,
+  "posterior_80": 130,
+  "probable_50_80": 168,
+  "two_or_more_factors": 72,
+  "conflicts": 34
+ },
+ "bits_before": 1359.2,
+ "bits_after": 1361.5,
+ "words_moved": 1,
+ "newly_at_80": [],
+ "no_longer_at_80": [],
+ "relabelled": [],
+ "clue_rows_gained": {
+  "findspot": 1
+ },
+ "clue_rows_lost": {},
+ "totals_changed": {},
+ "moved": [
+  {
+   "word": "I-JA",
+   "before": null,
+   "after": {
+    "label": "religious",
+    "p": 0.556,
+    "kind": "religious",
+    "posterior": 0.556,
+    "name_class": 0.148,
+    "bits": 2.32,
+    "factors": [
+     "findspot"
+    ],
+    "uses": 2
+   },
+   "clues_gained": [
+    "findspot: religious (2 uses, all on offering objects)"
+   ],
+   "clues_lost": [],
+   "d_bits": 2.32
+  }
+ ],
+ "documents": [
+  {
+   "id": "CR(?)Zf1",
+   "word_tokens": 5,
+   "word_types": 5,
+   "new_word_types": [
+    "A-MA-WA-SI",
+    "A-TA-DE",
+    "I-JA",
+    "KA-NI-JA-MI",
+    "QA-KI-SE-NU-TI"
+   ],
+   "tokens_read_at_80_before": 0,
+   "tokens_read_at_80_after": 0,
+   "words": [
+    {
+     "word": "A-MA-WA-SI",
+     "before": null,
+     "after": null
+    },
+    {
+     "word": "KA-NI-JA-MI",
+     "before": null,
+     "after": null
+    },
+    {
+     "word": "I-JA",
+     "before": null,
+     "after": {
+      "label": "religious",
+      "p": 0.556,
+      "kind": "religious",
+      "posterior": 0.556,
+      "name_class": 0.148,
+      "bits": 2.32,
+      "factors": [
+       "findspot"
+      ],
+      "uses": 2
+     }
+    },
+    {
+     "word": "QA-KI-SE-NU-TI",
+     "before": null,
+     "after": null
+    },
+    {
+     "word": "A-TA-DE",
+     "before": null,
+     "after": null
+    }
+   ]
+  }
+ ],
+ "stability": {
+  "words": [],
+  "kept": []
+ }
+}

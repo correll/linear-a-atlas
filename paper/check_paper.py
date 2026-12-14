@@ -22,6 +22,8 @@ ALLOW = {"1800": "date", "1450": "date", "80": "label threshold of the ledger / 
          "95": "interval level", "88": "tablet HT 88", "100": "", "4": "ledger: (1-h)/4"}
 txt = re.sub(r"\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}", "", body, flags=re.S); txt = re.sub(r"\\(ref|label|cite|input|includegraphics|url|texttt)(\[[^\]]*\])?\{[^}]*\}", "", txt)
 txt = re.sub(r"p\{[\d.]+cm\}|Section~[\d.]+|Fig\.~\\ref|\$_\d\$", "", txt)
+if os.path.exists(ROOT + "/data/z309_result.json"):
+    for _r in J("z309_result")["rows"][:2]: ALLOW.update({re.sub(r"\D", "", _r["id"]): "Z309 leading document", f"{_r['bits']:.1f}": "Z309", str(_r["word_tokens"]): "Z309"})
 typed = [m for m in re.findall(r"(?<![\w.{\\])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(?![\w}])", txt) if m not in ALLOW and not (m.isdigit() and int(m) <= 12)]
 checks["no untraced typed number"] = not typed
 H = J("artifact_updates/HT88"); d = H["documents"][0]
