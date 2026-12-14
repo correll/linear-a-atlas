@@ -156,6 +156,7 @@ Persons from person anchors, list layout & \htlikeKn\%, \htlikePy\% of held-out 
 Rules about word kinds from archaeology & balanced \ruleKn, \rulePy{} (chance 0.20) & fails \\
 Room contents and goods together $\rightarrow$ signs & better in \treeRep\% of Pylos halves & fails \\
 Joint search for meanings & \annAnneal\% against \annLocal\% local & fails \\
+One more tablet, summed evidence: log probability of the true class & \upTwoDlogKn{} and \upTwoDlogPy{} per word & fails \\
 Specific goods of Linear A signs & median \robMedian{} of 10 under perturbed statements & fails \\
 Political units at Linear A's size & \ansPolityOne\% of draws & fails \\
 Language family with the known meanings & needs about 40 (\langForty\%); none are secure & fails \\
@@ -176,6 +177,11 @@ On tablet HT~88 from Haghia Triada six names are listed with one unit each after
 
 \subsection{What a tablet is worth}
 \input{section_replay.tex}
+
+\subsection{The same step where the answer is known}
+The replay above has no answer key. On Linear~B we withheld, for each held-out key word, one of its tablets and added it back, with slot and document-kind evidence summed over the word's uses as in Section~3.2. For words on a single tablet, Linear A's usual case, the tablet takes the share right from the class prior to \upOneAfterKn\% at Knossos (\upOneNKn{} words) and \upOneAfterPy\% at Pylos (\upOneNPy); calling every such word by the commonest class would give \upOneCommonKn\% and \upOneCommonPy\%, so the tablet beats that rule at Pylos only. For words on two or more tablets, one more tablet raises the share right a little (\upTwoBeforeKn{} to \upTwoAfterKn\% of \upTwoNKn{} words at Knossos, \upTwoBeforePy{} to \upTwoAfterPy\% of \upTwoNPy{} at Pylos) and lowers the log probability of the true class, by \upTwoDlogKn{} per word at Knossos (interval \upTwoLoKn{} to \upTwoHiKn) and \upTwoDlogPy{} at Pylos (\upTwoLoPy{} to \upTwoHiPy). We had predicted a rise. The loss sits in the words that stay wrong: each further use adds its full weight, and for these words the log probability of the true class changes by \upWrongDlogKn{} and \upWrongDlogPy. % UPDATE-P1-FAILS
+Summed evidence therefore must not be read as a probability after an update. In the ledger a clue enters once per word with the rate at which clues of that strength are right, and the word's probability is checked against observed rates (Section~3.3); the replay of Section~5.3 reports changes in that currency.
+
 
 \subsection{What would move the open questions}
 From the graph we can also read which finds would matter most. At Haghia Triada, \voiNow{} of the \voiEntries{} words that stand as list entries have some evidence now; one anchor, \la{ku-ro}, is linked to \voiKuro{} of them through shared lists, and \voiHalf{} well-chosen anchors reach half. For word classes the binding shortage is of anchors that are not persons: three places fixed from outside (a bilingual label, a place name on a sealing found at that place) would open the layer that works on Linear~B (Section~3.2). For language family the need is about 40 words of known meaning; for political units, two to four times the present text from new administrative deposits (Fig.~\ref{fig:answer}A). More tablets of the kinds already known mostly add persons.

@@ -24,6 +24,8 @@ txt = re.sub(r"\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}", "", body, flags=r
 txt = re.sub(r"p\{[\d.]+cm\}|Section~[\d.]+|Fig\.~\\ref|\$_\d\$", "", txt)
 if os.path.exists(ROOT + "/data/z309_result.json"):
     for _r in J("z309_result")["rows"][:2]: ALLOW.update({re.sub(r"\D", "", _r["id"]): "Z309 leading document", f"{_r['bits']:.1f}": "Z309", str(_r["word_tokens"]): "Z309"})
+if os.path.exists(ROOT + "/data/z310_result.json"):
+    _z = J("z310_result"); checks["update on Linear B: verdict words match"] = (("UPDATE-P1-FAILS" in T) == (not _z["P1"])) and _z["P2"] and all(_z["sites"][k]["two_plus"]["ci"][1] < 0 for k in ("KN", "PY"))
 typed = [m for m in re.findall(r"(?<![\w.{\\])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(?![\w}])", txt) if m not in ALLOW and not (m.isdigit() and int(m) <= 12)]
 checks["no untraced typed number"] = not typed
 H = J("artifact_updates/HT88"); d = H["documents"][0]

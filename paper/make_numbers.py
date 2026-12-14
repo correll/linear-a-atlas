@@ -108,6 +108,16 @@ R = J("artifact_updates/HT88"); dd = R["documents"][0]
 put("exWords", dd["word_tokens"], "artifact_updates/HT88"); put("exBefore", dd["tokens_read_at_80_before"], "artifact_updates/HT88"); put("exAfter", dd["tokens_read_at_80_after"], "artifact_updates/HT88")
 pj = next(w for w in dd["words"] if w["word"] == "PA-JA-RE"); put("exPajareBefore", f2(pj["before"]["p"]), "artifact_updates/HT88"); put("exPajareAfter", f2(pj["after"]["p"]), "artifact_updates/HT88")
 put("exNew", len(R["newly_at_80"]), "artifact_updates/HT88"); put("exBits", f1(R["bits_after"] - R["bits_before"]), "artifact_updates/HT88"); put("exSeconds", round(R["seconds"]), "artifact_updates/HT88")
+if os.path.exists(ROOT + "/data/z310_result.json"):
+    z = J("z310_result")["sites"]; import collections as _c
+    for s_, n_ in (("KN", "Kn"), ("PY", "Py")):
+        t, o = z[s_]["two_plus"], z[s_]["one"]; one = [r for r in z[s_]["rows"] if r["docs"] == 1]
+        put("upTwoN" + n_, t["words"], "z310"); put("upTwoBefore" + n_, f"{100 * t['right_before']:.1f}", "z310"); put("upTwoAfter" + n_, f"{100 * t['right_after']:.1f}", "z310")
+        put("upTwoDlog" + n_, f"{t['mean_dlog']:.2f}".replace("-", "$-$"), "z310"); put("upTwoLo" + n_, f"{t['ci'][0]:.2f}".replace("-", "$-$"), "z310"); put("upTwoHi" + n_, f"{t['ci'][1]:.2f}".replace("-", "$-$"), "z310")
+        put("upOneN" + n_, o["words"], "z310"); put("upOneAfter" + n_, f"{100 * o['right_after']:.1f}", "z310")
+        put("upOneCommon" + n_, f"{100 * _c.Counter(r['true'] for r in one).most_common(1)[0][1] / len(one):.1f}", "z310")
+        two = [r for r in z[s_]["rows"] if r["docs"] >= 2]; w = [r["dlog"] for r in two if r["after"] != r["true"]]
+        put("upWrongDlog" + n_, f"{sum(w) / len(w):.1f}".replace("-", "$-$"), "z310")
 if os.path.exists(ROOT + "/data/z309_result.json"):
     z = J("z309_result"); put("repDocs", z["documents"], "z309"); put("repPool", z["sample_pool"], "z309"); put("repMedianNew", f"{z['median_newly_at_80']:g}", "z309"); put("repMaxNew", z["max_newly_at_80"], "z309")
     put("repNone", z["documents_bringing_none"], "z309"); put("repMedianBits", f1(z["median_bits"]), "z309"); put("repMeanBits", f1(z["mean_bits"]), "z309"); put("repKept", z["stability"]["kept"], "z309"); put("repOf", z["stability"]["of"], "z309")

@@ -5194,5 +5194,38 @@
   ],
   "caveat": "The store's pipeline exists for Linear A only, so this is a stability check inside Linear A, not a known-answer test; the clue rates behind new labels were gated on Linear B (x2_combination). A document can move words it does not contain (usage clue refitted on the whole corpus; find-context rate counted on Linear A's own offering objects).",
   "updated": "2026-12-14"
+ },
+ {
+  "id": "updatelb",
+  "area": "Method",
+  "status": "against",
+  "title": "On Linear B, one more tablet makes summed evidence more confident, not more right",
+  "claim": "Known-answer test of the update step. For held-out Linear B key words, one tablet was withheld and added back, with slot and document-kind evidence summed over uses. For words on two or more tablets the share right rises slightly, but the log probability of the true class falls at both sites: summed evidence must not be read as a probability after an update.",
+  "numbers": [
+   {
+    "label": "Change in log probability of the true class, words on 2+ tablets (Knossos; Pylos)",
+    "observed": "-0.69 (-1.19 to -0.28); -1.46 (-2.57 to -0.74)",
+    "control": "predicted above 0; bootstrap over words, 10,000",
+    "kind": "bootstrap"
+   },
+   {
+    "label": "Share right without and with the tablet, words on 2+ tablets",
+    "observed": "Knossos 62.6% -> 64.7% (187 words); Pylos 41.2% -> 45.1% (182)",
+    "control": "sign test p 0.25; 0.046",
+    "kind": "paired"
+   },
+   {
+    "label": "Words on one tablet: share right with the tablet",
+    "observed": "Knossos 77.6%; Pylos 69.7%",
+    "control": "commonest class of such words 86.7%; 63.1% (post hoc baseline)",
+    "kind": "descriptive"
+   }
+  ],
+  "data": [
+   "data/z310_key.json",
+   "data/z310_result.json"
+  ],
+  "caveat": "The registered baseline for one-tablet words (a prior from token counts) was weak; the commonest-class comparison was added after the run. Document kinds were inferred with the withheld tablet present. The Linear A evidence store does not sum slot evidence; its rates per clue were checked separately (x2_combination).",
+  "updated": "2026-12-14"
  }
 ]
