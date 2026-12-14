@@ -1116,3 +1116,4 @@
 - 13 Dec: Z250 Dikte clustering holds per text (p 0.007) and is the only one of 14 recurring families that clusters by site; the formula's fixed words spread across Crete.
 - 13 Dec: Z251 the libation formula is a vessel inscription (opener 17/55 vessels vs 0/38 other objects); the axes carry only name-like parts (JA-SA-SA-RA-ME, I-DA-MA-TE).
 - 13 Dec: Z252 the formula is not specific to libation tables (opener 12/38 tables vs 4/9 cups/ladle/pithos); correction: KN Zf 31 is a silver pin, and PL Zf 1 is a silver pin, not an axe.
+- 13 Dec: Z253 the pin and ink cup isolation survives SigLA's readings and word division (0 vs 5.1 echoes, p 0.0003).

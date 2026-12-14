@@ -1,0 +1,24 @@
+{
+ "all3": {
+  "words": 17,
+  "echoing": 0,
+  "echoes": {},
+  "null_mean": 5.14,
+  "p_fewer": 0.0003
+ },
+ "cups": {
+  "words": 8,
+  "echoing": 0,
+  "echoes": {},
+  "null_mean": 2.32,
+  "p_fewer": 0.0338
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": true
+ },
+ "code_fix": "First run counted the GORILA readings of the same two cups (stored in the corpus) as echoes of their SigLA readings (5 self-matches, p 0.59). The design excludes the texts' own words; the fixed run removes all corpus words of KN Zf 31, KN Zc 6, KN Zc 7 from the echo index. First-run output not kept separately; recorded here.",
+ "reading": "Both predictions hold after the code fix: with SigLA's word division and readings for the two cups (A-KA-NU-ZE-TI, A-*79-RA, *34-TI-RI | A-DI-DA-KI-TI-PA-KU ...), the 17 words still share no 3-sign run with any other Linear A text (5.1 expected, p 0.0003); the cups alone 0 vs 2.3 (p 0.034). The isolation does not depend on the edition's readings or word division."
+}
