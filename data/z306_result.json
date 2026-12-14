@@ -1,0 +1,123 @@
+{
+ "all_tablets": {
+  "tablets": 146,
+  "sa_ra2": 19,
+  "te": 20,
+  "shared": 0,
+  "groups_with_both": 1,
+  "expected_shared": 3.73,
+  "p_no_more_shared": 0.0101
+ },
+ "with_hand_unconstrained": {
+  "tablets": 76,
+  "sa_ra2": 15,
+  "te": 11,
+  "shared": 0,
+  "groups_with_both": 1,
+  "expected_shared": 2.88,
+  "p_no_more_shared": 0.023
+ },
+ "within_hand": {
+  "tablets": 76,
+  "sa_ra2": 15,
+  "te": 11,
+  "shared": 0,
+  "groups_with_both": 1,
+  "expected_shared": 0.88,
+  "p_no_more_shared": 0.2726
+ },
+ "within_hand_and_deposit": {
+  "tablets": 76,
+  "sa_ra2": 15,
+  "te": 11,
+  "shared": 0,
+  "groups_with_both": 1,
+  "expected_shared": 0.57,
+  "p_no_more_shared": 0.4325
+ },
+ "by_hand": {
+  "HT Scribe 1": {
+   "tablets": 4,
+   "sa_ra2": 3,
+   "te": 0
+  },
+  "HT Scribe 13": {
+   "tablets": 2,
+   "sa_ra2": 1,
+   "te": 0
+  },
+  "HT Scribe 14": {
+   "tablets": 5,
+   "sa_ra2": 0,
+   "te": 1
+  },
+  "HT Scribe 18": {
+   "tablets": 2,
+   "sa_ra2": 0,
+   "te": 2
+  },
+  "HT Scribe 19": {
+   "tablets": 2,
+   "sa_ra2": 1,
+   "te": 0
+  },
+  "HT Scribe 2": {
+   "tablets": 8,
+   "sa_ra2": 3,
+   "te": 2
+  },
+  "HT Scribe 20": {
+   "tablets": 1,
+   "sa_ra2": 1,
+   "te": 0
+  },
+  "HT Scribe 22": {
+   "tablets": 2,
+   "sa_ra2": 0,
+   "te": 2
+  },
+  "HT Scribe 23": {
+   "tablets": 3,
+   "sa_ra2": 0,
+   "te": 3
+  },
+  "HT Scribe 4": {
+   "tablets": 2,
+   "sa_ra2": 2,
+   "te": 0
+  },
+  "HT Scribe 5": {
+   "tablets": 5,
+   "sa_ra2": 2,
+   "te": 0
+  },
+  "HT Scribe 7": {
+   "tablets": 3,
+   "sa_ra2": 1,
+   "te": 0
+  },
+  "HT Scribe 8": {
+   "tablets": 6,
+   "sa_ra2": 0,
+   "te": 1
+  },
+  "HT Scribe 9": {
+   "tablets": 10,
+   "sa_ra2": 1,
+   "te": 0
+  }
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "testable": true,
+  "holds": false
+ },
+ "reading": "P1 holds, P2 fails. On 146 Haghia Triada tablets (faces merged) SA-RA2 stands on 19 and TE on 20 and they share none, against 3.7 shared tablets expected (p 0.01). Among the 76 tablets with a recorded hand (15 and 11; 2.9 expected, p 0.02) the exclusion disappears once each term's count is kept within each hand: 0.9 shared tablets expected, none in 27% of placements; within hand and deposit 43%. Only Scribe 2 writes both (3 and 2 of 8 tablets). So the two never meet on a tablet because different scribes write them. Post hoc: with hands shuffled over tablets 4.2 hands would write both, and one or fewer in 1.6% of shuffles - the split between hands is itself more than chance, the one place where Haghia Triada hands divide by a term. It concerns one pair of terms, seen before it was tested, and hand and deposit go together (TE mostly in the Villa magazines).",
+ "post_hoc": {
+  "hands_writing_both": 1,
+  "expected_with_hands_shuffled": 4.2,
+  "p": 0.016
+ }
+}

@@ -1198,3 +1198,4 @@
 - 14 Dec: Z305: Linear A words shared between sealed documents and tablets behave as entries (69% followed by a number vs 65%); Linear B sealing words as terms (13% vs 49%). Next: triage of open findings.
 - 14 Dec: triage of 47 open findings (data/open_triage.json): 5 decidable now, 38 need material, 4 to merge.
 - 14 Dec: triage 1-2: affixes9 restated (holds: I- firm, A- q 0.05, endings not established); scribefractions restated from Z300 (rests on Scribe 10; open).
+- 14 Dec: Z306: SA-RA2/TE exclusion (0 shared vs 3.7, p 0.01) is explained by hands (within hand p 0.27); post hoc only 1 hand writes both vs 4.2 (p 0.016).
