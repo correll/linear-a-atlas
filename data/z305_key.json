@@ -1,0 +1,11 @@
+{
+ "test": "Z305 what are the words that sealed documents share with tablets: headings or entries?",
+ "date": "2026-12-14",
+ "why": "Ten Linear A words stand both on a sealed document (roundel or nodule, classes W*) and on a tablet. The existing finding 'roundels' (open) reads roundel words as personal names. In Linear B the words on sealings that recur on tablets include transaction terms and places. Where such a word stands on the tablets says which it is: terms and places open a document, persons are entries.",
+ "design": "Words of two or more signs, undamaged. Sealed documents: ids of class W* (Linear A all sites; Linear B Knossos, Pylos, Thebes, Mycenae). Shared words: on a sealed document and on a document that is not one. For each shared word: on the non-sealed documents (faces merged) the share of its documents on which it is the first word, and the share of its occurrences directly followed by a numeral or a logogram. Baseline: for each shared word a random other word on the same number of non-sealed documents (nearest available count), 2,000 draws, seed 305; statistic: mean over words of the first-word share. Linear B also: kinds in the hand key (analysis/lb_gold.py) of the shared words against all keyed words. Minimum 8 shared words per script.",
+ "predictions": {
+  "P1": "Gate, Linear B: shared words are the first word of a document more often than frequency-matched words, p < 0.05.",
+  "P2": "Linear A: the same, p < 0.05 (the shared words are headings or terms, not ordinary entries)."
+ },
+ "consequence": "P1 and P2 hold: Linear A sealed-document words that recur on tablets are heading-like, as in Linear B; finding 'roundels' gains a row against the personal-name reading for these words. P1 holds, P2 fails: they behave as ordinary entries, in line with names. P1 fails: position does not separate them; only the list is recorded."
+}
