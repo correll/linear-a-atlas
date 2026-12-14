@@ -220,31 +220,6 @@
   }
  },
  {
-  "id": "roundels",
-  "area": "Seals and administration",
-  "status": "open",
-  "title": "Roundels: one seal for names, other seals for goods",
-  "claim": "Thirteen Haghia Triada roundels carry one geometric seal and only a word each, with no commodity sign; roundels with other seals carry commodity signs.",
-  "numbers": [
-   {
-    "label": "Words on the seal-142 roundels",
-    "observed": "PA-SE-JA, TA-NI-KA, WA-DI-NI, ZU-DI-RA, *333-DI-(NA)-SU-KA twice each",
-    "control": "KA-RE-RO, WA-O-MI once"
-   }
-  ],
-  "detail": "PA-SE-JA reappears on tablet HT 93 with 20 units; KA-KU-PA, on two cyperus roundels (one stamped with the main KA-group ring), heads tablet HT 16. A short chain from seal to word to tablet.",
-  "caveat": "Reading the words as personal names fits Hallager's view of roundels as receipts, but is not proved.",
-  "data": [
-   "ht_roundels"
-  ],
-  "publication": {
-   "status": "partly published",
-   "prior": "Hallager (1996) on roundels.",
-   "ours": "The split between name seals and goods seals is our count.",
-   "checked": "2026-12-08"
-  }
- },
- {
   "id": "accounts",
   "area": "Accounting",
   "status": "holds",
@@ -5095,5 +5070,36 @@
    "ours": "The measurement for Linear A with its permutation null, that the order is graded beyond the first entry, and the Pylos comparison.",
    "checked": "2026-12-13"
   }
+ },
+ {
+  "id": "roundels",
+  "area": "Seals and administration",
+  "status": "open",
+  "title": "Roundels: one seal for names, other seals for goods",
+  "claim": "Thirteen Haghia Triada roundels carry one geometric seal and only a word each, with no commodity sign; roundels with other seals carry commodity signs.",
+  "numbers": [
+   {
+    "label": "Words on the seal-142 roundels",
+    "observed": "PA-SE-JA, TA-NI-KA, WA-DI-NI, ZU-DI-RA, *333-DI-(NA)-SU-KA twice each",
+    "control": "KA-RE-RO, WA-O-MI once"
+   },
+   {
+    "label": "Words shared between sealed documents and tablets: followed by a number on the tablet (Z305; exploratory)",
+    "observed": "Linear A 69% (10 words)",
+    "control": "frequency-matched Linear A words 65%; Linear B sealing words 13% against 49% matched (p 0.0005) - there they are transaction terms"
+   }
+  ],
+  "detail": "PA-SE-JA reappears on tablet HT 93 with 20 units; KA-KU-PA, on two cyperus roundels (one stamped with the main KA-group ring), heads tablet HT 16. A short chain from seal to word to tablet.",
+  "caveat": "Reading the words as personal names fits Hallager's view of roundels as receipts, but is not proved.",
+  "data": [
+   "ht_roundels"
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "Hallager (1996) on roundels.",
+   "ours": "The split between name seals and goods seals is our count.",
+   "checked": "2026-12-08"
+  },
+  "updated": "2026-12-14"
  }
 ]
