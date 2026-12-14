@@ -4794,50 +4794,6 @@
   }
  },
  {
-  "id": "parallels",
-  "area": "Accounting",
-  "status": "open",
-  "updated": "2026-12-13",
-  "publication": {},
-  "title": "Eight pairs of Linear A accounts list the same words, across hands and rooms; none is a copy, and whether their amounts are related is open",
-  "claim": "Eleven pairs of tablets share three or more words where two are expected from word frequencies and tablet sizes. Three are copies of the offering formula; eight are accounts (HT 86 with HT 95; HT 85 with HT 10, HT 122 and HT 13; HT 122 with HT 9; HT 117 with HT 87; Zakros 15 with Zakros 4 and 5). They cross scribes and findspots, so the same group of words was dealt with by more than one hand and kept in more than one room. None repeats the other's amounts throughout. On HT 86 five words receive 20 each and on HT 95 the same five receive 10 each: flat allotments to one group. On the two faces of HT 9 three of six amounts stand in the ratio 5 to 4. Taken together the amounts are no more related than permuted ones (p 0.05), with too few pairs to rule a relation out.",
-  "numbers": [
-   {
-    "label": "Tablet pairs sharing 3+ words (Z293; 226 tablets)",
-    "observed": "11 (6 share 4+)",
-    "control": "2.2 expected (0.1) with words rewired within site, keeping tablet sizes and word frequencies; p 0.0005",
-    "kind": "permutation"
-   },
-   {
-    "label": "Parallels by one hand, both hands known",
-    "observed": "2 of 5",
-    "control": "6% of other same-site pairs (p 0.03); three pairs cross hands"
-   },
-   {
-    "label": "Same word at the pair's commonest ratio of amounts (Z295; 10 pairs of faces, 37 amounts)",
-    "observed": "23 of 37 (62%)",
-    "control": "amounts permuted within the pair 58%, 95th percentile 59.5% (p 0.050)"
-   },
-   {
-    "label": "Same word, identical amount",
-    "observed": "9 of 37 (24%)",
-    "control": "23% (p 0.49)"
-   },
-   {
-    "label": "Pylos Linear B, same measure (Z294; 113 pairs)",
-    "observed": "62% at the commonest ratio; 25% identical",
-    "control": "51% and 10% (p 0.0001 each); cut to ten pairs it clears Linear A's band 60% of the time",
-    "kind": "control"
-   }
-  ],
-  "caveat": "Ten pairs is too few: the Linear B effect would be missed four times in ten. The measure was validated at Pylos only (Knossos has eight parallels and shows nothing) and does not see the Pylos land registers. HT 86 / HT 95 as lists of the same names is well known in the literature on Haghia Triada; the count against chance and the amounts test are ours.",
-  "data": [
-   "z293_result",
-   "z294_result",
-   "z295_result"
-  ]
- },
- {
   "id": "goodsorder",
   "area": "Accounting",
   "status": "holds",
@@ -4957,6 +4913,55 @@
   "data": [
    "z292_result",
    "z291_result"
+  ]
+ },
+ {
+  "id": "parallels",
+  "area": "Accounting",
+  "status": "open",
+  "updated": "2026-12-13",
+  "publication": {
+   "status": "partly published",
+   "prior": "HT 86 and HT 95 as two records of the same group, laid out differently, are discussed since the 1950s (Word 15, 1959, 'Recent interpretations of Minoan (Linear A)', reporting Furumark's reading; https://www.tandfonline.com/doi/pdf/10.1080/00437956.1959.11659701); Montecchi's classification of the Haghia Triada tablets (Kadmos 49, 2010; https://www.academia.edu/566827) puts them in one arrangement and, per the search summary, in different hands. Davis and Valerio 2020 (https://cris.unibo.it/handle/11585/795936) study HT 85, 117 and 122 together. An unreviewed web analysis also names Zakros 4 and 15 as a list written twice. Known from summaries and abstracts; not read in full.",
+   "ours": "The count of parallels against chance (11 against 2.2) and the full list of eight; that they cross hands and findspots more often than not; the test of the amounts with its Pylos control and power.",
+   "checked": "2026-12-13"
+  },
+  "title": "Eight pairs of Linear A accounts list the same words, across hands and rooms (HT 86 / HT 95 long known); none is a copy, and whether their amounts are related is open",
+  "claim": "Eleven pairs of tablets share three or more words where two are expected from word frequencies and tablet sizes. Three are copies of the offering formula; eight are accounts (HT 86 with HT 95; HT 85 with HT 10, HT 122 and HT 13; HT 122 with HT 9; HT 117 with HT 87; Zakros 15 with Zakros 4 and 5). They cross scribes and findspots, so the same group of words was dealt with by more than one hand and kept in more than one room. None repeats the other's amounts throughout. On HT 86 five words receive 20 each and on HT 95 the same five receive 10 each: flat allotments to one group. On the two faces of HT 9 three of six amounts stand in the ratio 5 to 4. Taken together the amounts are no more related than permuted ones (p 0.05), with too few pairs to rule a relation out.",
+  "numbers": [
+   {
+    "label": "Tablet pairs sharing 3+ words (Z293; 226 tablets)",
+    "observed": "11 (6 share 4+)",
+    "control": "2.2 expected (0.1) with words rewired within site, keeping tablet sizes and word frequencies; p 0.0005",
+    "kind": "permutation"
+   },
+   {
+    "label": "Parallels by one hand, both hands known",
+    "observed": "2 of 5",
+    "control": "6% of other same-site pairs (p 0.03); three pairs cross hands"
+   },
+   {
+    "label": "Same word at the pair's commonest ratio of amounts (Z295; 10 pairs of faces, 37 amounts)",
+    "observed": "23 of 37 (62%)",
+    "control": "amounts permuted within the pair 58%, 95th percentile 59.5% (p 0.050)"
+   },
+   {
+    "label": "Same word, identical amount",
+    "observed": "9 of 37 (24%)",
+    "control": "23% (p 0.49)"
+   },
+   {
+    "label": "Pylos Linear B, same measure (Z294; 113 pairs)",
+    "observed": "62% at the commonest ratio; 25% identical",
+    "control": "51% and 10% (p 0.0001 each); cut to ten pairs it clears Linear A's band 60% of the time",
+    "kind": "control"
+   }
+  ],
+  "caveat": "Ten pairs is too few: the Linear B effect would be missed four times in ten. The measure was validated at Pylos only (Knossos has eight parallels and shows nothing) and does not see the Pylos land registers. HT 86 / HT 95 as lists of the same names is well known in the literature on Haghia Triada; the count against chance and the amounts test are ours.",
+  "data": [
+   "z293_result",
+   "z294_result",
+   "z295_result"
   ]
  }
 ]

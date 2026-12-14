@@ -1183,3 +1183,4 @@
 - 13 Dec: Z295: amounts on Linear A parallels not demonstrably related (62% vs 58%, p 0.05; power 0.6); HT86/95 flat 20 vs 10; finding parallels (open). Thread settled; next: literature check of today's findings.
 - 13 Dec: literature check 1 (goodsorder): no reviewed prior found (Schoep 2002, Montecchi 2010 unread); an unreviewed web analysis reports the same order independently and also claims HT scribes specialise.
 - 13 Dec: literature check 2 (rosterorder): fixed order as a toponym criterion is Facchetti's proposal (Uchitel, Minos 39, 2016); HT 86/95 rearrangement known since 1959; our tests measure it.
+- 13 Dec: literature check 3 (parallels): HT 86/95 long known; publication field 'partly published'. Literature check done. Next: do HT hands specialise in transaction terms or people (a referee's alternative to the paper's headline).
