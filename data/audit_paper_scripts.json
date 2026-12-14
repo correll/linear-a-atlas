@@ -113,5 +113,24 @@
  },
  {
   "summary": "All nine scripts behind science-v3.tex audited 13 Dec. Exact: seal_control, desk_test, affix_matched (DRAWS=200), grammar_matched, channel_ablation. Within noise: specialisation, office_test (DRAWS=10000), answerability (one point), sign_position (one corpus correction behind). No verdict changes. To quote as ranges rather than single values: Khania and Zakros matched comparisons. Settings needed to regenerate the committed files: office_test DRAWS=10000, affix_matched DRAWS=200, answerability DRAWS=100."
+ },
+ {
+  "audit": "paper scripts, 10-13: spelling_convention.py, cypriot_transfer.py, persons_labeller.py (default and THR=0.3 for persons_labeller_strict.json)",
+  "date": "2026-12-13",
+  "run": "PYTHONHASHSEED=0, OUT to scratch",
+  "results": {
+   "spelling_convention": "0 differences",
+   "persons_labeller": "0 differences",
+   "persons_labeller_strict (THR=0.3)": "0 differences",
+   "cypriot_transfer (NRES=10000 as committed; default 2,000)": "the correlations and powers the paper prints are identical; 14 prefix/suffix balance values differ by up to 0.26 on the small Cypriot corpora (pseudo-vocabulary noise), none printed"
+  },
+  "logic_review": "the person labeller is trained on one Linear B archive and applied to the other and to Linear A; its threshold is set on Linear B alone. No error found.",
+  "verdict": "reproduce; no verdict changes"
+ },
+ {
+  "check": "Khania and Zakros wording",
+  "date": "2026-12-13",
+  "finding": "the paper gave '2-6% of matched draws as low' for Khania and Zakros against whole Mycenaean archives. With 1,500 draws and three seeds: Khania 6-7% (Knossos) and 9-10% (Pylos); Zakros 2% and 5-6%. The 200-draw values in data/specialisation.json (2-3% for Khania) were on the low side of the noise.",
+  "change": "paper/science-v3.tex now says 2-10%. The sentence already says the two archives cannot be told apart from a single Mycenaean office, so no conclusion changes. Zakros's printed -0.08 lies within its own draw range (-0.13 to -0.06)."
  }
 ]

@@ -1151,3 +1151,4 @@
 - 13 Dec: paper audits 2-4: seal_control and desk_test reproduce exactly, office_test within noise (needs DRAWS=10000); no verdict changes.
 - 13 Dec: paper audits 5-7: affix_matched (DRAWS=200) and grammar_matched reproduce exactly; sign_position one corpus correction behind (rho 0.676 -> 0.677); no verdict changes.
 - 13 Dec: paper audits 8-9: channel_ablation exact; answerability 6 of 7 points identical (territory x2 0.35 vs 0.40). All nine paper scripts audited, no verdict changes.
+- 13 Dec: paper audits 10-13 reproduce; paper text corrected: Khania/Zakros 2-10% of matched draws as low (was 2-6%).
