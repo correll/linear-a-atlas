@@ -1146,3 +1146,4 @@
 - 13 Dec: re-test series closed (status in CLAUDE.md): 3 findings hold at smaller size, 1 narrowed, 2 downgraded, 1 unchanged.
 - 13 Dec: Z278 in the formula only I-PI-NA-MA + SI-RU-TE are bound (p 0.013); U-NA-KA-NA-SI does not depend on SA-SA-RA-ME.
 - 13 Dec: Z279 corrects Z278: each fixed formula word is followed directly by the next at the same rate (17 of 22 transitions); one contiguous four-word chain, last pair not special.
+- 13 Dec: formula-grammar thread closed (status in CLAUDE.md): a contiguous chain is neutral between the published role models.
