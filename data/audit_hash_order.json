@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-14",
+ "rounds": [
+  {
+   "round": 1,
+   "scope": "the 27 quick steps of paper/rebuild_v3.sh",
+   "method": "each step run once in a scratch copy of the repository (data copied, analysis linked) with PYTHONHASHSEED=1 and without -I, and its output files compared with the stored ones (made with PYTHONHASHSEED=0)",
+   "note": "paper/rebuild_v3.sh runs Python without -I and exports PYTHONHASHSEED=0, so the paper's own rebuild is deterministic; the -I fault of z293 concerns ad hoc runs. This round asks which paper numbers would differ under another hash seed, i.e. which depend on set order.",
+   "identical_steps": 23,
+   "hash_dependent": {
+    "data/specialisation.json": {
+     "names_vs_terms_HT/names/HT": [
+      0.053,
+      0.127
+     ],
+     "names_vs_terms_HT/terms/HT": [
+      0.064,
+      0.088
+     ],
+     "persons_by_3plus_hands/HT": [
+      7,
+      6
+     ],
+     "two matched-share fields": "third decimal",
+     "used_by": "paper/fig_spec.py (Fig. 2C) and the text on names against other words"
+    },
+    "data/sign_position.json": {
+     "tests/initial/rho": [
+      0.676,
+      0.677
+     ],
+     "two sign rows": "counts differ by one word"
+    },
+    "data/answerability.json": {
+     "questions/territory/2.0/power": [
+      0.4,
+      0.35
+     ]
+    }
+   },
+   "broken": {
+    "analysis/net/scribe_seal_khania.py": "fails with a TypeError under either hash seed: an object in data/khania_seals.json has no seal (None) and is not filtered out before the agreement statistic. 'bash paper/rebuild_v3.sh quick' would stop at this step. The stored Khania block of data/scribe_seal.json comes from an earlier run."
+   },
+   "next": "fix the Khania step and confirm it reproduces the stored block; find the set-order dependence in specialisation.py (names against terms; persons by 3+ hands), sign_position.py and answerability.py (territory), sort, and report how the paper's quoted numbers move"
+  }
+ ]
+}

@@ -1202,3 +1202,4 @@
 - 14 Dec: Z307: ligatures at 2+ sites 17 of 24 vs 6.8 frequency-matched (p 0.0001), but 15 involve HT; ligaturesites holds, restated. Triage class (a) exhausted. Next: Haghia Triada as the hub.
 - 14 Dec: Z308: no pair of sites shares ligatures beyond size (HT/Khania 13 vs 28.6 expected); no hub. Next: audit of Z285-Z308.
 - 14 Dec: audit of Z285-Z308: 20 of 24 reruns identical; z293 non-deterministic (set order; python -I ignores PYTHONHASHSEED), fixed, headline unchanged; three files had hand-added fields (noted). Next: hash-order audit of the paper's scripts.
+- 14 Dec: hash audit 1: paper rebuild is deterministic (no -I, seed 0); under another hash seed 3 of 27 quick outputs change (Fig. 2C names share 0.053 vs 0.127; rho 0.676 vs 0.677; territory power 0.40 vs 0.35); scribe_seal_khania.py crashes (seal None).
