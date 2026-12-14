@@ -25,9 +25,9 @@ def run(D, rng):
     keys = sorted(D); rng.shuffle(keys); A, B = set(keys[: len(keys) // 2]), set(keys[len(keys) // 2:])
     def stats(S):
         wd = collections.defaultdict(list)
-        for k in S:
-            for w in D[k][1]: wd[w].append(k)
-        base = {c: np.mean([c in D[k][0] for k in S]) for c in CL}
+        for k in sorted(S):                  # sorted: the result must not depend on set (hash) order
+            for w in sorted(D[k][1]): wd[w].append(k)
+        base = {c: np.mean([c in D[k][0] for k in sorted(S)]) for c in CL}
         return wd, base
     wa, ba = stats(A); wb, bb = stats(B)
     guesses = []

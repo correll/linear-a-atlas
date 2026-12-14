@@ -4,21 +4,17 @@
   "splits": 100,
   "median_words": 10.0,
   "median_excess": 0.1535,
-  "median_p": 0.21187881211878812,
-  "significant": 23,
+  "median_p": 0.19983001699830016,
+  "significant": 22,
   "runs": [
    {
     "words": 7,
     "excess": -0.096,
-    "null": -0.022,
-    "p": 0.8264173582641736,
+    "null": -0.023,
+    "p": 0.8156184381561844,
     "examples": [
      [
-      "KA-PA",
-      "oil"
-     ],
-     [
-      "JE-DI",
+      "SA-RA₂",
       "oil"
      ],
      [
@@ -26,16 +22,20 @@
       "olives"
      ],
      [
-      "SA-RA₂",
-      "oil"
+      "KI-RO",
+      "people"
      ],
      [
       "SA-RU",
       "olives"
      ],
      [
-      "KI-RO",
-      "people"
+      "JE-DI",
+      "oil"
+     ],
+     [
+      "KA-PA",
+      "oil"
      ],
      [
       "DI-NA-U",
@@ -46,15 +46,11 @@
    {
     "words": 7,
     "excess": 0.336,
-    "null": 0.144,
-    "p": 0.047295270472952705,
+    "null": 0.14,
+    "p": 0.0471952804719528,
     "examples": [
      [
       "KU-RO",
-      "people"
-     ],
-     [
-      "KA-PA",
       "people"
      ],
      [
@@ -62,36 +58,44 @@
       "figs"
      ],
      [
-      "TE-TU",
-      "people"
+      "SA-RO",
+      "wine"
      ],
      [
       "DA-RE",
       "people"
      ],
      [
-      "QA-*310-I",
+      "TE-TU",
       "people"
      ],
      [
-      "SA-RO",
-      "wine"
+      "KA-PA",
+      "people"
+     ],
+     [
+      "QA-*310-I",
+      "people"
      ]
     ]
    },
    {
     "words": 7,
     "excess": 0.101,
-    "null": 0.058,
-    "p": 0.3655634436556344,
+    "null": 0.06,
+    "p": 0.3752624737526247,
     "examples": [
-     [
-      "KA-PA",
-      "people"
-     ],
      [
       "KU-RO",
       "figs"
+     ],
+     [
+      "SA-RA₂",
+      "people"
+     ],
+     [
+      "KA-PA",
+      "people"
      ],
      [
       "A-DU",
@@ -100,10 +104,6 @@
      [
       "DA-ME",
       "grain"
-     ],
-     [
-      "SA-RA₂",
-      "people"
      ],
      [
       "RE-ZA",
@@ -118,19 +118,35 @@
    {
     "words": 13,
     "excess": 0.245,
-    "null": 0.09,
-    "p": 0.055194480551944806,
+    "null": 0.091,
+    "p": 0.058394160583941604,
     "examples": [
      [
       "KU-RO",
       "people"
      ],
      [
+      "SA-RA₂",
+      "oil"
+     ],
+     [
+      "MI-NU-TE",
+      "cyperus"
+     ],
+     [
       "KU-PA",
       "cyperus"
      ],
      [
-      "SA-RA₂",
+      "*306-TU",
+      "people"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "KI-RE-TA-NA",
       "oil"
      ],
      [
@@ -138,35 +154,19 @@
       "wine"
      ],
      [
+      "RE-ZA",
+      "people"
+     ],
+     [
       "TE-TU",
       "people"
      ],
      [
+      "KI-RO",
+      "people"
+     ],
+     [
       "DA-RE",
-      "people"
-     ],
-     [
-      "DA-RI-DA",
-      "people"
-     ],
-     [
-      "MI-NU-TE",
-      "cyperus"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "oil"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "*306-TU",
-      "people"
-     ],
-     [
-      "RE-ZA",
       "people"
      ]
     ]
@@ -175,12 +175,8 @@
     "words": 12,
     "excess": 0.154,
     "null": 0.024,
-    "p": 0.0560943905609439,
+    "p": 0.055694430556944306,
     "examples": [
-     [
-      "KA-PA",
-      "oil"
-     ],
      [
       "KU-RO",
       "people"
@@ -188,26 +184,6 @@
      [
       "SA-RA₂",
       "oil"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "TE-TU",
-      "people"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "A-DU",
-      "people"
-     ],
-     [
-      "DA-RI-DA",
-      "people"
      ],
      [
       "MI-NU-TE",
@@ -218,11 +194,35 @@
       "oil"
      ],
      [
+      "*306-TU",
+      "people"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-RI-DA",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
+     ],
+     [
+      "TE-TU",
+      "people"
+     ],
+     [
+      "KA-PA",
+      "oil"
+     ],
+     [
       "SA-RO",
       "wine"
      ],
      [
-      "*306-TU",
+      "A-DU",
       "people"
      ]
     ]
@@ -230,31 +230,35 @@
    {
     "words": 14,
     "excess": 0.214,
-    "null": 0.094,
-    "p": 0.0943905609439056,
+    "null": 0.097,
+    "p": 0.09669033096690331,
     "examples": [
      [
-      "A-DU",
-      "grain"
+      "KU-RO",
+      "people"
      ],
      [
       "SA-RA₂",
       "oil"
      ],
      [
-      "KU-RO",
-      "people"
+      "KI-RE-TA-NA",
+      "grain"
      ],
      [
       "DA-ME",
       "grain"
      ],
      [
-      "KI-RE-TA-NA",
-      "grain"
+      "*306-TU",
+      "people"
      ],
      [
-      "QA-*310-I",
+      "DA-RI-DA",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
       "people"
      ],
      [
@@ -262,23 +266,19 @@
       "people"
      ],
      [
+      "QA-*310-I",
+      "people"
+     ],
+     [
       "SA-RO",
       "wine"
      ],
      [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "DI-NA-U",
-      "wine"
+      "A-DU",
+      "grain"
      ],
      [
       "RE-ZA",
-      "people"
-     ],
-     [
-      "*306-TU",
       "people"
      ]
     ]
@@ -286,8 +286,8 @@
    {
     "words": 8,
     "excess": 0.061,
-    "null": 0.071,
-    "p": 0.42975702429757023,
+    "null": 0.07,
+    "p": 0.42845715428457154,
     "examples": [
      [
       "KU-RO",
@@ -298,7 +298,15 @@
       "people"
      ],
      [
-      "KI-RO",
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "oil"
+     ],
+     [
+      "DA-RE",
       "people"
      ],
      [
@@ -306,20 +314,12 @@
       "people"
      ],
      [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "oil"
-     ],
-     [
       "JE-DI",
       "people"
      ],
      [
-      "DA-ME",
-      "grain"
+      "KI-RO",
+      "people"
      ]
     ]
    },
@@ -327,22 +327,34 @@
     "words": 12,
     "excess": 0.132,
     "null": -0.051,
-    "p": 0.011698830116988301,
+    "p": 0.006899310068993101,
     "examples": [
-     [
-      "JE-DI",
-      "people"
-     ],
      [
       "SA-RA₂",
       "oil"
+     ],
+     [
+      "MI-NU-TE",
+      "grain"
      ],
      [
       "KU-RO",
       "people"
      ],
      [
+      "*306-TU",
+      "people"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
       "DA-SI-*118",
+      "people"
+     ],
+     [
+      "JE-DI",
       "people"
      ],
      [
@@ -350,12 +362,8 @@
       "people"
      ],
      [
-      "MI-NU-TE",
-      "grain"
-     ],
-     [
-      "DA-ME",
-      "grain"
+      "RE-ZA",
+      "people"
      ],
      [
       "SA-RO",
@@ -363,14 +371,6 @@
      ],
      [
       "KI-RO",
-      "people"
-     ],
-     [
-      "RE-ZA",
-      "people"
-     ],
-     [
-      "*306-TU",
       "people"
      ],
      [
@@ -382,13 +382,9 @@
    {
     "words": 10,
     "excess": 0.202,
-    "null": 0.11,
-    "p": 0.18988101189881013,
+    "null": 0.111,
+    "p": 0.18788121187881213,
     "examples": [
-     [
-      "KA-PA",
-      "oil"
-     ],
      [
       "KU-RO",
       "people"
@@ -396,6 +392,22 @@
      [
       "SA-RA₂",
       "oil"
+     ],
+     [
+      "KA-PA",
+      "oil"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "oil"
+     ],
+     [
+      "*306-TU",
+      "people"
+     ],
+     [
+      "DA-RE",
+      "people"
      ],
      [
       "DA-SI-*118",
@@ -406,20 +418,8 @@
       "people"
      ],
      [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "oil"
-     ],
-     [
       "SA-RO",
       "wine"
-     ],
-     [
-      "*306-TU",
-      "people"
      ],
      [
       "KU-PA",
@@ -431,22 +431,22 @@
     "words": 7,
     "excess": -0.169,
     "null": -0.072,
-    "p": 0.9052094790520948,
+    "p": 0.9147085291470853,
     "examples": [
-     [
-      "KU-PA",
-      "olives"
-     ],
      [
       "SA-RA₂",
       "cyperus"
      ],
      [
-      "KA-PA",
-      "figs"
+      "MI-NU-TE",
+      "cyperus"
      ],
      [
-      "SA-RU",
+      "KU-PA",
+      "olives"
+     ],
+     [
+      "DI-NA-U",
       "people"
      ],
      [
@@ -454,11 +454,11 @@
       "people"
      ],
      [
-      "MI-NU-TE",
-      "cyperus"
+      "KA-PA",
+      "figs"
      ],
      [
-      "DI-NA-U",
+      "SA-RU",
       "people"
      ]
     ]
@@ -467,18 +467,22 @@
     "words": 13,
     "excess": 0.203,
     "null": 0.023,
-    "p": 0.0235976402359764,
+    "p": 0.021097890210978902,
     "examples": [
      [
-      "SA-RA₂",
-      "oil"
+      "KA-PA",
+      "people"
      ],
      [
       "KU-RO",
       "people"
      ],
      [
-      "DA-SI-*118",
+      "SA-RA₂",
+      "oil"
+     ],
+     [
+      "*306-TU",
       "people"
      ],
      [
@@ -486,28 +490,16 @@
       "people"
      ],
      [
-      "QA-*310-I",
-      "people"
-     ],
-     [
       "DA-RI-DA",
       "people"
      ],
      [
-      "KA-PA",
+      "DA-SI-*118",
       "people"
      ],
      [
-      "MI-NU-TE",
-      "grain"
-     ],
-     [
-      "SA-RU",
-      "grain"
-     ],
-     [
-      "DA-ME",
-      "grain"
+      "QA-*310-I",
+      "people"
      ],
      [
       "SA-RO",
@@ -516,6 +508,14 @@
      [
       "KI-RO",
       "figs"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "MI-NU-TE",
+      "grain"
      ]
     ]
    },
@@ -523,14 +523,14 @@
     "words": 10,
     "excess": 0.149,
     "null": 0.089,
-    "p": 0.3377662233776622,
+    "p": 0.3568643135686431,
     "examples": [
      [
       "KA-PA",
       "oil"
      ],
      [
-      "JE-DI",
+      "KI-RE-TA-NA",
       "oil"
      ],
      [
@@ -538,19 +538,19 @@
       "olives"
      ],
      [
+      "JE-DI",
+      "oil"
+     ],
+     [
       "KI-RO",
       "people"
      ],
      [
-      "DA-SI-*118",
-      "wine"
-     ],
-     [
-      "TE-TU",
+      "DA-RE",
       "people"
      ],
      [
-      "DA-RE",
+      "TE-TU",
       "people"
      ],
      [
@@ -562,25 +562,17 @@
       "people"
      ],
      [
-      "KI-RE-TA-NA",
-      "oil"
+      "DA-SI-*118",
+      "wine"
      ]
     ]
    },
    {
     "words": 14,
     "excess": 0.118,
-    "null": -0.044,
-    "p": 0.031296870312968704,
+    "null": -0.043,
+    "p": 0.035096490350964904,
     "examples": [
-     [
-      "KA-PA",
-      "oil"
-     ],
-     [
-      "JE-DI",
-      "oil"
-     ],
      [
       "KU-RO",
       "people"
@@ -590,8 +582,32 @@
       "people"
      ],
      [
+      "KA-PA",
+      "oil"
+     ],
+     [
       "DA-SI-*118",
       "wine"
+     ],
+     [
+      "RE-ZA",
+      "wine"
+     ],
+     [
+      "JE-DI",
+      "oil"
+     ],
+     [
+      "SA-RO",
+      "wine"
+     ],
+     [
+      "DI-NA-U",
+      "wine"
+     ],
+     [
+      "KI-RO",
+      "figs"
      ],
      [
       "DA-RE",
@@ -602,64 +618,36 @@
       "oil"
      ],
      [
-      "MI-NU-TE",
-      "grain"
-     ],
-     [
-      "SA-RU",
-      "grain"
-     ],
-     [
       "DA-ME",
       "grain"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "KI-RO",
-      "figs"
      ]
     ]
    },
    {
     "words": 10,
     "excess": 0.137,
-    "null": 0.045,
-    "p": 0.22817718228177183,
+    "null": 0.043,
+    "p": 0.22417758224177584,
     "examples": [
      [
       "KA-PA",
       "people"
      ],
      [
-      "KU-PA",
-      "cyperus"
-     ],
-     [
       "SA-RA₂",
       "wine"
-     ],
-     [
-      "KI-RO",
-      "figs"
      ],
      [
       "MI-NU-TE",
       "cyperus"
      ],
      [
-      "SA-RO",
-      "wine"
+      "KU-PA",
+      "cyperus"
      ],
      [
       "DA-SI-*118",
       "wine"
-     ],
-     [
-      "DA-RE",
-      "people"
      ],
      [
       "RE-ZA",
@@ -667,6 +655,18 @@
      ],
      [
       "TE-TU",
+      "people"
+     ],
+     [
+      "KI-RO",
+      "figs"
+     ],
+     [
+      "SA-RO",
+      "wine"
+     ],
+     [
+      "DA-RE",
       "people"
      ]
     ]
@@ -675,46 +675,14 @@
     "words": 12,
     "excess": 0.128,
     "null": 0.02,
-    "p": 0.1264873512648735,
+    "p": 0.13208679132086792,
     "examples": [
-     [
-      "KA-PA",
-      "people"
-     ],
-     [
-      "JE-DI",
-      "people"
-     ],
-     [
-      "KU-PA",
-      "olives"
-     ],
      [
       "SA-RA₂",
       "oil"
      ],
      [
-      "SA-RU",
-      "olives"
-     ],
-     [
-      "KI-RO",
-      "people"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "DI-NA-U",
-      "wine"
-     ],
-     [
-      "RE-ZA",
+      "KA-PA",
       "people"
      ],
      [
@@ -722,8 +690,40 @@
       "grain"
      ],
      [
+      "KU-PA",
+      "olives"
+     ],
+     [
       "*306-TU",
       "people"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "JE-DI",
+      "people"
+     ],
+     [
+      "KI-RO",
+      "people"
+     ],
+     [
+      "SA-RU",
+      "olives"
+     ],
+     [
+      "SA-RO",
+      "wine"
+     ],
+     [
+      "RE-ZA",
+      "people"
+     ],
+     [
+      "DI-NA-U",
+      "wine"
      ]
     ]
    },
@@ -731,26 +731,34 @@
     "words": 11,
     "excess": 0.128,
     "null": 0.095,
-    "p": 0.35566443355664434,
+    "p": 0.35876412358764126,
     "examples": [
-     [
-      "KU-RO",
-      "people"
-     ],
      [
       "SA-RA₂",
       "oil"
      ],
      [
-      "KA-PA",
-      "figs"
-     ],
-     [
-      "KI-RO",
+      "KI-RE-TA-NA",
       "people"
      ],
      [
-      "KI-RE-TA-NA",
+      "*306-TU",
+      "wine"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-RI-DA",
+      "people"
+     ],
+     [
+      "KU-RO",
+      "people"
+     ],
+     [
+      "KI-RO",
       "people"
      ],
      [
@@ -762,19 +770,11 @@
       "wine"
      ],
      [
+      "KA-PA",
+      "figs"
+     ],
+     [
       "RE-ZA",
-      "people"
-     ],
-     [
-      "*306-TU",
-      "wine"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "DA-RI-DA",
       "people"
      ]
     ]
@@ -782,13 +782,9 @@
    {
     "words": 10,
     "excess": 0.114,
-    "null": -0.004,
-    "p": 0.12208779122087791,
+    "null": -0.006,
+    "p": 0.11118888111188881,
     "examples": [
-     [
-      "KA-PA",
-      "oil"
-     ],
      [
       "SA-RA₂",
       "oil"
@@ -802,24 +798,28 @@
       "people"
      ],
      [
-      "KI-RE-TA-NA",
+      "RE-ZA",
+      "people"
+     ],
+     [
+      "KA-PA",
       "oil"
-     ],
-     [
-      "MI-NU-TE",
-      "grain"
-     ],
-     [
-      "DA-ME",
-      "grain"
      ],
      [
       "SA-RO",
       "wine"
      ],
      [
-      "RE-ZA",
-      "people"
+      "KI-RE-TA-NA",
+      "oil"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "MI-NU-TE",
+      "grain"
      ],
      [
       "KU-PA",
@@ -831,10 +831,10 @@
     "words": 10,
     "excess": -0.055,
     "null": 0.077,
-    "p": 0.9417058294170583,
+    "p": 0.948005199480052,
     "examples": [
      [
-      "JE-DI",
+      "KU-RO",
       "people"
      ],
      [
@@ -842,15 +842,7 @@
       "oil"
      ],
      [
-      "KU-RO",
-      "people"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "QA-*310-I",
+      "*306-TU",
       "people"
      ],
      [
@@ -858,11 +850,15 @@
       "people"
      ],
      [
-      "KI-RO",
-      "cyperus"
+      "DA-SI-*118",
+      "people"
      ],
      [
-      "DI-NA-U",
+      "JE-DI",
+      "people"
+     ],
+     [
+      "QA-*310-I",
       "people"
      ],
      [
@@ -870,23 +866,35 @@
       "cyperus"
      ],
      [
-      "*306-TU",
+      "DI-NA-U",
       "people"
+     ],
+     [
+      "KI-RO",
+      "cyperus"
      ]
     ]
    },
    {
     "words": 10,
     "excess": 0.309,
-    "null": 0.135,
-    "p": 0.08969103089691031,
+    "null": 0.136,
+    "p": 0.09319068093190681,
     "examples": [
      [
       "SA-RA₂",
       "grain"
      ],
      [
-      "TE-TU",
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "oil"
+     ],
+     [
+      "*306-TU",
       "people"
      ],
      [
@@ -898,24 +906,16 @@
       "people"
      ],
      [
-      "KI-RE-TA-NA",
-      "oil"
+      "JE-DI",
+      "people"
      ],
      [
-      "JE-DI",
+      "TE-TU",
       "people"
      ],
      [
       "SA-RO",
       "wine"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "*306-TU",
-      "people"
      ],
      [
       "KU-PA",
@@ -927,15 +927,23 @@
     "words": 7,
     "excess": 0.525,
     "null": 0.085,
-    "p": 0.0024997500249975004,
+    "p": 0.0037996200379962005,
     "examples": [
+     [
+      "KU-RO",
+      "people"
+     ],
      [
       "SA-RA₂",
       "oil"
      ],
      [
-      "KU-RO",
+      "*306-TU",
       "people"
+     ],
+     [
+      "SA-RO",
+      "wine"
      ],
      [
       "DA-RE",
@@ -944,14 +952,6 @@
      [
       "DA-ME",
       "grain"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "*306-TU",
-      "people"
      ],
      [
       "KU-PA",
@@ -963,43 +963,31 @@
     "words": 11,
     "excess": 0.153,
     "null": 0.077,
-    "p": 0.20257974202579743,
+    "p": 0.20207979202079793,
     "examples": [
-     [
-      "JE-DI",
-      "oil"
-     ],
      [
       "KU-RO",
       "people"
-     ],
-     [
-      "A-DU",
-      "cyperus"
      ],
      [
       "SA-RA₂",
       "oil"
      ],
      [
-      "SA-RU",
-      "olives"
-     ],
-     [
       "KI-RE-TA-NA",
       "people"
      ],
      [
-      "DA-SI-*118",
-      "wine"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
       "*306-TU",
       "people"
+     ],
+     [
+      "SA-RU",
+      "olives"
+     ],
+     [
+      "DA-SI-*118",
+      "wine"
      ],
      [
       "RE-ZA",
@@ -1008,6 +996,18 @@
      [
       "TE-TU",
       "people"
+     ],
+     [
+      "A-DU",
+      "cyperus"
+     ],
+     [
+      "JE-DI",
+      "oil"
+     ],
+     [
+      "SA-RO",
+      "wine"
      ]
     ]
    },
@@ -1015,38 +1015,10 @@
     "words": 12,
     "excess": 0.226,
     "null": 0.032,
-    "p": 0.0163983601639836,
+    "p": 0.017698230176982303,
     "examples": [
      [
-      "JE-DI",
-      "oil"
-     ],
-     [
       "KU-RO",
-      "people"
-     ],
-     [
-      "KI-RO",
-      "people"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "QA-*310-I",
-      "people"
-     ],
-     [
-      "A-DU",
-      "people"
-     ],
-     [
-      "DA-RI-DA",
       "people"
      ],
      [
@@ -1058,8 +1030,36 @@
       "oil"
      ],
      [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-RI-DA",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
+     ],
+     [
+      "JE-DI",
+      "oil"
+     ],
+     [
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "KI-RO",
+      "people"
+     ],
+     [
       "SA-RO",
       "wine"
+     ],
+     [
+      "A-DU",
+      "people"
      ],
      [
       "RE-ZA",
@@ -1070,17 +1070,9 @@
    {
     "words": 16,
     "excess": -0.037,
-    "null": -0.049,
-    "p": 0.43755624437556245,
+    "null": -0.05,
+    "p": 0.42915708429157085,
     "examples": [
-     [
-      "KA-PA",
-      "oil"
-     ],
-     [
-      "JE-DI",
-      "oil"
-     ],
      [
       "KU-RO",
       "people"
@@ -1090,11 +1082,19 @@
       "wine"
      ],
      [
-      "KI-RO",
-      "grain"
+      "KA-PA",
+      "oil"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "oil"
      ],
      [
       "DA-SI-*118",
+      "wine"
+     ],
+     [
+      "RE-ZA",
       "wine"
      ],
      [
@@ -1102,47 +1102,51 @@
       "people"
      ],
      [
-      "QA-*310-I",
-      "oil"
-     ],
-     [
       "A-DU",
       "grain"
      ],
      [
-      "DA-RI-DA",
-      "people"
-     ],
-     [
-      "KI-RE-TA-NA",
+      "JE-DI",
       "oil"
      ],
      [
-      "MI-NU-TE",
+      "KI-RO",
       "grain"
+     ],
+     [
+      "QA-*310-I",
+      "oil"
+     ],
+     [
+      "DA-RI-DA",
+      "people"
      ]
     ]
    },
    {
     "words": 9,
     "excess": 0.084,
-    "null": 0.024,
-    "p": 0.29847015298470153,
+    "null": 0.026,
+    "p": 0.34556544345565443,
     "examples": [
-     [
-      "KU-PA",
-      "olives"
-     ],
      [
       "KA-PA",
       "people"
+     ],
+     [
+      "MI-NU-TE",
+      "cyperus"
+     ],
+     [
+      "KU-PA",
+      "olives"
      ],
      [
       "DA-SI-*118",
       "people"
      ],
      [
-      "DA-RE",
+      "RE-ZA",
       "people"
      ],
      [
@@ -1150,44 +1154,44 @@
       "grain"
      ],
      [
-      "MI-NU-TE",
-      "cyperus"
-     ],
-     [
       "SA-RO",
       "wine"
      ],
      [
-      "DI-NA-U",
-      "wine"
+      "DA-RE",
+      "people"
      ],
      [
-      "RE-ZA",
-      "people"
+      "DI-NA-U",
+      "wine"
      ]
     ]
    },
    {
     "words": 9,
     "excess": 0.264,
-    "null": 0.27,
-    "p": 0.521947805219478,
+    "null": 0.271,
+    "p": 0.5787421257874212,
     "examples": [
      [
-      "JE-DI",
-      "oil"
+      "KU-RO",
+      "people"
      ],
      [
       "SA-RA₂",
       "figs"
      ],
      [
-      "KU-RO",
-      "people"
+      "KI-RE-TA-NA",
+      "oil"
      ],
      [
       "DA-SI-*118",
       "people"
+     ],
+     [
+      "JE-DI",
+      "oil"
      ],
      [
       "DA-RE",
@@ -1204,18 +1208,14 @@
      [
       "DA-RI-DA",
       "people"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "oil"
      ]
     ]
    },
    {
     "words": 5,
     "excess": -0.108,
-    "null": 0.051,
-    "p": 0.8994100589941005,
+    "null": 0.052,
+    "p": 0.9008099190080991,
     "examples": [
      [
       "KA-PA",
@@ -1230,25 +1230,21 @@
       "wine"
      ],
      [
-      "DI-NA-U",
-      "wine"
-     ],
-     [
       "RE-ZA",
       "people"
+     ],
+     [
+      "DI-NA-U",
+      "wine"
      ]
     ]
    },
    {
     "words": 11,
     "excess": 0.183,
-    "null": 0.179,
-    "p": 0.45295470452954706,
+    "null": 0.178,
+    "p": 0.44585541445855414,
     "examples": [
-     [
-      "KA-PA",
-      "oil"
-     ],
      [
       "KU-RO",
       "people"
@@ -1258,7 +1254,19 @@
       "oil"
      ],
      [
-      "KI-RO",
+      "MI-NU-TE",
+      "cyperus"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "people"
+     ],
+     [
+      "*306-TU",
+      "people"
+     ],
+     [
+      "DA-RE",
       "people"
      ],
      [
@@ -1270,23 +1278,15 @@
       "people"
      ],
      [
-      "DA-RE",
-      "people"
+      "KA-PA",
+      "oil"
      ],
      [
-      "MI-NU-TE",
-      "cyperus"
-     ],
-     [
-      "KI-RE-TA-NA",
+      "KI-RO",
       "people"
      ],
      [
       "DI-NA-U",
-      "people"
-     ],
-     [
-      "*306-TU",
       "people"
      ]
     ]
@@ -1295,8 +1295,12 @@
     "words": 8,
     "excess": 0.211,
     "null": 0.109,
-    "p": 0.017998200179982,
+    "p": 0.055694430556944306,
     "examples": [
+     [
+      "SA-RA₂",
+      "oil"
+     ],
      [
       "KA-PA",
       "people"
@@ -1310,19 +1314,15 @@
       "olives"
      ],
      [
-      "SA-RA₂",
-      "oil"
-     ],
-     [
       "KI-RO",
       "people"
      ],
      [
-      "TE-TU",
+      "DA-RE",
       "people"
      ],
      [
-      "DA-RE",
+      "TE-TU",
       "people"
      ],
      [
@@ -1335,7 +1335,7 @@
     "words": 8,
     "excess": -0.088,
     "null": -0.085,
-    "p": 0.38296170382961703,
+    "p": 0.37546245375462456,
     "examples": [
      [
       "KU-RO",
@@ -1346,15 +1346,15 @@
       "figs"
      ],
      [
-      "A-DU",
-      "cyperus"
+      "KI-RE-TA-NA",
+      "grain"
      ],
      [
-      "DA-SI-*118",
+      "*306-TU",
       "people"
      ],
      [
-      "TE-TU",
+      "DA-SI-*118",
       "people"
      ],
      [
@@ -1362,44 +1362,24 @@
       "people"
      ],
      [
-      "KI-RE-TA-NA",
-      "grain"
+      "TE-TU",
+      "people"
      ],
      [
-      "*306-TU",
-      "people"
+      "A-DU",
+      "cyperus"
      ]
     ]
    },
    {
     "words": 10,
     "excess": -0.079,
-    "null": -0.019,
-    "p": 0.7695230476952305,
+    "null": -0.018,
+    "p": 0.8369163083691631,
     "examples": [
      [
       "KU-RO",
       "people"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "TE-TU",
-      "people"
-     ],
-     [
-      "SA-RU",
-      "olives"
-     ],
-     [
-      "MI-NU-TE",
-      "cyperus"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "oil"
      ],
      [
       "SA-RA₂",
@@ -1410,11 +1390,31 @@
       "people"
      ],
      [
+      "MI-NU-TE",
+      "cyperus"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "oil"
+     ],
+     [
+      "*306-TU",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
+     ],
+     [
       "JE-DI",
       "people"
      ],
      [
-      "*306-TU",
+      "SA-RU",
+      "olives"
+     ],
+     [
+      "TE-TU",
       "people"
      ]
     ]
@@ -1422,33 +1422,9 @@
    {
     "words": 13,
     "excess": 0.2,
-    "null": 0.019,
-    "p": 0.041995800419958006,
+    "null": 0.02,
+    "p": 0.0425957404259574,
     "examples": [
-     [
-      "KU-RO",
-      "people"
-     ],
-     [
-      "KU-PA",
-      "olives"
-     ],
-     [
-      "TE-TU",
-      "people"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "A-DU",
-      "people"
-     ],
-     [
-      "DA-RI-DA",
-      "people"
-     ],
      [
       "MI-NU-TE",
       "cyperus"
@@ -1458,8 +1434,20 @@
       "grain"
      ],
      [
+      "KU-PA",
+      "olives"
+     ],
+     [
+      "KU-RO",
+      "people"
+     ],
+     [
       "SA-RA₂",
       "oil"
+     ],
+     [
+      "*306-TU",
+      "wine"
      ],
      [
       "DA-ME",
@@ -1472,19 +1460,27 @@
      [
       "DI-NA-U",
       "wine"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "TE-TU",
+      "people"
+     ],
+     [
+      "A-DU",
+      "people"
      ]
     ]
    },
    {
     "words": 8,
     "excess": 0.161,
-    "null": -0.008,
-    "p": 0.0705929407059294,
+    "null": -0.007,
+    "p": 0.0710928907109289,
     "examples": [
-     [
-      "KU-PA",
-      "olives"
-     ],
      [
       "SA-RA₂",
       "oil"
@@ -1494,41 +1490,37 @@
       "people"
      ],
      [
-      "DA-ME",
-      "grain"
+      "KU-PA",
+      "olives"
      ],
      [
-      "A-DU",
-      "grain"
-     ],
-     [
-      "QA-*310-I",
-      "people"
+      "DA-SI-*118",
+      "wine"
      ],
      [
       "JE-DI",
       "people"
      ],
      [
-      "DA-SI-*118",
-      "wine"
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "A-DU",
+      "grain"
+     ],
+     [
+      "DA-ME",
+      "grain"
      ]
     ]
    },
    {
     "words": 15,
     "excess": -0.052,
-    "null": -0.029,
-    "p": 0.6223377662233777,
+    "null": -0.028,
+    "p": 0.6386361363863614,
     "examples": [
-     [
-      "KA-PA",
-      "people"
-     ],
-     [
-      "JE-DI",
-      "people"
-     ],
      [
       "KU-RO",
       "people"
@@ -1538,228 +1530,12 @@
       "oil"
      ],
      [
-      "A-DU",
-      "people"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "QA-*310-I",
-      "people"
-     ],
-     [
-      "SA-RU",
-      "olives"
-     ],
-     [
-      "MI-NU-TE",
-      "cyperus"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "grain"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 10,
-    "excess": 0.161,
-    "null": 0.146,
-    "p": 0.43005699430056993,
-    "examples": [
-     [
-      "SA-RA₂",
-      "oil"
-     ],
-     [
-      "KU-RO",
-      "people"
-     ],
-     [
-      "KI-RO",
-      "people"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "oil"
-     ],
-     [
-      "KA-PA",
-      "people"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "DA-SI-*118",
-      "wine"
-     ],
-     [
-      "DI-NA-U",
-      "people"
-     ],
-     [
-      "RE-ZA",
-      "people"
-     ],
-     [
-      "TE-TU",
-      "people"
-     ]
-    ]
-   },
-   {
-    "words": 11,
-    "excess": 0.036,
-    "null": -0.048,
-    "p": 0.0902909709029097,
-    "examples": [
-     [
-      "KA-PA",
-      "people"
-     ],
-     [
-      "JE-DI",
-      "people"
-     ],
-     [
-      "KU-RO",
-      "people"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "QA-*310-I",
-      "people"
-     ],
-     [
-      "A-DU",
-      "people"
-     ],
-     [
-      "DA-RI-DA",
-      "people"
-     ],
-     [
-      "MI-NU-TE",
-      "grain"
-     ],
-     [
-      "RE-ZA",
-      "people"
-     ],
-     [
-      "DI-NA-U",
-      "people"
-     ]
-    ]
-   },
-   {
-    "words": 9,
-    "excess": 0.147,
-    "null": 0.079,
-    "p": 0.2405759424057594,
-    "examples": [
-     [
-      "SA-RA₂",
-      "grain"
-     ],
-     [
-      "A-DU",
-      "grain"
-     ],
-     [
-      "SA-RU",
-      "olives"
-     ],
-     [
-      "KI-RO",
-      "olives"
-     ],
-     [
       "KA-PA",
       "people"
      ],
      [
       "MI-NU-TE",
       "cyperus"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "RE-ZA",
-      "wine"
-     ],
-     [
-      "TE-TU",
-      "people"
-     ]
-    ]
-   },
-   {
-    "words": 14,
-    "excess": 0.254,
-    "null": 0.074,
-    "p": 0.023297670232976703,
-    "examples": [
-     [
-      "KA-PA",
-      "people"
-     ],
-     [
-      "JE-DI",
-      "people"
-     ],
-     [
-      "A-DU",
-      "cyperus"
-     ],
-     [
-      "SA-RA₂",
-      "figs"
-     ],
-     [
-      "KI-RO",
-      "people"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "DA-SI-*118",
-      "wine"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "RE-ZA",
-      "cyperus"
-     ],
-     [
-      "DA-ME",
-      "grain"
      ],
      [
       "KI-RE-TA-NA",
@@ -1767,6 +1543,230 @@
      ],
      [
       "*306-TU",
+      "people"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
+     ],
+     [
+      "JE-DI",
+      "people"
+     ],
+     [
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "SA-RU",
+      "olives"
+     ]
+    ]
+   },
+   {
+    "words": 10,
+    "excess": 0.161,
+    "null": 0.146,
+    "p": 0.42805719428057193,
+    "examples": [
+     [
+      "KU-RO",
+      "people"
+     ],
+     [
+      "SA-RA₂",
+      "oil"
+     ],
+     [
+      "KA-PA",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "wine"
+     ],
+     [
+      "RE-ZA",
+      "people"
+     ],
+     [
+      "TE-TU",
+      "people"
+     ],
+     [
+      "KI-RO",
+      "people"
+     ],
+     [
+      "SA-RO",
+      "wine"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "oil"
+     ],
+     [
+      "DI-NA-U",
+      "people"
+     ]
+    ]
+   },
+   {
+    "words": 11,
+    "excess": 0.036,
+    "null": -0.047,
+    "p": 0.0927907209279072,
+    "examples": [
+     [
+      "KU-RO",
+      "people"
+     ],
+     [
+      "KA-PA",
+      "people"
+     ],
+     [
+      "MI-NU-TE",
+      "grain"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-RI-DA",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
+     ],
+     [
+      "JE-DI",
+      "people"
+     ],
+     [
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "DI-NA-U",
+      "people"
+     ],
+     [
+      "A-DU",
+      "people"
+     ],
+     [
+      "RE-ZA",
+      "people"
+     ]
+    ]
+   },
+   {
+    "words": 9,
+    "excess": 0.147,
+    "null": 0.081,
+    "p": 0.24677532246775322,
+    "examples": [
+     [
+      "KA-PA",
+      "people"
+     ],
+     [
+      "SA-RA₂",
+      "grain"
+     ],
+     [
+      "MI-NU-TE",
+      "cyperus"
+     ],
+     [
+      "KI-RO",
+      "olives"
+     ],
+     [
+      "SA-RU",
+      "olives"
+     ],
+     [
+      "RE-ZA",
+      "wine"
+     ],
+     [
+      "TE-TU",
+      "people"
+     ],
+     [
+      "A-DU",
+      "grain"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ]
+    ]
+   },
+   {
+    "words": 14,
+    "excess": 0.254,
+    "null": 0.076,
+    "p": 0.021897810218978103,
+    "examples": [
+     [
+      "SA-RA₂",
+      "figs"
+     ],
+     [
+      "KA-PA",
+      "people"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "grain"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "*306-TU",
+      "people"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-RI-DA",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "wine"
+     ],
+     [
+      "JE-DI",
+      "people"
+     ],
+     [
+      "KI-RO",
+      "people"
+     ],
+     [
+      "RE-ZA",
+      "cyperus"
+     ],
+     [
+      "TE-TU",
       "people"
      ]
     ]
@@ -1775,7 +1775,7 @@
     "words": 9,
     "excess": 0.3,
     "null": 0.222,
-    "p": 0.24977502249775022,
+    "p": 0.1377862213778622,
     "examples": [
      [
       "KU-RO",
@@ -1786,12 +1786,20 @@
       "people"
      ],
      [
+      "*306-TU",
+      "people"
+     ],
+     [
       "DA-SI-*118",
       "wine"
      ],
      [
       "TE-TU",
       "people"
+     ],
+     [
+      "SA-RO",
+      "oil"
      ],
      [
       "QA-*310-I",
@@ -1804,14 +1812,6 @@
      [
       "MI-NU-TE",
       "grain"
-     ],
-     [
-      "SA-RO",
-      "oil"
-     ],
-     [
-      "*306-TU",
-      "people"
      ]
     ]
    },
@@ -1819,38 +1819,18 @@
     "words": 11,
     "excess": 0.18,
     "null": 0.015,
-    "p": 0.0461953804619538,
+    "p": 0.042695730426957304,
     "examples": [
      [
       "SA-RA₂",
       "oil"
      ],
      [
-      "TE-TU",
-      "people"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "QA-*310-I",
+      "KA-PA",
       "people"
      ],
      [
       "A-DU",
-      "grain"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "oil"
-     ],
-     [
-      "MI-NU-TE",
-      "grain"
-     ],
-     [
-      "DA-ME",
       "grain"
      ],
      [
@@ -1858,23 +1838,19 @@
       "wine"
      ],
      [
-      "KA-PA",
-      "people"
+      "KI-RE-TA-NA",
+      "oil"
      ],
      [
       "DI-NA-U",
       "people"
-     ]
-    ]
-   },
-   {
-    "words": 8,
-    "excess": 0.168,
-    "null": 0.069,
-    "p": 0.1952804719528047,
-    "examples": [
+     ],
      [
-      "KU-RO",
+      "DA-RE",
+      "people"
+     ],
+     [
+      "TE-TU",
       "people"
      ],
      [
@@ -1882,11 +1858,35 @@
       "people"
      ],
      [
-      "A-DU",
+      "DA-ME",
       "grain"
      ],
      [
+      "MI-NU-TE",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 8,
+    "excess": 0.168,
+    "null": 0.07,
+    "p": 0.19758024197580243,
+    "examples": [
+     [
+      "KA-PA",
+      "people"
+     ],
+     [
+      "KU-RO",
+      "people"
+     ],
+     [
       "DA-RI-DA",
+      "people"
+     ],
+     [
+      "QA-*310-I",
       "people"
      ],
      [
@@ -1894,31 +1894,31 @@
       "olives"
      ],
      [
-      "KA-PA",
-      "people"
+      "RE-ZA",
+      "cyperus"
+     ],
+     [
+      "A-DU",
+      "grain"
      ],
      [
       "SA-RO",
       "wine"
-     ],
-     [
-      "RE-ZA",
-      "cyperus"
      ]
     ]
    },
    {
     "words": 11,
     "excess": 0.32,
-    "null": 0.111,
-    "p": 0.020997900209979003,
+    "null": 0.112,
+    "p": 0.0193980601939806,
     "examples": [
      [
-      "SA-RA₂",
+      "KU-RO",
       "people"
      ],
      [
-      "KU-RO",
+      "SA-RA₂",
       "people"
      ],
      [
@@ -1930,23 +1930,19 @@
       "grain"
      ],
      [
-      "SA-RO",
-      "wine"
-     ],
-     [
       "KI-RE-TA-NA",
       "oil"
      ],
      [
-      "QA-*310-I",
+      "DA-RE",
       "people"
      ],
      [
-      "DI-NA-U",
-      "wine"
+      "DA-SI-*118",
+      "people"
      ],
      [
-      "DA-RE",
+      "QA-*310-I",
       "people"
      ],
      [
@@ -1954,8 +1950,12 @@
       "people"
      ],
      [
-      "DA-SI-*118",
-      "people"
+      "SA-RO",
+      "wine"
+     ],
+     [
+      "DI-NA-U",
+      "wine"
      ]
     ]
    },
@@ -1963,43 +1963,31 @@
     "words": 12,
     "excess": 0.301,
     "null": 0.118,
-    "p": 0.026997300269973004,
+    "p": 0.028097190280971903,
     "examples": [
-     [
-      "KU-RO",
-      "people"
-     ],
      [
       "SA-RA₂",
       "grain"
-     ],
-     [
-      "DA-SI-*118",
-      "cyperus"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "QA-*310-I",
-      "people"
-     ],
-     [
-      "DA-RI-DA",
-      "people"
-     ],
-     [
-      "SA-RU",
-      "olives"
      ],
      [
       "KA-PA",
       "people"
      ],
      [
+      "KU-RO",
+      "people"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
       "KI-RE-TA-NA",
       "oil"
+     ],
+     [
+      "SA-RU",
+      "olives"
      ],
      [
       "SA-RO",
@@ -2010,8 +1998,20 @@
       "people"
      ],
      [
-      "DA-ME",
-      "grain"
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-RI-DA",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "cyperus"
      ]
     ]
    },
@@ -2019,26 +2019,14 @@
     "words": 10,
     "excess": 0.101,
     "null": 0.106,
-    "p": 0.49345065493450657,
+    "p": 0.49925007499250074,
     "examples": [
-     [
-      "KU-PA",
-      "cyperus"
-     ],
      [
       "SA-RA₂",
       "figs"
      ],
      [
-      "A-DU",
-      "cyperus"
-     ],
-     [
       "KA-PA",
-      "people"
-     ],
-     [
-      "KI-RO",
       "people"
      ],
      [
@@ -2046,19 +2034,31 @@
       "people"
      ],
      [
-      "DA-SI-*118",
-      "wine"
+      "KU-PA",
+      "cyperus"
      ],
      [
       "DA-RE",
       "people"
      ],
      [
+      "DA-RI-DA",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "wine"
+     ],
+     [
       "TE-TU",
       "wine"
      ],
      [
-      "DA-RI-DA",
+      "A-DU",
+      "cyperus"
+     ],
+     [
+      "KI-RO",
       "people"
      ]
     ]
@@ -2067,18 +2067,18 @@
     "words": 14,
     "excess": 0.123,
     "null": 0.012,
-    "p": 0.10748925107489252,
+    "p": 0.1055894410558944,
     "examples": [
      [
-      "KA-PA",
-      "people"
-     ],
-     [
-      "JE-DI",
-      "people"
-     ],
-     [
       "KU-RO",
+      "people"
+     ],
+     [
+      "SA-RA₂",
+      "grain"
+     ],
+     [
+      "KA-PA",
       "people"
      ],
      [
@@ -2086,11 +2086,7 @@
       "cyperus"
      ],
      [
-      "A-DU",
-      "cyperus"
-     ],
-     [
-      "SA-RA₂",
+      "DA-ME",
       "grain"
      ],
      [
@@ -2098,33 +2094,41 @@
       "oil"
      ],
      [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "SA-RO",
-      "wine"
+      "DA-RE",
+      "people"
      ],
      [
       "DA-SI-*118",
       "wine"
      ],
      [
-      "DI-NA-U",
+      "JE-DI",
       "people"
      ],
      [
       "RE-ZA",
       "people"
+     ],
+     [
+      "TE-TU",
+      "people"
+     ],
+     [
+      "A-DU",
+      "cyperus"
      ]
     ]
    },
    {
     "words": 12,
     "excess": 0.186,
-    "null": 0.175,
-    "p": 0.44355564443555645,
+    "null": 0.174,
+    "p": 0.43645635436456354,
     "examples": [
+     [
+      "SA-RA₂",
+      "oil"
+     ],
      [
       "KA-PA",
       "people"
@@ -2138,19 +2142,11 @@
       "cyperus"
      ],
      [
-      "SA-RA₂",
-      "oil"
+      "*306-TU",
+      "people"
      ],
      [
       "KI-RO",
-      "people"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "DA-RI-DA",
       "people"
      ],
      [
@@ -2162,59 +2158,75 @@
       "wine"
      ],
      [
-      "DI-NA-U",
-      "wine"
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-RI-DA",
+      "people"
      ],
      [
       "RE-ZA",
       "people"
      ],
      [
-      "*306-TU",
-      "people"
+      "DI-NA-U",
+      "wine"
      ]
     ]
    },
    {
     "words": 6,
     "excess": 0.089,
-    "null": 0.02,
-    "p": 0.2999700029997,
+    "null": 0.019,
+    "p": 0.293970602939706,
     "examples": [
-     [
-      "KA-PA",
-      "oil"
-     ],
-     [
-      "JE-DI",
-      "oil"
-     ],
      [
       "KU-RO",
       "people"
      ],
      [
-      "SA-RA₂",
-      "figs"
+      "DA-ME",
+      "grain"
      ],
      [
       "KI-RE-TA-NA",
       "oil"
      ],
      [
-      "DA-ME",
-      "grain"
+      "SA-RA₂",
+      "figs"
+     ],
+     [
+      "JE-DI",
+      "oil"
+     ],
+     [
+      "KA-PA",
+      "oil"
      ]
     ]
    },
    {
     "words": 11,
     "excess": 0.208,
-    "null": 0.153,
-    "p": 0.2562743725627437,
+    "null": 0.154,
+    "p": 0.2575742425757424,
     "examples": [
      [
+      "SA-RA₂",
+      "grain"
+     ],
+     [
       "KA-PA",
+      "people"
+     ],
+     [
+      "KU-RO",
+      "people"
+     ],
+     [
+      "KI-RE-TA-NA",
       "people"
      ],
      [
@@ -2222,31 +2234,7 @@
       "oil"
      ],
      [
-      "SA-RA₂",
-      "grain"
-     ],
-     [
-      "KU-RO",
-      "people"
-     ],
-     [
-      "SA-RU",
-      "people"
-     ],
-     [
       "KI-RO",
-      "people"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "QA-*310-I",
       "people"
      ],
      [
@@ -2254,7 +2242,19 @@
       "wine"
      ],
      [
-      "KI-RE-TA-NA",
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
+     ],
+     [
+      "SA-RU",
       "people"
      ]
     ]
@@ -2262,8 +2262,8 @@
    {
     "words": 8,
     "excess": 0.188,
-    "null": 0.114,
-    "p": 0.23677632236776322,
+    "null": 0.113,
+    "p": 0.2303769623037696,
     "examples": [
      [
       "KU-RO",
@@ -2274,28 +2274,28 @@
       "oil"
      ],
      [
-      "A-DU",
-      "grain"
-     ],
-     [
-      "SA-RO",
-      "oil"
-     ],
-     [
-      "DA-SI-*118",
-      "wine"
+      "*306-TU",
+      "people"
      ],
      [
       "DA-RE",
       "people"
      ],
      [
-      "*306-TU",
+      "DA-RI-DA",
       "people"
      ],
      [
-      "DA-RI-DA",
-      "people"
+      "DA-SI-*118",
+      "wine"
+     ],
+     [
+      "SA-RO",
+      "oil"
+     ],
+     [
+      "A-DU",
+      "grain"
      ]
     ]
    },
@@ -2303,19 +2303,27 @@
     "words": 14,
     "excess": 0.215,
     "null": 0.061,
-    "p": 0.07129287071292871,
+    "p": 0.06879312068793121,
     "examples": [
      [
       "SA-RA₂",
       "oil"
      ],
      [
-      "KU-RO",
-      "people"
+      "KA-PA",
+      "oil"
      ],
      [
-      "DA-SI-*118",
-      "people"
+      "KI-RE-TA-NA",
+      "grain"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "*306-TU",
+      "wine"
      ],
      [
       "DA-RE",
@@ -2326,31 +2334,23 @@
       "people"
      ],
      [
-      "SA-RU",
-      "olives"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "grain"
-     ],
-     [
-      "KA-PA",
-      "oil"
+      "DA-SI-*118",
+      "people"
      ],
      [
       "JE-DI",
       "oil"
      ],
      [
-      "DI-NA-U",
+      "KU-RO",
+      "people"
+     ],
+     [
+      "SA-RU",
+      "olives"
+     ],
+     [
+      "SA-RO",
       "wine"
      ]
     ]
@@ -2358,17 +2358,9 @@
    {
     "words": 8,
     "excess": 0.165,
-    "null": 0.139,
-    "p": 0.3528647135286471,
+    "null": 0.141,
+    "p": 0.3377662233776622,
     "examples": [
-     [
-      "KA-PA",
-      "oil"
-     ],
-     [
-      "A-DU",
-      "grain"
-     ],
      [
       "SA-RA₂",
       "oil"
@@ -2378,11 +2370,7 @@
       "people"
      ],
      [
-      "KI-RE-TA-NA",
-      "oil"
-     ],
-     [
-      "QA-*310-I",
+      "DA-RE",
       "people"
      ],
      [
@@ -2390,19 +2378,35 @@
       "people"
      ],
      [
-      "DA-RE",
+      "QA-*310-I",
       "people"
+     ],
+     [
+      "A-DU",
+      "grain"
+     ],
+     [
+      "KA-PA",
+      "oil"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "oil"
      ]
     ]
    },
    {
     "words": 11,
     "excess": 0.042,
-    "null": 0.035,
-    "p": 0.46015398460153983,
+    "null": 0.034,
+    "p": 0.44955504449555045,
     "examples": [
      [
       "KA-PA",
+      "people"
+     ],
+     [
+      "KI-RE-TA-NA",
       "people"
      ],
      [
@@ -2410,40 +2414,36 @@
       "people"
      ],
      [
-      "DA-SI-*118",
+      "*306-TU",
       "wine"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "people"
-     ],
-     [
-      "SA-RU",
-      "grain"
-     ],
-     [
-      "DA-ME",
-      "grain"
      ],
      [
       "SA-RO",
       "wine"
      ],
      [
-      "DI-NA-U",
+      "KI-RO",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
       "wine"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "SA-RU",
+      "grain"
      ],
      [
       "RE-ZA",
       "people"
      ],
      [
-      "*306-TU",
+      "DI-NA-U",
       "wine"
-     ],
-     [
-      "KI-RO",
-      "people"
      ]
     ]
    },
@@ -2451,15 +2451,11 @@
     "words": 13,
     "excess": 0.133,
     "null": 0.023,
-    "p": 0.1257874212578742,
+    "p": 0.12838716128387162,
     "examples": [
      [
       "KU-RO",
       "people"
-     ],
-     [
-      "KU-PA",
-      "olives"
      ],
      [
       "SA-RA₂",
@@ -2470,7 +2466,27 @@
       "people"
      ],
      [
-      "SA-RU",
+      "MI-NU-TE",
+      "cyperus"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "grain"
+     ],
+     [
+      "KU-PA",
+      "olives"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "DA-SI-*118",
+      "wine"
+     ],
+     [
+      "TE-TU",
       "people"
      ],
      [
@@ -2478,28 +2494,12 @@
       "people"
      ],
      [
-      "MI-NU-TE",
-      "cyperus"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "DA-SI-*118",
-      "wine"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
       "DI-NA-U",
       "people"
      ],
      [
-      "KI-RE-TA-NA",
-      "grain"
+      "DA-RE",
+      "people"
      ]
     ]
    },
@@ -2507,162 +2507,34 @@
     "words": 16,
     "excess": 0.323,
     "null": 0.169,
-    "p": 0.042195780421957804,
+    "p": 0.04509549045095491,
     "examples": [
      [
       "KU-RO",
       "people"
      ],
      [
-      "KU-PA",
-      "cyperus"
-     ],
-     [
       "SA-RA₂",
       "people"
-     ],
-     [
-      "SA-RU",
-      "olives"
      ],
      [
       "MI-NU-TE",
       "grain"
      ],
      [
-      "KI-RE-TA-NA",
-      "oil"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "QA-*310-I",
-      "people"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "DI-NA-U",
-      "wine"
-     ],
-     [
-      "*306-TU",
-      "people"
-     ]
-    ]
-   },
-   {
-    "words": 8,
-    "excess": 0.243,
-    "null": 0.069,
-    "p": 0.0984901509849015,
-    "examples": [
-     [
-      "KA-PA",
-      "figs"
-     ],
-     [
-      "SA-RA₂",
-      "figs"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "oil"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "QA-*310-I",
-      "people"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "DI-NA-U",
-      "people"
-     ]
-    ]
-   },
-   {
-    "words": 10,
-    "excess": 0.018,
-    "null": 0.121,
-    "p": 0.781021897810219,
-    "examples": [
-     [
-      "KU-RO",
-      "people"
-     ],
-     [
       "KU-PA",
       "cyperus"
      ],
      [
-      "SA-RA₂",
-      "oil"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "TE-TU",
-      "wine"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "QA-*310-I",
-      "people"
-     ],
-     [
-      "KA-PA",
-      "people"
-     ],
-     [
-      "RE-ZA",
-      "wine"
+      "DA-ME",
+      "grain"
      ],
      [
       "KI-RE-TA-NA",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 11,
-    "excess": 0.272,
-    "null": 0.102,
-    "p": 0.070992900709929,
-    "examples": [
-     [
-      "KU-PA",
-      "olives"
+      "oil"
      ],
      [
-      "SA-RA₂",
-      "people"
-     ],
-     [
-      "DA-SI-*118",
+      "*306-TU",
       "people"
      ],
      [
@@ -2674,28 +2546,156 @@
       "people"
      ],
      [
-      "DA-ME",
-      "grain"
+      "DA-SI-*118",
+      "people"
      ],
      [
-      "SA-RO",
-      "wine"
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "SA-RU",
+      "olives"
+     ]
+    ]
+   },
+   {
+    "words": 8,
+    "excess": 0.243,
+    "null": 0.068,
+    "p": 0.0983901609839016,
+    "examples": [
+     [
+      "KI-RE-TA-NA",
+      "oil"
+     ],
+     [
+      "SA-RA₂",
+      "figs"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
+     ],
+     [
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "KA-PA",
+      "figs"
      ],
      [
       "DI-NA-U",
-      "wine"
+      "people"
      ],
      [
-      "RE-ZA",
-      "cyperus"
+      "DA-ME",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 10,
+    "excess": 0.018,
+    "null": 0.126,
+    "p": 0.7847215278472153,
+    "examples": [
+     [
+      "KA-PA",
+      "people"
+     ],
+     [
+      "KU-RO",
+      "people"
+     ],
+     [
+      "SA-RA₂",
+      "oil"
      ],
      [
       "KI-RE-TA-NA",
       "grain"
      ],
      [
+      "KU-PA",
+      "cyperus"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
+     ],
+     [
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "RE-ZA",
+      "wine"
+     ],
+     [
+      "TE-TU",
+      "wine"
+     ]
+    ]
+   },
+   {
+    "words": 11,
+    "excess": 0.272,
+    "null": 0.101,
+    "p": 0.07139286071392861,
+    "examples": [
+     [
+      "SA-RA₂",
+      "people"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "grain"
+     ],
+     [
+      "KU-PA",
+      "olives"
+     ],
+     [
       "*306-TU",
       "people"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
+     ],
+     [
+      "RE-ZA",
+      "cyperus"
+     ],
+     [
+      "SA-RO",
+      "wine"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-RI-DA",
+      "people"
+     ],
+     [
+      "DI-NA-U",
+      "wine"
      ]
     ]
    },
@@ -2703,15 +2703,11 @@
     "words": 9,
     "excess": 0.238,
     "null": 0.038,
-    "p": 0.011998800119988001,
+    "p": 0.0098990100989901,
     "examples": [
      [
       "KU-RO",
       "people"
-     ],
-     [
-      "A-DU",
-      "grain"
      ],
      [
       "SA-RA₂",
@@ -2722,20 +2718,24 @@
       "people"
      ],
      [
-      "KI-RO",
-      "people"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
       "KI-RE-TA-NA",
       "oil"
      ],
      [
+      "KI-RO",
+      "people"
+     ],
+     [
       "SA-RO",
       "wine"
+     ],
+     [
+      "A-DU",
+      "grain"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
      ],
      [
       "KU-PA",
@@ -2747,19 +2747,19 @@
     "words": 6,
     "excess": 0.196,
     "null": -0.008,
-    "p": 0.09579042095790422,
+    "p": 0.0882911708829117,
     "examples": [
      [
       "SA-RA₂",
       "figs"
      ],
      [
-      "SA-RU",
-      "olives"
+      "DA-ME",
+      "grain"
      ],
      [
-      "SA-RO",
-      "wine"
+      "SA-RU",
+      "olives"
      ],
      [
       "DA-SI-*118",
@@ -2770,16 +2770,16 @@
       "grain"
      ],
      [
-      "DA-ME",
-      "grain"
+      "SA-RO",
+      "wine"
      ]
     ]
    },
    {
     "words": 9,
     "excess": 0.277,
-    "null": 0.014,
-    "p": 0.020897910208979104,
+    "null": 0.015,
+    "p": 0.022897710228977103,
     "examples": [
      [
       "KA-PA",
@@ -2790,7 +2790,19 @@
       "people"
      ],
      [
-      "SA-RU",
+      "DA-RI-DA",
+      "people"
+     ],
+     [
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "SA-RO",
+      "wine"
+     ],
+     [
+      "A-DU",
       "grain"
      ],
      [
@@ -2798,51 +2810,31 @@
       "grain"
      ],
      [
-      "A-DU",
+      "SA-RU",
       "grain"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "QA-*310-I",
-      "people"
      ],
      [
       "DI-NA-U",
       "wine"
-     ],
-     [
-      "DA-RI-DA",
-      "people"
      ]
     ]
    },
    {
     "words": 9,
     "excess": 0.12,
-    "null": 0.074,
-    "p": 0.33026697330266974,
+    "null": 0.073,
+    "p": 0.31766823317668236,
     "examples": [
      [
       "KU-RO",
       "people"
      ],
      [
-      "DA-RI-DA",
+      "SA-RA₂",
       "people"
-     ],
-     [
-      "SA-RU",
-      "olives"
      ],
      [
       "KA-PA",
-      "people"
-     ],
-     [
-      "SA-RA₂",
       "people"
      ],
      [
@@ -2854,29 +2846,29 @@
       "people"
      ],
      [
+      "*306-TU",
+      "wine"
+     ],
+     [
+      "SA-RU",
+      "olives"
+     ],
+     [
       "SA-RO",
       "wine"
      ],
      [
-      "*306-TU",
-      "wine"
+      "DA-RI-DA",
+      "people"
      ]
     ]
    },
    {
     "words": 11,
     "excess": 0.361,
-    "null": 0.147,
-    "p": 0.013898610138986101,
+    "null": 0.148,
+    "p": 0.010698930106989302,
     "examples": [
-     [
-      "A-DU",
-      "grain"
-     ],
-     [
-      "KU-RO",
-      "people"
-     ],
      [
       "SA-RA₂",
       "oil"
@@ -2886,12 +2878,24 @@
       "people"
      ],
      [
+      "KU-RO",
+      "people"
+     ],
+     [
+      "*306-TU",
+      "people"
+     ],
+     [
       "KI-RE-TA-NA",
       "oil"
      ],
      [
-      "DA-RE",
+      "TE-TU",
       "people"
+     ],
+     [
+      "A-DU",
+      "grain"
      ],
      [
       "SA-RO",
@@ -2902,11 +2906,7 @@
       "people"
      ],
      [
-      "*306-TU",
-      "people"
-     ],
-     [
-      "TE-TU",
+      "DA-RE",
       "people"
      ],
      [
@@ -2919,10 +2919,18 @@
     "words": 10,
     "excess": 0.101,
     "null": 0.021,
-    "p": 0.16948305169483052,
+    "p": 0.1568843115688431,
     "examples": [
      [
       "KU-RO",
+      "people"
+     ],
+     [
+      "SA-RA₂",
+      "figs"
+     ],
+     [
+      "KI-RE-TA-NA",
       "people"
      ],
      [
@@ -2930,27 +2938,7 @@
       "olives"
      ],
      [
-      "A-DU",
-      "cyperus"
-     ],
-     [
-      "SA-RA₂",
-      "figs"
-     ],
-     [
-      "SA-RU",
-      "olives"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "people"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "DA-SI-*118",
+      "*306-TU",
       "people"
      ],
      [
@@ -2958,28 +2946,32 @@
       "people"
      ],
      [
-      "*306-TU",
+      "DA-SI-*118",
       "people"
+     ],
+     [
+      "SA-RU",
+      "olives"
+     ],
+     [
+      "A-DU",
+      "cyperus"
+     ],
+     [
+      "SA-RO",
+      "wine"
      ]
     ]
    },
    {
     "words": 11,
     "excess": 0.018,
-    "null": -0.02,
-    "p": 0.31366863313668636,
+    "null": -0.022,
+    "p": 0.3043695630436956,
     "examples": [
-     [
-      "A-DU",
-      "grain"
-     ],
      [
       "SA-RA₂",
       "oil"
-     ],
-     [
-      "KI-RO",
-      "olives"
      ],
      [
       "KA-PA",
@@ -2990,11 +2982,23 @@
       "people"
      ],
      [
-      "MI-NU-TE",
-      "grain"
+      "*306-TU",
+      "people"
      ],
      [
-      "DA-ME",
+      "DA-SI-*118",
+      "wine"
+     ],
+     [
+      "KI-RO",
+      "olives"
+     ],
+     [
+      "RE-ZA",
+      "wine"
+     ],
+     [
+      "A-DU",
       "grain"
      ],
      [
@@ -3002,47 +3006,39 @@
       "wine"
      ],
      [
-      "DA-SI-*118",
-      "wine"
+      "DA-ME",
+      "grain"
      ],
      [
-      "RE-ZA",
-      "wine"
-     ],
-     [
-      "*306-TU",
-      "people"
+      "MI-NU-TE",
+      "grain"
      ]
     ]
    },
    {
     "words": 11,
     "excess": 0.11,
-    "null": 0.024,
-    "p": 0.12708729127087293,
+    "null": 0.021,
+    "p": 0.10798920107989202,
     "examples": [
      [
-      "KA-PA",
-      "oil"
+      "KU-RO",
+      "people"
      ],
      [
       "SA-RA₂",
       "oil"
      ],
      [
-      "A-DU",
-      "cyperus"
-     ],
-     [
       "MI-NU-TE",
       "cyperus"
      ],
      [
-      "KI-RE-TA-NA",
-      "oil"
+      "DA-RE",
+      "people"
      ],
      [
-      "KU-RO",
+      "DA-RI-DA",
       "people"
      ],
      [
@@ -3050,20 +3046,24 @@
       "oil"
      ],
      [
+      "KA-PA",
+      "oil"
+     ],
+     [
       "SA-RO",
       "wine"
      ],
      [
-      "DA-RE",
-      "people"
+      "KI-RE-TA-NA",
+      "oil"
+     ],
+     [
+      "A-DU",
+      "cyperus"
      ],
      [
       "DI-NA-U",
       "wine"
-     ],
-     [
-      "DA-RI-DA",
-      "people"
      ]
     ]
    },
@@ -3071,8 +3071,16 @@
     "words": 12,
     "excess": 0.074,
     "null": 0.003,
-    "p": 0.15008499150084992,
+    "p": 0.1556844315568443,
     "examples": [
+     [
+      "SA-RA₂",
+      "oil"
+     ],
+     [
+      "KA-PA",
+      "oil"
+     ],
      [
       "KU-RO",
       "people"
@@ -3082,16 +3090,28 @@
       "olives"
      ],
      [
-      "SA-RA₂",
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "KI-RE-TA-NA",
       "oil"
+     ],
+     [
+      "DA-SI-*118",
+      "wine"
+     ],
+     [
+      "RE-ZA",
+      "people"
      ],
      [
       "KI-RO",
       "figs"
      ],
      [
-      "DA-SI-*118",
-      "wine"
+      "DI-NA-U",
+      "people"
      ],
      [
       "DA-RE",
@@ -3100,53 +3120,25 @@
      [
       "QA-*310-I",
       "oil"
-     ],
-     [
-      "KA-PA",
-      "oil"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "oil"
-     ],
-     [
-      "DI-NA-U",
-      "people"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "RE-ZA",
-      "people"
      ]
     ]
    },
    {
     "words": 10,
     "excess": 0.125,
-    "null": 0.034,
-    "p": 0.24087591240875914,
+    "null": 0.033,
+    "p": 0.23827617238276172,
     "examples": [
      [
-      "JE-DI",
-      "oil"
+      "KU-RO",
+      "people"
      ],
      [
       "SA-RA₂",
       "oil"
      ],
      [
-      "A-DU",
-      "people"
-     ],
-     [
-      "KU-RO",
-      "people"
-     ],
-     [
-      "KI-RO",
+      "DA-RI-DA",
       "people"
      ],
      [
@@ -3154,15 +3146,23 @@
       "people"
      ],
      [
-      "TE-TU",
-      "people"
+      "JE-DI",
+      "oil"
      ],
      [
       "QA-*310-I",
       "people"
      ],
      [
-      "DA-RI-DA",
+      "KI-RO",
+      "people"
+     ],
+     [
+      "TE-TU",
+      "people"
+     ],
+     [
+      "A-DU",
       "people"
      ],
      [
@@ -3175,12 +3175,8 @@
     "words": 11,
     "excess": 0.235,
     "null": 0.078,
-    "p": 0.102989701029897,
+    "p": 0.09929007099290071,
     "examples": [
-     [
-      "KU-RO",
-      "people"
-     ],
      [
       "SA-RA₂",
       "grain"
@@ -3188,6 +3184,18 @@
      [
       "KA-PA",
       "people"
+     ],
+     [
+      "KU-RO",
+      "people"
+     ],
+     [
+      "MI-NU-TE",
+      "grain"
+     ],
+     [
+      "DA-ME",
+      "grain"
      ],
      [
       "KI-RO",
@@ -3202,24 +3210,16 @@
       "wine"
      ],
      [
+      "SA-RO",
+      "wine"
+     ],
+     [
       "QA-*310-I",
       "oil"
      ],
      [
       "DA-RI-DA",
       "people"
-     ],
-     [
-      "MI-NU-TE",
-      "grain"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "SA-RO",
-      "wine"
      ]
     ]
    },
@@ -3227,14 +3227,14 @@
     "words": 12,
     "excess": 0.027,
     "null": 0.007,
-    "p": 0.3721627837216278,
+    "p": 0.44445555444455553,
     "examples": [
      [
-      "JE-DI",
-      "oil"
+      "KU-RO",
+      "people"
      ],
      [
-      "KU-RO",
+      "KI-RE-TA-NA",
       "people"
      ],
      [
@@ -3246,12 +3246,16 @@
       "grain"
      ],
      [
-      "SA-RU",
-      "grain"
+      "JE-DI",
+      "oil"
      ],
      [
       "KI-RO",
       "people"
+     ],
+     [
+      "SA-RO",
+      "oil"
      ],
      [
       "QA-*310-I",
@@ -3262,28 +3266,24 @@
       "grain"
      ],
      [
-      "SA-RO",
-      "oil"
+      "SA-RU",
+      "grain"
      ],
      [
-      "KI-RE-TA-NA",
+      "RE-ZA",
       "people"
      ],
      [
       "DI-NA-U",
       "wine"
-     ],
-     [
-      "RE-ZA",
-      "people"
      ]
     ]
    },
    {
     "words": 12,
     "excess": 0.175,
-    "null": 0.075,
-    "p": 0.1521847815218478,
+    "null": 0.077,
+    "p": 0.1454854514548545,
     "examples": [
      [
       "KU-RO",
@@ -3298,15 +3298,23 @@
       "people"
      ],
      [
-      "KI-RO",
-      "olives"
+      "KI-RE-TA-NA",
+      "grain"
      ],
      [
-      "DA-SI-*118",
-      "people"
+      "DA-ME",
+      "grain"
      ],
      [
       "DA-RE",
+      "people"
+     ],
+     [
+      "DA-RI-DA",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
       "people"
      ],
      [
@@ -3314,8 +3322,8 @@
       "people"
      ],
      [
-      "DA-RI-DA",
-      "people"
+      "KI-RO",
+      "olives"
      ],
      [
       "SA-RO",
@@ -3324,14 +3332,6 @@
      [
       "DI-NA-U",
       "wine"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "grain"
      ]
     ]
    },
@@ -3339,14 +3339,14 @@
     "words": 12,
     "excess": 0.182,
     "null": 0.027,
-    "p": 0.035896410358964105,
+    "p": 0.032896710328967106,
     "examples": [
      [
-      "KA-PA",
+      "SA-RA₂",
       "oil"
      ],
      [
-      "JE-DI",
+      "KA-PA",
       "oil"
      ],
      [
@@ -3354,23 +3354,31 @@
       "people"
      ],
      [
-      "SA-RA₂",
-      "oil"
+      "*306-TU",
+      "people"
      ],
      [
-      "A-DU",
-      "grain"
+      "JE-DI",
+      "oil"
      ],
      [
       "KI-RO",
       "figs"
      ],
      [
+      "SA-RO",
+      "wine"
+     ],
+     [
       "KI-RE-TA-NA",
       "oil"
      ],
      [
-      "SA-RU",
+      "DA-RE",
+      "people"
+     ],
+     [
+      "A-DU",
       "grain"
      ],
      [
@@ -3378,25 +3386,21 @@
       "grain"
      ],
      [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "*306-TU",
-      "people"
+      "SA-RU",
+      "grain"
      ]
     ]
    },
    {
     "words": 9,
     "excess": 0.063,
-    "null": 0.044,
-    "p": 0.3551644835516448,
+    "null": 0.045,
+    "p": 0.35966403359664034,
     "examples": [
+     [
+      "KA-PA",
+      "people"
+     ],
      [
       "KU-RO",
       "people"
@@ -3406,15 +3410,7 @@
       "oil"
      ],
      [
-      "A-DU",
-      "grain"
-     ],
-     [
-      "KI-RO",
-      "grain"
-     ],
-     [
-      "KA-PA",
+      "*306-TU",
       "people"
      ],
      [
@@ -3422,95 +3418,99 @@
       "oil"
      ],
      [
-      "SA-RU",
-      "grain"
-     ],
-     [
       "DA-SI-*118",
       "people"
      ],
      [
-      "*306-TU",
-      "people"
+      "KI-RO",
+      "grain"
+     ],
+     [
+      "A-DU",
+      "grain"
+     ],
+     [
+      "SA-RU",
+      "grain"
      ]
     ]
    },
    {
     "words": 9,
     "excess": 0.07,
-    "null": -0.007,
-    "p": 0.25917408259174085,
+    "null": -0.01,
+    "p": 0.2565743425657434,
     "examples": [
-     [
-      "KA-PA",
-      "oil"
-     ],
      [
       "SA-RA₂",
       "oil"
-     ],
-     [
-      "KI-RO",
-      "people"
-     ],
-     [
-      "MI-NU-TE",
-      "grain"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "DI-NA-U",
-      "wine"
      ],
      [
       "*306-TU",
       "people"
      ],
      [
+      "KI-RO",
+      "people"
+     ],
+     [
       "RE-ZA",
       "people"
+     ],
+     [
+      "KA-PA",
+      "oil"
+     ],
+     [
+      "SA-RO",
+      "wine"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "MI-NU-TE",
+      "grain"
+     ],
+     [
+      "DI-NA-U",
+      "wine"
      ]
     ]
    },
    {
     "words": 15,
     "excess": 0.233,
-    "null": 0.045,
-    "p": 0.022997700229977002,
+    "null": 0.044,
+    "p": 0.0231976802319768,
     "examples": [
      [
       "KU-RO",
       "people"
      ],
      [
-      "KU-PA",
-      "olives"
-     ],
-     [
       "SA-RA₂",
       "oil"
      ],
      [
-      "SA-RU",
-      "people"
+      "MI-NU-TE",
+      "cyperus"
      ],
      [
-      "KI-RO",
-      "people"
+      "KU-PA",
+      "olives"
      ],
      [
-      "DA-SI-*118",
-      "people"
+      "DA-ME",
+      "grain"
      ],
      [
-      "TE-TU",
+      "KI-RE-TA-NA",
+      "oil"
+     ],
+     [
+      "*306-TU",
       "wine"
      ],
      [
@@ -3522,35 +3522,59 @@
       "people"
      ],
      [
-      "MI-NU-TE",
-      "cyperus"
+      "DA-SI-*118",
+      "people"
      ],
      [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "SA-RO",
+      "TE-TU",
       "wine"
+     ],
+     [
+      "KI-RO",
+      "people"
      ]
     ]
    },
    {
     "words": 12,
     "excess": 0.238,
-    "null": 0.176,
-    "p": 0.24047595240475952,
+    "null": 0.175,
+    "p": 0.24997500249975002,
     "examples": [
+     [
+      "KU-RO",
+      "people"
+     ],
+     [
+      "SA-RA₂",
+      "people"
+     ],
      [
       "KA-PA",
       "people"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-RI-DA",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "wine"
      ],
      [
       "JE-DI",
       "people"
      ],
      [
-      "SA-RA₂",
+      "TE-TU",
       "people"
      ],
      [
@@ -3558,31 +3582,7 @@
       "grain"
      ],
      [
-      "KU-RO",
-      "people"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "DA-SI-*118",
-      "wine"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
       "DI-NA-U",
-      "people"
-     ],
-     [
-      "TE-TU",
-      "people"
-     ],
-     [
-      "DA-RI-DA",
       "people"
      ],
      [
@@ -3595,15 +3595,39 @@
     "words": 12,
     "excess": 0.199,
     "null": 0.013,
-    "p": 0.026597340265973404,
+    "p": 0.027197280271972803,
     "examples": [
+     [
+      "KI-RE-TA-NA",
+      "grain"
+     ],
+     [
+      "*306-TU",
+      "people"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
      [
       "SA-RA₂",
       "oil"
      ],
      [
+      "SA-RU",
+      "olives"
+     ],
+     [
       "DA-SI-*118",
       "wine"
+     ],
+     [
+      "SA-RO",
+      "wine"
+     ],
+     [
+      "KA-PA",
+      "oil"
      ],
      [
       "DA-RE",
@@ -3618,43 +3642,47 @@
       "people"
      ],
      [
-      "SA-RU",
-      "olives"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "grain"
-     ],
-     [
-      "KA-PA",
-      "oil"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
       "DI-NA-U",
       "wine"
-     ],
-     [
-      "DA-ME",
-      "grain"
-     ],
-     [
-      "*306-TU",
-      "people"
      ]
     ]
    },
    {
     "words": 16,
     "excess": 0.071,
-    "null": 0.027,
-    "p": 0.26687331266873315,
+    "null": 0.026,
+    "p": 0.26547345265473454,
     "examples": [
      [
       "KA-PA",
+      "people"
+     ],
+     [
+      "MI-NU-TE",
+      "cyperus"
+     ],
+     [
+      "KU-PA",
+      "olives"
+     ],
+     [
+      "KU-RO",
+      "people"
+     ],
+     [
+      "*306-TU",
+      "people"
+     ],
+     [
+      "DA-ME",
+      "grain"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
       "people"
      ],
      [
@@ -3662,72 +3690,48 @@
       "people"
      ],
      [
-      "KU-RO",
-      "people"
-     ],
-     [
-      "KU-PA",
-      "olives"
-     ],
-     [
-      "A-DU",
-      "grain"
-     ],
-     [
-      "SA-RU",
-      "people"
-     ],
-     [
-      "KI-RO",
-      "people"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "TE-TU",
-      "people"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
       "QA-*310-I",
       "people"
      ],
      [
-      "MI-NU-TE",
+      "RE-ZA",
       "cyperus"
+     ],
+     [
+      "TE-TU",
+      "people"
      ]
     ]
    },
    {
     "words": 8,
     "excess": 0.191,
-    "null": 0.04,
-    "p": 0.07879212078792121,
+    "null": 0.043,
+    "p": 0.09049095090490951,
     "examples": [
+     [
+      "SA-RA₂",
+      "people"
+     ],
+     [
+      "KA-PA",
+      "people"
+     ],
      [
       "KU-RO",
       "people"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "grain"
      ],
      [
       "KU-PA",
       "cyperus"
      ],
      [
-      "SA-RA₂",
-      "people"
-     ],
-     [
       "A-DU",
       "cyperus"
-     ],
-     [
-      "KA-PA",
-      "people"
      ],
      [
       "SA-RO",
@@ -3736,46 +3740,22 @@
      [
       "DA-RE",
       "people"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "grain"
      ]
     ]
    },
    {
     "words": 11,
     "excess": 0.275,
-    "null": 0.207,
-    "p": 0.23357664233576642,
+    "null": 0.206,
+    "p": 0.23867613238676133,
     "examples": [
-     [
-      "SA-RA₂",
-      "oil"
-     ],
      [
       "KU-RO",
       "people"
      ],
      [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "DA-RE",
-      "people"
-     ],
-     [
-      "QA-*310-I",
-      "people"
-     ],
-     [
-      "DA-RI-DA",
-      "people"
-     ],
-     [
-      "SA-RU",
-      "olives"
+      "SA-RA₂",
+      "oil"
      ],
      [
       "MI-NU-TE",
@@ -3790,7 +3770,27 @@
       "people"
      ],
      [
+      "SA-RU",
+      "olives"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
+     ],
+     [
       "RE-ZA",
+      "people"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "DA-RI-DA",
       "people"
      ]
     ]
@@ -3798,19 +3798,19 @@
    {
     "words": 11,
     "excess": 0.165,
-    "null": -0.017,
-    "p": 0.03519648035196481,
+    "null": -0.018,
+    "p": 0.0314968503149685,
     "examples": [
-     [
-      "SA-RA₂",
-      "oil"
-     ],
      [
       "KA-PA",
       "people"
      ],
      [
-      "DA-SI-*118",
+      "SA-RA₂",
+      "oil"
+     ],
+     [
+      "*306-TU",
       "people"
      ],
      [
@@ -3818,19 +3818,23 @@
       "people"
      ],
      [
-      "QA-*310-I",
-      "people"
-     ],
-     [
-      "A-DU",
-      "grain"
-     ],
-     [
       "DA-RI-DA",
       "people"
      ],
      [
-      "MI-NU-TE",
+      "DA-SI-*118",
+      "people"
+     ],
+     [
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "SA-RO",
+      "wine"
+     ],
+     [
+      "A-DU",
       "grain"
      ],
      [
@@ -3838,31 +3842,31 @@
       "grain"
      ],
      [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "*306-TU",
-      "people"
+      "MI-NU-TE",
+      "grain"
      ]
     ]
    },
    {
     "words": 8,
     "excess": 0.193,
-    "null": 0.061,
-    "p": 0.1222877712228777,
+    "null": 0.06,
+    "p": 0.125987401259874,
     "examples": [
      [
-      "KA-PA",
+      "SA-RA₂",
       "oil"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "people"
      ],
      [
       "KU-RO",
       "people"
      ],
      [
-      "SA-RA₂",
+      "KA-PA",
       "oil"
      ],
      [
@@ -3870,19 +3874,15 @@
       "figs"
      ],
      [
-      "KI-RE-TA-NA",
-      "people"
-     ],
-     [
       "SA-RO",
       "wine"
      ],
      [
-      "DA-RE",
+      "DI-NA-U",
       "people"
      ],
      [
-      "DI-NA-U",
+      "DA-RE",
       "people"
      ]
     ]
@@ -3890,19 +3890,35 @@
    {
     "words": 13,
     "excess": 0.162,
-    "null": 0.083,
-    "p": 0.2211778822117788,
+    "null": 0.085,
+    "p": 0.23167683231676833,
     "examples": [
-     [
-      "KU-RO",
-      "people"
-     ],
      [
       "SA-RA₂",
       "oil"
      ],
      [
+      "KA-PA",
+      "people"
+     ],
+     [
+      "KU-RO",
+      "people"
+     ],
+     [
+      "*306-TU",
+      "people"
+     ],
+     [
+      "DA-RE",
+      "people"
+     ],
+     [
       "DA-SI-*118",
+      "people"
+     ],
+     [
+      "QA-*310-I",
       "people"
      ],
      [
@@ -3910,12 +3926,12 @@
       "wine"
      ],
      [
-      "DA-RE",
-      "people"
+      "SA-RO",
+      "wine"
      ],
      [
-      "QA-*310-I",
-      "people"
+      "DI-NA-U",
+      "wine"
      ],
      [
       "A-DU",
@@ -3924,22 +3940,6 @@
      [
       "SA-RU",
       "grain"
-     ],
-     [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "DI-NA-U",
-      "wine"
-     ],
-     [
-      "KI-RO",
-      "people"
-     ],
-     [
-      "*306-TU",
-      "people"
      ]
     ]
    },
@@ -3947,12 +3947,8 @@
     "words": 8,
     "excess": 0.153,
     "null": 0.036,
-    "p": 0.0387961203879612,
+    "p": 0.04509549045095491,
     "examples": [
-     [
-      "KA-PA",
-      "people"
-     ],
      [
       "KU-RO",
       "people"
@@ -3960,6 +3956,18 @@
      [
       "SA-RA₂",
       "figs"
+     ],
+     [
+      "KA-PA",
+      "people"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
+     ],
+     [
+      "QA-*310-I",
+      "people"
      ],
      [
       "SA-RU",
@@ -3968,14 +3976,6 @@
      [
       "SA-RO",
       "oil"
-     ],
-     [
-      "QA-*310-I",
-      "people"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
      ],
      [
       "DI-NA-U",
@@ -3986,20 +3986,16 @@
    {
     "words": 7,
     "excess": -0.004,
-    "null": 0.055,
-    "p": 0.6878312168783122,
+    "null": 0.056,
+    "p": 0.6994300569943006,
     "examples": [
-     [
-      "SA-RA₂",
-      "oil"
-     ],
      [
       "KU-RO",
       "people"
      ],
      [
-      "KI-RO",
-      "grain"
+      "SA-RA₂",
+      "oil"
      ],
      [
       "KA-PA",
@@ -4016,6 +4012,10 @@
      [
       "A-DU",
       "grain"
+     ],
+     [
+      "KI-RO",
+      "grain"
      ]
     ]
    },
@@ -4023,22 +4023,22 @@
     "words": 5,
     "excess": -0.015,
     "null": -0.031,
-    "p": 0.6073392660733926,
+    "p": 0.5883411658834117,
     "examples": [
-     [
-      "KA-PA",
-      "people"
-     ],
      [
       "KU-RO",
       "people"
      ],
      [
-      "A-DU",
-      "grain"
+      "KA-PA",
+      "people"
      ],
      [
       "KI-RE-TA-NA",
+      "grain"
+     ],
+     [
+      "A-DU",
       "grain"
      ],
      [
@@ -4051,35 +4051,19 @@
     "words": 9,
     "excess": 0.209,
     "null": 0.056,
-    "p": 0.0273972602739726,
+    "p": 0.026597340265973404,
     "examples": [
-     [
-      "KA-PA",
-      "people"
-     ],
-     [
-      "JE-DI",
-      "people"
-     ],
      [
       "KU-RO",
       "people"
-     ],
-     [
-      "SA-RU",
-      "olives"
      ],
      [
       "SA-RA₂",
       "people"
      ],
      [
-      "KI-RO",
+      "KA-PA",
       "people"
-     ],
-     [
-      "SA-RO",
-      "wine"
      ],
      [
       "DA-RE",
@@ -4088,19 +4072,31 @@
      [
       "DA-SI-*118",
       "people"
+     ],
+     [
+      "JE-DI",
+      "people"
+     ],
+     [
+      "KI-RO",
+      "people"
+     ],
+     [
+      "SA-RU",
+      "olives"
+     ],
+     [
+      "SA-RO",
+      "wine"
      ]
     ]
    },
    {
     "words": 9,
     "excess": 0.364,
-    "null": 0.124,
-    "p": 0.004899510048995101,
+    "null": 0.126,
+    "p": 0.0051994800519948,
     "examples": [
-     [
-      "KA-PA",
-      "oil"
-     ],
      [
       "KU-RO",
       "people"
@@ -4110,16 +4106,8 @@
       "oil"
      ],
      [
-      "SA-RO",
-      "wine"
-     ],
-     [
-      "QA-*310-I",
-      "people"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
+      "KA-PA",
+      "oil"
      ],
      [
       "DA-RE",
@@ -4128,6 +4116,18 @@
      [
       "DA-RI-DA",
       "people"
+     ],
+     [
+      "DA-SI-*118",
+      "people"
+     ],
+     [
+      "QA-*310-I",
+      "people"
+     ],
+     [
+      "SA-RO",
+      "wine"
      ],
      [
       "KU-PA",
@@ -4139,7 +4139,7 @@
     "words": 8,
     "excess": 0.198,
     "null": 0.03,
-    "p": 0.0634936506349365,
+    "p": 0.062193780621937804,
     "examples": [
      [
       "KU-RO",
@@ -4150,12 +4150,8 @@
       "oil"
      ],
      [
-      "KA-PA",
+      "KI-RE-TA-NA",
       "people"
-     ],
-     [
-      "MI-NU-TE",
-      "grain"
      ],
      [
       "A-DU",
@@ -4166,12 +4162,16 @@
       "wine"
      ],
      [
+      "KA-PA",
+      "people"
+     ],
+     [
       "DA-RE",
       "people"
      ],
      [
-      "KI-RE-TA-NA",
-      "people"
+      "MI-NU-TE",
+      "grain"
      ]
     ]
    },
@@ -4179,19 +4179,27 @@
     "words": 8,
     "excess": 0.141,
     "null": 0.043,
-    "p": 0.13238676132386762,
+    "p": 0.1212878712128787,
     "examples": [
+     [
+      "SA-RA₂",
+      "wine"
+     ],
      [
       "KA-PA",
       "people"
      ],
      [
-      "JE-DI",
+      "DA-RE",
       "people"
      ],
      [
-      "SA-RA₂",
-      "wine"
+      "DA-SI-*118",
+      "people"
+     ],
+     [
+      "JE-DI",
+      "people"
      ],
      [
       "SA-RU",
@@ -4204,73 +4212,61 @@
      [
       "SA-RO",
       "wine"
-     ],
-     [
-      "DA-SI-*118",
-      "people"
-     ],
-     [
-      "DA-RE",
-      "people"
      ]
     ]
    },
    {
     "words": 9,
     "excess": -0.116,
-    "null": -0.052,
-    "p": 0.7669233076692331,
+    "null": -0.053,
+    "p": 0.7096290370962903,
     "examples": [
-     [
-      "KU-PA",
-      "cyperus"
-     ],
-     [
-      "A-DU",
-      "cyperus"
-     ],
      [
       "SA-RA₂",
       "oil"
-     ],
-     [
-      "KA-PA",
-      "figs"
-     ],
-     [
-      "SA-RU",
-      "olives"
      ],
      [
       "KI-RE-TA-NA",
       "oil"
      ],
      [
+      "KU-PA",
+      "cyperus"
+     ],
+     [
+      "SA-RU",
+      "olives"
+     ],
+     [
       "SA-RO",
       "wine"
      ],
      [
-      "DI-NA-U",
-      "wine"
+      "KA-PA",
+      "figs"
+     ],
+     [
+      "A-DU",
+      "cyperus"
      ],
      [
       "RE-ZA",
       "people"
+     ],
+     [
+      "DI-NA-U",
+      "wine"
      ]
     ]
    },
    {
     "words": 9,
     "excess": 0.224,
-    "null": 0.174,
-    "p": 0.35636436356364365,
+    "null": 0.177,
+    "p": 0.36736326367363265,
     "examples": [
      [
       "KA-PA",
-      "oil"
-     ],
-     [
-      "JE-DI",
       "oil"
      ],
      [
@@ -4278,10 +4274,6 @@
       "people"
      ],
      [
-      "KI-RO",
-      "people"
-     ],
-     [
       "SA-RA₂",
       "figs"
      ],
@@ -4294,11 +4286,19 @@
       "wine"
      ],
      [
-      "DA-RE",
+      "TE-TU",
       "people"
      ],
      [
-      "TE-TU",
+      "JE-DI",
+      "oil"
+     ],
+     [
+      "KI-RO",
+      "people"
+     ],
+     [
+      "DA-RE",
       "people"
      ]
     ]
@@ -4306,13 +4306,9 @@
    {
     "words": 9,
     "excess": -0.06,
-    "null": 0.026,
-    "p": 0.8719128087191281,
+    "null": 0.025,
+    "p": 0.838016198380162,
     "examples": [
-     [
-      "KA-PA",
-      "people"
-     ],
      [
       "KU-RO",
       "people"
@@ -4322,15 +4318,7 @@
       "people"
      ],
      [
-      "SA-RU",
-      "people"
-     ],
-     [
-      "KI-RO",
-      "people"
-     ],
-     [
-      "DA-SI-*118",
+      "KA-PA",
       "people"
      ],
      [
@@ -4344,25 +4332,9 @@
      [
       "*306-TU",
       "wine"
-     ]
-    ]
-   },
-   {
-    "words": 10,
-    "excess": 0.025,
-    "null": 0.033,
-    "p": 0.549045095490451,
-    "examples": [
-     [
-      "JE-DI",
-      "oil"
      ],
      [
-      "SA-RU",
-      "people"
-     ],
-     [
-      "SA-RA₂",
+      "DA-SI-*118",
       "people"
      ],
      [
@@ -4370,11 +4342,27 @@
       "people"
      ],
      [
-      "DA-SI-*118",
+      "SA-RU",
+      "people"
+     ]
+    ]
+   },
+   {
+    "words": 10,
+    "excess": 0.025,
+    "null": 0.034,
+    "p": 0.5493450654934506,
+    "examples": [
+     [
+      "SA-RA₂",
       "people"
      ],
      [
-      "QA-*310-I",
+      "MI-NU-TE",
+      "cyperus"
+     ],
+     [
+      "KI-RE-TA-NA",
       "oil"
      ],
      [
@@ -4382,27 +4370,43 @@
       "grain"
      ],
      [
+      "JE-DI",
+      "oil"
+     ],
+     [
+      "QA-*310-I",
+      "oil"
+     ],
+     [
       "DA-RI-DA",
       "people"
      ],
      [
-      "MI-NU-TE",
-      "cyperus"
+      "DA-SI-*118",
+      "people"
      ],
      [
-      "KI-RE-TA-NA",
-      "oil"
+      "KI-RO",
+      "people"
+     ],
+     [
+      "SA-RU",
+      "people"
      ]
     ]
    },
    {
     "words": 7,
     "excess": 0.062,
-    "null": 0.018,
-    "p": 0.2947705229477052,
+    "null": 0.019,
+    "p": 0.28787121287871215,
     "examples": [
      [
-      "KA-PA",
+      "SA-RA₂",
+      "oil"
+     ],
+     [
+      "*306-TU",
       "people"
      ],
      [
@@ -4410,23 +4414,19 @@
       "olives"
      ],
      [
-      "SA-RA₂",
-      "oil"
+      "KA-PA",
+      "people"
      ],
      [
       "SA-RO",
       "wine"
      ],
      [
-      "RE-ZA",
-      "people"
-     ],
-     [
       "DI-NA-U",
       "people"
      ],
      [
-      "*306-TU",
+      "RE-ZA",
       "people"
      ]
     ]
@@ -4435,18 +4435,14 @@
     "words": 6,
     "excess": 0.162,
     "null": 0.103,
-    "p": 0.39856014398560147,
+    "p": 0.39916008399160086,
     "examples": [
-     [
-      "KA-PA",
-      "people"
-     ],
      [
       "KU-RO",
       "people"
      ],
      [
-      "KI-RO",
+      "KA-PA",
       "people"
      ],
      [
@@ -4454,31 +4450,31 @@
       "oil"
      ],
      [
-      "MI-NU-TE",
-      "grain"
+      "KI-RO",
+      "people"
      ],
      [
       "DA-RE",
       "people"
+     ],
+     [
+      "MI-NU-TE",
+      "grain"
      ]
     ]
    },
    {
     "words": 6,
     "excess": -0.068,
-    "null": -0.032,
-    "p": 0.8048195180481952,
+    "null": -0.033,
+    "p": 0.794020597940206,
     "examples": [
-     [
-      "KU-RO",
-      "people"
-     ],
      [
       "KA-PA",
       "people"
      ],
      [
-      "KI-RO",
+      "KU-RO",
       "people"
      ],
      [
@@ -4492,62 +4488,58 @@
      [
       "JE-DI",
       "people"
+     ],
+     [
+      "KI-RO",
+      "people"
      ]
     ]
    },
    {
     "words": 7,
     "excess": 0.139,
-    "null": 0.112,
-    "p": 0.43475652434756523,
+    "null": 0.114,
+    "p": 0.4420557944205579,
     "examples": [
-     [
-      "KA-PA",
-      "people"
-     ],
      [
       "SA-RA₂",
       "people"
      ],
      [
-      "A-DU",
-      "grain"
+      "KA-PA",
+      "people"
+     ],
+     [
+      "*306-TU",
+      "people"
      ],
      [
       "KI-RE-TA-NA",
       "oil"
      ],
      [
-      "SA-RO",
-      "wine"
+      "A-DU",
+      "grain"
      ],
      [
       "DI-NA-U",
       "people"
      ],
      [
-      "*306-TU",
-      "people"
+      "SA-RO",
+      "wine"
      ]
     ]
    },
    {
     "words": 6,
     "excess": 0.205,
-    "null": -0.011,
-    "p": 0.0964903509649035,
+    "null": -0.014,
+    "p": 0.0917908209179082,
     "examples": [
-     [
-      "A-DU",
-      "cyperus"
-     ],
      [
       "KA-PA",
       "people"
-     ],
-     [
-      "SA-RO",
-      "wine"
      ],
      [
       "KI-RE-TA-NA",
@@ -4556,6 +4548,14 @@
      [
       "*306-TU",
       "people"
+     ],
+     [
+      "SA-RO",
+      "wine"
+     ],
+     [
+      "A-DU",
+      "cyperus"
      ],
      [
       "KU-PA",
@@ -4566,11 +4566,31 @@
    {
     "words": 10,
     "excess": 0.093,
-    "null": 0.061,
-    "p": 0.3915608439156084,
+    "null": 0.062,
+    "p": 0.3531646835316468,
     "examples": [
      [
+      "KU-RO",
+      "people"
+     ],
+     [
+      "SA-RA₂",
+      "people"
+     ],
+     [
       "KA-PA",
+      "people"
+     ],
+     [
+      "MI-NU-TE",
+      "cyperus"
+     ],
+     [
+      "KI-RE-TA-NA",
+      "oil"
+     ],
+     [
+      "*306-TU",
       "people"
      ],
      [
@@ -4578,11 +4598,7 @@
       "oil"
      ],
      [
-      "KU-RO",
-      "people"
-     ],
-     [
-      "SA-RA₂",
+      "QA-*310-I",
       "people"
      ],
      [
@@ -4592,37 +4608,21 @@
      [
       "DA-SI-*118",
       "people"
-     ],
-     [
-      "QA-*310-I",
-      "people"
-     ],
-     [
-      "MI-NU-TE",
-      "cyperus"
-     ],
-     [
-      "KI-RE-TA-NA",
-      "oil"
-     ],
-     [
-      "*306-TU",
-      "people"
      ]
     ]
    },
    {
     "words": 10,
     "excess": 0.124,
-    "null": 0.051,
-    "p": 0.2598740125987401,
+    "null": 0.055,
+    "p": 0.25077492250774924,
     "examples": [
      [
-      "KU-RO",
+      "KA-PA",
       "people"
      ],
      [
-      "KA-PA",
+      "KU-RO",
       "people"
      ],
      [
@@ -4630,32 +4630,32 @@
       "oil"
      ],
      [
-      "MI-NU-TE",
-      "grain"
-     ],
-     [
-      "A-DU",
-      "grain"
-     ],
-     [
       "KI-RE-TA-NA",
       "grain"
      ],
      [
-      "QA-*310-I",
-      "oil"
-     ],
-     [
-      "JE-DI",
-      "oil"
+      "*306-TU",
+      "wine"
      ],
      [
       "DA-RE",
       "people"
      ],
      [
-      "*306-TU",
-      "wine"
+      "JE-DI",
+      "oil"
+     ],
+     [
+      "QA-*310-I",
+      "oil"
+     ],
+     [
+      "A-DU",
+      "grain"
+     ],
+     [
+      "MI-NU-TE",
+      "grain"
      ]
     ]
    },
@@ -4663,43 +4663,43 @@
     "words": 10,
     "excess": 0.03,
     "null": -0.032,
-    "p": 0.24627537246275372,
+    "p": 0.2535746425357464,
     "examples": [
-     [
-      "KA-PA",
-      "oil"
-     ],
-     [
-      "JE-DI",
-      "oil"
-     ],
      [
       "SA-RA₂",
       "oil"
-     ],
-     [
-      "KU-RO",
-      "people"
      ],
      [
       "MI-NU-TE",
       "cyperus"
      ],
      [
-      "KI-RE-TA-NA",
-      "oil"
+      "KU-RO",
+      "people"
      ],
      [
       "DA-ME",
       "grain"
      ],
      [
-      "SA-RO",
-      "wine"
+      "KI-RE-TA-NA",
+      "oil"
      ],
      [
       "RE-ZA",
       "cyperus"
+     ],
+     [
+      "JE-DI",
+      "oil"
+     ],
+     [
+      "KA-PA",
+      "oil"
+     ],
+     [
+      "SA-RO",
+      "wine"
      ],
      [
       "KU-PA",
@@ -4715,25 +4715,25 @@
   "median_words": 20.0,
   "median_excess": 0.4995,
   "median_p": 0.0004999500049995,
-  "significant": 88,
+  "significant": 89,
   "runs": [
    {
     "words": 17,
     "excess": 0.482,
     "null": 0.341,
-    "p": 0.006199380061993801,
+    "p": 0.007099290070992901,
     "examples": [
      [
-      "pe-mo",
+      "do-e-ra",
       "grain"
+     ],
+     [
+      "me-no",
+      "oil"
      ],
      [
       "pu-ro",
       "figs"
-     ],
-     [
-      "do-e-ra",
-      "grain"
      ],
      [
       "do-e-ro",
@@ -4744,15 +4744,7 @@
       "people"
      ],
      [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
+      "e-ke",
       "grain"
      ],
      [
@@ -4760,15 +4752,23 @@
       "grain"
      ],
      [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
       "pa-ro",
       "grain"
      ],
      [
-      "me-no",
-      "oil"
+      "te-o-jo",
+      "grain"
      ],
      [
-      "e-ke",
+      "e-ke-qe",
       "grain"
      ]
     ]
@@ -4776,23 +4776,27 @@
    {
     "words": 18,
     "excess": 0.599,
-    "null": 0.228,
+    "null": 0.227,
     "p": 9.999000099990002e-05,
     "examples": [
-     [
-      "ko-wo",
-      "people"
-     ],
      [
       "ko-wa",
       "people"
      ],
      [
-      "do-e-ra",
-      "grain"
+      "ko-wo",
+      "people"
      ],
      [
-      "ko-to-na",
+      "e-qe-ta",
+      "people"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "do-e-ra",
       "grain"
      ],
      [
@@ -4800,16 +4804,8 @@
       "grain"
      ],
      [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
+      "qo-u-ko-ro",
+      "people"
      ],
      [
       "to-so",
@@ -4820,11 +4816,15 @@
       "grain"
      ],
      [
+      "ko-to-na",
+      "grain"
+     ],
+     [
       "o-na-to",
       "grain"
      ],
      [
-      "pe-mo",
+      "do-e-ro",
       "grain"
      ]
     ]
@@ -4840,27 +4840,7 @@
       "people"
      ],
      [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "ko-to-na",
+      "do-e-ra",
       "grain"
      ],
      [
@@ -4868,11 +4848,27 @@
       "people"
      ],
      [
-      "da-mo",
-      "grain"
+      "me-ta-pa",
+      "people"
      ],
      [
       "e-ke",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "ki-ti-me-na",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "da-mo",
       "grain"
      ],
      [
@@ -4880,8 +4876,12 @@
       "grain"
      ],
      [
-      "me-ta-pa",
-      "people"
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
      ]
     ]
    },
@@ -4889,262 +4889,10 @@
     "words": 21,
     "excess": 0.496,
     "null": 0.41,
-    "p": 0.05089491050894911,
-    "examples": [
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "o-ka",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "do-e-ṛọ",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "da-mo",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 29,
-    "excess": 0.484,
-    "null": 0.127,
-    "p": 9.999000099990002e-05,
-    "examples": [
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "o-ka",
-      "people"
-     ],
-     [
-      "me-ta-qe",
-      "people"
-     ],
-     [
-      "i-wa-so",
-      "people"
-     ],
-     [
-      "pe-i",
-      "people"
-     ],
-     [
-      "e-qe-ta",
-      "people"
-     ],
-     [
-      "u-ru-pi-ja-jo",
-      "people"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 28,
-    "excess": 0.471,
-    "null": 0.254,
-    "p": 0.00019998000199980003,
-    "examples": [
-     [
-      "di-wi-je-we",
-      "grain"
-     ],
-     [
-      "we-da-ne-wo",
-      "grain"
-     ],
-     [
-      "*34-ke-te-si",
-      "grain"
-     ],
-     [
-      "do-so-mo",
-      "grain"
-     ],
-     [
-      "o-ka",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 15,
-    "excess": 0.545,
-    "null": 0.482,
-    "p": 0.061693830616938304,
-    "examples": [
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "we-da-ne-wo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "da-mo",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 19,
-    "excess": 0.492,
-    "null": 0.272,
-    "p": 0.0016998300169983002,
+    "p": 0.048995100489951,
     "examples": [
      [
       "do-e-ra",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "du-ni-jo",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "da-mo",
       "grain"
      ],
      [
@@ -5152,51 +4900,15 @@
       "grain"
      ],
      [
-      "e-ke",
+      "zo-a",
+      "oil"
+     ],
+     [
+      "o-ka",
       "grain"
      ],
      [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 14,
-    "excess": 0.538,
-    "null": 0.314,
-    "p": 0.010698930106989302,
-    "examples": [
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "ko-to-na",
+      "o-da-a2",
       "grain"
      ],
      [
@@ -5204,8 +4916,152 @@
       "grain"
      ],
      [
+      "⌟o-na-to",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "da-mo",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 29,
+    "excess": 0.484,
+    "null": 0.128,
+    "p": 9.999000099990002e-05,
+    "examples": [
+     [
       "ko-wo",
       "people"
+     ],
+     [
+      "e-qe-ta",
+      "people"
+     ],
+     [
+      "to-so",
+      "people"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "i-wa-so",
+      "people"
+     ],
+     [
+      "me-ta-qe",
+      "people"
+     ],
+     [
+      "o-ka",
+      "people"
+     ],
+     [
+      "pe-i",
+      "people"
+     ],
+     [
+      "u-ru-pi-ja-jo",
+      "people"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 28,
+    "excess": 0.471,
+    "null": 0.253,
+    "p": 9.999000099990002e-05,
+    "examples": [
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "to-so",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "me-no",
+      "oil"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "re-u-ko-to-ro",
+      "people"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "me-ri-te-wo",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "da-mo",
+      "grain"
+     ],
+     [
+      "du-ni-jo",
+      "olives"
+     ]
+    ]
+   },
+   {
+    "words": 15,
+    "excess": 0.545,
+    "null": 0.483,
+    "p": 0.0668933106689331,
+    "examples": [
+     [
+      "o-no",
+      "wine"
      ],
      [
       "do-e-ra",
@@ -5216,23 +5072,11 @@
       "grain"
      ],
      [
-      "ri-ne-ja-o",
-      "people"
-     ]
-    ]
-   },
-   {
-    "words": 18,
-    "excess": 0.479,
-    "null": 0.461,
-    "p": 0.11128887111288871,
-    "examples": [
-     [
-      "pa-ro",
+      "da-mo",
       "grain"
      ],
      [
-      "to-so-de",
+      "e-ke",
       "grain"
      ],
      [
@@ -5240,11 +5084,15 @@
       "grain"
      ],
      [
-      "te-o-jo",
+      "pa-ro",
       "grain"
      ],
      [
-      "e-ke-qe",
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
       "grain"
      ],
      [
@@ -5256,39 +5104,19 @@
       "grain"
      ],
      [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "ki-ti-me-na",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "ra-pte",
-      "grain"
-     ],
-     [
-      "ko-to-no-o-ko",
+      "te-o-jo",
       "grain"
      ]
     ]
    },
    {
-    "words": 15,
-    "excess": 0.498,
-    "null": 0.17,
-    "p": 0.004999500049995001,
+    "words": 19,
+    "excess": 0.492,
+    "null": 0.272,
+    "p": 0.0023997600239976003,
     "examples": [
      [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "pe-mo",
+      "do-e-ra",
       "grain"
      ],
      [
@@ -5296,11 +5124,171 @@
       "people"
      ],
      [
+      "ri-zo",
+      "people"
+     ],
+     [
+      "to-so",
+      "grain"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "pe-mo",
+      "grain"
+     ],
+     [
+      "to-so-de",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 14,
+    "excess": 0.538,
+    "null": 0.314,
+    "p": 0.0098990100989901,
+    "examples": [
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "ri-ne-ja-o",
+      "people"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "pe-mo",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "i-je-re-ja",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 18,
+    "excess": 0.479,
+    "null": 0.461,
+    "p": 0.11278872112788721,
+    "examples": [
+     [
+      "do-e-ra",
+      "people"
+     ],
+     [
+      "du-ni-jo",
+      "grain"
+     ],
+     [
+      "to-so",
+      "people"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "ra-pte",
+      "grain"
+     ],
+     [
+      "ki-ti-me-na",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "da-mo",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 15,
+    "excess": 0.498,
+    "null": 0.171,
+    "p": 0.0034996500349965005,
+    "examples": [
+     [
       "ko-wa",
       "people"
      ],
      [
-      "me-ri-du-ma-te",
+      "ko-wo",
       "people"
      ],
      [
@@ -5308,8 +5296,16 @@
       "people"
      ],
      [
+      "me-ri-du-ma-te",
+      "people"
+     ],
+     [
       "pu-ka-wo",
       "people"
+     ],
+     [
+      "to-so-de",
+      "grain"
      ],
      [
       "e-ke",
@@ -5320,16 +5316,20 @@
       "grain"
      ],
      [
+      "su-qo-ta-o",
+      "grain"
+     ],
+     [
       "o-na-to",
       "grain"
      ],
      [
-      "ki-ti-me-na",
+      "da-mo",
       "grain"
      ],
      [
-      "su-qo-ta-o",
-      "grain"
+      "du-ni-jo",
+      "olives"
      ]
     ]
    },
@@ -5340,11 +5340,23 @@
     "p": 9.999000099990002e-05,
     "examples": [
      [
+      "ko-wa",
+      "people"
+     ],
+     [
       "ko-wo",
       "people"
      ],
      [
-      "ko-wa",
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "a-pu-do-si",
+      "oil"
+     ],
+     [
+      "ri-ne-ja-o",
       "people"
      ],
      [
@@ -5352,19 +5364,11 @@
       "grain"
      ],
      [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "da-mo",
-      "grain"
-     ],
-     [
       "e-ke",
       "grain"
      ],
      [
-      "pa-ro",
+      "ko-to-na",
       "grain"
      ],
      [
@@ -5372,31 +5376,27 @@
       "grain"
      ],
      [
-      "to-so-de",
+      "pa-ro",
       "grain"
      ],
      [
-      "pe-mo",
+      "ra-pte",
       "grain"
      ],
      [
-      "i-je-re-ja",
+      "da-mo",
       "grain"
-     ],
-     [
-      "ri-ne-ja-o",
-      "people"
      ]
     ]
    },
    {
     "words": 21,
     "excess": 0.465,
-    "null": 0.211,
+    "null": 0.21,
     "p": 9.999000099990002e-05,
     "examples": [
      [
-      "ko-to-na",
+      "to-so",
       "grain"
      ],
      [
@@ -5404,7 +5404,35 @@
       "olives"
      ],
      [
+      "ku-pi-ri-jo",
+      "oil"
+     ],
+     [
+      "o-no",
+      "oil"
+     ],
+     [
+      "a-mi-ni-so",
+      "oil"
+     ],
+     [
+      "ko-wa",
+      "figs"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "ke-re-za",
+      "figs"
+     ],
+     [
       "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
       "grain"
      ],
      [
@@ -5412,35 +5440,7 @@
       "grain"
      ],
      [
-      "o-da-a2",
-      "grain"
-     ],
-     [
-      "ki-ti-me-na",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "to-so",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "ko-to-no-o-ko",
+      "pa-ro",
       "grain"
      ]
     ]
@@ -5448,27 +5448,35 @@
    {
     "words": 18,
     "excess": 0.523,
-    "null": 0.35,
-    "p": 0.019698030196980302,
+    "null": 0.349,
+    "p": 0.006899310068993101,
     "examples": [
      [
       "ko-wo",
       "people"
      ],
      [
-      "te-o-jo",
-      "grain"
+      "to-so",
+      "people"
      ],
      [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
+      "e-qe-ta",
+      "people"
      ],
      [
       "pa-ro",
+      "grain"
+     ],
+     [
+      "ra-pte",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
       "grain"
      ],
      [
@@ -5476,27 +5484,19 @@
       "grain"
      ],
      [
+      "ki-ti-me-na",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
       "do-e-ro",
       "grain"
      ],
      [
-      "i-je-re-ja",
-      "grain"
-     ],
-     [
-      "e-qe-ta",
-      "people"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "ka-ma",
-      "grain"
-     ],
-     [
-      "pe-mo",
+      "e-ke-qe",
       "grain"
      ]
     ]
@@ -5512,19 +5512,11 @@
       "figs"
      ],
      [
-      "e-ke",
+      "do-e-ro",
       "grain"
      ],
      [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "qe-ra-si-ja",
+      "di-we",
       "oil"
      ],
      [
@@ -5532,64 +5524,16 @@
       "oil"
      ],
      [
-      "di-we",
+      "qe-ra-si-ja",
       "oil"
      ],
      [
-      "do-e-ro",
-      "grain"
+      "pu-ro",
+      "figs"
      ],
      [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "di-wi-je-we",
-      "grain"
-     ],
-     [
-      "we-da-ne-wo",
-      "grain"
-     ],
-     [
-      "*34-ke-te-si",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 19,
-    "excess": 0.5,
-    "null": 0.375,
-    "p": 0.006099390060993901,
-    "examples": [
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "to-so",
+      "me-ta-pa",
       "people"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "o-da-a2",
-      "grain"
-     ],
-     [
-      "⌟pe-mo",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "su-qo-ta-o",
-      "grain"
      ],
      [
       "e-ke",
@@ -5604,11 +5548,67 @@
       "grain"
      ],
      [
-      "e-ke-qe",
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "ra-wa-ke-si-jo",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 19,
+    "excess": 0.5,
+    "null": 0.375,
+    "p": 0.0053994600539946005,
+    "examples": [
+     [
+      "e-qe-ta",
+      "people"
+     ],
+     [
+      "to-so",
+      "people"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "e-ke",
       "grain"
      ],
      [
       "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "su-qo-ta-o",
+      "grain"
+     ],
+     [
+      "ki-ti-me-na",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "pe-mo",
+      "grain"
+     ],
+     [
+      "to-so-de",
       "grain"
      ]
     ]
@@ -5620,35 +5620,31 @@
     "p": 9.999000099990002e-05,
     "examples": [
      [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "o-ka",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "we-da-ne-wo",
-      "grain"
-     ],
-     [
       "ko-wo",
       "people"
      ],
      [
+      "e-ne-ka",
+      "grain"
+     ],
+     [
+      "e-qe-ta",
+      "people"
+     ],
+     [
+      "to-so",
+      "grain"
+     ],
+     [
+      "me-no",
+      "oil"
+     ],
+     [
       "ko-wa",
+      "figs"
+     ],
+     [
+      "pu-ro",
       "figs"
      ],
      [
@@ -5656,15 +5652,19 @@
       "people"
      ],
      [
-      "pu-ro",
-      "figs"
+      "re-u-ko-to-ro",
+      "wine"
      ],
      [
-      "o-na-to",
+      "o-ka",
       "grain"
      ],
      [
-      "te-o-jo",
+      "da-mo",
+      "grain"
+     ],
+     [
+      "e-ke",
       "grain"
      ]
     ]
@@ -5672,37 +5672,9 @@
    {
     "words": 17,
     "excess": 0.563,
-    "null": 0.372,
-    "p": 0.007899210078992101,
+    "null": 0.371,
+    "p": 0.0084991500849915,
     "examples": [
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "ka-ma-e-u",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
      [
       "do-e-ro",
       "grain"
@@ -5712,7 +5684,15 @@
       "oil"
      ],
      [
-      "da-mo",
+      "re-u-ko-to-ro",
+      "people"
+     ],
+     [
+      "ro-o-wa",
+      "people"
+     ],
+     [
+      "pa-ro",
       "grain"
      ],
      [
@@ -5720,27 +5700,55 @@
       "grain"
      ],
      [
-      "ro-o-wa",
-      "people"
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "da-mo",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "pe-mo",
+      "grain"
+     ],
+     [
+      "te-o-jo",
+      "grain"
      ]
     ]
    },
    {
     "words": 19,
     "excess": 0.474,
-    "null": 0.354,
-    "p": 0.0117988201179882,
+    "null": 0.355,
+    "p": 0.014998500149985002,
     "examples": [
      [
-      "ko-to-na",
+      "ko-wa",
+      "figs"
+     ],
+     [
+      "me-ta-pa",
+      "people"
+     ],
+     [
+      "pa-ro",
       "grain"
      ],
      [
-      "to-so-de",
+      "do-e-ra",
       "grain"
      ],
      [
-      "a3-ki-wa-ro",
+      "do-e-ro",
       "grain"
      ],
      [
@@ -5752,19 +5760,7 @@
       "grain"
      ],
      [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "we-da-ne-wo",
-      "grain"
-     ],
-     [
-      "pa-ro",
+      "ko-to-na",
       "grain"
      ],
      [
@@ -5772,11 +5768,15 @@
       "grain"
      ],
      [
-      "ko-wa",
-      "figs"
+      "da-mo",
+      "grain"
      ],
      [
-      "do-e-ra",
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "te-o-jo",
       "grain"
      ]
     ]
@@ -5785,22 +5785,34 @@
     "words": 25,
     "excess": 0.551,
     "null": 0.391,
-    "p": 0.00039996000399960006,
+    "p": 0.0007999200079992001,
     "examples": [
      [
-      "ko-to-na",
+      "do-e-ra",
       "grain"
      ],
      [
-      "pe-mo",
+      "ku-pi-ri-jo",
+      "oil"
+     ],
+     [
+      "o-no",
+      "oil"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "do-e-ro",
       "grain"
+     ],
+     [
+      "po-ti-ni-ja",
+      "oil"
      ],
      [
       "to-so-de",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
       "grain"
      ],
      [
@@ -5808,31 +5820,19 @@
       "grain"
      ],
      [
+      "ko-to-na",
+      "grain"
+     ],
+     [
       "o-na-to",
       "grain"
      ],
      [
-      "pa-ko-we",
-      "oil"
-     ],
-     [
-      "do-e-ra",
+      "pa-ro",
       "grain"
      ],
      [
-      "ki-ti-me-na",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "we-te-re-u",
-      "grain"
-     ],
-     [
-      "ra-su-ro",
+      "e-ke-qe",
       "grain"
      ]
     ]
@@ -5844,31 +5844,31 @@
     "p": 0.00029997000299970003,
     "examples": [
      [
-      "o-ka",
-      "grain"
+      "ko-wa",
+      "people"
      ],
      [
       "ko-wo",
       "people"
      ],
      [
+      "to-so",
+      "oil"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
       "ri-ne-ja-o",
       "people"
      ],
      [
-      "pe-mo",
+      "o-ka",
       "grain"
      ],
      [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "o-na-to",
+      "e-ke",
       "grain"
      ],
      [
@@ -5880,15 +5880,15 @@
       "grain"
      ],
      [
+      "o-na-to",
+      "grain"
+     ],
+     [
       "pa-ro",
       "grain"
      ],
      [
-      "to-so",
-      "oil"
-     ],
-     [
-      "te-o-jo",
+      "ra-wa-ke-si-jo",
       "grain"
      ]
     ]
@@ -5897,38 +5897,30 @@
     "words": 28,
     "excess": 0.482,
     "null": 0.257,
-    "p": 0.00029997000299970003,
+    "p": 9.999000099990002e-05,
     "examples": [
      [
-      "do-e-ra",
-      "grain"
+      "ko-wo",
+      "people"
      ],
      [
-      "ko-to-na",
-      "grain"
+      "po-me",
+      "people"
+     ],
+     [
+      "ke-re-za",
+      "figs"
+     ],
+     [
+      "ko-wa",
+      "figs"
+     ],
+     [
+      "o-pe-ro",
+      "people"
      ],
      [
       "pa-ro",
-      "grain"
-     ],
-     [
-      "e-ko-to",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "da-mo",
       "grain"
      ],
      [
@@ -5936,15 +5928,23 @@
       "grain"
      ],
      [
+      "da-mo",
+      "grain"
+     ],
+     [
       "⌟o-na-to",
       "grain"
      ],
      [
-      "o-na-to",
+      "ki-ti-me-na",
       "grain"
      ],
      [
-      "pe-mo",
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "a-pi-me-de-o",
       "grain"
      ]
     ]
@@ -5953,15 +5953,35 @@
     "words": 23,
     "excess": 0.474,
     "null": 0.316,
-    "p": 0.0022997700229977,
+    "p": 0.0027997200279972004,
     "examples": [
      [
-      "pe-mo",
+      "do-e-ra",
       "grain"
+     ],
+     [
+      "ko-wa",
+      "figs"
+     ],
+     [
+      "do-e-ro",
+      "people"
      ],
      [
       "to-so",
       "grain"
+     ],
+     [
+      "me-ta-pa",
+      "people"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "pa-ke-te-ja",
+      "figs"
      ],
      [
       "e-ke",
@@ -5977,26 +5997,6 @@
      ],
      [
       "pa-ro",
-      "grain"
-     ],
-     [
-      "me-ta-pa",
-      "people"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ra",
       "grain"
      ],
      [
@@ -6008,15 +6008,31 @@
    {
     "words": 19,
     "excess": 0.517,
-    "null": 0.19,
-    "p": 9.999000099990002e-05,
+    "null": 0.191,
+    "p": 0.00019998000199980003,
     "examples": [
      [
-      "e-ke",
+      "ko-wo",
+      "people"
+     ],
+     [
+      "me-zo-e",
+      "people"
+     ],
+     [
+      "do-e-ro",
       "grain"
      ],
      [
-      "ke-ke-me-na",
+      "me-ta-pa",
+      "people"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "e-ke",
       "grain"
      ],
      [
@@ -6024,23 +6040,15 @@
       "grain"
      ],
      [
-      "e-ra3-wo",
-      "oil"
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "ki-ti-me-na",
+      "grain"
      ],
      [
       "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ro",
       "grain"
      ],
      [
@@ -6048,15 +6056,7 @@
       "grain"
      ],
      [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "da-mo",
+      "te-o-jo",
       "grain"
      ]
     ]
@@ -6065,34 +6065,42 @@
     "words": 25,
     "excess": 0.506,
     "null": 0.321,
-    "p": 0.00039996000399960006,
+    "p": 0.0004999500049995,
     "examples": [
      [
-      "to-so-de",
+      "ko-wo",
+      "people"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "me-zo-e",
+      "people"
+     ],
+     [
+      "to-so",
+      "grain"
+     ],
+     [
+      "po-me",
+      "grain"
+     ],
+     [
+      "zo-a",
+      "oil"
+     ],
+     [
+      "da-mo",
+      "grain"
+     ],
+     [
+      "e-ke",
       "grain"
      ],
      [
       "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "ko-to-na",
       "grain"
      ],
      [
@@ -6104,15 +6112,7 @@
       "grain"
      ],
      [
-      "ko-to-no-o-ko",
-      "grain"
-     ],
-     [
-      "da-mo",
-      "grain"
-     ],
-     [
-      "e-ke",
+      "ko-to-na",
       "grain"
      ]
     ]
@@ -6120,12 +6120,48 @@
    {
     "words": 20,
     "excess": 0.436,
-    "null": 0.321,
-    "p": 0.012898710128987101,
+    "null": 0.322,
+    "p": 0.010998900109989001,
     "examples": [
      [
       "pu-ro",
       "figs"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "po-me",
+      "grain"
+     ],
+     [
+      "me-ri-du-ma-te",
+      "people"
+     ],
+     [
+      "o-ka",
+      "people"
+     ],
+     [
+      "e-to-ni-jo",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
      ],
      [
       "pe-mo",
@@ -6134,42 +6170,6 @@
      [
       "to-so-de",
       "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "me-ri-du-ma-te",
-      "people"
-     ],
-     [
-      "⌟pe-mo",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "po-me",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "o-ka",
-      "people"
      ]
     ]
    },
@@ -6177,12 +6177,8 @@
     "words": 17,
     "excess": 0.543,
     "null": 0.447,
-    "p": 0.0608939106089391,
+    "p": 0.058194180581941805,
     "examples": [
-     [
-      "ko-to-na",
-      "grain"
-     ],
      [
       "ko-wo",
       "people"
@@ -6192,23 +6188,11 @@
       "grain"
      ],
      [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "da-mo",
-      "grain"
-     ],
-     [
       "pa-ro",
       "grain"
      ],
      [
-      "su-qo-ta-o",
+      "we-da-ne-wo",
       "grain"
      ],
      [
@@ -6216,15 +6200,31 @@
       "grain"
      ],
      [
+      "ko-to-na",
+      "grain"
+     ],
+     [
       "o-na-to",
       "grain"
      ],
      [
-      "e-ke-qe",
+      "su-qo-ta-o",
+      "grain"
+     ],
+     [
+      "da-mo",
       "grain"
      ],
      [
       "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "ra-wa-ke-si-jo",
+      "grain"
+     ],
+     [
+      "pe-mo",
       "grain"
      ]
     ]
@@ -6236,52 +6236,52 @@
     "p": 9.999000099990002e-05,
     "examples": [
      [
+      "ko-wo",
+      "people"
+     ],
+     [
       "do-e-ra",
       "grain"
      ],
      [
-      "ko-to-na",
+      "me-zo-e",
+      "people"
+     ],
+     [
+      "e-qe-ta",
+      "people"
+     ],
+     [
+      "a-pu-do-si",
+      "oil"
+     ],
+     [
+      "i-je-re-ja",
       "grain"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "o-pe-ro",
+      "people"
+     ],
+     [
+      "po-ti-ni-ja",
+      "oil"
      ],
      [
       "pa-ro",
       "grain"
      ],
      [
-      "e-ko-to",
+      "o-ka",
       "grain"
      ],
      [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
+      "o-da-a2",
+      "wine"
      ]
     ]
    },
@@ -6289,8 +6289,32 @@
     "words": 20,
     "excess": 0.452,
     "null": 0.211,
-    "p": 0.00039996000399960006,
+    "p": 0.0004999500049995,
     "examples": [
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "ko-wa",
+      "people"
+     ],
+     [
+      "me-ta-pa",
+      "people"
+     ],
+     [
+      "o-pe-ro",
+      "people"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ],
      [
       "to-so-de",
       "grain"
@@ -6300,11 +6324,7 @@
       "grain"
      ],
      [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
+      "o-na-to",
       "grain"
      ],
      [
@@ -6312,31 +6332,11 @@
       "grain"
      ],
      [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "a3-ti-jo-qo",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
       "ko-to-na",
       "grain"
      ],
      [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "do-e-ra",
+      "ke-ke-me-na",
       "grain"
      ]
     ]
@@ -6348,6 +6348,22 @@
     "p": 9.999000099990002e-05,
     "examples": [
      [
+      "to-so",
+      "people"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "re-u-ko-to-ro",
+      "wine"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
       "e-ke",
       "grain"
      ],
@@ -6356,11 +6372,11 @@
       "grain"
      ],
      [
-      "ra-wa-ke-si-jo",
+      "o-na-to",
       "grain"
      ],
      [
-      "o-na-to",
+      "ra-wa-ke-si-jo",
       "grain"
      ],
      [
@@ -6368,32 +6384,16 @@
       "grain"
      ],
      [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
       "da-mo",
       "grain"
      ],
      [
-      "pe-mo",
-      "grain"
+      "du-ni-jo",
+      "olives"
      ],
      [
       "ke-ke-me-na",
       "grain"
-     ],
-     [
-      "pu-ro",
-      "figs"
      ]
     ]
    },
@@ -6401,18 +6401,18 @@
     "words": 16,
     "excess": 0.555,
     "null": 0.453,
-    "p": 0.007699230076992301,
+    "p": 0.009799020097990201,
     "examples": [
      [
       "ko-wa",
       "figs"
      ],
      [
-      "to-so-de",
-      "grain"
+      "pu-ro",
+      "figs"
      ],
      [
-      "pe-mo",
+      "do-e-ra",
       "grain"
      ],
      [
@@ -6420,15 +6420,7 @@
       "grain"
      ],
      [
-      "pu-ro",
-      "figs"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "pa-ro",
+      "e-ke",
       "grain"
      ],
      [
@@ -6440,7 +6432,15 @@
       "grain"
      ],
      [
-      "ko-to-no-o-ko",
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "pe-mo",
+      "grain"
+     ],
+     [
+      "to-so-de",
       "grain"
      ],
      [
@@ -6457,14 +6457,34 @@
     "words": 24,
     "excess": 0.461,
     "null": 0.191,
-    "p": 0.00019998000199980003,
+    "p": 0.00029997000299970003,
     "examples": [
      [
-      "ko-to-na",
+      "ko-wa",
+      "people"
+     ],
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "to-so",
+      "people"
+     ],
+     [
+      "ku-pi-ri-jo",
+      "oil"
+     ],
+     [
+      "o-no",
+      "oil"
+     ],
+     [
+      "o-pe-ro",
       "grain"
      ],
      [
-      "to-so-de",
+      "do-e-ra",
       "grain"
      ],
      [
@@ -6472,39 +6492,19 @@
       "people"
      ],
      [
-      "e-ke",
-      "grain"
-     ],
-     [
       "do-e-ro",
       "grain"
      ],
      [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "we-da-ne-wo",
-      "grain"
-     ],
-     [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "o-pe-ro",
-      "grain"
-     ],
-     [
-      "ko-wa",
-      "people"
-     ],
-     [
-      "a3-ti-jo-qo",
+      "e-ke",
       "grain"
      ],
      [
       "o-na-to",
+      "grain"
+     ],
+     [
+      "pa-ro",
       "grain"
      ]
     ]
@@ -6512,43 +6512,35 @@
    {
     "words": 19,
     "excess": 0.506,
-    "null": 0.275,
-    "p": 0.00029997000299970003,
+    "null": 0.274,
+    "p": 0.0004999500049995,
     "examples": [
-     [
-      "e-ra3-wo",
-      "oil"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
      [
       "ko-wo",
       "people"
+     ],
+     [
+      "to-so",
+      "people"
+     ],
+     [
+      "o-wi-to-no",
+      "people"
+     ],
+     [
+      "a-ke-re-wa",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
      ],
      [
       "ko-to-na",
       "grain"
      ],
      [
-      "da-mo",
+      "o-na-to",
       "grain"
      ],
      [
@@ -6556,11 +6548,19 @@
       "grain"
      ],
      [
-      "o-wi-to-no",
-      "people"
+      "ra-pte",
+      "grain"
      ],
      [
-      "e-ke",
+      "ti-ri-da-ro",
+      "grain"
+     ],
+     [
+      "ra-wa-ke-si-jo",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
       "grain"
      ]
     ]
@@ -6569,30 +6569,30 @@
     "words": 20,
     "excess": 0.448,
     "null": 0.192,
-    "p": 0.0004999500049995,
+    "p": 0.00029997000299970003,
     "examples": [
      [
-      "to-so-de",
-      "grain"
+      "ko-wo",
+      "people"
      ],
      [
-      "o-na-to",
-      "grain"
+      "me-zo-e",
+      "people"
      ],
      [
-      "te-o-jo",
-      "grain"
+      "to-so",
+      "people"
      ],
      [
-      "e-ke-qe",
-      "grain"
+      "pu-ro",
+      "figs"
      ],
      [
-      "do-e-ro",
-      "grain"
+      "o-da-a2",
+      "people"
      ],
      [
-      "pe-mo",
+      "e-ke",
       "grain"
      ],
      [
@@ -6600,7 +6600,11 @@
       "grain"
      ],
      [
-      "pa-ro",
+      "da-mo",
+      "grain"
+     ],
+     [
+      "o-na-to",
       "grain"
      ],
      [
@@ -6608,16 +6612,12 @@
       "grain"
      ],
      [
-      "da-mo",
+      "pa-ro",
       "grain"
      ],
      [
-      "e-ke",
+      "e-ke-qe",
       "grain"
-     ],
-     [
-      "ko-wo",
-      "people"
      ]
     ]
    },
@@ -6628,8 +6628,24 @@
     "p": 0.00019998000199980003,
     "examples": [
      [
-      "e-ra3-wo",
+      "pa-si-te-o-i",
       "oil"
+     ],
+     [
+      "qe-ra-si-ja",
+      "oil"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "po-me",
+      "people"
+     ],
+     [
+      "o-da-a2",
+      "grain"
      ],
      [
       "e-ke",
@@ -6640,19 +6656,11 @@
       "grain"
      ],
      [
+      "pa-ro",
+      "grain"
+     ],
+     [
       "o-na-to",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "o-da-a2",
-      "grain"
-     ],
-     [
-      "pe-mo",
       "grain"
      ],
      [
@@ -6660,19 +6668,11 @@
       "grain"
      ],
      [
-      "di-wi-je-we",
+      "e-ke-qe",
       "grain"
      ],
      [
-      "*34-ke-te-si",
-      "grain"
-     ],
-     [
-      "do-so-mo",
-      "grain"
-     ],
-     [
-      "po-se-da-o-ne",
+      "pe-mo",
       "grain"
      ]
     ]
@@ -6684,31 +6684,43 @@
     "p": 9.999000099990002e-05,
     "examples": [
      [
-      "ko-to-na",
-      "grain"
+      "ko-wa",
+      "people"
+     ],
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "di-we",
+      "oil"
+     ],
+     [
+      "i-je-re-ja",
+      "oil"
+     ],
+     [
+      "pa-si-te-o-i",
+      "oil"
+     ],
+     [
+      "qe-ra-si-ja",
+      "oil"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "me-ri-du-ma-te",
+      "people"
      ],
      [
       "e-ke",
       "grain"
      ],
      [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "pa-ro",
+      "da-mo",
       "grain"
      ],
      [
@@ -6716,20 +6728,8 @@
       "grain"
      ],
      [
-      "do-e-ro",
+      "pa-ro",
       "grain"
-     ],
-     [
-      "i-je-re-ja",
-      "oil"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "ko-wo",
-      "people"
      ]
     ]
    },
@@ -6737,14 +6737,14 @@
     "words": 12,
     "excess": 0.422,
     "null": 0.337,
-    "p": 0.31486851314868514,
+    "p": 0.31526847315268475,
     "examples": [
      [
-      "ko-to-na",
-      "grain"
+      "ko-wo",
+      "people"
      ],
      [
-      "pa-ro",
+      "to-so",
       "grain"
      ],
      [
@@ -6752,63 +6752,15 @@
       "people"
      ],
      [
-      "do-e-ro",
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
       "grain"
      ],
      [
       "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "to-so",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "ko-wo",
-      "people"
-     ]
-    ]
-   },
-   {
-    "words": 15,
-    "excess": 0.554,
-    "null": 0.256,
-    "p": 0.0020997900209979003,
-    "examples": [
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "e-ke",
       "grain"
      ],
      [
@@ -6820,19 +6772,55 @@
       "grain"
      ],
      [
-      "me-zo-e",
-      "people"
+      "do-e-ro",
+      "grain"
      ],
      [
-      "te-o-jo",
+      "pe-mo",
+      "grain"
+     ],
+     [
+      "to-so-de",
       "grain"
      ],
      [
       "e-ke-qe",
       "grain"
+     ]
+    ]
+   },
+   {
+    "words": 15,
+    "excess": 0.554,
+    "null": 0.256,
+    "p": 0.0032996700329967,
+    "examples": [
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "me-zo-e",
+      "people"
      ],
      [
       "do-e-ra",
+      "grain"
+     ],
+     [
+      "e-re-ta",
+      "people"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
       "grain"
      ],
      [
@@ -6840,7 +6828,19 @@
       "grain"
      ],
      [
-      "do-so-mo",
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "pe-mo",
+      "grain"
+     ],
+     [
+      "to-so-de",
       "grain"
      ]
     ]
@@ -6849,15 +6849,19 @@
     "words": 20,
     "excess": 0.431,
     "null": 0.274,
-    "p": 0.000999900009999,
+    "p": 0.00019998000199980003,
     "examples": [
-     [
-      "ko-to-na",
-      "grain"
-     ],
      [
       "ko-wo",
       "people"
+     ],
+     [
+      "o-no",
+      "wine"
+     ],
+     [
+      "i-je-re-ja",
+      "grain"
      ],
      [
       "pu-ro",
@@ -6868,47 +6872,7 @@
       "grain"
      ],
      [
-      "ka-ma",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
       "o-pe-ro",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 14,
-    "excess": 0.562,
-    "null": 0.397,
-    "p": 0.0051994800519948,
-    "examples": [
-     [
-      "to-so-de",
       "grain"
      ],
      [
@@ -6916,19 +6880,11 @@
       "grain"
      ],
      [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
       "o-na-to",
       "grain"
      ],
      [
-      "e-ke-qe",
+      "pa-ro",
       "grain"
      ],
      [
@@ -6936,23 +6892,67 @@
       "grain"
      ],
      [
+      "da-mo",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 14,
+    "excess": 0.562,
+    "null": 0.396,
+    "p": 0.0057994200579942,
+    "examples": [
+     [
       "ko-wo",
       "people"
+     ],
+     [
+      "do-e-ro",
+      "grain"
      ],
      [
       "ko-wa",
       "figs"
      ],
      [
-      "pa-ro",
-      "grain"
-     ],
-     [
       "do-e-ra",
       "grain"
      ],
      [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
       "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "pe-mo",
+      "grain"
+     ],
+     [
+      "to-so-de",
       "grain"
      ]
     ]
@@ -6960,7 +6960,7 @@
    {
     "words": 24,
     "excess": 0.523,
-    "null": 0.162,
+    "null": 0.161,
     "p": 9.999000099990002e-05,
     "examples": [
      [
@@ -6968,8 +6968,12 @@
       "people"
      ],
      [
-      "pe-mo",
+      "to-so",
       "grain"
+     ],
+     [
+      "po-ku-ta",
+      "people"
      ],
      [
       "o-pe-ro",
@@ -6980,35 +6984,31 @@
       "people"
      ],
      [
-      "ko-to-na",
-      "grain"
+      "me-ta-pa",
+      "people"
      ],
      [
-      "e-ke",
-      "grain"
+      "ri-ne-ja-o",
+      "people"
      ],
      [
-      "du-ni-jo",
-      "olives"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
+      "pu-ro",
+      "people"
      ],
      [
       "do-e-ra",
       "grain"
      ],
      [
-      "da-mo",
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "we-da-ne-wo",
+      "grain"
+     ],
+     [
+      "e-ke",
       "grain"
      ]
     ]
@@ -7017,7 +7017,7 @@
     "words": 24,
     "excess": 0.498,
     "null": 0.246,
-    "p": 9.999000099990002e-05,
+    "p": 0.00019998000199980003,
     "examples": [
      [
       "ko-wo",
@@ -7028,19 +7028,19 @@
       "people"
      ],
      [
-      "to-so-de",
-      "grain"
+      "to-so",
+      "people"
      ],
      [
-      "o-na-to",
-      "grain"
+      "a-ma",
+      "olives"
      ],
      [
-      "e-ke-qe",
-      "grain"
+      "pu-ro",
+      "figs"
      ],
      [
-      "pe-mo",
+      "e-ke",
       "grain"
      ],
      [
@@ -7048,59 +7048,59 @@
       "grain"
      ],
      [
-      "ka-ma-e-u",
+      "o-na-to",
       "grain"
      ],
      [
-      "e-ra3-wo",
-      "oil"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "do-e-ro",
+      "ra-wa-ke-si-jo",
       "grain"
      ],
      [
       "pa-ro",
       "grain"
+     ],
+     [
+      "e-u-me-de",
+      "grain"
+     ],
+     [
+      "a-re-po-zo-o",
+      "figs"
      ]
     ]
    },
    {
     "words": 22,
     "excess": 0.539,
-    "null": 0.262,
+    "null": 0.263,
     "p": 9.999000099990002e-05,
     "examples": [
-     [
-      "ko-to-na",
-      "grain"
-     ],
      [
       "ko-wo",
       "people"
      ],
      [
-      "te-o-jo",
+      "to-so",
       "grain"
      ],
      [
-      "e-ke-qe",
+      "ku-pi-ri-jo",
+      "oil"
+     ],
+     [
+      "me-no",
+      "oil"
+     ],
+     [
+      "me-ta-pa",
+      "people"
+     ],
+     [
+      "a-ke-re-wa",
       "grain"
      ],
      [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "po-so-re-ja",
+      "e-ke",
       "grain"
      ],
      [
@@ -7108,19 +7108,19 @@
       "grain"
      ],
      [
-      "do-e-ro",
+      "pa-ro",
       "grain"
      ],
      [
-      "i-je-re-ja",
+      "ko-to-na",
       "grain"
      ],
      [
-      "pe-mo",
+      "da-mo",
       "grain"
      ],
      [
-      "a-ke-re-wa",
+      "ki-ti-me-na",
       "grain"
      ]
     ]
@@ -7132,15 +7132,7 @@
     "p": 1.0,
     "examples": [
      [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "do-e-ro",
+      "to-so",
       "grain"
      ],
      [
@@ -7148,15 +7140,11 @@
       "grain"
      ],
      [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "to-so",
-      "grain"
-     ],
-     [
       "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
       "grain"
      ],
      [
@@ -7164,11 +7152,7 @@
       "grain"
      ],
      [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
+      "ke-ke-me-na",
       "grain"
      ],
      [
@@ -7176,7 +7160,23 @@
       "grain"
      ],
      [
-      "ke-ke-me-na",
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "pe-mo",
+      "grain"
+     ],
+     [
+      "te-o-jo",
+      "grain"
+     ],
+     [
+      "te-o",
       "grain"
      ]
     ]
@@ -7185,82 +7185,42 @@
     "words": 21,
     "excess": 0.484,
     "null": 0.341,
-    "p": 0.0012998700129987,
+    "p": 0.00029997000299970003,
     "examples": [
+     [
+      "ko-wo",
+      "people"
+     ],
      [
       "do-e-ra",
       "grain"
      ],
      [
-      "ko-to-na",
-      "grain"
+      "re-wo-to-ro-ko-wo",
+      "figs"
      ],
      [
-      "ki-ti-me-na",
+      "we-da-ne-wo",
       "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "we-te-re-u",
-      "grain"
-     ],
-     [
-      "ra-su-ro",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "to-so",
-      "oil"
      ],
      [
       "e-ke",
       "grain"
      ],
      [
-      "ta-ra2-to",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 18,
-    "excess": 0.585,
-    "null": 0.207,
-    "p": 9.999000099990002e-05,
-    "examples": [
-     [
       "ko-to-na",
       "grain"
      ],
      [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "ko-wa",
-      "people"
-     ],
-     [
-      "to-so-de",
+      "ke-ke-me-na",
       "grain"
      ],
      [
       "o-na-to",
+      "grain"
+     ],
+     [
+      "pa-ro",
       "grain"
      ],
      [
@@ -7272,7 +7232,23 @@
       "grain"
      ],
      [
-      "o-pe-ro",
+      "to-so-de",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 18,
+    "excess": 0.585,
+    "null": 0.206,
+    "p": 9.999000099990002e-05,
+    "examples": [
+     [
+      "ko-wa",
+      "people"
+     ],
+     [
+      "ko-wo",
       "people"
      ],
      [
@@ -7280,15 +7256,39 @@
       "oil"
      ],
      [
+      "zo-a",
+      "oil"
+     ],
+     [
       "pu-ro",
       "people"
      ],
      [
-      "pa-ro",
+      "o-pe-ro",
+      "people"
+     ],
+     [
+      "do-e-ra",
       "grain"
      ],
      [
-      "te-o-jo",
+      "e-ke",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "ki-ti-me-na",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "pa-ro",
       "grain"
      ]
     ]
@@ -7297,18 +7297,26 @@
     "words": 26,
     "excess": 0.433,
     "null": 0.293,
-    "p": 0.0034996500349965005,
+    "p": 0.0025997400259974,
     "examples": [
-     [
-      "e-u-de-we-ro",
-      "people"
-     ],
      [
       "ko-wo",
       "people"
      ],
      [
-      "su-qo-ta-o",
+      "to-so",
+      "people"
+     ],
+     [
+      "to-sa",
+      "people"
+     ],
+     [
+      "e-u-de-we-ro",
+      "people"
+     ],
+     [
+      "do-e-ra",
       "grain"
      ],
      [
@@ -7324,71 +7332,7 @@
       "grain"
      ],
      [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "wa-na-ta-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 18,
-    "excess": 0.535,
-    "null": 0.282,
-    "p": 0.0006999300069993001,
-    "examples": [
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "a-ma",
-      "olives"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "da-mo",
+      "su-qo-ta-o",
       "grain"
      ],
      [
@@ -7396,143 +7340,35 @@
       "grain"
      ],
      [
-      "pa-ro",
+      "ke-re-te-u",
       "grain"
      ],
      [
-      "e-ke",
+      "pa-ro",
       "grain"
      ]
     ]
    },
    {
-    "words": 24,
-    "excess": 0.468,
-    "null": 0.249,
-    "p": 0.00029997000299970003,
+    "words": 18,
+    "excess": 0.535,
+    "null": 0.281,
+    "p": 0.00019998000199980003,
     "examples": [
      [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "e-ko-to",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "da-mo",
-      "grain"
+      "e-qe-ta",
+      "people"
      ],
      [
       "to-so",
       "grain"
      ],
      [
-      "e-ke",
-      "grain"
+      "a-ma",
+      "olives"
      ],
      [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 30,
-    "excess": 0.539,
-    "null": 0.069,
-    "p": 9.999000099990002e-05,
-    "examples": [
-     [
-      "o-ka",
-      "people"
-     ],
-     [
-      "me-ta-qe",
-      "people"
-     ],
-     [
-      "pe-i",
-      "people"
-     ],
-     [
-      "e-qe-ta",
-      "people"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "pa-ra-ko",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "ko-to-no-o-ko",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "me-no",
-      "oil"
-     ],
-     [
-      "o-pe-ro",
-      "people"
-     ]
-    ]
-   },
-   {
-    "words": 14,
-    "excess": 0.49,
-    "null": 0.409,
-    "p": 0.034996500349965,
-    "examples": [
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "to-so-de",
+      "da-mo",
       "grain"
      ],
      [
@@ -7544,51 +7380,19 @@
       "people"
      ],
      [
-      "da-mo",
-      "grain"
+      "po-me",
+      "people"
      ],
      [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-so-mo",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "o-ka",
+      "do-e-ra",
       "grain"
      ],
      [
       "do-e-ro",
       "grain"
-     ]
-    ]
-   },
-   {
-    "words": 26,
-    "excess": 0.5,
-    "null": 0.225,
-    "p": 9.999000099990002e-05,
-    "examples": [
-     [
-      "te-o-jo",
-      "grain"
      ],
      [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ra",
+      "e-ke",
       "grain"
      ],
      [
@@ -7598,6 +7402,194 @@
      [
       "o-na-to",
       "grain"
+     ]
+    ]
+   },
+   {
+    "words": 24,
+    "excess": 0.468,
+    "null": 0.25,
+    "p": 0.00029997000299970003,
+    "examples": [
+     [
+      "ko-wa",
+      "people"
+     ],
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "me-zo-e",
+      "people"
+     ],
+     [
+      "to-so",
+      "grain"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "da-mo",
+      "grain"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 30,
+    "excess": 0.539,
+    "null": 0.07,
+    "p": 9.999000099990002e-05,
+    "examples": [
+     [
+      "me-zo-e",
+      "people"
+     ],
+     [
+      "da-mo",
+      "grain"
+     ],
+     [
+      "o-no",
+      "oil"
+     ],
+     [
+      "zo-a",
+      "oil"
+     ],
+     [
+      "me-no",
+      "oil"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "o-pe-ro",
+      "people"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "people"
+     ],
+     [
+      "e-qe-ta",
+      "people"
+     ],
+     [
+      "me-ta-qe",
+      "people"
+     ],
+     [
+      "o-ka",
+      "people"
+     ]
+    ]
+   },
+   {
+    "words": 14,
+    "excess": 0.49,
+    "null": 0.41,
+    "p": 0.040495950404959506,
+    "examples": [
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "o-pe-ro",
+      "people"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "o-ka",
+      "grain"
+     ],
+     [
+      "to-so-de",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "pe-mo",
+      "grain"
+     ],
+     [
+      "da-mo",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "te-o-jo",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 26,
+    "excess": 0.5,
+    "null": 0.224,
+    "p": 9.999000099990002e-05,
+    "examples": [
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "ko-wa",
+      "figs"
+     ],
+     [
+      "po-me",
+      "people"
      ],
      [
       "do-e-ro",
@@ -7608,24 +7600,32 @@
       "oil"
      ],
      [
+      "me-no",
+      "oil"
+     ],
+     [
+      "pa-si-te-o-i",
+      "oil"
+     ],
+     [
+      "qe-ra-si-ja",
+      "oil"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
       "e-ke",
       "grain"
      ],
      [
       "ko-to-na",
       "grain"
-     ],
-     [
-      "me-ri-te-wo",
-      "grain"
-     ],
-     [
-      "pa-ko-we",
-      "oil"
-     ],
-     [
-      "ko-wa",
-      "figs"
      ]
     ]
    },
@@ -7636,7 +7636,19 @@
     "p": 1.0,
     "examples": [
      [
+      "do-e-ro",
+      "people"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
       "to-so-de",
+      "grain"
+     ],
+     [
+      "e-ke",
       "grain"
      ],
      [
@@ -7644,31 +7656,11 @@
       "grain"
      ],
      [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ],
-     [
       "pa-ro",
       "grain"
      ],
      [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "do-e-ra",
+      "da-mo",
       "grain"
      ],
      [
@@ -7676,11 +7668,19 @@
       "grain"
      ],
      [
-      "do-e-ro",
-      "people"
+      "ko-to-na",
+      "grain"
      ],
      [
-      "da-mo",
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "te-o-jo",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
       "grain"
      ]
     ]
@@ -7692,11 +7692,11 @@
     "p": 1.0,
     "examples": [
      [
-      "te-o-jo",
-      "grain"
+      "po-me",
+      "people"
      ],
      [
-      "e-ke-qe",
+      "do-e-ro",
       "grain"
      ],
      [
@@ -7704,23 +7704,15 @@
       "grain"
      ],
      [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ra-pte",
+      "grain"
+     ],
+     [
       "o-na-to",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "ko-to-na",
       "grain"
      ],
      [
@@ -7728,55 +7720,15 @@
       "grain"
      ],
      [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "po-me",
-      "people"
-     ]
-    ]
-   },
-   {
-    "words": 20,
-    "excess": 0.402,
-    "null": 0.204,
-    "p": 0.0014998500149985001,
-    "examples": [
-     [
-      "di-wi-je-we",
-      "grain"
-     ],
-     [
-      "*34-ke-te-si",
-      "grain"
-     ],
-     [
-      "do-so-mo",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
       "ko-to-na",
       "grain"
      ],
      [
-      "du-ni-jo",
-      "wine"
-     ],
-     [
-      "do-e-ro",
+      "ke-ke-me-na",
       "grain"
      ],
      [
-      "ke-ke-me-na",
+      "pe-mo",
       "grain"
      ],
      [
@@ -7784,7 +7736,51 @@
       "grain"
      ],
      [
+      "to-so-de",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 20,
+    "excess": 0.402,
+    "null": 0.204,
+    "p": 0.0023997600239976003,
+    "examples": [
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "pa-na-re-jo",
+      "grain"
+     ],
+     [
+      "o-no",
+      "oil"
+     ],
+     [
+      "o-pe-ro",
+      "grain"
+     ],
+     [
+      "re-u-ko-to-ro",
+      "people"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ],
+     [
       "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
       "grain"
      ],
      [
@@ -7794,33 +7790,53 @@
      [
       "pe-mo",
       "grain"
+     ],
+     [
+      "to-so-de",
+      "grain"
      ]
     ]
    },
    {
     "words": 24,
     "excess": 0.449,
-    "null": 0.148,
+    "null": 0.147,
     "p": 9.999000099990002e-05,
     "examples": [
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "e-qe-ta",
+      "people"
+     ],
+     [
+      "to-so",
+      "people"
+     ],
+     [
+      "zo-a",
+      "oil"
+     ],
+     [
+      "pu-ro",
+      "people"
+     ],
      [
       "do-e-ro",
       "grain"
      ],
      [
-      "di-wi-je-we",
-      "grain"
+      "a-e-ri-qo-ta",
+      "people"
+     ],
+     [
+      "du-ni-jo",
+      "olives"
      ],
      [
       "we-da-ne-wo",
-      "grain"
-     ],
-     [
-      "*34-ke-te-si",
-      "grain"
-     ],
-     [
-      "do-so-mo",
       "grain"
      ],
      [
@@ -7832,23 +7848,7 @@
       "grain"
      ],
      [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "te-re-ta",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "te-o-jo",
+      "ko-to-na",
       "grain"
      ]
     ]
@@ -7857,47 +7857,15 @@
     "words": 22,
     "excess": 0.491,
     "null": 0.448,
-    "p": 0.10968903109689031,
+    "p": 0.11088891110888911,
     "examples": [
      [
-      "pe-mo",
+      "do-e-ra",
       "grain"
      ],
      [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "da-mo",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
+      "to-so",
+      "cyperus"
      ],
      [
       "pu-ro",
@@ -7906,6 +7874,38 @@
      [
       "o-pe-ro",
       "people"
+     ],
+     [
+      "o-ka",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "ra-wa-ke-si-jo",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "da-mo",
+      "grain"
      ]
     ]
    },
@@ -7920,40 +7920,20 @@
       "people"
      ],
      [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "o-pe-ro",
-      "people"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
       "do-e-ra",
       "grain"
      ],
      [
-      "pa-ro",
-      "grain"
+      "to-so",
+      "people"
      ],
      [
-      "po-so-re-ja",
-      "grain"
+      "pu-ro",
+      "figs"
      ],
      [
-      "o-na-to",
-      "grain"
+      "o-pe-ro",
+      "people"
      ],
      [
       "do-e-ro",
@@ -7962,86 +7942,6 @@
      [
       "i-je-re-ja",
       "grain"
-     ]
-    ]
-   },
-   {
-    "words": 23,
-    "excess": 0.488,
-    "null": 0.309,
-    "p": 0.0015998400159984002,
-    "examples": [
-     [
-      "di-wi-je-we",
-      "grain"
-     ],
-     [
-      "we-da-ne-wo",
-      "grain"
-     ],
-     [
-      "*34-ke-te-si",
-      "grain"
-     ],
-     [
-      "do-so-mo",
-      "grain"
-     ],
-     [
-      "o-ka",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "to-so",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "ko-to-no-o-ko",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 19,
-    "excess": 0.533,
-    "null": 0.251,
-    "p": 0.00019998000199980003,
-    "examples": [
-     [
-      "o-pe-ro",
-      "people"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "su-qo-ta-o",
-      "grain"
      ],
      [
       "e-ke",
@@ -8053,66 +7953,6 @@
      ],
      [
       "o-na-to",
-      "grain"
-     ],
-     [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "di-wi-je-we",
-      "grain"
-     ],
-     [
-      "*34-ke-te-si",
-      "grain"
-     ],
-     [
-      "po-se-da-o-ne",
-      "oil"
-     ]
-    ]
-   },
-   {
-    "words": 18,
-    "excess": 0.505,
-    "null": 0.429,
-    "p": 0.21377862213778623,
-    "examples": [
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "o-da-a2",
-      "grain"
-     ],
-     [
-      "da-mo",
       "grain"
      ],
      [
@@ -8120,7 +7960,159 @@
       "grain"
      ],
      [
+      "da-mo",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 23,
+    "excess": 0.488,
+    "null": 0.308,
+    "p": 0.0026997300269973002,
+    "examples": [
+     [
+      "to-so",
+      "grain"
+     ],
+     [
+      "e-qe-ta",
+      "people"
+     ],
+     [
+      "me-ta-pa",
+      "people"
+     ],
+     [
+      "ro-u-so",
+      "people"
+     ],
+     [
+      "o-pe-ro",
+      "people"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "i-je-re-ja",
+      "grain"
+     ],
+     [
+      "a-pi-a2-ro",
+      "grain"
+     ],
+     [
+      "o-ka",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
       "o-na-to",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 19,
+    "excess": 0.533,
+    "null": 0.252,
+    "p": 0.00019998000199980003,
+    "examples": [
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "ku-pi-ri-jo",
+      "oil"
+     ],
+     [
+      "ko-wa",
+      "figs"
+     ],
+     [
+      "o-pe-ro",
+      "people"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "su-qo-ta-o",
+      "grain"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "ki-ti-me-na",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 18,
+    "excess": 0.505,
+    "null": 0.428,
+    "p": 0.20827917208279173,
+    "examples": [
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "people"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "da-mo",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "pa-ro",
       "grain"
      ],
      [
@@ -8128,7 +8120,15 @@
       "grain"
      ],
      [
-      "te-o-jo",
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "pe-mo",
       "grain"
      ]
     ]
@@ -8144,32 +8144,40 @@
       "people"
      ],
      [
-      "pu-ro",
+      "e-qe-ta",
       "people"
      ],
      [
-      "pe-mo",
-      "grain"
+      "to-so",
+      "wine"
+     ],
+     [
+      "pu-ro",
+      "people"
      ],
      [
       "a-ke-re-wa",
       "people"
      ],
      [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "o-da-a2",
-      "wine"
-     ],
-     [
       "do-e-ro",
       "grain"
      ],
      [
-      "e-qe-ta",
-      "people"
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
      ],
      [
       "pa-ro",
@@ -8178,34 +8186,18 @@
      [
       "o-na-to",
       "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "we-te-re-u",
-      "grain"
      ]
     ]
    },
    {
     "words": 23,
     "excess": 0.568,
-    "null": 0.107,
+    "null": 0.108,
     "p": 9.999000099990002e-05,
     "examples": [
      [
       "ko-wo",
       "people"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
      ],
      [
       "me-ri-du-ma-te",
@@ -8216,31 +8208,39 @@
       "people"
      ],
      [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "ki-ti-me-na",
-      "grain"
-     ],
-     [
       "do-e-ra",
       "grain"
      ],
      [
       "do-e-ro",
+      "grain"
+     ],
+     [
+      "me-ta-pa",
+      "people"
+     ],
+     [
+      "e-qe-ta",
+      "people"
+     ],
+     [
+      "ke-ki-de",
+      "people"
+     ],
+     [
+      "me-ta-qe",
+      "people"
+     ],
+     [
+      "o-ka",
+      "people"
+     ],
+     [
+      "pe-i",
+      "people"
+     ],
+     [
+      "to-so-de",
       "grain"
      ]
     ]
@@ -8248,35 +8248,11 @@
    {
     "words": 24,
     "excess": 0.499,
-    "null": 0.25,
+    "null": 0.251,
     "p": 9.999000099990002e-05,
     "examples": [
      [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "e-ra3-wo",
-      "oil"
-     ],
-     [
-      "e-ke",
+      "do-e-ra",
       "grain"
      ],
      [
@@ -8288,6 +8264,10 @@
       "oil"
      ],
      [
+      "ke-re-za",
+      "people"
+     ],
+     [
       "pu-ro",
       "figs"
      ],
@@ -8296,63 +8276,83 @@
       "grain"
      ],
      [
-      "ke-re-za",
-      "people"
+      "da-mo",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "ke-re-te-u",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
      ]
     ]
    },
    {
     "words": 20,
     "excess": 0.552,
-    "null": 0.213,
-    "p": 9.999000099990002e-05,
+    "null": 0.211,
+    "p": 0.00019998000199980003,
     "examples": [
-     [
-      "ko-wo",
-      "people"
-     ],
      [
       "ko-wa",
       "people"
      ],
      [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
+      "ko-wo",
+      "people"
      ],
      [
       "do-e-ra",
       "grain"
      ],
      [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
+      "po-me",
+      "people"
      ],
      [
       "do-e-ro",
       "grain"
      ],
      [
-      "pe-mo",
-      "grain"
+      "a-ma",
+      "olives"
+     ],
+     [
+      "re-u-ko-to-ro",
+      "people"
      ],
      [
       "pu-ro",
       "people"
      ],
      [
-      "a-ma",
-      "olives"
+      "o-pi",
+      "people"
+     ],
+     [
+      "e-ke",
+      "grain"
      ],
      [
       "ko-to-na",
+      "grain"
+     ],
+     [
+      "o-na-to",
       "grain"
      ]
     ]
@@ -8361,34 +8361,34 @@
     "words": 18,
     "excess": 0.492,
     "null": 0.249,
-    "p": 0.00029997000299970003,
+    "p": 9.999000099990002e-05,
     "examples": [
      [
-      "pa-ko-we",
-      "oil"
+      "to-so",
+      "people"
      ],
      [
-      "to-so-de",
-      "grain"
+      "pu-ro",
+      "figs"
      ],
      [
-      "pe-mo",
-      "grain"
+      "o-pe-ro",
+      "people"
      ],
      [
       "do-e-ro",
       "grain"
      ],
      [
-      "te-o-jo",
+      "po-me",
       "grain"
      ],
      [
-      "e-ke-qe",
+      "to-so-de",
       "grain"
      ],
      [
-      "do-e-ra",
+      "e-ke",
       "grain"
      ],
      [
@@ -8400,15 +8400,15 @@
       "grain"
      ],
      [
-      "ki-ti-me-na",
-      "grain"
-     ],
-     [
       "o-na-to",
       "grain"
      ],
      [
-      "we-te-re-u",
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
       "grain"
      ]
     ]
@@ -8416,35 +8416,19 @@
    {
     "words": 23,
     "excess": 0.502,
-    "null": 0.324,
-    "p": 0.0010998900109989002,
+    "null": 0.325,
+    "p": 0.0012998700129987,
     "examples": [
      [
-      "ko-to-na",
-      "grain"
+      "ko-wa",
+      "people"
      ],
      [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
+      "ko-wo",
+      "people"
      ],
      [
       "do-e-ra",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "do-e-ro",
       "grain"
      ],
      [
@@ -8452,19 +8436,35 @@
       "oil"
      ],
      [
-      "pe-mo",
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "pa-ro",
       "grain"
      ],
      [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "ki-ti-me-na",
-      "grain"
+      "o-no",
+      "wine"
      ],
      [
       "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "me-ri-te-wo",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
       "grain"
      ]
     ]
@@ -8472,31 +8472,35 @@
    {
     "words": 21,
     "excess": 0.612,
-    "null": 0.48,
-    "p": 0.0025997400259974,
+    "null": 0.479,
+    "p": 0.0021997800219978004,
     "examples": [
      [
-      "ko-to-na",
-      "grain"
+      "ku-pi-ri-jo",
+      "oil"
      ],
      [
       "pu-ro",
       "figs"
      ],
      [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
       "pa-ro",
       "grain"
      ],
      [
-      "da-mo",
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
       "grain"
      ],
      [
@@ -8504,7 +8508,11 @@
       "grain"
      ],
      [
-      "to-so-de",
+      "da-mo",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
       "grain"
      ],
      [
@@ -8513,14 +8521,6 @@
      ],
      [
       "i-je-re-ja",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
       "grain"
      ]
     ]
@@ -8528,23 +8528,31 @@
    {
     "words": 16,
     "excess": 0.446,
-    "null": 0.275,
-    "p": 0.0044995500449955,
+    "null": 0.274,
+    "p": 0.007599240075992401,
     "examples": [
      [
-      "to-so-de",
-      "grain"
+      "ko-wo",
+      "people"
      ],
      [
-      "pe-mo",
-      "grain"
+      "o-no",
+      "wine"
+     ],
+     [
+      "pu-ro",
+      "figs"
      ],
      [
       "o-pe-ro",
       "people"
      ],
      [
-      "e-ke-qe",
+      "o-da-a2",
+      "people"
+     ],
+     [
+      "e-ke",
       "grain"
      ],
      [
@@ -8552,23 +8560,7 @@
       "grain"
      ],
      [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "pu-ro",
-      "figs"
-     ],
-     [
-      "e-ke",
+      "pa-ro",
       "grain"
      ],
      [
@@ -8577,6 +8569,14 @@
      ],
      [
       "ko-to-na",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
       "grain"
      ]
     ]
@@ -8584,15 +8584,31 @@
    {
     "words": 19,
     "excess": 0.411,
-    "null": 0.319,
-    "p": 0.06369363063693631,
+    "null": 0.318,
+    "p": 0.0644935506449355,
     "examples": [
      [
-      "e-ke",
+      "ta-ta-ro",
+      "people"
+     ],
+     [
+      "do-e-ro",
+      "people"
+     ],
+     [
+      "o-pe-ro",
+      "people"
+     ],
+     [
+      "do-e-ra",
       "grain"
      ],
      [
-      "ke-ke-me-na",
+      "di-we",
+      "people"
+     ],
+     [
+      "ki-ti-me-na",
       "grain"
      ],
      [
@@ -8600,7 +8616,7 @@
       "grain"
      ],
      [
-      "to-so-de",
+      "e-ke",
       "grain"
      ],
      [
@@ -8608,55 +8624,7 @@
       "grain"
      ],
      [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "people"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "ki-ti-me-na",
-      "grain"
-     ],
-     [
-      "a3-ti-jo-qo",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 19,
-    "excess": 0.505,
-    "null": 0.331,
-    "p": 0.013098690130986902,
-    "examples": [
-     [
-      "i-je-re-ja",
-      "oil"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "a-no-no",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
+      "ke-ke-me-na",
       "grain"
      ],
      [
@@ -8664,11 +8632,39 @@
       "grain"
      ],
      [
-      "ko-to-na",
+      "pa-ro",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 19,
+    "excess": 0.505,
+    "null": 0.33,
+    "p": 0.0105989401059894,
+    "examples": [
+     [
+      "do-e-ra",
       "grain"
      ],
      [
-      "pa-ro",
+      "ku-pi-ri-jo",
+      "oil"
+     ],
+     [
+      "i-je-re-ja",
+      "oil"
+     ],
+     [
+      "e-qe-ta",
+      "people"
+     ],
+     [
+      "to-so-de",
+      "grain"
+     ],
+     [
+      "a-ke-re-wa",
       "grain"
      ],
      [
@@ -8676,7 +8672,7 @@
       "grain"
      ],
      [
-      "a3-ti-jo-qo",
+      "ko-to-na",
       "grain"
      ],
      [
@@ -8684,11 +8680,15 @@
       "grain"
      ],
      [
-      "pe-mo",
+      "ki-ti-me-na",
       "grain"
      ],
      [
-      "ke-ke-me-na",
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "a-no-no",
       "grain"
      ]
     ]
@@ -8697,18 +8697,18 @@
     "words": 18,
     "excess": 0.471,
     "null": 0.286,
-    "p": 0.00029997000299970003,
+    "p": 0.0004999500049995,
     "examples": [
      [
       "ko-wo",
       "people"
      ],
      [
-      "do-e-ra",
-      "grain"
+      "a-ma",
+      "olives"
      ],
      [
-      "ko-to-na",
+      "da-mo",
       "grain"
      ],
      [
@@ -8716,23 +8716,11 @@
       "grain"
      ],
      [
-      "du-ni-jo",
-      "olives"
+      "do-e-ra",
+      "grain"
      ],
      [
       "do-e-ro",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "da-mo",
       "grain"
      ],
      [
@@ -8744,7 +8732,19 @@
       "grain"
      ],
      [
-      "pe-mo",
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "e-ro2-qo",
+      "grain"
+     ],
+     [
+      "ra-pte",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
       "grain"
      ]
     ]
@@ -8752,23 +8752,23 @@
    {
     "words": 25,
     "excess": 0.368,
-    "null": 0.248,
-    "p": 0.016798320167983202,
+    "null": 0.249,
+    "p": 0.0170982901709829,
     "examples": [
      [
-      "ko-to-na",
-      "grain"
+      "ko-wo",
+      "people"
      ],
      [
-      "to-so-de",
-      "grain"
+      "e-qe-ta",
+      "people"
      ],
      [
-      "o-ka",
-      "grain"
+      "po-me",
+      "people"
      ],
      [
-      "e-ke",
+      "to-so",
       "grain"
      ],
      [
@@ -8776,31 +8776,31 @@
       "grain"
      ],
      [
-      "pe-mo",
+      "o-ka",
       "grain"
      ],
      [
-      "we-da-ne-wo",
-      "grain"
-     ],
-     [
-      "ko-wo",
+      "di-we",
       "people"
      ],
      [
-      "te-o-jo",
+      "e-ke",
       "grain"
      ],
      [
-      "e-ke-qe",
+      "ko-to-na",
       "grain"
      ],
      [
-      "do-e-ra",
+      "o-na-to",
       "grain"
      ],
      [
-      "pa-ra-ko",
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "da-mo",
       "grain"
      ]
     ]
@@ -8808,35 +8808,19 @@
    {
     "words": 19,
     "excess": 0.558,
-    "null": 0.416,
-    "p": 0.0032996700329967,
+    "null": 0.415,
+    "p": 0.0022997700229977,
     "examples": [
      [
-      "do-e-ra",
-      "grain"
+      "me-no",
+      "oil"
      ],
      [
-      "ko-to-na",
-      "grain"
+      "pu-ro",
+      "figs"
      ],
      [
       "pa-ro",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "do-e-ṛọ",
-      "grain"
-     ],
-     [
-      "te-o-jo",
       "grain"
      ],
      [
@@ -8848,47 +8832,7 @@
       "grain"
      ],
      [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 23,
-    "excess": 0.6,
-    "null": 0.305,
-    "p": 9.999000099990002e-05,
-    "examples": [
-     [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "a-ta-o",
-      "people"
-     ],
-     [
-      "ko-wa",
-      "people"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "to-so-de",
+      "ra-pte",
       "grain"
      ],
      [
@@ -8896,7 +8840,15 @@
       "grain"
      ],
      [
-      "ko-to-no-o-ko",
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "do-e-ra",
       "grain"
      ],
      [
@@ -8904,16 +8856,64 @@
       "grain"
      ],
      [
+      "pe-mo",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 23,
+    "excess": 0.6,
+    "null": 0.306,
+    "p": 9.999000099990002e-05,
+    "examples": [
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "ko-wa",
+      "people"
+     ],
+     [
+      "to-so",
+      "people"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
       "du-ni-jo",
       "olives"
+     ],
+     [
+      "a-ta-o",
+      "people"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "grain"
      ],
      [
       "da-mo",
       "grain"
      ],
      [
-      "to-so",
-      "people"
+      "ki-ti-me-na",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
      ]
     ]
    },
@@ -8921,8 +8921,28 @@
     "words": 23,
     "excess": 0.481,
     "null": 0.339,
-    "p": 0.0020997900209979003,
+    "p": 0.0014998500149985001,
     "examples": [
+     [
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "ku-pi-ri-jo",
+      "oil"
+     ],
+     [
+      "o-no",
+      "wine"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
      [
       "we-da-ne-wo",
       "people"
@@ -8932,15 +8952,11 @@
       "people"
      ],
      [
+      "e-ke",
+      "grain"
+     ],
+     [
       "ko-to-na",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "to-so-de",
       "grain"
      ],
      [
@@ -8948,23 +8964,7 @@
       "grain"
      ],
      [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "da-mo",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
+      "ki-ti-me-na",
       "grain"
      ],
      [
@@ -8980,11 +8980,31 @@
     "p": 9.999000099990002e-05,
     "examples": [
      [
-      "e-ra3-wo",
+      "to-so",
+      "people"
+     ],
+     [
+      "ku-pi-ri-jo",
       "oil"
      ],
      [
-      "to-so-de",
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "o-pe-ro",
+      "people"
+     ],
+     [
+      "me-ta-pa",
+      "people"
+     ],
+     [
+      "da-mo",
+      "grain"
+     ],
+     [
+      "e-ke",
       "grain"
      ],
      [
@@ -8992,11 +9012,11 @@
       "grain"
      ],
      [
-      "te-o-jo",
+      "pa-ro",
       "grain"
      ],
      [
-      "e-ke-qe",
+      "ko-to-na",
       "grain"
      ],
      [
@@ -9004,12 +9024,40 @@
       "grain"
      ],
      [
-      "pe-mo",
+      "e-ke-qe",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 20,
+    "excess": 0.422,
+    "null": 0.285,
+    "p": 0.011198880111988802,
+    "examples": [
+     [
+      "do-e-ra",
       "grain"
      ],
      [
-      "ko-to-na",
+      "to-so",
+      "people"
+     ],
+     [
+      "do-e-ro",
       "grain"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "o-pi-ro-qo",
+      "figs"
+     ],
+     [
+      "ro-u-so",
+      "people"
      ],
      [
       "pa-ro",
@@ -9024,59 +9072,11 @@
       "grain"
      ],
      [
-      "me-ta-pa",
-      "people"
-     ]
-    ]
-   },
-   {
-    "words": 20,
-    "excess": 0.422,
-    "null": 0.284,
-    "p": 0.0115988401159884,
-    "examples": [
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "we-da-ne-wo",
-      "grain"
-     ],
-     [
-      "do-so-mo",
-      "grain"
-     ],
-     [
-      "pu-ro",
-      "figs"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "to-so-de",
+      "ko-to-na",
       "grain"
      ],
      [
       "o-na-to",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "da-mo",
       "grain"
      ],
      [
@@ -9088,25 +9088,9 @@
    {
     "words": 19,
     "excess": 0.548,
-    "null": 0.173,
+    "null": 0.172,
     "p": 9.999000099990002e-05,
     "examples": [
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
      [
       "ko-wo",
       "people"
@@ -9116,7 +9100,35 @@
       "people"
      ],
      [
-      "su-qo-ta-o",
+      "do-e-ro",
+      "grain"
+     ],
+     [
+      "me-no",
+      "oil"
+     ],
+     [
+      "o-pe-ro",
+      "people"
+     ],
+     [
+      "me-ta-pa",
+      "people"
+     ],
+     [
+      "du-ni-jo",
+      "grain"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "to-so-de",
+      "grain"
+     ],
+     [
+      "e-ke",
       "grain"
      ],
      [
@@ -9125,18 +9137,6 @@
      ],
      [
       "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ra",
       "grain"
      ]
     ]
@@ -9145,18 +9145,30 @@
     "words": 21,
     "excess": 0.436,
     "null": 0.273,
-    "p": 0.0010998900109989002,
+    "p": 0.0008999100089991,
     "examples": [
      [
       "ko-wa",
       "people"
      ],
      [
-      "e-ke",
-      "grain"
+      "do-e-ra",
+      "people"
      ],
      [
-      "ke-ke-me-na",
+      "to-so",
+      "people"
+     ],
+     [
+      "a-ma",
+      "olives"
+     ],
+     [
+      "ku-pi-ri-jo",
+      "oil"
+     ],
+     [
+      "e-ke",
       "grain"
      ],
      [
@@ -9164,19 +9176,7 @@
       "grain"
      ],
      [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "da-mo",
+      "o-na-to",
       "grain"
      ],
      [
@@ -9184,11 +9184,11 @@
       "grain"
      ],
      [
-      "o-na-to",
+      "ke-ke-me-na",
       "grain"
      ],
      [
-      "po-me",
+      "da-mo",
       "grain"
      ],
      [
@@ -9200,47 +9200,19 @@
    {
     "words": 20,
     "excess": 0.552,
-    "null": 0.379,
-    "p": 0.0046995300469953,
+    "null": 0.378,
+    "p": 0.0047995200479952005,
     "examples": [
      [
-      "e-ke",
-      "grain"
+      "me-zo-e",
+      "people"
      ],
      [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
+      "to-so",
       "grain"
      ],
      [
       "do-e-ra",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "pa-ra-ko",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "do-e-ro",
       "grain"
      ],
      [
@@ -9248,51 +9220,11 @@
       "grain"
      ],
      [
-      "pe-mo",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 16,
-    "excess": 0.464,
-    "null": 0.253,
-    "p": 0.007099290070992901,
-    "examples": [
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "do-e-ro",
+      "me-ri-du-ma-te",
       "people"
      ],
      [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "e-ke-ro-qo-no",
-      "people"
-     ],
-     [
-      "pe-mo",
+      "e-ke",
       "grain"
      ],
      [
@@ -9300,11 +9232,79 @@
       "grain"
      ],
      [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "da-mo",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 16,
+    "excess": 0.464,
+    "null": 0.252,
+    "p": 0.004899510048995101,
+    "examples": [
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "do-e-ra",
+      "grain"
+     ],
+     [
+      "do-e-ro",
+      "people"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "e-ke-ro-qo-no",
+      "people"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
       "e-ke",
       "grain"
      ],
      [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
       "me-ri-te-wo",
+      "grain"
+     ],
+     [
+      "pe-mo",
+      "grain"
+     ],
+     [
+      "te-o-jo",
       "grain"
      ]
     ]
@@ -9316,75 +9316,35 @@
     "p": 9.999000099990002e-05,
     "examples": [
      [
-      "ko-to-na",
-      "grain"
+      "ko-wo",
+      "people"
      ],
      [
-      "to-so-de",
-      "grain"
+      "ko-wa",
+      "people"
      ],
      [
-      "e-ke",
-      "grain"
+      "do-e-ra",
+      "people"
+     ],
+     [
+      "me-zo-e",
+      "people"
+     ],
+     [
+      "to-so",
+      "people"
+     ],
+     [
+      "pu-ro",
+      "figs"
      ],
      [
       "do-e-ro",
       "grain"
      ],
      [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "pa-ra-ko",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "⌟pe-mo",
-      "grain"
-     ],
-     [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "i-je-re-ja",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 14,
-    "excess": 0.452,
-    "null": 0.368,
-    "p": 0.21807819218078192,
-    "examples": [
-     [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "to-so",
-      "grain"
-     ],
-     [
-      "e-ke",
+      "da-mo",
       "grain"
      ],
      [
@@ -9392,27 +9352,67 @@
       "grain"
      ],
      [
+      "e-ke",
+      "grain"
+     ],
+     [
       "o-na-to",
       "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 14,
+    "excess": 0.452,
+    "null": 0.367,
+    "p": 0.21347865213478653,
+    "examples": [
+     [
+      "ko-wo",
+      "people"
      ],
      [
       "do-e-ro",
       "grain"
      ],
      [
-      "ko-wo",
-      "people"
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "pe-mo",
+      "grain"
      ],
      [
       "to-so-de",
       "grain"
      ],
      [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
+      "da-mo",
       "grain"
      ],
      [
@@ -9424,35 +9424,27 @@
    {
     "words": 17,
     "excess": 0.538,
-    "null": 0.352,
-    "p": 0.0014998500149985001,
+    "null": 0.351,
+    "p": 0.001999800019998,
     "examples": [
      [
-      "to-so-de",
-      "grain"
+      "ko-wo",
+      "people"
+     ],
+     [
+      "ro-u-so",
+      "cyperus"
+     ],
+     [
+      "pu-ro",
+      "figs"
      ],
      [
       "e-ke",
       "grain"
      ],
      [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
+      "ke-ke-me-na",
       "grain"
      ],
      [
@@ -9460,35 +9452,15 @@
       "grain"
      ],
      [
+      "o-na-to",
+      "grain"
+     ],
+     [
       "pa-ro",
       "grain"
      ],
      [
-      "ko-wo",
-      "people"
-     ],
-     [
-      "pu-ro",
-      "figs"
-     ],
-     [
       "do-e-ra",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 23,
-    "excess": 0.56,
-    "null": 0.222,
-    "p": 9.999000099990002e-05,
-    "examples": [
-     [
-      "te-re-ta",
-      "grain"
-     ],
-     [
-      "te-o-jo",
       "grain"
      ],
      [
@@ -9496,27 +9468,31 @@
       "grain"
      ],
      [
-      "do-e-ra",
+      "te-o-jo",
       "grain"
      ],
      [
-      "pa-ro",
+      "pe-mo",
       "grain"
+     ]
+    ]
+   },
+   {
+    "words": 23,
+    "excess": 0.56,
+    "null": 0.223,
+    "p": 9.999000099990002e-05,
+    "examples": [
+     [
+      "to-so",
+      "people"
      ],
      [
-      "o-na-to",
+      "te-re-ta",
       "grain"
      ],
      [
       "do-e-ro",
-      "grain"
-     ],
-     [
-      "a-ta-o",
-      "people"
-     ],
-     [
-      "pe-mo",
       "grain"
      ],
      [
@@ -9528,7 +9504,31 @@
       "oil"
      ],
      [
-      "e-ke",
+      "me-no",
+      "oil"
+     ],
+     [
+      "pa-si-te-o-i",
+      "oil"
+     ],
+     [
+      "qe-ra-si-ja",
+      "oil"
+     ],
+     [
+      "pu-ro",
+      "people"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "a-ta-o",
+      "people"
+     ],
+     [
+      "o-da-a2",
       "grain"
      ]
     ]
@@ -9536,63 +9536,7 @@
    {
     "words": 19,
     "excess": 0.46,
-    "null": 0.195,
-    "p": 0.0004999500049995,
-    "examples": [
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "ki-ti-me-na",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "⌟pe-mo",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "i-je-re-ja",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 24,
-    "excess": 0.505,
-    "null": 0.228,
+    "null": 0.194,
     "p": 9.999000099990002e-05,
     "examples": [
      [
@@ -9600,32 +9544,12 @@
       "grain"
      ],
      [
-      "ko-to-na",
-      "grain"
+      "pu-ro",
+      "people"
      ],
      [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "du-ni-jo",
-      "olives"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "ke-ke-me-na",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "da-mo",
-      "olives"
+      "me-ta-pa",
+      "people"
      ],
      [
       "e-ke",
@@ -9636,11 +9560,87 @@
       "grain"
      ],
      [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "ra-wa-ke-si-jo",
+      "grain"
+     ],
+     [
+      "ki-ti-me-na",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ],
+     [
       "pe-mo",
       "grain"
      ],
      [
-      "to-so-de",
+      "do-e-ro",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 24,
+    "excess": 0.505,
+    "null": 0.226,
+    "p": 9.999000099990002e-05,
+    "examples": [
+     [
+      "e-ne-ka",
+      "grain"
+     ],
+     [
+      "a-ma",
+      "olives"
+     ],
+     [
+      "da-mo",
+      "olives"
+     ],
+     [
+      "i-je-re-ja",
+      "oil"
+     ],
+     [
+      "me-no",
+      "oil"
+     ],
+     [
+      "pa-si-te-o-i",
+      "oil"
+     ],
+     [
+      "qe-ra-si-ja",
+      "oil"
+     ],
+     [
+      "ḳọ-wo",
+      "people"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
+      "ke-re-te-u",
       "grain"
      ]
     ]
@@ -9648,27 +9648,23 @@
    {
     "words": 16,
     "excess": 0.441,
-    "null": 0.188,
-    "p": 0.008099190080991902,
+    "null": 0.186,
+    "p": 0.0065993400659934,
     "examples": [
      [
-      "pe-mo",
-      "grain"
+      "ri-zo",
+      "people"
+     ],
+     [
+      "o-pe-ro",
+      "people"
+     ],
+     [
+      "re-u-ko-to-ro",
+      "people"
      ],
      [
       "e-ke",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
       "grain"
      ],
      [
@@ -9680,39 +9676,11 @@
       "grain"
      ],
      [
-      "o-pe-ro",
-      "people"
-     ],
-     [
-      "ta-ta-ro",
+      "o-na-to",
       "grain"
      ],
      [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "ki-ti-me-na",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 18,
-    "excess": 0.425,
-    "null": 0.21,
-    "p": 0.000999900009999,
-    "examples": [
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "e-ke",
+      "pa-ro",
       "grain"
      ],
      [
@@ -9720,12 +9688,48 @@
       "grain"
      ],
      [
+      "e-ke-qe",
+      "grain"
+     ],
+     [
       "pe-mo",
       "grain"
      ],
      [
+      "ta-ta-ro",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 18,
+    "excess": 0.425,
+    "null": 0.209,
+    "p": 0.0004999500049995,
+    "examples": [
+     [
+      "to-so",
+      "people"
+     ],
+     [
+      "di-we",
+      "people"
+     ],
+     [
+      "zo-a",
+      "oil"
+     ],
+     [
+      "pu-ro",
+      "people"
+     ],
+     [
       "we-da-ne-wo",
       "people"
+     ],
+     [
+      "e-ke",
+      "grain"
      ],
      [
       "ko-to-na",
@@ -9736,7 +9740,7 @@
       "grain"
      ],
      [
-      "ko-to-no-o-ko",
+      "da-mo",
       "grain"
      ],
      [
@@ -9744,15 +9748,11 @@
       "grain"
      ],
      [
-      "te-o-jo",
+      "pa-ro",
       "grain"
      ],
      [
-      "do-e-ra",
-      "grain"
-     ],
-     [
-      "da-mo",
+      "pe-mo",
       "grain"
      ]
     ]
@@ -9764,11 +9764,39 @@
     "p": 9.999000099990002e-05,
     "examples": [
      [
-      "to-so-de",
-      "grain"
+      "do-e-ra",
+      "people"
      ],
      [
-      "e-ke",
+      "me-zo-e",
+      "people"
+     ],
+     [
+      "to-so",
+      "people"
+     ],
+     [
+      "ku-pi-ri-jo",
+      "oil"
+     ],
+     [
+      "pa-si-te-o-i",
+      "oil"
+     ],
+     [
+      "ke-re-za",
+      "figs"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "o-pe-ro",
+      "people"
+     ],
+     [
+      "pa-ro",
       "grain"
      ],
      [
@@ -9776,40 +9804,12 @@
       "people"
      ],
      [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "we-da-ne-wo",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
+      "e-ke",
       "grain"
      ],
      [
       "ko-to-na",
       "grain"
-     ],
-     [
-      "ka-ma-e-u",
-      "grain"
-     ],
-     [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "da-mo",
-      "grain"
-     ],
-     [
-      "to-so",
-      "people"
      ]
     ]
    },
@@ -9820,23 +9820,27 @@
     "p": 9.999000099990002e-05,
     "examples": [
      [
+      "ko-wa",
+      "figs"
+     ],
+     [
+      "to-so",
+      "people"
+     ],
+     [
+      "ke-re-za",
+      "figs"
+     ],
+     [
       "pu-ro",
       "figs"
      ],
      [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "ka-ma",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
       "o-pe-ro",
+      "people"
+     ],
+     [
+      "mi-ka-ta",
       "people"
      ],
      [
@@ -9852,19 +9856,15 @@
       "grain"
      ],
      [
-      "a3-ti-jo-qo",
+      "pa-ro",
       "grain"
      ],
      [
-      "te-o-jo",
+      "ke-ke-me-na",
       "grain"
      ],
      [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ro",
+      "da-mo",
       "grain"
      ]
     ]
@@ -9872,7 +9872,7 @@
    {
     "words": 22,
     "excess": 0.505,
-    "null": 0.214,
+    "null": 0.213,
     "p": 9.999000099990002e-05,
     "examples": [
      [
@@ -9880,15 +9880,31 @@
       "people"
      ],
      [
-      "pa-ko-we",
-      "oil"
-     ],
-     [
-      "e-ke",
+      "to-so",
       "grain"
      ],
      [
-      "ko-to-na",
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "re-u-ko-to-ro",
+      "people"
+     ],
+     [
+      "e-qe-ta",
+      "people"
+     ],
+     [
+      "a-ke-re-wa",
+      "grain"
+     ],
+     [
+      "da-mo",
+      "grain"
+     ],
+     [
+      "e-ke",
       "grain"
      ],
      [
@@ -9896,43 +9912,7 @@
       "grain"
      ],
      [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "o-da-a2",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "e-ke-qe",
-      "grain"
-     ],
-     [
-      "do-e-ra",
-      "grain"
-     ],
-     [
       "pa-ro",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 19,
-    "excess": 0.488,
-    "null": 0.275,
-    "p": 0.00029997000299970003,
-    "examples": [
-     [
-      "e-ke",
       "grain"
      ],
      [
@@ -9942,37 +9922,57 @@
      [
       "ko-to-na",
       "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
+     ]
+    ]
+   },
+   {
+    "words": 19,
+    "excess": 0.488,
+    "null": 0.275,
+    "p": 0.0005999400059994001,
+    "examples": [
      [
       "ko-wa",
       "figs"
-     ],
-     [
-      "pu-ro",
-      "figs"
-     ],
-     [
-      "o-no",
-      "oil"
-     ],
-     [
-      "o-pe-ro",
-      "people"
      ],
      [
       "do-e-ra",
       "grain"
      ],
      [
+      "o-no",
+      "oil"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "o-pe-ro",
+      "people"
+     ],
+     [
       "do-e-ro",
+      "grain"
+     ],
+     [
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
       "grain"
      ],
      [
@@ -9984,31 +9984,31 @@
    {
     "words": 25,
     "excess": 0.499,
-    "null": 0.236,
+    "null": 0.237,
     "p": 9.999000099990002e-05,
     "examples": [
      [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "pe-mo",
-      "grain"
+      "ko-wa",
+      "people"
      ],
      [
       "ko-wo",
       "people"
      ],
      [
-      "ke-ke-me-na",
+      "to-so",
+      "grain"
+     ],
+     [
+      "ku-pi-ri-jo",
+      "oil"
+     ],
+     [
+      "me-no",
+      "oil"
+     ],
+     [
+      "e-ke",
       "grain"
      ],
      [
@@ -10016,23 +10016,23 @@
       "grain"
      ],
      [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
       "qo-qo-ta-o",
       "grain"
      ],
      [
-      "ko-wa",
-      "people"
-     ],
-     [
-      "pa-ko-we",
-      "oil"
-     ],
-     [
-      "o-ṇạ-to",
+      "pa-ro",
       "grain"
      ],
      [
-      "do-e-ra",
+      "da-mo",
       "grain"
      ]
     ]
@@ -10044,23 +10044,39 @@
     "p": 9.999000099990002e-05,
     "examples": [
      [
-      "di-wi-je-we",
+      "do-e-ro",
       "grain"
      ],
      [
-      "*34-ke-te-si",
+      "a-ma",
       "grain"
      ],
      [
-      "do-so-mo",
+      "*47-so-de",
+      "oil"
+     ],
+     [
+      "ku-pi-ri-jo",
+      "oil"
+     ],
+     [
+      "i-je-re-ja",
+      "oil"
+     ],
+     [
+      "to-so",
+      "oil"
+     ],
+     [
+      "o-pe-ro",
       "grain"
      ],
      [
-      "po-se-da-o-ne",
+      "e-ke",
       "grain"
      ],
      [
-      "do-e-ra",
+      "o-na-to",
       "grain"
      ],
      [
@@ -10068,35 +10084,19 @@
       "grain"
      ],
      [
-      "du-ni-jo",
-      "olives"
-     ],
-     [
-      "do-e-ro",
+      "do-e-ra",
       "grain"
      ],
      [
-      "ke-ke-me-na",
+      "e-ke-qe",
       "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "da-mo",
-      "grain"
-     ],
-     [
-      "to-so",
-      "oil"
      ]
     ]
    },
    {
     "words": 17,
     "excess": 0.468,
-    "null": 0.265,
+    "null": 0.264,
     "p": 0.0005999400059994001,
     "examples": [
      [
@@ -10104,15 +10104,31 @@
       "people"
      ],
      [
+      "pu-ro",
+      "figs"
+     ],
+     [
       "ri-ne-ja-o",
       "people"
      ],
      [
-      "te-o-jo",
+      "e-ke",
       "grain"
      ],
      [
-      "e-ke-qe",
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "pa-ro",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
       "grain"
      ],
      [
@@ -10120,75 +10136,7 @@
       "grain"
      ],
      [
-      "pa-ro",
-      "grain"
-     ],
-     [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "grain"
-     ],
-     [
-      "di-wi-je-we",
-      "grain"
-     ],
-     [
-      "we-da-ne-wo",
-      "grain"
-     ],
-     [
-      "*34-ke-te-si",
-      "grain"
-     ],
-     [
-      "po-se-da-o-ne",
-      "grain"
-     ]
-    ]
-   },
-   {
-    "words": 23,
-    "excess": 0.574,
-    "null": 0.232,
-    "p": 9.999000099990002e-05,
-    "examples": [
-     [
-      "to-so-de",
-      "grain"
-     ],
-     [
-      "e-ke",
-      "grain"
-     ],
-     [
-      "do-e-ro",
-      "people"
-     ],
-     [
-      "pe-mo",
-      "grain"
-     ],
-     [
-      "we-da-ne-wo",
-      "grain"
-     ],
-     [
-      "ko-wo",
-      "people"
-     ],
-     [
       "e-ke-qe",
-      "grain"
-     ],
-     [
-      "ko-to-na",
-      "grain"
-     ],
-     [
-      "o-na-to",
       "grain"
      ],
      [
@@ -10196,39 +10144,51 @@
       "grain"
      ],
      [
-      "pa-ro",
+      "pe-mo",
       "grain"
-     ],
-     [
-      "to-so",
-      "people"
      ]
     ]
    },
    {
     "words": 23,
-    "excess": 0.53,
-    "null": 0.163,
+    "excess": 0.574,
+    "null": 0.233,
     "p": 9.999000099990002e-05,
     "examples": [
-     [
-      "ko-to-na",
-      "grain"
-     ],
      [
       "ko-wo",
       "people"
      ],
      [
-      "pe-mo",
-      "grain"
+      "to-so",
+      "people"
      ],
      [
-      "su-qo-ta-o",
-      "grain"
+      "me-no",
+      "oil"
+     ],
+     [
+      "pu-ro",
+      "figs"
+     ],
+     [
+      "do-e-ro",
+      "people"
+     ],
+     [
+      "a-ke-re-wa",
+      "people"
      ],
      [
       "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "pa-ro",
       "grain"
      ],
      [
@@ -10236,27 +10196,67 @@
       "grain"
      ],
      [
-      "pa-ko-we",
+      "ki-ti-me-na",
+      "grain"
+     ],
+     [
+      "e-ke-qe",
+      "grain"
+     ]
+    ]
+   },
+   {
+    "words": 23,
+    "excess": 0.53,
+    "null": 0.162,
+    "p": 9.999000099990002e-05,
+    "examples": [
+     [
+      "ko-wo",
+      "people"
+     ],
+     [
+      "me-no",
       "oil"
      ],
      [
-      "to-so-de",
-      "grain"
+      "pa-si-te-o-i",
+      "oil"
      ],
      [
-      "⌟pe-mo",
-      "grain"
+      "qe-ra-si-ja",
+      "oil"
      ],
      [
       "pu-ro",
       "figs"
      ],
      [
-      "o-na-ta",
+      "re-u-ko-to-ro",
+      "wine"
+     ],
+     [
+      "pa-ro",
       "grain"
      ],
      [
-      "e-ke-qe",
+      "e-ke",
+      "grain"
+     ],
+     [
+      "ko-to-na",
+      "grain"
+     ],
+     [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "su-qo-ta-o",
+      "grain"
+     ],
+     [
+      "da-mo",
       "grain"
      ]
     ]
@@ -10265,42 +10265,30 @@
     "words": 20,
     "excess": 0.449,
     "null": 0.174,
-    "p": 0.00029997000299970003,
+    "p": 0.00039996000399960006,
     "examples": [
      [
       "ko-wo",
       "people"
      ],
      [
-      "pe-mo",
-      "grain"
+      "me-zo-e",
+      "people"
      ],
      [
-      "to-so-de",
-      "grain"
+      "ro-u-so",
+      "cyperus"
      ],
      [
-      "e-ke-qe",
-      "grain"
+      "re-u-ko-to-ro",
+      "people"
      ],
      [
-      "pa-ko-we",
-      "oil"
+      "o-da-a2",
+      "people"
      ],
      [
-      "o-na-to",
-      "grain"
-     ],
-     [
-      "te-o-jo",
-      "grain"
-     ],
-     [
-      "wa-na-ta-jo",
-      "grain"
-     ],
-     [
-      "do-e-ra",
+      "e-ke",
       "grain"
      ],
      [
@@ -10308,11 +10296,23 @@
       "grain"
      ],
      [
+      "o-na-to",
+      "grain"
+     ],
+     [
+      "ke-ke-me-na",
+      "grain"
+     ],
+     [
       "pa-ro",
       "grain"
      ],
      [
-      "do-e-ro",
+      "e-ke-qe",
+      "grain"
+     ],
+     [
+      "pe-mo",
       "grain"
      ]
     ]

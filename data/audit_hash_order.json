@@ -56,6 +56,13 @@
     "analysis/net/scribe_seal_khania.py": "14 of 113 Khania objects in data/khania_seals.json have no seal; they are now left out before the agreement statistic. The fixed step reproduces the stored Khania block of data/scribe_seal.json with 0 differences."
    },
    "left": "the 12 slow steps of rebuild_v3.sh (answerability grammar, classes, polity; language_test; litfree; channel_ablation; office_test; position_entropy; vowel_position; cypriot_profiles; factors) for staleness against current inputs"
+  },
+  {
+   "round": 3,
+   "slow_steps": "All 11 slow steps of paper/rebuild_v3.sh run in the scratch copy with PYTHONHASHSEED=0 reproduce their stored files byte for byte: answerability (grammar, classes, polity), language_test, litfree, channel_ablation, office_test, position_entropy, vowel_position, cypriot_profiles, factors.",
+   "paper": "Every step behind the paper now reproduces its stored file; no quoted number moved in this audit.",
+   "findings_outside_paper": "The 13 Dec audit reran those scripts with python -I, i.e. under a random hash seed, and 0 differences there already shows independence of set order. The one rerun that differed 'within noise', analysis/lexicon_cv.py, does depend on it: it walked the two halves of a split as sets, which changed the order of the guessed words and so the draws of its permutation null. Fixed by sorting; identical under seeds 0 and 1. Stored file updated: Linear A 22 of 100 splits significant (was 23), median p 0.20 (was 0.21); Linear B 89 of 100 (was 88); medians of words and excess unchanged. Finding 'goodslexicon' updated.",
+   "status": "done"
   }
  ]
 }
