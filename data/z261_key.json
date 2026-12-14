@@ -1,0 +1,11 @@
+{
+ "test": "Z261 agreement of two independent-ish value channels: cribs (Z258) and cross-script sign company (Z260)",
+ "date": "2026-12-13",
+ "why": "Z256-Z257: weighted pooling overfits with 50 known signs. A rule with no fitted weights: trust a consonant only where both strong channels name it.",
+ "design": "Crib: Z258 Knossos all-rules top consonant (signs with an informative word). Company: Z260 top Linear B sign's consonant. Known plain signs covered by both. Agreement = same top consonant. Null: 1,000 permutations of plain-sign values among themselves applied to the Linear A words, both channels recomputed on the same renaming.",
+ "predictions": {
+  "P1": "Among known signs where the channels agree, the consonant is right in 70%+ of them.",
+  "P2": "The number of agreeing-and-right known signs exceeds the null, p < 0.01.",
+  "P3": "Reported: the undeciphered and special signs (5+ uses) where the two channels agree on a consonant, and where the crib's top-2 overlaps the company's top-3 consonants (weaker)."
+ }
+}
