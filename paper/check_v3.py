@@ -50,7 +50,7 @@ checks = {
 # provenance: every number in Results, Discussion, Methods, figure captions and supplement text must match a value in
 # the paper's data files (within rounding), apart from method constants listed in ALLOW
 import re as _re
-PFILES = "spelling_convention cypriot_transfer answerability_KN answerability_PY persons_labeller persons_labeller_strict specialisation answerability channel_ablation affix_matched affix_inventory grammar_matched seal_control office_test desk_test z280_result z281_result seal_mark_khania litfree cypriot_profiles position_entropy sign_position vowel_position factors language_test".split()
+PFILES = "spelling_convention cypriot_transfer answerability_KN answerability_PY persons_labeller persons_labeller_strict specialisation answerability channel_ablation affix_matched affix_inventory grammar_matched seal_control office_test desk_test z280_result z281_result seal_mark_khania scribe_seal litfree cypriot_profiles position_entropy sign_position vowel_position factors language_test".split()
 ALLOW = {"1,735", "500", "400", "100", "93", "10,000", "1,700", "1,381"}  # objects, draws, pseudo-vocabularies, Thebes share (own check), permutations, intro count, tokens (own check)
 _vals = set()
 def _walk(x):
