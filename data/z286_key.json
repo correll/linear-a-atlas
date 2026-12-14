@@ -1,0 +1,11 @@
+{
+ "test": "Z286 does the mix of goods differ between sites when tablets, not entries, are the unit?",
+ "date": "2026-12-13",
+ "why": "Findings audit 7: finding 'siteeconomy' shuffles site labels over 266 entries (chi-square 145 against 32). Entries of one tablet share a site and usually a commodity, so the null is too loose; the scale comparisons (Kruskal-Wallis over entries) have the same problem.",
+ "design": "Entries and commodity families exactly as in analysis/site_economy.py (analysis/ratios.py entry parser; sites with 8+ entries). Tablets = document ids with the final a-e removed. (a) Same chi-square statistic on entry counts; null: site labels shuffled over tablets, each tablet carrying all its entries, 10,000 shuffles, seed 286. (b) Scale: per tablet the median entry for a commodity; Haghia Triada against Khania for cyperus and for people, Mann-Whitney one-sided (Haghia Triada larger).",
+ "predictions": {
+  "P1": "Mix: chi-square above the tablet-level shuffles, p < 0.01.",
+  "P2": "Scale: Haghia Triada larger than Khania for cyperus and for people, p < 0.05 each, with at least 3 tablets a side; reported as untestable where fewer."
+ },
+ "consequence": "P1 holds: finding kept, row replaced. P1 fails: set to open. P2 failing or untestable: the scale sentence is removed from the claim."
+}
