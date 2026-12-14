@@ -4865,5 +4865,44 @@
   "caveat": "Small: 36 tablets, 26 of them from Haghia Triada, and grain-before-oil is a quarter of all pairs. Pairs inside one list are not independent; the null re-sorts whole tablets to allow for it. That mixed-commodity tablets at Haghia Triada repeat a sequence of goods has been remarked in the literature on those tablets (not checked against the library; Schoep 2002 is not in it); the tests across hands and sites and against commonness are ours. The Linear B oil pairs come from Knossos alone; Pylos never lists oil with the other goods. Linear B grain includes barley (HORD).",
   "updated": "2026-12-13",
   "publication": {}
+ },
+ {
+  "id": "rosterorder",
+  "area": "Accounting",
+  "status": "against",
+  "updated": "2026-12-13",
+  "publication": {},
+  "title": "Linear A accounts keep no standing order of words, unlike Linear B: the goods are in a fixed order, the names are not",
+  "claim": "When two words stand together on two or more Linear B tablets they come in the same order three times out of four: a series has a fixed vocabulary and fixed lists. In the Linear A accounts they do not. Words that recur together (the same names on HT 86 and HT 95, or on HT 10, HT 85 and HT 122) come in a different order each time, at chance level, whether headings are included or not and whether the comparison is within or across hands. The offering formula, by contrast, keeps its order every time, so the method sees order where there is one. The same accounts list their goods in a fixed order ('Linear A accounts list goods in one order'). The scribes had a convention for goods and none for people: no roster was copied from tablet to tablet.",
+  "numbers": [
+   {
+    "label": "Linear A accounts: word pairs on 2+ tablets, share in the order of the pair's other tablets (Z292; 54 pairs, 24 tablets)",
+    "observed": "52 of 109 (48%)",
+    "control": "order shuffled within tablet 50%, 95th percentile 63% (p 0.58)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Entries only / first word removed / learned from other hands",
+    "observed": "35 of 78 / 39 of 90 / 31 of 63",
+    "control": "all at chance (p 0.69, 0.75, 0.53)"
+   },
+   {
+    "label": "Linear A inscriptions without numerals (offering formula)",
+    "observed": "27 of 27",
+    "control": "p 0.0001",
+    "kind": "control"
+   },
+   {
+    "label": "Linear B, same measure (Z291)",
+    "observed": "Knossos 479 of 595 (81%), Pylos 4,083 of 5,532 (74%)",
+    "control": "shuffled 50% (p 0.0002); cut to 54 pairs, above Linear A's chance band in 96-100% of draws",
+    "kind": "control"
+   }
+  ],
+  "caveat": "Linear B's order comes largely from fixed terms of a series (girls before boys, larger before smaller, land-tenure words), not only from rosters; Linear A accounts have few such terms, so part of the contrast restates that Linear A accounts are bare lists. The power check was added after the result. Faces of a tablet were joined in the order of their letters.",
+  "data": [
+   "z292_result",
+   "z291_result"
+  ]
  }
 ]
