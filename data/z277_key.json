@@ -1,0 +1,10 @@
+{
+ "test": "Z277 finding 'lyktos' (RI-KA-TA = Egyptian ri-ka-ta) against the phonotactic null",
+ "date": "2026-12-13",
+ "why": "Finding 'lyktos' gives the chance of an exact Linear A match to one of the five Cretan names of the Kom el-Hetan list as 0.006 with shuffled sign values. Only ri-ka-ta is written in the list as a plain syllable string comparable sign for sign, so the question is how often Linear A-like syllable strings contain RI-KA-TA.",
+ "design": "2,000 synthetic corpora as Z275 (main transcription: 444 types of 3+ plain signs, first-order Markov chain fitted on real types of 2+ signs; PYTHONHASHSEED=0, seed 277). Statistic: share of corpora that contain RI-KA-TA. Also: the chain's probability of RI-KA-TA among three-sign strings, and the rank of RI-KA-TA among all three-sign strings by that probability.",
+ "predictions": {
+  "P1": "RI-KA-TA appears in fewer than 5% of synthetic corpora (the match is not expected from sound patterns).",
+  "P2": "Reported: the share, to replace 0.006."
+ }
+}
