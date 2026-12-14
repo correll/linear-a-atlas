@@ -1159,3 +1159,4 @@
 - 13 Dec: referee read 3 (seals): seal-holder claim scoped to Haghia Triada in section, abstract and discussion; Khania's weaker tie (0.32 vs 0.85) added.
 - 13 Dec: referee read 4 (grammar): enrichment corrected to 1.9x and 2.0x; e/o ratio wording fixed; numbers confirmed.
 - 13 Dec: referee read 5 (discussion, methods): discussion scoped to Haghia Triada; draw range and duration corrected; rebuild script extended.
+- 13 Dec: referee read 6 (captions, tables): Table S1 total row corrected to 0.50 / 0.02 (was 0.42 / 0.04, not reproduced); rows for Mycenae houses and Khania seals added. Referee read complete.

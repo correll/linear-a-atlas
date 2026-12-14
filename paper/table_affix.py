@@ -10,9 +10,10 @@ for n in ("Linear B matched to all", "Linear B matched to accounts"):
 d = A["Linear A, balance without one prefix sign"]; L.append(f"Linear A without one prefix sign ({', '.join(d)}) & & & & {r(min(d.values()))}--{r(max(d.values()))} \\\\")
 for n in ("Cypriot Greek (Marion, Kurion)", "Eteocypriot (Amathus)"):
     v = A[n]; ci = v.get("balance_80pct_subsamples_5_95"); L.append(f"{n} & {v['vocab']} & {v['prefix_pairs']} & {v['suffix_pairs']} & {r(v['balance'])}" + (f" ({r(ci[0])}--{r(ci[1])})" if ci else "") + " \\\\")
+rm = lambda x: r(x).replace('-', '$-$')
 G = json.load(open(os.path.join(H, "..", "data", "grammar_matched.json"))); la = G["Linear A"]; kb = G["Linear B (Knossos) matched"]; pr = G["position rho"]
 L.append("\\midrule")
-L.append(f"Ending entropy, last minus middle sign (bits) & {la['vocab']} & & & Linear A {r(la['ending_entropy'])}; Knossos matched {r(kb['ending_entropy']['mean'])} ({r(kb['ending_entropy']['p5'])} to {r(kb['ending_entropy']['p95'])}) \\\\")
+L.append(f"Ending entropy, last minus middle sign (bits) & {la['vocab']} & & & Linear A {rm(la['ending_entropy'])}; Knossos matched {rm(kb['ending_entropy']['mean'])} ({rm(kb['ending_entropy']['p5'])} to {rm(kb['ending_entropy']['p95'])}) \\\\")
 L.append(f"\\emph{{e}}/\\emph{{o}} syllables, last vs first & & & & Linear A {la['eo_last_first']:.1f}$\\times$; Knossos matched {kb['eo_last_first']['mean']:.1f}$\\times$ ({kb['eo_last_first']['p5']:.1f}--{kb['eo_last_first']['p95']:.1f}) \\\\")
 L.append(f"Share of a sign's uses that end a word, $\\rho$ with Knossos & & & & Linear A {r(pr['final']['linear_a_vs_knossos']['mean'])}; Pylos {r(pr['final']['pylos_vs_knossos']['mean'])} ({r(pr['final']['pylos_vs_knossos']['p5'])}--{r(pr['final']['pylos_vs_knossos']['p95'])}) \\\\")
 L.append(f"Share of a sign's uses that begin a word, $\\rho$ with Knossos & & & & Linear A {r(pr['initial']['linear_a_vs_knossos']['mean'])}; Pylos {r(pr['initial']['pylos_vs_knossos']['mean'])} ({r(pr['initial']['pylos_vs_knossos']['p5'])}--{r(pr['initial']['pylos_vs_knossos']['p95'])}) \\\\")

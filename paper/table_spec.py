@@ -2,7 +2,7 @@
 import json, os
 H = os.path.dirname(os.path.abspath(__file__)); S = json.load(open(os.path.join(H, "..", "data", "specialisation.json")))
 D = lambda f: json.load(open(os.path.join(H, "..", "data", f + ".json")))
-def r(x): return f"{x:.2f}".replace("-", "$-$")
+def r(x): return f"{x:.2f}".replace("-0.00", "0.00").replace("-", "$-$")
 def m(d): return f"{r(d['mean'])} ({r(d['p5'])}--{r(d['p95'])})"
 rows = []
 for la, name in (("HT", "Haghia Triada"), ("KH", "Khania"), ("ZA", "Zakros")):
@@ -13,7 +13,7 @@ rw = S["raw_logograms_HT"]; rows.append(("HT, each script's own commodity signs"
 ro = S["rooms_HT"]; rows.append(("HT, room vs goods", r(ro["room_commodity"]["minoan"]), f"KN {m(ro['room_commodity']['KN'])}; PY {m(ro['room_commodity']['PY'])}"))
 rows.append(("HT, hand vs room", r(ro["hand_room"]["minoan"]), f"KN {m(ro['hand_room']['KN'])}"))
 for room, d in S["within_room_HT"].items(): rows.append((f"HT, within {room}", r(d["kappa"]), f"KN {m(d['KN'])}" if d.get("KN") else "--"))
-su = S["summaries_vs_primary"]; rows.append(("HT tablets with / without a total", f"{r(su['HT_with_KU_RO']['kappa'])} / {r(su['HT_without']['kappa'])}", f"KN summaries {r(su['KN_summaries']['kappa'])}; PY summaries {r(su['PY_summaries']['kappa'])}"))
+su = S["summaries_vs_primary"]; Z1 = D("z281_result"); rows.append(("HT tablets with / without a total (with a total, without Scribe 9)", f"{r(Z1['with_total']['kappa'])} / {r(Z1['without_total']['kappa'])} ({r(Z1['with_total_without_that_hand']['kappa'])})", f"KN summaries {r(su['KN_summaries']['kappa'])}; PY summaries {r(su['PY_summaries']['kappa'])}"))
 nz = S["knossos_attribution_noise_vs_HT"]["knossos_goods_kappa_by_share_reassigned"]; rows.append(("KN with hand labels reassigned (0/25/50/75\\%)", r(S["knossos_attribution_noise_vs_HT"]["HT_goods_kappa"]) + " (HT)", " / ".join(r(nz[k]) for k in ("0", "0.25", "0.5", "0.75"))))
 sl = S["HT_seal_vs_mark_family"]; rows.append(("HT nodules: seal vs mark family", r(sl["kappa"]), f"{sl['nodules']} nodules, {sl['seals']} seals; one ring inscribed by {sl['ring_CMS_II_6_11']['scribes']} hands; seal vs nodule hand {r(sl['seal_vs_nodule_scribe_kappa'])} (nodule hands write one mark each)"))
 mh = S["words_by_3plus_hands"]; rows.append(("Words written by 3+ hands", str(mh["HT"]["n"]), f"KN {m(mh['KN'])}; PY {m(mh['PY'])}"))
@@ -31,6 +31,8 @@ OT = D("office_test")
 for la, name in (("HT", "HT"), ("KH", "Khania")):
     o = OT[la]; rows.append((f"{name} without its largest hand", r(o["kappa_minor"]), f"PY Room 8 {m(o['PY Room 8'])}; KN I3 {m(o['KN I3'])}; KN {m(o['KN'])}; PY {m(o['PY'])} (largest hand removed in the offices)"))
 DT = D("desk_test")["all words"]; rows.append(("No hands: goods agreement of tablets sharing a word", r(DT["HT"]["kappa_link"]), "; ".join(f"{k} {m(DT[k]['kappa_link'])}" for k in ("KN", "PY", "PY Room 8", "KN I3"))))
+Z0 = D("z280_result"); rows.append((f"HT cut to the nine-hand profile of the Mycenae houses ({Z0['tablets']} tablets)", f"{r(Z0['HT']['mean'])} ({r(Z0['HT']['p5'])}--{r(Z0['HT']['p95'])})", f"Mycenae houses {r(Z0['MY']['mean'])} ({r(Z0['MY']['p5'])}--{r(Z0['MY']['p95'])}); no overlap in {Z0['draws']:,} paired draws"))
+KS = D("seal_mark_khania"); kp = KS["HT_at_Khania_profile"]; rows.append(("Khania roundels and nodules: seal vs mark family", r(KS["seal_to_mark_family"][0]), f"{KS['objects']} objects, {KS['seals']} seals; HT nodules at Khania's seal profile {r(kp['mean'])} ({r(kp['p5'])}--{r(kp['p95'])})"))
 out = ["\\begin{tabular}{p{5.2cm}p{2.0cm}p{7.9cm}}", "\\toprule", "Test & Minoan & Mycenaean, matched (mean, 5--95\\%) \\\\", "\\midrule"]
 out += [f"{a} & {b} & {c} \\\\" for a, b, c in rows] + ["\\bottomrule", "\\end{tabular}"]
 open(os.path.join(H, "table_spec.tex"), "w").write("\n".join(out).replace("_", "\\_").replace("\\\\_", "\\_")); print(len(rows), "rows")
