@@ -1155,3 +1155,4 @@
 - 13 Dec: Z280 site type does not explain HT: Mycenae houses 0.52 vs HT 0.02 at a common hand profile (0 of 2,000 draws); hand and house not separable at Mycenae.
 - 13 Dec: Mycenae comparison (Z280) added to the paper with a checker entry (39/39); administrative-contrast thread status written.
 - 13 Dec: referee read 1 (front matter): numbers confirmed; abstract scoped to Haghia Triada; title scope and seal-holder wording flagged.
+- 13 Dec: referee read 2 (scribes): five text fixes; Z281 post hoc: Scribe 9 mostly lists people (kappa 0.50 on totalled tablets, p 0.004); upper bound a third, not a quarter.
