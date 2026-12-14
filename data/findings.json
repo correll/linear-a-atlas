@@ -1752,71 +1752,6 @@
   }
  },
  {
-  "id": "nameendings",
-  "area": "Script and language",
-  "status": "open",
-  "added": "2026-12-07",
-  "title": "Persons in Linear A lists end in -U and -RE more often; in Linear B they end in -o",
-  "claim": "Words listed one after another with one unit each (runs of three or more 'word 1' entries) are most likely persons. In Linear A they end in -RE or -RU three times as often as the rest of the vocabulary, end in any -U sign twice as often, and end in -A less often. The same procedure on Knossos Linear B finds the Greek masculine ending -o (-os) enriched among persons, so the method recovers a known name ending. This puts numbers on the observation that Minoan -RU and -RE come out as Greek -o in names written in both scripts.",
-  "numbers": [
-   {
-    "label": "Persons ending in -RE or -RU, Linear A (76 words from 14 tablets)",
-    "observed": "13 of 76 (17%)",
-    "control": "41 of 689 other words (6%); Fisher p 0.0013"
-   },
-   {
-    "label": "Persons ending in any -U sign",
-    "observed": "20 of 76 (26%)",
-    "control": "93 of 689 (13.5%); p 0.004"
-   },
-   {
-    "label": "Persons ending in any -A sign",
-    "observed": "19 of 76 (25%)",
-    "control": "260 of 689 (38%); fewer, p 0.018"
-   },
-   {
-    "label": "Leaving out each tablet in turn, -RE/-RU share among persons",
-    "observed": "14.5–18.8%",
-    "control": "against 6% in the rest"
-   },
-   {
-    "label": "By site: persons ending in -RE/-RU",
-    "observed": "Haghia Triada 12 of 57 (21%)",
-    "control": "Palaikastro and Zakros lists 1 of 19 (5%), no enrichment; the pattern rests on Haghia Triada"
-   },
-   {
-    "label": "Same procedure, Knossos Linear B: persons ending in -o",
-    "observed": "58 of 86 (67%)",
-    "control": "652 of 1,294 (50%); p 0.0014; -a not enriched (22% vs 26%)",
-    "kind": "control"
-   },
-   {
-    "label": "Outside Haghia Triada: 1 of 19 persons ends -RE/-RU",
-    "observed": "chance of so few if the Haghia Triada rate held there: p 0.14",
-    "control": "about 60 persons (some 11 list tablets) would be needed for 80% power"
-   },
-   {
-    "label": "Check 8 Dec: persons chosen only by their list neighbours (not by their ending or a Linear B match), share ending RE/RU",
-    "observed": "8 of 98 (8%); only at Haghia Triada 4 of 62, elsewhere 3 of 30",
-    "control": "other words 6% (p 0.2379; 10,000 relabellings p 0.245). Power: if 17% of persons ended so and 60% of list calls were right, 13% expected; chance of 8 or fewer 0.12",
-    "kind": "control"
-   }
-  ],
-  "detail": "The -RE/-RU persons: A-RU, DA-RE, DA-TA-RE, JA-MI-DA-RE, KA-PO-RU, KE-KI-RU, MA-RU, MI-RU-TA-RA-RE, NA-DA-RE, SA-RU, SI-DA-RE, TA₂-TA-RE, TE-JA-RE. PA-JA-RE and DI-DE-RU, the two words behind the published observation (Linear B pa-ja-ro, di-de-ro), are left out of the count. -A is the commonest ending of Linear A words overall and is rarer among persons, as -a is among Greek men's names.",
-  "caveat": "Outside Haghia Triada only three lists qualify (PK 1, ZA 10, ZA 14) and they show no -RE/-RU excess, so this may be a Haghia Triada naming habit rather than a Minoan one (compare 'Words meant different things at different sites'). A run of 'word 1' entries can list things as well as people (vessels, single animals); most runs are at Haghia Triada and HT 117a alone gives 15 words. Not replicated on SigLA, whose transcription carries no numbers. Prior work: Salgarella (2025), from the names Steele and Meissner (2017) matched across the two scripts. Persons chosen independently of their endings (list neighbours only) show no clear excess (8% vs 6%), though the test is weak (chance of so few under the original rate about 0.1); the excess may belong to the single-unit lists (mostly KI-RO lists at Haghia Triada) rather than to names in general.",
-  "data": [
-   "name_endings",
-   "nameendings_lists.json"
-  ],
-  "updated": "2026-12-07",
-  "publication": {
-   "status": "partly published",
-   "prior": "Salgarella (2025), from the names Steele and Meissner (2017) matched across the scripts.",
-   "ours": "The count over all list persons, leaving out the two published pairs.",
-   "checked": "2026-12-08"
-  }
- },
- {
   "id": "vocabbench",
   "area": "Script and language",
   "status": "open",
@@ -1899,60 +1834,6 @@
    "status": "unpublished",
    "prior": "The proposals tested are published (120 from 14 sources).",
    "ours": "Testing published meanings in groups against where words stand.",
-   "checked": "2026-12-08"
-  }
- },
- {
-  "id": "network",
-  "area": "Script and language",
-  "status": "open",
-  "added": "2026-12-08",
-  "title": "From kinds to a network: account structure gives 1,787 links between Linear A words, but only derivation carries meaning, and Linear A has almost no derivation pairs",
-  "claim": "Every account was read as heading → entries → total, giving 1787 links among 547 Linear A words (412 heading→entry, 1277 entry–entry on one document, 98 total→entry). Two kinds of inference from these links were tested on Linear B first. A heading word's kind cannot be told from the kinds of the entries under it (12% against 14% with kinds shuffled, 50 heading words). Derivation pairs (X / X-JA with the last vowel changed, as ko-no-so / ko-no-si-jo) do mark places: 20 of 31 Linear B base words are places against 28 of 160 other words. Linear A has one such pair with a base of 3+ signs (SU-KI-RI-TA / SU-KI-RI-TE-I-JA).",
-  "numbers": [
-   {
-    "label": "Linear B: heading kind from the kinds of its entries (leave-one-out, 10,000 shuffles)",
-    "observed": "12% right",
-    "control": "14% shuffled (p 0.62); commonest kind 30%",
-    "kind": "control"
-   },
-   {
-    "label": "Linear B: base words of X / X-JA, X-JO pairs (3+ signs) that are places",
-    "observed": "20 of 31",
-    "control": "28 of 160 other gold words (p < 0.0001); 20 of 48 places have such a pair",
-    "kind": "control"
-   },
-   {
-    "label": "Linear A: derivation pairs with a base of 3+ signs",
-    "observed": "1 (SU-KI-RI-TA / SU-KI-RI-TE-I-JA)",
-    "control": "Linear B at full size: 201 pairs",
-    "kind": "count"
-   },
-   {
-    "label": "Same name on several tablets (persons by outside label or list neighbours; recipient groups and grain words set aside)",
-    "observed": "26 names on 2+ tablets; 8 of them at 2+ sites (KU-PA₃-NU, DA-RE, SA-MA, PA-JA-RE, RE-ZA, *21F-*118, A-RI-NI-TA, U-*49)",
-    "control": "23.8 expected at 2+ sites if their tablets were drawn at random from all tablets (p 0.0001 for so few): names stay at their site",
-    "kind": "control"
-   },
-   {
-    "label": "Argument frames of transaction words (what stands before and after, position in the account): Linear B check with 13 words of known meaning in 4 classes",
-    "observed": "nearest frame has the same meaning class 36%",
-    "control": "24% with classes shuffled (p 0.27); Linear B writes totals before the goods sign (to-so GRA 10), Linear A after the entries, so frames do not carry over between the scripts: KU-RO's nearest Linear B frame is o-pe-ro 'owed'",
-    "kind": "control"
-   }
-  ],
-  "detail": "The network is useful as a map (who stands with whom, which totals cover which entries; data/word_network.json), but the links themselves do not yet say what words mean. Recurring links (the same pair on 2+ documents) are almost all the fixed lists already known (finding 'wordnet', e.g. KU-NI-SU, SA-RU, DA-ME, DI-DE-RU, MI-NU-TE on HT 86 and 95). The one Linear B-tested inference that works, derivation, finds a place only where Linear A writes an adjective from it, which it almost never does in the surviving texts. Names recur within a site far more than across sites; the 8 names found at two sites (Haghia Triada with Zakros, Khania, Phaistos or Palaikastro) are candidates for people who moved, or for common names (data/prosopography.json). Seals and names (owner's H-c): the site pair most often joined by the same name, Haghia Triada–Zakros (4 names), is also joined by 3 of the cross-site rings; but Zakros is the second-largest archive, so names shared with Haghia Triada are expected there first, and the other name links (Khania, Phaistos, Palaikastro) have no seal links. Not evidence either way yet.",
-  "caveat": "Faces of one tablet are counted as separate documents in the edge list. Entry kinds for Linear A come from outside labels and list spreading only (not from the ending-based models).",
-  "data": [
-   "word_network.json",
-   "derivation_pairs.json",
-   "prosopography.json",
-   "frames.json"
-  ],
-  "publication": {
-   "status": "partly published",
-   "prior": "Hogan (2025, in Salgarella and Petrakis eds, The Wor(l)ds of Linear A, ch. 4) built a network of Linear A tablets at lineara.xyz/network: entities (persons, places, centres) linked by proposed movements of goods.",
-   "ours": "Our network links words by account structure (heading, entries, total) and tests its inferences on Linear B first.",
    "checked": "2026-12-08"
   }
  },
@@ -5158,5 +5039,125 @@
    "ours": "The shuffle test (13 against 1.6), the -RE/-RU excess and six candidate pairs (A-TI-RU, KA-TA-RE, TA-NA-TE, A-KA-TA, A-TA-NA, QA-TI-JU) are unpublished.",
    "checked": "2026-12-08"
   }
+ },
+ {
+  "id": "nameendings",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-07",
+  "title": "Persons in Linear A lists end in -U and -RE more often; in Linear B they end in -o",
+  "claim": "Words listed one after another with one unit each (runs of three or more 'word 1' entries) are most likely persons. In Linear A they end in -RE or -RU three times as often as the rest of the vocabulary, end in any -U sign twice as often, and end in -A less often. The same procedure on Knossos Linear B finds the Greek masculine ending -o (-os) enriched among persons, so the method recovers a known name ending. This puts numbers on the observation that Minoan -RU and -RE come out as Greek -o in names written in both scripts.",
+  "numbers": [
+   {
+    "label": "Persons ending in -RE or -RU, Linear A (76 words from 14 tablets)",
+    "observed": "13 of 76 (17%)",
+    "control": "41 of 689 other words (6%); Fisher p 0.0013"
+   },
+   {
+    "label": "Persons ending in any -U sign",
+    "observed": "20 of 76 (26%)",
+    "control": "93 of 689 (13.5%); p 0.004"
+   },
+   {
+    "label": "Persons ending in any -A sign",
+    "observed": "19 of 76 (25%)",
+    "control": "260 of 689 (38%); fewer, p 0.018"
+   },
+   {
+    "label": "Leaving out each tablet in turn, -RE/-RU share among persons",
+    "observed": "14.5–18.8%",
+    "control": "against 6% in the rest"
+   },
+   {
+    "label": "By site: persons ending in -RE/-RU",
+    "observed": "Haghia Triada 12 of 57 (21%)",
+    "control": "Palaikastro and Zakros lists 1 of 19 (5%), no enrichment; the pattern rests on Haghia Triada"
+   },
+   {
+    "label": "Same procedure, Knossos Linear B: persons ending in -o",
+    "observed": "58 of 86 (67%)",
+    "control": "652 of 1,294 (50%); p 0.0014; -a not enriched (22% vs 26%)",
+    "kind": "control"
+   },
+   {
+    "label": "Outside Haghia Triada: 1 of 19 persons ends -RE/-RU",
+    "observed": "chance of so few if the Haghia Triada rate held there: p 0.14",
+    "control": "about 60 persons (some 11 list tablets) would be needed for 80% power"
+   },
+   {
+    "label": "Persons chosen only by their list neighbours (not by their ending or a Linear B match), share ending RE/RU (rerun 14 Dec on the current list calls)",
+    "observed": "15 of 144 (10%); only at Haghia Triada 11 of 105, elsewhere 3 of 32",
+    "control": "other words 43 of 809 (5%; Fisher p 0.020; 10,000 relabellings p 0.020); Haghia Triada alone p 0.13, elsewhere p 0.20. The first run (8 Dec, 98 persons from an earlier list table) gave 8% against 6%, p 0.24",
+    "kind": "control"
+   }
+  ],
+  "detail": "The -RE/-RU persons: A-RU, DA-RE, DA-TA-RE, JA-MI-DA-RE, KA-PO-RU, KE-KI-RU, MA-RU, MI-RU-TA-RA-RE, NA-DA-RE, SA-RU, SI-DA-RE, TA₂-TA-RE, TE-JA-RE. PA-JA-RE and DI-DE-RU, the two words behind the published observation (Linear B pa-ja-ro, di-de-ro), are left out of the count. -A is the commonest ending of Linear A words overall and is rarer among persons, as -a is among Greek men's names.",
+  "caveat": "Outside Haghia Triada only three lists qualify (PK 1, ZA 10, ZA 14) and they show no -RE/-RU excess, so this may be a Haghia Triada naming habit rather than a Minoan one (compare 'Words meant different things at different sites'). A run of 'word 1' entries can list things as well as people (vessels, single animals); most runs are at Haghia Triada and HT 117a alone gives 15 words. Not replicated on SigLA, whose transcription carries no numbers. Prior work: Salgarella (2025), from the names Steele and Meissner (2017) matched across the two scripts. Persons chosen independently of their endings (list neighbours only) show no clear excess (8% vs 6%), though the test is weak (chance of so few under the original rate about 0.1); the excess may belong to the single-unit lists (mostly KI-RO lists at Haghia Triada) rather than to names in general.",
+  "data": [
+   "name_endings",
+   "nameendings_lists.json"
+  ],
+  "updated": "2026-12-14",
+  "publication": {
+   "status": "partly published",
+   "prior": "Salgarella (2025), from the names Steele and Meissner (2017) matched across the scripts.",
+   "ours": "The count over all list persons, leaving out the two published pairs.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "network",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-08",
+  "title": "From kinds to a network: account structure gives 1,787 links between Linear A words, but only derivation carries meaning, and Linear A has almost no derivation pairs",
+  "claim": "Every account was read as heading → entries → total, giving 1787 links among 547 Linear A words (412 heading→entry, 1277 entry–entry on one document, 98 total→entry). Two kinds of inference from these links were tested on Linear B first. A heading word's kind cannot be told from the kinds of the entries under it (12% against 14% with kinds shuffled, 50 heading words). Derivation pairs (X / X-JA with the last vowel changed, as ko-no-so / ko-no-si-jo) do mark places: 20 of 31 Linear B base words are places against 28 of 160 other words. Linear A has one such pair with a base of 3+ signs (SU-KI-RI-TA / SU-KI-RI-TE-I-JA).",
+  "numbers": [
+   {
+    "label": "Linear B: heading kind from the kinds of its entries (leave-one-out, 10,000 shuffles)",
+    "observed": "12% right",
+    "control": "14% shuffled (p 0.62); commonest kind 30%",
+    "kind": "control"
+   },
+   {
+    "label": "Linear B: base words of X / X-JA, X-JO pairs (3+ signs) that are places",
+    "observed": "20 of 31",
+    "control": "28 of 160 other gold words (p < 0.0001); 20 of 48 places have such a pair",
+    "kind": "control"
+   },
+   {
+    "label": "Linear A: derivation pairs with a base of 3+ signs",
+    "observed": "1 (SU-KI-RI-TA / SU-KI-RI-TE-I-JA)",
+    "control": "Linear B at full size: 201 pairs",
+    "kind": "count"
+   },
+   {
+    "label": "Same name on several tablets (persons by outside label or list neighbours; recipient groups and grain words set aside)",
+    "observed": "40 names on 2+ tablets; 9 of them at 2+ sites (MA-DI, DA-RE, SA-MA, PA-JA-RE, RE-ZA, *21F-*118, DI-NA, A-RI-NI-TA, U-*49)",
+    "control": "35.9 expected at 2+ sites if their tablets were drawn at random from all tablets (p 0.0001 for so few): names stay at their site",
+    "kind": "control"
+   },
+   {
+    "label": "Argument frames of transaction words (what stands before and after, position in the account): Linear B check with 13 words of known meaning in 4 classes",
+    "observed": "nearest frame has the same meaning class 36%",
+    "control": "24% with classes shuffled (p 0.27); Linear B writes totals before the goods sign (to-so GRA 10), Linear A after the entries, so frames do not carry over between the scripts: KU-RO's nearest Linear B frame is o-pe-ro 'owed'",
+    "kind": "control"
+   }
+  ],
+  "detail": "The network is useful as a map (who stands with whom, which totals cover which entries; data/word_network.json), but the links themselves do not yet say what words mean. Recurring links (the same pair on 2+ documents) are almost all the fixed lists already known (finding 'wordnet', e.g. KU-NI-SU, SA-RU, DA-ME, DI-DE-RU, MI-NU-TE on HT 86 and 95). The one Linear B-tested inference that works, derivation, finds a place only where Linear A writes an adjective from it, which it almost never does in the surviving texts. Names recur within a site far more than across sites; the 8 names found at two sites (Haghia Triada with Zakros, Khania, Phaistos or Palaikastro) are candidates for people who moved, or for common names (data/prosopography.json). Seals and names (owner's H-c): the site pair most often joined by the same name, Haghia Triada–Zakros (4 names), is also joined by 3 of the cross-site rings; but Zakros is the second-largest archive, so names shared with Haghia Triada are expected there first, and the other name links (Khania, Phaistos, Palaikastro) have no seal links. Not evidence either way yet.",
+  "caveat": "Faces of one tablet are counted as separate documents in the edge list. Entry kinds for Linear A come from outside labels and list spreading only (not from the ending-based models).",
+  "data": [
+   "word_network.json",
+   "derivation_pairs.json",
+   "prosopography.json",
+   "frames.json"
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "Hogan (2025, in Salgarella and Petrakis eds, The Wor(l)ds of Linear A, ch. 4) built a network of Linear A tablets at lineara.xyz/network: entities (persons, places, centres) linked by proposed movements of goods.",
+   "ours": "Our network links words by account structure (heading, entries, total) and tests its inferences on Linear B first.",
+   "checked": "2026-12-08"
+  },
+  "updated": "2026-12-14"
  }
 ]

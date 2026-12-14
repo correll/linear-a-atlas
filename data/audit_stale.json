@@ -117,7 +117,7 @@
    "findings": [
     "alternations:open"
    ],
-   "checked": null
+   "checked": "identical"
   },
   {
    "script": "analysis/co/concept_prior.py",
@@ -144,7 +144,7 @@
    "findings": [
     "corpuscorr:correction"
    ],
-   "checked": null
+   "checked": "NOT CHECKABLE in the scratch copy: the script finds no edition records there (it reads a file outside data/)"
   },
   {
    "script": "analysis/co/ending_classes.py",
@@ -190,7 +190,7 @@
    "findings": [
     "lorenames:open"
    ],
-   "checked": null
+   "checked": "same for lore_names.py's part; the control block is added by co/lore_control.py (not rerun: it writes relative paths)"
   },
   {
    "script": "analysis/co/lore_names.py",
@@ -199,7 +199,7 @@
    "findings": [
     "lorenames:open"
    ],
-   "checked": null
+   "checked": "same for lore_names.py's part; the control block is added by co/lore_control.py (not rerun: it writes relative paths)"
   },
   {
    "script": "analysis/co/nonadmin_profile.py",
@@ -208,7 +208,7 @@
    "findings": [
     "lorenames:open"
    ],
-   "checked": null
+   "checked": "same values (file layout differs)"
   },
   {
    "script": "analysis/co/numeral_check.py",
@@ -217,7 +217,7 @@
    "findings": [
     "corpuscorr:correction"
    ],
-   "checked": null
+   "checked": "identical"
   },
   {
    "script": "analysis/co/offering_classes.py",
@@ -298,7 +298,7 @@
    "findings": [
     "loanwords:open"
    ],
-   "checked": null
+   "checked": "identical"
   },
   {
    "script": "analysis/localmeaning.py",
@@ -307,7 +307,7 @@
    "findings": [
     "localmeaning:open"
    ],
-   "checked": null
+   "checked": "identical"
   },
   {
    "script": "analysis/nameendings_lists.py",
@@ -316,7 +316,7 @@
    "findings": [
     "nameendings:open"
    ],
-   "checked": null
+   "checked": "STALE against data/list_calibration.json (updated later on 8 Dec), refreshed: persons by list neighbours 98 -> 144; RE/RU share 8% -> 10% against 6% -> 5%; p 0.24 -> 0.02"
   },
   {
    "script": "analysis/prosopography.py",
@@ -325,7 +325,7 @@
    "findings": [
     "network:open"
    ],
-   "checked": null
+   "checked": "STALE against data/list_calibration.json, refreshed: names on 2+ tablets 26 -> 40, at 2+ sites 8 -> 9, expected 23.8 -> 35.9; same conclusion"
   },
   {
    "script": "analysis/site_economy.py",
@@ -334,7 +334,7 @@
    "findings": [
     "siteeconomy:open"
    ],
-   "checked": null
+   "checked": "NOT REPRODUCIBLE: analysis/site_economy.py reads anchors/ratios.py, a path that no longer exists (analysis/ratios.py does); the stored result cannot be regenerated until the path is fixed"
   },
   {
    "script": "analysis/site_life.py",
@@ -343,7 +343,7 @@
    "findings": [
     "sitegoods:against"
    ],
-   "checked": null
+   "checked": "same values (file layout differs)"
   },
   {
    "script": "analysis/stats_more.py",
@@ -710,6 +710,30 @@
     "greekadaptation (SigLA row: expected 1.32)"
    ],
    "conclusions_changed": 0
+  },
+  {
+   "round": 3,
+   "scope": "eleven scripts behind open findings",
+   "results": {
+    "data/alternations.json": "identical",
+    "data/loanword_tests.json": "identical",
+    "data/local_meaning.json": "identical",
+    "data/numeral_check.json": "identical",
+    "data/site_life.json": "same values (file layout differs)",
+    "data/nonadmin_profile.json": "same values (file layout differs)",
+    "data/lore_names.json": "same for lore_names.py's part; the control block is added by co/lore_control.py (not rerun: it writes relative paths)",
+    "data/nameendings_lists.json": "STALE against data/list_calibration.json (updated later on 8 Dec), refreshed: persons by list neighbours 98 -> 144; RE/RU share 8% -> 10% against 6% -> 5%; p 0.24 -> 0.02",
+    "data/prosopography.json": "STALE against data/list_calibration.json, refreshed: names on 2+ tablets 26 -> 40, at 2+ sites 8 -> 9, expected 23.8 -> 35.9; same conclusion",
+    "data/edition_check.json": "NOT CHECKABLE in the scratch copy: the script finds no edition records there (it reads a file outside data/)",
+    "data/site_economy.json": "NOT REPRODUCIBLE: analysis/site_economy.py reads anchors/ratios.py, a path that no longer exists (analysis/ratios.py does); the stored result cannot be regenerated until the path is fixed"
+   },
+   "lesson": "Two files were stale against a DERIVED file (list_calibration.json), not against the evidence store or the corpus. The list of round 1 only looks at those two inputs, so it misses chains through derived files; a rerun is the only reliable check.",
+   "findings_amended": [
+    "nameendings (list-neighbour row: 15 of 144 vs 43 of 809, p 0.02; was p 0.24)",
+    "network (same-name row: 40 names, 9 at 2+ sites, 35.9 expected)"
+   ],
+   "conclusions_changed": 0,
+   "note": "nameendings stays open: the list-neighbour check now leans toward the finding instead of against it, but Haghia Triada alone and the other sites alone are not significant."
   }
  ]
 }
