@@ -1181,3 +1181,4 @@
 - 13 Dec: Z293: 11 tablet pairs share 3+ words (2.2 expected, p 0.0005); 8 are accounts (HT86/95, HT85 with HT10/122/13, HT122/9, HT117/87, ZA15 with ZA4/5), crossing hands and rooms.
 - 13 Dec: Z294: Linear B gate on amounts passes at Pylos (62% at modal ratio vs 51%, identical 25% vs 10%, p 0.0001); En/Eo not visible to the definition; Knossos too few.
 - 13 Dec: Z295: amounts on Linear A parallels not demonstrably related (62% vs 58%, p 0.05; power 0.6); HT86/95 flat 20 vs 10; finding parallels (open). Thread settled; next: literature check of today's findings.
+- 13 Dec: literature check 1 (goodsorder): no reviewed prior found (Schoep 2002, Montecchi 2010 unread); an unreviewed web analysis reports the same order independently and also claims HT scribes specialise.
