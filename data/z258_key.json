@@ -1,0 +1,12 @@
+{
+ "test": "Z258 wider crib matching for sound values: spelling rules and all Linear B sites",
+ "date": "2026-12-13",
+ "why": "Z255-Z257: only the crib channel carries sound values, and the undeciphered signs have 1-2 matching words each. The name-crib study (finding 'namecribs') found Greek scribes adapted Minoan names by changing the last vowel, adding -jo/-ja and dropping initial A-.",
+ "design": "As Z255 (Linear A word types of 3+ signs, the target sign once, all other signs plain CV/V; Linear B words from DAMOS). A Linear A word with sign X hidden matches a Linear B word under: EXACT (same length, all other signs equal); LASTV (X not last: last sign has the same consonant but another vowel, other signs equal); JOJA (Linear B word one sign longer ending -JO or -JA, the rest matching); ADROP (Linear A word begins A-, 4+ signs, X not first: the rest matches a Linear B word). Each Linear A word votes 1, split over the distinct fillers from all rules. Two Linear B pools: KN (Knossos) and ALL (every DAMOS site). Gate: every plain sign with an informative word predicted with its own value hidden; consonant (primary) and exact accuracy; null 1,000 permutations of plain-sign values among themselves applied to the Linear A words.",
+ "predictions": {
+  "P1": "KN with all rules: consonant accuracy above the null, p < 0.01.",
+  "P2": "ALL with all rules: consonant accuracy above the null, p < 0.01.",
+  "P3": "Coverage: the undeciphered signs (non-CV signs with 5+ uses) have more informative words than under Z255's exact rule at KN; reported per sign with the gate's accuracy at that number of informative words.",
+  "P4": "Reported: accuracy per rule alone (EXACT, LASTV, JOJA, ADROP) at KN, to see which rule carries value information."
+ }
+}
