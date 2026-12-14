@@ -1,0 +1,43 @@
+{
+ "signs": 50,
+ "nested_mean_logp": -2.752,
+ "crib_mean_logp": -2.524,
+ "p_signflip": 0.9858,
+ "nested_top1": 10,
+ "crib_top1": 12,
+ "chosen_settings": [
+  [
+   "(1, 0.5, 0.25)",
+   14
+  ],
+  [
+   "(0.5, 0.5, 0)",
+   14
+  ],
+  [
+   "(0.5, 0.25, 0.25)",
+   12
+  ],
+  [
+   "(1, 0.25, 0.25)",
+   7
+  ],
+  [
+   "(0.5, 0.5, 0.25)",
+   3
+  ]
+ ],
+ "reliability_by_top_prob": {
+  "0-0.3": "4/20",
+  "0.3-0.5": "6/26",
+  "0.5-1": "0/4"
+ },
+ "best_full_data_setting": "(1, 0.5, 0.25)",
+ "P1": {
+  "holds": false
+ },
+ "P2": {
+  "holds": false
+ },
+ "reading": "Both fail. Choosing channel weights on the other 49 signs gives a worse held-out log probability than the crib channel alone (-2.75 vs -2.52; sign-flip p 0.99) and fewer right consonants (10 vs 12). The chosen weights jump between settings (no setting is picked for more than 14 of 50 signs): with 50 known signs the extra channels overfit. With Z256 this settles the channel question for now: of our three channels only the name cribs carry sound values; sign company and final-sign alternations add nothing that survives held-out testing. The sound-value route is therefore limited by crib coverage (1-2 matching words per undeciphered sign, Z255). Next: widen crib coverage (the name_cribs spelling rules, all Linear B sites) and test whether the gate still holds (Z258)."
+}

@@ -1121,3 +1121,4 @@
 - 13 Dec: non-accounting thread status written to CLAUDE.md: fixed order, vessel text, local Dikte vs travelling Ida, isolated pin/cup vocabulary; tail and SA-SA-RA-ME slot remain leads; current data largely exhausted.
 - 13 Dec: Z255 crib wildcard matching recovers hidden sign values at Knossos (7/43 exact vs 0.7, p < 0.0005) but undeciphered signs have only 1-2 matching words each: valid channel, too little coverage alone.
 - 13 Dec: Z256 three-channel consonant posterior right 12/50 known signs (3.0 by chance) but no better than the crib channel alone and overconfident; undeciphered posteriors not usable yet.
+- 13 Dec: Z257 weighting the channels does worse than the crib channel alone held out; only cribs carry sound values, and their coverage is the limit.
