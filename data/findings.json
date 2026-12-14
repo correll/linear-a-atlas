@@ -5060,13 +5060,21 @@
     "observed": "0.58 / 0.43 / 0.32",
     "control": "p 0.016 / 0.07 / 0.30",
     "kind": "permutation"
+   },
+   {
+    "label": "Within one commodity class (Z301; grain and people, 22 tablet-cells, 8 hands)",
+    "observed": "0.48",
+    "control": "hands shuffled within class 0.35 (95th percentile 0.63), p 0.23; power 0.30 (Pylos at this size); Knossos 0.34 and Pylos 0.21 against 0.10 and 0.07",
+    "kind": "permutation"
    }
   ],
   "data": [
    "data/z300_key.json",
-   "data/z300_result.json"
+   "data/z300_result.json",
+   "data/z301_key.json",
+   "data/z301_result.json"
   ],
-  "caveat": "Leans on one hand: without Scribe 10, whose two tablets carry only fractions, the figure is 0.50 (p 0.015), short of the threshold set for four tests. Not yet controlled for commodity: amounts of wine and counts of people are on different scales, and although hands do not keep to goods overall, a within-commodity test is needed. In Linear B the same figure partly repeats commodity specialisation.",
+  "caveat": "Leans on one hand: without Scribe 10, whose two tablets carry only fractions, the figure is 0.50 (p 0.015), short of the threshold set for four tests. Not yet controlled for commodity: amounts of wine and counts of people are on different scales, and although hands do not keep to goods overall, the within-commodity test (Z301) is not significant (p 0.23) but has only 22 cells and 30% power, so it decides nothing. In Linear B the same figure partly repeats commodity specialisation.",
   "updated": "2026-12-13",
   "publication": {}
  }

@@ -1189,3 +1189,4 @@
 - 13 Dec: Z298: Linear A lists put larger entries first (65% of pairs, p 0.0005; first entry largest 25/50), as Pylos does (65%); new finding amountorder.
 - 13 Dec: Z299: size order holds without first entries (65%, p 0.0005); fractional entries later (65%, p 0.03); Pylos without first entries 58% (p 0.16).
 - 13 Dec: Z300: HT hands differ in the scale of amounts (0.66, p 0.001; 0.50 without Scribe 10), not in list length or totals; finding handscale (open). Entry-order thread settled; two published claims added to priors. Next: scale by hand within one commodity.
+- 13 Dec: Z301: scale by hand within a commodity undecidable at HT (p 0.23, power 0.30); Knossos and Pylos hands do differ; handscale stays open.

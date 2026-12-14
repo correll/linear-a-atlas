@@ -1,0 +1,68 @@
+{
+ "all_hands": {
+  "cells": 22,
+  "hands": 8,
+  "classes": {
+   "grain": 12,
+   "people": 10
+  },
+  "eta2": 0.475,
+  "shuffled_mean": 0.354,
+  "shuffled_95": 0.632,
+  "p": 0.2339
+ },
+ "without_scribe_10": {
+  "cells": 22,
+  "hands": 8,
+  "classes": {
+   "grain": 12,
+   "people": 10
+  },
+  "eta2": 0.475,
+  "shuffled_mean": 0.358,
+  "shuffled_95": 0.631,
+  "p": 0.2364
+ },
+ "KN": {
+  "cells": 208,
+  "hands": 23,
+  "classes": {
+   "people": 22,
+   "livestock": 113,
+   "oil": 37,
+   "spices": 6,
+   "textiles": 30
+  },
+  "eta2": 0.337,
+  "shuffled_mean": 0.095,
+  "shuffled_95": 0.158,
+  "p": 0.0005
+ },
+ "PY": {
+  "cells": 270,
+  "hands": 16,
+  "classes": {
+   "people": 128,
+   "grain": 91,
+   "livestock": 19,
+   "oil": 14,
+   "metal": 18
+  },
+  "eta2": 0.205,
+  "shuffled_mean": 0.067,
+  "shuffled_95": 0.114,
+  "p": 0.0005
+ },
+ "P1": {
+  "holds": false
+ },
+ "P2": {
+  "holds": false
+ },
+ "reading": "P1 and P2 fail, with little power. Only two commodity classes at Haghia Triada have two or more hands with two or more tablets each: grain (12 tablet-cells) and people (10), 8 hands; Scribe 10 has none, so the two runs are the same. Between-hand share of variance 0.48 against 0.35 with hands shuffled within the class (95th percentile 0.63; p 0.23). Knossos (0.34 against 0.10, p 0.0005) and Pylos (0.21 against 0.07, p 0.0005) hands do differ in scale within a commodity. Post hoc power: Pylos cut to 12 grain and 10 people cells reaches p < 0.05 in 30% of 200 samples. So the question cannot be decided at Haghia Triada's size; the Z300 result is not confirmed and not refuted.",
+ "post_hoc_power": {
+  "pylos_at_ht_size": 0.295,
+  "samples": 200
+ },
+ "code_note": "Commodity class by prefix of the logogram (specialisation.py uses the exact base sign); the pre-registered consequence 'against' is not applied because the test lacks power (0.30)."
+}
