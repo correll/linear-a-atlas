@@ -1,0 +1,11 @@
+{
+ "test": "Z280 site type as the alternative: Haghia Triada against the houses at Mycenae",
+ "date": "2026-12-13",
+ "why": "The headline compares Haghia Triada, a villa, with the palaces of Knossos and Pylos. Uncontrolled alternative: small non-palatial centres have generalist scribes in any administration. The Linear B tablets from the houses outside the citadel of Mycenae (House of the Oil Merchant, House of the Sphinxes, West House) are the one non-palatial Mycenaean archive with attributed hands. In specialisation.py Mycenae could only be matched to Zakros's profile, because it has too few large hands for Haghia Triada's. Seen while preparing: tablet and hand counts (MY 33 tablets with goods, 9 hands, profile 6,5,5,4,4,4,3,1,1; HT 52 tablets, 19 hands) and that textiles dominate at Mycenae; no kappa was computed.",
+ "design": "specialisation.py's tablets, commodity classes and kappa_goods (one class drawn per tablet, chance-corrected same-hand agreement). Both archives are cut to a common hand profile, the elementwise minimum of their sorted profiles (6,5,5,3,3,3,3,1,1; 30 tablets): the largest hands take the largest slots and tablets are sampled within hands (matched_relaxed). 2,000 paired draws, kappa with 20 class draws each; seed 280, PYTHONHASHSEED=0.",
+ "predictions": {
+  "P1": "Mycenae's houses show departments and Haghia Triada does not at the same size: HT kappa >= MY kappa in fewer than 5% of paired draws.",
+  "P2": "Not one house, one commodity: within the House of the Oil Merchant alone (hands with 2+ tablets with goods there), kappa is above Haghia Triada's 95th percentile from P1's draws. Reported with its tablet and hand counts; if fewer than 3 hands or 10 tablets qualify, P2 is not testable.",
+  "P3": "Reported: both means with 5-95% ranges, and Mycenae's kappa with hand labels shuffled (1,000 shuffles) as its own p."
+ }
+}
