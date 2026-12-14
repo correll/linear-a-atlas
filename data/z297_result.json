@@ -1,0 +1,38 @@
+{
+ "haghia_triada": {
+  "tablets": 74,
+  "hands": 22,
+  "recurring_words": 41,
+  "pairs": 71,
+  "same_hand": 0.2394,
+  "shuffled_mean": 0.0508,
+  "shuffled_95": 0.1127,
+  "excess": 0.1886,
+  "p": 0.001
+ },
+ "KN": {
+  "samples": 200,
+  "excess_mean": 0.5957,
+  "excess_p5": 0.2306,
+  "excess_p95": 0.9181,
+  "same_hand_mean": 0.6464
+ },
+ "PY": {
+  "samples": 200,
+  "excess_mean": 0.4037,
+  "excess_p5": 0.1755,
+  "excess_p95": 0.7084,
+  "same_hand_mean": 0.4541
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": true,
+  "position": {
+   "KN": "below",
+   "PY": "inside"
+  }
+ },
+ "reading": "P1 and P2 hold. At Haghia Triada two tablets that share a word are by one hand in 24% of cases (71 pairs, 41 recurring words, 74 tablets, 22 hands) against 5% with hands shuffled (95th percentile 11%; p 0.001): the rival analysis's figure (18% against 4%) is reproduced. But Mycenaean hands keep their words far more: sampled to the same hand profile the excess over shuffled hands is 0.60 at Knossos (5-95%: 0.23 to 0.92) and 0.40 at Pylos (0.18 to 0.71), against 0.19 at Haghia Triada - below the Knossos range and at the low edge of the Pylos range. So 'scribes kept their own people or sections' is true against chance and misleading without the comparison: Haghia Triada hands share their words more than Mycenaean hands do, which is what the paper says."
+}

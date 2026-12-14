@@ -51,6 +51,7 @@ step slow "office test, 10,000 draws (~60 s)"                         env DRAWS=
 step quick "Mycenae houses against Haghia Triada, 2,000 paired draws (~30 s)" "$PY" analysis/co/z280.py
 step quick "Haghia Triada tablets with a total, Scribe 9 (~60 s)"            "$PY" analysis/co/z281.py
 step quick "Haghia Triada agreement against shuffled hands (~45 s)"               "$PY" analysis/co/z285.py
+step quick "Recurring words by hand, against matched Linear B (~5 s)"                    "$PY" analysis/co/z297.py
 step quick "Khania seals against marks (~20 s)"                              "$PY" analysis/net/seal_mark_khania.py
 step quick "seal against writing hand, Haghia Triada and Thebes (~20 s)"       "$PY" analysis/net/scribe_seal.py
 step quick "seal against writing hand, Khania (~20 s)"                         "$PY" analysis/net/scribe_seal_khania.py

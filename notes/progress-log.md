@@ -1185,3 +1185,4 @@
 - 13 Dec: literature check 2 (rosterorder): fixed order as a toponym criterion is Facchetti's proposal (Uchitel, Minos 39, 2016); HT 86/95 rearrangement known since 1959; our tests measure it.
 - 13 Dec: literature check 3 (parallels): HT 86/95 long known; publication field 'partly published'. Literature check done. Next: do HT hands specialise in transaction terms or people (a referee's alternative to the paper's headline).
 - 13 Dec: Z296: HT hands do not specialise in transaction terms (-0.02, p 0.55; Knossos 0.29, Pylos 0.39 matched); rival claim not supported.
+- 13 Dec: Z297: recurring words are by one hand 24% vs 5% shuffled at HT, but excess 0.19 vs 0.60 (KN) and 0.40 (PY) matched; one sentence added to the paper (checker 39/39). Rival-claims thread settled; next: what orders the entries.
