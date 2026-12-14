@@ -1179,3 +1179,4 @@
 - 13 Dec: Z291: Linear B word pairs keep their order across documents (74-81% vs 50%), entries too; places no more than persons and terms. Linear A test may run; chains carry no class.
 - 13 Dec: Z292: Linear A account words keep no order across tablets (48%, p 0.58; Linear B 74-81%; formula 27 of 27). Finding rosterorder (against). Thread settled; next: parallel tablets.
 - 13 Dec: Z293: 11 tablet pairs share 3+ words (2.2 expected, p 0.0005); 8 are accounts (HT86/95, HT85 with HT10/122/13, HT122/9, HT117/87, ZA15 with ZA4/5), crossing hands and rooms.
+- 13 Dec: Z294: Linear B gate on amounts passes at Pylos (62% at modal ratio vs 51%, identical 25% vs 10%, p 0.0001); En/Eo not visible to the definition; Knossos too few.
