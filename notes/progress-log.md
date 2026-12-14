@@ -1138,3 +1138,4 @@
 - 13 Dec: AUDIT Z255-Z270: no verdict changes; 11 scripts not digit-reproducible (set order), now run with PYTHONHASHSEED=0; Z269 LA Kober p 0.080 with 2,000 corpora; leak check leaves Z265/Z266 standing.
 - 13 Dec: Z271 -RE/-RU -> -ro replicates on SigLA readings (7 vs 0.93, p 0.005; Pylos 1 vs 0.27).
 - 13 Dec: Z272 the -ro adaptation is specific to -RU (4/11 words vs 0.45) and -RE (3/22 vs 0.57); -RA/-RI at chance; T series a lead.
+- 13 Dec: Z273 the seven Knossos -ro partners stand on personnel and sheep tablets (6 of 7), but so do 78% of Knossos -ro words: not distinctive.
