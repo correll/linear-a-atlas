@@ -1,0 +1,11 @@
+{
+ "test": "Z299 is the size order more than a large first entry, and do entries with fractions come last?",
+ "date": "2026-12-13",
+ "why": "Z298: the earlier entry of a Linear A list is the larger in 65% of pairs and the first entry is the largest in half the lists, but the last entry is not the smallest. The whole effect could be one large opening entry (a heading-like entry or the main recipient).",
+ "design": "Lists exactly as in Z298 (its functions are loaded from analysis/co/z298.py). (a) The same pairwise statistic with the first entry of every list removed (lists of 4+ entries, so 3+ remain; lists whose remainder is all equal left out); null: remaining entries permuted, 2,000 times, seed 299. (b) Entries with a fraction (amount not a whole number) against whole-number entries in the same list: share of mixed pairs in which the fractional entry is the later one; same null on full lists. (c) The same two for Pylos.",
+ "predictions": {
+  "P1": "Linear A without first entries: the earlier entry is still the larger more often than under permutation, p < 0.05.",
+  "P2": "Linear A: fractional entries stand later than whole-number entries, p < 0.05."
+ },
+ "consequence": "P1 holds: a graded size order. P1 fails: the finding is restated as 'the largest entry opens the list'. P2 holds: fractions last is a second layout habit (though it follows partly from size); P2 fails: no such habit."
+}
