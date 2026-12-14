@@ -1,0 +1,44 @@
+{
+ "note": "Audit of findings marked 'holds' that are not behind the paper. Reruns with PYTHONHASHSEED=0 into scratch copies.",
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-13",
+   "findings": [
+    {
+     "id": "formula",
+     "scripts": [
+      "analysis/formula.py",
+      "analysis/co/z235.py"
+     ],
+     "null": "The order row quoted 'about 1.6 in 10 billion by chance' for 42 of 42 ordered pairs. That figure treats pairs inside one inscription as independent and takes the order from the same data. The right null shuffles the words inside each inscription; Z235 (P1) did that: 20 inscriptions, 0 inversions, 37.4 expected, none of 10,000 shuffles.",
+     "rerun": "not rerun (Z235 result file used)",
+     "outcome": "number row replaced by the Z235 figures; claim and status unchanged. The Palaikastro rows already carry their own caveat (word by word p 0.0075, by inscription p 0.13)."
+    },
+    {
+     "id": "accounts",
+     "scripts": [
+      "analysis/arith.py",
+      "analysis/kuro_damage.py"
+     ],
+     "null": "Totals are re-paired with other documents' entry lists (5,000 shuffles): a document-level null, appropriate. Faces are separate documents, so a total that sums the other face is not found; this can only lower the count.",
+     "rerun": "arith.py: 25 totals, 9 balance, shuffled mean 1.15 - exact. The commodity-aware row (10 of 27 vs 1.18) was not rerun this round.",
+     "outcome": "unchanged"
+    },
+    {
+     "id": "rations",
+     "scripts": [
+      "analysis/ratios.py",
+      "analysis/ratios_tablet.py",
+      "analysis/robust/rb_rations_pertablet.py",
+      "analysis/robust/rb_rations_repair.py"
+     ],
+     "null": "One ratio per tablet with faces merged; two nulls (amounts drawn from the corpus; the tablets' own amounts re-paired). Appropriate.",
+     "rerun": "ration_pertablet.json and ration_tablets.json reproduce with 0 differences; the re-pairing check reproduces its stored text.",
+     "outcome": "unchanged",
+     "code_fix": "analysis/ratios_tablet.py read ratios.py from a path that no longer exists (/home/claude/work/anchors); now ROOT/analysis/ratios.py. rb_rations_repair.py rewrites data/robustness.json when run (same content, entry moved to the end); restored."
+    }
+   ]
+  }
+ ]
+}

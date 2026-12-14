@@ -4,7 +4,7 @@ For each tablet where 3+ entries carry the same pair of commodities: spread of l
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"   # repository root (set ATLAS_ROOT elsewhere)
 import json, math, random, collections, sys
 import numpy as np
-sys.argv = ["x"]; exec(open("/home/claude/work/anchors/ratios.py").read().split("pairs = collections")[0])
+sys.argv = ["x"]; exec(open(ROOT + "/analysis/ratios.py").read().split("pairs = collections")[0])
 rng = random.Random(5)
 bytab = collections.defaultdict(lambda: collections.defaultdict(list))
 for i, e in multi:
