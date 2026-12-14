@@ -1,0 +1,12 @@
+{
+ "test": "Z282 is Linear A's sign pattern closer to the Knossos than to the Pylos Linear B vocabulary, with a proper uncertainty?",
+ "date": "2026-12-13",
+ "why": "Findings audit 2: finding 'phonotactics' reports 'Knossos closer in 10,000 of 10,000 samples'. Those samples are draws without replacement of equal-sized word lists (Linear A is used whole), so they show only the noise of cutting the larger lists down, not how much the answer depends on which word types happen to survive.",
+ "design": "Word types of 2+ signs as in analysis/enrich/phonotactics.py (Linear A from data/objects.json, Knossos and Pylos from DAMOS). 10,000 bootstrap draws: n = the smallest list's size, drawn WITH replacement from each of the three lists. Per draw: Jensen-Shannon distance of sign distributions A-KN, A-PY, KN-PY; the same for sign pairs (with word-boundary marks). Seed 282.",
+ "predictions": {
+  "P1": "Signs: A-KN < A-PY in at least 97.5% of draws.",
+  "P2": "Sign pairs: A-KN < A-PY in at least 97.5% of draws.",
+  "P3": "Reported: mean distances, and the gap A-PY minus A-KN as a share of the KN-PY distance."
+ },
+ "consequence": "Both hold: finding unchanged, numbers row replaced. Either fails: finding set to open."
+}
