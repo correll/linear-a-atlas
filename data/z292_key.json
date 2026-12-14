@@ -1,0 +1,14 @@
+{
+ "test": "Z292 do Linear A words that share two or more tablets keep their relative order?",
+ "date": "2026-12-13",
+ "why": "Z291: in Linear B words of a standing list or of a series' fixed vocabulary keep their order across documents (74-81% against 50%), whatever their class. The same test on Linear A finds words that belong to standing lists, across hands.",
+ "design": "Tablet = faces joined in the order of their letters. Words: kind word, 2+ signs, no damage marks; KU-RO, KI-RO, PO-TO-KU-RO left out (totals stand last by function); order of first appearance. Accounts = tablets with at least one numeral; inscriptions without numerals (the offering formula among them) are run separately as a positive control. Pairs of word types sharing 2+ tablets. Statistic as Z291: over each pair and each of its tablets, the share whose order equals the majority order on the pair's other tablets (ties left out). Null: word order shuffled within each tablet, 10,000 draws, seed 292. Variants on accounts: (a) all words; (b) entries only (word directly followed by a numeral or logogram); (c) the first word of each tablet removed (headings); (d) leave one scribe out: the majority taken only from tablets of other hands or of no recorded hand, scored on tablets with a hand. Rival: the word found on more tablets comes first.",
+ "predictions": {
+  "P0": "Positive control: on inscriptions without numerals the order is kept beyond the null, p < 0.01.",
+  "P1": "Accounts, all words: beyond the null, p < 0.01.",
+  "P2": "Accounts, entries only and first word removed: beyond the null, p < 0.05 each.",
+  "P3": "Accounts, leave one scribe out: at least 0.65 and p < 0.05; untestable under 10 cases.",
+  "P4": "Where the learned order and 'commoner word first' disagree the learned order is right more often (binomial p < 0.05); otherwise the rival is not excluded."
+ },
+ "consequence": "P1 and P2 hold: finding 'rosterorder'; the pairs and chains are listed (Z293 checks chains). P1 holds, P2 fails: order comes from headings; say so, no chains. P1 fails: Linear A lists have no standing order of words, unlike Linear B; recorded as a difference between the administrations."
+}
