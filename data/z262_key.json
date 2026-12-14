@@ -1,0 +1,11 @@
+{
+ "test": "Z262 cross-script sign company for rare signs: thinned gate, series pooling and smoothing",
+ "date": "2026-12-13",
+ "why": "Z260/Z261: cross-script company is right for frequent signs but about 1 in 4 for signs with 5-19 uses, the range of the undeciphered signs. The honest reliability for those signs is the accuracy on frequent known signs thinned to their frequency; and two standard fixes for sparse profiles may help.",
+ "design": "Z260 profiles (previous plain sign, next plain sign, word position; Knossos Linear B as reference). Thinned gate: every known plain Linear A sign with 40+ uses; keep 10 of its occurrences at random (the others replaced by a dummy token that is not a context sign), 20 draws per sign. Methods: A = nearest Linear B sign's consonant (Z260); B = consonant series with the highest mean similarity over its Linear B signs (vowels pooled); C = as B, with the sign's raw counts smoothed by 5 pseudo-counts per block spread as the average Linear A profile. Score: consonant right, averaged over draws, per sign.",
+ "predictions": {
+  "P1": "The better of B and C beats A at 10 uses: mean per-sign accuracy higher, paired sign-flip test over signs, one-sided p < 0.05 (10,000 flips).",
+  "P2": "That method at 10 uses beats renamed values: 200 permutations of plain-sign values among themselves (one thinning draw each), p < 0.01.",
+  "P3": "Reported: that method's top-3 consonants for each undeciphered and special sign with 5+ uses, with the thinned accuracy as its reliability."
+ }
+}
