@@ -55,3 +55,6 @@ Three unrelated texts, each with its own vocabulary. Their words are formula-len
 ## Place-name families by site (Z249)
 Dikte forms: 4 of 5 tokens at Palaikastro (p 0.01), in line with the published Diktaian sanctuary there. Ida forms: 7 findspots across Crete (p 0.62). One local holy place, one Crete-wide.
 Z250 control: per text 4 of 5 at Palaikastro (p 0.007); of 14 recurring 3-sign families only the Dikte one clusters by site, while the fixed formula words spread over 5-7 sites each.
+
+## Objects (Z251)
+The formula is a vessel inscription: opener on 17 of 55 vessel texts, 0 of 38 other objects (p 4e-5). On metal objects only name-like parts appear: JA-SA-SA-RA-ME on the Platanos axe (no opener), I-DA-MA-TE on two Arkhalkhori axes.
