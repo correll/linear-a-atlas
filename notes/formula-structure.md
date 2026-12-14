@@ -67,3 +67,5 @@ Z254: with a broader tail (every word after the last fixed word: 9 words) the sa
 ## Dependencies between the fixed words (Z278)
 
 With words per text and texts per word held fixed (32 texts), only one pair goes together beyond chance: I-PI-NA-MA and SI-RU-TE (6 texts carry both; SI-RU-TE without I-PI-NA-MA 2 texts against 4.2 expected, p 0.013). U-NA-KA-NA-SI does not depend on SA-SA-RA-ME (p 0.25). The formula has one bound closing pair and otherwise independent optional parts.
+
+Z279 corrects this: when the text continues, each fixed word is followed directly by the next at the same rate (SA-SA-RA-ME to U-NA-KA-NA-SI 6 of 8, to I-PI-NA-MA 5 of 7, to SI-RU-TE 6 of 7). The four words are one contiguous chain; the last pair is not specially bound. PK Za 12 and SY Za 2 skip I-PI-NA-MA and SI-RU-TE together, the only sign of a sub-unit.

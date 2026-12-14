@@ -1,0 +1,159 @@
+{
+ "table": {
+  "SA-SA-RA-ME": {
+   "continuing": 8,
+   "canonical": 6,
+   "cases": [
+    {
+     "doc": "IOZa16",
+     "word": "JA-SA-SA-RA",
+     "next": "U-NA-RU-KA-NA-SI",
+     "canonical": true
+    },
+    {
+     "doc": "IOZa2",
+     "word": "JA-SA-SA-RA-ME",
+     "next": "U-NA-KA-NA-SI",
+     "canonical": true
+    },
+    {
+     "doc": "IOZa9",
+     "word": "JA-SA-SA-RA-ME",
+     "next": "U-NA-KA-NA-SI",
+     "canonical": true
+    },
+    {
+     "doc": "KNZa10",
+     "word": "JA-SA-SA-RA-MA",
+     "next": "DA-WA",
+     "canonical": false
+    },
+    {
+     "doc": "PKZa11",
+     "word": "SA-SA-RA-ME",
+     "next": "U-NA-RU-KA-NA-TI",
+     "canonical": true
+    },
+    {
+     "doc": "PKZa27",
+     "word": "JA-SA-SA-RA-ME",
+     "next": "U-NA-KA-NA-SI",
+     "canonical": true
+    },
+    {
+     "doc": "PLZf1",
+     "word": "JA-SA-SA-RA-ME",
+     "next": "TA-NU-NI-KI-NA",
+     "canonical": false
+    },
+    {
+     "doc": "TLZa1",
+     "word": "JA-SA-SA-RA-ME",
+     "next": "U-NA-KA-NA",
+     "canonical": true
+    }
+   ]
+  },
+  "U-NA-KA-NA-SI": {
+   "continuing": 7,
+   "canonical": 5,
+   "cases": [
+    {
+     "doc": "IOZa2",
+     "word": "U-NA-KA-NA-SI",
+     "next": "I-PI-NA-MA",
+     "canonical": true
+    },
+    {
+     "doc": "KOZa1",
+     "word": "U-NA-KA-NA-SI",
+     "next": "I-PI-NA-MA",
+     "canonical": true
+    },
+    {
+     "doc": "PKZa11",
+     "word": "U-NA-RU-KA-NA-TI",
+     "next": "I-PI-NA-MI-NA",
+     "canonical": true
+    },
+    {
+     "doc": "PKZa12",
+     "word": "U-NA-RU-KA-JA-SI",
+     "next": "A-PA-DU-PA",
+     "canonical": false
+    },
+    {
+     "doc": "PKZa8",
+     "word": "JA-SA-U-NA-KA-NA-SI",
+     "next": "I-PI",
+     "canonical": true
+    },
+    {
+     "doc": "SYZa2",
+     "word": "U-NA-KA-NA-SI",
+     "next": "A-JA",
+     "canonical": false
+    },
+    {
+     "doc": "TLZa1",
+     "word": "U-NA-KA-NA",
+     "next": "I-PI-NA-MA",
+     "canonical": true
+    }
+   ]
+  },
+  "I-PI-NA-MA": {
+   "continuing": 7,
+   "canonical": 6,
+   "cases": [
+    {
+     "doc": "APZa2",
+     "word": "I-PI-NA-MA",
+     "next": "I-KU-PA₃-NA-TU-NA-TE",
+     "canonical": false
+    },
+    {
+     "doc": "IOZa15",
+     "word": "I-PI-NA-MA",
+     "next": "SI-RU-TE",
+     "canonical": true
+    },
+    {
+     "doc": "IOZa2",
+     "word": "I-PI-NA-MA",
+     "next": "SI-RU-TE",
+     "canonical": true
+    },
+    {
+     "doc": "KOZa1",
+     "word": "I-PI-NA-MA",
+     "next": "SI-RU-TE",
+     "canonical": true
+    },
+    {
+     "doc": "PKZa11",
+     "word": "I-PI-NA-MI-NA",
+     "next": "SI-RU",
+     "canonical": true
+    },
+    {
+     "doc": "TLZa1",
+     "word": "I-PI-NA-MA",
+     "next": "SI-RU-TE",
+     "canonical": true
+    },
+    {
+     "doc": "VRYZa1",
+     "word": "I-PI-NA-MA",
+     "next": "SI-RU-TE",
+     "canonical": true
+    }
+   ]
+  }
+ },
+ "fisher_p": 0.4769,
+ "P1": {
+  "holds": false
+ },
+ "reading": "P1 fails, and it corrects the reading of Z278. When the text continues, every fixed word is followed directly by the next one at about the same rate: SA-SA-RA-ME -> U-NA-KA-NA-SI 6 of 8, U-NA-KA-NA-SI -> I-PI-NA-MA 5 of 7, I-PI-NA-MA -> SI-RU-TE 6 of 7 (Fisher p 0.48). So the last pair is not more tightly bound than the others: the four words form one contiguous chain, and Z278's 'bound pair' reflects that chain plus where fragments happen to break (texts breaking after SA-SA-RA-ME are common; PK Za 8 and PK Za 10 break at I-PI-). The exceptions are informative: other words follow SA-SA-RA-ME on KN Za 10 (DA-WA) and the silver pin PL Zf 1 (TA-NU-NI-KI-NA), which are not standard formula texts; after U-NA-KA-NA-SI on PK Za 12 and SY Za 2 the text goes straight to the tail (A-PA-DU-PA, A-JA), skipping I-PI-NA-MA SI-RU-TE together; and AP Za 2 continues after I-PI-NA-MA with other words. Reading: SA-SA-RA-ME U-NA-KA-NA-SI I-PI-NA-MA SI-RU-TE is one four-word chain recited in order with nothing inserted (17 of 22 transitions direct); the skipping of I-PI-NA-MA and SI-RU-TE together on two texts is the only sign that those two form a sub-unit."
+}
