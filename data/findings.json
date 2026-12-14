@@ -1332,49 +1332,6 @@
   }
  },
  {
-  "id": "roles2",
-  "area": "Administration",
-  "status": "holds",
-  "title": "Fusing place, goods, position and object type sorts words into roles",
-  "claim": "Each repeated word is scored on how tied it is to one site, to one kind of goods, to the first or last line, to numbers or commodity signs, and to offering objects, each against random documents of the same kind. The three Linear A words (on two or more tablets) that Knossos Linear B also uses as names all come out as names.",
-  "numbers": [
-   {
-    "label": "Words on two or more tablets classified",
-    "observed": 125
-   },
-   {
-    "label": "Classed as local entry words (names, or classes of people or goods)",
-    "observed": 37
-   },
-   {
-    "label": "Knossos Linear B names classed as names",
-    "observed": "3 of 3",
-    "control": "chance 0.026 at the 30% base rate"
-   },
-   {
-    "label": "Libation-formula words classed as formula",
-    "observed": "3 of 3"
-   },
-   {
-    "label": "Words Hogan's transaction network calls recipients that we class as names or the recipient slot",
-    "observed": "47 of 64",
-    "control": "none called goods terms; independent hand annotation of 129 tablets (lineara.xyz)"
-   }
-  ],
-  "detail": "Names: site-bound and followed by a number (PA-I-TO, KI-DA-RO, DA-I-PI-TA, SA-RU, DI-DE-RU, TA-NA-TI). Headings: first word, no number (I-RA₂, KA-PA, SI-KA, DA-KA). Formula words: on offering objects. KU-RO comes out as the summary term. A further 31 words sit right before a commodity sign (SA-RA₂, A-DU, KU-NI-SU, DA-ME, KI-RE-TA-NA): in Linear B that slot holds the recipient, so position alone cannot say whether they name a recipient or a kind of goods; they are labelled as such rather than forced into a class. Misses: KI-RO and PO-TO-KU-RO, which occur at Haghia Triada only and look like names to the rules.",
-  "caveat": "Rules are simple and Haghia Triada dominates. Clay fabric and sign-shape (hand) data would add independent evidence; they are not in the corpus yet. Checked on Linear B, the 'followed by a number' rule picks common words (classes of people or goods) as often as names, so that class is now labelled 'local entry word' (see 'Checked on Linear B, followed by a number does not mean name'). The two faces of one tablet count as one document (since 7 Dec 2026). Before that they counted as two, which gave 131 words and a 4 of 4 Knossos check; merging changed no word's role but dropped 6 words found on one tablet only (A-PA-RA-NE, A-SI-JA-KA, AU-SI-RE, PA-RA-NE, QE-DE-MI-NU, QE-PU).",
-  "data": [
-   "word_roles2"
-  ],
-  "updated": "2026-12-07",
-  "publication": {
-   "status": "unpublished",
-   "prior": "",
-   "ours": "Sorting words into roles from place, goods, position and object type.",
-   "checked": "2026-12-08"
-  }
- },
- {
   "id": "endingsroles",
   "area": "Script and language",
   "status": "open",
@@ -4784,6 +4741,49 @@
    "status": "published",
    "prior": "Palmer (1995) and Schoep (1999; 2002) described how the Linear A administrations differ from site to site and argued that they were independent.",
    "ours": "The shuffle test is our quantification.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "roles2",
+  "area": "Administration",
+  "status": "open",
+  "title": "Rules on place, goods, position and object type sort repeated words into usage groups; that the groups are roles is checked on six words only",
+  "claim": "Each repeated word is scored on how tied it is to one site, to one kind of goods, to the first or last line, to numbers or commodity signs, and to offering objects, each against random documents of the same kind. The three Linear A words (on two or more tablets) that Knossos Linear B also uses as names all come out as names.",
+  "numbers": [
+   {
+    "label": "Words on two or more tablets classified",
+    "observed": 125
+   },
+   {
+    "label": "Classed as local entry words (names, or classes of people or goods)",
+    "observed": 37
+   },
+   {
+    "label": "Knossos Linear B names classed as names",
+    "observed": "3 of 3",
+    "control": "chance 0.026 at the 30% base rate"
+   },
+   {
+    "label": "Libation-formula words classed as formula",
+    "observed": "3 of 3"
+   },
+   {
+    "label": "Words Hogan's transaction network calls recipients that we class as names or the recipient slot",
+    "observed": "47 of 64",
+    "control": "none called goods terms; independent hand annotation of 129 tablets (lineara.xyz)"
+   }
+  ],
+  "detail": "Names: site-bound and followed by a number (PA-I-TO, KI-DA-RO, DA-I-PI-TA, SA-RU, DI-DE-RU, TA-NA-TI). Headings: first word, no number (I-RA₂, KA-PA, SI-KA, DA-KA). Formula words: on offering objects. KU-RO comes out as the summary term. A further 31 words sit right before a commodity sign (SA-RA₂, A-DU, KU-NI-SU, DA-ME, KI-RE-TA-NA): in Linear B that slot holds the recipient, so position alone cannot say whether they name a recipient or a kind of goods; they are labelled as such rather than forced into a class. Misses: KI-RO and PO-TO-KU-RO, which occur at Haghia Triada only and look like names to the rules.",
+  "caveat": "Rules are simple and Haghia Triada dominates. Clay fabric and sign-shape (hand) data would add independent evidence; they are not in the corpus yet. Checked on Linear B, the 'followed by a number' rule picks common words (classes of people or goods) as often as names, so that class is now labelled 'local entry word' (see 'Checked on Linear B, followed by a number does not mean name'). The two faces of one tablet count as one document (since 7 Dec 2026). Before that they counted as two, which gave 131 words and a 4 of 4 Knossos check; merging changed no word's role but dropped 6 words found on one tablet only (A-PA-RA-NE, A-SI-JA-KA, AU-SI-RE, PA-RA-NE, QE-DE-MI-NU, QE-PU). Audit 13 Dec: the result reproduces, but its validation is 3 of 3 Knossos names and 3 of 3 formula words, plus an agreement with Hogan's annotation that has no control (47 of 64). Later tests found that position cannot separate names from terms in Haghia Triada lists, on Linear B lists of the same layout either, and the place PA-I-TO falls in the 'name' group here. The groups describe usage; they are not validated as roles.",
+  "data": [
+   "word_roles2"
+  ],
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "unpublished",
+   "prior": "",
+   "ours": "Sorting words into roles from place, goods, position and object type.",
    "checked": "2026-12-08"
   }
  }
