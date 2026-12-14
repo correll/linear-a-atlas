@@ -1,0 +1,12 @@
+{
+ "test": "Z304 is the fixed order of goods just 'larger amount first'?",
+ "date": "2026-12-14",
+ "why": "Z287: goods follow a fixed sequence, and it beats 'commoner good first'. Z298: within a list larger entries come first. The untested rival is that goods are listed by descending amount and the sequence only reflects which goods come in large amounts.",
+ "design": "Linear A: lists as in Z287 (the goods after one word; families GRA, OLE, NI, VIN, CYP; the longest list per tablet and word), each good with its amount (whole number plus ordinary fractions written after its logogram). Linear B: per document as in Z288 (Knossos and Pylos), amounts with sub-units converted as in Z298. For each pair of goods in a list with different amounts and a decidable learned order (majority order on all other tablets or documents), two predictions of which stands first: the learned order and 'larger amount first'. Reported: accuracy of each; where they disagree, how often the learned order is right (binomial, one-sided against 0.5); accuracy of the learned order among pairs whose later good has the larger amount.",
+ "predictions": {
+  "P1": "Linear A: where the two disagree the learned order is right more often, p < 0.05.",
+  "P2": "Linear A: 'larger amount first' is right in fewer than 65% of pairs (goods are not ordered by size as entries are).",
+  "P3": "Linear B: where the two disagree the learned order is right more often, p < 0.05."
+ },
+ "consequence": "P1 holds: the order of goods is a rule of its own, a separate layer from the size order of entries. P1 fails with size right more often: goodsorder is restated as a consequence of size. Fewer than 10 disagreements: undecided."
+}
