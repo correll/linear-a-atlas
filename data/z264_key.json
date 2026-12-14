@@ -1,0 +1,12 @@
+{
+ "test": "Z264 last-sign replacement against a phonotactic null, Knossos vs Pylos",
+ "date": "2026-12-13",
+ "why": "Z263: renamed sign values also destroy shared sound patterns, so Pylos and first-sign matches beat that null too. The fair null keeps Linear A's sign-to-sign patterns but has no real words (Z259).",
+ "design": "100 synthetic corpora of 444 distinct word types of 3+ plain signs, lengths from the real ones, signs from a first-order Markov chain (start + transitions) fitted on real all-plain Linear A word types of 2+ signs. Counts as Z263 (END: Linear B word equal except a different last sign; START: except a different first sign), at KN and PY. One-sided empirical p = share of synthetic corpora at or above the real count (with +1 correction).",
+ "predictions": {
+  "P1": "KN END above the synthetic corpora, p < 0.01.",
+  "P2": "KN START not above, p > 0.05.",
+  "P3": "PY END not above, p > 0.05.",
+  "P4": "T = (KN END - KN START) - (PY END - PY START) above the synthetic corpora, p < 0.01."
+ }
+}
