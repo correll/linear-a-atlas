@@ -1,0 +1,1035 @@
+{
+ "code_fix": "prior smoothed add-one over classes: a consonant series whose only known sign is the held-out one had prior 0 (division by zero); not in the key",
+ "known_signs": 50,
+ "classes": [
+  "A",
+  "D",
+  "J",
+  "K",
+  "M",
+  "N",
+  "P",
+  "Q",
+  "R",
+  "S",
+  "T",
+  "V",
+  "W",
+  "Z"
+ ],
+ "gate": {
+  "CRIB": {
+   "top1": 12,
+   "null_top1": 1.96,
+   "p": 0.0,
+   "mean_logp_true": -2.524
+  },
+  "COMPANY": {
+   "top1": 7,
+   "null_top1": 0.97,
+   "p": 0.0,
+   "mean_logp_true": -2.891
+  },
+  "ALT": {
+   "top1": 3,
+   "null_top1": 1.45,
+   "p": 0.203,
+   "mean_logp_true": -2.978
+  },
+  "COMBINED": {
+   "top1": 12,
+   "null_top1": 2.98,
+   "p": 0.001,
+   "mean_logp_true": -2.904
+  }
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": false
+ },
+ "reliability_by_top_prob": {
+  "0-0.3": "3/5",
+  "0.3-0.5": "0/12",
+  "0.5-1": "9/33"
+ },
+ "known_rows": {
+  "A": {
+   "true": "V",
+   "pred": "M",
+   "p_top": 0.33
+  },
+  "AU": {
+   "true": "A",
+   "pred": "V",
+   "p_top": 0.42
+  },
+  "DA": {
+   "true": "D",
+   "pred": "K",
+   "p_top": 0.8
+  },
+  "DE": {
+   "true": "D",
+   "pred": "N",
+   "p_top": 0.71
+  },
+  "DI": {
+   "true": "D",
+   "pred": "T",
+   "p_top": 0.61
+  },
+  "DU": {
+   "true": "D",
+   "pred": "T",
+   "p_top": 0.53
+  },
+  "E": {
+   "true": "V",
+   "pred": "N",
+   "p_top": 0.58
+  },
+  "I": {
+   "true": "V",
+   "pred": "J",
+   "p_top": 0.21
+  },
+  "JA": {
+   "true": "J",
+   "pred": "K",
+   "p_top": 0.62
+  },
+  "JE": {
+   "true": "J",
+   "pred": "N",
+   "p_top": 0.32
+  },
+  "JU": {
+   "true": "J",
+   "pred": "J",
+   "p_top": 0.25
+  },
+  "KA": {
+   "true": "K",
+   "pred": "M",
+   "p_top": 0.41
+  },
+  "KE": {
+   "true": "K",
+   "pred": "N",
+   "p_top": 0.45
+  },
+  "KI": {
+   "true": "K",
+   "pred": "T",
+   "p_top": 0.75
+  },
+  "KO": {
+   "true": "K",
+   "pred": "R",
+   "p_top": 0.18
+  },
+  "KU": {
+   "true": "K",
+   "pred": "D",
+   "p_top": 0.32
+  },
+  "MA": {
+   "true": "M",
+   "pred": "K",
+   "p_top": 0.39
+  },
+  "ME": {
+   "true": "M",
+   "pred": "N",
+   "p_top": 0.5
+  },
+  "MI": {
+   "true": "M",
+   "pred": "T",
+   "p_top": 0.79
+  },
+  "MU": {
+   "true": "M",
+   "pred": "R",
+   "p_top": 0.92
+  },
+  "NA": {
+   "true": "N",
+   "pred": "D",
+   "p_top": 0.63
+  },
+  "NE": {
+   "true": "N",
+   "pred": "R",
+   "p_top": 0.84
+  },
+  "NI": {
+   "true": "N",
+   "pred": "R",
+   "p_top": 0.65
+  },
+  "NU": {
+   "true": "N",
+   "pred": "T",
+   "p_top": 0.5
+  },
+  "O": {
+   "true": "V",
+   "pred": "V",
+   "p_top": 0.89
+  },
+  "PA": {
+   "true": "P",
+   "pred": "K",
+   "p_top": 0.86
+  },
+  "PI": {
+   "true": "P",
+   "pred": "K",
+   "p_top": 0.65
+  },
+  "PO": {
+   "true": "P",
+   "pred": "R",
+   "p_top": 0.32
+  },
+  "PU": {
+   "true": "P",
+   "pred": "R",
+   "p_top": 0.51
+  },
+  "QA": {
+   "true": "Q",
+   "pred": "K",
+   "p_top": 0.59
+  },
+  "QE": {
+   "true": "Q",
+   "pred": "J",
+   "p_top": 0.92
+  },
+  "RA": {
+   "true": "R",
+   "pred": "R",
+   "p_top": 0.78
+  },
+  "RE": {
+   "true": "R",
+   "pred": "R",
+   "p_top": 0.88
+  },
+  "RI": {
+   "true": "R",
+   "pred": "R",
+   "p_top": 0.78
+  },
+  "RO": {
+   "true": "R",
+   "pred": "R",
+   "p_top": 0.72
+  },
+  "RU": {
+   "true": "R",
+   "pred": "R",
+   "p_top": 0.66
+  },
+  "SA": {
+   "true": "S",
+   "pred": "T",
+   "p_top": 0.72
+  },
+  "SE": {
+   "true": "S",
+   "pred": "N",
+   "p_top": 0.32
+  },
+  "SI": {
+   "true": "S",
+   "pred": "K",
+   "p_top": 0.63
+  },
+  "SU": {
+   "true": "S",
+   "pred": "S",
+   "p_top": 0.88
+  },
+  "TA": {
+   "true": "T",
+   "pred": "R",
+   "p_top": 0.87
+  },
+  "TE": {
+   "true": "T",
+   "pred": "T",
+   "p_top": 0.9
+  },
+  "TI": {
+   "true": "T",
+   "pred": "K",
+   "p_top": 0.77
+  },
+  "TO": {
+   "true": "T",
+   "pred": "T",
+   "p_top": 0.3
+  },
+  "TU": {
+   "true": "T",
+   "pred": "K",
+   "p_top": 0.69
+  },
+  "U": {
+   "true": "V",
+   "pred": "V",
+   "p_top": 0.65
+  },
+  "WA": {
+   "true": "W",
+   "pred": "S",
+   "p_top": 0.57
+  },
+  "WI": {
+   "true": "W",
+   "pred": "W",
+   "p_top": 0.29
+  },
+  "ZA": {
+   "true": "Z",
+   "pred": "S",
+   "p_top": 0.38
+  },
+  "ZU": {
+   "true": "Z",
+   "pred": "R",
+   "p_top": 0.32
+  }
+ },
+ "P3_application": {
+  "*118": {
+   "uses": 23,
+   "combined_top": [
+    [
+     "R",
+     0.47
+    ],
+    [
+     "N",
+     0.19
+    ],
+    [
+     "P",
+     0.19
+    ],
+    [
+     "K",
+     0.05
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "R": 1,
+     "P": 1,
+     "N": 1
+    },
+    "ALT": {
+     "R": 3,
+     "W": 1,
+     "V": 1,
+     "D": 1,
+     "M": 1,
+     "K": 4,
+     "T": 2,
+     "P": 1,
+     "N": 1,
+     "S": 1
+    }
+   }
+  },
+  "*188": {
+   "uses": 8,
+   "combined_top": [
+    [
+     "V",
+     0.89
+    ],
+    [
+     "N",
+     0.04
+    ],
+    [
+     "W",
+     0.04
+    ],
+    [
+     "K",
+     0.0
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "W": 1,
+     "V": 2
+    },
+    "ALT": {
+     "N": 1,
+     "V": 1
+    }
+   }
+  },
+  "*21F": {
+   "uses": 18,
+   "combined_top": [
+    [
+     "P",
+     0.44
+    ],
+    [
+     "Q",
+     0.36
+    ],
+    [
+     "S",
+     0.05
+    ],
+    [
+     "K",
+     0.03
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "Q": 1,
+     "M": 1,
+     "P": 1
+    },
+    "ALT": {
+     "Q": 1,
+     "R": 2,
+     "W": 2,
+     "D": 1,
+     "J": 1,
+     "S": 3,
+     "K": 2,
+     "P": 2
+    }
+   }
+  },
+  "*28B": {
+   "uses": 5,
+   "combined_top": [
+    [
+     "Q",
+     0.51
+    ],
+    [
+     "V",
+     0.27
+    ],
+    [
+     "K",
+     0.02
+    ],
+    [
+     "R",
+     0.02
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "Q": 2,
+     "V": 1
+    },
+    "ALT": {}
+   }
+  },
+  "*301": {
+   "uses": 36,
+   "combined_top": [
+    [
+     "D",
+     0.25
+    ],
+    [
+     "S",
+     0.25
+    ],
+    [
+     "K",
+     0.21
+    ],
+    [
+     "Z",
+     0.14
+    ]
+   ],
+   "votes": {
+    "CRIB": {
+     "K": 1.0
+    },
+    "COMPANY": {
+     "Z": 1,
+     "S": 1,
+     "D": 1
+    },
+    "ALT": {
+     "J": 4,
+     "D": 3,
+     "N": 5,
+     "R": 5,
+     "P": 2,
+     "T": 4,
+     "S": 3,
+     "M": 3,
+     "V": 1,
+     "K": 3,
+     "Z": 1,
+     "W": 1
+    }
+   }
+  },
+  "*304+PA": {
+   "uses": 6,
+   "combined_top": [
+    [
+     "V",
+     0.52
+    ],
+    [
+     "Q",
+     0.26
+    ],
+    [
+     "K",
+     0.02
+    ],
+    [
+     "R",
+     0.02
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "V": 2,
+     "Q": 1
+    },
+    "ALT": {}
+   }
+  },
+  "*305": {
+   "uses": 8,
+   "combined_top": [
+    [
+     "R",
+     0.43
+    ],
+    [
+     "N",
+     0.4
+    ],
+    [
+     "K",
+     0.03
+    ],
+    [
+     "P",
+     0.03
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "N": 1,
+     "M": 1,
+     "R": 1
+    },
+    "ALT": {
+     "R": 5,
+     "N": 4,
+     "D": 2,
+     "T": 2,
+     "P": 4,
+     "K": 4,
+     "J": 4,
+     "S": 4,
+     "Q": 1,
+     "V": 1
+    }
+   }
+  },
+  "*306": {
+   "uses": 15,
+   "combined_top": [
+    [
+     "D",
+     0.23
+    ],
+    [
+     "Q",
+     0.23
+    ],
+    [
+     "K",
+     0.12
+    ],
+    [
+     "V",
+     0.12
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "V": 1,
+     "Q": 2
+    },
+    "ALT": {
+     "D": 2,
+     "S": 1,
+     "K": 1,
+     "N": 1
+    }
+   }
+  },
+  "*310": {
+   "uses": 9,
+   "combined_top": [
+    [
+     "T",
+     0.55
+    ],
+    [
+     "N",
+     0.34
+    ],
+    [
+     "R",
+     0.07
+    ],
+    [
+     "D",
+     0.02
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "T": 2,
+     "N": 1
+    },
+    "ALT": {
+     "R": 3,
+     "N": 1,
+     "D": 1,
+     "T": 1
+    }
+   }
+  },
+  "*314": {
+   "uses": 5,
+   "combined_top": [
+    [
+     "N",
+     0.68
+    ],
+    [
+     "K",
+     0.05
+    ],
+    [
+     "V",
+     0.05
+    ],
+    [
+     "M",
+     0.05
+    ]
+   ],
+   "votes": {
+    "CRIB": {
+     "Q": 1.0
+    },
+    "COMPANY": {
+     "K": 1,
+     "A": 1,
+     "N": 1
+    },
+    "ALT": {
+     "V": 1,
+     "N": 1,
+     "M": 1,
+     "S": 1
+    }
+   }
+  },
+  "*325": {
+   "uses": 5,
+   "combined_top": [
+    [
+     "R",
+     0.81
+    ],
+    [
+     "T",
+     0.07
+    ],
+    [
+     "M",
+     0.07
+    ],
+    [
+     "K",
+     0.01
+    ]
+   ],
+   "votes": {
+    "CRIB": {
+     "R": 1.0
+    },
+    "COMPANY": {
+     "M": 1,
+     "R": 1,
+     "T": 1
+    },
+    "ALT": {}
+   }
+  },
+  "*34": {
+   "uses": 8,
+   "combined_top": [
+    [
+     "R",
+     0.22
+    ],
+    [
+     "D",
+     0.22
+    ],
+    [
+     "M",
+     0.22
+    ],
+    [
+     "Q",
+     0.21
+    ]
+   ],
+   "votes": {
+    "CRIB": {
+     "R": 1.0
+    },
+    "COMPANY": {
+     "Q": 1,
+     "M": 1,
+     "D": 1
+    },
+    "ALT": {}
+   }
+  },
+  "*409": {
+   "uses": 5,
+   "combined_top": [
+    [
+     "V",
+     0.52
+    ],
+    [
+     "Q",
+     0.26
+    ],
+    [
+     "K",
+     0.02
+    ],
+    [
+     "R",
+     0.02
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "V": 2,
+     "Q": 1
+    },
+    "ALT": {}
+   }
+  },
+  "*411": {
+   "uses": 15,
+   "combined_top": [
+    [
+     "V",
+     0.52
+    ],
+    [
+     "Q",
+     0.26
+    ],
+    [
+     "K",
+     0.02
+    ],
+    [
+     "R",
+     0.02
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "V": 2,
+     "Q": 1
+    },
+    "ALT": {}
+   }
+  },
+  "*47": {
+   "uses": 7,
+   "combined_top": [
+    [
+     "D",
+     0.55
+    ],
+    [
+     "K",
+     0.32
+    ],
+    [
+     "S",
+     0.03
+    ],
+    [
+     "T",
+     0.01
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "V": 1,
+     "D": 1,
+     "K": 1
+    },
+    "ALT": {
+     "D": 3,
+     "P": 1,
+     "S": 2,
+     "M": 1,
+     "K": 2,
+     "J": 1,
+     "Z": 1,
+     "T": 1,
+     "N": 1
+    }
+   }
+  },
+  "*86": {
+   "uses": 9,
+   "combined_top": [
+    [
+     "T",
+     0.17
+    ],
+    [
+     "S",
+     0.17
+    ],
+    [
+     "R",
+     0.09
+    ],
+    [
+     "V",
+     0.09
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "V": 1,
+     "Q": 1,
+     "W": 1
+    },
+    "ALT": {
+     "J": 1,
+     "R": 1,
+     "Z": 1,
+     "T": 2,
+     "S": 2,
+     "D": 1
+    }
+   }
+  },
+  "PA3": {
+   "uses": 41,
+   "combined_top": [
+    [
+     "R",
+     0.57
+    ],
+    [
+     "T",
+     0.26
+    ],
+    [
+     "D",
+     0.03
+    ],
+    [
+     "N",
+     0.03
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "Z": 1,
+     "R": 1,
+     "T": 1
+    },
+    "ALT": {
+     "J": 3,
+     "D": 5,
+     "N": 5,
+     "R": 9,
+     "P": 5,
+     "T": 4,
+     "S": 2,
+     "M": 3,
+     "V": 2,
+     "K": 4,
+     "W": 1
+    }
+   }
+  },
+  "PU2": {
+   "uses": 12,
+   "combined_top": [
+    [
+     "K",
+     0.62
+    ],
+    [
+     "M",
+     0.1
+    ],
+    [
+     "R",
+     0.05
+    ],
+    [
+     "V",
+     0.05
+    ]
+   ],
+   "votes": {
+    "CRIB": {},
+    "COMPANY": {
+     "M": 2,
+     "K": 1
+    },
+    "ALT": {
+     "N": 1,
+     "V": 1,
+     "D": 1,
+     "R": 1,
+     "P": 1,
+     "K": 1
+    }
+   }
+  },
+  "RA2": {
+   "uses": 49,
+   "combined_top": [
+    [
+     "N",
+     0.52
+    ],
+    [
+     "R",
+     0.27
+    ],
+    [
+     "T",
+     0.12
+    ],
+    [
+     "D",
+     0.02
+    ]
+   ],
+   "votes": {
+    "CRIB": {
+     "R": 1.0
+    },
+    "COMPANY": {
+     "N": 2,
+     "T": 1
+    },
+    "ALT": {
+     "D": 7,
+     "P": 4,
+     "S": 5,
+     "M": 4,
+     "K": 5,
+     "J": 4,
+     "Z": 1,
+     "T": 3,
+     "N": 6,
+     "R": 7,
+     "Q": 1
+    }
+   }
+  },
+  "TA2": {
+   "uses": 14,
+   "combined_top": [
+    [
+     "T",
+     0.88
+    ],
+    [
+     "J",
+     0.08
+    ],
+    [
+     "K",
+     0.02
+    ],
+    [
+     "S",
+     0.01
+    ]
+   ],
+   "votes": {
+    "CRIB": {
+     "P": 0.5,
+     "N": 0.5,
+     "K": 0.5,
+     "T": 0.5
+    },
+    "COMPANY": {
+     "J": 1,
+     "T": 1,
+     "M": 1
+    },
+    "ALT": {
+     "J": 2,
+     "R": 1,
+     "Z": 2,
+     "T": 5,
+     "S": 4,
+     "K": 1
+    }
+   }
+  }
+ },
+ "reading": "P1 holds: the combined posterior picks the right consonant series for 12 of 50 known signs (3.0 under renamed values, p 0.001). P2 fails: the combination adds nothing to the crib channel alone, which also gets 12 of 50 and has the best mean log probability of the true consonant (-2.52 vs combined -2.90, company -2.89, alternations -2.98). Alternations alone are not above chance (3 vs 1.5, p 0.20). The product of experts is overconfident: among known signs whose top class has probability 0.5 or more it is right 9 of 33 times. So the stated probabilities cannot be used, and the undeciphered-sign posteriors are not reported as values. Partial known answers: TA2 -> T (0.88; Linear B tya) fits, RA2 -> N (R second, 0.27) and PU2 -> K do not. Next: weight the channels (log-linear pool) with weights chosen by nested leave-one-sign-out, and test whether any weighting beats the crib channel alone (Z257)."
+}
