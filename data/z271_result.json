@@ -1,0 +1,47 @@
+{
+ "n_types": 321,
+ "eligible_RE_RU": 28,
+ "KN": {
+  "RE_RU": 7,
+  "other": 4,
+  "matches": [
+   "A-RA-NA-RE ~ a-ra-na-ro",
+   "A-TI-RU ~ a-ti-ro",
+   "DI-DE-RU ~ di-de-ro",
+   "KA-SA-RU ~ ka-sa-ro",
+   "KA-TA-RE ~ ka-ta-ro",
+   "KU-PA-RI ~ ku-pa-ro",
+   "PA-JA-RE ~ pa-ja-ro",
+   "QA-QA-RU ~ qa-qa-ro",
+   "SI-KI-RA ~ si-ki-ro",
+   "TA-NA-TE ~ ta-na-to",
+   "TA-NA-TI ~ ta-na-to"
+  ],
+  "synth_RE_RU": 0.93,
+  "synth_other": 5.43,
+  "p_RE_RU": 0.005,
+  "p_other": 0.7711
+ },
+ "PY": {
+  "RE_RU": 1,
+  "other": 1,
+  "matches": [
+   "A-TA-RE ~ a-ta-ro",
+   "TA-NI-KA ~ ta-ni-ko"
+  ],
+  "synth_RE_RU": 0.27,
+  "synth_other": 1.58,
+  "p_RE_RU": 0.2488,
+  "p_other": 0.796
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": true
+ },
+ "P3": {
+  "holds": true
+ },
+ "reading": "All three hold. On SigLA's independent readings (321 word types, 28 ending -RE/-RU), 7 -RE/-RU words have an -o form at Knossos against 0.93 expected from synthetic corpora (p 0.005); other endings 4 vs 5.43 (chance); Pylos 1 vs 0.27 (p 0.2488). The same seven words as Z266 (A-RA-NA-RE, A-TI-RU, DI-DE-RU, KA-SA-RU, KA-TA-RE, PA-JA-RE, QA-QA-RU), so the result does not depend on the transcription. Post hoc observation: two of the four 'other' matches also end in the R series (KU-PA-RI ~ ku-pa-ro, SI-KI-RA ~ si-ki-ro), so 9 of 11 Knossos matches are r + vowel -> -ro; whether the rule is 'any final r-sign' needs its own test."
+}
