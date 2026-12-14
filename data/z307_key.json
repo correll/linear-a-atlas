@@ -1,0 +1,11 @@
+{
+ "test": "Z307 do commodity ligatures occur at more sites than words on exactly as many documents?",
+ "date": "2026-12-14",
+ "why": "Finding 'ligaturesites' (open): 14 of 21 ligatures against 11 of 29 words on 3+ documents occur at two or more sites (p 0.04 with faces merged). The comparison pools all counts of 3 or more, and ligatures may simply be on more documents. A frequency-matched null decides it. (Triage also listed 'nameendings' as decidable; on reading, it already has its power analysis - about 60 persons outside Haghia Triada would be needed, 19 exist - so it moves to the class needing material.)",
+ "design": "Linear A administrative documents (ids without a Z class), faces merged. Ligature: a logogram token containing '+', undamaged. Word: two or more signs, undamaged. Items on 3+ documents. Statistic: number of ligatures found at 2+ sites. Null: for each ligature a random word on the same number of documents (nearest count available), 10,000 draws, seed 307. Also with Haghia Triada documents left out (items on 2+ of the remaining documents). Minimum 10 ligatures.",
+ "predictions": {
+  "P1": "Ligatures occur at 2+ sites more often than frequency-matched words, p < 0.05.",
+  "P2": "The same without Haghia Triada, p < 0.05."
+ },
+ "consequence": "P1 holds: finding -> holds (P2 says whether it is more than Haghia Triada sharing with others). P1 fails: the excess was document counts; finding -> against."
+}
