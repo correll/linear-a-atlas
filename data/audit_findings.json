@@ -255,6 +255,48 @@
      "outcome": "unchanged"
     }
    ]
+  },
+  {
+   "round": 8,
+   "date": "2026-12-13",
+   "findings": [
+    {
+     "id": "roleslb",
+     "scripts": [
+      "analysis/roles_lb.py"
+     ],
+     "null": "A count on Linear B with hand-classified words; no significance claim. It is a caution, and later tests (S5-S7, U7) agree with it.",
+     "rerun": "0 differences",
+     "outcome": "unchanged"
+    },
+    {
+     "id": "endingspread",
+     "scripts": [
+      "analysis/position_entropy.py"
+     ],
+     "null": "Entropy at equal sample size (291 words), needed because entropy grows with size; Knossos, Pylos, Cypriot and Linear B names as controls. Same file as the paper's ending-entropy numbers.",
+     "rerun": "covered by the paper audit (position_entropy.json)",
+     "outcome": "unchanged"
+    },
+    {
+     "id": "votiveinitials",
+     "scripts": [
+      "analysis/votive_initials.py"
+     ],
+     "null": "Fisher tests over word families (first three signs), so spelling variants of a formula word count once; leave-one-sanctuary-out in the caveat; Linear B religious series as control for length.",
+     "rerun": "headline counts identical (28 of 86 vs 37 of 337; I- and JA- rows); two side numbers moved by one word after the corpus correction of HT 17 (mean admin length 2.848 -> 2.850; admin words in -TI 16 -> 15)",
+     "outcome": "unchanged"
+    },
+    {
+     "id": "vowelagree",
+     "scripts": [
+      "analysis/vowel_harmony.py"
+     ],
+     "null": "Each corpus against its own signs reshuffled, at equal sample size, with Knossos, Pylos and Cypriot as controls: appropriate.",
+     "rerun": "0 differences",
+     "outcome": "unchanged"
+    }
+   ]
   }
  ]
 }
