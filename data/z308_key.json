@@ -1,0 +1,11 @@
+{
+ "test": "Z308 which pairs of sites share ligatures beyond what their sizes give?",
+ "date": "2026-12-14",
+ "why": "Z307: ligatures occur at two or more sites far more than frequency-matched words, and 15 of 17 shared ones involve Haghia Triada (with Khania or Tylissos). Finding 'sitechannels' (against) compared sites on words, names, terms, signs and goods profiles, not on ligatures. Haghia Triada is by far the largest archive, so sharing with it is expected; the question is whether any pair shares more ligature types than two archives of their sizes would.",
+ "design": "Linear A administrative documents (ids without a Z class), faces merged; ligature = undamaged logogram token containing '+'. Sites with 3+ documents carrying a ligature. For each pair: number of ligature types found at both. Null: the documents' site labels shuffled among the documents that carry a ligature (site sizes kept), 5,000 times, seed 308; z per pair and, for the family of pairs, the chance that the largest z is as large. Linear B (Knossos, Pylos, Thebes, Mycenae, Tiryns, Khania) by the same procedure as a control. Minimum: 3 sites.",
+ "predictions": {
+  "P1": "At least one Linear A pair shares more ligature types than the shuffle gives, family-wise p < 0.05.",
+  "P2": "If so it is Haghia Triada with Khania or with Tylissos."
+ },
+ "consequence": "P1 holds: an exception to 'sitechannels' in the notation for goods; amend that finding. P1 fails: the sharing seen in Z307 is what Haghia Triada's size gives; 'ligaturesites' keeps its restated claim (ligatures against words) and no channel is claimed."
+}
