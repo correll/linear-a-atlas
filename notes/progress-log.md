@@ -1166,3 +1166,4 @@
 - 13 Dec: findings audit 3: quantities stands by tablet (Z283); wordspread set to open (all word groups below the null); morph, kiro unchanged; sara has no control, test next round.
 - 13 Dec: Z284 / findings audit 4: SA-RA2 takes several goods at once (11 of 15 vs 41 of 151), but the goods order is general (other words 56 of 61 held-out); finding rewritten.
 - 13 Dec: findings audit 5: sign34 set to open (four words, three scribes: p 0.11 / 0.26); tabletsize reproduces; siglahands not re-verified (needs PIL).
+- 13 Dec: Z285 / findings audit 6: HT agreement 0.06 is at the edge of shuffled hands (p 0.052), 0.03 without Scribe 9; scribegoods set to open; clause added to the paper.

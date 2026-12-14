@@ -1,0 +1,75 @@
+{
+ "all_hands": {
+  "tablets": 52,
+  "hands": 19,
+  "kappa": 0.06,
+  "null_mean": -0.002,
+  "null_95": 0.061,
+  "p": 0.052
+ },
+ "without": {
+  "HT Scribe 2": {
+   "tablets": 44,
+   "hands": 18,
+   "kappa": 0.07,
+   "null_mean": -0.001,
+   "null_95": 0.08,
+   "p": 0.068
+  },
+  "HT Scribe 8": {
+   "tablets": 46,
+   "hands": 18,
+   "kappa": 0.091,
+   "null_mean": 0.0,
+   "null_95": 0.074,
+   "p": 0.023
+  },
+  "HT Scribe 9": {
+   "tablets": 46,
+   "hands": 18,
+   "kappa": 0.034,
+   "null_mean": 0.001,
+   "null_95": 0.076,
+   "p": 0.1814
+  },
+  "HT Scribe 11": {
+   "tablets": 49,
+   "hands": 18,
+   "kappa": 0.065,
+   "null_mean": 0.001,
+   "null_95": 0.069,
+   "p": 0.0615
+  },
+  "HT Scribe 3": {
+   "tablets": 49,
+   "hands": 18,
+   "kappa": 0.073,
+   "null_mean": -0.001,
+   "null_95": 0.064,
+   "p": 0.0325
+  },
+  "HT Scribe 6": {
+   "tablets": 49,
+   "hands": 18,
+   "kappa": 0.056,
+   "null_mean": 0.0,
+   "null_95": 0.063,
+   "p": 0.0665
+  },
+  "HT Scribe 5": {
+   "tablets": 49,
+   "hands": 18,
+   "kappa": 0.064,
+   "null_mean": -0.001,
+   "null_95": 0.065,
+   "p": 0.0545
+  }
+ },
+ "P1": {
+  "holds": false
+ },
+ "P2": {
+  "holds": true
+ },
+ "reading": "P1 fails narrowly, P2 holds. On the paper's statistic Haghia Triada's same-hand agreement on goods (0.06; 52 tablets, 19 hands) is at the edge of what shuffled hands give (mean 0.00, 95th percentile 0.06; p 0.052). Without Scribe 9 it falls to 0.03 (p 0.18); without any other large hand it stays between 0.06 and 0.09 (p 0.02 to 0.07). So there is at most a faint lean, and most of it is one scribe who lists people. 'scribegoods' set to open: its mutual-information test (p 0.013) and the paper's statistic (p 0.052) do not agree on a real lean."
+}

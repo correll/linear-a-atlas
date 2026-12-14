@@ -195,6 +195,38 @@
      "outcome": "unchanged; the scribe half is a low-power negative"
     }
    ]
+  },
+  {
+   "round": 6,
+   "date": "2026-12-13",
+   "findings": [
+    {
+     "id": "scribegoods",
+     "scripts": [
+      "analysis/scribe_commodity_faces.py",
+      "analysis/co/z285.py"
+     ],
+     "null": "Goods shuffled within site over tablets, faces merged: appropriate. But the finding ('scribes lean towards particular goods, like departments') sits beside the paper's 'no commodity departments', and the paper gave no test of 0.06 against zero. Re-test Z285 (pre-registered) on the paper's statistic.",
+     "rerun": "Z285: 0.06 against shuffled hands mean 0.00, 95th percentile 0.06, p 0.052 (P1 fails narrowly); without Scribe 9 0.03, p 0.18 (P2 holds).",
+     "outcome": "set to OPEN and retitled; one clause added to the paper"
+    },
+    {
+     "id": "sealmarks",
+     "outcome": "not checked this round"
+    },
+    {
+     "id": "sealpractice",
+     "outcome": "not checked this round"
+    },
+    {
+     "id": "siteeconomy",
+     "outcome": "not checked this round"
+    },
+    {
+     "id": "onelanguage",
+     "outcome": "not checked this round"
+    }
+   ]
   }
  ]
 }
