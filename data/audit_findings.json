@@ -39,6 +39,50 @@
      "code_fix": "analysis/ratios_tablet.py read ratios.py from a path that no longer exists (/home/claude/work/anchors); now ROOT/analysis/ratios.py. rb_rations_repair.py rewrites data/robustness.json when run (same content, entry moved to the end); restored."
     }
    ]
+  },
+  {
+   "round": 2,
+   "date": "2026-12-13",
+   "findings": [
+    {
+     "id": "roles3",
+     "scripts": [
+      "analysis/roles3.py"
+     ],
+     "null": "Labels shuffled among the 42 words, 10,000 times; Linear B control at matched size. Appropriate.",
+     "rerun": "0 differences",
+     "outcome": "unchanged. Its 18 'person' labels are Knossos name matches, which the 13 Dec re-tests put at about twice chance, so some labels are wrong; the finding's caveat already says a match can be chance."
+    },
+    {
+     "id": "phonotactics",
+     "scripts": [
+      "analysis/enrich/phonotactics.py",
+      "analysis/co/z282.py"
+     ],
+     "null": "'10,000 of 10,000 samples' were equal-size draws without replacement with Linear A used whole: no uncertainty from which word types survive. Re-test Z282 (pre-registered): types drawn with replacement from all three lists.",
+     "rerun": "Z282: Knossos closer in 10,000 of 10,000 draws for signs and sign pairs; gap about a fifth of the Knossos-Pylos distance. The old script reads out/objects.json, a folder that no longer exists.",
+     "outcome": "unchanged; numbers row added"
+    },
+    {
+     "id": "recipients",
+     "scripts": [
+      "analysis/roles.py"
+     ],
+     "null": "Feature vectors shuffled among words; 18 seeds.",
+     "rerun": "78% vs 24%, p 0.0005 - reproduced (scratch copy; the script writes to out/, which no longer exists)",
+     "outcome": "set to OPEN: the classifier places the five named words with the transaction terms, not with persons or places; the claim 'recipients' is not what the data file shows"
+    },
+    {
+     "id": "affixes9",
+     "scripts": [
+      "analysis/affix_ti_ja.py",
+      "analysis/affix_inventory.py"
+     ],
+     "null": "All signs pooled and shuffled over all positions: too loose for common final signs. The position-keeping null already exists in affix_inventory.json.",
+     "rerun": "pair counts identical, expected values within 0.05",
+     "outcome": "set to OPEN and retitled: A- and I- stand (q 0.05, 0.002); -TI p 0.017 (q 0.13), -TE p 0.08, -JA p 0.07 do not"
+    }
+   ]
   }
  ]
 }

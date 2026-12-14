@@ -1,42 +1,5 @@
 [
  {
-  "id": "phonotactics",
-  "area": "Script and language",
-  "status": "holds",
-  "title": "Linear A sounds most like the names at Knossos",
-  "claim": "The sign patterns of Linear A words are closer to the Linear B vocabulary of Knossos than of Pylos, but far from both.",
-  "numbers": [
-   {
-    "label": "Distance to Knossos vocabulary (signs)",
-    "observed": 0.464,
-    "control": "0.510 to Pylos; Knossos closer in 10,000 of 10,000 samples"
-   },
-   {
-    "label": "Words with an o-syllable",
-    "observed": "9%",
-    "control": "about 65% in Linear B"
-   },
-   {
-    "label": "Replication on the SigLA transcription (705 words)",
-    "observed": "0.395 to Knossos",
-    "control": "0.455 to Pylos; Knossos closer in 10,000 of 10,000 samples"
-   }
-  ],
-  "detail": "Leaving o-syllables out, Linear A is still 0.37 from Knossos and 0.44 from Pylos, against 0.23 between the two Linear B sites.",
-  "caveat": "Jensen-Shannon distance between sign distributions of equal-sized word lists. Fits Minoan names surviving in the Knossos tablets; does not identify the language.",
-  "data": [
-   "phonotactics"
-  ],
-  "sigla_replication": "yes",
-  "updated": "2026-12-07",
-  "publication": {
-   "status": "partly published",
-   "prior": "Firth (1993; Minos 39, 2016) compared the sounds of Linear A words with Greek and non-Greek names in Knossos Linear B.",
-   "ours": "Our comparison of whole sound profiles across many name sets is unpublished.",
-   "checked": "2026-12-08"
-  }
- },
- {
   "id": "signpos",
   "area": "Script and language",
   "status": "holds",
@@ -477,31 +440,6 @@
    "status": "partly published",
    "prior": "SA-RA₂ is long recognised as an accounting term at Haghia Triada (Schoep 2002; Younger's lexicon).",
    "ours": "The two fixed goods bundles are our count.",
-   "checked": "2026-12-08"
-  }
- },
- {
-  "id": "recipients",
-  "area": "Accounting",
-  "status": "holds",
-  "title": "Grain-linked words are recipients, not kinds of grain",
-  "claim": "KU-NI-SU, DA-ME, SA-RU, MI-NU-TE and DI-DE-RU behave like the people or places receiving goods.",
-  "numbers": [
-   {
-    "label": "Word roles classified from position and context (leave-one-out)",
-    "observed": "78%",
-    "control": "24% with scrambled labels"
-   }
-  ],
-  "detail": "DA-ME and KI-RE-TA-NA share a slot with PA-I-TO (Phaistos) on HT 120, so they are probably places.",
-  "caveat": "Best (1984-85) already argued KU-NI-SU is not 'wheat'. Place names are misclassified by the role model.",
-  "data": [
-   "roles"
-  ],
-  "publication": {
-   "status": "partly published",
-   "prior": "Best (1984-85) argued that KU-NI-SU is not 'wheat'.",
-   "ours": "The recipient pattern for the five words is our test.",
    "checked": "2026-12-08"
   }
  },
@@ -3000,45 +2938,6 @@
   }
  },
  {
-  "id": "affixes9",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-09",
-  "title": "-TI, -TE and -JA endings and A-, I- prefixes are real affixes; JA- only in the formula",
-  "claim": "For each candidate affix, pairs of words differing only by it were counted against reshuffled vocabularies. -TI (5 vs 1.7, p 0.03), -TE (6 vs 1.5, p 0.003), -JA (8 vs 2.3, p 0.002), A- (11 vs 2.5) and I- (9 vs 2.0) exceed chance; JA- does not (1 vs 2.3) outside the offering formula. Words in -TI do not hold a special position on documents (p 0.30).",
-  "numbers": [
-   {
-    "label": "-TE pairs",
-    "observed": "6",
-    "control": "1.5, p 0.003",
-    "kind": "permutation"
-   },
-   {
-    "label": "-JA pairs",
-    "observed": "8",
-    "control": "2.3, p 0.002",
-    "kind": "permutation"
-   },
-   {
-    "label": "JA- pairs",
-    "observed": "1",
-    "control": "2.3",
-    "kind": "permutation"
-   }
-  ],
-  "detail": "Fits Salgarella's 2025 summary (-JA adjectival, -TI/-TE 'from'), Duhoux on prefixes. Example pairs: SI-RU / SI-RU-TE, A-DI-KI-TE / A-DI-KI-TE-TE, DA-KU-SE-NE / DA-KU-SE-NE-TI.",
-  "caveat": "Pair counts are small; the test shows the affixes exist, not what they mean.",
-  "data": [
-   "affix_ti_ja"
-  ],
-  "publication": {
-   "status": "partly published",
-   "prior": "Duhoux (1978; 1997) on prefixes; Salgarella (2025 talk) on -JA and -TI.",
-   "ours": "The pair test against reshuffled vocabularies is ours.",
-   "checked": "2026-12-09"
-  }
- },
- {
   "id": "factors",
   "area": "Script and language",
   "status": "holds",
@@ -4735,6 +4634,117 @@
    "status": "published",
    "prior": "Davis (2013, Kadmos 52: word order of the libation formula; 2014, Minoan Stone Vessels with Linear A Inscriptions); Valério (2008) on A-DI-KI-TE.",
    "ours": "The order count against shuffles is our replication.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "phonotactics",
+  "area": "Script and language",
+  "status": "holds",
+  "title": "Linear A sounds most like the names at Knossos",
+  "claim": "The sign patterns of Linear A words are closer to the Linear B vocabulary of Knossos than of Pylos, but far from both.",
+  "numbers": [
+   {
+    "label": "Distance to Knossos vocabulary (signs)",
+    "observed": 0.464,
+    "control": "0.510 to Pylos; Knossos closer in 10,000 of 10,000 samples"
+   },
+   {
+    "label": "Words with an o-syllable",
+    "observed": "9%",
+    "control": "about 65% in Linear B"
+   },
+   {
+    "label": "Replication on the SigLA transcription (705 words)",
+    "observed": "0.395 to Knossos",
+    "control": "0.455 to Pylos; Knossos closer in 10,000 of 10,000 samples"
+   },
+   {
+    "label": "Word types drawn with replacement from all three lists (Z282)",
+    "observed": "Knossos closer in 10,000 of 10,000 draws, signs and sign pairs",
+    "control": "gap 0.03-0.06, about a fifth of the Knossos-Pylos distance"
+   }
+  ],
+  "detail": "Leaving o-syllables out, Linear A is still 0.37 from Knossos and 0.44 from Pylos, against 0.23 between the two Linear B sites.",
+  "caveat": "Jensen-Shannon distance between sign distributions of equal-sized word lists. Fits Minoan names surviving in the Knossos tablets; does not identify the language.",
+  "data": [
+   "phonotactics"
+  ],
+  "sigla_replication": "yes",
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "partly published",
+   "prior": "Firth (1993; Minos 39, 2016) compared the sounds of Linear A words with Greek and non-Greek names in Knossos Linear B.",
+   "ours": "Our comparison of whole sound profiles across many name sets is unpublished.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "affixes9",
+  "area": "Script and language",
+  "status": "open",
+  "added": "2026-12-09",
+  "title": "Prefixes A- and I- are real affixes; the endings -TI, -TE and -JA are not established once signs keep their positions; JA- only in the formula",
+  "claim": "For each candidate affix, pairs of words differing only by it were counted against reshuffled vocabularies. -TI (5 vs 1.7, p 0.03), -TE (6 vs 1.5, p 0.003), -JA (8 vs 2.3, p 0.002), A- (11 vs 2.5) and I- (9 vs 2.0) exceed chance; JA- does not (1 vs 2.3) outside the offering formula. Words in -TI do not hold a special position on documents (p 0.30).",
+  "numbers": [
+   {
+    "label": "-TE pairs",
+    "observed": "6",
+    "control": "1.5, p 0.003",
+    "kind": "permutation"
+   },
+   {
+    "label": "-JA pairs",
+    "observed": "8",
+    "control": "2.3, p 0.002",
+    "kind": "permutation"
+   },
+   {
+    "label": "JA- pairs",
+    "observed": "1",
+    "control": "2.3",
+    "kind": "permutation"
+   },
+   {
+    "label": "Same pairs against vocabularies whose signs keep their position (data/affix_inventory.json)",
+    "observed": "I- 8 vs 2.0 (q 0.002), A- 11 vs 4.8 (q 0.05)",
+    "control": "-TI 5 vs 1.8 (p 0.017, q 0.13), -TE 6 vs 3.2 (p 0.08), -JA 7 vs 3.8 (p 0.07)"
+   }
+  ],
+  "detail": "Fits Salgarella's 2025 summary (-JA adjectival, -TI/-TE 'from'), Duhoux on prefixes. Example pairs: SI-RU / SI-RU-TE, A-DI-KI-TE / A-DI-KI-TE-TE, DA-KU-SE-NE / DA-KU-SE-NE-TI.",
+  "caveat": "Pair counts are small; the test shows the affixes exist, not what they mean. Audit 13 Dec: the counts above come from a null that shuffles all signs over all positions, which understates how often a common final sign such as -JA or -TE pairs up by chance. With signs kept in their positions the two prefixes stand and the three endings do not reach significance.",
+  "data": [
+   "affix_ti_ja"
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "Duhoux (1978; 1997) on prefixes; Salgarella (2025 talk) on -JA and -TI.",
+   "ours": "The pair test against reshuffled vocabularies is ours.",
+   "checked": "2026-12-09"
+  }
+ },
+ {
+  "id": "recipients",
+  "area": "Accounting",
+  "status": "open",
+  "title": "Grain-linked words are not kinds of grain; whether they are recipients is not shown",
+  "claim": "KU-NI-SU, DA-ME, SA-RU, MI-NU-TE and DI-DE-RU behave like the people or places receiving goods.",
+  "numbers": [
+   {
+    "label": "Word roles classified from position and context (leave-one-out)",
+    "observed": "78%",
+    "control": "24% with scrambled labels"
+   }
+  ],
+  "detail": "DA-ME and KI-RE-TA-NA share a slot with PA-I-TO (Phaistos) on HT 120, so they are probably places.",
+  "caveat": "Best (1984-85) already argued KU-NI-SU is not 'wheat'. Place names are misclassified by the role model. Audit 13 Dec: the role classifier (18 seed words) reproduces 78% against 24%, but it puts all five words with the transaction terms (KU-RO, KI-RO, SA-RA₂), not with persons or places, so it does not support 'recipients'. Later tests found that position cannot separate names from terms in Haghia Triada lists.",
+  "data": [
+   "roles"
+  ],
+  "publication": {
+   "status": "partly published",
+   "prior": "Best (1984-85) argued that KU-NI-SU is not 'wheat'.",
+   "ours": "The recipient pattern for the five words is our test.",
    "checked": "2026-12-08"
   }
  }

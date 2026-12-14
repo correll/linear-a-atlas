@@ -10,7 +10,7 @@ def bw(site):
             if t.kind.value == "word" and not re.search(r"[\[\]?<>{}*]", t.text) and len(t.text.split("-")) >= 2: s.add(t.text.lower())
     return sorted(s)
 KN, PY = bw("Knossos"), bw("Pylos"); O = json.load(open(ROOT + "/data/objects.json"))
-LA = sorted({w.translate(SUB).lower() for o in O for w in (o["words"] or "").split() if len(w.split("-")) >= 2 and "*" not in w and "+" not in w})
+LA = sorted({w.translate(SUB).lower() for o in O for w in (o.get("words") or "").split() if len(w.split("-")) >= 2 and "*" not in w and "+" not in w})
 def dist(words, k):
     c = collections.Counter()
     for w in words:

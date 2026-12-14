@@ -1,0 +1,39 @@
+{
+ "types": {
+  "LA": 787,
+  "KN": 1690,
+  "PY": 2253
+ },
+ "n": 787,
+ "draws": 10000,
+ "signs": {
+  "A-KN": 0.47,
+  "A-PY": 0.515,
+  "KN-PY": 0.229,
+  "share_knossos_closer": 1.0,
+  "gap_5_95": [
+   0.029,
+   0.06
+  ],
+  "gap_over_kn_py": 0.2
+ },
+ "sign pairs": {
+  "A-KN": 0.746,
+  "A-PY": 0.787,
+  "KN-PY": 0.59,
+  "share_knossos_closer": 1.0,
+  "gap_5_95": [
+   0.028,
+   0.052
+  ],
+  "gap_over_kn_py": 0.07
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": true
+ },
+ "reading": "Both predictions hold. Drawing word types with replacement from all three lists, Linear A is closer to Knossos than to Pylos in every one of 10,000 draws, for signs (gap 0.03-0.06) and for sign pairs (0.03-0.05). The gap is small against the distance to either archive (0.47 and 0.52): about a fifth of the Knossos-Pylos distance for signs. Finding 'phonotactics' unchanged; numbers row added.",
+ "code_fix": "First run failed: some objects in data/objects.json have no 'words' field; o.get('words') used. No result had been produced."
+}
