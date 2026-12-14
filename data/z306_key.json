@@ -1,0 +1,11 @@
+{
+ "test": "Z306 SA-RA2 and TE never share a tablet: is that more than which hand wrote the tablet?",
+ "date": "2026-12-14",
+ "why": "Finding 'sarate' (open): the two never share a Haghia Triada tablet (p 0.018; 0.034 keeping counts per deposit), but almost separate scribes write them, so the exclusion may be scribal habit. The test that separates the two readings keeps each term's count within each hand.",
+ "design": "Haghia Triada tablets, faces merged. SA-RA2 as a word; TE as the single sign standing as a logogram or word token 'TE'. (a) All tablets: each term placed at random on as many tablets as it has, with probability proportional to tablet length (tokens), 10,000 times; share with no shared tablet. (b) Tablets with a recorded hand only: the same, keeping each term's count within each hand. (c) The same keeping counts within hand and deposit (findspot) where both are recorded. Minimum: both terms on 8+ tablets with a hand.",
+ "predictions": {
+  "P1": "(a) reproduces: no shared tablet in fewer than 5% of placements.",
+  "P2": "(b) within hands the exclusion is still unlikely: fewer than 5% of placements have no shared tablet."
+ },
+ "consequence": "P2 holds: the exclusion is more than scribal habit; finding -> holds. P2 fails: hands account for it; the finding is restated as 'SA-RA2 and TE belong to different hands', which is itself a division of work by term between two groups of hands - to be compared with Z296 (no agreement on terms overall)."
+}
