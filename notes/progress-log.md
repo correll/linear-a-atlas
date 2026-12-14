@@ -1112,3 +1112,4 @@
 - 13 Dec: Z246 structural reading of the formula (notes/formula-structure.md); post hoc: the tail after SI-RU-TE reuses I-NA-JA- and JA-PA-QA across Palaikastro and Apodoulou (p 0.0001).
 - 13 Dec: Z247 only the formula's tail reuses its own pieces (other open slots at chance); I-NA-JA- / -JA-PA-QA closes the sentence at Palaikastro and Apodoulou.
 - 13 Dec: Z248 I-NA- as a votive element: 5 of 6 I-NA- words are non-accounting but too few to test (p 0.11); the tail lead stays unconfirmed.
+- 13 Dec: Z249 Dikte forms cluster at Palaikastro (4 of 5, p 0.01); Ida forms spread over 7 findspots (p 0.62).

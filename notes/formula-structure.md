@@ -51,3 +51,6 @@ The gold pin KN Zf 31 and the ink cups KN Zc 6 and Zc 7 behave differently from 
 - Their words are long, at the top of the non-accounting range (Z242, Z243).
 
 Three unrelated texts, each with its own vocabulary. Their words are formula-length, not name-length.
+
+## Place-name families by site (Z249)
+Dikte forms: 4 of 5 tokens at Palaikastro (p 0.01), in line with the published Diktaian sanctuary there. Ida forms: 7 findspots across Crete (p 0.62). One local holy place, one Crete-wide.
