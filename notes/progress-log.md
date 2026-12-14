@@ -1174,3 +1174,4 @@
 - 13 Dec: findings audit 11 and close: factors figures corrected; audit closed (35 checked, 7 to open, 3 rewritten). Next thread: goods order.
 - 13 Dec: Z287: goods are listed in one order (cyperus, grain, oil, figs, wine) across hands and sites: 89% held-out, 90% across scribes, 17 of 18 at other sites; not 'commoner first'. Finding goodsorder added.
 - 13 Dec: Z288: Linear B orders goods as firmly (88%) but only partly as Linear A (62% of pairs; oil placed differently). Goods-order thread settled; next: the whole sequence, placing unidentified commodity signs.
+- 13 Dec: Z289: Linear B gate fails (kinds adjacent 50 vs 49.7, p 0.52; Knossos yes, Pylos reversed); unidentified Linear A signs are not placed by neighbours.

@@ -1,0 +1,145 @@
+{
+ "all": {
+  "documents": 62,
+  "signs": 232,
+  "adjacent_pairs": 170,
+  "same_kind_adjacent": 50,
+  "null_mean": 49.7,
+  "null_95": 57,
+  "p": 0.5218,
+  "guess_right": 0.293,
+  "guess_right_shuffled": 0.29
+ },
+ "KN": {
+  "documents": 22,
+  "signs": 84,
+  "adjacent_pairs": 62,
+  "same_kind_adjacent": 24,
+  "null_mean": 17.1,
+  "null_95": 22,
+  "p": 0.0106,
+  "guess_right": 0.417,
+  "guess_right_shuffled": 0.262
+ },
+ "PY": {
+  "documents": 40,
+  "signs": 148,
+  "adjacent_pairs": 108,
+  "same_kind_adjacent": 26,
+  "null_mean": 32.7,
+  "null_95": 38,
+  "p": 0.9799,
+  "guess_right": 0.223,
+  "guess_right_shuffled": 0.305
+ },
+ "kinds_per_document": {
+  "2": 44,
+  "3": 15,
+  "5": 1,
+  "4": 2
+ },
+ "examples": {
+  "KN Fs 11 (139)": [
+   "HORD",
+   "NI",
+   "FAR",
+   "VIN",
+   "OLE"
+  ],
+  "KN Fs 12 (139)": [
+   "NI",
+   "VIN",
+   "OLE"
+  ],
+  "KN Fs 17 (139)": [
+   "HORD",
+   "NI",
+   "OLE",
+   "VIN"
+  ],
+  "KN Fs 19 (139)": [
+   "HORD",
+   "NI",
+   "FAR",
+   "OLE",
+   "VIN"
+  ],
+  "KN Fs 2 (139)": [
+   "HORD",
+   "NI",
+   "OLE",
+   "FAR",
+   "VIN"
+  ],
+  "KN Fs 21 (139)": [
+   "HORD",
+   "FAR",
+   "VIN"
+  ],
+  "KN Fs 22 (139)": [
+   "HORD",
+   "NI",
+   "FAR",
+   "VIN"
+  ],
+  "KN Fs 23 (139)": [
+   "HORD",
+   "NI",
+   "VIN",
+   "FAR",
+   "OLE"
+  ],
+  "KN Fs 24 (139)": [
+   "HORD",
+   "NI",
+   "FAR",
+   "OLE",
+   "VIN"
+  ],
+  "KN Fs 25 (139)": [
+   "HORD",
+   "NI",
+   "VIN",
+   "FAR",
+   "OLE"
+  ],
+  "KN Fs 3 (-)": [
+   "HORD",
+   "NI",
+   "FAR",
+   "OLE"
+  ],
+  "KN Fs 4 (139)": [
+   "HORD",
+   "NI",
+   "FAR",
+   "VIN",
+   "OLE"
+  ]
+ },
+ "kind_pairs_on_documents": {
+  "people + plant food": 26,
+  "liquid + plant food": 12,
+  "cloth + livestock + metal and gear": 9,
+  "liquid + livestock + plant food": 4,
+  "cloth + plant food": 2,
+  "cloth + liquid + livestock + plant food": 2,
+  "cloth + liquid + livestock + people + plant food": 1,
+  "metal and gear + people": 1,
+  "liquid + livestock": 1,
+  "livestock + plant food": 1,
+  "cloth + liquid + plant food": 1,
+  "cloth + livestock": 1
+ },
+ "P1": {
+  "holds": false
+ },
+ "P2": {
+  "holds": false
+ },
+ "P3": {
+  "gain": 0.003,
+  "holds": false
+ },
+ "reading": "The gate fails. Over 62 Knossos and Pylos documents with three or more classified signs of two or more kinds, signs of one kind stand next to each other no more often than with the order shuffled (50 adjacent pairs against 49.7; p 0.52), and guessing a sign's kind from its neighbour is no better than chance (29% both ways). The two archives pull in opposite directions: at Knossos kinds do sit together (24 against 17.1, p 0.011; neighbour guess 42% against 26%), nearly all of it the Fs offering tablets of one hand; at Pylos they alternate (26 against 32.7, p 0.98), because ration tablets list a group of people and then its grain and figs. So a listing order is fixed within an archive (Z288) but does not group kinds in a way that carries from one archive to another. The neighbours of an unidentified Linear A sign therefore say nothing reliable about its kind, and no Linear A sign is placed."
+}
