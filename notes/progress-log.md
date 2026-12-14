@@ -1144,3 +1144,4 @@
 - 13 Dec: Z276 CORRECTION: lorenames at chance under the phonotactic null (14 vs 11.7); kober set to open; namecribs and greekadaptation titles narrowed.
 - 13 Dec: Z277 lyktos unchanged under the phonotactic null (RI-KA-TA in 0.65% of synthetic corpora).
 - 13 Dec: re-test series closed (status in CLAUDE.md): 3 findings hold at smaller size, 1 narrowed, 2 downgraded, 1 unchanged.
+- 13 Dec: Z278 in the formula only I-PI-NA-MA + SI-RU-TE are bound (p 0.013); U-NA-KA-NA-SI does not depend on SA-SA-RA-ME.

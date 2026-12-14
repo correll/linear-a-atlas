@@ -1,0 +1,154 @@
+{
+ "texts": 32,
+ "per_role": {
+  "opener": 17,
+  "SA-SA-RA-ME": 13,
+  "U-NA-KA-NA-SI": 11,
+  "I-PI-NA-MA": 9,
+  "SI-RU-TE": 8
+ },
+ "matrix": {
+  "APZa1": "10000",
+  "APZa2": "00010",
+  "IOZa14": "00001",
+  "IOZa15": "00011",
+  "IOZa16": "01100",
+  "IOZa2": "11111",
+  "IOZa3": "10000",
+  "IOZa6": "11000",
+  "IOZa7": "10000",
+  "IOZa8": "10000",
+  "IOZa9": "01100",
+  "KNZa10": "01000",
+  "KOZa1": "10111",
+  "PKZa10": "00010",
+  "PKZa11": "11111",
+  "PKZa12": "10100",
+  "PKZa14": "01000",
+  "PKZa20": "00100",
+  "PKZa27": "01100",
+  "PKZa4": "01000",
+  "PKZa8": "00110",
+  "PLZf1": "01000",
+  "PRZa1": "01000",
+  "PSZa2": "11000",
+  "SYZa1": "10000",
+  "SYZa2": "10100",
+  "SYZa3": "10001",
+  "SYZa4": "10000",
+  "SYZa8": "10000",
+  "TLZa1": "11111",
+  "VRYZa1": "00011",
+  "ZAZb3": "10000"
+ },
+ "pairs": {
+  "opener needs SA-SA-RA-ME": {
+   "violations": 12,
+   "null_mean": 10.73,
+   "p": 0.9386
+  },
+  "opener needs U-NA-KA-NA-SI": {
+   "violations": 11,
+   "null_mean": 11.41,
+   "p": 0.5177
+  },
+  "opener needs I-PI-NA-MA": {
+   "violations": 13,
+   "null_mean": 12.03,
+   "p": 0.9462
+  },
+  "opener needs SI-RU-TE": {
+   "violations": 12,
+   "null_mean": 12.32,
+   "p": 0.5591
+  },
+  "SA-SA-RA-ME needs opener": {
+   "violations": 8,
+   "null_mean": 6.73,
+   "p": 0.9386
+  },
+  "SA-SA-RA-ME needs U-NA-KA-NA-SI": {
+   "violations": 7,
+   "null_mean": 8.13,
+   "p": 0.2473
+  },
+  "SA-SA-RA-ME needs I-PI-NA-MA": {
+   "violations": 10,
+   "null_mean": 8.56,
+   "p": 1.0
+  },
+  "SA-SA-RA-ME needs SI-RU-TE": {
+   "violations": 10,
+   "null_mean": 8.78,
+   "p": 1.0
+  },
+  "U-NA-KA-NA-SI needs opener": {
+   "violations": 5,
+   "null_mean": 5.41,
+   "p": 0.5177
+  },
+  "U-NA-KA-NA-SI needs SA-SA-RA-ME": {
+   "violations": 5,
+   "null_mean": 6.13,
+   "p": 0.2473
+  },
+  "U-NA-KA-NA-SI needs I-PI-NA-MA": {
+   "violations": 6,
+   "null_mean": 6.81,
+   "p": 0.3277
+  },
+  "U-NA-KA-NA-SI needs SI-RU-TE": {
+   "violations": 7,
+   "null_mean": 6.99,
+   "p": 0.7319
+  },
+  "I-PI-NA-MA needs opener": {
+   "violations": 5,
+   "null_mean": 4.03,
+   "p": 0.9462
+  },
+  "I-PI-NA-MA needs SA-SA-RA-ME": {
+   "violations": 6,
+   "null_mean": 4.56,
+   "p": 1.0
+  },
+  "I-PI-NA-MA needs U-NA-KA-NA-SI": {
+   "violations": 4,
+   "null_mean": 4.81,
+   "p": 0.3277
+  },
+  "I-PI-NA-MA needs SI-RU-TE": {
+   "violations": 3,
+   "null_mean": 5.23,
+   "p": 0.0132
+  },
+  "SI-RU-TE needs opener": {
+   "violations": 3,
+   "null_mean": 3.32,
+   "p": 0.5591
+  },
+  "SI-RU-TE needs SA-SA-RA-ME": {
+   "violations": 5,
+   "null_mean": 3.78,
+   "p": 1.0
+  },
+  "SI-RU-TE needs U-NA-KA-NA-SI": {
+   "violations": 4,
+   "null_mean": 3.99,
+   "p": 0.7319
+  },
+  "SI-RU-TE needs I-PI-NA-MA": {
+   "violations": 2,
+   "null_mean": 4.23,
+   "p": 0.0132
+  }
+ },
+ "P1": {
+  "holds": false
+ },
+ "P2": {
+  "holds": true
+ },
+ "code_fix": "first run failed loading role() from z235 (prefix cut too early); prefix extended to include it; no design change",
+ "reading": "P2 holds, P1 fails. Among 32 formula texts, I-PI-NA-MA and SI-RU-TE go together: 6 texts carry both, SI-RU-TE stands without I-PI-NA-MA in 2 (4.2 expected) and I-PI-NA-MA without SI-RU-TE in 3 (5.2 expected), p 0.013 with words per text and texts per word held fixed. The test is symmetric, so it shows the two words form a unit, not which one depends on the other. U-NA-KA-NA-SI does not depend on SA-SA-RA-ME (5 violations vs 6.1, p 0.25), and no other pair is bound (all p > 0.2). So the formula is not a flat list of optional words and not a fully nested phrase either: it has one bound pair at the end (I-PI-NA-MA SI-RU-TE) and otherwise independent parts. That fits a reading in which the last two words are one phrase (verb + object, or noun + qualifier); it gives no support to tying U-NA-KA-NA-SI to SA-SA-RA-ME. Among 20 pairs only this one stands out; at the multiple-testing bar (0.0025) it would not pass, but it was one of the two pre-registered pairs."
+}

@@ -63,3 +63,7 @@ The formula is a vessel inscription: opener on 17 of 55 vessel texts, 0 of 38 ot
 The opener is as common on cups, a ladle and a pithos (4 of 9) as on libation tables (12 of 38), p 0.87: a formula for liquid vessels in general.
 
 Z254: with a broader tail (every word after the last fixed word: 9 words) the same 2 pairs give p 0.015; the tail lead weakens.
+
+## Dependencies between the fixed words (Z278)
+
+With words per text and texts per word held fixed (32 texts), only one pair goes together beyond chance: I-PI-NA-MA and SI-RU-TE (6 texts carry both; SI-RU-TE without I-PI-NA-MA 2 texts against 4.2 expected, p 0.013). U-NA-KA-NA-SI does not depend on SA-SA-RA-ME (p 0.25). The formula has one bound closing pair and otherwise independent optional parts.
