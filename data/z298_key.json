@@ -1,0 +1,12 @@
+{
+ "test": "Z298 are the entries of a list in descending order of amount?",
+ "date": "2026-12-13",
+ "why": "Goods keep a fixed order (Z287) and words do not (Z292). The simplest remaining rule for which entry comes first is its size. An unreviewed analysis says Linear B lists run largest-first; that is the gate.",
+ "design": "Entry = a word followed, before the next word, by numerals (and optionally logograms). Amount: Linear A, the sum of the whole number and the fractions written as ordinary fractions (other fraction signs ignored); Linear B, whole units plus sub-units converted (dry: T 1/10, V 1/60, Z 1/240; liquid: S 1/3, V 1/18, Z 1/72; weights and other signs: the entry's first numeral only), for the entry's first commodity only. List = a maximal run of 3+ consecutive entries with the same first logogram (or none), not broken by a word without a number, a damaged token, or a totals word (Linear A: KU-RO, PO-TO-KU-RO, KI-RO; Linear B: the hand key's transaction words); lists with all amounts equal are left out. Statistic: over all pairs of entries in one list with different amounts, the share where the earlier entry is the larger. Null: entries permuted within each list, 2,000 times, seed 298. Also: share of lists whose first entry is (one of) the largest, same null. Linear B at Linear A's list lengths: for each Linear A list a random Linear B list at least as long, a random window of the same length, 200 samples. Faces merged for counting tablets.",
+ "predictions": {
+  "P1": "Gate: at Pylos or at Knossos the earlier entry is the larger more often than under permutation, p < 0.05.",
+  "P2": "Linear A: the same, p < 0.05.",
+  "P3": "Linear A: the first entry is the largest more often than under permutation, p < 0.05."
+ },
+ "consequence": "P2 or P3 hold: amount orders Linear A lists (compare size with Linear B). Both fail with P1 holding and Linear B at Linear A's lengths mostly significant: Linear A entries are not in order of amount, a difference from Linear B. Both fail and the gate fails or lacks power: open."
+}
