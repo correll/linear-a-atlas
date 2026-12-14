@@ -1,0 +1,688 @@
+{
+ "date": "2026-12-14",
+ "question": "Which stored results are older than the last change of their inputs?",
+ "method": "For every script under analysis/ that reads data/evidence.json (last changed 12 Dec), the Linear A corpus through aegean.load, or data/objects.json (both last changed with the HT 17 correction of 9 Dec): each data file it writes whose last commit is older than that input. Found by pattern matching on the scripts, so the list can miss outputs written through a variable name and can include a file a second script has since rewritten.",
+ "counts": {
+  "pairs": 84,
+  "behind_holds_findings": 11,
+  "behind_other_findings": 30,
+  "no_finding": 43
+ },
+ "order": "rows are sorted: files behind 'holds' findings first, then other findings, then none; later rounds take about six scripts each in this order",
+ "already_done": "the paper's files (audit_hash_order.json) and vowel_position.json, which reproduced exactly on 14 Dec",
+ "rows": [
+  {
+   "script": "analysis/affix_inventory_sigla.py",
+   "output": "data/affix_inventory_sigla.json",
+   "reads": "objects",
+   "findings": [
+    "affixinventory:holds"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/affix_ti_ja.py",
+   "output": "data/affix_ti_ja.json",
+   "reads": "objects",
+   "findings": [
+    "affixes9:holds"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/doc_frame.py",
+   "output": "data/doc_frame.json",
+   "reads": "corpus objects",
+   "findings": [
+    "docframe:holds"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/greek_adaptation_sigla.py",
+   "output": "data/greek_adaptation_sigla.json",
+   "reads": "objects",
+   "findings": [
+    "greekadaptation:holds"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/kiro.py",
+   "output": "data/kiro.json",
+   "reads": "corpus",
+   "findings": [
+    "kiro:holds"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/ratios.py",
+   "output": "data/ration_ratios.json",
+   "reads": "corpus",
+   "findings": [
+    "rations:holds"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/role_cv.py",
+   "output": "data/role_cv.json",
+   "reads": "corpus",
+   "findings": [
+    "goodslexicon:holds"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/sign_configurations.py",
+   "output": "data/sign_configurations.json",
+   "reads": "objects",
+   "findings": [
+    "signsites:holds"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/sign_sites.py",
+   "output": "data/sign_sites.json",
+   "reads": "objects",
+   "findings": [
+    "signsites:holds"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/stats_more.py",
+   "output": "data/quantities.json",
+   "reads": "corpus objects",
+   "findings": [
+    "quantities:holds"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/vowel_position.py",
+   "output": "data/vowel_position.json",
+   "reads": "objects",
+   "findings": [
+    "vowelposition:holds"
+   ],
+   "checked": "identical (14 Dec, hash audit 3)"
+  },
+  {
+   "script": "analysis/alternations.py",
+   "output": "data/alternations.json",
+   "reads": "corpus",
+   "findings": [
+    "alternations:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/concept_prior.py",
+   "output": "data/concept_prior.json",
+   "reads": "evidence corpus",
+   "findings": [
+    "meaningsearch:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/crosssite.py",
+   "output": "data/crosssite.json",
+   "reads": "evidence corpus",
+   "findings": [
+    "meaningsearch:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/edition_check.py",
+   "output": "data/edition_check.json",
+   "reads": "objects",
+   "findings": [
+    "corpuscorr:correction"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/ending_classes.py",
+   "output": "data/ending_classes.json",
+   "reads": "evidence",
+   "findings": [
+    "meaningsearch:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/frequency_prior.py",
+   "output": "data/frequency_prior.json",
+   "reads": "evidence corpus",
+   "findings": [
+    "meaningsearch:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/language_hyp.py",
+   "output": "data/language_hyp.json",
+   "reads": "evidence",
+   "findings": [
+    "meaningsearch:open",
+    "langnull9:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/language_test.py",
+   "output": "data/language_test.json",
+   "reads": "evidence",
+   "findings": [
+    "meaningsearch:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/lore_control.py",
+   "output": "data/lore_names.json",
+   "reads": "corpus objects",
+   "findings": [
+    "lorenames:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/lore_names.py",
+   "output": "data/lore_names.json",
+   "reads": "corpus objects",
+   "findings": [
+    "lorenames:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/nonadmin_profile.py",
+   "output": "data/nonadmin_profile.json",
+   "reads": "corpus objects",
+   "findings": [
+    "lorenames:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/numeral_check.py",
+   "output": "data/numeral_check.json",
+   "reads": "objects",
+   "findings": [
+    "corpuscorr:correction"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/offering_classes.py",
+   "output": "data/offering_classes.json",
+   "reads": "corpus objects",
+   "findings": [
+    "meaningsearch:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/sign_variants.py",
+   "output": "data/sign_variants.json",
+   "reads": "corpus",
+   "findings": [
+    "meaningsearch:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/transaction_fields.py",
+   "output": "data/transaction_fields.json",
+   "reads": "corpus",
+   "findings": [
+    "meaningsearch:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/voi_anchors.py",
+   "output": "data/voi_anchors.json",
+   "reads": "evidence corpus",
+   "findings": [
+    "meaningsearch:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/voi_signs.py",
+   "output": "data/voi_signs.json",
+   "reads": "evidence corpus",
+   "findings": [
+    "meaningsearch:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/combined_kinds.py",
+   "output": "data/combined_kinds.json",
+   "reads": "corpus",
+   "findings": [
+    "meaningsearch:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/disc_rank.py",
+   "output": "data/disc_ranked.json",
+   "reads": "corpus",
+   "findings": [
+    "discreadings:against"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/disc_readings.py",
+   "output": "data/disc_readings.json",
+   "reads": "corpus",
+   "findings": [
+    "discreadings:against"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/loanwords.py",
+   "output": "data/loanword_tests.json",
+   "reads": "objects",
+   "findings": [
+    "loanwords:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/localmeaning.py",
+   "output": "data/local_meaning.json",
+   "reads": "corpus",
+   "findings": [
+    "localmeaning:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/nameendings_lists.py",
+   "output": "data/nameendings_lists.json",
+   "reads": "corpus",
+   "findings": [
+    "nameendings:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/prosopography.py",
+   "output": "data/prosopography.json",
+   "reads": "corpus",
+   "findings": [
+    "network:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/site_economy.py",
+   "output": "data/site_economy.json",
+   "reads": "corpus",
+   "findings": [
+    "siteeconomy:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/site_life.py",
+   "output": "data/site_life.json",
+   "reads": "objects",
+   "findings": [
+    "sitegoods:against"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/stats_more.py",
+   "output": "data/assoc_matrix.json",
+   "reads": "corpus objects",
+   "findings": [
+    "matrix:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/stats_more.py",
+   "output": "data/commodity_pairs.json",
+   "reads": "corpus objects",
+   "findings": [
+    "goods:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/stats_more.py",
+   "output": "data/word_network.json",
+   "reads": "corpus objects",
+   "findings": [
+    "wordnet:open",
+    "network:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/vocab_bench.py",
+   "output": "data/vocab_bench_lb.json",
+   "reads": "objects",
+   "findings": [
+    "vocabbench:open"
+   ],
+   "checked": null
+  },
+  {
+   "script": "analysis/audit/litfree.py",
+   "output": "data/litfree.json",
+   "reads": "corpus objects",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/dark_artifacts.py",
+   "output": "data/dark_artifacts.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/e_endings.py",
+   "output": "data/e_endings.json",
+   "reads": "evidence corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/genre_concentrated_words.py",
+   "output": "data/genre_concentrated_words.json",
+   "reads": "evidence",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/goods_fields.py",
+   "output": "data/goods_fields.json",
+   "reads": "evidence corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/hand_spread_check_la.py",
+   "output": "data/hand_spread_check_la.json",
+   "reads": "evidence",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/heading_kinds.py",
+   "output": "data/heading_kinds.json",
+   "reads": "evidence",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/lexicon_novelty.py",
+   "output": "data/lexicon_novelty.json",
+   "reads": "evidence",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/local_personnel.py",
+   "output": "data/local_personnel.json",
+   "reads": "evidence",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/person_or_place.py",
+   "output": "data/person_or_place.json",
+   "reads": "evidence",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/sigla_additions.py",
+   "output": "data/sigla_web.json",
+   "reads": "objects",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/sigla_manifest_words.py",
+   "output": "data/sigla_words.json",
+   "reads": "objects",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/term_arithmetic.py",
+   "output": "data/term_arithmetic.json",
+   "reads": "evidence",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/term_fingerprint.py",
+   "output": "data/term_fingerprint.json",
+   "reads": "evidence",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/untyped_recurring.py",
+   "output": "data/untyped_recurring.json",
+   "reads": "evidence",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/co/w13_place_sources.py",
+   "output": "data/w13_place_sources.json",
+   "reads": "evidence",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/disc_fit_all.py",
+   "output": "data/disc_fit_all.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/disc_heldout.py",
+   "output": "data/disc_heldout.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/disc_words.py",
+   "output": "data/disc_words.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/greek_derivation.py",
+   "output": "data/greek_derivation.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/affix_matched.py",
+   "output": "data/affix_matched.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/archive_composition.py",
+   "output": "data/archive_composition.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/channel_ablation.py",
+   "output": "data/channel_ablation.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/cypriot_transfer.py",
+   "output": "data/cypriot_transfer.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/genre_check.py",
+   "output": "data/genre_check.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/genre_geo.py",
+   "output": "data/genre_geo.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/grammar_matched.py",
+   "output": "data/grammar_matched.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/grammar_robust.py",
+   "output": "data/grammar_robust.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/knossos_time.py",
+   "output": "data/knossos_time.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/language_by_context.py",
+   "output": "data/language_by_context.json",
+   "reads": "corpus objects",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/language_by_layer.py",
+   "output": "data/language_by_layer.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/lexicon_integrated.py",
+   "output": "data/lexicon_integrated.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/minoan_names_map.py",
+   "output": "data/minoan_names_map.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/name_lang.py",
+   "output": "data/name_lang.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/network_graph.py",
+   "output": "data/network_graph.json",
+   "reads": "evidence",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/persons_labeller.py",
+   "output": "data/persons_labeller.json",
+   "reads": "corpus objects",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/sara_te.py",
+   "output": "data/sara_te.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/seal_control.py",
+   "output": "data/seal_control.json",
+   "reads": "objects",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/shared_names_sites.py",
+   "output": "data/shared_names_sites.json",
+   "reads": "evidence",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/sigla_hands.py",
+   "output": "data/sigla_hands.json",
+   "reads": "objects",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/net/spelling_convention.py",
+   "output": "data/spelling_convention.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/robust/rb_alternations_freq.py",
+   "output": "data/alternations_freq.json",
+   "reads": "corpus",
+   "findings": [],
+   "checked": null
+  },
+  {
+   "script": "analysis/robust/rb_vowelposition_eo.py",
+   "output": "data/vowel_position_eo.json",
+   "reads": "objects",
+   "findings": [],
+   "checked": null
+  }
+ ],
+ "rounds": []
+}
