@@ -41,7 +41,21 @@
    "broken": {
     "analysis/net/scribe_seal_khania.py": "fails with a TypeError under either hash seed: an object in data/khania_seals.json has no seal (None) and is not filtered out before the agreement statistic. 'bash paper/rebuild_v3.sh quick' would stop at this step. The stored Khania block of data/scribe_seal.json comes from an earlier run."
    },
-   "next": "fix the Khania step and confirm it reproduces the stored block; find the set-order dependence in specialisation.py (names against terms; persons by 3+ hands), sign_position.py and answerability.py (territory), sort, and report how the paper's quoted numbers move"
+   "next": "fix the Khania step and confirm it reproduces the stored block; find the set-order dependence in specialisation.py (names against terms; persons by 3+ hands), sign_position.py and answerability.py (territory), sort, and report how the paper's quoted numbers move",
+   "correction": "Round 2: the three changed outputs are NOT hash-order effects. Rerun with PYTHONHASHSEED=0 they give the same new values, so the stored files were stale against inputs changed after they were made (the evidence store rebuilt 10-12 Dec; the corpus corrected 10 Dec). All 26 working quick steps are independent of the hash seed."
+  },
+  {
+   "round": 2,
+   "stale_refreshed": {
+    "data/specialisation.json": "names_vs_terms_HT names 0.053 -> 0.127, terms 0.064 -> 0.088 (kinds from the evidence store, rebuilt since) and persons_by_3plus_hands 7 -> 6; none of these fields is read by the paper (Fig. 2C takes names and terms from persons_labeller_strict.json)",
+    "data/sign_position.json": "two sign rows by one word; rho for word-initial use 0.676 -> 0.677 (the paper prints 0.68)",
+    "data/answerability.json": "territory at 2x: power 0.40 -> 0.35, one point of Fig. 1A; not quoted in the text"
+   },
+   "paper": "No quoted number moves. paper/fig_answer.pdf rebuilt (one point), science-v3.pdf rebuilt (17 pages), check_v3.py 39 of 39. The venv has no matplotlib; the figure was built with /usr/local/bin/python3 (matplotlib 3.10.8, not the 3.11.2 named in rebuild_v3.sh); the other figures were left as committed.",
+   "fixed": {
+    "analysis/net/scribe_seal_khania.py": "14 of 113 Khania objects in data/khania_seals.json have no seal; they are now left out before the agreement statistic. The fixed step reproduces the stored Khania block of data/scribe_seal.json with 0 differences."
+   },
+   "left": "the 12 slow steps of rebuild_v3.sh (answerability grammar, classes, polity; language_test; litfree; channel_ablation; office_test; position_entropy; vowel_position; cypriot_profiles; factors) for staleness against current inputs"
   }
  ]
 }

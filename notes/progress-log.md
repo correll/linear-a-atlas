@@ -1203,3 +1203,4 @@
 - 14 Dec: Z308: no pair of sites shares ligatures beyond size (HT/Khania 13 vs 28.6 expected); no hub. Next: audit of Z285-Z308.
 - 14 Dec: audit of Z285-Z308: 20 of 24 reruns identical; z293 non-deterministic (set order; python -I ignores PYTHONHASHSEED), fixed, headline unchanged; three files had hand-added fields (noted). Next: hash-order audit of the paper's scripts.
 - 14 Dec: hash audit 1: paper rebuild is deterministic (no -I, seed 0); under another hash seed 3 of 27 quick outputs change (Fig. 2C names share 0.053 vs 0.127; rho 0.676 vs 0.677; territory power 0.40 vs 0.35); scribe_seal_khania.py crashes (seal None).
+- 14 Dec: hash audit 2 (corrects 1): the three changed paper outputs were stale files, not hash order; refreshed (no quoted number moves; Fig. 1A one point 0.40 -> 0.35); Khania seal step fixed and reproduces its stored block; check 39/39.

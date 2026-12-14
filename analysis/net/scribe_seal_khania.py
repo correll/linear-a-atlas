@@ -10,7 +10,7 @@ DRAWS = int(os.environ.get("DRAWS", 2000))
 S = json.load(open(ROOT + "/data/khania_seals.json"))["objects"]
 def hand(s): return re.sub(r"^H Wc", "KH Wc", s).replace("KH Wa Scribe", "KH Scribe").replace("KH Wc Scribe", "KH Scribe")
 KH = [dict(id=o["id"], seal=S[o["id"]]["seal"], scribe=hand(o["scribe"]), object=o["object"]) for o in O
-      if o.get("site") == "Khania" and o.get("scribe") and o["id"] in S]
+      if o.get("site") == "Khania" and o.get("scribe") and o["id"] in S and S[o["id"]].get("seal")]   # objects whose seal is not recorded are left out
 seals = collections.defaultdict(set); hands = collections.defaultdict(set); cnt = collections.Counter(x["seal"] for x in KH)
 for x in KH: seals[x["seal"]].add(x["scribe"]); hands[x["scribe"]].add(x["seal"])
 k = float(kap([x["seal"] for x in KH], [x["scribe"] for x in KH]))
