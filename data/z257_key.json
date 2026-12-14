@@ -1,0 +1,11 @@
+{
+ "test": "Z257 weighted pooling of the Z256 channels, weights chosen by nested leave-one-sign-out",
+ "date": "2026-12-13",
+ "why": "Z256: the unweighted product of cribs, sign company and alternations is overconfident and no better than cribs alone. A log-linear pool with learned weights is the standard remedy for double counting (tempered likelihoods).",
+ "design": "Same 50 known signs, channels and add-one prior as Z256 (analysis/co/z256.py, executed up to its permutation null). Pool: p(c) proportional to prior(c)^(1 - sum w) * prod_k p_k(c)^w_k, w_k in {0, 0.25, 0.5, 1} for CRIB, COMPANY, ALT (64 settings). Nested: for each held-out sign X, choose the setting with the best mean log probability of the true consonant on the other 49 signs, then score X with it.",
+ "predictions": {
+  "P1": "Nested pooled mean log probability of the true consonant beats CRIB alone (w = 1, 0, 0) on the same 50 signs; paired sign-flip test over signs, one-sided p < 0.05 (10,000 flips).",
+  "P2": "Nested pooled top-1 accuracy at least CRIB alone's 12 of 50.",
+  "P3": "Reported: the setting chosen most often, and reliability by top probability (0-0.3, 0.3-0.5, 0.5-1). Undeciphered-sign posteriors with the chosen setting only if P1 holds."
+ }
+}
