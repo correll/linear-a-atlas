@@ -1,0 +1,128 @@
+{
+ "test": "Z312",
+ "unit_rate": 0.634,
+ "arms": {
+  "all units pooled": {
+   "units": 353,
+   "words": 54,
+   "stated_mean": 0.766,
+   "observed": 0.756,
+   "stated_minus_observed": 0.01,
+   "gap_ci95": [
+    -0.062,
+    0.099
+   ],
+   "agree": {
+    "units": 107,
+    "right": 0.925
+   },
+   "conflict": {
+    "units": 99,
+    "right": 0.606
+   },
+   "perm_mean": 0.232,
+   "p": 9.999000099990002e-05,
+   "units_80": 193,
+   "words_80": 22,
+   "stated_mean_80": 0.942,
+   "observed_80": 0.933,
+   "observed_80_ci95": [
+    0.798,
+    1.0
+   ],
+   "verdict": "CALIBRATED"
+  },
+  "usage + list (no unit list)": {
+   "units": 92,
+   "words": 27,
+   "stated_mean": 0.595,
+   "observed": 0.609,
+   "stated_minus_observed": -0.014,
+   "gap_ci95": [
+    -0.153,
+    0.129
+   ],
+   "agree": {
+    "units": 30,
+    "right": 0.733
+   },
+   "conflict": {
+    "units": 62,
+    "right": 0.548
+   },
+   "perm_mean": 0.368,
+   "p": 0.019498050194980503,
+   "units_80": 13,
+   "words_80": 7,
+   "stated_mean_80": 0.892,
+   "observed_80": 0.846,
+   "observed_80_ci95": [
+    0.455,
+    1.0
+   ],
+   "verdict": "UNDERPOWERED"
+  },
+  "usage + list + unit list": {
+   "units": 114,
+   "words": 19,
+   "stated_mean": 0.876,
+   "observed": 0.904,
+   "stated_minus_observed": -0.028,
+   "gap_ci95": [
+    -0.078,
+    0.039
+   ],
+   "agree": {
+    "units": 77,
+    "right": 1.0
+   },
+   "conflict": {
+    "units": 37,
+    "right": 0.703
+   },
+   "perm_mean": 0.221,
+   "p": 9.999000099990002e-05,
+   "units_80": 87,
+   "words_80": 13,
+   "stated_mean_80": 0.975,
+   "observed_80": 1.0,
+   "observed_80_ci95": [
+    1.0,
+    1.0
+   ],
+   "verdict": "CALIBRATED"
+  },
+  "usage + unit list (no list vote)": {
+   "units": 147,
+   "words": 24,
+   "stated_mean": 0.788,
+   "observed": 0.735,
+   "stated_minus_observed": 0.054,
+   "gap_ci95": [
+    -0.073,
+    0.228
+   ],
+   "agree": {
+    "units": 0,
+    "right": null
+   },
+   "conflict": {
+    "units": 0,
+    "right": null
+   },
+   "perm_mean": 0.224,
+   "p": 9.999000099990002e-05,
+   "units_80": 93,
+   "words_80": 11,
+   "stated_mean_80": 0.917,
+   "observed_80": 0.882,
+   "observed_80_ci95": [
+    0.641,
+    1.0
+   ],
+   "verdict": "CALIBRATED"
+  },
+  "units_file": "data/z312_units.json"
+ },
+ "reading": "No overconfidence found (the prediction of overconfidence for usage + list was wrong). Among units stated at 0.8+: usage + unit list 0.88 observed against 0.92 stated (11 words; CALIBRATED), usage + list + unit list 1.00 against 0.98 (13 words; CALIBRATED), usage + list 0.85 against 0.89 (7 words; UNDERPOWERED, decides nothing), pooled 0.93 against 0.94 (22 words). Over all units stated minus observed is within +-0.06 in every arm. When usage and list disagree the best kind is right 0.55-0.70 against 0.73-1.00 when they agree. Limits: 54 distinct Linear B words; pairs with anchor or bench rows cannot be checked on Linear B."
+}

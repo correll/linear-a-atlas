@@ -10,12 +10,8 @@
     "p": 0.0015,
     "examples": [
      [
-      "TA-U",
-      "TA-U-RO"
-     ],
-     [
-      "KU-KA",
-      "KU-KA-RO"
+      "A-DA-RA",
+      "A-DA-RA-RO"
      ],
      [
       "DI-DE",
@@ -26,20 +22,24 @@
       "JA-SA-RO"
      ],
      [
-      "PA-JA",
-      "PA-JA-RO"
-     ],
-     [
-      "WI-DU",
-      "WI-DU-RO"
-     ],
-     [
       "KA-SA",
       "KA-SA-RO"
      ],
      [
       "KI-DA",
       "KI-DA-RO"
+     ],
+     [
+      "KU-KA",
+      "KU-KA-RO"
+     ],
+     [
+      "KU-PA",
+      "KU-PA-RO"
+     ],
+     [
+      "MI-JA",
+      "MI-JA-RO"
      ]
     ]
    },
@@ -50,76 +50,36 @@
     "p": 0.008,
     "examples": [
      [
-      "PA-RA",
-      "PA-RA-["
+      "A-DU",
+      "A-DU-["
+     ],
+     [
+      "A-NU",
+      "A-NU-["
      ],
      [
       "A-PA",
       "A-PA-["
      ],
      [
-      "TA-PA",
-      "TA-PA-["
+      "DA-I",
+      "DA-I-["
      ],
      [
       "JA-SA",
       "JA-SA-["
      ],
      [
-      "A-DU",
-      "A-DU-["
-     ],
-     [
       "KA-SA",
       "KA-SA-["
      ],
      [
-      "DA-I",
-      "DA-I-["
-     ],
-     [
-      "A-NU",
-      "A-NU-["
-     ]
-    ]
-   },
-   {
-    "added": "TO",
-    "observed": 9,
-    "expected": 3.2,
-    "p": 0.0025,
-    "examples": [
-     [
-      "JA-RA",
-      "JA-RA-TO"
-     ],
-     [
-      "A-NA",
-      "A-NA-TO"
+      "KU-TA",
+      "KU-TA-["
      ],
      [
       "PA-RA",
-      "PA-RA-TO"
-     ],
-     [
-      "PU-KO",
-      "PU-KO-TO"
-     ],
-     [
-      "SI-NI",
-      "SI-NI-TO"
-     ],
-     [
-      "MI-KA",
-      "MI-KA-TO"
-     ],
-     [
-      "KA-SA",
-      "KA-SA-TO"
-     ],
-     [
-      "A-NU",
-      "A-NU-TO"
+      "PA-RA-["
      ]
     ]
    },
@@ -130,26 +90,6 @@
     "p": 0.0025,
     "examples": [
      [
-      "RU-MA",
-      "RU-MA-NO"
-     ],
-     [
-      "KA-RU",
-      "KA-RU-NO"
-     ],
-     [
-      "KU-KA",
-      "KU-KA-NO"
-     ],
-     [
-      "TA-PA",
-      "TA-PA-NO"
-     ],
-     [
-      "KU-RA",
-      "KU-RA-NO"
-     ],
-     [
       "A-TA",
       "A-TA-NO"
      ],
@@ -158,8 +98,68 @@
       "DA-WA-NO"
      ],
      [
+      "KA-RU",
+      "KA-RU-NO"
+     ],
+     [
       "KA-SA",
       "KA-SA-NO"
+     ],
+     [
+      "KI-TA",
+      "KI-TA-NO"
+     ],
+     [
+      "KU-KA",
+      "KU-KA-NO"
+     ],
+     [
+      "KU-RA",
+      "KU-RA-NO"
+     ],
+     [
+      "RU-MA",
+      "RU-MA-NO"
+     ]
+    ]
+   },
+   {
+    "added": "TO",
+    "observed": 9,
+    "expected": 3.2,
+    "p": 0.0025,
+    "examples": [
+     [
+      "A-NA",
+      "A-NA-TO"
+     ],
+     [
+      "A-NU",
+      "A-NU-TO"
+     ],
+     [
+      "JA-RA",
+      "JA-RA-TO"
+     ],
+     [
+      "KA-SA",
+      "KA-SA-TO"
+     ],
+     [
+      "KU-TA",
+      "KU-TA-TO"
+     ],
+     [
+      "MI-KA",
+      "MI-KA-TO"
+     ],
+     [
+      "PA-RA",
+      "PA-RA-TO"
+     ],
+     [
+      "PU-KO",
+      "PU-KO-TO"
      ]
     ]
    },
@@ -170,14 +170,6 @@
     "p": 0.0005,
     "examples": [
      [
-      "A-RI",
-      "A-RI-KO"
-     ],
-     [
-      "DA-RA",
-      "DA-RA-KO"
-     ],
-     [
       "A-NU",
       "A-NU-KO"
      ],
@@ -186,16 +178,24 @@
       "A-RA-KO"
      ],
      [
-      "TU-MA",
-      "TU-MA-KO"
+      "A-RI",
+      "A-RI-KO"
+     ],
+     [
+      "A-TU",
+      "A-TU-KO"
+     ],
+     [
+      "DA-RA",
+      "DA-RA-KO"
      ],
      [
       "QA-SA",
       "QA-SA-KO"
      ],
      [
-      "A-TU",
-      "A-TU-KO"
+      "TU-MA",
+      "TU-MA-KO"
      ]
     ]
    },
@@ -224,26 +224,6 @@
     ]
    },
    {
-    "added": "KO[",
-    "observed": 3,
-    "expected": 0.38,
-    "p": 0.004,
-    "examples": [
-     [
-      "PU-RA",
-      "PU-RA-KO["
-     ],
-     [
-      "DA-RA",
-      "DA-RA-KO["
-     ],
-     [
-      "A-DA-RA",
-      "A-DA-RA-KO["
-     ]
-    ]
-   },
-   {
     "added": "JA",
     "observed": 3,
     "expected": 1.56,
@@ -264,6 +244,26 @@
     ]
    },
    {
+    "added": "KO[",
+    "observed": 3,
+    "expected": 0.38,
+    "p": 0.004,
+    "examples": [
+     [
+      "A-DA-RA",
+      "A-DA-RA-KO["
+     ],
+     [
+      "DA-RA",
+      "DA-RA-KO["
+     ],
+     [
+      "PU-RA",
+      "PU-RA-KO["
+     ]
+    ]
+   },
+   {
     "added": "MO",
     "observed": 3,
     "expected": 1.12,
@@ -274,44 +274,12 @@
       "A-NE-MO"
      ],
      [
-      "DA-TA-RA",
-      "DA-TA-RA-MO"
-     ],
-     [
       "A-NU",
       "A-NU-MO"
-     ]
-    ]
-   },
-   {
-    "added": "WO",
-    "observed": 2,
-    "expected": 0.97,
-    "p": 0.2424,
-    "examples": [
-     [
-      "ME-ZA",
-      "ME-ZA-WO"
      ],
      [
-      "A-RI-JA",
-      "A-RI-JA-WO"
-     ]
-    ]
-   },
-   {
-    "added": "QO",
-    "observed": 2,
-    "expected": 0.46,
-    "p": 0.0735,
-    "examples": [
-     [
-      "TA-RA",
-      "TA-RA-QO"
-     ],
-     [
-      "MI-TA",
-      "MI-TA-QO"
+      "DA-TA-RA",
+      "DA-TA-RA-MO"
      ]
     ]
    },
@@ -348,18 +316,18 @@
     ]
    },
    {
-    "added": "ṬỌ[",
+    "added": "QO",
     "observed": 2,
     "expected": 0.46,
     "p": 0.0735,
     "examples": [
      [
-      "A-PA",
-      "A-PA-ṬỌ["
+      "MI-TA",
+      "MI-TA-QO"
      ],
      [
-      "KU-TA",
-      "KU-TA-ṬỌ["
+      "TA-RA",
+      "TA-RA-QO"
      ]
     ]
    },
@@ -380,50 +348,58 @@
     ]
    },
    {
-    "added": "KA",
-    "observed": 1,
-    "expected": 1.01,
-    "p": 0.6432,
-    "examples": [
-     [
-      "A-NA",
-      "A-NA-KA"
-     ]
-    ]
-   },
-   {
-    "added": "JA[",
-    "observed": 1,
+    "added": "ṬỌ[",
+    "observed": 2,
     "expected": 0.46,
-    "p": 0.3783,
+    "p": 0.0735,
     "examples": [
      [
-      "KA-DI",
-      "KA-DI-JA["
+      "A-PA",
+      "A-PA-ṬỌ["
+     ],
+     [
+      "KU-TA",
+      "KU-TA-ṬỌ["
      ]
     ]
    },
    {
-    "added": "NU",
-    "observed": 1,
-    "expected": 0.21,
-    "p": 0.1914,
+    "added": "WO",
+    "observed": 2,
+    "expected": 0.97,
+    "p": 0.2424,
     "examples": [
      [
-      "TA-RA",
-      "TA-RA-NU"
+      "A-RI-JA",
+      "A-RI-JA-WO"
+     ],
+     [
+      "ME-ZA",
+      "ME-ZA-WO"
      ]
     ]
    },
    {
-    "added": "]NU",
+    "added": "DA",
     "observed": 1,
-    "expected": 0.1,
-    "p": 0.098,
+    "expected": 0.18,
+    "p": 0.1739,
     "examples": [
      [
-      "TA-RA",
-      "TA-RA-]NU"
+      "SA-MA",
+      "SA-MA-DA"
+     ]
+    ]
+   },
+   {
+    "added": "DWO",
+    "observed": 1,
+    "expected": 0.09,
+    "p": 0.091,
+    "examples": [
+     [
+      "MA-SI",
+      "MA-SI-DWO"
      ]
     ]
    },
@@ -440,26 +416,98 @@
     ]
    },
    {
-    "added": "U",
+    "added": "I[",
     "observed": 1,
-    "expected": 0.95,
-    "p": 0.6087,
+    "expected": 0.2,
+    "p": 0.1879,
     "examples": [
      [
-      "TE-TE",
-      "TE-TE-U"
+      "TU-MA",
+      "TU-MA-I["
      ]
     ]
    },
    {
-    "added": "TI",
+    "added": "JA[",
     "observed": 1,
-    "expected": 0.28,
-    "p": 0.2559,
+    "expected": 0.46,
+    "p": 0.3783,
     "examples": [
      [
-      "PA-ZA",
-      "PA-ZA-TI"
+      "KA-DI",
+      "KA-DI-JA["
+     ]
+    ]
+   },
+   {
+    "added": "JO[",
+    "observed": 1,
+    "expected": 0.6,
+    "p": 0.4628,
+    "examples": [
+     [
+      "A-KA-TA",
+      "A-KA-TA-JO["
+     ]
+    ]
+   },
+   {
+    "added": "J̣Ọ[",
+    "observed": 1,
+    "expected": 0.3,
+    "p": 0.2709,
+    "examples": [
+     [
+      "A-KA-TA",
+      "A-KA-TA-J̣Ọ["
+     ]
+    ]
+   },
+   {
+    "added": "KA",
+    "observed": 1,
+    "expected": 1.01,
+    "p": 0.6432,
+    "examples": [
+     [
+      "A-NA",
+      "A-NA-KA"
+     ]
+    ]
+   },
+   {
+    "added": "KU[",
+    "observed": 1,
+    "expected": 0.1,
+    "p": 0.1044,
+    "examples": [
+     [
+      "PA-RA",
+      "PA-RA-KU["
+     ]
+    ]
+   },
+   {
+    "added": "MA",
+    "observed": 1,
+    "expected": 0.2,
+    "p": 0.1914,
+    "examples": [
+     [
+      "RU-SA",
+      "RU-SA-MA"
+     ]
+    ]
+   },
+   {
+    "added": "MO[",
+    "observed": 1,
+    "expected": 0.28,
+    "p": 0.2534,
+    "examples": [
+     [
+      "DI-KI",
+      "DI-KI-MO["
      ]
     ]
    },
@@ -488,174 +536,6 @@
     ]
    },
    {
-    "added": "KU[",
-    "observed": 1,
-    "expected": 0.1,
-    "p": 0.1044,
-    "examples": [
-     [
-      "PA-RA",
-      "PA-RA-KU["
-     ]
-    ]
-   },
-   {
-    "added": "DA",
-    "observed": 1,
-    "expected": 0.18,
-    "p": 0.1739,
-    "examples": [
-     [
-      "SA-MA",
-      "SA-MA-DA"
-     ]
-    ]
-   },
-   {
-    "added": "ṚỌ[",
-    "observed": 1,
-    "expected": 0.38,
-    "p": 0.3243,
-    "examples": [
-     [
-      "PU-KO",
-      "PU-KO-ṚỌ["
-     ]
-    ]
-   },
-   {
-    "added": "WE[",
-    "observed": 1,
-    "expected": 0.09,
-    "p": 0.086,
-    "examples": [
-     [
-      "KU-RE",
-      "KU-RE-WE["
-     ]
-    ]
-   },
-   {
-    "added": "J̣Ọ[",
-    "observed": 1,
-    "expected": 0.3,
-    "p": 0.2709,
-    "examples": [
-     [
-      "A-KA-TA",
-      "A-KA-TA-J̣Ọ["
-     ]
-    ]
-   },
-   {
-    "added": "JO[",
-    "observed": 1,
-    "expected": 0.6,
-    "p": 0.4628,
-    "examples": [
-     [
-      "A-KA-TA",
-      "A-KA-TA-JO["
-     ]
-    ]
-   },
-   {
-    "added": "ZO",
-    "observed": 1,
-    "expected": 0.37,
-    "p": 0.3143,
-    "examples": [
-     [
-      "NA-KI",
-      "NA-KI-ZO"
-     ]
-    ]
-   },
-   {
-    "added": "WO[",
-    "observed": 1,
-    "expected": 0.1,
-    "p": 0.096,
-    "examples": [
-     [
-      "I-DA",
-      "I-DA-WO["
-     ]
-    ]
-   },
-   {
-    "added": "RO[",
-    "observed": 1,
-    "expected": 0.18,
-    "p": 0.1744,
-    "examples": [
-     [
-      "KU-KA",
-      "KU-KA-RO["
-     ]
-    ]
-   },
-   {
-    "added": "MO[",
-    "observed": 1,
-    "expected": 0.28,
-    "p": 0.2534,
-    "examples": [
-     [
-      "DI-KI",
-      "DI-KI-MO["
-     ]
-    ]
-   },
-   {
-    "added": "QE",
-    "observed": 1,
-    "expected": 0.56,
-    "p": 0.4363,
-    "examples": [
-     [
-      "A-TA",
-      "A-TA-QE"
-     ]
-    ]
-   },
-   {
-    "added": "O",
-    "observed": 1,
-    "expected": 0.2,
-    "p": 0.1949,
-    "examples": [
-     [
-      "WI-PI",
-      "WI-PI-O"
-     ]
-    ]
-   },
-   {
-    "added": "MA",
-    "observed": 1,
-    "expected": 0.2,
-    "p": 0.1914,
-    "examples": [
-     [
-      "RU-SA",
-      "RU-SA-MA"
-     ]
-    ]
-   },
-   {
-    "added": "ṢỌ",
-    "observed": 1,
-    "expected": 0.2,
-    "p": 0.1894,
-    "examples": [
-     [
-      "PA-JA",
-      "PA-JA-ṢỌ"
-     ]
-    ]
-   },
-   {
     "added": "NI",
     "observed": 1,
     "expected": 0.18,
@@ -664,18 +544,6 @@
      [
       "PA-JA",
       "PA-JA-NI"
-     ]
-    ]
-   },
-   {
-    "added": "RE[",
-    "observed": 1,
-    "expected": 0.1,
-    "p": 0.096,
-    "examples": [
-     [
-      "PA-TA",
-      "PA-TA-RE["
      ]
     ]
    },
@@ -692,74 +560,14 @@
     ]
    },
    {
-    "added": "ṚỌ",
+    "added": "NU",
     "observed": 1,
-    "expected": 0.1,
-    "p": 0.1024,
+    "expected": 0.21,
+    "p": 0.1914,
     "examples": [
      [
-      "TE-JA",
-      "TE-JA-ṚỌ"
-     ]
-    ]
-   },
-   {
-    "added": "SE",
-    "observed": 1,
-    "expected": 0.2,
-    "p": 0.1789,
-    "examples": [
-     [
-      "I-KA",
-      "I-KA-SE"
-     ]
-    ]
-   },
-   {
-    "added": "RA",
-    "observed": 1,
-    "expected": 1.35,
-    "p": 0.7511,
-    "examples": [
-     [
-      "DA-I",
-      "DA-I-RA"
-     ]
-    ]
-   },
-   {
-    "added": "PA",
-    "observed": 1,
-    "expected": 0.19,
-    "p": 0.1849,
-    "examples": [
-     [
-      "KI-DA",
-      "KI-DA-PA"
-     ]
-    ]
-   },
-   {
-    "added": "RE",
-    "observed": 1,
-    "expected": 0.28,
-    "p": 0.2624,
-    "examples": [
-     [
-      "I-ZA",
-      "I-ZA-RE"
-     ]
-    ]
-   },
-   {
-    "added": "I[",
-    "observed": 1,
-    "expected": 0.2,
-    "p": 0.1879,
-    "examples": [
-     [
-      "TU-MA",
-      "TU-MA-I["
+      "TA-RA",
+      "TA-RA-NU"
      ]
     ]
    },
@@ -776,14 +584,170 @@
     ]
    },
    {
-    "added": "DWO",
+    "added": "O",
     "observed": 1,
-    "expected": 0.09,
-    "p": 0.091,
+    "expected": 0.2,
+    "p": 0.1949,
     "examples": [
      [
-      "MA-SI",
-      "MA-SI-DWO"
+      "WI-PI",
+      "WI-PI-O"
+     ]
+    ]
+   },
+   {
+    "added": "PA",
+    "observed": 1,
+    "expected": 0.19,
+    "p": 0.1849,
+    "examples": [
+     [
+      "KI-DA",
+      "KI-DA-PA"
+     ]
+    ]
+   },
+   {
+    "added": "QA",
+    "observed": 1,
+    "expected": 0.38,
+    "p": 0.3248,
+    "examples": [
+     [
+      "KI-NU",
+      "KI-NU-QA"
+     ]
+    ]
+   },
+   {
+    "added": "QE",
+    "observed": 1,
+    "expected": 0.56,
+    "p": 0.4363,
+    "examples": [
+     [
+      "A-TA",
+      "A-TA-QE"
+     ]
+    ]
+   },
+   {
+    "added": "RA",
+    "observed": 1,
+    "expected": 1.35,
+    "p": 0.7511,
+    "examples": [
+     [
+      "DA-I",
+      "DA-I-RA"
+     ]
+    ]
+   },
+   {
+    "added": "RE",
+    "observed": 1,
+    "expected": 0.28,
+    "p": 0.2624,
+    "examples": [
+     [
+      "I-ZA",
+      "I-ZA-RE"
+     ]
+    ]
+   },
+   {
+    "added": "RE[",
+    "observed": 1,
+    "expected": 0.1,
+    "p": 0.096,
+    "examples": [
+     [
+      "PA-TA",
+      "PA-TA-RE["
+     ]
+    ]
+   },
+   {
+    "added": "RO[",
+    "observed": 1,
+    "expected": 0.18,
+    "p": 0.1744,
+    "examples": [
+     [
+      "KU-KA",
+      "KU-KA-RO["
+     ]
+    ]
+   },
+   {
+    "added": "ṚỌ",
+    "observed": 1,
+    "expected": 0.1,
+    "p": 0.1024,
+    "examples": [
+     [
+      "TE-JA",
+      "TE-JA-ṚỌ"
+     ]
+    ]
+   },
+   {
+    "added": "ṚỌ[",
+    "observed": 1,
+    "expected": 0.38,
+    "p": 0.3243,
+    "examples": [
+     [
+      "PU-KO",
+      "PU-KO-ṚỌ["
+     ]
+    ]
+   },
+   {
+    "added": "SA",
+    "observed": 1,
+    "expected": 0.28,
+    "p": 0.2584,
+    "examples": [
+     [
+      "KU-PA",
+      "KU-PA-SA"
+     ]
+    ]
+   },
+   {
+    "added": "SE",
+    "observed": 1,
+    "expected": 0.2,
+    "p": 0.1789,
+    "examples": [
+     [
+      "I-KA",
+      "I-KA-SE"
+     ]
+    ]
+   },
+   {
+    "added": "ṢỌ",
+    "observed": 1,
+    "expected": 0.2,
+    "p": 0.1894,
+    "examples": [
+     [
+      "PA-JA",
+      "PA-JA-ṢỌ"
+     ]
+    ]
+   },
+   {
+    "added": "TI",
+    "observed": 1,
+    "expected": 0.28,
+    "p": 0.2559,
+    "examples": [
+     [
+      "PA-ZA",
+      "PA-ZA-TI"
      ]
     ]
    },
@@ -824,26 +788,62 @@
     ]
    },
    {
-    "added": "SA",
+    "added": "U",
     "observed": 1,
-    "expected": 0.28,
-    "p": 0.2584,
+    "expected": 0.95,
+    "p": 0.6087,
     "examples": [
      [
-      "KU-PA",
-      "KU-PA-SA"
+      "TE-TE",
+      "TE-TE-U"
      ]
     ]
    },
    {
-    "added": "QA",
+    "added": "WE[",
     "observed": 1,
-    "expected": 0.38,
-    "p": 0.3248,
+    "expected": 0.09,
+    "p": 0.086,
     "examples": [
      [
-      "KI-NU",
-      "KI-NU-QA"
+      "KU-RE",
+      "KU-RE-WE["
+     ]
+    ]
+   },
+   {
+    "added": "WO[",
+    "observed": 1,
+    "expected": 0.1,
+    "p": 0.096,
+    "examples": [
+     [
+      "I-DA",
+      "I-DA-WO["
+     ]
+    ]
+   },
+   {
+    "added": "ZO",
+    "observed": 1,
+    "expected": 0.37,
+    "p": 0.3143,
+    "examples": [
+     [
+      "NA-KI",
+      "NA-KI-ZO"
+     ]
+    ]
+   },
+   {
+    "added": "]NU",
+    "observed": 1,
+    "expected": 0.1,
+    "p": 0.098,
+    "examples": [
+     [
+      "TA-RA",
+      "TA-RA-]NU"
      ]
     ]
    }
@@ -860,24 +860,24 @@
     "p": 0.1124,
     "examples": [
      [
-      "PU-RA",
-      "PU-RA-TA"
-     ],
-     [
       "A-PA",
       "A-PA-TA"
+     ],
+     [
+      "MA-RI",
+      "MA-RI-TA"
      ],
      [
       "MI-KA",
       "MI-KA-TA"
      ],
      [
-      "SI-RA",
-      "SI-RA-TA"
+      "PU-RA",
+      "PU-RA-TA"
      ],
      [
-      "MA-RI",
-      "MA-RI-TA"
+      "SI-RA",
+      "SI-RA-TA"
      ]
     ]
    },
@@ -888,60 +888,60 @@
     "p": 0.1119,
     "examples": [
      [
-      "TA-RA",
-      "TA-RA-TO"
-     ],
-     [
-      "WI-SA",
-      "WI-SA-TO"
+      "A-RI-JA",
+      "A-RI-JA-TO"
      ],
      [
       "KO-RU",
       "KO-RU-TO"
      ],
      [
-      "A-RI-JA",
-      "A-RI-JA-TO"
+      "TA-RA",
+      "TA-RA-TO"
+     ],
+     [
+      "WI-SA",
+      "WI-SA-TO"
      ]
     ]
    },
    {
-    "added": "[",
+    "added": "JA",
     "observed": 3,
-    "expected": 1.23,
-    "p": 0.1219,
+    "expected": 1.84,
+    "p": 0.2764,
     "examples": [
      [
-      "TA-RA",
-      "TA-RA-["
+      "A-RE",
+      "A-RE-JA"
      ],
      [
       "PA-RA",
-      "PA-RA-["
+      "PA-RA-JA"
      ],
      [
-      "A-RE",
-      "A-RE-["
+      "TE-RI",
+      "TE-RI-JA"
      ]
     ]
    },
    {
-    "added": "WO",
+    "added": "KO",
     "observed": 3,
-    "expected": 2.05,
-    "p": 0.3488,
+    "expected": 1.65,
+    "p": 0.2299,
     "examples": [
      [
-      "A-RI",
-      "A-RI-WO"
+      "A-TU",
+      "A-TU-KO"
      ],
      [
-      "PU-KO",
-      "PU-KO-WO"
+      "PA-RA",
+      "PA-RA-KO"
      ],
      [
-      "MA-RE",
-      "MA-RE-WO"
+      "RI-JA",
+      "RI-JA-KO"
      ]
     ]
    },
@@ -956,52 +956,12 @@
       "E-KA-RA"
      ],
      [
-      "SA-MA",
-      "SA-MA-RA"
-     ],
-     [
       "KI-NU",
       "KI-NU-RA"
-     ]
-    ]
-   },
-   {
-    "added": "JA",
-    "observed": 3,
-    "expected": 1.84,
-    "p": 0.2764,
-    "examples": [
-     [
-      "PA-RA",
-      "PA-RA-JA"
      ],
      [
-      "TE-RI",
-      "TE-RI-JA"
-     ],
-     [
-      "A-RE",
-      "A-RE-JA"
-     ]
-    ]
-   },
-   {
-    "added": "KO",
-    "observed": 3,
-    "expected": 1.65,
-    "p": 0.2299,
-    "examples": [
-     [
-      "PA-RA",
-      "PA-RA-KO"
-     ],
-     [
-      "RI-JA",
-      "RI-JA-KO"
-     ],
-     [
-      "A-TU",
-      "A-TU-KO"
+      "SA-MA",
+      "SA-MA-RA"
      ]
     ]
    },
@@ -1012,12 +972,12 @@
     "p": 0.3593,
     "examples": [
      [
-      "PU-KO",
-      "PU-KO-RO"
-     ],
-     [
       "A-RE",
       "A-RE-RO"
+     ],
+     [
+      "PU-KO",
+      "PU-KO-RO"
      ],
      [
       "TA-TA",
@@ -1026,18 +986,42 @@
     ]
    },
    {
-    "added": "TE",
-    "observed": 2,
-    "expected": 0.89,
-    "p": 0.2179,
+    "added": "WO",
+    "observed": 3,
+    "expected": 2.05,
+    "p": 0.3488,
     "examples": [
      [
-      "I-JA",
-      "I-JA-TE"
+      "A-RI",
+      "A-RI-WO"
      ],
      [
-      "A-DE",
-      "A-DE-TE"
+      "MA-RE",
+      "MA-RE-WO"
+     ],
+     [
+      "PU-KO",
+      "PU-KO-WO"
+     ]
+    ]
+   },
+   {
+    "added": "[",
+    "observed": 3,
+    "expected": 1.23,
+    "p": 0.1219,
+    "examples": [
+     [
+      "A-RE",
+      "A-RE-["
+     ],
+     [
+      "PA-RA",
+      "PA-RA-["
+     ],
+     [
+      "TA-RA",
+      "TA-RA-["
      ]
     ]
    },
@@ -1048,12 +1032,44 @@
     "p": 0.8361,
     "examples": [
      [
-      "PA-RA",
-      "PA-RA-JO"
-     ],
-     [
       "A-KA-TA",
       "A-KA-TA-JO"
+     ],
+     [
+      "PA-RA",
+      "PA-RA-JO"
+     ]
+    ]
+   },
+   {
+    "added": "RO2",
+    "observed": 2,
+    "expected": 0.38,
+    "p": 0.057,
+    "examples": [
+     [
+      "KU-PA",
+      "KU-PA-RO2"
+     ],
+     [
+      "KU-RO",
+      "KU-RO-RO2"
+     ]
+    ]
+   },
+   {
+    "added": "TE",
+    "observed": 2,
+    "expected": 0.89,
+    "p": 0.2179,
+    "examples": [
+     [
+      "A-DE",
+      "A-DE-TE"
+     ],
+     [
+      "I-JA",
+      "I-JA-TE"
      ]
     ]
    },
@@ -1074,42 +1090,98 @@
     ]
    },
    {
-    "added": "RO2",
-    "observed": 2,
-    "expected": 0.38,
-    "p": 0.057,
+    "added": "A2",
+    "observed": 1,
+    "expected": 0.65,
+    "p": 0.4968,
     "examples": [
      [
-      "KU-RO",
-      "KU-RO-RO2"
-     ],
-     [
-      "KU-PA",
-      "KU-PA-RO2"
+      "O-DA",
+      "O-DA-A2"
      ]
     ]
    },
    {
-    "added": "RA2",
+    "added": "A2⌞",
+    "observed": 1,
+    "expected": 0.08,
+    "p": 0.085,
+    "examples": [
+     [
+      "O-DA",
+      "O-DA-A2⌞"
+     ]
+    ]
+   },
+   {
+    "added": "E",
+    "observed": 1,
+    "expected": 0.39,
+    "p": 0.3363,
+    "examples": [
+     [
+      "A-SE",
+      "A-SE-E"
+     ]
+    ]
+   },
+   {
+    "added": "JA[",
     "observed": 1,
     "expected": 0.1,
-    "p": 0.095,
+    "p": 0.1034,
     "examples": [
      [
-      "O-TI",
-      "O-TI-RA2"
+      "A-MI",
+      "A-MI-JA["
      ]
     ]
    },
    {
-    "added": "NE",
+    "added": "JA⌞",
     "observed": 1,
-    "expected": 0.3,
-    "p": 0.2739,
+    "expected": 0.1,
+    "p": 0.1034,
     "examples": [
      [
-      "ME-ZA",
-      "ME-ZA-NE"
+      "KA-NE",
+      "KA-NE-JA⌞"
+     ]
+    ]
+   },
+   {
+    "added": "J̣Ạ",
+    "observed": 1,
+    "expected": 0.19,
+    "p": 0.1794,
+    "examples": [
+     [
+      "PA-RA",
+      "PA-RA-J̣Ạ"
+     ]
+    ]
+   },
+   {
+    "added": "KE",
+    "observed": 1,
+    "expected": 0.19,
+    "p": 0.1814,
+    "examples": [
+     [
+      "KA-RU",
+      "KA-RU-KE"
+     ]
+    ]
+   },
+   {
+    "added": "KU",
+    "observed": 1,
+    "expected": 0.09,
+    "p": 0.092,
+    "examples": [
+     [
+      "PA-RA",
+      "PA-RA-KU"
      ]
     ]
    },
@@ -1126,6 +1198,30 @@
     ]
    },
    {
+    "added": "NE",
+    "observed": 1,
+    "expected": 0.3,
+    "p": 0.2739,
+    "examples": [
+     [
+      "ME-ZA",
+      "ME-ZA-NE"
+     ]
+    ]
+   },
+   {
+    "added": "NO",
+    "observed": 1,
+    "expected": 1.19,
+    "p": 0.7141,
+    "examples": [
+     [
+      "KO-RU",
+      "KO-RU-NO"
+     ]
+    ]
+   },
+   {
     "added": "NU",
     "observed": 1,
     "expected": 0.1,
@@ -1134,6 +1230,30 @@
      [
       "TA-RA",
       "TA-RA-NU"
+     ]
+    ]
+   },
+   {
+    "added": "O",
+    "observed": 1,
+    "expected": 0.68,
+    "p": 0.5167,
+    "examples": [
+     [
+      "A-NE",
+      "A-NE-O"
+     ]
+    ]
+   },
+   {
+    "added": "PI",
+    "observed": 1,
+    "expected": 0.88,
+    "p": 0.6002,
+    "examples": [
+     [
+      "KA-RU",
+      "KA-RU-PI"
      ]
     ]
    },
@@ -1162,74 +1282,14 @@
     ]
    },
    {
-    "added": "ẈẸ[",
+    "added": "RA2",
     "observed": 1,
-    "expected": 0.09,
-    "p": 0.0905,
+    "expected": 0.1,
+    "p": 0.095,
     "examples": [
      [
-      "WI-JA",
-      "WI-JA-ẈẸ["
-     ]
-    ]
-   },
-   {
-    "added": "KU",
-    "observed": 1,
-    "expected": 0.09,
-    "p": 0.092,
-    "examples": [
-     [
-      "PA-RA",
-      "PA-RA-KU"
-     ]
-    ]
-   },
-   {
-    "added": "]KO",
-    "observed": 1,
-    "expected": 0.09,
-    "p": 0.092,
-    "examples": [
-     [
-      "PA-RA",
-      "PA-RA-]KO"
-     ]
-    ]
-   },
-   {
-    "added": "J̣Ạ",
-    "observed": 1,
-    "expected": 0.19,
-    "p": 0.1794,
-    "examples": [
-     [
-      "PA-RA",
-      "PA-RA-J̣Ạ"
-     ]
-    ]
-   },
-   {
-    "added": "E",
-    "observed": 1,
-    "expected": 0.39,
-    "p": 0.3363,
-    "examples": [
-     [
-      "A-SE",
-      "A-SE-E"
-     ]
-    ]
-   },
-   {
-    "added": "SO",
-    "observed": 1,
-    "expected": 0.56,
-    "p": 0.4488,
-    "examples": [
-     [
-      "PU-KO",
-      "PU-KO-SO"
+      "O-TI",
+      "O-TI-RA2"
      ]
     ]
    },
@@ -1246,110 +1306,26 @@
     ]
    },
    {
-    "added": "KE",
+    "added": "SO",
     "observed": 1,
-    "expected": 0.19,
-    "p": 0.1814,
+    "expected": 0.56,
+    "p": 0.4488,
     "examples": [
      [
-      "KA-RU",
-      "KA-RU-KE"
+      "PU-KO",
+      "PU-KO-SO"
      ]
     ]
    },
    {
-    "added": "PI",
+    "added": "U",
     "observed": 1,
-    "expected": 0.88,
-    "p": 0.6002,
+    "expected": 1.42,
+    "p": 0.7551,
     "examples": [
      [
-      "KA-RU",
-      "KA-RU-PI"
-     ]
-    ]
-   },
-   {
-    "added": "A2⌞",
-    "observed": 1,
-    "expected": 0.08,
-    "p": 0.085,
-    "examples": [
-     [
-      "O-DA",
-      "O-DA-A2⌞"
-     ]
-    ]
-   },
-   {
-    "added": "A2",
-    "observed": 1,
-    "expected": 0.65,
-    "p": 0.4968,
-    "examples": [
-     [
-      "O-DA",
-      "O-DA-A2"
-     ]
-    ]
-   },
-   {
-    "added": "]A2",
-    "observed": 1,
-    "expected": 0.08,
-    "p": 0.085,
-    "examples": [
-     [
-      "O-DA",
-      "O-DA-]A2"
-     ]
-    ]
-   },
-   {
-    "added": "O",
-    "observed": 1,
-    "expected": 0.68,
-    "p": 0.5167,
-    "examples": [
-     [
-      "A-NE",
-      "A-NE-O"
-     ]
-    ]
-   },
-   {
-    "added": "]TA",
-    "observed": 1,
-    "expected": 0.18,
-    "p": 0.1719,
-    "examples": [
-     [
-      "MI-KA",
-      "MI-KA-]TA"
-     ]
-    ]
-   },
-   {
-    "added": "JA⌞",
-    "observed": 1,
-    "expected": 0.1,
-    "p": 0.1034,
-    "examples": [
-     [
-      "KA-NE",
-      "KA-NE-JA⌞"
-     ]
-    ]
-   },
-   {
-    "added": "NO",
-    "observed": 1,
-    "expected": 1.19,
-    "p": 0.7141,
-    "examples": [
-     [
-      "KO-RU",
-      "KO-RU-NO"
+      "WA-TE",
+      "WA-TE-U"
      ]
     ]
    },
@@ -1366,26 +1342,50 @@
     ]
    },
    {
-    "added": "JA[",
+    "added": "ẈẸ[",
     "observed": 1,
-    "expected": 0.1,
-    "p": 0.1034,
+    "expected": 0.09,
+    "p": 0.0905,
     "examples": [
      [
-      "A-MI",
-      "A-MI-JA["
+      "WI-JA",
+      "WI-JA-ẈẸ["
      ]
     ]
    },
    {
-    "added": "U",
+    "added": "]A2",
     "observed": 1,
-    "expected": 1.42,
-    "p": 0.7551,
+    "expected": 0.08,
+    "p": 0.085,
     "examples": [
      [
-      "WA-TE",
-      "WA-TE-U"
+      "O-DA",
+      "O-DA-]A2"
+     ]
+    ]
+   },
+   {
+    "added": "]KO",
+    "observed": 1,
+    "expected": 0.09,
+    "p": 0.092,
+    "examples": [
+     [
+      "PA-RA",
+      "PA-RA-]KO"
+     ]
+    ]
+   },
+   {
+    "added": "]TA",
+    "observed": 1,
+    "expected": 0.18,
+    "p": 0.1719,
+    "examples": [
+     [
+      "MI-KA",
+      "MI-KA-]TA"
      ]
     ]
    }

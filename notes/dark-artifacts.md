@@ -1,19 +1,21 @@
 # Dark artifacts and the six texts without the formula (9 Dec 2026)
 
-25 artifacts with four or more words have no word read. By what they lack:
+28 artifacts with four or more words have no word read. By what they lack:
 
-- 9 × a short list (under five entries)
-- 6 × words stand between quantities without being entries (headings or qualifiers)
+- 10 × a short list (under five entries)
+- 8 × words stand between quantities without being entries (headings or qualifiers)
 - 6 × not an account
 - 3 × an account without preserved numbers
-- 1 × a long list whose words are only probable names (2 at 50–80%)
+- 1 × a long list whose words are only probable names (11 at 50–80%)
 
 ## Each artifact
 
-- **ZA11** (Zakros, Tablet; 10 words, 11 numbers, 3 damaged). Lacks: a long list whose words are only probable names (2 at 50–80%): one anchor at Zakros would settle them.  
+- **PK1** (Palaikastro, Tablet; 13 words, 13 numbers, 0 damaged). Lacks: a long list whose words are only probable names (11 at 50–80%): one anchor at Palaikastro would settle them.  
+  `‹SI› NE-TI 1 KA-QA 2 A-DU-ZA 1 TA₂-TA-RE 1 TA₂-TI-TE 1 O-KA-MI-ZA-SI-I-NA 1 O-TE-JA 1 RA-NA-TU-SU 1 NI-MI 1 TU-SU 1 MA-TI-ZA-I-TE 1 MA-TE-TI 1 MA-KA-I-TA 1`
+- **TY2** (Tylissos, Tablet; 10 words, 11 numbers, 1 damaged). Lacks: words stand between quantities without being entries (headings or qualifiers): needs the reading of its goods signs or a parallel.  
+  `*309B-*34-PU-PI 500 ‹*309› 290 *309B-KI-PU 50 *309-DA-PU 10 PA-DA-RU *309-JU-KI 100 *309-RI-JU ‹*309› 6 ‹VIR+[?]› 82 *309C-DA-JU 17 *309C-RU-KA 30 *309-RI-WA-JU 160 *309B-RI-JU 250 ‹*309B› 𐝫`
+- **ZA11** (Zakros, Tablet; 10 words, 11 numbers, 3 damaged). Lacks: words stand between quantities without being entries (headings or qualifiers): needs the reading of its goods signs or a parallel.  
   `DI-DI-KO-RA-ME-TA₂ ‹*516› ‹GRA+PA› RA-MA-SI ‹VIN› ¹⁄₂ E-KU-RU 2 ¹⁄₄ ‹JU› 𐝈𐝉 ‹VIN› ¹⁄₂ ‹QE+GRA+PA› 4 KU-PA ‹GRA+PA› 1 PI-*310-A ‹OLIV› 2 𐝫 E-TO-RI ‹*516› SA-*301-RI ‹GRA+PA› 1 I-OLIV 1 I-DE ‹RA› 2 KU-PA ‹GRA+PA› 3 𐝫`
-- **HT24** (Haghia Triada, Tablet; 9 words, 10 numbers, 0 damaged). Lacks: words stand between quantities without being entries (headings or qualifiers): needs the reading of its goods signs or a parallel.  
-  `KU-PA₃-RI-JA KI-MA-RU 6 MA-RU-ME 10 9 ¹⁄₂ MA-RU-ME 6 PA-SA-RI-JA MA-RU-ME RU-I-KO ‹*560› ‹*118› 1 ³⁄₄ SI+ME-KI-*118 1 ³⁄₄ *539-*118 1`
 - **KNZf31** (Knossos, Metal object; 9 words, 0 numbers, 0 damaged). Lacks: not an account: no quantities to place its words; needs a parallel text or a known name.  
   `SI-SI-ZA-NE-*310 DA-DU-MI-NE QA-MI-*47-NA-RA A-WA-PI TE-SU-DE-SE-KE-I A-DA-RA TI-DI-TE-QA-TI TA-SA-ZA TA-TE-I-KE-ZA-RE`
 - **ZA6** (Zakros, Tablet; 9 words, 14 numbers, 0 damaged). Lacks: words stand between quantities without being entries (headings or qualifiers): needs the reading of its goods signs or a parallel.  
@@ -24,6 +26,10 @@
   `‹*326› PA-RA TU-RU-NU-SE-ME ‹GRA› 10 WA-TU-MA-RE ‹GRA+KU› 12 MI-TA ‹GRA+PA› ¹⁄₂ ‹GRA+KU› 6 ‹DI› ‹GRA+KU› 4 MA-RI 𐝫 ‹GRA+KU› 6 VIR+[?]-*329 ‹GRA+KU› 1 ‹RU› 𐝫 ‹GRA+KU› 6 𐝫`
 - **KH5** (Khania, Tablet; 6 words, 5 numbers, 1 damaged). Lacks: a short list (under five entries): the entry-slot evidence does not apply; one known name on it would settle its neighbours.  
   `A-DA-KI-SI-KA A-RA-U-DA WI-SA-SA-NE ‹CYP+E› 2 ‹VINb+WI› 2 WI-NA-DU *301-NA KU-PA-ZU ‹CYP› 3 ≈ ¹⁄₆ ‹NI› 2 𐝆𐝁`
+- **KH6** (Khania, Tablet; 6 words, 12 numbers, 1 damaged). Lacks: a short list (under five entries): the entry-slot evidence does not apply; one known name on it would settle its neighbours.  
+  `‹CYP+D› ¹⁄₂ DI-SI TE-NU-RE KI-SA-NE ‹CYP+D› ¹⁄₂ ‹*347› ‹CYP› ¹⁄₂ RI-TA-JE ‹CYP+D› ‹*21M› 1 ‹CYP+D› ¹⁄₂ ‹MU› 1 ‹PA› ‹RE› ‹*334› 1 ‹CYP+D› ¹⁄₂ PI-SA ‹CYP+D› ¹⁄₂ AU-RE-TE ‹*306› 1 8 ‹CYP› 2 𐝆𐝁`
+- **PE2** (Petras, Tablet; 6 words, 9 numbers, 2 damaged). Lacks: words stand between quantities without being entries (headings or qualifiers): needs the reading of its goods signs or a parallel.  
+  `𐝫 3 ¹⁄₃ RU-PI-*305-MI 1 ¹⁄₈ A-*325-ZA ¹⁄₄ A-RI-PA ¹⁄₄ QA-QA-DA ¹⁄₂ TO-ME ¹⁄₃ TO-*49-RE 1 𐝫`
 - **ZAZb3** (Zakros, Stone vessel; 6 words, 1 numbers, 0 damaged). Lacks: not an account: no quantities to place its words; needs a parallel text or a known name.  
   `‹VIN› 32 DI-DI-KA-SE A-SA-MU-NE A-SE A-TA-I-*301-DE-KA A-RE-PI-RE-NA TI-TI-KU`
 - **ARKH1** (Arkhalkhori, Tablet; 6 words, 4 numbers, 3 damaged). Lacks: a short list (under five entries): the entry-slot evidence does not apply; one known name on it would settle its neighbours.  
@@ -72,6 +78,6 @@
 
 Shared beginnings or endings of two or more signs: none.
 
-Account words inside them: QA-KI-SE-NU-TI: contains or equals the account word(s) NU-TI; U-TI-NU: contains or equals the account word(s) U-TI; RU-DI: contains or equals the account word(s) RU-DI; A-TA-DE: contains or equals the account word(s) A-TA; JA-SA-RA-A-NA-NE: contains or equals the account word(s) JA-SA; DU-RA-RE: contains or equals the account word(s) DU-RA; I-NA-I-DA: contains or equals the account word(s) I-DA; A-DA-RA: contains or equals the account word(s) A-DA, DA-RA; A-MA-WA-SI: contains or equals the account word(s) A-MA
+Account words inside them: A-DA-RA: contains or equals the account word(s) A-DA, DA-RA; A-MA-WA-SI: contains or equals the account word(s) A-MA; A-TA-DE: contains or equals the account word(s) A-TA; DU-RA-RE: contains or equals the account word(s) DU-RA; I-NA-I-DA: contains or equals the account word(s) I-DA; JA-SA-RA-A-NA-NE: contains or equals the account word(s) JA-SA; QA-KI-SE-NU-TI: contains or equals the account word(s) NU-TI; RU-DI: contains or equals the account word(s) RU-DI; U-TI-NU: contains or equals the account word(s) U-TI
 
 Commonest first signs: {'A': 6, 'DA': 2, 'QA': 2, 'TA': 2, 'I': 2, 'SI': 1}; last signs: {'RA': 3, 'TI': 3, 'NE': 2, 'PI': 2, 'RE': 2, 'JA': 2}.

@@ -40,7 +40,7 @@ if __name__ == "__main__":
         while k < min(len(sa), len(sb)) and sa[-1 - k] == sb[-1 - k]: k += 1
         if k >= 2: kob.append(f"{a} / {b} share the ending {'-'.join(sa[len(sa) - k:])}")
     inacc = []
-    for w in set(allw):
+    for w in sorted(set(allw)):   # audit 14 Dec: sorted, the list order followed the hash seed
         s = w.split("-")
         hits = sorted(v for v in adminw if "-" in v and len(v.split("-")) >= 2 and (v == w or (len(s) > len(v.split("-")) and (w.startswith(v + "-") or w.endswith("-" + v)))))
         if hits: inacc.append(f"{w}: contains or equals the account word(s) {', '.join(hits[:4])}")

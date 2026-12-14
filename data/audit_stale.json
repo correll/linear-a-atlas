@@ -280,7 +280,7 @@
    "findings": [
     "discreadings:against"
    ],
-   "checked": null
+   "checked": "NOT YET COMPARED: rerun started 14 Dec in the scratch copy (long random-restart search); result not read"
   },
   {
    "script": "analysis/disc_readings.py",
@@ -289,7 +289,7 @@
    "findings": [
     "discreadings:against"
    ],
-   "checked": null
+   "checked": "NOT YET COMPARED: rerun started 14 Dec in the scratch copy (long random-restart search); result not read"
   },
   {
    "script": "analysis/loanwords.py",
@@ -380,7 +380,7 @@
    "findings": [
     "vocabbench:open"
    ],
-   "checked": null
+   "checked": "NOT YET COMPARED: rerun started 14 Dec in the scratch copy (long random-restart search); result not read"
   },
   {
    "script": "analysis/audit/litfree.py",
@@ -394,133 +394,133 @@
    "output": "data/dark_artifacts.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "STALE and HASH-ORDER DEPENDENT (list order), fixed and refreshed: 28 dark artifacts (was 25), notes/dark-artifacts.md too"
   },
   {
    "script": "analysis/co/e_endings.py",
    "output": "data/e_endings.json",
    "reads": "evidence corpus",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "STALE, refreshed (kind counts per ending follow the corrected store)"
   },
   {
    "script": "analysis/co/genre_concentrated_words.py",
    "output": "data/genre_concentrated_words.json",
    "reads": "evidence",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "STALE, refreshed (two label probabilities)"
   },
   {
    "script": "analysis/co/goods_fields.py",
    "output": "data/goods_fields.json",
    "reads": "evidence corpus",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "STALE and HASH-ORDER DEPENDENT (tie order), fixed and refreshed: persons 8 + name 1 (was 9)"
   },
   {
    "script": "analysis/co/hand_spread_check_la.py",
    "output": "data/hand_spread_check_la.json",
    "reads": "evidence",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "STALE, refreshed: 16 words at 80%+ instead of 17, difference 0.054 (was 0.072), p 0.74; conclusion unchanged"
   },
   {
    "script": "analysis/co/heading_kinds.py",
    "output": "data/heading_kinds.json",
    "reads": "evidence",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "STALE against the evidence store of 12 Dec, refreshed 14 Dec (36 of 218 values; two runs identical)"
   },
   {
    "script": "analysis/co/lexicon_novelty.py",
    "output": "data/lexicon_novelty.json",
    "reads": "evidence",
    "findings": [],
-   "checked": null
+   "checked": "STALE, refreshed with lexicon_novelty_library.py run after it: 157 words at 80%+ compared (was 326)"
   },
   {
    "script": "analysis/co/local_personnel.py",
    "output": "data/local_personnel.json",
    "reads": "evidence",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "STALE, refreshed: Haghia Triada 38 names (was 55), 0.368 against 0.274, p 0.13 (was 0.16); Linear B unchanged"
   },
   {
    "script": "analysis/co/person_or_place.py",
    "output": "data/person_or_place.json",
    "reads": "evidence",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "STALE, refreshed (word lists follow the corrected store)"
   },
   {
    "script": "analysis/co/sigla_additions.py",
    "output": "data/sigla_web.json",
    "reads": "objects",
    "findings": [],
-   "checked": null
+   "checked": "identical (round 6)"
   },
   {
    "script": "analysis/co/sigla_manifest_words.py",
    "output": "data/sigla_words.json",
    "reads": "objects",
    "findings": [],
-   "checked": null
+   "checked": "identical (round 6)"
   },
   {
    "script": "analysis/co/term_arithmetic.py",
    "output": "data/term_arithmetic.json",
    "reads": "evidence",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "STALE, refreshed (3 term flags changed: MI-NU-TE now a term, RE-ZA not)"
   },
   {
    "script": "analysis/co/term_fingerprint.py",
    "output": "data/term_fingerprint.json",
    "reads": "evidence",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "STALE, refreshed (Linear A word list; gate p 0.083, was 0.08)"
   },
   {
    "script": "analysis/co/untyped_recurring.py",
    "output": "data/untyped_recurring.json",
    "reads": "evidence",
    "findings": [],
-   "checked": null
+   "checked": "STALE, refreshed: 56 untyped recurring words (was 35), notes/untyped-recurring.md too"
   },
   {
    "script": "analysis/co/w13_place_sources.py",
    "output": "data/w13_place_sources.json",
    "reads": "evidence",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "STALE, refreshed (the left-out usage factor no longer counted)"
   },
   {
    "script": "analysis/disc_fit_all.py",
    "output": "data/disc_fit_all.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "NOT YET COMPARED: rerun started 14 Dec in the scratch copy (long random-restart search); result not read"
   },
   {
    "script": "analysis/disc_heldout.py",
    "output": "data/disc_heldout.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "NOT YET COMPARED: rerun started 14 Dec in the scratch copy (long random-restart search); result not read"
   },
   {
    "script": "analysis/disc_words.py",
    "output": "data/disc_words.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "NOT RERUN: reads /home/claude/work/disc_text.json, a file outside the repository that is not on this machine"
   },
   {
    "script": "analysis/greek_derivation.py",
    "output": "data/greek_derivation.json",
    "reads": "corpus",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "HASH-ORDER DEPENDENT (example and tie order only; every count and p identical), fixed and refreshed"
   },
   {
    "script": "analysis/net/affix_matched.py",
@@ -625,7 +625,7 @@
    "output": "data/network_graph.json",
    "reads": "evidence",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "STALE, refreshed (436 of 46,108 values: word kinds and probabilities of the corrected store)"
   },
   {
    "script": "analysis/net/persons_labeller.py",
@@ -653,14 +653,14 @@
    "output": "data/shared_names_sites.json",
    "reads": "evidence",
    "findings": [],
-   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
+   "checked": "STALE, refreshed: Haghia Triada names_mean 0.662 (was 0.535), p_low 0.095 (was 0.54); still no region below 0.05, but R1's 'all p > 0.2' no longer holds"
   },
   {
    "script": "analysis/net/sigla_hands.py",
    "output": "data/sigla_hands.json",
    "reads": "objects",
    "findings": [],
-   "checked": null
+   "checked": "NOT RERUN: needs Pillow, which is not installed (owner decision pending)"
   },
   {
    "script": "analysis/net/spelling_convention.py",
@@ -681,7 +681,7 @@
    "output": "data/vowel_position_eo.json",
    "reads": "objects",
    "findings": [],
-   "checked": null
+   "checked": "STALE, refreshed: 325 words (was 315), p 0.11 (was 0.10) for o; conclusion unchanged"
   }
  ],
  "rounds": [
@@ -790,7 +790,33 @@
     "disc_words (error in the scratch copy)",
     "robust/rb_vowelposition_eo (did not report)"
    ],
-   "status": "PAUSED 14 Dec: the owner asked for the paper rewrite. To resume: second-seed run of the 13 differing scripts in the scratch copy, refresh after diff; then stats_more second seed and the 12 scripts that need arguments or outside files."
+   "status": "DONE 14 Dec (owner: finish the audit): the 13 differing scripts rerun twice each in a scratch copy; 11 are stale against the corrected store and deterministic, 2 depended on hash order; all fixed and refreshed after reading the diff. No conclusion changes; three stated numbers move (shared_names_sites, local_personnel, dark artifacts 25 -> 28)."
+  },
+  {
+   "round": 6,
+   "scope": "the 13 scripts never rerun",
+   "identical": [
+    "sigla_additions",
+    "sigla_manifest_words"
+   ],
+   "stale_refreshed": [
+    "rb_vowelposition_eo",
+    "dark_artifacts (also hash-order dependent, fixed)",
+    "untyped_recurring",
+    "lexicon_novelty + lexicon_novelty_library"
+   ],
+   "not_rerun": [
+    "sigla_hands (needs Pillow)",
+    "disc_words (outside file missing)"
+   ],
+   "not_yet_compared": [
+    "disc_rank",
+    "disc_readings",
+    "vocab_bench",
+    "disc_fit_all",
+    "disc_heldout"
+   ],
+   "status": "14 Dec: open only for the five long search scripts and the two that cannot run here."
   }
  ]
 }

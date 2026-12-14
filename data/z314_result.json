@@ -1,0 +1,78 @@
+{
+ "test": "Z314",
+ "linear_a": {
+  "hand": {
+   "documents_with": 190,
+   "anchors_voted": 31,
+   "right": 12,
+   "share_right": 0.387,
+   "null_mean": 0.378,
+   "p": 0.4678,
+   "commonest_class_among_voted": [
+    "person",
+    0.645
+   ],
+   "bin_rates_used": {
+    "1 vote, mixed": 0.279,
+    "1 vote, unanimous": 0.254,
+    "2 votes, mixed": 0.223,
+    "3+ votes, mixed": 0.204
+   },
+   "words_given_a_row": 321,
+   "rows_by_kind": {
+    "person": 176,
+    "transaction": 133,
+    "place": 12
+   },
+   "holds": false
+  },
+  "findspot": {
+   "documents_with": 192,
+   "anchors_voted": 30,
+   "right": 20,
+   "share_right": 0.667,
+   "null_mean": 0.618,
+   "p": 0.2419,
+   "commonest_class_among_voted": [
+    "person",
+    0.667
+   ],
+   "bin_rates_used": {
+    "1 vote, mixed": 0.193,
+    "1 vote, unanimous": 0.206,
+    "2 votes, mixed": 0.232,
+    "3+ votes, mixed": 0.202
+   },
+   "words_given_a_row": 392,
+   "rows_by_kind": {
+    "transaction": 43,
+    "person": 349
+   },
+   "holds": false
+  }
+ },
+ "ledger_effect_scratch": {
+  "rows": [
+   583,
+   1296
+  ],
+  "with_evidence": [
+   381,
+   645
+  ],
+  "something_at_80": [
+   157,
+   149
+  ],
+  "conflicts": [
+   34,
+   141
+  ],
+  "two_or_more_factors": [
+   72,
+   218
+  ],
+  "note": "evidence.py run once in a scratch copy without and with CTXVOTE=1; the run without reproduces the committed ledger exactly"
+ },
+ "reading": "(a) FAILS for both, as predicted. Hand: 12 of 31 known words right (0.39) against 0.38 with hands shuffled (p 0.47), below the person share among them (0.65). Findspot: 20 of 30 (0.67) against 0.62 (p 0.24). (b) With the rows the ledger would gain 713 rows on 264 more words, and LOSE 8 words at 80%+ (157 -> 149) while conflicts rise from 34 to 141. Decision by the registered rule: the rows stay out (CTXVOTE off)."
+}

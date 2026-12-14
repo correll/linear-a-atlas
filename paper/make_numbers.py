@@ -124,6 +124,21 @@ if os.path.exists(ROOT + "/data/z311_result.json"):
     for s_, n_ in (("KN", "Kn"), ("PY", "Py")):
         t = z["sites"][s_]; put("tuDlog" + n_, "+" + m_(t["mean_dlog"]), "z311"); put("tuLo" + n_, m_(t["ci"][0]), "z311"); put("tuHi" + n_, m_(t["ci"][1]), "z311")
         put("tuLog" + n_, m_(t["log_true_all"]), "z311"); put("tuLogSum" + n_, m_(t["log_true_all_sum"]), "z311"); put("tuRight" + n_, f"{100 * t['right_all']:.1f}", "z311"); put("tuRightSum" + n_, f"{100 * t['right_all_sum']:.1f}", "z311")
+if os.path.exists(ROOT + "/data/z312_result.json"):
+    z = J("z312_result")["arms"]
+    for k_, n_ in (("usage + unit list (no list vote)", "UU"), ("usage + list + unit list", "ULU"), ("usage + list (no unit list)", "UL"), ("all units pooled", "All")):
+        t = z[k_]; put("pair" + n_ + "Stated", f2(t["stated_mean_80"]), "z312"); put("pair" + n_ + "Obs", f2(t["observed_80"]), "z312"); put("pair" + n_ + "Words", t["words_80"], "z312")
+        put("pair" + n_ + "Lo", f2(t["observed_80_ci95"][0]), "z312"); put("pair" + n_ + "Hi", f2(t["observed_80_ci95"][1]), "z312")
+    put("pairWordsAll", z["all units pooled"]["words"], "z312")
+if os.path.exists(ROOT + "/data/z314_result.json"):
+    z = J("z313_result")["sites"]
+    for f_, n_ in (("hand", "Hand"), ("findspot", "Find")):
+        for s_, m_ in (("KN", "Kn"), ("PY", "Py")): put("cv" + n_ + m_, f2(z[s_][f_]["share_right"]), "z313"); put("cv" + n_ + "Null" + m_, f2(z[s_][f_]["null_mean"]), "z313")
+    a_ = J("z314_result"); la = a_["linear_a"]; e_ = a_["ledger_effect_scratch"]
+    for f_, n_ in (("hand", "Hand"), ("findspot", "Find")):
+        put("cvLa" + n_ + "Right", la[f_]["right"], "z314"); put("cvLa" + n_ + "Of", la[f_]["anchors_voted"], "z314"); put("cvLa" + n_ + "Share", f2(la[f_]["share_right"]), "z314"); put("cvLa" + n_ + "Null", f2(la[f_]["null_mean"]), "z314"); put("cvLa" + n_ + "P", f2(la[f_]["p"]), "z314")
+    put("cvRateLo", f2(min(min(la[f_]["bin_rates_used"].values()) for f_ in la)), "z314"); put("cvRateHi", f2(max(max(la[f_]["bin_rates_used"].values()) for f_ in la)), "z314")
+    put("cvEightyWith", e_["something_at_80"][1], "z314"); put("cvConfBefore", e_["conflicts"][0], "z314"); put("cvConfWith", e_["conflicts"][1], "z314"); put("cvRowsAdded", e_["rows"][1] - e_["rows"][0], "z314")
 if os.path.exists(ROOT + "/data/z309_result.json"):
     z = J("z309_result"); put("repDocs", z["documents"], "z309"); put("repPool", z["sample_pool"], "z309"); put("repMedianNew", f"{z['median_newly_at_80']:g}", "z309"); put("repMaxNew", z["max_newly_at_80"], "z309")
     put("repNone", z["documents_bringing_none"], "z309"); put("repMedianBits", f1(z["median_bits"]), "z309"); put("repMeanBits", f1(z["mean_bits"]), "z309"); put("repKept", z["stability"]["kept"], "z309"); put("repOf", z["stability"]["of"], "z309")

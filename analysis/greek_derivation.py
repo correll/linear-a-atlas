@@ -18,10 +18,10 @@ for d in aegean.load("damos"):
 syll = sorted({x for w in LA for x in w})
 def hits(m, V):
     c = collections.Counter(); ex = collections.defaultdict(list)
-    for w in LA:
+    for w in sorted(LA):   # audit 14 Dec: a set walked in hash order made the example lists and tie order differ between runs
         t = "-".join(m[x] for x in w)
         if t in V: continue
-        for v in V_by_prefix.get(t, ()):
+        for v in sorted(V_by_prefix.get(t, ())):
             add = v[len(t) + 1:]
             if add and "-" not in add: c[add] += 1; ex[add].append(("-".join(w), v))
     return c, ex
@@ -36,7 +36,7 @@ for site, V in (("Knossos", KN), ("Pylos", PY)):
         p = syll[:]; rng.shuffle(p); c, _ = hits(dict(zip(syll, p)), V)
         for k in set(c) | set(obs): null[k].append(c.get(k, 0))
     rows = []
-    for k, n in obs.most_common():
+    for k, n in sorted(obs.items(), key=lambda kv: (-kv[1], kv[0])):
         a = np.array(null[k] + [0] * (2000 - len(null[k])))
         rows.append(dict(added=k, observed=n, expected=round(float(a.mean()), 2), p=round(float(((a >= n).sum() + 1) / 2001), 4), examples=ex[k][:8]))
     tot = sum(obs.values()); texp = sum(np.mean(v) for v in null.values())

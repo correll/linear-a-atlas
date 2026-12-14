@@ -31,7 +31,7 @@ def tied(D, signs=None, share=.6, lift=3, mind=3):
         if len(I) < mind: continue
         c = collections.Counter(x for i in I for x in signs[i])
         if not c: continue
-        k, m = c.most_common(1)[0]
+        k, m = sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))[0]   # audit 14 Dec: ties broken by name, not by hash order
         if m / len(I) >= share and (m / len(I)) / (base[k] / n) >= lift: out[w] = (k, round(m / len(I), 2), len(I))
     return out
 if __name__ == "__main__":
@@ -54,7 +54,7 @@ if __name__ == "__main__":
     out = dict(linear_b=dict(documents=len(LB), keyed_words_3plus=len(keyed), base_rate_goods_word=round(base, 3), tied_words=len(T), tied_in_key=n, tied_goods_words=g,
                              precision=round(g / n, 3) if n else None, fields_of_tied=dict(byf), null_mean_goods=round(mu / P, 2), p=(ge + 1) / (P + 1), permutations=P,
                              at_linear_a_size=dict(mean_tied_in_key=round(sum(b for a, b in sm) / 200, 1), mean_goods=round(sum(a for a, b in sm) / 200, 1)),
-                             examples=[dict(word=w, sign=T[w][0], field=F[w]) for w in sorted(T, key=lambda w: -T[w][2]) if w in F][:25]),
+                             examples=[dict(word=w, sign=T[w][0], field=F[w]) for w in sorted(T, key=lambda w: (-T[w][2], w)) if w in F][:25]),
                linear_a=dict(documents=len(LA), tied_words_3plus=la, tied_words_2plus=len(TA2), kinds_2plus=dict(kinds)))
     json.dump(out, open(ROOT + "/data/goods_fields.json", "w"), indent=1, ensure_ascii=False)
     x = out["linear_b"]; print({k: v for k, v in x.items() if k != "examples"}); print([(e["word"], e["sign"], e["field"][:12]) for e in x["examples"]])

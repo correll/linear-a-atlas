@@ -28,7 +28,7 @@
   "p": 9.999000099990002e-05,
   "permutations": 10000,
   "at_linear_a_size": {
-   "mean_tied_in_key": 112.2,
+   "mean_tied_in_key": 112.5,
    "mean_goods": 26.5
   },
   "examples": [
@@ -63,14 +63,14 @@
     "field": "function word (from, has, and, not ...)"
    },
    {
-    "word": "ku-ta-to",
-    "sign": "OVIS",
-    "field": "place name or ethnic"
-   },
-   {
     "word": "e-ke",
     "sign": "GRA",
     "field": "function word (from, has, and, not ...)"
+   },
+   {
+    "word": "ku-ta-to",
+    "sign": "OVIS",
+    "field": "place name or ethnic"
    },
    {
     "word": "do-e-ro",
@@ -123,22 +123,22 @@
     "field": "commodity, material"
    },
    {
-    "word": "ra-to",
-    "sign": "OVIS",
-    "field": "place name or ethnic"
-   },
-   {
     "word": "*56-ko-we",
     "sign": "OVIS",
     "field": "place name or ethnic"
    },
    {
-    "word": "we-we-si-jo",
+    "word": "ra-to",
+    "sign": "OVIS",
+    "field": "place name or ethnic"
+   },
+   {
+    "word": "u-ta-jo",
     "sign": "OVIS",
     "field": "personal name"
    },
    {
-    "word": "u-ta-jo",
+    "word": "we-we-si-jo",
     "sign": "OVIS",
     "field": "personal name"
    },
@@ -153,9 +153,9 @@
     "field": "place name or ethnic"
    },
    {
-    "word": "ta-ra-si-ja",
-    "sign": "M",
-    "field": "delivery, payment, allocation"
+    "word": "ra-su-to",
+    "sign": "OVIS",
+    "field": "place name or ethnic"
    }
   ]
  },
@@ -168,7 +168,7 @@
     "share": 0.67,
     "documents": 6,
     "kind": "person",
-    "posterior": 0.804
+    "posterior": 0.749
    },
    {
     "word": "KU-NI-SU",
@@ -176,7 +176,7 @@
     "share": 0.6,
     "documents": 5,
     "kind": "person",
-    "posterior": 0.562
+    "posterior": 0.566
    },
    {
     "word": "QA-*310-I",
@@ -184,15 +184,15 @@
     "share": 0.75,
     "documents": 4,
     "kind": "person",
-    "posterior": 0.999
+    "posterior": 0.998
    },
    {
     "word": "SA-RO",
     "sign": "TE",
     "share": 1.0,
     "documents": 4,
-    "kind": "transaction",
-    "posterior": 0.415
+    "kind": "place",
+    "posterior": 0.407
    },
    {
     "word": "DA-ME",
@@ -200,7 +200,7 @@
     "share": 0.75,
     "documents": 4,
     "kind": "person",
-    "posterior": 0.618
+    "posterior": 0.565
    },
    {
     "word": "A-KA-RU",
@@ -208,7 +208,7 @@
     "share": 0.67,
     "documents": 3,
     "kind": "person",
-    "posterior": 0.415
+    "posterior": 0.407
    },
    {
     "word": "*324-DI-RA",
@@ -224,7 +224,7 @@
     "share": 0.67,
     "documents": 3,
     "kind": "person",
-    "posterior": 0.998
+    "posterior": 0.999
    },
    {
     "word": "DI-DE-RU",
@@ -246,7 +246,8 @@
   "tied_words_2plus": 31,
   "kinds_2plus": {
    "open": 21,
-   "person": 9,
+   "person": 8,
+   "name": 1,
    "transaction": 1
   }
  }
