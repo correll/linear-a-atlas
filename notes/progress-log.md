@@ -1195,3 +1195,4 @@
 - 14 Dec: Z303: non-vessel texts without numerals share no word pairs (untestable); layout-rules thread settled with nothing gained. Next: is the goods order just the size order?
 - 14 Dec: Z304: goods sequence vs larger-first: LA sequence 97%, size 86%, sequence wins 9 of 11 disagreements (p 0.03); LB sequence 86%, size 53%, 23 of 24. Next: fixed ratios between goods.
 - 14 Dec: fixed-ratios thread closed without a test: already covered by finding 'rations'. Next: what the words on sealed documents are.
+- 14 Dec: Z305: Linear A words shared between sealed documents and tablets behave as entries (69% followed by a number vs 65%); Linear B sealing words as terms (13% vs 49%). Next: triage of open findings.
