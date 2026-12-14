@@ -1,0 +1,13 @@
+{
+ "test": "Z290 do the variants of the oil sign, and of the cyperus sign, keep one order when a tablet lists several?",
+ "date": "2026-12-13",
+ "why": "Z287: goods are listed in one order across hands and sites. Oil is written with ligatured syllables (OLE+KI, +U, +MI, +DI, +TA ...), usually taken as kinds or grades of oil; 21 tablets list two or more, and 9 Khania tablets list two or more forms of cyperus (CYP, CYP+E, CYP+D). A fixed order across hands would show the variants are a ranked set known to every scribe. Wine has too few variants on one tablet (4 tablets) and is not tested. The Linear B gate Z289 is not needed here: nothing is inferred about what a variant is.",
+ "design": "Per tablet (faces merged), the order of first appearance of the distinct variants of one family (damage marks removed; plain OLE or CYP counts as a variant). Tablets with 2+ variants. Statistic and null as Z287: share of pairs in the majority order of the other tablets (ties and unseen pairs left out); null = a random order per tablet, 10,000 draws, seed 290. Oil: also leave one scribe out (training = other hands and unattributed tablets). Rival: the commoner variant first (number of training tablets with the variant).",
+ "predictions": {
+  "P1": "Oil variants, leave one tablet out: above the null, p < 0.01.",
+  "P2": "Oil variants, leave one scribe out: at least 0.75 and p < 0.05.",
+  "P3": "Cyperus variants at Khania, leave one tablet out: above the null, p < 0.05.",
+  "P4": "Oil: where the learned order and 'commoner first' disagree, the learned order is right more often (binomial p < 0.05); otherwise the rival is not excluded."
+ },
+ "consequence": "P1 and P2 hold: 'goodsorder' gains the variants (a ranked set of oils shared by the scribes). P1 holds, P2 fails: habit of hands. P1 fails: no order among variants; say so in the finding's caveat."
+}
