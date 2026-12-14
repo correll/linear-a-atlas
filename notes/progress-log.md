@@ -1224,3 +1224,4 @@
 - 14 Dec: stale audit round 6 closed; disc_rank and disc_readings not reproducible run to run (fix owed), all else reproduces or was refreshed.
 - 14 Dec: paper.tex 'no departments' backed with counts and matched-sample spread; rho same at both sites stated. 16 pages.
 - 14 Dec: no fully published new find is absent from the corpus; paper.tex states this and names KN Zg 57-58 as the first real test of the add-an-artifact procedure.
+- 14 Dec: paper.tex limits paragraph states the data's assumptions (editions' hands, LM IB, Linear B sign values for shared names); worked case of a new kind of clue referenced; hand-typed section numbers verified.
