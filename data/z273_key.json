@@ -1,0 +1,10 @@
+{
+ "test": "Z273 where the seven Knossos -ro partners of Linear A -RU/-RE words stand",
+ "date": "2026-12-13",
+ "why": "Z266-Z272: Linear A words in -RU/-RE recur at Knossos as -ro. If these are Minoan personal names kept by the Knossos administration, the -ro forms should stand on tablets that list people (personnel A/B/V series, sheep D series where shepherds are named) more than other Knossos -ro words, many of which are Greek common words.",
+ "design": "Knossos word types (DAMOS, no brackets or '?') of 3-4 plain signs ending -RO. Partners: a-ra-na-ro, a-ti-ro, di-de-ro, ka-sa-ro, ka-ta-ro, pa-ja-ro, qa-qa-ro. For each type: is it found on at least one tablet whose series letter (first letter of the classification after 'KN') is A, B, D or V? Compare partners with all other such -RO types: Fisher exact one-sided. Also the hand key class (lb_gold / lb_gold_series) where present.",
+ "predictions": {
+  "P1": "Partners on people-listing series more often than other -RO types, Fisher one-sided p < 0.05.",
+  "P2": "Reported: each partner's tablets, series and key class."
+ }
+}
