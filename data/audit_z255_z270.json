@@ -1,0 +1,12 @@
+{
+ "audit": "Check of Z255-Z270 (owner, 13 Dec: 'check all this work')",
+ "date": "2026-12-13",
+ "reproducibility": "All 16 scripts rerun. Z256, Z257, Z260, Z262, Z263 reproduce exactly. The other 11 do not reproduce digit for digit: they iterate over Python sets, whose order changes between runs, so seeded random draws differ. Real (observed) counts are identical in every run; only null means and p values move. Four reruns: Z255 7/10 hits p 0 each time; Z258 19 vs 5.17-5.18; Z259 synthetic mean 7.45-8.0 (max 11-13) vs 19; Z264 KN END p 0.31-0.34; Z265 union 25 vs 11.5-12.1 (p 0.005 each time), exact p 0.005-0.01, -o p 0.02-0.025, PY exact p 0.015-0.03; Z266 7 vs 0.90-1.04 (p 0.005 each time); Z267 p 0.24-0.31; Z268 p 0.33-0.35. No pre-registered verdict changes except the two borderline cases below. From now on scripts are run with PYTHONHASHSEED=0.",
+ "borderline": {
+  "Z269_P2": "Linear A Kober share (3+ signs) p ranged 0.03-0.09 over reruns with 100 synthetic corpora. With 2,000 synthetic corpora: 13.3% vs 8.5%, p 0.080. Verdict stands: not significant.",
+  "Z269_P1": "Linear B gate with 40 samples and 300 synthetic corpora each: 36 of 40 pass (median p 0.003). Verdict stands.",
+  "Z270_P1": "Linear B samples passing ranged 14-16 of 20 against a bar of 15: the gate with two-sign words is borderline (about 75%), weaker than with 3+ signs (90%). Z270's Linear A result (8.3% vs 8.5%) is unaffected."
+ },
+ "leak_check": "Do the synthetic corpora regenerate real Linear A words (which would inflate the null)? On average 11.3 of 444 synthetic types are real words. Leaving them out and rescaling: Knossos all-rules null 10.9 (with them 12.0; real 25, maximum of 200 corpora 19.5); exact 1.4 (real 7); -RE/-RU -> -o 0.88 (real 7, maximum 5.1). The Z265 correction and the Z266 result stand; the fair expectation for the name cribs is 11-12, not 3.",
+ "logic_review": "Null constructions re-read: Z255/Z258 rename the other signs and score against the hidden sign's true value (correct); Z256/Z260 renaming is equivalent to shuffling labels for the company channels (correct); Z261 applies one renaming to both channels (correct). No error found that changes a verdict."
+}

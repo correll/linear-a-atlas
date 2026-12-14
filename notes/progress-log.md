@@ -1135,3 +1135,4 @@
 - 13 Dec: Z268 -RE/-RU words have final-sign siblings at the phonotactic rate (24% vs 24%): no Linear A-internal evidence that -RE/-RU is a detachable ending.
 - 13 Dec: Z269 the Markov null detects Greek inflection via Kober pairs (27% vs 9%) but never via sibling counts, so Z268 is uninformative; Linear A Kober 13% vs 9% (p 0.09).
 - 13 Dec: Z270 Linear A consonant-keeping final alternations sit at the phonotactic null once two-sign words are included (8.3% vs 8.5%); Linear B passes. Series leads R, J, P only.
+- 13 Dec: AUDIT Z255-Z270: no verdict changes; 11 scripts not digit-reproducible (set order), now run with PYTHONHASHSEED=0; Z269 LA Kober p 0.080 with 2,000 corpora; leak check leaves Z265/Z266 standing.
