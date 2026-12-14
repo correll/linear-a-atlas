@@ -1,0 +1,10 @@
+{
+ "test": "Z250 controls for the Dikte clustering",
+ "date": "2026-12-13",
+ "why": "Z249: Dikte forms at Palaikastro 4 of 5 tokens (p 0.01). Two alternatives: (a) Palaikastro texts repeat words (a workshop), so tokens are not independent; (b) every recurring word family clusters by site, so Dikte is nothing special.",
+ "predictions": {
+  "P1": "Per text: Dikte-form texts (each inscription once) cluster at one site beyond chance; null = draws of the same number of non-accounting texts (their sites), 10,000; p < 0.05.",
+  "P2": "Not general: among recurring families (a 3-sign run shared by word tokens on 4+ non-accounting texts, families merged when they share texts... simply each distinct 3-sign run), at most 20% cluster by site at p < 0.05 in the same per-text test; Dikte's p is reported with its rank.",
+  "P3": "Descriptive: per family, sites and p."
+ }
+}
