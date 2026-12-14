@@ -1128,3 +1128,4 @@
 - 13 Dec: Z261 crib and company channels agree on 13 known signs (8 right, 0.7 by chance) but never on an undeciphered sign; leads *301 ~ Z, *34 ~ R.
 - 13 Dec: Z262 at 10 uses the company channel is right ~1 in 5 and pooling/smoothing do not help. Sound-value thread closed at the corpus-size floor (status in CLAUDE.md).
 - 13 Dec: Z263 Linear A words match Knossos Linear B with the last sign replaced (68 vs 31 renamed), mostly by -o; but Pylos and first-sign counts also beat the renamed null, so the null is too weak (P2/P3 fail).
+- 13 Dec: Z264 against a phonotactic null the Knossos last-sign matches are ordinary (68 vs 64.6): Z263 was shared sound patterns; namecribs needs the same check.
