@@ -9,8 +9,8 @@ t = ["We repeated the exercise for \\repDocs{} documents drawn at random from th
 t.append("With the median document, \\repMedianMoved{} word probabilities move and \\repMedianNew{} words come newly to 80\\% (at most \\repMaxNew); \\repNone{} of the \\repDocs{} bring none. The mean gain is \\repMeanBits{} bits and the median \\repMedianBits. "
          + ("% REPLAY-P2-HOLDS\n" if z["P2"] else "This is more than the three we had predicted for the median document. % REPLAY-P2-FAILS\n"))
 t.append("The evidence is concentrated in a few documents: " + " and ".join(f"{nm(r['id'])} ({r['word_tokens']} words, {r['bits']:.1f} bits)" for r in top) + " lead the sample. ")
-t.append(("Longer documents add more (Spearman $\\rho=\\repRho$ between words and bits, $p=\\repRhoP$). % REPLAY-P3-HOLDS\n" if z["P3"] else
-          "The gain does not simply follow length (Spearman $\\rho=\\repRho$ between words and bits, $p=\\repRhoP$, short of the 0.3 we had predicted): what counts is whether a document is a list in which known words stand beside unknown ones. % REPLAY-P3-FAILS\n"))
+t.append(("Longer documents add more (Spearman rank correlation \\repRho{} between words and bits, $p=\\repRhoP$). % REPLAY-P3-HOLDS\n" if z["P3"] else
+          "The gain does not simply follow length (Spearman rank correlation \\repRho{} between words and bits, $p=\\repRhoP$, short of the 0.3 set as the pass rule): what counts is whether a document is a list in which known words stand beside unknown ones. % REPLAY-P3-FAILS\n"))
 t.append(("Labels at 80\\% are stable: of \\repOf{} words that stand at 80\\% without a document and also occur on it, \\repKept{} keep their label when it is added. % REPLAY-P1-HOLDS\n" if z["P1"] else
           "Labels at 80\\% are less stable than their stated confidence: of \\repOf{} words that stand at 80\\% without a document and also occur on it, only \\repKept{} keep their label when it is added. % REPLAY-P1-FAILS\n"))
 t.append("Most new labels come from the list and unit-list clues, whose stated rates are the ones checked on Linear~B in Section~3.3. ")

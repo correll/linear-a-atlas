@@ -1219,3 +1219,4 @@
 - 14 Dec: second cold referee read of paper.tex; about 35 sentences fixed, nine open items in notes/referee-paper-2.md.
 - 14 Dec: paper.tex states what runs on Linear A, anchors reconciled, new Fig. 3 (record and report listing); disc_rank found not reproducible run to run (LA top-100 share 0.31-0.39).
 - 14 Dec: Z315 power of the Linear A hand / findspot vote negative: MIXED (Knossos-sized effect detected in 60-75% of samples, Pylos-sized in 10-32%); in the paper, checker 21 of 21.
+- 14 Dec: paper.tex definitions and glossary, three baselines explained (referee items 2, 5); audit: vocab_bench reproduces, disc_readings does not.
