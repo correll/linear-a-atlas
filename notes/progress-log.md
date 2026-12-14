@@ -1139,3 +1139,4 @@
 - 13 Dec: Z271 -RE/-RU -> -ro replicates on SigLA readings (7 vs 0.93, p 0.005; Pylos 1 vs 0.27).
 - 13 Dec: Z272 the -ro adaptation is specific to -RU (4/11 words vs 0.45) and -RE (3/22 vs 0.57); -RA/-RI at chance; T series a lead.
 - 13 Dec: Z273 the seven Knossos -ro partners stand on personnel and sheep tablets (6 of 7), but so do 78% of Knossos -ro words: not distinctive.
+- 13 Dec: Z274 -RU/-RE words are account entries no more than other words (58% vs 56%). Names thread status written to CLAUDE.md.

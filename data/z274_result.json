@@ -1,0 +1,68 @@
+{
+ "main": {
+  "n_R": 24,
+  "n_O": 328,
+  "entry_R": 0.576,
+  "entry_O": 0.56,
+  "p": 0.44385561443855615
+ },
+ "with_seven": {
+  "n_R": 31,
+  "n_O": 328,
+  "entry_R": 0.629,
+  "entry_O": 0.56,
+  "p": 0.2338766123387661
+ },
+ "sites_R": {
+  "Haghia Triada": 28,
+  "Zakros": 6,
+  "Khania": 3,
+  "Phaistos": 3
+ },
+ "sites_O": {
+  "Haghia Triada": 221,
+  "Zakros": 51,
+  "Khania": 34,
+  "Knossos": 18
+ },
+ "entries_with_1_R": 0.429,
+ "entries_with_1_O": 0.317,
+ "R_words": [
+  "A-DU-RE",
+  "A-KA-RU",
+  "A-RA-NA-RE",
+  "A-TA-RE",
+  "A-TI-RU",
+  "AU-SI-RE",
+  "DA-TA-RE",
+  "DI-DE-RU",
+  "DU-RA-RE",
+  "E-KU-RU",
+  "JA-MI-DA-RE",
+  "KA-PO-RU",
+  "KA-SA-RU",
+  "KA-TA-RE",
+  "KE-KI-RU",
+  "KI-MA-RU",
+  "KU-TU-KO-RE",
+  "MA-TE-RE",
+  "ME-MI-JA-RU",
+  "MI-RU-TA-RA-RE",
+  "NA-DA-RE",
+  "PA-DA-RU",
+  "PA-JA-RE",
+  "QA-KU-RE",
+  "QA-QA-RU",
+  "QE-KU-RE",
+  "RA-NA-RE",
+  "SI-DA-RE",
+  "TE-JA-RE",
+  "TE-NU-RE",
+  "WA-TU-MA-RE"
+ ],
+ "P1": {
+  "holds": false
+ },
+ "code_fix": "numpy bool made JSON-serialisable; no design change",
+ "reading": "P1 fails. Outside the seven Knossos partners, Linear A words ending -RU/-RE stand as account entries no more often than other words of 3+ signs (58% vs 56%, p 0.44; with the seven 63% vs 56%, p 0.23). Their sites match the corpus (Haghia Triada 28 of 40 occurrences). Their entries carry the number 1 somewhat more often (43% vs 32%; reported, not tested). In Linear A's accounts nearly every word of this length is an entry, so position cannot show that -RU/-RE words are a class of personal names (the same list-format limit as U7, R8)."
+}
