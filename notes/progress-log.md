@@ -1154,3 +1154,4 @@
 - 13 Dec: paper audits 10-13 reproduce; paper text corrected: Khania/Zakros 2-10% of matched draws as low (was 2-6%).
 - 13 Dec: Z280 site type does not explain HT: Mycenae houses 0.52 vs HT 0.02 at a common hand profile (0 of 2,000 draws); hand and house not separable at Mycenae.
 - 13 Dec: Mycenae comparison (Z280) added to the paper with a checker entry (39/39); administrative-contrast thread status written.
+- 13 Dec: referee read 1 (front matter): numbers confirmed; abstract scoped to Haghia Triada; title scope and seal-holder wording flagged.
