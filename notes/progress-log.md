@@ -1199,3 +1199,4 @@
 - 14 Dec: triage of 47 open findings (data/open_triage.json): 5 decidable now, 38 need material, 4 to merge.
 - 14 Dec: triage 1-2: affixes9 restated (holds: I- firm, A- q 0.05, endings not established); scribefractions restated from Z300 (rests on Scribe 10; open).
 - 14 Dec: Z306: SA-RA2/TE exclusion (0 shared vs 3.7, p 0.01) is explained by hands (within hand p 0.27); post hoc only 1 hand writes both vs 4.2 (p 0.016).
+- 14 Dec: Z307: ligatures at 2+ sites 17 of 24 vs 6.8 frequency-matched (p 0.0001), but 15 involve HT; ligaturesites holds, restated. Triage class (a) exhausted. Next: Haghia Triada as the hub.

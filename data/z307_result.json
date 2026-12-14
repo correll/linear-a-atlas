@@ -1,0 +1,124 @@
+{
+ "all": {
+  "testable": true,
+  "ligatures": 24,
+  "at_2plus_sites": 17,
+  "words": 47,
+  "words_at_2plus_sites": 13,
+  "matched_mean": 6.75,
+  "p": 0.0001,
+  "median_docs": {
+   "ligatures": 7,
+   "words": 4
+  },
+  "list": {
+   "*304+PA": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "*401+RO": [
+    "Khania",
+    "Milos"
+   ],
+   "*86+'*188'": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "CYP+D": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "CYP+E": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "GRA+F": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "GRA+PA": [
+    "Haghia Triada",
+    "Khania",
+    "Petras",
+    "Zakros"
+   ],
+   "MI+JA+I": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "MI+JA+RU": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "OLE+KI": [
+    "Haghia Triada",
+    "Tylissos",
+    "Zakros"
+   ],
+   "OLE+MI": [
+    "Haghia Triada",
+    "Tylissos"
+   ],
+   "OLE+NE": [
+    "Haghia Triada",
+    "Tylissos"
+   ],
+   "OLE+RI": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "OLE+TA": [
+    "Haghia Triada",
+    "Khania"
+   ],
+   "OLE+TU": [
+    "Haghia Triada",
+    "Tylissos"
+   ],
+   "OLE+U": [
+    "Haghia Triada",
+    "Tylissos"
+   ],
+   "VIR+KA": [
+    "Haghia Triada",
+    "Khania"
+   ]
+  }
+ },
+ "without_haghia_triada": {
+  "testable": true,
+  "ligatures": 20,
+  "at_2plus_sites": 3,
+  "words": 28,
+  "words_at_2plus_sites": 15,
+  "matched_mean": 15.01,
+  "p": 1.0,
+  "median_docs": {
+   "ligatures": 3,
+   "words": 2
+  },
+  "list": {
+   "*401+RO": [
+    "Khania",
+    "Milos"
+   ],
+   "GRA+PA": [
+    "Khania",
+    "Petras",
+    "Zakros"
+   ],
+   "OLE+KI": [
+    "Tylissos",
+    "Zakros"
+   ]
+  }
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "testable": true,
+  "holds": false
+ },
+ "reading": "P1 holds, P2 fails. Of 24 ligatures on three or more administrative documents (faces merged), 17 occur at two or more sites; words on exactly as many documents give 6.8 (p 0.0001; 13 of 47 words). So the excess is not a matter of document counts. But in 15 of the 17 one of the sites is Haghia Triada: with its documents left out only 3 of 20 ligatures occur at two sites (GRA+PA, OLE+KI, *401+RO), fewer than matched words (15.0 expected; 15 of 28 words). The shared notation is Haghia Triada's sharing with Khania (grain, cyperus, people ligatures) and with Tylissos (the oil ligatures), not a notation common to all sites; this agrees with the oil forms of Z290 (Haghia Triada and TY 3). Without Haghia Triada the numbers are small and the words that cross sites there were not inspected."
+}

@@ -6,15 +6,14 @@
   "c": "merge into another finding"
  },
  "counts": {
-  "a": 5,
-  "b": 38,
+  "a": 4,
+  "b": 39,
   "c": 4
  },
  "order_a": [
   "affixes9",
   "scribefractions",
   "sarate",
-  "nameendings",
   "ligaturesites"
  ],
  "findings": [
@@ -119,7 +118,8 @@
    "id": "ligaturesites",
    "title": "Commodity ligatures travel; words stay home",
    "cls": "a",
-   "reason": "Borderline (p 0.04 by tablet). A Linear B gate exists (do ligatured or compound logograms occur at more sites than words of the same frequency?) and a frequency-matched null was not used."
+   "reason": "Borderline (p 0.04 by tablet). A Linear B gate exists (do ligatured or compound logograms occur at more sites than words of the same frequency?) and a frequency-matched null was not used.",
+   "done": "14 Dec, Z307: holds against frequency-matched words (17 vs 6.8); restated - the sharing is with Haghia Triada."
   },
   {
    "id": "endingsroles",
@@ -160,8 +160,8 @@
   {
    "id": "nameendings",
    "title": "Persons in Linear A lists end in -U and -RE more often; in Linear B they end in -o",
-   "cls": "a",
-   "reason": "Persons ending in -U and -RE: testable as a held-out prediction (endings learned at Haghia Triada lists, applied to entries at other sites), with a Linear B gate; outside lists are few, so fix a minimum."
+   "cls": "b",
+   "reason": "Already has its power analysis: about 60 persons outside Haghia Triada needed, 19 exist. Moved from (a) on reading."
   },
   {
    "id": "vocabbench",
