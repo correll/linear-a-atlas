@@ -1,0 +1,216 @@
+% Method paper (14 Dec 2026): a calibrated factor graph that joins linguistic and archaeological evidence on an
+% undeciphered script. Every number is a macro from numbers.tex, written by paper/make_numbers.py from the data files;
+% rebuild with: bash paper/rebuild_paper.sh. The earlier results paper is paper/science-v3.tex (unchanged).
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{times}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{amsmath}
+\usepackage{caption}
+\usepackage{tikz}
+\usetikzlibrary{positioning,fit,backgrounds}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+\newcommand{\la}[1]{\textsc{#1}}
+\newcommand{\lb}[1]{\textit{#1}}
+\input{numbers.tex}
+\linespread{1.08}
+
+\title{A calibrated factor graph for linguistic and archaeological evidence on an undeciphered script: what it settles for Linear A, what it cannot, and what a new find would change}
+\author{Nikolaus Correll$^{1\ast}$\\[4pt]
+\normalsize{$^{1}$Department of Aerospace and Mechanical Engineering, University of Notre Dame, Notre Dame, IN, USA.}\\
+\normalsize{$^\ast$Corresponding author. \todo{address; Aegean specialist co-author}}}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent What is known about an undeciphered script comes from two directions: the statistics of its texts, and the archaeology of the objects that carry them (where each was found, who wrote and sealed it, what stood beside it). The two are rarely combined, and when they are, nobody can say how much the combination is worth. We propose a factor graph in which every clue of either kind is one factor with one currency, the probability that a clue of that strength is right, measured on a deciphered sister archive cut to the size of the undeciphered one. A clue enters the graph only if it raises a held-out score there. We apply the graph to Linear A of Minoan Crete, with Linear~B as the known answer. On Linear~B, the findspot of a tablet raises the recovery of what it records by \gainFindPy{} points at Pylos and \gainFindKn{} at Knossos, and the scribal hand by \gainHandPy{} and \gainHandKn; the kind of document raises the recovery of word classes inside an archive by \gainGenrePy{} and \gainGenreKn{} points; and all channels of evidence together beat the best single one ($p=\chanP$). On Linear A, \nAtEighty{} of \nTypes{} word types receive a class at 80\% or better, and with matched controls we show that the scribes of the largest Minoan archive kept no commodity departments. We report with the same weight what fails its known-answer test: word-position habits do not carry from one archive to another, archaeological statements about a society do not fix the meaning of single signs or words, and language family and political units are out of reach of the surviving \nTokens{} words. Because every probability in the graph is recomputed from the corpus, a new artifact can be added with one command, which reports every probability that moves; a held-out tablet shows the size of such a change.
+\end{abstract}
+
+\section{Introduction}
+Linear A, the script of Minoan Crete (c.~1800--1450~BCE), survives on \nObjects{} inscribed objects, most of them clay accounts and sealings from a few administrative centres destroyed around 1450~BCE \cite{gorila}. They carry \nTokens{} words of two or more signs, of \nTypes{} different types, and \nOnce\% of the types occur once. Its successor Linear~B, used by the Mycenaean palaces, was deciphered as Greek \cite{ventris}. The two scripts share most signs, the numbers, many commodity signs and the same kinds of document.
+
+A corpus this small cannot be read from its statistics alone, and it does not have to be. Each tablet is also an excavated object: it has a findspot, often a scribal hand, sometimes a seal; it lay beside other finds; it comes from a society whose goods, crafts and cult are known from excavation. Such knowledge is routinely used to argue for a reading. What is missing is a way to say how much any piece of it is worth, and a way to add the pieces without counting the same thing twice.
+
+We propose such a way and report, for Linear A, what comes out of it and where it stops. The proposal has three parts. First, a factor graph \cite{kschischang2001}: hidden variables for what each document records, what class each word belongs to and what each commodity sign stands for; one factor for each clue, linguistic or archaeological. Second, a single currency: a clue's weight is the rate at which a clue of that strength is right on a deciphered archive of the same size and shape, so that a weak clue weighs little and no weight is chosen by hand. Third, a gate: a clue enters only if, on the deciphered archive, the graph with it recovers hidden answers better than the graph without it. Clues that fail are listed with the clues that pass (Table~\ref{tab:gates}); we read the failures as the present limit of the evidence, measured as exactly as the successes.
+
+The graph is built so that it can grow. Every probability is computed from the corpus by a fixed pipeline, and one command replays that pipeline with a document added or left out and lists every word whose probability moves (Section~\ref{sec:new}). A new tablet, a corrected reading or a newly excavated room therefore changes the stated evidence in a way that anyone can inspect.
+
+\section{Method}
+\subsection{Variables and observations}
+The graph has three kinds of hidden variable (Fig.~\ref{fig:graph}): the kind $t_d$ of each document $d$ (rations, livestock, people list, offerings and so on); the class $c_w$ of each word type $w$ (person, place, transaction term, religious word, other); and the good $g_s$ meant by each commodity sign $s$ whose meaning is not known. Observed are the signs, numbers and measure signs of each text, the position of each word in its entry and list, the type of object, the site and findspot, the hand, the seal, and the sums that the accounts themselves state.
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[font=\footnotesize, var/.style={circle,draw,minimum size=8.5mm,inner sep=0pt}, obs/.style={rectangle,draw,rounded corners=1pt,fill=black!8,minimum height=5.5mm,inner sep=2.5pt}, fac/.style={rectangle,fill=black,minimum size=2.2mm,inner sep=0pt}, node distance=6mm]
+\node[var] (t) {$t_d$}; \node[var, right=38mm of t] (c) {$c_w$}; \node[var, right=38mm of c] (g) {$g_s$};
+\node[fac, right=18mm of t] (ftc) {}; \draw (t)--(ftc)--(c); \node[above=0.5mm of ftc] {class given kind};
+\node[fac, right=18mm of c] (fcg) {}; \draw (c)--(fcg)--(g); \node[above=0.5mm of fcg] {word beside sign};
+\node[fac, above left=9mm and 5mm of t] (f1) {}; \node[obs, above=4mm of f1] (o1) {findspot, room finds}; \draw (o1)--(f1)--(t);
+\node[fac, above right=9mm and 5mm of t] (f2) {}; \node[obs, above=11mm of f2] (o2) {hand, seal}; \draw (o2)--(f2)--(t);
+\node[fac, below=8mm of t] (f3) {}; \node[obs, below=4mm of f3] (o3) {signs and numbers on $d$}; \draw (o3)--(f3)--(t);
+\node[fac, above left=9mm and 5mm of c] (f4) {}; \node[obs, above=4mm of f4] (o4) {object type}; \draw (o4)--(f4)--(c);
+\node[fac, above right=9mm and 5mm of c] (f5) {}; \node[obs, above=11mm of f5] (o5) {names shared, places on the map}; \draw (o5)--(f5)--(c);
+\node[fac, below left=8mm and 5mm of c] (f6) {}; \node[obs, below=4mm of f6] (o6) {slot, list neighbours}; \draw (o6)--(f6)--(c);
+\node[fac, below right=8mm and 5mm of c] (f7) {}; \node[obs, below=11mm of f7] (o7) {stated sums}; \draw (o7)--(f7)--(c);
+\node[fac, above=9mm of g] (f8) {}; \node[obs, above=4mm of f8] (o8) {goods and crafts excavated}; \draw (o8)--(f8)--(g);
+\node[fac, below=8mm of g] (f9) {}; \node[obs, below=4mm of f9] (o9) {measures, sizes, sex marks}; \draw (o9)--(f9)--(g);
+\node[fac, right=9mm of g] (f10) {}; \draw (g)--(f10); \node[right=1mm of f10, align=left] {one sign,\\one good};
+\end{tikzpicture}
+\caption{\textbf{The graph.} Circles: hidden variables, one per document (its kind $t_d$), word type (its class $c_w$) and unidentified commodity sign (its good $g_s$). Black squares: factors. Grey boxes: what is observed; the upper row comes from excavation, the lower row from the texts. Each factor's strength is a rate measured on Linear~B.}\label{fig:graph}
+\end{figure}
+
+\subsection{Factors: two kinds of prior, one currency}
+A factor is a function of one or two hidden variables and of something observed. The score of a complete assignment $y=(t,c,g)$ is the sum of the logarithms of its factors,
+\begin{equation}
+S(y)=\sum_{f}\lambda_f\,\eta(n_f)\,\log\phi_f\bigl(y_f,\ \mathrm{observed}_f\bigr),\qquad P(y\mid\mathrm{data})\propto e^{S(y)},
+\end{equation}
+subject to hard rules read off the script itself: a total equals the sum of its entries, numerals are not goods, and no two signs stand for the same good. In the form of a constrained log-linear model this is a constrained conditional model \cite{chang2012}. Every $\phi_f$ is a likelihood ratio, so a factor that sees nothing adds zero and weak factors can be stacked without drowning strong ones.
+
+\emph{Linguistic factors} are tables counted from text: how often a word of a given class stands in a given slot of an entry, is followed by a number of a given size, sits in a list among words of known class, or recurs on many tablets (Table~\ref{tab:factors}). \emph{Archaeological factors} start as statements, each one fact with its source: this room held oil jars; livestock were counted and their sex marked; offering tables were inscribed and dedicated at peak sanctuaries; a metal ring sealed the nodules that many hands inscribed. A statement is not yet a number. To turn it into factors we ask of each statement, in a fixed order, whether it predicts anything about (1) which goods, classes or kinds exist and how common they are, (2) how a good is written, (3) what a room, object or kind of document holds, (4) which goods are recorded together, (5) where a class of word stands in an entry, (6) what a word that behaves in a given way is, (7) the assignment as a whole. Each answer is either a factor of the weakest form the statement supports (a constraint only for definitions read off the script; an expected share for aggregate claims \cite{ganchev2010}; a prior; a likelihood table; or a rule that votes when its condition holds and abstains otherwise, with an accuracy learned from data \cite{dawid1979}) or the entry ``predicts nothing here'', with the reason. The \loreStatements{} statements written so far for Minoan and Mycenaean society reduce to \loreFactors{} factors: two statements that rest on the same excavation or the same catalogue and bear on the same variable are one factor, and a checker rejects the map otherwise.
+
+Both kinds of factor are measured in one currency. For each clue we count, on Linear~B, how often a clue of that strength points to the right answer, on the words or documents that would receive the clue in Linear A; that rate is the factor's likelihood. A statement about Mycenaean society is tested against Linear~B in the same way before the corresponding statement about Minoan society is used on Linear A. Statements that could only be written because Linear~B has been read are kept in a separate arm and are never priors.
+
+\subsection{Joining repeated evidence}
+A sign used $n$ times does not give $n$ independent observations: the uses share a scribe, a series, a formula. Summing them is overconfident; averaging them discards what a large archive knows. We scale the summed evidence of each item to an effective count $n_{\mathrm{eff}}=n/(1+(n-1)\rho)$, that is, $\eta(n)=n_{\mathrm{eff}}/n$, with one dependence parameter $\rho$ fitted on a deciphered archive by the log probability given to the true answers. This is the learning rate below one that a misspecified, dependent likelihood calls for \cite{bissiri2016,grunwald2017}.
+
+\subsection{Gates}
+Four rules decide what enters. (i)~\emph{Known answer first.} Every factor and every question is run on Linear~B with the answers hidden, cut to Linear A's amount of text or to its profile of hands, before it is run on Linear A. (ii)~\emph{Held-out gain.} A factor is kept only if adding it raises the held-out score on Linear~B, and, for factors learned in one archive, only if the gain appears in a second archive. (iii)~\emph{Rates where they are used.} A clue's rate is measured on the items that would receive that clue and no stronger one. (iv)~\emph{Fixed in advance.} The archive, the factors, the weights and the pass rule of each run are written to a dated file before the run. A score that can be raised by search is not trusted until the true reading of Linear~B is its optimum.
+
+\subsection{The ledger}
+For word classes the graph is evaluated in closed form and stored as a ledger (\texttt{data/evidence.json}): one row per word and clue, with the class the clue supports, the rate at which such a clue is right, and the gain in bits. A word's probability is the product of its rows over a flat prior. The ledger holds \nRows{} rows for \nWithEvidence{} word types (Table~\ref{tab:factors}). It is this object that a new artifact changes.
+
+\begin{table}[t]\centering\scriptsize
+\caption{\textbf{The clues of the Linear A ledger.} Source: text (how the word is used), script (the sign itself), find (the inscribed object and its context), outside (names shared with Knossos, places on the map, accepted readings; priors, not results). Rows: word--clue pairs in the ledger. Rate: share of such clues that are right where measured; a rate below 0.2 counts against the class. Generated by \texttt{paper/table\_factors.py}.}\label{tab:factors}
+\input{table_factors.tex}
+\end{table}
+
+\section{What the method can do}
+Each result below is a known-answer test on Linear~B unless it says otherwise; Table~\ref{tab:gates} lists them with the tests that failed.
+
+\subsection{Find context and hand tell what a document records}
+What a Linear~B tablet records is known from its series. From the signs and numbers on the tablet alone, the series kind is recovered for \findPyBase\% of Pylos tablets and \findKnBase\% of Knossos tablets. Adding the findspot of each tablet raises this to \findPyWith\% and \findKnWith\% (95\% intervals of the gain: \findPyLo--\findPyHi{} and \findKnLo--\findKnHi{} points). Adding the scribal hand instead raises recovery from \handPyBase\% to \handPyWith\% at Pylos and from \handKnBase\% to \handKnWith\% at Knossos (gains \handPyLo--\handPyHi{} and \handKnLo--\handKnHi{} points); no shuffle of hands or findspots among a site's tablets reaches these gains in 10,000 draws. The hand is the stronger clue, with the caveat that Linear~B hands were in part attributed with the series in view. Tying documents that share words or a room, with weights tuned at Knossos, raises recovery at Pylos from \tiePyBase\% to \tiePyFull\% and the recall of people lists from \tiePeopleBase{} to \tiePeopleFull{}; the gain sits in the \degDocs{} Pylos tablets that share words with more than twenty others (\degBase\% to \degFull\%).
+
+\subsection{Document kind and a few anchors give word classes inside an archive}
+Inside one archive, the class of a held-out Linear~B word is recovered from its slots in \withinPySlot\% of cases at Pylos and \withinKnSlot\% at Knossos, and in \withinPyGenre\% and \withinKnGenre\% once the kind of each of its documents is added as a factor. The gain survives thinning Linear~B to Linear A's density of one to two documents per word type (\thinGain{} more of \thinWords{} held-out words right, \thinPoints{} points, in six of six thinnings). Few labelled words are needed: with three known persons and three known places, the two classes are told apart at a balanced accuracy of \anchThreePy{} at Pylos and \anchThreeKn{} at Knossos (chance 0.5), and with fifteen of each at \anchFifteenPy{} and \anchFifteenKn. Combining four channels of evidence (text statistics, position in the network of documents, geography of findspots, object context) recovers five word classes on blind Linear~B at a balanced accuracy of \chanAll{} against \chanBest{} for the best single channel ($p=\chanP$, \chanWords{} words; Fig.~\ref{fig:answer}B).
+
+\subsection{Stated probabilities match observed rates when each rate is measured where it is used}
+The commonest strong combination in the Linear A ledger is a word that stands in a list among known persons and also in a run of entries counted one each. On Linear~B, words with that combination are stated at \xStated{} and are persons \xObserved{} of the time (\xWords{} words; interval \xLo--\xHi); the misses are titles. Rule (iii) matters: a list vote for ``person'' on a word outside such runs is right \xListObserved{} of the time, where the rate measured over all words would state \xListStated, and a run of unit entries with no list vote marks a person or a title \xUnitObserved{} of the time against \xUnitStated. We enter the lower rates in the ledger.
+
+\subsection{Tempered joining beats both summing and averaging}
+For the goods meant by commodity signs, summing the evidence of a sign's uses identifies more Knossos signs than averaging it (\sumKn{} against \meanKn{} of signs exactly right, in \sumKnShare\% of random halves of the archive). With $\rho=\rhoFit$ fitted at Knossos, the true goods at Pylos receive a log probability of \joinRhoLog{} per sign against \joinMeanLog{} for averaging and \joinSumLog{} for plain summing, and \joinRhoExact{} of signs are exactly right against \joinMeanExact. In small archives averaging remains as good on exact identifications (Thebes \joinThMean{} against \joinThRho), so $\rho$ is fitted on the log probability, not on the count of exact hits.
+
+\subsection{Excavated finds predict which things were written about, and general knowledge sorts signs into kinds}
+Two tests bear on archaeological statements as priors. Things attested by Mycenaean finds or images have a known Linear~B word more often than things attested only for Minoan Crete (\loreMycWith{} of \loreMycN{} against \loreMinWith{} of \loreMinN, $p=\loreP$), and things found as objects or installations more often than things known only from images (\loreFindWith{} of \loreFindN{} against \loreImgWith{} of \loreImgN): what was excavated is evidence of what was recorded. For the \ladGoods{} Linear A commodity signs whose meaning is secure, hidden among \ladSigns{} signs, two pieces of general knowledge (crops are measured and animals counted; animals carry sex marks) raise the log probability of the true sign from \ladFlat{} to \ladSex. In a second deciphered record system the picture is the same: for \suxN{} goods words in Sumerian accounts of the third millennium, statements about the Sumerian economy give the kind of good at \suxLore{} against \suxShuf{} when the statements are shuffled among goods ($p=\suxP$), and \suxRule{} for a rule that uses the counting unit alone.
+
+\subsection{Linear A: the ledger}
+In the ledger, \nAtEighty{} of Linear A's \nTypes{} word types have a class at 80\% or better: \kPerson{} persons, \kPlace{} places, \kTransaction{} transaction terms, \kReligious{} religious words, \kOther{} goods or vessel signs written as words, and \nNameOnly{} that are names without a decision between person and place. A further \nProbable{} stand between 50\% and 80\%, and \nTwoClues{} types rest on two or more clues. These words cover \shareTokensRead\% of the running words; of the \nLongDocs{} documents with four or more words, \nDarkDocs{} have no word at 80\%. The classes are not readings: \la{ku-pa$_3$-nu} is entered as a person, with nothing about who he was. Most rows come from lists (\rList), runs of unit entries (\rUnit) and the entry slot (\rEntry); \rFindspot{} rows come from the find context, all for words written only on offering objects.
+
+\subsection{Questions asked of the whole graph}
+Some questions concern no single word but the pattern of edges between hands, seals, rooms and goods, and the same gates apply (Fig.~\ref{fig:answer}A). Whether a language builds its words mainly with suffixes is recovered from Linear~B cut to Linear A's size in \ansGrammarOne\% of draws, and word classes in \ansClassesOne\%. Whether scribes keep to their own goods is recovered from a quarter of Linear A's text in \ansDeptQuarter\% of draws, and here Linear A gives a clear answer. Two tablets by one hand record the same class of goods far more often than two by different hands in the Mycenaean archives (chance-corrected agreement \specKn{} at Knossos and \specPy{} at Pylos when sampled to the hand profile of Haghia Triada; \specRoomEight{} and \specKnOffice{} within single offices) and no more often than chance at Haghia Triada (\specHt). The largest Minoan archive kept no commodity departments. Nor was a seal one scribe's: on \sealNodules{} sealed nodules from Haghia Triada the seal predicts the inscribing hand at an agreement of \sealHand, at Khania \sealKhania, while on the \sealThebesN{} Thebes nodules that name both, each seal goes with one hand (\sealThebes). For this result every layer of the graph is needed at once: hands and seals from excavation and palaeography, goods from the texts, and Linear~B sampled to the same shape.
+
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{fig_answer.pdf}
+\caption{\textbf{Known-answer power.} (A) Share of draws in which a known answer is recovered on Linear~B cut to multiples of Linear A's text; dashed line: Linear A today. (B) Word classes on blind Linear~B from each channel of evidence alone and from all together (balanced accuracy over five classes; chance 0.2).}\label{fig:answer}
+\end{figure}
+
+\section{What the method cannot do}
+\subsection{Habits of layout do not carry between archives}
+Tables of word position learned at Knossos classify words found only at Pylos at \transferPy\% (\transferPyGenre\% with document kinds), below the \commonPy\% obtained by calling every word a person; from Pylos to Knossos the figures are \transferKn\% (\transferKnGenre\%) against \commonKn\%. At Knossos a person heads the tablet; at Pylos a person stands inside a list before a commodity sign. The strongest cues inside an archive reverse between archives because they reflect tablet format, not language. We therefore take rates and gates from Linear~B but not its position tables, and the word layer of the graph has to be learned inside Linear A from Linear A's own anchors.
+
+\subsection{Linear A has too few anchors outside the class of persons}
+On administrative documents Linear A offers \laAnchPerson{} person anchors (names that recur at Knossos), \laAnchPlace{} place and \laAnchTrans{} transaction terms. With these anchors, \laAnchAllPerson{} of \laAnchWords{} words come out as persons, and held-out anchors are recovered at a balanced accuracy of \laAnchBal{} (chance 0.33). With Linear~B tables instead, one word of \fglaTypes{} reaches 80\% and \fglaTitles{} come out as titles. Ranking persons from person anchors alone, which works on Linear~B (a held-out person ranks in the upper half in \puKn\% of cases at Knossos and \puPy\% at Pylos), fails on Linear A (\puLa\%), and it fails equally on the Linear~B tablets laid out as bare lists of word and number (\htlikeKn\% and \htlikePy\%): in that layout a name, a place and a total occupy the same slot. On \heldN{} held-out Linear A words of known class, the class from the corpus model is right for \heldModel{} and the class from two rules without any model (a word on an offering object is religious, otherwise a person; the word after the formula's opening word is a place) for \heldRules. The model's gain is confined to the small classes the rules never produce (balanced accuracy \heldModelBal{} against \heldRulesBal). On the \chanLaN{} Linear A anchors that owe nothing to published readings, the combined channels give \chanLaAll{} against \chanLaBest{} for the best single one, a difference that so few words cannot establish ($p=\chanLaP$). On Linear~B three known places are enough to tell places from persons (Section~3.2); Linear A has one. Place names fixed from outside are the most valuable words a new find could supply.
+
+\subsection{Ties through shared words need words that Linear A lacks}
+The gain from tying documents that share words (Section~3.1) comes from frequent words specific to one kind of document. Without the words found on twenty or more tablets, Pylos falls back to \hubNone\%, the level of the signs alone, and tuning the weights at Pylos gives no gain at Knossos (\tieKnBase\% to \tieKnFull\%). Linear A's frequent words (\la{ku-ro}, \la{ki-ro}, frequent names) cross every kind of document. A joint search over word meanings likewise adds nothing to what each word's own contexts give: on Linear~B with 30\% of meanings hidden, \annAnneal\% against \annLocal\% (commonest class \annCommon\%).
+
+\subsection{Statements about a society do not fix single signs or words}
+Rules of the form ``a word before a people sign is a person or a group'' or ``a heading names a place or an office'', written from what is known of Mycenaean administration without reading the tablets, classify Linear~B words at a balanced accuracy of \ruleKn{} at Knossos and \rulePy{} at Pylos, at chance (0.20). Room contents and goods recorded together improve the identification of commodity signs in \treeRep\% of random halves of Pylos and in neither smaller archive. For Linear A's ten secure commodity signs, the detailed Minoan statements (size classes of amounts) add nothing to general knowledge (\ladSizes{} against \ladSex), a rule with no archaeological input (sex marks mean animals, fractions mean crops, otherwise people) gets the kind of \ruleRight{} of \ruleN{} known signs against \loreRight{} for the statements, and the best single run, \robBest{} of 10 signs exactly right, falls to a median of \robMedian{} when the size class of about half the goods is shifted by one step (\robFiles{} variants). With archaeological priors in their present form we can tell kinds apart and tell which things were worth recording; we cannot name a sign.
+
+\subsection{Language family and political units}
+Which language family Minoan belongs to does not depend on the amount of text but on the number of words whose meaning is known and can be set against a candidate's dictionary: on Linear~B against later Greek the relation is detected in \langTwenty\% of draws with 20 such words, \langForty\% with 40 and \langEighty\% with 80. Linear A offers \langLaTerms{} terms with a class at 80\% or better and no meaning; set against Greek they do no better than shuffled meanings ($p=\langLaP$). Telling archives of one state from archives of different states succeeds in \ansPolityOne\% of draws at Linear A's size, \ansPolityTwo\% at twice and \ansPolityFour\% at four times; recovering the provinces of a kingdom in \ansTerritoryOne\%, \ansTerritoryTwo\% and \ansTerritoryFour\%.
+
+\begin{table}[t]\centering\scriptsize
+\caption{\textbf{Gates.} Each line is a known-answer test on Linear~B (or, where stated, on Linear A's own known items) and its outcome. Passed factors are in the graph; failed ones are not.}\label{tab:gates}
+\begin{tabular}{p{5.6cm}p{7.2cm}l}
+\toprule
+Factor or question & Known-answer result & Gate \\
+\midrule
+Findspot $\rightarrow$ document kind & \findPyBase$\rightarrow$\findPyWith\% Pylos, \findKnBase$\rightarrow$\findKnWith\% Knossos & passes \\
+Hand $\rightarrow$ document kind & \handPyBase$\rightarrow$\handPyWith\%, \handKnBase$\rightarrow$\handKnWith\% & passes \\
+Document kind $\rightarrow$ word class, inside an archive & \withinPySlot$\rightarrow$\withinPyGenre\%, \withinKnSlot$\rightarrow$\withinKnGenre\% & passes \\
+Word class from three anchors per class & balanced \anchThreePy, \anchThreeKn{} (chance 0.5) & passes \\
+All channels against the best single one & \chanAll{} against \chanBest, $p=\chanP$ & passes \\
+List vote with unit list, stated against observed & \xStated{} against \xObserved & passes \\
+Tempered join, $\rho=\rhoFit$ & log probability \joinRhoLog{} against \joinMeanLog{} (mean), \joinSumLog{} (sum) & passes \\
+Finds $\rightarrow$ which things have a word & \loreMycWith/\loreMycN{} against \loreMinWith/\loreMinN, $p=\loreP$ & passes \\
+Scribes keep to their goods (archive level) & recovered from a quarter of the text in \ansDeptQuarter\% & passes \\
+\midrule
+Shared-word ties, Pylos weights at Knossos & \tieKnBase$\rightarrow$\tieKnFull\% & fails \\
+Position tables across archives & \transferPy\% and \transferKn\% against \commonPy\% and \commonKn\% & fails \\
+Persons from person anchors, list layout & \htlikeKn\%, \htlikePy\% of held-out persons in the upper half & fails \\
+Rules about word kinds from archaeology & balanced \ruleKn, \rulePy{} (chance 0.20) & fails \\
+Room contents and goods together $\rightarrow$ signs & better in \treeRep\% of Pylos halves & fails \\
+Joint search for meanings & \annAnneal\% against \annLocal\% local & fails \\
+Specific goods of Linear A signs & median \robMedian{} of 10 under perturbed statements & fails \\
+Political units at Linear A's size & \ansPolityOne\% of draws & fails \\
+Language family with the known meanings & needs about 40 (\langForty\%); none are secure & fails \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Adding an artifact}\label{sec:new}
+\subsection{The procedure}
+A new inscribed object is written as one record: its text, token by token, and what is known of its site, findspot, hand, object type and period. The command
+\begin{quote}\small\texttt{python analysis/add\_artifact.py -{}-add new.json}\end{quote}
+copies the data to a scratch folder, adds the record to the corpus there, replays every step that feeds the ledger until the ledger stops changing, and compares the result with the ledger replayed without the record. The report lists, for each word on the new object, its class and probability before and after; every word elsewhere whose probability moved, with the clue rows it gained or lost; the stated sums that became checkable; and the totals of the ledger. Rates measured on Linear~B are not touched by a Linear A document. The same command with \texttt{-{}-drop} shows what an existing object contributes, and with \texttt{-{}-replay} leaves an object out, adds it back from its exported record and checks that the present ledger is restored exactly. The numbers of this paper are macros written from the data files by \texttt{paper/make\_numbers.py}, so that after a new object is accepted into the corpus, \texttt{bash paper/rebuild\_paper.sh} lists every number in the text that moved and rebuilds the document.
+
+A new \emph{kind} of clue (a room inventory, a seal motif, a palaeographic date) enters by the gates of Section~2.4: its rate is measured on a deciphered archive on the items that would receive it, the run is fixed in advance, and the clue becomes a new row type of the ledger only if the held-out score rises.
+
+\subsection{One tablet}
+On tablet HT~88 from Haghia Triada six names are listed with one unit each after the term \la{ki-ro}, and the text closes with the total \la{ku-ro}~6. With HT~88 left out, \exBefore{} of its \exWords{} words stand at 80\% or better; with it added, \exAfter. Five names cross 80\% (\la{da-ta-re}, \la{ka-ju}, \la{ku-pa$_3$-pa$_3$}, \la{sa-ma-ro}, \la{re-za}): on this tablet they stand in a run of unit entries, in a list with persons already known. \la{pa-ja-re}, a name that recurs at Knossos, rises from \exPajareBefore{} to \exPajareAfter. \la{ku-ro}, \la{ki-ro} and \la{a-du} do not move; their class is settled by other tablets. \exBits{} bits are added to the ledger, and the replay takes \exSeconds~seconds on a laptop.
+
+\subsection{What a tablet is worth}
+\input{section_replay.tex}
+
+\subsection{What would move the open questions}
+From the graph we can also read which finds would matter most. At Haghia Triada, \voiNow{} of the \voiEntries{} words that stand as list entries have some evidence now; one anchor, \la{ku-ro}, is linked to \voiKuro{} of them through shared lists, and \voiHalf{} well-chosen anchors reach half. For word classes the binding shortage is of anchors that are not persons: three places fixed from outside (a bilingual label, a place name on a sealing found at that place) would open the layer that works on Linear~B (Section~3.2). For language family the need is about 40 words of known meaning; for political units, two to four times the present text from new administrative deposits (Fig.~\ref{fig:answer}A). More tablets of the kinds already known mostly add persons.
+
+\section{Discussion}
+The proposal is a discipline more than an algorithm. Linguistic and archaeological knowledge enter the same graph, each clue priced by how often it is right where the answer is known, and nothing enters unpriced. On Linear~B the combination is worth measurable amounts: find context and hand for what a document records, document kind for word classes, all channels over any one. On Linear A the outcome is a ledger of word classes with stated and tested confidence and one result about Minoan administration that needs excavation data and text together.
+
+From the failed gates we learn where the two kinds of knowledge do not yet meet. Archaeological statements are about kinds of things and about a whole society; texts are about single words on single tablets. Between them stands the format of the record, and format is local: it differs between two palaces that wrote the same language in the same script. The factors that passed are those tied to the object itself (its findspot, its hand, its type) and those that the script defines (sums, sex marks, measures). The factors that failed tried to pass through a habit of layout. For Linear A the consequence is concrete: its lists write name, place and total in one slot, so position cannot separate them, and the anchors that could are almost all persons.
+
+The limits of the evidence are also those of the method. Hand attributions are modern; most Minoan tablets come from one horizon and one site; the rates come from Linear~B, an archive of a different language and a later administration, and transfer is tested only where a second known archive exists. The lore statements were written by us from catalogues and handbooks and share their sources' gaps. Statements written after their author has seen the counts of the target archive predict it too well, so each statement set is frozen and dated before use.
+
+Any undeciphered record system with a deciphered relative can be treated in the same way: Cypro-Minoan against the Cypriot syllabary, Proto-Elamite against Mesopotamian archives. What transfers is the design: the gates, the currency, the ledger and the command that shows what a new find changes.
+
+\section*{Materials and methods}
+\small
+\textbf{Corpora.} Linear A from the GORILA-based transcription \cite{gorila} (\nObjects{} objects; \nDocs{} with text), with hands, findspots and seals as recorded there; the SigLA transcription \cite{sigla} for replication. Linear~B: Knossos, Pylos, Thebes and Mycenae from DAMOS \cite{damos}, with hands and findspots. Sumerian: Early Dynastic IIIb administrative texts from the Open Richly Annotated Cuneiform Corpus.
+\textbf{Known answers.} Linear~B document kinds are the series of the editions; word classes come from a hand-made key and a wider key that adds persons defined by series format; results are given for the key named in each data file. Linear~B is sampled to multiples of Linear A's \nTokens{} word tokens (whole documents) or to a Minoan archive's exact profile of hands.
+\textbf{Ledger.} A clue of class $k$ with rate $h$ multiplies the probability of $k$ by $h$ and of each other class by $(1-h)/4$ over a flat prior on five classes; a second, coarser reading pools person and place as ``name''. A label is shown at 80\% or better.
+\textbf{Statistics.} Permutation tests with 10,000 draws unless stated; intervals from bootstrap resamples of findspots, hands or words.
+\textbf{Registration.} For each numbered test a key file with the design, the predictions and the pass rule was committed to the repository before the run; keys, scripts and results are in \texttt{data/} and \texttt{analysis/}.
+\textbf{Use of AI.} The analyses were written and run by an AI coding agent (Claude, Anthropic) under the author's direction; the author set the questions and checked the results. \todo{align with the journal's AI policy}
+\textbf{Data and code.} \url{https://github.com/correll/linear-a-atlas}. \texttt{bash paper/rebuild\_paper.sh} regenerates the numbers, tables and figures of this paper from the data files.
+\normalsize
+
+\begin{thebibliography}{99}
+\small
+\bibitem{gorila} L. Godart, J.-P. Olivier, \emph{Recueil des inscriptions en lin\'eaire A} (GORILA), vols.\ 1--5 (\'Etudes cr\'etoises 21, 1976--1985).
+\bibitem{ventris} M. Ventris, J. Chadwick, \emph{Documents in Mycenaean Greek} (Cambridge Univ.\ Press, 1956).
+\bibitem{kschischang2001} F. R. Kschischang, B. J. Frey, H.-A. Loeliger, ``Factor graphs and the sum-product algorithm,'' \emph{IEEE Trans.\ Inf.\ Theory} 47, 498--519 (2001).
+\bibitem{chang2012} M.-W. Chang, L. Ratinov, D. Roth, ``Structured learning with constrained conditional models,'' \emph{Machine Learning} 88, 399--431 (2012).
+\bibitem{ganchev2010} K. Ganchev, J. Gra\c{c}a, J. Gillenwater, B. Taskar, ``Posterior regularization for structured latent variable models,'' \emph{J.\ Mach.\ Learn.\ Res.} 11, 2001--2049 (2010).
+\bibitem{dawid1979} A. P. Dawid, A. M. Skene, ``Maximum likelihood estimation of observer error-rates using the EM algorithm,'' \emph{Appl.\ Statist.} 28, 20--28 (1979).
+\bibitem{bissiri2016} P. G. Bissiri, C. C. Holmes, S. G. Walker, ``A general framework for updating belief distributions,'' \emph{J.\ R.\ Stat.\ Soc.\ B} 78, 1103--1130 (2016).
+\bibitem{grunwald2017} P. Gr\"unwald, T. van Ommen, ``Inconsistency of Bayesian inference for misspecified linear models, and a proposal for repairing it,'' \emph{Bayesian Analysis} 12, 1069--1103 (2017).
+\bibitem{sigla} E. Salgarella, S. Castellan, SigLA: the signs of Linear A, a palaeographic database (2020--). \url{https://sigla.phis.me}
+\bibitem{damos} F. Aurora, DAMOS: Database of Mycenaean at Oslo (University of Oslo, 2015--).
+\end{thebibliography}
+\end{document}

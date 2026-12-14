@@ -1,0 +1,27 @@
+"""Table 1 of paper/paper.tex: the clues of the evidence store, from data/evidence.json. Writes paper/table_factors.tex."""
+import json, os, collections
+ROOT = os.environ.get("ATLAS_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+E = json.load(open(ROOT + "/data/evidence.json"))
+INFO = [  # factor, source, what is observed, class it supports, where its rate comes from
+ ("list", "text", "kinds of the labelled words in the same lists", "any", "Linear B, by number of votes"),
+ ("unit list", "text", "entry in a run of three or more entries of 1 each", "person", "Linear B"),
+ ("entry slot", "text", "entry in a list of five or more entries", "name", "Linear B, words with no other clue"),
+ ("usage", "text", "position, neighbours and numbers over all uses", "any", "Linear B at Linear A's size"),
+ ("frequency", "text", "on six or more tablets", "against person", "Linear B"),
+ ("people count", "text", "counted with two or more people", "name", "Linear B"),
+ ("arithmetic", "text", "followed by the sum of the entries above it", "transaction", "fixed (definition)"),
+ ("derivation", "text", "base of a pair X / X-JA", "place", "Linear B"),
+ ("logogram", "script", "a goods or vessel sign written as a word", "other", "fixed (definition)"),
+ ("vessel name", "script", "vessel sign with its name written out", "other", "fixed"),
+ ("findspot", "find", "every use on an offering object", "religious", "Linear A's own labelled words"),
+ ("anchor", "outside", "place on the map, name shared with Knossos, accepted reading", "any", "fixed"),
+]
+R = collections.defaultdict(list)
+for r in E["rows"]: R[r["factor"]].append(r)
+out = ["\\begin{tabular}{llp{5.3cm}lp{3.2cm}rl}", "\\toprule", "Clue & Source & Observation & Supports & Rate measured on & Rows & Rate \\\\", "\\midrule"]
+for f, src, obs, sup, where in INFO:
+    rows = R.get(f, []); h = sorted(r["hit_rate"] for r in rows if r["hit_rate"] is not None)
+    rate = "--" if not h else (f"{h[0]:.2f}" if h[0] == h[-1] else f"{h[0]:.2f}--{h[-1]:.2f}")
+    out.append(f"{f} & {src} & {obs} & {sup} & {where} & {len(rows)} & {rate} \\\\")
+out += ["\\bottomrule", "\\end{tabular}"]
+open(ROOT + "/paper/table_factors.tex", "w").write("\n".join(out) + "\n"); print("\n".join(out))

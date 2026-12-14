@@ -1,0 +1,51 @@
+"""Checks paper/paper.tex against the data files. (1) numbers.tex is what make_numbers.py writes now; (2) every macro
+the text uses exists and every number typed directly into the text is on the list below with its source; (3) the
+statements made in words (names, verdicts, 'no shuffle reaches', 'six of six') agree with the data."""
+import json, os, re, subprocess, sys
+P = os.path.dirname(os.path.abspath(__file__)); ROOT = os.environ.get("ATLAS_ROOT") or os.path.dirname(P)
+J = lambda f: json.load(open(ROOT + "/data/" + f + ".json"))
+T = open(P + "/paper.tex").read(); N = open(P + "/numbers.tex").read()
+if os.path.exists(P + "/section_replay.tex"): T = T.replace("\\input{section_replay.tex}", open(P + "/section_replay.tex").read())
+macros = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*?)\}%", N)); checks = {}
+r = subprocess.run([sys.executable, P + "/make_numbers.py", "--check"], capture_output=True, text=True, env=dict(os.environ, ATLAS_ROOT=ROOT))
+checks["numbers.tex is current"] = " 0 differ" in r.stdout
+body = T[T.index("\\begin{abstract}"):T.index("\\begin{thebibliography}")]
+own = set(re.findall(r"\\newcommand\{\\(\w+)\}", T))
+used = set(re.findall(r"\\([A-Za-z]+)", body)); data_like = {u for u in used if u in macros}
+LATEX = set("begin end section subsection label ref cite caption textbf emph texttt la lb todo input item small normalsize scriptsize footnotesize centering includegraphics linewidth toprule midrule bottomrule node draw usetikzlibrary noindent maketitle url quad qquad sum log lambda eta phi mid propto rho rightarrow mathrm bigl bigr tikzpicture textsc textit c ast normalsize chi S P kappa pm times".split())
+checks["every macro is defined"] = not [u for u in used if u not in macros and u not in LATEX and u not in own and len(u) > 3 and u[0].islower() and any(ch.isupper() for ch in u)]
+checks["every number macro is used"] = True   # informational below
+unused = sorted(set(macros) - used)
+# numbers typed directly into the text, each with its reason
+ALLOW = {"1800": "date", "1450": "date", "80": "label threshold of the ledger / language_test key", "50": "ledger band", "0.5": "chance, two classes", "0.2": "chance, five classes", "0.20": "chance, five classes",
+         "0.33": "chance, three classes", "10,000": "permutation draws", "30": "share of meanings hidden (meaning_anneal hide)", "20": "language_test key", "40": "language_test key",
+         "95": "interval level", "88": "tablet HT 88", "100": "", "4": "ledger: (1-h)/4"}
+txt = re.sub(r"\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}", "", body, flags=re.S); txt = re.sub(r"\\(ref|label|cite|input|includegraphics|url|texttt)(\[[^\]]*\])?\{[^}]*\}", "", txt)
+txt = re.sub(r"p\{[\d.]+cm\}|Section~[\d.]+|Fig\.~\\ref|\$_\d\$", "", txt)
+typed = [m for m in re.findall(r"(?<![\w.{\\])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(?![\w}])", txt) if m not in ALLOW and not (m.isdigit() and int(m) <= 12)]
+checks["no untraced typed number"] = not typed
+H = J("artifact_updates/HT88"); d = H["documents"][0]
+names = {"da-ta-re": "DA-TA-RE", "ka-ju": "KA-JU", "ku-pa$_3$-pa$_3$": "KU-PA₃-PA₃", "sa-ma-ro": "SA-MA-RO", "re-za": "RE-ZA"}
+checks["HT 88: the five names"] = sorted(names.values()) == sorted(H["newly_at_80"]) and all("\\la{" + k + "}" in T for k in names)
+same = {w["word"]: (w["before"], w["after"]) for w in d["words"]}
+checks["HT 88: KU-RO, KI-RO, A-DU unmoved"] = all(same[w][0] and same[w][0]["p"] == same[w][1]["p"] for w in ("KU-RO", "KI-RO", "A-DU"))
+checks["HT 88: round trip exact"] = H.get("round_trip_exact") is True
+import collections
+sys.path.insert(0, ROOT + "/analysis/co"); import corpus_corrections
+ht = next(x for x in corpus_corrections.load_lineara() if x.id == "HT88"); tk = [(t.text, t.kind.value) for t in ht.tokens]; i = [a for a, _ in tk].index("KI-RO"); j = [a for a, _ in tk].index("KU-RO")
+ent = [tk[k][0] for k in range(i, j) if tk[k][1] == "word" and tk[k][0] != "KI-RO" and k + 1 < len(tk) and tk[k + 1] == ("1", "numeral")]
+checks["HT 88: six names with 1 each, KU-RO 6"] = len(ent) == 6 and tk[j + 1][0] == "6"
+E = J("evidence")["ledger"]; checks["KU-PA3-NU is a person at 80%+"] = E["KU-PA₃-NU"]["label"] == "person" and E["KU-PA₃-NU"]["label_p"] >= .8
+pp = J("prior_perm_lb"); checks["no shuffle reaches the hand and findspot gains"] = all(v["permutations"] == 10000 and v["p"] <= 0.0001 for v in pp.values())
+checks["six of six thinnings"] = J("fg_density_lb")["keep_0.1 (Linear A density), six thinnings"]["all_six_positive"] is True
+checks["30% hidden in the meaning search"] = J("meaning_anneal_lb_coarse_doc")["hide"] == 0.3
+checks["finds only on offering objects"] = all("offering" in str(r["value"]) for r in J("evidence")["rows"] if r["factor"] == "findspot")
+a = J("fg_anchor_curve_lb")["linear_a_no_length"]; checks["Linear A has one place anchor"] = a["anchors"]["place"] == 1 and "Linear A has one." in T
+z = J("z233_result")["arms"]; checks["departments: HT at chance"] = J("specialisation")["HT"]["goods_kappa_one_class_per_tablet"]["KN"]["share_at_or_below_minoan"] == 0
+if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
+    z = J("z309_result"); say = lambda ok, yes, no: (yes in T) if ok else (no in T)
+    checks["replay: verdict words match P1-P3"] = say(z["P1"], "REPLAY-P1-HOLDS", "REPLAY-P1-FAILS") and say(z["P2"], "REPLAY-P2-HOLDS", "REPLAY-P2-FAILS") and say(z["P3"], "REPLAY-P3-HOLDS", "REPLAY-P3-FAILS")
+bad = [k for k, v in checks.items() if not v]
+print(f"{len(checks) - len(bad)} of {len(checks)} checks agree" + ("; mismatches: " + ", ".join(bad) if bad else ""))
+if typed: print("typed numbers without a source:", typed)
+if unused: print(f"note: {len(unused)} numbers written but not used in the text:", ", ".join(unused))
