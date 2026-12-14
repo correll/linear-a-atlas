@@ -1,0 +1,11 @@
+{
+ "test": "Z266 -RE/-RU enrichment of the Knossos -o matches (finding 'greekadaptation') against a phonotactic null",
+ "date": "2026-12-13",
+ "why": "Z265: against synthetic Linear A keeping its sign patterns, the -o rule at Knossos is 14 vs 8.2 (p 0.04). Finding 'greekadaptation' adds that most -o matches come from Linear A words ending -RE/-RU (the endings of persons in lists). Linear B is rich in -ro words, so -RE/-RU -> -RO look-alikes may be expected anyway.",
+ "design": "Z265 corpora and rule (analysis/co/z265.py: Linear A 3+ plain signs; Knossos words without brackets; last vowel -> o). Statistic: number of Linear A types ending -RE or -RU whose -o form is a Knossos word (R), and the same for all other endings (O). Null: 200 synthetic corpora as Z265. Empirical one-sided p with +1 correction.",
+ "predictions": {
+  "P1": "R above the synthetic corpora, p < 0.01: the -RE/-RU excess is not phonotactic.",
+  "P2": "O not above, p > 0.05: the rest of the -o matches are look-alikes.",
+  "P3": "Reported: share R / (R + O), real against synthetic."
+ }
+}
