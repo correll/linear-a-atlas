@@ -1,0 +1,171 @@
+"""What does one artifact change? Adds a document to (or leaves one out of) the Linear A corpus in a scratch copy of
+the repository, replays the evidence pipeline there, and reports which word probabilities, labels and totals move.
+The repository's own data files are never written; reports go to data/artifact_updates/<id>.json.
+
+Usage (from the repository root, with ATLAS_ROOT set to it):
+  python analysis/add_artifact.py --add new.json            a new document (or several): store with it against the store now
+  python analysis/add_artifact.py --drop HT88               the store without HT 88 against the store now
+  python analysis/add_artifact.py --replay HT88             leave HT 88 out, then add it back from its exported JSON:
+                                                            reports what the tablet contributes and checks that the
+                                                            add path gives back the present store exactly
+  python analysis/add_artifact.py --export HT88 > ht88.json write a document of the corpus in the input format
+  options: --work DIR (scratch folder; default a temporary one), --keep (do not delete it), --quiet
+
+Input: a JSON list of documents (or one document):
+  {"id": "XX 1", "site": "Haghia Triada", "support": "Tablet", "group": "Administrative clay",
+   "scribe": "", "findspot": "", "period": "LMIB",
+   "text": "A-DU VIR+KA 20 RE-ZA 6 NI | KI-RO | KU-RO 26"}
+'text' is split on spaces: a token with a hyphen is a word, digits and fractions are numbers, '|' is a divider, a new
+line is ' / ', anything else is a goods sign. For full control give "tokens": [["A-DU", "word", 0], ["20", "numeral", 0]]
+(text, kind, line) instead. 'group' is one of the groups of data/objects.json; 'Religious / votive' marks an offering
+object, which the findspot clue reads.
+
+How it works: the corpus is edited through analysis/artifact/sitecustomize.py (so every script sees the same corpus
+without being changed), data/objects.json is edited in the scratch copy, and the steps in CHAIN are rerun there. Three
+of them read the store they feed, so the last block is repeated until the store stops changing. The clue rates
+measured on Linear B are read as stored: a Linear A document does not move them. Both sides of every comparison are
+replayed the same way."""
+import os, sys, json, re, shutil, subprocess, tempfile, hashlib, time
+ROOT = os.environ.get("ATLAS_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PY = os.environ.get("PY") or sys.executable
+HOOK = ROOT + "/analysis/artifact"
+ONCE = [("total_words", {}, "analysis/total_words.py"), ("formula_slots", {}, "analysis/formula_slots.py"), ("roles3", {}, "analysis/roles3.py"),
+        ("kind_ensemble", {"NOLEN": "1"}, "analysis/kind_ensemble.py"), ("list_calibration", {}, "analysis/list_calibration.py"),
+        ("derivation_pairs", {}, "analysis/derivation_pairs.py"), ("unit_lists", {"HANDONLY": "1"}, "analysis/co/unit_lists.py"),
+        ("entry_slot", {}, "analysis/co/entry_slot.py")]
+LOOP = [("evidence", {}, "analysis/co/evidence.py"), ("second_evidence", {"HANDONLY": "1"}, "analysis/co/second_evidence.py"),
+        ("frequency_prior", {}, "analysis/co/frequency_prior.py"), ("people_counts", {}, "analysis/co/people_counts.py"),
+        ("evidence", {}, "analysis/co/evidence.py")]
+CHAIN = ONCE + LOOP
+NUM = re.compile(r"^(≈ )?[0-9]+([/.][0-9]+)?$|^(≈ )?[⁰¹²³⁴⁵⁶⁷⁸⁹]+⁄[₀₁₂₃₄₅₆₇₈₉]+$|^[¼½¾⅓⅔⅕⅙⅛⅜⅝⅞]$")
+
+def tokens_of(x):
+    if "tokens" in x: return [list(t) for t in x["tokens"]]
+    out, line = [], 0
+    for t in x["text"].split():
+        if t == "/": line += 1
+        elif t in ("|", "𐄁"): out.append(["𐄁", "separator", line])
+        elif NUM.match(t): out.append([t, "numeral", line])
+        elif "-" in t: out.append([t, "word", line])
+        else: out.append([t, "logogram", line])
+    return out
+
+def normalise(x):
+    x = dict(x); x["tokens"] = tokens_of(x); x.setdefault("support", x.get("object", "Tablet")); x.setdefault("group", "Administrative clay")
+    for k in ("site", "scribe", "findspot", "period"): x.setdefault(k, "")
+    return x
+
+def object_row(x):
+    if x.get("object_row"): return x["object_row"]
+    w = [t[0] for t in x["tokens"] if t[1] == "word"]; lg = [t[0] for t in x["tokens"] if t[1] == "logogram"]
+    return dict(id=x["id"], site=x["site"], region="Crete", object=x["support"], group=x["group"], period=x["period"], scribe=x["scribe"],
+                findspot=x["findspot"], words=" ".join(w), logograms=" ".join(lg), reading=" ".join(t[0] for t in x["tokens"]), n_signs=str(sum(len(t.split("-")) for t in w)))
+
+def export(doc_id):
+    import aegean
+    d = {d.id: d for d in aegean.load("lineara")}[doc_id]; row = next((o for o in json.load(open(ROOT + "/data/objects.json")) if o["id"] == doc_id), None)
+    return dict(id=d.id, site=d.meta.site, support=d.meta.support, group=(row or {}).get("group", "Administrative clay"), scribe=d.meta.scribe, findspot=d.meta.findspot,
+                period=d.meta.period, tokens=[[t.text, t.kind.value, t.line_no] for t in d.tokens], object_row=row)
+
+def make_work(work):
+    os.makedirs(work, exist_ok=True)
+    if not os.path.exists(work + "/data"):
+        if sys.platform == "darwin" and subprocess.run(["cp", "-cR", ROOT + "/data", work + "/data"], capture_output=True).returncode == 0: pass   # copy-on-write clone
+        else: shutil.copytree(ROOT + "/data", work + "/data")
+        for d in ("analysis", "paper", "notes"):
+            if os.path.isdir(ROOT + "/" + d): os.symlink(ROOT + "/" + d, work + "/" + d)
+        shutil.copy(work + "/data/objects.json", work + "/objects_original.json")
+    return work
+
+def replay(work, drop=(), add=None, quiet=True):
+    """Rerun the pipeline in the scratch copy with the given documents left out / added; returns the store."""
+    objs = json.load(open(work + "/objects_original.json")); dropset = set(drop) | ({x["id"] for x in add} if add else set())
+    objs = [o for o in objs if o["id"] not in dropset] + ([object_row(x) for x in add] if add else [])
+    json.dump(objs, open(work + "/data/objects.json", "w"), ensure_ascii=False, separators=(",", ":"))
+    env = dict(os.environ, ATLAS_ROOT=work, PYTHONHASHSEED="0", PYTHONPATH=HOOK + os.pathsep + os.environ.get("PYTHONPATH", ""), ATLAS_DROP=",".join(drop), ATLAS_ADD="")
+    if add:
+        json.dump(add, open(work + "/added.json", "w"), ensure_ascii=False); env["ATLAS_ADD"] = work + "/added.json"
+    def run(steps):
+        for lab, e, script in steps:
+            r = subprocess.run([PY, script], cwd=work, env=dict(env, **e), capture_output=True, text=True)
+            if r.returncode: raise SystemExit(f"step {lab} failed in {work}:\n{r.stderr[-1500:]}")
+    run(ONCE); last = None
+    for i in range(6):
+        run(LOOP); h = hashlib.sha1(open(work + "/data/evidence.json", "rb").read()).hexdigest()
+        if h == last: break
+        last = h
+    else: print("warning: the store did not settle in 6 rounds", file=sys.stderr)
+    E = json.load(open(work + "/data/evidence.json")); T = json.load(open(work + "/data/total_words.json"))
+    return dict(ledger=E["ledger"], rows=E["rows"], summary=E["summary"], totals={x["word"]: [x.get("matches"), x.get("checkable"), x.get("p")] for x in T["words"]}, rounds=i + 1)
+
+def rowkey(r): return (r["word"], r["factor"], r["kind"], str(r["value"]))
+def view(x): return None if x is None else dict(label=x["label"], p=x["label_p"], kind=x["kind"], posterior=x["posterior"], name_class=x["name_class"], bits=x["bits"], factors=x["factors"], uses=x["uses"])
+
+def compare(A, B, docs=(), thr=0.005):
+    """A = store before, B = store after. Returns the report."""
+    la, lb = A["ledger"], B["ledger"]; ra = {rowkey(r): r for r in A["rows"]}; rb = {rowkey(r): r for r in B["rows"]}
+    moved = []
+    for w in sorted(set(la) | set(lb)):
+        a, b = la.get(w), lb.get(w)
+        if a is None or b is None or a["label"] != b["label"] or abs(a["label_p"] - b["label_p"]) >= thr or a["factors"] != b["factors"]:
+            moved.append(dict(word=w, before=view(a), after=view(b), clues_gained=sorted({f"{k[1]}: {k[2]} ({k[3]})" for k in rb if k[0] == w and k not in ra}),
+                              clues_lost=sorted({f"{k[1]}: {k[2]} ({k[3]})" for k in ra if k[0] == w and k not in rb}),
+                              d_bits=round((b["bits"] if b else 0) - (a["bits"] if a else 0), 2)))
+    at80 = lambda L: {w for w, x in L.items() if x["label_p"] >= .8}
+    crossed_up = sorted(at80(lb) - at80(la)); crossed_down = sorted(at80(la) - at80(lb))
+    relabelled = sorted(w for w in set(la) & set(lb) if la[w]["label"] != lb[w]["label"])
+    keys = ["word_types", "with_evidence", "something_at_80", "posterior_80", "probable_50_80", "two_or_more_factors", "conflicts"]
+    rep = dict(summary_before={k: A["summary"][k] for k in keys}, summary_after={k: B["summary"][k] for k in keys},
+               bits_before=round(sum(x["bits"] for x in la.values()), 1), bits_after=round(sum(x["bits"] for x in lb.values()), 1),
+               words_moved=len(moved), newly_at_80=crossed_up, no_longer_at_80=crossed_down, relabelled=relabelled,
+               clue_rows_gained=dict(sorted(__import__("collections").Counter(k[1] for k in rb if k not in ra).items())),
+               clue_rows_lost=dict(sorted(__import__("collections").Counter(k[1] for k in ra if k not in rb).items())),
+               totals_changed={w: dict(before=A["totals"].get(w), after=B["totals"].get(w)) for w in sorted(set(A["totals"]) | set(B["totals"])) if A["totals"].get(w) != B["totals"].get(w)},
+               moved=moved)
+    rep["documents"] = []
+    for x in docs:
+        ws = [t[0] for t in x["tokens"] if t[1] == "word" and "-" in t[0]]
+        rd = lambda L: sum(1 for w in ws if w in L and L[w]["label_p"] >= .8)
+        rep["documents"].append(dict(id=x["id"], word_tokens=len(ws), word_types=len(set(ws)), new_word_types=sorted(w for w in set(ws) if w not in la and w in lb or (w not in la and w not in lb)),
+                                     tokens_read_at_80_before=rd(la), tokens_read_at_80_after=rd(lb),
+                                     words=[dict(word=w, before=view(la.get(w)), after=view(lb.get(w))) for w in dict.fromkeys(ws)]))
+    return rep
+
+def show(rep, title):
+    f = lambda v: "no entry" if v is None else f"{v['label']} {v['p']:.2f}"
+    print(f"\n== {title}"); a, b = rep["summary_before"], rep["summary_after"]
+    print("   " + "; ".join(f"{k.replace('_', ' ')} {a[k]} -> {b[k]}" for k in a if a[k] != b[k]) or "   no summary count changes")
+    print(f"   evidence in the store {rep['bits_before']} -> {rep['bits_after']} bits; {rep['words_moved']} words moved; newly at 80%+: {rep['newly_at_80'] or 'none'}; no longer: {rep['no_longer_at_80'] or 'none'}")
+    for d in rep["documents"]:
+        print(f"   {d['id']}: {d['word_tokens']} words, read at 80%+ {d['tokens_read_at_80_before']} -> {d['tokens_read_at_80_after']}")
+        for w in d["words"]: print(f"      {w['word']:<18} {f(w['before'])} -> {f(w['after'])}")
+    inside = {w["word"] for d in rep["documents"] for w in d["words"]}
+    for m in rep["moved"]:
+        if m["word"] not in inside: print(f"   elsewhere: {m['word']:<18} {f(m['before'])} -> {f(m['after'])}   gained {m['clues_gained']} lost {m['clues_lost']}")
+    for w, t in rep["totals_changed"].items():
+        if (t["before"] or [None, None])[:2] != (t["after"] or [None, None])[:2]: print(f"   sums for {w}: {t['before']} -> {t['after']} (matches, checkable, p)")
+
+def main():
+    a = sys.argv[1:]; opt = lambda k: a[a.index(k) + 1] if k in a else None
+    if "--export" in a: print(json.dumps([export(opt("--export"))], ensure_ascii=False, indent=1)); return
+    work = opt("--work") or tempfile.mkdtemp(prefix="artifact_"); make_work(work); quiet = "--quiet" in a; t0 = time.time()
+    os.makedirs(ROOT + "/data/artifact_updates", exist_ok=True)
+    base = replay(work)
+    if "--add" in a:
+        x = json.load(open(opt("--add"))); docs = [normalise(d) for d in (x if isinstance(x, list) else [x])]
+        rep = compare(base, replay(work, add=docs), docs); rep.update(mode="add", ids=[d["id"] for d in docs]); name = docs[0]["id"]; title = "with " + ", ".join(rep["ids"]) + " against the store now"
+    elif "--drop" in a:
+        ids = opt("--drop").split(","); docs = [normalise(export(i)) for i in ids]
+        rep = compare(replay(work, drop=ids), base, docs); rep.update(mode="drop", ids=ids); name = ids[0] + "_drop"; title = "what " + ", ".join(ids) + " contributes (store without -> store now)"
+    elif "--replay" in a:
+        i = opt("--replay"); doc = normalise(export(i)); without = replay(work, drop=[i]); back = replay(work, add=[doc])
+        rep = compare(without, back, [doc]); rep.update(mode="replay", ids=[i], round_trip_exact=(back["ledger"] == base["ledger"])); name = i; title = f"{i} left out, then added back"
+    else: print(__doc__); return
+    rep["seconds"] = round(time.time() - t0, 1); rep["made"] = time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())
+    out = ROOT + "/data/artifact_updates/" + re.sub(r"[^A-Za-z0-9_<>-]", "_", name) + ".json"
+    json.dump(rep, open(out, "w"), indent=1, ensure_ascii=False)
+    if not quiet: show(rep, title)
+    if rep.get("round_trip_exact") is not None: print("   round trip (added back = store now):", "exact" if rep["round_trip_exact"] else "DIFFERS")
+    print("   report:", os.path.relpath(out, ROOT), f"({rep['seconds']} s)")
+    if "--keep" not in a and not opt("--work"): shutil.rmtree(work, ignore_errors=True)
+if __name__ == "__main__": main()
