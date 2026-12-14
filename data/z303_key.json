@@ -1,0 +1,11 @@
+{
+ "test": "Z303 fixed order as a genre marker outside the stone-vessel formula",
+ "date": "2026-12-14",
+ "why": "Words keep their order in the libation formula (Z235, Z292 control 27 of 27) and keep none in accounts (Z292, 48%). The other texts that are not accounts (pins, cups, painted or incised vessels, the texts without numerals that are not stone libation vessels) could be sorted into formula-like and list-like by the same statistic without reading them, if they share enough word pairs.",
+ "design": "Texts as in Z292 (faces merged, words of two or more signs, no damaged words). Texts without numerals. A text is 'stone vessel' when its id carries the class Za, 'other' otherwise. Word pairs that occur together on two or more texts without numerals, of which at least one is an 'other' text. Statistic: Z292's held-out agreement with the majority order, restricted to those pairs; null: word order permuted within each text, 10,000 times, seed 303. Also listed: every such pair with its texts. Minimum: 5 pairs with a decidable order; below that the question is untestable. Also counted: pairs shared between an 'other' text without numerals and an account tablet, with their order agreement.",
+ "predictions": {
+  "P1": "At least 5 such pairs exist.",
+  "P2": "They keep their order, p < 0.05 (the non-vessel texts are formula-like)."
+ },
+ "consequence": "P1 fails: the non-vessel texts share too few word pairs for order to sort them; the list of what they do share is recorded. P1 and P2 hold: formula-like. P1 holds, P2 fails: list-like or free."
+}
