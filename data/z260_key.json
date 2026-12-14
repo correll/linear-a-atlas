@@ -1,0 +1,11 @@
+{
+ "test": "Z260 cross-script sign company: match each Linear A sign's neighbours to each Linear B sign's neighbours",
+ "date": "2026-12-13",
+ "why": "Z259: shared phonotactics carries a little value information (7.3 vs 5.2). Within-Linear A company (Z256) only compares Linear A signs with each other; comparing a Linear A sign's context with Linear B signs' contexts directly could cover every sign, crib words or not.",
+ "design": "Profiles: for each sign, counts of the previous sign and the next sign inside words (word types of 2+ signs; only plain CV/V neighbours; a sign next to itself not counted) and its position (initial / medial / final), normalised per block and concatenated. Linear A: signs with 5+ uses (aegean 'lineara'). Linear B: plain signs in Knossos word types (DAMOS). Similarity: Hellinger. Prediction for a Linear A sign = the most similar Linear B plain sign. Gate: all Linear A plain signs with 5+ uses; consonant (primary) and exact accuracy; null 1,000 permutations of plain-sign values among themselves applied to the Linear A words.",
+ "predictions": {
+  "P1": "Consonant accuracy above the null, p < 0.01.",
+  "P2": "Exact accuracy above the null, p < 0.01.",
+  "P3": "Reported: accuracy by sign frequency (5-19, 20-49, 50+ uses); top-3 Linear B matches for each undeciphered and special sign with 5+ uses, with the gate's accuracy at that frequency."
+ }
+}
