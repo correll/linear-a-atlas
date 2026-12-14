@@ -4975,5 +4975,51 @@
   ],
   "caveat": "The 'specialists were the seal-holders' part rests on Haghia Triada nodules; at Khania (mostly roundels) a seal predicts the mark far less (kappa 0.32 against 0.85 for Haghia Triada at the same profile; see sealcontrol).",
   "updated": "2026-12-09"
+ },
+ {
+  "id": "amountorder",
+  "area": "Accounting",
+  "status": "holds",
+  "title": "Linear A lists put their larger entries first, as Pylos lists do",
+  "claim": "Within a Linear A list of three or more entries, the earlier of two entries is the larger in 65% of pairs (chance 50%), and the first entry is the largest in half the lists. Pylos lists show the same habit to the same degree. Together with the fixed order of goods and the absence of any order of words, this says how a Minoan list was laid out: goods in a set sequence, and under each, entries roughly by size, not by a roster.",
+  "numbers": [
+   {
+    "label": "Earlier entry is the larger, Linear A (50 lists, 43 tablets, 480 pairs)",
+    "observed": "65%",
+    "control": "50% with entries permuted (95th percentile 56%); p 0.0005",
+    "kind": "permutation"
+   },
+   {
+    "label": "First entry is the largest, Linear A",
+    "observed": "25 of 50 lists",
+    "control": "p 0.0005 against permuted entries",
+    "kind": "permutation"
+   },
+   {
+    "label": "Haghia Triada / other sites",
+    "observed": "68% (36 lists) / 59% (14 lists)",
+    "control": "p 0.0005 / p 0.09",
+    "kind": "permutation"
+   },
+   {
+    "label": "Pylos (27 lists, 190 pairs)",
+    "observed": "65%; first entry largest 15 of 27",
+    "control": "p 0.001; significant in 95% of samples at Linear A's list lengths",
+    "kind": "matched"
+   },
+   {
+    "label": "Last entry is the smallest, Linear A",
+    "observed": "19 of 50",
+    "control": "p 0.40",
+    "kind": "permutation"
+   }
+  ],
+  "data": [
+   "data/z298_key.json",
+   "data/z298_result.json"
+  ],
+  "caveat": "Roughly, not strictly: the last entry is the smallest no more often than chance. Outside Haghia Triada the pairwise share (59%, 14 lists) is not significant on its own, though the first entry is the largest there too (7 of 14). Knossos has too few such lists to compare. Fraction signs without an agreed value are ignored. A heading with its own number would count as a first entry. Linear B scribes listing largest-first is noted on an unreviewed web page; no search of the reviewed literature has been made for the Linear A statement.",
+  "updated": "2026-12-13",
+  "publication": {}
  }
 ]
