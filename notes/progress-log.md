@@ -1223,3 +1223,4 @@
 - 14 Dec: paper.tex counts its tests (23 in Table 2; 165 registered) and states no multiplicity correction; three overclaims softened.
 - 14 Dec: stale audit round 6 closed; disc_rank and disc_readings not reproducible run to run (fix owed), all else reproduces or was refreshed.
 - 14 Dec: paper.tex 'no departments' backed with counts and matched-sample spread; rho same at both sites stated. 16 pages.
+- 14 Dec: no fully published new find is absent from the corpus; paper.tex states this and names KN Zg 57-58 as the first real test of the add-an-artifact procedure.
