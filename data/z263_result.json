@@ -1,0 +1,220 @@
+{
+ "KN": {
+  "END": 68,
+  "END_null": 30.68,
+  "END_p": 0.0,
+  "END_excess": 37.31,
+  "START": 37,
+  "START_null": 20.02,
+  "START_p": 0.0095,
+  "START_excess": 16.98
+ },
+ "KN_end_pairs": [
+  [
+   "RU->RO",
+   2.67,
+   0.19
+  ],
+  [
+   "NE->JA",
+   1.5,
+   0.03
+  ],
+  [
+   "JA->KO",
+   1.5,
+   0.08
+  ],
+  [
+   "RO->JO",
+   1.5,
+   0.13
+  ],
+  [
+   "RE->RO",
+   1.58,
+   0.22
+  ],
+  [
+   "TA->TO",
+   1.5,
+   0.14
+  ],
+  [
+   "JA->RO",
+   1.5,
+   0.24
+  ],
+  [
+   "WI->PO",
+   1.0,
+   0.0
+  ],
+  [
+   "RO->PA",
+   1.0,
+   0.0
+  ],
+  [
+   "DU->DWO",
+   1.0,
+   0.0
+  ],
+  [
+   "DI->TI",
+   1.0,
+   0.0
+  ],
+  [
+   "SU->KO",
+   1.0,
+   0.01
+  ],
+  [
+   "MU->NO",
+   1.0,
+   0.01
+  ],
+  [
+   "RO->DA",
+   1.0,
+   0.01
+  ],
+  [
+   "TI->DA",
+   1.0,
+   0.01
+  ],
+  [
+   "TU->KO",
+   1.0,
+   0.02
+  ],
+  [
+   "PA->KO",
+   1.0,
+   0.02
+  ],
+  [
+   "MU->RO",
+   1.0,
+   0.02
+  ],
+  [
+   "I->NO",
+   1.0,
+   0.02
+  ],
+  [
+   "DA->JA",
+   1.0,
+   0.02
+  ]
+ ],
+ "KN_LA_last_sign": [
+  [
+   "RU",
+   6.0,
+   1.2
+  ],
+  [
+   "JA",
+   6.0,
+   2.11
+  ],
+  [
+   "RE",
+   5.0,
+   1.82
+  ],
+  [
+   "RO",
+   4.0,
+   1.28
+  ],
+  [
+   "TU",
+   3.0,
+   0.6
+  ],
+  [
+   "TA",
+   4.0,
+   1.62
+  ],
+  [
+   "TE",
+   4.0,
+   1.67
+  ],
+  [
+   "NE",
+   3.0,
+   0.76
+  ],
+  [
+   "MU",
+   2.0,
+   0.22
+  ],
+  [
+   "DU",
+   2.0,
+   0.23
+  ],
+  [
+   "SU",
+   2.0,
+   0.47
+  ],
+  [
+   "DA",
+   2.0,
+   0.52
+  ]
+ ],
+ "KN_LB_replacement_vowel": {
+  "A": [
+   15.42,
+   7.43
+  ],
+  "E": [
+   1.83,
+   3.05
+  ],
+  "I": [
+   1.33,
+   1.06
+  ],
+  "O": [
+   49.42,
+   18.06
+  ],
+  "U": [
+   0,
+   1.08
+  ]
+ },
+ "PY": {
+  "END": 45,
+  "END_null": 25.52,
+  "END_p": 0.0065,
+  "END_excess": 19.48,
+  "START": 35,
+  "START_null": 20.37,
+  "START_p": 0.015,
+  "START_excess": 14.63
+ },
+ "n_LA_words": 444,
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": false
+ },
+ "P3": {
+  "holds": false
+ },
+ "code_fix": "first run crashed unpacking count() inside the null loop; fixed to always return the pairs; no design change",
+ "reading": "P1 holds, P2 and P3 fail. At Knossos 68 of 444 Linear A words match a Linear B word differing only in the last sign (30.7 under renamed values, p < 0.001), against 37 differing only in the first (20.02; p 0.01). But Pylos also exceeds renamed values (END 45 vs 25.52, p 0.007; START 35 vs 20.37, p 0.015), and so does the Knossos first-sign count: renaming the signs also destroys the shared sound patterns, so this null is too weak (as Z259 showed for the value gate). Post hoc, the pattern the hypothesis predicts is there: the last-sign excess is +37 at Knossos against +20 at Pylos, the first-sign excess +17 against +15. Replacements end in -o far beyond renamed values (49 vs 18; -a 15 vs 7): RU->RO, RE->RO, TA->TO, RO->JO, NE->JA. Next: the same contrast against synthetic corpora that keep Linear A's sign-to-sign patterns (Z259's control), as a pre-registered difference between Knossos and Pylos (Z264)."
+}

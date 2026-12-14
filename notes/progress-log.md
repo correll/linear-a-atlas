@@ -1127,3 +1127,4 @@
 - 13 Dec: Z260 cross-script sign company recovers 18/49 known consonants (4.6 by chance), as strong as cribs, but only for frequent signs.
 - 13 Dec: Z261 crib and company channels agree on 13 known signs (8 right, 0.7 by chance) but never on an undeciphered sign; leads *301 ~ Z, *34 ~ R.
 - 13 Dec: Z262 at 10 uses the company channel is right ~1 in 5 and pooling/smoothing do not help. Sound-value thread closed at the corpus-size floor (status in CLAUDE.md).
+- 13 Dec: Z263 Linear A words match Knossos Linear B with the last sign replaced (68 vs 31 renamed), mostly by -o; but Pylos and first-sign counts also beat the renamed null, so the null is too weak (P2/P3 fail).
