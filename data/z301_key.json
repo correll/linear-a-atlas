@@ -1,0 +1,11 @@
+{
+ "test": "Z301 do Haghia Triada hands differ in the scale of amounts within one commodity?",
+ "date": "2026-12-13",
+ "why": "Z300: two thirds of the variance in a tablet's typical amount lies between hands, but amounts of different goods are on different scales and the result leaned on Scribe 10.",
+ "design": "Entries and amounts as in Z298. Each entry's commodity class (the eleven classes of analysis/net/specialisation.py) is its own logogram or, failing that, the last commodity logogram before it on the document. Unit: one tablet (faces merged) and one class, with the mean log2 amount of its entries of that class. Within each class, hands with 2+ such tablets. Statistic: between-hand sum of squares summed over classes, divided by the total sum of squares about each class's mean. Null: hands shuffled within each class, 2,000 times, seed 301. Run (a) with all hands and (b) without HT Scribe 10. Knossos and Pylos by the same statistic for comparison (unmatched).",
+ "predictions": {
+  "P1": "All hands: above shuffled hands, p < 0.05.",
+  "P2": "Without Scribe 10: above shuffled hands, p < 0.05."
+ },
+ "consequence": "Both hold: hands worked at different scales within the same goods; finding handscale -> holds. P1 only: it rests on Scribe 10; stays open. Neither: the Z300 result was the commodity mix; finding -> against."
+}
