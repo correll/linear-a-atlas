@@ -1118,3 +1118,4 @@
 - 13 Dec: Z252 the formula is not specific to libation tables (opener 12/38 tables vs 4/9 cups/ladle/pithos); correction: KN Zf 31 is a silver pin, and PL Zf 1 is a silver pin, not an axe.
 - 13 Dec: Z253 the pin and ink cup isolation survives SigLA's readings and word division (0 vs 5.1 echoes, p 0.0003).
 - 13 Dec: Z254 formula order holds with SigLA readings (only 3 texts covered); the tail lead weakens under a broader tail definition (p 0.015).
+- 13 Dec: non-accounting thread status written to CLAUDE.md: fixed order, vessel text, local Dikte vs travelling Ida, isolated pin/cup vocabulary; tail and SA-SA-RA-ME slot remain leads; current data largely exhausted.
