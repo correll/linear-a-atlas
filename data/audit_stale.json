@@ -181,7 +181,7 @@
    "findings": [
     "meaningsearch:open"
    ],
-   "checked": null
+   "checked": "identical (paper step, hash audit 14 Dec)"
   },
   {
    "script": "analysis/co/lore_control.py",
@@ -387,7 +387,7 @@
    "output": "data/litfree.json",
    "reads": "corpus objects",
    "findings": [],
-   "checked": null
+   "checked": "identical (paper step, hash audit 14 Dec)"
   },
   {
    "script": "analysis/co/dark_artifacts.py",
@@ -401,35 +401,35 @@
    "output": "data/e_endings.json",
    "reads": "evidence corpus",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/co/genre_concentrated_words.py",
    "output": "data/genre_concentrated_words.json",
    "reads": "evidence",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/co/goods_fields.py",
    "output": "data/goods_fields.json",
    "reads": "evidence corpus",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/co/hand_spread_check_la.py",
    "output": "data/hand_spread_check_la.json",
    "reads": "evidence",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/co/heading_kinds.py",
    "output": "data/heading_kinds.json",
    "reads": "evidence",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/co/lexicon_novelty.py",
@@ -443,14 +443,14 @@
    "output": "data/local_personnel.json",
    "reads": "evidence",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/co/person_or_place.py",
    "output": "data/person_or_place.json",
    "reads": "evidence",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/co/sigla_additions.py",
@@ -471,14 +471,14 @@
    "output": "data/term_arithmetic.json",
    "reads": "evidence",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/co/term_fingerprint.py",
    "output": "data/term_fingerprint.json",
    "reads": "evidence",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/co/untyped_recurring.py",
@@ -492,7 +492,7 @@
    "output": "data/w13_place_sources.json",
    "reads": "evidence",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/disc_fit_all.py",
@@ -520,140 +520,140 @@
    "output": "data/greek_derivation.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/net/affix_matched.py",
    "output": "data/affix_matched.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (paper step, hash audit 14 Dec)"
   },
   {
    "script": "analysis/net/archive_composition.py",
    "output": "data/archive_composition.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (round 5)"
   },
   {
    "script": "analysis/net/channel_ablation.py",
    "output": "data/channel_ablation.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (paper step, hash audit 14 Dec)"
   },
   {
    "script": "analysis/net/cypriot_transfer.py",
    "output": "data/cypriot_transfer.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (paper step, hash audit 14 Dec)"
   },
   {
    "script": "analysis/net/genre_check.py",
    "output": "data/genre_check.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (paper step, hash audit 14 Dec)"
   },
   {
    "script": "analysis/net/genre_geo.py",
    "output": "data/genre_geo.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (paper step, hash audit 14 Dec)"
   },
   {
    "script": "analysis/net/grammar_matched.py",
    "output": "data/grammar_matched.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (paper step, hash audit 14 Dec)"
   },
   {
    "script": "analysis/net/grammar_robust.py",
    "output": "data/grammar_robust.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (paper step, hash audit 14 Dec)"
   },
   {
    "script": "analysis/net/knossos_time.py",
    "output": "data/knossos_time.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (round 5)"
   },
   {
    "script": "analysis/net/language_by_context.py",
    "output": "data/language_by_context.json",
    "reads": "corpus objects",
    "findings": [],
-   "checked": null
+   "checked": "identical (round 5)"
   },
   {
    "script": "analysis/net/language_by_layer.py",
    "output": "data/language_by_layer.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (round 5)"
   },
   {
    "script": "analysis/net/lexicon_integrated.py",
    "output": "data/lexicon_integrated.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (round 5)"
   },
   {
    "script": "analysis/net/minoan_names_map.py",
    "output": "data/minoan_names_map.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (round 5)"
   },
   {
    "script": "analysis/net/name_lang.py",
    "output": "data/name_lang.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (round 5)"
   },
   {
    "script": "analysis/net/network_graph.py",
    "output": "data/network_graph.json",
    "reads": "evidence",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/net/persons_labeller.py",
    "output": "data/persons_labeller.json",
    "reads": "corpus objects",
    "findings": [],
-   "checked": null
+   "checked": "identical (paper step, hash audit 14 Dec)"
   },
   {
    "script": "analysis/net/sara_te.py",
    "output": "data/sara_te.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (round 5)"
   },
   {
    "script": "analysis/net/seal_control.py",
    "output": "data/seal_control.json",
    "reads": "objects",
    "findings": [],
-   "checked": null
+   "checked": "identical (paper step, hash audit 14 Dec)"
   },
   {
    "script": "analysis/net/shared_names_sites.py",
    "output": "data/shared_names_sites.json",
    "reads": "evidence",
    "findings": [],
-   "checked": null
+   "checked": "DIFFERS from the stored file (round 5); not yet examined under a second seed, NOT refreshed"
   },
   {
    "script": "analysis/net/sigla_hands.py",
@@ -667,14 +667,14 @@
    "output": "data/spelling_convention.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (paper step, hash audit 14 Dec)"
   },
   {
    "script": "analysis/robust/rb_alternations_freq.py",
    "output": "data/alternations_freq.json",
    "reads": "corpus",
    "findings": [],
-   "checked": null
+   "checked": "identical (round 5)"
   },
   {
    "script": "analysis/robust/rb_vowelposition_eo.py",
@@ -756,6 +756,41 @@
    ],
    "conclusions_changed": 0,
    "own_error": "While fixing voi_anchors.py I put a comment in the middle of a one-line loop body, which cut off the rest of the line and made the loop endless in the scratch copy; found from the slow run and repaired before anything was stored."
+  },
+  {
+   "round": 5,
+   "scope": "24 scripts behind no finding",
+   "identical": [
+    "language_by_context",
+    "sara_te",
+    "language_by_layer",
+    "alternations_freq",
+    "minoan_names_map",
+    "archive_composition",
+    "knossos_time",
+    "lexicon_integrated",
+    "name_lang"
+   ],
+   "differ_not_yet_examined": [
+    "heading_kinds",
+    "hand_spread_check_la",
+    "person_or_place",
+    "w13_place_sources",
+    "shared_names_sites",
+    "network_graph",
+    "goods_fields",
+    "greek_derivation",
+    "local_personnel",
+    "term_arithmetic",
+    "term_fingerprint",
+    "genre_concentrated_words",
+    "e_endings"
+   ],
+   "failed": [
+    "disc_words (error in the scratch copy)",
+    "robust/rb_vowelposition_eo (did not report)"
+   ],
+   "status": "PAUSED 14 Dec: the owner asked for the paper rewrite. To resume: second-seed run of the 13 differing scripts in the scratch copy, refresh after diff; then stats_more second seed and the 12 scripts that need arguments or outside files."
   }
  ]
 }
