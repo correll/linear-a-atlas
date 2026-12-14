@@ -1,0 +1,13 @@
+{
+ "test": "Z265 name cribs (finding 'namecribs') against a phonotactic null",
+ "date": "2026-12-13",
+ "why": "Z264: one-sign near-matches between Linear A and Knossos Linear B are what Linear A-like syllable strings produce anyway. Finding 'namecribs' (28 Knossos matches vs ~3 by chance) used renamed values as its null, which also destroys shared phonotactics. It is the linguistic partner of the paper's headline, so it must pass the stronger null.",
+ "design": "As analysis/net/name_cribs.py: Linear A word types of 3+ signs, all plain CV/V (aegean 'lineara'); Linear B word types at KN and PY without brackets or '?'; rules exact, last vowel -> o, last vowel -> other, + -jo / -ja, initial A- dropped (4+ signs). Count Linear A types with a match per rule and site, and for the union of rules. Null: 200 synthetic corpora with the same number of types and length distribution, signs from a first-order Markov chain fitted on real all-plain Linear A types of 2+ signs. One-sided empirical p with +1 correction.",
+ "predictions": {
+  "P1": "KN exact above the synthetic corpora, p < 0.01.",
+  "P2": "KN last vowel -> o above, p < 0.01.",
+  "P3": "KN + -jo / -ja above, p < 0.01.",
+  "P4": "PY exact not above, p > 0.05.",
+  "P5": "Reported: KN union of rules, and every rule at both sites."
+ }
+}
