@@ -21,6 +21,7 @@ toks = [t.text for d in docs for t in d.tokens if t.kind.value == "word" and "-"
 put("nObjects", num(len(O)), "objects"); put("nDocs", num(len(docs)), "corpus"); put("nTokens", num(len(toks)), "corpus"); put("nTypes", num(S["word_types"]), "evidence")
 put("nOnce", pc(sum(1 for c in collections.Counter(toks).values() if c == 1) / S["word_types"]), "corpus")
 put("nRows", S["rows"], "evidence"); put("nWithEvidence", S["with_evidence"], "evidence"); put("nAtEighty", S["something_at_80"], "evidence")
+put("nBenchRows", sum(1 for r in json.load(open(os.path.join(os.environ.get("ATLAS_ROOT", "."), "data", "evidence.json")))["rows"] if r["factor"] == "bench"), "evidence")
 put("nFineEighty", S["posterior_80"], "evidence"); put("nNameOnly", S["name_class_only_80"], "evidence"); put("nProbable", S["probable_50_80"], "evidence")
 put("nTwoClues", S["two_or_more_factors"], "evidence"); put("nConflicts", S["conflicts"], "evidence")
 for k, n in (("person", "kPerson"), ("place", "kPlace"), ("transaction", "kTransaction"), ("religious", "kReligious"), ("other", "kOther")): put(n, S["kinds_at_80"].get(k, 0), "evidence")
