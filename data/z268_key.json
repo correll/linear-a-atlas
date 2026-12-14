@@ -1,0 +1,11 @@
+{
+ "test": "Z268 is -RE/-RU an ending inside Linear A? Final-sign siblings against a phonotactic null",
+ "date": "2026-12-13",
+ "why": "Z266-Z267: Minoan words in -RE/-RU appear at Knossos as -ro, the only adaptation signal that survives the phonotactic null. If -RE/-RU is a detachable ending (stem + -RE/-RU), the same stems should appear in Linear A with other final signs more than sound patterns alone produce. Alternative: -RE/-RU is part of name stems and does not alternate.",
+ "design": "Linear A types of 3+ plain signs (as Z265, 444 types). A word has a sibling if another type in the set is identical except a different last sign. Statistic S_R: number of types ending -RE/-RU with a sibling; S_O: same for types with any other ending. Null: 200 synthetic corpora as Z265 (first-order Markov chain fitted on real all-plain types of 2+ signs, same size and lengths); the same statistics on each. One-sided empirical p with +1 correction.",
+ "predictions": {
+  "P1": "S_R above the synthetic corpora, p < 0.05 (33 eligible words, so a looser bar than usual).",
+  "P2": "Reported: S_O against the synthetic corpora, and the share of -RE/-RU words with a sibling vs other words, real and synthetic.",
+  "P3": "Reported: the final signs that -RE/-RU alternates with in the real set."
+ }
+}
