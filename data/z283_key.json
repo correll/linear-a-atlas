@@ -1,0 +1,11 @@
+{
+ "test": "Z283 people are counted whole, goods are measured: counted by tablet",
+ "date": "2026-12-13",
+ "why": "Findings audit 3: finding 'quantities' compares entries (people 2% with fractions, cyperus 52%, wine 33%, oil and figs 28%) and a Kruskal-Wallis test over entries. Entries on one tablet are not independent (one scribe, one transaction).",
+ "design": "Linear A tablets, faces merged (id without the final a-e). Numbers are assigned to the last commodity sign before them, as in analysis/stats_more.py (same family rule; numbers after KU-RO / PO-TO-KU-RO left out). For each family, a tablet counts once: does any of its entries for that family carry a fraction? Unit = tablet.",
+ "predictions": {
+  "P1": "The share of tablets with a fraction on a people entry is lower than the share for each of cyperus, wine, oil and figs; Fisher exact one-sided p < 0.01 for each of the four.",
+  "P2": "Within tablets that record both people and at least one of those four goods: tablets where the goods carry a fraction and the people do not outnumber the reverse (sign test, one-sided p < 0.05). Reported with counts even if too few."
+ },
+ "consequence": "P1 holds: finding unchanged, tablet-level row added. P1 fails for any good: finding amended to name only the goods that pass."
+}
