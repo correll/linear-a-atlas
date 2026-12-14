@@ -1,0 +1,10 @@
+{
+ "test": "Z252 formula parts by vessel shape",
+ "date": "2026-12-13",
+ "why": "Z251: the formula is a vessel inscription. data/objects.json has a 'shape' field (libation table, cup, ladle, ...). If the opener names the act of libation, it should sit on libation tables more than on other vessel shapes. Note found while checking: data/objects.json gives KN Zf 31 as a silver pin (HM 540), not gold; the Platanos object PL Zf 1, called an axe in Z251's text, is also a silver pin.",
+ "design": "Non-accounting vessel texts (stone/clay vessel) with a known shape; libation table vs any other shape. Per text: opener present; any fixed formula word present; 4+ words.",
+ "predictions": {
+  "P1": "Opener on libation tables more often than on other vessel shapes, Fisher one-sided p < 0.05.",
+  "P2": "Descriptive: SA-SA-RA-ME, U-NA-KA-NA-SI, I-PI-NA-MA, SI-RU-TE by shape; long texts (4+ words) by shape."
+ }
+}
