@@ -1,0 +1,11 @@
+{
+ "test": "Z270 Kober pairs by consonant series against each script's own Markov null, with two-sign words included",
+ "date": "2026-12-13",
+ "why": "Z269: only consonant-keeping final-sign alternations (Kober pairs) detect inflection under a phonotactic null; Linear A was in the Greek direction with 60 pairs (p 0.09). Including two-sign words raises the pairs; splitting by consonant series asks which Linear A endings alternate.",
+ "design": "Types of 2+ plain CV/V signs. Linear A: all such types (aegean 'lineara'). Linear B: 20 random Knossos samples of the same size. Each corpus vs 100 synthetic corpora from a first-order Markov chain fitted on its own types (same size and lengths). Sibling pairs: two types identical except different last signs. Statistic K = share of pairs whose last signs share the consonant; per series c, K_c = number of pairs with both last signs in series c. One-sided empirical p with +1 correction.",
+ "predictions": {
+  "P1": "Linear B: K above its synthetic corpora (p < 0.05) in 15+ of 20 samples (gate, as Z269).",
+  "P2": "Linear A: K above its synthetic corpora, p < 0.05.",
+  "P3": "Reported: per-series excess (real minus synthetic mean) and p for Linear A, with the Linear B average per series as reference; a Linear A series counts as alternating only if p < 0.01 (several series tested)."
+ }
+}
