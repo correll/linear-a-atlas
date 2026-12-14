@@ -1217,3 +1217,4 @@
 - 14 Dec: prior-work search for the method (notes/novelty-method.md); paper.tex section 1.1 credits Davis, Sproat, Born et al., Schoep, Hallager, Olivier, Palaima, data programming, wrapper selection, power likelihoods, influence; abstract claim narrowed. 14 pages, checker 20 of 20.
 - 14 Dec: Davis credit in paper.tex checked against the local copy of the 2026 book and reworded; disc_rank rerun 1 differs from stored (LB top-100 share 0.42 vs 0.48), waiting for rerun 2.
 - 14 Dec: second cold referee read of paper.tex; about 35 sentences fixed, nine open items in notes/referee-paper-2.md.
+- 14 Dec: paper.tex states what runs on Linear A, anchors reconciled, new Fig. 3 (record and report listing); disc_rank found not reproducible run to run (LA top-100 share 0.31-0.39).

@@ -51,7 +51,7 @@ pp = J("prior_perm_lb"); checks["no shuffle reaches the hand and findspot gains"
 checks["six of six thinnings"] = J("fg_density_lb")["keep_0.1 (Linear A density), six thinnings"]["all_six_positive"] is True
 checks["30% hidden in the meaning search"] = J("meaning_anneal_lb_coarse_doc")["hide"] == 0.3
 checks["finds only on offering objects"] = all("offering" in str(r["value"]) for r in J("evidence")["rows"] if r["factor"] == "findspot")
-a = J("fg_anchor_curve_lb")["linear_a_no_length"]; checks["Linear A has one place anchor"] = a["anchors"]["place"] == 1 and "Linear A has one." in T
+a = J("fg_anchor_curve_lb")["linear_a_no_length"]; checks["Linear A has one place anchor"] = a["anchors"]["place"] == 1 and "administrative documents have one." in T
 z = J("z233_result")["arms"]; checks["departments: HT at chance"] = J("specialisation")["HT"]["goods_kappa_one_class_per_tablet"]["KN"]["share_at_or_below_minoan"] == 0
 if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     z = J("z309_result"); say = lambda ok, yes, no: (yes in T) if ok else (no in T)

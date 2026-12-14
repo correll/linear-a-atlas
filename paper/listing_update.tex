@@ -1,0 +1,37 @@
+\begin{figure}[t]\footnotesize
+\begin{verbatim}
+record (new.json)
+{
+  "id": "HT88",
+  "site": "Haghia Triada",
+  "support": "Tablet",
+  "scribe": "HT Scribe 7",
+  "findspot": "Casa Room 7",
+  "period": "LMIB",
+  "tokens": [["A-DU", "word", 0], ["VIR+KA", "logogram", 0], ["20", "numeral", 0],
+             ["RE-ZA", "word", 1], ["6", "numeral", 1], ...]
+             (25 tokens, each: text, kind, line)
+}
+
+report
+  word types 989 -> 994; at 80%+ 152 -> 157
+  on two or more clues 67 -> 72; conflicts 33 -> 34
+  evidence 1329.9 -> 1361.5 bits; 7 words moved
+    A-DU           transaction 0.91   -> transaction 0.91
+    RE-ZA          name 0.49          -> name 0.98
+    KI-KI-NA       none               -> name 0.72
+    KI-RO          transaction 0.91   -> transaction 0.91
+    KU-PA3-PA3     none               -> person 0.93
+    KA-JU          none               -> person 0.93
+    KU-PA3-NU      person 1.00        -> person 1.00
+    PA-JA-RE       person 0.90        -> person 0.98
+    SA-MA-RO       none               -> person 0.98
+    DA-TA-RE       none               -> person 0.93
+    KU-RO          transaction 1.00   -> transaction 1.00
+  clues gained by DA-TA-RE:
+    list: person (3+ votes, unanimous)
+    unit list: person (in a run of 3+ entries with 1 each)
+  round trip (added back = ledger now): exact
+\end{verbatim}
+\caption{\textbf{A record and its report.} Above: the record of an inscribed object as the tool reads it (HT~88, abridged). Below: the report after the object is added: the totals of the ledger, each word on the object with its class and probability before and after, and the clues one of its words gained.}\label{fig:listing}
+\end{figure}
