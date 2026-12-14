@@ -1,0 +1,12 @@
+{
+ "test": "Z293 how many pairs of Linear A tablets share three or more words, against words dealt at random?",
+ "date": "2026-12-13",
+ "why": "Z292: the same names recur on a few tablets in a different order. Before asking how the amounts on such tablets are related, count how many parallels exist beyond what word frequencies and tablet sizes give.",
+ "design": "Tablets with faces merged; words of 2+ signs without damage marks, KU-RO, KI-RO, PO-TO-KU-RO left out; each tablet its set of word types. Statistic: number of tablet pairs sharing 3+ word types (also 2+ and 4+). Null: the tablet-word table rewired by swaps of two entries of the same site (each tablet keeps its number of words, each word its number of tablets and its sites), 10 swaps per entry between draws, 2,000 draws, seed 293. Listed: every pair sharing 3+ words with the shared words, hands (data/objects.json), findspots and sites.",
+ "predictions": {
+  "P1": "Pairs sharing 3+ words exceed the null, p < 0.01.",
+  "P2": "At least 5 pairs share 3+ words (enough for the amounts test); with fewer the thread stops after listing them.",
+  "P3": "Parallels are within one hand more often than tablet pairs of the same site in general (Fisher one-sided p < 0.05, pairs with both hands known); reported as untestable under 5 such pairs."
+ },
+ "consequence": "P1 and P2 hold: Linear B gate on amounts next (Z294). P2 fails: list only; thread closed."
+}
