@@ -1218,3 +1218,4 @@
 - 14 Dec: Davis credit in paper.tex checked against the local copy of the 2026 book and reworded; disc_rank rerun 1 differs from stored (LB top-100 share 0.42 vs 0.48), waiting for rerun 2.
 - 14 Dec: second cold referee read of paper.tex; about 35 sentences fixed, nine open items in notes/referee-paper-2.md.
 - 14 Dec: paper.tex states what runs on Linear A, anchors reconciled, new Fig. 3 (record and report listing); disc_rank found not reproducible run to run (LA top-100 share 0.31-0.39).
+- 14 Dec: Z315 power of the Linear A hand / findspot vote negative: MIXED (Knossos-sized effect detected in 60-75% of samples, Pylos-sized in 10-32%); in the paper, checker 21 of 21.

@@ -32,6 +32,7 @@ if os.path.exists(ROOT + "/data/z312_result.json"):
     _a = J("z312_result")["arms"]; checks["clue pairs: verdict words match"] = _a["usage + unit list (no list vote)"]["verdict"] == "CALIBRATED" and _a["usage + list + unit list"]["verdict"] == "CALIBRATED" and (("PAIRS-UL-UNDERPOWERED" in T) == (_a["usage + list (no unit list)"]["verdict"] == "UNDERPOWERED"))
 if os.path.exists(ROOT + "/data/z314_result.json"):
     _l = J("z314_result")["linear_a"]; checks["hand and findspot votes: verdict words match"] = (("CTXVOTE-LA-FAILS" in T) == (not _l["hand"]["holds"] and not _l["findspot"]["holds"])) and all(J("z313_result")["passes"].values()) and "hand vote" not in J("evidence")["summary"]["by_factor"]
+    _v = J("z315_result")["verdict"]; checks["power of the Linear A vote negative: verdict word matches"] = ("POWER-MIXED" in T) == (set(_v.values()) == {"MIXED"})
 ALLOW["0.8"] = "label threshold (80%)"
 typed = [m for m in re.findall(r"(?<![\w.{\\])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(?![\w}])", txt) if m not in ALLOW and not (m.isdigit() and int(m) <= 12)]
 checks["no untraced typed number"] = not typed

@@ -141,6 +141,7 @@ if os.path.exists(ROOT + "/data/z314_result.json"):
         put("cvLa" + n_ + "Right", la[f_]["right"], "z314"); put("cvLa" + n_ + "Of", la[f_]["anchors_voted"], "z314"); put("cvLa" + n_ + "Share", f2(la[f_]["share_right"]), "z314"); put("cvLa" + n_ + "Null", f2(la[f_]["null_mean"]), "z314"); put("cvLa" + n_ + "P", f2(la[f_]["p"]), "z314")
     put("cvRateLo", f2(min(min(la[f_]["bin_rates_used"].values()) for f_ in la)), "z314"); put("cvRateHi", f2(max(max(la[f_]["bin_rates_used"].values()) for f_ in la)), "z314")
     put("cvEightyWith", e_["something_at_80"][1], "z314"); put("cvConfBefore", e_["conflicts"][0], "z314"); put("cvConfWith", e_["conflicts"][1], "z314"); put("cvRowsAdded", e_["rows"][1] - e_["rows"][0], "z314")
+    _q = J("z315_result")["sites"]; put("pwHandKn", pc(_q["KN"]["hand"]["power"]), "z315"); put("pwFindKn", pc(_q["KN"]["findspot"]["power"]), "z315"); put("pwHandPy", pc(_q["PY"]["hand"]["power"]), "z315"); put("pwFindPy", pc(_q["PY"]["findspot"]["power"]), "z315")
 if os.path.exists(ROOT + "/data/z309_result.json"):
     z = J("z309_result"); put("repDocs", z["documents"], "z309"); put("repPool", z["sample_pool"], "z309"); put("repMedianNew", f"{z['median_newly_at_80']:g}", "z309"); put("repMaxNew", z["max_newly_at_80"], "z309")
     put("repNone", z["documents_bringing_none"], "z309"); put("repMedianBits", f1(z["median_bits"]), "z309"); put("repMeanBits", f1(z["mean_bits"]), "z309"); put("repKept", z["stability"]["kept"], "z309"); put("repOf", z["stability"]["of"], "z309")
