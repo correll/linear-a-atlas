@@ -1,0 +1,18 @@
+{
+ "test": "Z256 one consonant posterior per sign from three channels, gated by hiding known signs",
+ "date": "2026-12-13",
+ "why": "Z255: the crib channel recovers hidden values at Knossos but covers each undeciphered sign with only 1-2 words. Sign company (finding 'signvalues', 23% consonant) and final-sign alternations (finding 'kober', 1.28x) cover more words but are weak. The method criterion of the paper plan: a combination must beat every single channel on known answers.",
+ "target": "The consonant series of a sign (pure vowels = their own class 'V'). Signs with 5+ uses in Linear A words (aegean 'lineara'; subscripts as digits). Known = plain CV/V signs; special signs RA2, TA2, PU2 (Linear B rya, tya, phu) scored as partial known answers.",
+ "channels": {
+  "CRIB": "Z255 wildcard votes at Knossos, as filler consonants.",
+  "COMPANY": "Hellinger similarity of context profiles (previous sign, next sign, position in word; as analysis/sign_neighbors.py); votes of the 3 most similar known signs.",
+  "ALT": "Final-sign alternations: words identical except the last sign; each partner's consonant votes."
+ },
+ "combination": "Each channel: p_k(c) = (votes_k(c) + prior(c)) / (sum votes_k + 1), prior = share of known signs in series c. Combined: product of the channel distributions divided by prior^(K-1) (product of experts with one prior), normalised. No weights are fitted.",
+ "gate": "Leave one known sign out: predict its consonant with its own label hidden everywhere. Scores: top-1 accuracy and mean log probability of the true consonant, for each channel alone and combined. Null: 1,000 permutations of the plain-sign values among themselves applied to the Linear A words (all channels recomputed), scored against true consonants.",
+ "predictions": {
+  "P1": "Combined top-1 consonant accuracy above the permutation null, p < 0.01.",
+  "P2": "Combined beats every single channel: higher mean log probability of the true consonant than each channel alone, on the same signs.",
+  "P3": "Application, reported only if P1 holds: posterior over consonants for each undeciphered sign with 5+ uses, with the gate's reliability (accuracy among known signs whose top probability falls in the same range). Compared with published proposals only after the run."
+ }
+}
