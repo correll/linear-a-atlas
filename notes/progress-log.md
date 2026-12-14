@@ -1221,3 +1221,4 @@
 - 14 Dec: Z315 power of the Linear A hand / findspot vote negative: MIXED (Knossos-sized effect detected in 60-75% of samples, Pylos-sized in 10-32%); in the paper, checker 21 of 21.
 - 14 Dec: paper.tex definitions and glossary, three baselines explained (referee items 2, 5); audit: vocab_bench reproduces, disc_readings does not.
 - 14 Dec: paper.tex counts its tests (23 in Table 2; 165 registered) and states no multiplicity correction; three overclaims softened.
+- 14 Dec: stale audit round 6 closed; disc_rank and disc_readings not reproducible run to run (fix owed), all else reproduces or was refreshed.

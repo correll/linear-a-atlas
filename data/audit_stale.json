@@ -797,7 +797,8 @@
    "scope": "the 13 scripts never rerun",
    "identical": [
     "sigla_additions",
-    "sigla_manifest_words"
+    "sigla_manifest_words",
+    "vocab_bench"
    ],
    "stale_refreshed": [
     "rb_vowelposition_eo",
@@ -809,14 +810,15 @@
     "sigla_hands (needs Pillow)",
     "disc_words (outside file missing)"
    ],
-   "not_yet_compared": [
-    "disc_rank",
-    "disc_readings",
-    "vocab_bench",
-    "disc_fit_all",
-    "disc_heldout"
+   "status": "14 Dec: DONE except sigla_hands (needs Pillow), disc_words (outside file missing), stats_more.py (rule: not run in the repository), and a seed / sort fix owed for disc_rank and disc_readings.",
+   "not_reproducible_not_refreshed": [
+    "disc_rank (two reruns differ from each other: real share of the top 100, Linear A 0.39 / 0.31, Linear B 0.42 / 0.47; stored 0.39 / 0.48)",
+    "disc_readings (two reruns differ from each other)"
    ],
-   "status": "14 Dec: open only for the five long search scripts and the two that cannot run here."
+   "deterministic_stored_kept": [
+    "disc_fit_all (reruns identical; stored file also holds two blocks added by later steps, and its shared numbers differ only in the scrambled controls: mean share 0.783 stored, 0.781 rerun)",
+    "disc_heldout (reruns identical; stored was made with 300 draws, the default rerun uses 50: disc mean share 0.429 stored, 0.43 rerun)"
+   ]
   }
  ]
 }
