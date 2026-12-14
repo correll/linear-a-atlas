@@ -1147,3 +1147,4 @@
 - 13 Dec: Z278 in the formula only I-PI-NA-MA + SI-RU-TE are bound (p 0.013); U-NA-KA-NA-SI does not depend on SA-SA-RA-ME.
 - 13 Dec: Z279 corrects Z278: each fixed formula word is followed directly by the next at the same rate (17 of 22 transitions); one contiguous four-word chain, last pair not special.
 - 13 Dec: formula-grammar thread closed (status in CLAUDE.md): a contiguous chain is neutral between the published role models.
+- 13 Dec: paper audit 1, specialisation.py: Haghia Triada headline numbers reproduce; nulls vary 0.01-0.05 between runs; Khania/Zakros comparisons vary more.

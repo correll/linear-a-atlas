@@ -1,0 +1,22 @@
+{
+ "audit": "paper scripts, 1: analysis/net/specialisation.py",
+ "date": "2026-12-13",
+ "run": "PYTHONHASHSEED=0, default DRAWS; 25 s; output compared with the committed data/specialisation.json, which was then restored",
+ "reproducible_to_the_digit": false,
+ "why": "one seeded generator runs through all the matched draws, so any change in draw order shifts every later sample",
+ "observed_values": "all Minoan observed values identical except those that use random draws themselves (Zakros kappa -0.084 vs -0.095; Khania 0.026 vs 0.028)",
+ "headline_checks": {
+  "HT goods kappa": "0.062 both runs; Knossos matched 0.713 vs 0.723, Pylos 0.535 both; no matched draw at or below HT in either run",
+  "single-commodity tablets": "0.115; KN 0.81 vs 0.80, PY 0.65 vs 0.69; 0-1% of draws at or below",
+  "rooms": "-0.01; KN 0.42 vs 0.41, PY 0.21 vs 0.23",
+  "raw logograms": "0.057 vs 0.058",
+  "seal vs mark family": "0.767 both, shuffled p 0.002 both",
+  "words by 3+ hands": "11 at HT both; KN 0.84 vs 0.75, PY 4.2 vs 4.0"
+ },
+ "weaker_than_stated": {
+  "Khania vs Knossos": "share of matched Knossos draws at or below Khania 0.02 vs 0.12 between runs; Khania was already recorded as not decisive",
+  "Zakros": "its own kappa moves by 0.01 between runs; the paper prints one value"
+ },
+ "logic_review": "commodity classes cover the archives comparably (documents with a classed sign: HT 64%, KN 79%, PY 65%; unclassed signs are measures and syllabic abbreviations). Matched sampling draws hands without replacement with at least as many tablets as the slot. No error that changes a verdict.",
+ "verdict": "Haghia Triada result reproduces; null means vary by 0.01-0.05 between runs. Small-archive comparisons (Khania, Zakros) vary more and should be quoted as ranges."
+}
