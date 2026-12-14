@@ -1,0 +1,10 @@
+{
+ "test": "Z253 isolation of the pin and ink cups under SigLA readings",
+ "date": "2026-12-13",
+ "why": "Z239: 0 of 17 words of KN Zf 31, KN Zc 6, KN Zc 7 share a 3-sign run with any other Linear A word (p 0.0005). SigLA reads the two cups differently: KN Zc 6 *34-TI-RI | A-DI-DA-KI-TI-PA-KU | NI-JA-NU | JU-KU-NA-PA-KU-NU-U-*?-I-*79; KN Zc 7 A-KA-NU-ZE-TI | DU-RA-RE | A-*79-RA | JA-SA-RA-A-NA-NE-WI-PI-*?. KN Zf 31 has no SigLA reading in our data and stays as is.",
+ "design": "As Z239 (echo = a shared 3-sign run with any other Linear A word type; same-length null, 10,000 draws), with the cups' words replaced by the SigLA words. Unknown signs (*?) count as signs that match nothing.",
+ "predictions": {
+  "P1": "The three texts still echo less than same-length random words, p < 0.05.",
+  "P2": "The cups alone (SigLA words) echo less than chance, p < 0.10 (fewer words, lower power)."
+ }
+}
