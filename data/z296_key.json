@@ -1,0 +1,11 @@
+{
+ "test": "Z296 do Haghia Triada hands specialise in transaction terms?",
+ "date": "2026-12-13",
+ "why": "An unreviewed analysis of the same corpus states that Haghia Triada scribes specialise in transaction terms (SA-RA2, KA-PA, A-DU). The paper says the hands show no departments. The paper's statistic is applied to terms instead of goods, with the same controls.",
+ "design": "Tablets with faces merged and a recorded hand, as in analysis/net/specialisation.py. Linear A terms fixed here: SA-RA2, KA-PA, A-DU, KI-RO, KU-RO, PO-TO-KU-RO. Linear B terms: the words classed 'transaction' in the hand key (analysis/lb_gold.py). Tablets carrying at least one term. Statistic: the paper's chance-corrected same-hand agreement, with one term drawn per tablet in place of one commodity class. (a) Haghia Triada against the same tablets with hands shuffled, 2,000 shuffles, seed 296. (b) Knossos and Pylos sampled to Haghia Triada's hand profile on term-bearing tablets, 200 samples each. (c) Haghia Triada with the totals words left out (SA-RA2, KA-PA, A-DU only).",
+ "predictions": {
+  "P1": "The rival's claim: Haghia Triada agreement on terms is above shuffled hands, p < 0.05.",
+  "P2": "The paper's claim extended: Haghia Triada agreement is below the 5th percentile of both matched Linear B archives."
+ },
+ "consequence": "P1 holds and P2 fails: the hands do specialise in terms as Mycenaean hands do; the paper needs a qualifier. P1 and P2 both hold: a lean exists but far below Mycenaean departments; one clause in the paper at most. P1 fails: the rival claim is not supported on the paper's statistic; nothing changes."
+}
