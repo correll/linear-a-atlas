@@ -4797,8 +4797,8 @@
   "id": "goodsorder",
   "area": "Accounting",
   "status": "holds",
-  "title": "Linear A accounts list goods in one order, at every site and by every hand: cyperus, grain, oil, figs, wine",
-  "claim": "When a Linear A entry lists two or more of cyperus, grain, oil, figs and wine, they come in the same order whoever wrote the tablet and wherever it was found. Predicting each tablet's order from the other tablets is right 89% of the time; from tablets by other scribes 90%; and the order learned at Haghia Triada is right in 17 of 18 pairs at Khania, Zakros, Arkhalkhori and Knossos. Listing the commoner good first does not explain it: that rule is right in 36 of 95 pairs, and where it disagrees with the learned order the learned order wins 49 of 50 times. Grain always precedes oil (24 to 0) and figs always precede wine (12 to 0); cyperus comes first; oil and figs, and grain and wine, change places now and then. A shared listing order is a convention of the administration, kept across Crete.",
+  "title": "Linear A accounts list goods in one order, at every site and by every hand; Linear B has an order too, the same for grain, figs and wine but not for oil",
+  "claim": "When a Linear A entry lists two or more of cyperus, grain, oil, figs and wine, they come in the same order whoever wrote the tablet and wherever it was found. Predicting each tablet's order from the other tablets is right 89% of the time; from tablets by other scribes 90%; and the order learned at Haghia Triada is right in 17 of 18 pairs at Khania, Zakros, Arkhalkhori and Knossos. Listing the commoner good first does not explain it: that rule is right in 36 of 95 pairs, and where it disagrees with the learned order the learned order wins 49 of 50 times. Grain always precedes oil (24 to 0) and figs always precede wine (12 to 0); cyperus comes first; oil and figs, and grain and wine, change places now and then. A shared listing order is a convention of the administration, kept across Crete. Linear B at Knossos and Pylos orders its goods as firmly (88% of pairs), and shares part of the sequence: grain first, figs before wine. It differs on oil: Linear A writes oil before figs and wine, Knossos writes figs before oil every time. Overall 62% of Linear A pairs follow the Linear B order, more than chance but far from the same list.",
   "numbers": [
    {
     "label": "Order of two goods predicted from the other tablets (36 tablets, 52 lists)",
@@ -4828,12 +4828,29 @@
     "label": "Pairs, first before second : reverse",
     "observed": "grain-oil 24:0, figs-wine 12:0, cyperus-wine 10:0, cyperus-figs 10:1, grain-figs 11:1, oil-wine 9:2, cyperus-oil 5:0",
     "control": "oil-figs 7:4, grain-wine 7:4"
+   },
+   {
+    "label": "Linear B (Knossos, Pylos; 58 documents), order of two goods predicted from the other documents (Z288)",
+    "observed": "92 of 105 pairs (88%)",
+    "control": "random order per document 49%, 95th percentile 63% (p 0.0001)",
+    "kind": "control"
+   },
+   {
+    "label": "Linear A pairs that follow the Linear B majority order (59 documents, order by document)",
+    "observed": "75 of 120 (62%)",
+    "control": "random 50%, 95th percentile 58% (p 0.011); below the 75% set in advance"
+   },
+   {
+    "label": "Oil and figs, first : second",
+    "observed": "Linear A oil-figs 11:6",
+    "control": "Knossos 0:10 (figs first)"
    }
   ],
   "data": [
-   "z287_result"
+   "z287_result",
+   "z288_result"
   ],
-  "caveat": "Small: 36 tablets, 26 of them from Haghia Triada, and grain-before-oil is a quarter of all pairs. Pairs inside one list are not independent; the null re-sorts whole tablets to allow for it. That mixed-commodity tablets at Haghia Triada repeat a sequence of goods has been remarked in the literature on those tablets (not checked against the library; Schoep 2002 is not in it); the tests across hands and sites and against commonness are ours. Whether Linear B keeps the same order is the next test.",
+  "caveat": "Small: 36 tablets, 26 of them from Haghia Triada, and grain-before-oil is a quarter of all pairs. Pairs inside one list are not independent; the null re-sorts whole tablets to allow for it. That mixed-commodity tablets at Haghia Triada repeat a sequence of goods has been remarked in the literature on those tablets (not checked against the library; Schoep 2002 is not in it); the tests across hands and sites and against commonness are ours. The Linear B oil pairs come from Knossos alone; Pylos never lists oil with the other goods. Linear B grain includes barley (HORD).",
   "updated": "2026-12-13",
   "publication": {}
  }
