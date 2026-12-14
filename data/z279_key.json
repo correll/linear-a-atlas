@@ -1,0 +1,10 @@
+{
+ "test": "Z279 what immediately follows each fixed word of the formula, when the text continues",
+ "date": "2026-12-13",
+ "why": "Z278: I-PI-NA-MA and SI-RU-TE are a bound pair. Missing control: breakage. Fragments keep neighbouring words, and a text that breaks off after I-PI-NA-MA counts as a violation though it says nothing. While preparing this key, three object readings were seen (PK Za 10 and PK Za 8 break off at or right after I-PI-; AP Za 2 continues with other words), so the I-PI-NA-MA row is partly known; the comparison with the other fixed words was not seen.",
+ "design": "Formula texts (z235 FORM), words in order. For each fixed word of roles 0, 2, 3, 4 (opener, SA-SA-RA-ME, U-NA-KA-NA-SI, I-PI-NA-MA): take its occurrences that are followed by at least one more word of 2+ signs (single signs and broken stubs skipped). Canonical successor = the next fixed role in the template (0 -> place slot is free, so for the opener the successor is not scored; 2 -> 3; 3 -> 4; 4 -> 5). Rate = share of continuing occurrences whose next 2+-sign word is the canonical successor.",
+ "predictions": {
+  "P1": "After I-PI-NA-MA the next word is SI-RU-TE in a larger share than the pooled rate for 2 -> 3 and 3 -> 4; Fisher exact one-sided p < 0.05.",
+  "P2": "Reported: each row with its texts, and what stands in between when the successor is not canonical."
+ }
+}
