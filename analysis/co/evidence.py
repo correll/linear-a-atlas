@@ -82,6 +82,9 @@ UL = J("unit_lists" + ("" if LEGACY else "_step25_handkey"))   # step 25: the 'q
 _ul = UL["Linear B"]["in_unit_lists"]; _rate = (_ul["kinds"].get("person", 0) + _ul["kinds"].get("title", 0)) / _ul["words"]
 for w in UL["Linear A words in unit lists"]:
     add(w, "unit list", "person", _rate, "in a run of 3+ entries with 1 each", "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons")
+if _os.environ.get("CTXVOTE"):   # Z314 (14 Dec): word-level votes from the scribal hand and the findspot; OFF by default (see data/z314_key.json)
+    for x in J("z314_votes"):
+        if x["word"] in n and (_os.environ["CTXVOTE"] in ("1", x["context"])): add(x["word"], x["context"] + " vote", x["kind"], x["rate"], x["strength"], "known words on the other documents of the same " + x["context"] + "; rate: lower of Knossos and Pylos (Z313)")
 from tokens import sign_class   # goods and vessel signs tokenised as words (co/tokens.py)
 import re as _re
 for w in n:
