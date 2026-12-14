@@ -1,0 +1,927 @@
+{
+ "KN_all_rules": {
+  "signs": 49,
+  "consonant": 19,
+  "null_cons": 5.17,
+  "p_cons": 0.0,
+  "exact": 8,
+  "null_exact": 1.09,
+  "p_exact": 0.0,
+  "consonant_by_informative": {
+   "1-2": "2/9",
+   "3-4": "1/4",
+   "5-9": "6/17",
+   "10-999": "10/19"
+  }
+ },
+ "ALL_all_rules": {
+  "signs": 49,
+  "consonant": 19,
+  "null_cons": 5.67,
+  "p_cons": 0.0,
+  "exact": 6,
+  "null_exact": 1.16,
+  "p_exact": 0.0,
+  "consonant_by_informative": {
+   "1-2": "2/7",
+   "3-4": "1/5",
+   "5-9": "4/14",
+   "10-999": "12/23"
+  }
+ },
+ "KN_EXACT_only": {
+  "signs": 43,
+  "consonant": 13,
+  "null_cons": 3.38,
+  "p_cons": 0.0,
+  "exact": 7,
+  "null_exact": 0.72,
+  "p_exact": 0.0,
+  "consonant_by_informative": {
+   "1-2": "2/18",
+   "3-4": "2/11",
+   "5-9": "8/12",
+   "10-999": "1/2"
+  }
+ },
+ "KN_LASTV_only": {
+  "signs": 46,
+  "consonant": 8,
+  "null_cons": 4.35,
+  "p_cons": 0.059,
+  "exact": 3,
+  "null_exact": 0.99,
+  "p_exact": 0.07,
+  "consonant_by_informative": {
+   "1-2": "2/10",
+   "3-4": "1/10",
+   "5-9": "3/17",
+   "10-999": "2/9"
+  }
+ },
+ "KN_JOJA_only": {
+  "signs": 32,
+  "consonant": 8,
+  "null_cons": 2.11,
+  "p_cons": 0.001,
+  "exact": 2,
+  "null_exact": 0.54,
+  "p_exact": 0.083,
+  "consonant_by_informative": {
+   "1-2": "7/23",
+   "3-4": "1/8",
+   "5-9": "0/1",
+   "10-999": "0/0"
+  }
+ },
+ "KN_ADROP_only": {
+  "signs": 15,
+  "consonant": 5,
+  "null_cons": 0.07,
+  "p_cons": 0.0,
+  "exact": 0,
+  "null_exact": 0.02,
+  "p_exact": 1.0,
+  "consonant_by_informative": {
+   "1-2": "4/14",
+   "3-4": "0/0",
+   "5-9": "1/1",
+   "10-999": "0/0"
+  }
+ },
+ "P1": {
+  "holds": true
+ },
+ "P2": {
+  "holds": true
+ },
+ "P3_coverage": {
+  "*118": {
+   "KN_exact": {
+    "informative": 0,
+    "consonants": [],
+    "fillers": []
+   },
+   "KN_all": {
+    "informative": 2,
+    "consonants": [
+     [
+      "W",
+      1.0
+     ],
+     [
+      "D",
+      0.5
+     ],
+     [
+      "NW",
+      0.5
+     ]
+    ],
+    "fillers": [
+     [
+      "WI",
+      1.0
+     ],
+     [
+      "DA",
+      0.5
+     ],
+     [
+      "NWA",
+      0.5
+     ]
+    ]
+   },
+   "ALL_all": {
+    "informative": 3,
+    "consonants": [
+     [
+      "K",
+      1.0
+     ],
+     [
+      "W",
+      1.0
+     ],
+     [
+      "D",
+      0.5
+     ],
+     [
+      "NW",
+      0.5
+     ]
+    ],
+    "fillers": [
+     [
+      "KU",
+      1.0
+     ],
+     [
+      "WI",
+      1.0
+     ],
+     [
+      "DA",
+      0.5
+     ],
+     [
+      "NWA",
+      0.5
+     ]
+    ]
+   }
+  },
+  "*21F": {
+   "KN_exact": {
+    "informative": 0,
+    "consonants": [],
+    "fillers": []
+   },
+   "KN_all": {
+    "informative": 3,
+    "consonants": [
+     [
+      "R",
+      1.0
+     ],
+     [
+      "T",
+      1.0
+     ],
+     [
+      "V",
+      1.0
+     ]
+    ],
+    "fillers": [
+     [
+      "RA",
+      1.0
+     ],
+     [
+      "TO",
+      1.0
+     ],
+     [
+      "O",
+      1.0
+     ]
+    ]
+   },
+   "ALL_all": {
+    "informative": 3,
+    "consonants": [
+     [
+      "R",
+      1.0
+     ],
+     [
+      "T",
+      1.0
+     ],
+     [
+      "V",
+      1.0
+     ]
+    ],
+    "fillers": [
+     [
+      "RA",
+      1.0
+     ],
+     [
+      "TO",
+      1.0
+     ],
+     [
+      "O",
+      1.0
+     ]
+    ]
+   }
+  },
+  "*301": {
+   "KN_exact": {
+    "informative": 1,
+    "consonants": [
+     [
+      "K",
+      1.0
+     ]
+    ],
+    "fillers": [
+     [
+      "KO",
+      1.0
+     ]
+    ]
+   },
+   "KN_all": {
+    "informative": 2,
+    "consonants": [
+     [
+      "K",
+      0.67
+     ],
+     [
+      "Z",
+      0.5
+     ],
+     [
+      "T",
+      0.33
+     ],
+     [
+      "V",
+      0.25
+     ]
+    ],
+    "fillers": [
+     [
+      "KO",
+      0.33
+     ],
+     [
+      "TA",
+      0.33
+     ],
+     [
+      "KI",
+      0.33
+     ],
+     [
+      "ZA",
+      0.25
+     ]
+    ]
+   },
+   "ALL_all": {
+    "informative": 2,
+    "consonants": [
+     [
+      "K",
+      0.5
+     ],
+     [
+      "Z",
+      0.4
+     ],
+     [
+      "S",
+      0.25
+     ],
+     [
+      "T",
+      0.25
+     ]
+    ],
+    "fillers": [
+     [
+      "KO",
+      0.25
+     ],
+     [
+      "SO",
+      0.25
+     ],
+     [
+      "TA",
+      0.25
+     ],
+     [
+      "KI",
+      0.25
+     ]
+    ]
+   }
+  },
+  "*306": {
+   "KN_exact": {
+    "informative": 0,
+    "consonants": [],
+    "fillers": []
+   },
+   "KN_all": {
+    "informative": 1,
+    "consonants": [
+     [
+      "V",
+      0.67
+     ],
+     [
+      "P",
+      0.33
+     ]
+    ],
+    "fillers": [
+     [
+      "PA",
+      0.33
+     ],
+     [
+      "U",
+      0.33
+     ],
+     [
+      "I",
+      0.33
+     ]
+    ]
+   },
+   "ALL_all": {
+    "informative": 1,
+    "consonants": [
+     [
+      "V",
+      0.67
+     ],
+     [
+      "P",
+      0.33
+     ]
+    ],
+    "fillers": [
+     [
+      "PA",
+      0.33
+     ],
+     [
+      "U",
+      0.33
+     ],
+     [
+      "I",
+      0.33
+     ]
+    ]
+   }
+  },
+  "*310": {
+   "KN_exact": {
+    "informative": 0,
+    "consonants": [],
+    "fillers": []
+   },
+   "KN_all": {
+    "informative": 3,
+    "consonants": [
+     [
+      "R",
+      1.0
+     ],
+     [
+      "S",
+      1.0
+     ],
+     [
+      "D",
+      0.5
+     ],
+     [
+      "K",
+      0.25
+     ]
+    ],
+    "fillers": [
+     [
+      "RA",
+      1.0
+     ],
+     [
+      "SE",
+      1.0
+     ],
+     [
+      "KE",
+      0.25
+     ],
+     [
+      "DA",
+      0.25
+     ]
+    ]
+   },
+   "ALL_all": {
+    "informative": 3,
+    "consonants": [
+     [
+      "R",
+      1.0
+     ],
+     [
+      "S",
+      1.0
+     ],
+     [
+      "D",
+      0.38
+     ],
+     [
+      "V",
+      0.12
+     ]
+    ],
+    "fillers": [
+     [
+      "RA",
+      1.0
+     ],
+     [
+      "SE",
+      1.0
+     ],
+     [
+      "U",
+      0.12
+     ],
+     [
+      "DU",
+      0.12
+     ]
+    ]
+   }
+  },
+  "*34": {
+   "KN_exact": {
+    "informative": 1,
+    "consonants": [
+     [
+      "R",
+      1.0
+     ]
+    ],
+    "fillers": [
+     [
+      "RI",
+      1.0
+     ]
+    ]
+   },
+   "KN_all": {
+    "informative": 2,
+    "consonants": [
+     [
+      "R",
+      1.0
+     ],
+     [
+      "W",
+      1.0
+     ]
+    ],
+    "fillers": [
+     [
+      "RI",
+      1.0
+     ],
+     [
+      "WA",
+      1.0
+     ]
+    ]
+   },
+   "ALL_all": {
+    "informative": 2,
+    "consonants": [
+     [
+      "W",
+      1.25
+     ],
+     [
+      "R",
+      0.5
+     ],
+     [
+      "M",
+      0.25
+     ]
+    ],
+    "fillers": [
+     [
+      "WA",
+      1.25
+     ],
+     [
+      "RU",
+      0.25
+     ],
+     [
+      "RI",
+      0.25
+     ],
+     [
+      "ME",
+      0.25
+     ]
+    ]
+   }
+  },
+  "*47": {
+   "KN_exact": {
+    "informative": 0,
+    "consonants": [],
+    "fillers": []
+   },
+   "KN_all": {
+    "informative": 1,
+    "consonants": [
+     [
+      "V",
+      1.0
+     ]
+    ],
+    "fillers": [
+     [
+      "O",
+      1.0
+     ]
+    ]
+   },
+   "ALL_all": {
+    "informative": 1,
+    "consonants": [
+     [
+      "V",
+      1.0
+     ]
+    ],
+    "fillers": [
+     [
+      "O",
+      1.0
+     ]
+    ]
+   }
+  },
+  "PA3": {
+   "KN_exact": {
+    "informative": 0,
+    "consonants": [],
+    "fillers": []
+   },
+   "KN_all": {
+    "informative": 3,
+    "consonants": [
+     [
+      "P",
+      1.0
+     ],
+     [
+      "S",
+      1.0
+     ],
+     [
+      "R",
+      0.33
+     ],
+     [
+      "K",
+      0.33
+     ]
+    ],
+    "fillers": [
+     [
+      "PI",
+      1.0
+     ],
+     [
+      "SA",
+      1.0
+     ],
+     [
+      "RA",
+      0.33
+     ],
+     [
+      "KA",
+      0.33
+     ]
+    ]
+   },
+   "ALL_all": {
+    "informative": 4,
+    "consonants": [
+     [
+      "S",
+      1.83
+     ],
+     [
+      "P",
+      1.0
+     ],
+     [
+      "Q",
+      0.33
+     ],
+     [
+      "M",
+      0.33
+     ]
+    ],
+    "fillers": [
+     [
+      "SA",
+      1.33
+     ],
+     [
+      "PI",
+      1.0
+     ],
+     [
+      "SO",
+      0.5
+     ],
+     [
+      "QI",
+      0.33
+     ]
+    ]
+   }
+  },
+  "PU2": {
+   "KN_exact": {
+    "informative": 0,
+    "consonants": [],
+    "fillers": []
+   },
+   "KN_all": {
+    "informative": 0,
+    "consonants": [],
+    "fillers": []
+   },
+   "ALL_all": {
+    "informative": 1,
+    "consonants": [
+     [
+      "T",
+      0.5
+     ],
+     [
+      "V",
+      0.5
+     ]
+    ],
+    "fillers": [
+     [
+      "TE",
+      0.5
+     ],
+     [
+      "A",
+      0.5
+     ]
+    ]
+   }
+  },
+  "RA2": {
+   "KN_exact": {
+    "informative": 1,
+    "consonants": [
+     [
+      "R",
+      1.0
+     ]
+    ],
+    "fillers": [
+     [
+      "RO",
+      1.0
+     ]
+    ]
+   },
+   "KN_all": {
+    "informative": 3,
+    "consonants": [
+     [
+      "R",
+      2.0
+     ],
+     [
+      "T",
+      1.0
+     ]
+    ],
+    "fillers": [
+     [
+      "RO",
+      1.0
+     ],
+     [
+      "TE",
+      1.0
+     ],
+     [
+      "RA",
+      0.5
+     ],
+     [
+      "RI",
+      0.5
+     ]
+    ]
+   },
+   "ALL_all": {
+    "informative": 4,
+    "consonants": [
+     [
+      "T",
+      1.83
+     ],
+     [
+      "P",
+      1.33
+     ],
+     [
+      "R",
+      0.83
+     ]
+    ],
+    "fillers": [
+     [
+      "TE",
+      1.25
+     ],
+     [
+      "PE",
+      1.0
+     ],
+     [
+      "TI",
+      0.58
+     ],
+     [
+      "RO",
+      0.33
+     ]
+    ]
+   }
+  },
+  "TA2": {
+   "KN_exact": {
+    "informative": 2,
+    "consonants": [
+     [
+      "N",
+      0.5
+     ],
+     [
+      "P",
+      0.5
+     ],
+     [
+      "K",
+      0.5
+     ],
+     [
+      "T",
+      0.5
+     ]
+    ],
+    "fillers": [
+     [
+      "NI",
+      0.5
+     ],
+     [
+      "PI",
+      0.5
+     ],
+     [
+      "KO",
+      0.5
+     ],
+     [
+      "TA",
+      0.5
+     ]
+    ]
+   },
+   "KN_all": {
+    "informative": 3,
+    "consonants": [
+     [
+      "K",
+      0.75
+     ],
+     [
+      "T",
+      0.75
+     ],
+     [
+      "N",
+      0.5
+     ],
+     [
+      "P",
+      0.5
+     ]
+    ],
+    "fillers": [
+     [
+      "TA",
+      0.75
+     ],
+     [
+      "NI",
+      0.5
+     ],
+     [
+      "PI",
+      0.5
+     ],
+     [
+      "KO",
+      0.5
+     ]
+    ]
+   },
+   "ALL_all": {
+    "informative": 4,
+    "consonants": [
+     [
+      "K",
+      1.98
+     ],
+     [
+      "T",
+      0.64
+     ],
+     [
+      "P",
+      0.48
+     ],
+     [
+      "N",
+      0.33
+     ]
+    ],
+    "fillers": [
+     [
+      "KI",
+      1.0
+     ],
+     [
+      "TA",
+      0.64
+     ],
+     [
+      "KO",
+      0.5
+     ],
+     [
+      "KE",
+      0.33
+     ]
+    ]
+   }
+  }
+ },
+ "P3": {
+  "median_informative_exact_KN": 0.0,
+  "median_informative_all_KN": 2.0,
+  "median_informative_all_ALL": 3.0
+ },
+ "reading": "P1 and P2 hold. With the Greek spelling rules the Knossos crib gate recovers the consonant of 19 of 49 hidden known signs (5.2 by chance, p < 0.001) and the exact value of 8 (1.1); Z255's exact rule gave 13 of 43 here. All Linear B sites pooled give the same 19 of 49 with fewer exact hits (6), so the extra sites add noise, not signal. Per rule at Knossos: exact matching and -jo/-ja (p 0.001) and initial A- dropped (5 of 15 vs 0.07) carry value information; the last-vowel rule alone does not (8 vs 4.4, p 0.06). Accuracy rises with matching words: 10 of 19 signs right with 10+, 6 of 17 with 5-9, 3 of 13 with 1-4. Coverage of the undeciphered signs rises from a median of 0 to 2 matching words (3 with all sites), still in the range where the gate is right about one time in four (chance one in ten). Partial known answers at Knossos: RA2 -> R (2 of 3 words; Linear B rya) and PA3 -> P tied with S (Linear B pa3) fit; TA2 ties K and T; PU2 has no match. Leading undeciphered readings, each from 1-3 words and so about 25% reliable: *301 K (then Z), *34 R or W, *118 W (Knossos) / K (all sites), *21F, *310 undecided."
+}
