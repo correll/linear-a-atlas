@@ -1,0 +1,10 @@
+{
+ "test": "Z259 phonotactic control for the crib gate: synthetic Linear A corpora with real sign-to-sign statistics but no real words",
+ "date": "2026-12-13",
+ "why": "Z258's gate (19/49 hidden consonants at Knossos) beats a null that renames the signs, which destroys both shared words and shared sign-sequence statistics. Strongest alternative: matching works because Linear A and Linear B share which signs follow which (phonotactics), not because they share words (names). The two readings mean different things: cribs = shared vocabulary; phonotactics = shared sound patterns, and then a larger-coverage channel (cross-script sign company) should be possible.",
+ "design": "20 synthetic corpora: as many distinct word types of 3+ signs as the real set, lengths drawn from the real length distribution, signs from a first-order Markov chain (start distribution and sign-to-sign transitions) fitted on real Linear A word types of 2+ signs. Run the Z258 Knossos all-rules gate (analysis/co/z258.py, executed up to its null) on each, counting hidden plain signs whose consonant is recovered. Same for the exact rule alone.",
+ "predictions": {
+  "P1": "Real corpus consonant hits (19, all rules) above the 95th percentile of the 20 synthetic corpora: the gate draws on real shared words beyond phonotactics.",
+  "P2": "Synthetic corpora still above the renamed-sign null mean (5.2) on average: phonotactics alone carries some value information. Reported either way; if it holds, Z260 tests cross-script sign company directly."
+ }
+}
