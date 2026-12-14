@@ -5170,21 +5170,21 @@
   "numbers": [
    {
     "label": "Words at 80%+ without the document that keep their class with it",
-    "obs": "35 of 37 (0.95)",
-    "null": "pre-set bar 0.90",
-    "p": ""
+    "observed": "35 of 37 (0.95)",
+    "control": "bar fixed in advance: 0.90",
+    "kind": "stability"
    },
    {
     "label": "Words newly at 80%+ per document (median; maximum)",
-    "obs": "0; 6",
-    "null": "pre-set: median 3 or fewer",
-    "p": ""
+    "observed": "0; 6",
+    "control": "fixed in advance: median 3 or fewer",
+    "kind": "descriptive"
    },
    {
     "label": "Bits added against words on the document (Spearman)",
-    "obs": "0.41",
-    "null": "shuffled",
-    "p": "0.004"
+    "observed": "0.41",
+    "control": "words shuffled among documents; p 0.004",
+    "kind": "permutation"
    }
   ],
   "data": [
