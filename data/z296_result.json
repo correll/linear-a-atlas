@@ -1,0 +1,173 @@
+{
+ "haghia_triada": {
+  "tablets": 38,
+  "hands": 18,
+  "profile": [
+   7,
+   5,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "kappa": -0.017,
+  "null_mean": -0.001,
+  "null_95": 0.146,
+  "p": 0.5477,
+  "by_hand": {
+   "HT Scribe 1": {
+    "KI-RO": 1,
+    "SA-RA₂": 3
+   },
+   "HT Scribe 11": {
+    "KU-RO": 1
+   },
+   "HT Scribe 12": {
+    "KU-RO": 1
+   },
+   "HT Scribe 13": {
+    "SA-RA₂": 1
+   },
+   "HT Scribe 19": {
+    "SA-RA₂": 1,
+    "KU-RO": 1
+   },
+   "HT Scribe 2": {
+    "KA-PA": 1,
+    "KU-RO": 2,
+    "SA-RA₂": 3,
+    "A-DU": 2
+   },
+   "HT Scribe 20": {
+    "SA-RA₂": 1
+   },
+   "HT Scribe 21": {
+    "KI-RO": 1
+   },
+   "HT Scribe 22": {
+    "A-DU": 1
+   },
+   "HT Scribe 23": {
+    "KU-RO": 1
+   },
+   "HT Scribe 24": {
+    "KU-RO": 2
+   },
+   "HT Scribe 3": {
+    "KU-RO": 1
+   },
+   "HT Scribe 4": {
+    "SA-RA₂": 2
+   },
+   "HT Scribe 5": {
+    "KI-RO": 1,
+    "SA-RA₂": 2,
+    "KA-PA": 1,
+    "KU-RO": 2
+   },
+   "HT Scribe 6": {
+    "A-DU": 1,
+    "KI-RO": 1,
+    "KU-RO": 1
+   },
+   "HT Scribe 7": {
+    "KI-RO": 1,
+    "A-DU": 1,
+    "KU-RO": 2,
+    "SA-RA₂": 1
+   },
+   "HT Scribe 8": {
+    "KU-RO": 1,
+    "KA-PA": 1
+   },
+   "HT Scribe 9": {
+    "A-DU": 1,
+    "KU-RO": 5,
+    "KI-RO": 2,
+    "KA-PA": 1,
+    "SA-RA₂": 1,
+    "PO-TO-KU-RO": 1
+   }
+  }
+ },
+ "haghia_triada_no_totals": {
+  "tablets": 22,
+  "hands": 12,
+  "profile": [
+   5,
+   3,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "kappa": -0.047,
+  "null_mean": -0.001,
+  "null_95": 0.389,
+  "p": 0.5457
+ },
+ "linear_b_terms": [
+  "a-ko-ra",
+  "a-pu-do-si",
+  "a-ta-ra-si-jo",
+  "de-do-me-na",
+  "do-so-mo",
+  "e-to-ni-jo",
+  "o-na",
+  "o-na-ta",
+  "o-na-to",
+  "o-no",
+  "o-pa",
+  "o-pe-ro",
+  "o-u-di-do-si",
+  "qe-te-o",
+  "ta-ra-si-ja",
+  "to-sa",
+  "to-sa-de",
+  "to-so",
+  "to-so-de"
+ ],
+ "KN": {
+  "term_tablets": 71,
+  "hands": 31,
+  "samples": 200,
+  "mean": 0.292,
+  "p5": 0.192,
+  "p95": 0.398,
+  "unmatched_all_hands": 0.178
+ },
+ "PY": {
+  "term_tablets": 200,
+  "hands": 21,
+  "samples": 200,
+  "mean": 0.394,
+  "p5": 0.18,
+  "p95": 0.679,
+  "unmatched_all_hands": 0.307
+ },
+ "P1": {
+  "holds": false
+ },
+ "P2": {
+  "holds": true
+ },
+ "reading": "P1 fails, P2 holds: the rival claim is not supported and the paper's result extends to terms. On 38 Haghia Triada tablets carrying a transaction term (18 hands), two tablets by one hand carry the same term no more often than two by different hands (agreement -0.02; shuffled hands mean 0.00, 95th percentile 0.15; p 0.55); with the totals words left out, -0.05 (22 tablets). Every larger hand writes several terms: Scribe 2 SA-RA2, KU-RO, A-DU and KA-PA; Scribe 9 all six. Knossos and Pylos hands, sampled to the same hand profile, agree on their transaction terms at 0.29 (5-95%: 0.19 to 0.40) and 0.39 (0.18 to 0.68). Haghia Triada lies below both ranges."
+}
