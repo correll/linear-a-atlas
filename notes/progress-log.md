@@ -1133,3 +1133,4 @@
 - 13 Dec: Z266 the -o adaptation survives the phonotactic null only for Linear A words ending -RE/-RU (7 vs 0.94, p 0.005); other endings are look-alikes (7 vs 6.9). Minoan -RE/-RU names -> Knossos -ro.
 - 13 Dec: Z267 Pylos shows no -RE/-RU -> -ro excess (1 vs 0.34, p 0.29): the adaptation is Knossian.
 - 13 Dec: Z268 -RE/-RU words have final-sign siblings at the phonotactic rate (24% vs 24%): no Linear A-internal evidence that -RE/-RU is a detachable ending.
+- 13 Dec: Z269 the Markov null detects Greek inflection via Kober pairs (27% vs 9%) but never via sibling counts, so Z268 is uninformative; Linear A Kober 13% vs 9% (p 0.09).
