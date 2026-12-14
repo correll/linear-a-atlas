@@ -1119,3 +1119,4 @@
 - 13 Dec: Z253 the pin and ink cup isolation survives SigLA's readings and word division (0 vs 5.1 echoes, p 0.0003).
 - 13 Dec: Z254 formula order holds with SigLA readings (only 3 texts covered); the tail lead weakens under a broader tail definition (p 0.015).
 - 13 Dec: non-accounting thread status written to CLAUDE.md: fixed order, vessel text, local Dikte vs travelling Ida, isolated pin/cup vocabulary; tail and SA-SA-RA-ME slot remain leads; current data largely exhausted.
+- 13 Dec: Z255 crib wildcard matching recovers hidden sign values at Knossos (7/43 exact vs 0.7, p < 0.0005) but undeciphered signs have only 1-2 matching words each: valid channel, too little coverage alone.
