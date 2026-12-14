@@ -1,45 +1,5 @@
 [
  {
-  "id": "values",
-  "area": "Script and language",
-  "status": "holds",
-  "title": "Linear B sound values work on Linear A",
-  "claim": "Read with Linear B values, Linear A words turn into names that Linear B also knows.",
-  "numbers": [
-   {
-    "label": "Cretan place names matched",
-    "observed": 3,
-    "control": "0.13 on average, 2 at most, over 20,000 random value assignments"
-   },
-   {
-    "label": "Linear A words (3+ signs) found letter for letter in Linear B",
-    "observed": 11,
-    "control": "0.70 on average, 6 at most, over 10,000 shuffles (p 0.0001)"
-   },
-   {
-    "label": "Replication on the SigLA transcription (321 word types of 3+ signs)",
-    "observed": 7,
-    "control": "0.63 on average, 6 at most, over 10,000 shuffles (p 0.0001)"
-   }
-  ],
-  "detail": "PA-I-TO (Phaistos) turns up on tablets found 2 km from Phaistos; SU-KI-RI-TA (Sybrita) and PA-I-TO are places on Knossos sheep tablets; PA-RA-NE, I-TA-JA and DA-I-PI-TA are people in Linear B.",
-  "caveat": "This shows the sign values carried over, not that the languages are related. Three matches (DA-MA-TE, I-JA-TE, MA-TE-RE) are ordinary Greek words in Linear B and are best treated as chance.",
-  "data": [
-   "toponym_summary",
-   "toponym_hits",
-   "ab_matches",
-   "ab_summary"
-  ],
-  "sigla_replication": "yes",
-  "updated": "2026-12-07",
-  "publication": {
-   "status": "published",
-   "prior": "Reading Linear A with Linear B values goes back to Furumark (1956); Packard (1974) tested it statistically and Raison (1978) found the result stronger once context is used; Steele and Meissner (2017) argue it is legitimate as an approximation.",
-   "ours": "The count of Cretan place names against shuffled sign values is our replication.",
-   "checked": "2026-12-08"
-  }
- },
- {
   "id": "phonotactics",
   "area": "Script and language",
   "status": "holds",
@@ -1061,48 +1021,6 @@
    "status": "unpublished",
    "prior": "Tests Davis's published result (Cretan Hieroglyphic and Linear A, Cambridge 2024, ch. 8) that Hieroglyphic sign pairs occur in Linear A beyond chance.",
    "ours": "The frequency-matched control, under which any mapping does as well.",
-   "checked": "2026-12-08"
-  }
- },
- {
-  "id": "knossosnames",
-  "area": "Script and language",
-  "status": "holds",
-  "title": "Knossos Linear B kept Minoan names; Pylos matches are Greek words",
-  "claim": "Linear A words of three or more signs turn up in Knossos Linear B 20 times more often than shuffled sign values allow, and they are Cretan places and people. The few Pylos matches are ordinary Greek words, so the match is not about Linear B in general.",
-  "numbers": [
-   {
-    "label": "Linear A words (3+ signs) in Knossos Linear B",
-    "observed": 7,
-    "control": "0.34 with shuffled sign values (p 0.0001, 10,000 shuffles)"
-   },
-   {
-    "label": "Linear A words (3+ signs) in Pylos Linear B",
-    "observed": 4,
-    "control": "0.30 with shuffled values; all four are Greek words (ma-te-re, i-ja-te, da-ma-te, a-ro-te)"
-   },
-   {
-    "label": "Knossos excess over Pylos, scaled by vocabulary",
-    "observed": 2.2,
-    "control": "0.0 with shuffled values (p 0.003, 10,000 shuffles)"
-   },
-   {
-    "label": "Replication on the SigLA transcription (321 word types of 3+ signs)",
-    "observed": "6 in Knossos Linear B, 1 in Pylos",
-    "control": "0.31 with shuffled sign values (p 0.0001, 10,000 shuffles); adds A-TI-KA"
-   }
-  ],
-  "detail": "Knossos: PA-I-TO (Phaistos), SE-TO-I-JA, SU-KI-RI-TA (Sybrita), DA-I-PI-TA, KI-DA-RO, PA-RA-NE, I-TA-JA: places on the sheep and land tablets and personal names. Thebes and Mycenae: none. This is the first source of anchors: Minoan names that a Greek-writing office copied down.",
-  "caveat": "Seven words. Shared names show that the sign values and names carried over, not what the words mean in Minoan.",
-  "data": [
-   "anchor_knossos"
-  ],
-  "updated": "2026-12-07",
-  "sigla_replication": "yes",
-  "publication": {
-   "status": "partly published",
-   "prior": "Linear A / Linear B name pairs were listed by Gordon (1966) and in Younger's online Linear A Lexicon; Steele and Meissner (2017) discuss them; Firth (1993; Minos 39, 2016) analysed the non-Greek names of Knossos statistically.",
-   "ours": "The rate against shuffled sign values and the Knossos-versus-Pylos contrast are unpublished.",
    "checked": "2026-12-08"
   }
  },
@@ -4693,6 +4611,100 @@
    "status": "partly published",
    "prior": "Lejeune noted that Minoan -u is answered by Linear B -o (QA-QA-RU / qa-qa-ro, DI-DE-RU / di-de-ro); eight of our fourteen pairs are already listed (Gordon 1966; Younger's Linear A Lexicon; KA-SA-RU, discussed by Gordon in Antiquity, 'Notes on Minoan Linear A', is paired with ka-sa-ro in later compilations); Salgarella (2025) on -RU and -RE as Greek -os; Steele and Meissner (2017).",
    "ours": "The shuffle test (13 against 1.6), the -RE/-RU excess and six candidate pairs (A-TI-RU, KA-TA-RE, TA-NA-TE, A-KA-TA, A-TA-NA, QA-TI-JU) are unpublished.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "knossosnames",
+  "area": "Script and language",
+  "status": "holds",
+  "title": "Knossos Linear B kept Minoan names; Pylos matches are Greek words",
+  "claim": "Linear A words of three or more signs turn up in Knossos Linear B about 5 times more often than chance (20 times against shuffled sign values; 4.6 times against synthetic Linear A that keeps its sound patterns, the fairer control), and they are Cretan places and people. The few Pylos matches are ordinary Greek words, so the match is not about Linear B in general. Correction (13 Dec, Z275): against the fairer control Pylos is also above chance in the main transcription (4 vs 1.1, p 0.02), though not in SigLA (1 vs 0.8); the Knossos-specific part rests on what the matched words are (Cretan places and people at Knossos, ordinary Greek words at Pylos), not on the counts alone.",
+  "numbers": [
+   {
+    "label": "Linear A words (3+ signs) in Knossos Linear B",
+    "observed": 7,
+    "control": "0.34 with shuffled sign values (p 0.0001, 10,000 shuffles)"
+   },
+   {
+    "label": "Linear A words (3+ signs) in Pylos Linear B",
+    "observed": 4,
+    "control": "0.30 with shuffled values; all four are Greek words (ma-te-re, i-ja-te, da-ma-te, a-ro-te)"
+   },
+   {
+    "label": "Knossos excess over Pylos, scaled by vocabulary",
+    "observed": 2.2,
+    "control": "0.0 with shuffled values (p 0.003, 10,000 shuffles)"
+   },
+   {
+    "label": "Replication on the SigLA transcription (321 word types of 3+ signs)",
+    "observed": "6 in Knossos Linear B, 1 in Pylos",
+    "control": "0.31 with shuffled sign values (p 0.0001, 10,000 shuffles); adds A-TI-KA"
+   },
+   {
+    "label": "Against synthetic Linear A keeping its sign-to-sign patterns (Z275, 1,000 corpora)",
+    "observed": "Knossos 7, Pylos 4 (SigLA: 6 and 1)",
+    "control": "1.53 and 1.07 expected (p 0.001 and 0.023); SigLA 1.06 and 0.77 (p 0.002 and 0.55)",
+    "kind": "phonotactic null (13 Dec)"
+   }
+  ],
+  "detail": "Knossos: PA-I-TO (Phaistos), SE-TO-I-JA, SU-KI-RI-TA (Sybrita), DA-I-PI-TA, KI-DA-RO, PA-RA-NE, I-TA-JA: places on the sheep and land tablets and personal names. Thebes and Mycenae: none. This is the first source of anchors: Minoan names that a Greek-writing office copied down.",
+  "caveat": "Seven words. Shared names show that the sign values and names carried over, not what the words mean in Minoan.",
+  "data": [
+   "anchor_knossos"
+  ],
+  "updated": "2026-12-07",
+  "sigla_replication": "yes",
+  "publication": {
+   "status": "partly published",
+   "prior": "Linear A / Linear B name pairs were listed by Gordon (1966) and in Younger's online Linear A Lexicon; Steele and Meissner (2017) discuss them; Firth (1993; Minos 39, 2016) analysed the non-Greek names of Knossos statistically.",
+   "ours": "The rate against shuffled sign values and the Knossos-versus-Pylos contrast are unpublished.",
+   "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "values",
+  "area": "Script and language",
+  "status": "holds",
+  "title": "Linear B sound values work on Linear A",
+  "claim": "Read with Linear B values, Linear A words turn into names that Linear B also knows.",
+  "numbers": [
+   {
+    "label": "Cretan place names matched",
+    "observed": 3,
+    "control": "0.13 on average, 2 at most, over 20,000 random value assignments"
+   },
+   {
+    "label": "Linear A words (3+ signs) found letter for letter in Linear B",
+    "observed": 11,
+    "control": "0.70 on average, 6 at most, over 10,000 shuffles (p 0.0001)"
+   },
+   {
+    "label": "Replication on the SigLA transcription (321 word types of 3+ signs)",
+    "observed": 7,
+    "control": "0.63 on average, 6 at most, over 10,000 shuffles (p 0.0001)"
+   },
+   {
+    "label": "Words found letter for letter in Linear B, against synthetic Linear A keeping its sign-to-sign patterns (Z275, 1,000 corpora)",
+    "observed": "11 (SigLA 8)",
+    "control": "2.9 expected, 10 at most (p 0.001); SigLA 2.2 (p 0.002): about 4 times chance, not 16",
+    "kind": "phonotactic null (13 Dec)"
+   }
+  ],
+  "detail": "PA-I-TO (Phaistos) turns up on tablets found 2 km from Phaistos; SU-KI-RI-TA (Sybrita) and PA-I-TO are places on Knossos sheep tablets; PA-RA-NE, I-TA-JA and DA-I-PI-TA are people in Linear B.",
+  "caveat": "This shows the sign values carried over, not that the languages are related. Three matches (DA-MA-TE, I-JA-TE, MA-TE-RE) are ordinary Greek words in Linear B and are best treated as chance.",
+  "data": [
+   "toponym_summary",
+   "toponym_hits",
+   "ab_matches",
+   "ab_summary"
+  ],
+  "sigla_replication": "yes",
+  "updated": "2026-12-07",
+  "publication": {
+   "status": "published",
+   "prior": "Reading Linear A with Linear B values goes back to Furumark (1956); Packard (1974) tested it statistically and Raison (1978) found the result stronger once context is used; Steele and Meissner (2017) argue it is legitimate as an approximation.",
+   "ours": "The count of Cretan place names against shuffled sign values is our replication.",
    "checked": "2026-12-08"
   }
  }
