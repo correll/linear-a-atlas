@@ -2720,46 +2720,6 @@
   }
  },
  {
-  "id": "factors",
-  "area": "Script and language",
-  "status": "holds",
-  "added": "2026-12-09",
-  "title": "Six usage factors, learned on Linear B and shrunk toward Linear A's anchors, predict word kinds on Linear A (gate G5 passed)",
-  "claim": "Quantity, position, spread, sites, length and support were measured identically on both scripts. Linear B likelihoods shrunk toward Linear A's 55 anchors (m = 10, fixed in advance) give 78% leave-one-out on the anchors against 56% for the commonest kind; Linear B tables alone give 56%, shuffled anchor kinds 47%, and without religious anchors 76% vs 62%. Words given 80%+ are right 78% of the time. With the corpus scrambled (every word moved to a random slot) accuracy falls to 64%; the rest is carried by word length, which scrambling keeps.",
-  "numbers": [
-   {
-    "label": "leave-one-out on Linear A anchors",
-    "observed": "78.2%",
-    "control": "56.4% commonest kind; 46.5% shuffled anchors",
-    "kind": "gate"
-   },
-   {
-    "label": "80%+ bin",
-    "observed": "78.9% right",
-    "control": "calibration",
-    "kind": "gate"
-   },
-   {
-    "label": "same model on a scrambled Linear A (words moved to random slots)",
-    "observed": "63.8%",
-    "control": "real corpus 78.2%; what remains is the word's own length",
-    "kind": "control"
-   }
-  ],
-  "detail": "Fed to the evidence store only for words with no other usage, list or anchor row: the ledger grows from 360 to 617 words. Naive Bayes overstates its confidence, so its bin rate, not its probability, is used.",
-  "caveat": "55 anchors are few and dominated by persons; the gate is leave-one-out on the same anchors that shape the shrinkage.",
-  "data": [
-   "factors",
-   "evidence"
-  ],
-  "publication": {
-   "status": "unpublished",
-   "prior": "Related: word-class induction from distribution in undeciphered scripts (Packard 1974; Ferrara and colleagues on Cypro-Minoan).",
-   "ours": "The factor interface, its Linear B calibration and the G5 gate are ours.",
-   "checked": "2026-12-09"
-  }
- },
- {
   "id": "classcheck",
   "area": "Script and language",
   "status": "open",
@@ -4785,6 +4745,52 @@
    "prior": "",
    "ours": "Sorting words into roles from place, goods, position and object type.",
    "checked": "2026-12-08"
+  }
+ },
+ {
+  "id": "factors",
+  "area": "Script and language",
+  "status": "holds",
+  "added": "2026-12-09",
+  "title": "Six usage factors, learned on Linear B and shrunk toward Linear A's anchors, predict word kinds on Linear A (gate G5 passed)",
+  "claim": "Quantity, position, spread, sites, length and support were measured identically on both scripts. Linear B likelihoods shrunk toward Linear A's 55 anchors (m = 10, fixed in advance) give 78% leave-one-out on the anchors against 56% for the commonest kind; Linear B tables alone give 58%, shuffled anchor kinds 46%, and without religious anchors 76% vs 62%. Words given 80%+ are right 78% of the time. With the corpus scrambled (every word moved to a random slot) accuracy falls to 64%; the rest is carried by word length, which scrambling keeps.",
+  "numbers": [
+   {
+    "label": "leave-one-out on Linear A anchors",
+    "observed": "78.2%",
+    "control": "56.4% commonest kind; 46.1% shuffled anchors; 58.2% Linear B tables alone",
+    "kind": "gate"
+   },
+   {
+    "label": "80%+ bin",
+    "observed": "78.4% right (37 words)",
+    "control": "calibration",
+    "kind": "gate"
+   },
+   {
+    "label": "same model on a scrambled Linear A (words moved to random slots)",
+    "observed": "63.8%",
+    "control": "real corpus 78.2%; what remains is the word's own length",
+    "kind": "control"
+   },
+   {
+    "label": "Leaving one factor out (leave-one-out accuracy; all six 78.2%)",
+    "observed": "without quantity 69.1%, sites 72.7%, support 72.7%, length 74.5%",
+    "control": "without position 80.0%, without spread 80.0%: these two add nothing",
+    "kind": "ablation"
+   }
+  ],
+  "detail": "Fed to the evidence store only for words with no other usage, list or anchor row: the ledger grows from 360 to 617 words. Naive Bayes overstates its confidence, so its bin rate, not its probability, is used.",
+  "caveat": "55 anchors are few and dominated by persons; the gate is leave-one-out on the same anchors that shape the shrinkage. Audit 13 Dec: reruns exactly; three figures corrected to the stored file. Position and spread do not help (accuracy is 80% without either), so four of the six factors carry the result.",
+  "data": [
+   "factors",
+   "evidence"
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Related: word-class induction from distribution in undeciphered scripts (Packard 1974; Ferrara and colleagues on Cypro-Minoan).",
+   "ours": "The factor interface, its Linear B calibration and the G5 gate are ours.",
+   "checked": "2026-12-09"
   }
  }
 ]

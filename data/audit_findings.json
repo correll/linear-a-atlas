@@ -383,6 +383,63 @@
      "outcome": "unchanged"
     }
    ]
+  },
+  {
+   "round": 11,
+   "date": "2026-12-13",
+   "findings": [
+    {
+     "id": "factors",
+     "scripts": [
+      "analysis/co/factors.py"
+     ],
+     "null": "Leave-one-out on 55 anchors against the commonest kind, shuffled anchor kinds and a scrambled corpus; the caveat already says the gate uses the anchors that shape the shrinkage.",
+     "rerun": "0 differences. The finding's text differed slightly from the stored file (Linear B alone 58.2% not 56%; shuffled 46.1%; 80%+ bin 78.4%).",
+     "outcome": "kept; three figures corrected, ablation row added (position and spread add nothing)"
+    },
+    {
+     "id": "greekadaptation",
+     "scripts": [
+      "analysis/co/z265.py",
+      "analysis/co/z266.py"
+     ],
+     "null": "Re-tested against the phonotactic null on 13 Dec; title and claim already narrowed to -RE/-RU -> -ro (7 against 0.94).",
+     "rerun": "not rerun this round",
+     "outcome": "unchanged"
+    }
+   ]
   }
- ]
+ ],
+ "summary": {
+  "closed": "2026-12-13",
+  "rounds": 11,
+  "findings_checked": 35,
+  "outcomes": {
+   "rewritten or corrected": 3,
+   "unchanged": 26,
+   "open": 7
+  },
+  "set_to_open": [
+   "affixes9",
+   "recipients",
+   "roles2",
+   "scribegoods",
+   "sign34",
+   "siteeconomy",
+   "wordspread"
+  ],
+  "not_rerun": [
+   "siglahands (needs Pillow, a download)",
+   "sealmarks and sealpractice (scripts read out/)",
+   "morph",
+   "the commodity-aware row of accounts"
+  ],
+  "common_faults": [
+   "entries shuffled where tablets belong together (siteeconomy)",
+   "post hoc grouping of a handful of items (sign34, roles2)",
+   "a classifier's accuracy read as a meaning (recipients)",
+   "position-blind nulls for affixes (affixes9)"
+  ],
+  "not_covered": "the findings behind the paper (audited separately: AUDIT status entry) and those re-tested on 13 Dec against the phonotactic null"
+ }
 }

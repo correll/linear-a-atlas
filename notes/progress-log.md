@@ -1171,3 +1171,4 @@
 - 13 Dec: findings audit 8: roleslb, endingspread, votiveinitials, vowelagree reproduce; no changes.
 - 13 Dec: findings audit 9: goodslexicon, docframe, signsites reproduce; roles2 set to open (validated on six words only).
 - 13 Dec: findings audit 10: cypriotbed, grammarrobust, genrecheck reproduce exactly; knossosnames already amended; no changes.
+- 13 Dec: findings audit 11 and close: factors figures corrected; audit closed (35 checked, 7 to open, 3 rewritten). Next thread: goods order.
