@@ -1,0 +1,12 @@
+{
+ "test": "Z255 sound values from cribs: wildcard matching of Linear A words to Linear B words, gated on signs whose values are known",
+ "date": "2026-12-13",
+ "why": "Owner, 13 Dec: what breakthroughs are reachable without new artifacts? The strongest channel we have is the name cribs (finding 'namecribs': Linear A words recur at Knossos far beyond chance under Linear B values). Ventris's route: if a Linear A word with one undeciphered sign matches a Linear B word in all other signs, the Linear B sign in that slot is a candidate value. Earlier value work used sign company only (finding 'signvalues': consonant right 23%).",
+ "design": "Linear A word types (aegean 'lineara', all documents) of 3+ signs; Linear B word types from DAMOS, Knossos (KN) primary, Pylos (PY) reported. For a target sign X: take Linear A words containing X exactly once whose other signs are all plain CV/V signs; replace X by a wildcard; collect the Linear B signs that fill the wildcard in Linear B words of the same length matching every other sign. Each Linear A word votes 1, split equally among its distinct fillers. Prediction = filler with most votes (ties: alphabetical first). Gate: every plain CV/V sign X with 1+ informative word (a word with at least one match) is predicted with its own value hidden; scored exact (same sign) and consonant (same consonant). Null: 2,000 permutations of the plain-sign values among themselves applied to the Linear A words (as name_cribs.py), same scoring against the true value of X.",
+ "predictions": {
+  "P1": "KN exact accuracy above the permutation null, p < 0.01.",
+  "P2": "KN consonant accuracy above the permutation null, p < 0.01.",
+  "P3": "Special signs as partial known answers (RA2, TA2, PA3, PU2, which have Linear B values): reported, no threshold.",
+  "P4": "Application, reported only if P1 holds: vote distribution for each undeciphered sign (*301, *47, *310, *79, *56, *22, *34, *118, *21F, *306, *188 and any other non-CV sign with an informative word), with the number of words behind it. Compared with published proposals only after the run."
+ }
+}
