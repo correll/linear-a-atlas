@@ -1,0 +1,12 @@
+{
+ "test": "Z288 is the Linear A order of goods the Linear B order?",
+ "date": "2026-12-13",
+ "why": "Z287: Linear A lists cyperus, grain, oil, figs, wine in one order across hands and sites. If Knossos and Pylos keep the same order, the convention passed from the Minoan to the Mycenaean administration; if Linear B has a different fixed order, the Mycenaean scribes set their own.",
+ "design": "Both scripts measured the same way, by document: the order in which the families grain (GRA, and HORD in Linear B), oil (OLE), figs (NI), wine (VIN) and cyperus (CYP) first appear on a document (Linear A faces merged; Linear B Knossos and Pylos documents), documents with 2+ families. (a) Within Linear B: leave one document out, share of pairs in the majority order of the other documents; null = a random order of the five goods per document, 10,000 draws, seed 288; also on 1,000 random subsets of Linear B documents of Linear A's number. (b) Across scripts: share of Linear A pairs that follow the Linear B majority order for that pair (pairs tied or unseen in Linear B left out); same null applied to the Linear A documents. (c) Per pair, both scripts' counts. Knossos and Pylos also separately in (c).",
+ "predictions": {
+  "P1": "Linear B is ordered within itself: leave-one-out agreement at least 0.75, p < 0.01.",
+  "P2": "Linear A pairs follow the Linear B majority order: at least 0.75, p < 0.05.",
+  "P3": "No pair with a clear order in both scripts (at least 5 instances and at least 80% one way in each) is reversed between them."
+ },
+ "consequence": "P1-P3 hold: 'goodsorder' gains 'and Linear B keeps it'. P1 holds, P2 or P3 fails: both scripts order their goods, differently; the finding says so. P1 fails: Linear B has no fixed order; the order is a Minoan convention the Mycenaean scribes dropped."
+}
