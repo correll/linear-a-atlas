@@ -16,7 +16,7 @@ SB, SA = signs("damos"), signs("lineara"); lbhand = lambda d: d.meta.scribe.repl
 order = lambda T: sorted((t for t in T if t[2]), key=G.key)
 HT = {k: order(g["tablets"]("lineara", lambda d: d.id.startswith("HT") and g["tab_kind"](d) and len(SA[name(d.id)]) >= k, lambda d: d.meta.scribe)) for k in (0, 10, 15, 20)}
 prof = g["profile"](HT[0]); whole = G.agree(HT[0]); out = dict(test="Z346", samples=N, haghia_triada={}, archives={}, verdict={})
-for k in (10, 15, 20): out["haghia_triada"][str(k)] = dict(tablets=len(HT[k]), hands=len({t[0] for t in HT[k]}))
+for k in (10, 15, 20): out["haghia_triada"][str(k)] = dict(tablets=len(HT[k]), hands=len({t[0] for t in HT[k]}), same_hand_pairs=sum(a[0] == b[0] for i, a in enumerate(HT[k]) for b in HT[k][:i]))   # pairs added after the first run, to show how little the value at 20 rests on
 for site in ("PY", "KN"):
     out["archives"][site] = {}
     for k in (10, 15, 20):

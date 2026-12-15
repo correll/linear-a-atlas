@@ -1,0 +1,156 @@
+{
+ "test": "Z346",
+ "samples": 10000,
+ "haghia_triada": {
+  "10": {
+   "tablets": 25,
+   "hands": 9,
+   "same_hand_pairs": 32,
+   "agreement": 0.071
+  },
+  "15": {
+   "tablets": 16,
+   "hands": 9,
+   "same_hand_pairs": 11,
+   "agreement": 0.0355
+  },
+  "20": {
+   "tablets": 9,
+   "hands": 6,
+   "same_hand_pairs": 4,
+   "agreement": 0.4364
+  },
+  "all": {
+   "tablets": 52,
+   "agreement": 0.0605
+  }
+ },
+ "archives": {
+  "PY": {
+   "10": {
+    "tablets": 311,
+    "scribes": 19,
+    "tablets_of_them": 298,
+    "largest": [
+     70,
+     70,
+     48,
+     32,
+     17,
+     12,
+     11,
+     9
+    ],
+    "all_their_tablets": 0.5656,
+    "mean": 0.5296,
+    "p5": 0.4375,
+    "p95": 0.6299,
+    "at_or_below_haghia_triada": 0
+   },
+   "15": {
+    "tablets": 219,
+    "scribes": 18,
+    "tablets_of_them": 209,
+    "largest": [
+     60,
+     56,
+     26,
+     15,
+     9,
+     8,
+     7,
+     4
+    ],
+    "all_their_tablets": 0.5771,
+    "mean": 0.6091,
+    "p5": 0.5046,
+    "p95": 0.7338,
+    "at_or_below_haghia_triada": 0
+   },
+   "20": {
+    "tablets": 140,
+    "scribes": 13,
+    "tablets_of_them": 131,
+    "largest": [
+     46,
+     33,
+     23,
+     7,
+     4,
+     3,
+     3,
+     2
+    ],
+    "all_their_tablets": 0.4514,
+    "mean": 0.4422,
+    "p5": 0.3241,
+    "p95": 0.5856,
+    "at_or_below_haghia_triada": 0
+   }
+  },
+  "KN": {
+   "10": {
+    "tablets": 168,
+    "scribes": 19,
+    "tablets_of_them": 151,
+    "largest": [
+     49,
+     32,
+     11,
+     8,
+     7,
+     7,
+     6,
+     3
+    ],
+    "all_their_tablets": 0.543,
+    "mean": 0.5789,
+    "p5": 0.5045,
+    "p95": 0.6755,
+    "at_or_below_haghia_triada": 0
+   },
+   "15": {
+    "tablets": 59,
+    "scribes": 9,
+    "tablets_of_them": 47,
+    "largest": [
+     19,
+     7,
+     6,
+     4,
+     3,
+     2,
+     2,
+     2
+    ],
+    "all_their_tablets": 0.3981,
+    "mean": 0.6798,
+    "p5": 0.6162,
+    "p95": 0.747,
+    "at_or_below_haghia_triada": 0
+   },
+   "20": {
+    "tablets": 28,
+    "scribes": 5,
+    "tablets_of_them": 20,
+    "largest": [
+     9,
+     4,
+     3,
+     2,
+     2
+    ],
+    "all_their_tablets": 0.4882,
+    "mean": 0.5243,
+    "p5": 0.4973,
+    "p95": 0.5769,
+    "at_or_below_haghia_triada": 0
+   }
+  }
+ },
+ "verdict": {
+  "PY": "CONTRAST REMAINS",
+  "KN": "CONTRAST REMAINS"
+ },
+ "signs": 10
+}
