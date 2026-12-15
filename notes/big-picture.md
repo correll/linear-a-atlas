@@ -63,7 +63,7 @@ repeat a published claim (24), test one (32) and have no published counterpart f
 ### All hypotheses
 
 <!-- AUTO -->
-Generated from the data files: 119 findings (48 hold, 47 open, 18 against, 6 corrections); 274 p-values in the ledger, 156 survive Benjamini–Hochberg at 5%.
+Generated from the data files: 120 findings (48 hold, 47 open, 19 against, 6 corrections); 275 p-values in the ledger, 165 survive Benjamini–Hochberg at 5%.
 
 | Hypothesis | Support : against (weighted links) |
 |---|---|

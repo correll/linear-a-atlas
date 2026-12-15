@@ -1,0 +1,41 @@
+[
+ {
+  "id": "wholeledger",
+  "area": "Method",
+  "status": "against",
+  "added": "2026-12-15",
+  "title": "Run on Linear B at Linear A's size, the word ledger is overconfident: labels stated at 80% or better are right 77% of the time",
+  "claim": "Every clue and most pairs of clues had been checked one at a time. Here the complete ledger was computed for Linear B cut to Linear A's number of running words, with about 42 known words, by the same program. Labels stated at 80% or better (0.88 on average) are right in 0.77 of the cases, below the 0.80 fixed in advance; with all rates measured on other words, 0.75 against 0.92 stated. Labels 'person' do better (0.87) than the pooled label 'name' (0.73). The labels are far better than chance (0.43). Combining the clues beats the strongest clue of each word with the ledger's rates, but not with rates from other words.",
+  "numbers": [
+   {
+    "label": "Labels at 80% or better, right",
+    "observed": "0.77 of 1,230 cases, 76 words (95% interval 0.64 to 0.89)",
+    "control": "0.88 stated; 0.43 with classes shuffled (p 0.0001)",
+    "kind": "permutation"
+   },
+   {
+    "label": "The same with rates measured on the other half of the words",
+    "observed": "0.75 of 924 cases, 74 words (0.62 to 0.87)",
+    "control": "0.92 stated",
+    "kind": "control"
+   },
+   {
+    "label": "Log loss of five classes, all clues against the strongest clue, 91 words",
+    "observed": "1.31 against 1.43 (difference -0.25 to -0.01)",
+    "control": "with rates from other words 1.37 against 1.36 (-0.11 to 0.13)",
+    "kind": "control"
+   }
+  ],
+  "data": [
+   "data/z331_key.json",
+   "data/z331_result.json",
+   "data/evidence.json"
+  ],
+  "caveat": "The key holds mostly frequent words, most Linear A words occur once; clues with a fixed rate are not part of the check; five words make up 68% of the wrong cases.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "That products of dependent clues are overconfident is well known in statistics.",
+   "ours": "Measured for this ledger on a script with known answers."
+  }
+ }
+]
