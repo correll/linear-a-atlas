@@ -44,9 +44,8 @@ put("xUnitStated", f2(X["unit only"]["stated_mean"]), "x2_combination"); put("xU
 F = J("z338_findspot_gate_lb"); K = J("z338_scribe_prior_lb")
 for s, n in (("PY", "Py"), ("KN", "Kn")):
     put("find" + n + "Base", pc1(F[s]["baseline_accuracy"]), "z338_findspot_gate_lb"); put("find" + n + "With", pc1(F[s]["findspot_accuracy"]), "z338_findspot_gate_lb")
-    put("find" + n + "Lo", pc1(F[s]["gain_ci95"][0]).replace("-", "$-$"), "z338_findspot_gate_lb"); put("find" + n + "Hi", pc1(F[s]["gain_ci95"][1]), "z338_findspot_gate_lb")
+    _x = J("z342_result")["results"]; [put(a + n + b, pc1(_x[f"{c} {s}"]["interval_a"][i]).replace("-", "$-$"), "z342_result") for a, c in (("find", "findspot"), ("hand", "hand")) for i, b in enumerate(("Lo", "Hi"))]
     put("hand" + n + "Base", pc1(K[s]["accuracy"]["signature"]), "z338_scribe_prior_lb"); put("hand" + n + "With", pc1(K[s]["accuracy"]["+ scribe"]), "z338_scribe_prior_lb")
-    put("hand" + n + "Lo", pc1(K[s]["scribe_gain_ci95"][0]), "z338_scribe_prior_lb"); put("hand" + n + "Hi", pc1(K[s]["scribe_gain_ci95"][1]), "z338_scribe_prior_lb")
 G = J("z338_factor_graph_lb"); t = G["KN -> PY"]["test"]
 put("tiePyBase", pc1(t["signature only"]["accuracy"]), "z338_factor_graph_lb"); put("tiePyFull", pc1(t["full (tuned)"]["accuracy"]), "z338_factor_graph_lb")
 put("tiePeopleBase", f2(t["signature only"]["recall"]["people"]), "z338_factor_graph_lb"); put("tiePeopleFull", f2(t["full (tuned)"]["recall"]["people"]), "z338_factor_graph_lb")
@@ -65,7 +64,10 @@ put("laAnchPerson", la["anchors"]["person"], "fg_anchor_la_nolen"); put("laAnchP
 put("laAnchBal", f2(la["loo_balanced"]), "fg_anchor_la_nolen"); put("laAnchAllPerson", la["classes"]["person"], "fg_anchor_la_nolen"); put("laAnchWords", sum(la["classes"].values()), "fg_anchor_la_nolen")
 _th = [J(f"z338_thin{k}") for k in range(1, 7)]; _tg = [(round(x["class_accuracy"]["joint"] * x["gold_word_types"]) - round(x["class_accuracy"]["slot only"] * x["gold_word_types"]), x["gold_word_types"]) for x in _th]; assert all(a > 0 for a, _ in _tg)
 put("thinGain", sum(a for a, _ in _tg), "z338_thin1-6"); put("thinWords", sum(b for _, b in _tg), "z338_thin1-6"); put("thinPoints", f1(100 * sum(a / b for a, b in _tg) / 6), "z338_thin1-6")
-_fp = J("z338_findspot_gate_lb"); assert _fp["PY"]["gain_ci95"][0] < 0 < _fp["KN"]["gain_ci95"][0] and all(v["reach"] == 0 and v["draws"] == 10000 for v in _z8["hands_shuffled"].values())
+_fp = J("z342_result")["results"]; assert {k: v["verdict"] for k, v in _fp.items()} == {"findspot PY": "SHUFFLES ONLY", "findspot KN": "PASS", "hand PY": "PASS", "hand KN": "PASS"} and all(abs(v["gain"] - v["stored_gain"]) < .001 and v["p"] < 1.01e-4 for v in _fp.values())
+_a, _b = _fp["findspot PY"], _fp["hand PY"]; assert _a["units_that_gain"] == 2 and _a["units_with_most_net_gain"][0][0] == "Room 8" and _b["units_with_most_net_gain"][0][0] == "21"
+for k_, v_ in (("findPyNet", _a["helped"] - _a["hurt"]), ("findPyRoom", _a["units_with_most_net_gain"][0][2]), ("handPyNet", _b["helped"] - _b["hurt"]), ("handPyTop", _b["units_with_most_net_gain"][0][2]), ("findPyRoomId", _a["units_with_most_net_gain"][0][0].split()[1]), ("handPyTopId", _b["units_with_most_net_gain"][0][0])): put(k_, v_, "z342_result")
+assert all(v["reach"] == 0 and v["draws"] == 10000 for v in _z8["hands_shuffled"].values())
 put("anchHandPy", f2(_c3h["PY"]["anchors only"]), "z338_result"); put("anchHandKn", f2(_c3h["KN"]["anchors only"]), "z338_result")
 _w2, _w3, _w4 = J("w2_pu_handkey"), J("w3_u5_handkey"), J("z338_w4_g11_handkey"); assert not _w2["S4_passes"] and not _w3["gate_passes"] and _w3["persons_available"] == {t: _w2["S4"][t]["persons"] for t in ("KN", "PY")}
 for t, n in (("KN", "Kn"), ("PY", "Py")): put("hkRank" + n, f2(_w2["S4"][t]["mean_auc"]), "w2_pu_handkey"); put("hkNon" + n, pc(_w3["gate"][t]["loo_above_median"]), "w3_u5_handkey"); put("hkPers" + n, _w2["S4"][t]["persons"], "w2_pu_handkey")

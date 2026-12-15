@@ -78,7 +78,7 @@ if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     checks["replay: verdict words match P1-P3"] = say(z["P1"], "REPLAY-P1-HOLDS", "REPLAY-P1-FAILS") and say(z["P2"], "REPLAY-P2-HOLDS", "REPLAY-P2-FAILS") and say(z["P3"], "REPLAY-P3-HOLDS", "REPLAY-P3-FAILS")
 sys.path.insert(0, ROOT + "/analysis"); import ledger_dependents as LD; _fp, _st = LD.fingerprint(ROOT), J("ledger_stamp")   # a result left behind by a later ledger fails here
 checks["results computed on the ledger were reproduced on the present one"] = all(_fp[k] == _st[k] for k in ("ledger", "rows")); checks["Linear B tests of the ledger used its present rates"] = _fp["rates"] == _st["rates"]
-_f = J("z338_findspot_gate_lb"); checks["findspot: verdict word matches"] = ("FINDSPOT-PY-FAILS" in T) == (_f["PY"]["gain_ci95"][0] <= 0 < _f["KN"]["gain_ci95"][0])
+_f = J("z342_result")["results"]; checks["findspot: verdict word matches"] = ("FINDSPOT-PY-FAILS" in T) == (_f["findspot PY"]["verdict"] != "PASS" == _f["findspot KN"]["verdict"])
 checks["hand key: verdict words match"] = ("RANK-HANDKEY-FAILS" in T) == (not J("w2_pu_handkey")["S4_passes"]) and "TRANSFER-HANDKEY-SPLIT" in T; checks["Haghia Triada against shuffled hands: verdict word matches"] = ("HT-CHANCE-UNDECIDED" in T) == (J("z339_result")["ht"]["p"] >= .05)
 bad = [k for k, v in checks.items() if not v]
 print(f"{len(checks) - len(bad)} of {len(checks)} checks agree" + ("; mismatches: " + ", ".join(bad) if bad else ""))

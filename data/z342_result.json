@@ -1,0 +1,238 @@
+{
+ "test": "Z342",
+ "draws": {
+  "a": 100000,
+  "b": 10000,
+  "c": 10000
+ },
+ "results": {
+  "findspot PY": {
+   "tablets": 897,
+   "units": 104,
+   "right_without": 0.8194,
+   "right_with": 0.8528,
+   "gain": 0.0334,
+   "stored_gain": 0.033,
+   "stored_interval": [
+    -0.001,
+    0.08
+   ],
+   "interval_a": [
+    -0.0077,
+    0.0583
+   ],
+   "interval_b": [
+    -0.0073,
+    0.0575
+   ],
+   "helped": 32,
+   "hurt": 2,
+   "shuffled_mean": -0.0065,
+   "shuffled_95": 0.0045,
+   "p": 0.0001,
+   "clear_of_zero": false,
+   "beats_shuffles": true,
+   "verdict": "SHUFFLES ONLY",
+   "units_with_most_net_gain": [
+    [
+     "Room 8",
+     361,
+     26
+    ],
+    [
+     "Room 23",
+     32,
+     6
+    ],
+    [
+     "Acropolis, SW of main building",
+     1,
+     0
+    ],
+    [
+     "SW Area SW 22 SW 26 SW 28",
+     1,
+     0
+    ],
+    [
+     "SW Area SW 22",
+     2,
+     0
+    ]
+   ],
+   "units_that_gain": 2,
+   "units_that_lose": 1
+  },
+  "findspot KN": {
+   "tablets": 1606,
+   "units": 80,
+   "right_without": 0.7017,
+   "right_with": 0.797,
+   "gain": 0.0953,
+   "stored_gain": 0.095,
+   "stored_interval": [
+    0.043,
+    0.148
+   ],
+   "interval_a": [
+    0.0412,
+    0.143
+   ],
+   "interval_b": [
+    0.0399,
+    0.1447
+   ],
+   "helped": 197,
+   "hurt": 44,
+   "shuffled_mean": -0.0102,
+   "shuffled_95": -0.0006,
+   "p": 0.0001,
+   "clear_of_zero": true,
+   "beats_shuffles": true,
+   "verdict": "PASS",
+   "units_with_most_net_gain": [
+    [
+     "J1",
+     401,
+     49
+    ],
+    [
+     "I3: NEP",
+     235,
+     38
+    ],
+    [
+     "E1",
+     56,
+     20
+    ],
+    [
+     "E5",
+     20,
+     10
+    ],
+    [
+     "L",
+     86,
+     9
+    ]
+   ],
+   "units_that_gain": 15,
+   "units_that_lose": 4
+  },
+  "hand PY": {
+   "tablets": 899,
+   "units": 67,
+   "right_without": 0.8165,
+   "right_with": 0.9032,
+   "gain": 0.0868,
+   "stored_gain": 0.087,
+   "stored_interval": [
+    0.02,
+    0.171
+   ],
+   "interval_a": [
+    0.0146,
+    0.2121
+   ],
+   "interval_b": [
+    0.0139,
+    0.149
+   ],
+   "helped": 83,
+   "hurt": 5,
+   "shuffled_mean": -0.0099,
+   "shuffled_95": 0.0022,
+   "p": 0.0001,
+   "clear_of_zero": true,
+   "beats_shuffles": true,
+   "verdict": "PASS",
+   "units_with_most_net_gain": [
+    [
+     "21",
+     59,
+     40
+    ],
+    [
+     "45",
+     13,
+     12
+    ],
+    [
+     "42",
+     23,
+     9
+    ],
+    [
+     "13",
+     10,
+     8
+    ],
+    [
+     "41",
+     89,
+     6
+    ]
+   ],
+   "units_that_gain": 6,
+   "units_that_lose": 1
+  },
+  "hand KN": {
+   "tablets": 2329,
+   "units": 165,
+   "right_without": 0.6539,
+   "right_with": 0.8592,
+   "gain": 0.2052,
+   "stored_gain": 0.205,
+   "stored_interval": [
+    0.166,
+    0.292
+   ],
+   "interval_a": [
+    0.1405,
+    0.2967
+   ],
+   "interval_b": [
+    0.1321,
+    0.2664
+   ],
+   "helped": 572,
+   "hurt": 94,
+   "shuffled_mean": -0.013,
+   "shuffled_95": -0.0021,
+   "p": 0.0001,
+   "clear_of_zero": true,
+   "beats_shuffles": true,
+   "verdict": "PASS",
+   "units_with_most_net_gain": [
+    [
+     "117",
+     603,
+     98
+    ],
+    [
+     "141",
+     83,
+     41
+    ],
+    [
+     "120",
+     36,
+     33
+    ],
+    [
+     "118",
+     49,
+     30
+    ],
+    [
+     "124-S",
+     82,
+     24
+    ]
+   ],
+   "units_that_gain": 40,
+   "units_that_lose": 1
+  }
+ }
+}

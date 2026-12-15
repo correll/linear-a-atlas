@@ -3,7 +3,8 @@ Question: does knowing a document's findspot improve recovery of its TRUE series
 (co/story_genres_lb.py)? Leave-one-out: predict the true genre as the commonest true genre among OTHER documents with
 the same signature genre (baseline) or with the same signature genre AND findspot (findspot prior; back off to the
 baseline when the findspot has fewer than MINF other documents with that signature). Reported: accuracy of both, the
-gain, and its spread over 1,000 bootstrap resamples of findspots. Writes data/findspot_gate_lb.json."""
+gain, and its spread over 1,000 bootstrap resamples of findspots. Writes data/findspot_gate_lb.json.
+The interval written here is too high: findspots drawn twice give each tablet a copy of itself to be predicted from. Use data/z342_result.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, re, random, collections, sys, io, contextlib
 sys.path.insert(0, ROOT + "/analysis/co")

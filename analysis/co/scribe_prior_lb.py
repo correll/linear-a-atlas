@@ -1,7 +1,8 @@
 """Plan P17 K1: the scribe as a genre prior on Linear B. Leave-one-out: the true series genre is predicted as the
 commonest true genre among OTHER documents sharing (a) the signature genre; (b) signature + scribe; (c) signature +
 findspot; (d) signature + scribe + findspot, each backing off to the coarser key when fewer than MINF other documents
-share it. Bootstrap (1,000) over scribes for the gain of (b) over (a). Writes data/scribe_prior_lb.json."""
+share it. Bootstrap (1,000) over scribes for the gain of (b) over (a). Writes data/scribe_prior_lb.json.
+The interval written here is too high: hands drawn twice give each tablet a copy of itself to be predicted from. Use data/z342_result.json."""
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, re, random, collections, sys, io, contextlib
 sys.path.insert(0, ROOT + "/analysis/co")
