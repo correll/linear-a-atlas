@@ -1,0 +1,10 @@
+{
+ "test": "Z319",
+ "registered": "2026-12-15T18:05Z",
+ "before_running": true,
+ "question": "Z318 left the transfer of the usage clue's rate between Knossos and Pylos undecided (gaps 0.16 both ways), with a known confound: the subsets drawn at the two sites could not have the same mix of classes (Knossos has 10 persons and 3 religious words with 3+ uses, Linear A's mix asks for 18 and 5). With the same mix at both sites, does the rate transfer?",
+ "design": "analysis/co/z319.py: Z318 unchanged except the mix of each drawn subset, which is, per class, the smallest of Linear A's count and the two sites' available counts (so both sites draw the same number per class). Same features, ensemble (100 fits), 30 draws (seeds 100-129), bins and transfer computation; the script imports nothing from z318 results.",
+ "pass_rule": "As Z318: TRANSFERS if in both directions |mean stated - observed share right| <= 0.10. FAILS if either gap exceeds 0.20. Otherwise PARTLY.",
+ "prediction": "The gap shrinks but does not close (PARTLY): part of Z318's gap is the mix, part is the difference in layout.",
+ "consequence": "Reported in section 4.1 beside Z318 whatever it is; the Table 2 row keeps Z318's registered outcome and names this one. The ledger is not changed."
+}
