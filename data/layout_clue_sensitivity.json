@@ -1,0 +1,68 @@
+{
+ "note": "Sensitivity, scratch copy only: analysis/co/evidence.py with DROPFACTORS; the baseline pass reproduces data/evidence.json exactly. 15 Dec.",
+ "runs": {
+  "without unit list, entry slot and usage": {
+   "rows": 365,
+   "by_factor": {
+    "anchor": 55,
+    "list": 156,
+    "arithmetic": 1,
+    "derivation": 1,
+    "findspot": 32,
+    "logogram": 20,
+    "vessel name": 6,
+    "frequency": 15,
+    "bench": 58,
+    "people count": 21
+   },
+   "at_80": 118,
+   "lost": 41,
+   "gained": 2,
+   "label_changed": 9,
+   "changes": {
+    "person -> name": 9
+   },
+   "labels_at_80": {
+    "person": 31,
+    "transaction": 9,
+    "name": 36,
+    "religious": 6,
+    "other": 26,
+    "place": 10
+   }
+  },
+  "without unit list and entry slot": {
+   "rows": 420,
+   "by_factor": {
+    "anchor": 55,
+    "usage": 55,
+    "list": 156,
+    "arithmetic": 1,
+    "derivation": 1,
+    "findspot": 32,
+    "logogram": 20,
+    "vessel name": 6,
+    "frequency": 15,
+    "bench": 58,
+    "people count": 21
+   },
+   "at_80": 121,
+   "lost": 37,
+   "gained": 1,
+   "label_changed": 0,
+   "changes": {},
+   "labels_at_80": {
+    "person": 43,
+    "transaction": 9,
+    "name": 27,
+    "religious": 6,
+    "other": 26,
+    "place": 10
+   }
+  },
+  "stored": {
+   "rows": 583,
+   "at_80": 157
+  }
+ }
+}
