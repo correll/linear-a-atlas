@@ -1251,3 +1251,4 @@
 - 15 Dec: paper 4.7: thinned-sign test quoted from one method (19% vs 8%, p 0.03, rule p<0.01, fails); Table 2 row; 34 tests.
 - 15 Dec: paper 2.3 states what the fit of rho gives per layer (0.2 goods, 1 word classes); 'averaging can discard'.
 - 15 Dec: macro audit done (one mismatch, fixed earlier); Table 1 unit-list row says its rate is for person or title.
+- 15 Dec: paper 3.3: 'person' in the ledger read as person named by name or by office.
