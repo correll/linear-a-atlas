@@ -1,0 +1,12 @@
+{
+ "test": "Z320",
+ "registered": "2026-12-15T18:45Z",
+ "before_running": true,
+ "found_by": "Audit of the clue descriptions against the code: every Linear B calibration of the list clue (analysis/list_calibration.py, co/second_evidence.py, co/x2c, co/x2e, co/x2_combination, Z312, Z316) skips targets whose class in the key is transaction or function (36 words), while in Linear A the clue is given to every listed word without a label except KU-RO, PO-TO-KU-RO and KI-RO. Neighbours never vote for transaction, so each skipped target would count as a wrong vote. Rule (iii) of the paper: a rate is measured on the items that would receive the clue.",
+ "question": "How much lower are the list clue's rates when transaction and function words are counted among the targets, as in Linear A?",
+ "design": "analysis/co/z320.py. The stored calibrations are rebuilt with their own seeds and neighbours (neighbours unchanged), twice: EXCL (targets as stored; must reproduce the stored rates within 0.002, else the run is void) and INCL (targets also the key's transaction and function words, counted as wrong unless the vote says transaction; to-so, to-sa, to-so-de, to-sa-de and o-pe-ro are left out, as their Linear A counterparts KU-RO, PO-TO-KU-RO, KI-RO are). Calibrations: (a) round 1 by strength, 42 known neighbours, 30 draws; (b) inside / outside unit lists, rounds 1 and 2, 55 known, 200 draws; (c) round 2 pooled over inside and outside. Each of the 156 list rows of data/evidence.json gets the rate the store applies to it (the store's own rule: stored rate inside unit lists, the lower of stored and outside rate elsewhere) under EXCL and under INCL. Also reported, no threshold: votes and words of the added class per bin; the combination list + unit list stated at 0.8+ (x2_combination) with the added targets.",
+ "primary": "Mean over the 156 rows of applied rate EXCL minus applied rate INCL.",
+ "rule": "HOLDS if the mean drop is <= 0.03. LOWER if it is > 0.03.",
+ "consequence": "HOLDS: the ledger stays; the paper states the exclusion with both rates. LOWER: rule (iii) of the paper applies and the ledger's list rates (fine and class-level) are replaced by the INCL rates, the ledger and everything derived from it is rebuilt, and the paper reports the rebuilt ledger only.",
+ "prediction": "LOWER, by 0.03 to 0.10: transaction words are 36 of 231 key words, but many of them do not stand directly before a number."
+}
