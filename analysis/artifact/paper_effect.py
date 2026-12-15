@@ -11,9 +11,10 @@ from ledger_dependents import FAST, SLOW, SETTINGS
 FIRST = ("net/goods_by_hand.py", [], {}, ["goods_by_hand"])   # artifact/questions.py reads it
 CORPUS = [("net/specialisation.py", [], SETTINGS["net/specialisation.py"], ["specialisation"]), ("net/scribe_seal_khania.py", [], {}, ["scribe_seal"]), ("net/channel_ablation.py", [], {}, ["channel_ablation"]),
           ("co/factor_graph_la.py", [], {"GOLDSET": "wide", "LGFROM": "inferred", "ROUNDS": "0", "NORELIG": "1"}, ["factor_graph_la"]), ("co/pu_persons.py", [], {}, ["pu_persons"]),
-          ("co/u5_weak_nonperson.py", [], {}, ["u5_weak_nonperson"]), ("artifact/questions.py", ["--jackknife"], {}, ["questions_jackknife"]), ("co/z255.py", [], {}, ["z255_result"])]
+          ("co/u5_weak_nonperson.py", [], {}, ["u5_weak_nonperson"]), ("artifact/questions.py", ["--jackknife"], {}, ["questions_jackknife"]), ("co/z255.py", [], {}, ["z255_result"]),
+          ("co/fg_anchor_la.py", [], {"NOLEN": "1", "OUTF": "fg_anchor_la_nolen"}, ["fg_anchor_la_nolen"]), ("scribe_commodity_faces.py", [], {}, ["scribe_commodity_faces"])]
 RENAME = {"factor_graph_la": "z338_factor_graph_la"}   # the paper reads the run without the answer key's religious words
-NOT = {"z309": "the replay of 40 sampled tablets", "z309_parts": "the replay of 40 sampled tablets", "artifact_updates/": "the worked examples of Section 5", "scribe_commodity": "the association of hands and goods over all sites",
+NOT = {"z309": "the replay of 40 sampled tablets", "z309_parts": "the replay of 40 sampled tablets", "artifact_updates/": "the worked examples of Section 5",
        "z331": "tests on Linear B cut to the size of Linear A", "z332": "", "z337": "", "answerability": "", "z324": "the ten-seed check (--full)"}
 
 def recount(work, env, full=False):

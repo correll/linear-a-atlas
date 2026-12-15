@@ -1,0 +1,44 @@
+{
+ "test": "Z341",
+ "splits": 200,
+ "eligible": 341,
+ "classes": [
+  "goods",
+  "party",
+  "religious",
+  "term"
+ ],
+ "settings": {
+  "CLASSES": "coarse",
+  "DOCLOGO": "1",
+  "LAM": "0.3",
+  "HIDE": "0.3",
+  "RESTARTS": "5",
+  "ITERS": "20000",
+  "NSPLIT": "20"
+ },
+ "seeds": [
+  3411,
+  3412,
+  3413,
+  3414,
+  3415,
+  3416,
+  3417,
+  3418,
+  3419,
+  3420
+ ],
+ "annealed": 0.7365,
+ "local": 0.7311,
+ "own_contexts": 0.6949,
+ "commonest": 0.6578,
+ "annealed_minus_local": {
+  "mean": 0.0054,
+  "lo": -0.0196,
+  "hi": 0.0392,
+  "share_positive": 0.48
+ },
+ "local_minus_own": 0.0362,
+ "verdict": "NO GAIN"
+}

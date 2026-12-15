@@ -57,9 +57,9 @@ checks["HT 88: six names with 1 each, KU-RO 6"] = len(ent) == 6 and tk[j + 1][0]
 E = J("evidence")["ledger"]; checks["KU-PA3-NU is a person at 80%+"] = E["KU-PA₃-NU"]["label"] == "person" and E["KU-PA₃-NU"]["label_p"] >= .8
 pp = list(J("z338_result")["hands_shuffled"].values()) + list(J("z339_result")["findspot"].values()); checks["no shuffle reaches the hand and findspot gains"] = len(pp) == 4 and all(v["reach"] == 0 for v in pp) and J("z339_result")["draws"] == 10000
 checks["six of six thinnings"] = all(J(f"z338_thin{k}")["class_accuracy"]["joint"] > J(f"z338_thin{k}")["class_accuracy"]["slot only"] for k in range(1, 7))
-checks["30% hidden in the meaning search"] = J("meaning_anneal_lb_coarse_doc")["hide"] == 0.3
+checks["30% hidden in the meaning search"] = J("z341_result")["settings"]["HIDE"] == "0.3"
 checks["finds only on offering objects"] = all("offering" in str(r["value"]) for r in J("evidence")["rows"] if r["factor"] == "findspot")
-a = J("fg_anchor_curve_lb")["linear_a_no_length"]; checks["Linear A has one place anchor"] = a["anchors"]["place"] == 1 and "administrative documents have one." in T
+a = J("fg_anchor_la_nolen"); checks["Linear A has one place anchor"] = a["anchors"]["place"] == 1 and "administrative documents have one." in T
 z = J("z233_result")["arms"]; checks["departments: HT at chance"] = J("goods_by_hand")["no_departments"] and not J("goods_by_hand")["tie_shown"]
 if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     z = J("z309_result"); say = lambda ok, yes, no: (yes in T) if ok else (no in T)
