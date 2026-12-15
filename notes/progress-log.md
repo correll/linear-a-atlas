@@ -1260,3 +1260,4 @@
 - 15 Dec: referee-4 points 24 and 37 (abstract replay wording; sums as rankings in 5.4).
 - 15 Dec: Table 2 row for the whole-corpus model corrected to its registered outcome (11 pass / 16 fail / 7 other).
 - 15 Dec: Table 2 verdicts audited against registered outcomes; post hoc comparison in the single-tablet row disclosed.
+- 15 Dec: state entry in CLAUDE.md brought up to date (18 pages, 34 tests: 11 / 16 / 7, four referee rounds).
