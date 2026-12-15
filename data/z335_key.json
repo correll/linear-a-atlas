@@ -1,0 +1,10 @@
+{
+ "test": "Z335",
+ "registered": "2026-12-16T10:30Z",
+ "before_running": true,
+ "question": "The paper admits a clue only if hidden answers are recovered better with it than without it. The five measured clues of the ledger passed checks of their rates and combinations, never this gate inside the whole ledger. Do they pass it?",
+ "seen_before": "Z331-Z334 on 200 other cuts: labels at 80%+ were right less often for clue sets with the usage clue than for the same sets without it, and moves from the usage vote alone did not approach the truth. The other four clues were not compared with and without. The key words are the same as there, so the cuts are fresh, the words are not.",
+ "design": "analysis/co/z335.py. 200 new cuts (seeds 335000+) made as in Z331. For each clue (usage, list, unit list, entry slot, people count) the ledger is computed with all rows and with that clue's rows removed, the rest unchanged; a word left without a clue stands at the flat prior. Score: five-class plus pooled-class log loss on the hidden key words that carry the clue. Arms: stored rates, and rates from the other half of the key words (new halves). Secondary: only words that carry another clue too; labels at 80%+ with and without each clue.",
+ "rule": "PASSES if with the stored rates the 95% interval of the difference (with minus without, words resampled, 10,000) lies below zero and the mean with rates from other words is below zero too. UNDERPOWERED below 10 words: the clue stays and the paper says the gate could not be applied. Otherwise the clue LEAVES the ledger, as the frequency clue did (Z330), and everything that depends on the ledger is rerun, whatever that does to the count of 149. All five clues are held to the same rule.",
+ "prediction": "List, unit list and people count pass; entry slot passes with stored rates; usage is the doubtful one: passes narrowly with stored rates over all its words because its strongest votes are right, and is undecided on words with another clue."
+}
