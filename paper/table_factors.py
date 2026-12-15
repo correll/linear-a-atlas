@@ -22,6 +22,6 @@ out = ["\\begin{tabular}{llp{4.8cm}lp{3.1cm}rl}", "\\toprule", "Clue & Source & 
 for f, src, obs, sup, where in INFO:
     rows = R.get(f, []); h = sorted(r["hit_rate"] for r in rows if r["hit_rate"] is not None)
     rate = "--" if not h else (f"{h[0]:.2f}" if h[0] == h[-1] else f"{h[0]:.2f}--{h[-1]:.2f}")
-    out.append(f"{f} & {src} & {obs} & {sup} & {where} & {len(rows)} & {rate} \\\\")
+    out.append(f"{ {'findspot': 'object type'}.get(f, f)} & {src} & {obs} & {sup} & {where} & {len(rows)} & {rate} \\\\")
 out += ["\\bottomrule", "\\end{tabular}"]
 open(ROOT + "/paper/table_factors.tex", "w").write("\n".join(out) + "\n"); print("\n".join(out))

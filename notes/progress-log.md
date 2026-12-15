@@ -1234,3 +1234,4 @@
 - 14 Dec: own read of paper sections 4.5-4.8: three sentences fixed (undefined '713 rows', repeated 36%, 'shuffled hands' for findspot).
 - 14 Dec: Discussion: lowercase sentence start fixed; 'all failed factors depend on layout' corrected (no longer true with 4.5-4.7).
 - 14 Dec: paper.tex references reordered by first citation; 'used for nearly every clue'; 'we admit a clue'.
+- 14 Dec: third cold referee read answered (notes/referee-paper-3.md); Table 2 now 28 tests counted from its rows.
