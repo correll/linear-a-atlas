@@ -1249,3 +1249,4 @@
 - 15 Dec: paper 4.1 split into two paragraphs; the conclusion sentence moved back to the argument it closes.
 - 15 Dec: paper 4.5: p-values of the Linear B hand / findspot vote quoted (p <= 0.01 all words, <= 0.04 words no list reaches; 200 shuffles).
 - 15 Dec: paper 4.7: thinned-sign test quoted from one method (19% vs 8%, p 0.03, rule p<0.01, fails); Table 2 row; 34 tests.
+- 15 Dec: paper 2.3 states what the fit of rho gives per layer (0.2 goods, 1 word classes); 'averaging can discard'.
