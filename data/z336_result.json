@@ -1,0 +1,144 @@
+{
+ "test": "Z336",
+ "cuts": 200,
+ "block": {
+  "stored": {
+   "cases": 2058,
+   "words": 78,
+   "with_minus_without": -0.3218,
+   "ci95": [
+    -0.602,
+    -0.03
+   ]
+  },
+  "cross-fitted": {
+   "cases": 2058,
+   "words": 78,
+   "with_minus_without": -0.1135,
+   "ci95": [
+    -0.408,
+    0.185
+   ]
+  }
+ },
+ "block_verdict": "PASSES",
+ "labels_at_80": {
+  "stored": {
+   "all five clues": {
+    "cases": 1189,
+    "words": 73,
+    "stated": 0.877,
+    "right": 0.765,
+    "ci95": [
+     0.618,
+     0.896
+    ],
+    "shuffled": 0.437,
+    "p": 9.999000099990002e-05,
+    "share_of_hidden_words": 0.0511,
+    "by_label": {
+     "name": [
+      838,
+      0.715
+     ],
+     "person": [
+      348,
+      0.885
+     ],
+     "place": [
+      3,
+      0.667
+     ]
+    }
+   },
+   "usage and list": {
+    "cases": 158,
+    "words": 47,
+    "stated": 0.843,
+    "right": 0.759,
+    "ci95": [
+     0.575,
+     0.903
+    ],
+    "shuffled": 0.427,
+    "p": 0.0007999200079992001,
+    "share_of_hidden_words": 0.0068,
+    "by_label": {
+     "name": [
+      106,
+      0.67
+     ],
+     "person": [
+      50,
+      0.96
+     ],
+     "place": [
+      2,
+      0.5
+     ]
+    }
+   }
+  },
+  "cross-fitted": {
+   "all five clues": {
+    "cases": 1051,
+    "words": 81,
+    "stated": 0.907,
+    "right": 0.695,
+    "ci95": [
+     0.551,
+     0.837
+    ],
+    "shuffled": 0.399,
+    "p": 9.999000099990002e-05,
+    "share_of_hidden_words": 0.0452,
+    "by_label": {
+     "name": [
+      578,
+      0.614
+     ],
+     "person": [
+      444,
+      0.788
+     ],
+     "place": [
+      29,
+      0.862
+     ]
+    }
+   },
+   "usage and list": {
+    "cases": 620,
+    "words": 66,
+    "stated": 0.869,
+    "right": 0.8,
+    "ci95": [
+     0.666,
+     0.914
+    ],
+    "shuffled": 0.333,
+    "p": 9.999000099990002e-05,
+    "share_of_hidden_words": 0.0266,
+    "by_label": {
+     "name": [
+      196,
+      0.75
+     ],
+     "person": [
+      350,
+      0.803
+     ],
+     "place": [
+      50,
+      0.88
+     ],
+     "religious": [
+      24,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "ledger_verdict": "FAILS"
+}
