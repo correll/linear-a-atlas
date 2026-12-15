@@ -18,7 +18,7 @@ INFO = [  # factor, source, what is observed, class it supports, where its rate 
 ]
 R = collections.defaultdict(list)
 for r in E["rows"]: R[r["factor"]].append(r)
-out = ["\\begin{tabular}{llp{5.3cm}lp{3.2cm}rl}", "\\toprule", "Clue & Source & Observation & Supports & Rate measured on & Rows & Rate \\\\", "\\midrule"]
+out = ["\\begin{tabular}{llp{4.8cm}lp{3.1cm}rl}", "\\toprule", "Clue & Source & Observation & Supports & Rate measured on & Rows & Rate \\\\", "\\midrule"]
 for f, src, obs, sup, where in INFO:
     rows = R.get(f, []); h = sorted(r["hit_rate"] for r in rows if r["hit_rate"] is not None)
     rate = "--" if not h else (f"{h[0]:.2f}" if h[0] == h[-1] else f"{h[0]:.2f}--{h[-1]:.2f}")

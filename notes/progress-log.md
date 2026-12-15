@@ -1227,3 +1227,4 @@
 - 14 Dec: paper.tex limits paragraph states the data's assumptions (editions' hands, LM IB, Linear B sign values for shared names); worked case of a new kind of clue referenced; hand-typed section numbers verified.
 - 14 Dec: second referee read answered in full except the title; Table 2 now 24 tests.
 - 14 Dec: disc_readings.py lexicon ties broken by name (cause of run-to-run variation); reruns in scratch pending.
+- 14 Dec: paper tables narrowed to fit the page (two overfull boxes gone; the remaining one is the title block).
