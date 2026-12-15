@@ -1259,3 +1259,4 @@
 - 15 Dec: remaining referee-4 points checked (4.4 closing sentence, baseline in 3.2, three-places claim, grammar question, rho for document kinds).
 - 15 Dec: referee-4 points 24 and 37 (abstract replay wording; sums as rankings in 5.4).
 - 15 Dec: Table 2 row for the whole-corpus model corrected to its registered outcome (11 pass / 16 fail / 7 other).
+- 15 Dec: Table 2 verdicts audited against registered outcomes; post hoc comparison in the single-tablet row disclosed.
