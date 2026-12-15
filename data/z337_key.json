@@ -1,0 +1,10 @@
+{
+ "test": "Z337",
+ "registered": "2026-12-15",
+ "before_running": true,
+ "question": "The Discussion says that the ledger is better read as an order of words, from better to less well supported, than by its stated probabilities. The stated level fails (Z331, Z336). Does the order hold?",
+ "seen_before": "Z331 on other cuts: labels at 80%+ right in 0.77, between 50% and 80% in 0.61 of the cases, which suggests that some order exists. The order inside these ranges and the comparison with the strongest clue were not looked at. Key words are the same as in Z331-Z336; the cuts are fresh.",
+ "design": "analysis/co/z337.py. 200 new cuts (seeds 337000+, new halves) made as in Z331. Score: the chance that a hidden word whose label is right is shown with a higher probability than one whose label is wrong (area under the curve, ties half), over all hidden key words with a clue. Interval: words resampled, 10,000. Null: classes shuffled among the key words, 10,000; the null can differ from 0.5 because the pooled label 'name' is right more easily. Arms: stored rates; rates from the other half of the key words.",
+ "rule": "HOLDS if in both arms the 95% interval lies above 0.5 and p < 0.05 against the shuffle; UNDECIDED if in one arm only; FAILS otherwise. If it does not hold, the sentence leaves the Discussion and the paper says that the order is not shown either. Secondary, no verdict: words with two or more clues; inside and below the 80% group; order by the strongest clue alone; share right by quarter of the order.",
+ "prediction": "HOLDS with stored rates, AUC 0.65-0.75; with rates from other words 0.60-0.70, holds narrowly. Inside the 80% group near 0.5-0.6, not shown."
+}
