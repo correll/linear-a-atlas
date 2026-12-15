@@ -85,7 +85,7 @@ if __name__ == "__main__":
         out[name] = res; print(name, json.dumps(res), flush=True)
     # positive control: a Disc-shaped text of real Linear B words (same lengths, same repeat pattern), signs relabelled
     rng = random.Random(5); L, syl = lexicon(LBC); by = collections.defaultdict(list)
-    for w in L:
+    for w in sorted(L):  # sorted: set order differs between runs
         if len(w) <= 7: by[len(w)].append(w)
     pc = []
     for j in range(10):
