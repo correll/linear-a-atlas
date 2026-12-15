@@ -1,0 +1,10 @@
+{
+ "test": "Z326",
+ "registered": "2026-12-16T01:30Z",
+ "before_running": true,
+ "question": "The rate of the usage clue is read from a table of four ranges of the vote share and jumps at 0.5, 0.7 and 0.9. A tablet that moves a share from 0.70 to 0.69 moves a word's probability by 0.1 or more (every fall below 80% in the 40-tablet replay). Is a rate that rises smoothly with the share at least as good on Linear B?",
+ "seen_before": "The four rates of Z325 (0.175, 0.25, 0.433, 0.786). The smooth form has not been fitted.",
+ "design": "analysis/co/z326.py. Cases of Z325 A (30 samples of Linear B at Linear A's size, 20,000 refits, every class as target, added words at weight 42/135). One smooth form, fixed here: logit(rate) = a + b * share, weighted maximum likelihood, no other form tried. Ten folds over WORDS (a word's cases all in one fold, seed 326): step table and smooth form are each fitted on nine folds and scored on the tenth by weighted log loss (primary) and Brier score.",
+ "rule": "The smooth form replaces the table if (1) its held-out log loss is no higher than the table's, and (2) in each of the four ranges its mean stated rate is within 0.05 of the share right. Otherwise the table stays and the paper keeps the sentence about the step. If it replaces the table: the pair calibration and the transfer between Knossos and Pylos are repeated with it (part B; transfer: form fitted at one archive, stated at the other, verdict rules of Z322), and a verdict that changes is reported as it falls.",
+ "prediction": "Log losses within 0.01 of each other, the smooth form slightly lower; all ranges within 0.05; verdicts of part B unchanged; the count at 80% changes by at most 4; *21F-*118 stands at 0.70-0.78 and stays below 80%."
+}
