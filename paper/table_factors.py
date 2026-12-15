@@ -5,7 +5,7 @@ E = json.load(open(ROOT + "/data/evidence.json"))
 INFO = [  # factor, source, what is observed, class it supports, where its rate comes from
  ("list", "text", "classes of the known words in the same lists", "any", "Linear B, by number of votes$^{a}$"),
  ("unit list", "text", "entry in a run of three or more entries of 1 each", "person", "Linear B; rate of person or title of office$^{b}$"),
- ("entry slot", "text", "entry in a list of five or more entries", "name", "Linear B, words with no list or unit-list clue"),
+ ("entry slot", "text", "entry in a list of five or more entries", "name", "Linear B, words with no list or unit-list clue (lists of five: every key word)"),
  ("usage", "text", "place in the text, what follows, sites, final sign", "any", "Linear B at Linear A's size"),
  ("people count", "text", "counted with two or more people", "name", "Linear B; person, title or place"),
  ("arithmetic", "text", "followed by the sum of the entries above it", "transaction", "fixed (definition)"),

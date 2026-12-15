@@ -5780,5 +5780,46 @@
    "prior": "Discrimination and calibration are separate properties of a probability forecast; standard.",
    "ours": "Known-answer test for the Linear A word ledger."
   }
+ },
+ {
+  "id": "kindruleclean",
+  "area": "Method",
+  "status": "correction",
+  "added": "2026-12-15",
+  "title": "On Linear B the findspot adds to what a tablet's signs say at Knossos, but at Pylos the gain is not clear of zero",
+  "claim": "The rule that sorts Linear B tablets by kind used to ask first whether a tablet holds a word that the Linear B answer key calls religious. Linear A has no such key. Without those words the scribal hand still improves the recovery of a tablet's kind at both palaces (8.7 points at Pylos, 20.5 at Knossos), and the kind of document still helps to class words inside an archive, but the gain from the findspot at Pylos falls from 4.6 to 3.3 points and its interval includes zero. At Knossos the findspot gain stays at 9.5 points.",
+  "numbers": [
+   {
+    "label": "Findspot gain, Pylos",
+    "observed": "3.3 points (interval -0.1 to 8.0), 897 tablets",
+    "control": "findspots shuffled: 0 of 10,000 reach it",
+    "kind": "permutation"
+   },
+   {
+    "label": "Findspot gain, Knossos",
+    "observed": "9.5 points (4.3 to 14.8), 1,606 tablets",
+    "control": "0 of 10,000 shuffles reach it",
+    "kind": "permutation"
+   },
+   {
+    "label": "Hand gain, Pylos and Knossos",
+    "observed": "8.7 and 20.5 points",
+    "control": "0 of 10,000 shuffles reach either",
+    "kind": "permutation"
+   },
+   {
+    "label": "Same-hand agreement on goods, Haghia Triada",
+    "observed": "0.06 on 52 tablets",
+    "control": "hands shuffled over the tablets: p 0.055",
+    "kind": "permutation"
+   }
+  ],
+  "data": [
+   "data/z338_key.json",
+   "data/z338_result.json",
+   "data/z339_key.json",
+   "data/z339_result.json"
+  ],
+  "caveat": "Corrects the findspot gain given earlier. The shuffle and the interval answer different questions: the gain is not chance for these findspots, but it might not appear with other findspots at Pylos."
  }
 ]

@@ -25,9 +25,9 @@ txt = re.sub(r"p\{[\d.]+cm\}|Section~[\d.]+|Fig\.~\\ref|\$_\d\$", "", txt)
 if os.path.exists(ROOT + "/data/z309_result.json"):
     for _r in J("z309_result")["rows"][:2]: ALLOW.update({re.sub(r"\D", "", _r["id"]): "Z309 leading document", f"{_r['bits']:.1f}": "Z309", str(_r["word_tokens"]): "Z309"})
 if os.path.exists(ROOT + "/data/z310_result.json"):
-    _z = J("z310_result"); checks["update on Linear B: verdict words match"] = (("UPDATE-P1-FAILS" in T) == (not _z["P1"])) and _z["P2"] and all(_z["sites"][k]["two_plus"]["ci"][1] < 0 for k in ("KN", "PY"))
+    _z = J("z338_z310_result"); checks["update on Linear B: verdict words match"] = (("UPDATE-P1-FAILS" in T) == (not _z["P1"])) and _z["P2"] and all(_z["sites"][k]["two_plus"]["ci"][1] < 0 for k in ("KN", "PY"))
 if os.path.exists(ROOT + "/data/z311_result.json"):
-    _z = J("z311_result"); checks["tempered update: verdict words match"] = _z["P1"] and _z["P2"] and (("TEMPER-P3-FAILS" in T) == (not _z["P3"])) and _z["rho_fitted_at"]["KN"] == _z["rho_fitted_at"]["PY"]
+    _z = J("z338_z311_result"); checks["tempered update: verdict words match"] = _z["P1"] and _z["P2"] and (("TEMPER-P3-FAILS" in T) == (not _z["P3"])) and _z["rho_fitted_at"]["KN"] == _z["rho_fitted_at"]["PY"]
 if os.path.exists(ROOT + "/data/z325b_result.json"):
     _a = J("z325b_result")["arms"]; checks["clue pairs: verdict words match"] = _a["usage + unit list (no list vote)"]["verdict"] == "CALIBRATED" and _a["usage + list + unit list"]["verdict"] == "CALIBRATED" and (("PAIRS-UL-UNDERPOWERED" in T) == (_a["usage + list (no unit list)"]["verdict"] == "UNDERPOWERED"))
 if os.path.exists(ROOT + "/data/z314_result.json"):
@@ -52,8 +52,8 @@ ht = next(x for x in corpus_corrections.load_lineara() if x.id == "HT88"); tk = 
 ent = [tk[k][0] for k in range(i, j) if tk[k][1] == "word" and tk[k][0] != "KI-RO" and k + 1 < len(tk) and tk[k + 1] == ("1", "numeral")]
 checks["HT 88: six names with 1 each, KU-RO 6"] = len(ent) == 6 and tk[j + 1][0] == "6"
 E = J("evidence")["ledger"]; checks["KU-PA3-NU is a person at 80%+"] = E["KU-PA₃-NU"]["label"] == "person" and E["KU-PA₃-NU"]["label_p"] >= .8
-pp = J("prior_perm_lb"); checks["no shuffle reaches the hand and findspot gains"] = all(v["permutations"] == 10000 and v["p"] <= 0.0001 for v in pp.values())
-checks["six of six thinnings"] = J("fg_density_lb")["keep_0.1 (Linear A density), six thinnings"]["all_six_positive"] is True
+pp = list(J("z338_result")["hands_shuffled"].values()) + list(J("z339_result")["findspot"].values()); checks["no shuffle reaches the hand and findspot gains"] = len(pp) == 4 and all(v["reach"] == 0 for v in pp) and J("z339_result")["draws"] == 10000
+checks["six of six thinnings"] = all(J(f"z338_thin{k}")["class_accuracy"]["joint"] > J(f"z338_thin{k}")["class_accuracy"]["slot only"] for k in range(1, 7))
 checks["30% hidden in the meaning search"] = J("meaning_anneal_lb_coarse_doc")["hide"] == 0.3
 checks["finds only on offering objects"] = all("offering" in str(r["value"]) for r in J("evidence")["rows"] if r["factor"] == "findspot")
 a = J("fg_anchor_curve_lb")["linear_a_no_length"]; checks["Linear A has one place anchor"] = a["anchors"]["place"] == 1 and "administrative documents have one." in T
@@ -73,6 +73,10 @@ if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     checks["ledger as an order: verdict word matches"] = ("ORDER-HOLDS" in T) == (J("z337_result")["verdict"] == "HOLDS")
     checks["smooth usage rate: verdict word matches"] = ("SMOOTH-RATE-FAILS" in T) == (not J("z326_result")["replaces_table"])
     checks["replay: verdict words match P1-P3"] = say(z["P1"], "REPLAY-P1-HOLDS", "REPLAY-P1-FAILS") and say(z["P2"], "REPLAY-P2-HOLDS", "REPLAY-P2-FAILS") and say(z["P3"], "REPLAY-P3-HOLDS", "REPLAY-P3-FAILS")
+sys.path.insert(0, ROOT + "/analysis"); import ledger_dependents as LD; _fp, _st = LD.fingerprint(ROOT), J("ledger_stamp")   # a result left behind by a later ledger fails here
+checks["results computed on the ledger were reproduced on the present one"] = all(_fp[k] == _st[k] for k in ("ledger", "rows")); checks["Linear B tests of the ledger used its present rates"] = _fp["rates"] == _st["rates"]
+_f = J("z338_findspot_gate_lb"); checks["findspot: verdict word matches"] = ("FINDSPOT-PY-FAILS" in T) == (_f["PY"]["gain_ci95"][0] <= 0 < _f["KN"]["gain_ci95"][0])
+checks["hand key: verdict words match"] = ("RANK-HANDKEY-FAILS" in T) == (not J("w2_pu_handkey")["S4_passes"]) and "TRANSFER-HANDKEY-SPLIT" in T; checks["Haghia Triada against shuffled hands: verdict word matches"] = ("HT-CHANCE-UNDECIDED" in T) == (J("z339_result")["ht"]["p"] >= .05)
 bad = [k for k, v in checks.items() if not v]
 print(f"{len(checks) - len(bad)} of {len(checks)} checks agree" + ("; mismatches: " + ", ".join(bad) if bad else ""))
 if typed: print("typed numbers without a source:", typed)

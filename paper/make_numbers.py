@@ -41,29 +41,38 @@ put("xLo", f2(a["observed_80_ci95"][0]), "x2_combination"); put("xHi", f2(a["obs
 put("xListStated", f2(X["list only"]["stated_mean"]), "x2_combination"); put("xListObserved", f2(X["list only"]["observed"]), "x2_combination")
 put("xUnitStated", f2(X["unit only"]["stated_mean"]), "x2_combination"); put("xUnitObserved", f2(X["person_or_title_share_post_hoc"]["unit only"]), "x2_combination")
 # ---- document layer on Linear B
-F = J("findspot_gate_lb"); K = J("scribe_prior_lb")
+F = J("z338_findspot_gate_lb"); K = J("z338_scribe_prior_lb")
 for s, n in (("PY", "Py"), ("KN", "Kn")):
-    put("find" + n + "Base", pc1(F[s]["baseline_accuracy"]), "findspot_gate_lb"); put("find" + n + "With", pc1(F[s]["findspot_accuracy"]), "findspot_gate_lb")
-    put("find" + n + "Lo", pc1(F[s]["gain_ci95"][0]), "findspot_gate_lb"); put("find" + n + "Hi", pc1(F[s]["gain_ci95"][1]), "findspot_gate_lb")
-    put("hand" + n + "Base", pc1(K[s]["accuracy"]["signature"]), "scribe_prior_lb"); put("hand" + n + "With", pc1(K[s]["accuracy"]["+ scribe"]), "scribe_prior_lb")
-    put("hand" + n + "Lo", pc1(K[s]["scribe_gain_ci95"][0]), "scribe_prior_lb"); put("hand" + n + "Hi", pc1(K[s]["scribe_gain_ci95"][1]), "scribe_prior_lb")
-G = J("factor_graph_lb"); t = G["KN -> PY"]["test"]
-put("tiePyBase", pc1(t["signature only"]["accuracy"]), "factor_graph_lb"); put("tiePyFull", pc1(t["full (tuned)"]["accuracy"]), "factor_graph_lb")
-put("tiePeopleBase", f2(t["signature only"]["recall"]["people"]), "factor_graph_lb"); put("tiePeopleFull", f2(t["full (tuned)"]["recall"]["people"]), "factor_graph_lb")
-t = G["PY -> KN"]["test"]; put("tieKnBase", pc1(t["signature only"]["accuracy"]), "factor_graph_lb"); put("tieKnFull", pc1(t["full (tuned)"]["accuracy"]), "factor_graph_lb")
-H = J("fg_hub_lb"); put("hubNone", pc1(H["full, hub limit 20"]), "fg_hub_lb"); D = J("fg_degree_lb")["PY"]["21+"]
-put("degDocs", D["documents"], "fg_degree_lb"); put("degBase", pc1(D["signature"]), "fg_degree_lb"); put("degFull", pc1(D["full"]), "fg_degree_lb")
+    put("find" + n + "Base", pc1(F[s]["baseline_accuracy"]), "z338_findspot_gate_lb"); put("find" + n + "With", pc1(F[s]["findspot_accuracy"]), "z338_findspot_gate_lb")
+    put("find" + n + "Lo", pc1(F[s]["gain_ci95"][0]).replace("-", "$-$"), "z338_findspot_gate_lb"); put("find" + n + "Hi", pc1(F[s]["gain_ci95"][1]), "z338_findspot_gate_lb")
+    put("hand" + n + "Base", pc1(K[s]["accuracy"]["signature"]), "z338_scribe_prior_lb"); put("hand" + n + "With", pc1(K[s]["accuracy"]["+ scribe"]), "z338_scribe_prior_lb")
+    put("hand" + n + "Lo", pc1(K[s]["scribe_gain_ci95"][0]), "z338_scribe_prior_lb"); put("hand" + n + "Hi", pc1(K[s]["scribe_gain_ci95"][1]), "z338_scribe_prior_lb")
+G = J("z338_factor_graph_lb"); t = G["KN -> PY"]["test"]
+put("tiePyBase", pc1(t["signature only"]["accuracy"]), "z338_factor_graph_lb"); put("tiePyFull", pc1(t["full (tuned)"]["accuracy"]), "z338_factor_graph_lb")
+put("tiePeopleBase", f2(t["signature only"]["recall"]["people"]), "z338_factor_graph_lb"); put("tiePeopleFull", f2(t["full (tuned)"]["recall"]["people"]), "z338_factor_graph_lb")
+t = G["PY -> KN"]["test"]; put("tieKnBase", pc1(t["signature only"]["accuracy"]), "z338_factor_graph_lb"); put("tieKnFull", pc1(t["full (tuned)"]["accuracy"]), "z338_factor_graph_lb")
+H = J("z338_fg_hub_lb"); put("hubNone", pc1(H["full, hub limit 20"]), "z338_fg_hub_lb"); D = J("z338_fg_degree_lb")["PY"]["21+"]
+put("degDocs", D["documents"], "z338_fg_degree_lb"); put("degBase", pc1(D["signature"]), "z338_fg_degree_lb"); put("degFull", pc1(D["full"]), "z338_fg_degree_lb")
 # ---- word layer on Linear B
-T = J("fg_transfer_lb")
+T = J("z338_fg_transfer_lb")
 for k, n in (("KN -> PY", "Py"), ("PY -> KN", "Kn")):
-    put("within" + n + "Slot", pc1(T[k]["within_slot"]), "fg_transfer_lb"); put("within" + n + "Genre", pc1(T[k]["within_slot_genre"]), "fg_transfer_lb")
-    put("transfer" + n, pc1(T[k]["transfer_slot"]), "fg_transfer_lb"); put("transfer" + n + "Genre", pc1(T[k]["transfer_slot_genre"]), "fg_transfer_lb"); put("common" + n, pc1(T[k]["commonest"][1]), "fg_transfer_lb")
-C = J("fg_anchor_curve_lb"); c3 = C["curve"]["3"]["no_length"]; c15 = C["curve"]["15"]["no_length"]
+    put("within" + n + "Slot", pc1(T[k]["within_slot"]), "z338_fg_transfer_lb"); put("within" + n + "Genre", pc1(T[k]["within_slot_genre"]), "z338_fg_transfer_lb")
+    put("transfer" + n, pc1(T[k]["transfer_slot"]), "z338_fg_transfer_lb"); put("transfer" + n + "Genre", pc1(T[k]["transfer_slot_genre"]), "z338_fg_transfer_lb"); put("common" + n, pc1(T[k]["commonest"][1]), "z338_fg_transfer_lb")
+C = J("fg_anchor_curve_lb"); _z8 = J("z338_result"); c3, c15, _c3h = ({t: {"anchors only": v["balanced"]} for t, v in _z8["anchors"][f"without anchor{x}"].items()} for x in ("3", "15", "3hand"))
 put("anchThreePy", f2(c3["PY"]["anchors only"]), "fg_anchor_curve_lb"); put("anchThreeKn", f2(c3["KN"]["anchors only"]), "fg_anchor_curve_lb")
 put("anchFifteenPy", f2(c15["PY"]["anchors only"]), "fg_anchor_curve_lb"); put("anchFifteenKn", f2(c15["KN"]["anchors only"]), "fg_anchor_curve_lb")
 la = C["linear_a_no_length"]; put("laAnchPerson", la["anchors"]["person"], "fg_anchor_curve_lb"); put("laAnchPlace", la["anchors"]["place"], "fg_anchor_curve_lb"); put("laAnchTrans", la["anchors"]["transaction"], "fg_anchor_curve_lb")
 put("laAnchBal", f2(la["loo_balanced"]), "fg_anchor_curve_lb"); put("laAnchAllPerson", la["classes"]["person"], "fg_anchor_curve_lb"); put("laAnchWords", sum(la["classes"].values()), "fg_anchor_curve_lb")
-d = J("fg_density_lb")["keep_0.1 (Linear A density), six thinnings"]; put("thinGain", d["pooled_gain_words"], "fg_density_lb"); put("thinWords", d["pooled_test_words"], "fg_density_lb"); put("thinPoints", f1(d["mean_gain_points"]), "fg_density_lb")
+_th = [J(f"z338_thin{k}") for k in range(1, 7)]; _tg = [(round(x["class_accuracy"]["joint"] * x["gold_word_types"]) - round(x["class_accuracy"]["slot only"] * x["gold_word_types"]), x["gold_word_types"]) for x in _th]; assert all(a > 0 for a, _ in _tg)
+put("thinGain", sum(a for a, _ in _tg), "z338_thin1-6"); put("thinWords", sum(b for _, b in _tg), "z338_thin1-6"); put("thinPoints", f1(100 * sum(a / b for a, b in _tg) / 6), "z338_thin1-6")
+_fp = J("z338_findspot_gate_lb"); assert _fp["PY"]["gain_ci95"][0] < 0 < _fp["KN"]["gain_ci95"][0] and all(v["reach"] == 0 and v["draws"] == 10000 for v in _z8["hands_shuffled"].values())
+put("anchHandPy", f2(_c3h["PY"]["anchors only"]), "z338_result"); put("anchHandKn", f2(_c3h["KN"]["anchors only"]), "z338_result")
+_w2, _w3, _w4 = J("w2_pu_handkey"), J("w3_u5_handkey"), J("z338_w4_g11_handkey"); assert not _w2["S4_passes"] and not _w3["gate_passes"] and _w3["persons_available"] == {t: _w2["S4"][t]["persons"] for t in ("KN", "PY")}
+for t, n in (("KN", "Kn"), ("PY", "Py")): put("hkRank" + n, f2(_w2["S4"][t]["mean_auc"]), "w2_pu_handkey"); put("hkNon" + n, pc(_w3["gate"][t]["loo_above_median"]), "w3_u5_handkey"); put("hkPers" + n, _w2["S4"][t]["persons"], "w2_pu_handkey")
+for d_, n in (("KN -> PY", "Py"), ("PY -> KN", "Kn")): put("hkTrans" + n, pc1(_w4[d_]["transfer_slot_genre"]), "z338_w4_g11_handkey"); put("hkCommon" + n, pc1(_w4[d_]["commonest"][1]), "z338_w4_g11_handkey"); put("hkSlot" + n, pc1(_w4[d_]["within_slot"]), "z338_w4_g11_handkey"); put("hkGenre" + n, pc1(_w4[d_]["within_slot_genre"]), "z338_w4_g11_handkey")
+assert _w4["KN -> PY"]["transfer_slot_genre"] < _w4["KN -> PY"]["commonest"][1] and _w4["PY -> KN"]["transfer_slot_genre"] > _w4["PY -> KN"]["commonest"][1]
+_z9 = J("z339_result")["ht"]; assert .05 <= _z9["p"] < .06; put("specHtP", f"{_z9['p']:.3f}", "z339_result"); _sv = J("specialisation")["summaries_vs_primary"]; put("specKuroN", _sv["HT_with_KU_RO"]["tablets"], "specialisation"); put("specKuro", f2(_sv["HT_with_KU_RO"]["kappa"]), "specialisation"); put("specNoKuro", f2(_sv["HT_without"]["kappa"]), "specialisation"); put("specNoKuroN", _sv["HT_without"]["tablets"], "specialisation")
+_sc = J("scribe_commodity"); put("scTablets", _sc["tablets"], "scribe_commodity"); put("scP", f"{_sc['p_within_site']:.3f}", "scribe_commodity"); put("scDraws", "5,000", "scribe_commodity")
 A = J("channel_ablation"); b = A["linear_b_5fold"]; best = b["all_vs_best_single"]["best"]
 put("chanAll", f2(b["all"]["bal"]), "channel_ablation"); put("chanBest", f2(b[best]["bal"]), "channel_ablation"); put("chanP", pv(b["all_vs_best_single"]["p"]), "channel_ablation"); put("chanWords", b["words"], "channel_ablation")
 b = A["linear_a_loo_literature_free"]; put("chanLaAll", f2(b["all"]["bal"]), "channel_ablation"); put("chanLaBest", f2(b[b["all_vs_best_single"]["best"]]["bal"]), "channel_ablation"); put("chanLaP", pv(b["all_vs_best_single"]["p"]), "channel_ablation"); put("chanLaN", b["anchors"], "channel_ablation")
@@ -73,7 +82,7 @@ put("joinSumLog", f"{z['pylos_full']['sum'][1]:.0f}".replace("-", "$-$"), "z201"
 put("joinThRho", f2(z["Thebes"]["rho"][0]), "z201"); put("joinThMean", f2(z["Thebes"]["mean"][0]), "z201")
 z = J("z199_knossos_sum_vs_mean")["summary"]; put("sumKn", f2(z["mean"]["sum_WA"]), "z199"); put("meanKn", f2(z["mean"]["mean_WA"]), "z199"); put("sumKnShare", pc(z["sum_gt_mean_WA"]), "z199")
 # ---- lore
-fm = J("lore/factor_map"); put("loreStatements", len(fm["rows"]), "lore/factor_map"); put("loreFactors", len(fm["merged_factors"]), "lore/factor_map"); put("loreFlags", len(fm["double_count_flags"]), "lore/factor_map")
+fm = J("lore/factor_map"); assert {x["culture"] for x in fm["rows"]} == {"mycenaean", "minoan", "sumerian"}; put("loreStatements", len(fm["rows"]), "lore/factor_map"); put("loreFactors", len(fm["merged_factors"]), "lore/factor_map"); put("loreFlags", len(fm["double_count_flags"]), "lore/factor_map")
 z = J("z214_result"); put("loreMycWith", z["H1"]["mycenaean_with_word"], "z214"); put("loreMycN", z["H1"]["mycenaean_n"], "z214"); put("loreMinWith", z["H1"]["minoan_only_with_word"], "z214"); put("loreMinN", z["H1"]["minoan_only_n"], "z214"); put("loreP", pv(z["H1"]["p"]), "z214")
 put("loreFindWith", z["H2"]["find_with_word"], "z214"); put("loreFindN", z["H2"]["find_n"], "z214"); put("loreImgWith", z["H2"]["image_only_with_word"], "z214"); put("loreImgN", z["H2"]["image_only_n"], "z214")
 z = J("z211_la_lore_ladder"); put("ladFlat", f2(z["rung0_flat"]["logscore"]), "z211"); put("ladSex", f2(z["rung2_plus_sex"]["logscore"]), "z211"); put("ladSizes", f2(z["rung3_plus_sizes"]["logscore"]), "z211")
@@ -90,12 +99,12 @@ put("rkKnownN", {4: "four"}[len(_kr)], "pu_persons"); put("rkKn", f2(_pu["S4"]["
 _pc = J("pu_persons_clean")["S8"]; assert _pc["contamination"] == 0; put("rkTotKn", pc(_pc["KN"]["totals_top_half"]), "pu_persons_clean"); put("rkTotPy", pc(_pc["PY"]["totals_top_half"]), "pu_persons_clean")
 _h7 = J("u7_htlike_lb")["persons_available"]; put("htKnP", _h7["KN"], "u7"); put("htPyP", _h7["PY"], "u7")
 u = J("u7_htlike_lb")["gate"]; put("htlikeKn", pc(u["KN"]["loo_above_median"]), "u7"); put("htlikePy", pc(u["PY"]["loo_above_median"]), "u7")
-z = J("z234_result")["pooled"]; put("heldN", z["TF"]["n"], "z234"); put("heldModel", f2(z["TF"]["accuracy"]), "z234"); put("heldRules", f2(z["R2"]["accuracy"]), "z234"); put("heldModelBal", f2(z["TF"]["balanced"]), "z234"); put("heldRulesBal", f2(z["R2"]["balanced"]), "z234")
+z = J("z234_result")["pooled"]; assert z["TF"]["n"] % 2 == 0; put("heldN", z["TF"]["n"] // 2, "z234"); put("heldModel", f2(z["TF"]["accuracy"]), "z234"); put("heldRules", f2(z["R2"]["accuracy"]), "z234"); put("heldModelBal", f2(z["TF"]["balanced"]), "z234"); put("heldRulesBal", f2(z["R2"]["balanced"]), "z234")
 z = J("meaning_anneal_lb_coarse_doc"); put("annLocal", pc1(z["local"]["mean"]), "meaning_anneal_lb_coarse_doc"); put("annAnneal", pc1(z["annealed"]["mean"]), "meaning_anneal_lb_coarse_doc"); put("annCommon", pc1(z["majority"]["mean"]), "meaning_anneal_lb_coarse_doc")
 z = J("language_test")["power: share of random subsets reaching p < 0.05"]; put("langTwenty", pc(z["20"]), "language_test"); put("langForty", pc(z["40"]), "language_test"); put("langEighty", pc(z["80"]), "language_test")
 z = J("language_test")["Linear A terms (transaction, religious at 80%+) against Greek"]; put("langLaTerms", z["terms"], "language_test"); put("langLaP", pv(z["p"]), "language_test")
-put("gainFindPy", f1(100 * F["PY"]["gain"]), "findspot_gate_lb"); put("gainFindKn", f1(100 * F["KN"]["gain"]), "findspot_gate_lb"); put("gainHandPy", f1(100 * K["PY"]["scribe_gain"]), "scribe_prior_lb"); put("gainHandKn", f1(100 * K["KN"]["scribe_gain"]), "scribe_prior_lb")
-put("gainGenrePy", f1(100 * (T["KN -> PY"]["within_slot_genre"] - T["KN -> PY"]["within_slot"])), "fg_transfer_lb"); put("gainGenreKn", f1(100 * (T["PY -> KN"]["within_slot_genre"] - T["PY -> KN"]["within_slot"])), "fg_transfer_lb")
+put("gainFindPy", f1(100 * F["PY"]["gain"]), "z338_findspot_gate_lb"); put("gainFindKn", f1(100 * F["KN"]["gain"]), "z338_findspot_gate_lb"); put("gainHandPy", f1(100 * K["PY"]["scribe_gain"]), "z338_scribe_prior_lb"); put("gainHandKn", f1(100 * K["KN"]["scribe_gain"]), "z338_scribe_prior_lb")
+put("gainGenrePy", f1(100 * (T["KN -> PY"]["within_slot_genre"] - T["KN -> PY"]["within_slot"])), "z338_fg_transfer_lb"); put("gainGenreKn", f1(100 * (T["PY -> KN"]["within_slot_genre"] - T["PY -> KN"]["within_slot"])), "z338_fg_transfer_lb")
 put("ladSigns", J("z211_la_lore_ladder")["rung0_flat"]["n_signs"], "z211"); put("ladGoods", J("z211_la_lore_ladder")["rung0_flat"]["n_goods"], "z211")
 pj = R0 = None
 # ---- questions asked of the whole graph
@@ -135,6 +144,11 @@ for n_, x_ in (("orAll", _oa["all words with a clue"]), ("orX", _ox), ("orHi", _
     for k_, v_ in (("", x_["auc"]), ("Lo", x_["ci95"][0]), ("Hi", x_["ci95"][1]), ("Null", x_["shuffled"])): put(n_ + k_, f2(v_), "z337")
 put("orOne", f2(_oa["ordered by the strongest clue, all words"]["auc"]), "z337")
 for n_, q_ in zip("abcd", _oa["quarters, best first"]): put("orQ" + n_, f2(q_["right"]), "z337")
+_b = J("channel_ablation")["linear_b_5fold"]; _bb = _b["all_vs_best_single"]["best"]; assert _b["all"]["acc"] < _b[_bb]["acc"] and _b["all"]["log2p"] < _b[_bb]["log2p"]; put("chanAllAcc", f2(_b["all"]["acc"]), "channel_ablation"); put("chanBestAcc", f2(_b[_bb]["acc"]), "channel_ablation"); put("chanAllLog", f2(_b["all"]["log2p"]), "channel_ablation"); put("chanBestLog", f2(_b[_bb]["log2p"]), "channel_ablation")
+_a34 = J("z334_result")["arms"]["cross-fitted"]["elsewhere"]; assert _a34["five_classes"]["ci95"][0] < 0 < _a34["five_classes"]["ci95"][1]; _m = lambda v: f"{v:.2f}".replace("-", "$-$"); put("adOffX", f"{_a34['five_classes']['mean_change']:.3f}".replace("-", "$-$"), "z334"); put("adOffLoX", f"{_a34['five_classes']['ci95'][0]:.3f}".replace("-", "$-$"), "z334"); put("adOffHiX", f"{_a34['five_classes']['ci95'][1]:.3f}", "z334"); put("adOffNewX", _a34["newly_at_80"]["cases"], "z334"); put("adOffRightX", f2(_a34["newly_at_80"]["right"]), "z334"); put("adOffNullX", f2(_a34["newly_at_80"]["shuffled"]), "z334"); put("adOffPX", f2(_a34["newly_at_80"]["p"]), "z334")
+_l6 = J("z336_result")["labels_at_80"]["cross-fitted"]["all five clues"]; put("gtAgainX", f2(_l6["right"]), "z336"); put("gtAgainStatedX", f2(_l6["stated"]), "z336")
+_mt = J("z201_tempered_logscore")["Mycenae+Tiryns"]; put("joinMtRho", f2(_mt["rho"][1]), "z201"); put("joinMtMean", f2(_mt["mean"][1]), "z201"); put("joinMtRhoEx", f2(_mt["rho"][0]), "z201"); put("joinMtMeanEx", f2(_mt["mean"][0]), "z201")
+_e5 = [r for r in E["rows"] if r["factor"] == "entry slot" and r["value"].endswith("of 5")]; assert len({r["hit_rate"] for r in _e5}) == 1 and all(E["ledger"][r["word"]]["label_p"] < .6 for r in _e5); put("slotFiveRows", len(_e5), "evidence"); put("slotFiveRate", f2(_e5[0]["hit_rate"]), "evidence"); put("slotFiveKey", J("entry_slot")["Linear B by longest list"]["5"]["key_words"], "entry_slot")
 _g5, _g6, _gl = J("z335_result")["clues"], J("z336_result"), J("z336_la"); assert [_g5[f]["verdict"] for f in ("usage", "list", "unit list", "entry slot", "people count")] == ["PASSES", "PASSES", "LEAVES", "LEAVES", "LEAVES"] and _g6["block_verdict"] == "PASSES" and _g6["ledger_verdict"] == "FAILS" and _gl["stored"] == E["summary"]["something_at_80"]
 _gv = lambda n_, x: [put(n_, _pm(x["with_minus_without"]), "z335, z336"), put(n_ + "Lo", _pm(x["ci95"][0]), "z335, z336"), put(n_ + "Hi", _pm(x["ci95"][1]), "z335, z336")]
 for n_, f in (("gtUse", "usage"), ("gtList", "list"), ("gtUnit", "unit list"), ("gtSlot", "entry slot"), ("gtPc", "people count")): _gv(n_, _g5[f]["stored"]["all words with the clue"]); assert (_g5[f]["stored"]["all words with the clue"]["ci95"][1] < 0) == (f in ("usage", "list"))
@@ -178,7 +192,7 @@ put("exWords", dd["word_tokens"], "artifact_updates/HT88"); put("exBefore", dd["
 pj = next(w for w in dd["words"] if w["word"] == "PA-JA-RE"); put("exPajareBefore", f2(pj["before"]["p"]), "artifact_updates/HT88"); put("exPajareAfter", f2(pj["after"]["p"]), "artifact_updates/HT88")
 _du = next(m for m in R["moved"] if m["word"] == "DU-RE-ZA-SE"); assert R["no_longer_at_80"] == ["DU-RE-ZA-SE"] and len(R["newly_at_80"]) == 5; put("exFallBefore", f2(_du["before"]["p"]), "artifact_updates/HT88"); put("exFallAfter", f2(_du["after"]["p"]), "artifact_updates/HT88"); put("exNew", len(R["newly_at_80"]), "artifact_updates/HT88"); put("exBits", f1(R["bits_after"] - R["bits_before"]), "artifact_updates/HT88"); put("exSeconds", round(R["seconds"]), "artifact_updates/HT88")
 if os.path.exists(ROOT + "/data/z310_result.json"):
-    z = J("z310_result")["sites"]; import collections as _c
+    z = J("z338_z310_result")["sites"]; import collections as _c
     for s_, n_ in (("KN", "Kn"), ("PY", "Py")):
         t, o = z[s_]["two_plus"], z[s_]["one"]; one = [r for r in z[s_]["rows"] if r["docs"] == 1]
         put("upTwoN" + n_, t["words"], "z310"); put("upTwoBefore" + n_, f"{100 * t['right_before']:.1f}", "z310"); put("upTwoAfter" + n_, f"{100 * t['right_after']:.1f}", "z310")
@@ -188,7 +202,7 @@ if os.path.exists(ROOT + "/data/z310_result.json"):
         two = [r for r in z[s_]["rows"] if r["docs"] >= 2]; w = [r["dlog"] for r in two if r["after"] != r["true"]]
         put("upWrongDlog" + n_, f"{sum(w) / len(w):.1f}".replace("-", "$-$"), "z310")
 if os.path.exists(ROOT + "/data/z311_result.json"):
-    z = J("z311_result"); m_ = lambda v, d=2: f"{v:.{d}f}".replace("-", "$-$")
+    z = J("z338_z311_result"); m_ = lambda v, d=2: f"{v:.{d}f}".replace("-", "$-$")
     put("tuRho", f"{z['rho_fitted_at']['KN']:g}", "z311"); put("tuRhoSame", "yes" if z["rho_fitted_at"]["KN"] == z["rho_fitted_at"]["PY"] else "no", "z311")
     for s_, n_ in (("KN", "Kn"), ("PY", "Py")):
         t = z["sites"][s_]; put("tuDlog" + n_, "+" + m_(t["mean_dlog"]), "z311"); put("tuLo" + n_, m_(t["ci"][0]), "z311"); put("tuHi" + n_, m_(t["ci"][1]), "z311")
