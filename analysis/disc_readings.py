@@ -27,7 +27,7 @@ for d in aegean.load("lineara"):
         s = tuple(x.lower() for x in w.signs)
         if len(s) >= 2 and not any(x.startswith("*") for x in s): LAC[s] += 1
 def lexicon(C):
-    L = set(C); syl = sorted({s for w in L for s in w}, key=lambda s: -sum(C[w] for w in L if s in w)); return L, syl
+    L = set(C); syl = sorted({s for w in L for s in w}, key=lambda s: (-sum(C[w] for w in L if s in w), s)); return L, syl  # ties by name: set order differs between runs
 def score(types, m, L):
     sc = 0.0
     for w in types:
