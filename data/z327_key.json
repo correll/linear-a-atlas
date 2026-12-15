@@ -1,0 +1,11 @@
+{
+ "test": "Z327",
+ "registered": "2026-12-16T02:30Z",
+ "before_running": true,
+ "question": "How far does the limited number of Linear B words behind each measured rate carry into the number of Linear A words at 80%?",
+ "seen_before": "The ledger (149 at 80%) and the counts of words behind the rates. No draw has been made.",
+ "design": "analysis/co/z327.py. Every measured rate of the ledger is one cell (clue, its value, in a unit list or not, resting on it alone or not). In each of 2,000 draws each cell's rate is drawn from a Beta distribution whose mean is the stored rate and whose size is the number of distinct words behind it (not the number of cases). The fine rate and the class rate of one cell share their quantile, since the same words stand behind both. Which of two stored rates applies is decided at the stored values. Rates fixed by assumption (anchor, arithmetic, logogram, vessel name) stay fixed. The ledger is recomputed with the code of analysis/co/evidence.py; the pass without draws must reproduce data/evidence.json exactly, or the run stops.",
+ "outputs": "Count at 80%: median and 95% range. For each word at 80%: share of draws in which it stands at 80% or better with the same label. Words 'firm' at 0.95 of draws, and those firm among the words that use at least one measured rate. Words outside the 149 that reach 80% in at least half of the draws. Repeated with half the number of words behind each rate (cases are spread unevenly over words).",
+ "rule": "Descriptive; the ledger does not change. The paper states the range and the number of firm words whatever they are. If fewer than half of the 149 are firm, the abstract states the range too.",
+ "prediction": "Median 120-150; 95% range wider than 50 words; between 55 and 100 of the 149 firm."
+}
