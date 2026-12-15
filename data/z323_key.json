@@ -1,0 +1,10 @@
+{
+ "test": "Z323",
+ "registered": "2026-12-15T21:30Z",
+ "before_running": true,
+ "why": "The audit after Z320 and Z321 covered every Linear B test cited in the paper. Z313 (class of a word from the other tablets of the same hand or findspot) is the one further test whose targets leave out transaction and function words, which the clue would meet in Linear A.",
+ "design": "analysis/co/z323.py: Z313 unchanged (same draws of known words, votes, 200 shuffles, seeds) except that the key's transaction and function words are targets too (the Linear B counterparts of KU-RO, PO-TO-KU-RO and KI-RO are left out, as in Z320). They never vote and no vote can name them.",
+ "rule": "Z313's rule: a context passes if at both sites the share right is above the shuffled null with p < 0.05 on all targets and on the words with no list vote and outside unit lists.",
+ "consequence": "The paper reports Z323 in place of Z313. If a context no longer passes, text and Table 2 say it fails on Linear B. The rates in data/z314_votes.json are replaced by Z323's (lower of the two sites per strength) for the sensitivity run with these rows entered; the rows stay out of the ledger in either case.",
+ "prediction": "Shares fall by 0.02 to 0.04 at both sites; both contexts pass on all targets; the hand fails at Pylos on words without a list vote (p 0.040 in Z313)."
+}
