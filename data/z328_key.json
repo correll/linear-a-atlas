@@ -1,0 +1,14 @@
+{
+ "test": "Z328",
+ "registered": "2026-12-16T03:20Z",
+ "before_running": true,
+ "question": "A clue's rate is the share of right clues on Linear B, so it already contains Linear B's mix of classes. The ledger multiplies rates over a flat prior. Does that count the mix twice where a word has several clues, and how far does the Linear A ledger depend on the choice, and on the rates that are fixed by assumption?",
+ "seen_before": "Z325 B: on the pooled cases the flat product states 0.713 and is right 0.731. The other form has not been computed on either script.",
+ "forms": {
+  "flat": "P(k) proportional to the product of h_i(k); h_i(k) = h_i for the class of the clue, (1 - h_i)/4 for each other class (the ledger)",
+  "mix": "P(k) proportional to pi(k) times the product of h_i(k)/pi(k); h_i(k) = h_i for the class of the clue, (1 - h_i) pi(k)/(1 - pi(class of the clue)) for each other class. pi = class mix of the Linear B samples on which the cases stand (18 persons, 10 places, 9 transaction, 5 religious words, plus the added titles, goods words and qualifiers in their proportion; titles count as persons). With one clue both forms give h."
+ },
+ "design": "analysis/co/z328.py. Part A, Linear B: the 30 samples of Z325 B with 20,000 refits; cases = every word with two or more clues (the 505 cases of Z325 B) plus words without a usage vote that have a list vote and stand in a unit list. Score: minus the log probability of the true class among five classes, mean over cases; 5,000 bootstrap resamples of words. Secondary: the same for the pooled class 'name' with the class rates of the ledger; share right and stated at 80% per form. Part B, Linear A: ledger recomputed (code of evidence.py, as in Z327) with the mix form; and with the flat form when the anchor rate 0.90 is 0.80, 0.85 or 0.95, and when every assumed rate is lowered by 0.10.",
+ "rule": "If the mix form has the lower log loss and the 95% interval of the difference excludes zero, the flat form FAILS and the ledger has to change in a round of its own. If the flat form is lower with an interval that excludes zero, it is CONFIRMED. Otherwise UNDECIDED: the flat form stays and the paper gives the Linear A count under both. The results of part B are reported in every case.",
+ "prediction": "UNDECIDED, difference below 0.05 nats. Linear A with the mix form: 110 to 145 words at 80%, at least 20 persons fewer, most of them becoming 'name'. Anchor rate 0.85: no word lost; 0.80 sits on the threshold."
+}
