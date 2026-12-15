@@ -1,0 +1,9 @@
+{
+ "test": "Z325",
+ "registered": "2026-12-15T23:55Z",
+ "before_running": true,
+ "why": "The ledger reads a usage vote share from many refits (100,000 after Z324), but the rate of each share range was measured on Linear B with 100 refits per case (Z321, and kind_calibration before it), and so were the pair calibration and the transfer test (Z322). A share of 100 refits has a sampling error of up to 0.05, so cases are sorted into the wrong range. Rule (iii) of the paper asks for rates measured with the procedure that is applied.",
+ "design": "analysis/co/z325.py. The same samples (30 draws, same seeds), features, key words, added titles / goods words / qualifiers, weights and ranges as Z321 and Z322, with 20,000 refits per case (sampling error at most 0.0036). The refit is computed in matrix form: bootstrap as multinomial counts, feature subsets at 0.7 with at least three. Check first: with 100 refits the matrix form gives each rate of Z321 within 0.04. (A) rates per share range with every class as target, as Z321. (B) Z322 repeated (pair calibration, transfer between Knossos and Pylos at both mixes) with the rates of (A).",
+ "rule": "If the check passes, the ledger takes the rates of (A) whatever they are, and the paper reports (B) in place of Z322, with Z322's verdict rules (CALIBRATED: 0.8+ cases right at least 0.75 with p < 0.05; UNDERPOWERED under 10 words; TRANSFERS: both gaps at most 0.10). An arm or transfer that no longer passes is reported as failed.",
+ "prediction": "The ranges below 0.9 change by less than 0.05; the top range rises. The count at 80% stays within 5 of 149. All verdicts of Z322 stay."
+}
