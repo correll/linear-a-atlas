@@ -1244,3 +1244,4 @@
 - 15 Dec: unit-list sensitivity extended to the class-level rate: 157 (Knossos rates) / 158 (Pylos rates) at 80%; paper 4.1 updated.
 - 15 Dec: finding 'ratetransfer' added (Z316, Z317, sensitivity); 114 findings.
 - 15 Dec: prior-work reading owed before submission: nothing in the local library; listed for the owner (for_owner.md), incl. four books cited unread.
+- 15 Dec: stale-file audit closed: 84 pairs, 42 same, 34 refreshed, 2 kept, 5 not checkable, 1 false entry.

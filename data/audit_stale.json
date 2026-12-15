@@ -280,7 +280,7 @@
    "findings": [
     "discreadings:against"
    ],
-   "checked": "NOT YET COMPARED: rerun started 14 Dec in the scratch copy (long random-restart search); result not read"
+   "checked": "STALE, refreshed 15 Dec: after the sort fix two runs at 300 starts under hash seeds 1 and 2 are identical; stored files replaced; finding discreadings updated"
   },
   {
    "script": "analysis/disc_readings.py",
@@ -289,7 +289,7 @@
    "findings": [
     "discreadings:against"
    ],
-   "checked": "NOT YET COMPARED: rerun started 14 Dec in the scratch copy (long random-restart search); result not read"
+   "checked": "STALE, refreshed 15 Dec: after the sort fix two runs at 300 starts under hash seeds 1 and 2 are identical; stored files replaced; finding discreadings updated"
   },
   {
    "script": "analysis/loanwords.py",
@@ -380,7 +380,7 @@
    "findings": [
     "vocabbench:open"
    ],
-   "checked": "NOT YET COMPARED: rerun started 14 Dec in the scratch copy (long random-restart search); result not read"
+   "checked": "identical (14 Dec, two reruns in the scratch copy equal the stored file)"
   },
   {
    "script": "analysis/audit/litfree.py",
@@ -499,14 +499,14 @@
    "output": "data/disc_fit_all.json",
    "reads": "corpus",
    "findings": [],
-   "checked": "NOT YET COMPARED: rerun started 14 Dec in the scratch copy (long random-restart search); result not read"
+   "checked": "DETERMINISTIC, stored kept (14 Dec): two reruns agree with each other; the stored file was made with more draws, so it is not replaced by a default-effort run"
   },
   {
    "script": "analysis/disc_heldout.py",
    "output": "data/disc_heldout.json",
    "reads": "corpus",
    "findings": [],
-   "checked": "NOT YET COMPARED: rerun started 14 Dec in the scratch copy (long random-restart search); result not read"
+   "checked": "DETERMINISTIC, stored kept (14 Dec): two reruns agree with each other; the stored file holds extra blocks from a larger run, so it is not replaced"
   },
   {
    "script": "analysis/disc_words.py",
@@ -818,5 +818,6 @@
     "disc_heldout (reruns identical; stored was made with 300 draws, the default rerun uses 50: disc mean share 0.429 stored, 0.43 rerun)"
    ]
   }
- ]
+ ],
+ "closed": "15 Dec 2026: every one of the 84 script-output pairs has a result: 42 identical or the same values, 34 stale and refreshed, 2 deterministic with the stored file kept (made at higher effort), 5 not checkable or not rerun (edition_check, language_hyp, site_economy, disc_words, sigla_hands; reasons in each row), 1 false entry. No finding changed its verdict."
 }
