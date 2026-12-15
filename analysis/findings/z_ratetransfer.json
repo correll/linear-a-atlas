@@ -4,12 +4,12 @@
   "area": "Method",
   "status": "open",
   "added": "2026-12-15",
-  "title": "Do the ledger's layout clues keep their rates from one Linear B archive to the other? The list clue does, the unit list does not, entry slot and usage lie between",
-  "claim": "Most rows of the Linear A ledger come from three clues of layout whose rates are measured on Linear B, Knossos and Pylos pooled. Measured at one archive and applied at the other (tests Z316 and Z317, registered before running), the list clue's rates hold within eight points both ways; the entry-slot rate differs by 14 points, undecided by the registered rule; the unit-list rate differs by 22 points and fails. The ledger does not depend on the difference: with either archive's unit-list rates in place of the pooled ones the same words stand at 80% or better. The usage clue (test Z318, registered before running): its rate per bin of ensemble votes, measured at one archive and stated at the other, is off by 0.16 in both directions (between the transfer line 0.10 and the fail line 0.20); the strongest bin (6 ledger rows) is right 0.91 at Knossos and 0.85 at Pylos, but the next (19 rows) 0.80 and 0.59. The classes available differ between the sites (Knossos has 10 persons with 3+ uses in the key, Linear A's mix asks for 18). With the same number of words per class drawn at both sites (test Z319, registered before running) the gaps are 0.12 and 0.14, still between the lines: the mix accounts for a small part of the gap.",
+  "title": "Do the ledger's layout clues keep their rates from one Linear B archive to the other? The list and usage clues do, the unit list does not, the entry slot lies between",
+  "claim": "Most rows of the Linear A ledger come from clues of layout whose rates are measured on Linear B, Knossos and Pylos pooled. Measured at one archive and applied at the other, with words of every class of the key as targets, the list clue's rates hold within three points both ways (Z316 rerun) and so do the usage clue's (Z322, registered before running), also with the same number of words per class drawn at both sites; the usage clue's strongest bin is less even (right 0.60 at Knossos, 0.74 at Pylos). The entry-slot rate differs by 14 points, undecided by the registered rule; the unit-list rate differs by 22 points and fails. The ledger hardly depends on that difference: with either archive's unit-list rates in place of the pooled ones no word falls below 80%.",
   "numbers": [
    {
     "label": "List clue: rate stated from the other archive against share right",
-    "observed": "Knossos rates at Pylos: stated 0.64, right 0.72 (513 votes); Pylos rates at Knossos: stated 0.71, right 0.63 (271 votes)",
+    "observed": "Knossos rates at Pylos: stated 0.63, right 0.66 (562 votes); Pylos rates at Knossos: stated 0.65, right 0.62 (276 votes)",
     "control": "Pass line: gap of 0.10 or less in both directions; 42 known words as neighbours, 30 draws, strength bins with 30+ votes at the source archive"
    },
    {
@@ -24,19 +24,19 @@
    },
    {
     "label": "Ledger rebuilt with one archive's unit-list rates (fine and class-level) in place of the pooled ones",
-    "observed": "157 word types at 80% or better with Knossos rates, 158 with Pylos rates (157 with pooled); none falls below 80%; largest change of a shown probability 0.18; 28 labels change from name to person under Pylos rates",
+    "observed": "150 word types at 80% or better with Knossos rates, 151 with Pylos rates (150 with pooled); none falls below 80%; largest change of a shown probability 0.18; no label changes among words at 80%",
     "control": "A baseline pass in the scratch copy reproduced the stored ledger exactly",
     "kind": "control"
    },
    {
     "label": "Usage clue: rate stated from the other archive against share right",
-    "observed": "Knossos rates at Pylos: stated 0.61, right 0.45 (1,260 cases); Pylos rates at Knossos: stated 0.53, right 0.69 (960 cases); top bin 0.905 / 0.845",
-    "verdict": "PARTLY by the registered rule (data/z318_result.json)"
+    "observed": "Knossos rates at Pylos: stated 0.35, right 0.32 (2,130 cases); Pylos rates at Knossos: stated 0.38, right 0.40 (1,770 cases)",
+    "verdict": "TRANSFERS by the registered rule (data/z322_result.json, linear_a_mix)"
    },
    {
     "label": "Usage clue, same class mix at both sites",
-    "observed": "Knossos rates at Pylos: stated 0.60, right 0.49; Pylos rates at Knossos: stated 0.55, right 0.69 (960 cases each)",
-    "verdict": "PARTLY by the registered rule (data/z319_result.json)"
+    "observed": "Knossos rates at Pylos: stated 0.34, right 0.33 (1,620 cases); Pylos rates at Knossos: stated 0.38, right 0.40 (1,770 cases)",
+    "verdict": "TRANSFERS by the registered rule (data/z322_result.json, same_mix)"
    }
   ],
   "publication": {

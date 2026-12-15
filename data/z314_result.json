@@ -74,5 +74,20 @@
   ],
   "note": "evidence.py run once in a scratch copy without and with CTXVOTE=1; the run without reproduces the committed ledger exactly"
  },
- "reading": "(a) FAILS for both, as predicted. Hand: 12 of 31 known words right (0.39) against 0.38 with hands shuffled (p 0.47), below the person share among them (0.65). Findspot: 20 of 30 (0.67) against 0.62 (p 0.24). (b) With the rows the ledger would gain 713 rows on 264 more words, and LOSE 8 words at 80%+ (157 -> 149) while conflicts rise from 34 to 141. Decision by the registered rule: the rows stay out (CTXVOTE off)."
+ "reading": "(a) FAILS for both, as predicted. Hand: 12 of 31 known words right (0.39) against 0.38 with hands shuffled (p 0.47), below the person share among them (0.65). Findspot: 20 of 30 (0.67) against 0.62 (p 0.24). (b) With the rows the ledger would gain 713 rows on 264 more words, and LOSE 8 words at 80%+ (157 -> 149) while conflicts rise from 34 to 141. Decision by the registered rule: the rows stay out (CTXVOTE off).",
+ "ledger_effect_corrected": {
+  "rows": [
+   582,
+   1295
+  ],
+  "something_at_80": [
+   150,
+   143
+  ],
+  "conflicts": [
+   38,
+   144
+  ],
+  "note": "rerun 15 Dec on the ledger with the rates of Z320 and Z321; ledger_effect_scratch above is the registered run"
+ }
 }

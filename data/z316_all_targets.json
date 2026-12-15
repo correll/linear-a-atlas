@@ -1,0 +1,98 @@
+{
+ "test": "Z316",
+ "sites": {
+  "KN": {
+   "key_words": 143,
+   "list_bins": {
+    "1 vote, mixed": {
+     "words": 12,
+     "rate": 1.0
+    },
+    "1 vote, unanimous": {
+     "words": 171,
+     "rate": 0.55
+    },
+    "2 votes, unanimous": {
+     "words": 54,
+     "rate": 0.722
+    },
+    "3+ votes, mixed": {
+     "words": 5,
+     "rate": 1.0
+    },
+    "3+ votes, unanimous": {
+     "words": 46,
+     "rate": 0.696
+    }
+   },
+   "list_voted": 288,
+   "list_share_right": 0.632,
+   "unit_list_words": 23,
+   "unit_person": 0.261,
+   "unit_person_or_title": 0.565
+  },
+  "PY": {
+   "key_words": 156,
+   "list_bins": {
+    "1 vote, mixed": {
+     "words": 19,
+     "rate": 0.368
+    },
+    "1 vote, unanimous": {
+     "words": 294,
+     "rate": 0.602
+    },
+    "2 votes, mixed": {
+     "words": 18,
+     "rate": 0.889
+    },
+    "2 votes, unanimous": {
+     "words": 137,
+     "rate": 0.825
+    },
+    "3+ votes, mixed": {
+     "words": 38,
+     "rate": 0.632
+    },
+    "3+ votes, unanimous": {
+     "words": 131,
+     "rate": 0.595
+    }
+   },
+   "list_voted": 637,
+   "list_share_right": 0.651,
+   "unit_list_words": 19,
+   "unit_person": 0.526,
+   "unit_person_or_title": 0.789
+  }
+ },
+ "list_transfer": {
+  "KN -> PY": {
+   "bins_used": [
+    "1 vote, unanimous",
+    "2 votes, unanimous",
+    "3+ votes, unanimous"
+   ],
+   "voted": 562,
+   "dropped": 75,
+   "mean_stated": 0.626,
+   "observed": 0.655,
+   "gap": -0.029
+  },
+  "PY -> KN": {
+   "bins_used": [
+    "1 vote, unanimous",
+    "2 votes, unanimous",
+    "3+ votes, mixed",
+    "3+ votes, unanimous"
+   ],
+   "voted": 276,
+   "dropped": 12,
+   "mean_stated": 0.645,
+   "observed": 0.616,
+   "gap": 0.029
+  }
+ },
+ "unit_list_gap_person_or_title": -0.224,
+ "verdict": "FAILS"
+}

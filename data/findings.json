@@ -5237,53 +5237,6 @@
   "updated": "2026-12-14"
  },
  {
-  "id": "contextvote",
-  "area": "Method",
-  "status": "against",
-  "title": "Scribal hand and findspot do not give a usable word-level clue on Linear A",
-  "claim": "Giving a word the class that known words have on the other tablets of the same hand or findspot beats shuffled hands on Linear B at both sites, but at rates next to a flat prior; on Linear A's own known words it is no better than shuffled. The rows are kept out of the evidence store. Power: a test of Linear A's size detects the Knossos effect in 60-75% of samples and the Pylos effect in 10-32%, so the Linear A negative is only partly informative.",
-  "numbers": [
-   {
-    "label": "Linear B, share right by hand (Knossos; Pylos)",
-    "observed": "0.41; 0.21",
-    "control": "hands shuffled 0.28; 0.18 (p 0.005 each)",
-    "kind": "permutation"
-   },
-   {
-    "label": "Linear B, share right by findspot (Knossos; Pylos)",
-    "observed": "0.37; 0.24",
-    "control": "shuffled 0.26; 0.18 (p 0.005; 0.01)",
-    "kind": "permutation"
-   },
-   {
-    "label": "Linear A known words, by hand (31) and by findspot (30)",
-    "observed": "0.39; 0.67",
-    "control": "shuffled 0.38 (p 0.47); 0.62 (p 0.24)",
-    "kind": "permutation"
-   },
-   {
-    "label": "Words at 80%+ if the rows were entered",
-    "observed": "149",
-    "control": "157 without them (scratch rebuild)",
-    "kind": "descriptive"
-   },
-   {
-    "label": "Power of the Linear A test for an effect of Linear B's size (Z315; hand, findspot)",
-    "observed": "Knossos 75%, 60%; Pylos 10%, 32%",
-    "control": "80% set as informative",
-    "kind": "power"
-   }
-  ],
-  "data": [
-   "data/z313_key.json",
-   "data/z313_result.json",
-   "data/z314_key.json",
-   "data/z314_result.json"
-  ],
-  "caveat": "Linear B hands were partly grouped with series in mind. Linear A has 31 and 30 known words with a vote; a small effect could be missed.",
-  "updated": "2026-12-14"
- },
- {
   "id": "discreadings",
   "area": "Script and language",
   "status": "against",
@@ -5348,12 +5301,12 @@
   "area": "Method",
   "status": "open",
   "added": "2026-12-15",
-  "title": "Do the ledger's layout clues keep their rates from one Linear B archive to the other? The list clue does, the unit list does not, entry slot and usage lie between",
-  "claim": "Most rows of the Linear A ledger come from three clues of layout whose rates are measured on Linear B, Knossos and Pylos pooled. Measured at one archive and applied at the other (tests Z316 and Z317, registered before running), the list clue's rates hold within eight points both ways; the entry-slot rate differs by 14 points, undecided by the registered rule; the unit-list rate differs by 22 points and fails. The ledger does not depend on the difference: with either archive's unit-list rates in place of the pooled ones the same words stand at 80% or better. The usage clue (test Z318, registered before running): its rate per bin of ensemble votes, measured at one archive and stated at the other, is off by 0.16 in both directions (between the transfer line 0.10 and the fail line 0.20); the strongest bin (6 ledger rows) is right 0.91 at Knossos and 0.85 at Pylos, but the next (19 rows) 0.80 and 0.59. The classes available differ between the sites (Knossos has 10 persons with 3+ uses in the key, Linear A's mix asks for 18). With the same number of words per class drawn at both sites (test Z319, registered before running) the gaps are 0.12 and 0.14, still between the lines: the mix accounts for a small part of the gap.",
+  "title": "Do the ledger's layout clues keep their rates from one Linear B archive to the other? The list and usage clues do, the unit list does not, the entry slot lies between",
+  "claim": "Most rows of the Linear A ledger come from clues of layout whose rates are measured on Linear B, Knossos and Pylos pooled. Measured at one archive and applied at the other, with words of every class of the key as targets, the list clue's rates hold within three points both ways (Z316 rerun) and so do the usage clue's (Z322, registered before running), also with the same number of words per class drawn at both sites; the usage clue's strongest bin is less even (right 0.60 at Knossos, 0.74 at Pylos). The entry-slot rate differs by 14 points, undecided by the registered rule; the unit-list rate differs by 22 points and fails. The ledger hardly depends on that difference: with either archive's unit-list rates in place of the pooled ones no word falls below 80%.",
   "numbers": [
    {
     "label": "List clue: rate stated from the other archive against share right",
-    "observed": "Knossos rates at Pylos: stated 0.64, right 0.72 (513 votes); Pylos rates at Knossos: stated 0.71, right 0.63 (271 votes)",
+    "observed": "Knossos rates at Pylos: stated 0.63, right 0.66 (562 votes); Pylos rates at Knossos: stated 0.65, right 0.62 (276 votes)",
     "control": "Pass line: gap of 0.10 or less in both directions; 42 known words as neighbours, 30 draws, strength bins with 30+ votes at the source archive"
    },
    {
@@ -5368,19 +5321,19 @@
    },
    {
     "label": "Ledger rebuilt with one archive's unit-list rates (fine and class-level) in place of the pooled ones",
-    "observed": "157 word types at 80% or better with Knossos rates, 158 with Pylos rates (157 with pooled); none falls below 80%; largest change of a shown probability 0.18; 28 labels change from name to person under Pylos rates",
+    "observed": "150 word types at 80% or better with Knossos rates, 151 with Pylos rates (150 with pooled); none falls below 80%; largest change of a shown probability 0.18; no label changes among words at 80%",
     "control": "A baseline pass in the scratch copy reproduced the stored ledger exactly",
     "kind": "control"
    },
    {
     "label": "Usage clue: rate stated from the other archive against share right",
-    "observed": "Knossos rates at Pylos: stated 0.61, right 0.45 (1,260 cases); Pylos rates at Knossos: stated 0.53, right 0.69 (960 cases); top bin 0.905 / 0.845",
-    "verdict": "PARTLY by the registered rule (data/z318_result.json)"
+    "observed": "Knossos rates at Pylos: stated 0.35, right 0.32 (2,130 cases); Pylos rates at Knossos: stated 0.38, right 0.40 (1,770 cases)",
+    "verdict": "TRANSFERS by the registered rule (data/z322_result.json, linear_a_mix)"
    },
    {
     "label": "Usage clue, same class mix at both sites",
-    "observed": "Knossos rates at Pylos: stated 0.60, right 0.49; Pylos rates at Knossos: stated 0.55, right 0.69 (960 cases each)",
-    "verdict": "PARTLY by the registered rule (data/z319_result.json)"
+    "observed": "Knossos rates at Pylos: stated 0.34, right 0.33 (1,620 cases); Pylos rates at Knossos: stated 0.38, right 0.40 (1,770 cases)",
+    "verdict": "TRANSFERS by the registered rule (data/z322_result.json, same_mix)"
    }
   ],
   "publication": {
@@ -5388,5 +5341,106 @@
    "prior": "Raised by an independent cold read of the paper draft: layout clues at Linear B rates in a paper that shows layout tables do not transfer.",
    "ours": "Transfer of clue rates between two deciphered archives, measured clue by clue, with the ledger's sensitivity to the difference."
   }
+ },
+ {
+  "id": "allclasstargets",
+  "area": "Method",
+  "status": "correction",
+  "added": "2026-12-15",
+  "title": "A clue's rate has to be measured on words of every class: the list and usage clues of the ledger had been stated too high",
+  "claim": "An unread Linear A word that stands in a list or recurs in use can belong to any class, also to one the clue cannot name. The Linear B tests that set the rates of the list clue and the usage clue had left such words out (transaction and function words for the list clue; titles, goods words and qualifiers for the usage clue). With them among the tested words the list clue's rates fall by 0.04 on average over the ledger's rows and the usage clue's by 0.18. The ledger carries the new rates: 150 word types stand at 80% or better. Combinations of clues are calibrated on words of every class.",
+  "numbers": [
+   {
+    "label": "List clue, mean rate over 156 ledger rows",
+    "observed": "0.54 with every class among the targets",
+    "control": "0.58 without transaction and function words",
+    "kind": "control"
+   },
+   {
+    "label": "Usage clue, rate per bin of ensemble votes (weakest to strongest)",
+    "observed": "0.18, 0.24, 0.44, 0.74",
+    "control": "0.30, 0.41, 0.67, 0.90 without titles, goods words and qualifiers",
+    "kind": "control"
+   },
+   {
+    "label": "Usage with unit list, cases stated at 0.8 or better",
+    "observed": "right 0.78, stated 0.88 (88 cases, 15 words)",
+    "control": "labels shuffled 0.27 (p 0.0001)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Usage with list and unit list",
+    "observed": "right 0.95, stated 0.95 (115 cases, 25 words)",
+    "control": "labels shuffled 0.27 (p 0.0001)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Word types of the Linear A ledger at 80% or better",
+    "observed": "150",
+    "control": "156 with the former rates",
+    "kind": "descriptive"
+   }
+  ],
+  "data": [
+   "data/z320_key.json",
+   "data/z320_result.json",
+   "data/z321_key.json",
+   "data/z321_result.json",
+   "data/z322_key.json",
+   "data/z322_result.json"
+  ],
+  "caveat": "The share of each class among unread Linear A words is unknown; the added classes enter in their proportion in the Linear B key.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Standard practice in calibration: test on the population the score is applied to.",
+   "ours": "Applied clue by clue to the Linear A ledger."
+  }
+ },
+ {
+  "id": "contextvote",
+  "area": "Method",
+  "status": "against",
+  "title": "Scribal hand and findspot do not give a usable word-level clue on Linear A",
+  "claim": "Giving a word the class that known words have on the other tablets of the same hand or findspot beats shuffled hands on Linear B at both sites, but at rates next to a flat prior; on Linear A's own known words it is no better than shuffled. The rows are kept out of the evidence store. Power: a test of Linear A's size detects the Knossos effect in 60-75% of samples and the Pylos effect in 10-32%, so the Linear A negative is only partly informative.",
+  "numbers": [
+   {
+    "label": "Linear B, share right by hand (Knossos; Pylos)",
+    "observed": "0.41; 0.21",
+    "control": "hands shuffled 0.28; 0.18 (p 0.005 each)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Linear B, share right by findspot (Knossos; Pylos)",
+    "observed": "0.37; 0.24",
+    "control": "shuffled 0.26; 0.18 (p 0.005; 0.01)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Linear A known words, by hand (31) and by findspot (30)",
+    "observed": "0.39; 0.67",
+    "control": "shuffled 0.38 (p 0.47); 0.62 (p 0.24)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Words at 80%+ if the rows were entered",
+    "observed": "143",
+    "control": "150 without them (scratch rebuild)",
+    "kind": "descriptive"
+   },
+   {
+    "label": "Power of the Linear A test for an effect of Linear B's size (Z315; hand, findspot)",
+    "observed": "Knossos 75%, 60%; Pylos 10%, 32%",
+    "control": "80% set as informative",
+    "kind": "power"
+   }
+  ],
+  "data": [
+   "data/z313_key.json",
+   "data/z313_result.json",
+   "data/z314_key.json",
+   "data/z314_result.json"
+  ],
+  "caveat": "Linear B hands were partly grouped with series in mind. Linear A has 31 and 30 known words with a vote; a small effect could be missed.",
+  "updated": "2026-12-15"
  }
 ]

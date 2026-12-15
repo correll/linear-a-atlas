@@ -1267,3 +1267,4 @@
 - 15 Dec: checker gains a test for text hidden behind a mid-line marker (25 of 25).
 - 15 Dec: Z319 usage-clue rate transfer with the same class mix: still PARTLY (gaps 0.12 / 0.14).
 - 15 Dec: section 4.1 proofread: usage clue described correctly (nearest-centroid ensemble, 42 labelled words); correction to the entry above: 116 (not 118) of 157 stay at 80%, 118 is the new total; both usage bins reported.
+- 15 Dec: Z320 / Z321 (both LOWER): list- and usage-clue rates had been measured without the classes the clue cannot name; ledger rebuilt with the lower rates, 157 -> 150 words at 80% (one of the seven was a double-counted clue). Z322: calibration of combined clues and usage transfer repeated with every class; both hold. Unit-list fine rate 0.54 for words without a list vote.

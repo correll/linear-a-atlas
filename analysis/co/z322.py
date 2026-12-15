@@ -4,7 +4,7 @@ import os, sys, json, random, collections, math
 import numpy as np
 ROOT = os.environ["ATLAS_ROOT"]; os.environ["NOLEN"] = "1"; sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co")
 J = lambda f: json.load(open(ROOT + "/data/" + f + ".json"))
-import kind_calibration as KC
+import aegean, kind_calibration as KC
 src = open(ROOT + "/analysis/list_calibration.py").read(); g = {"__name__": "x", "ROOT": ROOT, "__file__": ROOT + "/analysis/list_calibration.py"}
 exec(src[:src.index("out = {")], g)
 propagate, strength, GM = g["propagate"], g["strength"], g["GM"]

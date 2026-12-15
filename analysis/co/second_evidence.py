@@ -9,7 +9,7 @@ Then gate G5 on Linear A's own anchors (leave-one-out) for B and C. Writes data/
 import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 import json, collections, random, sys, itertools
 sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co")
-from lb_gold import GOLD; from lb_gold_series import SERIES_GOLD
+from lb_gold import GOLD, TOTAL_WORDS; from lb_gold_series import SERIES_GOLD
 import list_rules as LR, unit_lists as UL
 from anchors import anchors
 NAME = {"person", "place"}
@@ -41,11 +41,11 @@ if __name__ == "__main__":
     for s in range(200):
         anc = {w: K[w] for w in random.Random(s).sample(present, 55)}; r1, r2 = two_rounds(D, anc, H)
         for w, (top, st, h) in r1.items():
-            if w not in K or K[w] == "transaction": continue
+            if w not in K or w in TOTAL_WORDS: continue   # Z320
             B1[st][0] += top == K[w]; B1[st][1] += 1
             if top in NAME: A[st][0] += top == K[w]; A[st][1] += K[w] in NAME; A[st][2] += 1
         for w, (top, st) in r2.items():
-            if w not in K or K[w] == "transaction": continue
+            if w not in K or w in TOTAL_WORDS: continue   # Z320
             old = r1.get(w)
             if old and old[1] == st and old[0] == top: continue          # nothing new in round 2
             key = ("new: " if not old else "raised: ") + st; B[key][0] += top == K[w]; B[key][1] += 1

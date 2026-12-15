@@ -4,7 +4,7 @@ ROOT = os.environ["ATLAS_ROOT"]; sys.path.insert(0, ROOT + "/analysis"); sys.pat
 src = open(ROOT + "/analysis/co/second_evidence.py").read(); g = {"__name__": "x", "ROOT": ROOT, "__file__": ROOT + "/analysis/co/second_evidence.py"}
 exec(src[:src.index('if __name__ == "__main__":')], g)
 LR, two_rounds, NAME = g["LR"], g["two_rounds"], g["NAME"]
-from lb_gold import GOLD
+from lb_gold import GOLD, TOTAL_WORDS
 import unit_lists as U
 K = {w: LR.k5(k) for w, k in GOLD.items()}
 keep = lambda i: i[:2] in ("KN", "PY")
@@ -15,7 +15,7 @@ C = collections.defaultdict(lambda: [0, 0]); W = collections.defaultdict(set)
 for s in range(200):
     anc = {w: K[w] for w in random.Random(s).sample(present, 55)}; r1, _ = two_rounds(D, anc, H)
     for w, (top, st, h) in r1.items():
-        if w not in K or K[w] == "transaction" or top not in NAME: continue
+        if w not in K or w in TOTAL_WORDS or top not in NAME: continue
         key = ("inside" if w in il else "outside") + " | " + st; C[key][0] += K[w] in NAME; C[key][1] += 1; W[key].add(w)
 out = {k: dict(cases=n, words=len(W[k]), name_class_share=round(a / n, 3)) for k, (a, n) in sorted(C.items())}
 for k, v in out.items(): print(k, v)

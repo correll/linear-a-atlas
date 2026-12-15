@@ -2,29 +2,32 @@
  "summary_before": {
   "word_types": 991,
   "with_evidence": 378,
-  "something_at_80": 156,
-  "posterior_80": 130,
-  "probable_50_80": 166,
+  "something_at_80": 150,
+  "posterior_80": 129,
+  "probable_50_80": 165,
   "two_or_more_factors": 72,
-  "conflicts": 33
+  "conflicts": 38
  },
  "summary_after": {
   "word_types": 994,
   "with_evidence": 381,
-  "something_at_80": 157,
-  "posterior_80": 130,
+  "something_at_80": 150,
+  "posterior_80": 129,
   "probable_50_80": 168,
   "two_or_more_factors": 72,
-  "conflicts": 34
+  "conflicts": 38
  },
- "bits_before": 1357.3,
- "bits_after": 1361.5,
- "words_moved": 9,
+ "bits_before": 1261.0,
+ "bits_after": 1267.8,
+ "words_moved": 10,
  "newly_at_80": [
   "A-RA-NA-RE"
  ],
- "no_longer_at_80": [],
+ "no_longer_at_80": [
+  "I-GRA+PA"
+ ],
  "relabelled": [
+  "A-RA",
   "DA-SI-*118"
  ],
  "clue_rows_gained": {
@@ -103,24 +106,22 @@
   {
    "word": "A-RA",
    "before": {
-    "label": "transaction",
-    "p": 0.303,
-    "kind": "transaction",
-    "posterior": 0.303,
-    "name_class": 0.232,
-    "bits": 0.8,
-    "factors": [
-     "usage"
-    ],
+    "label": "person",
+    "p": 0.205,
+    "kind": "person",
+    "posterior": 0.205,
+    "name_class": 0.273,
+    "bits": 0.04,
+    "factors": [],
     "uses": 3
    },
    "after": {
     "label": "transaction",
-    "p": 0.407,
+    "p": 0.241,
     "kind": "transaction",
-    "posterior": 0.407,
-    "name_class": 0.198,
-    "bits": 1.46,
+    "posterior": 0.241,
+    "name_class": 0.253,
+    "bits": 0.34,
     "factors": [
      "usage"
     ],
@@ -132,7 +133,7 @@
    "clues_lost": [
     "usage: transaction (0.484)"
    ],
-   "d_bits": 0.66
+   "d_bits": 0.3
   },
   {
    "word": "A-RA-NA-RE",
@@ -159,11 +160,11 @@
    "word": "DA-SI-*118",
    "before": {
     "label": "person",
-    "p": 0.909,
+    "p": 0.862,
     "kind": "person",
-    "posterior": 0.909,
-    "name_class": 0.998,
-    "bits": 5.33,
+    "posterior": 0.862,
+    "name_class": 0.979,
+    "bits": 4.64,
     "factors": [
      "list",
      "usage"
@@ -172,11 +173,11 @@
    },
    "after": {
     "label": "name",
-    "p": 0.993,
+    "p": 0.951,
     "kind": "person",
-    "posterior": 0.773,
-    "name_class": 0.993,
-    "bits": 3.76,
+    "posterior": 0.718,
+    "name_class": 0.951,
+    "bits": 3.35,
     "factors": [
      "list",
      "usage"
@@ -189,38 +190,38 @@
    "clues_lost": [
     "usage: person (0.7)"
    ],
-   "d_bits": -1.57
+   "d_bits": -1.29
   },
   {
    "word": "DI-DI-ZA-KE",
    "before": null,
    "after": {
-    "label": "name",
-    "p": 0.717,
+    "label": "person",
+    "p": 0.667,
     "kind": "person",
-    "posterior": 0.553,
-    "name_class": 0.717,
-    "bits": 2.31,
+    "posterior": 0.667,
+    "name_class": 0.627,
+    "bits": 3.0,
     "factors": [
      "list"
     ],
     "uses": 1
    },
    "clues_gained": [
-    "list: person (3+ votes, unanimous (second round))"
+    "list: person (2 votes, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 2.31
+   "d_bits": 3.0
   },
   {
    "word": "DI-NA-U",
    "before": {
     "label": "name",
-    "p": 0.712,
+    "p": 0.754,
     "kind": "person",
-    "posterior": 0.594,
-    "name_class": 0.712,
-    "bits": 2.55,
+    "posterior": 0.547,
+    "name_class": 0.754,
+    "bits": 2.27,
     "factors": [
      "unit list"
     ],
@@ -228,11 +229,11 @@
    },
    "after": {
     "label": "name",
-    "p": 0.668,
+    "p": 0.734,
     "kind": "person",
-    "posterior": 0.547,
-    "name_class": 0.668,
-    "bits": 2.27,
+    "posterior": 0.523,
+    "name_class": 0.734,
+    "bits": 2.13,
     "factors": [
      "unit list"
     ],
@@ -244,29 +245,29 @@
    "clues_lost": [
     "usage: transaction (0.476)"
    ],
-   "d_bits": -0.28
+   "d_bits": -0.14
   },
   {
    "word": "I-GRA+PA",
    "before": {
     "label": "name",
-    "p": 0.973,
-    "kind": "person",
-    "posterior": 0.436,
-    "name_class": 0.973,
-    "bits": 1.63,
+    "p": 0.896,
+    "kind": "place",
+    "posterior": 0.501,
+    "name_class": 0.896,
+    "bits": 2.01,
     "factors": [
-     "usage"
+     "list"
     ],
     "uses": 3
    },
    "after": {
     "label": "name",
-    "p": 0.924,
+    "p": 0.778,
     "kind": "place",
-    "posterior": 0.566,
-    "name_class": 0.924,
-    "bits": 2.38,
+    "posterior": 0.59,
+    "name_class": 0.778,
+    "bits": 2.53,
     "factors": [
      "list"
     ],
@@ -278,29 +279,67 @@
    "clues_lost": [
     "usage: person (0.7)"
    ],
-   "d_bits": 0.75
+   "d_bits": 0.52
+  },
+  {
+   "word": "PA-TA-NE",
+   "before": {
+    "label": "person",
+    "p": 0.997,
+    "kind": "person",
+    "posterior": 0.997,
+    "name_class": 0.999,
+    "bits": 10.23,
+    "factors": [
+     "list",
+     "unit list",
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "person",
+    "p": 0.988,
+    "kind": "person",
+    "posterior": 0.988,
+    "name_class": 0.995,
+    "bits": 8.34,
+    "factors": [
+     "list",
+     "unit list",
+     "usage"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: person (0.884)"
+   ],
+   "clues_lost": [
+    "usage: person (0.9)"
+   ],
+   "d_bits": -1.89
   },
   {
    "word": "QE-RA₂-U",
    "before": {
-    "label": "name",
-    "p": 0.782,
+    "label": "person",
+    "p": 0.667,
     "kind": "person",
-    "posterior": 0.772,
-    "name_class": 0.782,
-    "bits": 3.76,
+    "posterior": 0.667,
+    "name_class": 0.627,
+    "bits": 3.0,
     "factors": [
      "list"
     ],
     "uses": 2
    },
    "after": {
-    "label": "name",
-    "p": 0.571,
+    "label": "person",
+    "p": 0.567,
     "kind": "person",
-    "posterior": 0.549,
-    "name_class": 0.571,
-    "bits": 2.28,
+    "posterior": 0.567,
+    "name_class": 0.538,
+    "bits": 2.39,
     "factors": [
      "list"
     ],
@@ -310,17 +349,17 @@
     "usage: transaction (0.805)"
    ],
    "clues_lost": [],
-   "d_bits": -1.48
+   "d_bits": -0.61
   },
   {
    "word": "U-*325-ZA",
    "before": {
     "label": "name",
-    "p": 0.986,
+    "p": 0.965,
     "kind": "person",
-    "posterior": 0.67,
-    "name_class": 0.986,
-    "bits": 3.02,
+    "posterior": 0.438,
+    "name_class": 0.965,
+    "bits": 1.64,
     "factors": [
      "usage"
     ],
@@ -328,11 +367,11 @@
    },
    "after": {
     "label": "name",
-    "p": 0.96,
+    "p": 0.918,
     "kind": "person",
-    "posterior": 0.407,
-    "name_class": 0.96,
-    "bits": 1.46,
+    "posterior": 0.241,
+    "name_class": 0.918,
+    "bits": 0.34,
     "factors": [
      "usage"
     ],
@@ -344,28 +383,28 @@
    "clues_lost": [
     "usage: person (0.7)"
    ],
-   "d_bits": -1.56
+   "d_bits": -1.3
   },
   {
    "word": "ZU-SU",
    "before": null,
    "after": {
-    "label": "name",
-    "p": 0.717,
+    "label": "person",
+    "p": 0.667,
     "kind": "person",
-    "posterior": 0.553,
-    "name_class": 0.717,
-    "bits": 2.31,
+    "posterior": 0.667,
+    "name_class": 0.627,
+    "bits": 3.0,
     "factors": [
      "list"
     ],
     "uses": 1
    },
    "clues_gained": [
-    "list: person (3+ votes, unanimous (second round))"
+    "list: person (2 votes, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 2.31
+   "d_bits": 3.0
   }
  ],
  "documents": [
@@ -384,24 +423,24 @@
     {
      "word": "QE-RA₂-U",
      "before": {
-      "label": "name",
-      "p": 0.782,
+      "label": "person",
+      "p": 0.667,
       "kind": "person",
-      "posterior": 0.772,
-      "name_class": 0.782,
-      "bits": 3.76,
+      "posterior": 0.667,
+      "name_class": 0.627,
+      "bits": 3.0,
       "factors": [
        "list"
       ],
       "uses": 2
      },
      "after": {
-      "label": "name",
-      "p": 0.571,
+      "label": "person",
+      "p": 0.567,
       "kind": "person",
-      "posterior": 0.549,
-      "name_class": 0.571,
-      "bits": 2.28,
+      "posterior": 0.567,
+      "name_class": 0.538,
+      "bits": 2.39,
       "factors": [
        "list"
       ],
@@ -439,12 +478,12 @@
      "word": "ZU-SU",
      "before": null,
      "after": {
-      "label": "name",
-      "p": 0.717,
+      "label": "person",
+      "p": 0.667,
       "kind": "person",
-      "posterior": 0.553,
-      "name_class": 0.717,
-      "bits": 2.31,
+      "posterior": 0.667,
+      "name_class": 0.627,
+      "bits": 3.0,
       "factors": [
        "list"
       ],
@@ -455,12 +494,12 @@
      "word": "DI-DI-ZA-KE",
      "before": null,
      "after": {
-      "label": "name",
-      "p": 0.717,
+      "label": "person",
+      "p": 0.667,
       "kind": "person",
-      "posterior": 0.553,
-      "name_class": 0.717,
-      "bits": 2.31,
+      "posterior": 0.667,
+      "name_class": 0.627,
+      "bits": 3.0,
       "factors": [
        "list"
       ],
@@ -471,11 +510,11 @@
      "word": "KU-PA₃-NU",
      "before": {
       "label": "person",
-      "p": 0.997,
+      "p": 0.988,
       "kind": "person",
-      "posterior": 0.997,
-      "name_class": 0.998,
-      "bits": 10.34,
+      "posterior": 0.988,
+      "name_class": 0.994,
+      "bits": 8.39,
       "factors": [
        "anchor",
        "frequency",
@@ -486,11 +525,11 @@
      },
      "after": {
       "label": "person",
-      "p": 0.997,
+      "p": 0.988,
       "kind": "person",
-      "posterior": 0.997,
-      "name_class": 0.998,
-      "bits": 10.34,
+      "posterior": 0.988,
+      "name_class": 0.994,
+      "bits": 8.39,
       "factors": [
        "anchor",
        "frequency",

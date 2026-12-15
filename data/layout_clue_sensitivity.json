@@ -1,68 +1,93 @@
 {
- "note": "Sensitivity, scratch copy only: analysis/co/evidence.py with DROPFACTORS; the baseline pass reproduces data/evidence.json exactly. 15 Dec.",
+ "note": "Sensitivity, scratch copy only: analysis/co/evidence.py with DROPFACTORS; the baseline pass reproduces data/evidence.json exactly. Run on the ledger with the rates of Z320 and Z321 (15 Dec).",
  "runs": {
   "without unit list, entry slot and usage": {
-   "rows": 365,
+   "rows": 364,
    "by_factor": {
     "anchor": 55,
     "list": 156,
     "arithmetic": 1,
     "derivation": 1,
-    "findspot": 32,
+    "findspot": 31,
     "logogram": 20,
     "vessel name": 6,
     "frequency": 15,
     "bench": 58,
     "people count": 21
    },
-   "at_80": 118,
-   "lost": 41,
-   "gained": 2,
-   "label_changed": 9,
+   "at_80": 103,
+   "lost": 48,
+   "gained": 1,
+   "label_changed": 3,
    "changes": {
-    "person -> name": 9
+    "person -> name": 3
    },
    "labels_at_80": {
-    "person": 31,
-    "transaction": 9,
-    "name": 36,
-    "religious": 6,
+    "name": 22,
     "other": 26,
-    "place": 10
+    "person": 31,
+    "religious": 5,
+    "place": 10,
+    "transaction": 9
    }
   },
   "without unit list and entry slot": {
-   "rows": 420,
+   "rows": 419,
    "by_factor": {
     "anchor": 55,
     "usage": 55,
     "list": 156,
     "arithmetic": 1,
     "derivation": 1,
-    "findspot": 32,
+    "findspot": 31,
     "logogram": 20,
     "vessel name": 6,
     "frequency": 15,
     "bench": 58,
     "people count": 21
    },
-   "at_80": 121,
-   "lost": 37,
+   "at_80": 113,
+   "lost": 38,
    "gained": 1,
-   "label_changed": 0,
-   "changes": {},
+   "label_changed": 2,
+   "changes": {
+    "person -> name": 2
+   },
    "labels_at_80": {
-    "person": 43,
-    "transaction": 9,
-    "name": 27,
-    "religious": 6,
+    "name": 22,
+    "person": 41,
     "other": 26,
-    "place": 10
+    "religious": 5,
+    "place": 10,
+    "transaction": 9
    }
   },
   "stored": {
-   "rows": 583,
-   "at_80": 157
+   "rows": 582,
+   "by_factor": {
+    "anchor": 55,
+    "usage": 55,
+    "list": 156,
+    "arithmetic": 1,
+    "derivation": 1,
+    "findspot": 31,
+    "unit list": 86,
+    "logogram": 20,
+    "vessel name": 6,
+    "frequency": 15,
+    "bench": 58,
+    "people count": 21,
+    "entry slot": 77
+   },
+   "at_80": 150,
+   "labels_at_80": {
+    "person": 80,
+    "name": 21,
+    "other": 25,
+    "religious": 5,
+    "place": 10,
+    "transaction": 9
+   }
   }
  }
 }

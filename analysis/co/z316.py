@@ -4,7 +4,7 @@ import os, sys, json, random, collections
 ROOT = os.environ["ATLAS_ROOT"]; sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co")
 import aegean, re
 src = open(ROOT + "/analysis/list_calibration.py").read(); g = {"__name__": "x", "ROOT": ROOT, "__file__": ROOT + "/analysis/list_calibration.py"}
-exec(src[:src.index("out = {")], g); propagate, GM = g["propagate"], g["GM"]
+exec(src[:src.index("out = {")], g); propagate, GM = g["propagate"], g["GM"]; GT = g["GT"] if os.environ.get("Z316_ALL") else GM   # Z316_ALL=1: list targets with transaction words (Z320, 15 Dec)
 def strength(c):
     top, v = sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))[0]; tot = sum(c.values())
     return top, ("1 vote" if v == 1 else "2 votes" if v == 2 else "3+ votes") + (", unanimous" if v == tot else ", mixed")
@@ -16,13 +16,13 @@ for d in aegean.load("damos"):
             if t.kind.value == "word" and "-" in t.text and not re.search(r"[\[\]?]", t.text): SW[d.id[:2]].add(t.text)
 res = {}; votes = {}
 for site in ("KN", "PY"):
-    W = sorted(w for w in SW[site] if w in GM); bins = collections.defaultdict(lambda: [0, 0]); V = []
+    W = sorted(w for w in SW[site] if w in GT); bins = collections.defaultdict(lambda: [0, 0]); V = []
     for s in range(30):
         known = dict(random.Random(s).sample(sorted(GM.items()), 42)); near = propagate("damos", lambda i, site=site: i[:2] == site, known)
         for w in W:
             if w in known or not near.get(w): continue
-            top, st = strength(near[w]); ok = top == GM[w]; bins[st][0] += ok; bins[st][1] += 1; V.append((st, ok))
-    il, _ = U.scan("damos", lambda i, site=site: i[:2] == site); ul = sorted(w for w in W if w in il)
+            top, st = strength(near[w]); ok = top == GT[w]; bins[st][0] += ok; bins[st][1] += 1; V.append((st, ok))
+    il, _ = U.scan("damos", lambda i, site=site: i[:2] == site); ul = sorted(w for w in W if w in il and w in GM)
     res[site] = dict(key_words=len(W), list_bins={k: dict(words=n, rate=round(r / n, 3)) for k, (r, n) in sorted(bins.items())}, list_voted=len(V), list_share_right=round(sum(o for _, o in V) / max(len(V), 1), 3),
                      unit_list_words=len(ul), unit_person=round(sum(GM[w] == "person" for w in ul) / max(len(ul), 1), 3), unit_person_or_title=round(sum(GM[w] in ("person", "title") for w in ul) / max(len(ul), 1), 3))
     votes[site] = V; print(site, res[site], flush=True)

@@ -1,0 +1,49 @@
+[
+ {
+  "id": "contextvote",
+  "area": "Method",
+  "status": "against",
+  "title": "Scribal hand and findspot do not give a usable word-level clue on Linear A",
+  "claim": "Giving a word the class that known words have on the other tablets of the same hand or findspot beats shuffled hands on Linear B at both sites, but at rates next to a flat prior; on Linear A's own known words it is no better than shuffled. The rows are kept out of the evidence store. Power: a test of Linear A's size detects the Knossos effect in 60-75% of samples and the Pylos effect in 10-32%, so the Linear A negative is only partly informative.",
+  "numbers": [
+   {
+    "label": "Linear B, share right by hand (Knossos; Pylos)",
+    "observed": "0.41; 0.21",
+    "control": "hands shuffled 0.28; 0.18 (p 0.005 each)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Linear B, share right by findspot (Knossos; Pylos)",
+    "observed": "0.37; 0.24",
+    "control": "shuffled 0.26; 0.18 (p 0.005; 0.01)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Linear A known words, by hand (31) and by findspot (30)",
+    "observed": "0.39; 0.67",
+    "control": "shuffled 0.38 (p 0.47); 0.62 (p 0.24)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Words at 80%+ if the rows were entered",
+    "observed": "143",
+    "control": "150 without them (scratch rebuild)",
+    "kind": "descriptive"
+   },
+   {
+    "label": "Power of the Linear A test for an effect of Linear B's size (Z315; hand, findspot)",
+    "observed": "Knossos 75%, 60%; Pylos 10%, 32%",
+    "control": "80% set as informative",
+    "kind": "power"
+   }
+  ],
+  "data": [
+   "data/z313_key.json",
+   "data/z313_result.json",
+   "data/z314_key.json",
+   "data/z314_result.json"
+  ],
+  "caveat": "Linear B hands were partly grouped with series in mind. Linear A has 31 and 30 known words with a vote; a small effect could be missed.",
+  "updated": "2026-12-15"
+ }
+]

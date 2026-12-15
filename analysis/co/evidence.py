@@ -56,10 +56,11 @@ def add(w, factor, kind, hit, value, note="", assumed=False):
     rows.append(dict(word=w, factor=factor, kind=kind, value=value, hit_rate=round(hit, 3) if hit is not None else None,
                      bits=round(bits(hit, prior(w)[kind]), 2) if hit is not None else None, assumed=assumed, note=note))
 cal = J("kind_calibration" + _NL)["results"]["Linear B, subsets of Linear A's size and mix"]["bins"]
+_UX = J("z321_result")["bins"]   # usage rates with titles, goods words and qualifiers among the targets (Z321, 15 Dec)
 def calp(s):
     for b, x in cal.items():
         lo, hi = map(float, b.split("-"))
-        if lo <= s < hi or (hi == 1.0 and s >= lo): return x["accuracy"]
+        if lo <= s < hi or (hi == 1.0 and s >= lo): return _UX[b]["incl"]
 lab = J("roles3")["labelled"]
 import sys; sys.path.insert(0, ROOT + "/analysis/co"); from anchors import anchors
 for w, (k, s) in anchors().items(): add(w, "anchor", k, .90, s, "Linear B match, place on the map or accepted reading", True)
@@ -78,7 +79,7 @@ for w in n:
     if vot[w] == n[w] and n[w] >= 2: add(w, "findspot", "religious", rate, f"{n[w]} uses, all on offering objects", f"rate among labelled offering-only words ({len(rl)})")
 for x in J("formula_slots"):   # spelling variants of a formula word, found in the same slot on offering objects (co/formula_slots)
     for v in x.get("variants", {}):
-        if v != x["word"] and v in n and vot[v] == n[v]: add(v, "findspot", "religious", rate, f"spelling variant of the formula word {x['word']}, on an offering object", "formula slot and findspot (co/formula_slots)")
+        if v != x["word"] and v in n and vot[v] == n[v] and not any(r["word"] == v and r["factor"] == "findspot" for r in rows): add(v, "findspot", "religious", rate, f"spelling variant of the formula word {x['word']}, on an offering object", "formula slot and findspot (co/formula_slots)")
 UL = J("unit_lists" + ("" if LEGACY else "_step25_handkey"))   # step 25: the 'quantity 1' signal lives in unit lists (runs of 3+ entries with 1 each): Linear B words there are
 # persons 49% and persons or titles 72% (our 'person' includes designations); quantity 1 elsewhere: persons 10% -> not used
 _ul = UL["Linear B"]["in_unit_lists"]; _rate = (_ul["kinds"].get("person", 0) + _ul["kinds"].get("title", 0)) / _ul["words"]
@@ -126,8 +127,10 @@ FX = J("factors" + ("" if LEGACY else "_handkey_nooffer_nolength")); _has2 = {r[
 for w, x in (FX["lexicon"].items() if LEGACY else []):
     if w in n and w not in _has2 and not x["anchor"] and x["p"] >= .8 and x["kind"] in KINDS:
         add(w, "usage (Linear A-shrunk)", x["kind"], FX["G5"]["hit_rate_80plus"], f"naive Bayes {x['p']:.2f} on six usage factors", "co/factors.py; Linear B likelihoods shrunk toward Linear A anchors")
+_dup = [k for k, c in collections.Counter((r["word"], r["factor"]) for r in rows if r["factor"] != "bench").items() if c > 1]; assert not _dup, _dup   # each clue enters once per word (15 Dec: I-PI-NA-MI-NA had the offering-object clue twice)
 _XO = J("x2c_list_outside") if _X2ON("LISTOUT") else {}
 _XE = J("x2e_fine_outside") if _X2ON("FINEOUT") else {}
+_XC = J("x2_combination")["person_or_title_share_post_hoc"]
 _ULW = {r["word"] for r in rows if r["factor"] == "unit list"}
 led = {}
 K1 = len(KINDS) - 1
@@ -139,6 +142,7 @@ for w in n:
         if _X2ON("FINEOUT") and r["factor"] == "list" and w not in _ULW:   # X2e (12 Dec): fine list rates outside unit lists
             _b = r["value"].replace(" (second round)", ""); _k = ("outside | round 2 raised: " if "second round" in r["value"] else "outside | round 1 ") + _b
             h = min(h, _XE.get(_k, {}).get("share", h))
+        if r["factor"] == "unit list" and not _os.environ.get("ULRATE") and not any(x["word"] == w and x["factor"] == "list" for x in rows): h = min(h, _XC["unit only"])   # 15 Dec: person or title in a unit list without a list vote (rule: rates on the items that receive the clue and no stronger one)
         h = min(max(h, .01), .99); used[r["kind"]].append(r["factor"])
         for k in KINDS: ll[k] += math.log2(h if k == r["kind"] else (1 - h) / K1)
     crows = [r for r in rows if r["word"] == w and r.get("coarse_only")]

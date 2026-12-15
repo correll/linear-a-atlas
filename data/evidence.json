@@ -3,14 +3,14 @@
   "word_types": 994,
   "with_evidence": 381,
   "with_fine_evidence": 306,
-  "rows": 583,
+  "rows": 582,
   "by_factor": {
    "anchor": 55,
    "usage": 55,
    "list": 156,
    "arithmetic": 1,
    "derivation": 1,
-   "findspot": 32,
+   "findspot": 31,
    "unit list": 86,
    "logogram": 20,
    "vessel name": 6,
@@ -19,19 +19,19 @@
    "people count": 21,
    "entry slot": 77
   },
-  "posterior_80": 130,
-  "posterior_90": 125,
+  "posterior_80": 129,
+  "posterior_90": 127,
   "two_or_more_factors": 72,
-  "conflicts": 34,
+  "conflicts": 38,
   "kinds_at_80": {
    "transaction": 9,
    "person": 80,
    "other": 25,
    "place": 10,
-   "religious": 6
+   "religious": 5
   },
-  "name_class_only_80": 27,
-  "something_at_80": 157,
+  "name_class_only_80": 21,
+  "something_at_80": 150,
   "probable_50_80": 168,
   "groups": 21,
   "individuals": 2
@@ -56,18 +56,18 @@
   "QE-RA₂-U": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.571,
+   "name_class": 0.538,
    "entry": null,
-   "posterior": 0.549,
-   "bits": 2.28,
+   "posterior": 0.567,
+   "bits": 2.39,
    "factors": [
     "list"
    ],
    "conflicts": [
     "transaction"
    ],
-   "label": "name",
-   "label_p": 0.571
+   "label": "person",
+   "label_p": 0.567
   },
   "KI-RO": {
    "uses": 16,
@@ -88,38 +88,38 @@
   "ZU-SU": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.717,
+   "name_class": 0.627,
    "entry": null,
-   "posterior": 0.553,
-   "bits": 2.31,
+   "posterior": 0.667,
+   "bits": 3.0,
    "factors": [
     "list"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.717
+   "label": "person",
+   "label_p": 0.667
   },
   "DI-DI-ZA-KE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.717,
+   "name_class": 0.627,
    "entry": null,
-   "posterior": 0.553,
-   "bits": 2.31,
+   "posterior": 0.667,
+   "bits": 3.0,
    "factors": [
     "list"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.717
+   "label": "person",
+   "label_p": 0.667
   },
   "KU-PA₃-NU": {
    "uses": 8,
    "kind": "person",
-   "name_class": 0.998,
+   "name_class": 0.994,
    "entry": null,
-   "posterior": 0.997,
-   "bits": 10.34,
+   "posterior": 0.988,
+   "bits": 8.39,
    "factors": [
     "anchor",
     "frequency",
@@ -128,7 +128,7 @@
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.997
+   "label_p": 0.988
   },
   "A-RA-NA-RE": {
    "uses": 1,
@@ -147,96 +147,96 @@
   "A-KA-RU": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.407,
+   "name_class": 0.241,
    "entry": null,
-   "posterior": 0.407,
-   "bits": 1.46,
+   "posterior": 0.241,
+   "bits": 0.34,
    "factors": [
     "usage"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.407
+   "label_p": 0.241
   },
   "KI-RE-TA-NA": {
    "uses": 4,
-   "kind": "place",
-   "name_class": 0.97,
+   "kind": "person",
+   "name_class": 0.559,
    "entry": null,
-   "posterior": 0.326,
-   "bits": 0.95,
+   "posterior": 0.298,
+   "bits": 0.76,
    "factors": [
-    "usage"
+    "list"
    ],
    "conflicts": [
-    "person"
+    "place"
    ],
    "label": "name",
-   "label_p": 0.97
+   "label_p": 0.559
   },
   "DI-NA": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "QE-RA₂-JA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "MU-RU": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "SI-TU-RA₂-RE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "MA-DI": {
    "uses": 6,
    "kind": "person",
-   "name_class": 0.998,
+   "name_class": 0.999,
    "entry": null,
-   "posterior": 0.749,
-   "bits": 3.57,
+   "posterior": 0.844,
+   "bits": 4.44,
    "factors": [
     "frequency",
     "list",
@@ -245,16 +245,16 @@
    "conflicts": [
     "transaction"
    ],
-   "label": "name",
-   "label_p": 0.998
+   "label": "person",
+   "label_p": 0.844
   },
   "KA-PA": {
    "uses": 6,
    "kind": "person",
-   "name_class": 0.773,
+   "name_class": 0.567,
    "entry": null,
-   "posterior": 0.354,
-   "bits": 1.13,
+   "posterior": 0.371,
+   "bits": 1.24,
    "factors": [
     "frequency",
     "list"
@@ -263,7 +263,7 @@
     "place"
    ],
    "label": "name",
-   "label_p": 0.773
+   "label_p": 0.567
   },
   "PI-TA-JA": {
    "uses": 1,
@@ -324,16 +324,16 @@
   "DA-QE-RA": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.67,
+   "name_class": 0.438,
    "entry": null,
-   "posterior": 0.67,
-   "bits": 3.02,
+   "posterior": 0.438,
+   "bits": 1.64,
    "factors": [
     "usage"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.67
+   "label": "person",
+   "label_p": 0.438
   },
   "QE-PI-TA": {
    "uses": 1,
@@ -354,95 +354,95 @@
    "kind": "person",
    "name_class": 0.987,
    "entry": null,
-   "posterior": 0.984,
-   "bits": 7.96,
+   "posterior": 0.977,
+   "bits": 7.4,
    "factors": [
     "anchor",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.984
+   "label_p": 0.977
   },
   "RA-TI-SE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "MA-RI-RE-I": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "DU-DA-MA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "DA-KI": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "SA-MA": {
    "uses": 4,
    "kind": "person",
-   "name_class": 0.815,
+   "name_class": 0.631,
    "entry": null,
-   "posterior": 0.463,
-   "bits": 1.78,
+   "posterior": 0.652,
+   "bits": 2.91,
    "factors": [
     "list"
    ],
    "conflicts": [
     "transaction"
    ],
-   "label": "name",
-   "label_p": 0.815
+   "label": "person",
+   "label_p": 0.652
   },
   "PA₃-NI-NA": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.726,
+   "name_class": 0.669,
    "entry": null,
-   "posterior": 0.443,
-   "bits": 1.67,
+   "posterior": 0.456,
+   "bits": 1.74,
    "factors": [
     "list"
    ],
@@ -450,58 +450,58 @@
     "transaction"
    ],
    "label": "name",
-   "label_p": 0.726
+   "label_p": 0.669
   },
   "I-RU-JA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.977,
+   "name_class": 0.96,
    "entry": "group",
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.977
+   "label_p": 0.96
   },
   "DU-JA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.977,
+   "name_class": 0.96,
    "entry": "group",
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.977
+   "label_p": 0.96
   },
   "TA-NA-TI": {
    "uses": 4,
    "kind": "person",
    "name_class": 0.987,
    "entry": "individual",
-   "posterior": 0.984,
-   "bits": 7.96,
+   "posterior": 0.977,
+   "bits": 7.4,
    "factors": [
     "anchor",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.984
+   "label_p": 0.977
   },
   "DA-RE": {
    "uses": 7,
    "kind": "person",
    "name_class": 1.0,
    "entry": "group",
-   "posterior": 0.985,
-   "bits": 8.08,
+   "posterior": 0.955,
+   "bits": 6.41,
    "factors": [
     "frequency",
     "list",
@@ -510,15 +510,15 @@
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.985
+   "label_p": 0.955
   },
   "TE-TU": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.999,
+   "name_class": 0.995,
    "entry": "individual",
-   "posterior": 0.997,
-   "bits": 10.25,
+   "posterior": 0.988,
+   "bits": 8.34,
    "factors": [
     "list",
     "unit list",
@@ -526,73 +526,73 @@
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.997
+   "label_p": 0.988
   },
   "*21F-TU-NE": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.67,
+   "name_class": 0.438,
    "entry": null,
-   "posterior": 0.67,
-   "bits": 3.02,
+   "posterior": 0.438,
+   "bits": 1.64,
    "factors": [
     "usage"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.67
+   "label": "person",
+   "label_p": 0.438
   },
   "JE-DI": {
    "uses": 4,
-   "kind": "place",
-   "name_class": 0.956,
+   "kind": "person",
+   "name_class": 0.823,
    "entry": null,
-   "posterior": 0.518,
-   "bits": 2.1,
+   "posterior": 0.369,
+   "bits": 1.23,
    "factors": [
-    "usage"
+    "list"
    ],
    "conflicts": [
-    "person"
+    "place"
    ],
    "label": "name",
-   "label_p": 0.956
+   "label_p": 0.823
   },
   "PA₃-KA-RA-TI": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "TE-*301": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.627,
    "entry": null,
-   "posterior": 0.772,
-   "bits": 3.76,
+   "posterior": 0.667,
+   "bits": 3.0,
    "factors": [
     "list"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.782
+   "label": "person",
+   "label_p": 0.667
   },
   "QA-*310-I": {
    "uses": 4,
    "kind": "person",
-   "name_class": 1.0,
+   "name_class": 0.999,
    "entry": null,
-   "posterior": 0.998,
-   "bits": 10.85,
+   "posterior": 0.992,
+   "bits": 8.95,
    "factors": [
     "list",
     "unit list",
@@ -600,7 +600,7 @@
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.998
+   "label_p": 0.992
   },
   "SI-KI-RA": {
    "uses": 1,
@@ -619,67 +619,67 @@
   "SU-PU₂-*188": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "PA₃-*188": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "PA-JA-RE": {
    "uses": 4,
    "kind": "person",
    "name_class": 0.987,
    "entry": null,
-   "posterior": 0.984,
-   "bits": 7.96,
+   "posterior": 0.977,
+   "bits": 7.4,
    "factors": [
     "anchor",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.984
+   "label_p": 0.977
   },
   "SA-RO": {
    "uses": 4,
    "kind": "place",
-   "name_class": 0.407,
+   "name_class": 0.241,
    "entry": null,
-   "posterior": 0.407,
-   "bits": 1.46,
+   "posterior": 0.241,
+   "bits": 0.34,
    "factors": [
     "usage"
    ],
    "conflicts": [],
    "label": "place",
-   "label_p": 0.407
+   "label_p": 0.241
   },
   "PA-DE": {
    "uses": 3,
    "kind": "person",
-   "name_class": 1.0,
+   "name_class": 0.999,
    "entry": null,
-   "posterior": 0.999,
-   "bits": 12.38,
+   "posterior": 0.997,
+   "bits": 10.23,
    "factors": [
     "list",
     "unit list",
@@ -687,15 +687,15 @@
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.999
+   "label_p": 0.997
   },
   "*306-TU": {
    "uses": 4,
    "kind": "person",
-   "name_class": 0.999,
+   "name_class": 0.997,
    "entry": null,
-   "posterior": 0.991,
-   "bits": 8.72,
+   "posterior": 0.971,
+   "bits": 7.05,
    "factors": [
     "list",
     "unit list",
@@ -703,15 +703,15 @@
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.991
+   "label_p": 0.971
   },
   "DI-NA-U": {
    "uses": 6,
    "kind": "person",
-   "name_class": 0.668,
+   "name_class": 0.734,
    "entry": null,
-   "posterior": 0.547,
-   "bits": 2.27,
+   "posterior": 0.523,
+   "bits": 2.13,
    "factors": [
     "unit list"
    ],
@@ -719,7 +719,7 @@
     "transaction"
    ],
    "label": "name",
-   "label_p": 0.668
+   "label_p": 0.734
   },
   "QE-PU": {
    "uses": 2,
@@ -738,10 +738,10 @@
   "*324-DI-RA": {
    "uses": 3,
    "kind": "person",
-   "name_class": 1.0,
+   "name_class": 0.999,
    "entry": null,
-   "posterior": 0.999,
-   "bits": 12.38,
+   "posterior": 0.997,
+   "bits": 10.23,
    "factors": [
     "list",
     "unit list",
@@ -749,44 +749,44 @@
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.999
+   "label_p": 0.997
   },
   "TA-I-AROM": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.668,
+   "name_class": 0.482,
    "entry": null,
-   "posterior": 0.407,
-   "bits": 1.46,
+   "posterior": 0.241,
+   "bits": 0.34,
    "factors": [
     "usage"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.668
+   "label": "person",
+   "label_p": 0.241
   },
   "A-RU": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.978,
+   "name_class": 0.995,
    "entry": null,
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.963,
+   "bits": 6.7,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.974
+   "label_p": 0.963
   },
   "KU-RO": {
    "uses": 37,
    "kind": "transaction",
    "name_class": 0.005,
    "entry": null,
-   "posterior": 0.997,
-   "bits": 10.52,
+   "posterior": 0.998,
+   "bits": 10.83,
    "factors": [
     "anchor",
     "arithmetic"
@@ -795,7 +795,7 @@
     "person"
    ],
    "label": "transaction",
-   "label_p": 0.997
+   "label_p": 0.998
   },
   "A-SI": {
    "uses": 1,
@@ -814,10 +814,10 @@
   "KU-NI-SU": {
    "uses": 5,
    "kind": "person",
-   "name_class": 0.924,
+   "name_class": 0.778,
    "entry": null,
-   "posterior": 0.566,
-   "bits": 2.38,
+   "posterior": 0.59,
+   "bits": 2.53,
    "factors": [
     "list"
    ],
@@ -825,21 +825,21 @@
     "place"
    ],
    "label": "name",
-   "label_p": 0.924
+   "label_p": 0.778
   },
   "U-*325-ZA": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.96,
+   "name_class": 0.918,
    "entry": "group",
-   "posterior": 0.407,
-   "bits": 1.46,
+   "posterior": 0.241,
+   "bits": 0.34,
    "factors": [
     "usage"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.96
+   "label_p": 0.918
   },
   "*305-RU": {
    "uses": 1,
@@ -860,8 +860,8 @@
    "kind": "person",
    "name_class": 1.0,
    "entry": "group",
-   "posterior": 0.997,
-   "bits": 10.25,
+   "posterior": 0.988,
+   "bits": 8.34,
    "factors": [
     "list",
     "unit list",
@@ -869,64 +869,64 @@
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.997
+   "label_p": 0.988
   },
   "ME-ZA": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.978,
+   "name_class": 0.991,
    "entry": null,
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.974
+   "label_p": 0.909
   },
   "U-TI": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.717,
+   "name_class": 0.627,
    "entry": null,
-   "posterior": 0.553,
-   "bits": 2.31,
+   "posterior": 0.667,
+   "bits": 3.0,
    "factors": [
     "list"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.717
+   "label": "person",
+   "label_p": 0.667
   },
   "TA-RI-NA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.717,
+   "name_class": 0.627,
    "entry": null,
-   "posterior": 0.553,
-   "bits": 2.31,
+   "posterior": 0.667,
+   "bits": 3.0,
    "factors": [
     "list"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.717
+   "label": "person",
+   "label_p": 0.667
   },
   "*312-TA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.717,
+   "name_class": 0.627,
    "entry": null,
-   "posterior": 0.553,
-   "bits": 2.31,
+   "posterior": 0.667,
+   "bits": 3.0,
    "factors": [
     "list"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.717
+   "label": "person",
+   "label_p": 0.667
   },
   "KA-SA-RU": {
    "uses": 1,
@@ -1001,16 +1001,16 @@
   "VIR+[?]-I": {
    "uses": 2,
    "kind": "place",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "DA-I": {
    "uses": 2,
@@ -1029,10 +1029,10 @@
   "RE-ZA": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.981,
+   "name_class": 0.978,
    "entry": "group",
-   "posterior": 0.566,
-   "bits": 2.38,
+   "posterior": 0.59,
+   "bits": 2.53,
    "factors": [
     "list"
    ],
@@ -1040,21 +1040,21 @@
     "transaction"
    ],
    "label": "name",
-   "label_p": 0.981
+   "label_p": 0.978
   },
   "TE-KI": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.717,
+   "name_class": 0.627,
    "entry": null,
-   "posterior": 0.553,
-   "bits": 2.31,
+   "posterior": 0.667,
+   "bits": 3.0,
    "factors": [
     "list"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.717
+   "label": "person",
+   "label_p": 0.667
   },
   "KU-ZU-NI": {
    "uses": 2,
@@ -1074,17 +1074,17 @@
   "DA-SI-*118": {
    "uses": 4,
    "kind": "person",
-   "name_class": 0.993,
+   "name_class": 0.951,
    "entry": "group",
-   "posterior": 0.773,
-   "bits": 3.76,
+   "posterior": 0.718,
+   "bits": 3.35,
    "factors": [
     "list",
     "usage"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.993
+   "label_p": 0.951
   },
   "I-DU-NE-SI": {
    "uses": 1,
@@ -1117,53 +1117,53 @@
   "U-*34-SI": {
    "uses": 3,
    "kind": "place",
-   "name_class": 0.67,
+   "name_class": 0.438,
    "entry": null,
-   "posterior": 0.67,
-   "bits": 3.02,
-   "factors": [
-    "usage"
-   ],
-   "conflicts": [],
-   "label": "name",
-   "label_p": 0.67
-  },
-  "KA-KU-PA": {
-   "uses": 3,
-   "kind": "place",
-   "name_class": 0.407,
-   "entry": null,
-   "posterior": 0.407,
-   "bits": 1.46,
+   "posterior": 0.438,
+   "bits": 1.64,
    "factors": [
     "usage"
    ],
    "conflicts": [],
    "label": "place",
-   "label_p": 0.407
+   "label_p": 0.438
+  },
+  "KA-KU-PA": {
+   "uses": 3,
+   "kind": "place",
+   "name_class": 0.241,
+   "entry": null,
+   "posterior": 0.241,
+   "bits": 0.34,
+   "factors": [
+    "usage"
+   ],
+   "conflicts": [],
+   "label": "place",
+   "label_p": 0.241
   },
   "SI-DA-RE": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.978,
+   "name_class": 0.995,
    "entry": null,
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.963,
+   "bits": 6.7,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.974
+   "label_p": 0.963
   },
   "SA-RA₂": {
    "uses": 20,
    "kind": "place",
-   "name_class": 0.999,
+   "name_class": 0.974,
    "entry": "group",
-   "posterior": 0.633,
-   "bits": 2.79,
+   "posterior": 0.428,
+   "bits": 1.58,
    "factors": [
     "usage"
    ],
@@ -1171,21 +1171,21 @@
     "person"
    ],
    "label": "name",
-   "label_p": 0.999
+   "label_p": 0.974
   },
   "KU-MA-JU": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "QE-KU-RE": {
    "uses": 1,
@@ -1204,16 +1204,16 @@
   "SA-RE-JU": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "KI-MA-RU": {
    "uses": 1,
@@ -1232,10 +1232,10 @@
   "MA-RU-ME": {
    "uses": 3,
    "kind": "other",
-   "name_class": 0.034,
+   "name_class": 0.016,
    "entry": null,
-   "posterior": 0.93,
-   "bits": 5.73,
+   "posterior": 0.947,
+   "bits": 6.15,
    "factors": [
     "logogram"
    ],
@@ -1243,15 +1243,15 @@
     "person"
    ],
    "label": "other",
-   "label_p": 0.93
+   "label_p": 0.947
   },
   "RU-NI": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -1264,8 +1264,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -1278,23 +1278,23 @@
    "kind": "person",
    "name_class": 0.991,
    "entry": null,
-   "posterior": 0.922,
-   "bits": 5.56,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.922
+   "label_p": 0.909
   },
   "ZU-JU-PU₂": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -1307,8 +1307,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -1333,16 +1333,16 @@
   "TA-TI": {
    "uses": 2,
    "kind": "place",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "RO-NI": {
    "uses": 1,
@@ -1375,24 +1375,24 @@
   "JA-*21F": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "VIR+KA-VIN": {
    "uses": 1,
    "kind": "other",
-   "name_class": 0.117,
+   "name_class": 0.092,
    "entry": null,
-   "posterior": 0.915,
-   "bits": 5.43,
+   "posterior": 0.92,
+   "bits": 5.53,
    "factors": [
     "logogram"
    ],
@@ -1400,21 +1400,21 @@
     "person"
    ],
    "label": "other",
-   "label_p": 0.915
+   "label_p": 0.92
   },
   "A-RU-DA-RA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "I-TA-JA": {
    "uses": 1,
@@ -1461,86 +1461,86 @@
   "RU-MA-TA": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "DI-JA-I": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "SA-*323-MI": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "KI-TA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "A-RE-DA-I": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "KA-DU-MA-NE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "*410-VS": {
    "uses": 1,
@@ -1701,88 +1701,88 @@
    "kind": "person",
    "name_class": 0.987,
    "entry": null,
-   "posterior": 0.984,
-   "bits": 7.96,
+   "posterior": 0.977,
+   "bits": 7.4,
    "factors": [
     "anchor",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.984
+   "label_p": 0.977
   },
   "TI-DU-NI": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.978,
+   "name_class": 0.995,
    "entry": null,
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.963,
+   "bits": 6.7,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.974
+   "label_p": 0.963
   },
   "SI-RA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.978,
+   "name_class": 0.995,
    "entry": null,
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.963,
+   "bits": 6.7,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.974
+   "label_p": 0.963
   },
   "TU-SU-PU₂": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.978,
+   "name_class": 0.995,
    "entry": null,
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.963,
+   "bits": 6.7,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.974
+   "label_p": 0.963
   },
   "A-SE": {
    "uses": 4,
    "kind": "place",
-   "name_class": 0.67,
+   "name_class": 0.438,
    "entry": null,
-   "posterior": 0.67,
-   "bits": 3.02,
+   "posterior": 0.438,
+   "bits": 1.64,
    "factors": [
     "usage"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.67
+   "label": "place",
+   "label_p": 0.438
   },
   "RI-SU-MA": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "A-DU": {
    "uses": 10,
@@ -1833,55 +1833,55 @@
   "KI-RE-TA₂": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.995,
+   "name_class": 0.991,
    "entry": null,
-   "posterior": 0.952,
-   "bits": 6.31,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.952
+   "label_p": 0.909
   },
   "QE-KA": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.995,
+   "name_class": 0.991,
    "entry": null,
-   "posterior": 0.952,
-   "bits": 6.31,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.952
+   "label_p": 0.909
   },
   "RE-DI-SE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.995,
+   "name_class": 0.991,
    "entry": null,
-   "posterior": 0.952,
-   "bits": 6.31,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.952
+   "label_p": 0.909
   },
   "SA-RU": {
    "uses": 6,
    "kind": "person",
-   "name_class": 1.0,
+   "name_class": 0.999,
    "entry": null,
-   "posterior": 0.998,
-   "bits": 10.85,
+   "posterior": 0.992,
+   "bits": 8.95,
    "factors": [
     "list",
     "unit list",
@@ -1889,7 +1889,7 @@
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.998
+   "label_p": 0.992
   },
   "DI-DE-RU": {
    "uses": 3,
@@ -1922,10 +1922,10 @@
   "DA-ME": {
    "uses": 4,
    "kind": "person",
-   "name_class": 0.995,
+   "name_class": 0.981,
    "entry": null,
-   "posterior": 0.565,
-   "bits": 2.38,
+   "posterior": 0.636,
+   "bits": 2.81,
    "factors": [
     "list"
    ],
@@ -1933,135 +1933,135 @@
     "place"
    ],
    "label": "name",
-   "label_p": 0.995
+   "label_p": 0.981
   },
   "MI-NU-TE": {
    "uses": 4,
-   "kind": "transaction",
-   "name_class": 0.688,
+   "kind": "person",
+   "name_class": 0.718,
    "entry": null,
-   "posterior": 0.436,
-   "bits": 1.63,
+   "posterior": 0.501,
+   "bits": 2.01,
    "factors": [
-    "usage"
+    "list"
    ],
    "conflicts": [
-    "person"
+    "transaction"
    ],
    "label": "name",
-   "label_p": 0.688
+   "label_p": 0.718
   },
   "PI-TA-KE-SI": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.991,
    "entry": null,
-   "posterior": 0.922,
-   "bits": 5.56,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.922
+   "label_p": 0.909
   },
   "JA-RE-MI": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.991,
    "entry": null,
-   "posterior": 0.922,
-   "bits": 5.56,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.922
+   "label_p": 0.909
   },
   "DI-KI-SE": {
    "uses": 2,
    "kind": "person",
    "name_class": 0.991,
    "entry": null,
-   "posterior": 0.922,
-   "bits": 5.56,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.922
+   "label_p": 0.909
   },
   "QE-SU-PU": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.991,
    "entry": null,
-   "posterior": 0.922,
-   "bits": 5.56,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.922
+   "label_p": 0.909
   },
   "KU-RU-KU": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.987,
    "entry": null,
-   "posterior": 0.984,
-   "bits": 7.96,
+   "posterior": 0.977,
+   "bits": 7.4,
    "factors": [
     "anchor",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.984
+   "label_p": 0.977
   },
   "A-RA": {
    "uses": 3,
    "kind": "transaction",
-   "name_class": 0.198,
+   "name_class": 0.253,
    "entry": null,
-   "posterior": 0.407,
-   "bits": 1.46,
+   "posterior": 0.241,
+   "bits": 0.34,
    "factors": [
     "usage"
    ],
    "conflicts": [],
    "label": "transaction",
-   "label_p": 0.407
+   "label_p": 0.241
   },
   "A-TU": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.991,
    "entry": null,
-   "posterior": 0.922,
-   "bits": 5.56,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.922
+   "label_p": 0.909
   },
   "KI-KI-NA": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.717,
    "entry": null,
-   "posterior": 0.652,
-   "bits": 2.91,
+   "posterior": 0.606,
+   "bits": 2.62,
    "factors": [
     "list"
    ],
@@ -2074,60 +2074,60 @@
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "KA-JU": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "SA-MA-RO": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.987,
    "entry": null,
-   "posterior": 0.984,
-   "bits": 7.96,
+   "posterior": 0.977,
+   "bits": 7.4,
    "factors": [
     "anchor",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.984
+   "label_p": 0.977
   },
   "DA-TA-RE": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "I-KA": {
    "uses": 2,
@@ -2146,10 +2146,10 @@
   "TE-RI": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.668,
+   "name_class": 0.734,
    "entry": null,
-   "posterior": 0.547,
-   "bits": 2.27,
+   "posterior": 0.523,
+   "bits": 2.13,
    "factors": [
     "unit list"
    ],
@@ -2157,57 +2157,57 @@
     "transaction"
    ],
    "label": "name",
-   "label_p": 0.668
+   "label_p": 0.734
   },
   "GRA-PA₃": {
    "uses": 1,
    "kind": "place",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "DI-RI-NA": {
    "uses": 2,
    "kind": "place",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "KI-DI-NI": {
    "uses": 1,
    "kind": "place",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "I-GRA+PA": {
    "uses": 3,
    "kind": "place",
-   "name_class": 0.924,
+   "name_class": 0.778,
    "entry": null,
-   "posterior": 0.566,
-   "bits": 2.38,
+   "posterior": 0.59,
+   "bits": 2.53,
    "factors": [
     "list"
    ],
@@ -2215,7 +2215,7 @@
     "person"
    ],
    "label": "name",
-   "label_p": 0.924
+   "label_p": 0.778
   },
   "QA-QA-RU": {
    "uses": 3,
@@ -2234,38 +2234,38 @@
   "DE-JU-KU": {
    "uses": 1,
    "kind": "place",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "O-TI": {
    "uses": 1,
    "kind": "place",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "*406-VS": {
    "uses": 1,
    "kind": "other",
-   "name_class": 0.117,
+   "name_class": 0.092,
    "entry": null,
-   "posterior": 0.915,
-   "bits": 5.43,
+   "posterior": 0.92,
+   "bits": 5.53,
    "factors": [
     "logogram"
    ],
@@ -2273,7 +2273,7 @@
     "place"
    ],
    "label": "other",
-   "label_p": 0.915
+   "label_p": 0.92
   },
   "PA-SE-JA": {
    "uses": 3,
@@ -2294,8 +2294,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -2306,10 +2306,10 @@
   "PA-TA-NE": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.999,
+   "name_class": 0.995,
    "entry": null,
-   "posterior": 0.997,
-   "bits": 10.25,
+   "posterior": 0.988,
+   "bits": 8.34,
    "factors": [
     "list",
     "unit list",
@@ -2317,15 +2317,15 @@
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.997
+   "label_p": 0.988
   },
   "DE-DI": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -2338,8 +2338,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -2392,89 +2392,89 @@
   "RU-SA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "*323-*317": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.991,
    "entry": null,
-   "posterior": 0.922,
-   "bits": 5.56,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.922
+   "label_p": 0.909
   },
   "PI-TA-RA": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.991,
    "entry": null,
-   "posterior": 0.922,
-   "bits": 5.56,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.922
+   "label_p": 0.909
   },
   "*323-*344": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.991,
    "entry": null,
-   "posterior": 0.922,
-   "bits": 5.56,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.922
+   "label_p": 0.909
   },
   "TE-NI": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "KA-NU-TI": {
    "uses": 1,
    "kind": "place",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "PA-I-TO": {
    "uses": 2,
@@ -2493,58 +2493,58 @@
   "NA-TI": {
    "uses": 1,
    "kind": "place",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "DI-RE-DI-NA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "RO-KE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "KA-RI-*310-I": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "MA-ZU": {
    "uses": 1,
@@ -2619,58 +2619,58 @@
   "KU-PA": {
    "uses": 4,
    "kind": "transaction",
-   "name_class": 0.198,
+   "name_class": 0.253,
    "entry": null,
-   "posterior": 0.407,
-   "bits": 1.46,
+   "posterior": 0.241,
+   "bits": 0.34,
    "factors": [
     "usage"
    ],
    "conflicts": [],
    "label": "transaction",
-   "label_p": 0.407
+   "label_p": 0.241
   },
   "RI-TA-MA-NU-WI": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "NA-*21F-NE-MI-NA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "SE-KU-TU": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "PA-RA-NE": {
    "uses": 2,
@@ -2689,86 +2689,86 @@
   "KA-PO-RU": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "NU-WI": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "DU-PA₃-NA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "KU-RU-MA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "*306-TU-JA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "A-I": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "KU-PA-JA": {
    "uses": 1,
@@ -2831,53 +2831,53 @@
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "MI-TU": {
    "uses": 2,
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "KU-RA-MU": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "MA-RU": {
    "uses": 1,
    "kind": "other",
    "name_class": 0.693,
    "entry": null,
-   "posterior": 0.58,
-   "bits": 2.47,
+   "posterior": 0.625,
+   "bits": 2.74,
    "factors": [
     "logogram"
    ],
@@ -2892,149 +2892,149 @@
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "U-DI-MI": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "MI-RU-TA-RA-RE": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "TE-JA-RE": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.987,
    "entry": null,
-   "posterior": 0.984,
-   "bits": 7.96,
+   "posterior": 0.977,
+   "bits": 7.4,
    "factors": [
     "anchor",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.984
+   "label_p": 0.977
   },
   "NA-DA-RE": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "KU-KU-DA-RA": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.987,
    "entry": null,
-   "posterior": 0.984,
-   "bits": 7.96,
+   "posterior": 0.977,
+   "bits": 7.4,
    "factors": [
     "anchor",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.984
+   "label_p": 0.977
   },
   "KO-SA-I-TI": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "DA-MI-NU": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "DA-NE-KU-TI": {
    "uses": 1,
    "kind": "person",
    "name_class": 0.978,
    "entry": null,
-   "posterior": 0.928,
-   "bits": 5.7,
+   "posterior": 0.914,
+   "bits": 5.41,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.928
+   "label_p": 0.914
   },
   "A-RI-SU": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.8,
+   "name_class": 0.571,
    "entry": null,
-   "posterior": 0.4,
-   "bits": 1.42,
+   "posterior": 0.312,
+   "bits": 0.86,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.8
+   "label_p": 0.571
   },
   "RI-RU-MA": {
    "uses": 1,
@@ -3053,129 +3053,129 @@
   "RI-MI-SI": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "KO-JA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "JA-*345": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "*327-JU": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "U-DE-ZA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.717,
+   "name_class": 0.627,
    "entry": null,
-   "posterior": 0.553,
-   "bits": 2.31,
+   "posterior": 0.667,
+   "bits": 3.0,
    "factors": [
     "list"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.717
+   "label": "person",
+   "label_p": 0.667
   },
   "JA-MI-DA-RE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.978,
+   "name_class": 0.995,
    "entry": null,
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.963,
+   "bits": 6.7,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.974
+   "label_p": 0.963
   },
   "KU-DA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.717,
+   "name_class": 0.627,
    "entry": null,
-   "posterior": 0.553,
-   "bits": 2.31,
+   "posterior": 0.667,
+   "bits": 3.0,
    "factors": [
     "list"
    ],
    "conflicts": [],
-   "label": "name",
-   "label_p": 0.717
+   "label": "person",
+   "label_p": 0.667
   },
   "*306-KI-TA₂": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.969,
+   "name_class": 0.96,
    "entry": "group",
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.969
+   "label_p": 0.96
   },
   "A-RA-JU-U-DE-ZA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.969,
+   "name_class": 0.96,
    "entry": "group",
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.969
+   "label_p": 0.96
   },
   "PO-TO-KU-RO": {
    "uses": 2,
@@ -3249,17 +3249,17 @@
   },
   "*188-DU": {
    "uses": 3,
-   "kind": "person",
-   "name_class": 0.56,
+   "kind": "place",
+   "name_class": 0.391,
    "entry": null,
-   "posterior": 0.303,
-   "bits": 0.8,
-   "factors": [
-    "usage"
+   "posterior": 0.205,
+   "bits": 0.04,
+   "factors": [],
+   "conflicts": [
+    "person"
    ],
-   "conflicts": [],
-   "label": "name",
-   "label_p": 0.56
+   "label": "place",
+   "label_p": 0.205
   },
   "TU-PA-DI-DA": {
    "uses": 1,
@@ -3308,8 +3308,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -3322,8 +3322,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -3334,53 +3334,53 @@
   "U-*49": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.995,
+   "name_class": 0.991,
    "entry": null,
-   "posterior": 0.952,
-   "bits": 6.31,
+   "posterior": 0.909,
+   "bits": 5.31,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.952
+   "label_p": 0.909
   },
   "A-RI": {
    "uses": 3,
-   "kind": "transaction",
-   "name_class": 0.232,
+   "kind": "person",
+   "name_class": 0.273,
    "entry": null,
-   "posterior": 0.303,
-   "bits": 0.8,
-   "factors": [
-    "usage"
+   "posterior": 0.205,
+   "bits": 0.04,
+   "factors": [],
+   "conflicts": [
+    "transaction"
    ],
-   "conflicts": [],
-   "label": "transaction",
-   "label_p": 0.303
+   "label": "person",
+   "label_p": 0.205
   },
   "DA-KA": {
    "uses": 5,
    "kind": "transaction",
-   "name_class": 0.198,
+   "name_class": 0.253,
    "entry": null,
-   "posterior": 0.407,
-   "bits": 1.46,
+   "posterior": 0.241,
+   "bits": 0.34,
    "factors": [
     "usage"
    ],
    "conflicts": [],
    "label": "transaction",
-   "label_p": 0.407
+   "label_p": 0.241
   },
   "I-RA₂": {
    "uses": 8,
    "kind": "transaction",
-   "name_class": 0.198,
+   "name_class": 0.253,
    "entry": null,
-   "posterior": 0.43,
-   "bits": 1.59,
+   "posterior": 0.259,
+   "bits": 0.48,
    "factors": [
     "usage"
    ],
@@ -3388,15 +3388,15 @@
     "person"
    ],
    "label": "transaction",
-   "label_p": 0.43
+   "label_p": 0.259
   },
   "SI-KA": {
    "uses": 6,
    "kind": "transaction",
-   "name_class": 0.198,
+   "name_class": 0.253,
    "entry": null,
-   "posterior": 0.43,
-   "bits": 1.59,
+   "posterior": 0.259,
+   "bits": 0.48,
    "factors": [
     "usage"
    ],
@@ -3404,7 +3404,7 @@
     "person"
    ],
    "label": "transaction",
-   "label_p": 0.43
+   "label_p": 0.259
   },
   "SI-TU": {
    "uses": 2,
@@ -3437,10 +3437,10 @@
   "*304+PA-CYP+D": {
    "uses": 3,
    "kind": "other",
-   "name_class": 0.015,
+   "name_class": 0.016,
    "entry": null,
-   "posterior": 0.872,
-   "bits": 4.77,
+   "posterior": 0.926,
+   "bits": 5.63,
    "factors": [
     "logogram"
    ],
@@ -3448,7 +3448,7 @@
     "transaction"
    ],
    "label": "other",
-   "label_p": 0.872
+   "label_p": 0.926
   },
   "CYP+D-*304+PA": {
    "uses": 1,
@@ -3564,16 +3564,16 @@
   "JA-SA": {
    "uses": 4,
    "kind": "religious",
-   "name_class": 0.11,
+   "name_class": 0.187,
    "entry": null,
-   "posterior": 0.67,
-   "bits": 3.02,
+   "posterior": 0.438,
+   "bits": 1.64,
    "factors": [
     "usage"
    ],
    "conflicts": [],
    "label": "religious",
-   "label_p": 0.67
+   "label_p": 0.438
   },
   "SA-RA-ME": {
    "uses": 1,
@@ -3676,17 +3676,17 @@
   "*21F-*118": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.941,
+   "name_class": 0.823,
    "entry": null,
-   "posterior": 0.892,
-   "bits": 5.04,
+   "posterior": 0.736,
+   "bits": 3.48,
    "factors": [
     "list",
     "usage"
    ],
    "conflicts": [],
-   "label": "person",
-   "label_p": 0.892
+   "label": "name",
+   "label_p": 0.823
   },
   "KU-NI-TE": {
    "uses": 1,
@@ -3705,30 +3705,30 @@
   "NA-KI": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "*86-RO": {
    "uses": 4,
    "kind": "transaction",
-   "name_class": 0.198,
+   "name_class": 0.253,
    "entry": null,
-   "posterior": 0.407,
-   "bits": 1.46,
+   "posterior": 0.241,
+   "bits": 0.34,
    "factors": [
     "usage"
    ],
    "conflicts": [],
    "label": "transaction",
-   "label_p": 0.407
+   "label_p": 0.241
   },
   "*417-VS": {
    "uses": 2,
@@ -3747,10 +3747,10 @@
   "*411-VS": {
    "uses": 15,
    "kind": "other",
-   "name_class": 0.016,
+   "name_class": 0.017,
    "entry": null,
-   "posterior": 0.934,
-   "bits": 5.82,
+   "posterior": 0.951,
+   "bits": 6.28,
    "factors": [
     "logogram"
    ],
@@ -3759,15 +3759,15 @@
     "transaction"
    ],
    "label": "other",
-   "label_p": 0.934
+   "label_p": 0.951
   },
   "*409-VS": {
    "uses": 5,
    "kind": "other",
-   "name_class": 0.015,
+   "name_class": 0.016,
    "entry": null,
-   "posterior": 0.872,
-   "bits": 4.77,
+   "posterior": 0.926,
+   "bits": 5.63,
    "factors": [
     "logogram"
    ],
@@ -3775,15 +3775,15 @@
     "transaction"
    ],
    "label": "other",
-   "label_p": 0.872
+   "label_p": 0.926
   },
   "*408-VS": {
    "uses": 4,
    "kind": "other",
-   "name_class": 0.016,
+   "name_class": 0.017,
    "entry": null,
-   "posterior": 0.93,
-   "bits": 5.73,
+   "posterior": 0.947,
+   "bits": 6.15,
    "factors": [
     "logogram"
    ],
@@ -3791,7 +3791,7 @@
     "transaction"
    ],
    "label": "other",
-   "label_p": 0.93
+   "label_p": 0.947
   },
   "*810-PI-KA": {
    "uses": 1,
@@ -3923,31 +3923,31 @@
   },
   "A-MA": {
    "uses": 3,
-   "kind": "religious",
-   "name_class": 0.232,
+   "kind": "person",
+   "name_class": 0.273,
    "entry": null,
-   "posterior": 0.303,
-   "bits": 0.8,
-   "factors": [
-    "usage"
+   "posterior": 0.205,
+   "bits": 0.04,
+   "factors": [],
+   "conflicts": [
+    "religious"
    ],
-   "conflicts": [],
-   "label": "religious",
-   "label_p": 0.303
+   "label": "person",
+   "label_p": 0.205
   },
   "A-JA": {
    "uses": 3,
-   "kind": "transaction",
-   "name_class": 0.232,
+   "kind": "person",
+   "name_class": 0.273,
    "entry": null,
-   "posterior": 0.303,
-   "bits": 0.8,
-   "factors": [
-    "usage"
+   "posterior": 0.205,
+   "bits": 0.04,
+   "factors": [],
+   "conflicts": [
+    "transaction"
    ],
-   "conflicts": [],
-   "label": "transaction",
-   "label_p": 0.303
+   "label": "person",
+   "label_p": 0.205
   },
   "*404-VS": {
    "uses": 1,
@@ -4022,16 +4022,16 @@
   "E-KA": {
    "uses": 1,
    "kind": "place",
-   "name_class": 0.969,
+   "name_class": 0.96,
    "entry": "group",
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.969
+   "label_p": 0.96
   },
   "RU-PI-*305-MI": {
    "uses": 1,
@@ -4136,8 +4136,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4150,8 +4150,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4164,8 +4164,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4178,8 +4178,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4206,8 +4206,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4218,17 +4218,17 @@
   "SU-KI-RI-TA": {
    "uses": 1,
    "kind": "place",
-   "name_class": 0.98,
+   "name_class": 0.975,
    "entry": null,
-   "posterior": 0.985,
-   "bits": 8.03,
+   "posterior": 0.981,
+   "bits": 7.7,
    "factors": [
     "anchor",
     "derivation"
    ],
    "conflicts": [],
    "label": "place",
-   "label_p": 0.985
+   "label_p": 0.981
   },
   "NE-TI": {
    "uses": 1,
@@ -4263,8 +4263,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4277,8 +4277,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4291,8 +4291,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4305,8 +4305,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4319,8 +4319,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4333,8 +4333,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4347,8 +4347,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4361,8 +4361,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4375,8 +4375,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4389,8 +4389,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4403,8 +4403,8 @@
    "kind": "person",
    "name_class": 0.731,
    "entry": null,
-   "posterior": 0.634,
-   "bits": 2.79,
+   "posterior": 0.539,
+   "bits": 2.23,
    "factors": [
     "unit list"
    ],
@@ -4443,16 +4443,16 @@
   "I-PI-NA-MI-NA": {
    "uses": 2,
    "kind": "religious",
-   "name_class": 0.058,
+   "name_class": 0.148,
    "entry": null,
-   "posterior": 0.862,
-   "bits": 4.65,
+   "posterior": 0.556,
+   "bits": 2.32,
    "factors": [
     "findspot"
    ],
    "conflicts": [],
    "label": "religious",
-   "label_p": 0.862
+   "label_p": 0.556
   },
   "A-TA-I-*301-WA-E": {
    "uses": 1,
@@ -4835,16 +4835,16 @@
   "JA-TO-JA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "A-TI-RU": {
    "uses": 1,
@@ -4863,102 +4863,102 @@
   "JA-PA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "TU-ME-SE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "QE-SI-ZU-E": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "*28B-NU-MA-RE": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.986,
+   "name_class": 0.945,
    "entry": null,
-   "posterior": 0.973,
-   "bits": 7.17,
+   "posterior": 0.912,
+   "bits": 5.38,
    "factors": [
     "list",
     "usage"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.973
+   "label_p": 0.912
   },
   "SI-PI-KI": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.986,
+   "name_class": 0.945,
    "entry": null,
-   "posterior": 0.973,
-   "bits": 7.17,
+   "posterior": 0.912,
+   "bits": 5.38,
    "factors": [
     "list",
     "usage"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.973
+   "label_p": 0.912
   },
   "E-*82": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "KA-DI": {
    "uses": 2,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "SA-MI-DA-E": {
    "uses": 2,
@@ -4977,59 +4977,59 @@
   "A-TA-RE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "TA-I-NU-MA-PA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "MA-KA-I-SE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "DA-I-PI-TA": {
    "uses": 2,
    "kind": "person",
    "name_class": 0.987,
    "entry": null,
-   "posterior": 0.984,
-   "bits": 7.96,
+   "posterior": 0.977,
+   "bits": 7.4,
    "factors": [
     "anchor",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.984
+   "label_p": 0.977
   },
   "KA-I-RO": {
    "uses": 1,
@@ -5048,16 +5048,16 @@
   "RO-SI-RA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "A-TA-NA": {
    "uses": 1,
@@ -5076,16 +5076,16 @@
   "MA-JU": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "WI-RA-RE-MI-TE": {
    "uses": 1,
@@ -5118,70 +5118,70 @@
   "A-KU-MI-NA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.978,
+   "name_class": 0.995,
    "entry": null,
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.963,
+   "bits": 6.7,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.974
+   "label_p": 0.963
   },
   "A-TA-NA-TE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.978,
+   "name_class": 0.995,
    "entry": null,
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.963,
+   "bits": 6.7,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.974
+   "label_p": 0.963
   },
   "A-MI-DA-U": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.978,
+   "name_class": 0.995,
    "entry": null,
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.963,
+   "bits": 6.7,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.974
+   "label_p": 0.963
   },
   "A-DU-KU-MI-NA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.978,
+   "name_class": 0.995,
    "entry": null,
-   "posterior": 0.974,
-   "bits": 7.23,
+   "posterior": 0.963,
+   "bits": 6.7,
    "factors": [
     "list",
     "unit list"
    ],
    "conflicts": [],
    "label": "person",
-   "label_p": 0.974
+   "label_p": 0.963
   },
   "DU-RE-ZA-SE": {
    "uses": 3,
    "kind": "person",
-   "name_class": 0.924,
+   "name_class": 0.778,
    "entry": null,
-   "posterior": 0.566,
-   "bits": 2.38,
+   "posterior": 0.59,
+   "bits": 2.53,
    "factors": [
     "list"
    ],
@@ -5189,133 +5189,133 @@
     "place"
    ],
    "label": "name",
-   "label_p": 0.924
+   "label_p": 0.778
   },
   "WA-*362": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "MA-ZA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "MA-KI-DE-TE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "A-DE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "A-MI-TA": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "RA₂-RO-RE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "KA-KU-NE-TE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.782,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.533,
-   "bits": 2.19,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.782
+   "label_p": 0.665
   },
   "ME-KI-DI": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "PU-NI-KA-*363": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "QA-TI-JU": {
    "uses": 1,
@@ -5334,44 +5334,44 @@
   "KU-PI": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "TU-MI-TI-ZA-SE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "PA-NU-QE": {
    "uses": 1,
    "kind": "person",
-   "name_class": 0.723,
+   "name_class": 0.665,
    "entry": null,
-   "posterior": 0.503,
-   "bits": 2.02,
+   "posterior": 0.472,
+   "bits": 1.84,
    "factors": [
     "list"
    ],
    "conflicts": [],
    "label": "name",
-   "label_p": 0.723
+   "label_p": 0.665
   },
   "I-TI-NI-SA": {
    "uses": 1,
@@ -6098,8 +6098,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.805,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6108,8 +6108,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.855,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6118,8 +6118,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.541,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6128,8 +6128,8 @@
    "factor": "usage",
    "kind": "place",
    "value": 0.665,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6138,8 +6138,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.729,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6148,8 +6148,8 @@
    "factor": "usage",
    "kind": "place",
    "value": 0.451,
-   "hit_rate": 0.303,
-   "bits": 0.8,
+   "hit_rate": 0.18,
+   "bits": -0.19,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6158,8 +6158,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.73,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6168,8 +6168,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.606,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6178,8 +6178,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.517,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6188,8 +6188,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.773,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6198,8 +6198,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.895,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6208,8 +6208,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.738,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6218,8 +6218,8 @@
    "factor": "usage",
    "kind": "place",
    "value": 0.806,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6228,8 +6228,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.909,
-   "hit_rate": 0.899,
-   "bits": 5.15,
+   "hit_rate": 0.744,
+   "bits": 3.54,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6238,8 +6238,8 @@
    "factor": "usage",
    "kind": "place",
    "value": 0.621,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6248,8 +6248,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.904,
-   "hit_rate": 0.899,
-   "bits": 5.15,
+   "hit_rate": 0.744,
+   "bits": 3.54,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6258,8 +6258,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.884,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6268,8 +6268,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.519,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6278,8 +6278,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.904,
-   "hit_rate": 0.899,
-   "bits": 5.15,
+   "hit_rate": 0.744,
+   "bits": 3.54,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6288,8 +6288,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.616,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6298,8 +6298,8 @@
    "factor": "usage",
    "kind": "place",
    "value": 0.579,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6308,8 +6308,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.68,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6318,8 +6318,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.886,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6328,8 +6328,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.602,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6338,8 +6338,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.68,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6348,8 +6348,8 @@
    "factor": "usage",
    "kind": "place",
    "value": 0.702,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6358,8 +6358,8 @@
    "factor": "usage",
    "kind": "place",
    "value": 0.605,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6368,8 +6368,8 @@
    "factor": "usage",
    "kind": "place",
    "value": 0.748,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6378,8 +6378,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.569,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6388,8 +6388,8 @@
    "factor": "usage",
    "kind": "place",
    "value": 0.843,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6398,8 +6398,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.991,
-   "hit_rate": 0.899,
-   "bits": 5.15,
+   "hit_rate": 0.744,
+   "bits": 3.54,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6408,8 +6408,8 @@
    "factor": "usage",
    "kind": "place",
    "value": 0.549,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6418,8 +6418,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.726,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6428,8 +6428,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.509,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6438,8 +6438,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.6,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6448,8 +6448,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.68,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6458,8 +6458,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.884,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6468,8 +6468,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.659,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6478,8 +6478,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.372,
-   "hit_rate": 0.303,
-   "bits": 0.8,
+   "hit_rate": 0.18,
+   "bits": -0.19,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6488,8 +6488,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.471,
-   "hit_rate": 0.303,
-   "bits": 0.8,
+   "hit_rate": 0.18,
+   "bits": -0.19,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6498,8 +6498,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.628,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6508,8 +6508,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.628,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6518,8 +6518,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.628,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6528,8 +6528,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.805,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6538,8 +6538,8 @@
    "factor": "usage",
    "kind": "religious",
    "value": 0.705,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6548,8 +6548,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.711,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6558,8 +6558,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.628,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6568,8 +6568,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.628,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6578,8 +6578,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.79,
-   "hit_rate": 0.67,
-   "bits": 3.02,
+   "hit_rate": 0.438,
+   "bits": 1.64,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6588,8 +6588,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.628,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6598,8 +6598,8 @@
    "factor": "usage",
    "kind": "religious",
    "value": 0.362,
-   "hit_rate": 0.303,
-   "bits": 0.8,
+   "hit_rate": 0.18,
+   "bits": -0.19,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6608,8 +6608,8 @@
    "factor": "usage",
    "kind": "transaction",
    "value": 0.358,
-   "hit_rate": 0.303,
-   "bits": 0.8,
+   "hit_rate": 0.18,
+   "bits": -0.19,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6618,8 +6618,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.938,
-   "hit_rate": 0.899,
-   "bits": 5.15,
+   "hit_rate": 0.744,
+   "bits": 3.54,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6628,8 +6628,8 @@
    "factor": "usage",
    "kind": "person",
    "value": 0.904,
-   "hit_rate": 0.899,
-   "bits": 5.15,
+   "hit_rate": 0.744,
+   "bits": 3.54,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6638,8 +6638,8 @@
    "factor": "usage",
    "kind": "place",
    "value": 0.677,
-   "hit_rate": 0.407,
-   "bits": 1.46,
+   "hit_rate": 0.241,
+   "bits": 0.34,
    "assumed": false,
    "note": "share of 2,000 fits; hit rate from Linear B"
   },
@@ -6647,29 +6647,29 @@
    "word": "ZU-SU",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "DI-DI-ZA-KE",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "DI-NA",
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6678,8 +6678,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6688,8 +6688,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6698,8 +6698,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6717,89 +6717,89 @@
    "word": "RA-TI-SE",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "MA-RI-RE-I",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "DU-DA-MA",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "DA-KI",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "SA-MA",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "PA₃-NI-NA",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "I-RU-JA",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "DU-JA",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "DA-RE",
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6807,39 +6807,39 @@
    "word": "TE-TU",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "JE-DI",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "PA₃-KA-RA-TI",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "TE-*301",
    "factor": "list",
    "kind": "person",
    "value": "2 votes, unanimous",
-   "hit_rate": 0.833,
-   "bits": 4.32,
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6848,8 +6848,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6858,8 +6858,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, mixed",
-   "hit_rate": 0.4,
-   "bits": 1.42,
+   "hit_rate": 0.387,
+   "bits": 1.34,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6868,8 +6868,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6878,8 +6878,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6888,8 +6888,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6897,39 +6897,39 @@
    "word": "U-TI",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "TA-RI-NA",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "*312-TA",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "KU-MA-JU",
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6938,8 +6938,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6948,8 +6948,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6958,8 +6958,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, mixed",
-   "hit_rate": 0.4,
-   "bits": 1.42,
+   "hit_rate": 0.387,
+   "bits": 1.34,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6968,8 +6968,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6978,8 +6978,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -6987,19 +6987,19 @@
    "word": "RU-MA-TA",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "DI-JA-I",
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7008,8 +7008,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7018,8 +7018,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7028,8 +7028,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7038,8 +7038,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7047,89 +7047,89 @@
    "word": "TI-DU-NI",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "SI-RA",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "A-RU",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "TU-SU-PU₂",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "KI-RE-TA₂",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "QE-KA",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "ME-ZA",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "RE-DI-SE",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "KU-NI-SU",
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7138,8 +7138,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7158,8 +7158,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7168,8 +7168,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7178,8 +7178,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7188,8 +7188,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7198,8 +7198,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7208,8 +7208,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7218,8 +7218,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7228,8 +7228,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7238,8 +7238,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7248,8 +7248,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7258,8 +7258,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7268,8 +7268,8 @@
    "factor": "list",
    "kind": "place",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7278,8 +7278,8 @@
    "factor": "list",
    "kind": "place",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7288,8 +7288,8 @@
    "factor": "list",
    "kind": "place",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7298,8 +7298,8 @@
    "factor": "list",
    "kind": "place",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7308,8 +7308,8 @@
    "factor": "list",
    "kind": "place",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7318,8 +7318,8 @@
    "factor": "list",
    "kind": "place",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7328,8 +7328,8 @@
    "factor": "list",
    "kind": "place",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7338,8 +7338,8 @@
    "factor": "list",
    "kind": "place",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7348,8 +7348,8 @@
    "factor": "list",
    "kind": "person",
    "value": "2 votes, unanimous",
-   "hit_rate": 0.833,
-   "bits": 4.32,
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7358,8 +7358,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7368,8 +7368,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7378,8 +7378,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7388,8 +7388,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7398,8 +7398,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7408,8 +7408,8 @@
    "factor": "list",
    "kind": "place",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7418,8 +7418,8 @@
    "factor": "list",
    "kind": "place",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7428,8 +7428,8 @@
    "factor": "list",
    "kind": "place",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7437,39 +7437,39 @@
    "word": "DI-RE-DI-NA",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "RO-KE",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "KA-RI-*310-I",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "RI-TA-MA-NU-WI",
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7478,8 +7478,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7488,8 +7488,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7498,8 +7498,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7508,8 +7508,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7518,8 +7518,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7528,8 +7528,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7538,8 +7538,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7548,8 +7548,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7558,8 +7558,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7568,8 +7568,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7578,8 +7578,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7588,8 +7588,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7598,8 +7598,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7608,8 +7608,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7618,8 +7618,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7628,8 +7628,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7638,8 +7638,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7648,8 +7648,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7658,8 +7658,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7668,8 +7668,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7678,8 +7678,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, mixed",
-   "hit_rate": 0.4,
-   "bits": 1.42,
+   "hit_rate": 0.387,
+   "bits": 1.34,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7688,8 +7688,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7698,8 +7698,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7708,8 +7708,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7718,8 +7718,8 @@
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7728,8 +7728,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7737,109 +7737,109 @@
    "word": "U-DE-ZA",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "DA-SI-*118",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "TE-KI",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "JA-MI-DA-RE",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "SI-DA-RE",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "*324-DI-RA",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "PA-DE",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "PA-TA-NE",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "DA-RI-DA",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "KU-DA",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "*306-KI-TA₂",
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7848,8 +7848,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7858,8 +7858,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7868,8 +7868,8 @@
    "factor": "list",
    "kind": "place",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7878,8 +7878,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7888,8 +7888,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7898,8 +7898,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7908,8 +7908,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7918,8 +7918,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7928,8 +7928,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7938,8 +7938,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7948,8 +7948,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7958,8 +7958,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7968,8 +7968,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7978,8 +7978,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7988,8 +7988,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -7998,8 +7998,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -8008,8 +8008,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -8017,49 +8017,49 @@
    "word": "A-KU-MI-NA",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "A-TA-NA-TE",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "A-MI-DA-U",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "A-DU-KU-MI-NA",
    "factor": "list",
    "kind": "person",
-   "value": "3+ votes, unanimous (second round)",
-   "hit_rate": 0.844,
-   "bits": 4.44,
+   "value": "2 votes, unanimous",
+   "hit_rate": 0.789,
+   "bits": 3.9,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "DU-RE-ZA-SE",
    "factor": "list",
    "kind": "person",
    "value": "3+ votes, unanimous",
-   "hit_rate": 0.652,
-   "bits": 2.91,
+   "hit_rate": 0.606,
+   "bits": 2.62,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -8067,89 +8067,89 @@
    "word": "WA-*362",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "U-*49",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "MA-ZA",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "MA-KI-DE-TE",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "A-DE",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "A-MI-TA",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "RA₂-RO-RE",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "KA-KU-NE-TE",
    "factor": "list",
    "kind": "person",
-   "value": "2 votes, unanimous (second round)",
-   "hit_rate": 0.741,
-   "bits": 3.52,
+   "value": "1 vote, unanimous",
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
-   "note": "labelled neighbours plus neighbours settled in the first round (step 41)"
+   "note": "labelled neighbours in the same lists"
   },
   {
    "word": "ME-KI-DI",
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -8158,8 +8158,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -8168,8 +8168,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -8178,8 +8178,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -8188,8 +8188,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -8198,8 +8198,8 @@
    "factor": "list",
    "kind": "person",
    "value": "1 vote, unanimous",
-   "hit_rate": 0.63,
-   "bits": 2.77,
+   "hit_rate": 0.589,
+   "bits": 2.52,
    "assumed": false,
    "note": "labelled neighbours in the same lists"
   },
@@ -8218,8 +8218,8 @@
    "factor": "derivation",
    "kind": "place",
    "value": "SU-KI-RI-TE-I-JA",
-   "hit_rate": 0.645,
-   "bits": 2.86,
+   "hit_rate": 0.59,
+   "bits": 2.52,
    "assumed": false,
    "note": "base of an X / X-JA pair"
   },
@@ -8438,16 +8438,6 @@
    "factor": "findspot",
    "kind": "religious",
    "value": "spelling variant of the formula word U-NA-KA-NA-SI, on an offering object",
-   "hit_rate": 0.556,
-   "bits": 2.32,
-   "assumed": false,
-   "note": "formula slot and findspot (co/formula_slots)"
-  },
-  {
-   "word": "I-PI-NA-MI-NA",
-   "factor": "findspot",
-   "kind": "religious",
-   "value": "spelling variant of the formula word I-PI-NA-MA, on an offering object",
    "hit_rate": 0.556,
    "bits": 2.32,
    "assumed": false,

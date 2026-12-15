@@ -2,27 +2,29 @@
  "summary_before": {
   "word_types": 993,
   "with_evidence": 381,
-  "something_at_80": 157,
-  "posterior_80": 130,
-  "probable_50_80": 167,
+  "something_at_80": 150,
+  "posterior_80": 129,
+  "probable_50_80": 168,
   "two_or_more_factors": 72,
-  "conflicts": 34
+  "conflicts": 38
  },
  "summary_after": {
   "word_types": 994,
   "with_evidence": 381,
-  "something_at_80": 157,
-  "posterior_80": 130,
+  "something_at_80": 150,
+  "posterior_80": 129,
   "probable_50_80": 168,
   "two_or_more_factors": 72,
-  "conflicts": 34
+  "conflicts": 38
  },
- "bits_before": 1361.6,
- "bits_after": 1361.5,
+ "bits_before": 1269.0,
+ "bits_after": 1267.8,
  "words_moved": 1,
  "newly_at_80": [],
  "no_longer_at_80": [],
- "relabelled": [],
+ "relabelled": [
+  "TA-I-AROM"
+ ],
  "clue_rows_gained": {
   "frequency": 1,
   "usage": 43
@@ -48,12 +50,12 @@
     "uses": 2
    },
    "after": {
-    "label": "name",
-    "p": 0.668,
+    "label": "person",
+    "p": 0.241,
     "kind": "person",
-    "posterior": 0.407,
-    "name_class": 0.668,
-    "bits": 1.46,
+    "posterior": 0.241,
+    "name_class": 0.482,
+    "bits": 0.34,
     "factors": [
      "usage"
     ],
@@ -63,7 +65,7 @@
     "usage: person (0.616)"
    ],
    "clues_lost": [],
-   "d_bits": -0.09
+   "d_bits": -1.21
   }
  ],
  "documents": [
@@ -94,12 +96,12 @@
       "uses": 2
      },
      "after": {
-      "label": "name",
-      "p": 0.668,
+      "label": "person",
+      "p": 0.241,
       "kind": "person",
-      "posterior": 0.407,
-      "name_class": 0.668,
-      "bits": 1.46,
+      "posterior": 0.241,
+      "name_class": 0.482,
+      "bits": 0.34,
       "factors": [
        "usage"
       ],
@@ -125,11 +127,11 @@
      "word": "KU-RO",
      "before": {
       "label": "transaction",
-      "p": 0.997,
+      "p": 0.998,
       "kind": "transaction",
-      "posterior": 0.997,
+      "posterior": 0.998,
       "name_class": 0.005,
-      "bits": 10.52,
+      "bits": 10.83,
       "factors": [
        "anchor",
        "arithmetic"
@@ -138,11 +140,11 @@
      },
      "after": {
       "label": "transaction",
-      "p": 0.997,
+      "p": 0.998,
       "kind": "transaction",
-      "posterior": 0.997,
+      "posterior": 0.998,
       "name_class": 0.005,
-      "bits": 10.52,
+      "bits": 10.83,
       "factors": [
        "anchor",
        "arithmetic"

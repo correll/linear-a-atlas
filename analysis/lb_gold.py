@@ -37,3 +37,6 @@ _ADD = {
 }
 for _k, _s in _ADD.items():
     for _w in _s.split(): GOLD.setdefault(_w, _k)
+# The Linear B counterparts of KU-RO, PO-TO-KU-RO and KI-RO, which never receive a list vote in Linear A: left out of the
+# targets when the list clue is calibrated. All other transaction and function words are targets (Z320, 15 Dec).
+TOTAL_WORDS = {"to-so", "to-sa", "to-so-de", "to-sa-de", "o-pe-ro"}

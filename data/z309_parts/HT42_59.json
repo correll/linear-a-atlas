@@ -2,27 +2,29 @@
  "summary_before": {
   "word_types": 992,
   "with_evidence": 381,
-  "something_at_80": 157,
-  "posterior_80": 130,
+  "something_at_80": 150,
+  "posterior_80": 129,
   "probable_50_80": 168,
   "two_or_more_factors": 72,
-  "conflicts": 34
+  "conflicts": 39
  },
  "summary_after": {
   "word_types": 994,
   "with_evidence": 381,
-  "something_at_80": 157,
-  "posterior_80": 130,
+  "something_at_80": 150,
+  "posterior_80": 129,
   "probable_50_80": 168,
   "two_or_more_factors": 72,
-  "conflicts": 34
+  "conflicts": 38
  },
- "bits_before": 1360.8,
- "bits_after": 1361.5,
+ "bits_before": 1267.5,
+ "bits_after": 1267.8,
  "words_moved": 1,
  "newly_at_80": [],
  "no_longer_at_80": [],
- "relabelled": [],
+ "relabelled": [
+  "SA-RO"
+ ],
  "clue_rows_gained": {
   "usage": 1
  },
@@ -34,24 +36,22 @@
   {
    "word": "SA-RO",
    "before": {
-    "label": "place",
-    "p": 0.303,
-    "kind": "place",
-    "posterior": 0.303,
-    "name_class": 0.303,
-    "bits": 0.8,
-    "factors": [
-     "usage"
-    ],
+    "label": "person",
+    "p": 0.205,
+    "kind": "person",
+    "posterior": 0.205,
+    "name_class": 0.18,
+    "bits": 0.04,
+    "factors": [],
     "uses": 3
    },
    "after": {
     "label": "place",
-    "p": 0.407,
+    "p": 0.241,
     "kind": "place",
-    "posterior": 0.407,
-    "name_class": 0.407,
-    "bits": 1.46,
+    "posterior": 0.241,
+    "name_class": 0.241,
+    "bits": 0.34,
     "factors": [
      "usage"
     ],
@@ -63,7 +63,7 @@
    "clues_lost": [
     "usage: place (0.379)"
    ],
-   "d_bits": 0.66
+   "d_bits": 0.3
   }
  ],
  "documents": [
@@ -81,24 +81,22 @@
     {
      "word": "SA-RO",
      "before": {
-      "label": "place",
-      "p": 0.303,
-      "kind": "place",
-      "posterior": 0.303,
-      "name_class": 0.303,
-      "bits": 0.8,
-      "factors": [
-       "usage"
-      ],
+      "label": "person",
+      "p": 0.205,
+      "kind": "person",
+      "posterior": 0.205,
+      "name_class": 0.18,
+      "bits": 0.04,
+      "factors": [],
       "uses": 3
      },
      "after": {
       "label": "place",
-      "p": 0.407,
+      "p": 0.241,
       "kind": "place",
-      "posterior": 0.407,
-      "name_class": 0.407,
-      "bits": 1.46,
+      "posterior": 0.241,
+      "name_class": 0.241,
+      "bits": 0.34,
       "factors": [
        "usage"
       ],

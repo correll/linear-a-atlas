@@ -1,0 +1,56 @@
+[
+ {
+  "id": "allclasstargets",
+  "area": "Method",
+  "status": "correction",
+  "added": "2026-12-15",
+  "title": "A clue's rate has to be measured on words of every class: the list and usage clues of the ledger had been stated too high",
+  "claim": "An unread Linear A word that stands in a list or recurs in use can belong to any class, also to one the clue cannot name. The Linear B tests that set the rates of the list clue and the usage clue had left such words out (transaction and function words for the list clue; titles, goods words and qualifiers for the usage clue). With them among the tested words the list clue's rates fall by 0.04 on average over the ledger's rows and the usage clue's by 0.18. The ledger carries the new rates: 150 word types stand at 80% or better. Combinations of clues are calibrated on words of every class.",
+  "numbers": [
+   {
+    "label": "List clue, mean rate over 156 ledger rows",
+    "observed": "0.54 with every class among the targets",
+    "control": "0.58 without transaction and function words",
+    "kind": "control"
+   },
+   {
+    "label": "Usage clue, rate per bin of ensemble votes (weakest to strongest)",
+    "observed": "0.18, 0.24, 0.44, 0.74",
+    "control": "0.30, 0.41, 0.67, 0.90 without titles, goods words and qualifiers",
+    "kind": "control"
+   },
+   {
+    "label": "Usage with unit list, cases stated at 0.8 or better",
+    "observed": "right 0.78, stated 0.88 (88 cases, 15 words)",
+    "control": "labels shuffled 0.27 (p 0.0001)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Usage with list and unit list",
+    "observed": "right 0.95, stated 0.95 (115 cases, 25 words)",
+    "control": "labels shuffled 0.27 (p 0.0001)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Word types of the Linear A ledger at 80% or better",
+    "observed": "150",
+    "control": "156 with the former rates",
+    "kind": "descriptive"
+   }
+  ],
+  "data": [
+   "data/z320_key.json",
+   "data/z320_result.json",
+   "data/z321_key.json",
+   "data/z321_result.json",
+   "data/z322_key.json",
+   "data/z322_result.json"
+  ],
+  "caveat": "The share of each class among unread Linear A words is unknown; the added classes enter in their proportion in the Linear B key.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Standard practice in calibration: test on the population the score is applied to.",
+   "ours": "Applied clue by clue to the Linear A ledger."
+  }
+ }
+]
