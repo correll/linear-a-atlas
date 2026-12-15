@@ -1,0 +1,157 @@
+{
+ "test": "Z329",
+ "people_count_rate": 0.8,
+ "arms": {
+  "all pooled": {
+   "cases": 2206,
+   "words": 24,
+   "stated": 0.93,
+   "right": 0.821,
+   "words_80": 22,
+   "cases_80": 1910,
+   "stated_80": 0.966,
+   "right_80": 0.835,
+   "right_80_ci95": [
+    0.658,
+    0.961
+   ],
+   "words_right_80": 18,
+   "shuffled": 0.625,
+   "p": 0.0115988401159884,
+   "classes_80": {
+    "a-ke-re-wa": "place",
+    "do-e-ra": "title",
+    "ka-ke-u": "title",
+    "ke-ki-de": "title",
+    "ke-ro-si-ja": "title",
+    "ko-ma-we-to": "person",
+    "ko-wo": "title",
+    "ku-re-we": "title",
+    "me-ta-pa": "place",
+    "o-pe-ro": "transaction",
+    "pa-ra-jo": "qualifier",
+    "pi-*82": "place",
+    "po-ku-ta": "title",
+    "pu-ro": "place",
+    "re-u-ko-to-ro": "place",
+    "ri-jo": "place",
+    "ri-ne-ja-o": "title",
+    "ro-o-wa": "place",
+    "to-sa": "transaction",
+    "to-so": "transaction",
+    "u-ru-pi-ja-jo": "place",
+    "we-da-ne-wo": "person"
+   },
+   "verdict": "CALIBRATED"
+  },
+  "with entry slot": {
+   "cases": 374,
+   "words": 12,
+   "stated": 0.93,
+   "right": 0.944,
+   "words_80": 12,
+   "cases_80": 374,
+   "stated_80": 0.93,
+   "right_80": 0.944,
+   "right_80_ci95": [
+    0.799,
+    1.0
+   ],
+   "words_right_80": 9,
+   "shuffled": 0.624,
+   "p": 0.0377962203779622,
+   "classes_80": {
+    "do-e-ra": "title",
+    "ka-ke-u": "title",
+    "ke-ki-de": "title",
+    "ke-ro-si-ja": "title",
+    "pa-ra-jo": "qualifier",
+    "pi-*82": "place",
+    "po-ku-ta": "title",
+    "pu-ro": "place",
+    "re-u-ko-to-ro": "place",
+    "ro-o-wa": "place",
+    "to-sa": "transaction",
+    "to-so": "transaction"
+   },
+   "verdict": "CALIBRATED"
+  },
+  "with list vote": {
+   "cases": 1443,
+   "words": 19,
+   "stated": 0.913,
+   "right": 0.742,
+   "words_80": 17,
+   "cases_80": 1147,
+   "stated_80": 0.969,
+   "right_80": 0.744,
+   "right_80_ci95": [
+    0.501,
+    0.942
+   ],
+   "words_right_80": 13,
+   "shuffled": 0.626,
+   "p": 0.1551844815518448,
+   "classes_80": {
+    "a-ke-re-wa": "place",
+    "do-e-ra": "title",
+    "ka-ke-u": "title",
+    "ke-ki-de": "title",
+    "ko-ma-we-to": "person",
+    "o-pe-ro": "transaction",
+    "pa-ra-jo": "qualifier",
+    "pi-*82": "place",
+    "po-ku-ta": "title",
+    "pu-ro": "place",
+    "re-u-ko-to-ro": "place",
+    "ri-jo": "place",
+    "ri-ne-ja-o": "title",
+    "ro-o-wa": "place",
+    "to-sa": "transaction",
+    "to-so": "transaction",
+    "we-da-ne-wo": "person"
+   },
+   "verdict": "FAILS"
+  },
+  "with unit list": {
+   "cases": 389,
+   "words": 4,
+   "stated": 0.994,
+   "right": 1.0,
+   "words_80": 4,
+   "cases_80": 389,
+   "stated_80": 0.994,
+   "right_80": 1.0,
+   "right_80_ci95": [
+    1.0,
+    1.0
+   ],
+   "words_right_80": 4,
+   "shuffled": 0.626,
+   "p": 0.14538546145385461,
+   "classes_80": {
+    "ko-wo": "title",
+    "ku-re-we": "title",
+    "me-ta-pa": "place",
+    "u-ru-pi-ja-jo": "place"
+   },
+   "verdict": "UNDERPOWERED"
+  }
+ },
+ "linear_a_words_at_80": [
+  "*306-KI-TA₂",
+  "A-RA-JU-U-DE-ZA",
+  "DA-RE",
+  "DA-RI-DA",
+  "DA-SI-*118",
+  "DU-JA",
+  "E-KA",
+  "I-RU-JA",
+  "KU-ZU-NI",
+  "PA₃-NI",
+  "RE-ZA",
+  "SA-RA₂",
+  "TE-KE",
+  "U-*325-ZA"
+ ]
+}
