@@ -1,0 +1,92 @@
+{
+ "test": "Z321",
+ "key_words_four_classes": 135,
+ "added_words": 97,
+ "added_by_class": {
+  "qualifier": 33,
+  "title": 33,
+  "goods": 31
+ },
+ "weight": 0.3111,
+ "bins": {
+  "0.0-0.5": {
+   "stored_cases": 343,
+   "stored": 0.303,
+   "added_cases": 971,
+   "added_words": 90,
+   "added_right": 40,
+   "added_by_class": {
+    "title": 320,
+    "goods": 256,
+    "qualifier": 395
+   },
+   "added_votes": {
+    "transaction": 329,
+    "place": 266,
+    "religious": 259,
+    "person": 117
+   },
+   "incl": 0.18
+  },
+  "0.5-0.7": {
+   "stored_cases": 415,
+   "stored": 0.407,
+   "added_cases": 1154,
+   "added_words": 96,
+   "added_right": 56,
+   "added_by_class": {
+    "qualifier": 372,
+    "goods": 341,
+    "title": 441
+   },
+   "added_votes": {
+    "transaction": 385,
+    "religious": 347,
+    "person": 152,
+    "place": 270
+   },
+   "incl": 0.241
+  },
+  "0.7-0.9": {
+   "stored_cases": 364,
+   "stored": 0.67,
+   "added_cases": 658,
+   "added_words": 90,
+   "added_right": 17,
+   "added_by_class": {
+    "qualifier": 193,
+    "title": 191,
+    "goods": 274
+   },
+   "added_votes": {
+    "religious": 106,
+    "transaction": 227,
+    "place": 226,
+    "person": 99
+   },
+   "incl": 0.438
+  },
+  "0.9-1.0": {
+   "stored_cases": 138,
+   "stored": 0.899,
+   "added_cases": 127,
+   "added_words": 33,
+   "added_right": 26,
+   "added_by_class": {
+    "title": 38,
+    "goods": 59,
+    "qualifier": 30
+   },
+   "added_votes": {
+    "transaction": 37,
+    "place": 53,
+    "person": 32,
+    "religious": 5
+   },
+   "incl": 0.744
+  }
+ },
+ "usage_rows": 55,
+ "drop": 0.1837,
+ "verdict": "LOWER"
+}

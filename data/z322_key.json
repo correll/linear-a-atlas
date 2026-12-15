@@ -1,0 +1,10 @@
+{
+ "test": "Z322",
+ "registered": "2026-12-15T19:45Z",
+ "before_running": true,
+ "why": "Consequence of Z321 (LOWER): the pair calibration Z312 and the usage transfer tests Z318 and Z319 had targets of four classes only. They are repeated with titles, goods words and qualifiers among the targets, in their proportion in the key.",
+ "design": "analysis/co/z322.py. (A) Z312 unchanged except: usage rates from Z321, list rates from the corrected calibration (Z320), and in each of the 30 samples round(42 x 97 / 135) = 30 added words drawn at random, classified by 100 fits to the whole sample. Classes are the ledger's: title counts as person, goods and qualifier as other, for the words and for the winning list vote. (B) Z318 (Linear A's class mix) and Z319 (same mix at both sites) unchanged except for added words in each site's proportion.",
+ "rule": "The rules of the three tests as registered. (A) per pair: UNDERPOWERED below 10 words stated at 0.8+; CALIBRATED if 0.75 or more of those cases are right and p < 0.05; else FAILS. (B) TRANSFERS if both gaps <= 0.10, FAILS if one > 0.20, else PARTLY.",
+ "consequence": "The paper reports these in place of Z312, Z318 and Z319. A pair that FAILS is stated as failed in the text and in Table 2.",
+ "prediction": "(A) usage + unit list stays CALIBRATED but falls below 0.85; usage + list stays UNDERPOWERED. (B) both stay PARTLY."
+}
