@@ -5,8 +5,8 @@
   "something_at_80": 145,
   "posterior_80": 125,
   "probable_50_80": 167,
-  "two_or_more_factors": 67,
-  "conflicts": 38
+  "two_or_more_factors": 66,
+  "conflicts": 30
  },
  "summary_after": {
   "word_types": 994,
@@ -14,11 +14,11 @@
   "something_at_80": 149,
   "posterior_80": 129,
   "probable_50_80": 169,
-  "two_or_more_factors": 72,
-  "conflicts": 38
+  "two_or_more_factors": 71,
+  "conflicts": 30
  },
- "bits_before": 1238.9,
- "bits_after": 1269.0,
+ "bits_before": 1239.7,
+ "bits_after": 1269.8,
  "words_moved": 10,
  "newly_at_80": [
   "DA-TA-RE",
@@ -36,7 +36,6 @@
  "clue_rows_gained": {
   "anchor": 1,
   "arithmetic": 1,
-  "frequency": 4,
   "list": 5,
   "people count": 1,
   "unit list": 5,
@@ -45,7 +44,6 @@
  "clue_rows_lost": {
   "arithmetic": 1,
   "entry slot": 1,
-  "frequency": 4,
   "usage": 49
  },
  "totals_changed": {
@@ -440,11 +438,11 @@
      "word": "A-DU",
      "before": {
       "label": "transaction",
-      "p": 0.908,
+      "p": 0.9,
       "kind": "transaction",
-      "posterior": 0.908,
+      "posterior": 0.9,
       "name_class": 0.033,
-      "bits": 5.31,
+      "bits": 5.17,
       "factors": [
        "anchor"
       ],
@@ -452,11 +450,11 @@
      },
      "after": {
       "label": "transaction",
-      "p": 0.908,
+      "p": 0.9,
       "kind": "transaction",
-      "posterior": 0.908,
+      "posterior": 0.9,
       "name_class": 0.033,
-      "bits": 5.31,
+      "bits": 5.17,
       "factors": [
        "anchor"
       ],
@@ -510,11 +508,11 @@
      "word": "KI-RO",
      "before": {
       "label": "transaction",
-      "p": 0.908,
+      "p": 0.9,
       "kind": "transaction",
-      "posterior": 0.908,
+      "posterior": 0.9,
       "name_class": 0.033,
-      "bits": 5.31,
+      "bits": 5.17,
       "factors": [
        "anchor"
       ],
@@ -522,11 +520,11 @@
      },
      "after": {
       "label": "transaction",
-      "p": 0.908,
+      "p": 0.9,
       "kind": "transaction",
-      "posterior": 0.908,
+      "posterior": 0.9,
       "name_class": 0.033,
-      "bits": 5.31,
+      "bits": 5.17,
       "factors": [
        "anchor"
       ],
@@ -571,14 +569,13 @@
      "word": "KU-PA₃-NU",
      "before": {
       "label": "person",
-      "p": 0.988,
+      "p": 0.992,
       "kind": "person",
-      "posterior": 0.988,
+      "posterior": 0.992,
       "name_class": 0.994,
-      "bits": 8.36,
+      "bits": 9.01,
       "factors": [
        "anchor",
-       "frequency",
        "unit list",
        "usage"
       ],
@@ -586,14 +583,13 @@
      },
      "after": {
       "label": "person",
-      "p": 0.988,
+      "p": 0.992,
       "kind": "person",
-      "posterior": 0.988,
+      "posterior": 0.992,
       "name_class": 0.994,
-      "bits": 8.36,
+      "bits": 9.01,
       "factors": [
        "anchor",
-       "frequency",
        "unit list",
        "usage"
       ],
@@ -666,11 +662,11 @@
      "word": "KU-RO",
      "before": {
       "label": "transaction",
-      "p": 0.998,
+      "p": 0.997,
       "kind": "transaction",
-      "posterior": 0.998,
+      "posterior": 0.997,
       "name_class": 0.005,
-      "bits": 10.83,
+      "bits": 10.48,
       "factors": [
        "anchor",
        "arithmetic"
@@ -679,11 +675,11 @@
      },
      "after": {
       "label": "transaction",
-      "p": 0.998,
+      "p": 0.997,
       "kind": "transaction",
-      "posterior": 0.998,
+      "posterior": 0.997,
       "name_class": 0.005,
-      "bits": 10.83,
+      "bits": 10.48,
       "factors": [
        "anchor",
        "arithmetic"
@@ -699,6 +695,6 @@
   "HT88"
  ],
  "round_trip_exact": true,
- "seconds": 92.6,
- "made": "2026-12-15T19:15Z"
+ "seconds": 92.9,
+ "made": "2026-12-15T19:27Z"
 }

@@ -2,7 +2,7 @@
  "note": "analysis/co/evidence.py with DROPFACTORS. Written by analysis/co/ledger_sensitivity.py in a scratch copy; the plain pass reproduces data/evidence.json exactly.",
  "runs": {
   "without unit list, entry slot and usage": {
-   "rows": 364,
+   "rows": 349,
    "by_factor": {
     "anchor": 55,
     "list": 156,
@@ -11,7 +11,6 @@
     "findspot": 31,
     "logogram": 20,
     "vessel name": 6,
-    "frequency": 15,
     "bench": 58,
     "people count": 21
    },
@@ -32,7 +31,7 @@
    }
   },
   "without unit list and entry slot": {
-   "rows": 419,
+   "rows": 404,
    "by_factor": {
     "anchor": 55,
     "usage": 55,
@@ -42,28 +41,27 @@
     "findspot": 31,
     "logogram": 20,
     "vessel name": 6,
-    "frequency": 15,
     "bench": 58,
     "people count": 21
    },
    "at_80": 113,
    "lost": 37,
    "gained": 1,
-   "label_changed": 2,
+   "label_changed": 1,
    "changes": {
-    "person -> name": 2
+    "person -> name": 1
    },
    "labels_at_80": {
     "transaction": 9,
-    "person": 41,
-    "name": 22,
+    "person": 42,
+    "name": 21,
     "other": 26,
     "place": 10,
     "religious": 5
    }
   },
   "stored": {
-   "rows": 582,
+   "rows": 567,
    "by_factor": {
     "anchor": 55,
     "usage": 55,
@@ -74,7 +72,6 @@
     "unit list": 86,
     "logogram": 20,
     "vessel name": 6,
-    "frequency": 15,
     "bench": 58,
     "people count": 21,
     "entry slot": 77

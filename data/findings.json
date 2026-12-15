@@ -5456,7 +5456,7 @@
   "status": "open",
   "added": "2026-12-15",
   "title": "Linear B does not decide between a flat prior and its own class mix; the Linear A ledger hardly depends on it",
-  "claim": "The ledger multiplies clue rates over a flat prior, although a rate measured on Linear B already contains the class mix there. A form that divides the mix out is neither better nor worse on Linear B words with two or three clues. With it 140 of the 149 Linear A words at 80% stay there, and 16 persons become names without a decision between person and place. The assumed anchor rate matters little between 0.80 and 0.95; below 0.80 the 34 words that rest on an anchor alone would leave the set together.",
+  "claim": "The ledger multiplies clue rates over a flat prior, although a rate measured on Linear B already contains the class mix there. A form that divides the mix out is neither better nor worse on Linear B words with two or three clues. With it 140 of the 149 Linear A words at 80% stay there, and 15 persons become names without a decision between person and place. The assumed anchor rate matters little between 0.80 and 0.95; below 0.80 the 36 words that rest on an anchor alone would leave the set together.",
   "numbers": [
    {
     "label": "Log loss on 728 Linear B cases with two or three clues (90 words)",
@@ -5466,7 +5466,7 @@
    },
    {
     "label": "Linear A words at 80% with the class-mix form",
-    "observed": "141 (9 lost, 1 gained, 16 persons become names)",
+    "observed": "141 (9 lost, 1 gained, 15 persons become names)",
     "control": "149 with the flat form",
     "kind": "control"
    },
@@ -5495,18 +5495,18 @@
   "status": "holds",
   "added": "2026-12-15",
   "title": "Most words of the Linear A ledger keep their class when the sampling error of the clue rates is carried through",
-  "claim": "The rates of the clues are measured on 7 to 208 distinct words, and one rate serves many Linear A words at once. With every measured rate drawn from a Beta distribution of that size, 131 of the 149 words at 80% keep their class at 80% or better in at least 95% of the draws. The number of words at 80% ranges from 134 to 201. The words that do not hold mostly rest on one clue whose rate lies at the threshold (13 on the rate of the people count, 0.80).",
+  "claim": "The rates of the clues are measured on 7 to 208 distinct words, and one rate serves many Linear A words at once. With every measured rate drawn from a Beta distribution of that size, 131 of the 149 words at 80% keep their class at 80% or better in at least 95% of the draws. The number of words at 80% ranges from 134 to 202. The words that do not hold mostly rest on one clue whose rate lies at the threshold (13 on the rate of the people count, 0.80).",
   "numbers": [
    {
     "label": "Words at 80% that hold in 95% of the draws",
-    "observed": "131 of 149 (84 of the 102 that use a measured rate)",
-    "control": "113 with half the number of words behind each rate",
+    "observed": "131 of 149 (82 of the 100 that use a measured rate)",
+    "control": "100 with half the number of words behind each rate (127 hold in 90% of the draws)",
     "kind": "control"
    },
    {
-    "label": "Word types at 80% over 2,000 draws",
-    "observed": "median 149, 95% range 134 to 201",
-    "control": "134 to 242 with half the words",
+    "label": "Word types at 80% over 20,000 draws",
+    "observed": "median 150, 95% range 134 to 202",
+    "control": "134 to 244 with half the words",
     "kind": "descriptive"
    }
   ],
@@ -5527,7 +5527,7 @@
   "status": "correction",
   "added": "2026-12-15",
   "title": "A people count and a list vote together are overstated; the Linear A ledger uses the stronger of the two only",
-  "claim": "A word counted with two or more people names a group, an office or a place. Combined with the entry slot this clue is calibrated on Linear B; combined with a list vote it states 0.97 and is right 0.74 of the time. The eight Linear A words that had both (and no unit list) now carry the stronger clue only. The number of words at 80% stays 149, but seven of the eight now stand at 0.80, the threshold itself.",
+  "claim": "A word counted with two or more people names a group, an office or a place. Combined with the entry slot this clue is calibrated on Linear B; combined with a list vote it states 0.97 and is right 0.74 of the time. The eight Linear A words that had both (and no unit list) now carry the stronger clue only. The number of words at 80% stays 149, but seven of the eight now stand at 0.80, the threshold itself. Together with the usage clue it is calibrated. Its rate on words with no other clue of layout cannot be measured: Linear B has six such words, four of them persons, titles or places.",
   "numbers": [
    {
     "label": "People count with entry slot, cases stated at 0.8 or better",
@@ -5546,18 +5546,65 @@
     "observed": "4 words",
     "control": "10 needed",
     "kind": "descriptive"
+   },
+   {
+    "label": "People count with usage and other clues, cases stated at 0.8 or better",
+    "observed": "right 0.81, stated 0.85 (25 words)",
+    "control": "key classes shuffled 0.62 (p 0.03)",
+    "kind": "permutation"
+   },
+   {
+    "label": "People count on words with no other clue of layout",
+    "observed": "4 of 6 words are persons, titles or places",
+    "control": "10 words needed",
+    "kind": "descriptive"
    }
   ],
   "data": [
    "data/z329_key.json",
    "data/z329_result.json",
-   "data/evidence.json"
+   "data/evidence.json",
+   "data/z330_key.json",
+   "data/z330_result.json"
   ],
   "caveat": "The people-count rate was measured on 25 key words, the same ones that form the combinations.",
   "publication": {
    "status": "unpublished",
    "prior": "Standard check of combined classifiers.",
    "ours": "Applied to the clues of the Linear A ledger."
+  }
+ },
+ {
+  "id": "frequentwords",
+  "area": "Method",
+  "status": "against",
+  "added": "2026-12-15",
+  "title": "That frequent words are seldom persons does not help to sort Linear A's words",
+  "claim": "On Linear B 14% of the key words found on six to nine tablets are personal names. The class 'person' of the Linear A ledger includes titles of office, and with these the share is 28%, above the one in five of a flat prior. On 147 frequent Linear B words the product of the clues is no better with this clue than without it, so it is not in the ledger. No Linear A word crosses 80% by its absence.",
+  "numbers": [
+   {
+    "label": "Log loss on 147 Linear B words found on six or more tablets",
+    "observed": "1.354 with the clue, 1.356 without",
+    "control": "95% interval of the difference -0.04 to 0.03, words resampled",
+    "kind": "control"
+   },
+   {
+    "label": "Key words on 6-9 tablets",
+    "observed": "9 personal names and 9 titles of 65",
+    "control": "flat prior 0.20",
+    "kind": "descriptive"
+   }
+  ],
+  "data": [
+   "data/z330_key.json",
+   "data/z330_result.json",
+   "data/frequency_prior.json"
+  ],
+  "caveat": "Linear B tablets are more numerous, so six tablets there mark a less unusual word than in Linear A.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "That frequent words are seldom names is common sense in the field.",
+   "ours": "Measured as a clue and left out."
   }
  }
 ]

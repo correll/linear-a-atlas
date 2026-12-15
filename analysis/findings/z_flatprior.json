@@ -5,10 +5,10 @@
   "status": "open",
   "added": "2026-12-15",
   "title": "Linear B does not decide between a flat prior and its own class mix; the Linear A ledger hardly depends on it",
-  "claim": "The ledger multiplies clue rates over a flat prior, although a rate measured on Linear B already contains the class mix there. A form that divides the mix out is neither better nor worse on Linear B words with two or three clues. With it 140 of the 149 Linear A words at 80% stay there, and 16 persons become names without a decision between person and place. The assumed anchor rate matters little between 0.80 and 0.95; below 0.80 the 34 words that rest on an anchor alone would leave the set together.",
+  "claim": "The ledger multiplies clue rates over a flat prior, although a rate measured on Linear B already contains the class mix there. A form that divides the mix out is neither better nor worse on Linear B words with two or three clues. With it 140 of the 149 Linear A words at 80% stay there, and 15 persons become names without a decision between person and place. The assumed anchor rate matters little between 0.80 and 0.95; below 0.80 the 36 words that rest on an anchor alone would leave the set together.",
   "numbers": [
    {"label": "Log loss on 728 Linear B cases with two or three clues (90 words)", "observed": "flat 0.792, class mix 0.795", "control": "95% interval of the difference -0.08 to 0.07, words resampled", "kind": "control"},
-   {"label": "Linear A words at 80% with the class-mix form", "observed": "141 (9 lost, 1 gained, 16 persons become names)", "control": "149 with the flat form", "kind": "control"},
+   {"label": "Linear A words at 80% with the class-mix form", "observed": "141 (9 lost, 1 gained, 15 persons become names)", "control": "149 with the flat form", "kind": "control"},
    {"label": "Linear A words at 80% with other assumed rates", "observed": "148 (anchors 0.80 or 0.85), 149 (0.95), 145 (every assumed rate lowered by 0.10)", "control": "149 with the stored rates", "kind": "control"}
   ],
   "data": ["data/z328_key.json", "data/z328_result.json", "data/z328b_result.json"],

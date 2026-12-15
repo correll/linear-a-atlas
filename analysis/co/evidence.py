@@ -95,9 +95,11 @@ for w in n:
     sc = sign_class(w)
     if sc == "sign": add(w, "logogram", "other", .95, "goods or vessel sign", "not a word: a logogram or ligature", True)
     elif sc == "sign with name" and _re.match(r"^\*[48]\d\d[A-Z]*-", w): add(w, "vessel name", "other", .90, "vessel sign with its name written out", "read as vessel names since Gordon 1957", True)
+# Z330 (15 Dec): the frequency clue LEFT the ledger. With titles of office counted as persons, as the class is defined, its rate is 0.28, and on Linear B the
+# product is no better with it. FREQCLUE=1 (sensitivity runs only) enters the former rows.
 FP = J("frequency_prior")   # words on 6+ tablets are seldom personal names (co/frequency_prior.py): Linear B 8-14% of labelled words, Linear A anchors 1 of 8
 for w, x in FP["Linear A words on 4+ tablets"].items():
-    if x["tablets"] >= 6: add(w, "frequency", "person", FP["Linear B"]["6-9"]["person_share_of_labelled"], f"on {x['tablets']} tablets", "a low rate counts against 'person'")
+    if x["tablets"] >= 6 and _os.environ.get("FREQCLUE"): add(w, "frequency", "person", FP["Linear B"]["6-9"]["person_share_of_labelled"], f"on {x['tablets']} tablets", "a low rate counts against 'person'")
 for r in J("proposals_verdicts")["rows"]:
     if r["verdict"] in ("fits", "fits better than 95% of similar words", "does not fit"):
         add(r["word"], "bench", {"total": "transaction", "heading": "transaction", "formula": "religious", "recipient": "other"}.get(r["cat"].split(":")[0], r["cat"].split(":")[0] if r["cat"].split(":")[0] in KINDS else "other"),

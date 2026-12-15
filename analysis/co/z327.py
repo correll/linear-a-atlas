@@ -3,7 +3,7 @@ Reads the repository (ATLAS_ROOT), writes only data/z327_result.json."""
 import os, sys, json, io, contextlib, collections
 import numpy as np
 from scipy.stats import beta
-ROOT = os.environ["ATLAS_ROOT"]; J = lambda n: json.load(open(f"{ROOT}/data/{n}.json")); N = 2000
+ROOT = os.environ["ATLAS_ROOT"]; J = lambda n: json.load(open(f"{ROOT}/data/{n}.json")); N = 20000   # registered with 2,000; raised on 15 Dec because 27 words sit within one point of the 0.95 line in the second variant
 SRC = open(ROOT + "/analysis/co/evidence.py").read(); a, b = SRC.index("led = {}\n"), SRC.index("FINE = {w: x for w, x in led.items()")
 G = {"__name__": "x", "__file__": ROOT + "/analysis/co/evidence.py"}
 with contextlib.redirect_stdout(io.StringIO()): exec(compile(SRC[:a], "evidence", "exec"), G)
@@ -65,7 +65,7 @@ def sim(div):
             if x["label_p"] >= .8: k += 1; anyh[w] += 1; hit[w] += x["label"] == at.get(w)
         cnt.append(k)
     sh = {w: hit[w] / N for w in at}; firm = [w for w in at if sh[w] >= .95]; q = np.quantile(cnt, [.025, .25, .5, .75, .975])
-    return dict(count=dict(zip(("q025", "q25", "median", "q75", "q975"), map(float, q))), firm=len(firm), firm_with_a_measured_rate=len(set(firm) & meas), at_least_half=sum(v >= .5 for v in sh.values()), firm_by_label=dict(collections.Counter(at[w] for w in firm)),
+    return dict(count=dict(zip(("q025", "q25", "median", "q75", "q975"), map(float, q))), firm=len(firm), firm_with_a_measured_rate=len(set(firm) & meas), at_least_half=sum(v >= .5 for v in sh.values()), at_least_090=sum(v >= .9 for v in sh.values()), firm_by_label=dict(collections.Counter(at[w] for w in firm)),
                 outside_in_half_of_draws=sorted(w for w in anyh if w not in at and anyh[w] >= N / 2), share_of_draws={w: round(v, 3) for w, v in sorted(sh.items(), key=lambda t: -t[1])})
 out["main"] = sim(1); out["half_the_words"] = sim(2); json.dump(out, open(ROOT + "/data/z327_result.json", "w"), indent=1, ensure_ascii=False)
 for k in ("main", "half_the_words"): print(k, {a: b for a, b in out[k].items() if a != "share_of_draws"})

@@ -5,8 +5,8 @@
   "something_at_80": 143,
   "posterior_80": 122,
   "probable_50_80": 169,
-  "two_or_more_factors": 67,
-  "conflicts": 37
+  "two_or_more_factors": 66,
+  "conflicts": 29
  },
  "summary_after": {
   "word_types": 994,
@@ -14,11 +14,11 @@
   "something_at_80": 149,
   "posterior_80": 129,
   "probable_50_80": 169,
-  "two_or_more_factors": 72,
-  "conflicts": 38
+  "two_or_more_factors": 71,
+  "conflicts": 30
  },
- "bits_before": 1225.0,
- "bits_after": 1269.0,
+ "bits_before": 1225.8,
+ "bits_after": 1269.8,
  "words_moved": 14,
  "newly_at_80": [
   "A-TU",
@@ -334,13 +334,12 @@
    "word": "MA-DI",
    "before": {
     "label": "person",
-    "p": 0.884,
+    "p": 0.923,
     "kind": "person",
-    "posterior": 0.884,
+    "posterior": 0.923,
     "name_class": 0.999,
-    "bits": 4.93,
+    "bits": 5.58,
     "factors": [
-     "frequency",
      "list",
      "unit list"
     ],
@@ -348,13 +347,12 @@
    },
    "after": {
     "label": "person",
-    "p": 0.845,
+    "p": 0.895,
     "kind": "person",
-    "posterior": 0.845,
+    "posterior": 0.895,
     "name_class": 0.999,
-    "bits": 4.45,
+    "bits": 5.09,
     "factors": [
-     "frequency",
      "list",
      "unit list"
     ],
@@ -366,7 +364,7 @@
    "clues_lost": [
     "usage: transaction (0.647)"
    ],
-   "d_bits": -0.48,
+   "d_bits": -0.49,
    "step_only": {
     "share_before": 0.647,
     "share_after": 0.72,

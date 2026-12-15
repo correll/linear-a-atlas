@@ -4,21 +4,21 @@
 \newcommand{\nTokens}{1,381}% corpus
 \newcommand{\nTypes}{994}% evidence
 \newcommand{\nOnce}{84}% corpus
-\newcommand{\nRows}{582}% evidence
+\newcommand{\nRows}{567}% evidence
 \newcommand{\nWithEvidence}{381}% evidence
 \newcommand{\nAtEighty}{149}% evidence
 \newcommand{\nBenchRows}{58}% evidence
 \newcommand{\nAnchorRows}{55}% evidence
-\newcommand{\gatesN}{40}% paper.tex Table 2
-\newcommand{\gatesPass}{13}% paper.tex Table 2
-\newcommand{\gatesFail}{18}% paper.tex Table 2
-\newcommand{\gatesOther}{9}% paper.tex Table 2
-\newcommand{\regKeys}{179}% data/z*_key.json
+\newcommand{\gatesN}{43}% paper.tex Table 2
+\newcommand{\gatesPass}{14}% paper.tex Table 2
+\newcommand{\gatesFail}{19}% paper.tex Table 2
+\newcommand{\gatesOther}{10}% paper.tex Table 2
+\newcommand{\regKeys}{180}% data/z*_key.json
 \newcommand{\nFineEighty}{129}% evidence
 \newcommand{\nNameOnly}{20}% evidence
 \newcommand{\nProbable}{169}% evidence
-\newcommand{\nTwoClues}{72}% evidence
-\newcommand{\nConflicts}{38}% evidence
+\newcommand{\nTwoClues}{71}% evidence
+\newcommand{\nConflicts}{30}% evidence
 \newcommand{\kPerson}{80}% evidence
 \newcommand{\kPlace}{10}% evidence
 \newcommand{\kTransaction}{9}% evidence
@@ -34,11 +34,10 @@
 \newcommand{\rAnchor}{55}% evidence rows
 \newcommand{\rFindspot}{31}% evidence rows
 \newcommand{\rPeople}{21}% evidence rows
-\newcommand{\rFrequency}{15}% evidence rows
 \newcommand{\rArithmetic}{1}% evidence rows
 \newcommand{\rDerivation}{1}% evidence rows
 \newcommand{\rSign}{26}% evidence rows
-\newcommand{\bitsTotal}{1,269}% evidence
+\newcommand{\bitsTotal}{1,270}% evidence
 \newcommand{\xStated}{0.92}% x2_combination
 \newcommand{\xObserved}{0.86}% x2_combination
 \newcommand{\xWords}{14}% x2_combination
@@ -215,8 +214,8 @@
 \newcommand{\cvShuffles}{200}% analysis/co/z323.py
 \newcommand{\cvPmax}{0.05}% z323
 \newcommand{\cvPall}{0.02}% z323
-\newcommand{\nEightyFixedOnly}{47}% evidence
-\newcommand{\nEightyMixed}{33}% evidence
+\newcommand{\nEightyFixedOnly}{49}% evidence
+\newcommand{\nEightyMixed}{31}% evidence
 \newcommand{\nEightyMeasured}{69}% evidence
 \newcommand{\trUseKnPyStated}{0.35}% z325b
 \newcommand{\trUseKnPyObs}{0.32}% z325b
@@ -224,25 +223,39 @@
 \newcommand{\trUsePyKnObs}{0.40}% z325b
 \newcommand{\trUseKnPersons}{10}% z318
 \newcommand{\trUseLaPersons}{18}% z318
-\newcommand{\smpDraws}{2,000}% z327
-\newcommand{\smpMedian}{149}% z327
+\newcommand{\smpDraws}{20,000}% z327
+\newcommand{\smpMedian}{150}% z327
 \newcommand{\smpLo}{134}% z327
-\newcommand{\smpHi}{201}% z327
+\newcommand{\smpHi}{202}% z327
 \newcommand{\smpFirm}{131}% z327
 \newcommand{\smpSoft}{18}% z327
-\newcommand{\smpMeasured}{102}% z327
-\newcommand{\smpMeasuredFirm}{84}% z327
-\newcommand{\smpHalfFirm}{113}% z327
+\newcommand{\smpMeasured}{100}% z327
+\newcommand{\smpMeasuredFirm}{82}% z327
+\newcommand{\smpHalfFirm}{100}% z327
 \newcommand{\smpHalfLo}{134}% z327
-\newcommand{\smpHalfHi}{242}% z327
+\newcommand{\smpHalfHi}{244}% z327
 \newcommand{\smpMinWords}{7}% z327
 \newcommand{\smpMaxWords}{208}% z327
-\newcommand{\smpCells}{21}% z327
+\newcommand{\smpCells}{20}% z327
 \newcommand{\smpPcOnly}{6}% z327
 \newcommand{\smpPcRate}{0.80}% z327
 \newcommand{\smpUlOnly}{25}% z327
 \newcommand{\smpUlRate}{0.73}% z327
 \newcommand{\smpUlWords}{41}% z327
+\newcommand{\pcAloneWords}{6}% z330
+\newcommand{\pcAloneRight}{4}% z330
+\newcommand{\pcUseObs}{0.81}% z330
+\newcommand{\pcUseStated}{0.85}% z330
+\newcommand{\pcUseWords}{25}% z330
+\newcommand{\freqOld}{0.14}% z330
+\newcommand{\freqRate}{0.28}% z330
+\newcommand{\freqWords}{147}% z330
+\newcommand{\freqLoss}{1.354}% z330
+\newcommand{\freqLossNo}{1.356}% z330
+\newcommand{\freqLo}{$-0.04$}% z330
+\newcommand{\freqHi}{0.03}% z330
+\newcommand{\smpHalfNinety}{127}% z330
+\newcommand{\smpNinety}{90}% z330
 \newcommand{\pcKeyWords}{25}% z329
 \newcommand{\pcDraws}{200}% z329
 \newcommand{\pcSlotObs}{0.94}% z329
@@ -254,7 +267,6 @@
 \newcommand{\pcUnitWords}{4}% z329
 \newcommand{\pcLaBoth}{8}% z329
 \newcommand{\pcLaAtRate}{7}% z329
-\newcommand{\pcUnchecked}{10}% z329
 \newcommand{\htObjShare}{64}% objects
 \newcommand{\mixPerson}{39}% z328
 \newcommand{\mixCases}{728}% z328
@@ -270,8 +282,8 @@
 \newcommand{\mixUsageCases}{505}% z328
 \newcommand{\mixAtEighty}{141}% z328
 \newcommand{\mixStay}{140}% z328
-\newcommand{\mixPersonsToName}{16}% z328
-\newcommand{\ancOnly}{34}% z328
+\newcommand{\mixPersonsToName}{15}% z328
+\newcommand{\ancOnly}{36}% z328
 \newcommand{\ancLow}{0.80}% z328
 \newcommand{\ancMid}{0.85}% z328
 \newcommand{\ancHigh}{0.95}% z328
@@ -282,8 +294,8 @@
 \newcommand{\dropLost}{37}% layout_clue_sensitivity
 \newcommand{\dropStay}{112}% layout_clue_sensitivity
 \newcommand{\dropGained}{1}% layout_clue_sensitivity
-\newcommand{\dropChanged}{2}% layout_clue_sensitivity
-\newcommand{\dropPersons}{41}% layout_clue_sensitivity
+\newcommand{\dropChanged}{1}% layout_clue_sensitivity
+\newcommand{\dropPersons}{42}% layout_clue_sensitivity
 \newcommand{\unitNoList}{38}% evidence
 \newcommand{\listLowered}{101}% evidence + x2e_fine_outside
 \newcommand{\objVariants}{22}% evidence
@@ -453,7 +465,7 @@
 \newcommand{\repKept}{37}% z309
 \newcommand{\repOf}{37}% z309
 \newcommand{\repRho}{0.40}% z309
-\newcommand{\repRhoP}{0.007}% z309
+\newcommand{\repRhoP}{0.006}% z309
 \newcommand{\repRelabelled}{15}% z309
 \newcommand{\repLost}{6}% z309
 \newcommand{\repNew}{26}% z309_parts

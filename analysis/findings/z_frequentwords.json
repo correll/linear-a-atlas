@@ -1,0 +1,35 @@
+[
+ {
+  "id": "frequentwords",
+  "area": "Method",
+  "status": "against",
+  "added": "2026-12-15",
+  "title": "That frequent words are seldom persons does not help to sort Linear A's words",
+  "claim": "On Linear B 14% of the key words found on six to nine tablets are personal names. The class 'person' of the Linear A ledger includes titles of office, and with these the share is 28%, above the one in five of a flat prior. On 147 frequent Linear B words the product of the clues is no better with this clue than without it, so it is not in the ledger. No Linear A word crosses 80% by its absence.",
+  "numbers": [
+   {
+    "label": "Log loss on 147 Linear B words found on six or more tablets",
+    "observed": "1.354 with the clue, 1.356 without",
+    "control": "95% interval of the difference -0.04 to 0.03, words resampled",
+    "kind": "control"
+   },
+   {
+    "label": "Key words on 6-9 tablets",
+    "observed": "9 personal names and 9 titles of 65",
+    "control": "flat prior 0.20",
+    "kind": "descriptive"
+   }
+  ],
+  "data": [
+   "data/z330_key.json",
+   "data/z330_result.json",
+   "data/frequency_prior.json"
+  ],
+  "caveat": "Linear B tablets are more numerous, so six tablets there mark a less unusual word than in Linear A.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "That frequent words are seldom names is common sense in the field.",
+   "ours": "Measured as a clue and left out."
+  }
+ }
+]
