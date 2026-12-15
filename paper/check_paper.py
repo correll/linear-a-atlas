@@ -34,6 +34,7 @@ if os.path.exists(ROOT + "/data/z314_result.json"):
     _l = J("z314_result")["linear_a"]; checks["hand and findspot votes: verdict words match"] = (("CTXVOTE-LA-FAILS" in T) == (not _l["hand"]["holds"] and not _l["findspot"]["holds"])) and all(J("z313_result")["passes"].values()) and "hand vote" not in J("evidence")["summary"]["by_factor"]
     _v = J("z315_result")["verdict"]; checks["power of the Linear A vote negative: verdict word matches"] = ("POWER-MIXED" in T) == (set(_v.values()) == {"MIXED"})
     _t = J("z316_result"); checks["list and unit-list rate transfer: verdict words match"] = (("LISTRATE-TRANSFERS" in T) == all(abs(v["gap"]) <= 0.10 for v in _t["list_transfer"].values())) and (("UNITRATE-DIFFERS" in T) == (abs(_t["unit_list_gap_person_or_title"]) > 0.20))
+    checks["no text hidden behind a comment marker"] = not [l for l in T.split("\n") if (lambda m: m and re.search(r"[A-Z0-9]+-[A-Z0-9-]+", m.group(1)) and re.search(r"[a-z]", re.sub(r"[A-Z0-9]+(-[A-Z0-9]+)+", "", m.group(1))))(re.search(r"(?<!\\)%(.*)$", l))]
     checks["usage rate transfer: verdict word matches"] = ("USERATE-PARTLY" in T) == (J("z318_result")["verdict"] == "PARTLY")
     checks["entry-slot rate transfer: verdict word matches"] = ("SLOTRATE-PARTLY" in T) == (J("z317_result")["verdict"] == "PARTLY")
 ALLOW["0.8"] = "label threshold (80%)"
