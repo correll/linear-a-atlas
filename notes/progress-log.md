@@ -1238,3 +1238,4 @@
 - 15 Dec: Z316 rate transfer between Knossos and Pylos: list clue transfers (gaps 0.08), unit-list clue differs (0.57 vs 0.79); in paper 4.1 and Table 2 (30 tests).
 - 15 Dec: Z317 entry-slot rate transfer: PARTLY (0.73 vs 0.87); in paper 4.1 and Table 2.
 - 15 Dec: unit-list rate sensitivity: ledger's 157 words at 80% unchanged with either site's rate; in paper 4.1.
+- 15 Dec: paper.tex: undefined terms from the third referee read defined or replaced.
