@@ -39,7 +39,7 @@ def run(scramble=False, seed=1, B=2000):
         votes[np.arange(len(U)), D.argmin(1)] += 1
     share = votes / B
     return U, K, share
-U, K, S = run(False); best = S.max(1)
+U, K, S = run(False, seed=int(_os.environ.get("ENSSEED", 1)), B=int(_os.environ.get("ENSFITS", 2000))); best = S.max(1)
 Us, _, Ss = run(True, seed=7); bs = Ss.max(1)
 out = dict(words=len(U), stable_90=int((best >= 0.9).sum()), stable_70=int((best >= 0.7).sum()), median_top_share=round(float(np.median(best)), 3),
            scrambled=dict(words=len(Us), stable_90=int((bs >= 0.9).sum()), stable_70=int((bs >= 0.7).sum()), median_top_share=round(float(np.median(bs)), 3)),

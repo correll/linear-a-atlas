@@ -1,0 +1,10 @@
+{
+ "test": "Z324",
+ "registered": "2026-12-15T23:10Z",
+ "before_running": true,
+ "question": "The usage clue is a vote of 2,000 random refits (bootstrap of the known words, random subsets of the features; analysis/kind_ensemble.py, seed 1). Its rate jumps at vote shares of 0.5, 0.7 and 0.9. Does the ledger depend on the seed?",
+ "seen_before": "The vote shares of seed 1 and the rows within 0.02 of a boundary, e.g. *21F-*118 0.711, PA-DE, *324-DI-RA and SI-PI-KI 0.904, TE-TU 0.895. No other seed has been run.",
+ "design": "analysis/co/z324.py in a scratch copy. (a) Seeds 2 to 21, 2,000 fits each: refit the ensemble, rebuild the ledger to its fixed point (people_counts, frequency_prior, evidence), list the words at 80% and their labels. (b) One run of 100,000 fits (seed 324), where the sampling error of a share is below 0.002: the ledger in the limit of many fits.",
+ "rule": "If any word enters or leaves the 80% set, or changes its label there, in any of the 20 seeds, the stored ledger takes the ensemble of 100,000 fits, whatever that does to the count, and the paper states the range over seeds. If none does, the ledger stays as it is and the paper says so in one clause.",
+ "prediction": "One to five words move over the seeds, *21F-*118 and SI-PI-KI among them; the count at 80% stays between 147 and 152."
+}
