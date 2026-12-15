@@ -1246,3 +1246,4 @@
 - 15 Dec: prior-work reading owed before submission: nothing in the local library; listed for the owner (for_owner.md), incl. four books cited unread.
 - 15 Dec: stale-file audit closed: 84 pairs, 42 same, 34 refreshed, 2 kept, 5 not checkable, 1 false entry.
 - 15 Dec: site_economy.py path fixed; reruns equal the stored file; audit tally 43 same / 4 not checkable.
+- 15 Dec: paper 4.1 split into two paragraphs; the conclusion sentence moved back to the argument it closes.
