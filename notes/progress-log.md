@@ -1292,3 +1292,4 @@
 - 15 Dec: Z345: the contrast 'several writers per seal at Haghia Triada, one at Thebes' is withdrawn: the Thebes value used only nodules grouped by the editors; with all 59 nodules it lies within the Haghia Triada range. science-v3.tex still states it (owner).
 - 15 Dec: Z346: the hand-goods contrast between Haghia Triada and the Mycenaean archives remains on tablets with 10+ different signs (0.07 against 0.53 and 0.58); at 20+ signs only four Haghia Triada pairs are left, too few to compare.
 - 15 Dec: Z347: the hand-goods contrast is no effect of Haghia Triada's longer lists of goods: it remains with equal lists scored as equal, on single-class tablets and on mixed tablets.
+- 15 Dec: referee read of the whole draft; Section 3.7 restructured around a table of the hand-goods checks; the 0.73 of Section 3.6 named as the rate of the pooled class.
