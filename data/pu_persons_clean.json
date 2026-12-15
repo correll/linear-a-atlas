@@ -1,0 +1,40 @@
+{
+ "note": "CONTAM=0 run of co/pu_persons.py (clean Linear B person anchors): where known transaction words and places rank among the words; baseline for the Linear A check S5",
+ "S4": {
+  "KN": {
+   "persons": 215,
+   "non_persons": 137,
+   "mean_auc": 0.909,
+   "min_auc": 0.882,
+   "max_auc": 0.927
+  },
+  "PY": {
+   "persons": 129,
+   "non_persons": 175,
+   "mean_auc": 0.855,
+   "min_auc": 0.821,
+   "max_auc": 0.888
+  }
+ },
+ "S8": {
+  "contamination": 0.0,
+  "KN": {
+   "mean_auc": 0.915,
+   "totals_mean_rank_from_top": 0.513,
+   "totals_top_half": 0.435,
+   "places_mean_rank_from_top": 0.688,
+   "places_top_half": 0.195,
+   "totals": 10,
+   "places": 39
+  },
+  "PY": {
+   "mean_auc": 0.856,
+   "totals_mean_rank_from_top": 0.571,
+   "totals_top_half": 0.365,
+   "places_mean_rank_from_top": 0.431,
+   "places_top_half": 0.665,
+   "totals": 17,
+   "places": 23
+  }
+ }
+}
