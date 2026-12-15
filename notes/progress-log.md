@@ -1266,3 +1266,4 @@
 - 15 Dec: ledger without unit list, entry slot and usage: 118 of 157 stay at 80% (data/layout_clue_sensitivity.json); mid-line comment marker that hid three sentences fixed.
 - 15 Dec: checker gains a test for text hidden behind a mid-line marker (25 of 25).
 - 15 Dec: Z319 usage-clue rate transfer with the same class mix: still PARTLY (gaps 0.12 / 0.14).
+- 15 Dec: section 4.1 proofread: usage clue described correctly (nearest-centroid ensemble, 42 labelled words); correction to the entry above: 116 (not 118) of 157 stay at 80%, 118 is the new total; both usage bins reported.

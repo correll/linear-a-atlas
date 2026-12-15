@@ -6,7 +6,7 @@ INFO = [  # factor, source, what is observed, class it supports, where its rate 
  ("list", "text", "kinds of the labelled words in the same lists", "any", "Linear B, by number of votes"),
  ("unit list", "text", "entry in a run of three or more entries of 1 each", "person", "Linear B; rate of person or title of office"),
  ("entry slot", "text", "entry in a list of five or more entries", "name", "Linear B, words with no other clue"),
- ("usage", "text", "position, neighbours and numbers over all uses", "any", "Linear B at Linear A's size"),
+ ("usage", "text", "place in the text, what follows, sites, final sign", "any", "Linear B at Linear A's size"),
  ("frequency", "text", "on six or more tablets", "against person", "Linear B"),
  ("people count", "text", "counted with two or more people", "name", "Linear B"),
  ("arithmetic", "text", "followed by the sum of the entries above it", "transaction", "fixed (definition)"),
