@@ -109,7 +109,7 @@ for r in J("proposals_verdicts")["rows"]:
 PC = J("people_counts")["Linear A"]["list"]; ENTRY = {}
 for w, x in PC.items():
     ENTRY[w] = "group" if x["entry"].startswith("group") else "individual"
-    if ENTRY[w] == "group": rows.append(dict(word=w, factor="people count", kind="name", value=f"counted with {max(x['counts'])} people", hit_rate=_PCRATE, bits=None, assumed=False, coarse_only=True, note="a group: a designation, a class of people or the men of a place (co/people_counts.py)"))
+    if ENTRY[w] == "group" and "people count" not in (_os.environ.get("DROPFACTORS") or "").split(","): rows.append(dict(word=w, factor="people count", kind="name", value=f"counted with {max(x['counts'])} people", hit_rate=_PCRATE, bits=None, assumed=False, coarse_only=True, note="a group: a designation, a class of people or the men of a place (co/people_counts.py)"))
 # step 43: entry in a list of 5+ entries: person, title or place 78% on Linear B. Used only for words with no list, unit-list or
 # anchor row (those rates were measured on entry words and already contain this)
 ES = J("entry_slot"); _has = {r["word"] for r in rows if r["factor"] in ("list", "unit list", "anchor")}

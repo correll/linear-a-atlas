@@ -1,0 +1,43 @@
+[
+ {
+  "id": "gateinledger",
+  "area": "Method",
+  "status": "open",
+  "added": "2026-12-15",
+  "title": "Inside the whole ledger two clues earn their place singly, three only as a group",
+  "claim": "The paper admits a clue only if hidden answers are recovered better with it. Tested inside the whole ledger on Linear B cut to Linear A's size, the usage clue and the list clue pass. Runs of unit entries, the entry slot and counts of people do not pass when each is taken out alone; taken out together they pass, with a gain that is clear for the ledger's rates and not shown for rates from other words. They stay in the ledger as a block. Without them 95 Linear A words would stand at 80% instead of 149, 14 of them on measured clues alone.",
+  "numbers": [
+   {
+    "label": "Log loss with minus without the usage clue; the list clue",
+    "observed": "-0.13 (95% interval -0.22 to -0.06); -0.58 (-0.92 to -0.22)",
+    "control": "0 = no gain",
+    "kind": "control"
+   },
+   {
+    "label": "Unit list; entry slot; people count, singly",
+    "observed": "-0.38 (-0.84 to 0.08); -0.07 (-0.30 to 0.14); -0.13 (-0.48 to 0.24)",
+    "control": "0 = no gain",
+    "kind": "control"
+   },
+   {
+    "label": "The three as a block, 78 words",
+    "observed": "-0.32 (-0.60 to -0.03)",
+    "control": "rates from other words -0.11 (-0.41 to 0.19)",
+    "kind": "control"
+   }
+  ],
+  "data": [
+   "data/z335_key.json",
+   "data/z335_result.json",
+   "data/z336_key.json",
+   "data/z336_result.json",
+   "data/z336_la.json"
+  ],
+  "caveat": "The block test was registered after the single results were known. All cuts use the same 231 key words.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Group selection of correlated features is standard.",
+   "ours": "Applied to the clues of the Linear A ledger."
+  }
+ }
+]
