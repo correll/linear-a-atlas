@@ -1,0 +1,12 @@
+{
+ "test": "Z321",
+ "registered": "2026-12-15T19:20Z",
+ "before_running": true,
+ "found_by": "Follow-up of Z320 for the usage clue: its Linear B calibration (analysis/kind_calibration.py) has targets of four classes only (person, place, transaction, religious), while in Linear A the clue is given to every unlabelled word with three or more uses. Titles, goods words and qualifiers of the Linear B key are not targets. Goods words and qualifiers can never be voted right.",
+ "question": "How much lower are the usage clue's rates when titles, goods words and qualifiers are counted among the targets?",
+ "design": "analysis/co/z321.py, no word length (NOLEN, as the ledger). For each of the 30 stored samples (same seeds, 42 words in Linear A's mix) every Linear B key word of class title, goods or qualifier with three or more uses at Knossos or Pylos that is not labelled in the stored calibration is classified by 100 fits to the whole sample (same fit as the stored one). A vote 'person' for a title is right (the ledger's person is a person named by name or office); every other vote for an added word is wrong. Each added word has weight 42 / (number of key words of the four classes with three or more uses), so the added classes enter in their proportion in the key. INCL rate per bin = (stored right + weighted added right) / (stored cases + weighted added cases). The stored rates are not recomputed.",
+ "primary": "Mean over the 55 usage rows of data/evidence.json of stored rate minus INCL rate of the row's bin.",
+ "rule": "HOLDS if the mean drop is <= 0.03; LOWER if > 0.03.",
+ "consequence": "As Z320. HOLDS: the ledger keeps the rates and the paper states the exclusion with both rates. LOWER: the ledger takes the INCL rates, everything derived from it is rebuilt, the pair calibration (Z312) is rerun with the added words as targets, and the paper reports the rebuilt ledger only.",
+ "prediction": "LOWER, by 0.05 to 0.15."
+}
