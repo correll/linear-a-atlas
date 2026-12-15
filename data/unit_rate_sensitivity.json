@@ -1,0 +1,28 @@
+{
+ "what": "Ledger rebuilt (one pass of analysis/co/evidence.py in a scratch copy) with the unit-list rate set to each site's value from Z316 instead of the pooled 0.634; fine rate only, the class-level rate left as is.",
+ "runs": {
+  "0.565": {
+   "site": "Knossos",
+   "something_at_80": 157,
+   "fine_at_80": 130,
+   "labels_changed": 0,
+   "cross_80": [],
+   "largest_shift": 0.024
+  },
+  "0.789": {
+   "site": "Pylos",
+   "something_at_80": 157,
+   "fine_at_80": 131,
+   "labels_changed": 28,
+   "cross_80": [],
+   "largest_shift": 0.133,
+   "changes": {
+    "name -> person": 28
+   }
+  }
+ },
+ "baseline": {
+  "rate": 0.634,
+  "something_at_80": 157
+ }
+}

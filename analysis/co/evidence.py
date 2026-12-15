@@ -80,6 +80,7 @@ for x in J("formula_slots"):   # spelling variants of a formula word, found in t
 UL = J("unit_lists" + ("" if LEGACY else "_step25_handkey"))   # step 25: the 'quantity 1' signal lives in unit lists (runs of 3+ entries with 1 each): Linear B words there are
 # persons 49% and persons or titles 72% (our 'person' includes designations); quantity 1 elsewhere: persons 10% -> not used
 _ul = UL["Linear B"]["in_unit_lists"]; _rate = (_ul["kinds"].get("person", 0) + _ul["kinds"].get("title", 0)) / _ul["words"]
+if _os.environ.get("ULRATE"): _rate = float(_os.environ["ULRATE"])   # sensitivity run only (15 Dec, data/unit_rate_sensitivity.json); never set in the pipeline
 for w in UL["Linear A words in unit lists"]:
     add(w, "unit list", "person", _rate, "in a run of 3+ entries with 1 each", "Linear B: person or title this often; Linear A anchors in such lists: 10 of 11 persons")
 if _os.environ.get("CTXVOTE"):   # Z314 (14 Dec): word-level votes from the scribal hand and the findspot; OFF by default (see data/z314_key.json)
