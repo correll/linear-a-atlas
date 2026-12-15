@@ -1,5 +1,5 @@
 {
- "note": "Sensitivity, scratch copy only: analysis/co/evidence.py with DROPFACTORS; the baseline pass reproduces data/evidence.json exactly. Run on the ledger with the rates of Z320 and Z321 (15 Dec).",
+ "note": "analysis/co/evidence.py with DROPFACTORS. Written by analysis/co/ledger_sensitivity.py in a scratch copy; the plain pass reproduces data/evidence.json exactly.",
  "runs": {
   "without unit list, entry slot and usage": {
    "rows": 364,
@@ -16,19 +16,19 @@
     "people count": 21
    },
    "at_80": 103,
-   "lost": 48,
+   "lost": 47,
    "gained": 1,
    "label_changed": 3,
    "changes": {
     "person -> name": 3
    },
    "labels_at_80": {
+    "transaction": 9,
+    "person": 31,
     "name": 22,
     "other": 26,
-    "person": 31,
-    "religious": 5,
     "place": 10,
-    "transaction": 9
+    "religious": 5
    }
   },
   "without unit list and entry slot": {
@@ -47,19 +47,19 @@
     "people count": 21
    },
    "at_80": 113,
-   "lost": 38,
+   "lost": 37,
    "gained": 1,
    "label_changed": 2,
    "changes": {
     "person -> name": 2
    },
    "labels_at_80": {
-    "name": 22,
+    "transaction": 9,
     "person": 41,
+    "name": 22,
     "other": 26,
-    "religious": 5,
     "place": 10,
-    "transaction": 9
+    "religious": 5
    }
   },
   "stored": {
@@ -79,14 +79,14 @@
     "people count": 21,
     "entry slot": 77
    },
-   "at_80": 150,
+   "at_80": 149,
    "labels_at_80": {
+    "transaction": 9,
     "person": 80,
-    "name": 21,
+    "name": 20,
     "other": 25,
-    "religious": 5,
     "place": 10,
-    "transaction": 9
+    "religious": 5
    }
   }
  }

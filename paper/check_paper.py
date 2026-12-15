@@ -28,14 +28,14 @@ if os.path.exists(ROOT + "/data/z310_result.json"):
     _z = J("z310_result"); checks["update on Linear B: verdict words match"] = (("UPDATE-P1-FAILS" in T) == (not _z["P1"])) and _z["P2"] and all(_z["sites"][k]["two_plus"]["ci"][1] < 0 for k in ("KN", "PY"))
 if os.path.exists(ROOT + "/data/z311_result.json"):
     _z = J("z311_result"); checks["tempered update: verdict words match"] = _z["P1"] and _z["P2"] and (("TEMPER-P3-FAILS" in T) == (not _z["P3"])) and _z["rho_fitted_at"]["KN"] == _z["rho_fitted_at"]["PY"]
-if os.path.exists(ROOT + "/data/z322_result.json"):
-    _a = J("z322_result")["arms"]; checks["clue pairs: verdict words match"] = _a["usage + unit list (no list vote)"]["verdict"] == "CALIBRATED" and _a["usage + list + unit list"]["verdict"] == "CALIBRATED" and (("PAIRS-UL-UNDERPOWERED" in T) == (_a["usage + list (no unit list)"]["verdict"] == "UNDERPOWERED"))
+if os.path.exists(ROOT + "/data/z325b_result.json"):
+    _a = J("z325b_result")["arms"]; checks["clue pairs: verdict words match"] = _a["usage + unit list (no list vote)"]["verdict"] == "CALIBRATED" and _a["usage + list + unit list"]["verdict"] == "CALIBRATED" and (("PAIRS-UL-UNDERPOWERED" in T) == (_a["usage + list (no unit list)"]["verdict"] == "UNDERPOWERED"))
 if os.path.exists(ROOT + "/data/z314_result.json"):
     _l = J("z314_result")["linear_a"]; checks["hand and findspot votes: verdict words match"] = (("CTXVOTE-LA-FAILS" in T) == (not _l["hand"]["holds"] and not _l["findspot"]["holds"])) and all(J("z323_result")["passes"].values()) and max(v for f in _l.values() for v in f["bin_rates_used"].values()) <= .2 and "hand vote" not in J("evidence")["summary"]["by_factor"]
     _v = J("z315_result")["verdict"]; checks["power of the Linear A vote negative: verdict word matches"] = ("POWER-MIXED" in T) == (set(_v.values()) == {"MIXED"})
     _t = J("z316_all_targets"); checks["list and unit-list rate transfer: verdict words match"] = (("LISTRATE-TRANSFERS" in T) == all(abs(v["gap"]) <= 0.10 for v in _t["list_transfer"].values())) and (("UNITRATE-DIFFERS" in T) == (abs(_t["unit_list_gap_person_or_title"]) > 0.20))
     checks["no text hidden behind a comment marker"] = not [l for l in T.split("\n") if (lambda m: m and re.search(r"[A-Z0-9]+-[A-Z0-9-]+", m.group(1)) and re.search(r"[a-z]", re.sub(r"[A-Z0-9]+(-[A-Z0-9]+)+", "", m.group(1))))(re.search(r"(?<!\\)%(.*)$", l))]
-    checks["usage rate transfer: verdict word matches"] = ("USERATE-TRANSFERS" in T) == (J("z322_result")["linear_a_mix"]["verdict"] == "TRANSFERS" and J("z322_result")["same_mix"]["verdict"] == "TRANSFERS")
+    checks["usage rate transfer: verdict word matches"] = ("USERATE-TRANSFERS" in T) == (J("z325b_result")["linear_a_mix"]["verdict"] == "TRANSFERS" and J("z325b_result")["same_mix"]["verdict"] == "TRANSFERS")
     checks["entry-slot rate transfer: verdict word matches"] = ("SLOTRATE-PARTLY" in T) == (J("z317_result")["verdict"] == "PARTLY")
 ALLOW["0.8"] = "label threshold (80%)"
 typed = [m for m in re.findall(r"(?<![\w.{\\])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(?![\w}])", txt) if m not in ALLOW and not (m.isdigit() and int(m) <= 12)]

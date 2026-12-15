@@ -17,7 +17,7 @@ L.append(f"  evidence {rep['bits_before']} -> {rep['bits_after']} bits; {rep['wo
 f = lambda x: "none" if not x else f"{x['label'] or 'open'} {x['p']:.2f}"
 d = rep["documents"][0]
 for w in d["words"]: L.append(f"    {asc(w['word']):<14} {f(w['before']):<18} -> {f(w['after'])}")
-m = rep["moved"][0]; L.append(f"  clues gained by {asc(m['word'])}:"); L += ["    " + c for c in m["clues_gained"]]
+_on = {w["word"] for w in d["words"]}; m = next(x for x in rep["moved"] if x["word"] in _on and x["word"] in rep["newly_at_80"] and {"list", "unit list"} <= {c.split(":")[0] for c in x["clues_gained"]}); L.append(f"  clues gained by {asc(m['word'])}:"); L += ["    " + c for c in m["clues_gained"]]
 L.append("  round trip (added back = ledger now): " + ("exact" if rep["round_trip_exact"] else "DIFFERS"))
 L += ["\\end{verbatim}", "\\caption{\\textbf{A record and its report.} Above: the record of an inscribed object as the tool reads it (HT~88, abridged). Below: the report after the object is added: the totals of the ledger, each word on the object with its class and probability before and after, and the clues one of its words gained.}\\label{fig:listing}", "\\end{figure}"]
 open(os.path.join(R, "paper", "listing_update.tex"), "w").write("\n".join(L) + "\n"); print("wrote paper/listing_update.tex,", len(L), "lines")

@@ -8,7 +8,7 @@ def run(name, seed, fits):
     E = dict(os.environ, NOLEN="1", ENSSEED=str(seed), ENSFITS=str(fits)); subprocess.run(PY + [ROOT + "/analysis/kind_ensemble.py"], env=E, check=True, capture_output=True)
     E = dict(os.environ); last = None
     for n in range(8):
-        for s in ("people_counts", "frequency_prior", "co/evidence"): subprocess.run(PY + [f"{ROOT}/analysis/{s}.py"], env=E, check=True, capture_output=True)
+        for s, x in (("evidence", {}), ("second_evidence", {"HANDONLY": "1"}), ("frequency_prior", {}), ("people_counts", {}), ("evidence", {})): subprocess.run(PY + [f"{ROOT}/analysis/co/{s}.py"], env=dict(E, **x), check=True, capture_output=True)   # add_artifact's loop
         now = open(ROOT + "/data/evidence.json").read()
         if now == last: break
         last = now
@@ -19,6 +19,11 @@ def run(name, seed, fits):
     print(name, e["summary"]["something_at_80"], flush=True)
 a = sys.argv[1:]
 if a[0] == "limit": run("limit", 324, 100000)
+elif a[0] == "many":   # added after the run: is the ledger free of the seed at 100,000 fits? ten other seeds against the stored ledger
+    L0 = J(ROOT + "/data/evidence.json")["ledger"]; mv = []
+    for s in range(401, 411):
+        run(f"many{s}", s, 100000); x = J(f"{ROOT}/z324_many{s}.json"); mv.append(dict(seed=s, at80=len(x["at80"]), other_probability=sorted(w for w in L0 if x["p"].get(w) != L0[w]["label_p"]), enters_or_leaves=sorted(w for w in L0 if (x["p"].get(w, 0) >= .8) != (L0[w]["label_p"] >= .8)), relabelled=sorted(w for w in x["at80"] if x["at80"][w] != L0[w]["label"])))
+    z = J(ROOT + "/data/z324_result.json"); z["ten_seeds_at_100000_fits"] = dict(note="added after the registered run, on the ledger with the rates of Z325", runs=mv); json.dump(z, open(ROOT + "/data/z324_result.json", "w"), indent=1, ensure_ascii=False); print(json.dumps(mv, ensure_ascii=False))
 elif a[0] == "summary":
     base = J(ROOT + "/z324_1.json"); S = [J(f"{ROOT}/z324_{s}.json") for s in range(2, 22)]; lim = J(ROOT + "/z324_limit.json"); mv = collections.defaultdict(lambda: [0, 0, 0])
     for x in S:

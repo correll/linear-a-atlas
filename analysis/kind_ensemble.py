@@ -1,5 +1,5 @@
 """Meaning search, step 4: a kind for every frequent Linear A word, with its uncertainty. The word-kind model
-(roles3 features, outside labels) is re-fit 2,000 times on bootstrap resamples of the labelled words and random
+(roles3 features, outside labels) is re-fit many times (2,000; 100,000 with NOLEN=1) on bootstrap resamples of the labelled words and random
 subsets of the features; each unlabelled word (3+ uses) gets the share of fits that give each kind. Control: the
 same on a scrambled corpus (word tokens shuffled among word slots across all documents), where stable kinds should
 not appear. Writes data/kind_ensemble.json."""
@@ -39,7 +39,8 @@ def run(scramble=False, seed=1, B=2000):
         votes[np.arange(len(U)), D.argmin(1)] += 1
     share = votes / B
     return U, K, share
-U, K, S = run(False, seed=int(_os.environ.get("ENSSEED", 1)), B=int(_os.environ.get("ENSFITS", 2000))); best = S.max(1)
+_NL = bool(_os.environ.get("NOLEN"))   # the ledger's ensemble (no word length): 100,000 fits (Z324). One word, *21F-*118, has a share of 0.70, on a boundary of the rate table, and its rate still depends on the seed
+U, K, S = run(False, seed=int(_os.environ.get("ENSSEED", 324 if _NL else 1)), B=int(_os.environ.get("ENSFITS", 100000 if _NL else 2000))); best = S.max(1)
 Us, _, Ss = run(True, seed=7); bs = Ss.max(1)
 out = dict(words=len(U), stable_90=int((best >= 0.9).sum()), stable_70=int((best >= 0.7).sum()), median_top_share=round(float(np.median(best)), 3),
            scrambled=dict(words=len(Us), stable_90=int((bs >= 0.9).sum()), stable_70=int((bs >= 0.7).sum()), median_top_share=round(float(np.median(bs)), 3)),

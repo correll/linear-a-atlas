@@ -1,0 +1,290 @@
+{
+ "test": "Z325 B",
+ "refits": 20000,
+ "unit_rate": 0.634,
+ "added_per_sample": 30,
+ "arms": {
+  "all units pooled": {
+   "units": 505,
+   "words": 90,
+   "stated_mean": 0.713,
+   "observed": 0.731,
+   "stated_minus_observed": -0.018,
+   "gap_ci95": [
+    -0.097,
+    0.07
+   ],
+   "agree": {
+    "units": 125,
+    "right": 0.888
+   },
+   "conflict": {
+    "units": 170,
+    "right": 0.635
+   },
+   "perm_mean": 0.271,
+   "p": 9.999000099990002e-05,
+   "units_80": 209,
+   "words_80": 33,
+   "stated_mean_80": 0.913,
+   "observed_80": 0.871,
+   "observed_80_ci95": [
+    0.727,
+    0.968
+   ],
+   "verdict": "CALIBRATED"
+  },
+  "usage + list (no unit list)": {
+   "units": 150,
+   "words": 48,
+   "stated_mean": 0.541,
+   "observed": 0.587,
+   "stated_minus_observed": -0.045,
+   "gap_ci95": [
+    -0.164,
+    0.081
+   ],
+   "agree": {
+    "units": 35,
+    "right": 0.629
+   },
+   "conflict": {
+    "units": 115,
+    "right": 0.574
+   },
+   "perm_mean": 0.248,
+   "p": 0.573042695730427,
+   "units_80": 3,
+   "words_80": 3,
+   "stated_mean_80": 0.848,
+   "observed_80": 0.333,
+   "observed_80_ci95": [
+    0.0,
+    1.0
+   ],
+   "verdict": "UNDERPOWERED"
+  },
+  "usage + list + unit list": {
+   "units": 145,
+   "words": 30,
+   "stated_mean": 0.861,
+   "observed": 0.903,
+   "stated_minus_observed": -0.043,
+   "gap_ci95": [
+    -0.108,
+    0.039
+   ],
+   "agree": {
+    "units": 90,
+    "right": 0.989
+   },
+   "conflict": {
+    "units": 55,
+    "right": 0.764
+   },
+   "perm_mean": 0.271,
+   "p": 9.999000099990002e-05,
+   "units_80": 114,
+   "words_80": 24,
+   "stated_mean_80": 0.95,
+   "observed_80": 0.947,
+   "observed_80_ci95": [
+    0.85,
+    1.0
+   ],
+   "verdict": "CALIBRATED"
+  },
+  "usage + unit list (no list vote)": {
+   "units": 210,
+   "words": 39,
+   "stated_mean": 0.732,
+   "observed": 0.714,
+   "stated_minus_observed": 0.018,
+   "gap_ci95": [
+    -0.138,
+    0.192
+   ],
+   "agree": {
+    "units": 0,
+    "right": null
+   },
+   "conflict": {
+    "units": 0,
+    "right": null
+   },
+   "perm_mean": 0.271,
+   "p": 9.999000099990002e-05,
+   "units_80": 92,
+   "words_80": 15,
+   "stated_mean_80": 0.869,
+   "observed_80": 0.793,
+   "observed_80_ci95": [
+    0.537,
+    1.0
+   ],
+   "verdict": "CALIBRATED"
+  }
+ },
+ "linear_a_mix": {
+  "sites": {
+   "KN": {
+    "words_four_classes": 61,
+    "words_added": 51,
+    "mix": {
+     "person": 18,
+     "place": 10,
+     "religious": 5,
+     "transaction": 9
+    },
+    "cases": 1770,
+    "right": 0.404,
+    "bins": {
+     "0.0-0.5": {
+      "cases": 299,
+      "right": 0.274
+     },
+     "0.5-0.7": {
+      "cases": 627,
+      "right": 0.281
+     },
+     "0.7-0.9": {
+      "cases": 641,
+      "right": 0.518
+     },
+     "0.9-1.0": {
+      "cases": 203,
+      "right": 0.616
+     }
+    }
+   },
+   "PY": {
+    "words_four_classes": 83,
+    "words_added": 58,
+    "mix": {
+     "person": 18,
+     "place": 10,
+     "religious": 5,
+     "transaction": 9
+    },
+    "cases": 2130,
+    "right": 0.324,
+    "bins": {
+     "0.0-0.5": {
+      "cases": 760,
+      "right": 0.212
+     },
+     "0.5-0.7": {
+      "cases": 785,
+      "right": 0.257
+     },
+     "0.7-0.9": {
+      "cases": 399,
+      "right": 0.436
+     },
+     "0.9-1.0": {
+      "cases": 186,
+      "right": 0.823
+     }
+    }
+   }
+  },
+  "transfer": {
+   "KN->PY": {
+    "cases": 2130,
+    "dropped": 0,
+    "stated": 0.352,
+    "observed": 0.324,
+    "gap": 0.028
+   },
+   "PY->KN": {
+    "cases": 1770,
+    "dropped": 0,
+    "stated": 0.379,
+    "observed": 0.404,
+    "gap": 0.025
+   }
+  },
+  "verdict": "TRANSFERS"
+ },
+ "same_mix": {
+  "sites": {
+   "KN": {
+    "words_four_classes": 61,
+    "words_added": 51,
+    "mix": {
+     "person": 10,
+     "place": 10,
+     "religious": 3,
+     "transaction": 9
+    },
+    "cases": 1770,
+    "right": 0.404,
+    "bins": {
+     "0.0-0.5": {
+      "cases": 299,
+      "right": 0.274
+     },
+     "0.5-0.7": {
+      "cases": 627,
+      "right": 0.281
+     },
+     "0.7-0.9": {
+      "cases": 641,
+      "right": 0.518
+     },
+     "0.9-1.0": {
+      "cases": 203,
+      "right": 0.616
+     }
+    }
+   },
+   "PY": {
+    "words_four_classes": 83,
+    "words_added": 58,
+    "mix": {
+     "person": 10,
+     "place": 10,
+     "religious": 3,
+     "transaction": 9
+    },
+    "cases": 1620,
+    "right": 0.319,
+    "bins": {
+     "0.0-0.5": {
+      "cases": 548,
+      "right": 0.228
+     },
+     "0.5-0.7": {
+      "cases": 597,
+      "right": 0.305
+     },
+     "0.7-0.9": {
+      "cases": 389,
+      "right": 0.373
+     },
+     "0.9-1.0": {
+      "cases": 86,
+      "right": 0.756
+     }
+    }
+   }
+  },
+  "transfer": {
+   "KN->PY": {
+    "cases": 1620,
+    "dropped": 0,
+    "stated": 0.353,
+    "observed": 0.319,
+    "gap": 0.034
+   },
+   "PY->KN": {
+    "cases": 1770,
+    "dropped": 0,
+    "stated": 0.368,
+    "observed": 0.404,
+    "gap": 0.036
+   }
+  },
+  "verdict": "TRANSFERS"
+ }
+}

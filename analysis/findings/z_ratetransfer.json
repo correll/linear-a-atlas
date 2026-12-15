@@ -5,7 +5,7 @@
   "status": "open",
   "added": "2026-12-15",
   "title": "Do the ledger's layout clues keep their rates from one Linear B archive to the other? The list and usage clues do, the unit list does not, the entry slot lies between",
-  "claim": "Most rows of the Linear A ledger come from clues of layout whose rates are measured on Linear B, Knossos and Pylos pooled. Measured at one archive and applied at the other, with words of every class of the key as targets, the list clue's rates hold within three points both ways (Z316 rerun) and so do the usage clue's (Z322, registered before running), also with the same number of words per class drawn at both sites; the usage clue's strongest bin is less even (right 0.60 at Knossos, 0.74 at Pylos). The entry-slot rate differs by 14 points, undecided by the registered rule; the unit-list rate differs by 22 points and fails. The ledger hardly depends on that difference: with either archive's unit-list rates in place of the pooled ones no word falls below 80%.",
+  "claim": "Most rows of the Linear A ledger come from clues of layout whose rates are measured on Linear B, Knossos and Pylos pooled. Measured at one archive and applied at the other, with words of every class of the key as targets, the list clue's rates hold within three points both ways (Z316 rerun) and so do the usage clue's (Z325, registered before running), and within four points with the same number of words per class drawn at both sites; the usage clue's strongest bin is less even (right 0.62 at Knossos, 0.76 at Pylos). The entry-slot rate differs by 14 points, undecided by the registered rule; the unit-list rate differs by 22 points and fails. The ledger hardly depends on that difference: with either archive's unit-list rates in place of the pooled ones no word falls below 80%.",
   "numbers": [
    {
     "label": "List clue: rate stated from the other archive against share right",
@@ -24,7 +24,7 @@
    },
    {
     "label": "Ledger rebuilt with one archive's unit-list rates (fine and class-level) in place of the pooled ones",
-    "observed": "150 word types at 80% or better with Knossos rates, 151 with Pylos rates (150 with pooled); none falls below 80%; largest change of a shown probability 0.18; no label changes among words at 80%",
+    "observed": "149 word types at 80% or better with Knossos rates, 150 with Pylos rates (149 with pooled); none falls below 80%; largest change of a shown probability 0.18; no label changes among words at 80%",
     "control": "A baseline pass in the scratch copy reproduced the stored ledger exactly",
     "kind": "control"
    },
@@ -35,7 +35,7 @@
    },
    {
     "label": "Usage clue, same class mix at both sites",
-    "observed": "Knossos rates at Pylos: stated 0.34, right 0.33 (1,620 cases); Pylos rates at Knossos: stated 0.38, right 0.40 (1,770 cases)",
+    "observed": "Knossos rates at Pylos: stated 0.35, right 0.32 (1,620 cases); Pylos rates at Knossos: stated 0.37, right 0.40 (1,770 cases)",
     "verdict": "TRANSFERS by the registered rule (data/z322_result.json, same_mix)"
    }
   ],

@@ -1,0 +1,201 @@
+{
+ "test": "Z324",
+ "seeds": 20,
+ "at80_seed1": 150,
+ "at80_min": 149,
+ "at80_max": 151,
+ "at80": [
+  150,
+  150,
+  149,
+  150,
+  151,
+  150,
+  150,
+  149,
+  150,
+  150,
+  150,
+  150,
+  150,
+  149,
+  149,
+  149,
+  149,
+  149,
+  149,
+  150
+ ],
+ "words_moving": {
+  "*21F-*118": {
+   "leaves": 11,
+   "enters": 0,
+   "relabelled": 0,
+   "share_in_limit": [
+    "person",
+    0.697,
+    0.241
+   ],
+   "p_in_limit": 0.654,
+   "p_seed1": 0.823
+  },
+  "DA-SI-*118": {
+   "leaves": 0,
+   "enters": 0,
+   "relabelled": 2,
+   "share_in_limit": [
+    "person",
+    0.684,
+    0.241
+   ],
+   "p_in_limit": 0.951,
+   "p_seed1": 0.951
+  },
+  "DU-RE-ZA-SE": {
+   "leaves": 0,
+   "enters": 2,
+   "relabelled": 0,
+   "share_in_limit": [
+    "place",
+    0.691,
+    0.241
+   ],
+   "p_in_limit": 0.778,
+   "p_seed1": 0.778
+  },
+  "I-GRA+PA": {
+   "leaves": 0,
+   "enters": 2,
+   "relabelled": 0,
+   "share_in_limit": [
+    "person",
+    0.684,
+    0.241
+   ],
+   "p_in_limit": 0.778,
+   "p_seed1": 0.778
+  },
+  "SI-PI-KI": {
+   "leaves": 0,
+   "enters": 0,
+   "relabelled": 1,
+   "share_in_limit": [
+    "person",
+    0.908,
+    0.744
+   ],
+   "p_in_limit": 0.912,
+   "p_seed1": 0.912
+  }
+ },
+ "in_every_seed": 149,
+ "at80_limit": 149,
+ "limit_leaves": [
+  "*21F-*118"
+ ],
+ "limit_enters": [],
+ "limit_relabelled": [],
+ "depends_on_seed": true,
+ "ten_seeds_at_100000_fits": {
+  "note": "added after the registered run, on the ledger with the rates of Z325",
+  "runs": [
+   {
+    "seed": 401,
+    "at80": 150,
+    "other_probability": [
+     "*21F-*118"
+    ],
+    "enters_or_leaves": [
+     "*21F-*118"
+    ],
+    "relabelled": []
+   },
+   {
+    "seed": 402,
+    "at80": 150,
+    "other_probability": [
+     "*21F-*118",
+     "DI-NA-U"
+    ],
+    "enters_or_leaves": [
+     "*21F-*118"
+    ],
+    "relabelled": []
+   },
+   {
+    "seed": 403,
+    "at80": 149,
+    "other_probability": [
+     "A-RA"
+    ],
+    "enters_or_leaves": [],
+    "relabelled": []
+   },
+   {
+    "seed": 404,
+    "at80": 150,
+    "other_probability": [
+     "*21F-*118",
+     "A-RA"
+    ],
+    "enters_or_leaves": [
+     "*21F-*118"
+    ],
+    "relabelled": []
+   },
+   {
+    "seed": 405,
+    "at80": 149,
+    "other_probability": [],
+    "enters_or_leaves": [],
+    "relabelled": []
+   },
+   {
+    "seed": 406,
+    "at80": 149,
+    "other_probability": [],
+    "enters_or_leaves": [],
+    "relabelled": []
+   },
+   {
+    "seed": 407,
+    "at80": 149,
+    "other_probability": [
+     "A-RA"
+    ],
+    "enters_or_leaves": [],
+    "relabelled": []
+   },
+   {
+    "seed": 408,
+    "at80": 150,
+    "other_probability": [
+     "*21F-*118",
+     "A-RA"
+    ],
+    "enters_or_leaves": [
+     "*21F-*118"
+    ],
+    "relabelled": []
+   },
+   {
+    "seed": 409,
+    "at80": 150,
+    "other_probability": [
+     "*21F-*118"
+    ],
+    "enters_or_leaves": [
+     "*21F-*118"
+    ],
+    "relabelled": []
+   },
+   {
+    "seed": 410,
+    "at80": 149,
+    "other_probability": [],
+    "enters_or_leaves": [],
+    "relabelled": []
+   }
+  ]
+ }
+}

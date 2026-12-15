@@ -2,35 +2,35 @@
  "summary_before": {
   "word_types": 989,
   "with_evidence": 375,
-  "something_at_80": 150,
+  "something_at_80": 149,
   "posterior_80": 129,
-  "probable_50_80": 168,
+  "probable_50_80": 169,
   "two_or_more_factors": 72,
   "conflicts": 37
  },
  "summary_after": {
   "word_types": 994,
   "with_evidence": 381,
-  "something_at_80": 150,
+  "something_at_80": 149,
   "posterior_80": 129,
-  "probable_50_80": 168,
+  "probable_50_80": 169,
   "two_or_more_factors": 72,
   "conflicts": 38
  },
- "bits_before": 1258.7,
- "bits_after": 1267.8,
- "words_moved": 7,
+ "bits_before": 1261.2,
+ "bits_after": 1269.0,
+ "words_moved": 6,
  "newly_at_80": [],
  "no_longer_at_80": [],
  "relabelled": [],
  "clue_rows_gained": {
   "arithmetic": 1,
   "entry slot": 6,
-  "usage": 49
+  "usage": 48
  },
  "clue_rows_lost": {
   "arithmetic": 1,
-  "usage": 48
+  "usage": 47
  },
  "totals_changed": {
   "*86-SI-*118-KA": {
@@ -121,20 +121,20 @@
    "before": null,
    "after": {
     "label": "place",
-    "p": 0.205,
+    "p": 0.206,
     "kind": "place",
-    "posterior": 0.205,
-    "name_class": 0.391,
-    "bits": 0.04,
+    "posterior": 0.206,
+    "name_class": 0.383,
+    "bits": 0.06,
     "factors": [],
     "uses": 3
    },
    "clues_gained": [
     "entry slot: name (entry in a list of 6 or more)",
-    "usage: person (0.372)"
+    "usage: person (0.387)"
    ],
    "clues_lost": [],
-   "d_bits": 0.04
+   "d_bits": 0.06
   },
   {
    "word": "DU-MA-I-NA",
@@ -219,40 +219,6 @@
    ],
    "clues_lost": [],
    "d_bits": 1.55
-  },
-  {
-   "word": "U-*34-SI",
-   "before": {
-    "label": "place",
-    "p": 0.241,
-    "kind": "place",
-    "posterior": 0.241,
-    "name_class": 0.241,
-    "bits": 0.34,
-    "factors": [
-     "usage"
-    ],
-    "uses": 3
-   },
-   "after": {
-    "label": "place",
-    "p": 0.438,
-    "kind": "place",
-    "posterior": 0.438,
-    "name_class": 0.438,
-    "bits": 1.64,
-    "factors": [
-     "usage"
-    ],
-    "uses": 3
-   },
-   "clues_gained": [
-    "usage: place (0.702)"
-   ],
-   "clues_lost": [
-    "usage: place (0.698)"
-   ],
-   "d_bits": 1.3
   }
  ],
  "documents": [
@@ -315,11 +281,11 @@
      "before": null,
      "after": {
       "label": "place",
-      "p": 0.205,
+      "p": 0.206,
       "kind": "place",
-      "posterior": 0.205,
-      "name_class": 0.391,
-      "bits": 0.04,
+      "posterior": 0.206,
+      "name_class": 0.383,
+      "bits": 0.06,
       "factors": [],
       "uses": 3
      }

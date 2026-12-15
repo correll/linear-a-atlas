@@ -56,7 +56,7 @@ def add(w, factor, kind, hit, value, note="", assumed=False):
     rows.append(dict(word=w, factor=factor, kind=kind, value=value, hit_rate=round(hit, 3) if hit is not None else None,
                      bits=round(bits(hit, prior(w)[kind]), 2) if hit is not None else None, assumed=assumed, note=note))
 cal = J("kind_calibration" + _NL)["results"]["Linear B, subsets of Linear A's size and mix"]["bins"]
-_UX = J("z321_result")["bins"]   # usage rates with titles, goods words and qualifiers among the targets (Z321, 15 Dec)
+_UX = J("z325_result")["bins"]   # usage rates with every class among the targets (Z321) and 20,000 refits per case (Z325, 15 Dec)
 def calp(s):
     for b, x in cal.items():
         lo, hi = map(float, b.split("-"))
@@ -64,7 +64,7 @@ def calp(s):
 lab = J("roles3")["labelled"]
 import sys; sys.path.insert(0, ROOT + "/analysis/co"); from anchors import anchors
 for w, (k, s) in anchors().items(): add(w, "anchor", k, .90, s, "Linear B match, place on the map or accepted reading", True)
-for w, x in J("kind_ensemble" + _NL)["lexicon"].items(): add(w, "usage", x["kind"], calp(x["share"]), x["share"], "share of 2,000 fits; hit rate from Linear B")
+for w, x in J("kind_ensemble" + _NL)["lexicon"].items(): add(w, "usage", x["kind"], calp(x["share"]), x["share"], "share of 100,000 fits; hit rate from Linear B")
 SE = J("second_evidence" + _HK)   # step 41: second round of list votes, and coarse rates for the class 'name (person or place)'
 if _os.environ.get("ULCOARSE"): SE["coarse_rates"]["unit_list"] = float(_os.environ["ULCOARSE"])   # sensitivity run only (15 Dec, data/unit_rate_sensitivity.json); never set in the pipeline
 for w, x in J("list_calibration")["Linear A words given a kind by their list"]["words"].items():

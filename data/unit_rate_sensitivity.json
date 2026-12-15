@@ -1,22 +1,22 @@
 {
- "what": "Ledger rebuilt (one pass of analysis/co/evidence.py in a scratch copy) with the unit-list rate set to each site's value from Z316 instead of the pooled 0.634; fine rate only, the class-level rate left as is. Run on the ledger with the rates of Z320 and Z321 (15 Dec).",
+ "what": "Ledger with the unit-list rate set to each site's value from Z316 instead of the pooled 0.634. Written by analysis/co/ledger_sensitivity.py in a scratch copy; the plain pass reproduces data/evidence.json exactly.",
  "runs": {
   "0.565": {
    "site": "Knossos",
-   "something_at_80": 150,
+   "something_at_80": 149,
+   "largest_shift": 0.041,
    "fine_at_80": 129,
    "labels_changed": 0,
    "cross_80": [],
-   "largest_shift": 0.042,
    "changes": {}
   },
   "0.789": {
    "site": "Pylos",
-   "something_at_80": 150,
+   "something_at_80": 149,
+   "largest_shift": 0.077,
    "fine_at_80": 129,
    "labels_changed": 27,
    "cross_80": [],
-   "largest_shift": 0.077,
    "changes": {
     "name -> person": 27
    }
@@ -24,29 +24,29 @@
  },
  "baseline": {
   "rate": 0.634,
-  "something_at_80": 150
+  "something_at_80": 149
  },
  "both_rates": {
-  "what": "fine rate (person or title) and class-level rate (person, title or place) of the unit-list clue both set to one site's values; pooled values 0.634 and 0.854",
+  "what": "fine rate (person or title) and class-level rate (person, title or place) both set to one site's values; pooled values 0.634 and 0.854",
   "runs": {
    "kn": {
     "site": "Knossos",
     "fine": 0.565,
     "coarse": 0.826,
-    "something_at_80": 150,
+    "something_at_80": 149,
     "labels_changed": {
      "name -> other": 1
     },
     "rise_to_80": [],
     "fall_below_80": [],
-    "largest_shift": 0.042,
+    "largest_shift": 0.041,
     "labels_changed_at_80": {}
    },
    "py": {
     "site": "Pylos",
     "fine": 0.789,
     "coarse": 0.947,
-    "something_at_80": 151,
+    "something_at_80": 150,
     "labels_changed": {
      "name -> person": 27
     },
