@@ -1,0 +1,10 @@
+{
+ "test": "Z332",
+ "registered": "2026-12-16T07:40Z",
+ "before_running": true,
+ "question": "The ledger fails its 80% line on Linear B at Linear A's size (Z331). Does one exponent on the product of the clues repair it on words it was not fitted on?",
+ "seen_before": "Everything in data/z331_result.json, including that labels at 80%+ are right 0.77 (stored rates) and 0.75 (rates from other words), the breakdown by clue set, and that words with one clue at 80% are right 0.65. No exponent has been tried.",
+ "design": "analysis/co/z332.py on the 200 cuts of Z331. Forms: 'all' (every measured clue counts t times, the pure power posterior over a flat prior) and 'further' (the strongest clue once, every further clue t times: a correction for dependence only). 40 random divisions of the key words into three parts, each rotated: rates from part 1, t from part 2 (grid 0.20 to 1.50, smallest sum of five-class and pooled-class log loss over cases whose untempered label is at 0.5 or better), test on part 3. Second arm: the stored rates of the ledger in place of those of part 1. The label rule is the ledger's.",
+ "rule": "A form HOLDS in an arm if, averaged over the divisions, test labels still at 0.8 or better are right in at least 0.80 of the cases, the stated mean exceeds the share right by at most 0.05, at least 10 words remain there (median) and the log loss is lower than untempered. The ledger takes the first form in the order 'all', 'further' that holds in both arms, with the smaller of its two exponents fitted on all key words (rates from the other half of the words; stored rates), applied to measured clues only; clues with a fixed rate keep weight 1. This is done whatever it does to the number of Linear A words at 80%. If no form holds in both arms the ledger stays as it is and the paper reports the failed repair.",
+ "prediction": "t about 0.7-0.8 for 'all', about 0.5 for 'further'. 'all' holds with stored rates (right 0.80-0.85) and is close to the line with rates from other words; 'further' fails because single clues stay overstated. If adopted, Linear A falls from 149 to 90-125 words at 80%."
+}
