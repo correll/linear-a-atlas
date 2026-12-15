@@ -5,10 +5,10 @@
   "status": "holds",
   "added": "2026-12-15",
   "title": "Most words of the Linear A ledger keep their class when the sampling error of the clue rates is carried through",
-  "claim": "The rates of the clues are measured on 7 to 208 distinct words, and one rate serves many Linear A words at once. With every measured rate drawn from a Beta distribution of that size, 137 of the 149 words at 80% keep their class at 80% or better in at least 95% of the draws. The number of words at 80% ranges from 141 to 201. The words that do not hold mostly rest on one clue whose rate lies at the threshold (six on the people count alone).",
+  "claim": "The rates of the clues are measured on 7 to 208 distinct words, and one rate serves many Linear A words at once. With every measured rate drawn from a Beta distribution of that size, 131 of the 149 words at 80% keep their class at 80% or better in at least 95% of the draws. The number of words at 80% ranges from 134 to 201. The words that do not hold mostly rest on one clue whose rate lies at the threshold (13 on the rate of the people count, 0.80).",
   "numbers": [
-   {"label": "Words at 80% that hold in 95% of the draws", "observed": "137 of 149 (90 of the 102 that use a measured rate)", "control": "119 with half the number of words behind each rate", "kind": "control"},
-   {"label": "Word types at 80% over 2,000 draws", "observed": "median 150, 95% range 141 to 201", "control": "141 to 247 with half the words", "kind": "descriptive"}
+   {"label": "Words at 80% that hold in 95% of the draws", "observed": "131 of 149 (84 of the 102 that use a measured rate)", "control": "113 with half the number of words behind each rate", "kind": "control"},
+   {"label": "Word types at 80% over 2,000 draws", "observed": "median 149, 95% range 134 to 201", "control": "134 to 242 with half the words", "kind": "descriptive"}
   ],
   "data": ["data/z327_key.json", "data/z327_result.json"],
   "caveat": "Covers the sampling of words within the Linear B archives, not the step from Linear B to Linear A; rates fixed by assumption stay fixed.",

@@ -461,6 +461,5 @@
    "stable": 0,
    "stable_of": 0
   }
- ],
- "reading_registered_run": "All three predictions hold. One document is usually worth little: the median of 40 sampled documents (of 155 with 3+ words) moves 1 word probability, brings 0 words to 80%+ and adds 0.9 bits (mean 5.9); 27 of 40 bring no word to 80%+, the best (HT 87) brings 6 and 48 bits. Labels at 80%+ are stable to one more document: 35 of 37 keep their label (0.95; P1). Evidence rises with length (rho 0.41, p 0.004; P3). No word drops below 80% when a document is added; 24 label changes in all, mostly below 80% and through the refitted usage clue and the find-context rate (PR Za 1 moves 42 words)."
+ ]
 }

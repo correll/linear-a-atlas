@@ -132,6 +132,10 @@ _XO = J("x2c_list_outside") if _X2ON("LISTOUT") else {}
 _XE = J("x2e_fine_outside") if _X2ON("FINEOUT") else {}
 _XC = J("x2_combination")["person_or_title_share_post_hoc"]
 _ULW = {r["word"] for r in rows if r["factor"] == "unit list"}
+_fac = collections.defaultdict(set)
+for r in rows:
+    if r["hit_rate"] is not None: _fac[r["word"]].add(r["factor"])
+_PCL = {w: None for w, f in _fac.items() if {"people count", "list"} <= f and "unit list" not in f}
 led = {}
 K1 = len(KINDS) - 1
 for w in n:
@@ -163,6 +167,11 @@ for w in n:
             h = min(SE["coarse_rates"]["unit_list"], _XE["unit list, no list vote | person, title or place"]["share"])
         elif c == "name" and r["factor"] == "unit list": h = SE["coarse_rates"]["unit_list"] if not _os.environ.get("ULSTRICT") else round(sum(UL["Linear B"]["in_unit_lists"]["kinds"].get(k, 0) for k in ("person", "place")) / UL["Linear B"]["in_unit_lists"]["words"], 3)   # X2b (12 Dec): person or place only, as the class is defined
         if r["factor"] == "frequency": continue
+        if w in _PCL:   # Z329 (15 Dec): people count and list vote together are overstated on Linear B (0.97 stated, 0.74 right), so the word gets the stronger of the two only (list rows come before people-count rows)
+            if r["factor"] == "list":
+                _PCL[w] = h
+                if h <= _PCRATE: continue
+            elif r["factor"] == "people count" and _PCL[w] > _PCRATE: continue
         h = min(max(h, .01), .99)
         for c2 in cl: cl[c2] += math.log2(h if c2 == c else (1 - h) / 3)
     mm = max(cl.values()); cp = {c: 2 ** (v - mm) for c, v in cl.items()}; name_p = cp["name"] / sum(cp.values())

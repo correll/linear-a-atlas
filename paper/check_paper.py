@@ -61,6 +61,7 @@ z = J("z233_result")["arms"]; checks["departments: HT at chance"] = J("specialis
 if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     z = J("z309_result"); say = lambda ok, yes, no: (yes in T) if ok else (no in T)
     checks["flat prior: verdict word matches"] = ("PRIOR-UNDECIDED" in T) == (J("z328_result")["verdict"] == "UNDECIDED")
+    checks["people count with list vote: verdict word matches"] = ("PEOPLE-LIST-FAILS" in T) == (J("z329_result")["arms"]["with list vote"]["verdict"] == "FAILS")
     checks["smooth usage rate: verdict word matches"] = ("SMOOTH-RATE-FAILS" in T) == (not J("z326_result")["replaces_table"])
     checks["replay: verdict words match P1-P3"] = say(z["P1"], "REPLAY-P1-HOLDS", "REPLAY-P1-FAILS") and say(z["P2"], "REPLAY-P2-HOLDS", "REPLAY-P2-FAILS") and say(z["P3"], "REPLAY-P3-HOLDS", "REPLAY-P3-FAILS")
 bad = [k for k, v in checks.items() if not v]

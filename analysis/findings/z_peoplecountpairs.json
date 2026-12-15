@@ -1,0 +1,41 @@
+[
+ {
+  "id": "peoplecountpairs",
+  "area": "Method",
+  "status": "correction",
+  "added": "2026-12-15",
+  "title": "A people count and a list vote together are overstated; the Linear A ledger uses the stronger of the two only",
+  "claim": "A word counted with two or more people names a group, an office or a place. Combined with the entry slot this clue is calibrated on Linear B; combined with a list vote it states 0.97 and is right 0.74 of the time. The eight Linear A words that had both (and no unit list) now carry the stronger clue only. The number of words at 80% stays 149, but seven of the eight now stand at 0.80, the threshold itself.",
+  "numbers": [
+   {
+    "label": "People count with entry slot, cases stated at 0.8 or better",
+    "observed": "right 0.94, stated 0.93 (12 words)",
+    "control": "key classes shuffled 0.62 (p 0.04)",
+    "kind": "permutation"
+   },
+   {
+    "label": "People count with list vote, cases stated at 0.8 or better",
+    "observed": "right 0.74, stated 0.97 (17 words; 95% interval 0.50 to 0.94)",
+    "control": "key classes shuffled 0.63 (p 0.16); pass line 0.75",
+    "kind": "permutation"
+   },
+   {
+    "label": "People count with unit list",
+    "observed": "4 words",
+    "control": "10 needed",
+    "kind": "descriptive"
+   }
+  ],
+  "data": [
+   "data/z329_key.json",
+   "data/z329_result.json",
+   "data/evidence.json"
+  ],
+  "caveat": "The people-count rate was measured on 25 key words, the same ones that form the combinations.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Standard check of combined classifiers.",
+   "ours": "Applied to the clues of the Linear A ledger."
+  }
+ }
+]
