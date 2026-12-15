@@ -1233,3 +1233,4 @@
 - 14 Dec: disc scripts reproduce across hash seeds after two fixes; default-effort reruns not comparable with stored (100 vs 300 starts); full-effort reruns running.
 - 14 Dec: own read of paper sections 4.5-4.8: three sentences fixed (undefined '713 rows', repeated 36%, 'shuffled hands' for findspot).
 - 14 Dec: Discussion: lowercase sentence start fixed; 'all failed factors depend on layout' corrected (no longer true with 4.5-4.7).
+- 14 Dec: paper.tex references reordered by first citation; 'used for nearly every clue'; 'we admit a clue'.
