@@ -1,0 +1,10 @@
+{
+ "test": "Z318",
+ "registered": "2026-12-15T16:40Z",
+ "before_running": true,
+ "question": "The usage clue of the Linear A ledger (55 rows) takes its rate from Linear B, Knossos and Pylos pooled, cut to Linear A's size and mix of classes (analysis/kind_calibration.py, bins of the share of ensemble votes). It draws on word position, and tables of word position do not transfer between the two archives. Does the RATE per bin transfer: is the share right of a bin measured at one site the share right of that bin at the other?",
+ "design": "analysis/co/z318.py. Same labels, features and ensemble as kind_calibration.lb_data / loo_ensemble, run on each site alone: features counted on that site's documents only (share of uses before a numeral, before a logogram, first word, last word, share of ones among its numerals, length; the feature 'number of sites' is dropped because it is constant inside a site), labelled words with 3+ uses at that site. 30 draws (seeds 100-129) of a subset with Linear A's mix of classes (as many per class as Linear A has, or all the site has), leave-one-out ensemble of 100 fits per draw, numpy generator seed 4. Per site and bin (0-0.5, 0.5-0.7, 0.7-0.9, 0.9-1): cases and share right. Transfer: every case at site B is stated at the share right of its bin at site A (bins with fewer than 30 cases at A are dropped and counted); mean stated against observed share right at B; both directions. Reported besides, no threshold: the top bin (0.9-1) at each site, the words per class available at each site.",
+ "pass_rule": "TRANSFERS if in both directions |mean stated - observed share right| <= 0.10. FAILS if either gap exceeds 0.20. Otherwise PARTLY.",
+ "prediction": "PARTLY or FAILS: the features are positions, and Knossos and Pylos tablets place persons differently; the ensemble is refitted inside each site, which may save the rate.",
+ "consequence": "The outcome is reported in section 4.1 and Table 2 whatever it is. The ledger is not changed by this test."
+}
