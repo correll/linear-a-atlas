@@ -1,0 +1,136 @@
+{
+ "test": "Z330",
+ "people_count_alone": {
+  "words": 6,
+  "cases": 303,
+  "name_share_over_words": 0.667,
+  "name_share_over_cases": 0.647,
+  "classes": {
+   "ko-ma-we-to": "person",
+   "ne-wo": "qualifier",
+   "o-pe-ro": "transaction",
+   "ra-pte-re": "title",
+   "ri-ne-ja-o": "title",
+   "te-re-ta": "title"
+  },
+  "verdict": "UNDERPOWERED"
+ },
+ "frequency": {
+  "bands": {
+   "6-9": {
+    "key_words": 65,
+    "kinds": {
+     "religious": 3,
+     "place": 16,
+     "qualifier": 14,
+     "transaction": 3,
+     "person": 9,
+     "title": 9,
+     "goods": 8,
+     "function": 3
+    },
+    "personal_name": 0.138,
+    "person_or_title": 0.277
+   },
+   "10-19": {
+    "key_words": 45,
+    "kinds": {
+     "qualifier": 8,
+     "religious": 3,
+     "place": 12,
+     "transaction": 7,
+     "goods": 8,
+     "person": 4,
+     "function": 2,
+     "title": 1
+    },
+    "personal_name": 0.089,
+    "person_or_title": 0.111
+   },
+   "20+": {
+    "key_words": 37,
+    "kinds": {
+     "transaction": 5,
+     "place": 13,
+     "title": 6,
+     "function": 5,
+     "goods": 3,
+     "person": 3,
+     "qualifier": 1,
+     "religious": 1
+    },
+    "personal_name": 0.081,
+    "person_or_title": 0.243
+   }
+  },
+  "with_titles": {
+   "rate": 0.277,
+   "cases": 1181,
+   "words": 147,
+   "log_loss_without": 1.3564,
+   "log_loss_with": 1.3539,
+   "with_minus_without": -0.0025,
+   "ci95": [
+    -0.0384,
+    0.0316
+   ],
+   "words_80": 15,
+   "stated_80": 0.938,
+   "right_80": 0.835
+  },
+  "stored_rate": {
+   "rate": 0.138,
+   "cases": 1181,
+   "words": 147,
+   "log_loss_without": 1.3564,
+   "log_loss_with": 1.3873,
+   "with_minus_without": 0.0308,
+   "ci95": [
+    -0.0048,
+    0.0671
+   ],
+   "words_80": 34,
+   "stated_80": 0.872,
+   "right_80": 0.838
+  },
+  "verdict": "LEAVES"
+ },
+ "people_count_with_usage": {
+  "cases": 159,
+  "words": 25,
+  "words_80": 25,
+  "cases_80": 128,
+  "stated_80": 0.851,
+  "right_80": 0.805,
+  "shuffled": 0.624,
+  "p": 0.028597140285971403,
+  "classes": {
+   "a-ke-re-wa": "place",
+   "do-e-ra": "title",
+   "ka-ke-u": "title",
+   "ke-ki-de": "title",
+   "ke-ro-si-ja": "title",
+   "ko-ma-we-to": "person",
+   "ko-wo": "title",
+   "ku-re-we": "title",
+   "me-ta-pa": "place",
+   "ne-wo": "qualifier",
+   "o-pe-ro": "transaction",
+   "pa-ra-jo": "qualifier",
+   "pi-*82": "place",
+   "po-ku-ta": "title",
+   "pu-ro": "place",
+   "ra-pte-re": "title",
+   "re-u-ko-to-ro": "place",
+   "ri-jo": "place",
+   "ri-ne-ja-o": "title",
+   "ro-o-wa": "place",
+   "te-re-ta": "title",
+   "to-sa": "transaction",
+   "to-so": "transaction",
+   "u-ru-pi-ja-jo": "place",
+   "we-da-ne-wo": "person"
+  },
+  "verdict": "CALIBRATED"
+ }
+}
