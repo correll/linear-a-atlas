@@ -1,0 +1,731 @@
+{
+ "test": "Z331",
+ "draws": 200,
+ "median_size": {
+  "documents": 329.0,
+  "tokens": 1375.0,
+  "types": 842.0,
+  "key_words": 158.0,
+  "known_words": 42.0
+ },
+ "hidden_cases": 23184,
+ "hidden_words": 231,
+ "cases_with_a_clue": 10554,
+ "arms": {
+  "stored": {
+   "at_80": {
+    "cases": 1230,
+    "words": 76,
+    "stated": 0.878,
+    "right": 0.774,
+    "ci95": [
+     0.642,
+     0.891
+    ],
+    "right_mean_over_words": 0.757
+   },
+   "shuffled": 0.432,
+   "p": 9.999000099990002e-05,
+   "by_label": {
+    "name": {
+     "cases": 845,
+     "words": 60,
+     "stated": 0.857,
+     "right": 0.733,
+     "ci95": [
+      0.555,
+      0.895
+     ],
+     "right_mean_over_words": 0.75
+    },
+    "person": {
+     "cases": 375,
+     "words": 29,
+     "stated": 0.926,
+     "right": 0.869,
+     "ci95": [
+      0.716,
+      0.979
+     ],
+     "right_mean_over_words": 0.793
+    },
+    "place": {
+     "cases": 10,
+     "words": 7,
+     "stated": 0.891,
+     "right": 0.7,
+     "ci95": [
+      0.308,
+      1.0
+     ],
+     "right_mean_over_words": 0.857
+    }
+   },
+   "by_number_of_clues": {
+    "one": {
+     "cases": 137,
+     "words": 12,
+     "stated": 0.8,
+     "right": 0.65,
+     "ci95": [
+      0.31,
+      0.983
+     ],
+     "right_mean_over_words": 0.667
+    },
+    "two or more": {
+     "cases": 1093,
+     "words": 76,
+     "stated": 0.888,
+     "right": 0.79,
+     "ci95": [
+      0.654,
+      0.904
+     ],
+     "right_mean_over_words": 0.757
+    }
+   },
+   "by_clues": {
+    "entry slot + people count": {
+     "cases": 75,
+     "words": 11,
+     "stated": 0.935,
+     "right": 0.987,
+     "ci95": [
+      0.941,
+      1.0
+     ],
+     "right_mean_over_words": 0.909
+    },
+    "entry slot + people count + usage": {
+     "cases": 135,
+     "words": 15,
+     "stated": 0.924,
+     "right": 0.726,
+     "ci95": [
+      0.365,
+      1.0
+     ],
+     "right_mean_over_words": 0.8
+    },
+    "list + people count": {
+     "cases": 115,
+     "words": 15,
+     "stated": 0.808,
+     "right": 0.887,
+     "ci95": [
+      0.703,
+      1.0
+     ],
+     "right_mean_over_words": 0.867
+    },
+    "list + people count + unit list": {
+     "cases": 1,
+     "words": 1,
+     "stated": 0.914,
+     "right": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "right_mean_over_words": 0.0
+    },
+    "list + people count + unit list + usage": {
+     "cases": 23,
+     "words": 4,
+     "stated": 0.944,
+     "right": 0.826,
+     "ci95": [
+      0.25,
+      1.0
+     ],
+     "right_mean_over_words": 0.625
+    },
+    "list + people count + usage": {
+     "cases": 124,
+     "words": 18,
+     "stated": 0.82,
+     "right": 0.677,
+     "ci95": [
+      0.342,
+      0.947
+     ],
+     "right_mean_over_words": 0.778
+    },
+    "list + unit list": {
+     "cases": 242,
+     "words": 23,
+     "stated": 0.932,
+     "right": 0.884,
+     "ci95": [
+      0.705,
+      1.0
+     ],
+     "right_mean_over_words": 0.913
+    },
+    "list + unit list + usage": {
+     "cases": 114,
+     "words": 25,
+     "stated": 0.95,
+     "right": 0.939,
+     "ci95": [
+      0.814,
+      1.0
+     ],
+     "right_mean_over_words": 0.88
+    },
+    "list + usage": {
+     "cases": 87,
+     "words": 24,
+     "stated": 0.832,
+     "right": 0.552,
+     "ci95": [
+      0.289,
+      0.849
+     ],
+     "right_mean_over_words": 0.667
+    },
+    "people count": {
+     "cases": 137,
+     "words": 12,
+     "stated": 0.8,
+     "right": 0.65,
+     "ci95": [
+      0.32,
+      0.982
+     ],
+     "right_mean_over_words": 0.667
+    },
+    "people count + unit list": {
+     "cases": 2,
+     "words": 2,
+     "stated": 0.97,
+     "right": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "right_mean_over_words": 1.0
+    },
+    "people count + unit list + usage": {
+     "cases": 19,
+     "words": 3,
+     "stated": 0.97,
+     "right": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "right_mean_over_words": 1.0
+    },
+    "people count + usage": {
+     "cases": 97,
+     "words": 12,
+     "stated": 0.826,
+     "right": 0.588,
+     "ci95": [
+      0.231,
+      0.986
+     ],
+     "right_mean_over_words": 0.667
+    },
+    "unit list + usage": {
+     "cases": 59,
+     "words": 17,
+     "stated": 0.879,
+     "right": 0.661,
+     "ci95": [
+      0.357,
+      0.947
+     ],
+     "right_mean_over_words": 0.765
+    }
+   },
+   "between_50_and_80": {
+    "cases": 1538,
+    "words": 155,
+    "stated": 0.712,
+    "right": 0.611,
+    "ci95": [
+     0.496,
+     0.724
+    ],
+    "right_mean_over_words": 0.566
+   },
+   "below_50": {
+    "cases": 7786,
+    "words": 210,
+    "stated": 0.283,
+    "right": 0.332,
+    "ci95": [
+     0.267,
+     0.397
+    ],
+    "right_mean_over_words": 0.298
+   },
+   "share_of_hidden_words_at_80": 0.053,
+   "wrong_at_80": {
+    "o-pe-ro (transaction) as name": 48,
+    "to-so (transaction) as name": 46,
+    "ne-wo (qualifier) as name": 36,
+    "to-sa (transaction) as name": 30,
+    "pa-ra-jo (qualifier) as name": 30,
+    "ru-ki-ti-jo (place) as person": 23,
+    "u-ru-pi-ja-jo (place) as person": 13,
+    "me-zo-e (qualifier) as name": 12,
+    "pe-mo (goods) as name": 5,
+    "me-zo (qualifier) as name": 5,
+    "me-wi-jo-e (qualifier) as person": 5,
+    "me-zo (qualifier) as person": 5,
+    "a-ko-ra (transaction) as name": 4,
+    "au-de-pi (function) as name": 3,
+    "o-u-di-do-si (transaction) as place": 3
+   },
+   "log loss, five classes, words with two or more clues": {
+    "all_clues": 1.3121,
+    "strongest_clue": 1.4349,
+    "difference": -0.1228,
+    "ci95": [
+     -0.249,
+     -0.01
+    ],
+    "cases": 1850,
+    "words": 91
+   },
+   "log loss, pooled classes, words with two or more clues": {
+    "all_clues": 0.8948,
+    "strongest_clue": 0.9456,
+    "difference": -0.0508,
+    "ci95": [
+     -0.098,
+     -0.001
+    ],
+    "cases": 1850,
+    "words": 91
+   },
+   "strongest_clue_at_80": {
+    "cases": 826,
+    "words": 27,
+    "stated": 0.801,
+    "right": 0.74,
+    "ci95": [
+     0.527,
+     0.929
+    ],
+    "right_mean_over_words": 0.815
+   },
+   "verdict": "FAILS"
+  },
+  "cross-fitted": {
+   "at_80": {
+    "cases": 924,
+    "words": 74,
+    "stated": 0.919,
+    "right": 0.749,
+    "ci95": [
+     0.622,
+     0.868
+    ],
+    "right_mean_over_words": 0.78
+   },
+   "shuffled": 0.389,
+   "p": 9.999000099990002e-05,
+   "by_label": {
+    "name": {
+     "cases": 473,
+     "words": 51,
+     "stated": 0.899,
+     "right": 0.691,
+     "ci95": [
+      0.512,
+      0.863
+     ],
+     "right_mean_over_words": 0.765
+    },
+    "person": {
+     "cases": 423,
+     "words": 36,
+     "stated": 0.946,
+     "right": 0.811,
+     "ci95": [
+      0.65,
+      0.934
+     ],
+     "right_mean_over_words": 0.694
+    },
+    "place": {
+     "cases": 26,
+     "words": 12,
+     "stated": 0.851,
+     "right": 0.769,
+     "ci95": [
+      0.48,
+      1.0
+     ],
+     "right_mean_over_words": 0.75
+    },
+    "religious": {
+     "cases": 2,
+     "words": 2,
+     "stated": 0.897,
+     "right": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "right_mean_over_words": 1.0
+    }
+   },
+   "by_number_of_clues": {
+    "one": {
+     "cases": 72,
+     "words": 11,
+     "stated": 0.828,
+     "right": 0.486,
+     "ci95": [
+      0.172,
+      0.911
+     ],
+     "right_mean_over_words": 0.636
+    },
+    "two or more": {
+     "cases": 852,
+     "words": 72,
+     "stated": 0.927,
+     "right": 0.771,
+     "ci95": [
+      0.644,
+      0.886
+     ],
+     "right_mean_over_words": 0.77
+    }
+   },
+   "by_clues": {
+    "entry slot": {
+     "cases": 42,
+     "words": 4,
+     "stated": 0.833,
+     "right": 0.286,
+     "ci95": [
+      0.0,
+      0.857
+     ],
+     "right_mean_over_words": 0.25
+    },
+    "entry slot + people count": {
+     "cases": 75,
+     "words": 11,
+     "stated": 0.929,
+     "right": 0.987,
+     "ci95": [
+      0.943,
+      1.0
+     ],
+     "right_mean_over_words": 0.909
+    },
+    "entry slot + people count + usage": {
+     "cases": 121,
+     "words": 14,
+     "stated": 0.931,
+     "right": 0.702,
+     "ci95": [
+      0.343,
+      1.0
+     ],
+     "right_mean_over_words": 0.857
+    },
+    "entry slot + usage": {
+     "cases": 48,
+     "words": 8,
+     "stated": 0.876,
+     "right": 0.292,
+     "ci95": [
+      0.03,
+      0.784
+     ],
+     "right_mean_over_words": 0.5
+    },
+    "list": {
+     "cases": 30,
+     "words": 7,
+     "stated": 0.82,
+     "right": 0.767,
+     "ci95": [
+      0.364,
+      1.0
+     ],
+     "right_mean_over_words": 0.857
+    },
+    "list + people count": {
+     "cases": 11,
+     "words": 3,
+     "stated": 0.815,
+     "right": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "right_mean_over_words": 1.0
+    },
+    "list + people count + unit list": {
+     "cases": 1,
+     "words": 1,
+     "stated": 0.993,
+     "right": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "right_mean_over_words": 0.0
+    },
+    "list + people count + unit list + usage": {
+     "cases": 23,
+     "words": 4,
+     "stated": 0.956,
+     "right": 0.826,
+     "ci95": [
+      0.25,
+      1.0
+     ],
+     "right_mean_over_words": 0.625
+    },
+    "list + people count + usage": {
+     "cases": 29,
+     "words": 11,
+     "stated": 0.851,
+     "right": 0.655,
+     "ci95": [
+      0.286,
+      1.0
+     ],
+     "right_mean_over_words": 0.727
+    },
+    "list + unit list": {
+     "cases": 241,
+     "words": 23,
+     "stated": 0.98,
+     "right": 0.884,
+     "ci95": [
+      0.706,
+      1.0
+     ],
+     "right_mean_over_words": 0.913
+    },
+    "list + unit list + usage": {
+     "cases": 114,
+     "words": 26,
+     "stated": 0.975,
+     "right": 0.93,
+     "ci95": [
+      0.81,
+      1.0
+     ],
+     "right_mean_over_words": 0.894
+    },
+    "list + usage": {
+     "cases": 64,
+     "words": 15,
+     "stated": 0.853,
+     "right": 0.531,
+     "ci95": [
+      0.197,
+      0.913
+     ],
+     "right_mean_over_words": 0.667
+    },
+    "people count + unit list": {
+     "cases": 2,
+     "words": 2,
+     "stated": 0.968,
+     "right": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "right_mean_over_words": 1.0
+    },
+    "people count + unit list + usage": {
+     "cases": 19,
+     "words": 3,
+     "stated": 0.898,
+     "right": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "right_mean_over_words": 1.0
+    },
+    "people count + usage": {
+     "cases": 35,
+     "words": 8,
+     "stated": 0.877,
+     "right": 0.514,
+     "ci95": [
+      0.14,
+      1.0
+     ],
+     "right_mean_over_words": 0.75
+    },
+    "unit list + usage": {
+     "cases": 69,
+     "words": 17,
+     "stated": 0.83,
+     "right": 0.623,
+     "ci95": [
+      0.312,
+      0.948
+     ],
+     "right_mean_over_words": 0.765
+    }
+   },
+   "between_50_and_80": {
+    "cases": 3721,
+    "words": 203,
+    "stated": 0.608,
+    "right": 0.636,
+    "ci95": [
+     0.551,
+     0.714
+    ],
+    "right_mean_over_words": 0.489
+   },
+   "below_50": {
+    "cases": 5909,
+    "words": 205,
+    "stated": 0.291,
+    "right": 0.29,
+    "ci95": [
+     0.232,
+     0.347
+    ],
+    "right_mean_over_words": 0.263
+   },
+   "share_of_hidden_words_at_80": 0.04,
+   "wrong_at_80": {
+    "to-so (transaction) as name": 33,
+    "re-u-ko-nu-ka (qualifier) as name": 25,
+    "ru-ki-ti-jo (place) as person": 23,
+    "me-zo-e (qualifier) as name": 22,
+    "o-pe-ro (transaction) as name": 19,
+    "u-ru-pi-ja-jo (place) as person": 13,
+    "o-no (transaction) as name": 12,
+    "me-zo-e (qualifier) as person": 12,
+    "me-wi-jo-e (qualifier) as person": 11,
+    "me-zo (qualifier) as person": 10,
+    "to-sa (transaction) as name": 8,
+    "me-wi-jo-e (qualifier) as name": 7,
+    "a-ni-ja (goods) as name": 6,
+    "pe-mo (goods) as name": 5,
+    "me-zo (qualifier) as name": 5
+   },
+   "log loss, five classes, words with two or more clues": {
+    "all_clues": 1.3659,
+    "strongest_clue": 1.3596,
+    "difference": 0.0063,
+    "ci95": [
+     -0.114,
+     0.133
+    ],
+    "cases": 1849,
+    "words": 91
+   },
+   "log loss, pooled classes, words with two or more clues": {
+    "all_clues": 0.929,
+    "strongest_clue": 0.9159,
+    "difference": 0.0132,
+    "ci95": [
+     -0.052,
+     0.086
+    ],
+    "cases": 1849,
+    "words": 91
+   },
+   "strongest_clue_at_80": {
+    "cases": 558,
+    "words": 48,
+    "stated": 0.878,
+    "right": 0.783,
+    "ci95": [
+     0.638,
+     0.922
+    ],
+    "right_mean_over_words": 0.86
+   },
+   "verdict": "FAILS"
+  }
+ },
+ "rates_cross_fitted": [
+  {
+   "class list | 1 vote, mixed | in": 0.667,
+   "class list | 1 vote, mixed | out": 0.8,
+   "class list | 1 vote, unanimous | in": 0.938,
+   "class list | 1 vote, unanimous | out": 0.577,
+   "class list | 2 votes, mixed | out": 0.75,
+   "class list | 2 votes, unanimous | in": 0.889,
+   "class list | 2 votes, unanimous | out": 0.675,
+   "class list | 3+ votes, mixed | in": 0.75,
+   "class list | 3+ votes, mixed | out": 0.833,
+   "class list | 3+ votes, unanimous | in": 0.933,
+   "class list | 3+ votes, unanimous | out": 0.728,
+   "class unit list | alone": 0.751,
+   "class unit list | with list": 0.898,
+   "class usage | 0.0-0.5": 0.432,
+   "class usage | 0.5-0.7": 0.642,
+   "class usage | 0.7-0.9": 0.79,
+   "class usage | 0.9-1.0": 0.843,
+   "entry slot | 5": 0.833,
+   "entry slot | 6+": 0.585,
+   "list | 1 vote, mixed | in": 0.333,
+   "list | 1 vote, mixed | out": 0.286,
+   "list | 1 vote, unanimous | in": 0.916,
+   "list | 1 vote, unanimous | out": 0.494,
+   "list | 2 votes, mixed | out": 0.75,
+   "list | 2 votes, unanimous | in": 0.9,
+   "list | 2 votes, unanimous | out": 0.617,
+   "list | 3+ votes, mixed | in": 0.375,
+   "list | 3+ votes, mixed | out": 0.833,
+   "list | 3+ votes, unanimous | in": 0.906,
+   "list | 3+ votes, unanimous | out": 0.728,
+   "people count | ": 0.767,
+   "unit list | alone": 0.462,
+   "unit list | with list": 0.776,
+   "usage | 0.0-0.5": 0.207,
+   "usage | 0.5-0.7": 0.328,
+   "usage | 0.7-0.9": 0.548,
+   "usage | 0.9-1.0": 0.634
+  },
+  {
+   "class list | 1 vote, mixed | out": 0.575,
+   "class list | 1 vote, unanimous | in": 0.933,
+   "class list | 1 vote, unanimous | out": 0.473,
+   "class list | 2 votes, unanimous | in": 0.909,
+   "class list | 2 votes, unanimous | out": 0.82,
+   "class list | 3+ votes, mixed | out": 0.75,
+   "class list | 3+ votes, unanimous | in": 0.9,
+   "class list | 3+ votes, unanimous | out": 0.62,
+   "class unit list | alone": 0.607,
+   "class unit list | with list": 0.903,
+   "class usage | 0.0-0.5": 0.445,
+   "class usage | 0.5-0.7": 0.555,
+   "class usage | 0.7-0.9": 0.783,
+   "class usage | 0.9-1.0": 0.756,
+   "entry slot | 5": 0.622,
+   "entry slot | 6+": 0.446,
+   "list | 1 vote, mixed | out": 0.575,
+   "list | 1 vote, unanimous | in": 0.744,
+   "list | 1 vote, unanimous | out": 0.364,
+   "list | 2 votes, unanimous | in": 0.9,
+   "list | 2 votes, unanimous | out": 0.673,
+   "list | 3+ votes, mixed | out": 0.75,
+   "list | 3+ votes, unanimous | in": 0.453,
+   "list | 3+ votes, unanimous | out": 0.586,
+   "people count | ": 0.664,
+   "unit list | alone": 0.435,
+   "unit list | with list": 0.702,
+   "usage | 0.0-0.5": 0.247,
+   "usage | 0.5-0.7": 0.361,
+   "usage | 0.7-0.9": 0.569,
+   "usage | 0.9-1.0": 0.526
+  }
+ ]
+}
