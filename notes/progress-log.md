@@ -1291,3 +1291,4 @@
 - 15 Dec: Z344: the contrast between Haghia Triada's scribes (0.06) and Mycenaean scribes remains when only Mycenaean scribes who wrote several kinds of document are used (Pylos 0.50, Knossos 0.33), so it is not an effect of attributions made by subject.
 - 15 Dec: Z345: the contrast 'several writers per seal at Haghia Triada, one at Thebes' is withdrawn: the Thebes value used only nodules grouped by the editors; with all 59 nodules it lies within the Haghia Triada range. science-v3.tex still states it (owner).
 - 15 Dec: Z346: the hand-goods contrast between Haghia Triada and the Mycenaean archives remains on tablets with 10+ different signs (0.07 against 0.53 and 0.58); at 20+ signs only four Haghia Triada pairs are left, too few to compare.
+- 15 Dec: Z347: the hand-goods contrast is no effect of Haghia Triada's longer lists of goods: it remains with equal lists scored as equal, on single-class tablets and on mixed tablets.

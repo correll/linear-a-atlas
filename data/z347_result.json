@@ -1,0 +1,110 @@
+{
+ "test": "Z347",
+ "samples": 10000,
+ "classes_per_tablet": {
+  "HT": 2.0385,
+  "PY": 1.2129,
+  "KN": 1.089
+ },
+ "comparisons": {
+  "sets": {
+   "haghia_triada": {
+    "tablets": 52,
+    "hands": 19,
+    "same_hand_pairs": 78,
+    "agreement": 0.0806,
+    "shuffled_p": 0.0956
+   },
+   "archives": {
+    "PY": {
+     "tablets": 512,
+     "scribes": 42,
+     "scribes_with_two": 26,
+     "mean": 0.5916,
+     "p5": 0.3449,
+     "p95": 0.8218,
+     "at_or_below_haghia_triada": 0
+    },
+    "KN": {
+     "tablets": 1258,
+     "scribes": 73,
+     "scribes_with_two": 66,
+     "mean": 0.7644,
+     "p5": 0.5101,
+     "p95": 0.9606,
+     "at_or_below_haghia_triada": 0
+    }
+   },
+   "verdict": {
+    "PY": "CONTRAST REMAINS",
+    "KN": "CONTRAST REMAINS"
+   }
+  },
+  "single": {
+   "haghia_triada": {
+    "tablets": 27,
+    "hands": 14,
+    "same_hand_pairs": 22,
+    "agreement": 0.1138,
+    "shuffled_p": 0.1925
+   },
+   "archives": {
+    "PY": {
+     "tablets": 447,
+     "scribes": 40,
+     "scribes_with_two": 23,
+     "mean": 0.6704,
+     "p5": 0.3521,
+     "p95": 0.9448,
+     "at_or_below_haghia_triada": 14
+    },
+    "KN": {
+     "tablets": 1168,
+     "scribes": 72,
+     "scribes_with_two": 62,
+     "mean": 0.7906,
+     "p5": 0.4573,
+     "p95": 1.0,
+     "at_or_below_haghia_triada": 1
+    }
+   },
+   "verdict": {
+    "PY": "CONTRAST REMAINS",
+    "KN": "CONTRAST REMAINS"
+   }
+  },
+  "mixed": {
+   "haghia_triada": {
+    "tablets": 25,
+    "hands": 15,
+    "same_hand_pairs": 17,
+    "agreement": -0.0436,
+    "shuffled_p": 0.5939
+   },
+   "archives": {
+    "PY": {
+     "tablets": 65,
+     "scribes": 15,
+     "scribes_with_two": 9,
+     "mean": 0.5903,
+     "p5": 0.4781,
+     "p95": 0.7234,
+     "at_or_below_haghia_triada": 0
+    },
+    "KN": {
+     "tablets": 90,
+     "scribes": 17,
+     "scribes_with_two": 13,
+     "mean": 0.9183,
+     "p5": 0.8457,
+     "p95": 1.0,
+     "at_or_below_haghia_triada": 0
+    }
+   },
+   "verdict": {
+    "PY": "CONTRAST REMAINS",
+    "KN": "CONTRAST REMAINS"
+   }
+  }
+ }
+}
