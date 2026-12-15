@@ -1257,3 +1257,4 @@
 - 15 Dec: seal comparison given matched-sample ranges (scribe_seal.json); Mycenae dropped from the corpora statement.
 - 15 Dec: 3.3 states the unit of the calibration pairs (word per sample; cases and words given).
 - 15 Dec: remaining referee-4 points checked (4.4 closing sentence, baseline in 3.2, three-places claim, grammar question, rho for document kinds).
+- 15 Dec: referee-4 points 24 and 37 (abstract replay wording; sums as rankings in 5.4).
