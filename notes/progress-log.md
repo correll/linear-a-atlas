@@ -1240,3 +1240,4 @@
 - 15 Dec: unit-list rate sensitivity: ledger's 157 words at 80% unchanged with either site's rate; in paper 4.1.
 - 15 Dec: paper.tex: undefined terms from the third referee read defined or replaced.
 - 15 Dec: Table 2: rows for the Linear A channel test and the model-against-rules comparison (33 tests).
+- 15 Dec: disc files refreshed from the reproducible full-effort rerun; finding discreadings updated; audit round 6 closed.

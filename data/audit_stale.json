@@ -804,17 +804,15 @@
     "rb_vowelposition_eo",
     "dark_artifacts (also hash-order dependent, fixed)",
     "untyped_recurring",
-    "lexicon_novelty + lexicon_novelty_library"
+    "lexicon_novelty + lexicon_novelty_library",
+    "disc_readings.json, disc_readings_list.tsv, disc_ranked.json (15 Dec: after the sort fix, two runs at the stored effort of 300 starts under hash seeds 1 and 2 are identical to each other and differ from the stored files, which came from a hash-order-dependent run; refreshed together; finding discreadings updated: 2,635 Greek and 374 Linear A readings, scrambled Discs reach the real one in 30 of 30 and 24 of 30, top-100 share 71% against 57% of the pool and 54% against 19%)"
    ],
    "not_rerun": [
     "sigla_hands (needs Pillow)",
     "disc_words (outside file missing)"
    ],
-   "status": "14 Dec: DONE except sigla_hands (needs Pillow), disc_words (outside file missing), stats_more.py (rule: not run in the repository), and a seed / sort fix owed for disc_rank and disc_readings.",
-   "not_reproducible_not_refreshed": [
-    "disc_rank (two reruns differ from each other: real share of the top 100, Linear A 0.39 / 0.31, Linear B 0.42 / 0.47; stored 0.39 / 0.48)",
-    "disc_readings (two reruns differ from each other)"
-   ],
+   "status": "15 Dec: DONE except sigla_hands (needs Pillow), disc_words (outside file missing), stats_more.py (rule: not run in the repository).",
+   "not_reproducible_not_refreshed": [],
    "deterministic_stored_kept": [
     "disc_fit_all (reruns identical; stored file also holds two blocks added by later steps, and its shared numbers differ only in the scrambled controls: mean share 0.783 stored, 0.781 rerun)",
     "disc_heldout (reruns identical; stored was made with 300 draws, the default rerun uses 50: disc mean share 0.429 stored, 0.43 rerun)"
