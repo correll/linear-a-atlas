@@ -1,0 +1,10 @@
+{
+ "test": "Z336",
+ "registered": "2026-12-16T11:10Z",
+ "before_running": true,
+ "question": "Unit list, entry slot and people count each fail the gate when taken out alone (Z335). Clues of layout overlap, so one may stand in for another. Do the three pass as one block? And how often are the labels at 80% right in the ledger that results?",
+ "seen_before": "Z335 in full, and the effect on Linear A of taking all three out (149 to 95 words at 80%, 14 of them on measured clues alone). The block has not been tested, nor the labels of a ledger with usage and list only.",
+ "design": "analysis/co/z336.py: as Z335 on 200 further cuts (seeds 336000+, new halves), all three clues removed together, score on the hidden key words that carry at least one of them. The key words are the same as in Z331-Z335.",
+ "rule": "The gate of Z335 applied to the block: PASSES (all three stay, the paper says that they pass together and not singly) if the 95% interval with the stored rates lies below zero and the mean with rates from other words is below zero; otherwise all three leave, final, no further test of this kind. The labels at 80%+ of the resulting ledger are held to the line of Z331 (right in at least 0.80 of the cases, p < 0.05, 10 words or more) and reported whatever the outcome.",
+ "prediction": "Better with the block on the stored rates, interval touching zero; no gain with rates from other words because the unit list is worse there. The three leave. Labels of the two-clue ledger at 80%+: right 0.6-0.75, FAILS."
+}
