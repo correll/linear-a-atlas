@@ -68,6 +68,8 @@ _fp = J("z342_result")["results"]; assert {k: v["verdict"] for k, v in _fp.items
 _m3 = J("z343_result"); assert set(_m3["verdict"].values()) == {"NOT JUST BUILT IN"}
 for s_, n in (("PY", "Py"), ("KN", "Kn")):
     _m = _m3["results"]["mixed " + s_]; [put("mixH" + k_ + n, v_, "z343_result") for k_, v_ in (("Hands", _m["units"]), ("Tabs", _m["tablets"]), ("Gain", pc1(_m["gain"])), ("Lo", pc1(min(_m["interval_a"][0], _m["interval_b"][0]))), ("Hi", pc1(max(_m["interval_a"][1], _m["interval_b"][1]))))]
+_m4 = J("z344_result"); assert set(_m4["verdict"].values()) == {"CONTRAST REMAINS"} and _m4["haghia_triada"]["agreement"] == J("goods_by_hand")["haghia_triada"]["kappa"] and all(v["at_or_below_whole"] == v["at_or_below_largest"] == 0 for v in _m4["archives"].values())
+for s_, n in (("PY", "Py"), ("KN", "Kn")): _m = _m4["archives"][s_]; [put("mixK" + k_ + n, v_, "z344_result") for k_, v_ in (("Mean", f2(_m["mean"])), ("Lo", f2(_m["p5"])), ("Hi", f2(_m["p95"])))]; assert _m["scribes"] == _m3["results"]["mixed " + s_]["units"]
 _a, _b = _fp["findspot PY"], _fp["hand PY"]; assert _a["units_that_gain"] == 2 and _a["units_with_most_net_gain"][0][0] == "Room 8" and _b["units_with_most_net_gain"][0][0] == "21"
 for k_, v_ in (("findPyNet", _a["helped"] - _a["hurt"]), ("findPyRoom", _a["units_with_most_net_gain"][0][2]), ("handPyNet", _b["helped"] - _b["hurt"]), ("handPyTop", _b["units_with_most_net_gain"][0][2]), ("findPyRoomId", _a["units_with_most_net_gain"][0][0].split()[1]), ("handPyTopId", _b["units_with_most_net_gain"][0][0])): put(k_, v_, "z342_result")
 assert all(v["reach"] == 0 and v["draws"] == 10000 for v in _z8["hands_shuffled"].values())

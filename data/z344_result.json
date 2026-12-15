@@ -1,0 +1,58 @@
+{
+ "test": "Z344",
+ "samples": 10000,
+ "haghia_triada": {
+  "tablets": 52,
+  "hands": 19,
+  "agreement": 0.0605
+ },
+ "archives": {
+  "PY": {
+   "scribes": 10,
+   "tablets": 416,
+   "places": [
+    8,
+    6,
+    6,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2
+   ],
+   "all_their_tablets": 0.469,
+   "mean": 0.5001,
+   "p5": 0.3786,
+   "p95": 0.6354,
+   "haghia_triada_largest": 0.0616,
+   "at_or_below_whole": 0,
+   "at_or_below_largest": 0
+  },
+  "KN": {
+   "scribes": 7,
+   "tablets": 218,
+   "places": [
+    8,
+    6,
+    6,
+    3,
+    3,
+    3,
+    3
+   ],
+   "all_their_tablets": 0.3446,
+   "mean": 0.3335,
+   "p5": 0.2182,
+   "p95": 0.485,
+   "haghia_triada_largest": 0.0239,
+   "at_or_below_whole": 0,
+   "at_or_below_largest": 0
+  }
+ },
+ "verdict": {
+  "PY": "CONTRAST REMAINS",
+  "KN": "CONTRAST REMAINS"
+ }
+}
