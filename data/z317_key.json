@@ -1,0 +1,6 @@
+{"test": "Z317", "registered": "2026-12-15T04:45Z", "before_running": true,
+ "question": "Does the rate of the entry-slot clue (a word that is an entry in a long list is a person, title or place) transfer between Knossos and Pylos? Follows Z316, which tested the list and unit-list clues.",
+ "design": "analysis/co/z317.py, using entrywords() of analysis/co/entry_slot.py unchanged. Per site (KN, PY): for each key word (lb_gold.GOLD) the longest list of entries it stands in, counted on that site's documents only; share of key words that are person, title or place among words whose longest list has 6+ entries and among those with exactly 5. Also the same for words that are in no unit list (unit_lists.scan) and get no list vote is not attempted (too few words).",
+ "pass_rule": "TRANSFERS if the 6+ shares of the two sites differ by <= 0.10; FAILS if by > 0.20; otherwise PARTLY. A site with fewer than 15 key words at 6+ makes the result UNDERPOWERED.",
+ "prediction": "PARTLY or FAILS: Knossos and Pylos lists differ in what they list (Z316 unit lists: 0.57 against 0.79).",
+ "consequence": "Stated in the paper beside Z316; the ledger is not changed by this test."}
