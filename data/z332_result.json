@@ -1,0 +1,128 @@
+{
+ "test": "Z332",
+ "splits": 40,
+ "arms": {
+  "rates from other words": {
+   "all": {
+    "exponent_mean": 0.812,
+    "exponent_range": [
+     0.65,
+     0.9
+    ],
+    "cases_80": 756.5,
+    "words_80": 58.5,
+    "stated_80": 0.903,
+    "right_80": 0.774,
+    "right_80_range_over_splits": [
+     0.672,
+     0.849
+    ],
+    "log_loss_minus_untempered": -0.0163,
+    "splits_with_lower_loss": 0.75,
+    "verdict": "FAILS"
+   },
+   "further": {
+    "exponent_mean": 0.495,
+    "exponent_range": [
+     0.35,
+     0.667
+    ],
+    "cases_80": 1125.0,
+    "words_80": 64.0,
+    "stated_80": 0.886,
+    "right_80": 0.721,
+    "right_80_range_over_splits": [
+     0.633,
+     0.796
+    ],
+    "log_loss_minus_untempered": -0.0185,
+    "splits_with_lower_loss": 0.95,
+    "verdict": "FAILS"
+   },
+   "untempered": {
+    "exponent_mean": 1.0,
+    "exponent_range": [
+     1.0,
+     1.0
+    ],
+    "cases_80": 1248.0,
+    "words_80": 74.5,
+    "stated_80": 0.907,
+    "right_80": 0.72,
+    "right_80_range_over_splits": [
+     0.647,
+     0.777
+    ],
+    "log_loss_minus_untempered": 0.0,
+    "splits_with_lower_loss": 0.0
+   }
+  },
+  "stored rates": {
+   "all": {
+    "exponent_mean": 0.796,
+    "exponent_range": [
+     0.767,
+     0.85
+    ],
+    "cases_80": 684.0,
+    "words_80": 56.0,
+    "stated_80": 0.885,
+    "right_80": 0.847,
+    "right_80_range_over_splits": [
+     0.721,
+     0.912
+    ],
+    "log_loss_minus_untempered": -0.0029,
+    "splits_with_lower_loss": 0.75,
+    "verdict": "HOLDS"
+   },
+   "further": {
+    "exponent_mean": 0.864,
+    "exponent_range": [
+     0.8,
+     0.967
+    ],
+    "cases_80": 1208.0,
+    "words_80": 73.0,
+    "stated_80": 0.87,
+    "right_80": 0.782,
+    "right_80_range_over_splits": [
+     0.765,
+     0.807
+    ],
+    "log_loss_minus_untempered": 0.0131,
+    "splits_with_lower_loss": 0.15,
+    "verdict": "FAILS"
+   },
+   "untempered": {
+    "exponent_mean": 1.0,
+    "exponent_range": [
+     1.0,
+     1.0
+    ],
+    "cases_80": 1230.0,
+    "words_80": 76.0,
+    "stated_80": 0.878,
+    "right_80": 0.774,
+    "right_80_range_over_splits": [
+     0.774,
+     0.774
+    ],
+    "log_loss_minus_untempered": 0.0,
+    "splits_with_lower_loss": 0.0
+   }
+  }
+ },
+ "exponent_on_all_key_words": {
+  "all": {
+   "rates from other words": 0.85,
+   "stored rates": 0.8
+  },
+  "further": {
+   "rates from other words": 0.4,
+   "stored rates": 0.85
+  }
+ },
+ "adopted_form": null,
+ "adopted_exponent": null
+}
