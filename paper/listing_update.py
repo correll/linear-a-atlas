@@ -15,9 +15,9 @@ a, b = rep["summary_before"], rep["summary_after"]
 for grp in ((("word_types", "word types"), ("something_at_80", "at 80%+")), (("two_or_more_factors", "on two or more clues"), ("conflicts", "conflicts"))): L.append("  " + "; ".join(f"{n} {a[k]} -> {b[k]}" for k, n in grp))
 L.append(f"  evidence {rep['bits_before']} -> {rep['bits_after']} bits; {rep['words_moved']} words moved")
 f = lambda x: "none" if not x else f"{x['label'] or 'open'} {x['p']:.2f}"
-d = rep["documents"][0]
-for w in d["words"]: L.append(f"    {asc(w['word']):<14} {f(w['before']):<18} -> {f(w['after'])}")
+d = rep["documents"][0]; _why = {m["word"]: m["why"] for m in rep["moved"]}; L.append("  why they moved: " + ", ".join(f"{k} {v}" for k, v in sorted(rep["why"].items())))
+for w in d["words"]: L.append((f"    {asc(w['word']):<14} {f(w['before']):<18} -> {f(w['after']):<18}" + (f"[{_why[w['word']]}]" if w["word"] in _why else "")).rstrip())
 _on = {w["word"] for w in d["words"]}; m = next(x for x in rep["moved"] if x["word"] in _on and x["word"] in rep["newly_at_80"] and {"list", "unit list"} <= {c.split(":")[0] for c in x["clues_gained"]}); L.append(f"  clues gained by {asc(m['word'])}:"); L += ["    " + c for c in m["clues_gained"]]
 L.append("  round trip (added back = ledger now): " + ("exact" if rep["round_trip_exact"] else "DIFFERS"))
-L += ["\\end{verbatim}", "\\caption{\\textbf{A record and its report.} Above: the record of an inscribed object as the tool reads it (HT~88, abridged). Below: the report after the object is added: the totals of the ledger, each word on the object with its class and probability before and after, and the clues one of its words gained.}\\label{fig:listing}", "\\end{figure}"]
+L += ["\\end{verbatim}", "\\caption{\\textbf{A record and its report.} Above: the record of an inscribed object as the tool reads it (HT~88, abridged). Below: the report after the object is added: the totals of the ledger, each word on the object with its class and probability before and after and, in brackets, the clue that moved it, and the clues one of its words gained.}\\label{fig:listing}", "\\end{figure}"]
 open(os.path.join(R, "paper", "listing_update.tex"), "w").write("\n".join(L) + "\n"); print("wrote paper/listing_update.tex,", len(L), "lines")

@@ -68,6 +68,7 @@ if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     checks["pulled rates: verdict word matches"] = ("SHRINK-FAILS" in T) == (J("z333_result")["verdict"] == "FAILS"); _a4 = J("z334_result")["arms"]["stored"]
     checks["tablet added on Linear B: verdict words match"] = ("ADD-DOC-PASSES" in T) == (_a4["verdict"] == "PASSES") and ("ADD-ELSEWHERE-FAILS" in T) == (_a4["elsewhere"]["five_classes"]["ci95"][1] < 0)
     _c5 = {k: v["verdict"] for k, v in J("z335_result")["clues"].items()}; checks["gate inside the ledger: verdict words match"] = ("GATE-USAGE-LIST-PASS" in T) == (_c5["usage"] == _c5["list"] == "PASSES") and ("GATE-SINGLE-FAIL" in T) == (_c5["unit list"] == _c5["entry slot"] == _c5["people count"] == "LEAVES") and ("GATE-BLOCK-PASSES" in T) == (J("z336_result")["block_verdict"] == "PASSES")
+    checks["ledger as an order: verdict word matches"] = ("ORDER-HOLDS" in T) == (J("z337_result")["verdict"] == "HOLDS")
     checks["smooth usage rate: verdict word matches"] = ("SMOOTH-RATE-FAILS" in T) == (not J("z326_result")["replaces_table"])
     checks["replay: verdict words match P1-P3"] = say(z["P1"], "REPLAY-P1-HOLDS", "REPLAY-P1-FAILS") and say(z["P2"], "REPLAY-P2-HOLDS", "REPLAY-P2-FAILS") and say(z["P3"], "REPLAY-P3-HOLDS", "REPLAY-P3-FAILS")
 bad = [k for k, v in checks.items() if not v]

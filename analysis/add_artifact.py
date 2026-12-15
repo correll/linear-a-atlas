@@ -111,6 +111,15 @@ def step_of(m):
     a, b = float(q[0][2]), float(q[1][2]); x = [s for s in STEPS if min(a, b) < s <= max(a, b)]
     return dict(share_before=a, share_after=b, boundary=x[0]) if x else None
 
+def why_of(m):
+    """What moved the word. On Linear B (data/z334_moves.json) words move towards their true class where the document brings a clue from
+    a list or a count; moves by the refitted usage vote alone do not, so the report keeps the kinds apart."""
+    g, l = ({c.split(":")[0] for c in m[k]} for k in ("clues_gained", "clues_lost"))
+    if g - {"usage"}: return "clue: " + ", ".join(sorted(g - {"usage"}))
+    if l - {"usage"}: return "clue lost: " + ", ".join(sorted(l - {"usage"}))
+    if g or l: return "usage vote only"
+    return "rate counted anew"
+
 def compare(A, B, docs=(), thr=0.005):
     """A = store before, B = store after. Returns the report."""
     la, lb = A["ledger"], B["ledger"]; ra = {rowkey(r): r for r in A["rows"]}; rb = {rowkey(r): r for r in B["rows"]}
@@ -121,7 +130,7 @@ def compare(A, B, docs=(), thr=0.005):
             moved.append(dict(word=w, before=view(a), after=view(b), clues_gained=sorted({f"{k[1]}: {k[2]} ({k[3]})" for k in rb if k[0] == w and k not in ra}),
                               clues_lost=sorted({f"{k[1]}: {k[2]} ({k[3]})" for k in ra if k[0] == w and k not in rb}),
                               d_bits=round((b["bits"] if b else 0) - (a["bits"] if a else 0), 2)))
-    for m in moved: m["step_only"] = step_of(m)
+    for m in moved: m["step_only"] = step_of(m); m["why"] = why_of(m)
     at80 = lambda L: {w for w, x in L.items() if x["label_p"] >= .8}
     crossed_up = sorted(at80(lb) - at80(la)); crossed_down = sorted(at80(la) - at80(lb))
     relabelled = sorted(w for w in set(la) & set(lb) if la[w]["label"] != lb[w]["label"])
@@ -132,7 +141,7 @@ def compare(A, B, docs=(), thr=0.005):
                clue_rows_gained=dict(sorted(__import__("collections").Counter(k[1] for k in rb if k not in ra).items())),
                clue_rows_lost=dict(sorted(__import__("collections").Counter(k[1] for k in ra if k not in rb).items())),
                totals_changed={w: dict(before=A["totals"].get(w), after=B["totals"].get(w)) for w in sorted(set(A["totals"]) | set(B["totals"])) if A["totals"].get(w) != B["totals"].get(w)},
-               step_only=sorted(m["word"] for m in moved if m["step_only"]), moved=moved)
+               step_only=sorted(m["word"] for m in moved if m["step_only"]), why=dict(__import__("collections").Counter(m["why"].split(":")[0] for m in moved)), moved=moved)
     rep["documents"] = []
     for x in docs:
         ws = [t[0] for t in x["tokens"] if t[1] == "word" and "-" in t[0]]
@@ -147,12 +156,14 @@ def show(rep, title):
     print(f"\n== {title}"); a, b = rep["summary_before"], rep["summary_after"]
     print("   " + "; ".join(f"{k.replace('_', ' ')} {a[k]} -> {b[k]}" for k in a if a[k] != b[k]) or "   no summary count changes")
     print(f"   evidence in the store {rep['bits_before']} -> {rep['bits_after']} bits; {rep['words_moved']} words moved; newly at 80%+: {rep['newly_at_80'] or 'none'}; no longer: {rep['no_longer_at_80'] or 'none'}")
+    why = {m["word"]: m["why"] for m in rep["moved"]}
+    print("   why they moved: " + (", ".join(f"{k} {v}" for k, v in rep["why"].items()) or "-") + ". Only a gained clue is new evidence; a usage vote is refitted on the whole corpus.")
     for d in rep["documents"]:
         print(f"   {d['id']}: {d['word_tokens']} words, read at 80%+ {d['tokens_read_at_80_before']} -> {d['tokens_read_at_80_after']}")
-        for w in d["words"]: print(f"      {w['word']:<18} {f(w['before'])} -> {f(w['after'])}")
+        for w in d["words"]: print(f"      {w['word']:<18} {f(w['before'])} -> {f(w['after'])}" + (f"   [{why[w['word']]}]" if w["word"] in why else ""))
     inside = {w["word"] for d in rep["documents"] for w in d["words"]}
     for m in rep["moved"]:
-        if m["word"] not in inside: print(f"   elsewhere: {m['word']:<18} {f(m['before'])} -> {f(m['after'])}   gained {m['clues_gained']} lost {m['clues_lost']}" + (f"   STEP ONLY: the usage vote passes {m['step_only']['boundary']:.2f}; no new clue" if m.get("step_only") else ""))
+        if m["word"] not in inside: print(f"   elsewhere: {m['word']:<18} {f(m['before'])} -> {f(m['after'])}   gained {m['clues_gained']} lost {m['clues_lost']}   [{m['why']}]" + (f"   STEP ONLY: the usage vote passes {m['step_only']['boundary']:.2f}; no new clue" if m.get("step_only") else ""))
     for w, t in rep["totals_changed"].items():
         if (t["before"] or [None, None])[:2] != (t["after"] or [None, None])[:2]: print(f"   sums for {w}: {t['before']} -> {t['after']} (matches, checkable, p)")
 

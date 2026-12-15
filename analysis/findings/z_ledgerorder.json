@@ -1,0 +1,46 @@
+[
+ {
+  "id": "ledgerorder",
+  "area": "Method",
+  "status": "holds",
+  "added": "2026-12-15",
+  "title": "The word ledger can be used as an order of words, though not by its stated probabilities",
+  "claim": "On Linear B cut to Linear A's size, a hidden word with a right label is shown with a higher probability than one with a wrong label in 0.76 of such pairs (0.59 with the classes shuffled), and in 0.73 (0.61) with rates from other words. From the best quarter of the order to the last, 0.69, 0.53, 0.31 and 0.12 of the labels are right. Inside the group at 80% or better the order is not shown with the ledger's rates, and the strongest clue alone orders the words as well as the product of all clues.",
+  "numbers": [
+   {
+    "label": "Right label above wrong label, ledger's rates",
+    "observed": "0.76 (95% interval 0.72 to 0.80), 226 words",
+    "control": "classes shuffled 0.59, p 0.0001",
+    "kind": "permutation"
+   },
+   {
+    "label": "Same, rates from other words",
+    "observed": "0.73 (0.69 to 0.77)",
+    "control": "classes shuffled 0.61, p 0.0001",
+    "kind": "permutation"
+   },
+   {
+    "label": "Inside the 80% group",
+    "observed": "0.63 (0.47 to 0.75)",
+    "control": "0.5 = no order",
+    "kind": "control"
+   },
+   {
+    "label": "Order by the strongest clue alone",
+    "observed": "0.75",
+    "control": "product of all clues 0.76",
+    "kind": "control"
+   }
+  ],
+  "data": [
+   "data/z337_key.json",
+   "data/z337_result.json"
+  ],
+  "caveat": "Fresh cuts, but the same 231 key words as the other tests of the ledger.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Discrimination and calibration are separate properties of a probability forecast; standard.",
+   "ours": "Known-answer test for the Linear A word ledger."
+  }
+ }
+]
