@@ -187,6 +187,7 @@ ss = J("scribe_seal"); put("sealThebes", f1(ss["Thebes Wu"]["kappa"]), "scribe_s
 put("suxN", J("z181_sux_kind_vs_rule")["all_test"]["n"], "z181")
 # ---- what an artifact is worth
 V = J("voi_anchors")["Haghia Triada"]; put("voiEntries", V["entry_words"], "voi_anchors"); put("voiNow", V["with_evidence_now"], "voi_anchors"); put("voiKuro", V["words_it_reaches"], "voi_anchors"); put("voiHalf", V["anchors_to_reach_half"], "voi_anchors")
+_tf = J("artifact_text_format"); assert _tf["documents"] == _tf["read_back_exactly"] == len(docs) and all(J(f"artifact_updates/{d}_typed")["round_trip_exact"] for d in ("HT88", "HTWa1751", "KHWc2009", "IOZa2")); put("fmtDocs", num(_tf["documents"]), "artifact_text_format")
 R = J("artifact_updates/HT88"); dd = R["documents"][0]
 _pp = J("artifact_updates/HT88_paper"); _pw, _pb = _pp["paper"], _pp["paper_after_round_trip"]; put("ppTotal", _pw["numbers_in_paper"], "artifact_updates/HT88_paper"); put("ppMoved", len(_pw["moved"]), "artifact_updates/HT88_paper"); put("ppEighty", next(m["now"] for m in _pw["moved"] if m["name"] == "nAtEighty"), "artifact_updates/HT88_paper"); put("ppClaimsWord", {0: "none", 1: "one", 2: "two", 3: "three"}[len(_pw["claims_to_rewrite"])], "artifact_updates/HT88_paper")
 assert _pp["round_trip_exact"] and not _pb["moved"] and not _pb["claims_to_rewrite"] and not _pb["cannot_be_formed"] and not _pw["cannot_be_formed"]

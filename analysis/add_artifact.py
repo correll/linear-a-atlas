@@ -9,7 +9,9 @@ Usage (from the repository root, with ATLAS_ROOT set to it):
                                                             reports what the tablet contributes and checks that the
                                                             add path gives back the present store exactly
   python analysis/add_artifact.py --export HT88 > ht88.json write a document of the corpus in the input format
+  python analysis/add_artifact.py --format-test             every document of the corpus written as plain text and read back
   options: --work DIR (scratch folder; default a temporary one), --keep (do not delete it), --quiet
+           --typed  with --replay: add the document back from plain text and the facts of the find only, as a new find is typed
            --paper  also recount the Linear A results that paper/paper.tex prints and list every number of the paper that
                     moves, with the section it stands in (about 10 minutes more; with --full also the ten-seed check)
 
@@ -18,7 +20,7 @@ Input: a JSON list of documents (or one document):
    "scribe": "", "findspot": "", "period": "LMIB",
    "text": "A-DU VIR+KA 20 RE-ZA 6 NI | KI-RO | KU-RO 26"}
 'text' is split on spaces: a token with a hyphen is a word, digits and fractions are numbers, '|' is a divider, a new
-line is ' / ', anything else is a goods sign. For full control give "tokens": [["A-DU", "word", 0], ["20", "numeral", 0]]
+line is ' / '; a sign of the corpus that is not a word keeps its kind there (so '—' is a divider); anything else is a goods sign. For full control give "tokens": [["A-DU", "word", 0], ["20", "numeral", 0]]
 (text, kind, line) instead. A sealed object may carry "seal" (the CMS number). Tablets of Haghia Triada are recognised
 by an id that starts with HT and a digit. 'group' is one of the groups of data/objects.json; 'Religious / votive' marks an offering
 object, which the findspot clue reads.
@@ -45,16 +47,49 @@ sys.path.insert(0, HOOK); import paper_effect as PE
 KINDS = ("word", "numeral", "logogram", "separator", "punct", "unknown")
 NUM = re.compile(r"^(≈ )?[0-9]+([/.][0-9]+)?$|^(≈ )?[⁰¹²³⁴⁵⁶⁷⁸⁹]+⁄[₀₁₂₃₄₅₆₇₈₉]+$|^[¼½¾⅓⅔⅕⅙⅛⅜⅝⅞]$")
 
+FRACTION = {"1/2": "¹⁄₂", "½": "¹⁄₂", "1/4": "¹⁄₄", "¼": "¹⁄₄", "3/4": "³⁄₄", "¾": "³⁄₄", "1/3": "¹⁄₃", "⅓": "¹⁄₃", "1/5": "¹⁄₅", "⅕": "¹⁄₅", "1/6": "≈ ¹⁄₆", "⅙": "≈ ¹⁄₆",
+            "1/8": "¹⁄₈", "⅛": "¹⁄₈", "3/8": "³⁄₈", "⅜": "³⁄₈", "1/16": "¹⁄₁₆"}   # typed form -> the form of the corpus, the only one the sums can value
+def signs_of_corpus():
+    """{token that is not a word: its kind in the corpus}, so that a dash or an illegible sign typed in is not taken for a goods sign."""
+    if not hasattr(signs_of_corpus, "K"):
+        import aegean, collections
+        C = collections.defaultdict(collections.Counter)
+        for d in aegean.load("lineara"):
+            for t in d.tokens:
+                if t.kind.value != "word": C[t.text][t.kind.value] += 1
+        signs_of_corpus.K = {t: max(sorted(c), key=c.get) for t, c in C.items()}
+    return signs_of_corpus.K
+
 def tokens_of(x):
     if "tokens" in x: return [list(t) for t in x["tokens"]]
-    out, line = [], 0
-    for t in x["text"].split():
+    K = signs_of_corpus(); out, line = [], 0; parts = x["text"].split(); i = 0
+    while i < len(parts):
+        t = parts[i]; two = " ".join(parts[i:i + 2]); i += 1
         if t == "/": line += 1
-        elif t in ("|", "𐄁"): out.append(["𐄁", "separator", line])
+        elif t in FRACTION: out.append([FRACTION[t], "numeral", line])
+        elif two != t and (two in K or NUM.match(two)): out.append([two, K.get(two, "numeral"), line]); i += 1   # '≈ ¹⁄₆', 'double mina'
+        elif t == "|": out.append(["𐄁", "separator", line])
+        elif t in K and "-" not in t: out.append([t, K[t], line])
         elif NUM.match(t): out.append([t, "numeral", line])
         elif "-" in t: out.append([t, "word", line])
         else: out.append([t, "logogram", line])
     return out
+
+def format_test():
+    """Write every document of the corpus as plain text, read it back, count the documents that return token for token."""
+    import aegean; same = words = n = 0; bad = []
+    for d in aegean.load("lineara"):
+        t = [(x.text, x.kind.value, x.line_no or 0) for x in d.tokens]; parts = []; at = 0
+        for a, k, l in t: parts += ["/"] * (l - at) + [a]; at = l
+        g = [tuple(x) for x in tokens_of({"text": " ".join(parts)})]; t = [(FRACTION.get(a, a), k, l) for a, k, l in t]; n += 1; same += g == t; bad += [] if g == t else [d.id]
+        words += [x for x in g if x[1] == "word"] == [x for x in t if x[1] == "word"]
+    return dict(documents=n, read_back_exactly=same, words_read_back_exactly=words, not_exact=bad, note="one spelling of fractions; written by analysis/add_artifact.py --format-test")
+
+def typed(doc_id):
+    """The record of a document as someone would type it for a new find: plain text and the facts of the find, nothing else."""
+    x = export(doc_id); o = x.pop("object_row") or {}; parts = []; at = 0
+    for a, k, l in x.pop("tokens"): parts += ["/"] * ((l or 0) - at) + [a]; at = l or 0
+    return dict({k: v for k, v in x.items() if v}, text=" ".join(parts), **({"seal": o["seal"]} if o.get("seal") else {}))
 
 def check(x):
     """Stops on a record that cannot be read and warns where a field looks unlike the corpus."""
@@ -62,6 +97,12 @@ def check(x):
     bad = [t for t in x.get("tokens", []) if len(t) < 2 or t[1] not in KINDS]
     if bad: raise SystemExit(f"{x['id']}: token kinds are {', '.join(KINDS)}; not understood: {bad[:3]}")
     O = json.load(open(ROOT + "/data/objects.json"))
+    if "text" in x:
+        for a, k, _l in tokens_of(x):
+            if k == "numeral" and not a.isdigit() and a not in FRACTION.values(): print(f"warning: {x['id']}: the fraction '{a}' has no value in the table; a sum with it is not checked", file=sys.stderr)
+            if k == "logogram" and a not in signs_of_corpus(): print(f"warning: {x['id']}: '{a}' is not a sign of the corpus; it is read as a goods sign", file=sys.stderr)
+    for k in ("scribe", "findspot", "seal"):
+        if x.get(k) and x[k] not in {o.get(k) for o in O}: print(f"note: {x['id']}: {k} '{x[k]}' does not occur in the corpus; it counts as a new one", file=sys.stderr)
     for k, f in (("site", "site"), ("group", "group"), ("support", "object")):
         if x.get(k) and x[k] not in {o.get(f) for o in O}: print(f"warning: {x['id']}: {k} '{x[k]}' does not occur in the corpus; check the spelling", file=sys.stderr)
 
@@ -192,6 +233,8 @@ def show(rep, title):
 def main():
     a = sys.argv[1:]; opt = lambda k: a[a.index(k) + 1] if k in a else None
     if "--export" in a: print(json.dumps([export(opt("--export"))], ensure_ascii=False, indent=1)); return
+    if "--format-test" in a:
+        t = format_test(); print(t); json.dump(t, open(ROOT + "/data/artifact_text_format.json", "w"), indent=1, ensure_ascii=False); return
     work = opt("--work") or tempfile.mkdtemp(prefix="artifact_"); make_work(work); quiet = "--quiet" in a; t0 = time.time()
     os.makedirs(ROOT + "/data/artifact_updates", exist_ok=True)
     base = replay(work); P = {} if "--paper" in a else None; Q = {} if "--paper" in a else None
@@ -202,13 +245,13 @@ def main():
         ids = opt("--drop").split(","); docs = [normalise(export(i)) for i in ids]
         rep = compare(replay(work, drop=ids, paper=P), base, docs); rep.update(mode="drop", ids=ids); name = ids[0] + "_drop"; title = "what " + ", ".join(ids) + " contributes (store without -> store now)"
     elif "--replay" in a:
-        i = opt("--replay"); doc = normalise(export(i)); without = replay(work, drop=[i], paper=P); back = replay(work, add=[doc], paper=Q)
+        i = opt("--replay"); doc = normalise(typed(i) if "--typed" in a else export(i)); without = replay(work, drop=[i], paper=P); back = replay(work, add=[doc], paper=Q)
         rep = compare(without, back, [doc]); rep.update(mode="replay", ids=[i], round_trip_exact=(back["ledger"] == base["ledger"] and back["questions"] == base["questions"])); name = i; title = f"{i} left out, then added back"
     else: print(__doc__); return
     if P: rep["paper"] = P
     if Q: rep["paper_after_round_trip"] = Q
     rep["seconds"] = round(time.time() - t0, 1); rep["made"] = time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())
-    name += "_paper" if P else ""; out = ROOT + "/data/artifact_updates/" + re.sub(r"[^A-Za-z0-9_<>-]", "_", name) + ".json"
+    name += ("_typed" if "--typed" in a else "") + ("_paper" if P else ""); out = ROOT + "/data/artifact_updates/" + re.sub(r"[^A-Za-z0-9_<>-]", "_", name) + ".json"
     json.dump(rep, open(out, "w"), indent=1, ensure_ascii=False)
     if not quiet: show(rep, title)
     if P and not quiet: PE.show(P, "with it" if "--add" in a else "without it")
