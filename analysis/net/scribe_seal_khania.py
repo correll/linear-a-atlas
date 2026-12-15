@@ -2,7 +2,8 @@
 roundels and nodules: the seal from SigLA's document pages (data/khania_seals.json, CMS numbers), the hand from our
 corpus (GORILA scribe numbers, as in data/objects.json). Kappa(seal -> hand) with NPERM label shuffles, the same
 statistic as for Haghia Triada (0.24) and Thebes (1.0); Haghia Triada is also cut to Khania's seal profile (DRAWS).
-Writes 'Khania' into data/scribe_seal.json."""
+Writes 'Khania' into data/scribe_seal.json.
+The Thebes value (1.0) holds only for the 29 nodules that its editors could group; it is no evidence of a contrast (Z345, data/z345_result.json)."""
 import os, collections, json, re
 ROOT = os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 src = open(ROOT + "/analysis/net/seal_control.py").read(); exec(src[:src.index("res = dict(")])

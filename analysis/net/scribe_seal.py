@@ -3,7 +3,8 @@ a seal should predict who wrote on its nodules. Chance-corrected agreement kappa
 both a seal and an attributed hand, with NPERM label shuffles, at Haghia Triada and in the one Mycenaean deposit with
 the same information (Thebes, Odos Oidipodos, TH Wu); HT is also cut to Thebes's seal profile (DRAWS draws) so both
 are compared at one size. Also reported: seals written on by one hand only, and hands writing for one seal only.
-Data loading and kappa as in analysis/net/seal_control.py. Writes data/scribe_seal.json."""
+Data loading and kappa as in analysis/net/seal_control.py. Writes data/scribe_seal.json.
+The Thebes value (1.0) holds only for the 29 nodules that its editors could group; it is no evidence of a contrast (Z345, data/z345_result.json)."""
 import os, collections
 ROOT = os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a-atlas"
 src = open(ROOT + "/analysis/net/seal_control.py").read(); exec(src[:src.index("res = dict(")])

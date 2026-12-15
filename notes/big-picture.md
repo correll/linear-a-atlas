@@ -21,7 +21,7 @@ repeat a published claim (24), test one (32) and have no published counterpart f
   deposits are not more Minoan than later ones (`knossostime`).
 - **Administration.** Schoep's SA-RA2/TE exclusion is beyond chance, but the two terms have different scribes
   (`sarate`). Arithmetic anchors are nearly used up (`totalentries`). At Haghia Triada a seal carries several writing
-  hands, against Pope's "scribes did the sealing" (`scribeseal`); Thebes looks one-to-one, but its edition may tie
+  hands, against Pope's "scribes did the sealing" (`scribeseal`); Thebes looked one-to-one only on the nodules its editors could group (contrast withdrawn, Z345); its edition may tie
   hands to seals.
 - **Scribes and word forms.** The weaker same-scribe sharing of word forms at Haghia Triada (10,000 draws) rests
   largely on which goods and common signs a scribe handled (`languagebylayer`).

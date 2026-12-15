@@ -1,0 +1,39 @@
+[
+ {
+  "id": "scribeseal",
+  "area": "Seals and administration",
+  "status": "against",
+  "added": "2026-12-09",
+  "title": "Minoan seals do not belong to one scribe (Haghia Triada and Khania): Pope's 'scribes did the sealing' fails; whether Thebes differs is not shown",
+  "claim": "Prior: Pope (1960) argued that the Haghia Triada scribes sealed their own documents, a seal belonging to a scribe; Montecchi (2019) warns that the nodule hands are uncertain. Test (analysis/net/scribe_seal.py): on the 362 HT nodules with both a seal and an attributed hand (29 seals, 51 hands), the seal predicts the hand only weakly (kappa 0.24, p 0.0001 by 10,000 shuffles): 13 of the 17 seals seen on two or more such nodules were written on by more than one hand, and 19 of 51 hands wrote for more than one seal. Thebes Odos Oidipodos, corrected 15 Dec 2026 (Z345): the one-to-one match reported here before (kappa 1.0) used only the 29 of 59 nodules that the editors group by recurring signs, each group under one seal, and left out nodules that they give to other writers. With every ungrouped nodule as a writer of its own the Thebes value is at least 0.49; HT at the Thebes seal profile gives 0.48 (0.31-0.65). A contrast is not shown. On the 12 HT roundels with seal and hand, CMS II.6 142 carries two hands and Hand 11 uses three seals. So at HT sealing and writing were separate jobs; the seal stood for an office or person other than the writer (consistent with Hallager's seals as offices, and with our sealcontrol and nodulemarks). Thebes edition checked (Piteros, Olivier and Melena 1990, BCH 114): the editors identify hands palaeographically, and from the handling traces (finger positions, no overlapping prints) they argue that the person who impressed the seal normally also wrote the nodule, with about ten exceptions where two or three people were involved (e.g. Wu 52 and 68, Wu 70 and 72). That argument is theirs; the kappa of the grouped nodules does not test it. Robustness (hands and seals with 5+ nodules: 280 nodules, 11 seals, 14 hands): 6 of the 11 seals still carry two or more hands. Each hand writes a single mark (Hand 10 only *301, Hand 68 only SI, Hand 84 only KU), so the published hand attributions may partly follow the mark; but within one mark several hands share a seal (CMS II.6 117: KU by Hands 84, 90, 92 and 93; CMS II.6 101: KU by 84, 85 and 87), which is the pattern of one office using several writers. Of 38 pairs of hands sharing a seal, 12 write the same mark. Second Linear A deposit (analysis/net/scribe_seal_khania.py; seals from SigLA's document pages by CMS number, data/khania_seals.json; hands from GORILA): on 34 Khania roundels and nodules with both (9 seals, 11 hands) kappa is 0.44 (p 0.0001); four seals carry two or three hands (the two-lions seal CMS V 236: hands 59 and 60; CMS V Suppl. 1A 158: 53 and 54; 169: 50, 51 and 55; 182: 56 and 59) and three hands use two seals. Roundels only (GORILA numbers nodule and roundel hands separately): 28 roundels, kappa 0.60, still three seals with two hands. Haghia Triada cut to Khania's seal profile gives 0.51 (0.26-0.79): Khania falls inside the Haghia Triada range. This matches Hallager's (1996) observation that one Khania seal's roundels carry several handwritings, now measured.",
+  "numbers": [
+   {
+    "label": "Seal predicts the writing hand",
+    "observed": "HT kappa 0.24; 13 of 17 multi-nodule seals with 2+ hands",
+    "control": "Thebes between 0.49 (ungrouped nodules each a writer of their own) and 1.0 (grouped nodules only); HT at Thebes profile 0.48 (0.31-0.65): contrast not shown",
+    "kind": "permutation (10,000) and matched resampling (10,000)"
+   },
+   {
+    "label": "Well-attested hands and seals (5+ nodules)",
+    "observed": "6 of 11 seals with 2+ hands; 12 of 38 hand pairs on a seal write the same mark",
+    "control": "each hand writes one mark only",
+    "kind": "count"
+   },
+   {
+    "label": "Second Linear A deposit: Khania roundels and nodules",
+    "observed": "kappa 0.44 (34 objects, 9 seals, 11 hands); roundels only 0.60",
+    "control": "HT at Khania's seal profile 0.51 (0.26-0.79)",
+    "kind": "permutation (10,000) and matched resampling (2,000)"
+   }
+  ],
+  "sources": [
+   "data/scribe_seal.json",
+   "analysis/net/scribe_seal.py",
+   "data/khania_seals.json",
+   "analysis/net/scribe_seal_khania.py",
+   "data/z345_result.json",
+   "analysis/net/z345.py"
+  ],
+  "updated": "2026-12-15"
+ }
+]

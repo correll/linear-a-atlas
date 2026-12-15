@@ -37,7 +37,7 @@ library read so far (data/priors.json). Rebuilt from data/findings.json after th
 - **distancedecay** (against): Linear A sites do not become less alike with distance once sanctuaries are allowed for, and regions add nothing — priors: neopalatial-politics
 - **knossostime** (against): Minoan writing habits do not fade from the early to the later Knossos deposits, apart from *34 — priors: *34-minoan
 - **placenamesgeo** (against): Look-alikes of later Cretan place names are not found near those places — priors: placenames
-- **scribeseal** (against): At Haghia Triada a seal does not belong to one scribe, unlike at Thebes: Pope's 'scribes did the sealing' fails for nodules — priors: scribe-seals, roundel-procedure
+- **scribeseal** (against): At Haghia Triada a seal does not belong to one scribe (whether Thebes differs is not shown, Z345): Pope's 'scribes did the sealing' fails for nodules — priors: scribe-seals, roundel-procedure
 - **sitechannels** (against): No two Linear A sites share more words, names, signs or goods than chance: the text network cannot map Minoan polities — priors: neopalatial-politics
 - **corpuscorr** (correction): Corpus fixes from the edition cross-check: four totals, *304/*308 mislabelled as oil, the MA+RU wool monogram — priors: maru-wool
 - **ht123** (correction): The HT 123 fraction lead does not hold — priors: fractions
