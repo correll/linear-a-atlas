@@ -17,13 +17,15 @@ Input: a JSON list of documents (or one document):
    "text": "A-DU VIR+KA 20 RE-ZA 6 NI | KI-RO | KU-RO 26"}
 'text' is split on spaces: a token with a hyphen is a word, digits and fractions are numbers, '|' is a divider, a new
 line is ' / ', anything else is a goods sign. For full control give "tokens": [["A-DU", "word", 0], ["20", "numeral", 0]]
-(text, kind, line) instead. 'group' is one of the groups of data/objects.json; 'Religious / votive' marks an offering
+(text, kind, line) instead. A sealed object may carry "seal" (the CMS number). Tablets of Haghia Triada are recognised
+by an id that starts with HT and a digit. 'group' is one of the groups of data/objects.json; 'Religious / votive' marks an offering
 object, which the findspot clue reads.
 
 How it works: the corpus is edited through analysis/artifact/sitecustomize.py (so every script sees the same corpus
 without being changed), data/objects.json is edited in the scratch copy, and the steps in CHAIN are rerun there. Three
 of them read the store they feed, so the last block is repeated until the store stops changing. The clue rates
-measured on Linear B are read as stored: a Linear A document does not move them. Both sides of every comparison are
+measured on Linear B are read as stored: a Linear A document does not move them. The results that are not word classes
+(hands and goods, seals and hands, order of the offering formula) are recounted by analysis/artifact/questions.py. Both sides of every comparison are
 replayed the same way."""
 import os, sys, json, re, shutil, subprocess, tempfile, hashlib, time
 ROOT = os.environ.get("ATLAS_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -37,6 +39,7 @@ LOOP = [("evidence", {}, "analysis/co/evidence.py"), ("second_evidence", {"HANDO
         ("frequency_prior", {}, "analysis/co/frequency_prior.py"), ("people_counts", {}, "analysis/co/people_counts.py"),
         ("evidence", {}, "analysis/co/evidence.py")]
 CHAIN = ONCE + LOOP
+KINDS = ("word", "numeral", "logogram", "separator", "punct", "unknown")
 NUM = re.compile(r"^(≈ )?[0-9]+([/.][0-9]+)?$|^(≈ )?[⁰¹²³⁴⁵⁶⁷⁸⁹]+⁄[₀₁₂₃₄₅₆₇₈₉]+$|^[¼½¾⅓⅔⅕⅙⅛⅜⅝⅞]$")
 
 def tokens_of(x):
@@ -50,8 +53,17 @@ def tokens_of(x):
         else: out.append([t, "logogram", line])
     return out
 
+def check(x):
+    """Stops on a record that cannot be read and warns where a field looks unlike the corpus."""
+    if not x.get("id") or not ("text" in x or "tokens" in x): raise SystemExit("a record needs an id and either text or tokens")
+    bad = [t for t in x.get("tokens", []) if len(t) < 2 or t[1] not in KINDS]
+    if bad: raise SystemExit(f"{x['id']}: token kinds are {', '.join(KINDS)}; not understood: {bad[:3]}")
+    O = json.load(open(ROOT + "/data/objects.json"))
+    for k, f in (("site", "site"), ("group", "group"), ("support", "object")):
+        if x.get(k) and x[k] not in {o.get(f) for o in O}: print(f"warning: {x['id']}: {k} '{x[k]}' does not occur in the corpus; check the spelling", file=sys.stderr)
+
 def normalise(x):
-    x = dict(x); x["tokens"] = tokens_of(x); x.setdefault("support", x.get("object", "Tablet")); x.setdefault("group", "Administrative clay")
+    check(x); x = dict(x); x["tokens"] = tokens_of(x); x.setdefault("support", x.get("object", "Tablet")); x.setdefault("group", "Administrative clay")
     for k in ("site", "scribe", "findspot", "period"): x.setdefault(k, "")
     return x
 
@@ -59,7 +71,7 @@ def object_row(x):
     if x.get("object_row"): return x["object_row"]
     w = [t[0] for t in x["tokens"] if t[1] == "word"]; lg = [t[0] for t in x["tokens"] if t[1] == "logogram"]
     return dict(id=x["id"], site=x["site"], region="Crete", object=x["support"], group=x["group"], period=x["period"], scribe=x["scribe"],
-                findspot=x["findspot"], words=" ".join(w), logograms=" ".join(lg), reading=" ".join(t[0] for t in x["tokens"]), n_signs=str(sum(len(t.split("-")) for t in w)))
+                findspot=x["findspot"], words=" ".join(w), logograms=" ".join(lg), reading=" ".join(t[0] for t in x["tokens"]), n_signs=str(sum(len(t.split("-")) for t in w)), new=True, **({"seal": x["seal"]} if x.get("seal") else {}))
 
 def export(doc_id):
     import aegean
@@ -95,8 +107,9 @@ def replay(work, drop=(), add=None, quiet=True):
         if h == last: break
         last = h
     else: print("warning: the store did not settle in 6 rounds", file=sys.stderr)
+    run([("questions", {}, "analysis/artifact/questions.py")])
     E = json.load(open(work + "/data/evidence.json")); T = json.load(open(work + "/data/total_words.json"))
-    return dict(ledger=E["ledger"], rows=E["rows"], summary=E["summary"], totals={x["word"]: [x.get("matches"), x.get("checkable"), x.get("p")] for x in T["words"]}, rounds=i + 1)
+    return dict(ledger=E["ledger"], rows=E["rows"], summary=E["summary"], totals={x["word"]: [x.get("matches"), x.get("checkable"), x.get("p")] for x in T["words"]}, rounds=i + 1, questions=json.load(open(work + "/data/_questions.json")))
 
 def rowkey(r): return (r["word"], r["factor"], r["kind"], str(r["value"]))
 def view(x): return None if x is None else dict(label=x["label"], p=x["label_p"], kind=x["kind"], posterior=x["posterior"], name_class=x["name_class"], bits=x["bits"], factors=x["factors"], uses=x["uses"])
@@ -142,6 +155,7 @@ def compare(A, B, docs=(), thr=0.005):
                clue_rows_lost=dict(sorted(__import__("collections").Counter(k[1] for k in ra if k not in rb).items())),
                totals_changed={w: dict(before=A["totals"].get(w), after=B["totals"].get(w)) for w in sorted(set(A["totals"]) | set(B["totals"])) if A["totals"].get(w) != B["totals"].get(w)},
                step_only=sorted(m["word"] for m in moved if m["step_only"]), why=dict(__import__("collections").Counter(m["why"].split(":")[0] for m in moved)), moved=moved)
+    rep["questions"] = {k: dict(before=A["questions"][k], after=v, moved=v["value"] != A["questions"][k]["value"] or v["n"] != A["questions"][k]["n"], result_changes=v["result"] != A["questions"][k]["result"]) for k, v in B["questions"].items()}
     rep["documents"] = []
     for x in docs:
         ws = [t[0] for t in x["tokens"] if t[1] == "word" and "-" in t[0]]
@@ -167,6 +181,10 @@ def show(rep, title):
     for w, t in rep["totals_changed"].items():
         if (t["before"] or [None, None])[:2] != (t["after"] or [None, None])[:2]: print(f"   sums for {w}: {t['before']} -> {t['after']} (matches, checkable, p)")
 
+    print("   results that are not word classes:")
+    for k, q in rep["questions"].items():
+        a, b = q["before"], q["after"]; print(f"      {k}: " + (f"{a['value']} ({a['n']} {a['unit']}) -> {b['value']} ({b['n']}); " if q["moved"] else f"unchanged at {b['value']} ({b['n']} {b['unit']}); ") + (f"RESULT CHANGES: {a['result']} -> {b['result']}" if q["result_changes"] else f"result stands: {b['result']}") + f" [compared with {b['compared_with']}]")
+
 def main():
     a = sys.argv[1:]; opt = lambda k: a[a.index(k) + 1] if k in a else None
     if "--export" in a: print(json.dumps([export(opt("--export"))], ensure_ascii=False, indent=1)); return
@@ -181,7 +199,7 @@ def main():
         rep = compare(replay(work, drop=ids), base, docs); rep.update(mode="drop", ids=ids); name = ids[0] + "_drop"; title = "what " + ", ".join(ids) + " contributes (store without -> store now)"
     elif "--replay" in a:
         i = opt("--replay"); doc = normalise(export(i)); without = replay(work, drop=[i]); back = replay(work, add=[doc])
-        rep = compare(without, back, [doc]); rep.update(mode="replay", ids=[i], round_trip_exact=(back["ledger"] == base["ledger"])); name = i; title = f"{i} left out, then added back"
+        rep = compare(without, back, [doc]); rep.update(mode="replay", ids=[i], round_trip_exact=(back["ledger"] == base["ledger"] and back["questions"] == base["questions"])); name = i; title = f"{i} left out, then added back"
     else: print(__doc__); return
     rep["seconds"] = round(time.time() - t0, 1); rep["made"] = time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())
     out = ROOT + "/data/artifact_updates/" + re.sub(r"[^A-Za-z0-9_<>-]", "_", name) + ".json"

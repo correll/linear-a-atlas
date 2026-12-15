@@ -17,7 +17,7 @@ checks["every macro is defined"] = not [u for u in used if u not in macros and u
 checks["every number macro is used"] = True   # informational below
 unused = sorted(set(macros) - used)
 # numbers typed directly into the text, each with its reason
-ALLOW = {"1800": "date", "1450": "date", "80": "label threshold of the ledger / language_test key", "50": "ledger band", "0.5": "chance, two classes", "0.2": "chance, five classes", "0.20": "chance, five classes",
+ALLOW = {"1751": "name of nodule HT Wa 1751", "2009": "name of roundel KH Wc 2009", "1800": "date", "1450": "date", "80": "label threshold of the ledger / language_test key", "50": "ledger band", "0.5": "chance, two classes", "0.2": "chance, five classes", "0.20": "chance, five classes",
          "0.33": "chance, three classes", "10,000": "permutation draws", "30": "share of meanings hidden (meaning_anneal hide)", "20": "language_test key", "40": "language_test key",
          "95": "interval level", "88": "tablet HT 88", "100": "", "4": "ledger: (1-h)/4"}
 txt = re.sub(r"\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}", "", body, flags=re.S); txt = re.sub(r"\\(ref|label|cite|input|includegraphics|url|texttt)(\[[^\]]*\])?\{[^}]*\}", "", txt)
@@ -68,6 +68,7 @@ if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     checks["pulled rates: verdict word matches"] = ("SHRINK-FAILS" in T) == (J("z333_result")["verdict"] == "FAILS"); _a4 = J("z334_result")["arms"]["stored"]
     checks["tablet added on Linear B: verdict words match"] = ("ADD-DOC-PASSES" in T) == (_a4["verdict"] == "PASSES") and ("ADD-ELSEWHERE-FAILS" in T) == (_a4["elsewhere"]["five_classes"]["ci95"][1] < 0)
     _c5 = {k: v["verdict"] for k, v in J("z335_result")["clues"].items()}; checks["gate inside the ledger: verdict words match"] = ("GATE-USAGE-LIST-PASS" in T) == (_c5["usage"] == _c5["list"] == "PASSES") and ("GATE-SINGLE-FAIL" in T) == (_c5["unit list"] == _c5["entry slot"] == _c5["people count"] == "LEAVES") and ("GATE-BLOCK-PASSES" in T) == (J("z336_result")["block_verdict"] == "PASSES")
+    _qq = {k: v["after"]["value"] for k, v in J("artifact_updates/HT88")["questions"].items()}; _ss = J("scribe_seal"); checks["results recounted by the tool = stored results"] = abs(_qq["hands keep to their goods, Haghia Triada"] - J("specialisation")["HT"]["goods_kappa_one_class_per_tablet"]["minoan"]) < .005 and _qq["a seal goes with one hand, Haghia Triada"] == _ss["Haghia Triada"]["kappa"] and _qq["a seal goes with one hand, Khania"] == _ss["Khania"]["kappa"] and _qq["order of the offering formula"] == J("z235_result")["P1"]["inversions"] and J("artifact_updates/HT88")["questions"]["order of the offering formula"]["after"]["n"] == J("z235_result")["P1"]["texts"]
     checks["ledger as an order: verdict word matches"] = ("ORDER-HOLDS" in T) == (J("z337_result")["verdict"] == "HOLDS")
     checks["smooth usage rate: verdict word matches"] = ("SMOOTH-RATE-FAILS" in T) == (not J("z326_result")["replaces_table"])
     checks["replay: verdict words match P1-P3"] = say(z["P1"], "REPLAY-P1-HOLDS", "REPLAY-P1-FAILS") and say(z["P2"], "REPLAY-P2-HOLDS", "REPLAY-P2-FAILS") and say(z["P3"], "REPLAY-P3-HOLDS", "REPLAY-P3-FAILS")

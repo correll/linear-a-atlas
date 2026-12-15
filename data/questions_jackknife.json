@@ -1,0 +1,102 @@
+{
+ "tablets_needed": {
+  "median": 30,
+  "p5": 27,
+  "p95": 33,
+  "draws": 500,
+  "rule": "new hands, three tablets each, one class per hand drawn from the present mix"
+ },
+ "departments": {
+  "tablets": 52,
+  "hands": 19
+ },
+ "note": "each document that bears on a result left out in turn; description, no test",
+ "limit_departments": 0.306,
+ "results": {
+  "hands keep to their goods, Haghia Triada": {
+   "all": 0.0605,
+   "documents": 52,
+   "lowest": [
+    "HT85",
+    0.0391
+   ],
+   "highest": [
+    "HT128",
+    0.0829
+   ],
+   "largest_change": [
+    "HT128",
+    0.0223
+   ],
+   "median_change": 0.0049
+  },
+  "a seal goes with one hand, Haghia Triada": {
+   "all": 0.243,
+   "documents": 362,
+   "lowest": [
+    "HTWa1624",
+    0.2402
+   ],
+   "highest": [
+    "HTWa1751",
+    0.2476
+   ],
+   "largest_change": [
+    "HTWa1751",
+    0.0046
+   ],
+   "median_change": 0.0008
+  },
+  "a seal goes with one hand, Khania": {
+   "all": 0.4413,
+   "documents": 34,
+   "lowest": [
+    "KHWc2009",
+    0.414
+   ],
+   "highest": [
+    "KHWa1011",
+    0.4739
+   ],
+   "largest_change": [
+    "KHWa1011",
+    0.0325
+   ],
+   "median_change": 0.0097
+  }
+ },
+ "present": {
+  "hands keep to their goods, Haghia Triada": {
+   "value": 0.061,
+   "n": 52,
+   "unit": "tablets with a hand and goods",
+   "compared_with": "Knossos 0.71, Pylos 0.54; lowest 5% of samples 0.31",
+   "result": "no departments",
+   "numbers": {
+    "k": 0.061,
+    "limit": 0.306
+   }
+  },
+  "a seal goes with one hand, Haghia Triada": {
+   "value": 0.243,
+   "n": 362,
+   "unit": "nodules with a seal and a hand",
+   "compared_with": "Thebes 1.0",
+   "result": "several hands per seal"
+  },
+  "a seal goes with one hand, Khania": {
+   "value": 0.441,
+   "n": 34,
+   "unit": "sealed objects with a hand",
+   "compared_with": "Haghia Triada at Khania's profile 0.26 to 0.79",
+   "result": "as at Haghia Triada"
+  },
+  "order of the offering formula": {
+   "value": 0,
+   "n": 20,
+   "unit": "texts with two or more of its words",
+   "compared_with": "0 = one order",
+   "result": "one order"
+  }
+ }
+}
