@@ -1,0 +1,10 @@
+{
+ "test": "Z333",
+ "registered": "2026-12-16T09:00Z",
+ "before_running": true,
+ "question": "The ledger's rates do worse on words they have not seen (Z331, Z332). Does pulling every rate towards chance by m pseudo-words, the more the fewer words stand behind it, repair the 80% line?",
+ "seen_before": "Z331 and Z332 in full. No value of m has been tried (Z331 used two pseudo-words at one half).",
+ "design": "analysis/co/z333.py. Rate = (share right x W + m x chance) / (W + m), W distinct words, chance 0.2 for a class of five and 0.25 for a pooled class. 40 divisions of the key words into three parts, rotated: rates from part 1, m from part 2 (0, 1, 2, 4, 8, 16, 32, 64; smallest log loss as in Z332), test on part 3.",
+ "rule": "HOLDS as in Z332 (right at least 0.80 on the labels still at 0.8, stated at most 0.05 above, 10 words or more, lower log loss than without the pull). If it holds, the stored rates are pulled by the commonest m with the word counts of Z327 and the ledger is rebuilt. If not, the ledger stays. This is the last repair tried on these cuts: after three attempts a pass would no longer mean much.",
+ "prediction": "m of 4 to 16; right 0.76-0.80; fails narrowly."
+}

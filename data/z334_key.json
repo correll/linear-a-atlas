@@ -1,0 +1,10 @@
+{
+ "test": "Z334",
+ "registered": "2026-12-16T09:00Z",
+ "before_running": true,
+ "question": "When one tablet is added, does the ledger move towards the truth? The paper tests this step on Linear B for another model (slots and document kind), not for the ledger on which add_artifact.py reports.",
+ "seen_before": "Z331-Z332; the replays on Linear A (Z309), which have no answers. Of this test only counts from a dry run on five cuts.",
+ "design": "analysis/co/z334.py. In each of the 200 cuts of Z331, ten documents with three or more word types are left out one at a time and added back; known words stay the same; all clues and the ledger are recomputed. For every hidden key word whose probabilities change: change in the log probability of its true class (a word without a clue stands at the flat prior), separately for words on the added document and elsewhere; words newly at 80% and how often they are right; words that fall below 80% and how often they had been wrong. Arms: stored rates (primary), rates from the other half of the key words.",
+ "rule": "Primary: words on the added document, five classes, stored rates. PASSES if the 95% interval of the mean change (words resampled) lies above zero, FAILS if below, else UNDECIDED. The share right among words newly at 80% is reported against the 0.80 line whatever it is. If the arms differ the paper says so. No change of the ledger or the tool follows from a failure; the paper states it.",
+ "prediction": "Passes with stored rates (mean change +0.1 to +0.4), undecided or positive with rates from other words; elsewhere near zero; words newly at 80% right 0.70-0.80."
+}
