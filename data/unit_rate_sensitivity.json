@@ -24,5 +24,34 @@
  "baseline": {
   "rate": 0.634,
   "something_at_80": 157
+ },
+ "both_rates": {
+  "what": "fine rate (person or title) and class-level rate (person, title or place) of the unit-list clue both set to one site's values; pooled values 0.634 and 0.854",
+  "runs": {
+   "kn": {
+    "site": "Knossos",
+    "fine": 0.565,
+    "coarse": 0.826,
+    "something_at_80": 157,
+    "labels_changed": {},
+    "rise_to_80": [],
+    "fall_below_80": [],
+    "largest_shift": 0.046
+   },
+   "py": {
+    "site": "Pylos",
+    "fine": 0.789,
+    "coarse": 0.947,
+    "something_at_80": 158,
+    "labels_changed": {
+     "name -> person": 28
+    },
+    "rise_to_80": [
+     "MA-RU"
+    ],
+    "fall_below_80": [],
+    "largest_shift": 0.181
+   }
+  }
  }
 }

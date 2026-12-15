@@ -64,6 +64,7 @@ import sys; sys.path.insert(0, ROOT + "/analysis/co"); from anchors import ancho
 for w, (k, s) in anchors().items(): add(w, "anchor", k, .90, s, "Linear B match, place on the map or accepted reading", True)
 for w, x in J("kind_ensemble" + _NL)["lexicon"].items(): add(w, "usage", x["kind"], calp(x["share"]), x["share"], "share of 2,000 fits; hit rate from Linear B")
 SE = J("second_evidence" + _HK)   # step 41: second round of list votes, and coarse rates for the class 'name (person or place)'
+if _os.environ.get("ULCOARSE"): SE["coarse_rates"]["unit_list"] = float(_os.environ["ULCOARSE"])   # sensitivity run only (15 Dec, data/unit_rate_sensitivity.json); never set in the pipeline
 for w, x in J("list_calibration")["Linear A words given a kind by their list"]["words"].items():
     if w in SE["linear_a_round2"]: r2 = SE["linear_a_round2"][w]; add(w, "list", r2["kind"], r2["linear_b_hit_rate"], r2["evidence"] + " (second round)", "labelled neighbours plus neighbours settled in the first round (step 41)")
     elif x["linear_b_hit_rate"] is not None: add(w, "list", x["kind"], x["linear_b_hit_rate"], x["evidence"], "labelled neighbours in the same lists")
