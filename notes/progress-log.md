@@ -1265,3 +1265,4 @@
 - 15 Dec: Z318 usage-clue rate transfer PARTLY (gaps 0.16 both ways; top bin 0.91 / 0.85); in 4.1 and Table 2 (35 tests: 11 / 16 / 8).
 - 15 Dec: ledger without unit list, entry slot and usage: 118 of 157 stay at 80% (data/layout_clue_sensitivity.json); mid-line comment marker that hid three sentences fixed.
 - 15 Dec: checker gains a test for text hidden behind a mid-line marker (25 of 25).
+- 15 Dec: Z319 usage-clue rate transfer with the same class mix: still PARTLY (gaps 0.12 / 0.14).
