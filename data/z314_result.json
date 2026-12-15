@@ -13,10 +13,10 @@
     0.645
    ],
    "bin_rates_used": {
-    "1 vote, mixed": 0.279,
-    "1 vote, unanimous": 0.254,
-    "2 votes, mixed": 0.223,
-    "3+ votes, mixed": 0.204
+    "1 vote, mixed": 0.198,
+    "1 vote, unanimous": 0.199,
+    "2 votes, mixed": 0.18,
+    "3+ votes, mixed": 0.159
    },
    "words_given_a_row": 321,
    "rows_by_kind": {
@@ -38,10 +38,10 @@
     0.667
    ],
    "bin_rates_used": {
-    "1 vote, mixed": 0.193,
-    "1 vote, unanimous": 0.206,
-    "2 votes, mixed": 0.232,
-    "3+ votes, mixed": 0.202
+    "1 vote, mixed": 0.156,
+    "1 vote, unanimous": 0.188,
+    "2 votes, mixed": 0.187,
+    "3+ votes, mixed": 0.162
    },
    "words_given_a_row": 392,
    "rows_by_kind": {
@@ -89,5 +89,30 @@
    144
   ],
   "note": "rerun 15 Dec on the ledger with the rates of Z320 and Z321; ledger_effect_scratch above is the registered run"
+ },
+ "bin_rates_registered_run": {
+  "hand": {
+   "1 vote, mixed": 0.279,
+   "1 vote, unanimous": 0.254,
+   "2 votes, mixed": 0.223,
+   "3+ votes, mixed": 0.204
+  },
+  "findspot": {
+   "1 vote, mixed": 0.193,
+   "1 vote, unanimous": 0.206,
+   "2 votes, mixed": 0.232,
+   "3+ votes, mixed": 0.202
+  }
+ },
+ "ledger_effect_z323_rates": {
+  "rows": [
+   582,
+   1295
+  ],
+  "something_at_80": [
+   150,
+   141
+  ],
+  "note": "with the rates of Z323 (transaction and function words among the targets); every rate is at or below the flat prior of 0.2, so a row counts slightly against the class it names"
  }
 }

@@ -25,7 +25,7 @@ def vote(w, ctx, known):
             for k in DOCS[i]["words"]:
                 if k in known and k != w and k not in seen: seen.add(k); v[known[k]] += 1
     return v
-Z = J("z313_result")["sites"]; res = {}; rows = []
+Z = J("z323_result")["sites"]   # rates with every word class as target (Z323); the registered run read z313_result; res = {}; rows = []
 for field in ("hand", "findspot"):
     ctx = [d[field] for d in DOCS]; have = [i for i, c in enumerate(ctx) if c is not None]
     def loo(cx):

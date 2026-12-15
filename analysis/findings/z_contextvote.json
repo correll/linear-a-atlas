@@ -4,18 +4,18 @@
   "area": "Method",
   "status": "against",
   "title": "Scribal hand and findspot do not give a usable word-level clue on Linear A",
-  "claim": "Giving a word the class that known words have on the other tablets of the same hand or findspot beats shuffled hands on Linear B at both sites, but at rates next to a flat prior; on Linear A's own known words it is no better than shuffled. The rows are kept out of the evidence store. Power: a test of Linear A's size detects the Knossos effect in 60-75% of samples and the Pylos effect in 10-32%, so the Linear A negative is only partly informative.",
+  "claim": "Giving a word the class that known words have on the other tablets of the same hand or findspot beats shuffled hands on Linear B at both sites, but, with transaction words among the test words, at rates (0.16 to 0.20) no better than a flat prior; on Linear A's own known words it is no better than shuffled. The rows are kept out of the evidence store. Power: a test of Linear A's size detects the Knossos effect in 60-75% of samples and the Pylos effect in 10-32%, so the Linear A negative is only partly informative.",
   "numbers": [
    {
     "label": "Linear B, share right by hand (Knossos; Pylos)",
-    "observed": "0.41; 0.21",
-    "control": "hands shuffled 0.28; 0.18 (p 0.005 each)",
+    "observed": "0.35; 0.16",
+    "control": "hands shuffled 0.24; 0.14 (p 0.005 each)",
     "kind": "permutation"
    },
    {
     "label": "Linear B, share right by findspot (Knossos; Pylos)",
-    "observed": "0.37; 0.24",
-    "control": "shuffled 0.26; 0.18 (p 0.005; 0.01)",
+    "observed": "0.32; 0.19",
+    "control": "shuffled 0.22; 0.13 (p 0.005; 0.015)",
     "kind": "permutation"
    },
    {
@@ -26,7 +26,7 @@
    },
    {
     "label": "Words at 80%+ if the rows were entered",
-    "observed": "143",
+    "observed": "141",
     "control": "150 without them (scratch rebuild)",
     "kind": "descriptive"
    },
@@ -41,7 +41,9 @@
    "data/z313_key.json",
    "data/z313_result.json",
    "data/z314_key.json",
-   "data/z314_result.json"
+   "data/z314_result.json",
+   "data/z323_key.json",
+   "data/z323_result.json"
   ],
   "caveat": "Linear B hands were partly grouped with series in mind. Linear A has 31 and 30 known words with a vote; a small effect could be missed.",
   "updated": "2026-12-15"
