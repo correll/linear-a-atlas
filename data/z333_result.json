@@ -1,0 +1,35 @@
+{
+ "test": "Z333",
+ "splits": 40,
+ "m_chosen": {
+  "0": 6,
+  "1": 19,
+  "2": 16,
+  "4": 40,
+  "8": 28,
+  "16": 11
+ },
+ "pulled": {
+  "cases_80": 641.5,
+  "words_80": 55.5,
+  "stated_80": 0.901,
+  "right_80": 0.773,
+  "right_80_range_over_splits": [
+   0.667,
+   0.831
+  ],
+  "log_loss": 2.3657
+ },
+ "as counted": {
+  "cases_80": 1481.0,
+  "words_80": 77.5,
+  "stated_80": 0.934,
+  "right_80": 0.693,
+  "right_80_range_over_splits": [
+   0.641,
+   0.737
+  ],
+  "log_loss": 2.5449
+ },
+ "verdict": "FAILS"
+}
