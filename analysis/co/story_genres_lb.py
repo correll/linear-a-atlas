@@ -8,7 +8,7 @@ import os as _os; ROOT = _os.environ.get("ATLAS_ROOT") or "/home/claude/linear-a
 import json, re, collections, sys
 import aegean
 sys.path.insert(0, ROOT + "/analysis"); from lb_gold import GOLD
-REL = {w for w, k in GOLD.items() if k == "religious"}
+REL = {w for w, k in GOLD.items() if k == "religious"} if not _os.environ.get("NORELIG") else set()   # NORELIG=1 (Z338): no word of the answer key enters the rule
 fam = lambda t: re.split(r"[+:;]", t.upper())[0]
 def truth(i):
     m = re.match(r"(KN|PY) ([A-Z][a-z]?)", i)
