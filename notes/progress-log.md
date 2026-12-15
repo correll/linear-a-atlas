@@ -1231,3 +1231,4 @@
 - 14 Dec: paper.tex 4.6 on the non-accounting texts (fixed formula order, no calibration source).
 - 14 Dec: paper.tex 4.7 on the values of undeciphered signs (Z255, Z262); Table 2 now 25 tests.
 - 14 Dec: disc scripts reproduce across hash seeds after two fixes; default-effort reruns not comparable with stored (100 vs 300 starts); full-effort reruns running.
+- 14 Dec: own read of paper sections 4.5-4.8: three sentences fixed (undefined '713 rows', repeated 36%, 'shuffled hands' for findspot).
