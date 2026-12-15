@@ -99,6 +99,7 @@ Q = J("answerability")["questions"]
 for q, n in (("grammar", "ansGrammar"), ("classes", "ansClasses"), ("polity", "ansPolity"), ("territory", "ansTerritory")):
     for s, m in (("1.0", "One"), ("2.0", "Two"), ("4.0", "Four")): put(n + m, pc(Q[q][s]["power"]), "answerability")
 put("ansDeptQuarter", pc(Q["departments"]["0.25"]["power"]), "answerability")
+_z = J("z235_result"); put("naN", _z["n_nonaccounting"], "z235"); put("naFormula", _z["n_formula"], "z235"); put("naOrderTexts", _z["P1"]["texts"], "z235"); put("naInv", _z["P1"]["inversions"], "z235"); put("naNull", f1(_z["P1"]["null_mean"]), "z235"); assert _z["P1"]["holds"]
 P = J("specialisation"); g = P["HT"]["goods_kappa_one_class_per_tablet"]
 put("specHtTablets", P["HT"]["tablets"], "specialisation"); put("specHtHands", P["HT"]["hands"], "specialisation"); put("specKnLo", f2(g["KN"]["p5"]), "specialisation"); put("specKnHi", f2(g["KN"]["p95"]), "specialisation"); put("specPyLo", f2(g["PY"]["p5"]), "specialisation"); put("specPyHi", f2(g["PY"]["p95"]), "specialisation"); assert g["KN"]["share_at_or_below_minoan"] == 0 and g["PY"]["share_at_or_below_minoan"] == 0
 put("specHt", f2(g["minoan"]), "specialisation"); put("specKn", f2(g["KN"]["mean"]), "specialisation"); put("specPy", f2(g["PY"]["mean"]), "specialisation")
