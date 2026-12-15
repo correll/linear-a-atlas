@@ -1,0 +1,12 @@
+{
+ "test": "Z330",
+ "registered": "2026-12-16T05:10Z",
+ "before_running": true,
+ "questions": ["A: What is the rate of the people count on words that have no list vote, no unit list and no entry slot (rule iii of the paper)? Six Linear A words rest on it alone at 0.80.",
+               "B: The frequency clue states how often a word on 6-9 tablets is a personal name (0.138). The ledger's class 'person' includes titles of office. What is the rate with titles counted as persons, as for every other clue, and does the clue improve the ledger's product on Linear B?",
+               "C: Is the people count calibrated together with the usage clue?"],
+ "seen_before": "The rates and the Linear A words that carry these clues; Z329. The share of titles among Linear B words on 6-9 tablets has not been looked at, nor any combination with the frequency clue or the usage clue and the people count.",
+ "design": "analysis/co/z330.py. A: 200 draws of 55 known words as in Z329; words counted with two or more people, without list vote, unit list, or a list of five or more entries. B: rate = persons and titles among key words on 6-9 tablets (hand key, Knossos and Pylos, co/frequency_prior.py); then the cases of Z328 A (with and without a second clue) on words found on 6+ tablets, product over the flat prior with and without the frequency row, mean log probability of the true class, 5,000 resamples of words; with the stored rate as a second line. C: the same cases on words counted with two or more people, pooled class, rule of Z329 applied (no list vote beside a people count outside unit lists), stated against right at 0.8 or better.",
+ "rule": "A: with 10 or more words the ledger takes the measured rate for words that have the people count alone, if it is lower; with fewer the pooled rate stays and the paper says that the rate could not be measured on such words. B: the rate with titles replaces the stored one in any case (definition). The clue stays in the ledger only if the log loss with it is lower than without it and the 95% interval of the difference excludes zero; otherwise it leaves the ledger. C: as Z329 (UNDERPOWERED below 10 words; CALIBRATED at 0.75 and p < 0.05; else FAILS and the stronger clue only).",
+ "prediction": "A: fewer than 10 words. B: rate with titles 0.25-0.40, above the flat prior of 0.2, so that the clue says nothing against 'person' any more and does not pass; MA-DI rises, no word leaves the set at 80%. C: fewer than 10 words."
+}
