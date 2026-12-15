@@ -1242,3 +1242,4 @@
 - 15 Dec: Table 2: rows for the Linear A channel test and the model-against-rules comparison (33 tests).
 - 15 Dec: disc files refreshed from the reproducible full-effort rerun; finding discreadings updated; audit round 6 closed.
 - 15 Dec: unit-list sensitivity extended to the class-level rate: 157 (Knossos rates) / 158 (Pylos rates) at 80%; paper 4.1 updated.
+- 15 Dec: finding 'ratetransfer' added (Z316, Z317, sensitivity); 114 findings.

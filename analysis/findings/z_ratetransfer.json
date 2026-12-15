@@ -1,0 +1,38 @@
+[
+ {
+  "id": "ratetransfer",
+  "area": "Method",
+  "status": "open",
+  "added": "2026-12-15",
+  "title": "Do the ledger's layout clues keep their rates from one Linear B archive to the other? The list clue does, the unit list does not",
+  "claim": "Most rows of the Linear A ledger come from three clues of layout whose rates are measured on Linear B, Knossos and Pylos pooled. Measured at one archive and applied at the other (tests Z316 and Z317, registered before running), the list clue's rates hold within eight points both ways; the entry-slot rate differs by 14 points, undecided by the registered rule; the unit-list rate differs by 22 points and fails. The ledger does not depend on the difference: with either archive's unit-list rates in place of the pooled ones the same words stand at 80% or better.",
+  "numbers": [
+   {
+    "label": "List clue: rate stated from the other archive against share right",
+    "observed": "Knossos rates at Pylos: stated 0.64, right 0.72 (513 votes); Pylos rates at Knossos: stated 0.71, right 0.63 (271 votes)",
+    "control": "Pass line: gap of 0.10 or less in both directions; 42 known words as neighbours, 30 draws, strength bins with 30+ votes at the source archive"
+   },
+   {
+    "label": "Unit-list clue: a word in a run of three or more entries of 1 each is a person or a title",
+    "observed": "Knossos 0.57 of 23 key words, Pylos 0.79 of 19",
+    "control": "Fail line: gap above 0.20. About twenty words an archive, so the gap itself is uncertain"
+   },
+   {
+    "label": "Entry-slot clue: a word whose longest list has six or more entries is a person, title or place",
+    "observed": "Knossos 0.73 of 15 key words, Pylos 0.87 of 39",
+    "control": "Between the pass line (0.10) and the fail line (0.20); Knossos has the minimum number of words allowed"
+   },
+   {
+    "label": "Ledger rebuilt with one archive's unit-list rates (fine and class-level) in place of the pooled ones",
+    "observed": "157 word types at 80% or better with Knossos rates, 158 with Pylos rates (157 with pooled); none falls below 80%; largest change of a shown probability 0.18; 28 labels change from name to person under Pylos rates",
+    "control": "A baseline pass in the scratch copy reproduced the stored ledger exactly",
+    "kind": "control"
+   }
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Raised by an independent cold read of the paper draft: layout clues at Linear B rates in a paper that shows layout tables do not transfer.",
+   "ours": "Transfer of clue rates between two deciphered archives, measured clue by clue, with the ledger's sensitivity to the difference."
+  }
+ }
+]
