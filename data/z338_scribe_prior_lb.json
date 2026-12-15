@@ -1,0 +1,32 @@
+{
+ "PY": {
+  "documents": 899,
+  "scribes": 67,
+  "accuracy": {
+   "signature": 0.816,
+   "+ scribe": 0.903,
+   "+ findspot": 0.849,
+   "+ scribe + findspot": 0.877
+  },
+  "scribe_gain": 0.087,
+  "scribe_gain_ci95": [
+   0.02,
+   0.171
+  ]
+ },
+ "KN": {
+  "documents": 2329,
+  "scribes": 165,
+  "accuracy": {
+   "signature": 0.654,
+   "+ scribe": 0.859,
+   "+ findspot": 0.739,
+   "+ scribe + findspot": 0.836
+  },
+  "scribe_gain": 0.205,
+  "scribe_gain_ci95": [
+   0.166,
+   0.292
+  ]
+ }
+}

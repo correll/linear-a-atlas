@@ -1,5 +1,24 @@
-{"test": "Z338: every known-answer test on Linear B that uses the document-kind rule (co/story_genres_lb.py guess), rerun without the answer key's religious words.",
- "written": "2026-12-15, before the run", "why": "An independent reading of the paper found that the rule first asks whether a tablet holds a word that the Linear B key calls religious. Linear A has no such key, and a held-out religious word can leak into the kind of its own document.",
- "runs": ["findspot_gate_lb", "scribe_prior_lb", "factor_graph_lb", "fg_degree_lb", "fg_hub_lb", "fg_transfer_lb (wide key)", "fg_transfer_lb (hand key)", "factor_graph_words_lb thinned to 10%, six seeds", "z310", "z311"],
- "arms": {"with": "the stored results; the plain run must reproduce them, else that run is VOID", "without": "NORELIG=1, nothing else changed"},
- "rule": "A result HOLDS if its outcome in the paper is unchanged without the religious words: findspot and hand: 95% interval of the gain above zero at both sites; ties: a gain at Pylos and none at Knossos; position tables: below the commonest class in both directions (wide key); document kinds inside an archive: share right higher with kinds at both sites, on each key; thinning: pooled gain above zero, and the number of thinnings with a gain is reported; z310, z311: the same P1-P3 outcomes. Whatever comes out, the numbers WITHOUT the religious words replace the present ones in the paper.", "known": "Nothing of the 'without' arm has been seen; the number of held-out religious words in the transfer test is small (3 at Pylos, 2 at Knossos)."}
+{
+ "test": "Z338: every known-answer test on Linear B that uses the document-kind rule (co/story_genres_lb.py guess), rerun without the answer key's religious words.",
+ "written": "2026-12-15, before the run",
+ "why": "An independent reading of the paper found that the rule first asks whether a tablet holds a word that the Linear B key calls religious. Linear A has no such key, and a held-out religious word can leak into the kind of its own document.",
+ "runs": [
+  "findspot_gate_lb",
+  "scribe_prior_lb",
+  "factor_graph_lb",
+  "fg_degree_lb",
+  "fg_hub_lb",
+  "fg_transfer_lb (wide key)",
+  "fg_transfer_lb (hand key)",
+  "factor_graph_words_lb thinned to 10%, six seeds",
+  "z310",
+  "z311"
+ ],
+ "arms": {
+  "with": "the stored results; the plain run must reproduce them, else that run is VOID",
+  "without": "NORELIG=1, nothing else changed"
+ },
+ "rule": "A result HOLDS if its outcome in the paper is unchanged without the religious words: findspot and hand: 95% interval of the gain above zero at both sites; ties: a gain at Pylos and none at Knossos; position tables: below the commonest class in both directions (wide key); document kinds inside an archive: share right higher with kinds at both sites, on each key; thinning: pooled gain above zero, and the number of thinnings with a gain is reported; z310, z311: the same P1-P3 outcomes. Whatever comes out, the numbers WITHOUT the religious words replace the present ones in the paper.",
+ "known": "Nothing of the 'without' arm has been seen; the number of held-out religious words in the transfer test is small (3 at Pylos, 2 at Knossos).",
+ "amendment_before_run": "Two users of the rule were missed in the list: the few-anchors curve (fg_anchor_em_lb.py, person against place, 3 and 15 anchors per class, 20 draws, no length; wide key, and the hand key at 3) and the permutation of hands (prior_perm_lb.py, 10,000 draws a site). Written after the runs above were read, before these. Same rule: without-numbers replace the present ones; the anchor result holds if balanced accuracy stays above 0.5 at both sites on the key; the sentence on shuffled hands stays only if no draw reaches the gain."
+}

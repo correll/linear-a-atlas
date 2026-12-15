@@ -1,0 +1,658 @@
+{
+ "test": "Z338",
+ "plain_run_reproduces": {
+  "findspot_gate_lb": true,
+  "scribe_prior_lb": true,
+  "factor_graph_lb": true,
+  "fg_degree_lb": true,
+  "fg_hub_lb": true,
+  "fg_transfer_lb": true,
+  "w4_g11_handkey": true,
+  "z310_result": false,
+  "z311_result": false
+ },
+ "with_": {
+  "thin1": {
+   "lg_from": "true",
+   "goldset": "hand",
+   "keep": 0.1,
+   "density": {
+    "documents": 432,
+    "word_types": 503,
+    "mean_docs_per_type": 1.34,
+    "share_types_on_one_doc": 0.865
+   },
+   "gold_word_types": 121,
+   "lam": 1.0,
+   "mu": 0.5,
+   "type_features": [],
+   "slot_weight": 1.0,
+   "class_accuracy": {
+    "slot only": 0.298,
+    "slot + true genre": 0.355,
+    "slot + inferred genre": 0.347,
+    "joint": 0.347
+   },
+   "per_class": {
+    "slot only": {
+     "function": 0.444,
+     "goods": 0.143,
+     "person": 0.4,
+     "place": 0.5,
+     "qualifier": 0.25,
+     "religious": 0.0,
+     "title": 0.167,
+     "transaction": 0.083
+    },
+    "slot + true genre": {
+     "function": 0.222,
+     "goods": 0.143,
+     "person": 0.267,
+     "place": 0.688,
+     "qualifier": 0.375,
+     "religious": 0.0,
+     "title": 0.389,
+     "transaction": 0.0
+    },
+    "slot + inferred genre": {
+     "function": 0.222,
+     "goods": 0.214,
+     "person": 0.333,
+     "place": 0.688,
+     "qualifier": 0.375,
+     "religious": 0.0,
+     "title": 0.167,
+     "transaction": 0.083
+    },
+    "joint": {
+     "function": 0.222,
+     "goods": 0.214,
+     "person": 0.333,
+     "place": 0.688,
+     "qualifier": 0.375,
+     "religious": 0.0,
+     "title": 0.167,
+     "transaction": 0.083
+    }
+   },
+   "genres": {
+    "G1 (no classes)": {
+     "KN": {
+      "accuracy": 0.669,
+      "offerings_recall": 0.0
+     },
+     "PY": {
+      "accuracy": 0.511,
+      "offerings_recall": 0.0
+     }
+    },
+    "joint (fold 1)": {
+     "KN": {
+      "accuracy": 0.663,
+      "offerings_recall": 0.0
+     },
+     "PY": {
+      "accuracy": 0.521,
+      "offerings_recall": 0.0
+     }
+    }
+   },
+   "paired_tests": {
+    "inferred genre vs slot only": {
+     "gain_words": 6,
+     "changed_words": 20,
+     "p": 0.134
+    },
+    "joint vs slot only": {
+     "gain_words": 6,
+     "changed_words": 20,
+     "p": 0.134
+    },
+    "true genre vs slot only": {
+     "gain_words": 7,
+     "changed_words": 25,
+     "p": 0.1118
+    }
+   },
+   "commonest_class": [
+    "place",
+    0.264
+   ]
+  },
+  "thin2": {
+   "lg_from": "true",
+   "goldset": "hand",
+   "keep": 0.1,
+   "density": {
+    "documents": 403,
+    "word_types": 518,
+    "mean_docs_per_type": 1.3,
+    "share_types_on_one_doc": 0.863
+   },
+   "gold_word_types": 130,
+   "lam": 1.0,
+   "mu": 0.5,
+   "type_features": [],
+   "slot_weight": 1.0,
+   "class_accuracy": {
+    "slot only": 0.354,
+    "slot + true genre": 0.4,
+    "slot + inferred genre": 0.369,
+    "joint": 0.377
+   },
+   "per_class": {
+    "slot only": {
+     "function": 0.5,
+     "goods": 0.294,
+     "person": 0.2,
+     "place": 0.5,
+     "qualifier": 0.478,
+     "religious": 0.0,
+     "title": 0.231,
+     "transaction": 0.167
+    },
+    "slot + true genre": {
+     "function": 0.3,
+     "goods": 0.353,
+     "person": 0.333,
+     "place": 0.618,
+     "qualifier": 0.391,
+     "religious": 0.333,
+     "title": 0.308,
+     "transaction": 0.167
+    },
+    "slot + inferred genre": {
+     "function": 0.3,
+     "goods": 0.294,
+     "person": 0.467,
+     "place": 0.559,
+     "qualifier": 0.391,
+     "religious": 0.0,
+     "title": 0.231,
+     "transaction": 0.167
+    },
+    "joint": {
+     "function": 0.4,
+     "goods": 0.294,
+     "person": 0.4,
+     "place": 0.559,
+     "qualifier": 0.391,
+     "religious": 0.167,
+     "title": 0.231,
+     "transaction": 0.167
+    }
+   },
+   "genres": {
+    "G1 (no classes)": {
+     "KN": {
+      "accuracy": 0.63,
+      "offerings_recall": 0.0
+     },
+     "PY": {
+      "accuracy": 0.59,
+      "offerings_recall": 0.0
+     }
+    },
+    "joint (fold 1)": {
+     "KN": {
+      "accuracy": 0.63,
+      "offerings_recall": 0.0
+     },
+     "PY": {
+      "accuracy": 0.57,
+      "offerings_recall": 0.0
+     }
+    }
+   },
+   "paired_tests": {
+    "inferred genre vs slot only": {
+     "gain_words": 2,
+     "changed_words": 28,
+     "p": 0.4345
+    },
+    "joint vs slot only": {
+     "gain_words": 3,
+     "changed_words": 27,
+     "p": 0.3511
+    },
+    "true genre vs slot only": {
+     "gain_words": 6,
+     "changed_words": 28,
+     "p": 0.1719
+    }
+   },
+   "commonest_class": [
+    "place",
+    0.262
+   ]
+  },
+  "thin3": {
+   "lg_from": "true",
+   "goldset": "hand",
+   "keep": 0.1,
+   "density": {
+    "documents": 415,
+    "word_types": 554,
+    "mean_docs_per_type": 1.4,
+    "share_types_on_one_doc": 0.836
+   },
+   "gold_word_types": 136,
+   "lam": 1.0,
+   "mu": 0.5,
+   "type_features": [],
+   "slot_weight": 1.0,
+   "class_accuracy": {
+    "slot only": 0.272,
+    "slot + true genre": 0.36,
+    "slot + inferred genre": 0.331,
+    "joint": 0.331
+   },
+   "per_class": {
+    "slot only": {
+     "function": 0.25,
+     "goods": 0.188,
+     "person": 0.389,
+     "place": 0.412,
+     "qualifier": 0.25,
+     "religious": 0.0,
+     "title": 0.158,
+     "transaction": 0.2
+    },
+    "slot + true genre": {
+     "function": 0.25,
+     "goods": 0.125,
+     "person": 0.556,
+     "place": 0.618,
+     "qualifier": 0.375,
+     "religious": 0.0,
+     "title": 0.211,
+     "transaction": 0.2
+    },
+    "slot + inferred genre": {
+     "function": 0.25,
+     "goods": 0.188,
+     "person": 0.389,
+     "place": 0.647,
+     "qualifier": 0.312,
+     "religious": 0.167,
+     "title": 0.105,
+     "transaction": 0.133
+    },
+    "joint": {
+     "function": 0.25,
+     "goods": 0.188,
+     "person": 0.389,
+     "place": 0.647,
+     "qualifier": 0.312,
+     "religious": 0.167,
+     "title": 0.105,
+     "transaction": 0.133
+    }
+   },
+   "genres": {
+    "G1 (no classes)": {
+     "KN": {
+      "accuracy": 0.656,
+      "offerings_recall": 0.5
+     },
+     "PY": {
+      "accuracy": 0.558,
+      "offerings_recall": 0.0
+     }
+    },
+    "joint (fold 1)": {
+     "KN": {
+      "accuracy": 0.65,
+      "offerings_recall": 1.0
+     },
+     "PY": {
+      "accuracy": 0.529,
+      "offerings_recall": 0.0
+     }
+    }
+   },
+   "paired_tests": {
+    "inferred genre vs slot only": {
+     "gain_words": 8,
+     "changed_words": 12,
+     "p": 0.0204
+    },
+    "joint vs slot only": {
+     "gain_words": 8,
+     "changed_words": 12,
+     "p": 0.0204
+    },
+    "true genre vs slot only": {
+     "gain_words": 12,
+     "changed_words": 14,
+     "p": 0.0012
+    }
+   },
+   "commonest_class": [
+    "place",
+    0.25
+   ]
+  },
+  "thin4": {
+   "lg_from": "true",
+   "goldset": "hand",
+   "keep": 0.1,
+   "density": {
+    "documents": 428,
+    "word_types": 440,
+    "mean_docs_per_type": 1.39,
+    "share_types_on_one_doc": 0.861
+   },
+   "gold_word_types": 103,
+   "lam": 1.0,
+   "mu": 0.5,
+   "type_features": [],
+   "slot_weight": 1.0,
+   "class_accuracy": {
+    "slot only": 0.291,
+    "slot + true genre": 0.35,
+    "slot + inferred genre": 0.35,
+    "joint": 0.34
+   },
+   "per_class": {
+    "slot only": {
+     "function": 0.25,
+     "goods": 0.154,
+     "person": 0.538,
+     "place": 0.452,
+     "qualifier": 0.143,
+     "religious": 0.167,
+     "title": 0.1,
+     "transaction": 0.125
+    },
+    "slot + true genre": {
+     "function": 0.25,
+     "goods": 0.154,
+     "person": 0.462,
+     "place": 0.677,
+     "qualifier": 0.071,
+     "religious": 0.167,
+     "title": 0.2,
+     "transaction": 0.125
+    },
+    "slot + inferred genre": {
+     "function": 0.25,
+     "goods": 0.154,
+     "person": 0.462,
+     "place": 0.645,
+     "qualifier": 0.143,
+     "religious": 0.167,
+     "title": 0.2,
+     "transaction": 0.125
+    },
+    "joint": {
+     "function": 0.25,
+     "goods": 0.154,
+     "person": 0.462,
+     "place": 0.645,
+     "qualifier": 0.071,
+     "religious": 0.167,
+     "title": 0.2,
+     "transaction": 0.125
+    }
+   },
+   "genres": {
+    "G1 (no classes)": {
+     "KN": {
+      "accuracy": 0.638,
+      "offerings_recall": 0.0
+     },
+     "PY": {
+      "accuracy": 0.534,
+      "offerings_recall": 0.0
+     }
+    },
+    "joint (fold 1)": {
+     "KN": {
+      "accuracy": 0.641,
+      "offerings_recall": 0.0
+     },
+     "PY": {
+      "accuracy": 0.545,
+      "offerings_recall": 0.0
+     }
+    }
+   },
+   "paired_tests": {
+    "inferred genre vs slot only": {
+     "gain_words": 6,
+     "changed_words": 12,
+     "p": 0.075
+    },
+    "joint vs slot only": {
+     "gain_words": 5,
+     "changed_words": 13,
+     "p": 0.1359
+    },
+    "true genre vs slot only": {
+     "gain_words": 6,
+     "changed_words": 12,
+     "p": 0.0754
+    }
+   },
+   "commonest_class": [
+    "place",
+    0.301
+   ]
+  },
+  "thin5": {
+   "lg_from": "true",
+   "goldset": "hand",
+   "keep": 0.1,
+   "density": {
+    "documents": 414,
+    "word_types": 594,
+    "mean_docs_per_type": 1.34,
+    "share_types_on_one_doc": 0.848
+   },
+   "gold_word_types": 132,
+   "lam": 1.0,
+   "mu": 0.5,
+   "type_features": [],
+   "slot_weight": 1.0,
+   "class_accuracy": {
+    "slot only": 0.311,
+    "slot + true genre": 0.379,
+    "slot + inferred genre": 0.386,
+    "joint": 0.394
+   },
+   "per_class": {
+    "slot only": {
+     "function": 0.182,
+     "goods": 0.25,
+     "person": 0.0,
+     "place": 0.5,
+     "qualifier": 0.526,
+     "religious": 0.0,
+     "title": 0.143,
+     "transaction": 0.143
+    },
+    "slot + true genre": {
+     "function": 0.182,
+     "goods": 0.25,
+     "person": 0.0,
+     "place": 0.69,
+     "qualifier": 0.579,
+     "religious": 0.0,
+     "title": 0.214,
+     "transaction": 0.071
+    },
+    "slot + inferred genre": {
+     "function": 0.091,
+     "goods": 0.312,
+     "person": 0.083,
+     "place": 0.69,
+     "qualifier": 0.579,
+     "religious": 0.0,
+     "title": 0.143,
+     "transaction": 0.143
+    },
+    "joint": {
+     "function": 0.182,
+     "goods": 0.312,
+     "person": 0.0,
+     "place": 0.69,
+     "qualifier": 0.579,
+     "religious": 0.0,
+     "title": 0.214,
+     "transaction": 0.143
+    }
+   },
+   "genres": {
+    "G1 (no classes)": {
+     "KN": {
+      "accuracy": 0.666,
+      "offerings_recall": 0.0
+     },
+     "PY": {
+      "accuracy": 0.64,
+      "offerings_recall": 0.0
+     }
+    },
+    "joint (fold 1)": {
+     "KN": {
+      "accuracy": 0.656,
+      "offerings_recall": 0.0
+     },
+     "PY": {
+      "accuracy": 0.64,
+      "offerings_recall": 0.0
+     }
+    }
+   },
+   "paired_tests": {
+    "inferred genre vs slot only": {
+     "gain_words": 10,
+     "changed_words": 20,
+     "p": 0.0203
+    },
+    "joint vs slot only": {
+     "gain_words": 11,
+     "changed_words": 19,
+     "p": 0.009
+    },
+    "true genre vs slot only": {
+     "gain_words": 9,
+     "changed_words": 19,
+     "p": 0.0282
+    }
+   },
+   "commonest_class": [
+    "place",
+    0.318
+   ]
+  },
+  "thin6": {
+   "lg_from": "true",
+   "goldset": "hand",
+   "keep": 0.1,
+   "density": {
+    "documents": 444,
+    "word_types": 518,
+    "mean_docs_per_type": 1.31,
+    "share_types_on_one_doc": 0.857
+   },
+   "gold_word_types": 124,
+   "lam": 1.0,
+   "mu": 0.5,
+   "type_features": [],
+   "slot_weight": 1.0,
+   "class_accuracy": {
+    "slot only": 0.258,
+    "slot + true genre": 0.363,
+    "slot + inferred genre": 0.363,
+    "joint": 0.355
+   },
+   "per_class": {
+    "slot only": {
+     "function": 0.111,
+     "goods": 0.105,
+     "person": 0.0,
+     "place": 0.583,
+     "qualifier": 0.357,
+     "religious": 0.0,
+     "title": 0.0,
+     "transaction": 0.231
+    },
+    "slot + true genre": {
+     "function": 0.111,
+     "goods": 0.105,
+     "person": 0.071,
+     "place": 0.806,
+     "qualifier": 0.5,
+     "religious": 0.0,
+     "title": 0.143,
+     "transaction": 0.231
+    },
+    "slot + inferred genre": {
+     "function": 0.333,
+     "goods": 0.053,
+     "person": 0.143,
+     "place": 0.833,
+     "qualifier": 0.571,
+     "religious": 0.0,
+     "title": 0.0,
+     "transaction": 0.077
+    },
+    "joint": {
+     "function": 0.333,
+     "goods": 0.053,
+     "person": 0.143,
+     "place": 0.778,
+     "qualifier": 0.571,
+     "religious": 0.0,
+     "title": 0.0,
+     "transaction": 0.154
+    }
+   },
+   "genres": {
+    "G1 (no classes)": {
+     "KN": {
+      "accuracy": 0.643,
+      "offerings_recall": 0.0
+     },
+     "PY": {
+      "accuracy": 0.314,
+      "offerings_recall": 0.0
+     }
+    },
+    "joint (fold 1)": {
+     "KN": {
+      "accuracy": 0.643,
+      "offerings_recall": 0.0
+     },
+     "PY": {
+      "accuracy": 0.314,
+      "offerings_recall": 0.0
+     }
+    }
+   },
+   "paired_tests": {
+    "inferred genre vs slot only": {
+     "gain_words": 13,
+     "changed_words": 23,
+     "p": 0.006
+    },
+    "joint vs slot only": {
+     "gain_words": 12,
+     "changed_words": 22,
+     "p": 0.0093
+    },
+    "true genre vs slot only": {
+     "gain_words": 13,
+     "changed_words": 17,
+     "p": 0.0017
+    }
+   },
+   "commonest_class": [
+    "place",
+    0.29
+   ]
+  }
+ }
+}
