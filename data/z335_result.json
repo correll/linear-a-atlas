@@ -1,0 +1,367 @@
+{
+ "test": "Z335",
+ "cuts": 200,
+ "clues": {
+  "usage": {
+   "stored": {
+    "all words with the clue": {
+     "cases": 9279,
+     "words": 222,
+     "with_minus_without": -0.1347,
+     "ci95": [
+      -0.218,
+      -0.056
+     ],
+     "mean_over_words": -0.0192
+    },
+    "words with another clue too": {
+     "cases": 1380,
+     "words": 85,
+     "with_minus_without": 0.0212,
+     "ci95": [
+      -0.042,
+      0.097
+     ],
+     "mean_over_words": 0.0513
+    }
+   },
+   "cross-fitted": {
+    "all words with the clue": {
+     "cases": 9279,
+     "words": 222,
+     "with_minus_without": -0.1714,
+     "ci95": [
+      -0.298,
+      -0.049
+     ],
+     "mean_over_words": 0.003
+    },
+    "words with another clue too": {
+     "cases": 1380,
+     "words": 85,
+     "with_minus_without": 0.0792,
+     "ci95": [
+      -0.037,
+      0.211
+     ],
+     "mean_over_words": 0.0731
+    }
+   },
+   "verdict": "PASSES"
+  },
+  "list": {
+   "stored": {
+    "all words with the clue": {
+     "cases": 1292,
+     "words": 77,
+     "with_minus_without": -0.5822,
+     "ci95": [
+      -0.922,
+      -0.22
+     ],
+     "mean_over_words": -0.6171
+    },
+    "words with another clue too": {
+     "cases": 1006,
+     "words": 75,
+     "with_minus_without": -0.4764,
+     "ci95": [
+      -0.837,
+      -0.094
+     ],
+     "mean_over_words": -0.6105
+    }
+   },
+   "cross-fitted": {
+    "all words with the clue": {
+     "cases": 1292,
+     "words": 77,
+     "with_minus_without": -0.5214,
+     "ci95": [
+      -0.881,
+      -0.132
+     ],
+     "mean_over_words": -0.5911
+    },
+    "words with another clue too": {
+     "cases": 1006,
+     "words": 75,
+     "with_minus_without": -0.4004,
+     "ci95": [
+      -0.776,
+      -0.003
+     ],
+     "mean_over_words": -0.5869
+    }
+   },
+   "verdict": "PASSES"
+  },
+  "unit list": {
+   "stored": {
+    "all words with the clue": {
+     "cases": 990,
+     "words": 41,
+     "with_minus_without": -0.3795,
+     "ci95": [
+      -0.843,
+      0.077
+     ],
+     "mean_over_words": -0.6148
+    },
+    "words with another clue too": {
+     "cases": 670,
+     "words": 40,
+     "with_minus_without": -0.1518,
+     "ci95": [
+      -0.626,
+      0.325
+     ],
+     "mean_over_words": -0.3613
+    }
+   },
+   "cross-fitted": {
+    "all words with the clue": {
+     "cases": 990,
+     "words": 41,
+     "with_minus_without": 0.2735,
+     "ci95": [
+      -0.319,
+      0.884
+     ],
+     "mean_over_words": -0.0443
+    },
+    "words with another clue too": {
+     "cases": 670,
+     "words": 40,
+     "with_minus_without": 0.4972,
+     "ci95": [
+      -0.158,
+      1.173
+     ],
+     "mean_over_words": 0.2173
+    }
+   },
+   "verdict": "LEAVES"
+  },
+  "entry slot": {
+   "stored": {
+    "all words with the clue": {
+     "cases": 547,
+     "words": 40,
+     "with_minus_without": -0.0719,
+     "ci95": [
+      -0.298,
+      0.143
+     ],
+     "mean_over_words": -0.2066
+    },
+    "words with another clue too": {
+     "cases": 416,
+     "words": 36,
+     "with_minus_without": -0.0199,
+     "ci95": [
+      -0.249,
+      0.197
+     ],
+     "mean_over_words": -0.141
+    }
+   },
+   "cross-fitted": {
+    "all words with the clue": {
+     "cases": 547,
+     "words": 40,
+     "with_minus_without": -0.0519,
+     "ci95": [
+      -0.377,
+      0.251
+     ],
+     "mean_over_words": -0.2259
+    },
+    "words with another clue too": {
+     "cases": 416,
+     "words": 36,
+     "with_minus_without": -0.0021,
+     "ci95": [
+      -0.324,
+      0.316
+     ],
+     "mean_over_words": -0.1567
+    }
+   },
+   "verdict": "LEAVES"
+  },
+  "people count": {
+   "stored": {
+    "all words with the clue": {
+     "cases": 825,
+     "words": 25,
+     "with_minus_without": -0.1288,
+     "ci95": [
+      -0.483,
+      0.242
+     ],
+     "mean_over_words": -0.2721
+    },
+    "words with another clue too": {
+     "cases": 687,
+     "words": 25,
+     "with_minus_without": -0.0838,
+     "ci95": [
+      -0.427,
+      0.303
+     ],
+     "mean_over_words": -0.193
+    }
+   },
+   "cross-fitted": {
+    "all words with the clue": {
+     "cases": 825,
+     "words": 25,
+     "with_minus_without": -0.1233,
+     "ci95": [
+      -0.426,
+      0.187
+     ],
+     "mean_over_words": -0.2385
+    },
+    "words with another clue too": {
+     "cases": 687,
+     "words": 25,
+     "with_minus_without": -0.071,
+     "ci95": [
+      -0.361,
+      0.254
+     ],
+     "mean_over_words": -0.1632
+    }
+   },
+   "verdict": "LEAVES"
+  }
+ },
+ "labels_at_80": {
+  "stored": {
+   "all clues": {
+    "cases": 1241,
+    "words": 73,
+    "stated": 0.877,
+    "right": 0.78,
+    "ci95": [
+     0.642,
+     0.9
+    ]
+   },
+   "without usage": {
+    "cases": 1172,
+    "words": 50,
+    "stated": 0.871,
+    "right": 0.79,
+    "ci95": [
+     0.635,
+     0.929
+    ]
+   },
+   "without list": {
+    "cases": 842,
+    "words": 48,
+    "stated": 0.859,
+    "right": 0.753,
+    "ci95": [
+     0.561,
+     0.918
+    ]
+   },
+   "without unit list": {
+    "cases": 865,
+    "words": 55,
+    "stated": 0.845,
+    "right": 0.755,
+    "ci95": [
+     0.57,
+     0.922
+    ]
+   },
+   "without entry slot": {
+    "cases": 1212,
+    "words": 72,
+    "stated": 0.857,
+    "right": 0.781,
+    "ci95": [
+     0.641,
+     0.901
+    ]
+   },
+   "without people count": {
+    "cases": 561,
+    "words": 61,
+    "stated": 0.91,
+    "right": 0.827,
+    "ci95": [
+     0.698,
+     0.928
+    ]
+   }
+  },
+  "cross-fitted": {
+   "all clues": {
+    "cases": 1148,
+    "words": 67,
+    "stated": 0.925,
+    "right": 0.714,
+    "ci95": [
+     0.565,
+     0.862
+    ]
+   },
+   "without usage": {
+    "cases": 989,
+    "words": 52,
+    "stated": 0.937,
+    "right": 0.725,
+    "ci95": [
+     0.565,
+     0.889
+    ]
+   },
+   "without list": {
+    "cases": 895,
+    "words": 48,
+    "stated": 0.898,
+    "right": 0.646,
+    "ci95": [
+     0.464,
+     0.827
+    ]
+   },
+   "without unit list": {
+    "cases": 773,
+    "words": 59,
+    "stated": 0.893,
+    "right": 0.829,
+    "ci95": [
+     0.699,
+     0.935
+    ]
+   },
+   "without entry slot": {
+    "cases": 931,
+    "words": 62,
+    "stated": 0.926,
+    "right": 0.696,
+    "ci95": [
+     0.525,
+     0.864
+    ]
+   },
+   "without people count": {
+    "cases": 855,
+    "words": 60,
+    "stated": 0.933,
+    "right": 0.687,
+    "ci95": [
+     0.512,
+     0.863
+    ]
+   }
+  }
+ }
+}
