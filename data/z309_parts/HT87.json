@@ -103,6 +103,13 @@
    ]
   }
  },
+ "step_only": [
+  "*324-DI-RA",
+  "MA-DI",
+  "PA-DE",
+  "QA-*310-I",
+  "SI-PI-KI"
+ ],
  "moved": [
   {
    "word": "*21F-TU-NE",
@@ -123,7 +130,8 @@
     "usage: person (0.739)"
    ],
    "clues_lost": [],
-   "d_bits": 1.61
+   "d_bits": 1.61,
+   "step_only": null
   },
   {
    "word": "*324-DI-RA",
@@ -161,7 +169,12 @@
    "clues_lost": [
     "usage: person (0.898)"
    ],
-   "d_bits": 2.26
+   "d_bits": 2.26,
+   "step_only": {
+    "share_before": 0.898,
+    "share_after": 0.908,
+    "boundary": 0.9
+   }
   },
   {
    "word": "A-RA",
@@ -182,7 +195,8 @@
     "usage: transaction (0.502)"
    ],
    "clues_lost": [],
-   "d_bits": 0.42
+   "d_bits": 0.42,
+   "step_only": null
   },
   {
    "word": "A-TU",
@@ -205,7 +219,8 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 5.31
+   "d_bits": 5.31,
+   "step_only": null
   },
   {
    "word": "DI-KI-SE",
@@ -228,7 +243,8 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 5.31
+   "d_bits": 5.31,
+   "step_only": null
   },
   {
    "word": "DI-NA-U",
@@ -263,7 +279,8 @@
    "clues_lost": [
     "usage: person (0.511)"
    ],
-   "d_bits": -0.53
+   "d_bits": -0.53,
+   "step_only": null
   },
   {
    "word": "JA-RE-MI",
@@ -286,7 +303,8 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 5.31
+   "d_bits": 5.31,
+   "step_only": null
   },
   {
    "word": "KU-RU-KU",
@@ -309,7 +327,8 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 7.4
+   "d_bits": 7.4,
+   "step_only": null
   },
   {
    "word": "MA-DI",
@@ -347,7 +366,12 @@
    "clues_lost": [
     "usage: transaction (0.647)"
    ],
-   "d_bits": -0.48
+   "d_bits": -0.48,
+   "step_only": {
+    "share_before": 0.647,
+    "share_after": 0.72,
+    "boundary": 0.7
+   }
   },
   {
    "word": "PA-DE",
@@ -385,7 +409,12 @@
    "clues_lost": [
     "usage: person (0.898)"
    ],
-   "d_bits": 2.26
+   "d_bits": 2.26,
+   "step_only": {
+    "share_before": 0.898,
+    "share_after": 0.908,
+    "boundary": 0.9
+   }
   },
   {
    "word": "PI-TA-KE-SI",
@@ -408,7 +437,8 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 5.31
+   "d_bits": 5.31,
+   "step_only": null
   },
   {
    "word": "QA-*310-I",
@@ -446,7 +476,12 @@
    "clues_lost": [
     "usage: person (0.883)"
    ],
-   "d_bits": 2.27
+   "d_bits": 2.27,
+   "step_only": {
+    "share_before": 0.883,
+    "share_after": 0.901,
+    "boundary": 0.9
+   }
   },
   {
    "word": "QE-SU-PU",
@@ -469,7 +504,8 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 5.31
+   "d_bits": 5.31,
+   "step_only": null
   },
   {
    "word": "SI-PI-KI",
@@ -505,7 +541,12 @@
    "clues_lost": [
     "usage: person (0.898)"
    ],
-   "d_bits": 2.27
+   "d_bits": 2.27,
+   "step_only": {
+    "share_before": 0.898,
+    "share_after": 0.908,
+    "boundary": 0.9
+   }
   }
  ],
  "documents": [

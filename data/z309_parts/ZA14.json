@@ -36,6 +36,12 @@
   "usage": 50
  },
  "totals_changed": {},
+ "step_only": [
+  "*324-DI-RA",
+  "PA-DE",
+  "QA-*310-I",
+  "SI-PI-KI"
+ ],
  "moved": [
   {
    "word": "*21F-*118",
@@ -58,7 +64,8 @@
     "usage: person (0.697)"
    ],
    "clues_lost": [],
-   "d_bits": 2.25
+   "d_bits": 2.25,
+   "step_only": null
   },
   {
    "word": "*324-DI-RA",
@@ -96,7 +103,12 @@
    "clues_lost": [
     "usage: person (0.888)"
    ],
-   "d_bits": 2.26
+   "d_bits": 2.26,
+   "step_only": {
+    "share_before": 0.888,
+    "share_after": 0.908,
+    "boundary": 0.9
+   }
   },
   {
    "word": "KU-PI",
@@ -117,7 +129,8 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84
+   "d_bits": 1.84,
+   "step_only": null
   },
   {
    "word": "ME-KI-DI",
@@ -138,7 +151,8 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84
+   "d_bits": 1.84,
+   "step_only": null
   },
   {
    "word": "PA-DE",
@@ -176,7 +190,12 @@
    "clues_lost": [
     "usage: person (0.888)"
    ],
-   "d_bits": 2.26
+   "d_bits": 2.26,
+   "step_only": {
+    "share_before": 0.888,
+    "share_after": 0.908,
+    "boundary": 0.9
+   }
   },
   {
    "word": "PA-NU-QE",
@@ -197,7 +216,8 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84
+   "d_bits": 1.84,
+   "step_only": null
   },
   {
    "word": "PU-NI-KA-*363",
@@ -218,7 +238,8 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84
+   "d_bits": 1.84,
+   "step_only": null
   },
   {
    "word": "QA-*310-I",
@@ -256,7 +277,12 @@
    "clues_lost": [
     "usage: person (0.883)"
    ],
-   "d_bits": 2.27
+   "d_bits": 2.27,
+   "step_only": {
+    "share_before": 0.883,
+    "share_after": 0.901,
+    "boundary": 0.9
+   }
   },
   {
    "word": "QA-TI-JU",
@@ -277,7 +303,8 @@
     "anchor: person (roles3 label)"
    ],
    "clues_lost": [],
-   "d_bits": 5.17
+   "d_bits": 5.17,
+   "step_only": null
   },
   {
    "word": "SI-PI-KI",
@@ -313,7 +340,12 @@
    "clues_lost": [
     "usage: person (0.888)"
    ],
-   "d_bits": 2.27
+   "d_bits": 2.27,
+   "step_only": {
+    "share_before": 0.888,
+    "share_after": 0.908,
+    "boundary": 0.9
+   }
   },
   {
    "word": "TU-MI-TI-ZA-SE",
@@ -334,7 +366,8 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84
+   "d_bits": 1.84,
+   "step_only": null
   }
  ],
  "documents": [

@@ -38,6 +38,12 @@
   "usage": 53
  },
  "totals_changed": {},
+ "step_only": [
+  "*324-DI-RA",
+  "PA-DE",
+  "QA-*310-I",
+  "SI-PI-KI"
+ ],
  "moved": [
   {
    "word": "*188-DU",
@@ -67,7 +73,8 @@
    "clues_lost": [
     "usage: transaction (0.365)"
    ],
-   "d_bits": 0.0
+   "d_bits": 0.0,
+   "step_only": null
   },
   {
    "word": "*324-DI-RA",
@@ -105,7 +112,12 @@
    "clues_lost": [
     "usage: person (0.897)"
    ],
-   "d_bits": 2.26
+   "d_bits": 2.26,
+   "step_only": {
+    "share_before": 0.897,
+    "share_after": 0.908,
+    "boundary": 0.9
+   }
   },
   {
    "word": "A-TA-NA",
@@ -126,7 +138,8 @@
     "anchor: person (roles3 label)"
    ],
    "clues_lost": [],
-   "d_bits": 5.17
+   "d_bits": 5.17,
+   "step_only": null
   },
   {
    "word": "MA-JU",
@@ -147,7 +160,8 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84
+   "d_bits": 1.84,
+   "step_only": null
   },
   {
    "word": "PA-DE",
@@ -185,7 +199,12 @@
    "clues_lost": [
     "usage: person (0.897)"
    ],
-   "d_bits": 2.26
+   "d_bits": 2.26,
+   "step_only": {
+    "share_before": 0.897,
+    "share_after": 0.908,
+    "boundary": 0.9
+   }
   },
   {
    "word": "QA-*310-I",
@@ -223,7 +242,12 @@
    "clues_lost": [
     "usage: person (0.892)"
    ],
-   "d_bits": 2.27
+   "d_bits": 2.27,
+   "step_only": {
+    "share_before": 0.892,
+    "share_after": 0.901,
+    "boundary": 0.9
+   }
   },
   {
    "word": "RO-SI-RA",
@@ -244,7 +268,8 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84
+   "d_bits": 1.84,
+   "step_only": null
   },
   {
    "word": "SI-PI-KI",
@@ -280,7 +305,12 @@
    "clues_lost": [
     "usage: person (0.897)"
    ],
-   "d_bits": 2.27
+   "d_bits": 2.27,
+   "step_only": {
+    "share_before": 0.897,
+    "share_after": 0.908,
+    "boundary": 0.9
+   }
   },
   {
    "word": "WI-RA-RE-MI-TE",
@@ -301,7 +331,8 @@
     "anchor: person (Linear B name match (Younger's lexicon))"
    ],
    "clues_lost": [],
-   "d_bits": 5.17
+   "d_bits": 5.17,
+   "step_only": null
   }
  ],
  "documents": [

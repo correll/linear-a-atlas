@@ -33,6 +33,15 @@
   "usage": 52
  },
  "totals_changed": {},
+ "step_only": [
+  "*324-DI-RA",
+  "DI-NA-U",
+  "MA-DI",
+  "PA-DE",
+  "PA₃-NI-NA",
+  "QA-*310-I",
+  "SI-PI-KI"
+ ],
  "moved": [
   {
    "word": "*324-DI-RA",
@@ -70,7 +79,12 @@
    "clues_lost": [
     "usage: person (0.896)"
    ],
-   "d_bits": 2.26
+   "d_bits": 2.26,
+   "step_only": {
+    "share_before": 0.896,
+    "share_after": 0.908,
+    "boundary": 0.9
+   }
   },
   {
    "word": "DI-NA-U",
@@ -104,7 +118,12 @@
    "clues_lost": [
     "usage: transaction (0.491)"
    ],
-   "d_bits": -0.17
+   "d_bits": -0.17,
+   "step_only": {
+    "share_before": 0.491,
+    "share_after": 0.503,
+    "boundary": 0.5
+   }
   },
   {
    "word": "KA-PO-RU",
@@ -125,7 +144,8 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84
+   "d_bits": 1.84,
+   "step_only": null
   },
   {
    "word": "MA-DI",
@@ -163,7 +183,12 @@
    "clues_lost": [
     "usage: transaction (0.691)"
    ],
-   "d_bits": -0.48
+   "d_bits": -0.48,
+   "step_only": {
+    "share_before": 0.691,
+    "share_after": 0.72,
+    "boundary": 0.7
+   }
   },
   {
    "word": "NA-*21F-NE-MI-NA",
@@ -184,7 +209,8 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84
+   "d_bits": 1.84,
+   "step_only": null
   },
   {
    "word": "PA-DE",
@@ -222,7 +248,12 @@
    "clues_lost": [
     "usage: person (0.896)"
    ],
-   "d_bits": 2.26
+   "d_bits": 2.26,
+   "step_only": {
+    "share_before": 0.896,
+    "share_after": 0.908,
+    "boundary": 0.9
+   }
   },
   {
    "word": "PA₃-NI-NA",
@@ -256,7 +287,12 @@
    "clues_lost": [
     "usage: transaction (0.495)"
    ],
-   "d_bits": -0.17
+   "d_bits": -0.17,
+   "step_only": {
+    "share_before": 0.495,
+    "share_after": 0.515,
+    "boundary": 0.5
+   }
   },
   {
    "word": "QA-*310-I",
@@ -294,7 +330,12 @@
    "clues_lost": [
     "usage: person (0.886)"
    ],
-   "d_bits": 2.27
+   "d_bits": 2.27,
+   "step_only": {
+    "share_before": 0.886,
+    "share_after": 0.901,
+    "boundary": 0.9
+   }
   },
   {
    "word": "RI-SU-MA",
@@ -315,7 +356,8 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84
+   "d_bits": 1.84,
+   "step_only": null
   },
   {
    "word": "RI-TA-MA-NU-WI",
@@ -336,7 +378,8 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84
+   "d_bits": 1.84,
+   "step_only": null
   },
   {
    "word": "SE-KU-TU",
@@ -357,7 +400,8 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84
+   "d_bits": 1.84,
+   "step_only": null
   },
   {
    "word": "SI-PI-KI",
@@ -393,7 +437,12 @@
    "clues_lost": [
     "usage: person (0.896)"
    ],
-   "d_bits": 2.27
+   "d_bits": 2.27,
+   "step_only": {
+    "share_before": 0.896,
+    "share_after": 0.908,
+    "boundary": 0.9
+   }
   }
  ],
  "documents": [

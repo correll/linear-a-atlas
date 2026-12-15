@@ -101,6 +101,16 @@ def replay(work, drop=(), add=None, quiet=True):
 def rowkey(r): return (r["word"], r["factor"], r["kind"], str(r["value"]))
 def view(x): return None if x is None else dict(label=x["label"], p=x["label_p"], kind=x["kind"], posterior=x["posterior"], name_class=x["name_class"], bits=x["bits"], factors=x["factors"], uses=x["uses"])
 
+STEPS = (.5, .7, .9)   # boundaries of the usage-rate table (data/z325_result.json)
+def step_of(m):
+    """If the word gained no use and its only change is a usage vote of the same class that passes a boundary of the rate
+    table, return (share before, share after, boundary): the move comes from the step in the table, not from a new clue."""
+    if not (m["before"] and m["after"]) or m["before"]["uses"] != m["after"]["uses"] or len(m["clues_gained"]) != 1 or len(m["clues_lost"]) != 1: return None
+    q = [re.fullmatch(r"usage: (\w+) \(([0-9.]+)\)", c[0]) for c in (m["clues_lost"], m["clues_gained"])]
+    if not all(q) or q[0][1] != q[1][1]: return None
+    a, b = float(q[0][2]), float(q[1][2]); x = [s for s in STEPS if min(a, b) < s <= max(a, b)]
+    return dict(share_before=a, share_after=b, boundary=x[0]) if x else None
+
 def compare(A, B, docs=(), thr=0.005):
     """A = store before, B = store after. Returns the report."""
     la, lb = A["ledger"], B["ledger"]; ra = {rowkey(r): r for r in A["rows"]}; rb = {rowkey(r): r for r in B["rows"]}
@@ -111,6 +121,7 @@ def compare(A, B, docs=(), thr=0.005):
             moved.append(dict(word=w, before=view(a), after=view(b), clues_gained=sorted({f"{k[1]}: {k[2]} ({k[3]})" for k in rb if k[0] == w and k not in ra}),
                               clues_lost=sorted({f"{k[1]}: {k[2]} ({k[3]})" for k in ra if k[0] == w and k not in rb}),
                               d_bits=round((b["bits"] if b else 0) - (a["bits"] if a else 0), 2)))
+    for m in moved: m["step_only"] = step_of(m)
     at80 = lambda L: {w for w, x in L.items() if x["label_p"] >= .8}
     crossed_up = sorted(at80(lb) - at80(la)); crossed_down = sorted(at80(la) - at80(lb))
     relabelled = sorted(w for w in set(la) & set(lb) if la[w]["label"] != lb[w]["label"])
@@ -121,7 +132,7 @@ def compare(A, B, docs=(), thr=0.005):
                clue_rows_gained=dict(sorted(__import__("collections").Counter(k[1] for k in rb if k not in ra).items())),
                clue_rows_lost=dict(sorted(__import__("collections").Counter(k[1] for k in ra if k not in rb).items())),
                totals_changed={w: dict(before=A["totals"].get(w), after=B["totals"].get(w)) for w in sorted(set(A["totals"]) | set(B["totals"])) if A["totals"].get(w) != B["totals"].get(w)},
-               moved=moved)
+               step_only=sorted(m["word"] for m in moved if m["step_only"]), moved=moved)
     rep["documents"] = []
     for x in docs:
         ws = [t[0] for t in x["tokens"] if t[1] == "word" and "-" in t[0]]
@@ -141,7 +152,7 @@ def show(rep, title):
         for w in d["words"]: print(f"      {w['word']:<18} {f(w['before'])} -> {f(w['after'])}")
     inside = {w["word"] for d in rep["documents"] for w in d["words"]}
     for m in rep["moved"]:
-        if m["word"] not in inside: print(f"   elsewhere: {m['word']:<18} {f(m['before'])} -> {f(m['after'])}   gained {m['clues_gained']} lost {m['clues_lost']}")
+        if m["word"] not in inside: print(f"   elsewhere: {m['word']:<18} {f(m['before'])} -> {f(m['after'])}   gained {m['clues_gained']} lost {m['clues_lost']}" + (f"   STEP ONLY: the usage vote passes {m['step_only']['boundary']:.2f}; no new clue" if m.get("step_only") else ""))
     for w, t in rep["totals_changed"].items():
         if (t["before"] or [None, None])[:2] != (t["after"] or [None, None])[:2]: print(f"   sums for {w}: {t['before']} -> {t['after']} (matches, checkable, p)")
 

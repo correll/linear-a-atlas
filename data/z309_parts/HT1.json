@@ -101,6 +101,12 @@
    ]
   }
  },
+ "step_only": [
+  "*21F-*118",
+  "A-RA",
+  "DA-RI-DA",
+  "PA-TA-NE"
+ ],
  "moved": [
   {
    "word": "*21F-*118",
@@ -136,7 +142,12 @@
    "clues_lost": [
     "usage: person (0.721)"
    ],
-   "d_bits": -1.2
+   "d_bits": -1.2,
+   "step_only": {
+    "share_before": 0.721,
+    "share_after": 0.697,
+    "boundary": 0.7
+   }
   },
   {
    "word": "A-RA",
@@ -168,7 +179,12 @@
    "clues_lost": [
     "usage: transaction (0.48)"
    ],
-   "d_bits": 0.36
+   "d_bits": 0.36,
+   "step_only": {
+    "share_before": 0.48,
+    "share_after": 0.502,
+    "boundary": 0.5
+   }
   },
   {
    "word": "A-RA-NA-RE",
@@ -189,7 +205,8 @@
     "anchor: person (roles3 label)"
    ],
    "clues_lost": [],
-   "d_bits": 5.17
+   "d_bits": 5.17,
+   "step_only": null
   },
   {
    "word": "DA-RI-DA",
@@ -227,7 +244,12 @@
    "clues_lost": [
     "usage: person (0.9)"
    ],
-   "d_bits": -2.26
+   "d_bits": -2.26,
+   "step_only": {
+    "share_before": 0.9,
+    "share_after": 0.885,
+    "boundary": 0.9
+   }
   },
   {
    "word": "DI-DI-ZA-KE",
@@ -248,7 +270,8 @@
     "list: person (2 votes, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 3.0
+   "d_bits": 3.0,
+   "step_only": null
   },
   {
    "word": "DI-NA-U",
@@ -283,7 +306,8 @@
    "clues_lost": [
     "usage: person (0.489)"
    ],
-   "d_bits": 0.12
+   "d_bits": 0.12,
+   "step_only": null
   },
   {
    "word": "PA-TA-NE",
@@ -321,7 +345,12 @@
    "clues_lost": [
     "usage: person (0.902)"
    ],
-   "d_bits": -2.26
+   "d_bits": -2.26,
+   "step_only": {
+    "share_before": 0.902,
+    "share_after": 0.884,
+    "boundary": 0.9
+   }
   },
   {
    "word": "QE-RA₂-U",
@@ -353,7 +382,8 @@
     "usage: transaction (0.806)"
    ],
    "clues_lost": [],
-   "d_bits": -0.6
+   "d_bits": -0.6,
+   "step_only": null
   },
   {
    "word": "ZU-SU",
@@ -374,7 +404,8 @@
     "list: person (2 votes, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 3.0
+   "d_bits": 3.0,
+   "step_only": null
   }
  ],
  "documents": [

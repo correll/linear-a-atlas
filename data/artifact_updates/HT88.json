@@ -110,6 +110,11 @@
    ]
   }
  },
+ "step_only": [
+  "A-RA",
+  "DI-NA-U",
+  "DU-RE-ZA-SE"
+ ],
  "moved": [
   {
    "word": "A-RA",
@@ -141,7 +146,12 @@
    "clues_lost": [
     "usage: transaction (0.499)"
    ],
-   "d_bits": 0.36
+   "d_bits": 0.36,
+   "step_only": {
+    "share_before": 0.499,
+    "share_after": 0.502,
+    "boundary": 0.5
+   }
   },
   {
    "word": "DA-TA-RE",
@@ -164,7 +174,8 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 5.41
+   "d_bits": 5.41,
+   "step_only": null
   },
   {
    "word": "DI-NA-U",
@@ -198,7 +209,12 @@
    "clues_lost": [
     "usage: transaction (0.49)"
    ],
-   "d_bits": -0.17
+   "d_bits": -0.17,
+   "step_only": {
+    "share_before": 0.49,
+    "share_after": 0.503,
+    "boundary": 0.5
+   }
   },
   {
    "word": "DU-RE-ZA-SE",
@@ -232,7 +248,12 @@
    "clues_lost": [
     "usage: place (0.7)"
    ],
-   "d_bits": 0.49
+   "d_bits": 0.49,
+   "step_only": {
+    "share_before": 0.7,
+    "share_after": 0.691,
+    "boundary": 0.7
+   }
   },
   {
    "word": "KA-JU",
@@ -255,7 +276,8 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 5.41
+   "d_bits": 5.41,
+   "step_only": null
   },
   {
    "word": "KI-KI-NA",
@@ -276,7 +298,8 @@
     "list: person (3+ votes, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 2.62
+   "d_bits": 2.62,
+   "step_only": null
   },
   {
    "word": "KU-PA₃-PA₃",
@@ -299,7 +322,8 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 5.41
+   "d_bits": 5.41,
+   "step_only": null
   },
   {
    "word": "PA-JA-RE",
@@ -332,7 +356,8 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 2.23
+   "d_bits": 2.23,
+   "step_only": null
   },
   {
    "word": "RE-ZA",
@@ -368,7 +393,8 @@
    "clues_lost": [
     "entry slot: name (entry in a list of 6 or more)"
    ],
-   "d_bits": 0.96
+   "d_bits": 0.96,
+   "step_only": null
   },
   {
    "word": "SA-MA-RO",
@@ -391,7 +417,8 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 7.4
+   "d_bits": 7.4,
+   "step_only": null
   }
  ],
  "documents": [
@@ -672,6 +699,6 @@
   "HT88"
  ],
  "round_trip_exact": true,
- "seconds": 90.4,
- "made": "2026-12-15T18:53Z"
+ "seconds": 90.0,
+ "made": "2026-12-15T18:59Z"
 }

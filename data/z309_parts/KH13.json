@@ -32,6 +32,11 @@
   "usage": 55
  },
  "totals_changed": {},
+ "step_only": [
+  "A-RA",
+  "DI-NA-U",
+  "QA-*310-I"
+ ],
  "moved": [
   {
    "word": "A-RA",
@@ -63,7 +68,12 @@
    "clues_lost": [
     "usage: transaction (0.474)"
    ],
-   "d_bits": 0.36
+   "d_bits": 0.36,
+   "step_only": {
+    "share_before": 0.474,
+    "share_after": 0.502,
+    "boundary": 0.5
+   }
   },
   {
    "word": "DI-NA-U",
@@ -97,7 +107,12 @@
    "clues_lost": [
     "usage: transaction (0.487)"
    ],
-   "d_bits": -0.17
+   "d_bits": -0.17,
+   "step_only": {
+    "share_before": 0.487,
+    "share_after": 0.503,
+    "boundary": 0.5
+   }
   },
   {
    "word": "QA-*310-I",
@@ -135,7 +150,12 @@
    "clues_lost": [
     "usage: person (0.894)"
    ],
-   "d_bits": 2.27
+   "d_bits": 2.27,
+   "step_only": {
+    "share_before": 0.894,
+    "share_after": 0.901,
+    "boundary": 0.9
+   }
   }
  ],
  "documents": [

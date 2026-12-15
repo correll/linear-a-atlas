@@ -39,6 +39,10 @@
   "usage": 51
  },
  "totals_changed": {},
+ "step_only": [
+  "A-RA",
+  "DI-NA-U"
+ ],
  "moved": [
   {
    "word": "A-RA",
@@ -70,7 +74,12 @@
    "clues_lost": [
     "usage: transaction (0.498)"
    ],
-   "d_bits": 0.36
+   "d_bits": 0.36,
+   "step_only": {
+    "share_before": 0.498,
+    "share_after": 0.502,
+    "boundary": 0.5
+   }
   },
   {
    "word": "DI-NA-U",
@@ -104,7 +113,12 @@
    "clues_lost": [
     "usage: transaction (0.496)"
    ],
-   "d_bits": -0.17
+   "d_bits": -0.17,
+   "step_only": {
+    "share_before": 0.496,
+    "share_after": 0.503,
+    "boundary": 0.5
+   }
   },
   {
    "word": "KU-NI-SU",
@@ -138,7 +152,8 @@
    "clues_lost": [
     "usage: place (0.714)"
    ],
-   "d_bits": 0.49
+   "d_bits": 0.49,
+   "step_only": null
   },
   {
    "word": "QE-RA₂-U",
@@ -173,7 +188,8 @@
    "clues_lost": [
     "list: person (1 vote, unanimous)"
    ],
-   "d_bits": 0.56
+   "d_bits": 0.56,
+   "step_only": null
   }
  ],
  "documents": [
