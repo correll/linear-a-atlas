@@ -7,7 +7,7 @@ import numpy as np
 from scipy.stats import kruskal
 import aegean
 rng = random.Random(6)
-exec(open("anchors/ratios.py").read().split("multi = ")[0].replace("entries.append((d.id, cur))", "entries.append((d.id, cur))"))
+exec(open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "ratios.py")).read().split("multi = ")[0].replace("entries.append((d.id, cur))", "entries.append((d.id, cur))"))
 site = {d.id: d.meta.site for d in aegean.load("lineara")}
 FAM = {"GRA": "grain", "HORD": "grain", "OLE": "oil", "OLIV": "olives", "VIN": "wine", "NI": "figs", "CYP": "cyperus", "VIR": "people", "OVIS": "sheep", "CAP": "goats", "SUS": "pigs", "BOS": "cattle", "*304": "*304", "AROM": "spices"}
 rows = []

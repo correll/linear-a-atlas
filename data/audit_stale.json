@@ -334,7 +334,7 @@
    "findings": [
     "siteeconomy:open"
    ],
-   "checked": "NOT REPRODUCIBLE: analysis/site_economy.py reads anchors/ratios.py, a path that no longer exists (analysis/ratios.py does); the stored result cannot be regenerated until the path is fixed"
+   "checked": "identical (15 Dec): after the path fix (the script now reads analysis/ratios.py beside itself) two reruns in a scratch copy equal the stored file"
   },
   {
    "script": "analysis/site_life.py",
@@ -819,5 +819,5 @@
    ]
   }
  ],
- "closed": "15 Dec 2026: every one of the 84 script-output pairs has a result: 42 identical or the same values, 34 stale and refreshed, 2 deterministic with the stored file kept (made at higher effort), 5 not checkable or not rerun (edition_check, language_hyp, site_economy, disc_words, sigla_hands; reasons in each row), 1 false entry. No finding changed its verdict."
+ "closed": "15 Dec 2026: every one of the 84 script-output pairs has a result: 43 identical or the same values, 34 stale and refreshed, 2 deterministic with the stored file kept (made at higher effort), 4 not checkable or not rerun (edition_check, language_hyp, disc_words, sigla_hands; reasons in each row), 1 false entry. No finding changed its verdict."
 }
