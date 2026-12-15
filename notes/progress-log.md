@@ -1247,3 +1247,4 @@
 - 15 Dec: stale-file audit closed: 84 pairs, 42 same, 34 refreshed, 2 kept, 5 not checkable, 1 false entry.
 - 15 Dec: site_economy.py path fixed; reruns equal the stored file; audit tally 43 same / 4 not checkable.
 - 15 Dec: paper 4.1 split into two paragraphs; the conclusion sentence moved back to the argument it closes.
+- 15 Dec: paper 4.5: p-values of the Linear B hand / findspot vote quoted (p <= 0.01 all words, <= 0.04 words no list reaches; 200 shuffles).
