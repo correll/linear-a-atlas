@@ -1235,3 +1235,4 @@
 - 14 Dec: Discussion: lowercase sentence start fixed; 'all failed factors depend on layout' corrected (no longer true with 4.5-4.7).
 - 14 Dec: paper.tex references reordered by first citation; 'used for nearly every clue'; 'we admit a clue'.
 - 14 Dec: third cold referee read answered (notes/referee-paper-3.md); Table 2 now 28 tests counted from its rows.
+- 15 Dec: Z316 rate transfer between Knossos and Pylos: list clue transfers (gaps 0.08), unit-list clue differs (0.57 vs 0.79); in paper 4.1 and Table 2 (30 tests).

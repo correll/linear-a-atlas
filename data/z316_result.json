@@ -1,0 +1,99 @@
+{
+ "test": "Z316",
+ "sites": {
+  "KN": {
+   "key_words": 128,
+   "list_bins": {
+    "1 vote, mixed": {
+     "words": 12,
+     "rate": 1.0
+    },
+    "1 vote, unanimous": {
+     "words": 166,
+     "rate": 0.566
+    },
+    "2 votes, unanimous": {
+     "words": 54,
+     "rate": 0.722
+    },
+    "3+ votes, mixed": {
+     "words": 5,
+     "rate": 1.0
+    },
+    "3+ votes, unanimous": {
+     "words": 46,
+     "rate": 0.696
+    }
+   },
+   "list_voted": 283,
+   "list_share_right": 0.643,
+   "unit_list_words": 23,
+   "unit_person": 0.261,
+   "unit_person_or_title": 0.565
+  },
+  "PY": {
+   "key_words": 128,
+   "list_bins": {
+    "1 vote, mixed": {
+     "words": 18,
+     "rate": 0.389
+    },
+    "1 vote, unanimous": {
+     "words": 265,
+     "rate": 0.668
+    },
+    "2 votes, mixed": {
+     "words": 18,
+     "rate": 0.889
+    },
+    "2 votes, unanimous": {
+     "words": 129,
+     "rate": 0.876
+    },
+    "3+ votes, mixed": {
+     "words": 38,
+     "rate": 0.632
+    },
+    "3+ votes, unanimous": {
+     "words": 119,
+     "rate": 0.655
+    }
+   },
+   "list_voted": 587,
+   "list_share_right": 0.707,
+   "unit_list_words": 19,
+   "unit_person": 0.526,
+   "unit_person_or_title": 0.789
+  }
+ },
+ "list_transfer": {
+  "KN -> PY": {
+   "bins_used": [
+    "1 vote, unanimous",
+    "2 votes, unanimous",
+    "3+ votes, unanimous"
+   ],
+   "voted": 513,
+   "dropped": 74,
+   "mean_stated": 0.635,
+   "observed": 0.717,
+   "gap": -0.082
+  },
+  "PY -> KN": {
+   "bins_used": [
+    "1 vote, unanimous",
+    "2 votes, unanimous",
+    "3+ votes, mixed",
+    "3+ votes, unanimous"
+   ],
+   "voted": 271,
+   "dropped": 12,
+   "mean_stated": 0.707,
+   "observed": 0.627,
+   "gap": 0.079
+  }
+ },
+ "unit_list_gap_person_or_title": -0.224,
+ "verdict": "FAILS",
+ "reading": "By the registered rule FAILS, through the unit-list clue only. List clue TRANSFERS: rates measured at Knossos state 0.64 for Pylos words that are right 0.72 of the time (gap -0.08), and Pylos rates state 0.71 for Knossos words right 0.63 (gap +0.08); both inside the 0.10 allowed, with the receiving site under- or over-stated by 8 points. Unit-list clue DIFFERS: person or title for 0.57 of 23 key words at Knossos and 0.79 of 19 at Pylos (gap 0.22, over the 0.20 fail line; about 20 words a site, so the gap itself is uncertain). The ledger's pooled unit-list rate (0.63) lies between the two. Prediction right for the list clue, 'uncertain' for the unit list."
+}
