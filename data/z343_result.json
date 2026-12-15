@@ -1,0 +1,198 @@
+{
+ "test": "Z343",
+ "draws": {
+  "a": 100000,
+  "b": 10000,
+  "c": 10000
+ },
+ "results": {
+  "all PY": {
+   "tablets": 899,
+   "units": 67,
+   "right_without": 0.8165,
+   "right_with": 0.9032,
+   "gain": 0.0868,
+   "interval_a": [
+    0.015,
+    0.2108
+   ],
+   "interval_b": [
+    0.0144,
+    0.1544
+   ],
+   "helped": 83,
+   "hurt": 5,
+   "shuffled_mean": -0.01,
+   "shuffled_95": 0.0022,
+   "p": 0.0001,
+   "clear_of_zero": true,
+   "beats_shuffles": true,
+   "verdict": "PASS"
+  },
+  "secure PY": {
+   "tablets": 819,
+   "units": 40,
+   "right_without": 0.8156,
+   "right_with": 0.9109,
+   "gain": 0.0952,
+   "interval_a": [
+    0.0166,
+    0.2379
+   ],
+   "interval_b": [
+    0.0164,
+    0.174
+   ],
+   "helped": 83,
+   "hurt": 5,
+   "shuffled_mean": -0.0108,
+   "shuffled_95": 0.0037,
+   "p": 0.0001,
+   "clear_of_zero": true,
+   "beats_shuffles": true,
+   "verdict": "PASS"
+  },
+  "mixed PY": {
+   "tablets": 613,
+   "units": 10,
+   "right_without": 0.7765,
+   "right_with": 0.9119,
+   "gain": 0.1354,
+   "interval_a": [
+    0.0742,
+    0.2482
+   ],
+   "interval_b": [
+    0.0104,
+    0.1728
+   ],
+   "helped": 84,
+   "hurt": 1,
+   "shuffled_mean": 0.0349,
+   "shuffled_95": 0.0587,
+   "p": 0.0001,
+   "clear_of_zero": true,
+   "beats_shuffles": true,
+   "verdict": "PASS"
+  },
+  "one kind PY": {
+   "tablets": 206,
+   "units": 30,
+   "right_without": 0.8786,
+   "right_with": 0.9029,
+   "gain": 0.0243,
+   "interval_a": [
+    0.0,
+    0.0838
+   ],
+   "interval_b": [
+    0.0,
+    0.0842
+   ],
+   "helped": 5,
+   "hurt": 0,
+   "shuffled_mean": -0.006,
+   "shuffled_95": 0.0049,
+   "p": 0.0002,
+   "clear_of_zero": false,
+   "beats_shuffles": true,
+   "verdict": "SHUFFLES ONLY"
+  },
+  "all KN": {
+   "tablets": 2329,
+   "units": 165,
+   "right_without": 0.6539,
+   "right_with": 0.8592,
+   "gain": 0.2052,
+   "interval_a": [
+    0.1406,
+    0.2983
+   ],
+   "interval_b": [
+    0.1317,
+    0.2653
+   ],
+   "helped": 572,
+   "hurt": 94,
+   "shuffled_mean": -0.0133,
+   "shuffled_95": -0.0026,
+   "p": 0.0001,
+   "clear_of_zero": true,
+   "beats_shuffles": true,
+   "verdict": "PASS"
+  },
+  "secure KN": {
+   "tablets": 1726,
+   "units": 77,
+   "right_without": 0.6819,
+   "right_with": 0.9027,
+   "gain": 0.2207,
+   "interval_a": [
+    0.147,
+    0.3634
+   ],
+   "interval_b": [
+    0.1276,
+    0.3009
+   ],
+   "helped": 409,
+   "hurt": 28,
+   "shuffled_mean": -0.011,
+   "shuffled_95": 0.0017,
+   "p": 0.0001,
+   "clear_of_zero": true,
+   "beats_shuffles": true,
+   "verdict": "PASS"
+  },
+  "mixed KN": {
+   "tablets": 438,
+   "units": 7,
+   "right_without": 0.589,
+   "right_with": 0.7443,
+   "gain": 0.1553,
+   "interval_a": [
+    0.044,
+    0.5818
+   ],
+   "interval_b": [
+    0.028,
+    0.3035
+   ],
+   "helped": 95,
+   "hurt": 27,
+   "shuffled_mean": -0.0141,
+   "shuffled_95": 0.0068,
+   "p": 0.0001,
+   "clear_of_zero": true,
+   "beats_shuffles": true,
+   "verdict": "PASS"
+  },
+  "one kind KN": {
+   "tablets": 1288,
+   "units": 70,
+   "right_without": 0.7399,
+   "right_with": 0.9526,
+   "gain": 0.2127,
+   "interval_a": [
+    0.1546,
+    0.3376
+   ],
+   "interval_b": [
+    0.1055,
+    0.329
+   ],
+   "helped": 275,
+   "hurt": 1,
+   "shuffled_mean": -0.0117,
+   "shuffled_95": 0.0008,
+   "p": 0.0001,
+   "clear_of_zero": true,
+   "beats_shuffles": true,
+   "verdict": "PASS"
+  }
+ },
+ "verdict": {
+  "PY": "NOT JUST BUILT IN",
+  "KN": "NOT JUST BUILT IN"
+ }
+}

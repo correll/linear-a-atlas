@@ -65,6 +65,9 @@ put("laAnchBal", f2(la["loo_balanced"]), "fg_anchor_la_nolen"); put("laAnchAllPe
 _th = [J(f"z338_thin{k}") for k in range(1, 7)]; _tg = [(round(x["class_accuracy"]["joint"] * x["gold_word_types"]) - round(x["class_accuracy"]["slot only"] * x["gold_word_types"]), x["gold_word_types"]) for x in _th]; assert all(a > 0 for a, _ in _tg)
 put("thinGain", sum(a for a, _ in _tg), "z338_thin1-6"); put("thinWords", sum(b for _, b in _tg), "z338_thin1-6"); put("thinPoints", f1(100 * sum(a / b for a, b in _tg) / 6), "z338_thin1-6")
 _fp = J("z342_result")["results"]; assert {k: v["verdict"] for k, v in _fp.items()} == {"findspot PY": "SHUFFLES ONLY", "findspot KN": "PASS", "hand PY": "PASS", "hand KN": "PASS"} and all(abs(v["gain"] - v["stored_gain"]) < .001 and v["p"] < 1.01e-4 for v in _fp.values())
+_m3 = J("z343_result"); assert set(_m3["verdict"].values()) == {"NOT JUST BUILT IN"}
+for s_, n in (("PY", "Py"), ("KN", "Kn")):
+    _m = _m3["results"]["mixed " + s_]; [put("mixH" + k_ + n, v_, "z343_result") for k_, v_ in (("Hands", _m["units"]), ("Tabs", _m["tablets"]), ("Gain", pc1(_m["gain"])), ("Lo", pc1(min(_m["interval_a"][0], _m["interval_b"][0]))), ("Hi", pc1(max(_m["interval_a"][1], _m["interval_b"][1]))))]
 _a, _b = _fp["findspot PY"], _fp["hand PY"]; assert _a["units_that_gain"] == 2 and _a["units_with_most_net_gain"][0][0] == "Room 8" and _b["units_with_most_net_gain"][0][0] == "21"
 for k_, v_ in (("findPyNet", _a["helped"] - _a["hurt"]), ("findPyRoom", _a["units_with_most_net_gain"][0][2]), ("handPyNet", _b["helped"] - _b["hurt"]), ("handPyTop", _b["units_with_most_net_gain"][0][2]), ("findPyRoomId", _a["units_with_most_net_gain"][0][0].split()[1]), ("handPyTopId", _b["units_with_most_net_gain"][0][0])): put(k_, v_, "z342_result")
 assert all(v["reach"] == 0 and v["draws"] == 10000 for v in _z8["hands_shuffled"].values())
