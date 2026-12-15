@@ -1,0 +1,185 @@
+{
+ "test": "Z337",
+ "cuts": 200,
+ "arms": {
+  "stored": {
+   "all words with a clue": {
+    "cases": 10353,
+    "words": 226,
+    "right": 0.412,
+    "wrong_words": 204,
+    "auc": 0.76,
+    "ci95": [
+     0.721,
+     0.797
+    ],
+    "shuffled": 0.589,
+    "p": 9.999000099990002e-05
+   },
+   "two or more clues": {
+    "cases": 1807,
+    "words": 93,
+    "right": 0.646,
+    "wrong_words": 36,
+    "auc": 0.75,
+    "ci95": [
+     0.668,
+     0.835
+    ],
+    "shuffled": 0.508,
+    "p": 9.999000099990002e-05
+   },
+   "at 80% or better": {
+    "cases": 1209,
+    "words": 75,
+    "right": 0.782,
+    "wrong_words": 19,
+    "auc": 0.628,
+    "ci95": [
+     0.473,
+     0.749
+    ],
+    "shuffled": 0.437,
+    "p": 0.0006999300069993001
+   },
+   "below 80%": {
+    "cases": 9144,
+    "words": 226,
+    "right": 0.363,
+    "wrong_words": 203,
+    "auc": 0.727,
+    "ci95": [
+     0.69,
+     0.76
+    ],
+    "shuffled": 0.556,
+    "p": 9.999000099990002e-05
+   },
+   "ordered by the strongest clue, all words": {
+    "cases": 10353,
+    "words": 226,
+    "right": 0.419,
+    "wrong_words": 200,
+    "auc": 0.754,
+    "ci95": [
+     0.71,
+     0.796
+    ],
+    "shuffled": 0.608,
+    "p": 9.999000099990002e-05
+   },
+   "quarters, best first": [
+    {
+     "stated": 0.791,
+     "right": 0.687,
+     "words": 158
+    },
+    {
+     "stated": 0.407,
+     "right": 0.53,
+     "words": 183
+    },
+    {
+     "stated": 0.249,
+     "right": 0.312,
+     "words": 185
+    },
+    {
+     "stated": 0.206,
+     "right": 0.119,
+     "words": 189
+    }
+   ]
+  },
+  "cross-fitted": {
+   "all words with a clue": {
+    "cases": 10353,
+    "words": 226,
+    "right": 0.419,
+    "wrong_words": 206,
+    "auc": 0.73,
+    "ci95": [
+     0.691,
+     0.769
+    ],
+    "shuffled": 0.615,
+    "p": 9.999000099990002e-05
+   },
+   "two or more clues": {
+    "cases": 1798,
+    "words": 93,
+    "right": 0.636,
+    "wrong_words": 41,
+    "auc": 0.682,
+    "ci95": [
+     0.603,
+     0.764
+    ],
+    "shuffled": 0.492,
+    "p": 9.999000099990002e-05
+   },
+   "at 80% or better": {
+    "cases": 976,
+    "words": 69,
+    "right": 0.766,
+    "wrong_words": 21,
+    "auc": 0.693,
+    "ci95": [
+     0.552,
+     0.806
+    ],
+    "shuffled": 0.416,
+    "p": 9.999000099990002e-05
+   },
+   "below 80%": {
+    "cases": 9377,
+    "words": 223,
+    "right": 0.382,
+    "wrong_words": 205,
+    "auc": 0.703,
+    "ci95": [
+     0.663,
+     0.741
+    ],
+    "shuffled": 0.606,
+    "p": 0.00029997000299970003
+   },
+   "ordered by the strongest clue, all words": {
+    "cases": 10353,
+    "words": 226,
+    "right": 0.422,
+    "wrong_words": 207,
+    "auc": 0.723,
+    "ci95": [
+     0.682,
+     0.762
+    ],
+    "shuffled": 0.619,
+    "p": 9.999000099990002e-05
+   },
+   "quarters, best first": [
+    {
+     "stated": 0.782,
+     "right": 0.623,
+     "words": 142
+    },
+    {
+     "stated": 0.472,
+     "right": 0.579,
+     "words": 197
+    },
+    {
+     "stated": 0.322,
+     "right": 0.336,
+     "words": 183
+    },
+    {
+     "stated": 0.234,
+     "right": 0.137,
+     "words": 189
+    }
+   ]
+  }
+ },
+ "verdict": "HOLDS"
+}
