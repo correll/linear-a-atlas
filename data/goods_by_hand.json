@@ -1,0 +1,81 @@
+{
+ "haghia_triada": {
+  "tablets": 52,
+  "hands": 19,
+  "kappa": 0.0605,
+  "profile": [
+   8,
+   6,
+   6,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "archives": {
+  "KN": {
+   "samples": 10000,
+   "mean": 0.7086,
+   "p5": 0.4396,
+   "p95": 0.9468,
+   "lowest": 0.136,
+   "at_or_below_haghia_triada": 0
+  },
+  "PY": {
+   "samples": 10000,
+   "mean": 0.5448,
+   "p5": 0.3016,
+   "p95": 0.785,
+   "lowest": 0.1016,
+   "at_or_below_haghia_triada": 0
+  },
+  "PY Room 8": {
+   "samples": 10000,
+   "mean": 0.3443,
+   "p5": 0.2739,
+   "p95": 0.4311,
+   "lowest": 0.2037,
+   "at_or_below_haghia_triada": 0
+  },
+  "KN I3": {
+   "samples": 10000,
+   "mean": 0.4652,
+   "p5": 0.3999,
+   "p95": 0.5556,
+   "lowest": 0.3809,
+   "at_or_below_haghia_triada": 0
+  }
+ },
+ "shuffled_hands": {
+  "draws": 100000,
+  "p": 0.0555,
+  "p95": 0.063
+ },
+ "with_total": {
+  "tablets": 13,
+  "hands": 9,
+  "same_hand_pairs": 7,
+  "kappa": 0.4973
+ },
+ "without_total": {
+  "tablets": 39,
+  "hands": 19,
+  "same_hand_pairs": 37,
+  "kappa": 0.0244
+ },
+ "no_departments": true,
+ "tie_shown": false
+}

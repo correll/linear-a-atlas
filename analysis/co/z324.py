@@ -3,7 +3,7 @@ copy (ATLAS_ROOT must not be the repository: it overwrites the ensemble and the 
 'limit' for the run of 100,000 fits. Each run is written to <ATLAS_ROOT>/z324_<seed>.json; 'summary' joins them."""
 import os, sys, json, subprocess, glob, collections
 ROOT = os.environ["ATLAS_ROOT"]; assert not os.path.exists(ROOT + "/.git"), "scratch copy only"
-J = lambda p: json.load(open(p)); PY = [sys.executable, "-I"]
+J = lambda p: json.load(open(p)); PY = [sys.executable] + ([] if os.environ.get("ATLAS_ADD") or os.environ.get("ATLAS_DROP") else ["-I"])   # -I would drop a changed corpus
 def run(name, seed, fits):
     E = dict(os.environ, NOLEN="1", ENSSEED=str(seed), ENSFITS=str(fits)); subprocess.run(PY + [ROOT + "/analysis/kind_ensemble.py"], env=E, check=True, capture_output=True)
     E = dict(os.environ); last = None

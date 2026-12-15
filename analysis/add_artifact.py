@@ -10,6 +10,8 @@ Usage (from the repository root, with ATLAS_ROOT set to it):
                                                             add path gives back the present store exactly
   python analysis/add_artifact.py --export HT88 > ht88.json write a document of the corpus in the input format
   options: --work DIR (scratch folder; default a temporary one), --keep (do not delete it), --quiet
+           --paper  also recount the Linear A results that paper/paper.tex prints and list every number of the paper that
+                    moves, with the section it stands in (about 10 minutes more; with --full also the ten-seed check)
 
 Input: a JSON list of documents (or one document):
   {"id": "XX 1", "site": "Haghia Triada", "support": "Tablet", "group": "Administrative clay",
@@ -39,6 +41,7 @@ LOOP = [("evidence", {}, "analysis/co/evidence.py"), ("second_evidence", {"HANDO
         ("frequency_prior", {}, "analysis/co/frequency_prior.py"), ("people_counts", {}, "analysis/co/people_counts.py"),
         ("evidence", {}, "analysis/co/evidence.py")]
 CHAIN = ONCE + LOOP
+sys.path.insert(0, HOOK); import paper_effect as PE
 KINDS = ("word", "numeral", "logogram", "separator", "punct", "unknown")
 NUM = re.compile(r"^(≈ )?[0-9]+([/.][0-9]+)?$|^(≈ )?[⁰¹²³⁴⁵⁶⁷⁸⁹]+⁄[₀₁₂₃₄₅₆₇₈₉]+$|^[¼½¾⅓⅔⅕⅙⅛⅜⅝⅞]$")
 
@@ -89,7 +92,7 @@ def make_work(work):
         shutil.copy(work + "/data/objects.json", work + "/objects_original.json")
     return work
 
-def replay(work, drop=(), add=None, quiet=True):
+def replay(work, drop=(), add=None, quiet=True, paper=None):
     """Rerun the pipeline in the scratch copy with the given documents left out / added; returns the store."""
     objs = json.load(open(work + "/objects_original.json")); dropset = set(drop) | ({x["id"] for x in add} if add else set())
     objs = [o for o in objs if o["id"] not in dropset] + ([object_row(x) for x in add] if add else [])
@@ -108,6 +111,7 @@ def replay(work, drop=(), add=None, quiet=True):
         last = h
     else: print("warning: the store did not settle in 6 rounds", file=sys.stderr)
     run([("questions", {}, "analysis/artifact/questions.py")])
+    if paper is not None: paper.update(PE.effect(work, env, "--full" in sys.argv))
     E = json.load(open(work + "/data/evidence.json")); T = json.load(open(work + "/data/total_words.json"))
     return dict(ledger=E["ledger"], rows=E["rows"], summary=E["summary"], totals={x["word"]: [x.get("matches"), x.get("checkable"), x.get("p")] for x in T["words"]}, rounds=i + 1, questions=json.load(open(work + "/data/_questions.json")))
 
@@ -190,21 +194,25 @@ def main():
     if "--export" in a: print(json.dumps([export(opt("--export"))], ensure_ascii=False, indent=1)); return
     work = opt("--work") or tempfile.mkdtemp(prefix="artifact_"); make_work(work); quiet = "--quiet" in a; t0 = time.time()
     os.makedirs(ROOT + "/data/artifact_updates", exist_ok=True)
-    base = replay(work)
+    base = replay(work); P = {} if "--paper" in a else None; Q = {} if "--paper" in a else None
     if "--add" in a:
         x = json.load(open(opt("--add"))); docs = [normalise(d) for d in (x if isinstance(x, list) else [x])]
-        rep = compare(base, replay(work, add=docs), docs); rep.update(mode="add", ids=[d["id"] for d in docs]); name = docs[0]["id"]; title = "with " + ", ".join(rep["ids"]) + " against the store now"
+        rep = compare(base, replay(work, add=docs, paper=P), docs); rep.update(mode="add", ids=[d["id"] for d in docs]); name = docs[0]["id"]; title = "with " + ", ".join(rep["ids"]) + " against the store now"
     elif "--drop" in a:
         ids = opt("--drop").split(","); docs = [normalise(export(i)) for i in ids]
-        rep = compare(replay(work, drop=ids), base, docs); rep.update(mode="drop", ids=ids); name = ids[0] + "_drop"; title = "what " + ", ".join(ids) + " contributes (store without -> store now)"
+        rep = compare(replay(work, drop=ids, paper=P), base, docs); rep.update(mode="drop", ids=ids); name = ids[0] + "_drop"; title = "what " + ", ".join(ids) + " contributes (store without -> store now)"
     elif "--replay" in a:
-        i = opt("--replay"); doc = normalise(export(i)); without = replay(work, drop=[i]); back = replay(work, add=[doc])
+        i = opt("--replay"); doc = normalise(export(i)); without = replay(work, drop=[i], paper=P); back = replay(work, add=[doc], paper=Q)
         rep = compare(without, back, [doc]); rep.update(mode="replay", ids=[i], round_trip_exact=(back["ledger"] == base["ledger"] and back["questions"] == base["questions"])); name = i; title = f"{i} left out, then added back"
     else: print(__doc__); return
+    if P: rep["paper"] = P
+    if Q: rep["paper_after_round_trip"] = Q
     rep["seconds"] = round(time.time() - t0, 1); rep["made"] = time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())
-    out = ROOT + "/data/artifact_updates/" + re.sub(r"[^A-Za-z0-9_<>-]", "_", name) + ".json"
+    name += "_paper" if P else ""; out = ROOT + "/data/artifact_updates/" + re.sub(r"[^A-Za-z0-9_<>-]", "_", name) + ".json"
     json.dump(rep, open(out, "w"), indent=1, ensure_ascii=False)
     if not quiet: show(rep, title)
+    if P and not quiet: PE.show(P, "with it" if "--add" in a else "without it")
+    if Q and not quiet: PE.show(Q, "after the round trip")
     if rep.get("round_trip_exact") is not None: print("   round trip (added back = store now):", "exact" if rep["round_trip_exact"] else "DIFFERS")
     print("   report:", os.path.relpath(out, ROOT), f"({rep['seconds']} s)")
     if "--keep" not in a and not opt("--work"): shutil.rmtree(work, ignore_errors=True)

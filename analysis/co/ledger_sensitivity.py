@@ -6,7 +6,7 @@ import os, sys, json, subprocess, collections
 ROOT = os.environ["ATLAS_ROOT"]; assert not os.path.exists(ROOT + "/.git"), "scratch copy only"
 EV = ROOT + "/data/evidence.json"; raw = open(EV).read()
 def one(**env):
-    subprocess.run([sys.executable, "-I", ROOT + "/analysis/co/evidence.py"], env=dict(os.environ, **env), check=True, capture_output=True); return json.load(open(EV))
+    subprocess.run([sys.executable, *([] if os.environ.get("ATLAS_ADD") or os.environ.get("ATLAS_DROP") else ["-I"]), ROOT + "/analysis/co/evidence.py"], env=dict(os.environ, **env), check=True, capture_output=True); return json.load(open(EV))
 base = one(); assert open(EV).read() == raw, "the plain pass must reproduce the stored ledger"
 at = lambda e: {w: x["label"] for w, x in e["ledger"].items() if x["label_p"] >= .8}; A = at(base); cnt = lambda p: {f"{a} -> {b}": n for (a, b), n in collections.Counter(p).items()}
 def drop(x):

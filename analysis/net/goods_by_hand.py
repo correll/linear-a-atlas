@@ -23,6 +23,6 @@ if __name__ == "__main__":
     for name in ("KN", "PY", "PY Room 8", "KN I3"):
         v = sample(name, prof); out["archives"][name] = dict(samples=N, mean=r3(v.mean()), p5=r3(np.percentile(v, 5)), p95=r3(np.percentile(v, 95)), lowest=r3(v.min()), at_or_below_haghia_triada=int((v <= k).sum())); print(name, out["archives"][name], flush=True)
     rng = np.random.default_rng(339); z = np.array([kap(M, rng.permutation(h), iu) for _ in range(NS)]); out["shuffled_hands"] = dict(draws=NS, p=round(float((1 + (z >= k).sum()) / (1 + NS)), 4), p95=r3(np.percentile(z, 95)))
-    for n, f in (("with_total", lambda t: "KU-RO" in t[1]), ("without_total", lambda t: "KU-RO" not in t[1])): Q = [t for t in T if f(t)]; out[n] = dict(tablets=len(Q), hands=len({t[0] for t in Q}), kappa=r3(agree(Q)))
+    for n, f in (("with_total", lambda t: "KU-RO" in t[1]), ("without_total", lambda t: "KU-RO" not in t[1])): Q = [t for t in T if f(t)]; out[n] = dict(tablets=len(Q), hands=len({t[0] for t in Q}), same_hand_pairs=int(sum(a[0] == b[0] for i, a in enumerate(Q) for b in Q[:i])), kappa=r3(agree(Q)))
     out["no_departments"] = all(k < a["p5"] for a in out["archives"].values()); out["tie_shown"] = out["shuffled_hands"]["p"] < .05
     json.dump(out, open(ROOT + "/data/goods_by_hand.json", "w"), indent=1); print(out["haghia_triada"], out["shuffled_hands"], out["with_total"], out["without_total"], out["no_departments"], out["tie_shown"])

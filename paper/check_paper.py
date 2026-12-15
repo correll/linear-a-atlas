@@ -38,6 +38,7 @@ if os.path.exists(ROOT + "/data/z314_result.json"):
     checks["usage rate transfer: verdict word matches"] = ("USERATE-TRANSFERS" in T) == (J("z325b_result")["linear_a_mix"]["verdict"] == "TRANSFERS" and J("z325b_result")["same_mix"]["verdict"] == "TRANSFERS")
     checks["entry-slot rate transfer: verdict word matches"] = ("SLOTRATE-PARTLY" in T) == (J("z317_result")["verdict"] == "PARTLY")
 ALLOW["0.8"] = "label threshold (80%)"
+ALLOW["0.05"] = "level above which the text calls a p value open"
 ALLOW["0.70"] = "pass line for the ranking of persons, set before the run (CLAUDE.md, plan P24, S4)"
 assert "0.1" in json.dumps(json.load(open(ROOT + "/data/z181_key.json"))); ALLOW["0.10"] = "margin over the simple rule set in data/z181_key.json"
 typed = [m for m in re.findall(r"(?<![\w.{\\])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(?![\w}])", txt) if m not in ALLOW and not (m.isdigit() and int(m) <= 12)]
@@ -59,7 +60,7 @@ checks["six of six thinnings"] = all(J(f"z338_thin{k}")["class_accuracy"]["joint
 checks["30% hidden in the meaning search"] = J("meaning_anneal_lb_coarse_doc")["hide"] == 0.3
 checks["finds only on offering objects"] = all("offering" in str(r["value"]) for r in J("evidence")["rows"] if r["factor"] == "findspot")
 a = J("fg_anchor_curve_lb")["linear_a_no_length"]; checks["Linear A has one place anchor"] = a["anchors"]["place"] == 1 and "administrative documents have one." in T
-z = J("z233_result")["arms"]; checks["departments: HT at chance"] = J("specialisation")["HT"]["goods_kappa_one_class_per_tablet"]["KN"]["share_at_or_below_minoan"] == 0
+z = J("z233_result")["arms"]; checks["departments: HT at chance"] = J("goods_by_hand")["no_departments"] and not J("goods_by_hand")["tie_shown"]
 if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     z = J("z309_result"); say = lambda ok, yes, no: (yes in T) if ok else (no in T)
     checks["flat prior: verdict word matches"] = ("PRIOR-UNDECIDED" in T) == (J("z328_result")["verdict"] == "UNDECIDED")
@@ -70,7 +71,7 @@ if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     checks["pulled rates: verdict word matches"] = ("SHRINK-FAILS" in T) == (J("z333_result")["verdict"] == "FAILS"); _a4 = J("z334_result")["arms"]["stored"]
     checks["tablet added on Linear B: verdict words match"] = ("ADD-DOC-PASSES" in T) == (_a4["verdict"] == "PASSES") and ("ADD-ELSEWHERE-FAILS" in T) == (_a4["elsewhere"]["five_classes"]["ci95"][1] < 0)
     _c5 = {k: v["verdict"] for k, v in J("z335_result")["clues"].items()}; checks["gate inside the ledger: verdict words match"] = ("GATE-USAGE-LIST-PASS" in T) == (_c5["usage"] == _c5["list"] == "PASSES") and ("GATE-SINGLE-FAIL" in T) == (_c5["unit list"] == _c5["entry slot"] == _c5["people count"] == "LEAVES") and ("GATE-BLOCK-PASSES" in T) == (J("z336_result")["block_verdict"] == "PASSES")
-    _qq = {k: v["after"]["value"] for k, v in J("artifact_updates/HT88")["questions"].items()}; _ss = J("scribe_seal"); checks["results recounted by the tool = stored results"] = abs(_qq["hands keep to their goods, Haghia Triada"] - J("specialisation")["HT"]["goods_kappa_one_class_per_tablet"]["minoan"]) < .005 and _qq["a seal goes with one hand, Haghia Triada"] == _ss["Haghia Triada"]["kappa"] and _qq["a seal goes with one hand, Khania"] == _ss["Khania"]["kappa"] and _qq["order of the offering formula"] == J("z235_result")["P1"]["inversions"] and J("artifact_updates/HT88")["questions"]["order of the offering formula"]["after"]["n"] == J("z235_result")["P1"]["texts"]
+    _qq = {k: v["after"]["value"] for k, v in J("artifact_updates/HT88")["questions"].items()}; _ss = J("scribe_seal"); checks["results recounted by the tool = stored results"] = abs(_qq["hands keep to their goods, Haghia Triada"] - J("goods_by_hand")["haghia_triada"]["kappa"]) < .001 and _qq["a seal goes with one hand, Haghia Triada"] == _ss["Haghia Triada"]["kappa"] and _qq["a seal goes with one hand, Khania"] == _ss["Khania"]["kappa"] and _qq["order of the offering formula"] == J("z235_result")["P1"]["inversions"] and J("artifact_updates/HT88")["questions"]["order of the offering formula"]["after"]["n"] == J("z235_result")["P1"]["texts"]
     checks["ranking of persons on Linear A: verdict word matches"] = ("RANK-LA-FAILS" in T) == (not J("pu_persons")["S5"]["all_known_bottom_half"])
     checks["ledger as an order: verdict word matches"] = ("ORDER-HOLDS" in T) == (J("z337_result")["verdict"] == "HOLDS")
     checks["smooth usage rate: verdict word matches"] = ("SMOOTH-RATE-FAILS" in T) == (not J("z326_result")["replaces_table"])

@@ -2,14 +2,14 @@
 (Haghia Triada), does a seal go with one hand (Haghia Triada, Khania), do the words of the offering formula keep one order. Run by
 analysis/add_artifact.py on both sides of a comparison (writes data/_questions.json of the scratch copy; --print shows the figures instead), so that a new artifact shows at once whether it
 changes them. With --jackknife every document that bears on a result is left out in turn (data/questions_jackknife.json).
-The statistics are those of net/specialisation.py (one class per tablet, here as the exact mean over the draws), net/scribe_seal*.py
+The statistics are those of net/goods_by_hand.py (one class per tablet, the exact mean over the picks), net/scribe_seal*.py
 and co/z235.py P1; the Linear B figures they are compared with are read as stored, since a Linear A document does not move them."""
 import os, sys, json, re, collections, itertools
 import numpy as np
 ROOT = os.environ["ATLAS_ROOT"]
 import aegean
 J = lambda f: json.load(open(ROOT + "/data/" + f + ".json"))
-SP, SS = J("specialisation")["HT"]["goods_kappa_one_class_per_tablet"], J("scribe_seal")
+SP, SS = J("goods_by_hand")["archives"], J("scribe_seal")
 s = open(ROOT + "/analysis/net/specialisation.py").read(); ns = dict(re=re); exec(s[s.index("COARSE = ["):s.index("def tab_kind")], ns); coarse = ns["coarse"]
 def role(w):
     if "*301" in w and ("TA-I" in w or w.startswith("TA-NA-I") or w.startswith("A-NA-TI")): return 0
@@ -62,7 +62,7 @@ if __name__ == "__main__":
         for name, items, f in (("hands keep to their goods, Haghia Triada", G, goods), ("a seal goes with one hand, Haghia Triada", S["HT"], lambda d: kap(list(d.values()))), ("a seal goes with one hand, Khania", S["KH"], lambda d: kap(list(d.values())))):
             v = {k: f({a: b for a, b in items.items() if a != k}) for k in items}; m, M = min(v, key=v.get), max(v, key=v.get); base = f(items); big = max(v, key=lambda k: abs(v[k] - base))
             out[name] = dict(all=round(base, 4), documents=len(items), lowest=[m, round(v[m], 4)], highest=[M, round(v[M], 4)], largest_change=[big, round(v[big] - base, 4)], median_change=round(float(np.median([abs(x - base) for x in v.values()])), 4))
-        g = np.random.default_rng(339); C = [x for h, a in G.values() for x in sorted(a)]; need = []   # how many further tablets, all by new hands that keep to one class each (three tablets a hand), lift the value to the limit
+        g = np.random.default_rng(339); C = [x for _k, (h, a) in sorted(G.items()) for x in sorted(a)]; need = []   # how many further tablets, all by new hands that keep to one class each (three tablets a hand), lift the value to the limit
         for _ in range(500):
             T = dict(G); m = 0
             while goods(T) < min(SP["KN"]["p5"], SP["PY"]["p5"]):

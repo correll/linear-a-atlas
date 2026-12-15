@@ -1,0 +1,1241 @@
+{
+ "summary_before": {
+  "word_types": 989,
+  "with_evidence": 376,
+  "something_at_80": 145,
+  "posterior_80": 125,
+  "probable_50_80": 167,
+  "two_or_more_factors": 66,
+  "conflicts": 30
+ },
+ "summary_after": {
+  "word_types": 994,
+  "with_evidence": 381,
+  "something_at_80": 149,
+  "posterior_80": 129,
+  "probable_50_80": 169,
+  "two_or_more_factors": 71,
+  "conflicts": 30
+ },
+ "bits_before": 1239.7,
+ "bits_after": 1269.8,
+ "words_moved": 10,
+ "newly_at_80": [
+  "DA-TA-RE",
+  "KA-JU",
+  "KU-PA₃-PA₃",
+  "RE-ZA",
+  "SA-MA-RO"
+ ],
+ "no_longer_at_80": [
+  "DU-RE-ZA-SE"
+ ],
+ "relabelled": [
+  "A-RA"
+ ],
+ "clue_rows_gained": {
+  "anchor": 1,
+  "arithmetic": 1,
+  "list": 5,
+  "people count": 1,
+  "unit list": 5,
+  "usage": 50
+ },
+ "clue_rows_lost": {
+  "arithmetic": 1,
+  "entry slot": 1,
+  "usage": 49
+ },
+ "totals_changed": {
+  "*86-SI-*118-KA": {
+   "before": [
+    1,
+    1,
+    0.051948
+   ],
+   "after": [
+    1,
+    1,
+    0.049383
+   ]
+  },
+  "A-I": {
+   "before": [
+    1,
+    1,
+    0.051948
+   ],
+   "after": [
+    1,
+    1,
+    0.049383
+   ]
+  },
+  "DU-PA₃-NA": {
+   "before": [
+    1,
+    1,
+    0.051948
+   ],
+   "after": [
+    1,
+    1,
+    0.049383
+   ]
+  },
+  "KU-RO": {
+   "before": [
+    4,
+    11,
+    0.001788
+   ],
+   "after": [
+    4,
+    12,
+    0.002137
+   ]
+  },
+  "SA-RU": {
+   "before": [
+    1,
+    2,
+    0.101198
+   ],
+   "after": [
+    1,
+    2,
+    0.096327
+   ]
+  }
+ },
+ "step_only": [
+  "A-RA",
+  "DI-NA-U",
+  "DU-RE-ZA-SE"
+ ],
+ "why": {
+  "usage vote only": 3,
+  "clue": 7
+ },
+ "moved": [
+  {
+   "word": "A-RA",
+   "before": {
+    "label": "person",
+    "p": 0.206,
+    "kind": "person",
+    "posterior": 0.206,
+    "name_class": 0.275,
+    "bits": 0.06,
+    "factors": [],
+    "uses": 3
+   },
+   "after": {
+    "label": "transaction",
+    "p": 0.25,
+    "kind": "transaction",
+    "posterior": 0.25,
+    "name_class": 0.25,
+    "bits": 0.42,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: transaction (0.502)"
+   ],
+   "clues_lost": [
+    "usage: transaction (0.499)"
+   ],
+   "d_bits": 0.36,
+   "step_only": {
+    "share_before": 0.499,
+    "share_after": 0.502,
+    "boundary": 0.5
+   },
+   "why": "usage vote only"
+  },
+  {
+   "word": "DA-TA-RE",
+   "before": null,
+   "after": {
+    "label": "person",
+    "p": 0.914,
+    "kind": "person",
+    "posterior": 0.914,
+    "name_class": 0.978,
+    "bits": 5.41,
+    "factors": [
+     "list",
+     "unit list"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [
+    "list: person (3+ votes, unanimous)",
+    "unit list: person (in a run of 3+ entries with 1 each)"
+   ],
+   "clues_lost": [],
+   "d_bits": 5.41,
+   "step_only": null,
+   "why": "clue: list, unit list"
+  },
+  {
+   "word": "DI-NA-U",
+   "before": {
+    "label": "name",
+    "p": 0.756,
+    "kind": "person",
+    "posterior": 0.549,
+    "name_class": 0.756,
+    "bits": 2.28,
+    "factors": [
+     "unit list"
+    ],
+    "uses": 6
+   },
+   "after": {
+    "label": "name",
+    "p": 0.731,
+    "kind": "person",
+    "posterior": 0.519,
+    "name_class": 0.731,
+    "bits": 2.11,
+    "factors": [
+     "unit list"
+    ],
+    "uses": 6
+   },
+   "clues_gained": [
+    "usage: transaction (0.503)"
+   ],
+   "clues_lost": [
+    "usage: transaction (0.49)"
+   ],
+   "d_bits": -0.17,
+   "step_only": {
+    "share_before": 0.49,
+    "share_after": 0.503,
+    "boundary": 0.5
+   },
+   "why": "usage vote only"
+  },
+  {
+   "word": "DU-RE-ZA-SE",
+   "before": {
+    "label": "name",
+    "p": 0.894,
+    "kind": "person",
+    "posterior": 0.504,
+    "name_class": 0.894,
+    "bits": 2.02,
+    "factors": [
+     "list"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "name",
+    "p": 0.786,
+    "kind": "person",
+    "posterior": 0.587,
+    "name_class": 0.786,
+    "bits": 2.51,
+    "factors": [
+     "list"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: place (0.691)"
+   ],
+   "clues_lost": [
+    "usage: place (0.7)"
+   ],
+   "d_bits": 0.49,
+   "step_only": {
+    "share_before": 0.7,
+    "share_after": 0.691,
+    "boundary": 0.7
+   },
+   "why": "usage vote only"
+  },
+  {
+   "word": "KA-JU",
+   "before": null,
+   "after": {
+    "label": "person",
+    "p": 0.914,
+    "kind": "person",
+    "posterior": 0.914,
+    "name_class": 0.978,
+    "bits": 5.41,
+    "factors": [
+     "list",
+     "unit list"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [
+    "list: person (3+ votes, unanimous)",
+    "unit list: person (in a run of 3+ entries with 1 each)"
+   ],
+   "clues_lost": [],
+   "d_bits": 5.41,
+   "step_only": null,
+   "why": "clue: list, unit list"
+  },
+  {
+   "word": "KI-KI-NA",
+   "before": null,
+   "after": {
+    "label": "name",
+    "p": 0.717,
+    "kind": "person",
+    "posterior": 0.606,
+    "name_class": 0.717,
+    "bits": 2.62,
+    "factors": [
+     "list"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [
+    "list: person (3+ votes, unanimous)"
+   ],
+   "clues_lost": [],
+   "d_bits": 2.62,
+   "step_only": null,
+   "why": "clue: list"
+  },
+  {
+   "word": "KU-PA₃-PA₃",
+   "before": null,
+   "after": {
+    "label": "person",
+    "p": 0.914,
+    "kind": "person",
+    "posterior": 0.914,
+    "name_class": 0.978,
+    "bits": 5.41,
+    "factors": [
+     "list",
+     "unit list"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [
+    "list: person (3+ votes, unanimous)",
+    "unit list: person (in a run of 3+ entries with 1 each)"
+   ],
+   "clues_lost": [],
+   "d_bits": 5.41,
+   "step_only": null,
+   "why": "clue: list, unit list"
+  },
+  {
+   "word": "PA-JA-RE",
+   "before": {
+    "label": "person",
+    "p": 0.9,
+    "kind": "person",
+    "posterior": 0.9,
+    "name_class": 0.9,
+    "bits": 5.17,
+    "factors": [
+     "anchor"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "person",
+    "p": 0.977,
+    "kind": "person",
+    "posterior": 0.977,
+    "name_class": 0.987,
+    "bits": 7.4,
+    "factors": [
+     "anchor",
+     "unit list"
+    ],
+    "uses": 4
+   },
+   "clues_gained": [
+    "unit list: person (in a run of 3+ entries with 1 each)"
+   ],
+   "clues_lost": [],
+   "d_bits": 2.23,
+   "step_only": null,
+   "why": "clue: unit list"
+  },
+  {
+   "word": "RE-ZA",
+   "before": {
+    "label": "name",
+    "p": 0.494,
+    "kind": "name",
+    "posterior": 0.494,
+    "name_class": 0.494,
+    "bits": 1.55,
+    "factors": [
+     "entry slot"
+    ],
+    "uses": 2
+   },
+   "after": {
+    "label": "name",
+    "p": 0.8,
+    "kind": "person",
+    "posterior": 0.587,
+    "name_class": 0.8,
+    "bits": 2.51,
+    "factors": [
+     "list"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "list: person (3+ votes, unanimous)",
+    "people count: name (counted with 6 people)",
+    "usage: transaction (0.574)"
+   ],
+   "clues_lost": [
+    "entry slot: name (entry in a list of 6 or more)"
+   ],
+   "d_bits": 0.96,
+   "step_only": null,
+   "why": "clue: list, people count"
+  },
+  {
+   "word": "SA-MA-RO",
+   "before": null,
+   "after": {
+    "label": "person",
+    "p": 0.977,
+    "kind": "person",
+    "posterior": 0.977,
+    "name_class": 0.987,
+    "bits": 7.4,
+    "factors": [
+     "anchor",
+     "unit list"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [
+    "anchor: person (Linear B name match (Younger's lexicon))",
+    "unit list: person (in a run of 3+ entries with 1 each)"
+   ],
+   "clues_lost": [],
+   "d_bits": 7.4,
+   "step_only": null,
+   "why": "clue: anchor, unit list"
+  }
+ ],
+ "questions": {
+  "hands keep to their goods, Haghia Triada": {
+   "before": {
+    "value": 0.056,
+    "n": 51,
+    "unit": "tablets with a hand and goods",
+    "compared_with": "Knossos 0.71, Pylos 0.54; lowest 5% of samples 0.30",
+    "result": "no departments",
+    "numbers": {
+     "k": 0.056,
+     "limit": 0.3016
+    }
+   },
+   "after": {
+    "value": 0.061,
+    "n": 52,
+    "unit": "tablets with a hand and goods",
+    "compared_with": "Knossos 0.71, Pylos 0.54; lowest 5% of samples 0.30",
+    "result": "no departments",
+    "numbers": {
+     "k": 0.061,
+     "limit": 0.3016
+    }
+   },
+   "moved": true,
+   "result_changes": false
+  },
+  "a seal goes with one hand, Haghia Triada": {
+   "before": {
+    "value": 0.243,
+    "n": 362,
+    "unit": "nodules with a seal and a hand",
+    "compared_with": "Thebes 1.0",
+    "result": "several hands per seal"
+   },
+   "after": {
+    "value": 0.243,
+    "n": 362,
+    "unit": "nodules with a seal and a hand",
+    "compared_with": "Thebes 1.0",
+    "result": "several hands per seal"
+   },
+   "moved": false,
+   "result_changes": false
+  },
+  "a seal goes with one hand, Khania": {
+   "before": {
+    "value": 0.441,
+    "n": 34,
+    "unit": "sealed objects with a hand",
+    "compared_with": "Haghia Triada at Khania's profile 0.26 to 0.79",
+    "result": "as at Haghia Triada"
+   },
+   "after": {
+    "value": 0.441,
+    "n": 34,
+    "unit": "sealed objects with a hand",
+    "compared_with": "Haghia Triada at Khania's profile 0.26 to 0.79",
+    "result": "as at Haghia Triada"
+   },
+   "moved": false,
+   "result_changes": false
+  },
+  "order of the offering formula": {
+   "before": {
+    "value": 0,
+    "n": 20,
+    "unit": "texts with two or more of its words",
+    "compared_with": "0 = one order",
+    "result": "one order"
+   },
+   "after": {
+    "value": 0,
+    "n": 20,
+    "unit": "texts with two or more of its words",
+    "compared_with": "0 = one order",
+    "result": "one order"
+   },
+   "moved": false,
+   "result_changes": false
+  }
+ },
+ "documents": [
+  {
+   "id": "HT88",
+   "word_tokens": 11,
+   "word_types": 11,
+   "new_word_types": [
+    "DA-TA-RE",
+    "KA-JU",
+    "KI-KI-NA",
+    "KU-PA₃-PA₃",
+    "SA-MA-RO"
+   ],
+   "tokens_read_at_80_before": 5,
+   "tokens_read_at_80_after": 10,
+   "words": [
+    {
+     "word": "A-DU",
+     "before": {
+      "label": "transaction",
+      "p": 0.9,
+      "kind": "transaction",
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
+      "factors": [
+       "anchor"
+      ],
+      "uses": 9
+     },
+     "after": {
+      "label": "transaction",
+      "p": 0.9,
+      "kind": "transaction",
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
+      "factors": [
+       "anchor"
+      ],
+      "uses": 10
+     }
+    },
+    {
+     "word": "RE-ZA",
+     "before": {
+      "label": "name",
+      "p": 0.494,
+      "kind": "name",
+      "posterior": 0.494,
+      "name_class": 0.494,
+      "bits": 1.55,
+      "factors": [
+       "entry slot"
+      ],
+      "uses": 2
+     },
+     "after": {
+      "label": "name",
+      "p": 0.8,
+      "kind": "person",
+      "posterior": 0.587,
+      "name_class": 0.8,
+      "bits": 2.51,
+      "factors": [
+       "list"
+      ],
+      "uses": 3
+     }
+    },
+    {
+     "word": "KI-KI-NA",
+     "before": null,
+     "after": {
+      "label": "name",
+      "p": 0.717,
+      "kind": "person",
+      "posterior": 0.606,
+      "name_class": 0.717,
+      "bits": 2.62,
+      "factors": [
+       "list"
+      ],
+      "uses": 1
+     }
+    },
+    {
+     "word": "KI-RO",
+     "before": {
+      "label": "transaction",
+      "p": 0.9,
+      "kind": "transaction",
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
+      "factors": [
+       "anchor"
+      ],
+      "uses": 15
+     },
+     "after": {
+      "label": "transaction",
+      "p": 0.9,
+      "kind": "transaction",
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
+      "factors": [
+       "anchor"
+      ],
+      "uses": 16
+     }
+    },
+    {
+     "word": "KU-PA₃-PA₃",
+     "before": null,
+     "after": {
+      "label": "person",
+      "p": 0.914,
+      "kind": "person",
+      "posterior": 0.914,
+      "name_class": 0.978,
+      "bits": 5.41,
+      "factors": [
+       "list",
+       "unit list"
+      ],
+      "uses": 1
+     }
+    },
+    {
+     "word": "KA-JU",
+     "before": null,
+     "after": {
+      "label": "person",
+      "p": 0.914,
+      "kind": "person",
+      "posterior": 0.914,
+      "name_class": 0.978,
+      "bits": 5.41,
+      "factors": [
+       "list",
+       "unit list"
+      ],
+      "uses": 1
+     }
+    },
+    {
+     "word": "KU-PA₃-NU",
+     "before": {
+      "label": "person",
+      "p": 0.992,
+      "kind": "person",
+      "posterior": 0.992,
+      "name_class": 0.994,
+      "bits": 9.01,
+      "factors": [
+       "anchor",
+       "unit list",
+       "usage"
+      ],
+      "uses": 7
+     },
+     "after": {
+      "label": "person",
+      "p": 0.992,
+      "kind": "person",
+      "posterior": 0.992,
+      "name_class": 0.994,
+      "bits": 9.01,
+      "factors": [
+       "anchor",
+       "unit list",
+       "usage"
+      ],
+      "uses": 8
+     }
+    },
+    {
+     "word": "PA-JA-RE",
+     "before": {
+      "label": "person",
+      "p": 0.9,
+      "kind": "person",
+      "posterior": 0.9,
+      "name_class": 0.9,
+      "bits": 5.17,
+      "factors": [
+       "anchor"
+      ],
+      "uses": 3
+     },
+     "after": {
+      "label": "person",
+      "p": 0.977,
+      "kind": "person",
+      "posterior": 0.977,
+      "name_class": 0.987,
+      "bits": 7.4,
+      "factors": [
+       "anchor",
+       "unit list"
+      ],
+      "uses": 4
+     }
+    },
+    {
+     "word": "SA-MA-RO",
+     "before": null,
+     "after": {
+      "label": "person",
+      "p": 0.977,
+      "kind": "person",
+      "posterior": 0.977,
+      "name_class": 0.987,
+      "bits": 7.4,
+      "factors": [
+       "anchor",
+       "unit list"
+      ],
+      "uses": 1
+     }
+    },
+    {
+     "word": "DA-TA-RE",
+     "before": null,
+     "after": {
+      "label": "person",
+      "p": 0.914,
+      "kind": "person",
+      "posterior": 0.914,
+      "name_class": 0.978,
+      "bits": 5.41,
+      "factors": [
+       "list",
+       "unit list"
+      ],
+      "uses": 1
+     }
+    },
+    {
+     "word": "KU-RO",
+     "before": {
+      "label": "transaction",
+      "p": 0.997,
+      "kind": "transaction",
+      "posterior": 0.997,
+      "name_class": 0.005,
+      "bits": 10.48,
+      "factors": [
+       "anchor",
+       "arithmetic"
+      ],
+      "uses": 36
+     },
+     "after": {
+      "label": "transaction",
+      "p": 0.997,
+      "kind": "transaction",
+      "posterior": 0.997,
+      "name_class": 0.005,
+      "bits": 10.48,
+      "factors": [
+       "anchor",
+       "arithmetic"
+      ],
+      "uses": 37
+     }
+    }
+   ]
+  }
+ ],
+ "mode": "replay",
+ "ids": [
+  "HT88"
+ ],
+ "round_trip_exact": true,
+ "paper": {
+  "errors": [],
+  "numbers_in_paper": 684,
+  "moved": [
+   {
+    "name": "nObjects",
+    "printed": "1,735",
+    "now": "1,734",
+    "source": "objects"
+   },
+   {
+    "name": "nDocs",
+    "printed": "1,721",
+    "now": "1,720",
+    "source": "corpus"
+   },
+   {
+    "name": "nTokens",
+    "printed": "1,381",
+    "now": "1,370",
+    "source": "corpus"
+   },
+   {
+    "name": "nTypes",
+    "printed": "994",
+    "now": "989",
+    "source": "evidence"
+   },
+   {
+    "name": "nRows",
+    "printed": "567",
+    "now": "555",
+    "source": "evidence"
+   },
+   {
+    "name": "nWithEvidence",
+    "printed": "381",
+    "now": "376",
+    "source": "evidence"
+   },
+   {
+    "name": "nAtEighty",
+    "printed": "149",
+    "now": "145",
+    "source": "evidence"
+   },
+   {
+    "name": "nAnchorRows",
+    "printed": "55",
+    "now": "54",
+    "source": "evidence"
+   },
+   {
+    "name": "nFineEighty",
+    "printed": "129",
+    "now": "125",
+    "source": "evidence"
+   },
+   {
+    "name": "nProbable",
+    "printed": "169",
+    "now": "167",
+    "source": "evidence"
+   },
+   {
+    "name": "nTwoClues",
+    "printed": "71",
+    "now": "66",
+    "source": "evidence"
+   },
+   {
+    "name": "kPerson",
+    "printed": "80",
+    "now": "76",
+    "source": "evidence"
+   },
+   {
+    "name": "shareTokensRead",
+    "printed": "28",
+    "now": "27",
+    "source": "evidence + corpus"
+   },
+   {
+    "name": "nLongDocs",
+    "printed": "114",
+    "now": "113",
+    "source": "corpus"
+   },
+   {
+    "name": "rList",
+    "printed": "156",
+    "now": "151",
+    "source": "evidence rows"
+   },
+   {
+    "name": "rUnit",
+    "printed": "86",
+    "now": "81",
+    "source": "evidence rows"
+   },
+   {
+    "name": "rEntry",
+    "printed": "77",
+    "now": "78",
+    "source": "evidence rows"
+   },
+   {
+    "name": "rUsage",
+    "printed": "55",
+    "now": "54",
+    "source": "evidence rows"
+   },
+   {
+    "name": "rAnchor",
+    "printed": "55",
+    "now": "54",
+    "source": "evidence rows"
+   },
+   {
+    "name": "rPeople",
+    "printed": "21",
+    "now": "20",
+    "source": "evidence rows"
+   },
+   {
+    "name": "bitsTotal",
+    "printed": "1,270",
+    "now": "1,240",
+    "source": "evidence"
+   },
+   {
+    "name": "specHtP",
+    "printed": "0.056",
+    "now": "0.070",
+    "source": "goods_by_hand"
+   },
+   {
+    "name": "specKuroN",
+    "printed": "13",
+    "now": "12",
+    "source": "goods_by_hand"
+   },
+   {
+    "name": "specKuro",
+    "printed": "0.50",
+    "now": "0.51",
+    "source": "goods_by_hand"
+   },
+   {
+    "name": "chanLaP",
+    "printed": "0.37",
+    "now": "0.35",
+    "source": "channel_ablation"
+   },
+   {
+    "name": "chanLaN",
+    "printed": "19",
+    "now": "18",
+    "source": "channel_ablation"
+   },
+   {
+    "name": "fglaTitles",
+    "printed": "360",
+    "now": "355",
+    "source": "factor_graph_la"
+   },
+   {
+    "name": "fglaTypes",
+    "printed": "797",
+    "now": "792",
+    "source": "factor_graph_la"
+   },
+   {
+    "name": "puLa",
+    "printed": "26",
+    "now": "31",
+    "source": "u5"
+   },
+   {
+    "name": "rkHeldLa",
+    "printed": "74",
+    "now": "73",
+    "source": "pu_persons"
+   },
+   {
+    "name": "svSignsPy",
+    "printed": "37",
+    "now": "36",
+    "source": "z255"
+   },
+   {
+    "name": "nEightyFixedOnly",
+    "printed": "49",
+    "now": "50",
+    "source": "evidence"
+   },
+   {
+    "name": "nEightyMixed",
+    "printed": "31",
+    "now": "29",
+    "source": "evidence"
+   },
+   {
+    "name": "nEightyMeasured",
+    "printed": "69",
+    "now": "66",
+    "source": "evidence"
+   },
+   {
+    "name": "smpMedian",
+    "printed": "150",
+    "now": "146",
+    "source": "z327"
+   },
+   {
+    "name": "smpLo",
+    "printed": "134",
+    "now": "131",
+    "source": "z327"
+   },
+   {
+    "name": "smpHi",
+    "printed": "202",
+    "now": "197",
+    "source": "z327"
+   },
+   {
+    "name": "smpFirm",
+    "printed": "131",
+    "now": "127",
+    "source": "z327"
+   },
+   {
+    "name": "smpMeasured",
+    "printed": "100",
+    "now": "95",
+    "source": "z327"
+   },
+   {
+    "name": "smpMeasuredFirm",
+    "printed": "82",
+    "now": "77",
+    "source": "z327"
+   },
+   {
+    "name": "smpHalfFirm",
+    "printed": "100",
+    "now": "99",
+    "source": "z327"
+   },
+   {
+    "name": "smpHalfLo",
+    "printed": "134",
+    "now": "130",
+    "source": "z327"
+   },
+   {
+    "name": "smpHalfHi",
+    "printed": "244",
+    "now": "240",
+    "source": "z327"
+   },
+   {
+    "name": "tpLa",
+    "printed": "135",
+    "now": "132",
+    "source": "z332"
+   },
+   {
+    "name": "tpLost",
+    "printed": "14",
+    "now": "13",
+    "source": "z332"
+   },
+   {
+    "name": "smpHalfNinety",
+    "printed": "127",
+    "now": "123",
+    "source": "z330"
+   },
+   {
+    "name": "pcLaBoth",
+    "printed": "8",
+    "now": "7",
+    "source": "z329"
+   },
+   {
+    "name": "pcLaAtRate",
+    "printed": "7",
+    "now": "6",
+    "source": "z329"
+   },
+   {
+    "name": "mixAtEighty",
+    "printed": "141",
+    "now": "137",
+    "source": "z328"
+   },
+   {
+    "name": "mixStay",
+    "printed": "140",
+    "now": "136",
+    "source": "z328"
+   },
+   {
+    "name": "ancOnly",
+    "printed": "36",
+    "now": "37",
+    "source": "z328"
+   },
+   {
+    "name": "asmAtEighty",
+    "printed": "145",
+    "now": "141",
+    "source": "z328"
+   },
+   {
+    "name": "dropAtEighty",
+    "printed": "113",
+    "now": "112",
+    "source": "layout_clue_sensitivity"
+   },
+   {
+    "name": "dropLost",
+    "printed": "37",
+    "now": "34",
+    "source": "layout_clue_sensitivity"
+   },
+   {
+    "name": "dropStay",
+    "printed": "112",
+    "now": "111",
+    "source": "layout_clue_sensitivity"
+   },
+   {
+    "name": "dropPersons",
+    "printed": "42",
+    "now": "41",
+    "source": "layout_clue_sensitivity"
+   },
+   {
+    "name": "unitNoList",
+    "printed": "38",
+    "now": "36",
+    "source": "evidence"
+   },
+   {
+    "name": "useRowsTwo",
+    "printed": "18",
+    "now": "19",
+    "source": "evidence"
+   },
+   {
+    "name": "sensEightyKn",
+    "printed": "149",
+    "now": "145",
+    "source": "unit_rate_sensitivity"
+   },
+   {
+    "name": "sensEightyPy",
+    "printed": "150",
+    "now": "146",
+    "source": "unit_rate_sensitivity"
+   },
+   {
+    "name": "specHtTablets",
+    "printed": "52",
+    "now": "51",
+    "source": "questions_jackknife"
+   },
+   {
+    "name": "jkGoodsLo",
+    "printed": "0.04",
+    "now": "0.03",
+    "source": "questions_jackknife"
+   },
+   {
+    "name": "jkNeedLo",
+    "printed": "27",
+    "now": "24",
+    "source": "questions_jackknife"
+   },
+   {
+    "name": "specPy",
+    "printed": "0.54",
+    "now": "0.55",
+    "source": "goods_by_hand"
+   },
+   {
+    "name": "voiEntries",
+    "printed": "304",
+    "now": "298",
+    "source": "voi_anchors"
+   },
+   {
+    "name": "voiNow",
+    "printed": "219",
+    "now": "213",
+    "source": "voi_anchors"
+   },
+   {
+    "name": "voiKuro",
+    "printed": "102",
+    "now": "95",
+    "source": "voi_anchors"
+   },
+   {
+    "name": "cvEightyWith",
+    "printed": "134",
+    "now": "131",
+    "source": "z314"
+   },
+   {
+    "name": "cvRowsAdded",
+    "printed": "713",
+    "now": "705",
+    "source": "z314"
+   }
+  ],
+  "claims_to_rewrite": [],
+  "cannot_be_formed": [],
+  "not_recounted_because_failed": {},
+  "left_as_printed": [
+   "tests on Linear B cut to the size of Linear A",
+   "the association of hands and goods over all sites",
+   "the replay of 40 sampled tablets",
+   "the ten-seed check (--full)",
+   "the worked examples of Section 5"
+  ]
+ },
+ "paper_after_round_trip": {
+  "errors": [],
+  "numbers_in_paper": 684,
+  "moved": [],
+  "claims_to_rewrite": [],
+  "cannot_be_formed": [],
+  "not_recounted_because_failed": {},
+  "left_as_printed": [
+   "tests on Linear B cut to the size of Linear A",
+   "the association of hands and goods over all sites",
+   "the replay of 40 sampled tablets",
+   "the ten-seed check (--full)",
+   "the worked examples of Section 5"
+  ]
+ },
+ "seconds": 754.6,
+ "made": "2026-12-15T21:07Z"
+}
