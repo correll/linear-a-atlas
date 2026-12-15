@@ -65,6 +65,8 @@ if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     checks["frequency clue: verdict word matches"] = ("FREQUENCY-LEAVES" in T) == (J("z330_result")["frequency"]["verdict"] == "LEAVES")
     checks["whole ledger: verdict word matches"] = ("WHOLE-LEDGER-FAILS" in T) == (J("z331_result")["arms"]["stored"]["verdict"] == "FAILS")
     checks["tempering: verdict word matches"] = ("TEMPERING-FAILS" in T) == (J("z332_result")["adopted_form"] is None)
+    checks["pulled rates: verdict word matches"] = ("SHRINK-FAILS" in T) == (J("z333_result")["verdict"] == "FAILS"); _a4 = J("z334_result")["arms"]["stored"]
+    checks["tablet added on Linear B: verdict words match"] = ("ADD-DOC-PASSES" in T) == (_a4["verdict"] == "PASSES") and ("ADD-ELSEWHERE-FAILS" in T) == (_a4["elsewhere"]["five_classes"]["ci95"][1] < 0)
     checks["smooth usage rate: verdict word matches"] = ("SMOOTH-RATE-FAILS" in T) == (not J("z326_result")["replaces_table"])
     checks["replay: verdict words match P1-P3"] = say(z["P1"], "REPLAY-P1-HOLDS", "REPLAY-P1-FAILS") and say(z["P2"], "REPLAY-P2-HOLDS", "REPLAY-P2-FAILS") and say(z["P3"], "REPLAY-P3-HOLDS", "REPLAY-P3-FAILS")
 bad = [k for k, v in checks.items() if not v]

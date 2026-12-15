@@ -5608,12 +5608,51 @@
   }
  },
  {
+  "id": "addtabletledger",
+  "area": "Method",
+  "status": "open",
+  "added": "2026-12-15",
+  "title": "Adding a tablet on Linear B moves the words on it towards the truth, a little; words on other tablets are not improved",
+  "claim": "The step 'add one tablet' was repeated 2,000 times with the word ledger on Linear B cut to Linear A's size. For words on the added tablet the log probability of the true class rises by 0.06 per word with the ledger's rates (0.03, not shown, with rates from other words); 82% of the labels that come newly to 80% are right. The rise comes from tablets that bring a list or counting clue (+0.32). Words elsewhere move only because the usage vote is refitted, and they move slightly the wrong way: of those newly at 80%, 48% are right, as many as by chance.",
+  "numbers": [
+   {
+    "label": "Words on the added tablet, change in log probability of the true class",
+    "observed": "+0.058 (95% interval 0.015 to 0.102), 965 moves of 183 words",
+    "control": "with rates from other words +0.034 (-0.014 to 0.083)",
+    "kind": "control"
+   },
+   {
+    "label": "Words elsewhere",
+    "observed": "-0.029 (-0.046 to -0.013), 3,342 moves of 195 words",
+    "control": "0 = no change",
+    "kind": "control"
+   },
+   {
+    "label": "Labels newly at 80%, right",
+    "observed": "on the tablet 0.82 of 82; elsewhere 0.48 of 54",
+    "control": "classes shuffled 0.47 and 0.49 (p 0.0002 and 0.54)",
+    "kind": "permutation"
+   }
+  ],
+  "data": [
+   "data/z334_key.json",
+   "data/z334_result.json",
+   "data/z334_moves.json"
+  ],
+  "caveat": "The breakdown by clue was made after the run. The known words stay the same in each step, so a word elsewhere cannot gain a new known neighbour.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "None known for an undeciphered script.",
+   "ours": "Known-answer test of the update step."
+  }
+ },
+ {
   "id": "wholeledger",
   "area": "Method",
   "status": "against",
   "added": "2026-12-15",
   "title": "Run on Linear B at Linear A's size, the word ledger is overconfident: labels stated at 80% or better are right 77% of the time",
-  "claim": "Every clue and most pairs of clues had been checked one at a time. Here the complete ledger was computed for Linear B cut to Linear A's number of running words, with about 42 known words, by the same program. Labels stated at 80% or better (0.88 on average) are right in 0.77 of the cases, below the 0.80 fixed in advance; with all rates measured on other words, 0.75 against 0.92 stated. Labels 'person' do better (0.87) than the pooled label 'name' (0.73). The labels are far better than chance (0.43). Combining the clues beats the strongest clue of each word with the ledger's rates, but not with rates from other words. One exponent that tones down the product, fitted on other words, holds with the ledger's rates (0.85 right) but not with rates from other words (0.77), so it is not applied. If it were, 135 of the 149 Linear A words would stay at 80%; the 14 that fall are all labelled 'name'.",
+  "claim": "Every clue and most pairs of clues had been checked one at a time. Here the complete ledger was computed for Linear B cut to Linear A's number of running words, with about 42 known words, by the same program. Labels stated at 80% or better (0.88 on average) are right in 0.77 of the cases, below the 0.80 fixed in advance; with all rates measured on other words, 0.75 against 0.92 stated. Labels 'person' do better (0.87) than the pooled label 'name' (0.73). The labels are far better than chance (0.43). Combining the clues beats the strongest clue of each word with the ledger's rates, but not with rates from other words. One exponent that tones down the product, fitted on other words, holds with the ledger's rates (0.85 right) but not with rates from other words (0.77), so it is not applied. If it were, 135 of the 149 Linear A words would stay at 80%; the 14 that fall are all labelled 'name'. Pulling rates that rest on few words towards chance also fails (0.77 right, 0.90 stated).",
   "numbers": [
    {
     "label": "Labels at 80% or better, right",
@@ -5646,7 +5685,9 @@
    "data/evidence.json",
    "data/z332_key.json",
    "data/z332_result.json",
-   "data/z332_la.json"
+   "data/z332_la.json",
+   "data/z333_key.json",
+   "data/z333_result.json"
   ],
   "caveat": "The key holds mostly frequent words, most Linear A words occur once; clues with a fixed rate are not part of the check; five words make up 68% of the wrong cases.",
   "publication": {

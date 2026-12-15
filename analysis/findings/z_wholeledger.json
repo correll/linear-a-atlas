@@ -5,7 +5,7 @@
   "status": "against",
   "added": "2026-12-15",
   "title": "Run on Linear B at Linear A's size, the word ledger is overconfident: labels stated at 80% or better are right 77% of the time",
-  "claim": "Every clue and most pairs of clues had been checked one at a time. Here the complete ledger was computed for Linear B cut to Linear A's number of running words, with about 42 known words, by the same program. Labels stated at 80% or better (0.88 on average) are right in 0.77 of the cases, below the 0.80 fixed in advance; with all rates measured on other words, 0.75 against 0.92 stated. Labels 'person' do better (0.87) than the pooled label 'name' (0.73). The labels are far better than chance (0.43). Combining the clues beats the strongest clue of each word with the ledger's rates, but not with rates from other words. One exponent that tones down the product, fitted on other words, holds with the ledger's rates (0.85 right) but not with rates from other words (0.77), so it is not applied. If it were, 135 of the 149 Linear A words would stay at 80%; the 14 that fall are all labelled 'name'.",
+  "claim": "Every clue and most pairs of clues had been checked one at a time. Here the complete ledger was computed for Linear B cut to Linear A's number of running words, with about 42 known words, by the same program. Labels stated at 80% or better (0.88 on average) are right in 0.77 of the cases, below the 0.80 fixed in advance; with all rates measured on other words, 0.75 against 0.92 stated. Labels 'person' do better (0.87) than the pooled label 'name' (0.73). The labels are far better than chance (0.43). Combining the clues beats the strongest clue of each word with the ledger's rates, but not with rates from other words. One exponent that tones down the product, fitted on other words, holds with the ledger's rates (0.85 right) but not with rates from other words (0.77), so it is not applied. If it were, 135 of the 149 Linear A words would stay at 80%; the 14 that fall are all labelled 'name'. Pulling rates that rest on few words towards chance also fails (0.77 right, 0.90 stated).",
   "numbers": [
    {
     "label": "Labels at 80% or better, right",
@@ -38,7 +38,9 @@
    "data/evidence.json",
    "data/z332_key.json",
    "data/z332_result.json",
-   "data/z332_la.json"
+   "data/z332_la.json",
+   "data/z333_key.json",
+   "data/z333_result.json"
   ],
   "caveat": "The key holds mostly frequent words, most Linear A words occur once; clues with a fixed rate are not part of the check; five words make up 68% of the wrong cases.",
   "publication": {
