@@ -1,0 +1,120 @@
+{
+ "test": "Z328 B",
+ "stored": {
+  "at_80": 149,
+  "by_label": {
+   "transaction": 9,
+   "place": 10,
+   "person": 80,
+   "religious": 5,
+   "name": 20,
+   "other": 25
+  },
+  "lost": [],
+  "gained": [],
+  "relabelled": {},
+  "largest_shift_of_the_shown_probability": 0.0
+ },
+ "mix_form": {
+  "at_80": 142,
+  "by_label": {
+   "transaction": 9,
+   "place": 9,
+   "person": 64,
+   "religious": 5,
+   "name": 29,
+   "other": 26
+  },
+  "lost": [
+   "DA-SI-*118",
+   "JE-DI",
+   "KU-ZU-NI",
+   "PA₃-NI",
+   "SA-RA₂",
+   "TE-KE",
+   "TU-RU-SA",
+   "U-*325-ZA"
+  ],
+  "gained": [
+   "MA-RU"
+  ],
+  "relabelled": {
+   "person -> name": 16
+  },
+  "largest_shift_of_the_shown_probability": 0.417
+ },
+ "anchor": {
+  "0.80": {
+   "at_80": 148,
+   "by_label": {
+    "transaction": 9,
+    "place": 9,
+    "person": 80,
+    "religious": 5,
+    "name": 20,
+    "other": 25
+   },
+   "lost": [
+    "TU-RU-SA"
+   ],
+   "gained": [],
+   "relabelled": {},
+   "largest_shift_of_the_shown_probability": 0.142
+  },
+  "0.85": {
+   "at_80": 148,
+   "by_label": {
+    "transaction": 9,
+    "place": 9,
+    "person": 80,
+    "religious": 5,
+    "name": 20,
+    "other": 25
+   },
+   "lost": [
+    "TU-RU-SA"
+   ],
+   "gained": [],
+   "relabelled": {},
+   "largest_shift_of_the_shown_probability": 0.071
+  },
+  "0.95": {
+   "at_80": 149,
+   "by_label": {
+    "transaction": 9,
+    "place": 10,
+    "person": 80,
+    "religious": 5,
+    "name": 20,
+    "other": 25
+   },
+   "lost": [],
+   "gained": [],
+   "relabelled": {},
+   "largest_shift_of_the_shown_probability": 0.087
+  }
+ },
+ "assumed_minus_010": {
+  "at_80": 145,
+  "by_label": {
+   "transaction": 9,
+   "place": 9,
+   "person": 80,
+   "religious": 5,
+   "name": 21,
+   "other": 21
+  },
+  "lost": [
+   "*304+PA-CYP+D",
+   "*406-VS",
+   "*409-VS",
+   "TU-RU-SA",
+   "VIR+KA-VIN"
+  ],
+  "gained": [
+   "MA-RU"
+  ],
+  "relabelled": {},
+  "largest_shift_of_the_shown_probability": 0.182
+ }
+}

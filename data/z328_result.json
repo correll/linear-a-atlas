@@ -1,0 +1,135 @@
+{
+ "test": "Z328 A",
+ "class_mix": {
+  "person": 0.392,
+  "place": 0.139,
+  "transaction": 0.125,
+  "religious": 0.069,
+  "other": 0.275
+ },
+ "class_mix_pooled": {
+  "name": 0.531,
+  "transaction": 0.125,
+  "religious": 0.069,
+  "other": 0.275
+ },
+ "primary": {
+  "cases": 728,
+  "words": 90,
+  "log_loss": {
+   "flat": 0.7922,
+   "mix": 0.795
+  },
+  "mix_minus_flat": 0.0027,
+  "ci95": [
+   -0.0785,
+   0.0695
+  ],
+  "flat": {
+   "stated": 0.728,
+   "right": 0.739,
+   "cases_80": 353,
+   "words_80": 34,
+   "stated_80": 0.917,
+   "right_80": 0.878
+  },
+  "mix": {
+   "stated": 0.655,
+   "right": 0.765,
+   "cases_80": 170,
+   "words_80": 29,
+   "stated_80": 0.884,
+   "right_80": 0.906
+  }
+ },
+ "secondary_class": {
+  "cases": 728,
+  "words": 90,
+  "log_loss": {
+   "flat": 0.4747,
+   "mix": 0.4773
+  },
+  "mix_minus_flat": 0.0026,
+  "ci95": [
+   -0.0814,
+   0.0712
+  ],
+  "flat": {
+   "stated": 0.874,
+   "right": 0.843,
+   "cases_80": 543,
+   "words_80": 53,
+   "stated_80": 0.952,
+   "right_80": 0.923
+  },
+  "mix": {
+   "stated": 0.796,
+   "right": 0.834,
+   "cases_80": 375,
+   "words_80": 46,
+   "stated_80": 0.939,
+   "right_80": 0.971
+  }
+ },
+ "by_arm": {
+  "usage with others (Z325 B)": {
+   "cases": 505,
+   "words": 90,
+   "log_loss": {
+    "flat": 0.8618,
+    "mix": 0.8728
+   },
+   "mix_minus_flat": 0.0111,
+   "ci95": [
+    -0.0867,
+    0.0887
+   ],
+   "flat": {
+    "stated": 0.713,
+    "right": 0.731,
+    "cases_80": 209,
+    "words_80": 33,
+    "stated_80": 0.913,
+    "right_80": 0.871
+   },
+   "mix": {
+    "stated": 0.631,
+    "right": 0.727,
+    "cases_80": 100,
+    "words_80": 21,
+    "stated_80": 0.892,
+    "right_80": 0.97
+   }
+  },
+  "list and unit list without usage": {
+   "cases": 223,
+   "words": 32,
+   "log_loss": {
+    "flat": 0.6347,
+    "mix": 0.6186
+   },
+   "mix_minus_flat": -0.0161,
+   "ci95": [
+    -0.1199,
+    0.0643
+   ],
+   "flat": {
+    "stated": 0.764,
+    "right": 0.758,
+    "cases_80": 144,
+    "words_80": 24,
+    "stated_80": 0.922,
+    "right_80": 0.889
+   },
+   "mix": {
+    "stated": 0.709,
+    "right": 0.852,
+    "cases_80": 70,
+    "words_80": 16,
+    "stated_80": 0.872,
+    "right_80": 0.814
+   }
+  }
+ },
+ "verdict": "UNDECIDED"
+}
