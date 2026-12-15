@@ -10,7 +10,9 @@ the fingerprint of the rates is stored beside that of the ledger, and a change o
 import os, sys, json, hashlib, subprocess, time
 ROOT = os.environ.get("ATLAS_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FAST = [("co/voi_anchors.py", [], ["voi_anchors"]), ("co/language_test.py", [], ["language_test"]), ("co/z328.py", ["A"], ["z328_result"]), ("co/z328.py", ["B"], ["z328b_result"]),
-        ("co/z332_la.py", [], ["z332_la"]), ("co/ledger_sensitivity.py", [], ["layout_clue_sensitivity", "unit_rate_sensitivity", "z314_result"]), ("co/z336_la.py", ["{work}_block"], ["z336_la"])]
+        ("co/z332_la.py", [], ["z332_la"]), ("co/ledger_sensitivity.py", [], ["layout_clue_sensitivity", "unit_rate_sensitivity", "z314_result"]), ("co/z336_la.py", ["{work}_block"], ["z336_la"]),
+        ("net/specialisation.py", [], ["specialisation"])]   # its comparison of names and terms takes the labels of the ledger
+SETTINGS = {"net/specialisation.py": {"DRAWS": "1000"}}
 SLOW = [("co/z327.py", [], ["z327_result"]), ("co/z324.py", ["many"], ["z324_result"])]   # z324 last: it leaves the scratch ledger changed
 RATES = ["z331_result", "z332_result", "z333_result", "z334_result", "z335_result", "z336_result", "z337_result"]
 def digest(x): return hashlib.sha256(json.dumps(x, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
@@ -24,7 +26,7 @@ if __name__ == "__main__":
     work = os.path.abspath(a[0]); sys.path.insert(0, ROOT + "/analysis"); import add_artifact as AA
     AA.make_work(work); before = fingerprint(); bad = []; done = []
     for script, args, files in FAST + ([] if fast else SLOW):
-        t = time.time(); r = subprocess.run([sys.executable, "-I", f"{work}/analysis/{script}"] + [x.format(work=work) for x in args], env=dict(os.environ, ATLAS_ROOT=work), stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=work)
+        t = time.time(); r = subprocess.run([sys.executable, "-I", f"{work}/analysis/{script}"] + [x.format(work=work) for x in args], env=dict(os.environ, ATLAS_ROOT=work, PYTHONHASHSEED="0", **SETTINGS.get(script, {})), stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=work)
         for f in files:
             p = f"{work}/data/{f}.json"
             if r.returncode: s = "FAILED: " + (r.stderr.strip().split("\n") or [""])[-1][:200]
