@@ -1,0 +1,90 @@
+{
+ "test": "Z318",
+ "sites": {
+  "KN": {
+   "words_per_class": {
+    "person": 10,
+    "place": 33,
+    "religious": 3,
+    "transaction": 15
+   },
+   "linear_a_mix": {
+    "person": 18,
+    "place": 10,
+    "religious": 5,
+    "transaction": 9
+   },
+   "cases": 960,
+   "right": 0.693,
+   "bins": {
+    "0.0-0.5": {
+     "cases": 132,
+     "right": 0.439
+    },
+    "0.5-0.7": {
+     "cases": 277,
+     "right": 0.538
+    },
+    "0.7-0.9": {
+     "cases": 382,
+     "right": 0.798
+    },
+    "0.9-1.0": {
+     "cases": 169,
+     "right": 0.905
+    }
+   }
+  },
+  "PY": {
+   "words_per_class": {
+    "person": 19,
+    "place": 22,
+    "religious": 7,
+    "transaction": 35
+   },
+   "linear_a_mix": {
+    "person": 18,
+    "place": 10,
+    "religious": 5,
+    "transaction": 9
+   },
+   "cases": 1260,
+   "right": 0.45,
+   "bins": {
+    "0.0-0.5": {
+     "cases": 405,
+     "right": 0.267
+    },
+    "0.5-0.7": {
+     "cases": 410,
+     "right": 0.378
+    },
+    "0.7-0.9": {
+     "cases": 277,
+     "right": 0.585
+    },
+    "0.9-1.0": {
+     "cases": 168,
+     "right": 0.845
+    }
+   }
+  }
+ },
+ "transfer": {
+  "KN->PY": {
+   "cases": 1260,
+   "dropped": 0,
+   "stated": 0.612,
+   "observed": 0.45,
+   "gap": 0.162
+  },
+  "PY->KN": {
+   "cases": 960,
+   "dropped": 0,
+   "stated": 0.527,
+   "observed": 0.693,
+   "gap": 0.166
+  }
+ },
+ "verdict": "PARTLY"
+}

@@ -1262,3 +1262,4 @@
 - 15 Dec: Table 2 verdicts audited against registered outcomes; post hoc comparison in the single-tablet row disclosed.
 - 15 Dec: state entry in CLAUDE.md brought up to date (18 pages, 34 tests: 11 / 16 / 7, four referee rounds).
 - 15 Dec: add_artifact.py --replay HT88 re-tested after the evidence.py switches: round trip exact, report identical.
+- 15 Dec: Z318 usage-clue rate transfer PARTLY (gaps 0.16 both ways; top bin 0.91 / 0.85); in 4.1 and Table 2 (35 tests: 11 / 16 / 8).
