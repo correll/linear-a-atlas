@@ -4,7 +4,7 @@ ROOT = os.environ.get("ATLAS_ROOT") or os.path.dirname(os.path.dirname(os.path.a
 E = json.load(open(ROOT + "/data/evidence.json"))
 INFO = [  # factor, source, what is observed, class it supports, where its rate comes from
  ("list", "text", "kinds of the labelled words in the same lists", "any", "Linear B, by number of votes"),
- ("unit list", "text", "entry in a run of three or more entries of 1 each", "person", "Linear B"),
+ ("unit list", "text", "entry in a run of three or more entries of 1 each", "person", "Linear B; rate of person or title of office"),
  ("entry slot", "text", "entry in a list of five or more entries", "name", "Linear B, words with no other clue"),
  ("usage", "text", "position, neighbours and numbers over all uses", "any", "Linear B at Linear A's size"),
  ("frequency", "text", "on six or more tablets", "against person", "Linear B"),
