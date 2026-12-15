@@ -1255,3 +1255,4 @@
 - 15 Dec: fourth cold referee read answered (notes/referee-paper-4.md): ledger keeps a clue that fails transfer (now stated); 47 of 157 at 80% are inputs (stated).
 - 15 Dec: fourth referee read, open points closed (per-vote rate, counts in 4.2, usage clue in 4.1, SigLA statement).
 - 15 Dec: seal comparison given matched-sample ranges (scribe_seal.json); Mycenae dropped from the corpora statement.
+- 15 Dec: 3.3 states the unit of the calibration pairs (word per sample; cases and words given).

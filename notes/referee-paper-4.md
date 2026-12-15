@@ -21,8 +21,8 @@ with the text: 34 rows, 11 pass, 17 fail, 6 other. Table 1 rows sum to 525 = 583
   reaches the Linear A ledger only through object type; 34 tests reported of 167 registered, no multiplicity
   correction. All three are true and are stated in the paper (2.5, 4.5, Materials and methods). They are what a
   referee will weigh; no wording removes them.
-- Rates that are not fractions of the word counts (7): the unit of those checks is the word-document pair, the
-  word count is given for the interval.
+- Rates that are not fractions of the word counts (7): FIXED later. The unit is a word in one of 30 samples of
+  Linear B (analysis/co/z312.py), not a word-document pair as first noted here; 3.3 now gives cases and words.
 - Calibration heading (16), departments (17), seals (18): numbers are as stated; intervals and sample counts
   for the kappa comparison could be added from data/specialisation.json. OPEN.
 - Section titles 3.4 and 4.5 (20, 21): kept; the text under each states the limits.

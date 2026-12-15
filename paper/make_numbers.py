@@ -138,7 +138,7 @@ if os.path.exists(ROOT + "/data/z311_result.json"):
 if os.path.exists(ROOT + "/data/z312_result.json"):
     z = J("z312_result")["arms"]
     for k_, n_ in (("usage + unit list (no list vote)", "UU"), ("usage + list + unit list", "ULU"), ("usage + list (no unit list)", "UL"), ("all units pooled", "All")):
-        t = z[k_]; put("pair" + n_ + "Stated", f2(t["stated_mean_80"]), "z312"); put("pair" + n_ + "Obs", f2(t["observed_80"]), "z312"); put("pair" + n_ + "Words", t["words_80"], "z312")
+        t = z[k_]; put("pair" + n_ + "Stated", f2(t["stated_mean_80"]), "z312"); put("pair" + n_ + "Obs", f2(t["observed_80"]), "z312"); put("pair" + n_ + "Words", t["words_80"], "z312"); put("pair" + n_ + "Units", t["units_80"], "z312")
         put("pair" + n_ + "Lo", f2(t["observed_80_ci95"][0]), "z312"); put("pair" + n_ + "Hi", f2(t["observed_80_ci95"][1]), "z312")
     put("pairWordsAll", z["all units pooled"]["words"], "z312")
 if os.path.exists(ROOT + "/data/z314_result.json"):
