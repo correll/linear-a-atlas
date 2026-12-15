@@ -1,0 +1,10 @@
+{
+ "test": "Z329",
+ "registered": "2026-12-16T04:10Z",
+ "before_running": true,
+ "question": "Thirteen Linear A words at 80% combine the people count (a word counted with two or more people names a group, a place or an office) with a list vote, a unit list or the entry slot. These combinations can be formed on Linear B and have not been checked. Are their stated probabilities right?",
+ "seen_before": "The single rates (people count 0.80 on 25 key words; list, unit-list and entry-slot class rates). No combination has been formed.",
+ "design": "analysis/co/z329.py. Linear B, Knossos and Pylos, hand key, every class of the key among the targets. People count: the words of co/people_counts.py counted with two or more people. List votes from 200 draws of 55 known words, unit lists and longest list as in X2c and X2d. Stated probability of the pooled class 'name' (person, title of office, place) with the class rates of the ledger and its product over a flat prior on four classes. Arms: people count with list vote (no unit list), with unit list (with or without a list vote), with entry slot (list of 5 or more, no list vote, no unit list); all pooled (primary). Permutation: key classes shuffled among the key words that stand in lists or before a people sign, 10,000 draws.",
+ "rule": "As for Z322, on cases stated at 0.8 or better: UNDERPOWERED with fewer than 10 different words; CALIBRATED if the share right is at least 0.75 and p < 0.05; else FAILS. If an arm FAILS, the ledger gives its words the stronger clue only, in a round of its own. Whatever the outcome, the paper names the combinations that are unchecked or underpowered and the number of Linear A words that rest on them.",
+ "prediction": "Pooled: 8 to 15 words, share right 0.75-0.9, stated about 0.92; single arms UNDERPOWERED."
+}
