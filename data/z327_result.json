@@ -1,0 +1,621 @@
+{
+ "test": "Z327",
+ "draws": 2000,
+ "reproduces_ledger": true,
+ "at80": 149,
+ "with_a_measured_rate": 102,
+ "cells": [
+  {
+   "cell": "derivation",
+   "words_behind": 39,
+   "rates": {
+    "fine": [
+     0.59
+    ],
+    "class": [
+     0.59
+    ]
+   },
+   "used_by": 1
+  },
+  {
+   "cell": "entry slot | False",
+   "words_behind": 14,
+   "rates": {
+    "class": [
+     0.571
+    ]
+   },
+   "used_by": 22
+  },
+  {
+   "cell": "entry slot | True",
+   "words_behind": 20,
+   "rates": {
+    "class": [
+     0.494
+    ]
+   },
+   "used_by": 55
+  },
+  {
+   "cell": "findspot",
+   "words_behind": 9,
+   "rates": {
+    "fine": [
+     0.556
+    ],
+    "class": [
+     0.556
+    ]
+   },
+   "used_by": 31
+  },
+  {
+   "cell": "frequency",
+   "words_behind": 65,
+   "rates": {
+    "fine": [
+     0.138
+    ]
+   },
+   "used_by": 15
+  },
+  {
+   "cell": "list | 1 vote, mixed | outside",
+   "words_behind": 7,
+   "rates": {
+    "fine": [
+     0.312
+    ],
+    "class": [
+     0.571
+    ]
+   },
+   "used_by": 3
+  },
+  {
+   "cell": "list | 1 vote, unanimous | in unit list",
+   "words_behind": 70,
+   "rates": {
+    "fine": [
+     0.589
+    ],
+    "class": [
+     0.864
+    ]
+   },
+   "used_by": 14
+  },
+  {
+   "cell": "list | 1 vote, unanimous | outside",
+   "words_behind": 43,
+   "rates": {
+    "fine": [
+     0.472
+    ],
+    "class": [
+     0.665
+    ]
+   },
+   "used_by": 86
+  },
+  {
+   "cell": "list | 2 votes, unanimous | in unit list",
+   "words_behind": 47,
+   "rates": {
+    "fine": [
+     0.789
+    ],
+    "class": [
+     0.819,
+     0.912
+    ]
+   },
+   "used_by": 15
+  },
+  {
+   "cell": "list | 2 votes, unanimous | outside",
+   "words_behind": 26,
+   "rates": {
+    "fine": [
+     0.667
+    ],
+    "class": [
+     0.627
+    ]
+   },
+   "used_by": 12
+  },
+  {
+   "cell": "list | 3+ votes, mixed | in unit list",
+   "words_behind": 22,
+   "rates": {
+    "fine": [
+     0.651
+    ],
+    "class": [
+     0.99
+    ]
+   },
+   "used_by": 1
+  },
+  {
+   "cell": "list | 3+ votes, mixed | outside",
+   "words_behind": 12,
+   "rates": {
+    "fine": [
+     0.651
+    ],
+    "class": [
+     0.982
+    ]
+   },
+   "used_by": 1
+  },
+  {
+   "cell": "list | 3+ votes, unanimous | in unit list",
+   "words_behind": 49,
+   "rates": {
+    "fine": [
+     0.606
+    ],
+    "class": [
+     0.717,
+     0.886
+    ]
+   },
+   "used_by": 18
+  },
+  {
+   "cell": "list | 3+ votes, unanimous | outside",
+   "words_behind": 24,
+   "rates": {
+    "fine": [
+     0.606
+    ],
+    "class": [
+     0.717,
+     0.786
+    ]
+   },
+   "used_by": 6
+  },
+  {
+   "cell": "people count",
+   "words_behind": 25,
+   "rates": {
+    "class": [
+     0.8
+    ]
+   },
+   "used_by": 21
+  },
+  {
+   "cell": "unit list | alone",
+   "words_behind": 41,
+   "rates": {
+    "fine": [
+     0.539
+    ],
+    "class": [
+     0.731
+    ]
+   },
+   "used_by": 38
+  },
+  {
+   "cell": "unit list | with list",
+   "words_behind": 41,
+   "rates": {
+    "fine": [
+     0.634
+    ],
+    "class": [
+     0.854
+    ]
+   },
+   "used_by": 48
+  },
+  {
+   "cell": "usage | 0",
+   "words_behind": 178,
+   "rates": {
+    "fine": [
+     0.175
+    ],
+    "class": [
+     0.175
+    ]
+   },
+   "used_by": 5
+  },
+  {
+   "cell": "usage | 1",
+   "words_behind": 208,
+   "rates": {
+    "fine": [
+     0.25
+    ],
+    "class": [
+     0.25
+    ]
+   },
+   "used_by": 26
+  },
+  {
+   "cell": "usage | 2",
+   "words_behind": 183,
+   "rates": {
+    "fine": [
+     0.433
+    ],
+    "class": [
+     0.433
+    ]
+   },
+   "used_by": 18
+  },
+  {
+   "cell": "usage | 3",
+   "words_behind": 70,
+   "rates": {
+    "fine": [
+     0.786
+    ],
+    "class": [
+     0.786
+    ]
+   },
+   "used_by": 6
+  }
+ ],
+ "main": {
+  "count": {
+   "q025": 141.0,
+   "q25": 147.0,
+   "median": 150.0,
+   "q75": 162.0,
+   "q975": 201.0
+  },
+  "firm": 137,
+  "firm_with_a_measured_rate": 90,
+  "at_least_half": 149,
+  "firm_by_label": {
+   "transaction": 9,
+   "place": 9,
+   "person": 79,
+   "religious": 5,
+   "name": 10,
+   "other": 25
+  },
+  "outside_in_half_of_draws": [],
+  "share_of_draws": {
+   "KU-RO": 1.0,
+   "PO-TO-KU-RO": 1.0,
+   "KU-RA": 1.0,
+   "DA-I": 1.0,
+   "KI-RO": 1.0,
+   "U-MI-NA-SI": 1.0,
+   "A-DU": 1.0,
+   "KA-I-RO": 1.0,
+   "KI-RA": 1.0,
+   "PA-I-TO": 1.0,
+   "SU-KI-RI-TA": 1.0,
+   "A-DI-KI-TE": 1.0,
+   "A-DI-KI-TE-TE": 1.0,
+   "I-DA": 1.0,
+   "SE-TO-I-JA": 1.0,
+   "PA-SE-JA": 1.0,
+   "KU-PA-RI": 1.0,
+   "RI-RU-MA": 1.0,
+   "DI-DE-RU": 1.0,
+   "PA-JA-RE": 1.0,
+   "DA-I-PI-TA": 1.0,
+   "I-TA-JA": 1.0,
+   "PA-RA-NE": 1.0,
+   "A-KA-TA": 1.0,
+   "A-RA-NA-RE": 1.0,
+   "A-TA-NA": 1.0,
+   "A-TI-RU": 1.0,
+   "KA-SA-RU": 1.0,
+   "KA-TA-RE": 1.0,
+   "QA-QA-RU": 1.0,
+   "SI-KI-RA": 1.0,
+   "TA-NA-TE": 1.0,
+   "TA-NA-TI": 1.0,
+   "KU-NI-TE": 1.0,
+   "KU-RU-KU": 1.0,
+   "QA-TI-JU": 1.0,
+   "KI-DA-RO": 1.0,
+   "KU-PA₃-NU": 1.0,
+   "KU-PA₃-NA-TU": 1.0,
+   "KU-KU-DA-RA": 1.0,
+   "QA-RA₂-WA": 1.0,
+   "QE-KU-RE": 1.0,
+   "SA-MA-RO": 1.0,
+   "SI-MI-TA": 1.0,
+   "TE-JA-RE": 1.0,
+   "WA-DU-NI-MI": 1.0,
+   "WI-RA-RE-MI-TE": 1.0,
+   "QA-SA-RA-KU": 1.0,
+   "RI-RU-MA-TI": 1.0,
+   "TE-TU": 1.0,
+   "QA-*310-I": 1.0,
+   "PA-DE": 1.0,
+   "*306-TU": 1.0,
+   "*324-DI-RA": 1.0,
+   "DA-RI-DA": 1.0,
+   "MA-RU-ME": 1.0,
+   "SA-RU": 1.0,
+   "PA-TA-NE": 1.0,
+   "*304+PA-CYP+D": 1.0,
+   "*411-VS": 1.0,
+   "*409-VS": 1.0,
+   "*408-VS": 1.0,
+   "VIR+KA-VIN": 1.0,
+   "TI-DU-NI": 1.0,
+   "SI-RA": 1.0,
+   "A-RU": 1.0,
+   "TU-SU-PU₂": 1.0,
+   "*406-VS": 1.0,
+   "JA-MI-DA-RE": 1.0,
+   "SI-DA-RE": 1.0,
+   "A-KU-MI-NA": 1.0,
+   "A-TA-NA-TE": 1.0,
+   "A-MI-DA-U": 1.0,
+   "A-DU-KU-MI-NA": 1.0,
+   "KI-MA-RU": 1.0,
+   "*410-VS": 1.0,
+   "*815-QA-PA₃": 1.0,
+   "*415-VS-SU-PU": 1.0,
+   "*416-VS-KA-RO-PA₃": 1.0,
+   "*815-SU-PA₃-RA": 1.0,
+   "*815-PA-TA-QE": 1.0,
+   "*307+*387-GRA+QE": 1.0,
+   "*403-VS": 1.0,
+   "SI+SE-RA+KA": 1.0,
+   "CYP+D-*304+PA": 1.0,
+   "*417-VS": 1.0,
+   "*810-PI-KA": 1.0,
+   "*404-VS": 1.0,
+   "*405-VS-*906": 1.0,
+   "*412-VS-VIN": 1.0,
+   "VIN-VIN": 1.0,
+   "*806-VIN": 1.0,
+   "A-TA-I-*301-WA-JA": 1.0,
+   "JA-SA-SA-RA-ME": 1.0,
+   "U-NA-KA-NA-SI": 1.0,
+   "I-PI-NA-MA": 1.0,
+   "SI-RU-TE": 1.0,
+   "I-RU-JA": 0.999,
+   "DU-JA": 0.999,
+   "*306-KI-TA₂": 0.999,
+   "A-RA-JU-U-DE-ZA": 0.999,
+   "E-KA": 0.999,
+   "*28B-NU-MA-RE": 0.999,
+   "SI-PI-KI": 0.999,
+   "DA-RE": 0.996,
+   "SA-RA₂": 0.992,
+   "KU-PA₃-PA₃": 0.991,
+   "KA-JU": 0.991,
+   "DA-TA-RE": 0.991,
+   "U-SU": 0.991,
+   "MI-TU": 0.991,
+   "KU-RA-MU": 0.991,
+   "TU-JU-MA": 0.991,
+   "U-DI-MI": 0.991,
+   "MI-RU-TA-RA-RE": 0.991,
+   "NA-DA-RE": 0.991,
+   "KO-SA-I-TI": 0.991,
+   "DA-MI-NU": 0.991,
+   "DA-NE-KU-TI": 0.991,
+   "RE-ZA": 0.989,
+   "KI-RE-TA₂": 0.989,
+   "QE-KA": 0.989,
+   "ME-ZA": 0.989,
+   "RE-DI-SE": 0.989,
+   "PI-TA-KE-SI": 0.989,
+   "JA-RE-MI": 0.989,
+   "DI-KI-SE": 0.989,
+   "QE-SU-PU": 0.989,
+   "A-TU": 0.989,
+   "*323-*317": 0.989,
+   "PI-TA-RA": 0.989,
+   "*323-*344": 0.989,
+   "A-RI-NI-TA": 0.989,
+   "U-*49": 0.989,
+   "PA₃-NI": 0.956,
+   "KU-ZU-NI": 0.956,
+   "TE-KE": 0.956,
+   "U-*325-ZA": 0.949,
+   "DA-ME": 0.884,
+   "DA-SI-*118": 0.792,
+   "MA-DI": 0.671,
+   "JE-DI": 0.662,
+   "TU-RU-SA": 0.594,
+   "I-TI": 0.544,
+   "E-NA-SI": 0.544,
+   "QA-TI-KI": 0.544,
+   "KO-E": 0.544,
+   "RO-NI": 0.544,
+   "KA-U-ZU-NI": 0.544
+  }
+ },
+ "half_the_words": {
+  "count": {
+   "q025": 141.0,
+   "q25": 149.0,
+   "median": 162.0,
+   "q75": 177.0,
+   "q975": 247.0
+  },
+  "firm": 119,
+  "firm_with_a_measured_rate": 72,
+  "at_least_half": 149,
+  "firm_by_label": {
+   "transaction": 9,
+   "place": 9,
+   "person": 65,
+   "religious": 5,
+   "name": 6,
+   "other": 25
+  },
+  "outside_in_half_of_draws": [
+   "DU-RE-ZA-SE",
+   "I-GRA+PA",
+   "KU-NI-SU"
+  ],
+  "share_of_draws": {
+   "KU-RO": 1.0,
+   "PO-TO-KU-RO": 1.0,
+   "KU-RA": 1.0,
+   "DA-I": 1.0,
+   "KI-RO": 1.0,
+   "U-MI-NA-SI": 1.0,
+   "A-DU": 1.0,
+   "KA-I-RO": 1.0,
+   "KI-RA": 1.0,
+   "PA-I-TO": 1.0,
+   "SU-KI-RI-TA": 1.0,
+   "A-DI-KI-TE": 1.0,
+   "A-DI-KI-TE-TE": 1.0,
+   "I-DA": 1.0,
+   "SE-TO-I-JA": 1.0,
+   "PA-SE-JA": 1.0,
+   "KU-PA-RI": 1.0,
+   "RI-RU-MA": 1.0,
+   "DI-DE-RU": 1.0,
+   "PA-JA-RE": 1.0,
+   "DA-I-PI-TA": 1.0,
+   "I-TA-JA": 1.0,
+   "PA-RA-NE": 1.0,
+   "A-KA-TA": 1.0,
+   "A-RA-NA-RE": 1.0,
+   "A-TA-NA": 1.0,
+   "A-TI-RU": 1.0,
+   "KA-SA-RU": 1.0,
+   "KA-TA-RE": 1.0,
+   "QA-QA-RU": 1.0,
+   "SI-KI-RA": 1.0,
+   "TA-NA-TE": 1.0,
+   "TA-NA-TI": 1.0,
+   "KU-NI-TE": 1.0,
+   "KU-RU-KU": 1.0,
+   "QA-TI-JU": 1.0,
+   "KI-DA-RO": 1.0,
+   "KU-PA₃-NA-TU": 1.0,
+   "KU-KU-DA-RA": 1.0,
+   "QA-RA₂-WA": 1.0,
+   "QE-KU-RE": 1.0,
+   "SA-MA-RO": 1.0,
+   "SI-MI-TA": 1.0,
+   "TE-JA-RE": 1.0,
+   "WA-DU-NI-MI": 1.0,
+   "WI-RA-RE-MI-TE": 1.0,
+   "QA-SA-RA-KU": 1.0,
+   "RI-RU-MA-TI": 1.0,
+   "TE-TU": 1.0,
+   "QA-*310-I": 1.0,
+   "PA-DE": 1.0,
+   "*324-DI-RA": 1.0,
+   "DA-RI-DA": 1.0,
+   "MA-RU-ME": 1.0,
+   "SA-RU": 1.0,
+   "PA-TA-NE": 1.0,
+   "*304+PA-CYP+D": 1.0,
+   "*411-VS": 1.0,
+   "*409-VS": 1.0,
+   "*408-VS": 1.0,
+   "VIR+KA-VIN": 1.0,
+   "*406-VS": 1.0,
+   "KI-MA-RU": 1.0,
+   "*410-VS": 1.0,
+   "*815-QA-PA₃": 1.0,
+   "*415-VS-SU-PU": 1.0,
+   "*416-VS-KA-RO-PA₃": 1.0,
+   "*815-SU-PA₃-RA": 1.0,
+   "*815-PA-TA-QE": 1.0,
+   "*307+*387-GRA+QE": 1.0,
+   "*403-VS": 1.0,
+   "SI+SE-RA+KA": 1.0,
+   "CYP+D-*304+PA": 1.0,
+   "*417-VS": 1.0,
+   "*810-PI-KA": 1.0,
+   "*404-VS": 1.0,
+   "*405-VS-*906": 1.0,
+   "*412-VS-VIN": 1.0,
+   "VIN-VIN": 1.0,
+   "*806-VIN": 1.0,
+   "KU-PA₃-NU": 1.0,
+   "*306-TU": 1.0,
+   "TI-DU-NI": 0.997,
+   "SI-RA": 0.997,
+   "A-RU": 0.997,
+   "TU-SU-PU₂": 0.997,
+   "JA-MI-DA-RE": 0.997,
+   "SI-DA-RE": 0.997,
+   "A-KU-MI-NA": 0.997,
+   "A-TA-NA-TE": 0.997,
+   "A-MI-DA-U": 0.997,
+   "A-DU-KU-MI-NA": 0.997,
+   "A-TA-I-*301-WA-JA": 0.993,
+   "JA-SA-SA-RA-ME": 0.993,
+   "I-PI-NA-MA": 0.993,
+   "SI-RU-TE": 0.993,
+   "I-RU-JA": 0.993,
+   "DU-JA": 0.993,
+   "*306-KI-TA₂": 0.993,
+   "A-RA-JU-U-DE-ZA": 0.993,
+   "E-KA": 0.993,
+   "U-NA-KA-NA-SI": 0.992,
+   "*28B-NU-MA-RE": 0.981,
+   "SI-PI-KI": 0.981,
+   "DA-RE": 0.965,
+   "KU-PA₃-PA₃": 0.957,
+   "KA-JU": 0.957,
+   "DA-TA-RE": 0.957,
+   "U-SU": 0.957,
+   "MI-TU": 0.957,
+   "KU-RA-MU": 0.957,
+   "TU-JU-MA": 0.957,
+   "U-DI-MI": 0.957,
+   "MI-RU-TA-RA-RE": 0.957,
+   "NA-DA-RE": 0.957,
+   "KO-SA-I-TI": 0.957,
+   "DA-MI-NU": 0.957,
+   "DA-NE-KU-TI": 0.957,
+   "SA-RA₂": 0.956,
+   "KI-RE-TA₂": 0.949,
+   "QE-KA": 0.949,
+   "ME-ZA": 0.949,
+   "RE-DI-SE": 0.949,
+   "PI-TA-KE-SI": 0.949,
+   "JA-RE-MI": 0.949,
+   "DI-KI-SE": 0.949,
+   "QE-SU-PU": 0.949,
+   "A-TU": 0.949,
+   "*323-*317": 0.949,
+   "PI-TA-RA": 0.949,
+   "*323-*344": 0.949,
+   "A-RI-NI-TA": 0.949,
+   "U-*49": 0.949,
+   "RE-ZA": 0.94,
+   "PA₃-NI": 0.895,
+   "KU-ZU-NI": 0.895,
+   "TE-KE": 0.895,
+   "U-*325-ZA": 0.887,
+   "DA-ME": 0.786,
+   "DA-SI-*118": 0.686,
+   "JE-DI": 0.625,
+   "MA-DI": 0.61,
+   "I-TI": 0.56,
+   "E-NA-SI": 0.56,
+   "QA-TI-KI": 0.56,
+   "KO-E": 0.56,
+   "RO-NI": 0.56,
+   "KA-U-ZU-NI": 0.56,
+   "TU-RU-SA": 0.559
+  }
+ }
+}
