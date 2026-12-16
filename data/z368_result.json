@@ -1,0 +1,169 @@
+{
+ "test": "Z368",
+ "splits": 40,
+ "cases": 10855,
+ "words": 228,
+ "cases_two": 1807,
+ "words_two": 98,
+ "arms": {
+  "explicit prior | all clues": {
+   "log_loss_five": 1.358,
+   "log_loss_pooled": 1.076,
+   "log_loss_five_two_clues": 1.4476,
+   "log_loss_pooled_two_clues": 0.9845,
+   "cases_80": 1463.5,
+   "words_80": 80.0,
+   "stated_80": 0.892,
+   "right_80": 0.7
+  },
+  "explicit prior | strongest clue": {
+   "log_loss_five": 1.3659,
+   "log_loss_pooled": 1.0857,
+   "log_loss_five_two_clues": 1.4683,
+   "log_loss_pooled_two_clues": 1.0498,
+   "cases_80": 1213.5,
+   "words_80": 63.0,
+   "stated_80": 0.85,
+   "right_80": 0.699
+  },
+  "explicit prior | no clue": {
+   "log_loss_five": 1.5012,
+   "log_loss_pooled": 1.1532,
+   "log_loss_five_two_clues": 1.4648,
+   "log_loss_pooled_two_clues": 1.026,
+   "cases_80": 0.0,
+   "words_80": 0.0,
+   "stated_80": NaN,
+   "right_80": NaN
+  },
+  "flat prior | all clues": {
+   "log_loss_five": 1.4638,
+   "log_loss_pooled": 1.1879,
+   "log_loss_five_two_clues": 1.5084,
+   "log_loss_pooled_two_clues": 1.0531,
+   "cases_80": 963.5,
+   "words_80": 68.0,
+   "stated_80": 0.88,
+   "right_80": 0.743
+  },
+  "flat prior | strongest clue": {
+   "log_loss_five": 1.4671,
+   "log_loss_pooled": 1.1952,
+   "log_loss_five_two_clues": 1.5361,
+   "log_loss_pooled_two_clues": 1.1256,
+   "cases_80": 291.0,
+   "words_80": 36.5,
+   "stated_80": 0.839,
+   "right_80": 0.845
+  },
+  "flat prior | no clue": {
+   "log_loss_five": 1.6094,
+   "log_loss_pooled": 1.2716,
+   "log_loss_five_two_clues": 1.6094,
+   "log_loss_pooled_two_clues": 1.1652,
+   "cases_80": 0.0,
+   "words_80": 0.0,
+   "stated_80": NaN,
+   "right_80": NaN
+  },
+  "ledger form | all clues": {
+   "log_loss_five": 1.4917,
+   "log_loss_pooled": 1.2387,
+   "log_loss_five_two_clues": 1.4477,
+   "log_loss_pooled_two_clues": 1.0731,
+   "cases_80": 1112.5,
+   "words_80": 75.0,
+   "stated_80": 0.903,
+   "right_80": 0.719
+  }
+ },
+ "explicit prior: all clues minus strongest": {
+  "five classes, two or more clues": {
+   "difference": -0.0206,
+   "ci95": [
+    -0.0836,
+    0.05
+   ]
+  },
+  "five classes, every word": {
+   "difference": -0.0079,
+   "ci95": [
+    -0.0332,
+    0.0201
+   ]
+  },
+  "pooled classes, two or more clues": {
+   "difference": -0.0653,
+   "ci95": [
+    -0.1106,
+    -0.0198
+   ]
+  },
+  "pooled classes, every word": {
+   "difference": -0.0097,
+   "ci95": [
+    -0.0342,
+    0.0154
+   ]
+  },
+  "verdict": "SHOWN ON ONE LEVEL ONLY"
+ },
+ "flat prior: all clues minus strongest": {
+  "five classes, two or more clues": {
+   "difference": -0.0277,
+   "ci95": [
+    -0.0879,
+    0.0389
+   ]
+  },
+  "five classes, every word": {
+   "difference": -0.0033,
+   "ci95": [
+    -0.0282,
+    0.0237
+   ]
+  },
+  "pooled classes, two or more clues": {
+   "difference": -0.0725,
+   "ci95": [
+    -0.1177,
+    -0.0262
+   ]
+  },
+  "pooled classes, every word": {
+   "difference": -0.0073,
+   "ci95": [
+    -0.0312,
+    0.017
+   ]
+  },
+  "verdict": "SHOWN ON ONE LEVEL ONLY"
+ },
+ "repeat of Z367, five classes": {
+  "difference": -0.1337,
+  "ci95": [
+   -0.2139,
+   -0.0504
+  ]
+ },
+ "repeat of Z367, flat prior, five classes": {
+  "difference": -0.0279,
+  "ci95": [
+   -0.0827,
+   0.0282
+  ]
+ },
+ "repeat of Z367, flat prior, pooled classes": {
+  "difference": -0.0507,
+  "ci95": [
+   -0.0781,
+   -0.0233
+  ]
+ },
+ "verdict": "SHOWN ON ONE LEVEL ONLY",
+ "predictions": {
+  "P1": false,
+  "P2": false,
+  "P3": true
+ }
+}
