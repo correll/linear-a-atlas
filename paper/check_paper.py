@@ -87,6 +87,7 @@ checks["hands on long tablets: verdict word matches"] = ("LONG-TABLETS-HOLD" in 
 checks["documents outside GORILA: verdict word matches"] = ("OUTSIDE-GORILA-HOLDS" in T) == all(J("z356_result")["predictions"].values()) and f'{J("z356_documents")["corpus_documents_with_text"]:,}' == __import__("re").search(r"newcommand\{\\nDocs\}\{(.*?)\}", open(ROOT + "/paper/numbers.tex").read())[1]
 sys.path[:0] = [ROOT + "/analysis"]; import corpus_corrections as _cc; checks["typed form was tried on every document"] = J("artifact_text_format")["documents"] == len(_cc.load_lineara())
 checks["control for the documents outside GORILA: verdict word matches"] = ("OUTSIDE-POORER-FAILS" in T) == (not J("z357_result")["predictions"]["P1_outside_bring_less"])
+_kw = J("z358_result"); checks["known words left out: verdict words match, and the control run is the stored ledger"] = ("KNOWN-ONE-HOLDS" in T) == (_kw["P1"] == "HOLDS") and ("KNOWN-CLASS-FAILS" in T) == (_kw["P2"] == "FAILS") and ("KNOWN-GROUP-FAILS" in T) == (_kw["P3"] == "FAILS") and J("z358_parts/00")["ledger"] == {w: [x["label"], x["label_p"]] for w, x in J("evidence")["ledger"].items()}
 bad = [k for k, v in checks.items() if not v]
 print(f"{len(checks) - len(bad)} of {len(checks)} checks agree" + ("; mismatches: " + ", ".join(bad) if bad else ""))
 if typed: print("typed numbers without a source:", typed)

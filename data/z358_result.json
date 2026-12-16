@@ -1,0 +1,2467 @@
+{
+ "test": "Z358",
+ "known": 55,
+ "runs_95": 55,
+ "runs_other_class": 11,
+ "smallest_share": 0.9606,
+ "median_share": 1.0,
+ "own": {
+  "same_class_at_level": [
+   "A-TA-I-*301-WA-JA",
+   "DA-I-PI-TA",
+   "DI-DE-RU",
+   "I-PI-NA-MA",
+   "JA-SA-SA-RA-ME",
+   "KI-DA-RO",
+   "KU-KU-DA-RA",
+   "KU-PA₃-NU",
+   "KU-RO",
+   "KU-RU-KU",
+   "PA-I-TO",
+   "PA-JA-RE",
+   "QA-QA-RU",
+   "SA-MA-RO",
+   "SE-TO-I-JA",
+   "SI-RU-TE",
+   "SU-KI-RI-TA",
+   "TA-NA-TI",
+   "TE-JA-RE",
+   "U-NA-KA-NA-SI"
+  ],
+  "other_class_at_level": [
+   "A-RA-NA-RE",
+   "KA-SA-RU",
+   "TA-NA-TE"
+  ],
+  "below": [
+   "A-DI-KI-TE",
+   "A-DI-KI-TE-TE",
+   "A-DU",
+   "A-KA-TA",
+   "A-TA-NA",
+   "A-TI-RU",
+   "DA-I",
+   "I-DA",
+   "I-TA-JA",
+   "KA-I-RO",
+   "KA-TA-RE",
+   "KI-RA",
+   "KI-RO",
+   "KU-NI-TE",
+   "KU-PA-RI",
+   "KU-PA₃-NA-TU",
+   "KU-RA",
+   "PA-RA-NE",
+   "PA-SE-JA",
+   "PO-TO-KU-RO",
+   "QA-RA₂-WA",
+   "QA-SA-RA-KU",
+   "QA-TI-JU",
+   "QE-KU-RE",
+   "RI-RU-MA",
+   "RI-RU-MA-TI",
+   "SI-KI-RA",
+   "SI-MI-TA",
+   "TU-RU-SA",
+   "U-MI-NA-SI",
+   "WA-DU-NI-MI",
+   "WI-RA-RE-MI-TE"
+  ]
+ },
+ "P1": "HOLDS",
+ "P2": "FAILS",
+ "P3": "FAILS",
+ "single": [
+  {
+   "run": "A-DI-KI-TE",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "A-DI-KI-TE": [
+     "place",
+     null
+    ]
+   }
+  },
+  {
+   "run": "A-DI-KI-TE-TE",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "A-DI-KI-TE-TE": [
+     "place",
+     null
+    ]
+   }
+  },
+  {
+   "run": "A-DU",
+   "at_level": 127,
+   "keep": 126,
+   "share": 0.9921,
+   "lost": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.881
+     ]
+    ]
+   },
+   "other_class": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.881
+     ]
+    ]
+   },
+   "new": {
+    "RE-ZA": [
+     [
+      "name",
+      0.791
+     ],
+     [
+      "name",
+      0.816
+     ]
+    ],
+    "DU-RE-ZA-SE": [
+     [
+      "name",
+      0.771
+     ],
+     [
+      "name",
+      0.823
+     ]
+    ]
+   },
+   "left_out": {
+    "A-DU": [
+     "transaction",
+     [
+      "name",
+      0.685
+     ]
+    ]
+   }
+  },
+  {
+   "run": "A-KA-TA",
+   "at_level": 128,
+   "keep": 128,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "A-KA-TA": [
+     "person",
+     [
+      "name",
+      0.533
+     ]
+    ]
+   }
+  },
+  {
+   "run": "A-RA-NA-RE",
+   "at_level": 128,
+   "keep": 128,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {
+    "RE-ZA": [
+     [
+      "name",
+      0.791
+     ],
+     [
+      "name",
+      0.8
+     ]
+    ],
+    "*21F-*118": [
+     [
+      "name",
+      0.785
+     ],
+     [
+      "name",
+      0.802
+     ]
+    ]
+   },
+   "left_out": {
+    "A-RA-NA-RE": [
+     "person",
+     [
+      "name",
+      0.868
+     ]
+    ]
+   }
+  },
+  {
+   "run": "A-TA-I-*301-WA-JA",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "A-TA-I-*301-WA-JA": [
+     "religious",
+     [
+      "religious",
+      0.847
+     ]
+    ]
+   }
+  },
+  {
+   "run": "A-TA-NA",
+   "at_level": 128,
+   "keep": 128,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "A-TA-NA": [
+     "person",
+     [
+      "name",
+      0.533
+     ]
+    ]
+   }
+  },
+  {
+   "run": "A-TI-RU",
+   "at_level": 128,
+   "keep": 126,
+   "share": 0.9844,
+   "lost": {
+    "*28B-NU-MA-RE": [
+     [
+      "person",
+      0.832
+     ],
+     [
+      "name",
+      0.829
+     ]
+    ],
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.81
+     ]
+    ]
+   },
+   "other_class": {
+    "*28B-NU-MA-RE": [
+     [
+      "person",
+      0.832
+     ],
+     [
+      "name",
+      0.829
+     ]
+    ],
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.81
+     ]
+    ]
+   },
+   "new": {},
+   "left_out": {
+    "A-TI-RU": [
+     "person",
+     [
+      "name",
+      0.533
+     ]
+    ]
+   }
+  },
+  {
+   "run": "DA-I",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "DA-I": [
+     "transaction",
+     null
+    ]
+   }
+  },
+  {
+   "run": "DA-I-PI-TA",
+   "at_level": 127,
+   "keep": 125,
+   "share": 0.9843,
+   "lost": {
+    "A-RI-NI-TA": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.884
+     ]
+    ]
+   },
+   "other_class": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.884
+     ]
+    ]
+   },
+   "new": {},
+   "left_out": {
+    "DA-I-PI-TA": [
+     "person",
+     [
+      "person",
+      0.982
+     ]
+    ]
+   }
+  },
+  {
+   "run": "DI-DE-RU",
+   "at_level": 128,
+   "keep": 127,
+   "share": 0.9922,
+   "lost": {
+    "DA-ME": [
+     [
+      "name",
+      0.903
+     ],
+     [
+      "name",
+      0.527
+     ]
+    ]
+   },
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "DI-DE-RU": [
+     "person",
+     [
+      "person",
+      0.958
+     ]
+    ]
+   }
+  },
+  {
+   "run": "I-DA",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "I-DA": [
+     "place",
+     [
+      "religious",
+      0.423
+     ]
+    ]
+   }
+  },
+  {
+   "run": "I-PI-NA-MA",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "I-PI-NA-MA": [
+     "religious",
+     [
+      "religious",
+      0.873
+     ]
+    ]
+   }
+  },
+  {
+   "run": "I-TA-JA",
+   "at_level": 128,
+   "keep": 128,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "I-TA-JA": [
+     "person",
+     [
+      "name",
+      0.615
+     ]
+    ]
+   }
+  },
+  {
+   "run": "JA-SA-SA-RA-ME",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "JA-SA-SA-RA-ME": [
+     "religious",
+     [
+      "religious",
+      0.879
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KA-I-RO",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "KA-I-RO": [
+     "transaction",
+     [
+      "name",
+      0.658
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KA-SA-RU",
+   "at_level": 128,
+   "keep": 128,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "KA-SA-RU": [
+     "person",
+     [
+      "name",
+      0.868
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KA-TA-RE",
+   "at_level": 128,
+   "keep": 127,
+   "share": 0.9922,
+   "lost": {
+    "DA-SI-*118": [
+     [
+      "name",
+      0.878
+     ],
+     [
+      "person",
+      0.81
+     ]
+    ]
+   },
+   "other_class": {
+    "DA-SI-*118": [
+     [
+      "name",
+      0.878
+     ],
+     [
+      "person",
+      0.81
+     ]
+    ]
+   },
+   "new": {
+    "I-GRA+PA": [
+     [
+      "name",
+      0.766
+     ],
+     [
+      "name",
+      0.804
+     ]
+    ]
+   },
+   "left_out": {
+    "KA-TA-RE": [
+     "person",
+     [
+      "name",
+      0.533
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KI-DA-RO",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "KI-DA-RO": [
+     "person",
+     [
+      "person",
+      0.984
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KI-RA",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "KI-RA": [
+     "transaction",
+     [
+      "name",
+      0.571
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KI-RO",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "KI-RO": [
+     "transaction",
+     [
+      "place",
+      0.202
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KU-KU-DA-RA",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "KU-KU-DA-RA": [
+     "person",
+     [
+      "person",
+      0.903
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KU-NI-TE",
+   "at_level": 128,
+   "keep": 127,
+   "share": 0.9922,
+   "lost": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.886
+     ]
+    ]
+   },
+   "other_class": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.886
+     ]
+    ]
+   },
+   "new": {},
+   "left_out": {
+    "KU-NI-TE": [
+     "person",
+     [
+      "name",
+      0.533
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KU-PA-RI",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "KU-PA-RI": [
+     "place",
+     [
+      "name",
+      0.533
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KU-PA₃-NA-TU",
+   "at_level": 128,
+   "keep": 128,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "KU-PA₃-NA-TU": [
+     "person",
+     [
+      "name",
+      0.658
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KU-PA₃-NU",
+   "at_level": 127,
+   "keep": 125,
+   "share": 0.9843,
+   "lost": {
+    "SI-DA-RE": [
+     [
+      "person",
+      0.959
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "JA-MI-DA-RE": [
+     [
+      "person",
+      0.959
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ]
+   },
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "KU-PA₃-NU": [
+     "person",
+     [
+      "person",
+      0.978
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KU-RA",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {
+    "RE-ZA": [
+     [
+      "name",
+      0.791
+     ],
+     [
+      "name",
+      0.803
+     ]
+    ],
+    "DU-RE-ZA-SE": [
+     [
+      "name",
+      0.771
+     ],
+     [
+      "name",
+      0.8
+     ]
+    ]
+   },
+   "left_out": {
+    "KU-RA": [
+     "transaction",
+     [
+      "name",
+      0.494
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KU-RO",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "KU-RO": [
+     "transaction",
+     [
+      "transaction",
+      0.984
+     ]
+    ]
+   }
+  },
+  {
+   "run": "KU-RU-KU",
+   "at_level": 127,
+   "keep": 122,
+   "share": 0.9606,
+   "lost": {
+    "PI-TA-KE-SI": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "JA-RE-MI": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "DI-KI-SE": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "QE-SU-PU": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "A-TU": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ]
+   },
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "KU-RU-KU": [
+     "person",
+     [
+      "person",
+      0.842
+     ]
+    ]
+   }
+  },
+  {
+   "run": "PA-I-TO",
+   "at_level": 127,
+   "keep": 126,
+   "share": 0.9921,
+   "lost": {
+    "DA-ME": [
+     [
+      "name",
+      0.903
+     ],
+     [
+      "name",
+      0.578
+     ]
+    ]
+   },
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "PA-I-TO": [
+     "place",
+     [
+      "place",
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "run": "PA-JA-RE",
+   "at_level": 127,
+   "keep": 126,
+   "share": 0.9921,
+   "lost": {
+    "U-*49": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ]
+   },
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "PA-JA-RE": [
+     "person",
+     [
+      "person",
+      0.999
+     ]
+    ]
+   }
+  },
+  {
+   "run": "PA-RA-NE",
+   "at_level": 128,
+   "keep": 127,
+   "share": 0.9922,
+   "lost": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.886
+     ]
+    ]
+   },
+   "other_class": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.886
+     ]
+    ]
+   },
+   "new": {},
+   "left_out": {
+    "PA-RA-NE": [
+     "person",
+     [
+      "name",
+      0.615
+     ]
+    ]
+   }
+  },
+  {
+   "run": "PA-SE-JA",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "PA-SE-JA": [
+     "place",
+     [
+      "transaction",
+      0.56
+     ]
+    ]
+   }
+  },
+  {
+   "run": "PO-TO-KU-RO",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "PO-TO-KU-RO": [
+     "transaction",
+     [
+      "name",
+      0.494
+     ]
+    ]
+   }
+  },
+  {
+   "run": "QA-QA-RU",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {
+    "DI-NA": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ],
+    "QE-RA₂-JA": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ],
+    "MU-RU": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ],
+    "SI-TU-RA₂-RE": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ]
+   },
+   "new": {
+    "DI-NA": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ],
+    "QE-RA₂-JA": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ],
+    "MU-RU": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ],
+    "SI-TU-RA₂-RE": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ]
+   },
+   "left_out": {
+    "QA-QA-RU": [
+     "person",
+     [
+      "person",
+      0.831
+     ]
+    ]
+   }
+  },
+  {
+   "run": "QA-RA₂-WA",
+   "at_level": 128,
+   "keep": 128,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "QA-RA₂-WA": [
+     "person",
+     [
+      "name",
+      0.658
+     ]
+    ]
+   }
+  },
+  {
+   "run": "QA-SA-RA-KU",
+   "at_level": 128,
+   "keep": 128,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "QA-SA-RA-KU": [
+     "person",
+     null
+    ]
+   }
+  },
+  {
+   "run": "QA-TI-JU",
+   "at_level": 128,
+   "keep": 127,
+   "share": 0.9922,
+   "lost": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.886
+     ]
+    ]
+   },
+   "other_class": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.886
+     ]
+    ]
+   },
+   "new": {},
+   "left_out": {
+    "QA-TI-JU": [
+     "person",
+     [
+      "name",
+      0.533
+     ]
+    ]
+   }
+  },
+  {
+   "run": "QE-KU-RE",
+   "at_level": 128,
+   "keep": 128,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "QE-KU-RE": [
+     "person",
+     null
+    ]
+   }
+  },
+  {
+   "run": "RI-RU-MA",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "RI-RU-MA": [
+     "place",
+     [
+      "name",
+      0.658
+     ]
+    ]
+   }
+  },
+  {
+   "run": "RI-RU-MA-TI",
+   "at_level": 128,
+   "keep": 128,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "RI-RU-MA-TI": [
+     "person",
+     null
+    ]
+   }
+  },
+  {
+   "run": "SA-MA-RO",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "SA-MA-RO": [
+     "person",
+     [
+      "person",
+      0.959
+     ]
+    ]
+   }
+  },
+  {
+   "run": "SE-TO-I-JA",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {
+    "DU-RE-ZA-SE": [
+     [
+      "name",
+      0.771
+     ],
+     [
+      "name",
+      0.804
+     ]
+    ]
+   },
+   "left_out": {
+    "SE-TO-I-JA": [
+     "place",
+     [
+      "place",
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "run": "SI-KI-RA",
+   "at_level": 128,
+   "keep": 126,
+   "share": 0.9844,
+   "lost": {
+    "JE-DI": [
+     [
+      "name",
+      0.856
+     ],
+     [
+      "name",
+      0.753
+     ]
+    ],
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.886
+     ]
+    ]
+   },
+   "other_class": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.886
+     ]
+    ]
+   },
+   "new": {},
+   "left_out": {
+    "SI-KI-RA": [
+     "person",
+     [
+      "name",
+      0.533
+     ]
+    ]
+   }
+  },
+  {
+   "run": "SI-MI-TA",
+   "at_level": 128,
+   "keep": 125,
+   "share": 0.9766,
+   "lost": {
+    "*323-*317": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "PI-TA-RA": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "*323-*344": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ]
+   },
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "SI-MI-TA": [
+     "person",
+     [
+      "name",
+      0.494
+     ]
+    ]
+   }
+  },
+  {
+   "run": "SI-RU-TE",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "SI-RU-TE": [
+     "religious",
+     [
+      "religious",
+      0.857
+     ]
+    ]
+   }
+  },
+  {
+   "run": "SU-KI-RI-TA",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "SU-KI-RI-TA": [
+     "place",
+     [
+      "place",
+      0.981
+     ]
+    ]
+   }
+  },
+  {
+   "run": "TA-NA-TE",
+   "at_level": 128,
+   "keep": 128,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "TA-NA-TE": [
+     "person",
+     [
+      "name",
+      0.868
+     ]
+    ]
+   }
+  },
+  {
+   "run": "TA-NA-TI",
+   "at_level": 127,
+   "keep": 126,
+   "share": 0.9921,
+   "lost": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.886
+     ]
+    ]
+   },
+   "other_class": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.886
+     ]
+    ]
+   },
+   "new": {},
+   "left_out": {
+    "TA-NA-TI": [
+     "person",
+     [
+      "person",
+      0.998
+     ]
+    ]
+   }
+  },
+  {
+   "run": "TE-JA-RE",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "TE-JA-RE": [
+     "person",
+     [
+      "person",
+      0.903
+     ]
+    ]
+   }
+  },
+  {
+   "run": "TU-RU-SA",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {
+    "DU-RE-ZA-SE": [
+     [
+      "name",
+      0.771
+     ],
+     [
+      "name",
+      0.804
+     ]
+    ]
+   },
+   "left_out": {
+    "TU-RU-SA": [
+     "place",
+     [
+      "religious",
+      0.625
+     ]
+    ]
+   }
+  },
+  {
+   "run": "U-MI-NA-SI",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {
+    "RE-ZA": [
+     [
+      "name",
+      0.791
+     ],
+     [
+      "name",
+      0.809
+     ]
+    ]
+   },
+   "left_out": {
+    "U-MI-NA-SI": [
+     "transaction",
+     null
+    ]
+   }
+  },
+  {
+   "run": "U-NA-KA-NA-SI",
+   "at_level": 127,
+   "keep": 127,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "U-NA-KA-NA-SI": [
+     "religious",
+     [
+      "religious",
+      0.819
+     ]
+    ]
+   }
+  },
+  {
+   "run": "WA-DU-NI-MI",
+   "at_level": 127,
+   "keep": 123,
+   "share": 0.9685,
+   "lost": {
+    "ME-ZA": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "KI-RE-TA₂": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "QE-KA": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "RE-DI-SE": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ]
+   },
+   "other_class": {
+    "DI-NA": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ],
+    "QE-RA₂-JA": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ],
+    "MU-RU": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ],
+    "SI-TU-RA₂-RE": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ]
+   },
+   "new": {
+    "DI-NA": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ],
+    "QE-RA₂-JA": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ],
+    "MU-RU": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ],
+    "SI-TU-RA₂-RE": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "person",
+      0.833
+     ]
+    ]
+   },
+   "left_out": {
+    "WA-DU-NI-MI": [
+     "person",
+     [
+      "name",
+      0.731
+     ]
+    ]
+   }
+  },
+  {
+   "run": "WI-RA-RE-MI-TE",
+   "at_level": 128,
+   "keep": 128,
+   "share": 1.0,
+   "lost": {},
+   "other_class": {},
+   "new": {},
+   "left_out": {
+    "WI-RA-RE-MI-TE": [
+     "person",
+     null
+    ]
+   }
+  }
+ ],
+ "groups": [
+  {
+   "run": "PLACES",
+   "at_level": 120,
+   "keep": 117,
+   "share": 0.975,
+   "lost": {
+    "JE-DI": [
+     [
+      "name",
+      0.856
+     ],
+     [
+      "name",
+      0.619
+     ]
+    ],
+    "SA-RA₂": [
+     [
+      "name",
+      0.905
+     ],
+     [
+      "name",
+      0.714
+     ]
+    ],
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.877
+     ]
+    ]
+   },
+   "other_class": {
+    "SI-PI-KI": [
+     [
+      "person",
+      0.809
+     ],
+     [
+      "name",
+      0.877
+     ]
+    ]
+   },
+   "new": {
+    "A-NA-TI-*301-WA-JA": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "SA-RA-ME": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "JA-SA-SA-RA": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "U-NA-RU-KA-NA-SI": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "JA-SA-SA-RA-MA": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "I-JA": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "KA-SI-A-TE": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "KE-SI-TE": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "I-DA-A": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "DA-MA-TE": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "QE-SI-TE": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "A-SA-SA-RA": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "JA-SA-U-NA-KA-NA-SI": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "I-PI-NA-MI-NA": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "A-TA-I-*301-WA-E": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "U-NA-RU-KA-NA-TI": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "U-NA-RU-KA-JA-SI": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "JA-JA": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "U-NA-KA": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "I-DA-MI": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "MA-RU-A": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "A-TA-I-*301-DE-KA": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "JA-TA-I-*301-U-JA": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "I-DA-MA-TE": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ],
+    "MI-DA-MA-RA₂": [
+     [
+      "religious",
+      0.556
+     ],
+     [
+      "religious",
+      0.99
+     ]
+    ]
+   },
+   "left_out": {
+    "A-DI-KI-TE": [
+     "place",
+     null
+    ],
+    "A-DI-KI-TE-TE": [
+     "place",
+     null
+    ],
+    "I-DA": [
+     "place",
+     [
+      "religious",
+      0.362
+     ]
+    ],
+    "KU-PA-RI": [
+     "place",
+     [
+      "name",
+      0.533
+     ]
+    ],
+    "PA-SE-JA": [
+     "place",
+     [
+      "name",
+      0.536
+     ]
+    ],
+    "RI-RU-MA": [
+     "place",
+     [
+      "name",
+      0.658
+     ]
+    ],
+    "SE-TO-I-JA": [
+     "place",
+     [
+      "place",
+      0.9
+     ]
+    ],
+    "TU-RU-SA": [
+     "place",
+     [
+      "religious",
+      0.99
+     ]
+    ]
+   }
+  },
+  {
+   "run": "LATER",
+   "at_level": 122,
+   "keep": 102,
+   "share": 0.8361,
+   "lost": {
+    "MA-DI": [
+     [
+      "person",
+      0.899
+     ],
+     [
+      "name",
+      0.958
+     ]
+    ],
+    "ME-ZA": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "SI-DA-RE": [
+     [
+      "person",
+      0.959
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "KI-RE-TA₂": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "QE-KA": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "RE-DI-SE": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "*323-*317": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "PI-TA-RA": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "*323-*344": [
+     [
+      "person",
+      0.894
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "U-SU": [
+     [
+      "person",
+      0.903
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "MI-TU": [
+     [
+      "person",
+      0.903
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "KU-RA-MU": [
+     [
+      "person",
+      0.903
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "TU-JU-MA": [
+     [
+      "person",
+      0.903
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "U-DI-MI": [
+     [
+      "person",
+      0.903
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "MI-RU-TA-RA-RE": [
+     [
+      "person",
+      0.903
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "NA-DA-RE": [
+     [
+      "person",
+      0.903
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "KO-SA-I-TI": [
+     [
+      "person",
+      0.903
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "DA-MI-NU": [
+     [
+      "person",
+      0.903
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "DA-NE-KU-TI": [
+     [
+      "person",
+      0.903
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "JA-MI-DA-RE": [
+     [
+      "person",
+      0.959
+     ],
+     [
+      "name",
+      0.731
+     ]
+    ]
+   },
+   "other_class": {
+    "MA-DI": [
+     [
+      "person",
+      0.899
+     ],
+     [
+      "name",
+      0.958
+     ]
+    ],
+    "TA-TI": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "place",
+      0.833
+     ]
+    ],
+    "KA-NU-TI": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "place",
+      0.833
+     ]
+    ],
+    "NA-TI": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "place",
+      0.833
+     ]
+    ],
+    "MA-RU": [
+     [
+      "name",
+      0.699
+     ],
+     [
+      "other",
+      0.908
+     ]
+    ]
+   },
+   "new": {
+    "TA-TI": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "place",
+      0.833
+     ]
+    ],
+    "KA-NU-TI": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "place",
+      0.833
+     ]
+    ],
+    "NA-TI": [
+     [
+      "name",
+      0.658
+     ],
+     [
+      "place",
+      0.833
+     ]
+    ],
+    "MA-RU": [
+     [
+      "name",
+      0.699
+     ],
+     [
+      "other",
+      0.908
+     ]
+    ]
+   },
+   "left_out": {
+    "KI-DA-RO": [
+     "person",
+     [
+      "person",
+      0.882
+     ]
+    ],
+    "KU-KU-DA-RA": [
+     "person",
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "KU-PA₃-NA-TU": [
+     "person",
+     [
+      "name",
+      0.494
+     ]
+    ],
+    "KU-PA₃-NU": [
+     "person",
+     [
+      "person",
+      0.978
+     ]
+    ],
+    "QA-RA₂-WA": [
+     "person",
+     [
+      "name",
+      0.658
+     ]
+    ],
+    "QA-SA-RA-KU": [
+     "person",
+     null
+    ],
+    "QE-KU-RE": [
+     "person",
+     null
+    ],
+    "RI-RU-MA-TI": [
+     "person",
+     null
+    ],
+    "SA-MA-RO": [
+     "person",
+     [
+      "person",
+      0.894
+     ]
+    ],
+    "SI-MI-TA": [
+     "person",
+     [
+      "name",
+      0.494
+     ]
+    ],
+    "TE-JA-RE": [
+     "person",
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "WA-DU-NI-MI": [
+     "person",
+     [
+      "name",
+      0.731
+     ]
+    ],
+    "WI-RA-RE-MI-TE": [
+     "person",
+     null
+    ]
+   }
+  }
+ ]
+}
