@@ -30,7 +30,7 @@ def run(arm):
     return T
 ARMS = ("random mix", "Linear A's mix", "Linear A's mix, certain"); R = {a: run(a) for a in ARMS}
 if DRY: print({a: {str(c): (sum(len(v) for v in R[a][c + ("person",)].values()), len(R[a][c + ("person",)])) for c in cellA} for a in ARMS}); sys.exit()
-N = sum(cellA.values()); stated = sum(cellA[c] * rateA[c] for c in cellA) / N; out = dict(test="Z365", draws=DRAWS, linear_a_known_in_lists=dict(mixA), drawn_with_linear_a_mix=size, person_rows=N, stated=round(stated, 4), arms={})
+N = sum(cellA.values()); stated = sum(cellA[c] * rateA[c] for c in cellA) / N; out = dict(test="Z365", draws=DRAWS, linear_a_known_in_lists=dict(mixA), drawn_with_linear_a_mix=size, linear_b_key_in_lists=dict(have), person_rows=N, stated=round(stated, 4), arms={})
 for a, T in R.items():
     words = sorted({w for c in cellA for w in T[c + ("person",)]}); ix = {w: i for i, w in enumerate(words)}; S = {c: np.zeros((2, len(words))) for c in cellA}
     for c in cellA:

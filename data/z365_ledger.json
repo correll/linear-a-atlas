@@ -1,0 +1,117 @@
+{
+ "note": "the ledger of Linear A with the list votes for 'person' at the rates of Z365; sensitivity run, the stored ledger is unchanged",
+ "person_share": {
+  "random mix": 0.454,
+  "Linear A's mix": 0.306,
+  "Linear A's mix, certain": 0.382
+ },
+ "now": {
+  "words": 128,
+  "labels": {
+   "transaction": 9,
+   "person": 59,
+   "name": 20,
+   "other": 25,
+   "place": 10,
+   "religious": 5
+  }
+ },
+ "runs": {
+  "as drawn": {
+   "mean_rate_person": 0.3201,
+   "mean_rate_name": 0.6239,
+   "words": 129,
+   "labels": {
+    "transaction": 9,
+    "person": 56,
+    "name": 24,
+    "other": 25,
+    "place": 10,
+    "religious": 5
+   },
+   "left": 1,
+   "joined": 2,
+   "persons_kept": 56
+  },
+  "as drawn, lower of the two rates": {
+   "mean_rate_person": 0.3201,
+   "mean_rate_name": 0.6239,
+   "words": 127,
+   "labels": {
+    "transaction": 9,
+    "person": 56,
+    "name": 22,
+    "other": 25,
+    "place": 10,
+    "religious": 5
+   },
+   "left": 1,
+   "joined": 0,
+   "persons_kept": 56
+  },
+  "at the person share of the random draws": {
+   "mean_rate_person": 0.4197,
+   "mean_rate_name": 0.6746,
+   "words": 129,
+   "labels": {
+    "transaction": 9,
+    "person": 56,
+    "name": 24,
+    "other": 25,
+    "place": 10,
+    "religious": 5
+   },
+   "left": 1,
+   "joined": 2,
+   "persons_kept": 56
+  },
+  "at the person share of the random draws, lower of the two rates": {
+   "mean_rate_person": 0.4197,
+   "mean_rate_name": 0.6746,
+   "words": 127,
+   "labels": {
+    "transaction": 9,
+    "person": 56,
+    "name": 22,
+    "other": 25,
+    "place": 10,
+    "religious": 5
+   },
+   "left": 1,
+   "joined": 0,
+   "persons_kept": 56
+  },
+  "random draws, votes for person": {
+   "mean_rate_person": 0.4913,
+   "mean_rate_name": 0.7266,
+   "words": 129,
+   "labels": {
+    "transaction": 9,
+    "person": 57,
+    "name": 23,
+    "other": 25,
+    "place": 10,
+    "religious": 5
+   },
+   "left": 0,
+   "joined": 1,
+   "persons_kept": 57
+  },
+  "random draws, votes for person, lower of the two rates": {
+   "mean_rate_person": 0.4913,
+   "mean_rate_name": 0.7266,
+   "words": 128,
+   "labels": {
+    "transaction": 9,
+    "person": 57,
+    "name": 22,
+    "other": 25,
+    "place": 10,
+    "religious": 5
+   },
+   "left": 0,
+   "joined": 0,
+   "persons_kept": 57
+  }
+ }
+}

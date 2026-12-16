@@ -101,6 +101,8 @@ def _kinds():   # Section 3.1 from the records, by the definitions printed in Ma
     return out
 checks["document kinds recomputed from the records by the printed rule"] = _kinds() == [re.search(r"\\newcommand\{\\" + k + r"\}\{(.*?)\}", open(ROOT + "/paper/numbers.tex").read())[1] for k in ("findPyBase", "findPyWith", "findKnBase", "findKnWith", "handPyBase", "handPyWith", "handKnBase", "handKnWith")]
 _r6 = J("z364_result"); checks["stronger reader of the signs: verdict word matches"] = ("STRONGER-READER-HOLDS" in T) == all(_r6["predictions"].values())
+_r7 = J("z365_result"); _c7 = _r7["arms"]["Linear A's mix"]; _x7 = _c7["cells"].values(); _U7 = {r["word"] for r in J("evidence")["rows"] if r["factor"] == "unit list"}; _l7 = collections.Counter((("in" if r["word"] in _U7 else "out") + " | " + r["value"], r["rate_used"]) for r in J("evidence")["rows"] if r["factor"] == "list" and r["kind"] == "person")
+checks["list votes for 'person': cells from the ledger, means and verdict recomputed"] = {(k, v["stated"]): v["linear_a_rows"] for k, v in _c7["cells"].items()} == dict(_l7) and abs(sum(v["linear_a_rows"] * v["right"] for v in _x7) / sum(v["linear_a_rows"] for v in _x7) - _c7["right"]) < 2e-4 and abs(sum(v["linear_a_rows"] * v["stated"] for v in _x7) / sum(v["linear_a_rows"] for v in _x7) - _r7["stated"]) < 2e-4 and ("LIST-PERSON-OVERSTATED" in T) == (_c7["right_95"][1] < _r7["stated"])
 checks["lexicon matches: verdict word in the text"] = "LEXICON-MATCHES-ASSUMED" in T
 def _seal_agreement(P):   # the rule of Materials and methods, "Agreement", counted pair by pair
     import itertools as _it; n = {True: [0, 0], False: [0, 0]}
