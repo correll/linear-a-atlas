@@ -28,7 +28,7 @@ rows = collections.defaultdict(lambda: [0, 0])
 for s in range(30):
     known = KN_.noisy(dict(random.Random(s).sample(sorted(GM.items()), 42)), GM, s) if NOISY else dict(random.Random(s).sample(sorted(GM.items()), 42)); near = propagate("damos", keep, known)
     for w in GT:
-        if w in known or not near.get(w): continue
+        if w in KN_.drawn(known) or not near.get(w): continue
         top, st = strength(near[w]); rows[st][0] += top == GT[w]; rows[st][1] += 1
 out["Linear B, 42 known neighbours (30 draws)"] = {k: dict(words=n, accuracy=round(r / n, 3)) for k, (r, n) in sorted(rows.items())}
 sys.path.insert(0, os.path.join(HERE, "co")); from anchors import anchors

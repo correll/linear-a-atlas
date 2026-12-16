@@ -25,7 +25,7 @@ for s in range(200):
         if old and old[1] == st and old[0] == top: continue
         add(("inside" if w in il else "outside") + " | round 2 " + ("new: " if not old else "raised: ") + st, top == K[w], w)
     for w in il:
-        if w in K and w not in anc and w not in r1: add("unit list, no list vote | person, title or place", GOLD[w] in ("person", "title", "place"), w)
+        if w in K and w not in KN_.drawn(anc) and w not in r1: add("unit list, no list vote | person, title or place", GOLD[w] in ("person", "title", "place"), w)
 out = {k: dict(cases=n, words=len(W[k]), share=round(a / n, 3)) for k, (a, n) in sorted(C.items())}
 for k, v in out.items(): print(k, v)
 a = out.get("outside | round 2 raised: 3+ votes, unanimous", {}).get("share", 0); b = out.get("unit list, no list vote | person, title or place", {}).get("share", 0)

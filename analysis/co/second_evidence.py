@@ -17,14 +17,14 @@ def strength(L):
     c = collections.Counter(L); top, v = c.most_common(1)[0]
     return top, ("1 vote" if v == 1 else "2 votes" if v == 2 else "3+ votes") + (", unanimous" if v == len(L) else ", mixed")
 def two_rounds(D, anc, H):
-    N1 = LR.neigh(D, anc); r1 = {}
+    N1 = LR.neigh(D, anc); r1 = {}; skip = getattr(anc, "drawn", None) or anc
     for w, L in N1.items():
-        if w in anc: continue
+        if w in skip: continue
         top, st = strength(L); r1[w] = (top, st, H.get(st, .5))
-    voters = dict(anc); voters.update({w: t for w, (t, st, h) in r1.items() if h >= .8})
+    voters = dict(anc); voters.update({w: t for w, (t, st, h) in r1.items() if h >= .8 and w not in anc})
     N2 = LR.neigh(D, voters); r2 = {}
     for w, L in N2.items():
-        if w in anc: continue
+        if w in skip: continue
         top, st = strength(L); r2[w] = (top, st)
     return r1, r2
 def variants(words):

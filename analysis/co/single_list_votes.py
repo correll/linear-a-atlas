@@ -19,7 +19,7 @@ for s in range(NDRAW):
     anc = {w: K[w] for w in random.Random(s).sample(present, 55)}; anc = KN_.noisy(anc, {w: K[w] for w in present}, s, also_person=()) if NOISY else anc
     for E in D:
         for i, w in enumerate(E):
-            if w not in K or w in anc: continue
+            if w not in K or w in KN_.drawn(anc): continue
             L = [anc[v] for j, v in enumerate(E) if j != i and v != w and v in anc and anc[v] != "transaction"]
             if not L: continue
             top, st = strength(L); grp = "name" if K[w] in NAME else "non-name"
