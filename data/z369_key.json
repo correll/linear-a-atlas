@@ -1,0 +1,16 @@
+{
+ "test": "Z369",
+ "date": "2026-12-16",
+ "question": "Does it help to know whether a word opens its entry (stands first on the document or after something that is not a word) or follows another word?",
+ "why": "On Linear B the labels at 0.8 that are wrong are nearly all adjectives, goods words and words for amounts labelled 'name'. The clues of the ledger read what follows a word; none reads what stands before it. A name opens an entry, a qualifier follows a word.",
+ "known_before": "The list of wrong words (Z331 and an exploratory count on the cuts of Z367). The idea comes from that list, so the key words are not new to it; the cuts are. The feature has not been compared with any class; the dry run printed its frequencies on both scripts.",
+ "design": "200 further cuts of Linear B (seeds 36900 to 37099, otherwise as Z331), 40 halvings of the key words (seed 369). The state of a word in the cut corpus: always, sometimes or never opens. (A) the state as a sixth factor in the form of Z367 (same 4 pseudo-words), against the five factors. (B) the labels at 0.8 of the ledger's form, with its stored rates and with rates from the other half, for words that open an entry at least once against words that never do.",
+ "measure": "(A) log loss of the five classes, with minus without the factor, explicit prior; pooled classes and flat prior beside it. (B) difference of the shares right; 95% intervals over 10,000 resamples of words.",
+ "rule": "(A) PASSES if the interval lies below 0. (B) PASSES if, with both sets of rates, the interval of the difference lies above 0 and the labels of words that open an entry are right at least 0.8 of the time; SEPARATES, LINE NOT REACHED if only the first holds; else FAILS.",
+ "predictions": {
+  "P1": "(A) passes.",
+  "P2": "(B) separates.",
+  "P3": "The line of 0.8 is not reached with both sets of rates."
+ },
+ "use": "Reported in Section 4.3 whatever the outcome. If (B) passes or separates, the words of Linear A at 80% that never open an entry are named as less certain. The ledger is not changed by this test."
+}
