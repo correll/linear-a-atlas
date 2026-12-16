@@ -1322,3 +1322,4 @@
 - 16 Dec: independent referee, twelve points confirmed and fixed; main one: a gain of the product over the strongest clue is not established on pooled classes (Z331's second half had not been printed).
 - 16 Dec: no independent Linear B test of product against strongest clue exists (2 new key words at other sites); bound, words needed and the Linear A ledger with the strongest clue only (73 at 80%, no person) in 4.1.
 - 16 Dec: paper reordered: failed single gates to 4.2, hand and findspot together (4.5, 4.6), table of gates and second update model to appendices.
+- 16 Dec: 22 lists and the site's generator refreshed to the present ledger; four findings and the site's 'how sure' text corrected (local; not pushed).

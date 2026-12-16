@@ -1,89 +1,39 @@
 {
- "rows_compared": 97,
- "agreement": 0.742,
- "shuffled": 0.344,
+ "rows_compared": 79,
+ "agreement": 0.848,
+ "shuffled": 0.354,
  "p": 0.0,
  "by_source": {
-  "Younger": "44 of 57",
-  "Davis and Valério 2020": "4 of 5",
-  "Salgarella 2024 (Element)": "5 of 5",
+  "Younger": "43 of 47",
   "Gordon 1957": "2 of 4",
-  "S. Davis 1959": "0 of 4",
   "Younger 2024": "4 of 4",
   "Thomas 2020": "4 of 4",
+  "Davis and Valério 2020": "4 of 4",
+  "Salgarella 2024 (Element)": "4 of 4",
   "Gordon 1966": "1 of 2",
-  "Uchitel 2007": "2 of 2",
-  "Davis 2026": "2 of 2",
+  "S. Davis 1959": "0 of 2",
   "Pope 1958": "0 of 1",
+  "Uchitel 2007": "1 of 1",
   "Schrijver 2014": "1 of 1",
   "Facchetti 1999": "0 of 1",
-  "Evans 1921": "0 of 1",
   "Valerio 2007": "1 of 1",
   "Neumann 1960": "0 of 1",
   "Valério 2008": "1 of 1",
-  "Salgarella 2025": "1 of 1"
+  "Davis 2026": "1 of 1"
  },
  "by_kind": {
-  "person": "35 of 37",
-  "transaction": "12 of 24",
-  "place": "10 of 11",
-  "religious": "15 of 17",
-  "other": "0 of 8"
+  "person": "33 of 35",
+  "transaction": "12 of 16",
+  "place": "7 of 8",
+  "religious": "15 of 15",
+  "other": "0 of 5"
  },
  "disagreements": [
-  {
-   "word": "KI-RE-ZA",
-   "proposed": "transaction",
-   "store": "name",
-   "p": 0.78,
-   "source": "Younger",
-   "basis": "internal",
-   "factors": [
-    "usage (Linear A-shrunk)"
-   ],
-   "ok": false
-  },
-  {
-   "word": "KI-RI-SI",
-   "proposed": "transaction",
-   "store": "name",
-   "p": 0.78,
-   "source": "Younger",
-   "basis": "internal",
-   "factors": [
-    "usage (Linear A-shrunk)"
-   ],
-   "ok": false
-  },
-  {
-   "word": "KI-RU",
-   "proposed": "transaction",
-   "store": "name",
-   "p": 0.78,
-   "source": "Younger",
-   "basis": "internal",
-   "factors": [
-    "usage (Linear A-shrunk)"
-   ],
-   "ok": false
-  },
-  {
-   "word": "KO-RU",
-   "proposed": "transaction",
-   "store": "name",
-   "p": 0.78,
-   "source": "Younger",
-   "basis": "internal",
-   "factors": [
-    "usage (Linear A-shrunk)"
-   ],
-   "ok": false
-  },
   {
    "word": "DA-MI-NU",
    "proposed": "transaction",
    "store": "person",
-   "p": 0.96,
+   "p": 0.9,
    "source": "Younger",
    "basis": "internal",
    "factors": [
@@ -93,46 +43,10 @@
    "ok": false
   },
   {
-   "word": "MA-SI-DU",
-   "proposed": "transaction",
-   "store": "name",
-   "p": 0.78,
-   "source": "Younger",
-   "basis": "internal",
-   "factors": [
-    "usage (Linear A-shrunk)"
-   ],
-   "ok": false
-  },
-  {
-   "word": "SI-DA-TE",
-   "proposed": "transaction",
-   "store": "name",
-   "p": 0.78,
-   "source": "Younger",
-   "basis": "internal",
-   "factors": [
-    "usage (Linear A-shrunk)"
-   ],
-   "ok": false
-  },
-  {
    "word": "JE-DI",
    "proposed": "transaction",
    "store": "name",
-   "p": 0.95,
-   "source": "Younger",
-   "basis": "internal",
-   "factors": [
-    "list"
-   ],
-   "ok": false
-  },
-  {
-   "word": "U-*34-SI",
-   "proposed": "transaction",
-   "store": "name",
-   "p": 0.69,
+   "p": 0.86,
    "source": "Younger",
    "basis": "internal",
    "factors": [
@@ -153,22 +67,10 @@
    "ok": false
   },
   {
-   "word": "TA-NA-I-*301-U-TI-NU",
-   "proposed": "religious",
-   "store": "name",
-   "p": 0.78,
-   "source": "Younger",
-   "basis": "findspot",
-   "factors": [
-    "usage (Linear A-shrunk)"
-   ],
-   "ok": false
-  },
-  {
    "word": "KI-KI-NA",
    "proposed": "other",
    "store": "name",
-   "p": 0.94,
+   "p": 0.65,
    "source": "Younger",
    "basis": "internal",
    "factors": [
@@ -177,26 +79,13 @@
    "ok": false
   },
   {
-   "word": "SA-SA-ME",
-   "proposed": "other",
-   "store": "name",
-   "p": 0.78,
-   "source": "Younger",
-   "basis": "external",
-   "factors": [
-    "usage (Linear A-shrunk)"
-   ],
-   "ok": false
-  },
-  {
    "word": "KA-PA",
    "proposed": "transaction",
    "store": "name",
-   "p": 0.81,
+   "p": 0.59,
    "source": "Gordon 1957",
    "basis": "external",
    "factors": [
-    "frequency",
     "list"
    ],
    "ok": false
@@ -205,7 +94,7 @@
    "word": "KU-NI-SU",
    "proposed": "other",
    "store": "name",
-   "p": 0.97,
+   "p": 0.69,
    "source": "Gordon 1966",
    "basis": "external",
    "factors": [
@@ -217,7 +106,7 @@
    "word": "MU-RU",
    "proposed": "transaction",
    "store": "name",
-   "p": 0.85,
+   "p": 0.66,
    "source": "Gordon 1957",
    "basis": "external",
    "factors": [
@@ -229,7 +118,7 @@
    "word": "DA-ME",
    "proposed": "other",
    "store": "name",
-   "p": 0.99,
+   "p": 0.9,
    "source": "S. Davis 1959",
    "basis": "external",
    "factors": [
@@ -241,35 +130,11 @@
    "word": "U-TI",
    "proposed": "other",
    "store": "person",
-   "p": 0.84,
+   "p": 0.59,
    "source": "S. Davis 1959",
    "basis": "external",
    "factors": [
     "list"
-   ],
-   "ok": false
-  },
-  {
-   "word": "QE-RA₂-U",
-   "proposed": "other",
-   "store": "name",
-   "p": 0.76,
-   "source": "S. Davis 1959",
-   "basis": "external",
-   "factors": [
-    "list"
-   ],
-   "ok": false
-  },
-  {
-   "word": "SA-SA-ME",
-   "proposed": "other",
-   "store": "name",
-   "p": 0.78,
-   "source": "S. Davis 1959",
-   "basis": "external",
-   "factors": [
-    "usage (Linear A-shrunk)"
    ],
    "ok": false
   },
@@ -277,7 +142,7 @@
    "word": "A-DU",
    "proposed": "person",
    "store": "transaction",
-   "p": 0.91,
+   "p": 0.9,
    "source": "Pope 1958",
    "basis": "external",
    "factors": [
@@ -289,7 +154,7 @@
    "word": "KI-RO",
    "proposed": "person",
    "store": "transaction",
-   "p": 0.91,
+   "p": 0.9,
    "source": "Facchetti 1999",
    "basis": "external",
    "factors": [
@@ -298,38 +163,14 @@
    "ok": false
   },
   {
-   "word": "A-SA-SA-RA-ME",
-   "proposed": "religious",
-   "store": "name",
-   "p": 0.78,
-   "source": "Evans 1921",
-   "basis": "findspot",
-   "factors": [
-    "usage (Linear A-shrunk)"
-   ],
-   "ok": false
-  },
-  {
    "word": "KI-KI-NA",
    "proposed": "other",
    "store": "name",
-   "p": 0.94,
+   "p": 0.65,
    "source": "Neumann 1960",
    "basis": "external",
    "factors": [
     "list"
-   ],
-   "ok": false
-  },
-  {
-   "word": "*21F-TU-NE",
-   "proposed": "transaction",
-   "store": "name",
-   "p": 0.69,
-   "source": "Davis and Valério 2020",
-   "basis": "internal",
-   "factors": [
-    "usage"
    ],
    "ok": false
   }

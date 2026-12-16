@@ -1,24 +1,24 @@
 {
- "words": 157,
+ "words": 128,
  "status": {
-  "published kind agrees": 38,
-  "mentioned without a kind": 85,
-  "published kind conflicts": 3,
-  "not mentioned": 31
+  "published kind agrees": 34,
+  "mentioned without a kind": 61,
+  "published kind conflicts": 4,
+  "not mentioned": 29
  },
  "by_kind": {
   "term": {
    "published kind agrees": 9
   },
   "person": {
-   "mentioned without a kind": 64,
-   "published kind conflicts": 3,
-   "published kind agrees": 7,
-   "not mentioned": 6
+   "mentioned without a kind": 46,
+   "published kind conflicts": 4,
+   "published kind agrees": 5,
+   "not mentioned": 4
   },
   "name": {
-   "mentioned without a kind": 17,
-   "published kind agrees": 8,
+   "mentioned without a kind": 12,
+   "published kind agrees": 6,
    "not mentioned": 2
   },
   "other": {
@@ -31,13 +31,13 @@
   },
   "religious": {
    "published kind agrees": 3,
-   "mentioned without a kind": 3
+   "mentioned without a kind": 2
   }
  },
  "words_detail": {
   "KI-RO": {
    "ours": "term",
-   "p": 0.908,
+   "p": 0.9,
    "uses": 16,
    "status": "published kind agrees",
    "source": "readings layer",
@@ -64,7 +64,7 @@
   },
   "KU-PA₃-NU": {
    "ours": "person",
-   "p": 0.997,
+   "p": 0.963,
    "uses": 8,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -79,45 +79,11 @@
    },
    "combined": "published kind agrees"
   },
-  "A-RA-NA-RE": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 6,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "published kind agrees"
-  },
-  "KI-RE-TA-NA": {
-   "ours": "name",
-   "p": 0.97,
-   "uses": 4,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 6,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
   "MA-DI": {
-   "ours": "name",
-   "p": 0.998,
+   "ours": "person",
+   "p": 0.899,
    "uses": 6,
-   "status": "published kind agrees",
+   "status": "published kind conflicts",
    "source": "Younger (cue words near the word)",
    "younger_sentences": 22,
    "cues": {
@@ -132,13 +98,13 @@
      "commodity": 1,
      "place": 1
     },
-    "status": "kind stated, agrees"
+    "status": "kind stated, differs"
    },
-   "combined": "literature states the kind (cue)"
+   "combined": "literature cue differs"
   },
   "WA-DU-NI-MI": {
    "ours": "person",
-   "p": 0.984,
+   "p": 0.842,
    "uses": 2,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -153,26 +119,9 @@
    },
    "combined": "published kind agrees"
   },
-  "SA-MA": {
-   "ours": "name",
-   "p": 0.815,
-   "uses": 4,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 6,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
   "I-RU-JA": {
    "ours": "name",
-   "p": 0.977,
+   "p": 0.8,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -189,7 +138,7 @@
   },
   "DU-JA": {
    "ours": "name",
-   "p": 0.977,
+   "p": 0.8,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -206,7 +155,7 @@
   },
   "TA-NA-TI": {
    "ours": "person",
-   "p": 0.984,
+   "p": 0.842,
    "uses": 4,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -223,7 +172,7 @@
   },
   "DA-RE": {
    "ours": "person",
-   "p": 0.985,
+   "p": 0.971,
    "uses": 7,
    "status": "published kind conflicts",
    "source": "Younger (cue words near the word)",
@@ -244,7 +193,7 @@
   },
   "TE-TU": {
    "ours": "person",
-   "p": 0.997,
+   "p": 0.992,
    "uses": 3,
    "status": "published kind agrees",
    "source": "Younger (cue words near the word)",
@@ -265,7 +214,7 @@
   },
   "JE-DI": {
    "ours": "name",
-   "p": 0.956,
+   "p": 0.856,
    "uses": 4,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -282,7 +231,7 @@
   },
   "QA-*310-I": {
    "ours": "person",
-   "p": 0.998,
+   "p": 0.982,
    "uses": 4,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -297,26 +246,9 @@
    },
    "combined": "no published kind found"
   },
-  "SI-KI-RA": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 3,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 1,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "published kind agrees"
-  },
   "PA-JA-RE": {
    "ours": "person",
-   "p": 0.984,
+   "p": 0.842,
    "uses": 4,
    "status": "published kind agrees",
    "source": "readings layer",
@@ -335,7 +267,7 @@
   },
   "PA-DE": {
    "ours": "person",
-   "p": 0.999,
+   "p": 0.993,
    "uses": 3,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -352,7 +284,7 @@
   },
   "*306-TU": {
    "ours": "person",
-   "p": 0.991,
+   "p": 0.98,
    "uses": 4,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -369,7 +301,7 @@
   },
   "*324-DI-RA": {
    "ours": "person",
-   "p": 0.999,
+   "p": 0.993,
    "uses": 3,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -386,7 +318,7 @@
   },
   "A-RU": {
    "ours": "person",
-   "p": 0.974,
+   "p": 0.959,
    "uses": 2,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -426,32 +358,9 @@
    },
    "combined": "published kind agrees"
   },
-  "KU-NI-SU": {
-   "ours": "name",
-   "p": 0.924,
-   "uses": 5,
-   "status": "published kind agrees",
-   "source": "Younger (cue words near the word)",
-   "younger_sentences": 6,
-   "cues": {
-    "term": 1,
-    "place": 2
-   },
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 1,
-    "cues": {
-     "term": 1,
-     "place": 2
-    },
-    "status": "kind stated, agrees"
-   },
-   "combined": "published kind differs"
-  },
   "U-*325-ZA": {
    "ours": "name",
-   "p": 0.96,
+   "p": 0.955,
    "uses": 3,
    "status": "published kind agrees",
    "source": "Younger (cue words near the word)",
@@ -472,7 +381,7 @@
   },
   "DA-RI-DA": {
    "ours": "person",
-   "p": 0.997,
+   "p": 0.992,
    "uses": 4,
    "status": "published kind agrees",
    "source": "readings layer",
@@ -495,25 +404,8 @@
   },
   "ME-ZA": {
    "ours": "person",
-   "p": 0.974,
+   "p": 0.894,
    "uses": 2,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 3,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 1,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
-  "KA-SA-RU": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
    "younger_sentences": 3,
@@ -550,23 +442,6 @@
    },
    "combined": "published kind agrees"
   },
-  "RE-ZA": {
-   "ours": "name",
-   "p": 0.981,
-   "uses": 3,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 8,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
   "KU-ZU-NI": {
    "ours": "name",
    "p": 0.921,
@@ -592,7 +467,7 @@
   },
   "DA-SI-*118": {
    "ours": "name",
-   "p": 0.993,
+   "p": 0.878,
    "uses": 4,
    "status": "published kind agrees",
    "source": "readings layer",
@@ -617,7 +492,7 @@
   },
   "SI-DA-RE": {
    "ours": "person",
-   "p": 0.974,
+   "p": 0.959,
    "uses": 2,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -634,7 +509,7 @@
   },
   "SA-RA₂": {
    "ours": "name",
-   "p": 0.999,
+   "p": 0.905,
    "uses": 20,
    "status": "published kind agrees",
    "source": "Younger (cue words near the word)",
@@ -654,23 +529,6 @@
      "person": 1
     },
     "status": "kind stated, agrees"
-   },
-   "combined": "published kind agrees"
-  },
-  "QE-KU-RE": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 4,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 1,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
    },
    "combined": "published kind agrees"
   },
@@ -695,7 +553,7 @@
   },
   "MA-RU-ME": {
    "ours": "other",
-   "p": 0.93,
+   "p": 0.944,
    "uses": 3,
    "status": "published kind agrees",
    "source": "readings layer",
@@ -714,7 +572,7 @@
   },
   "A-RI-NI-TA": {
    "ours": "person",
-   "p": 0.922,
+   "p": 0.894,
    "uses": 2,
    "status": "published kind agrees",
    "source": "readings layer",
@@ -784,7 +642,7 @@
   },
   "VIR+KA-VIN": {
    "ours": "other",
-   "p": 0.915,
+   "p": 0.928,
    "uses": 1,
    "status": "not mentioned",
    "source": "",
@@ -798,25 +656,6 @@
     "status": "not in the library"
    },
    "combined": "no published kind found"
-  },
-  "I-TA-JA": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "published kind agrees",
-   "source": "readings layer",
-   "younger_sentences": 3,
-   "cues": {},
-   "published": [
-    "person"
-   ],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "published kind agrees"
   },
   "U-MI-NA-SI": {
    "ours": "term",
@@ -980,26 +819,9 @@
    },
    "combined": "no published kind found"
   },
-  "KU-PA₃-NA-TU": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 2,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 8,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "published kind agrees"
-  },
   "KI-DA-RO": {
    "ours": "person",
-   "p": 0.984,
+   "p": 0.882,
    "uses": 2,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1016,7 +838,7 @@
   },
   "TI-DU-NI": {
    "ours": "person",
-   "p": 0.974,
+   "p": 0.959,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1033,7 +855,7 @@
   },
   "SI-RA": {
    "ours": "person",
-   "p": 0.974,
+   "p": 0.959,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1050,7 +872,7 @@
   },
   "TU-SU-PU₂": {
    "ours": "person",
-   "p": 0.974,
+   "p": 0.959,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1067,7 +889,7 @@
   },
   "A-DU": {
    "ours": "term",
-   "p": 0.908,
+   "p": 0.9,
    "uses": 10,
    "status": "published kind agrees",
    "source": "readings layer",
@@ -1136,7 +958,7 @@
   },
   "KI-RE-TA₂": {
    "ours": "person",
-   "p": 0.952,
+   "p": 0.894,
    "uses": 2,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1153,7 +975,7 @@
   },
   "QE-KA": {
    "ours": "person",
-   "p": 0.952,
+   "p": 0.894,
    "uses": 2,
    "status": "published kind agrees",
    "source": "Younger (cue words near the word)",
@@ -1174,7 +996,7 @@
   },
   "RE-DI-SE": {
    "ours": "person",
-   "p": 0.952,
+   "p": 0.894,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1191,7 +1013,7 @@
   },
   "SA-RU": {
    "ours": "person",
-   "p": 0.998,
+   "p": 0.987,
    "uses": 6,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1206,49 +1028,9 @@
    },
    "combined": "no published kind found"
   },
-  "DI-DE-RU": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 3,
-   "status": "published kind agrees",
-   "source": "readings layer",
-   "younger_sentences": 5,
-   "cues": {
-    "place": 1
-   },
-   "published": [
-    "person"
-   ],
-   "library": {
-    "files": 2,
-    "files_with_kind": 1,
-    "cues": {
-     "place": 1
-    },
-    "status": "kind stated, differs"
-   },
-   "combined": "published kind agrees"
-  },
-  "QA-RA₂-WA": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 4,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 1,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "published kind agrees"
-  },
   "DA-ME": {
    "ours": "name",
-   "p": 0.995,
+   "p": 0.903,
    "uses": 4,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1265,7 +1047,7 @@
   },
   "PI-TA-KE-SI": {
    "ours": "person",
-   "p": 0.922,
+   "p": 0.894,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1282,7 +1064,7 @@
   },
   "JA-RE-MI": {
    "ours": "person",
-   "p": 0.922,
+   "p": 0.894,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1299,7 +1081,7 @@
   },
   "DI-KI-SE": {
    "ours": "person",
-   "p": 0.922,
+   "p": 0.894,
    "uses": 2,
    "status": "published kind conflicts",
    "source": "Younger (cue words near the word)",
@@ -1320,7 +1102,7 @@
   },
   "QE-SU-PU": {
    "ours": "person",
-   "p": 0.922,
+   "p": 0.894,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1337,7 +1119,7 @@
   },
   "KU-RU-KU": {
    "ours": "person",
-   "p": 0.984,
+   "p": 0.842,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1354,7 +1136,7 @@
   },
   "A-TU": {
    "ours": "person",
-   "p": 0.922,
+   "p": 0.894,
    "uses": 1,
    "status": "not mentioned",
    "source": "",
@@ -1371,7 +1153,7 @@
   },
   "KU-PA₃-PA₃": {
    "ours": "person",
-   "p": 0.928,
+   "p": 0.903,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1388,7 +1170,7 @@
   },
   "KA-JU": {
    "ours": "person",
-   "p": 0.928,
+   "p": 0.903,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1405,7 +1187,7 @@
   },
   "SA-MA-RO": {
    "ours": "person",
-   "p": 0.984,
+   "p": 0.842,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1422,7 +1204,7 @@
   },
   "DA-TA-RE": {
    "ours": "person",
-   "p": 0.928,
+   "p": 0.903,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1437,26 +1219,9 @@
    },
    "combined": "no published kind found"
   },
-  "I-GRA+PA": {
-   "ours": "name",
-   "p": 0.924,
-   "uses": 3,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 1,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 1,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
   "QA-QA-RU": {
-   "ours": "person",
-   "p": 0.9,
+   "ours": "name",
+   "p": 0.932,
    "uses": 3,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1473,7 +1238,7 @@
   },
   "*406-VS": {
    "ours": "other",
-   "p": 0.915,
+   "p": 0.928,
    "uses": 1,
    "status": "not mentioned",
    "source": "",
@@ -1511,7 +1276,7 @@
   },
   "PA-TA-NE": {
    "ours": "person",
-   "p": 0.997,
+   "p": 0.992,
    "uses": 3,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1526,26 +1291,9 @@
    },
    "combined": "no published kind found"
   },
-  "SI-MI-TA": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 2,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 1,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "published kind agrees"
-  },
   "*323-*317": {
    "ours": "person",
-   "p": 0.922,
+   "p": 0.894,
    "uses": 1,
    "status": "not mentioned",
    "source": "",
@@ -1562,7 +1310,7 @@
   },
   "PI-TA-RA": {
    "ours": "person",
-   "p": 0.922,
+   "p": 0.894,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1579,7 +1327,7 @@
   },
   "*323-*344": {
    "ours": "person",
-   "p": 0.922,
+   "p": 0.894,
    "uses": 1,
    "status": "not mentioned",
    "source": "",
@@ -1642,26 +1390,9 @@
    },
    "combined": "published kind agrees"
   },
-  "PA-RA-NE": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 2,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 4,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 1,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "published kind agrees"
-  },
   "U-SU": {
    "ours": "person",
-   "p": 0.928,
+   "p": 0.903,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1678,7 +1409,7 @@
   },
   "MI-TU": {
    "ours": "person",
-   "p": 0.928,
+   "p": 0.903,
    "uses": 2,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1695,7 +1426,7 @@
   },
   "KU-RA-MU": {
    "ours": "person",
-   "p": 0.928,
+   "p": 0.903,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1712,7 +1443,7 @@
   },
   "TU-JU-MA": {
    "ours": "person",
-   "p": 0.928,
+   "p": 0.903,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1729,7 +1460,7 @@
   },
   "U-DI-MI": {
    "ours": "person",
-   "p": 0.928,
+   "p": 0.903,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1746,7 +1477,7 @@
   },
   "MI-RU-TA-RA-RE": {
    "ours": "person",
-   "p": 0.928,
+   "p": 0.903,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1763,7 +1494,7 @@
   },
   "TE-JA-RE": {
    "ours": "person",
-   "p": 0.984,
+   "p": 0.842,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1780,7 +1511,7 @@
   },
   "NA-DA-RE": {
    "ours": "person",
-   "p": 0.928,
+   "p": 0.903,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1797,7 +1528,7 @@
   },
   "KU-KU-DA-RA": {
    "ours": "person",
-   "p": 0.984,
+   "p": 0.842,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1814,7 +1545,7 @@
   },
   "KO-SA-I-TI": {
    "ours": "person",
-   "p": 0.928,
+   "p": 0.903,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1831,7 +1562,7 @@
   },
   "DA-MI-NU": {
    "ours": "person",
-   "p": 0.928,
+   "p": 0.903,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1848,24 +1579,7 @@
   },
   "DA-NE-KU-TI": {
    "ours": "person",
-   "p": 0.928,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 1,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 1,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
-  "A-RI-SU": {
-   "ours": "name",
-   "p": 0.8,
+   "p": 0.903,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1899,7 +1613,7 @@
   },
   "JA-MI-DA-RE": {
    "ours": "person",
-   "p": 0.974,
+   "p": 0.959,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1916,7 +1630,7 @@
   },
   "*306-KI-TA₂": {
    "ours": "name",
-   "p": 0.969,
+   "p": 0.8,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1933,7 +1647,7 @@
   },
   "A-RA-JU-U-DE-ZA": {
    "ours": "name",
-   "p": 0.969,
+   "p": 0.8,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -1975,7 +1689,7 @@
   },
   "U-*49": {
    "ours": "person",
-   "p": 0.952,
+   "p": 0.894,
    "uses": 2,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -2011,7 +1725,7 @@
   },
   "*304+PA-CYP+D": {
    "ours": "other",
-   "p": 0.872,
+   "p": 0.914,
    "uses": 3,
    "status": "not mentioned",
    "source": "",
@@ -2045,7 +1759,7 @@
   },
   "A-TA-I-*301-WA-JA": {
    "ours": "religious",
-   "p": 0.98,
+   "p": 0.9,
    "uses": 11,
    "status": "published kind agrees",
    "source": "readings layer",
@@ -2064,7 +1778,7 @@
   },
   "JA-SA-SA-RA-ME": {
    "ours": "religious",
-   "p": 0.98,
+   "p": 0.9,
    "uses": 7,
    "status": "published kind agrees",
    "source": "readings layer",
@@ -2083,7 +1797,7 @@
   },
   "U-NA-KA-NA-SI": {
    "ours": "religious",
-   "p": 0.978,
+   "p": 0.9,
    "uses": 4,
    "status": "published kind agrees",
    "source": "readings layer",
@@ -2102,7 +1816,7 @@
   },
   "I-PI-NA-MA": {
    "ours": "religious",
-   "p": 0.98,
+   "p": 0.9,
    "uses": 6,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -2119,7 +1833,7 @@
   },
   "SI-RU-TE": {
    "ours": "religious",
-   "p": 0.98,
+   "p": 0.9,
    "uses": 7,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -2185,57 +1899,6 @@
    },
    "combined": "no published kind found"
   },
-  "KA-TA-RE": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 2,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
-  "*21F-*118": {
-   "ours": "person",
-   "p": 0.892,
-   "uses": 3,
-   "status": "not mentioned",
-   "source": "",
-   "younger_sentences": 0,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 0,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "not in the library"
-   },
-   "combined": "no published kind found"
-  },
-  "KU-NI-TE": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 2,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
   "*417-VS": {
    "ours": "other",
    "p": 0.95,
@@ -2255,7 +1918,7 @@
   },
   "*411-VS": {
    "ours": "other",
-   "p": 0.934,
+   "p": 0.939,
    "uses": 15,
    "status": "not mentioned",
    "source": "",
@@ -2272,7 +1935,7 @@
   },
   "*409-VS": {
    "ours": "other",
-   "p": 0.872,
+   "p": 0.921,
    "uses": 5,
    "status": "not mentioned",
    "source": "",
@@ -2289,7 +1952,7 @@
   },
   "*408-VS": {
    "ours": "other",
-   "p": 0.93,
+   "p": 0.939,
    "uses": 4,
    "status": "not mentioned",
    "source": "",
@@ -2321,26 +1984,9 @@
    },
    "combined": "no published kind found"
   },
-  "A-KA-TA": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 2,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
   "TU-RU-SA": {
    "ours": "place",
-   "p": 0.818,
+   "p": 0.9,
    "uses": 1,
    "status": "published kind agrees",
    "source": "readings layer",
@@ -2439,7 +2085,7 @@
   },
   "E-KA": {
    "ours": "name",
-   "p": 0.969,
+   "p": 0.8,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -2471,26 +2117,9 @@
    },
    "combined": "no published kind found"
   },
-  "RI-RU-MA-TI": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 9,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 3,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "published kind agrees"
-  },
   "SU-KI-RI-TA": {
    "ours": "place",
-   "p": 0.985,
+   "p": 0.981,
    "uses": 1,
    "status": "published kind agrees",
    "source": "readings layer",
@@ -2508,23 +2137,6 @@
      "place": 2
     },
     "status": "kind stated, agrees"
-   },
-   "combined": "published kind agrees"
-  },
-  "I-PI-NA-MI-NA": {
-   "ours": "religious",
-   "p": 0.862,
-   "uses": 2,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 9,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
    },
    "combined": "published kind agrees"
   },
@@ -2621,43 +2233,9 @@
    },
    "combined": "no published kind found"
   },
-  "QA-SA-RA-KU": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 2,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "published kind agrees"
-  },
-  "A-TI-RU": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 3,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
   "*28B-NU-MA-RE": {
    "ours": "person",
-   "p": 0.973,
+   "p": 0.832,
    "uses": 3,
    "status": "not mentioned",
    "source": "",
@@ -2674,7 +2252,7 @@
   },
   "SI-PI-KI": {
    "ours": "person",
-   "p": 0.973,
+   "p": 0.809,
    "uses": 3,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -2691,7 +2269,7 @@
   },
   "DA-I-PI-TA": {
    "ours": "person",
-   "p": 0.984,
+   "p": 0.882,
    "uses": 2,
    "status": "published kind conflicts",
    "source": "Younger (cue words near the word)",
@@ -2733,60 +2311,9 @@
    },
    "combined": "published kind agrees"
   },
-  "A-TA-NA": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "not mentioned",
-   "source": "",
-   "younger_sentences": 0,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 0,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "not in the library"
-   },
-   "combined": "no published kind found"
-  },
-  "WI-RA-RE-MI-TE": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 3,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "published kind agrees"
-  },
-  "TA-NA-TE": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 2,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
   "A-KU-MI-NA": {
    "ours": "person",
-   "p": 0.974,
+   "p": 0.959,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -2803,7 +2330,7 @@
   },
   "A-TA-NA-TE": {
    "ours": "person",
-   "p": 0.974,
+   "p": 0.959,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -2820,7 +2347,7 @@
   },
   "A-MI-DA-U": {
    "ours": "person",
-   "p": 0.974,
+   "p": 0.959,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -2837,7 +2364,7 @@
   },
   "A-DU-KU-MI-NA": {
    "ours": "person",
-   "p": 0.974,
+   "p": 0.959,
    "uses": 1,
    "status": "mentioned without a kind",
    "source": "Younger",
@@ -2846,40 +2373,6 @@
    "published": [],
    "library": {
     "files": 3,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
-  "DU-RE-ZA-SE": {
-   "ours": "name",
-   "p": 0.924,
-   "uses": 3,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 6,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
-    "files_with_kind": 0,
-    "cues": {},
-    "status": "mentioned, no kind stated"
-   },
-   "combined": "no published kind found"
-  },
-  "QA-TI-JU": {
-   "ours": "person",
-   "p": 0.9,
-   "uses": 1,
-   "status": "mentioned without a kind",
-   "source": "Younger",
-   "younger_sentences": 2,
-   "cues": {},
-   "published": [],
-   "library": {
-    "files": 2,
     "files_with_kind": 0,
     "cues": {},
     "status": "mentioned, no kind stated"
@@ -2913,36 +2406,36 @@
  "library_summary": {
   "files_read": 107,
   "status": {
-   "kind stated, agrees": 25,
-   "mentioned, no kind stated": 93,
+   "kind stated, agrees": 23,
+   "mentioned, no kind stated": 68,
    "kind stated, differs": 5,
-   "not in the library": 34
+   "not in the library": 32
   }
  },
  "combined_summary": {
   "status": {
-   "published kind agrees": 56,
-   "no published kind found": 89,
-   "literature states the kind (cue)": 5,
-   "literature cue differs": 3,
-   "published kind differs": 4
+   "published kind agrees": 43,
+   "literature cue differs": 4,
+   "no published kind found": 74,
+   "literature states the kind (cue)": 4,
+   "published kind differs": 3
   },
   "by_kind": {
    "term": {
     "published kind agrees": 9
    },
    "person": {
-    "published kind agrees": 25,
-    "literature cue differs": 3,
+    "published kind agrees": 12,
+    "literature cue differs": 4,
     "literature states the kind (cue)": 2,
-    "no published kind found": 49,
+    "no published kind found": 40,
     "published kind differs": 1
    },
    "name": {
-    "no published kind found": 17,
-    "literature states the kind (cue)": 3,
-    "published kind differs": 3,
-    "published kind agrees": 4
+    "no published kind found": 11,
+    "published kind differs": 2,
+    "literature states the kind (cue)": 2,
+    "published kind agrees": 5
    },
    "other": {
     "published kind agrees": 2,
@@ -2952,7 +2445,7 @@
     "published kind agrees": 10
    },
    "religious": {
-    "published kind agrees": 6
+    "published kind agrees": 5
    }
   }
  }

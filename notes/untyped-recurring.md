@@ -5,19 +5,25 @@ recurring vocabulary that is neither a name nor a known term: the best targets f
 
 | Word | Docs | Sites | Slots | Logogram after | Neighbours | Store |
 |---|---|---|---|---|---|---|
-| I-RA₂ | 8 | Haghia Triada 8 | last word 8 | — |  | transaction 0.43 |
-| SI-KA | 6 | Haghia Triada 6 | last word 6 | — |  | transaction 0.43 |
-| DA-KA | 5 | Haghia Triada 5 | last word 5 | — |  | transaction 0.41 |
-| SA-RO | 4 | Haghia Triada 4 | heading 1, entry 3 | TE, OLE | PA-DE, SI-DA-RE, DU-ME-DI | place 0.41 |
-| KU-PA | 4 | Haghia Triada 1, Khania 1, Zakros 2 | entry 4 | GRA | SI-DU-*34-KU-MI, KU-RO, PI-*310-A, I-DE | transaction 0.41 |
-| *86-RO | 4 | Khania 4 | last word 4 | — |  | transaction 0.41 |
-| A-KA-RU | 3 | Haghia Triada 3 | entry 1, heading 2 | OLE | KU-NI-SU | person 0.41 |
-| KA-KU-PA | 3 | Haghia Triada 3 | heading 1, before logogram 1, other 1 | CYP | DI-NA-U, *304+PA-CYP+D | place 0.41 |
-| A-RA | 3 | Haghia Triada 1, Khania 1, Arkhalkhori 1 | other 3 | — | KU-RU-KU, A-TU, MI-NA, PA-TA | transaction 0.41 |
-| A-MA | 3 | Malia 1, Zakros 1, Haghios Stehanos 1 | before logogram 1, last word 2 | *47 | QE-DE-MI-NU | religious 0.3 |
-| A-JA | 3 | Malia 1, Petras 1, Syme 1 | entry 1, other 1, last word 1 | HIDE | JA-SI, JA-SU-MA-TU-OLIV, U-NA-KA-NA-SI-OLE | transaction 0.3 |
+| I-RA₂ | 8 | Haghia Triada 8 | last word 8 | — |  | transaction 0.33 |
+| SI-KA | 6 | Haghia Triada 6 | last word 6 | — |  | transaction 0.33 |
+| DA-KA | 5 | Haghia Triada 5 | last word 5 | — |  | transaction 0.33 |
+| SA-RO | 4 | Haghia Triada 4 | heading 1, entry 3 | TE, OLE | PA-DE, SI-DA-RE, DU-ME-DI | place 0.34 |
+| KU-PA | 4 | Haghia Triada 1, Khania 1, Zakros 2 | entry 4 | GRA | SI-DU-*34-KU-MI, KU-RO, PI-*310-A, I-DE | transaction 0.34 |
+| JA-SA | 4 | Iouktas 1, Malia 1, Phaistos 1, Samothrace 1 | other 2, last word 1, before logogram 1 | TI | SA-RA-ME, I-TI, SA-RA | religious 0.4 |
+| *86-RO | 4 | Khania 4 | last word 4 | — |  | transaction 0.33 |
+| QE-RA₂-U | 3 | Haghia Triada 3 | heading 1, entry 2 | — | DI-DE-RU, KI-RO, ZU-SU | person 0.45 |
+| A-KA-RU | 3 | Haghia Triada 3 | entry 1, heading 2 | OLE | KU-NI-SU | person 0.26 |
+| DA-QE-RA | 3 | Haghia Triada 3 | other 1, entry 1, heading 1 | — | KA-PA-QE, QE-PI-TA, DA-ME | person 0.42 |
+| *21F-TU-NE | 3 | Haghia Triada 3 | entry 1, heading 2 | — | DA-RU-*329, MA-KA-RI-TE, PI-TA-KE-SI, KU-RE-JU | person 0.43 |
+| KA-KU-PA | 3 | Haghia Triada 3 | heading 1, before logogram 1, other 1 | CYP | DI-NA-U, *304+PA-CYP+D | place 0.31 |
+| A-RA | 3 | Haghia Triada 1, Khania 1, Arkhalkhori 1 | other 3 | — | KU-RU-KU, A-TU, MI-NA, PA-TA | transaction 0.23 |
+| *188-DU | 3 | Haghia Triada 3 | entry 2, other 1 | — | TU-PA-DI-DA, SI+SE-RA+KA, *304+PA-CYP+D | place 0.21 |
+| A-MA | 3 | Malia 1, Zakros 1, Haghios Stehanos 1 | before logogram 1, last word 2 | *47 | QE-DE-MI-NU | person 0.21 |
+| A-JA | 3 | Malia 1, Petras 1, Syme 1 | entry 1, other 1, last word 1 | HIDE | JA-SI, JA-SU-MA-TU-OLIV, U-NA-KA-NA-SI-OLE | person 0.21 |
 | QE-PU | 2 | Haghia Triada 2 | entry 2 | — | *324-DI-RA, DI-NA-U, TA-I-AROM | name 0.49 |
 | PU-VIN | 2 | Haghia Triada 2 | before logogram 1, entry 1 | TE, OLIV | KI-RO | name 0.49 |
+| U-*34-SI | 2 | Haghia Triada 3 | heading 2, other 1 | GRA | DU-AROM-A, *86-SI-NI, JE-DI, *86-SI-*118-KA | place 0.4 |
 | RA-*164-TI | 2 | Haghia Triada 2 | heading 2 | TE |  | —  |
 | PA-SE | 2 | Haghia Triada 2 | entry 1, before logogram 1 | GRA, VIN |  | —  |
 | KA-NA | 2 | Haghia Triada 2 | entry 1, other 1 | CYP | TU-PA-DI-DA, SI-DU, DU-MA-I-NA | —  |
@@ -34,13 +40,12 @@ recurring vocabulary that is neither a name nor a known term: the best targets f
 | NU-TI | 2 | Haghia Triada 1, Zakros 1 | before logogram 1, heading 1 | VIR, ZA | *21F-JA-DU | —  |
 | MA-KA-RI-TE | 2 | Haghia Triada 2 | other 1, heading 1 | — | *21F-TU-NE, PI-TA-KE-SI, JA-RE-MI, KI-RO | —  |
 | I-KA | 2 | Haghia Triada 2 | before logogram 1, entry 1 | *326 | KU-RO | name 0.49 |
-| A-PA-RA-NE | 2 | Haghia Triada 2 | other 2 | — | I-TI-TI-KU-NI, A-AROM-TE, SI-MI-TA, QA-*118-RA-RE | —  |
 | KI-RI-TA₂ | 2 | Haghia Triada 2 | other 1, entry 1 | OLE | SA-RA₂ | —  |
 | SA-VIN | 2 | Haghia Triada 1, Zakros 1 | entry 1, other 1 | — | *47-KU-NA, QE-SI-ZU-E, I-TI-NI-SA | —  |
 | PI-SA | 2 | Haghia Triada 1, Khania 1 | entry 2 | CYP | TI-DA-TA, AU-RE-TE | name 0.49 |
 | PA-RA | 2 | Haghia Triada 1, Phaistos 1 | heading 1, last word 1 | — | TU-RU-NU-SE-ME | —  |
 | SI-CYP | 2 | Haghia Triada 1, Khania 1 | entry 1, last word 1 | — | KU-RO | —  |
-| A-RI | 2 | Haghia Triada 1, Phaistos 2 | other 3 | — | I-NA-WA, I-ZU-RI-NI-TA, A-RI, I-DA-PA₃-I-SA-RI | transaction 0.3 |
+| A-RI | 2 | Haghia Triada 1, Phaistos 2 | other 3 | — | I-NA-WA, I-ZU-RI-NI-TA, A-RI, I-DA-PA₃-I-SA-RI | person 0.2 |
 | RU-DI | 2 | Haghia Triada 1, Zakros 1 | last word 2 | — | A-RI, PU₂-RE-JA, KO-MU | —  |
 | SI-TU | 2 | Haghia Triada 1, Zakros 1 | last word 1, entry 1 | — | PA-TA-NE, SI-TE-TU, TE-AROM | name 0.49 |
 | *301-*301 | 2 | Haghia Triada 2 | last word 2 | — |  | —  |

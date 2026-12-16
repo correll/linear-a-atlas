@@ -1,14 +1,14 @@
 {
  "artifacts": 104,
- "mean_read": 0.293,
- "power_mean_m2": 0.043,
- "none_read": 28,
- "half_or_more_read": 25,
+ "mean_read": 0.245,
+ "power_mean_m2": 0.035,
+ "none_read": 34,
+ "half_or_more_read": 18,
  "by_group": {
   "Administrative clay": {
    "artifacts": 89,
-   "mean_read": 0.303,
-   "none_read": 22
+   "mean_read": 0.248,
+   "none_read": 28
   },
   "Pottery & graffiti": {
    "artifacts": 1,
@@ -17,11 +17,20 @@
   },
   "Religious / votive": {
    "artifacts": 14,
-   "mean_read": 0.25,
+   "mean_read": 0.242,
    "none_read": 5
   }
  },
  "darkest": [
+  {
+   "artifact": "HT115",
+   "site": "Haghia Triada",
+   "group": "Administrative clay",
+   "words": 17,
+   "read": 0.0,
+   "guessed": 0.706,
+   "dark": 0.294
+  },
   {
    "artifact": "PK1",
    "site": "Palaikastro",
@@ -66,6 +75,15 @@
    "read": 0.0,
    "guessed": 0.0,
    "dark": 1.0
+  },
+  {
+   "artifact": "ZA14",
+   "site": "Zakros",
+   "group": "Administrative clay",
+   "words": 8,
+   "read": 0.0,
+   "guessed": 0.875,
+   "dark": 0.125
   },
   {
    "artifact": "ARKH4",
@@ -138,36 +156,9 @@
    "read": 0.0,
    "guessed": 0.0,
    "dark": 1.0
-  },
-  {
-   "artifact": "HT62",
-   "site": "Haghia Triada",
-   "group": "Administrative clay",
-   "words": 5,
-   "read": 0.0,
-   "guessed": 0.0,
-   "dark": 1.0
-  },
-  {
-   "artifact": "KNZa10",
-   "site": "Knossos",
-   "group": "Religious / votive",
-   "words": 5,
-   "read": 0.0,
-   "guessed": 0.4,
-   "dark": 0.6
   }
  ],
  "best": [
-  {
-   "artifact": "HT118",
-   "site": "Haghia Triada",
-   "group": "Administrative clay",
-   "words": 5,
-   "read": 1.0,
-   "guessed": 0.0,
-   "dark": 0.0
-  },
   {
    "artifact": "HT85",
    "site": "Haghia Triada",
@@ -176,15 +167,6 @@
    "read": 0.944,
    "guessed": 0.0,
    "dark": 0.056
-  },
-  {
-   "artifact": "HT88",
-   "site": "Haghia Triada",
-   "group": "Administrative clay",
-   "words": 11,
-   "read": 0.909,
-   "guessed": 0.091,
-   "dark": 0.0
   },
   {
    "artifact": "HT122",
@@ -196,22 +178,31 @@
    "dark": 0.043
   },
   {
+   "artifact": "HT88",
+   "site": "Haghia Triada",
+   "group": "Administrative clay",
+   "words": 11,
+   "read": 0.818,
+   "guessed": 0.182,
+   "dark": 0.0
+  },
+  {
+   "artifact": "HT118",
+   "site": "Haghia Triada",
+   "group": "Administrative clay",
+   "words": 5,
+   "read": 0.8,
+   "guessed": 0.2,
+   "dark": 0.0
+  },
+  {
    "artifact": "HT117",
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 23,
    "read": 0.783,
-   "guessed": 0.087,
-   "dark": 0.13
-  },
-  {
-   "artifact": "HT10",
-   "site": "Haghia Triada",
-   "group": "Administrative clay",
-   "words": 14,
-   "read": 0.714,
-   "guessed": 0.214,
-   "dark": 0.071
+   "guessed": 0.043,
+   "dark": 0.174
   },
   {
    "artifact": "IOZa2",
@@ -241,13 +232,22 @@
    "dark": 0.333
   },
   {
-   "artifact": "HT86",
+   "artifact": "HT87",
    "site": "Haghia Triada",
    "group": "Administrative clay",
-   "words": 12,
+   "words": 9,
    "read": 0.667,
-   "guessed": 0.083,
-   "dark": 0.25
+   "guessed": 0.0,
+   "dark": 0.333
+  },
+  {
+   "artifact": "TLZa1",
+   "site": "Troullos",
+   "group": "Religious / votive",
+   "words": 6,
+   "read": 0.667,
+   "guessed": 0.0,
+   "dark": 0.333
   }
  ],
  "rows": [
@@ -256,9 +256,9 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 6,
-   "read": 0.5,
+   "read": 0.333,
    "guessed": 0.5,
-   "dark": 0.0
+   "dark": 0.167
   },
   {
    "artifact": "HT3",
@@ -283,9 +283,9 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 15,
-   "read": 0.133,
+   "read": 0.067,
    "guessed": 0.8,
-   "dark": 0.067
+   "dark": 0.133
   },
   {
    "artifact": "HT7",
@@ -293,16 +293,16 @@
    "group": "Administrative clay",
    "words": 8,
    "read": 0.625,
-   "guessed": 0.125,
-   "dark": 0.25
+   "guessed": 0.0,
+   "dark": 0.375
   },
   {
    "artifact": "HT8",
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 11,
-   "read": 0.545,
-   "guessed": 0.455,
+   "read": 0.364,
+   "guessed": 0.636,
    "dark": 0.0
   },
   {
@@ -319,8 +319,8 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 14,
-   "read": 0.714,
-   "guessed": 0.214,
+   "read": 0.5,
+   "guessed": 0.429,
    "dark": 0.071
   },
   {
@@ -337,8 +337,8 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 8,
-   "read": 0.625,
-   "guessed": 0.125,
+   "read": 0.5,
+   "guessed": 0.25,
    "dark": 0.25
   },
   {
@@ -346,8 +346,8 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 4,
-   "read": 0.25,
-   "guessed": 0.5,
+   "read": 0.0,
+   "guessed": 0.75,
    "dark": 0.25
   },
   {
@@ -400,8 +400,8 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 12,
-   "read": 0.417,
-   "guessed": 0.333,
+   "read": 0.333,
+   "guessed": 0.417,
    "dark": 0.25
   },
   {
@@ -446,16 +446,16 @@
    "group": "Administrative clay",
    "words": 5,
    "read": 0.2,
-   "guessed": 0.2,
-   "dark": 0.6
+   "guessed": 0.4,
+   "dark": 0.4
   },
   {
    "artifact": "HT47",
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 4,
-   "read": 0.5,
-   "guessed": 0.0,
+   "read": 0.25,
+   "guessed": 0.25,
    "dark": 0.5
   },
   {
@@ -499,8 +499,8 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 12,
-   "read": 0.667,
-   "guessed": 0.083,
+   "read": 0.333,
+   "guessed": 0.417,
    "dark": 0.25
   },
   {
@@ -509,16 +509,16 @@
    "group": "Administrative clay",
    "words": 9,
    "read": 0.667,
-   "guessed": 0.111,
-   "dark": 0.222
+   "guessed": 0.0,
+   "dark": 0.333
   },
   {
    "artifact": "HT88",
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 11,
-   "read": 0.909,
-   "guessed": 0.091,
+   "read": 0.818,
+   "guessed": 0.182,
    "dark": 0.0
   },
   {
@@ -535,8 +535,8 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 17,
-   "read": 0.471,
-   "guessed": 0.529,
+   "read": 0.353,
+   "guessed": 0.647,
    "dark": 0.0
   },
   {
@@ -553,18 +553,18 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 14,
-   "read": 0.643,
-   "guessed": 0.286,
-   "dark": 0.071
+   "read": 0.357,
+   "guessed": 0.429,
+   "dark": 0.214
   },
   {
    "artifact": "HT96",
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 12,
-   "read": 0.333,
-   "guessed": 0.167,
-   "dark": 0.5
+   "read": 0.25,
+   "guessed": 0.417,
+   "dark": 0.333
   },
   {
    "artifact": "HT97",
@@ -625,8 +625,8 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 4,
-   "read": 0.25,
-   "guessed": 0.0,
+   "read": 0.0,
+   "guessed": 0.25,
    "dark": 0.75
   },
   {
@@ -643,8 +643,8 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 17,
-   "read": 0.118,
-   "guessed": 0.588,
+   "read": 0.0,
+   "guessed": 0.706,
    "dark": 0.294
   },
   {
@@ -662,16 +662,16 @@
    "group": "Administrative clay",
    "words": 23,
    "read": 0.783,
-   "guessed": 0.087,
-   "dark": 0.13
+   "guessed": 0.043,
+   "dark": 0.174
   },
   {
    "artifact": "HT118",
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 5,
-   "read": 1.0,
-   "guessed": 0.0,
+   "read": 0.8,
+   "guessed": 0.2,
    "dark": 0.0
   },
   {
@@ -679,8 +679,8 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 7,
-   "read": 0.429,
-   "guessed": 0.571,
+   "read": 0.286,
+   "guessed": 0.714,
    "dark": 0.0
   },
   {
@@ -688,9 +688,9 @@
    "site": "Haghia Triada",
    "group": "Administrative clay",
    "words": 6,
-   "read": 0.667,
-   "guessed": 0.167,
-   "dark": 0.167
+   "read": 0.333,
+   "guessed": 0.333,
+   "dark": 0.333
   },
   {
    "artifact": "HT122",
@@ -707,8 +707,8 @@
    "group": "Administrative clay",
    "words": 21,
    "read": 0.476,
-   "guessed": 0.048,
-   "dark": 0.476
+   "guessed": 0.0,
+   "dark": 0.524
   },
   {
    "artifact": "HT126",
@@ -752,8 +752,8 @@
    "group": "Administrative clay",
    "words": 6,
    "read": 0.167,
-   "guessed": 0.5,
-   "dark": 0.333
+   "guessed": 0.167,
+   "dark": 0.667
   },
   {
    "artifact": "IOZa2",
@@ -823,8 +823,8 @@
    "site": "Knossos",
    "group": "Administrative clay",
    "words": 4,
-   "read": 0.25,
-   "guessed": 0.0,
+   "read": 0.0,
+   "guessed": 0.25,
    "dark": 0.75
   },
   {
@@ -922,8 +922,8 @@
    "site": "Phaistos",
    "group": "Administrative clay",
    "words": 11,
-   "read": 0.364,
-   "guessed": 0.636,
+   "read": 0.273,
+   "guessed": 0.727,
    "dark": 0.0
   },
   {
@@ -949,8 +949,8 @@
    "site": "Palaikastro",
    "group": "Religious / votive",
    "words": 9,
-   "read": 0.222,
-   "guessed": 0.222,
+   "read": 0.111,
+   "guessed": 0.333,
    "dark": 0.556
   },
   {
@@ -1021,8 +1021,8 @@
    "site": "Zakros",
    "group": "Administrative clay",
    "words": 9,
-   "read": 0.333,
-   "guessed": 0.667,
+   "read": 0.222,
+   "guessed": 0.778,
    "dark": 0.0
   },
   {
@@ -1030,8 +1030,8 @@
    "site": "Zakros",
    "group": "Administrative clay",
    "words": 8,
-   "read": 0.375,
-   "guessed": 0.125,
+   "read": 0.25,
+   "guessed": 0.25,
    "dark": 0.5
   },
   {
@@ -1066,8 +1066,8 @@
    "site": "Zakros",
    "group": "Administrative clay",
    "words": 5,
-   "read": 0.4,
-   "guessed": 0.4,
+   "read": 0.0,
+   "guessed": 0.8,
    "dark": 0.2
   },
   {
@@ -1075,8 +1075,8 @@
    "site": "Zakros",
    "group": "Administrative clay",
    "words": 18,
-   "read": 0.611,
-   "guessed": 0.389,
+   "read": 0.389,
+   "guessed": 0.611,
    "dark": 0.0
   },
   {
@@ -1093,8 +1093,8 @@
    "site": "Zakros",
    "group": "Administrative clay",
    "words": 8,
-   "read": 0.25,
-   "guessed": 0.625,
+   "read": 0.0,
+   "guessed": 0.875,
    "dark": 0.125
   },
   {
@@ -1111,8 +1111,8 @@
    "site": "Zakros",
    "group": "Administrative clay",
    "words": 6,
-   "read": 0.333,
-   "guessed": 0.0,
+   "read": 0.167,
+   "guessed": 0.167,
    "dark": 0.667
   },
   {

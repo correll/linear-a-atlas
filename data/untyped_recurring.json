@@ -15,7 +15,7 @@
   "neighbours": [],
   "store": [
    "transaction",
-   0.43
+   0.326
   ],
   "examples": [
    "HTWa1006",
@@ -42,7 +42,7 @@
   "neighbours": [],
   "store": [
    "transaction",
-   0.43
+   0.326
   ],
   "examples": [
    "HTWa1014",
@@ -69,7 +69,7 @@
   "neighbours": [],
   "store": [
    "transaction",
-   0.407
+   0.326
   ],
   "examples": [
    "HTWa1001",
@@ -103,7 +103,7 @@
   ],
   "store": [
    "place",
-   0.407
+   0.336
   ],
   "examples": [
    "HT17",
@@ -137,13 +137,52 @@
   ],
   "store": [
    "transaction",
-   0.407
+   0.34
   ],
   "examples": [
    "HT110a",
    "KH29",
    "ZA11a",
    "ZA11b"
+  ]
+ },
+ {
+  "word": "JA-SA",
+  "documents": 4,
+  "sites": {
+   "Iouktas": 1,
+   "Malia": 1,
+   "Phaistos": 1,
+   "Samothrace": 1
+  },
+  "groups": {
+   "Religious / votive": 1,
+   "Pottery & graffiti": 1,
+   "Administrative clay": 1,
+   "Sealing devices": 1
+  },
+  "slots": {
+   "other": 2,
+   "last word": 1,
+   "before logogram": 1
+  },
+  "logograms_after": {
+   "TI": 1
+  },
+  "neighbours": [
+   "SA-RA-ME",
+   "I-TI",
+   "SA-RA"
+  ],
+  "store": [
+   "religious",
+   0.399
+  ],
+  "examples": [
+   "IOZa12",
+   "MAZb8",
+   "PH16b",
+   "SAMWa1"
   ]
  },
  {
@@ -162,13 +201,42 @@
   "neighbours": [],
   "store": [
    "transaction",
-   0.407
+   0.326
   ],
   "examples": [
    "KHWa1013",
    "KHWa1014",
    "KHWa1015",
    "KHWa1016"
+  ]
+ },
+ {
+  "word": "QE-RA₂-U",
+  "documents": 3,
+  "sites": {
+   "Haghia Triada": 3
+  },
+  "groups": {
+   "Administrative clay": 3
+  },
+  "slots": {
+   "heading": 1,
+   "entry": 2
+  },
+  "logograms_after": {},
+  "neighbours": [
+   "DI-DE-RU",
+   "KI-RO",
+   "ZU-SU"
+  ],
+  "store": [
+   "person",
+   0.451
+  ],
+  "examples": [
+   "HT1",
+   "HT95a",
+   "HT95b"
   ]
  },
  {
@@ -192,12 +260,73 @@
   ],
   "store": [
    "person",
-   0.407
+   0.263
   ],
   "examples": [
    "HT2",
    "HT86a",
    "HT86b"
+  ]
+ },
+ {
+  "word": "DA-QE-RA",
+  "documents": 3,
+  "sites": {
+   "Haghia Triada": 3
+  },
+  "groups": {
+   "Administrative clay": 3
+  },
+  "slots": {
+   "other": 1,
+   "entry": 1,
+   "heading": 1
+  },
+  "logograms_after": {},
+  "neighbours": [
+   "KA-PA-QE",
+   "QE-PI-TA",
+   "DA-ME"
+  ],
+  "store": [
+   "person",
+   0.418
+  ],
+  "examples": [
+   "HT120",
+   "HT57a",
+   "HT6a"
+  ]
+ },
+ {
+  "word": "*21F-TU-NE",
+  "documents": 3,
+  "sites": {
+   "Haghia Triada": 3
+  },
+  "groups": {
+   "Administrative clay": 3
+  },
+  "slots": {
+   "entry": 1,
+   "heading": 2
+  },
+  "logograms_after": {},
+  "neighbours": [
+   "DA-RU-*329",
+   "MA-KA-RI-TE",
+   "PI-TA-KE-SI",
+   "KU-RE-JU",
+   "DI-KI-SE"
+  ],
+  "store": [
+   "person",
+   0.428
+  ],
+  "examples": [
+   "HT117b",
+   "HT7b",
+   "HT87"
   ]
  },
  {
@@ -224,7 +353,7 @@
   ],
   "store": [
    "place",
-   0.407
+   0.314
   ],
   "examples": [
    "HT16",
@@ -256,12 +385,42 @@
   ],
   "store": [
    "transaction",
-   0.407
+   0.226
   ],
   "examples": [
    "ARKH1a",
    "HT87",
    "KH79+89"
+  ]
+ },
+ {
+  "word": "*188-DU",
+  "documents": 3,
+  "sites": {
+   "Haghia Triada": 3
+  },
+  "groups": {
+   "Administrative clay": 1,
+   "Sealing devices": 2
+  },
+  "slots": {
+   "entry": 2,
+   "other": 1
+  },
+  "logograms_after": {},
+  "neighbours": [
+   "TU-PA-DI-DA",
+   "SI+SE-RA+KA",
+   "*304+PA-CYP+D"
+  ],
+  "store": [
+   "place",
+   0.211
+  ],
+  "examples": [
+   "HT123+124b",
+   "HTWa1021",
+   "HTWeWc3020"
   ]
  },
  {
@@ -287,8 +446,8 @@
    "QE-DE-MI-NU"
   ],
   "store": [
-   "religious",
-   0.303
+   "person",
+   0.214
   ],
   "examples": [
    "HSZg1",
@@ -323,8 +482,8 @@
    "U-NA-KA-NA-SI-OLE"
   ],
   "store": [
-   "transaction",
-   0.303
+   "person",
+   0.214
   ],
   "examples": [
    "MA4b",
@@ -386,6 +545,37 @@
   "examples": [
    "HT123+124a",
    "HT14"
+  ]
+ },
+ {
+  "word": "U-*34-SI",
+  "documents": 2,
+  "sites": {
+   "Haghia Triada": 3
+  },
+  "groups": {
+   "Administrative clay": 3
+  },
+  "slots": {
+   "heading": 2,
+   "other": 1
+  },
+  "logograms_after": {
+   "GRA": 1
+  },
+  "neighbours": [
+   "DU-AROM-A",
+   "*86-SI-NI",
+   "JE-DI",
+   "*86-SI-*118-KA"
+  ],
+  "store": [
+   "place",
+   0.401
+  ],
+  "examples": [
+   "HT140",
+   "HT15"
   ]
  },
  {
@@ -843,34 +1033,6 @@
   ]
  },
  {
-  "word": "A-PA-RA-NE",
-  "documents": 2,
-  "sites": {
-   "Haghia Triada": 2
-  },
-  "groups": {
-   "Administrative clay": 2
-  },
-  "slots": {
-   "other": 2
-  },
-  "logograms_after": {},
-  "neighbours": [
-   "I-TI-TI-KU-NI",
-   "A-AROM-TE",
-   "SI-MI-TA",
-   "QA-*118-RA-RE"
-  ],
-  "store": [
-   null,
-   null
-  ],
-  "examples": [
-   "HT96a",
-   "HT96b"
-  ]
- },
- {
   "word": "KI-RI-TA₂",
   "documents": 2,
   "sites": {
@@ -1032,8 +1194,8 @@
    "RU-DI"
   ],
   "store": [
-   "transaction",
-   0.303
+   "person",
+   0.2
   ],
   "examples": [
    "HT141",

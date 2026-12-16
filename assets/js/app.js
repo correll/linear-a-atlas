@@ -503,7 +503,7 @@
     WORDS = await load('words');
     const LEX = await load('lexicon');
     const L = { q: '', col: '', sort: 'known', limit: 200, key: null, dir: 1 };
-    const LCOLS = [['Linear A', 0, (r) => r.word], ['Word', 0, (r) => r.word], ['What it is', 0, (r) => (r.gloss || '').toLowerCase()], ['Sure', 1, (r) => r.p ?? -1], ['Texts', 1, (r) => r.n_docs], ['Where', 0, (r) => (r.sites || '').toLowerCase()]];
+    const LCOLS = [['Linear A', 0, (r) => r.word], ['Word', 0, (r) => r.word], ['What it is', 0, (r) => (r.gloss || '').toLowerCase()], ['Stated', 1, (r) => r.p ?? -1], ['Texts', 1, (r) => r.n_docs], ['Where', 0, (r) => (r.sites || '').toLowerCase()]];
     const drawLex = () => {
       const q = L.q.toLowerCase();
       let R = LEX.filter((r) => (!L.col || r.colour === L.col) && (!q || r.word.toLowerCase().includes(q) || (r.gloss || '').toLowerCase().includes(q) || r.published.some((p) => p.reading.toLowerCase().includes(q))));
@@ -1327,12 +1327,12 @@
   function legendLine() {
     return el('p', { class: 'small muted legendline' }, ...Object.entries(COLNAME).map(([k, v]) => el('span', {}, el('i', { class: 'sw ' + k }), v)));
   }
-  // X2 (12 Dec): combined clue probabilities above 0.8 are overconfident (stated 0.97-0.99, right 0.83-1.00 across
-  // Linear B archives), so the site shows only that they clear the 80% line.
-  function sureText(p) { return p >= 0.8 ? 'at least 80%' : Math.round(p * 100) + '%'; }
+  // Combined clue probabilities are overconfident (Z331: labels stated at 80% or better are right in 0.77 of the cases on
+  // Linear B), so above the line the site shows only that the word is stated to clear it, not a share that is right.
+  function sureText(p) { return p >= 0.8 ? '80% or more' : Math.round(p * 100) + '%'; }
   function tokenTip(t) {
     const L = [];
-    if (t.p) L.push(`${sureText(t.p)} sure of its kind`);
+    if (t.p) L.push(`Kind stated at ${sureText(t.p)}`);
     if (t.n && t.g) L.push(t.n);
     if (t.cls) L.push('Class: ' + t.cls);
     if (t.spread) L.push('Where: ' + t.spread);
@@ -1420,7 +1420,7 @@
     P.replaceChildren(
       el('div', { class: 'kicker' }, el('a', { href: '#/words', text: 'Words' })),
       el('div', { class: 'wordhead' }, el('span', { class: 'lina big', text: x ? x.glyphs : '' }), el('h2', { class: 'mono', text: w })),
-      x ? el('p', { class: 'lede' }, el('span', { class: 'tkc ' + x.colour, text: x.gloss }), x.p != null ? ` · ${sureText(x.p)} sure of its kind` : '', x.cls ? ` · class: ${x.cls}` : '') : '',
+      x ? el('p', { class: 'lede' }, el('span', { class: 'tkc ' + x.colour, text: x.gloss }), x.p != null ? ` · kind stated at ${sureText(x.p)}` : '', x.cls ? ` · class: ${x.cls}` : '') : '',
       x && x.published.length ? el('div', { class: 'card' }, el('h3', { text: 'Published readings' }), el('ul', {}, ...x.published.map((r) => el('li', {}, el('b', { text: r.reading }), ` (${r.source}; ${r.strength})`)))) : '',
       el('div', { class: 'grid2' },
         el('div', { class: 'card' }, el('h3', { text: `In ${docs.length} text${docs.length === 1 ? '' : 's'}` }), el('ul', { class: 'occ' }, ...docs.map((d) => el('li', {}, el('a', { href: '#/text/' + encodeURIComponent(d), text: d }), ' ', snippet(d))))),

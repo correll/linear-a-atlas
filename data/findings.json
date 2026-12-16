@@ -2755,12 +2755,12 @@
   "area": "Accounting",
   "status": "open",
   "added": "2026-12-09",
-  "title": "Arithmetic anchors add a modest number of words: 18 of the 45 entries summed by checked KU-RO totals lack a kind at 80%",
-  "claim": "Opportunity item 6 asked whether more totals that check could fix more word roles. Priors: KU-RO total and KI-RO deficit (Bennett; Schoep 2002; Salgarella 2024); our accounts and totals tests. On the 9 Haghia Triada documents whose KU-RO total checks (data/totals_solve.json), 45 word types carry the summed numbers. The evidence ledger gives 27 of them a kind at 80% or better; 18 lack one (*86-KA, A-SI, DA-KU-SE-NE-TI, DE-DI, DI-NA-U, DI-RI-NA, I-DU-TI, I-KA, KE-KI-RU, KI-KI-NA, MA-I-MI, MA-RU, MA-ZU, PA-DA-SU-TI, QE-PU, TA-I-AROM, TA-RA, TU-MA). Linear B key: on Knossos and Pylos documents with a total word, the entries before the total that have a gold kind are persons (76%) or titles (24%), so these 18 are most likely persons or occupational titles. The arithmetic route adds a modest number of words; more anchors must come from other evidence (new texts, seals, Linear B names).",
+  "title": "Arithmetic anchors add a modest number of words: 19 of the 45 entries summed by checked KU-RO totals lack a kind at 80%",
+  "claim": "Opportunity item 6 asked whether more totals that check could fix more word roles. Priors: KU-RO total and KI-RO deficit (Bennett; Schoep 2002; Salgarella 2024); our accounts and totals tests. On the 9 Haghia Triada documents whose KU-RO total checks (data/totals_solve.json), 45 word types carry the summed numbers. The evidence ledger gives 26 of them a kind at 80% or better; 19 lack one (*86-KA, A-SI, DA-KU-SE-NE-TI, DE-DI, DI-NA-U, DI-RI-NA, I-DU-TI, I-KA, KE-KI-RU, KI-KI-NA, MA-I-MI, MA-RU, MA-ZU, PA-DA-SU-TI, QE-PU, RE-ZA, TA-I-AROM, TA-RA, TU-MA). Linear B key: on Knossos and Pylos documents with a total word, the entries before the total that have a gold kind are persons (76%) or titles (24%), so these 19 are most likely persons or occupational titles. The arithmetic route adds a modest number of words; more anchors must come from other evidence (new texts, seals, Linear B names).",
   "numbers": [
    {
     "label": "Entries before checked totals",
-    "observed": "45 types on 9 documents; 27 with a kind at 80%+ in the ledger, 18 new",
+    "observed": "45 types on 9 documents; 26 with a kind at 80%+ in the ledger, 19 new",
     "control": "Linear B entries before totals: persons 76%, titles 24% (21 with gold kinds)",
     "kind": "count"
    }
@@ -2769,7 +2769,8 @@
    "data/total_entries.json",
    "analysis/net/total_entries.py",
    "data/totals_solve.json"
-  ]
+  ],
+  "updated": "2026-12-16"
  },
  {
   "id": "siglahands",
@@ -3276,23 +3277,23 @@
   "status": "open",
   "added": "2026-12-09",
   "title": "Every kind of word stays at few sites; that names are more local than terms is not shown",
-  "claim": "Words of each kind were counted by the number of sites where they occur, against the same words placed at random documents. Formula, transaction and religious words are spread across sites; personal names and other names stay at one site far more than chance (mean 1.3 sites vs 3.0). Transaction and religious words are more widely spread than person and name words (p 0.043).",
+  "claim": "Words of each kind were counted by the number of sites where they occur, against the same words placed at random documents. Formula, transaction and religious words are spread across sites; personal names and other names stay at one site far more than chance (mean 1.1 sites vs 3.1). Transaction and religious words are more widely spread than person and name words (p 0.039).",
   "numbers": [
    {
     "label": "names: mean sites",
-    "observed": "1.27",
-    "control": "2.97 at random, p 0.0001 (less spread)",
+    "observed": "1.11",
+    "control": "3.09 at random, p 0.0001 (less spread)",
     "kind": "permutation"
    },
    {
     "label": "transaction + religious vs person + name spread",
     "observed": "more spread",
-    "control": "p 0.043",
+    "control": "p 0.039",
     "kind": "permutation"
    }
   ],
   "detail": "Same pattern as in Linear B (names local, terms shared): a shared administrative vocabulary across Crete with local populations.",
-  "caveat": "Kinds come from the evidence store, which uses site spread as one of its factors for some words; formula words are defined by their objects. The comparison of terms with names (p 0.043) does not survive the false-discovery correction across all findings; the names-stay-local result (p 0.0001) does. Audit 13 Dec: every group of words sits below chance in this test (the 15 names 1.27 sites against 2.97; 'other' words 1.2 against 3.81), so 'below chance' does not single out names. The one comparison between kinds (p 0.043) fails the false-discovery correction, the kinds partly use site spread, formula words are spread because their objects were left at many sanctuaries, and in Linear B persons cross between Knossos and Pylos as often as terms do.",
+  "caveat": "Kinds come from the evidence store, which uses site spread as one of its factors for some words; formula words are defined by their objects. The comparison of terms with names (p 0.039) does not survive the false-discovery correction across all findings; the names-stay-local result (p 0.0001) does. Audit 13 Dec: every group of words sits below chance in this test (the 9 names 1.11 sites against 3.09; 'other' words 1.2 against 3.81), so 'below chance' does not single out names. The one comparison between kinds (p 0.039) fails the false-discovery correction, the kinds partly use site spread, formula words are spread because their objects were left at many sanctuaries, and in Linear B persons cross between Knossos and Pylos as often as terms do.",
   "data": [
    "word_spread"
   ],
@@ -3301,7 +3302,8 @@
    "prior": "The pan-Cretan spread of the libation formula and of KU-RO is long noted (Davis 2014; Schoep 2002).",
    "ours": "The spread test by kind against random placement is ours.",
    "checked": "2026-12-09"
-  }
+  },
+  "updated": "2026-12-16"
  },
  {
   "id": "sara",
@@ -5071,11 +5073,11 @@
   "area": "Method",
   "status": "holds",
   "title": "One more tablet usually moves little, and settled word classes stay settled",
-  "claim": "Leaving one document out of the corpus and adding it back (analysis/add_artifact.py) shows what it contributes to the evidence store. Of 40 sampled documents with three or more words, 27 bring no word to 80% or better; the median adds 0.9 bits and the best (HT 87) 48 bits and six words. Of 37 words that stand at 80%+ without a document and also occur on it, 35 keep their class when it is added.",
+  "claim": "Leaving one document out of the corpus and adding it back (analysis/add_artifact.py) shows what it contributes to the evidence store. Of 40 sampled documents with three or more words, 31 bring no word to 80% or better; the median adds 0.75 bits, and one document brings 6 words. Of 33 words that stand at 80%+ without a document and also occur on it, all keep their class when it is added.",
   "numbers": [
    {
     "label": "Words at 80%+ without the document that keep their class with it",
-    "observed": "35 of 37 (0.95)",
+    "observed": "33 of 33 (1.00)",
     "control": "bar fixed in advance: 0.90",
     "kind": "stability"
    },
@@ -5098,7 +5100,7 @@
    "data/artifact_updates/HT88.json"
   ],
   "caveat": "The store's pipeline exists for Linear A only, so this is a stability check inside Linear A, not a known-answer test; the clue rates behind new labels were gated on Linear B (x2_combination). A document can move words it does not contain (usage clue refitted on the whole corpus; find-context rate counted on Linear A's own offering objects).",
-  "updated": "2026-12-14"
+  "updated": "2026-12-16"
  },
  {
   "id": "updatelb",
@@ -5661,7 +5663,7 @@
   "status": "against",
   "added": "2026-12-15",
   "title": "Run on Linear B at Linear A's size, the word ledger is overconfident: labels stated at 80% or better are right 77% of the time",
-  "claim": "Every clue and most pairs of clues had been checked one at a time. Here the complete ledger was computed for Linear B cut to Linear A's number of running words, with about 42 known words, by the same program; the known persons are right only as often as a spelling match with Knossos is (finding namematchrate). Labels stated at 80% or better (0.88 on average) are right in 0.77 of the cases, below the 0.80 fixed in advance; with all rates measured on other words, 0.75 against 0.91 stated. Labels 'person' do better (0.81) than the pooled label 'name' (0.76). The labels are far better than chance (0.44). Combining the clues beats the strongest clue of each word with the ledger's rates, but not with rates from other words. One exponent that tones down the product, fitted on other words, brings the share right to 0.81 with the ledger's rates without lowering the log loss, and to 0.76 with rates from other words, so it is not applied. If it were, 116 of the 128 Linear A words would stay at 80%; the 12 that fall are all labelled 'name'. Pulling rates that rest on few words towards chance also fails (0.75 right, 0.89 stated).",
+  "claim": "Every clue and most pairs of clues had been checked one at a time. Here the complete ledger was computed for Linear B cut to Linear A's number of running words, with about 42 known words, by the same program; the known persons are right only as often as a spelling match with Knossos is (finding namematchrate). Labels stated at 80% or better (0.88 on average) are right in 0.77 of the cases, below the 0.80 fixed in advance; with all rates measured on other words, 0.75 against 0.91 stated. Labels 'person' do better (0.81) than the pooled label 'name' (0.76). The labels are far better than chance (0.44). That combining the clues beats the strongest clue of each word is not established: with five classes it does with the ledger's rates but not with rates from other words, and with person and place pooled as 'name' it does with neither. One exponent that tones down the product, fitted on other words, brings the share right to 0.81 with the ledger's rates without lowering the log loss, and to 0.76 with rates from other words, so it is not applied. If it were, 116 of the 128 Linear A words would stay at 80%; the 12 that fall are all labelled 'name'. Pulling rates that rest on few words towards chance also fails (0.75 right, 0.89 stated).",
   "numbers": [
    {
     "label": "Labels at 80% or better, right",
@@ -5704,7 +5706,7 @@
    "prior": "That products of dependent clues are overconfident is well known in statistics.",
    "ours": "Measured for this ledger on a script with known answers."
   },
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  {
   "id": "ledgerorder",
