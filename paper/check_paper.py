@@ -81,6 +81,26 @@ def _knossos_matches():   # the rules of Section 3.6 as printed, from the two co
     return [len(la), len(ex), len(lo), len(nm & ex), len(nm & lo), len(nm - ex - lo), sh(a, ("person", "title")), sh(b, ("person", "title")), sh(a, ("person",)), sh(b, ("person",))]
 _z1 = J("z351_result"); _lm = J("lexicon_matches")
 checks["name matches at Knossos recomputed from the corpora by the printed rules"] = _knossos_matches() == [_z1["linear_a_words"], _z1["groups"]["exact"]["matches"], _z1["groups"]["looser"]["matches"], 4, _lm["name_matches"] - len(_lm["words"]) - 4, len(_lm["words"]), _z1["person_share_of_knossos_key_words"], _z1["person_share_of_hand_key"], _z1["without_titles"]["person_share_of_knossos_key_words"], _z1["without_titles"]["person_share_of_hand_key"]]
+def _kinds():   # Section 3.1 from the records, by the definitions printed in Materials and methods
+    import aegean as _ae; tr = dict(A=0, V=0, C=1, D=1, E=2, F=3, G=4, J=5, K=6, L=7); O = [(5, "AES AUR"), (7, "TELA LANA *146"), (6, 0), (1, "OVIS CAP SUS BOS"), (4, "AROM CYP PYC KO SA ME"), (3, "OLE NI VIN OLIV FAR"), (2, "GRA HORD"), (0, "VIR MUL")]; R = []; C_ = collections.Counter
+    for d in _ae.load("damos"):
+        m = re.match(r"(KN|PY) ([A-Z][a-z]?)", d.id); T = [t for t in d.tokens if t.kind.value != "separator"]
+        if not m or not any(t.kind.value in ("logogram", "word") for t in T): continue
+        L = {re.split(r"[+:;]", t.text.upper())[0] for t in T if t.kind.value == "logogram"}; run = best = 0
+        for a, b in zip(T, T[1:]):
+            if a.kind.value == "word": run = run + 1 if b.kind.value == "numeral" and b.text == "1" else 0; best = max(best, run)
+        c = next((k for k, v in O if (any(re.match(r"\*2\d\d", x) or x.endswith("VAS") for x in L) if v == 0 else L & set(v.split()))), 0 if best >= 3 else 9); f = re.match(r"(?:PY|KN),?\s*([^—\-]+)", d.meta.findspot or "")
+        R.append((m[1], c, 8 if m[2] in ("Fp", "Fr", "Tn") else tr.get(m[2][0], 9), f and f[1].strip().rstrip(","), d.meta.scribe))
+    out = []
+    for col in (3, 4):
+        for s in ("PY", "KN"):
+            Q = [r for r in R if r[0] == s and r[col]]; B, U = collections.defaultdict(C_), collections.defaultdict(C_); [(B[r[1]].update([r[2]]), U[r[1], r[col]].update([r[2]])) for r in Q]; h = [0, 0]
+            for r in Q:
+                x, y = B[r[1]].copy(), U[r[1], r[col]].copy(); x[r[2]] -= 1; y[r[2]] -= 1; p = max(x, key=x.get); q = max(y, key=y.get) if sum(y.values()) >= 3 else p; h[0] += p == r[2]; h[1] += q == r[2]
+            out += [f"{100 * v / len(Q):.1f}" for v in h]
+    return out
+checks["document kinds recomputed from the records by the printed rule"] = _kinds() == [re.search(r"\\newcommand\{\\" + k + r"\}\{(.*?)\}", open(ROOT + "/paper/numbers.tex").read())[1] for k in ("findPyBase", "findPyWith", "findKnBase", "findKnWith", "handPyBase", "handPyWith", "handKnBase", "handKnWith")]
+_r6 = J("z364_result"); checks["stronger reader of the signs: verdict word matches"] = ("STRONGER-READER-HOLDS" in T) == all(_r6["predictions"].values())
 checks["lexicon matches: verdict word in the text"] = "LEXICON-MATCHES-ASSUMED" in T
 def _seal_agreement(P):   # the rule of Materials and methods, "Agreement", counted pair by pair
     import itertools as _it; n = {True: [0, 0], False: [0, 0]}

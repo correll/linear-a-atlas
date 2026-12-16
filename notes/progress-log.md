@@ -1333,3 +1333,4 @@
 - 16 Dec: HT 88 recount 121 of 1,100; a check that no glossed goods sign is left out of the list; 81 checks.
 - 16 Dec: seal and hand recomputed from the records: values hold; a misspelt hand on five Khania roundels repaired at the source; agreement formula stated in the paper; 82 checks.
 - 16 Dec: name matches at Knossos recomputed from the corpora: counts hold once the rules are stated; 12 of 33 matches come from a lexicon and were never measured, now stated with a sensitivity run; 84 checks.
+- 16 Dec: Z364, hand and findspot hold against a stronger reader of the signs (hand at both sites, findspot at Knossos); kinds and rule defined in the paper; 86 checks; the HT 88 recount now records which numbers it covered.

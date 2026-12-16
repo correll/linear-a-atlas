@@ -16,7 +16,7 @@ CORPUS = [("net/specialisation.py", [], SETTINGS["net/specialisation.py"], ["spe
 NESTED = {"co/z356.py"}   # a replay itself: run inside another replay it would not see the object left out there
 RENAME = {"factor_graph_la": "z338_factor_graph_la"}   # the paper reads the run without the answer key's religious words
 NOT = {"z309": "the replay of 40 sampled tablets", "z309_parts": "the replay of 40 sampled tablets", "z356": "the documents outside GORILA and their control", "z357": "the documents outside GORILA and their control", "z358": "the ledger with known words left out", "z358_parts": "the ledger with known words left out", "artifact_updates/": "the worked examples of Section 5",
-       "z331": "tests on Linear B cut to the size of Linear A", "z332": "", "z337": "", "answerability": "", "z324": "the ten-seed check (--full)", "z348": "the check of the attributions from drawings", "z351": "the rate of a name match with Knossos, measured once on the closed corpus", "z352": "", "z353": "", "z354": ""}
+       "z331": "tests on Linear B cut to the size of Linear A", "z332": "", "z337": "", "answerability": "", "z324": "the ten-seed check (--full)", "z348": "the check of the attributions from drawings", "z351": "the rate of a name match with Knossos, measured once on the closed corpus", "z352": "", "z353": "", "z354": "", "z364": ""}
 
 def recount(work, env, full=False):
     """Run the producers in the scratch copy; returns {file: 'ok' or the reason it could not be recounted}."""
@@ -50,7 +50,7 @@ tree.body = wrap(tree.body); ast.fix_missing_locations(tree); g = dict(__name__=
 import io, contextlib; buf = io.StringIO()
 with contextlib.redirect_stdout(buf): exec(compile(tree, p, 'exec'), g)
 import re; old = re.findall(r'newcommand\\{\\\\(\\w+)\\}', open(os.environ['ATLAS_ROOT'] + '/paper/numbers.tex').read())
-print(json.dumps(dict(n=len(old), bad=BAD, out=buf.getvalue(), gone=[k for k in old if k not in g['M']])))
+print(json.dumps(dict(n=len(old), names=old, bad=BAD, out=buf.getvalue(), gone=[k for k in old if k not in g['M']])))
 """
 def numbers(work, env):
     """Runs paper/make_numbers.py --check statement by statement, so that one failure does not hide the rest. Returns (numbers
@@ -58,13 +58,13 @@ def numbers(work, env):
     r = subprocess.run([sys.executable, "-c", RUNNER, f"{work}/paper/make_numbers.py"], cwd=work, env=env, capture_output=True, text=True)
     if r.returncode: raise SystemExit("the numbers of the paper could not be formed: " + r.stderr[-800:])
     d = json.loads(r.stdout.strip().split("\n")[-1]); mv = [list(m) for m in re.findall(r"^  (\w+): (.*?) -> (.*?)   \((.*?)\)$", d["out"], re.M)]
-    return mv, [f"{src} (paper/make_numbers.py:{ln})" for ln, src, kind, msg in d["bad"] if kind == "AssertionError"], d["gone"], d["n"], [b for b in d["bad"] if b[2] != "AssertionError"]
+    return mv, [f"{src} (paper/make_numbers.py:{ln})" for ln, src, kind, msg in d["bad"] if kind == "AssertionError"], d["gone"], d["names"], [b for b in d["bad"] if b[2] != "AssertionError"]
 
 def effect(work, env, full=False):
     keep = {f: open(f"{work}/data/{f}.json", "rb").read() for f in {f for x in [FIRST] + CORPUS + FAST + SLOW for f in x[3 if len(x) == 4 else 2]} | set(RENAME.values()) | {"evidence"}}
-    st = recount(work, env, full); mv, claims, gone, n, err = numbers(work, env)
+    st = recount(work, env, full); mv, claims, gone, names, err = numbers(work, env)
     for f, b in keep.items(): open(f"{work}/data/{f}.json", "wb").write(b)   # the next replay must not compare with this corpus
-    return dict(errors=err, numbers_in_paper=n, moved=[dict(name=a, printed=b, now=c, source=s) for a, b, c, s in mv], claims_to_rewrite=claims, cannot_be_formed=gone, not_recounted_because_failed={k: v for k, v in st.items() if v != "ok"},
+    return dict(errors=err, numbers_in_paper=len(names), names=sorted(names), moved=[dict(name=a, printed=b, now=c, source=s) for a, b, c, s in mv], claims_to_rewrite=claims, cannot_be_formed=gone, not_recounted_because_failed={k: v for k, v in st.items() if v != "ok"},
                 left_as_printed=sorted({v for k, v in NOT.items() if v and not (full and k == "z324")}))
 
 def show(p, what):
