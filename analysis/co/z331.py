@@ -48,6 +48,7 @@ def usage(ids, anc):
     for w in took:   # a word that has taken a known person's place is scored without itself among the examples (Z352)
         B = [v for v in A if v != w]; FB = np.array([f(v) for v in B]); mu, sd = FB.mean(0), FB.std(0) + 1e-9; v = votes((FB - mu) / sd, np.array([K4.index(anc[x]) for x in B]), ((np.array([f(w)]) - mu) / sd), FITS, np.random.default_rng(len(B)))[0]; out[w] = (K4[int(v.argmax())], float(v.max()))
     return out
+import usage_rate as UR   # the smooth rate of the usage clue (Z353)
 BIN = lambda t: next(b for b in J_UX if float(b.split("-")[0]) <= t < (float(b.split("-")[1]) if not b.endswith("1.0") else 9)); J_UX = J("z325_result" if os.environ.get("CLEANKNOWN") else "z352_usage")["bins"]
 MATCH = []   # known persons of each draw, each with the clues a name match can carry beside it (Z352)
 cases = []   # (draw, word, clues) ; clues = list of (factor, kind, key)
@@ -70,7 +71,7 @@ for s in range(DRAWS):
     for w in pres:
         if w in KN_.drawn(anc): continue
         C = []
-        if w in us: C.append(("usage", us[w][0], BIN(us[w][1])))
+        if w in us: C.append(("usage", us[w][0], BIN(us[w][1]) if UR.TABLE else float(us[w][1])))
         if w in r1: C.append(("list", r1[w][0], r1[w][1]))
         if w in il: C.append(("unit list", "person", "with list" if w in r1 else "alone"))
         if w in grp: C.append(("people count", "name", ""))
@@ -83,11 +84,18 @@ if COUNT: sys.exit()
 # ---- arm 1: the stored rates
 XD = J("x2d_entry_outside")["no list vote, no unit list"]["name_class_share"]; ES = J("entry_slot")["rates"]; ULR = EV["_rate"]
 STO = {("usage", b): v["incl"] for b, v in J_UX.items()}; STO.update({("list", k): v for k, v in H.items()}); STO.update({("unit list", x): ULR for x in ("with list", "alone")}); STO[("people count", "")] = EV["_PCRATE"]; STO[("entry slot", "6+")] = min(ES["6+"], XD); STO[("entry slot", "5")] = ES["5"]
+if not UR.TABLE: STO = UR.Rates({k: v for k, v in STO.items() if k[0] != "usage"})
 def mk(w, C, rate, val=lambda f, k: k):
     return [dict(word=w, factor=f, kind=k, value=val(f, key), hit_rate=round(rate[(f, key)], 3), assumed=False, **(dict(coarse_only=True) if k == "name" else {})) for f, k, key in C if (f, key) in rate]
 best1 = lambda R: [max(R, key=lambda r: r["hit_rate"])]
 # ---- arm 2: the rates measured on the other half of the key words, in the cut corpus, with the ledger's rules
 half = {w: i % 2 for i, w in enumerate(random.Random(331).sample(sorted(GOLD), len(GOLD)))}
+def US(R):
+    """takes the usage cells (one per share) out of R and returns the smooth rate fitted on them"""
+    V = collections.defaultdict(list); ks = [k for k in R if k[0] == "usage"]
+    for k in ks: [V[w].extend((k[1], o) for o in v) for w, v in R[k].items()]
+    for k in ks + [k for k in R if k[0] == "class usage"]: del R[k]
+    return UR.fitted(V)
 def measure(h):
     R = collections.defaultdict(lambda: collections.defaultdict(list))
     for s, w, nn, C in cases:
@@ -98,7 +106,8 @@ def measure(h):
             R[(f, kk)][w].append(float(T5[w] == k if k != "name" else T5[w] in NAME))
             if k in NAME: R[("class " + f, kk)][w].append(float(T5[w] in NAME))
     m = lambda d: (np.mean([x for v in d.values() for x in v]) * len(d) + 1) / (len(d) + 2)   # share over cases, two pseudo-words
-    return {k: float(m(d)) for k, d in R.items()}
+    f_ = None if UR.TABLE else US(R)
+    return UR.Rates({k: float(m(d)) for k, d in R.items()}, f_) if not UR.TABLE else {k: float(m(d)) for k, d in R.items()}
 RT = [measure(0), measure(1)]
 def run(arm, single=False):
     out = []

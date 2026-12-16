@@ -17,7 +17,7 @@ for k in range(10):
 l = lambda p: -(y * np.log(p) + (1 - y) * np.log(1 - p)); ll = lambda p: float((w * l(p)).sum() / w.sum()); br = lambda p: float((w * (y - p) ** 2).sum() / w.sum()); at = {v: i for i, v in enumerate(words)}; wi = np.array([at[v] for v in W]); D, N = np.bincount(wi, w * (l(ps) - l(pt))), np.bincount(wi, w); g = np.random.default_rng(1); bs = [(lambda j: D[j].sum() / N[j].sum())(g.integers(0, len(words), len(words))) for _ in range(10000)]
 t = fit(x, y, w); P = smooth(t, x); rg = {}
 for i, (lo, hi) in enumerate(BINS):
-    q = b == i; rg[f"{lo:.1f}-{min(hi, 1):.1f}"] = dict(cases=int(q.sum()), right=round(float((w[q] * y[q]).sum() / w[q].sum()), 3), stated=round(float((w[q] * P[q]).sum() / w[q].sum()), 3))
+    q = b == i; rg[f"{lo:.1f}-{min(hi, 1):.1f}"] = dict(cases=int(q.sum()), words=len({v for v, o in zip(W, q) if o}), right=round(float((w[q] * y[q]).sum() / w[q].sum()), 3), stated=round(float((w[q] * P[q]).sum() / w[q].sum()), 3))
 c1, c2 = ll(ps) <= ll(pt), all(abs(v["right"] - v["stated"]) <= .05 for v in rg.values())
 out = dict(test="Z353", cases=len(R), words=len(words), a=round(float(t[0]), 4), b=round(float(t[1]), 4), log_loss=dict(smooth=round(ll(ps), 4), table=round(ll(pt), 4), difference_ci95_over_words=[round(float(np.quantile(bs, q)), 4) for q in (.025, .975)]), brier=dict(smooth=round(br(ps), 4), table=round(br(pt), 4)), ranges=rg,
            rate_at={f"{v:.2f}": round(float(smooth(t, v)), 3) for v in (.3, .4, .5, .6, .69, .7, .71, .8, .9, 1)}, log_loss_no_higher=bool(c1), ranges_within_005=bool(c2), gate="PASSES" if c1 and c2 else "FAILS")

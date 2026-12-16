@@ -4,7 +4,7 @@ data/z353_result.json."""
 import os, sys, json, math, collections
 import numpy as np
 ROOT = os.environ["ATLAS_ROOT"]; A = json.load(open(ROOT + "/data/z353_result.json")); assert A["gate"] == "PASSES", "the gate failed: the table stays"
-s1 = open(ROOT + "/analysis/co/z331.py").read(); sys.argv = ["z331"]; a = "BIN(us[w][1])"; assert s1.count(a) == 1; s1 = s1.replace(a, "us[w][1]")
+os.environ["USAGETABLE"] = "1"; s1 = open(ROOT + "/analysis/co/z331.py").read(); sys.argv = ["z331"]; a = "BIN(us[w][1]) if UR.TABLE else float(us[w][1])"; assert s1.count(a) == 1; s1 = s1.replace(a, "us[w][1]")
 G = {"__name__": "x"}; exec(compile(s1[:s1.index("def run(arm")], "z331", "exec"), G); cases, T5, NAME, cls, STO, mk, ledger, BIN = (G[k] for k in ("cases", "T5", "NAME", "cls", "STO", "mk", "ledger", "BIN"))
 rate = lambda s: 1 / (1 + math.exp(-(A["a"] + A["b"] * s))); memo = {}
 def state(w, nn, C, smooth):

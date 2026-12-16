@@ -20,7 +20,7 @@ def measure(words):
             kk = key + (" | in" if "unit list" in F else " | out") if f == "list" else key
             R[(f, kk)][w].append(float(T5[w] == k if k != "name" else T5[w] in NAME))
             if k in NAME: R[("class " + f, kk)][w].append(float(T5[w] in NAME))
-    return {k: float((np.mean([x for v in d.values() for x in v]) * len(d) + 1) / (len(d) + 2)) for k, d in R.items()}
+    f_ = None if G["UR"].TABLE else G["US"](R); q = {k: float((np.mean([x for v in d.values() for x in v]) * len(d) + 1) / (len(d) + 2)) for k, d in R.items()}; return q if G["UR"].TABLE else G["UR"].Rates(q, f_)
 def logs(q, use):
     """log probabilities of the five classes and the four pooled classes, all clues and strongest clue, for the cases in use"""
     P = np.full((2, len(CC), 5), np.nan); Q = np.full((2, len(CC), 4), np.nan); memo = {}

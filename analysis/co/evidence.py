@@ -2,7 +2,7 @@
 word's kind, how often evidence of that strength was right on Linear B (hit rate), and the log-likelihood ratio in
 bits. Per word the factors are combined as likelihoods (evidence 'kind k' with hit rate h counts h for k and (1-h)/4 for each other kind) on top of the prior; the ledger's bits are the gain in log-odds of the winning kind over its prior.
 Factors so far (all from existing, controlled outputs):
-  usage      kind_ensemble share, hit rate per share bin from kind_calibration (Linear B at Linear A's size)
+  usage      kind_ensemble share, hit rate a smooth function of the share (co/usage_rate.py, Linear B at Linear A's size)
   list       kind of labelled list neighbours, hit rate by number of votes from list_calibration
   anchor     outside label (place match or place on the map, published accepted reading); hit rate assumed 0.90 (flagged)
   name match spelled like, or close to, a word at Knossos: person, at the rate measured against chance matches (co/z351.py)
@@ -57,11 +57,8 @@ def add(w, factor, kind, hit, value, note="", assumed=False):
     rows.append(dict(word=w, factor=factor, kind=kind, value=value, hit_rate=round(hit, 3) if hit is not None else None,
                      bits=round(bits(hit, prior(w)[kind]), 2) if hit is not None else None, assumed=assumed, note=note))
 cal = J("kind_calibration" + _NL)["results"]["Linear B, subsets of Linear A's size and mix"]["bins"]
-_UX = J("z352_usage")["bins"]   # usage rates with every class among the targets (Z321), 20,000 refits per case (Z325), and known words as uncertain as Linear A's (Z352, 15 Dec)
-def calp(s):
-    for b, x in cal.items():
-        lo, hi = map(float, b.split("-"))
-        if lo <= s < hi or (hi == 1.0 and s >= lo): return _UX[b]["incl"]
+import sys as _sys; _sys.path.insert(0, ROOT + "/analysis/co")
+from usage_rate import rate as calp   # usage rate: smooth in the share of votes (Z353), every class among the targets (Z321), known words as uncertain as Linear A's (Z352)
 lab = J("roles3")["labelled"]
 import sys; sys.path.insert(0, ROOT + "/analysis/co"); from anchors import anchors
 # 15 Dec (Z351): a person anchor is a match in spelling with a name at Knossos; how often such a match is more than chance is measured, so

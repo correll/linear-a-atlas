@@ -4,7 +4,7 @@ import os, sys, json, random, collections
 import numpy as np
 ROOT = os.environ["ATLAS_ROOT"]; DRY = "dry" in sys.argv[1:]
 s2 = open(ROOT + "/analysis/co/z332.py").read(); sys.argv = ["z332"] + (["dry"] if DRY else []); G = {"__name__": "x"}; exec(compile(s2[:s2.index("A5, A4 = logs(None")], "z332", "exec"), G)
-CC, KW, T5, NAME, WI, logs, shown, ok_, loss = (G[k] for k in ("CC", "KW", "T5", "NAME", "WI", "logs", "shown", "ok_", "loss")); SPLITS = 2 if DRY else 40; MM = [0, 1, 2, 4, 8, 16, 32, 64]
+CC, KW, T5, NAME, WI, logs, shown, ok_, loss = (G[k] for k in ("CC", "KW", "T5", "NAME", "WI", "logs", "shown", "ok_", "loss")); UR = G["UR"]; assert not UR.TABLE; SPLITS = 2 if DRY else 40; MM = [0, 1, 2, 4, 8, 16, 32, 64]
 def tally(words):
     R = collections.defaultdict(lambda: collections.defaultdict(list))
     for s, w, nn, C in CC:
@@ -13,8 +13,10 @@ def tally(words):
         for f, k, key in C:
             kk = key + (" | in" if "unit list" in F else " | out") if f == "list" else key; R[(f, kk)][w].append(float(T5[w] == k if k != "name" else T5[w] in NAME))
             if k in NAME: R[("class " + f, kk)][w].append(float(T5[w] in NAME))
-    return {k: (float(np.mean([x for v in d.values() for x in v])), len(d)) for k, d in R.items()}
-def shrink(T, m): return {k: (p * W + m * (.25 if k[0].startswith("class ") or k[0] in ("people count", "entry slot") else .2)) / (W + m) for k, (p, W) in T.items()}
+    n_ = collections.defaultdict(set); [n_[UR.range_of(k[1])].update(d) for k, d in R.items() if k[0] == "usage"]; f_ = G["US"](R)
+    return {k: (float(np.mean([x for v in d.values() for x in v])), len(d)) for k, d in R.items()}, f_, {i: len(n_[i]) for i in range(4)}   # the smooth usage rate, and the words behind each range of it
+def shrink(T, m):
+    T, f_, n_ = T; return UR.Rates({k: (p * W + m * (.25 if k[0].startswith("class ") or k[0] in ("people count", "entry slot") else .2)) / (W + m) for k, (p, W) in T.items()}, lambda s: (f_(s) * n_[UR.range_of(s)] + m * .2) / (n_[UR.range_of(s)] + m) if n_[UR.range_of(s)] + m else f_(s))
 rng = random.Random(333); rec = collections.defaultdict(list); ms = []
 for sp in range(SPLITS):
     o = rng.sample(KW, len(KW)); part = [set(o[i::3]) for i in range(3)]; pid = np.array([next(j for j in range(3) if c[1] in part[j]) for c in CC]); acc = collections.defaultdict(list)
