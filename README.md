@@ -87,7 +87,8 @@ python analysis/add_artifact.py --replay HT88             # leave a known object
 python analysis/add_artifact.py --replay HT88 --paper     # also list every number of the paper that moves (~25 min)
 ```
 The record is one JSON object with the text in plain transliteration and the facts of the find; the format is described at the top of
-the script, and `analysis/artifact/example_new_words.json` is a made-up example. Nothing in `data/` is overwritten: the work is done in
+the script, and `analysis/artifact/example_new_words.json` is a made-up example. Small letters, `PA3` for `PA₃` and `HT 88` for `HT88` are accepted;
+a misspelt sign brings a warning. Nothing in `data/` is overwritten: the work is done in
 a scratch copy, and the report goes to `data/artifact_updates/`. A run takes about three minutes. Needs Python with pyaegean, numpy and scipy.
 
 ## Reproduce the method paper (paper/paper.tex)

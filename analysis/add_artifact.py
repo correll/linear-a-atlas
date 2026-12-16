@@ -20,7 +20,8 @@ Input: a JSON list of documents (or one document):
    "scribe": "", "findspot": "", "period": "LMIB",
    "text": "A-DU VIR+KA 20 RE-ZA 6 NI | KI-RO | KU-RO 26"}
 'text' is split on spaces: a token with a hyphen is a word, digits and fractions are numbers, '|' is a divider, a new
-line is ' / '; a sign of the corpus that is not a word keeps its kind there (so '—' is a divider); anything else is a goods sign. For full control give "tokens": [["A-DU", "word", 0], ["20", "numeral", 0]]
+line is ' / ' (or a line break); small letters, 'PA3' for 'PA₃' and 'HT 88' for 'HT88' are put into the spelling of the corpus, and
+each such change is printed; a word with a bracket or a question mark is kept as damaged and not counted; a sign of the corpus that is not a word keeps its kind there (so '—' is a divider); anything else is a goods sign. For full control give "tokens": [["A-DU", "word", 0], ["20", "numeral", 0]]
 (text, kind, line) instead. A sealed object may carry "seal" (the CMS number). Tablets of Haghia Triada are recognised
 by an id that starts with HT and a digit. 'group' is one of the groups of data/objects.json; 'Religious / votive' marks an offering
 object, which the object-type clue reads; left out, it is filled with the group that objects of this 'support' mostly have.
@@ -63,9 +64,32 @@ def signs_of_corpus():
         signs_of_corpus.K = {t: max(sorted(c), key=c.get) for t, c in C.items()}
     return signs_of_corpus.K
 
+def words_of_corpus():
+    if not hasattr(words_of_corpus, "V"):
+        import aegean
+        words_of_corpus.V = {t.text for d in aegean.load("lineara") for t in d.tokens if t.kind.value == "word"}
+    return words_of_corpus.V
+def word_signs():
+    """Every sign that stands in a word of the corpus."""
+    if not hasattr(word_signs, "W"): word_signs.W = {s for w in words_of_corpus() for s in w.split("-")}
+    return word_signs.W
+def damaged(t): return bool(re.search(r"[\[\]?]", t)) and t not in words_of_corpus() and t not in signs_of_corpus()
+
+SUB = str.maketrans("234", "₂₃₄")
+def tidy(t):
+    """One typed token in the spelling of the corpus: 'ku-ro' -> 'KU-RO', 'PA3-NI-NA' -> 'PA₃-NI-NA', an en dash between signs -> a hyphen."""
+    K, W = signs_of_corpus(), word_signs()
+    if t in K or t == "/" or t in words_of_corpus(): return t
+    t = re.sub(r"(?<=[^\W_])[\u2010\u2011\u2012\u2013](?=[^\W_]|\*)", "-", t); known = W if "-" in t else set(K) | W
+    return "-".join(next((f for f in (g.translate(SUB) if re.match(r"[A-Za-z]", g) else g, g.upper().translate(SUB) if re.match(r"[A-Za-z]", g) else g, g, g.upper()) if f in known), g) for g in t.split("-"))
+
+def parts_of(text):
+    """The typed tokens; a line break counts as '/', and '2½' is a number and a fraction."""
+    q = re.sub(r"(?<![^\s])([0-9]+)([¼½¾⅓⅔⅕⅙⅛⅜⅝⅞])(?![^\s])", r"\1 \2", re.sub(r"\r?\n", " / ", text.strip("\r\n"))); return q.split()
+
 def tokens_of(x):
     if "tokens" in x: return [list(t) for t in x["tokens"]]
-    K = signs_of_corpus(); out, line = [], 0; parts = x["text"].split(); i = 0
+    K = signs_of_corpus(); out, line = [], 0; parts = [tidy(t) for t in parts_of(x["text"])]; i = 0
     while i < len(parts):
         t = parts[i]; two = " ".join(parts[i:i + 2]); i += 1
         if t == "/": line += 1
@@ -74,6 +98,7 @@ def tokens_of(x):
         elif t == "|": out.append(["𐄁", "separator", line])
         elif t in K and "-" not in t: out.append([t, K[t], line])
         elif NUM.match(t): out.append([t, "numeral", line])
+        elif damaged(t): out.append([t, "unknown", line])   # a damaged word is no word type of its own
         elif "-" in t: out.append([t, "word", line])
         else: out.append([t, "logogram", line])
     return out
@@ -99,8 +124,17 @@ def check(x):
     if not x.get("id") or not ("text" in x or "tokens" in x): raise SystemExit("a record needs an id and either text or tokens")
     bad = [t for t in x.get("tokens", []) if len(t) < 2 or t[1] not in KINDS]
     if bad: raise SystemExit(f"{x['id']}: token kinds are {', '.join(KINDS)}; not understood: {bad[:3]}")
-    O = json.load(open(ROOT + "/data/objects.json"))
+    if "," in x["id"]: raise SystemExit(f"{x['id']}: an id cannot contain a comma")
+    if not tokens_of(x): raise SystemExit(f"{x['id']}: the text is empty")
+    O = json.load(open(ROOT + "/data/objects.json")); say = lambda m: print(f"{m[0]}: {x['id']}: {m[1]}", file=sys.stderr)
+    if x["id"] in {o["id"] for o in O}: say(("note", "this id is in the corpus; the record takes the place of the document there"))
+    if x.get("site") == "Haghia Triada" and x.get("support", "Tablet") == "Tablet" and not re.match(r"HT[0-9]", x["id"]): say(("warning", "a tablet of Haghia Triada is recognised by an id such as HT160; under this id it is left out of the counts of its tablets"))
+    for a, k, *_l in tokens_of(x):
+        if k == "word" and (b := [s for s in a.split("-") if s not in word_signs() and s not in signs_of_corpus()]): say(("warning", f"'{a}' has a sign that the corpus does not know: {', '.join(b)}; check the spelling"))
     if "text" in x:
+        for t in dict.fromkeys(parts_of(x["text"])):
+            if tidy(t) != t: say(("note", f"'{t}' is read as '{tidy(t)}'"))
+            if damaged(tidy(t)): say(("note", f"'{t}' is damaged; it is kept in the text but not counted as a word"))
         for a, k, _l in tokens_of(x):
             if k == "numeral" and not a.isdigit() and a not in FRACTION.values(): print(f"warning: {x['id']}: the fraction '{a}' has no value in the table; a sum with it is not checked", file=sys.stderr)
             if k == "logogram" and a not in signs_of_corpus(): print(f"warning: {x['id']}: '{a}' is not a sign of the corpus; it is read as a goods sign", file=sys.stderr)
@@ -110,7 +144,10 @@ def check(x):
         if x.get(k) and x[k] not in {o.get(f) for o in O}: print(f"warning: {x['id']}: {k} '{x[k]}' does not occur in the corpus; check the spelling", file=sys.stderr)
 
 def normalise(x):
-    check(x); x = dict(x); x["tokens"] = tokens_of(x); x.setdefault("support", x.get("object", "Tablet")); 
+    x = dict(x)
+    if x.get("id") and re.search(r"\s", x["id"]):   # the corpus writes HT88, the editions HT 88
+        print(f"note: the id '{x['id']}' is read as '{re.sub(r'\s+', '', x['id'])}'", file=sys.stderr); x["id"] = re.sub(r"\s+", "", x["id"])
+    check(x); x["tokens"] = tokens_of(x); x.setdefault("support", x.get("object", "Tablet")); 
     if not x.get("group"):   # the object-type clue reads this field, so a missing one is filled from the kind of object and said aloud
         c = __import__("collections").Counter(o.get("group") for o in json.load(open(ROOT + "/data/objects.json")) if o.get("object") == x["support"] and o.get("group")); x["group"] = c.most_common(1)[0][0] if c else "Administrative clay"
         print(f"note: {x['id']}: no group given; '{x['group']}' taken, the commonest for {x['support']}", file=sys.stderr)
@@ -209,7 +246,7 @@ def compare(A, B, docs=(), thr=0.005):
 def show(rep, title):
     f = lambda v: "no entry" if v is None else f"{v['label']} {v['p']:.2f}"
     print(f"\n== {title}"); a, b = rep["summary_before"], rep["summary_after"]
-    print("   " + "; ".join(f"{k.replace('_', ' ')} {a[k]} -> {b[k]}" for k in a if a[k] != b[k]) or "   no summary count changes")
+    print("   " + ("; ".join(f"{k.replace('_', ' ')} {a[k]} -> {b[k]}" for k in a if a[k] != b[k]) or "no summary count changes"))
     print(f"   evidence in the store {rep['bits_before']} -> {rep['bits_after']} bits; {rep['words_moved']} words moved; newly at 80%+: {rep['newly_at_80'] or 'none'}; no longer: {rep['no_longer_at_80'] or 'none'}")
     why = {m["word"]: m["why"] for m in rep["moved"]}
     print("   why they moved: " + (", ".join(f"{k} {v}" for k, v in rep["why"].items()) or "-") + ". Only a gained clue is new evidence; a usage vote is refitted on the whole corpus.")
@@ -233,10 +270,12 @@ def main():
         t = format_test(); print(t); json.dump(t, open(ROOT + "/data/artifact_text_format.json", "w"), indent=1, ensure_ascii=False); return
     work = opt("--work") or tempfile.mkdtemp(prefix="artifact_"); make_work(work); quiet = "--quiet" in a; t0 = time.time()
     os.makedirs(ROOT + "/data/artifact_updates", exist_ok=True)
+    if "--add" in a:   # read first: a faulty record stops the run before the replay, not after it
+        x = json.load(open(opt("--add"))); docs = [normalise(d) for d in (x if isinstance(x, list) else [x])]
+        if len({d["id"] for d in docs}) < len(docs): raise SystemExit("two records have the same id")
     base = replay(work); P = {} if "--paper" in a else None; Q = {} if "--paper" in a else None
     if "--add" in a:
-        x = json.load(open(opt("--add"))); docs = [normalise(d) for d in (x if isinstance(x, list) else [x])]
-        rep = compare(base, replay(work, add=docs, paper=P), docs); rep.update(mode="add", ids=[d["id"] for d in docs]); name = docs[0]["id"]; title = "with " + ", ".join(rep["ids"]) + " against the store now"
+        rep = compare(base, replay(work, add=docs, paper=P), docs); rep.update(mode="add", ids=[d["id"] for d in docs]); name = docs[0]["id"] + ("_new_reading" if docs[0]["id"] in {o["id"] for o in json.load(open(ROOT + "/data/objects.json"))} else ""); title = "with " + ", ".join(rep["ids"]) + " against the store now"
     elif "--drop" in a:
         ids = opt("--drop").split(","); docs = [normalise(export(i)) for i in ids]
         rep = compare(replay(work, drop=ids, paper=P), base, docs); rep.update(mode="drop", ids=ids); name = ids[0] + "_drop"; title = "what " + ", ".join(ids) + " contributes (store without -> store now)"
