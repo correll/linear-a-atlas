@@ -17,7 +17,7 @@ ax.set_xscale("log", base=2); ax.set_xticks([.125, .25, .5, 1, 2, 4]); ax.set_xt
 ax.set_xlabel("text, in multiples of Linear A's"); ax.set_ylabel("share of draws recovered"); ax.legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(.47, -.2), ncol=2, columnspacing=1.2)
 B = [("S", "text statistics"), ("N", "network"), ("G", "findspots"), ("C", "object context"), ("P", "hands"), ("all", "first four together"), ("all+P", "all five together")]
 v = [C[k]["bal"] for k, _l in B]; y = list(range(len(B)))[::-1]
-bx.barh(y, v, color=[ACC if k.startswith("all") else MUTED for k, _l in B], height=.68); [bx.text(a + .008, b, f"{a:.2f}", va="center", fontsize=8, color=INK) for a, b in zip(v, y)]
+bx.barh(y, v, color=[ACC if k.startswith("all") else MUTED for k, _l in B], height=.68); [bx.text(a + .008, b, f"{int(a * 100 + .5 + 1e-9) / 100:.2f}", va="center", fontsize=8, color=INK) for a, b in zip(v, y)]
 bx.axvline(.2, color=INK, lw=.9, ls=":"); bx.text(.2, len(B) - .28, "chance", fontsize=8, ha="center", color=INK); bx.set_yticks(y); bx.set_yticklabels([l for _k, l in B]); bx.set_xlim(0, .52); bx.set_ylim(-.6, len(B) - .35); bx.set_xlabel("balanced accuracy")
 for a, t in ((ax, "A"), (bx, "B")):
     a.set_title(t, loc="left", fontsize=10, fontweight="bold"); [a.spines[s].set_visible(False) for s in ("top", "right")]; a.tick_params(labelsize=8, colors=INK); a.xaxis.label.set_size(8.5); a.yaxis.label.set_size(8.5)

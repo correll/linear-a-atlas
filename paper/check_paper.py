@@ -103,6 +103,19 @@ _tj = {k: v for k, v in J("z201_tempered_logscore").items() if isinstance(v, dic
 _wr = J("z331_result")["arms"]["stored"]["wrong_at_80"]; _w5 = {}; [_w5.__setitem__(k.split(" ")[0], _w5.get(k.split(" ")[0], 0) + v) for k, v in _wr.items()]; checks["five words make up most wrong labels: so much (two forms), debt, new, old"] = set(sorted(_w5, key=lambda w: -_w5[w])[:5]) == {"to-so", "to-sa", "o-pe-ro", "ne-wo", "pa-ra-jo"}
 checks["ten secure commodity signs"] = J("z165_shrinkage")["linear_a"]["n_goods"] == 10 and "\\robBest{} of 10 signs" in T
 checks["known persons left out: 'all but one of them below 80%'"] = _g8 is not None and sum(v[1][1] >= .8 for v in _g8["lost"].values()) == 1
+# the ledger computed again from its rows by the rule of Materials and methods alone
+def _product(cs, votes):
+    p = {c: 1 / len(cs) for c in cs}
+    for k, h in votes: p = {c: v * (h if c == k else (1 - h) / (len(cs) - 1)) for c, v in p.items()}
+    return {c: v / sum(p.values()) for c, v in p.items()}
+_ev = J("evidence"); _rw = {}; [_rw.setdefault(r["word"], []).append(r) for r in _ev["rows"]]; _again = {}
+for w in _ev["ledger"]:
+    _f = [(r["kind"], r["rate_used"]) for r in _rw[w] if "rate_used" in r]; _a = _product(["person", "place", "transaction", "religious", "other"], _f); _b = _product(["name", "transaction", "religious", "other"], [("name" if r["kind"] in ("person", "place") else r["kind"], r["name_rate_used"]) for r in _rw[w] if "name_rate_used" in r])["name"]
+    _k = max(_a, key=_a.get); _again[w] = (_k, _a[_k]) if _f and _a[_k] >= .8 else ("name", _b) if not _f or (_b >= .5 and _b >= _a[_k]) else (_k, _a[_k])
+checks["the ledger computed again from its rows alone"] = all(_again[w][0] == x["label"] and abs(_again[w][1] - x["label_p"]) < .00051 for w, x in _ev["ledger"].items())
+checks["the second round of list votes adds no row now"] = not any(r["factor"] == "list" and "second round" in str(r["value"]) for r in _ev["rows"]) and "in the present ledger this adds no row" in T
+import glob as _gl; _r4 = [m for p in _gl.glob(ROOT + "/data/z309_parts/*.json") for m in json.load(open(p))["moved"] if m["why"] == "clue: list" and any("second round" in c for c in m["clues_lost"])]
+checks["four persons on HT 85b lose a second-round vote in the replays"] = len(_r4) == int(macros["repMovesRest"]) and all("person (2 votes" in m["clues_lost"][0] and "1 vote" in m["clues_gained"][0] and m["after"]["label"] == "person" and m["after"]["p"] >= .8 for m in _r4) and {m["word"] for m in _r4} <= set(next(o for o in J("objects") if o["id"] == "HT85b")["words"].split())
 # every number typed as digits or as a word, and every number macro, was read in its place once, with the words around it (paper/reviewed_numbers.json);
 # a new or changed one is listed here until it is read and accepted with: python paper/check_paper.py --reviewed
 _W = "two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty hundred half third quarter twice none neither both".split()
