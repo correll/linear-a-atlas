@@ -1309,3 +1309,4 @@
 - 16 Dec: reference list of paper.tex checked entry by entry against public records; four citing sentences reworded; wrong note on Davis in the priors list corrected.
 - 16 Dec: whole draft read front to back; KU-RO sums (4 of 12, 4 of 150 elsewhere) now stated, KU-RO counted as a word of known meaning, statement on the author's checking left to the owner.
 - 16 Dec: Z356, the 168 documents outside GORILA left out together and added back: 122 of 123 labels at 80% unchanged, 5 new, no result changes; passage in Section 5.3; count of documents with text corrected to 1,711.
+- 16 Dec: Z357, control for Z356 with 30 random sets of GORILA documents: 23 bring more evidence (27 required), so the later finds are not shown to be poorer; claim removed from the paper, control reported in Section 5.3.
