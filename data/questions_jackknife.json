@@ -1,44 +1,44 @@
 {
  "tablets_needed": {
-  "median": 27,
-  "p5": 27,
-  "p95": 33,
+  "median": 33,
+  "p5": 30,
+  "p95": 39,
   "draws": 500,
   "rule": "new hands, three tablets each, one class per hand drawn from the present mix"
  },
  "departments": {
-  "tablets": 52,
-  "hands": 19,
+  "tablets": 59,
+  "hands": 21,
   "one_hand_left_out": {
    "lowest": [
-    "HT Scribe 9",
-    0.0355
+    "HT Scribe 12",
+    0.0545
    ],
    "highest": [
     "HT Scribe 8",
-    0.092
+    0.0976
    ]
   }
  },
  "note": "each document that bears on a result left out in turn; description, no test",
- "limit_departments": 0.3016,
+ "limit_departments": 0.3133,
  "results": {
   "hands keep to their goods, Haghia Triada": {
-   "all": 0.0605,
-   "documents": 52,
+   "all": 0.0719,
+   "documents": 59,
    "lowest": [
     "HT85",
-    0.0391
+    0.0555
    ],
    "highest": [
     "HT128",
-    0.0829
+    0.0915
    ],
    "largest_change": [
     "HT128",
-    0.0223
+    0.0196
    ],
-   "median_change": 0.0049
+   "median_change": 0.0036
   },
   "a seal goes with one hand, Haghia Triada": {
    "all": 0.243,
@@ -77,19 +77,19 @@
  },
  "present": {
   "hands keep to their goods, Haghia Triada": {
-   "value": 0.061,
-   "n": 52,
+   "value": 0.072,
+   "n": 59,
    "unit": "tablets with a hand and goods",
-   "compared_with": "Knossos 0.71, Pylos 0.54; lowest 5% of samples 0.30",
+   "compared_with": "Knossos 0.71, Pylos 0.54; lowest 5% of samples 0.31",
    "result": "no departments, if the attributed hands are right",
    "numbers": {
-    "k": 0.061,
-    "limit": 0.3016
+    "k": 0.072,
+    "limit": 0.3133
    }
   },
   "findspots keep to their goods, Haghia Triada": {
-   "value": -0.029,
-   "n": 86,
+   "value": -0.019,
+   "n": 95,
    "unit": "tablets with goods and a findspot",
    "compared_with": "Knossos 0.43; lowest 5% of samples 0.08",
    "result": "goods not kept apart by place, unlike Knossos"

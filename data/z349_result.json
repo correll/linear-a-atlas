@@ -2,20 +2,20 @@
  "test": "Z349",
  "samples": 10000,
  "haghia_triada": {
-  "tablets": 86,
+  "tablets": 95,
   "findspots": {
-   "Villa Magazine": 42,
+   "Villa Magazine": 47,
    "Casa Room 7": 24,
-   "Casa del Lebete": 11,
-   "Casa Room 9": 9
+   "Casa del Lebete": 14,
+   "Casa Room 9": 10
   },
   "sets": {
-   "agreement": -0.029,
-   "shuffled_p": 0.87039
+   "agreement": -0.0191,
+   "shuffled_p": 0.78874
   },
   "one_class": {
-   "agreement": -0.0082,
-   "shuffled_p": 0.70364
+   "agreement": -0.0044,
+   "shuffled_p": 0.60336
   }
  },
  "archives": {
@@ -23,15 +23,15 @@
    "tablets": 382,
    "findspots": 13,
    "sets": {
-    "mean": 0.2192,
-    "p5": 0.1757,
-    "p95": 0.2716,
+    "mean": 0.2456,
+    "p5": 0.2034,
+    "p95": 0.2943,
     "at_or_below_haghia_triada": 0
    },
    "one_class": {
-    "mean": 0.1781,
-    "p5": 0.1427,
-    "p95": 0.2202,
+    "mean": 0.2019,
+    "p5": 0.1684,
+    "p95": 0.2417,
     "at_or_below_haghia_triada": 0
    }
   },
@@ -39,16 +39,16 @@
    "tablets": 881,
    "findspots": 46,
    "sets": {
-    "mean": 0.428,
-    "p5": 0.0848,
-    "p95": 0.9309,
-    "at_or_below_haghia_triada": 9
+    "mean": 0.4167,
+    "p5": 0.083,
+    "p95": 0.9192,
+    "at_or_below_haghia_triada": 21
    },
    "one_class": {
-    "mean": 0.4054,
-    "p5": 0.0668,
-    "p95": 0.915,
-    "at_or_below_haghia_triada": 31
+    "mean": 0.3915,
+    "p5": 0.065,
+    "p95": 0.8993,
+    "at_or_below_haghia_triada": 44
    }
   }
  },
@@ -64,51 +64,51 @@
    "Room 99": 0.1429
   },
   "HT": {
-   "Casa Room 7": -0.0807,
-   "Casa Room 9": -0.0002,
-   "Casa del Lebete": -0.0344,
-   "Villa Magazine": -0.0005
+   "Casa Room 7": -0.0417,
+   "Casa Room 9": 0.003,
+   "Casa del Lebete": -0.0365,
+   "Villa Magazine": 0.0274
   },
   "KN": {
    "J1": {
-    "mean": 0.2808,
-    "p5": 0.0698,
-    "at_or_below_haghia_triada": 3
+    "mean": 0.2693,
+    "p5": 0.0673,
+    "at_or_below_haghia_triada": 7
    },
    "I3": {
-    "mean": 0.5054,
-    "p5": 0.1466,
-    "at_or_below_haghia_triada": 0
+    "mean": 0.5028,
+    "p5": 0.1352,
+    "at_or_below_haghia_triada": 1
    },
    "C": {
-    "mean": 0.5278,
-    "p5": 0.1867,
+    "mean": 0.5127,
+    "p5": 0.1784,
     "at_or_below_haghia_triada": 0
    },
    "F14": {
-    "mean": 0.4535,
-    "p5": 0.0635,
-    "at_or_below_haghia_triada": 31
+    "mean": 0.4388,
+    "p5": 0.0623,
+    "at_or_below_haghia_triada": 47
    },
    "E1": {
-    "mean": 0.3776,
-    "p5": 0.0616,
-    "at_or_below_haghia_triada": 26
+    "mean": 0.3637,
+    "p5": 0.0602,
+    "at_or_below_haghia_triada": 36
    },
    "F10": {
-    "mean": 0.41,
-    "p5": 0.0727,
-    "at_or_below_haghia_triada": 30
+    "mean": 0.4048,
+    "p5": 0.0688,
+    "at_or_below_haghia_triada": 29
    },
    "A": {
-    "mean": 0.4134,
-    "p5": 0.0701,
+    "mean": 0.4043,
+    "p5": 0.07,
     "at_or_below_haghia_triada": 26
    },
    "F7": {
-    "mean": 0.4281,
-    "p5": 0.0877,
-    "at_or_below_haghia_triada": 18
+    "mean": 0.4214,
+    "p5": 0.0833,
+    "at_or_below_haghia_triada": 23
    }
   }
  },

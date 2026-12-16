@@ -40,6 +40,7 @@ if os.path.exists(ROOT + "/data/z314_result.json"):
 ALLOW["0.8"] = "label threshold (80%)"
 _srcs = open(ROOT + "/analysis/add_artifact.py").read() + open(ROOT + "/analysis/co/z334.py").read(); assert ".005" in _srcs; ALLOW["0.005"] = "smallest change of a probability that counts as a move (add_artifact.py, z334.py)"
 assert "at least 0.75" in json.load(open(ROOT + "/data/z312_key.json"))["pass_rule"] and "at least 0.75" in json.load(open(ROOT + "/data/z329_key.json"))["rule"] and "at least 0.80" in json.load(open(ROOT + "/data/z331_key.json"))["rule"]; ALLOW["75"] = "pass line for combinations of clues (z312_key, z322_key, z329_key)"; ALLOW["0.7"] = "share of the votes, edge of a range"; ALLOW["0.9"] = "share of the votes, edge of a range"
+_sg = open(ROOT + "/analysis/net/specialisation.py").read(); assert r'("livestock", r"\*2[123][FM]?|AU' in _sg and r'("vessels", r"\*4(0\d|1[0-8])' in _sg; ALLOW.update({k: "Linear A signs counted as livestock or vessels (net/specialisation.py)" for k in ("21", "22", "23", "400", "418")})
 ALLOW["0.05"] = "level above which the text calls a p value open"
 ALLOW["0.70"] = "pass line for the ranking of persons, written in CLAUDE.md, plan P24, S4, in the commit of its result"
 assert "0.1" in json.dumps(json.load(open(ROOT + "/data/z181_key.json"))); ALLOW["0.10"] = "margin over the simple rule set in data/z181_key.json"
@@ -62,7 +63,8 @@ checks["six of six thinnings"] = all(J(f"z338_thin{k}")["class_accuracy"]["joint
 checks["30% hidden in the meaning search"] = J("z341_result")["settings"]["HIDE"] == "0.3"
 checks["finds only on offering objects"] = all("offering" in str(r["value"]) for r in J("evidence")["rows"] if r["factor"] == "findspot")
 a = J("fg_anchor_la_nolen"); checks["Linear A has one place anchor"] = a["anchors"]["place"] == 1 and "administrative documents have one." in T
-z = J("z233_result")["arms"]; checks["departments: HT at chance"] = J("goods_by_hand")["no_departments"] and not J("goods_by_hand")["tie_shown"]
+z = J("z233_result")["arms"]; checks["hands and goods: samples at the Haghia Triada value only on tablets with one class"] = all(a["at_or_below_haghia_triada"] == 0 for k in ("sets", "mixed") for a in J("z347_result")["comparisons"][k]["archives"].values()) and all(a["at_or_below_haghia_triada"] == 0 for a in J("goods_by_hand")["archives"].values()) and "none in any other line" in T
+checks["departments: none of the Mycenaean kind, a weak tie shown"] = J("goods_by_hand")["no_departments"] and ("HT-WEAK-TIE" in T) == J("goods_by_hand")["tie_shown"]
 if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     z = J("z309_result"); say = lambda ok, yes, no: (yes in T) if ok else (no in T)
     checks["flat prior: verdict word matches"] = ("PRIOR-UNDECIDED" in T) == (J("z328_result")["verdict"] == "UNDECIDED")
