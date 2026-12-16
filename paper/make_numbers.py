@@ -18,7 +18,7 @@ E = J("evidence"); S = E["summary"]; L = E["ledger"]; O = J("objects")
 import corpus_corrections
 docs = corpus_corrections.load_lineara()
 toks = [t.text for d in docs for t in d.tokens if t.kind.value == "word" and "-" in t.text]
-put("nObjects", num(len(O)), "objects"); put("nDocs", num(len(docs)), "corpus"); put("nTokens", num(len(toks)), "corpus"); put("nTypes", num(S["word_types"]), "evidence")
+put("nObjects", num(len(O)), "objects"); _dt = sum(1 for d in docs if len(d.tokens)); put("nDocs", num(_dt), "corpus"); put("nTokens", num(len(toks)), "corpus"); put("nTypes", num(S["word_types"]), "evidence")
 put("nOnce", pc(sum(1 for c in collections.Counter(toks).values() if c == 1) / S["word_types"]), "corpus")
 put("nRows", S["rows"], "evidence"); put("nWithEvidence", S["with_evidence"], "evidence"); put("nAtEighty", S["something_at_80"], "evidence")
 put("nBenchRows", sum(1 for r in json.load(open(os.path.join(os.environ.get("ATLAS_ROOT", "."), "data", "evidence.json")))["rows"] if r["factor"] == "bench"), "evidence")
@@ -230,7 +230,7 @@ _hk = ss["Khania"]["HT at Khania profile"]; assert float(_hk["p5"]) <= ss["Khani
 put("suxN", J("z181_sux_kind_vs_rule")["all_test"]["n"], "z181")
 # ---- what an artifact is worth
 V = J("voi_anchors")["Haghia Triada"]; put("voiEntries", V["entry_words"], "voi_anchors"); put("voiNow", V["with_evidence_now"], "voi_anchors"); put("voiKuro", V["words_it_reaches"], "voi_anchors"); put("voiHalf", V["anchors_to_reach_half"], "voi_anchors")
-_tf = J("artifact_text_format"); assert _tf["documents"] == _tf["read_back_exactly"] and all(J(f"artifact_updates/{d}_typed")["round_trip_exact"] for d in ("HT88", "HTWa1751", "KHWc2009", "IOZa2")); put("fmtDocs", num(_tf["documents"]), "artifact_text_format")
+_tf = J("artifact_text_format"); assert _tf["documents"] == _tf["read_back_exactly"] and all(J(f"artifact_updates/{d}_typed")["round_trip_exact"] for d in ("HT88", "HTWa1751", "KHWc2009", "IOZa2")); assert _tf["documents"] == len(docs); put("fmtDocs", num(_dt), "artifact_text_format")
 R = J("artifact_updates/HT88"); dd = R["documents"][0]
 _pp = J("artifact_updates/HT88_paper"); _pw, _pb = _pp["paper"], _pp["paper_after_round_trip"]; put("ppTotal", _pw["numbers_in_paper"], "artifact_updates/HT88_paper"); put("ppMoved", len(_pw["moved"]), "artifact_updates/HT88_paper"); put("ppEighty", next(m["now"] for m in _pw["moved"] if m["name"] == "nAtEighty"), "artifact_updates/HT88_paper")
 put("ppClaims", len(_pw["claims_to_rewrite"]), "artifact_updates/HT88_paper"); assert not _pw["claims_to_rewrite"]   # "none of the conditions fails", Section 5.2
@@ -293,6 +293,13 @@ if os.path.exists(ROOT + "/data/z309_result.json"):
     _ml = _c.Counter(E["ledger"][w]["label"] for w in _at if not _R[w] & _FX); assert set(_ml) == {"person", "name"}; put("nMeasPerson", _ml["person"], "evidence"); put("nMeasName", _ml["name"], "evidence"); _w1 = J("z331_result")["arms"]; assert _w1["cross-fitted"]["at_80"]["right"] < .75 <= _w1["stored"]["at_80"]["right"]
     _xw = [v["words"] for k_, v in J("x2e_fine_outside").items() if k_.startswith("outside | round 1 ") and any(k_.endswith(" " + r["value"]) or k_ == "outside | round 1 " + r["value"] for r in E["rows"] if r["factor"] == "list")]; put("listRateWordsLo", min(_xw), "x2e_fine_outside"); put("listRateWordsHi", max(_xw), "x2e_fine_outside")
     put("repRelBelow", sum(1 for p in _zp for m in p["moved"] if m["word"] in p["relabelled"] and m["before"] and m["before"]["p"] < .8), "z309_parts"); put("repLostWords", len({w for p in _zp for w in p["no_longer_at_80"]}), "z309_parts"); put("repMedianMoved", f"{z['median_words_moved']:g}", "z309")
+_gx = J("z356_result"); _gd = J("z356_documents"); _gl = _gx["labels_at_80_without"]; _gn = _gx["newly_at_80"]; _gq = _gx["questions"]; _gf = _gq["order of the offering formula"]   # documents outside GORILA, Section 5.3
+assert _gx["base_equals_stored_ledger"] and _gx["documents"] == len(_gd["documents"]) and _gd["corpus_documents_with_text"] == _dt and _gl["changed"] == ["SI-PI-KI"] and not _gx["no_longer_at_80"] and _gx["relabelled"]["SI-PI-KI"]["before"][0] == "name" and _gx["relabelled"]["SI-PI-KI"]["after"][0] == "person" and _gx["relabelled"]["SI-PI-KI"]["why"] == "usage vote only"
+assert {w: sorted(v["clues"]) for w, v in _gn.items()} == {"*405-VS-*906": ["logogram"], "VIN-VIN": ["logogram"], "*810-PI-KA": ["vessel name"], "KU-PA-RI": ["anchor"], "E-KA": ["list", "people count"]} and _gn["E-KA"]["label"] == "name"
+assert all(q["before"] == q["after"] for k, q in _gq.items() if k != "order of the offering formula") and _gf["before"]["value"] == _gf["after"]["value"] == 0 and _gx["summary_after"]["something_at_80"] - _gx["summary_before"]["something_at_80"] == len(_gn)
+put("gxDocs", _gx["documents"], "z356"); put("gxWithWords", _gd["with_words"], "z356"); put("gxWords", _gd["word_tokens"], "z356"); put("gxTypesBefore", _gx["summary_before"]["word_types"], "z356"); put("gxTypesAfter", _gx["summary_after"]["word_types"], "z356"); put("gxEvBefore", _gx["summary_before"]["with_evidence"], "z356"); put("gxEvAfter", _gx["summary_after"]["with_evidence"], "z356")
+put("gxAtEighty", _gl["n"], "z356"); put("gxKept", _gl["still_at_80"], "z356"); put("gxNewCap", {4: "Four", 5: "Five", 6: "Six"}[len(_gn)], "z356"); put("gxBits", f1(_gx["bits_after"] - _gx["bits_before"]), "z356"); put("gxFormulaBefore", _gf["before"]["n"], "z356"); put("gxFormulaAdded", {4: "four", 5: "five", 6: "six"}[_gf["after"]["n"] - _gf["before"]["n"]], "z356")
+_tb = max(r["bits"] for r in J("z309_result")["rows"]); assert 1.5 * _tb < _gx["bits_after"] - _gx["bits_before"] < 2 * _tb; put("gxTopBits", f1(_tb), "z309")   # "less than twice what HT 87 alone adds"
 out = "% Written by paper/make_numbers.py from the data files. Do not edit by hand.\n" + "".join(f"\\newcommand{{\\{k}}}{{{v}}}% {SRC[k]}\n" for k, v in M.items())
 p = ROOT + "/paper/numbers.tex"
 if "--check" in sys.argv:
