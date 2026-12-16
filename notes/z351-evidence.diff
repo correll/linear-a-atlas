@@ -1,0 +1,17 @@
+66c66,71
+< for w, (k, s) in anchors().items(): add(w, "anchor", k, .90, s, "Linear B match, place on the map or accepted reading", True)
+---
+> # 15 Dec (Z351): a person anchor is a match in spelling with a name at Knossos; how often such a match is more than chance is measured, so
+> # it is a clue of its own at the measured rate. Places, accounting terms and formula words stay assumed at 0.90.
+> NMR = {} if LEGACY else {w: J("z351_result")["groups"][q]["rate"] for q, ws in J("z351_result")["anchors"].items() for w in ws}
+> for w, (k, s) in anchors().items():
+>     if w in NMR: add(w, "name match", k, NMR[w], "spelled like a word at Knossos" if w in J("z351_result")["anchors"]["exact"] else "close in spelling to a word at Knossos", "rate against chance matches (co/z351.py)")
+>     else: add(w, "anchor", k, .90, s, "Linear B match, place on the map or accepted reading", True)
+115c120
+< ES = J("entry_slot"); _has = {r["word"] for r in rows if r["factor"] in ("list", "unit list", "anchor")}
+---
+> ES = J("entry_slot"); _has = {r["word"] for r in rows if r["factor"] in ("list", "unit list", "anchor", "name match")}
+124c129
+< FX = J("factors" + ("" if LEGACY else "_handkey_nooffer_nolength")); _has2 = {r["word"] for r in rows if r["factor"] in ("usage", "list", "unit list", "anchor", "findspot")}
+---
+> FX = J("factors" + ("" if LEGACY else "_handkey_nooffer_nolength")); _has2 = {r["word"] for r in rows if r["factor"] in ("usage", "list", "unit list", "anchor", "name match", "findspot")}

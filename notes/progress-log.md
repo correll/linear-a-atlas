@@ -1298,3 +1298,4 @@
 - 15 Dec: Z349: without hands, goods were not kept apart by findspot at Haghia Triada as they were at Knossos; the Pylos contrast comes from one oil store and its central archive looks like Haghia Triada. The condition on the attributions stays.
 - 15 Dec: Z350: no single Mycenaean scribe and no single kind of goods carries the hand-goods contrast; the new-artifact tool now also reports whether findspots keep to their goods.
 - 15 Dec: referee read of the whole paper draft, five points fixed; Section 5.5 now says that hands for about 35 more drawn Haghia Triada tablets would settle the attributions if the estimate holds.
+- 15 Dec: Z351: about half of the looser spelling matches between Linear A and Knossos names are chance; the ledger's 0.90 for them is too high (149 -> 129 words at 80% in a scratch rebuild). Z352 list part run; ledger and paper change once, after the usage rates and the whole-ledger check.

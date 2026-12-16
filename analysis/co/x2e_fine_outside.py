@@ -24,8 +24,9 @@ for s in range(200):
         old = r1.get(w)
         if old and old[1] == st and old[0] == top: continue
         add(("inside" if w in il else "outside") + " | round 2 " + ("new: " if not old else "raised: ") + st, top == K[w], w)
+    if NOISY: anc = {w: K[w] for w in random.Random(s).sample(present, 55)}; r1, _ = two_rounds(D, anc, H)   # the unit list uses no known word: its rate stays the one measured with certain known words (Z352, amendment 2)
     for w in il:
-        if w in K and w not in KN_.drawn(anc) and w not in r1: add("unit list, no list vote | person, title or place", GOLD[w] in ("person", "title", "place"), w)
+        if w in K and w not in anc and w not in r1: add("unit list, no list vote | person, title or place", GOLD[w] in ("person", "title", "place"), w)
 out = {k: dict(cases=n, words=len(W[k]), share=round(a / n, 3)) for k, (a, n) in sorted(C.items())}
 for k, v in out.items(): print(k, v)
 a = out.get("outside | round 2 raised: 3+ votes, unanimous", {}).get("share", 0); b = out.get("unit list, no list vote | person, title or place", {}).get("share", 0)
