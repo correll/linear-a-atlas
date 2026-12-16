@@ -88,8 +88,10 @@ python analysis/add_artifact.py --replay HT88 --paper     # also list every numb
 ```
 The record is one JSON object with the text in plain transliteration and the facts of the find; the format is described at the top of
 the script, and `analysis/artifact/example_new_words.json` is a made-up example. Small letters, `PA3` for `PA₃` and `HT 88` for `HT88` are accepted;
-a misspelt sign brings a warning. Nothing in `data/` is overwritten: the work is done in
-a scratch copy, and the report goes to `data/artifact_updates/`. A run takes about three minutes. Needs Python with pyaegean, numpy and scipy.
+a misspelt sign brings a warning, and so does a field, site or kind of object that the corpus does not know, with the nearest known one. Read the
+notes and warnings printed first: they say how the record was understood. Nothing in `data/` is overwritten: the work is done in
+a scratch copy, and the report goes to `data/artifact_updates/`. A run takes one to three minutes. Needs Python with pyaegean, numpy and scipy;
+on its first run pyaegean fetches its copy of the Linear B corpus (DAMOS, 3 MB) from the web into `~/.cache/pyaegean`.
 
 ## Reproduce the method paper (paper/paper.tex)
 

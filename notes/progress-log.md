@@ -1311,3 +1311,4 @@
 - 16 Dec: Z356, the 168 documents outside GORILA left out together and added back: 122 of 123 labels at 80% unchanged, 5 new, no result changes; passage in Section 5.3; count of documents with text corrected to 1,711.
 - 16 Dec: Z357, control for Z356 with 30 random sets of GORILA documents: 23 bring more evidence (27 required), so the later finds are not shown to be poorer; claim removed from the paper, control reported in Section 5.3.
 - 16 Dec: recount with HT 88 left out: 112 of 920 numbers move, 0 after the round trip; nested replay taken out of the recount; checker 61 of 61.
+- 16 Dec: outsider test of add_artifact.py from a fresh clone: works; input errors, near-miss names and unknown fields now explained; README and Section 5.1 updated.
