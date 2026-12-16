@@ -20,16 +20,20 @@ def tablets(corpus, keep, hand_of):
         if not h: continue
         key = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); t = T[key]; t[0] = h
         t[1] |= {x.text for x in d.tokens if x.kind.value == "word" and clean(x.text)}
-        t[2] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+        t[2] |= {coarse(x.text) for x in d.tokens if is_good(x)} - {None}
     return [tuple(v) for v in T.values() if v[1] or v[2]]
 COARSE = [("grain", ("GRA", "HORD", "FAR")), ("wine", ("VIN",)), ("oil", ("OLE",)), ("olives", ("OLIV",)), ("figs", ("NI",)),
           ("livestock", ("OVIS", "CAP", "SUS", "BOS", "EQU")), ("people", ("VIR", "MUL")), ("textiles", ("LANA", "TELA", "TUN")),
           ("metal", ("AES", "AUR")), ("spices", ("CYP", "AROM", "CROC")), ("vessels", ("VAS",))]
+LA_SIGNS = [("livestock", r"\*2[123][FM]?|AU|CAPm|CAPf"), ("olives", r"\*OLIV"), ("wine", r"VIN[ab]|\*131[ABC]?"), ("vessels", r"\*4(0\d|1[0-8])(VAS|-VS.*)?")]   # Linear A's own signs for sheep, goat, cattle (*21-*23), pig (AU) and vessels (*400-*418)
 def coarse(sign):
     s = re.sub(r"[\[\]:;].*$", "", sign.split("+")[0])
+    for k, pat in LA_SIGNS:
+        if re.fullmatch(pat, s): return k
     for k, keys in COARSE:
         if s in keys or (k == "vessels" and "VAS" in sign): return k
     return None
+def is_good(x): return x.kind.value == "logogram" or re.match(r"\*4(0\d|1[0-8])-VS", x.text) is not None   # a vessel sign with a word written in it is stored as a word
 def tab_kind(d): return re.match(r"^[A-Z]+\d", d.id) is not None   # Linear A tablet ids (no W/Z class letters)
 LA = {s: tablets("lineara", lambda d, s=s: d.id.startswith(s) and tab_kind(d), lambda d: d.meta.scribe) for s in ("HT", "KH", "ZA")}
 LB = {s: tablets("damos", lambda d, s=s: d.id.startswith(s), lambda d: d.meta.scribe.replace("?", "").strip() or None) for s in ("KN", "PY", "TH", "MY")}
@@ -146,7 +150,7 @@ def rooms(corpus, pre, tabonly):
         fs = d.meta.findspot if corpus == "lineara" else d.meta.findspot.split(",")[-1].strip().split(":")[0]
         if not fs: continue
         k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); t = T[k]; t[0] = fs
-        t[1] = (d.meta.scribe or "").replace("?", "").strip() or t[1]; t[2] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+        t[1] = (d.meta.scribe or "").replace("?", "").strip() or t[1]; t[2] |= {coarse(x.text) for x in d.tokens if is_good(x)} - {None}
     return list(T.values())
 def kap_pairs(items):
     same, diff = [], []
@@ -270,7 +274,7 @@ def lb_tot(pre):
     for d in aegean.load("damos"):
         if not d.id.startswith(pre) or not d.meta.scribe: continue
         k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); t = T[k]; t[0] = d.meta.scribe.replace("?", "").strip()
-        ws = {x.text for x in d.tokens if x.kind.value == "word"}; t[1] |= ws; t[2] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}; t[3] = t[3] or bool(ws & TOT)
+        ws = {x.text for x in d.tokens if x.kind.value == "word"}; t[1] |= ws; t[2] |= {coarse(x.text) for x in d.tokens if is_good(x)} - {None}; t[3] = t[3] or bool(ws & TOT)
     return [tuple(v[:3]) for v in T.values() if v[2] and v[3]]
 HTg = [t for t in LA["HT"] if t[2]]
 summ = dict(HT_with_KU_RO=dict(kappa=round(kappa_goods([t for t in HTg if "KU-RO" in t[1]]), 3), tablets=sum("KU-RO" in t[1] for t in HTg)),
@@ -282,7 +286,7 @@ RT = collections.defaultdict(lambda: [None, set(), set(), None])
 for d in aegean.load("lineara"):
     if d.id.startswith("HT") and tab_kind(d) and d.meta.scribe:
         k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); t = RT[k]; t[0] = d.meta.scribe; t[3] = d.meta.findspot
-        t[2] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+        t[2] |= {coarse(x.text) for x in d.tokens if is_good(x)} - {None}
 wr = {}
 for room in ("Villa Magazine", "Casa Room 7"):
     G = [(a, b, c) for a, b, c, f in RT.values() if f == room and c]; hc = collections.Counter(a for a, _, _ in G); G = [g for g in G if hc[g[0]] >= 2]
@@ -327,7 +331,7 @@ def lists(corpus, keep):
         if not keep(d): continue
         k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); toks = [t for t in d.tokens if t.kind.value != "separator"]
         T[k][0] += sum(1 for i, t in enumerate(toks[:-1]) if t.kind.value == "word" and toks[i + 1].kind.value in ("numeral", "logogram"))
-        T[k][1] |= {coarse(t.text) for t in toks if t.kind.value == "logogram"} - {None}
+        T[k][1] |= {coarse(t.text) for t in toks if is_good(t)} - {None}
     return [(e, len(g)) for e, g in T.values() if g and e >= 3]
 HL = lists("lineara", lambda d: d.id.startswith("HT") and tab_kind(d)); BL = lists("damos", lambda d: d.id[:2] in ("KN", "PY"))
 byb = collections.defaultdict(list)
@@ -345,7 +349,7 @@ def heads(corpus, keep):
     for d in aegean.load(corpus):
         if not keep(d): continue
         k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); ws = [t.text for t in d.tokens if t.kind.value == "word" and "-" in t.text]
-        g = {coarse(t.text) for t in d.tokens if t.kind.value == "logogram"} - {None}
+        g = {coarse(t.text) for t in d.tokens if is_good(t)} - {None}
         if k not in T and ws: T[k] = [ws[0], set(ws), set(g)]
         elif k in T: T[k][2] |= g
     return [tuple(v) for v in T.values() if v[2]]
@@ -382,7 +386,7 @@ def keyed(corpus, keep, hand):
     for d in aegean.load(corpus):
         if not keep(d) or not hand(d): continue
         k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); t = T[k]; t[0] = hand(d)
-        t[2] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+        t[2] |= {coarse(x.text) for x in d.tokens if is_good(x)} - {None}
     return {k: tuple(v) for k, v in T.items() if v[2]}
 EA = entries_of("lineara", lambda d: d.id.startswith("HT") and tab_kind(d)); EB = entries_of("damos", lambda d: d.id[:2] in ("KN", "PY"))
 HTk = keyed("lineara", lambda d: d.id.startswith("HT") and tab_kind(d), lambda d: d.meta.scribe)
@@ -415,7 +419,7 @@ json.dump(json.loads(json.dumps(res, default=float)), open(ROOT + "/data/special
 PT = collections.defaultdict(lambda: [set(), set()])
 for d in aegean.load("lineara"):
     if d.id.startswith("HT") and tab_kind(d):
-        k = re.sub(r"[a-e]$", "", d.id.split("+")[0]); PT[k][0].add(d.meta.scribe or ""); PT[k][1] |= {coarse(t.text) for t in d.tokens if t.kind.value == "logogram"} - {None}
+        k = re.sub(r"[a-e]$", "", d.id.split("+")[0]); PT[k][0].add(d.meta.scribe or ""); PT[k][1] |= {coarse(t.text) for t in d.tokens if is_good(t)} - {None}
 att = [v for v in PT.values() if v[0] - {""}]; un = [v for v in PT.values() if not (v[0] - {""})]
 def mix(L):
     c = collections.Counter(g for v in L for g in v[1]); n = sum(c.values()); return {k: round(x / n, 2) for k, x in c.most_common()}

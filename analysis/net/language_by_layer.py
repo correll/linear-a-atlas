@@ -27,7 +27,7 @@ def load(corpus, keep, hand_of, room_of):
         if not keep(d): continue
         k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); t = T[k]
         t["hand"] = hand_of(d) or t["hand"]; t["room"] = room_of(d) or t["room"]
-        t["words"] |= set(seqs(d)); t["goods"] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+        t["words"] |= set(seqs(d)); t["goods"] |= {coarse(x.text) for x in d.tokens if is_good(x)} - {None}
     return [t for t in T.values() if t["hand"] and t["words"]]
 lbroom = lambda d: (d.meta.findspot or "").split(",")[-1].strip().split(":")[0] or None
 lbhand = lambda d: d.meta.scribe.replace("?", "").strip() or None

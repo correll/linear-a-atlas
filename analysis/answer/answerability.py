@@ -182,7 +182,7 @@ def q_depart(docs):
     for d in docs:
         h = (d.meta.scribe or "").replace("?", "").strip()
         if not h: continue
-        k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); T[k][0] = h; T[k][1] |= {_sns["coarse"](x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+        k = re.sub(r"[a-e]$", "", d.id.split("+")[0].strip()); T[k][0] = h; T[k][1] |= {_sns["coarse"](x.text) for x in d.tokens if _sns["is_good"](x)} - {None}
     G = [(h, g) for h, g in T.values() if g]
     if len({h for h, _ in G}) < 3: return False, dict(tablets=len(G))
     r = random.Random(rng.random())

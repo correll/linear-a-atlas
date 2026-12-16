@@ -10,7 +10,7 @@ ROOT = os.environ["ATLAS_ROOT"]
 import aegean
 J = lambda f: json.load(open(ROOT + "/data/" + f + ".json"))
 SP, SS, FP = J("goods_by_hand")["archives"], J("scribe_seal"), J("z349_result")["archives"]["KN"]["sets"]
-s = open(ROOT + "/analysis/net/specialisation.py").read(); ns = dict(re=re); exec(s[s.index("COARSE = ["):s.index("def tab_kind")], ns); coarse = ns["coarse"]
+s = open(ROOT + "/analysis/net/specialisation.py").read(); ns = dict(re=re); exec(s[s.index("COARSE = ["):s.index("def tab_kind")], ns); coarse, is_good = ns["coarse"], ns["is_good"]
 def role(w):
     if "*301" in w and ("TA-I" in w or w.startswith("TA-NA-I") or w.startswith("A-NA-TI")): return 0
     if re.search(r"SA-SA-RA|SA-SA-\*802", w) or w in ("JA-SA-SA", "JA-SA-SA-RA", "A-SA-SA-RA"): return 2
@@ -25,13 +25,13 @@ def kap(P):
 def goods_items(docs):
     T = collections.defaultdict(lambda: [None, set()])
     for d in docs:
-        if re.match(r"^HT\d", d.id) and d.meta.scribe: t = T[re.sub(r"[a-e]$", "", d.id.split("+")[0].strip())]; t[0] = d.meta.scribe; t[1] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+        if re.match(r"^HT\d", d.id) and d.meta.scribe: t = T[re.sub(r"[a-e]$", "", d.id.split("+")[0].strip())]; t[0] = d.meta.scribe; t[1] |= {coarse(x.text) for x in d.tokens if is_good(x)} - {None}
     return {k: (h, g) for k, (h, g) in T.items() if g}
 def place_items(docs):   # tablets with goods from findspots with two or more of them, as in co/z349.py
     T = collections.defaultdict(lambda: [None, set()])
     for d in docs:
         p = (d.meta.findspot or "").strip()
-        if re.match(r"^HT\d", d.id) and p: t = T[re.sub(r"[a-e]$", "", d.id.split("+")[0].strip())]; t[0] = p; t[1] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+        if re.match(r"^HT\d", d.id) and p: t = T[re.sub(r"[a-e]$", "", d.id.split("+")[0].strip())]; t[0] = p; t[1] |= {coarse(x.text) for x in d.tokens if is_good(x)} - {None}
     T = {k: (p, g) for k, (p, g) in T.items() if g}; c = collections.Counter(p for p, _g in T.values()); return {k: v for k, v in T.items() if c[v[0]] >= 2}
 def places(T):   # equal lists of goods count as fully alike
     same, diff = [], []

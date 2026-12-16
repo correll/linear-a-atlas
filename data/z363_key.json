@@ -1,0 +1,21 @@
+{
+ "test": "Z363",
+ "date": "2026-12-16",
+ "question": "Hands and goods at Haghia Triada with Linear A's own signs for animals and vessels counted",
+ "reason": "The list of goods in net/specialisation.py (coarse) names sheep, goats, cattle and pigs only by the abbreviations used for Linear B. Linear A editions write them *21, *22, *23 with F or M, and AU; vessels are *400-*418, partly stored as words (*410-VS). All these signs were dropped on the Linear A side, although the paper lists livestock and vessels among its classes.",
+ "seen_before": "A rough count from data/objects.json, with some false matches and some published glosses, gave agreement 0.086, p 0.004 on 61 tablets (stored result: 0.064, p 0.056 on 52). So the direction is known; this is a correction, not a blind test.",
+ "correction": {
+  "livestock": "*21 *22 *23 with or without F/M, AU, CAPm, CAPf",
+  "olives": "*OLIV",
+  "wine": "VINa VINb *131A-C",
+  "vessels": "*400-*418, also where stored as a word with -VS"
+ },
+ "left_out": "WA and *559/*560/MA+RU are not counted as cloth or wool in the main run, because WA is also a syllable and the reading of MA+RU as wool is a proposal. They are counted in a second run ('wide'), in which the Linear B textile signs *146, *158, *161 and *166 are counted as well.",
+ "rules": [
+  "The corrected list replaces the old one in every result that uses it, whatever comes out.",
+  "No departments: agreement at Haghia Triada below the 5th percentile of the samples of Knossos, Pylos, Pylos Room 8 and Knossos I3 (as before).",
+  "Tie shown: p < 0.05 with the hands shuffled (as before). If it is, the paper says that a weak tie is shown, and no longer 'hardly more than chance'.",
+  "Wide run: reported only as a check; if either verdict differs from the main run, the paper says so.",
+  "The follow-up tests Z344 and Z346-Z350 and the jackknife are rerun with their own rules unchanged, and their outcomes replace the old ones."
+ ]
+}
