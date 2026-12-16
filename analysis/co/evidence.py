@@ -159,8 +159,8 @@ for w in n:
             h = min(h, _XE.get(_k, {}).get("share", h))
         if r["factor"] == "unit list" and not _os.environ.get("ULRATE") and not any(x["word"] == w and x["factor"] == "list" for x in rows): h = min(h, _XC["unit only"])   # 15 Dec: person or title in a unit list without a list vote (rule: rates on the items that receive the clue and no stronger one)
         h = min(max(h, .01), .99); used[r["kind"]].append(r["factor"])
-        r["rate_used"] = round(h, 6); r["bits"] = round(bits(h, pr[r["kind"]]), 2)   # 16 Dec: the rate that enters the product (hit_rate is the one measured over all words that carry the clue)
         for k in KINDS: ll[k] += math.log2(h if k == r["kind"] else (1 - h) / K1)
+        r["rate_used"] = round(h, 6); r["bits"] = round(bits(h, pr[r["kind"]]), 2)   # the rate that enters the product (hit_rate is the one measured over all words that carry the clue)
     crows = [r for r in rows if r["word"] == w and r.get("coarse_only")]
     if not used and not crows: continue
     m = max(ll.values()); p = {k: 2 ** (v - m) for k, v in ll.items()}; z = sum(p.values()); p = {k: v / z for k, v in p.items()}
@@ -184,8 +184,9 @@ for w in n:
                 _PCL[w] = h
                 if h <= _PCRATE: continue
             elif r["factor"] == "people count" and _PCL[w] > _PCRATE: continue
-        h = min(max(h, .01), .99); r["name_rate_used"] = round(h, 6)   # the same for the pooled classes; a row without it does not enter (the weaker of a people count and a list vote)
+        h = min(max(h, .01), .99)
         for c2 in cl: cl[c2] += math.log2(h if c2 == c else (1 - h) / 3)
+        r["name_rate_used"] = round(h, 6)   # the same for the pooled classes; a row without it does not enter (the weaker of a people count and a list vote)
     mm = max(cl.values()); cp = {c: 2 ** (v - mm) for c, v in cl.items()}; name_p = cp["name"] / sum(cp.values())
     if not used:   # only class evidence: no fine kind
         led[w] = dict(uses=n[w], kind="name", name_class=round(name_p, 3), posterior=round(name_p, 3), bits=round(math.log2(name_p / (1 - name_p + 1e-9)) - math.log2(1 / 3), 2),

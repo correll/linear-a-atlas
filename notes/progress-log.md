@@ -1329,3 +1329,4 @@
 - 16 Dec: the add-artifact tool tested on 36 faulty records; crashes and misreadings fixed, sign numbers (AB81) accepted.
 - 16 Dec: the paper's number check tested with planted errors; gaps closed (small numbers, number words, exchanged macros); 76 checks.
 - 16 Dec: all number macros read in place; one rounding rule; the ledger rebuilt from its rows and the paper's words (rates used now in the rows, definitions of the layout clues printed, one wrong sentence in Section 5.2 corrected); HT 88 recount 124 of 1,096; 79 checks.
+- 16 Dec: Z363, Linear A's own animal and vessel signs counted: no departments stands (0.07 against 0.71 and 0.54), a weak tie of hand and goods at Haghia Triada is now shown (p 0.017); ten results and all worked examples rerun; two scripts broken by an edit of evidence.py repaired; 80 checks.
