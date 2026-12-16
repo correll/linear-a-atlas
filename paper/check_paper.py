@@ -63,7 +63,13 @@ checks["six of six thinnings"] = all(J(f"z338_thin{k}")["class_accuracy"]["joint
 checks["30% hidden in the meaning search"] = J("z341_result")["settings"]["HIDE"] == "0.3"
 checks["finds only on offering objects"] = all("offering" in str(r["value"]) for r in J("evidence")["rows"] if r["factor"] == "findspot")
 a = J("fg_anchor_la_nolen"); checks["Linear A has one place anchor"] = a["anchors"]["place"] == 1 and "administrative documents have one." in T
-z = J("z233_result")["arms"]; checks["hands and goods: samples at the Haghia Triada value only on tablets with one class"] = all(a["at_or_below_haghia_triada"] == 0 for k in ("sets", "mixed") for a in J("z347_result")["comparisons"][k]["archives"].values()) and all(a["at_or_below_haghia_triada"] == 0 for a in J("goods_by_hand")["archives"].values()) and "none in any other line" in T
+z = J("z233_result")["arms"]
+def _left_out():   # goods signs of Linear A tablets that the project glosses (co/annotate.py) but the list of goods does not class
+    import ast as _ast, aegean as _ae
+    ns = dict(re=re); exec(_sg[_sg.index("COARSE = ["):_sg.index("def tab_kind")], ns); t = open(ROOT + "/analysis/co/annotate.py").read(); i = t.index("GOODS = {"); gl = _ast.literal_eval(t[i + 8:t.index("}", i) + 1])
+    return {x.text.split("+")[0] for d in _ae.load("lineara") if re.match(r"^[A-Z]+\d", d.id) for x in d.tokens if ns["is_good"](x) and not ns["coarse"](x.text) and (x.text in gl or x.text.split("+")[0] in gl)}
+checks["hands and goods: every glossed goods sign is counted, but for hides and the wool sign"] = _left_out() <= {"HIDE", "*560", "*559", "MA"}
+checks["hands and goods: samples at the Haghia Triada value only on tablets with one class"] = all(a["at_or_below_haghia_triada"] == 0 for k in ("sets", "mixed") for a in J("z347_result")["comparisons"][k]["archives"].values()) and all(a["at_or_below_haghia_triada"] == 0 for a in J("goods_by_hand")["archives"].values()) and "none in any other line" in T
 checks["departments: none of the Mycenaean kind, a weak tie shown"] = J("goods_by_hand")["no_departments"] and ("HT-WEAK-TIE" in T) == J("goods_by_hand")["tie_shown"]
 if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     z = J("z309_result"); say = lambda ok, yes, no: (yes in T) if ok else (no in T)
