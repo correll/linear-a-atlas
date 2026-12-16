@@ -27,7 +27,7 @@ def build():
     for i in cand:
         a, b, n = series(i)
         if n is None: continue
-        for m in re.finditer(rf"(?<![A-Za-z]){a}(?:\(\?\))? {b + ' ' if b else ''}{n},? [^()]{{0,60}}\([^()]{{0,60}}\) \(?GORILA [IV]+: ?[\d–-]+", Y): held[i] = m.group(0)[-60:]
+        for m in re.finditer(rf"(?<![A-Za-z]){a}(?:\(\?\))? {b + ' ' if b else ''}{n},? [^()\]]{{0,60}}\([^()]{{0,60}}\) \(?GORILA [IV]+: ?[\d–-]+", Y): held[i] = m.group(0)[-60:]
     docs = [i for i in cand if i not in held]
     w = lambda i: [t.text for t in text[i].tokens if t.kind.value == "word" and "-" in t.text]
     return dict(documents=docs, candidates=len(cand), taken_out_because_younger_gives_a_gorila_page=held, with_words=sum(1 for i in docs if w(i)), word_tokens=sum(len(w(i)) for i in docs), word_types=len({x for i in docs for x in w(i)}),
