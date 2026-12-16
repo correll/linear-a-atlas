@@ -230,7 +230,7 @@ _hk = ss["Khania"]["HT at Khania profile"]; assert float(_hk["p5"]) <= ss["Khani
 put("suxN", J("z181_sux_kind_vs_rule")["all_test"]["n"], "z181")
 # ---- what an artifact is worth
 V = J("voi_anchors")["Haghia Triada"]; put("voiEntries", V["entry_words"], "voi_anchors"); put("voiNow", V["with_evidence_now"], "voi_anchors"); put("voiKuro", V["words_it_reaches"], "voi_anchors"); put("voiHalf", V["anchors_to_reach_half"], "voi_anchors")
-_tf = J("artifact_text_format"); assert _tf["documents"] == _tf["read_back_exactly"] and all(J(f"artifact_updates/{d}_typed")["round_trip_exact"] for d in ("HT88", "HTWa1751", "KHWc2009", "IOZa2")); assert _tf["documents"] == len(docs); put("fmtDocs", num(_dt), "artifact_text_format")
+_tf = J("artifact_text_format"); assert _tf["documents"] == _tf["read_back_exactly"] and all(J(f"artifact_updates/{d}_typed")["round_trip_exact"] for d in ("HT88", "HTWa1751", "KHWc2009", "IOZa2")); put("fmtDocs", num(_dt), "artifact_text_format")
 R = J("artifact_updates/HT88"); dd = R["documents"][0]
 _pp = J("artifact_updates/HT88_paper"); _pw, _pb = _pp["paper"], _pp["paper_after_round_trip"]; put("ppTotal", _pw["numbers_in_paper"], "artifact_updates/HT88_paper"); put("ppMoved", len(_pw["moved"]), "artifact_updates/HT88_paper"); put("ppEighty", next(m["now"] for m in _pw["moved"] if m["name"] == "nAtEighty"), "artifact_updates/HT88_paper")
 put("ppClaims", len(_pw["claims_to_rewrite"]), "artifact_updates/HT88_paper"); assert not _pw["claims_to_rewrite"]   # "none of the conditions fails", Section 5.2

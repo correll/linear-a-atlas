@@ -13,8 +13,9 @@ CORPUS = [("net/specialisation.py", [], SETTINGS["net/specialisation.py"], ["spe
           ("co/factor_graph_la.py", [], {"GOLDSET": "wide", "LGFROM": "inferred", "ROUNDS": "0", "NORELIG": "1"}, ["factor_graph_la"]), ("co/pu_persons.py", [], {}, ["pu_persons"]),
           ("co/u5_weak_nonperson.py", [], {}, ["u5_weak_nonperson"]), ("artifact/questions.py", ["--jackknife"], {}, ["questions_jackknife"]), ("co/z255.py", [], {}, ["z255_result"]),
           ("co/fg_anchor_la.py", [], {"NOLEN": "1", "OUTF": "fg_anchor_la_nolen"}, ["fg_anchor_la_nolen"]), ("scribe_commodity_faces.py", [], {}, ["scribe_commodity_faces"])]
+NESTED = {"co/z356.py"}   # a replay itself: run inside another replay it would not see the object left out there
 RENAME = {"factor_graph_la": "z338_factor_graph_la"}   # the paper reads the run without the answer key's religious words
-NOT = {"z309": "the replay of 40 sampled tablets", "z309_parts": "the replay of 40 sampled tablets", "artifact_updates/": "the worked examples of Section 5",
+NOT = {"z309": "the replay of 40 sampled tablets", "z309_parts": "the replay of 40 sampled tablets", "z356": "the documents outside GORILA and their control", "z357": "the documents outside GORILA and their control", "artifact_updates/": "the worked examples of Section 5",
        "z331": "tests on Linear B cut to the size of Linear A", "z332": "", "z337": "", "answerability": "", "z324": "the ten-seed check (--full)", "z348": "the check of the attributions from drawings", "z351": "the rate of a name match with Knossos, measured once on the closed corpus", "z352": "", "z353": "", "z354": ""}
 
 def recount(work, env, full=False):
@@ -30,7 +31,7 @@ def recount(work, env, full=False):
         for d in ex.map(one, CORPUS): out.update(d)
     for a, b in RENAME.items():
         if out.get(a) == "ok": os.replace(f"{work}/data/{a}.json", f"{work}/data/{b}.json")
-    for script, args, files in [x for x in FAST if x[0] not in SETTINGS] + (SLOW if full else SLOW[:1]):   # one after the other: they share the scratch ledger
+    for script, args, files in [x for x in FAST if x[0] not in SETTINGS and x[0] not in NESTED] + (SLOW if full else SLOW[:1]):   # one after the other: they share the scratch ledger
         args = [a.replace("{work}_block", "{work}_block_" + str(time.time_ns())) for a in args]; out.update(one((script, args, {}, files)))
     return out
 
