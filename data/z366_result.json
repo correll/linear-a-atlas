@@ -1,0 +1,153 @@
+{
+ "test": "Z366",
+ "draws": 30,
+ "linear_a_rows": {
+  "transaction": 20,
+  "person": 22,
+  "place": 11,
+  "religious": 2
+ },
+ "classes_of_the_scored_words": {
+  "transaction": 0.125,
+  "place": 0.139,
+  "person": 0.392,
+  "religious": 0.069,
+  "other": 0.276
+ },
+ "by_class": {
+  "person": {
+   "cases": 882,
+   "words": 139,
+   "stated": 0.3464,
+   "right": 0.6213,
+   "right_95": [
+    0.492,
+    0.7249
+   ],
+   "gap": 0.2749,
+   "gap_95": [
+    0.1661,
+    0.3628
+   ],
+   "verdict": "UNDERSTATED"
+  },
+  "place": {
+   "cases": 1097,
+   "words": 139,
+   "stated": 0.3357,
+   "right": 0.2867,
+   "right_95": [
+    0.2039,
+    0.3808
+   ],
+   "gap": -0.0489,
+   "gap_95": [
+    -0.129,
+    0.0418
+   ],
+   "verdict": "AGREES"
+  },
+  "transaction": {
+   "cases": 1205,
+   "words": 161,
+   "stated": 0.3048,
+   "right": 0.2427,
+   "right_95": [
+    0.1622,
+    0.3318
+   ],
+   "gap": -0.0621,
+   "gap_95": [
+    -0.1419,
+    0.0257
+   ],
+   "verdict": "UNDECIDED"
+  },
+  "religious": {
+   "cases": 986,
+   "words": 133,
+   "stated": 0.2667,
+   "right": 0.0878,
+   "right_95": [
+    0.0347,
+    0.1521
+   ],
+   "gap": -0.1789,
+   "gap_95": [
+    -0.2331,
+    -0.1146
+   ],
+   "verdict": "OVERSTATED"
+  }
+ },
+ "strong_votes": {
+  "person": {
+   "cases": 298,
+   "words": 30,
+   "stated": 0.5163,
+   "right": 0.8295,
+   "right_95": [
+    0.6694,
+    0.937
+   ],
+   "gap": 0.3132,
+   "gap_95": [
+    0.1626,
+    0.4157
+   ],
+   "verdict": "UNDERSTATED"
+  },
+  "place": {
+   "cases": 363,
+   "words": 70,
+   "stated": 0.5069,
+   "right": 0.4635,
+   "right_95": [
+    0.3144,
+    0.6208
+   ],
+   "gap": -0.0434,
+   "gap_95": [
+    -0.1905,
+    0.1138
+   ],
+   "verdict": "AGREES"
+  },
+  "transaction": {
+   "cases": 310,
+   "words": 79,
+   "stated": 0.4846,
+   "right": 0.3379,
+   "right_95": [
+    0.2004,
+    0.4816
+   ],
+   "gap": -0.1468,
+   "gap_95": [
+    -0.2841,
+    -0.0014
+   ],
+   "verdict": "OVERSTATED"
+  },
+  "religious": {
+   "cases": 129,
+   "words": 52,
+   "stated": 0.4684,
+   "right": 0.1395,
+   "right_95": [
+    0.0366,
+    0.2692
+   ],
+   "gap": -0.3289,
+   "gap_95": [
+    -0.4338,
+    -0.1961
+   ],
+   "verdict": "OVERSTATED"
+  }
+ },
+ "predictions": {
+  "P1": false,
+  "P2": false
+ }
+}
