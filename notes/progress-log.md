@@ -1315,3 +1315,4 @@
 - 16 Dec: Z358, known words left out one at a time: no single one carries the ledger (96.1% or more kept), the group of 13 later name matches does (83.6%); paper corrected on which words the list clue learns from.
 - 16 Dec: add_artifact.py takes new and withdrawn identifications (--known, --without-known), checked against Z358; paper and README updated.
 - 16 Dec: whole paper read as a referee; circular rate of the object-type clue stated plainly in 4.6, 4.7, Table 1, abstract and Discussion; introduction corrected.
+- 16 Dec: Z359, hand and findspot improve the document kind and not the word class on Linear B (both fail, predictions hold); Section 4.6, Table 4, abstract and Discussion.
