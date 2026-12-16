@@ -1335,3 +1335,4 @@
 - 16 Dec: name matches at Knossos recomputed from the corpora: counts hold once the rules are stated; 12 of 33 matches come from a lexicon and were never measured, now stated with a sensitivity run; 84 checks.
 - 16 Dec: Z364, hand and findspot hold against a stronger reader of the signs (hand at both sites, findspot at Knossos); kinds and rule defined in the paper; 86 checks; the HT 88 recount now records which numbers it covered.
 - 16 Dec: Z365, list votes for 'person' overstated with Linear A's mix of known words (0.32 right, 0.51 stated; 0.42 at equal share of persons); 56 of 59 persons stay at 80%; ledger unchanged; HT 88 recount restarted as pe44.
+- 16 Dec: Z366, the usage rate by the class voted: person understated, religious overstated, mostly through class shares; no word leaves 80%; ledger unchanged; next Z367, clues as P(vote | class) with an explicit prior. HT 88 recount restarted as pe45.
