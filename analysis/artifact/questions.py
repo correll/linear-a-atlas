@@ -1,5 +1,5 @@
 """The Linear A results of the paper that are not word classes, counted from the corpus as it stands: do hands keep to their goods
-(Haghia Triada), does a seal go with one hand (Haghia Triada, Khania), do the words of the offering formula keep one order. Run by
+(Haghia Triada), do findspots (Haghia Triada), does a seal go with one hand (Haghia Triada, Khania), do the words of the offering formula keep one order. Run by
 analysis/add_artifact.py on both sides of a comparison (writes data/_questions.json of the scratch copy; --print shows the figures instead), so that a new artifact shows at once whether it
 changes them. With --jackknife every document that bears on a result is left out in turn (data/questions_jackknife.json).
 The statistics are those of net/goods_by_hand.py (one class per tablet, the exact mean over the picks), net/scribe_seal*.py
@@ -9,7 +9,7 @@ import numpy as np
 ROOT = os.environ["ATLAS_ROOT"]
 import aegean
 J = lambda f: json.load(open(ROOT + "/data/" + f + ".json"))
-SP, SS = J("goods_by_hand")["archives"], J("scribe_seal")
+SP, SS, FP = J("goods_by_hand")["archives"], J("scribe_seal"), J("z349_result")["archives"]["KN"]["sets"]
 s = open(ROOT + "/analysis/net/specialisation.py").read(); ns = dict(re=re); exec(s[s.index("COARSE = ["):s.index("def tab_kind")], ns); coarse = ns["coarse"]
 def role(w):
     if "*301" in w and ("TA-I" in w or w.startswith("TA-NA-I") or w.startswith("A-NA-TI")): return 0
@@ -27,6 +27,16 @@ def goods_items(docs):
     for d in docs:
         if re.match(r"^HT\d", d.id) and d.meta.scribe: t = T[re.sub(r"[a-e]$", "", d.id.split("+")[0].strip())]; t[0] = d.meta.scribe; t[1] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
     return {k: (h, g) for k, (h, g) in T.items() if g}
+def place_items(docs):   # tablets with goods from findspots with two or more of them, as in co/z349.py
+    T = collections.defaultdict(lambda: [None, set()])
+    for d in docs:
+        p = (d.meta.findspot or "").strip()
+        if re.match(r"^HT\d", d.id) and p: t = T[re.sub(r"[a-e]$", "", d.id.split("+")[0].strip())]; t[0] = p; t[1] |= {coarse(x.text) for x in d.tokens if x.kind.value == "logogram"} - {None}
+    T = {k: (p, g) for k, (p, g) in T.items() if g}; c = collections.Counter(p for p, _g in T.values()); return {k: v for k, v in T.items() if c[v[0]] >= 2}
+def places(T):   # equal lists of goods count as fully alike
+    same, diff = [], []
+    for (h, a), (k, b) in itertools.combinations(T.values(), 2): (same if h == k else diff).append(len(a & b) / (len(a) * len(b)) ** .5)
+    s_, d_ = np.mean(same), np.mean(diff); return float((s_ - d_) / (1 - d_))
 def goods(T):
     same, diff = [], []
     for (h, a), (k, b) in itertools.combinations(T.values(), 2): (same if h == k else diff).append(len(a & b) / len(a) / len(b))
@@ -49,14 +59,15 @@ def order_items(objs, words):
 inv = lambda q: sum(q[i] > q[j] for i in range(len(q)) for j in range(i + 1, len(q)))
 def load():
     docs = list(aegean.load("lineara")); objs = J("objects"); words = {o["id"]: (o.get("words") or "").split() for o in objs}; return goods_items(docs), seal_items(objs), order_items(objs, words), docs
-def report(G, S, Q):
-    k = goods(G); h, c = kap(list(S["HT"].values())), kap(list(S["KH"].values())); lo = min(SP["KN"]["p5"], SP["PY"]["p5"]); r3 = lambda x: None if x is None else round(x, 3)
-    return {"hands keep to their goods, Haghia Triada": dict(value=r3(k), n=len(G), unit="tablets with a hand and goods", compared_with=f"Knossos {SP['KN']['mean']:.2f}, Pylos {SP['PY']['mean']:.2f}; lowest 5% of samples {lo:.2f}", result="no departments" if k < lo else "not decided", numbers=dict(k=r3(k), limit=lo)),
+def report(G, S, Q, P):
+    k = goods(G); f = places(P); h, c = kap(list(S["HT"].values())), kap(list(S["KH"].values())); lo = min(SP["KN"]["p5"], SP["PY"]["p5"]); r3 = lambda x: None if x is None else round(x, 3)
+    return {"hands keep to their goods, Haghia Triada": dict(value=r3(k), n=len(G), unit="tablets with a hand and goods", compared_with=f"Knossos {SP['KN']['mean']:.2f}, Pylos {SP['PY']['mean']:.2f}; lowest 5% of samples {lo:.2f}", result="no departments, if the attributed hands are right" if k < lo else "not decided", numbers=dict(k=r3(k), limit=lo)),
+            "findspots keep to their goods, Haghia Triada": dict(value=r3(f), n=len(P), unit="tablets with goods and a findspot", compared_with=f"Knossos {FP['mean']:.2f}; lowest 5% of samples {FP['p5']:.2f}", result="goods not kept apart by place, unlike Knossos" if f < FP["p5"] else "not decided"),
             "a seal goes with one hand, Haghia Triada": dict(value=r3(h), n=len(S["HT"]), unit="nodules with a seal and a hand", compared_with="1 = one hand per seal", result="several hands per seal" if h < 1 else "one hand per seal"),
             "a seal goes with one hand, Khania": dict(value=r3(c), n=len(S["KH"]), unit="sealed objects with a hand", compared_with=f"Haghia Triada at Khania's profile {SS['Khania']['HT at Khania profile']['p5']:.2f} to {SS['Khania']['HT at Khania profile']['p95']:.2f}", result="as at Haghia Triada" if SS["Khania"]["HT at Khania profile"]["p5"] <= c <= SS["Khania"]["HT at Khania profile"]["p95"] else "differs from Haghia Triada"),
             "order of the offering formula": dict(value=sum(map(inv, Q.values())), n=len(Q), unit="texts with two or more of its words", compared_with="0 = one order", result="one order" if not any(map(inv, Q.values())) else "order broken in " + ", ".join(d for d in Q if inv(Q[d])))}
 if __name__ == "__main__":
-    G, S, Q, docs = load(); R = report(G, S, Q)
+    G, S, Q, docs = load(); R = report(G, S, Q, place_items(docs))
     if "--jackknife" in sys.argv:
         out = {}
         for name, items, f in (("hands keep to their goods, Haghia Triada", G, goods), ("a seal goes with one hand, Haghia Triada", S["HT"], lambda d: kap(list(d.values()))), ("a seal goes with one hand, Khania", S["KH"], lambda d: kap(list(d.values())))):

@@ -29,7 +29,7 @@ How it works: the corpus is edited through analysis/artifact/sitecustomize.py (s
 without being changed), data/objects.json is edited in the scratch copy, and the steps in CHAIN are rerun there. Three
 of them read the store they feed, so the last block is repeated until the store stops changing. The clue rates
 measured on Linear B are read as stored: a Linear A document does not move them. The results that are not word classes
-(hands and goods, seals and hands, order of the offering formula) are recounted by analysis/artifact/questions.py. Both sides of every comparison are
+(hands and goods, findspots and goods, seals and hands, order of the offering formula) are recounted by analysis/artifact/questions.py. Both sides of every comparison are
 replayed the same way."""
 import os, sys, json, re, shutil, subprocess, tempfile, hashlib, time
 ROOT = os.environ.get("ATLAS_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
