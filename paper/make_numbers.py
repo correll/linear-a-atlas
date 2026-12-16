@@ -230,6 +230,7 @@ V = J("voi_anchors")["Haghia Triada"]; put("voiEntries", V["entry_words"], "voi_
 _tf = J("artifact_text_format"); assert _tf["documents"] == _tf["read_back_exactly"] and all(J(f"artifact_updates/{d}_typed")["round_trip_exact"] for d in ("HT88", "HTWa1751", "KHWc2009", "IOZa2")); put("fmtDocs", num(_tf["documents"]), "artifact_text_format")
 R = J("artifact_updates/HT88"); dd = R["documents"][0]
 _pp = J("artifact_updates/HT88_paper"); _pw, _pb = _pp["paper"], _pp["paper_after_round_trip"]; put("ppTotal", _pw["numbers_in_paper"], "artifact_updates/HT88_paper"); put("ppMoved", len(_pw["moved"]), "artifact_updates/HT88_paper"); put("ppEighty", next(m["now"] for m in _pw["moved"] if m["name"] == "nAtEighty"), "artifact_updates/HT88_paper"); put("ppClaimsWord", {0: "none", 1: "one", 2: "two", 3: "three"}[len(_pw["claims_to_rewrite"])], "artifact_updates/HT88_paper")
+assert len(_pw["claims_to_rewrite"]) == 1 and '_to["lost"]' in str(_pw["claims_to_rewrite"][0])
 assert _pp["round_trip_exact"] and not _pb["moved"] and not _pb["claims_to_rewrite"] and not _pb["cannot_be_formed"] and not _pw["cannot_be_formed"]
 put("exWords", dd["word_tokens"], "artifact_updates/HT88"); put("exBefore", dd["tokens_read_at_80_before"], "artifact_updates/HT88"); put("exAfter", dd["tokens_read_at_80_after"], "artifact_updates/HT88")
 pj = next(w for w in dd["words"] if w["word"] == "PA-JA-RE"); put("exPajareBefore", f2(pj["before"]["p"]), "artifact_updates/HT88"); put("exPajareAfter", f2(pj["after"]["p"]), "artifact_updates/HT88")

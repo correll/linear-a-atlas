@@ -2,41 +2,41 @@
  "summary_before": {
   "word_types": 989,
   "with_evidence": 376,
-  "something_at_80": 145,
-  "posterior_80": 125,
-  "probable_50_80": 167,
+  "something_at_80": 124,
+  "posterior_80": 103,
+  "probable_50_80": 188,
   "two_or_more_factors": 66,
-  "conflicts": 30
+  "conflicts": 25
  },
  "summary_after": {
   "word_types": 994,
   "with_evidence": 381,
-  "something_at_80": 149,
-  "posterior_80": 129,
-  "probable_50_80": 169,
+  "something_at_80": 128,
+  "posterior_80": 108,
+  "probable_50_80": 190,
   "two_or_more_factors": 71,
-  "conflicts": 30
+  "conflicts": 26
  },
- "bits_before": 1239.7,
- "bits_after": 1269.8,
+ "bits_before": 1110.5,
+ "bits_after": 1136.9,
  "words_moved": 10,
  "newly_at_80": [
   "DA-TA-RE",
   "KA-JU",
   "KU-PA₃-PA₃",
-  "RE-ZA",
+  "PA-JA-RE",
   "SA-MA-RO"
  ],
  "no_longer_at_80": [
   "DU-RE-ZA-SE"
  ],
  "relabelled": [
-  "A-RA"
+  "PA-JA-RE"
  ],
  "clue_rows_gained": {
-  "anchor": 1,
   "arithmetic": 1,
   "list": 5,
+  "name match": 1,
   "people count": 1,
   "unit list": 5,
   "usage": 50
@@ -121,22 +121,24 @@
   {
    "word": "A-RA",
    "before": {
-    "label": "person",
-    "p": 0.206,
-    "kind": "person",
-    "posterior": 0.206,
-    "name_class": 0.275,
-    "bits": 0.06,
-    "factors": [],
+    "label": "transaction",
+    "p": 0.203,
+    "kind": "transaction",
+    "posterior": 0.203,
+    "name_class": 0.266,
+    "bits": 0.03,
+    "factors": [
+     "usage"
+    ],
     "uses": 3
    },
    "after": {
     "label": "transaction",
-    "p": 0.25,
+    "p": 0.256,
     "kind": "transaction",
-    "posterior": 0.25,
-    "name_class": 0.25,
-    "bits": 0.42,
+    "posterior": 0.256,
+    "name_class": 0.248,
+    "bits": 0.46,
     "factors": [
      "usage"
     ],
@@ -148,7 +150,7 @@
    "clues_lost": [
     "usage: transaction (0.499)"
    ],
-   "d_bits": 0.36,
+   "d_bits": 0.43,
    "step_only": {
     "share_before": 0.499,
     "share_after": 0.502,
@@ -161,11 +163,11 @@
    "before": null,
    "after": {
     "label": "person",
-    "p": 0.914,
+    "p": 0.903,
     "kind": "person",
-    "posterior": 0.914,
-    "name_class": 0.978,
-    "bits": 5.41,
+    "posterior": 0.903,
+    "name_class": 0.979,
+    "bits": 5.22,
     "factors": [
      "list",
      "unit list"
@@ -177,7 +179,7 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 5.41,
+   "d_bits": 5.22,
    "step_only": null,
    "why": "clue: list, unit list"
   },
@@ -185,11 +187,11 @@
    "word": "DI-NA-U",
    "before": {
     "label": "name",
-    "p": 0.756,
+    "p": 0.747,
     "kind": "person",
-    "posterior": 0.549,
-    "name_class": 0.756,
-    "bits": 2.28,
+    "posterior": 0.538,
+    "name_class": 0.747,
+    "bits": 2.22,
     "factors": [
      "unit list"
     ],
@@ -197,11 +199,11 @@
    },
    "after": {
     "label": "name",
-    "p": 0.731,
+    "p": 0.729,
     "kind": "person",
-    "posterior": 0.519,
-    "name_class": 0.731,
-    "bits": 2.11,
+    "posterior": 0.517,
+    "name_class": 0.729,
+    "bits": 2.1,
     "factors": [
      "unit list"
     ],
@@ -213,7 +215,7 @@
    "clues_lost": [
     "usage: transaction (0.49)"
    ],
-   "d_bits": -0.17,
+   "d_bits": -0.12,
    "step_only": {
     "share_before": 0.49,
     "share_after": 0.503,
@@ -225,11 +227,11 @@
    "word": "DU-RE-ZA-SE",
    "before": {
     "label": "name",
-    "p": 0.894,
+    "p": 0.844,
     "kind": "person",
-    "posterior": 0.504,
-    "name_class": 0.894,
-    "bits": 2.02,
+    "posterior": 0.436,
+    "name_class": 0.844,
+    "bits": 1.63,
     "factors": [
      "list"
     ],
@@ -237,11 +239,11 @@
    },
    "after": {
     "label": "name",
-    "p": 0.786,
+    "p": 0.652,
     "kind": "person",
-    "posterior": 0.587,
-    "name_class": 0.786,
-    "bits": 2.51,
+    "posterior": 0.552,
+    "name_class": 0.652,
+    "bits": 2.3,
     "factors": [
      "list"
     ],
@@ -253,7 +255,7 @@
    "clues_lost": [
     "usage: place (0.7)"
    ],
-   "d_bits": 0.49,
+   "d_bits": 0.67,
    "step_only": {
     "share_before": 0.7,
     "share_after": 0.691,
@@ -266,11 +268,11 @@
    "before": null,
    "after": {
     "label": "person",
-    "p": 0.914,
+    "p": 0.903,
     "kind": "person",
-    "posterior": 0.914,
-    "name_class": 0.978,
-    "bits": 5.41,
+    "posterior": 0.903,
+    "name_class": 0.979,
+    "bits": 5.22,
     "factors": [
      "list",
      "unit list"
@@ -282,7 +284,7 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 5.41,
+   "d_bits": 5.22,
    "step_only": null,
    "why": "clue: list, unit list"
   },
@@ -291,11 +293,11 @@
    "before": null,
    "after": {
     "label": "name",
-    "p": 0.717,
+    "p": 0.645,
     "kind": "person",
-    "posterior": 0.606,
-    "name_class": 0.717,
-    "bits": 2.62,
+    "posterior": 0.574,
+    "name_class": 0.645,
+    "bits": 2.43,
     "factors": [
      "list"
     ],
@@ -305,7 +307,7 @@
     "list: person (3+ votes, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 2.62,
+   "d_bits": 2.43,
    "step_only": null,
    "why": "clue: list"
   },
@@ -314,11 +316,11 @@
    "before": null,
    "after": {
     "label": "person",
-    "p": 0.914,
+    "p": 0.903,
     "kind": "person",
-    "posterior": 0.914,
-    "name_class": 0.978,
-    "bits": 5.41,
+    "posterior": 0.903,
+    "name_class": 0.979,
+    "bits": 5.22,
     "factors": [
      "list",
      "unit list"
@@ -330,33 +332,33 @@
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 5.41,
+   "d_bits": 5.22,
    "step_only": null,
    "why": "clue: list, unit list"
   },
   {
    "word": "PA-JA-RE",
    "before": {
-    "label": "person",
-    "p": 0.9,
+    "label": "name",
+    "p": 0.533,
     "kind": "person",
-    "posterior": 0.9,
-    "name_class": 0.9,
-    "bits": 5.17,
+    "posterior": 0.533,
+    "name_class": 0.533,
+    "bits": 2.19,
     "factors": [
-     "anchor"
+     "name match"
     ],
     "uses": 3
    },
    "after": {
     "label": "person",
-    "p": 0.977,
+    "p": 0.842,
     "kind": "person",
-    "posterior": 0.977,
-    "name_class": 0.987,
-    "bits": 7.4,
+    "posterior": 0.842,
+    "name_class": 0.903,
+    "bits": 4.42,
     "factors": [
-     "anchor",
+     "name match",
      "unit list"
     ],
     "uses": 4
@@ -385,11 +387,11 @@
    },
    "after": {
     "label": "name",
-    "p": 0.8,
+    "p": 0.798,
     "kind": "person",
-    "posterior": 0.587,
-    "name_class": 0.8,
-    "bits": 2.51,
+    "posterior": 0.552,
+    "name_class": 0.798,
+    "bits": 2.3,
     "factors": [
      "list"
     ],
@@ -403,7 +405,7 @@
    "clues_lost": [
     "entry slot: name (entry in a list of 6 or more)"
    ],
-   "d_bits": 0.96,
+   "d_bits": 0.75,
    "step_only": null,
    "why": "clue: list, people count"
   },
@@ -412,25 +414,25 @@
    "before": null,
    "after": {
     "label": "person",
-    "p": 0.977,
+    "p": 0.842,
     "kind": "person",
-    "posterior": 0.977,
-    "name_class": 0.987,
-    "bits": 7.4,
+    "posterior": 0.842,
+    "name_class": 0.903,
+    "bits": 4.42,
     "factors": [
-     "anchor",
+     "name match",
      "unit list"
     ],
     "uses": 1
    },
    "clues_gained": [
-    "anchor: person (Linear B name match (Younger's lexicon))",
+    "name match: person (close in spelling to a word at Knossos)",
     "unit list: person (in a run of 3+ entries with 1 each)"
    ],
    "clues_lost": [],
-   "d_bits": 7.4,
+   "d_bits": 4.42,
    "step_only": null,
-   "why": "clue: anchor, unit list"
+   "why": "clue: name match, unit list"
   }
  ],
  "questions": {
@@ -545,8 +547,8 @@
     "KU-PA₃-PA₃",
     "SA-MA-RO"
    ],
-   "tokens_read_at_80_before": 5,
-   "tokens_read_at_80_after": 10,
+   "tokens_read_at_80_before": 4,
+   "tokens_read_at_80_after": 9,
    "words": [
     {
      "word": "A-DU",
@@ -591,11 +593,11 @@
      },
      "after": {
       "label": "name",
-      "p": 0.8,
+      "p": 0.798,
       "kind": "person",
-      "posterior": 0.587,
-      "name_class": 0.8,
-      "bits": 2.51,
+      "posterior": 0.552,
+      "name_class": 0.798,
+      "bits": 2.3,
       "factors": [
        "list"
       ],
@@ -607,11 +609,11 @@
      "before": null,
      "after": {
       "label": "name",
-      "p": 0.717,
+      "p": 0.645,
       "kind": "person",
-      "posterior": 0.606,
-      "name_class": 0.717,
-      "bits": 2.62,
+      "posterior": 0.574,
+      "name_class": 0.645,
+      "bits": 2.43,
       "factors": [
        "list"
       ],
@@ -650,11 +652,11 @@
      "before": null,
      "after": {
       "label": "person",
-      "p": 0.914,
+      "p": 0.903,
       "kind": "person",
-      "posterior": 0.914,
-      "name_class": 0.978,
-      "bits": 5.41,
+      "posterior": 0.903,
+      "name_class": 0.979,
+      "bits": 5.22,
       "factors": [
        "list",
        "unit list"
@@ -667,11 +669,11 @@
      "before": null,
      "after": {
       "label": "person",
-      "p": 0.914,
+      "p": 0.903,
       "kind": "person",
-      "posterior": 0.914,
-      "name_class": 0.978,
-      "bits": 5.41,
+      "posterior": 0.903,
+      "name_class": 0.979,
+      "bits": 5.22,
       "factors": [
        "list",
        "unit list"
@@ -683,13 +685,13 @@
      "word": "KU-PA₃-NU",
      "before": {
       "label": "person",
-      "p": 0.992,
+      "p": 0.955,
       "kind": "person",
-      "posterior": 0.992,
-      "name_class": 0.994,
-      "bits": 9.01,
+      "posterior": 0.955,
+      "name_class": 0.965,
+      "bits": 6.4,
       "factors": [
-       "anchor",
+       "name match",
        "unit list",
        "usage"
       ],
@@ -697,13 +699,13 @@
      },
      "after": {
       "label": "person",
-      "p": 0.992,
+      "p": 0.955,
       "kind": "person",
-      "posterior": 0.992,
-      "name_class": 0.994,
-      "bits": 9.01,
+      "posterior": 0.955,
+      "name_class": 0.965,
+      "bits": 6.4,
       "factors": [
-       "anchor",
+       "name match",
        "unit list",
        "usage"
       ],
@@ -713,26 +715,26 @@
     {
      "word": "PA-JA-RE",
      "before": {
-      "label": "person",
-      "p": 0.9,
+      "label": "name",
+      "p": 0.533,
       "kind": "person",
-      "posterior": 0.9,
-      "name_class": 0.9,
-      "bits": 5.17,
+      "posterior": 0.533,
+      "name_class": 0.533,
+      "bits": 2.19,
       "factors": [
-       "anchor"
+       "name match"
       ],
       "uses": 3
      },
      "after": {
       "label": "person",
-      "p": 0.977,
+      "p": 0.842,
       "kind": "person",
-      "posterior": 0.977,
-      "name_class": 0.987,
-      "bits": 7.4,
+      "posterior": 0.842,
+      "name_class": 0.903,
+      "bits": 4.42,
       "factors": [
-       "anchor",
+       "name match",
        "unit list"
       ],
       "uses": 4
@@ -743,13 +745,13 @@
      "before": null,
      "after": {
       "label": "person",
-      "p": 0.977,
+      "p": 0.842,
       "kind": "person",
-      "posterior": 0.977,
-      "name_class": 0.987,
-      "bits": 7.4,
+      "posterior": 0.842,
+      "name_class": 0.903,
+      "bits": 4.42,
       "factors": [
-       "anchor",
+       "name match",
        "unit list"
       ],
       "uses": 1
@@ -760,11 +762,11 @@
      "before": null,
      "after": {
       "label": "person",
-      "p": 0.914,
+      "p": 0.903,
       "kind": "person",
-      "posterior": 0.914,
-      "name_class": 0.978,
-      "bits": 5.41,
+      "posterior": 0.903,
+      "name_class": 0.979,
+      "bits": 5.22,
       "factors": [
        "list",
        "unit list"
@@ -811,7 +813,7 @@
  "round_trip_exact": true,
  "paper": {
   "errors": [],
-  "numbers_in_paper": 805,
+  "numbers_in_paper": 852,
   "moved": [
    {
     "name": "nObjects",
@@ -851,26 +853,26 @@
    },
    {
     "name": "nAtEighty",
-    "printed": "149",
-    "now": "145",
-    "source": "evidence"
-   },
-   {
-    "name": "nAnchorRows",
-    "printed": "55",
-    "now": "54",
+    "printed": "128",
+    "now": "124",
     "source": "evidence"
    },
    {
     "name": "nFineEighty",
-    "printed": "129",
-    "now": "125",
+    "printed": "108",
+    "now": "103",
+    "source": "evidence"
+   },
+   {
+    "name": "nNameOnly",
+    "printed": "20",
+    "now": "21",
     "source": "evidence"
    },
    {
     "name": "nProbable",
-    "printed": "169",
-    "now": "167",
+    "printed": "190",
+    "now": "188",
     "source": "evidence"
    },
    {
@@ -880,15 +882,21 @@
     "source": "evidence"
    },
    {
+    "name": "nConflicts",
+    "printed": "26",
+    "now": "25",
+    "source": "evidence"
+   },
+   {
     "name": "kPerson",
-    "printed": "80",
-    "now": "76",
+    "printed": "59",
+    "now": "54",
     "source": "evidence"
    },
    {
     "name": "shareTokensRead",
-    "printed": "28",
-    "now": "27",
+    "printed": "26",
+    "now": "25",
     "source": "evidence + corpus"
    },
    {
@@ -896,6 +904,12 @@
     "printed": "114",
     "now": "113",
     "source": "corpus"
+   },
+   {
+    "name": "nDarkDocs",
+    "printed": "38",
+    "now": "39",
+    "source": "evidence + corpus"
    },
    {
     "name": "rList",
@@ -922,9 +936,9 @@
     "source": "evidence rows"
    },
    {
-    "name": "rAnchor",
-    "printed": "55",
-    "now": "54",
+    "name": "rName",
+    "printed": "31",
+    "now": "30",
     "source": "evidence rows"
    },
    {
@@ -935,8 +949,8 @@
    },
    {
     "name": "bitsTotal",
-    "printed": "1,270",
-    "now": "1,240",
+    "printed": "1,137",
+    "now": "1,110",
     "source": "evidence"
    },
    {
@@ -1204,93 +1218,111 @@
     "source": "z255"
    },
    {
-    "name": "nEightyFixedOnly",
-    "printed": "49",
-    "now": "50",
-    "source": "evidence"
-   },
-   {
-    "name": "nEightyMixed",
-    "printed": "31",
-    "now": "29",
-    "source": "evidence"
-   },
-   {
     "name": "nEightyMeasured",
-    "printed": "69",
-    "now": "66",
+    "printed": "79",
+    "now": "75",
     "source": "evidence"
    },
    {
     "name": "smpMedian",
-    "printed": "150",
-    "now": "146",
+    "printed": "128",
+    "now": "123",
     "source": "z327"
    },
    {
     "name": "smpLo",
-    "printed": "134",
-    "now": "131",
+    "printed": "112",
+    "now": "107",
     "source": "z327"
    },
    {
     "name": "smpHi",
-    "printed": "202",
-    "now": "197",
+    "printed": "178",
+    "now": "173",
     "source": "z327"
    },
    {
     "name": "smpFirm",
-    "printed": "131",
-    "now": "127",
+    "printed": "101",
+    "now": "98",
+    "source": "z327"
+   },
+   {
+    "name": "smpSoft",
+    "printed": "27",
+    "now": "26",
     "source": "z327"
    },
    {
     "name": "smpMeasured",
-    "printed": "100",
+    "printed": "99",
     "now": "95",
     "source": "z327"
    },
    {
     "name": "smpMeasuredFirm",
-    "printed": "82",
-    "now": "77",
-    "source": "z327"
-   },
-   {
-    "name": "smpHalfFirm",
-    "printed": "100",
-    "now": "99",
+    "printed": "72",
+    "now": "69",
     "source": "z327"
    },
    {
     "name": "smpHalfLo",
-    "printed": "134",
-    "now": "130",
+    "printed": "110",
+    "now": "106",
     "source": "z327"
    },
    {
     "name": "smpHalfHi",
-    "printed": "244",
-    "now": "240",
+    "printed": "219",
+    "now": "215",
     "source": "z327"
    },
    {
+    "name": "pcLaUnder",
+    "printed": "1",
+    "now": "0",
+    "source": "evidence"
+   },
+   {
+    "name": "tpToName",
+    "printed": "12",
+    "now": "10",
+    "source": "z332_la"
+   },
+   {
     "name": "tpLa",
-    "printed": "135",
-    "now": "132",
+    "printed": "115",
+    "now": "110",
     "source": "z332"
    },
    {
     "name": "tpLost",
-    "printed": "14",
-    "now": "13",
+    "printed": "13",
+    "now": "14",
     "source": "z332"
    },
    {
+    "name": "nmLooseRows",
+    "printed": "27",
+    "now": "26",
+    "source": "z351"
+   },
+   {
+    "name": "nmBelow",
+    "printed": "20",
+    "now": "21",
+    "source": "z351"
+   },
+   {
+    "name": "nmAt",
+    "printed": "11",
+    "now": "9",
+    "source": "z351"
+   },
+   {
     "name": "smpHalfNinety",
-    "printed": "127",
-    "now": "123",
+    "printed": "97",
+    "now": "94",
     "source": "z330"
    },
    {
@@ -1300,57 +1332,45 @@
     "source": "z329"
    },
    {
-    "name": "pcLaAtRate",
-    "printed": "7",
-    "now": "6",
-    "source": "z329"
-   },
-   {
     "name": "mixAtEighty",
-    "printed": "141",
-    "now": "137",
+    "printed": "108",
+    "now": "105",
     "source": "z328"
    },
    {
     "name": "mixStay",
-    "printed": "140",
-    "now": "136",
+    "printed": "107",
+    "now": "104",
     "source": "z328"
    },
    {
-    "name": "ancOnly",
-    "printed": "36",
-    "now": "37",
+    "name": "mixPersonsToName",
+    "printed": "28",
+    "now": "25",
     "source": "z328"
    },
    {
     "name": "asmAtEighty",
-    "printed": "145",
-    "now": "141",
+    "printed": "124",
+    "now": "120",
     "source": "z328"
    },
    {
     "name": "dropAtEighty",
-    "printed": "113",
-    "now": "112",
+    "printed": "83",
+    "now": "84",
     "source": "layout_clue_sensitivity"
    },
    {
     "name": "dropLost",
-    "printed": "37",
-    "now": "34",
+    "printed": "46",
+    "now": "41",
     "source": "layout_clue_sensitivity"
    },
    {
     "name": "dropStay",
-    "printed": "112",
-    "now": "111",
-    "source": "layout_clue_sensitivity"
-   },
-   {
-    "name": "dropPersons",
-    "printed": "42",
-    "now": "41",
+    "printed": "82",
+    "now": "83",
     "source": "layout_clue_sensitivity"
    },
    {
@@ -1367,14 +1387,14 @@
    },
    {
     "name": "sensEightyKn",
-    "printed": "149",
-    "now": "145",
+    "printed": "128",
+    "now": "124",
     "source": "unit_rate_sensitivity"
    },
    {
     "name": "sensEightyPy",
-    "printed": "150",
-    "now": "146",
+    "printed": "129",
+    "now": "125",
     "source": "unit_rate_sensitivity"
    },
    {
@@ -1433,8 +1453,8 @@
    },
    {
     "name": "cvEightyWith",
-    "printed": "134",
-    "now": "131",
+    "printed": "114",
+    "now": "110",
     "source": "z314"
    },
    {
@@ -1444,12 +1464,15 @@
     "source": "z314"
    }
   ],
-  "claims_to_rewrite": [],
+  "claims_to_rewrite": [
+   "assert all(set(v[\"lost\"]) <= set(_to[\"lost\"]) and len(v[\"lost\"]) >= len(_to[\"lost\"]) - 1 and not v[\"gained\"] f (paper/make_numbers.py:161)"
+  ],
   "cannot_be_formed": [],
   "not_recounted_because_failed": {},
   "left_as_printed": [
    "tests on Linear B cut to the size of Linear A",
    "the check of the attributions from drawings",
+   "the rate of a name match with Knossos, measured once on the closed corpus",
    "the replay of 40 sampled tablets",
    "the ten-seed check (--full)",
    "the worked examples of Section 5"
@@ -1457,7 +1480,7 @@
  },
  "paper_after_round_trip": {
   "errors": [],
-  "numbers_in_paper": 805,
+  "numbers_in_paper": 852,
   "moved": [],
   "claims_to_rewrite": [],
   "cannot_be_formed": [],
@@ -1465,11 +1488,12 @@
   "left_as_printed": [
    "tests on Linear B cut to the size of Linear A",
    "the check of the attributions from drawings",
+   "the rate of a name match with Knossos, measured once on the closed corpus",
    "the replay of 40 sampled tablets",
    "the ten-seed check (--full)",
    "the worked examples of Section 5"
   ]
  },
- "seconds": 993.5,
- "made": "2026-12-16T01:51Z"
+ "seconds": 1043.6,
+ "made": "2026-12-16T03:03Z"
 }
