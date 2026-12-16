@@ -1,0 +1,100 @@
+{
+ "test": "Z351",
+ "synthetic_corpora": 10000,
+ "linear_a_words": 444,
+ "person_share_of_knossos_key_words": 0.7913,
+ "person_share_of_hand_key": 0.2684,
+ "groups": {
+  "exact": {
+   "matches": 4,
+   "by_chance": 1.3818,
+   "p": 0.0469,
+   "genuine": 0.6632,
+   "genuine_95": [
+    0.0,
+    1.0
+   ],
+   "rate": 0.6152,
+   "rate_95": [
+    0.2684,
+    0.7913
+   ],
+   "highest_rate": 0.7536,
+   "highest_rate_95": [
+    0.2684,
+    1.0
+   ]
+  },
+  "looser": {
+   "matches": 18,
+   "by_chance": 8.9141,
+   "p": 0.0034,
+   "genuine": 0.5054,
+   "genuine_95": [
+    0.1667,
+    0.7778
+   ],
+   "rate": 0.5327,
+   "rate_95": [
+    0.3556,
+    0.6751
+   ],
+   "highest_rate": 0.6381,
+   "highest_rate_95": [
+    0.3903,
+    0.8374
+   ]
+  },
+  "exact place": {
+   "matches": 3,
+   "by_chance": 0.0253,
+   "p": 0.0001,
+   "genuine": 0.9916,
+   "genuine_95": [
+    0.6667,
+    1.0
+   ]
+  }
+ },
+ "verdict": {
+  "exact": "ASSUMED RATE NOT EXCLUDED",
+  "looser": "ASSUMED RATE TOO HIGH"
+ },
+ "anchors": {
+  "exact": [
+   "DA-I-PI-TA",
+   "I-TA-JA",
+   "KI-DA-RO",
+   "PA-RA-NE"
+  ],
+  "looser": [
+   "A-KA-TA",
+   "A-RA-NA-RE",
+   "A-TA-NA",
+   "A-TI-RU",
+   "DI-DE-RU",
+   "KA-SA-RU",
+   "KA-TA-RE",
+   "KU-KU-DA-RA",
+   "KU-NI-TE",
+   "KU-PA₃-NA-TU",
+   "KU-PA₃-NU",
+   "KU-RU-KU",
+   "PA-JA-RE",
+   "QA-QA-RU",
+   "QA-RA₂-WA",
+   "QA-SA-RA-KU",
+   "QA-TI-JU",
+   "QE-KU-RE",
+   "RI-RU-MA-TI",
+   "SA-MA-RO",
+   "SI-KI-RA",
+   "SI-MI-TA",
+   "TA-NA-TE",
+   "TA-NA-TI",
+   "TE-JA-RE",
+   "WA-DU-NI-MI",
+   "WI-RA-RE-MI-TE"
+  ]
+ }
+}

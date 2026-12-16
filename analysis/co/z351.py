@@ -7,7 +7,7 @@ ROOT = os.environ["ATLAS_ROOT"]; [sys.path.insert(0, ROOT + p) for p in ("/analy
 import aegean
 from lb_gold import GOLD; from lb_gold_series import SERIES_GOLD; from anchors import anchors
 WIDE = {k.upper(): v for k, v in {**SERIES_GOLD, **GOLD}.items()}; HAND = {k.upper(): v for k, v in GOLD.items()}
-src = open(ROOT + "/analysis/co/z265.py").read(); exec(src[src.index("SY = re.compile"):src.index("RULES = list")]); N = int(os.environ.get("NSYN", 10000)); r3 = lambda x: round(float(x), 4)
+src = open(ROOT + "/analysis/co/z265.py").read(); exec(src[src.index("SY = re.compile"):src.index("RULES = list")]); exec(src[src.index("start = collections.Counter"):src.index("def draw")]); N = int(os.environ.get("NSYN", 10000)); r3 = lambda x: round(float(x), 4)
 PLACE = {w for w, k in WIDE.items() if k in ("place", "ethnic")}; KN = voc["KN"]
 def groups(words):
     """words matching a Knossos word that the key does not call a place: spelled alike, or under one of the four looser rules"""

@@ -35,11 +35,12 @@ def variants(words):
     return [(a, b) for v in by.values() for a, b in itertools.combinations(sorted(v), 2)]
 if __name__ == "__main__":
     K = {w: LR.k5(k) for w, k in {**({} if _os.environ.get('HANDONLY') else SERIES_GOLD), **GOLD}.items()}; KF = {**({} if _os.environ.get('HANDONLY') else SERIES_GOLD), **GOLD}   # evidence update 10 Dec: HANDONLY=1 hand key
+    import known_noise as KN_; NOISY = bool(_os.environ.get("KNOWNNOISE"))   # Z352
     D = LR.lists("damos", lambda i: i[:2] in ("KN", "PY")); present = sorted({w for E in D for w in E if w in K})
     H = {k: v["accuracy"] for k, v in json.load(open(ROOT + "/data/list_calibration.json"))["Linear B, 42 known neighbours (30 draws)"].items()}
     A = collections.defaultdict(lambda: [0, 0, 0]); B = collections.defaultdict(lambda: [0, 0]); B1 = collections.defaultdict(lambda: [0, 0])
     for s in range(200):
-        anc = {w: K[w] for w in random.Random(s).sample(present, 55)}; r1, r2 = two_rounds(D, anc, H)
+        anc = {w: K[w] for w in random.Random(s).sample(present, 55)}; anc = KN_.noisy(anc, {w: K[w] for w in present}, s, also_person=()) if NOISY else anc; r1, r2 = two_rounds(D, anc, H)
         for w, (top, st, h) in r1.items():
             if w not in K or w in TOTAL_WORDS: continue   # Z320
             B1[st][0] += top == K[w]; B1[st][1] += 1

@@ -11,11 +11,12 @@ sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co"
 from second_evidence import NAME, LR, GOLD, SERIES_GOLD, strength
 from lb_gold_series import RARE_OTHER
 NDRAW = int(_os.environ.get("NDRAW", 100))
+import known_noise as KN_; NOISY = bool(__import__("os").environ.get("KNOWNNOISE"))   # Z352
 K = {w: LR.k5(k) for w, k in {**({} if _os.environ.get('HANDONLY') else SERIES_GOLD), **({} if _os.environ.get('HANDONLY') else RARE_OTHER), **GOLD}.items()}   # HANDONLY=1 hand key
 D = LR.lists("damos", lambda i: i[:2] in ("KN", "PY")); present = sorted({w for E in D for w in E if w in K})
 R = collections.defaultdict(lambda: [0, 0])
 for s in range(NDRAW):
-    anc = {w: K[w] for w in random.Random(s).sample(present, 55)}
+    anc = {w: K[w] for w in random.Random(s).sample(present, 55)}; anc = KN_.noisy(anc, {w: K[w] for w in present}, s, also_person=()) if NOISY else anc
     for E in D:
         for i, w in enumerate(E):
             if w not in K or w in anc: continue
