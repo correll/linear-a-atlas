@@ -16,12 +16,27 @@ INFO = [  # factor, source, what is observed, class it supports, where its rate 
  ("name match", "outside", "spelled like a word at Knossos, or close to one", "person", "Matches of made-up words with Knossos$^{c}$"),
  ("anchor", "outside", "place on the map or in Linear B, accepted reading", "any", "fixed"),
 ]
+GATE = {'list': 'passes', 'unit list': 'passes in a block', 'entry slot': 'passes in a block', 'usage': 'passes', 'people count': 'passes in a block', 'arithmetic': 'fixed', 'derivation': 'none; 1 row', 'logogram': 'fixed', 'vessel name': 'fixed', 'findspot': 'none: no Linear B counterpart', 'name match': 'rate only', 'anchor': 'fixed'}   # how the clue came into the ledger
+assert json.load(open(ROOT + "/data/z336_result.json"))["block_verdict"] == "PASSES" and {k: v["verdict"] for k, v in json.load(open(ROOT + "/data/z335_result.json"))["clues"].items()} == {"usage": "PASSES", "list": "PASSES", "unit list": "LEAVES", "entry slot": "LEAVES", "people count": "LEAVES"}
 R = collections.defaultdict(list)
 for r in E["rows"]: R[r["factor"]].append(r)
-out = ["\\begin{tabular}{llp{4.8cm}lp{3.1cm}rl}", "\\toprule", "Clue & Source & Observation & Supports & Rate measured on & Rows & Rate \\\\", "\\midrule"]
+out = ["\\begin{tabular}{llp{3.5cm}lp{2.6cm}rlp{1.8cm}}", "\\toprule", "Clue & Source & Observation & Supports & Rate measured on & Rows & Rate & Gate \\\\", "\\midrule"]
+UL = {r["word"] for r in R["unit list"]}; XE = json.load(open(ROOT + "/data/x2e_fine_outside.json"))
+def used(r):
+    """the rate with which the row enters (evidence.py takes the lower rate for a list vote on a word outside unit lists)"""
+    return min(r["hit_rate"], XE.get("outside | round 1 " + r["value"], {}).get("share", r["hit_rate"])) if r["factor"] == "list" and r["word"] not in UL else r["hit_rate"]
 for f, src, obs, sup, where in INFO:
-    rows = R.get(f, []); h = sorted(r["hit_rate"] for r in rows if r["hit_rate"] is not None)
+    rows = R.get(f, []); h = sorted(used(r) for r in rows if r["hit_rate"] is not None)
     h = [int(x * 100 + .5 + 1e-9) / 100 for x in h]; rate = "--" if not h else (f"{h[0]:.2f}" if h[0] == h[-1] else f"{h[0]:.2f}--{h[-1]:.2f}")
-    out.append(f"{ {'findspot': 'object type'}.get(f, f)} & {src} & {obs} & {sup} & {where} & {len(rows)} & {rate} \\\\")
+    out.append(f"{ {'findspot': 'object type'}.get(f, f)} & {src} & {obs} & {sup} & {where} & {len(rows)} & {rate} & {GATE[f]} \\\\")
 out += ["\\bottomrule", "\\end{tabular}"]
 open(ROOT + "/paper/table_factors.tex", "w").write("\n".join(out) + "\n"); print("\n".join(out))
+
+C = collections.defaultdict(list); [C[(r["value"], r["word"] in UL)].append(used(r)) for r in R["list"]]
+def cell(k):
+    v = C.get(k); assert v is None or max(v) - min(v) < 1e-9; return "--" if not v else f"{int(v[0] * 100 + .5 + 1e-9) / 100:.2f} ({len(v)})"
+T = ["\\begin{tabular}{lrr}", "\\toprule", "Votes & Outside a unit list & In a unit list \\\\", "\\midrule"]
+for k, name in (("1 vote, unanimous", "one"), ("1 vote, mixed", "one, beside votes for other classes that tie"), ("2 votes, unanimous", "two, agreeing"), ("2 votes, mixed", "two, with others against"), ("3+ votes, unanimous", "three or more, agreeing"), ("3+ votes, mixed", "three or more, with others against")):
+    if (k, True) in C or (k, False) in C: T.append(f"{name} & {cell((k, False))} & {cell((k, True))} \\\\")
+assert {k for k, _ in C} <= {"1 vote, unanimous", "1 vote, mixed", "2 votes, unanimous", "2 votes, mixed", "3+ votes, unanimous", "3+ votes, mixed"}
+open(ROOT + "/paper/table_list.tex", "w").write("\n".join(T + ["\\bottomrule", "\\end{tabular}"]) + "\n"); print("\n".join(T))

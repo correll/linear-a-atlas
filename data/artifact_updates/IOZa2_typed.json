@@ -1,53 +1,116 @@
 {
  "summary_before": {
   "word_types": 992,
-  "with_evidence": 381,
+  "with_evidence": 383,
   "something_at_80": 128,
   "posterior_80": 108,
-  "probable_50_80": 190,
-  "two_or_more_factors": 71,
-  "conflicts": 26
+  "probable_50_80": 193,
+  "two_or_more_factors": 66,
+  "conflicts": 28
  },
  "summary_after": {
   "word_types": 994,
-  "with_evidence": 381,
+  "with_evidence": 383,
   "something_at_80": 128,
   "posterior_80": 108,
-  "probable_50_80": 190,
-  "two_or_more_factors": 71,
-  "conflicts": 26
+  "probable_50_80": 193,
+  "two_or_more_factors": 66,
+  "conflicts": 29
  },
- "bits_before": 1136.9,
- "bits_after": 1136.9,
- "words_moved": 1,
+ "bits_before": 1134.7,
+ "bits_after": 1134.6,
+ "words_moved": 8,
  "newly_at_80": [],
  "no_longer_at_80": [],
  "relabelled": [
-  "A-JA"
+  "A-RI"
  ],
  "clue_rows_gained": {
-  "findspot": 5,
   "usage": 39
  },
  "clue_rows_lost": {
-  "findspot": 5,
   "usage": 39
  },
  "totals_changed": {},
- "step_only": [],
  "why": {
-  "usage vote only": 1
+  "usage vote only": 8
  },
  "moved": [
   {
-   "word": "A-JA",
+   "word": "*86-RO",
    "before": {
-    "label": "religious",
-    "p": 0.203,
-    "kind": "religious",
-    "posterior": 0.203,
-    "name_class": 0.266,
-    "bits": 0.03,
+    "label": "transaction",
+    "p": 0.318,
+    "kind": "transaction",
+    "posterior": 0.318,
+    "name_class": 0.227,
+    "bits": 0.9,
+    "factors": [
+     "usage"
+    ],
+    "uses": 4
+   },
+   "after": {
+    "label": "transaction",
+    "p": 0.326,
+    "kind": "transaction",
+    "posterior": 0.326,
+    "name_class": 0.225,
+    "bits": 0.95,
+    "factors": [
+     "usage"
+    ],
+    "uses": 4
+   },
+   "clues_gained": [
+    "usage: transaction (0.629)"
+   ],
+   "clues_lost": [
+    "usage: transaction (0.62)"
+   ],
+   "d_bits": 0.05,
+   "why": "usage vote only"
+  },
+  {
+   "word": "A-MA",
+   "before": {
+    "label": "person",
+    "p": 0.207,
+    "kind": "person",
+    "posterior": 0.207,
+    "name_class": 0.275,
+    "bits": 0.06,
+    "factors": [],
+    "uses": 3
+   },
+   "after": {
+    "label": "person",
+    "p": 0.214,
+    "kind": "person",
+    "posterior": 0.214,
+    "name_class": 0.285,
+    "bits": 0.12,
+    "factors": [],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: religious (0.362)"
+   ],
+   "clues_lost": [
+    "usage: religious (0.42)"
+   ],
+   "d_bits": 0.06,
+   "why": "usage vote only"
+  },
+  {
+   "word": "A-RA",
+   "before": {
+    "label": "transaction",
+    "p": 0.235,
+    "kind": "transaction",
+    "posterior": 0.235,
+    "name_class": 0.255,
+    "bits": 0.3,
     "factors": [
      "usage"
     ],
@@ -55,24 +118,196 @@
    },
    "after": {
     "label": "transaction",
-    "p": 0.203,
+    "p": 0.226,
     "kind": "transaction",
-    "posterior": 0.203,
-    "name_class": 0.266,
-    "bits": 0.03,
+    "posterior": 0.226,
+    "name_class": 0.258,
+    "bits": 0.22,
     "factors": [
      "usage"
     ],
     "uses": 3
    },
    "clues_gained": [
-    "usage: transaction (0.36)"
+    "usage: transaction (0.502)"
    ],
    "clues_lost": [
-    "usage: religious (0.354)"
+    "usage: transaction (0.514)"
    ],
-   "d_bits": 0.0,
-   "step_only": null,
+   "d_bits": -0.08,
+   "why": "usage vote only"
+  },
+  {
+   "word": "A-RI",
+   "before": {
+    "label": "transaction",
+    "p": 0.204,
+    "kind": "transaction",
+    "posterior": 0.204,
+    "name_class": 0.265,
+    "bits": 0.04,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "person",
+    "p": 0.2,
+    "kind": "person",
+    "posterior": 0.2,
+    "name_class": 0.267,
+    "bits": 0.0,
+    "factors": [],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: transaction (0.461)"
+   ],
+   "clues_lost": [
+    "usage: transaction (0.469)"
+   ],
+   "d_bits": -0.04,
+   "why": "usage vote only"
+  },
+  {
+   "word": "DA-KA",
+   "before": {
+    "label": "transaction",
+    "p": 0.318,
+    "kind": "transaction",
+    "posterior": 0.318,
+    "name_class": 0.227,
+    "bits": 0.9,
+    "factors": [
+     "usage"
+    ],
+    "uses": 5
+   },
+   "after": {
+    "label": "transaction",
+    "p": 0.326,
+    "kind": "transaction",
+    "posterior": 0.326,
+    "name_class": 0.225,
+    "bits": 0.95,
+    "factors": [
+     "usage"
+    ],
+    "uses": 5
+   },
+   "clues_gained": [
+    "usage: transaction (0.629)"
+   ],
+   "clues_lost": [
+    "usage: transaction (0.62)"
+   ],
+   "d_bits": 0.05,
+   "why": "usage vote only"
+  },
+  {
+   "word": "I-RA₂",
+   "before": {
+    "label": "transaction",
+    "p": 0.318,
+    "kind": "transaction",
+    "posterior": 0.318,
+    "name_class": 0.227,
+    "bits": 0.9,
+    "factors": [
+     "usage"
+    ],
+    "uses": 8
+   },
+   "after": {
+    "label": "transaction",
+    "p": 0.326,
+    "kind": "transaction",
+    "posterior": 0.326,
+    "name_class": 0.225,
+    "bits": 0.95,
+    "factors": [
+     "usage"
+    ],
+    "uses": 8
+   },
+   "clues_gained": [
+    "usage: transaction (0.629)"
+   ],
+   "clues_lost": [
+    "usage: transaction (0.62)"
+   ],
+   "d_bits": 0.05,
+   "why": "usage vote only"
+  },
+  {
+   "word": "JA-SA",
+   "before": {
+    "label": "religious",
+    "p": 0.418,
+    "kind": "religious",
+    "posterior": 0.418,
+    "name_class": 0.194,
+    "bits": 1.52,
+    "factors": [
+     "usage"
+    ],
+    "uses": 4
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.399,
+    "kind": "religious",
+    "posterior": 0.399,
+    "name_class": 0.2,
+    "bits": 1.41,
+    "factors": [
+     "usage"
+    ],
+    "uses": 4
+   },
+   "clues_gained": [
+    "usage: religious (0.709)"
+   ],
+   "clues_lost": [
+    "usage: religious (0.729)"
+   ],
+   "d_bits": -0.11,
+   "why": "usage vote only"
+  },
+  {
+   "word": "SI-KA",
+   "before": {
+    "label": "transaction",
+    "p": 0.318,
+    "kind": "transaction",
+    "posterior": 0.318,
+    "name_class": 0.227,
+    "bits": 0.9,
+    "factors": [
+     "usage"
+    ],
+    "uses": 6
+   },
+   "after": {
+    "label": "transaction",
+    "p": 0.326,
+    "kind": "transaction",
+    "posterior": 0.326,
+    "name_class": 0.225,
+    "bits": 0.95,
+    "factors": [
+     "usage"
+    ],
+    "uses": 6
+   },
+   "clues_gained": [
+    "usage: transaction (0.629)"
+   ],
+   "clues_lost": [
+    "usage: transaction (0.62)"
+   ],
+   "d_bits": 0.05,
    "why": "usage vote only"
   }
  ],
@@ -192,27 +427,25 @@
      "word": "A-TA-I-*301-WA-JA",
      "before": {
       "label": "religious",
-      "p": 0.978,
+      "p": 0.9,
       "kind": "religious",
-      "posterior": 0.978,
-      "name_class": 0.01,
-      "bits": 7.49,
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
       "factors": [
-       "anchor",
-       "findspot"
+       "anchor"
       ],
       "uses": 10
      },
      "after": {
       "label": "religious",
-      "p": 0.978,
+      "p": 0.9,
       "kind": "religious",
-      "posterior": 0.978,
-      "name_class": 0.01,
-      "bits": 7.49,
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
       "factors": [
-       "anchor",
-       "findspot"
+       "anchor"
       ],
       "uses": 11
      }
@@ -226,27 +459,25 @@
      "word": "JA-SA-SA-RA-ME",
      "before": {
       "label": "religious",
-      "p": 0.978,
+      "p": 0.9,
       "kind": "religious",
-      "posterior": 0.978,
-      "name_class": 0.01,
-      "bits": 7.49,
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
       "factors": [
-       "anchor",
-       "findspot"
+       "anchor"
       ],
       "uses": 6
      },
      "after": {
       "label": "religious",
-      "p": 0.978,
+      "p": 0.9,
       "kind": "religious",
-      "posterior": 0.978,
-      "name_class": 0.01,
-      "bits": 7.49,
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
       "factors": [
-       "anchor",
-       "findspot"
+       "anchor"
       ],
       "uses": 7
      }
@@ -255,27 +486,25 @@
      "word": "U-NA-KA-NA-SI",
      "before": {
       "label": "religious",
-      "p": 0.978,
+      "p": 0.9,
       "kind": "religious",
-      "posterior": 0.978,
-      "name_class": 0.01,
-      "bits": 7.49,
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
       "factors": [
-       "anchor",
-       "findspot"
+       "anchor"
       ],
       "uses": 3
      },
      "after": {
       "label": "religious",
-      "p": 0.978,
+      "p": 0.9,
       "kind": "religious",
-      "posterior": 0.978,
-      "name_class": 0.01,
-      "bits": 7.49,
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
       "factors": [
-       "anchor",
-       "findspot"
+       "anchor"
       ],
       "uses": 4
      }
@@ -284,27 +513,25 @@
      "word": "I-PI-NA-MA",
      "before": {
       "label": "religious",
-      "p": 0.978,
+      "p": 0.9,
       "kind": "religious",
-      "posterior": 0.978,
-      "name_class": 0.01,
-      "bits": 7.49,
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
       "factors": [
-       "anchor",
-       "findspot"
+       "anchor"
       ],
       "uses": 5
      },
      "after": {
       "label": "religious",
-      "p": 0.978,
+      "p": 0.9,
       "kind": "religious",
-      "posterior": 0.978,
-      "name_class": 0.01,
-      "bits": 7.49,
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
       "factors": [
-       "anchor",
-       "findspot"
+       "anchor"
       ],
       "uses": 6
      }
@@ -313,27 +540,25 @@
      "word": "SI-RU-TE",
      "before": {
       "label": "religious",
-      "p": 0.978,
+      "p": 0.9,
       "kind": "religious",
-      "posterior": 0.978,
-      "name_class": 0.01,
-      "bits": 7.49,
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
       "factors": [
-       "anchor",
-       "findspot"
+       "anchor"
       ],
       "uses": 6
      },
      "after": {
       "label": "religious",
-      "p": 0.978,
+      "p": 0.9,
       "kind": "religious",
-      "posterior": 0.978,
-      "name_class": 0.01,
-      "bits": 7.49,
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
       "factors": [
-       "anchor",
-       "findspot"
+       "anchor"
       ],
       "uses": 7
      }
@@ -351,6 +576,6 @@
   "IOZa2"
  ],
  "round_trip_exact": true,
- "seconds": 82.0,
- "made": "2026-12-16T02:25Z"
+ "seconds": 195.0,
+ "made": "2026-12-16T03:57Z"
 }

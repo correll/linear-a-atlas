@@ -1,0 +1,57 @@
+{
+ "test": "Z354",
+ "reproduces_stored_with_ties": true,
+ "wide_key": {
+  "without_ties": {
+   "Pylos": {
+    "words": 204,
+    "slots": 0.49,
+    "with_kinds": 0.632
+   },
+   "Knossos": {
+    "words": 252,
+    "slots": 0.758,
+    "with_kinds": 0.825
+   }
+  },
+  "with_ties": {
+   "Pylos": {
+    "words": 204,
+    "slots": 0.49,
+    "with_kinds": 0.583
+   },
+   "Knossos": {
+    "words": 252,
+    "slots": 0.758,
+    "with_kinds": 0.837
+   }
+  }
+ },
+ "hand_key": {
+  "without_ties": {
+   "Pylos": {
+    "words": 85,
+    "slots": 0.224,
+    "with_kinds": 0.353
+   },
+   "Knossos": {
+    "words": 70,
+    "slots": 0.514,
+    "with_kinds": 0.614
+   }
+  },
+  "with_ties": {
+   "Pylos": {
+    "words": 85,
+    "slots": 0.224,
+    "with_kinds": 0.329
+   },
+   "Knossos": {
+    "words": 70,
+    "slots": 0.514,
+    "with_kinds": 0.629
+   }
+  }
+ },
+ "verdict": "PASSES"
+}

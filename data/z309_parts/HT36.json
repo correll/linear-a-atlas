@@ -1,25 +1,25 @@
 {
  "summary_before": {
   "word_types": 992,
-  "with_evidence": 380,
+  "with_evidence": 382,
   "something_at_80": 127,
   "posterior_80": 107,
-  "probable_50_80": 190,
-  "two_or_more_factors": 71,
-  "conflicts": 26
+  "probable_50_80": 193,
+  "two_or_more_factors": 66,
+  "conflicts": 29
  },
  "summary_after": {
   "word_types": 994,
-  "with_evidence": 381,
+  "with_evidence": 383,
   "something_at_80": 128,
   "posterior_80": 108,
-  "probable_50_80": 190,
-  "two_or_more_factors": 71,
-  "conflicts": 26
+  "probable_50_80": 193,
+  "two_or_more_factors": 66,
+  "conflicts": 29
  },
- "bits_before": 1130.7,
- "bits_after": 1136.9,
- "words_moved": 1,
+ "bits_before": 1128.5,
+ "bits_after": 1134.6,
+ "words_moved": 2,
  "newly_at_80": [
   "*307+*387-GRA+QE"
  ],
@@ -33,9 +33,9 @@
   "usage": 1
  },
  "totals_changed": {},
- "step_only": [],
  "why": {
-  "clue": 1
+  "clue": 1,
+  "usage vote only": 1
  },
  "moved": [
   {
@@ -58,8 +58,42 @@
    ],
    "clues_lost": [],
    "d_bits": 6.25,
-   "step_only": null,
    "why": "clue: logogram"
+  },
+  {
+   "word": "JE-DI",
+   "before": {
+    "label": "name",
+    "p": 0.863,
+    "kind": "place",
+    "posterior": 0.425,
+    "name_class": 0.863,
+    "bits": 1.56,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "name",
+    "p": 0.856,
+    "kind": "place",
+    "posterior": 0.412,
+    "name_class": 0.856,
+    "bits": 1.49,
+    "factors": [
+     "usage"
+    ],
+    "uses": 4
+   },
+   "clues_gained": [
+    "usage: place (0.82)"
+   ],
+   "clues_lost": [
+    "usage: place (0.834)"
+   ],
+   "d_bits": -0.07,
+   "why": "usage vote only"
   }
  ],
  "questions": {
@@ -178,11 +212,11 @@
      "word": "JE-DI",
      "before": {
       "label": "name",
-      "p": 0.851,
+      "p": 0.863,
       "kind": "place",
-      "posterior": 0.402,
-      "name_class": 0.851,
-      "bits": 1.43,
+      "posterior": 0.425,
+      "name_class": 0.863,
+      "bits": 1.56,
       "factors": [
        "usage"
       ],
@@ -190,11 +224,11 @@
      },
      "after": {
       "label": "name",
-      "p": 0.851,
+      "p": 0.856,
       "kind": "place",
-      "posterior": 0.402,
-      "name_class": 0.851,
-      "bits": 1.43,
+      "posterior": 0.412,
+      "name_class": 0.856,
+      "bits": 1.49,
       "factors": [
        "usage"
       ],

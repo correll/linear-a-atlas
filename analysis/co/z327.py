@@ -25,12 +25,12 @@ UW = collections.defaultdict(set); [UW[G3["rng_of"](r[1])].add(r[0]) for r in _R
 EN = {"unit list": 41, "findspot": len(G["rl"]), "people count": J("people_counts_handkey")["Linear B, word + man/woman sign + number"]["counted 2 or more"]["key_words"], "derivation": J("derivation_pairs")["Linear B"]["gold_bases"],
       "frequency": J("frequency_prior")["Linear B"]["6-9"]["words"] - J("frequency_prior")["Linear B"]["6-9"]["unlabelled"]}
 assert J("unit_lists_step25_handkey")["Linear B"]["in_unit_lists"]["words"] == 41
-_nm = J("z351_result"); NMC = {w: q for q, ws in _nm["anchors"].items() for w in ws}   # a name match: size of the Beta distribution whose spread is that of the measured 95% interval (Z351)
+_nm = J("z351_result"); NMQ = {round(g["rate"], 3): q for q, g in _nm["groups"].items() if "rate" in g}   # a name match: size of the Beta distribution whose spread is that of the measured 95% interval (Z351)
 NMN = {q: max(2, round(g["rate"] * (1 - g["rate"]) / ((g["rate_95"][1] - g["rate_95"][0]) / 3.92) ** 2 - 1)) for q, g in _nm["groups"].items() if q in _nm["anchors"]}
 def cell(w, r):
     f = r["factor"]; fs = {x["factor"] for x in RW[w]}
     if r["assumed"]: return None
-    if f == "name match": return (f, NMC[w]), NMN[NMC[w]]
+    if f == "name match": q = NMQ[r["hit_rate"]]; return (f, q), NMN[q]
     if f == "list": t = r["value"]; i = "unit list" in fs; return (f, t, "in unit list" if i else "outside"), (L[("outside", t)] + (L[("inside", t)] if i else 0))
     if f == "usage": i = G3["rng_of"](r["value"]); return (f, i), len(UW[i])
     if f == "unit list": return (f, "with list" if "list" in fs else "alone"), EN[f]

@@ -2,21 +2,21 @@
  "test": "Z309",
  "documents": 40,
  "sample_pool": 155,
- "median_words_moved": 1.0,
+ "median_words_moved": 2.0,
  "median_newly_at_80": 0.0,
  "max_newly_at_80": 6,
  "documents_bringing_none": 31,
- "median_bits": 0.4,
- "mean_bits": 3.6,
- "total_relabelled": 13,
- "total_no_longer_at_80": 6,
+ "median_bits": 0.75,
+ "mean_bits": 3.5,
+ "total_relabelled": 10,
+ "total_no_longer_at_80": 4,
  "stability": {
-  "kept": 34,
-  "of": 34,
+  "kept": 33,
+  "of": 33,
   "share": 1.0
  },
- "rho_bits_vs_tokens": 0.412,
- "rho_p": 0.0041,
+ "rho_bits_vs_tokens": 0.414,
+ "rho_p": 0.0043,
  "P1": true,
  "P2": true,
  "P3": true,
@@ -24,11 +24,11 @@
   {
    "id": "HT87",
    "word_tokens": 9,
-   "words_moved": 14,
+   "words_moved": 17,
    "newly_at_80": 6,
    "no_longer_at_80": 0,
-   "relabelled": 1,
-   "bits": 34.6,
+   "relabelled": 0,
+   "bits": 32.3,
    "stable": 0,
    "stable_of": 0
   },
@@ -46,22 +46,11 @@
   {
    "id": "ZA14",
    "word_tokens": 8,
-   "words_moved": 11,
+   "words_moved": 18,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 1,
-   "bits": 15.4,
-   "stable": 0,
-   "stable_of": 0
-  },
-  {
-   "id": "ZA9",
-   "word_tokens": 5,
-   "words_moved": 9,
-   "newly_at_80": 0,
-   "no_longer_at_80": 0,
-   "relabelled": 2,
-   "bits": 11.0,
+   "bits": 14.3,
    "stable": 0,
    "stable_of": 0
   },
@@ -77,26 +66,26 @@
    "stable_of": 0
   },
   {
-   "id": "HT28a",
-   "word_tokens": 6,
-   "words_moved": 7,
-   "newly_at_80": 1,
-   "no_longer_at_80": 1,
-   "relabelled": 0,
-   "bits": 10.6,
-   "stable": 1,
-   "stable_of": 1
-  },
-  {
-   "id": "HT115a",
-   "word_tokens": 9,
-   "words_moved": 12,
+   "id": "ZA9",
+   "word_tokens": 5,
+   "words_moved": 23,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
-   "relabelled": 1,
-   "bits": 10.3,
+   "relabelled": 2,
+   "bits": 8.6,
    "stable": 0,
    "stable_of": 0
+  },
+  {
+   "id": "HT28a",
+   "word_tokens": 6,
+   "words_moved": 34,
+   "newly_at_80": 1,
+   "no_longer_at_80": 0,
+   "relabelled": 0,
+   "bits": 8.6,
+   "stable": 1,
+   "stable_of": 1
   },
   {
    "id": "HT126a",
@@ -112,35 +101,24 @@
   {
    "id": "HT123+124b",
    "word_tokens": 10,
-   "words_moved": 6,
+   "words_moved": 11,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
-   "relabelled": 0,
-   "bits": 7.8,
+   "relabelled": 1,
+   "bits": 7.9,
    "stable": 2,
    "stable_of": 2
   },
   {
-   "id": "KH92",
-   "word_tokens": 3,
-   "words_moved": 6,
+   "id": "HT115a",
+   "word_tokens": 9,
+   "words_moved": 23,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
-   "relabelled": 1,
-   "bits": 7.3,
+   "relabelled": 0,
+   "bits": 7.5,
    "stable": 0,
    "stable_of": 0
-  },
-  {
-   "id": "HT36",
-   "word_tokens": 3,
-   "words_moved": 1,
-   "newly_at_80": 1,
-   "no_longer_at_80": 0,
-   "relabelled": 0,
-   "bits": 6.2,
-   "stable": 1,
-   "stable_of": 1
   },
   {
    "id": "HT38",
@@ -154,31 +132,53 @@
    "stable_of": 0
   },
   {
+   "id": "HT36",
+   "word_tokens": 3,
+   "words_moved": 2,
+   "newly_at_80": 1,
+   "no_longer_at_80": 0,
+   "relabelled": 0,
+   "bits": 6.1,
+   "stable": 1,
+   "stable_of": 1
+  },
+  {
+   "id": "KH92",
+   "word_tokens": 3,
+   "words_moved": 12,
+   "newly_at_80": 0,
+   "no_longer_at_80": 0,
+   "relabelled": 1,
+   "bits": 5.3,
+   "stable": 0,
+   "stable_of": 0
+  },
+  {
+   "id": "HT1",
+   "word_tokens": 6,
+   "words_moved": 27,
+   "newly_at_80": 0,
+   "no_longer_at_80": 2,
+   "relabelled": 0,
+   "bits": 4.8,
+   "stable": 2,
+   "stable_of": 2
+  },
+  {
    "id": "HT119",
    "word_tokens": 7,
    "words_moved": 5,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": 3.9,
-   "stable": 2,
-   "stable_of": 2
-  },
-  {
-   "id": "HT1",
-   "word_tokens": 6,
-   "words_moved": 9,
-   "newly_at_80": 0,
-   "no_longer_at_80": 1,
-   "relabelled": 0,
-   "bits": 3.3,
+   "bits": 4.6,
    "stable": 2,
    "stable_of": 2
   },
   {
    "id": "HT102",
    "word_tokens": 7,
-   "words_moved": 2,
+   "words_moved": 3,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
@@ -198,37 +198,70 @@
    "stable_of": 0
   },
   {
+   "id": "HT39",
+   "word_tokens": 5,
+   "words_moved": 2,
+   "newly_at_80": 0,
+   "no_longer_at_80": 0,
+   "relabelled": 0,
+   "bits": 1.6,
+   "stable": 1,
+   "stable_of": 1
+  },
+  {
    "id": "HT117b",
    "word_tokens": 3,
    "words_moved": 1,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": 2.0,
+   "bits": 1.6,
    "stable": 1,
    "stable_of": 1
   },
   {
-   "id": "KH13",
+   "id": "HT42+59",
    "word_tokens": 3,
-   "words_moved": 4,
+   "words_moved": 1,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 1,
-   "bits": 1.2,
-   "stable": 1,
-   "stable_of": 1
+   "bits": 0.9,
+   "stable": 0,
+   "stable_of": 0
   },
   {
    "id": "HT95b",
    "word_tokens": 7,
-   "words_moved": 4,
+   "words_moved": 6,
    "newly_at_80": 0,
-   "no_longer_at_80": 1,
+   "no_longer_at_80": 0,
    "relabelled": 1,
-   "bits": 1.1,
-   "stable": 4,
-   "stable_of": 4
+   "bits": 0.8,
+   "stable": 3,
+   "stable_of": 3
+  },
+  {
+   "id": "KH13",
+   "word_tokens": 3,
+   "words_moved": 22,
+   "newly_at_80": 0,
+   "no_longer_at_80": 0,
+   "relabelled": 0,
+   "bits": 0.7,
+   "stable": 1,
+   "stable_of": 1
+  },
+  {
+   "id": "ZA11b",
+   "word_tokens": 5,
+   "words_moved": 1,
+   "newly_at_80": 0,
+   "no_longer_at_80": 0,
+   "relabelled": 0,
+   "bits": 0.4,
+   "stable": 0,
+   "stable_of": 0
   },
   {
    "id": "ARKH1a",
@@ -237,29 +270,29 @@
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": 0.4,
+   "bits": 0.2,
    "stable": 0,
    "stable_of": 0
   },
   {
-   "id": "HT42+59",
+   "id": "HT40",
    "word_tokens": 3,
-   "words_moved": 1,
-   "newly_at_80": 0,
-   "no_longer_at_80": 0,
-   "relabelled": 0,
-   "bits": 0.4,
-   "stable": 0,
-   "stable_of": 0
-  },
-  {
-   "id": "APZa2",
-   "word_tokens": 5,
    "words_moved": 0,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": 0.0,
+   "bits": 0.1,
+   "stable": 1,
+   "stable_of": 1
+  },
+  {
+   "id": "SYZa2",
+   "word_tokens": 4,
+   "words_moved": 1,
+   "newly_at_80": 0,
+   "no_longer_at_80": 0,
+   "relabelled": 0,
+   "bits": 0.1,
    "stable": 1,
    "stable_of": 1
   },
@@ -284,17 +317,6 @@
    "bits": 0.0,
    "stable": 2,
    "stable_of": 2
-  },
-  {
-   "id": "HT40",
-   "word_tokens": 3,
-   "words_moved": 0,
-   "newly_at_80": 0,
-   "no_longer_at_80": 0,
-   "relabelled": 0,
-   "bits": 0.0,
-   "stable": 1,
-   "stable_of": 1
   },
   {
    "id": "HT111a",
@@ -330,31 +352,9 @@
    "stable_of": 0
   },
   {
-   "id": "ZA11b",
-   "word_tokens": 5,
-   "words_moved": 0,
-   "newly_at_80": 0,
-   "no_longer_at_80": 0,
-   "relabelled": 0,
-   "bits": 0.0,
-   "stable": 0,
-   "stable_of": 0
-  },
-  {
    "id": "HT90",
    "word_tokens": 3,
    "words_moved": 0,
-   "newly_at_80": 0,
-   "no_longer_at_80": 0,
-   "relabelled": 0,
-   "bits": 0.0,
-   "stable": 1,
-   "stable_of": 1
-  },
-  {
-   "id": "SYZa2",
-   "word_tokens": 4,
-   "words_moved": 1,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
@@ -396,8 +396,8 @@
    "stable_of": 0
   },
   {
-   "id": "HT55a",
-   "word_tokens": 3,
+   "id": "APZa2",
+   "word_tokens": 5,
    "words_moved": 1,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
@@ -407,13 +407,13 @@
    "stable_of": 1
   },
   {
-   "id": "HT39",
-   "word_tokens": 5,
-   "words_moved": 1,
+   "id": "HT55a",
+   "word_tokens": 3,
+   "words_moved": 7,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": -1.1,
+   "bits": -0.2,
    "stable": 1,
    "stable_of": 1
   },
@@ -424,20 +424,31 @@
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": -1.6,
+   "bits": -0.7,
    "stable": 0,
    "stable_of": 0
   },
   {
    "id": "KOZa1",
    "word_tokens": 7,
-   "words_moved": 35,
+   "words_moved": 48,
    "newly_at_80": 1,
    "no_longer_at_80": 1,
    "relabelled": 1,
-   "bits": -3.9,
+   "bits": -3.2,
    "stable": 4,
    "stable_of": 4
+  },
+  {
+   "id": "PRZa1",
+   "word_tokens": 3,
+   "words_moved": 46,
+   "newly_at_80": 1,
+   "no_longer_at_80": 1,
+   "relabelled": 1,
+   "bits": -6.0,
+   "stable": 0,
+   "stable_of": 0
   },
   {
    "id": "HT3",
@@ -446,20 +457,9 @@
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": -6.6,
+   "bits": -6.4,
    "stable": 2,
    "stable_of": 2
-  },
-  {
-   "id": "PRZa1",
-   "word_tokens": 3,
-   "words_moved": 39,
-   "newly_at_80": 2,
-   "no_longer_at_80": 2,
-   "relabelled": 3,
-   "bits": -7.1,
-   "stable": 0,
-   "stable_of": 0
   }
  ]
 }

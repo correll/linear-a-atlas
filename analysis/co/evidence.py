@@ -67,6 +67,12 @@ NMR = {} if LEGACY else {w: J("z351_result")["groups"][q]["rate"] for q, ws in J
 for w, (k, s) in anchors().items():
     if w in NMR: add(w, "name match", k, NMR[w], "spelled like a word at Knossos" if w in J("z351_result")["anchors"]["exact"] else "close in spelling to a word at Knossos", "rate against chance matches (co/z351.py)")
     else: add(w, "anchor", k, .90, s, "Linear B match, place on the map or accepted reading", True)
+if not LEGACY:   # 15 Dec: every other word of the corpus, a new document's words included, is compared with Knossos by the same rules
+    from name_match import matches as _nm; _g = J("z351_result")["groups"]; _known = set(anchors())
+    for w, (q, m) in _nm(n).items():
+        if w in _known: continue
+        if q == "exact place": add(w, "anchor", "place", .90, "spelled like the place " + m + " at Knossos", "Linear B match with a place", True)
+        else: add(w, "name match", "person", _g[q]["rate"], "spelled like a word at Knossos" if q == "exact" else "close in spelling to a word at Knossos", "rate against chance matches (co/z351.py)")
 for w, x in J("kind_ensemble" + _NL)["lexicon"].items(): add(w, "usage", x["kind"], calp(x["share"]), x["share"], "share of 100,000 fits; hit rate from Linear B")
 SE = J("second_evidence" + _HK)   # step 41: second round of list votes, and coarse rates for the class 'name (person or place)'
 if _os.environ.get("ULCOARSE"): SE["coarse_rates"]["unit_list"] = float(_os.environ["ULCOARSE"])   # sensitivity run only (15 Dec, data/unit_rate_sensitivity.json); never set in the pipeline
@@ -77,12 +83,12 @@ for x in J("total_words")["words"]:
     if x["p"] < 0.01: add(x["word"], "arithmetic", "transaction", .95, f"{x['matches']} of {x['checkable']} sums", "equals the sum of the entries above", True)
 D = J("derivation_pairs"); lb = D["Linear B"]
 for p in D["Linear A"]: add(p["base"], "derivation", "place", lb["places_among_bases"] / lb["gold_bases"], p["derived"], "base of an X / X-JA pair")
-rl = [w for w, k in lab.items() if n[w] and vot[w] == n[w]]; rate = sum(lab[w] == "religious" for w in rl) / max(len(rl), 1)
+rl = [w for w, k in lab.items() if n[w] and vot[w] == n[w]]; rate = sum(lab[w] == "religious" for w in rl) / max(len(rl), 1)   # 15 Dec: the labelled words set this rate, so they do not receive the clue
 for w in n:
-    if vot[w] == n[w] and n[w] >= 2: add(w, "findspot", "religious", rate, f"{n[w]} uses, all on offering objects", f"rate among labelled offering-only words ({len(rl)})")
+    if vot[w] == n[w] and n[w] >= 2 and (LEGACY or w not in lab): add(w, "findspot", "religious", rate, f"{n[w]} uses, all on offering objects", f"rate among labelled offering-only words ({len(rl)})")
 for x in J("formula_slots"):   # spelling variants of a formula word, found in the same slot on offering objects (co/formula_slots)
     for v in x.get("variants", {}):
-        if v != x["word"] and v in n and vot[v] == n[v] and not any(r["word"] == v and r["factor"] == "findspot" for r in rows): add(v, "findspot", "religious", rate, f"spelling variant of the formula word {x['word']}, on an offering object", "formula slot and findspot (co/formula_slots)")
+        if v != x["word"] and v in n and vot[v] == n[v] and not any(r["word"] == v and r["factor"] == "findspot" for r in rows) and (LEGACY or v not in lab): add(v, "findspot", "religious", rate, f"spelling variant of the formula word {x['word']}, on an offering object", "formula slot and findspot (co/formula_slots)")
 UL = J("unit_lists" + ("" if LEGACY else "_step25_handkey"))   # step 25: the 'quantity 1' signal lives in unit lists (runs of 3+ entries with 1 each): Linear B words there are
 # persons 49% and persons or titles 72% (our 'person' includes designations); quantity 1 elsewhere: persons 10% -> not used
 _ul = UL["Linear B"]["in_unit_lists"]; _rate = (_ul["kinds"].get("person", 0) + _ul["kinds"].get("title", 0)) / _ul["words"]

@@ -23,7 +23,10 @@ Input: a JSON list of documents (or one document):
 line is ' / '; a sign of the corpus that is not a word keeps its kind there (so '—' is a divider); anything else is a goods sign. For full control give "tokens": [["A-DU", "word", 0], ["20", "numeral", 0]]
 (text, kind, line) instead. A sealed object may carry "seal" (the CMS number). Tablets of Haghia Triada are recognised
 by an id that starts with HT and a digit. 'group' is one of the groups of data/objects.json; 'Religious / votive' marks an offering
-object, which the findspot clue reads.
+object, which the object-type clue reads; left out, it is filled with the group that objects of this 'support' mostly have.
+A word of three or more signs is compared with the words of Knossos by rule (co/name_match.py) and receives the name-match
+clue, or the place anchor, like every other word. It does not become one of the known words from which the usage and list
+clues are learned: that set is fixed by hand (data/knowledge.json) and a new identification has to be entered there.
 
 How it works: the corpus is edited through analysis/artifact/sitecustomize.py (so every script sees the same corpus
 without being changed), data/objects.json is edited in the scratch copy, and the steps in CHAIN are rerun there. Three
@@ -107,7 +110,10 @@ def check(x):
         if x.get(k) and x[k] not in {o.get(f) for o in O}: print(f"warning: {x['id']}: {k} '{x[k]}' does not occur in the corpus; check the spelling", file=sys.stderr)
 
 def normalise(x):
-    check(x); x = dict(x); x["tokens"] = tokens_of(x); x.setdefault("support", x.get("object", "Tablet")); x.setdefault("group", "Administrative clay")
+    check(x); x = dict(x); x["tokens"] = tokens_of(x); x.setdefault("support", x.get("object", "Tablet")); 
+    if not x.get("group"):   # the object-type clue reads this field, so a missing one is filled from the kind of object and said aloud
+        c = __import__("collections").Counter(o.get("group") for o in json.load(open(ROOT + "/data/objects.json")) if o.get("object") == x["support"] and o.get("group")); x["group"] = c.most_common(1)[0][0] if c else "Administrative clay"
+        print(f"note: {x['id']}: no group given; '{x['group']}' taken, the commonest for {x['support']}", file=sys.stderr)
     for k in ("site", "scribe", "findspot", "period"): x.setdefault(k, "")
     return x
 
@@ -159,16 +165,6 @@ def replay(work, drop=(), add=None, quiet=True, paper=None):
 def rowkey(r): return (r["word"], r["factor"], r["kind"], str(r["value"]))
 def view(x): return None if x is None else dict(label=x["label"], p=x["label_p"], kind=x["kind"], posterior=x["posterior"], name_class=x["name_class"], bits=x["bits"], factors=x["factors"], uses=x["uses"])
 
-STEPS = (.5, .7, .9)   # boundaries of the usage-rate table (data/z352_usage.json)
-def step_of(m):
-    """If the word gained no use and its only change is a usage vote of the same class that passes a boundary of the rate
-    table, return (share before, share after, boundary): the move comes from the step in the table, not from a new clue."""
-    if not (m["before"] and m["after"]) or m["before"]["uses"] != m["after"]["uses"] or len(m["clues_gained"]) != 1 or len(m["clues_lost"]) != 1: return None
-    q = [re.fullmatch(r"usage: (\w+) \(([0-9.]+)\)", c[0]) for c in (m["clues_lost"], m["clues_gained"])]
-    if not all(q) or q[0][1] != q[1][1]: return None
-    a, b = float(q[0][2]), float(q[1][2]); x = [s for s in STEPS if min(a, b) < s <= max(a, b)]
-    return dict(share_before=a, share_after=b, boundary=x[0]) if x else None
-
 def why_of(m):
     """What moved the word. On Linear B (data/z334_moves.json) words move towards their true class where the document brings a clue from
     a list or a count; moves by the refitted usage vote alone do not, so the report keeps the kinds apart."""
@@ -188,7 +184,7 @@ def compare(A, B, docs=(), thr=0.005):
             moved.append(dict(word=w, before=view(a), after=view(b), clues_gained=sorted({f"{k[1]}: {k[2]} ({k[3]})" for k in rb if k[0] == w and k not in ra}),
                               clues_lost=sorted({f"{k[1]}: {k[2]} ({k[3]})" for k in ra if k[0] == w and k not in rb}),
                               d_bits=round((b["bits"] if b else 0) - (a["bits"] if a else 0), 2)))
-    for m in moved: m["step_only"] = step_of(m); m["why"] = why_of(m)
+    for m in moved: m["why"] = why_of(m)
     at80 = lambda L: {w for w, x in L.items() if x["label_p"] >= .8}
     crossed_up = sorted(at80(lb) - at80(la)); crossed_down = sorted(at80(la) - at80(lb))
     relabelled = sorted(w for w in set(la) & set(lb) if la[w]["label"] != lb[w]["label"])
@@ -199,7 +195,7 @@ def compare(A, B, docs=(), thr=0.005):
                clue_rows_gained=dict(sorted(__import__("collections").Counter(k[1] for k in rb if k not in ra).items())),
                clue_rows_lost=dict(sorted(__import__("collections").Counter(k[1] for k in ra if k not in rb).items())),
                totals_changed={w: dict(before=A["totals"].get(w), after=B["totals"].get(w)) for w in sorted(set(A["totals"]) | set(B["totals"])) if A["totals"].get(w) != B["totals"].get(w)},
-               step_only=sorted(m["word"] for m in moved if m["step_only"]), why=dict(__import__("collections").Counter(m["why"].split(":")[0] for m in moved)), moved=moved)
+               why=dict(__import__("collections").Counter(m["why"].split(":")[0] for m in moved)), moved=moved)
     rep["questions"] = {k: dict(before=A["questions"][k], after=v, moved=v["value"] != A["questions"][k]["value"] or v["n"] != A["questions"][k]["n"], result_changes=v["result"] != A["questions"][k]["result"]) for k, v in B["questions"].items()}
     rep["documents"] = []
     for x in docs:
@@ -222,7 +218,7 @@ def show(rep, title):
         for w in d["words"]: print(f"      {w['word']:<18} {f(w['before'])} -> {f(w['after'])}" + (f"   [{why[w['word']]}]" if w["word"] in why else ""))
     inside = {w["word"] for d in rep["documents"] for w in d["words"]}
     for m in rep["moved"]:
-        if m["word"] not in inside: print(f"   elsewhere: {m['word']:<18} {f(m['before'])} -> {f(m['after'])}   gained {m['clues_gained']} lost {m['clues_lost']}   [{m['why']}]" + (f"   STEP ONLY: the usage vote passes {m['step_only']['boundary']:.2f}; no new clue" if m.get("step_only") else ""))
+        if m["word"] not in inside: print(f"   elsewhere: {m['word']:<18} {f(m['before'])} -> {f(m['after'])}   gained {m['clues_gained']} lost {m['clues_lost']}   [{m['why']}]")
     for w, t in rep["totals_changed"].items():
         if (t["before"] or [None, None])[:2] != (t["after"] or [None, None])[:2]: print(f"   sums for {w}: {t['before']} -> {t['after']} (matches, checkable, p)")
 

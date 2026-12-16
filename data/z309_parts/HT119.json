@@ -1,24 +1,24 @@
 {
  "summary_before": {
   "word_types": 990,
-  "with_evidence": 377,
+  "with_evidence": 379,
   "something_at_80": 128,
   "posterior_80": 108,
-  "probable_50_80": 186,
-  "two_or_more_factors": 71,
-  "conflicts": 26
+  "probable_50_80": 189,
+  "two_or_more_factors": 66,
+  "conflicts": 29
  },
  "summary_after": {
   "word_types": 994,
-  "with_evidence": 381,
+  "with_evidence": 383,
   "something_at_80": 128,
   "posterior_80": 108,
-  "probable_50_80": 190,
-  "two_or_more_factors": 71,
-  "conflicts": 26
+  "probable_50_80": 193,
+  "two_or_more_factors": 66,
+  "conflicts": 29
  },
- "bits_before": 1133.0,
- "bits_after": 1136.9,
+ "bits_before": 1130.0,
+ "bits_after": 1134.6,
  "words_moved": 5,
  "newly_at_80": [],
  "no_longer_at_80": [],
@@ -32,7 +32,6 @@
   "usage": 26
  },
  "totals_changed": {},
- "step_only": [],
  "why": {
   "clue": 5
  },
@@ -41,11 +40,11 @@
    "word": "*306-TU",
    "before": {
     "label": "person",
-    "p": 0.994,
+    "p": 0.993,
     "kind": "person",
-    "posterior": 0.994,
-    "name_class": 0.996,
-    "bits": 9.44,
+    "posterior": 0.993,
+    "name_class": 0.995,
+    "bits": 9.1,
     "factors": [
      "list",
      "unit list",
@@ -55,11 +54,11 @@
    },
    "after": {
     "label": "person",
-    "p": 0.974,
+    "p": 0.98,
     "kind": "person",
-    "posterior": 0.974,
-    "name_class": 0.995,
-    "bits": 7.21,
+    "posterior": 0.98,
+    "name_class": 0.997,
+    "bits": 7.64,
     "factors": [
      "list",
      "unit list",
@@ -75,8 +74,7 @@
     "list: person (2 votes, unanimous)",
     "usage: person (0.908)"
    ],
-   "d_bits": -2.23,
-   "step_only": null,
+   "d_bits": -1.46,
    "why": "clue: list"
   },
   {
@@ -99,7 +97,6 @@
    ],
    "clues_lost": [],
    "d_bits": 1.53,
-   "step_only": null,
    "why": "clue: list"
   },
   {
@@ -122,7 +119,6 @@
    ],
    "clues_lost": [],
    "d_bits": 1.53,
-   "step_only": null,
    "why": "clue: list"
   },
   {
@@ -145,7 +141,6 @@
    ],
    "clues_lost": [],
    "d_bits": 1.53,
-   "step_only": null,
    "why": "clue: list"
   },
   {
@@ -168,7 +163,6 @@
    ],
    "clues_lost": [],
    "d_bits": 1.53,
-   "step_only": null,
    "why": "clue: list"
   }
  ],
@@ -365,11 +359,11 @@
      "word": "*306-TU",
      "before": {
       "label": "person",
-      "p": 0.994,
+      "p": 0.993,
       "kind": "person",
-      "posterior": 0.994,
-      "name_class": 0.996,
-      "bits": 9.44,
+      "posterior": 0.993,
+      "name_class": 0.995,
+      "bits": 9.1,
       "factors": [
        "list",
        "unit list",
@@ -379,11 +373,11 @@
      },
      "after": {
       "label": "person",
-      "p": 0.974,
+      "p": 0.98,
       "kind": "person",
-      "posterior": 0.974,
-      "name_class": 0.995,
-      "bits": 7.21,
+      "posterior": 0.98,
+      "name_class": 0.997,
+      "bits": 7.64,
       "factors": [
        "list",
        "unit list",

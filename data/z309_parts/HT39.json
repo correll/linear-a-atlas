@@ -1,40 +1,63 @@
 {
  "summary_before": {
   "word_types": 993,
-  "with_evidence": 381,
+  "with_evidence": 382,
   "something_at_80": 128,
   "posterior_80": 108,
-  "probable_50_80": 189,
-  "two_or_more_factors": 71,
-  "conflicts": 26
+  "probable_50_80": 191,
+  "two_or_more_factors": 66,
+  "conflicts": 29
  },
  "summary_after": {
   "word_types": 994,
-  "with_evidence": 381,
+  "with_evidence": 383,
   "something_at_80": 128,
   "posterior_80": 108,
-  "probable_50_80": 190,
-  "two_or_more_factors": 71,
-  "conflicts": 26
+  "probable_50_80": 193,
+  "two_or_more_factors": 66,
+  "conflicts": 29
  },
- "bits_before": 1138.0,
- "bits_after": 1136.9,
- "words_moved": 1,
+ "bits_before": 1133.0,
+ "bits_after": 1134.6,
+ "words_moved": 2,
  "newly_at_80": [],
  "no_longer_at_80": [],
  "relabelled": [],
  "clue_rows_gained": {
+  "name match": 1,
   "usage": 35
  },
  "clue_rows_lost": {
   "usage": 34
  },
  "totals_changed": {},
- "step_only": [],
  "why": {
+  "clue": 1,
   "usage vote only": 1
  },
  "moved": [
+  {
+   "word": "SA-MA-TI",
+   "before": null,
+   "after": {
+    "label": "name",
+    "p": 0.533,
+    "kind": "person",
+    "posterior": 0.533,
+    "name_class": 0.533,
+    "bits": 2.19,
+    "factors": [
+     "name match"
+    ],
+    "uses": 1
+   },
+   "clues_gained": [
+    "name match: person (close in spelling to a word at Knossos)"
+   ],
+   "clues_lost": [],
+   "d_bits": 2.19,
+   "why": "clue: name match"
+  },
   {
    "word": "TA-I-AROM",
    "before": {
@@ -51,11 +74,11 @@
    },
    "after": {
     "label": "name",
-    "p": 0.502,
+    "p": 0.58,
     "kind": "person",
-    "posterior": 0.256,
-    "name_class": 0.502,
-    "bits": 0.46,
+    "posterior": 0.32,
+    "name_class": 0.58,
+    "bits": 0.91,
     "factors": [
      "usage"
     ],
@@ -65,8 +88,7 @@
     "usage: person (0.622)"
    ],
    "clues_lost": [],
-   "d_bits": -1.09,
-   "step_only": null,
+   "d_bits": -0.64,
    "why": "usage vote only"
   }
  ],
@@ -199,11 +221,11 @@
      },
      "after": {
       "label": "name",
-      "p": 0.502,
+      "p": 0.58,
       "kind": "person",
-      "posterior": 0.256,
-      "name_class": 0.502,
-      "bits": 0.46,
+      "posterior": 0.32,
+      "name_class": 0.58,
+      "bits": 0.91,
       "factors": [
        "usage"
       ],
@@ -218,7 +240,18 @@
     {
      "word": "SA-MA-TI",
      "before": null,
-     "after": null
+     "after": {
+      "label": "name",
+      "p": 0.533,
+      "kind": "person",
+      "posterior": 0.533,
+      "name_class": 0.533,
+      "bits": 2.19,
+      "factors": [
+       "name match"
+      ],
+      "uses": 1
+     }
     },
     {
      "word": "KU-RE",

@@ -1,40 +1,75 @@
 {
  "summary_before": {
   "word_types": 990,
-  "with_evidence": 381,
+  "with_evidence": 383,
   "something_at_80": 128,
   "posterior_80": 108,
-  "probable_50_80": 190,
-  "two_or_more_factors": 71,
-  "conflicts": 26
+  "probable_50_80": 193,
+  "two_or_more_factors": 66,
+  "conflicts": 29
  },
  "summary_after": {
   "word_types": 994,
-  "with_evidence": 381,
+  "with_evidence": 383,
   "something_at_80": 128,
   "posterior_80": 108,
-  "probable_50_80": 190,
-  "two_or_more_factors": 71,
-  "conflicts": 26
+  "probable_50_80": 193,
+  "two_or_more_factors": 66,
+  "conflicts": 29
  },
- "bits_before": 1136.9,
- "bits_after": 1136.9,
- "words_moved": 0,
+ "bits_before": 1134.7,
+ "bits_after": 1134.6,
+ "words_moved": 1,
  "newly_at_80": [],
  "no_longer_at_80": [],
  "relabelled": [],
  "clue_rows_gained": {
-  "findspot": 1,
   "usage": 18
  },
  "clue_rows_lost": {
-  "findspot": 1,
   "usage": 18
  },
  "totals_changed": {},
- "step_only": [],
- "why": {},
- "moved": [],
+ "why": {
+  "usage vote only": 1
+ },
+ "moved": [
+  {
+   "word": "JA-SA",
+   "before": {
+    "label": "religious",
+    "p": 0.406,
+    "kind": "religious",
+    "posterior": 0.406,
+    "name_class": 0.198,
+    "bits": 1.45,
+    "factors": [
+     "usage"
+    ],
+    "uses": 4
+   },
+   "after": {
+    "label": "religious",
+    "p": 0.399,
+    "kind": "religious",
+    "posterior": 0.399,
+    "name_class": 0.2,
+    "bits": 1.41,
+    "factors": [
+     "usage"
+    ],
+    "uses": 4
+   },
+   "clues_gained": [
+    "usage: religious (0.709)"
+   ],
+   "clues_lost": [
+    "usage: religious (0.716)"
+   ],
+   "d_bits": -0.04,
+   "why": "usage vote only"
+  }
+ ],
  "questions": {
   "hands keep to their goods, Haghia Triada": {
    "before": {
@@ -158,27 +193,25 @@
      "word": "I-PI-NA-MA",
      "before": {
       "label": "religious",
-      "p": 0.978,
+      "p": 0.9,
       "kind": "religious",
-      "posterior": 0.978,
-      "name_class": 0.01,
-      "bits": 7.49,
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
       "factors": [
-       "anchor",
-       "findspot"
+       "anchor"
       ],
       "uses": 5
      },
      "after": {
       "label": "religious",
-      "p": 0.978,
+      "p": 0.9,
       "kind": "religious",
-      "posterior": 0.978,
-      "name_class": 0.01,
-      "bits": 7.49,
+      "posterior": 0.9,
+      "name_class": 0.033,
+      "bits": 5.17,
       "factors": [
-       "anchor",
-       "findspot"
+       "anchor"
       ],
       "uses": 6
      }

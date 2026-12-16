@@ -1,24 +1,24 @@
 {
  "summary_before": {
   "word_types": 992,
-  "with_evidence": 377,
+  "with_evidence": 379,
   "something_at_80": 128,
   "posterior_80": 108,
-  "probable_50_80": 186,
-  "two_or_more_factors": 71,
-  "conflicts": 26
+  "probable_50_80": 189,
+  "two_or_more_factors": 66,
+  "conflicts": 29
  },
  "summary_after": {
   "word_types": 994,
-  "with_evidence": 381,
+  "with_evidence": 383,
   "something_at_80": 128,
   "posterior_80": 108,
-  "probable_50_80": 190,
-  "two_or_more_factors": 71,
-  "conflicts": 26
+  "probable_50_80": 193,
+  "two_or_more_factors": 66,
+  "conflicts": 29
  },
- "bits_before": 1143.5,
- "bits_after": 1136.9,
+ "bits_before": 1141.0,
+ "bits_after": 1134.6,
  "words_moved": 9,
  "newly_at_80": [],
  "no_longer_at_80": [],
@@ -32,7 +32,6 @@
   "usage": 2
  },
  "totals_changed": {},
- "step_only": [],
  "why": {
   "clue": 9
  },
@@ -57,7 +56,6 @@
    ],
    "clues_lost": [],
    "d_bits": 1.53,
-   "step_only": null,
    "why": "clue: list"
   },
   {
@@ -95,7 +93,6 @@
     "list: person (2 votes, unanimous (second round))"
    ],
    "d_bits": -2.67,
-   "step_only": null,
    "why": "clue: list"
   },
   {
@@ -115,11 +112,11 @@
    },
    "after": {
     "label": "person",
-    "p": 0.88,
+    "p": 0.899,
     "kind": "person",
-    "posterior": 0.88,
-    "name_class": 0.992,
-    "bits": 4.88,
+    "posterior": 0.899,
+    "name_class": 0.994,
+    "bits": 5.15,
     "factors": [
      "list",
      "unit list"
@@ -134,8 +131,7 @@
     "list: person (2 votes, mixed)",
     "usage: transaction (0.545)"
    ],
-   "d_bits": -1.84,
-   "step_only": null,
+   "d_bits": -1.57,
    "why": "clue: list"
   },
   {
@@ -173,7 +169,6 @@
     "list: person (2 votes, unanimous (second round))"
    ],
    "d_bits": -2.67,
-   "step_only": null,
    "why": "clue: list"
   },
   {
@@ -196,7 +191,6 @@
    ],
    "clues_lost": [],
    "d_bits": 1.53,
-   "step_only": null,
    "why": "clue: list"
   },
   {
@@ -234,7 +228,6 @@
     "list: person (2 votes, unanimous (second round))"
    ],
    "d_bits": -2.67,
-   "step_only": null,
    "why": "clue: list"
   },
   {
@@ -257,7 +250,6 @@
    ],
    "clues_lost": [],
    "d_bits": 1.53,
-   "step_only": null,
    "why": "clue: list"
   },
   {
@@ -295,7 +287,6 @@
     "list: person (2 votes, unanimous (second round))"
    ],
    "d_bits": -2.67,
-   "step_only": null,
    "why": "clue: list"
   },
   {
@@ -318,7 +309,6 @@
    ],
    "clues_lost": [],
    "d_bits": 1.53,
-   "step_only": null,
    "why": "clue: list"
   }
  ],
@@ -504,11 +494,11 @@
      "word": "KU-PA₃-NU",
      "before": {
       "label": "person",
-      "p": 0.955,
+      "p": 0.963,
       "kind": "person",
-      "posterior": 0.955,
-      "name_class": 0.965,
-      "bits": 6.4,
+      "posterior": 0.963,
+      "name_class": 0.972,
+      "bits": 6.71,
       "factors": [
        "name match",
        "unit list",
@@ -518,11 +508,11 @@
      },
      "after": {
       "label": "person",
-      "p": 0.955,
+      "p": 0.963,
       "kind": "person",
-      "posterior": 0.955,
-      "name_class": 0.965,
-      "bits": 6.4,
+      "posterior": 0.963,
+      "name_class": 0.971,
+      "bits": 6.69,
       "factors": [
        "name match",
        "unit list",
@@ -548,11 +538,11 @@
      },
      "after": {
       "label": "person",
-      "p": 0.88,
+      "p": 0.899,
       "kind": "person",
-      "posterior": 0.88,
-      "name_class": 0.992,
-      "bits": 4.88,
+      "posterior": 0.899,
+      "name_class": 0.994,
+      "bits": 5.15,
       "factors": [
        "list",
        "unit list"

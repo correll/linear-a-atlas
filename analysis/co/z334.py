@@ -39,8 +39,8 @@ res = {}
 for arm, X in rec.items():
     R = {}
     for place, on in (("on the added document", True), ("elsewhere", False)):
-        Z = [x for x in X if x[3] == on and (x[4][0] != x[5][0] or x[4][1] != x[5][1])]; Y = [x for x in Z if max(abs(math.exp(x[5][i]) - math.exp(x[4][i])) for i in (0, 1)) >= .005 or (x[4][2], round(x[4][3], 2)) != (x[5][2], round(x[5][3], 2))]   # a move as add_artifact.py reports it (Z353, amendment 1)
-       ; w = [x[2] for x in Y]; d5, d4 = (np.array([x[5][i] - x[4][i] for x in Y]) for i in (0, 1))
+        # a move as add_artifact.py reports it (Z353, amendment 1)
+        Z = [x for x in X if x[3] == on and (x[4][0] != x[5][0] or x[4][1] != x[5][1])]; Y = [x for x in Z if max(abs(math.exp(x[5][i]) - math.exp(x[4][i])) for i in (0, 1)) >= .005 or (x[4][2], round(x[4][3], 2)) != (x[5][2], round(x[5][3], 2))]; w = [x[2] for x in Y]; d5, d4 = (np.array([x[5][i] - x[4][i] for x in Y]) for i in (0, 1))
         new = [x for x in Y if x[4][3] < .8 <= x[5][3]]; gone = [x for x in Y if x[5][3] < .8 <= x[4][3]]; o = np.mean([x[5][4] for x in new]) if new else None; null = []
         for _ in range(5000 if new else 0): m = dict(zip(KW, g.permutation([T5[k] for k in KW]))); null.append(np.mean([x[5][2] == m[x[2]] or (x[5][2] == "name" and m[x[2]] in NAME) for x in new]))
         R[place] = dict(moves=len(Y), any_change=dict(moves=len(Z), words=len({x[2] for x in Z}), mean_change_five=round(float(np.mean([x[5][0] - x[4][0] for x in Z])), 4), ci95_five=boot(np.array([x[5][0] - x[4][0] for x in Z]), [x[2] for x in Z])), words=len(set(w)), five_classes=dict(mean_change=round(float(d5.mean()), 3), ci95=boot(d5, w), share_up=round(float((d5 > 0).mean()), 3)), pooled_classes=dict(mean_change=round(float(d4.mean()), 3), ci95=boot(d4, w), share_up=round(float((d4 > 0).mean()), 3)),

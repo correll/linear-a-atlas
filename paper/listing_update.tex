@@ -5,30 +5,31 @@ record (new.json)
   "id": "HT88",
   "site": "Haghia Triada",
   "support": "Tablet",
+  "group": "Administrative clay",
   "scribe": "HT Scribe 7",
   "findspot": "Casa Room 7",
   "period": "LMIB",
-  "tokens": [["A-DU", "word", 0], ["VIR+KA", "logogram", 0], ["20", "numeral", 0],
-             ["RE-ZA", "word", 1], ["6", "numeral", 1], ...]
-             (25 tokens, each: text, kind, line)
+  "text": "A-DU VIR+KA 20 / RE-ZA 6 / NI | KI-KI-NA 7 / KI-RO | / 
+           KU-PA3-PA3 1 / KA-JU 1 / KU-PA3-NU 1 / PA-JA-RE 1 / 
+           SA-MA-RO 1 / DA-TA-RE 1 / KU-RO 6"
 }
 
 report
-  word types 989 -> 994; at 80%+ 124 -> 128
-  on two or more clues 66 -> 71; conflicts 25 -> 26
-  evidence 1110.5 -> 1136.9 bits; 10 words moved
-  why they moved: clue 7, usage vote only 3
-    A-DU           transaction 0.90   -> transaction 0.90
-    RE-ZA          name 0.49          -> name 0.80         [clue: list, people count]
-    KI-KI-NA       none               -> name 0.65         [clue: list]
-    KI-RO          transaction 0.90   -> transaction 0.90
-    KU-PA3-PA3     none               -> person 0.90       [clue: list, unit list]
-    KA-JU          none               -> person 0.90       [clue: list, unit list]
-    KU-PA3-NU      person 0.95        -> person 0.95
-    PA-JA-RE       name 0.53          -> person 0.84       [clue: unit list]
-    SA-MA-RO       none               -> person 0.84       [clue: name match, unit list]
-    DA-TA-RE       none               -> person 0.90       [clue: list, unit list]
-    KU-RO          transaction 1.00   -> transaction 1.00
+  word types 989 -> 994; at 80%+ 123 -> 128
+  on two or more clues 61 -> 66; conflicts 28 -> 29
+  evidence 1109.4 -> 1134.6 bits; 14 words moved
+  why they moved: clue 7, usage vote only 7
+    A-DU          transaction 0.90  -> transaction 0.90
+    RE-ZA         name 0.49         -> name 0.79         [clue: list, people count]
+    KI-KI-NA      none              -> name 0.65         [clue: list]
+    KI-RO         transaction 0.90  -> transaction 0.90
+    KU-PA3-PA3    none              -> person 0.90       [clue: list, unit list]
+    KA-JU         none              -> person 0.90       [clue: list, unit list]
+    KU-PA3-NU     person 0.96       -> person 0.96
+    PA-JA-RE      name 0.53         -> person 0.84       [clue: unit list]
+    SA-MA-RO      none              -> person 0.84       [clue: name match, unit list]
+    DA-TA-RE      none              -> person 0.90       [clue: list, unit list]
+    KU-RO         transaction 1.00  -> transaction 1.00
   clues gained by DA-TA-RE:
     list: person (3+ votes, unanimous)
     unit list: person (in a run of 3+ entries with 1 each)
@@ -38,5 +39,5 @@ report
     result stands: goods not kept apart by place, unlike Knossos
   round trip (added back = ledger now): exact
 \end{verbatim}
-\caption{\textbf{A record and its report.} Above: the record of an inscribed object as the tool reads it (HT~88, abridged). Below: the report after the object is added: the totals of the ledger, each word on the object with its class and probability before and after and, in brackets, the clue that moved it, and the clues one of its words gained.}\label{fig:listing}
+\caption{\textbf{A record and its report.} Above: the record of an inscribed object as it is typed (HT~88; subscripts of signs written on the line). Below: the report after the object is added: the totals of the ledger, each word on the object with its class and probability before and after and, in brackets, the clue that moved it, and the clues one of its words gained.}\label{fig:listing}
 \end{figure}

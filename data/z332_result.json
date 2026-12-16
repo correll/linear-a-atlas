@@ -4,38 +4,38 @@
  "arms": {
   "rates from other words": {
    "all": {
-    "exponent_mean": 0.812,
+    "exponent_mean": 0.808,
     "exponent_range": [
-     0.683,
+     0.7,
      0.9
     ],
-    "cases_80": 620.0,
-    "words_80": 59.0,
-    "stated_80": 0.895,
-    "right_80": 0.761,
+    "cases_80": 603.0,
+    "words_80": 60.5,
+    "stated_80": 0.896,
+    "right_80": 0.764,
     "right_80_range_over_splits": [
-     0.657,
-     0.828
+     0.667,
+     0.831
     ],
-    "log_loss_minus_untempered": -0.0178,
-    "splits_with_lower_loss": 0.75,
+    "log_loss_minus_untempered": -0.0208,
+    "splits_with_lower_loss": 0.8,
     "verdict": "FAILS"
    },
    "further": {
-    "exponent_mean": 0.515,
+    "exponent_mean": 0.513,
     "exponent_range": [
-     0.365,
+     0.366,
      0.683
     ],
-    "cases_80": 989.5,
-    "words_80": 64.5,
-    "stated_80": 0.876,
+    "cases_80": 994.5,
+    "words_80": 68.0,
+    "stated_80": 0.875,
     "right_80": 0.716,
     "right_80_range_over_splits": [
-     0.616,
-     0.783
+     0.611,
+     0.789
     ],
-    "log_loss_minus_untempered": -0.0143,
+    "log_loss_minus_untempered": -0.0147,
     "splits_with_lower_loss": 0.925,
     "verdict": "FAILS"
    },
@@ -45,13 +45,13 @@
      1.0,
      1.0
     ],
-    "cases_80": 1092.0,
-    "words_80": 76.0,
+    "cases_80": 1089.5,
+    "words_80": 78.0,
     "stated_80": 0.897,
-    "right_80": 0.71,
+    "right_80": 0.711,
     "right_80_range_over_splits": [
-     0.632,
-     0.763
+     0.641,
+     0.768
     ],
     "log_loss_minus_untempered": 0.0,
     "splits_with_lower_loss": 0.0
@@ -59,38 +59,38 @@
   },
   "stored rates": {
    "all": {
-    "exponent_mean": 0.822,
+    "exponent_mean": 0.865,
     "exponent_range": [
-     0.8,
-     0.883
+     0.85,
+     0.917
     ],
-    "cases_80": 630.5,
-    "words_80": 61.0,
+    "cases_80": 688.5,
+    "words_80": 66.0,
     "stated_80": 0.883,
-    "right_80": 0.826,
+    "right_80": 0.809,
     "right_80_range_over_splits": [
-     0.746,
-     0.884
+     0.734,
+     0.867
     ],
-    "log_loss_minus_untempered": 0.0057,
-    "splits_with_lower_loss": 0.575,
+    "log_loss_minus_untempered": 0.0143,
+    "splits_with_lower_loss": 0.35,
     "verdict": "FAILS"
    },
    "further": {
-    "exponent_mean": 0.84,
+    "exponent_mean": 0.831,
     "exponent_range": [
      0.783,
-     0.902
+     0.901
     ],
-    "cases_80": 1055.0,
-    "words_80": 76.5,
-    "stated_80": 0.868,
-    "right_80": 0.782,
+    "cases_80": 1038.5,
+    "words_80": 75.0,
+    "stated_80": 0.869,
+    "right_80": 0.784,
     "right_80_range_over_splits": [
-     0.768,
+     0.774,
      0.8
     ],
-    "log_loss_minus_untempered": 0.0096,
+    "log_loss_minus_untempered": 0.0081,
     "splits_with_lower_loss": 0.15,
     "verdict": "FAILS"
    },
@@ -100,13 +100,13 @@
      1.0,
      1.0
     ],
-    "cases_80": 1067.0,
-    "words_80": 80.0,
-    "stated_80": 0.874,
-    "right_80": 0.774,
+    "cases_80": 1059.0,
+    "words_80": 79.0,
+    "stated_80": 0.876,
+    "right_80": 0.773,
     "right_80_range_over_splits": [
-     0.774,
-     0.774
+     0.773,
+     0.773
     ],
     "log_loss_minus_untempered": 0.0,
     "splits_with_lower_loss": 0.0
@@ -115,8 +115,8 @@
  },
  "exponent_on_all_key_words": {
   "all": {
-   "rates from other words": 0.9,
-   "stored rates": 0.8
+   "rates from other words": 0.85,
+   "stored rates": 0.85
   },
   "further": {
    "rates from other words": 0.45,
