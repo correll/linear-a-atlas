@@ -1,0 +1,16 @@
+{
+ "test": "Z356",
+ "registered": "2026-12-16, after the document list is made and before any ledger without these documents is computed",
+ "before_running": true,
+ "question": "GORILA (1976-1985) holds the Linear A known to its editors. The corpus used here also holds documents that GORILA does not: later finds and a few older objects read later. What did they change? This is the update step of Section 5 on real additions, all together.",
+ "seen_before": "Z309: 40 single documents left out and added back; median 0 words newly at 80%, no label at 80% on the added document lost, 4 drops below 80% elsewhere through the refitted usage vote. The document list (data/z356_documents.json) shows sites and word counts; no ledger, probability or result without these documents has been computed.",
+ "design": "analysis/co/z356.py. Documents: text, no GORILA page in data/objects.json, number above the last number of the series with a GORILA page (or a series without any), and no GORILA page in Younger's edition (the rule and that edition disagree on TY 3 and PH(?) 31 only, which GORILA holds). All are left out together, the ledger is replayed to a fixed point, and compared with the ledger now. The 42 known words, the name matches and the rates measured on Linear B are left as they are.",
+ "reported": "word types, words at 80%, bits, labels gained, lost and changed (all labels; labels with a measured clue; labels of words that also stand on an added document), clue rows gained, results on hands, findspots, seals and formula before and after.",
+ "predictions": {
+  "P1": "at least 95% of the words at 80% without the additions keep label and 80% with them",
+  "P2": "none of the results on hands, findspots, seals and formula changes its verdict",
+  "P3": "fewer than 13 words come newly to 80% (10% of the 128), since most additions carry one or two words"
+ },
+ "rule": "Descriptive; nothing enters or leaves the ledger by it. Passes if P1 and P2 hold. The paper reports the counts whatever they are.",
+ "limits": "The known words were chosen with the whole corpus in view, so the ledger without the additions is not the ledger a scholar would have made in 1985; it is the present method on the older corpus."
+}
