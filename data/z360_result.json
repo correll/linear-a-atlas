@@ -1,0 +1,271 @@
+{
+ "test": "Z360",
+ "haghia_triada": {
+  "tablets": 103,
+  "hands": 23,
+  "tablets_per_hand": [
+   17,
+   10,
+   9,
+   8,
+   6,
+   5,
+   5,
+   5,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1
+  ]
+ },
+ "results": {
+  "hand PY": {
+   "tablets": 899,
+   "units": 67,
+   "weight": 1,
+   "tuning": {
+    "1": 0.7321,
+    "3": 0.7304,
+    "10": 0.7218,
+    "30": 0.678,
+    "100": 0.6775
+   },
+   "right_without": 0.5028,
+   "right_with": 0.6085,
+   "gain": 0.1057,
+   "ci95": [
+    0.0043,
+    0.2859
+   ],
+   "p": 0.001,
+   "shuffled_mean": -0.0114,
+   "other_weights": {
+    "1": 0.1057,
+    "3": 0.1012,
+    "10": 0.069,
+    "30": 0.0033,
+    "100": -0.0022
+   },
+   "net_tablets": 95,
+   "units_with_most_net_gain": [
+    [
+     35,
+     35
+    ],
+    [
+     22,
+     21
+    ],
+    [
+     15,
+     14
+    ],
+    [
+     18,
+     10
+    ],
+    [
+     13,
+     9
+    ]
+   ],
+   "passes": true,
+   "at_linear_a_size": {
+    "draws": 300,
+    "tablets": 103,
+    "mean_gain": 0.244,
+    "percentiles_5_95": [
+     0.1845,
+     0.301
+    ],
+    "share_above_zero": 1.0
+   }
+  },
+  "hand KN": {
+   "tablets": 2329,
+   "units": 165,
+   "weight": 100,
+   "tuning": {
+    "1": 0.6352,
+    "3": 0.6385,
+    "10": 0.6997,
+    "30": 0.743,
+    "100": 0.8165
+   },
+   "right_without": 0.3774,
+   "right_with": 0.4246,
+   "gain": 0.0472,
+   "ci95": [
+    0.0006,
+    0.0943
+   ],
+   "p": 0.001,
+   "shuffled_mean": 0.0019,
+   "other_weights": {
+    "1": 0.0614,
+    "3": 0.0584,
+    "10": 0.052,
+    "30": 0.0489,
+    "100": 0.0472
+   },
+   "net_tablets": 110,
+   "units_with_most_net_gain": [
+    [
+     603,
+     98
+    ],
+    [
+     13,
+     8
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "passes": true,
+   "at_linear_a_size": {
+    "draws": 300,
+    "tablets": 103,
+    "mean_gain": 0.0043,
+    "percentiles_5_95": [
+     0.0,
+     0.0388
+    ],
+    "share_above_zero": 0.157
+   }
+  },
+  "findspot PY": {
+   "tablets": 897,
+   "units": 104,
+   "weight": 100,
+   "tuning": {
+    "1": 0.6974,
+    "3": 0.6974,
+    "10": 0.6631,
+    "30": 0.6663,
+    "100": 0.6999
+   },
+   "right_without": 0.4916,
+   "right_with": 0.4916,
+   "gain": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 0.996,
+   "shuffled_mean": -0.0,
+   "other_weights": {
+    "1": -0.0011,
+    "3": 0.0067,
+    "10": 0.0056,
+    "30": 0.0,
+    "100": 0.0
+   },
+   "net_tablets": 0,
+   "units_with_most_net_gain": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "passes": false
+  },
+  "findspot KN": {
+   "tablets": 1606,
+   "units": 80,
+   "weight": 10,
+   "tuning": {
+    "1": 0.7503,
+    "3": 0.7993,
+    "10": 0.8551,
+    "30": 0.8194,
+    "100": 0.8194
+   },
+   "right_without": 0.3861,
+   "right_with": 0.4128,
+   "gain": 0.0268,
+   "ci95": [
+    -0.0087,
+    0.0585
+   ],
+   "p": 0.001,
+   "shuffled_mean": 0.0023,
+   "other_weights": {
+    "1": 0.0498,
+    "3": 0.0399,
+    "10": 0.0268,
+    "30": 0.0249,
+    "100": 0.023
+   },
+   "net_tablets": 43,
+   "units_with_most_net_gain": [
+    [
+     401,
+     36
+    ],
+    [
+     235,
+     8
+    ],
+    [
+     28,
+     3
+    ],
+    [
+     22,
+     1
+    ],
+    [
+     23,
+     1
+    ]
+   ],
+   "passes": false
+  }
+ },
+ "verdict": {
+  "hand": "PASSES",
+  "findspot": "FAILS"
+ },
+ "predictions": {
+  "P1": false,
+  "P2": false,
+  "P3": true
+ }
+}
