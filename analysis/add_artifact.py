@@ -191,7 +191,7 @@ def check(x):
             if k == "logogram" and a not in signs_of_corpus(): print(f"warning: {x['id']}: '{a}' is not a sign of the corpus; it is read as a goods sign", file=sys.stderr)
     for k in ("scribe", "findspot", "seal"):
         if x.get(k) and x[k] not in {o.get(k) for o in O}: print(f"note: {x['id']}: {k} '{x[k]}' does not occur in the corpus; it counts as a new one{near(x[k], {o.get(k) for o in O if o.get(k)}).replace('; check the spelling', '')}", file=sys.stderr)
-    if x.get("subject"):   # known from outside the text (Section 4.4, Z362): not a clue of the ledger, but counted, since enough of them would bring the hand into play
+    if x.get("subject"):   # known from outside the text (Section 4.5, Z362): not a clue of the ledger, but counted, since enough of them would bring the hand into play
         z = json.load(open(ROOT + "/data/z362_result.json")); n = len({o["id"] for o in O if o.get("subject")} | {x["id"]}); same = sorted(o["id"] for o in O if x.get("scribe") and o.get("scribe") == x["scribe"] and o["id"] != x["id"] and o.get("object") == "Tablet")
         say(("note", f"the subject '{x['subject']}' is kept with the record and moves no probability: no subject is a clue of the ledger. Objects of known subject with this one: {n}; on Linear B about {z['number_needed']} in {z['shape']['tablets']} tablets are needed before the hand helps to tell what the others record. " + (f"Other tablets of {x['scribe']}: {', '.join(same) or 'none'}" if x.get("scribe") else "No hand is given, so it would tell nothing about other tablets")))
     for k, f in (("site", "site"), ("group", "group"), ("support", "object")):
