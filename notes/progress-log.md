@@ -1325,3 +1325,4 @@
 - 16 Dec: 22 lists and the site's generator refreshed to the present ledger; four findings and the site's 'how sure' text corrected (local; not pushed).
 - 16 Dec: full read of the reordered paper; new in 4.1: which clue combinations the Linear A labels rest on (0.83 right expected for that mix, 0.73 to 0.91, post hoc); abstract shortened.
 - 16 Dec: wording pass over paper.tex (abstract nouns that act), 26 sentences; no number changed; 70 of 70 checks.
+- 16 Dec: the paper and the tool tested in a fresh clone; one missing folder (data/_scratch) fixed, README completed.
