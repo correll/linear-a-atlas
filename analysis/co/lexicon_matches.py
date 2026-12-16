@@ -13,7 +13,7 @@ LEX = sorted(r["word"] for r in rows if r["word"] not in M); assert set(LEX) <= 
 def one(rate=None):
     z = json.loads(zraw)
     if rate is not None: z["anchors"]["looser"] = [w for w in z["anchors"]["looser"] if w not in LEX]; z["anchors"]["lexicon"] = LEX; z["groups"]["lexicon"] = dict(rate=rate)
-    json.dump(z, open(ZF, "w"), ensure_ascii=False); subprocess.run([sys.executable, "-I", ROOT + "/analysis/co/evidence.py"], env=os.environ, check=True, capture_output=True); return json.load(open(EV))
+    json.dump(z, open(ZF, "w"), ensure_ascii=False); subprocess.run([sys.executable, *([] if os.environ.get("ATLAS_ADD") or os.environ.get("ATLAS_DROP") else ["-I"]), ROOT + "/analysis/co/evidence.py"], env=os.environ, check=True, capture_output=True); return json.load(open(EV))
 at = lambda e: {w: x["label"] for w, x in e["ledger"].items() if x["label_p"] >= .8}
 try:
     base = one(); assert open(EV).read() == raw, "the plain pass must reproduce the stored ledger"; A = at(base); r0 = Z["groups"]["looser"]["rate"]
