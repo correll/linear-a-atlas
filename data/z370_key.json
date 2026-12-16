@@ -1,0 +1,17 @@
+{
+ "test": "Z370",
+ "date": "2026-12-16",
+ "question": "Inside one Linear B archive, is the gain from the kinds of a word's documents for its class (Section 3.2) more than chance, and does it depend on word length?",
+ "why": "The paper gives the rates without an interval and without a control. The slots include the length of the word in signs, which misled an earlier model on Linear A.",
+ "known_before": "All rates without and with kinds, with and without word length, at both sites and on both keys (recomputed with own code; those with length equal Z354). Intervals and shuffles have not been computed.",
+ "design": "Key words found at one site only, held out in five folds; naive Bayes over the uses of a word (next token, previous token, first word of the document, length up to four signs) with add-one counts; kinds of the documents from the commodity signs by the rule of Section 3.1, translated with the table of the other site, no ties. Eight classes of the key.",
+ "measure": "Share of words right with kinds minus without. Interval: words resampled 10,000 times. Control: kinds shuffled among the documents of the site, 10,000 times, tables refitted each time. Beside it: the rate with kinds minus the commonest class, and balanced accuracy.",
+ "rule": "A gain HOLDS at a site if the interval lies above 0 and p < 0.05 against the shuffles; else NOT SHOWN. The verdict of the test is that of the wide key with word length, at both sites, one, or none. The other six cells are reported by the same rule.",
+ "predictions": {
+  "P1": "Holds at Pylos on the wide key.",
+  "P2": "Holds at Knossos on the wide key.",
+  "P3": "On the hand-made key it is not shown at one site at least.",
+  "P4": "Without word length it is not shown at Knossos on the wide key."
+ },
+ "use": "Section 3.2 states the intervals, the control and the result without word length, whatever the outcome; the title of the section and the sentence in the discussion follow the verdict."
+}
