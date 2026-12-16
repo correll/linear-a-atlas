@@ -1,0 +1,16 @@
+{
+ "test": "Z367",
+ "date": "2026-12-16",
+ "question": "Is the class of a word stated better if each clue enters as the probability of its observation given the true class, with an explicit class prior, than in the ledger's form (hit rates multiplied over a flat prior)?",
+ "why": "Z365 and Z366: a hit rate mixes what a clue says with how common the class is among the tested words; a product over a flat prior then counts class frequency inside every clue.",
+ "known_before": "Results of Z331 to Z333 for the ledger's form (with rates from other words the labels at 0.8 are right about 0.7). The new form has not been scored; the dry run prints sizes and runs five cases without showing a result.",
+ "design": "The 200 cut corpora of Z331 (Linear A's size and mix of known words, uncertain known persons). 40 random halvings of the key words; each half gives the numbers, the other is tested, both ways. New form: five factors (usage by class voted and range of the vote share; list by class voted, number of votes and whether a unit list is present; unit list; people count; entry slot), absence counted as an observation, entry slot undefined for words with a list or unit-list clue; P(observation | class) with every word weighing one, pulled by 4 pseudo-words towards the share over all classes. No other value of 4 is tried. Arms: explicit prior (class shares of the half that gives the numbers), flat prior. Pooled class 'name' is the sum of person and place. Labels by the ledger's rule.",
+ "measure": "Log loss of the five classes on the tested words, new minus ledger form, words resampled 10,000 times; share right of the labels at 0.8 or better and their mean stated probability over the splits.",
+ "rule": "For the arm with the explicit prior: PASSES if the interval of the difference lies below 0, the labels at 0.8 are right at least 0.8 of the time on ten words or more, and stated minus right is at most 0.05. BETTER, LABELS BELOW THE LINE if only the first holds. Otherwise FAILS. The arm with the flat prior is judged by the same rule and reported beside it.",
+ "predictions": {
+  "P1": "The explicit prior has the lower log loss (interval below 0).",
+  "P2": "The flat prior does not.",
+  "P3": "Fewer words reach 0.8 with the explicit prior than with the ledger's form."
+ },
+ "use": "Reported in Section 4.3 whatever the outcome. If it passes, the ledger of Linear A is formed in the new way as a sensitivity run under a key of its own, which must say what class prior Linear A gets; the stored ledger is not changed by this test."
+}
