@@ -5,7 +5,7 @@ compared with the ledger now. Design, predictions and rule: data/z356_key.json.
   python analysis/co/z356.py run      leaves them out, replays, writes data/z356_result.json
 A document counts as outside GORILA if it has no GORILA page in data/objects.json, and its number lies above the last number of its
 series that has one (or the series has none). The list is compared with the GORILA pages that Younger's edition gives (local text)."""
-import json, os, re, sys, collections, tempfile, time
+import json, os, re, sys, collections, tempfile
 ROOT = os.environ.get("ATLAS_ROOT") or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path[:0] = [ROOT + "/analysis", ROOT + "/analysis/co"]
 KEY = ROOT + "/data/z356_documents.json"
@@ -38,7 +38,7 @@ if __name__ == "__main__":
         R = build(); json.dump(R, open(KEY, "w"), indent=1, ensure_ascii=False); print({k: v for k, v in R.items() if k != "documents"}); print(" ".join(R["documents"]))
     elif sys.argv[1:] == ["run"]:
         import add_artifact as A
-        ids = json.load(open(KEY))["documents"]; work = tempfile.mkdtemp(prefix="z356_"); A.make_work(work); t0 = time.time()
+        ids = json.load(open(KEY))["documents"]; work = tempfile.mkdtemp(prefix="z356_"); A.make_work(work)
         base = A.replay(work); docs = [A.normalise(A.export(i)) for i in ids]; without = A.replay(work, drop=ids); rep = A.compare(without, base, docs)
         E = json.load(open(ROOT + "/data/evidence.json")); same = base["ledger"] == E["ledger"]; la, lb = without["ledger"], base["ledger"]
         fixed = {"anchor", "arithmetic", "logogram", "vessel name"}; on = {x["word"] for d in rep["documents"] for x in d["words"]}
@@ -46,9 +46,9 @@ if __name__ == "__main__":
         keep = lambda S: dict(n=len(S), same_label=sum(1 for w in S if w in lb and lb[w]["label"] == at[w]["label"]), still_at_80=sum(1 for w in S if w in lb and lb[w]["label_p"] >= .8 and lb[w]["label"] == at[w]["label"]), changed=sorted(w for w in S if w not in lb or lb[w]["label"] != at[w]["label"] or lb[w]["label_p"] < .8))
         new = [w for w in rep["newly_at_80"]]; why = {m["word"]: m["why"] for m in rep["moved"]}
         R = dict(test="Z356", documents=len(ids), base_equals_stored_ledger=same, summary_before=rep["summary_before"], summary_after=rep["summary_after"], bits_before=rep["bits_before"], bits_after=rep["bits_after"], words_moved=rep["words_moved"], why=rep["why"],
-                 newly_at_80={w: dict(label=lb[w]["label"], p=lb[w]["label_p"], on_a_dropped_document=w in on, clues=sorted({r["factor"] for r in base["rows"] if r["word"] == w and r["hit_rate"]}), why=why.get(w)) for w in new}, no_longer_at_80=rep["no_longer_at_80"], relabelled=rep["relabelled"],
+                 newly_at_80={w: dict(label=lb[w]["label"], p=lb[w]["label_p"], on_a_dropped_document=w in on, clues=sorted({r["factor"] for r in base["rows"] if r["word"] == w and r["hit_rate"]}), why=why.get(w)) for w in new}, no_longer_at_80=rep["no_longer_at_80"], relabelled={w: dict(before=[la[w]["label"], la[w]["label_p"]], after=[lb[w]["label"], lb[w]["label_p"]], why=why.get(w)) for w in rep["relabelled"]}, new_word_types=len(set(lb) - set(la)), largest_move_elsewhere=max(abs(lb[w]["label_p"] - la[w]["label_p"]) for w in set(la) & set(lb) if w not in on and la[w]["label"] == lb[w]["label"]),
                  labels_at_80_without=keep(set(at)), of_these_with_a_measured_clue=keep(meas), of_these_on_a_dropped_document=keep({w for w in at if w in on}),
-                 clue_rows_gained=rep["clue_rows_gained"], clue_rows_lost=rep["clue_rows_lost"], questions=rep["questions"], totals_changed=rep["totals_changed"], seconds=round(time.time() - t0, 1))
+                 clue_rows_gained=rep["clue_rows_gained"], clue_rows_lost=rep["clue_rows_lost"], questions=rep["questions"], totals_changed=rep["totals_changed"])
         R["predictions"] = dict(P1_labels_kept=R["labels_at_80_without"]["still_at_80"] >= .95 * R["labels_at_80_without"]["n"], P2_results_stand=not any(q["result_changes"] for q in R["questions"].values()), P3_few_new_labels=len(new) < 13)
         json.dump(R, open(ROOT + "/data/z356_result.json", "w"), indent=1, ensure_ascii=False); print(json.dumps(R, ensure_ascii=False, indent=1)[:6000])
     else: print(__doc__)

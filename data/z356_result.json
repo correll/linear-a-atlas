@@ -1,0 +1,260 @@
+{
+ "test": "Z356",
+ "documents": 168,
+ "base_equals_stored_ledger": true,
+ "summary_before": {
+  "word_types": 883,
+  "with_evidence": 359,
+  "something_at_80": 123,
+  "posterior_80": 103,
+  "probable_50_80": 181,
+  "two_or_more_factors": 66,
+  "conflicts": 27
+ },
+ "summary_after": {
+  "word_types": 994,
+  "with_evidence": 383,
+  "something_at_80": 128,
+  "posterior_80": 108,
+  "probable_50_80": 193,
+  "two_or_more_factors": 66,
+  "conflicts": 29
+ },
+ "bits_before": 1073.7,
+ "bits_after": 1134.6,
+ "words_moved": 60,
+ "why": {
+  "usage vote only": 36,
+  "clue": 23,
+  "clue lost": 1
+ },
+ "newly_at_80": {
+  "*405-VS-*906": {
+   "label": "other",
+   "p": 0.95,
+   "on_a_dropped_document": true,
+   "clues": [
+    "logogram"
+   ],
+   "why": "clue: logogram"
+  },
+  "*810-PI-KA": {
+   "label": "other",
+   "p": 0.9,
+   "on_a_dropped_document": true,
+   "clues": [
+    "vessel name"
+   ],
+   "why": "clue: vessel name"
+  },
+  "E-KA": {
+   "label": "name",
+   "p": 0.8,
+   "on_a_dropped_document": true,
+   "clues": [
+    "list",
+    "people count"
+   ],
+   "why": "clue: list, people count"
+  },
+  "KU-PA-RI": {
+   "label": "place",
+   "p": 0.9,
+   "on_a_dropped_document": true,
+   "clues": [
+    "anchor"
+   ],
+   "why": "clue: anchor"
+  },
+  "VIN-VIN": {
+   "label": "other",
+   "p": 0.95,
+   "on_a_dropped_document": true,
+   "clues": [
+    "logogram"
+   ],
+   "why": "clue: logogram"
+  }
+ },
+ "no_longer_at_80": [],
+ "relabelled": {
+  "A-RI": {
+   "before": [
+    "transaction",
+    0.215
+   ],
+   "after": [
+    "person",
+    0.2
+   ],
+   "why": "usage vote only"
+  },
+  "A-SE": {
+   "before": [
+    "place",
+    0.458
+   ],
+   "after": [
+    "name",
+    0.529
+   ],
+   "why": "usage vote only"
+  },
+  "SI-PI-KI": {
+   "before": [
+    "name",
+    0.886
+   ],
+   "after": [
+    "person",
+    0.809
+   ],
+   "why": "usage vote only"
+  }
+ },
+ "new_word_types": 25,
+ "largest_move_elsewhere": 0.07600000000000007,
+ "labels_at_80_without": {
+  "n": 123,
+  "same_label": 122,
+  "still_at_80": 122,
+  "changed": [
+   "SI-PI-KI"
+  ]
+ },
+ "of_these_with_a_measured_clue": {
+  "n": 92,
+  "same_label": 91,
+  "still_at_80": 91,
+  "changed": [
+   "SI-PI-KI"
+  ]
+ },
+ "of_these_on_a_dropped_document": {
+  "n": 10,
+  "same_label": 10,
+  "still_at_80": 10,
+  "changed": []
+ },
+ "clue_rows_gained": {
+  "anchor": 1,
+  "entry slot": 6,
+  "findspot": 9,
+  "list": 2,
+  "logogram": 2,
+  "name match": 2,
+  "people count": 1,
+  "usage": 55,
+  "vessel name": 1
+ },
+ "clue_rows_lost": {
+  "findspot": 1,
+  "usage": 53
+ },
+ "questions": {
+  "hands keep to their goods, Haghia Triada": {
+   "before": {
+    "value": 0.061,
+    "n": 52,
+    "unit": "tablets with a hand and goods",
+    "compared_with": "Knossos 0.71, Pylos 0.54; lowest 5% of samples 0.30",
+    "result": "no departments, if the attributed hands are right",
+    "numbers": {
+     "k": 0.061,
+     "limit": 0.3016
+    }
+   },
+   "after": {
+    "value": 0.061,
+    "n": 52,
+    "unit": "tablets with a hand and goods",
+    "compared_with": "Knossos 0.71, Pylos 0.54; lowest 5% of samples 0.30",
+    "result": "no departments, if the attributed hands are right",
+    "numbers": {
+     "k": 0.061,
+     "limit": 0.3016
+    }
+   },
+   "moved": false,
+   "result_changes": false
+  },
+  "findspots keep to their goods, Haghia Triada": {
+   "before": {
+    "value": -0.029,
+    "n": 86,
+    "unit": "tablets with goods and a findspot",
+    "compared_with": "Knossos 0.43; lowest 5% of samples 0.08",
+    "result": "goods not kept apart by place, unlike Knossos"
+   },
+   "after": {
+    "value": -0.029,
+    "n": 86,
+    "unit": "tablets with goods and a findspot",
+    "compared_with": "Knossos 0.43; lowest 5% of samples 0.08",
+    "result": "goods not kept apart by place, unlike Knossos"
+   },
+   "moved": false,
+   "result_changes": false
+  },
+  "a seal goes with one hand, Haghia Triada": {
+   "before": {
+    "value": 0.243,
+    "n": 362,
+    "unit": "nodules with a seal and a hand",
+    "compared_with": "1 = one hand per seal",
+    "result": "several hands per seal"
+   },
+   "after": {
+    "value": 0.243,
+    "n": 362,
+    "unit": "nodules with a seal and a hand",
+    "compared_with": "1 = one hand per seal",
+    "result": "several hands per seal"
+   },
+   "moved": false,
+   "result_changes": false
+  },
+  "a seal goes with one hand, Khania": {
+   "before": {
+    "value": 0.441,
+    "n": 34,
+    "unit": "sealed objects with a hand",
+    "compared_with": "Haghia Triada at Khania's profile 0.26 to 0.79",
+    "result": "as at Haghia Triada"
+   },
+   "after": {
+    "value": 0.441,
+    "n": 34,
+    "unit": "sealed objects with a hand",
+    "compared_with": "Haghia Triada at Khania's profile 0.26 to 0.79",
+    "result": "as at Haghia Triada"
+   },
+   "moved": false,
+   "result_changes": false
+  },
+  "order of the offering formula": {
+   "before": {
+    "value": 0,
+    "n": 15,
+    "unit": "texts with two or more of its words",
+    "compared_with": "0 = one order",
+    "result": "one order"
+   },
+   "after": {
+    "value": 0,
+    "n": 20,
+    "unit": "texts with two or more of its words",
+    "compared_with": "0 = one order",
+    "result": "one order"
+   },
+   "moved": true,
+   "result_changes": false
+  }
+ },
+ "totals_changed": {},
+ "predictions": {
+  "P1_labels_kept": true,
+  "P2_results_stand": true,
+  "P3_few_new_labels": true
+ }
+}
