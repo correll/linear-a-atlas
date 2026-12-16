@@ -1338,3 +1338,5 @@
 - 16 Dec: Z366, the usage rate by the class voted: person understated, religious overstated, mostly through class shares; no word leaves 80%; ledger unchanged; next Z367, clues as P(vote | class) with an explicit prior. HT 88 recount restarted as pe45.
 - 16 Dec: Z367 (clues as likelihoods with explicit prior: lower log loss, labels at 80% still right 0.70) and Z368 (all clues beat the strongest clue with person and place pooled, not on five classes); both in Section 4.3, abstract and discussion.
 - 16 Dec: Z369, whether a word opens its entry: no help, not entered; no further repairs of the 80% labels to be tried on the same key words.
+- 16 Dec: Z370, Section 3.2 recomputed from the records: rates exact, gain from document kinds holds at both sites, but without word length only at Pylos; stated in the paper.
+- 16 Dec: three known persons and places per class recomputed over 2,000 draws (0.77 Pylos, 0.85 Knossos); its conditions (no word length, equal starting odds) now stated in the paper.

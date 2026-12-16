@@ -60,9 +60,10 @@ T = J("z338_fg_transfer_lb")
 for k, n in (("KN -> PY", "Py"), ("PY -> KN", "Kn")):
     put("within" + n + "Slot", pc1(T[k]["within_slot"]), "z338_fg_transfer_lb"); put("within" + n + "Genre", pc1(T[k]["within_slot_genre"]), "z338_fg_transfer_lb")
     put("transfer" + n, pc1(T[k]["transfer_slot"]), "z338_fg_transfer_lb"); put("transfer" + n + "Genre", pc1(T[k]["transfer_slot_genre"]), "z338_fg_transfer_lb"); put("common" + n, pc1(T[k]["commonest"][1]), "z338_fg_transfer_lb")
-la = J("fg_anchor_la_nolen"); _z8 = J("z338_result"); c3, c15, _c3h = ({t: {"anchors only": v["balanced"]} for t, v in _z8["anchors"][f"without anchor{x}"].items()} for x in ("3", "15", "3hand"))
-put("anchThreePy", f2(c3["PY"]["anchors only"]), "z338_result"); put("anchThreeKn", f2(c3["KN"]["anchors only"]), "z338_result")
-put("anchFifteenPy", f2(c15["PY"]["anchors only"]), "z338_result"); put("anchFifteenKn", f2(c15["KN"]["anchors only"]), "z338_result")
+la = J("fg_anchor_la_nolen"); _z8 = J("z338_result")
+_fa = J("few_anchors_lb")["cells"]; _fg = lambda k, n, s, w="with kinds": _fa[f"{k} | {s} | {n} | {w}"]   # few known words, Section 3.2
+for k_, c_ in (("ThreePy", _fg("wide key", 3, "Pylos")), ("ThreeKn", _fg("wide key", 3, "Knossos")), ("FifteenPy", _fg("wide key", 15, "Pylos")), ("FifteenKn", _fg("wide key", 15, "Knossos")), ("HandPy", _fg("hand-made key", 3, "Pylos")), ("HandKn", _fg("hand-made key", 3, "Knossos")), ("SlotPy", _fg("wide key", 3, "Pylos", "slots alone")), ("SlotKn", _fg("wide key", 3, "Knossos", "slots alone"))): put("anch" + k_, f2(c_["balanced"]), "few_anchors_lb")
+put("anchDraws", f"{J('few_anchors_lb')['draws']:,}", "few_anchors_lb"); put("anchLowPy", f2(_fg("wide key", 3, "Pylos")["q10_90"][0]), "few_anchors_lb"); put("anchLowKn", f2(_fg("wide key", 3, "Knossos")["q10_90"][0]), "few_anchors_lb")
 put("laAnchPerson", la["anchors"]["person"], "fg_anchor_la_nolen"); put("laAnchPlace", la["anchors"]["place"], "fg_anchor_la_nolen"); put("laAnchTrans", la["anchors"]["transaction"], "fg_anchor_la_nolen")
 put("laAnchBal", f2(la["loo_balanced"]), "fg_anchor_la_nolen"); put("laAnchAllPerson", la["classes"]["person"], "fg_anchor_la_nolen"); put("laAnchWords", sum(la["classes"].values()), "fg_anchor_la_nolen")
 _th = [J(f"z338_thin{k}") for k in range(1, 7)]; _tg = [(round(x["class_accuracy"]["joint"] * x["gold_word_types"]) - round(x["class_accuracy"]["slot only"] * x["gold_word_types"]), x["gold_word_types"]) for x in _th]; assert all(a > 0 for a, _ in _tg)
@@ -94,7 +95,6 @@ for s_, n in (("PY", "Py"), ("KN", "Kn")): _m = _m4["archives"][s_]; [put("mixK"
 _a, _b = _fp["findspot PY"], _fp["hand PY"]; assert _a["units_that_gain"] == 2 and _a["units_with_most_net_gain"][0][0] == "Room 8" and _b["units_with_most_net_gain"][0][0] == "21"
 for k_, v_ in (("findPyNet", _a["helped"] - _a["hurt"]), ("findPyRoom", _a["units_with_most_net_gain"][0][2]), ("handPyNet", _b["helped"] - _b["hurt"]), ("handPyTop", _b["units_with_most_net_gain"][0][2]), ("findPyRoomId", _a["units_with_most_net_gain"][0][0].split()[1]), ("handPyTopId", _b["units_with_most_net_gain"][0][0])): put(k_, v_, "z342_result")
 assert all(v["reach"] == 0 and v["draws"] == 10000 for v in _z8["hands_shuffled"].values())
-put("anchHandPy", f2(_c3h["PY"]["anchors only"]), "z338_result"); put("anchHandKn", f2(_c3h["KN"]["anchors only"]), "z338_result")
 _w2, _w3, _w4 = J("w2_pu_handkey"), J("w3_u5_handkey"), J("z338_w4_g11_handkey"); assert not _w2["S4_passes"] and not _w3["gate_passes"] and _w3["persons_available"] == {t: _w2["S4"][t]["persons"] for t in ("KN", "PY")}
 for t, n in (("KN", "Kn"), ("PY", "Py")): put("hkRank" + n, f2(_w2["S4"][t]["mean_auc"]), "w2_pu_handkey"); put("hkNon" + n, pc(_w3["gate"][t]["loo_above_median"]), "w3_u5_handkey"); put("hkPers" + n, _w2["S4"][t]["persons"], "w2_pu_handkey")
 for d_, n in (("KN -> PY", "Py"), ("PY -> KN", "Kn")): put("hkTrans" + n, pc1(_w4[d_]["transfer_slot_genre"]), "z338_w4_g11_handkey"); put("hkCommon" + n, pc1(_w4[d_]["commonest"][1]), "z338_w4_g11_handkey"); put("hkSlot" + n, pc1(_w4[d_]["within_slot"]), "z338_w4_g11_handkey"); put("hkGenre" + n, pc1(_w4[d_]["within_slot_genre"]), "z338_w4_g11_handkey")
@@ -372,8 +372,12 @@ for k_, v_ in (("lkReD", _re["difference"]), ("lkReLo", _re["ci95"][0]), ("lkReH
 _op = J("z369_result"); _oa = _op["A"]["explicit prior, five classes"]; _os, _ox = _op["at_80"]["ledger form | stored rates"], _op["at_80"]["ledger form | -"]   # the word before a word, Section 4.3
 assert _op["verdict_A"] == _op["verdict_B"] == "FAILS" and all(v["difference_95"][0] < 0 < v["difference_95"][1] for v in (_os, _ox)) and _oa["ci95"][0] < 0 < _oa["ci95"][1]
 for k_, v_ in (("opWith", _oa["with_opening"]), ("opWithout", _oa["five_factors"]), ("opD", _oa["difference"]), ("opLo", _oa["ci95"][0]), ("opHi", _oa["ci95"][1]), ("opYes", _os["opens"]["right"]), ("opNo", _os["never_opens"]["right"]), ("opYesX", _ox["opens"]["right"]), ("opNoX", _ox["never_opens"]["right"])): put(k_, f2(v_), "z369")
+_kk = J("z370_result")["sites"]; assert J("z370_result")["verdict"] == "HOLDS AT BOTH SITES"   # gain from document kinds, Section 3.2
+for k_, c_ in (("Py", "wide key | Pylos | with length"), ("Kn", "wide key | Knossos | with length"), ("NPy", "wide key | Pylos | without length"), ("NKn", "wide key | Knossos | without length"), ("HPy", "hand-made key | Pylos | without length"), ("HKn", "hand-made key | Knossos | without length")):
+    _c = _kk[c_]; put("kk" + k_, f1(100 * _c["gain"]), "z370"); put("kk" + k_ + "Lo", f1(100 * _c["gain_95"][0]), "z370"); put("kk" + k_ + "Hi", f1(100 * _c["gain_95"][1]), "z370")
+put("kkNKnP", f2(_kk["wide key | Knossos | without length"]["p"]), "z370")
 # Numbers added after the recount without HT 88 count as unmoved only if they come from results that no Linear A document can change
-_new = sorted(set(M) - set(_pw["names"])) if "names" in _pw else []; assert all(SRC[k] in ("z364", "z366", "z366_shifts", "z367", "z368", "z369", "artifact_updates/HT88_paper") for k in _new), ("run the HT 88 recount again", _new); put("ppTotal", len(M) + 1 if "names" in _pw else _pw["numbers_in_paper"], "artifact_updates/HT88_paper")
+_new = sorted(set(M) - set(_pw["names"])) if "names" in _pw else []; assert all(SRC[k] in ("z364", "z366", "z366_shifts", "z367", "z368", "z369", "z370", "few_anchors_lb", "artifact_updates/HT88_paper") for k in _new), ("run the HT 88 recount again", _new); put("ppTotal", len(M) + 1 if "names" in _pw else _pw["numbers_in_paper"], "artifact_updates/HT88_paper")
 out = "% Written by paper/make_numbers.py from the data files. Do not edit by hand.\n" + "".join(f"\\newcommand{{\\{k}}}{{{v}}}% {SRC[k]}\n" for k, v in M.items())
 p = ROOT + "/paper/numbers.tex"
 if "--check" in sys.argv:
