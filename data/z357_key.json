@@ -1,0 +1,15 @@
+{
+ "test": "Z357",
+ "registered": "2026-12-16, before any random set has been left out",
+ "before_running": true,
+ "question": "Z356 found that the 168 documents outside GORILA bring 60.9 bits and five words newly at 80%. Is that little or much for so many documents?",
+ "seen_before": "Z356 in full. GORILA documents with text: 1,543 with 1,244 counted words, so a random set of 168 has about 135 words, as many as the 137 outside GORILA, but about 16 documents of three or more words instead of 7.",
+ "design": "analysis/co/z357.py. 30 random sets of 168 documents from the 1,543 that GORILA holds (seeds z357-0 to z357-29). Each set is left out, the ledger replayed and compared with the ledger now, with the measures of Z356. Known words and Linear B rates unchanged.",
+ "predictions": {
+  "P1": "at least 27 of the 30 sets bring more bits than the documents outside GORILA",
+  "P2": "the median number of words newly at 80% is above five",
+  "P3": "the median share of labels at 80% that keep class and level is at least 0.95"
+ },
+ "rule": "Descriptive control. The paper says that the documents outside GORILA bring less than as many documents of the edition only if P1 holds.",
+ "reported": "medians and ranges over the 30 sets; number of sets in which one of the results on hands, findspots, seals or formula changes its verdict."
+}
