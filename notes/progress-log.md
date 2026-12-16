@@ -1340,3 +1340,4 @@
 - 16 Dec: Z369, whether a word opens its entry: no help, not entered; no further repairs of the 80% labels to be tried on the same key words.
 - 16 Dec: Z370, Section 3.2 recomputed from the records: rates exact, gain from document kinds holds at both sites, but without word length only at Pylos; stated in the paper.
 - 16 Dec: three known persons and places per class recomputed over 2,000 draws (0.77 Pylos, 0.85 Knossos); its conditions (no word length, equal starting odds) now stated in the paper.
+- 16 Dec: rest of Section 3.2 recomputed (unregistered, started by mistake): thinned gain holds (6.3 points); four channels beat the best single one on the wide key only, not on the hand-made key. Stated in the paper.

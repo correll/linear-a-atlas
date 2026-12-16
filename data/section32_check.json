@@ -1,0 +1,266 @@
+{
+ "test": "check of Section 3.2",
+ "registered": false,
+ "thinnings": 1000,
+ "splits": 200,
+ "A": {
+  "with length": {
+   "words_per_thinning": 130.7,
+   "slots": 0.2881,
+   "gain": 0.0629,
+   "gain_95": [
+    0.0403,
+    0.0858
+   ],
+   "thinnings_with_gain": 0.934,
+   "gain_10_90": [
+    0.0152,
+    0.1137
+   ],
+   "verdict": "HOLDS"
+  },
+  "without length": {
+   "words_per_thinning": 130.7,
+   "slots": 0.2606,
+   "gain": 0.0545,
+   "gain_95": [
+    0.0325,
+    0.0756
+   ],
+   "thinnings_with_gain": 0.919,
+   "gain_10_90": [
+    0.0076,
+    0.1061
+   ],
+   "verdict": "HOLDS"
+  }
+ },
+ "B": {
+  "wide key": {
+   "words": 521,
+   "per_class": {
+    "person": 362,
+    "place": 62,
+    "transaction": 19,
+    "religious": 12,
+    "other": 66
+   },
+   "commonest": 0.6948,
+   "best_single": "N",
+   "channels": {
+    "S": {
+     "balanced": 0.2712,
+     "right": 0.708,
+     "log2": -1.2643
+    },
+    "N": {
+     "balanced": 0.3569,
+     "right": 0.7415,
+     "log2": -1.0353
+    },
+    "G": {
+     "balanced": 0.1997,
+     "right": 0.6751,
+     "log2": -1.4457
+    },
+    "C": {
+     "balanced": 0.1997,
+     "right": 0.6938,
+     "log2": -1.4265
+    },
+    "all": {
+     "balanced": 0.4323,
+     "right": 0.7274,
+     "log2": -1.166
+    }
+   },
+   "against": {
+    "S": {
+     "balanced": 0.1611,
+     "balanced_95": [
+      0.1165,
+      0.2092
+     ],
+     "right": 0.0194,
+     "right_95": [
+      -0.0085,
+      0.0467
+     ],
+     "log2": 0.0983,
+     "log2_95": [
+      -0.0162,
+      0.2085
+     ]
+    },
+    "N": {
+     "balanced": 0.0754,
+     "balanced_95": [
+      0.032,
+      0.118
+     ],
+     "right": -0.0141,
+     "right_95": [
+      -0.0408,
+      0.012
+     ],
+     "log2": -0.1307,
+     "log2_95": [
+      -0.2291,
+      -0.037
+     ]
+    },
+    "G": {
+     "balanced": 0.2326,
+     "balanced_95": [
+      0.1877,
+      0.28
+     ],
+     "right": 0.0523,
+     "right_95": [
+      0.0233,
+      0.0807
+     ],
+     "log2": 0.2798,
+     "log2_95": [
+      0.1535,
+      0.398
+     ]
+    },
+    "C": {
+     "balanced": 0.2326,
+     "balanced_95": [
+      0.1868,
+      0.2804
+     ],
+     "right": 0.0336,
+     "right_95": [
+      0.0025,
+      0.0637
+     ],
+     "log2": 0.2605,
+     "log2_95": [
+      0.1152,
+      0.3965
+     ]
+    }
+   },
+   "verdict": "HOLDS"
+  },
+  "hand-made key": {
+   "words": 231,
+   "per_class": {
+    "person": 79,
+    "place": 55,
+    "transaction": 19,
+    "religious": 12,
+    "other": 66
+   },
+   "commonest": 0.342,
+   "best_single": "N",
+   "channels": {
+    "S": {
+     "balanced": 0.2158,
+     "right": 0.3164,
+     "log2": -2.1179
+    },
+    "N": {
+     "balanced": 0.359,
+     "right": 0.4669,
+     "log2": -1.8988
+    },
+    "G": {
+     "balanced": 0.2692,
+     "right": 0.3637,
+     "log2": -2.0975
+    },
+    "C": {
+     "balanced": 0.1957,
+     "right": 0.3342,
+     "log2": -2.1012
+    },
+    "all": {
+     "balanced": 0.355,
+     "right": 0.4485,
+     "log2": -1.974
+    }
+   },
+   "against": {
+    "S": {
+     "balanced": 0.1392,
+     "balanced_95": [
+      0.0926,
+      0.1891
+     ],
+     "right": 0.132,
+     "right_95": [
+      0.0819,
+      0.1812
+     ],
+     "log2": 0.1438,
+     "log2_95": [
+      -0.0321,
+      0.3107
+     ]
+    },
+    "N": {
+     "balanced": -0.0041,
+     "balanced_95": [
+      -0.0518,
+      0.0414
+     ],
+     "right": -0.0184,
+     "right_95": [
+      -0.0644,
+      0.0276
+     ],
+     "log2": -0.0752,
+     "log2_95": [
+      -0.219,
+      0.0561
+     ]
+    },
+    "G": {
+     "balanced": 0.0858,
+     "balanced_95": [
+      0.0401,
+      0.135
+     ],
+     "right": 0.0848,
+     "right_95": [
+      0.035,
+      0.1356
+     ],
+     "log2": 0.1235,
+     "log2_95": [
+      -0.0177,
+      0.2662
+     ]
+    },
+    "C": {
+     "balanced": 0.1593,
+     "balanced_95": [
+      0.114,
+      0.2074
+     ],
+     "right": 0.1142,
+     "right_95": [
+      0.0679,
+      0.159
+     ],
+     "log2": 0.1272,
+     "log2_95": [
+      -0.057,
+      0.3018
+     ]
+    }
+   },
+   "verdict": "NOT SHOWN"
+  }
+ },
+ "predictions": {
+  "P1": true,
+  "P2": false,
+  "P3": true,
+  "P4": true
+ }
+}

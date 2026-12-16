@@ -66,8 +66,11 @@ for k_, c_ in (("ThreePy", _fg("wide key", 3, "Pylos")), ("ThreeKn", _fg("wide k
 put("anchDraws", f"{J('few_anchors_lb')['draws']:,}", "few_anchors_lb"); put("anchLowPy", f2(_fg("wide key", 3, "Pylos")["q10_90"][0]), "few_anchors_lb"); put("anchLowKn", f2(_fg("wide key", 3, "Knossos")["q10_90"][0]), "few_anchors_lb")
 put("laAnchPerson", la["anchors"]["person"], "fg_anchor_la_nolen"); put("laAnchPlace", la["anchors"]["place"], "fg_anchor_la_nolen"); put("laAnchTrans", la["anchors"]["transaction"], "fg_anchor_la_nolen")
 put("laAnchBal", f2(la["loo_balanced"]), "fg_anchor_la_nolen"); put("laAnchAllPerson", la["classes"]["person"], "fg_anchor_la_nolen"); put("laAnchWords", sum(la["classes"].values()), "fg_anchor_la_nolen")
-_th = [J(f"z338_thin{k}") for k in range(1, 7)]; _tg = [(round(x["class_accuracy"]["joint"] * x["gold_word_types"]) - round(x["class_accuracy"]["slot only"] * x["gold_word_types"]), x["gold_word_types"]) for x in _th]; assert all(a > 0 for a, _ in _tg)
-put("thinGain", sum(a for a, _ in _tg), "z338_thin1-6"); put("thinWords", sum(b for _, b in _tg), "z338_thin1-6"); put("thinPoints", f1(100 * sum(a / b for a, b in _tg) / 6), "z338_thin1-6")
+_s3 = J("section32_check"); _ta, _tb, _cw, _ch = _s3["A"]["with length"], _s3["A"]["without length"], _s3["B"]["wide key"], _s3["B"]["hand-made key"]   # thinned archives and channels of evidence over many splits, Section 3.2
+for k_, c_ in (("tn", _ta), ("tnN", _tb)): put(k_ + "Gain", f1(100 * c_["gain"]), "section32_check"); put(k_ + "Lo", f1(100 * c_["gain_95"][0]), "section32_check"); put(k_ + "Hi", f1(100 * c_["gain_95"][1]), "section32_check")
+put("tnDraws", f"{_s3['thinnings']:,}", "section32_check"); put("tnShare", pc(_ta["thinnings_with_gain"]), "section32_check"); put("sfSplits", _s3["splits"], "section32_check")
+for k_, c_ in (("sfW", _cw), ("sfH", _ch)): _v = c_["against"][c_["best_single"]]; put(k_, f1(100 * _v["balanced"]), "section32_check"); put(k_ + "Lo", f1(100 * _v["balanced_95"][0]), "section32_check"); put(k_ + "Hi", f1(100 * _v["balanced_95"][1]), "section32_check")
+put("sfHAll", f2(_ch["channels"]["all"]["balanced"]), "section32_check"); put("sfHBest", f2(_ch["channels"][_ch["best_single"]]["balanced"]), "section32_check"); put("sfHWords", _ch["words"], "section32_check")
 _fp = J("z342_result")["results"]; assert {k: v["verdict"] for k, v in _fp.items()} == {"findspot PY": "SHUFFLES ONLY", "findspot KN": "PASS", "hand PY": "PASS", "hand KN": "PASS"} and all(abs(v["gain"] - v["stored_gain"]) < .001 and v["p"] < 1.01e-4 for v in _fp.values())
 _m3 = J("z343_result"); assert set(_m3["verdict"].values()) == {"NOT JUST BUILT IN"}
 for s_, n in (("PY", "Py"), ("KN", "Kn")):
@@ -377,7 +380,7 @@ for k_, c_ in (("Py", "wide key | Pylos | with length"), ("Kn", "wide key | Knos
     _c = _kk[c_]; put("kk" + k_, f1(100 * _c["gain"]), "z370"); put("kk" + k_ + "Lo", f1(100 * _c["gain_95"][0]), "z370"); put("kk" + k_ + "Hi", f1(100 * _c["gain_95"][1]), "z370")
 put("kkNKnP", f2(_kk["wide key | Knossos | without length"]["p"]), "z370")
 # Numbers added after the recount without HT 88 count as unmoved only if they come from results that no Linear A document can change
-_new = sorted(set(M) - set(_pw["names"])) if "names" in _pw else []; assert all(SRC[k] in ("z364", "z366", "z366_shifts", "z367", "z368", "z369", "z370", "few_anchors_lb", "artifact_updates/HT88_paper") for k in _new), ("run the HT 88 recount again", _new); put("ppTotal", len(M) + 1 if "names" in _pw else _pw["numbers_in_paper"], "artifact_updates/HT88_paper")
+_new = sorted(set(M) - set(_pw["names"])) if "names" in _pw else []; assert all(SRC[k] in ("z364", "z366", "z366_shifts", "z367", "z368", "z369", "z370", "few_anchors_lb", "section32_check", "artifact_updates/HT88_paper") for k in _new), ("run the HT 88 recount again", _new); put("ppTotal", len(M) + 1 if "names" in _pw else _pw["numbers_in_paper"], "artifact_updates/HT88_paper")
 out = "% Written by paper/make_numbers.py from the data files. Do not edit by hand.\n" + "".join(f"\\newcommand{{\\{k}}}{{{v}}}% {SRC[k]}\n" for k, v in M.items())
 p = ROOT + "/paper/numbers.tex"
 if "--check" in sys.argv:

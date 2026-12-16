@@ -1,6 +1,6 @@
 """Checks paper/paper.tex against the data files. (1) numbers.tex is what make_numbers.py writes now; (2) every macro
 the text uses exists and every number typed directly into the text is on the list below with its source; (3) the
-statements made in words (names, verdicts, 'no shuffle reaches', 'six of six') agree with the data."""
+statements made in words (names, verdicts, 'no shuffle reaches', 'gain on the wide key only') agree with the data."""
 import json, os, re, subprocess, sys
 P = os.path.dirname(os.path.abspath(__file__)); ROOT = os.environ.get("ATLAS_ROOT") or os.path.dirname(P)
 J = lambda f: json.load(open(ROOT + "/data/" + f + ".json"))
@@ -59,7 +59,8 @@ ent = [tk[k][0] for k in range(i, j) if tk[k][1] == "word" and tk[k][0] != "KI-R
 checks["HT 88: six names with 1 each, KU-RO 6"] = len(ent) == 6 and tk[j + 1][0] == "6"
 E = J("evidence")["ledger"]; checks["KU-PA3-NU is a person at 80%+"] = E["KU-PA₃-NU"]["label"] == "person" and E["KU-PA₃-NU"]["label_p"] >= .8
 pp = list(J("z338_result")["hands_shuffled"].values()) + list(J("z339_result")["findspot"].values()); checks["no shuffle reaches the hand and findspot gains"] = len(pp) == 4 and all(v["reach"] == 0 for v in pp) and J("z339_result")["draws"] == 10000
-checks["six of six thinnings"] = all(J(f"z338_thin{k}")["class_accuracy"]["joint"] > J(f"z338_thin{k}")["class_accuracy"]["slot only"] for k in range(1, 7))
+_s3 = J("section32_check"); checks["thinned archives: verdict word follows from the intervals"] = ("THINNED-GAIN-HOLDS" in T) == all(v["gain_95"][0] > 0 for v in _s3["A"].values())
+_sk = {k: v["against"][v["best_single"]]["balanced_95"][0] > 0 for k, v in _s3["B"].items()}; checks["channels of evidence: gain on the wide key only"] = ("CHANNEL-GAIN-WIDE-KEY-ONLY" in T) == (_sk["wide key"] and not _sk["hand-made key"]) and round(_s3["B"]["wide key"]["words"]) == J("channel_ablation")["linear_b_5fold"]["words"]
 checks["30% hidden in the meaning search"] = J("z341_result")["settings"]["HIDE"] == "0.3"
 checks["finds only on offering objects"] = all("offering" in str(r["value"]) for r in J("evidence")["rows"] if r["factor"] == "findspot")
 a = J("fg_anchor_la_nolen"); checks["Linear A has one place anchor"] = a["anchors"]["place"] == 1 and "administrative documents have one." in T
