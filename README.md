@@ -100,6 +100,7 @@ on its first run pyaegean fetches its copy of the Linear B corpus (DAMOS, 3 MB) 
 
 ```
 bash paper/rebuild_paper.sh              # numbers, tables, figures, PDF and check from the committed data files: about a minute
+python paper/check_paper.py --reviewed   # after an edit of the text: accept the new or changed numbers it lists, once they are read against the data
 python analysis/ledger_dependents.py DIR # rerun in DIR every result that is computed on the word ledger (about 1.5 hours)
 python analysis/key_order.py             # for each registered test: was its rule committed before its result?
 ```

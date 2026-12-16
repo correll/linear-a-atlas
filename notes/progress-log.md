@@ -1327,3 +1327,4 @@
 - 16 Dec: wording pass over paper.tex (abstract nouns that act), 26 sentences; no number changed; 70 of 70 checks.
 - 16 Dec: the paper and the tool tested in a fresh clone; one missing folder (data/_scratch) fixed, README completed.
 - 16 Dec: the add-artifact tool tested on 36 faulty records; crashes and misreadings fixed, sign numbers (AB81) accepted.
+- 16 Dec: the paper's number check tested with planted errors; gaps closed (small numbers, number words, exchanged macros); 76 checks.

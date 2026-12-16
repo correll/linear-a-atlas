@@ -96,7 +96,24 @@ _nk = J("z362_result"); checks["number of known kinds needed: twenty, as the tex
 _z1 = J("z331_result")["arms"]; _pl = "log loss, pooled classes, words with two or more clues"; checks["combining the clues of a word: no gain on pooled classes, strongest clue alone above the line with other rates"] = ("COMBINATION-POOLED-OPEN" in T) == all(a[_pl]["ci95"][0] < 0 < a[_pl]["ci95"][1] for a in _z1.values()) and _z1["cross-fitted"]["strongest_clue_at_80"]["right"] >= .8 > _z1["stored"]["strongest_clue_at_80"]["right"]
 checks["no Linear A person at 80% by the strongest clue alone"] = ("NO-PERSON-BY-ONE-CLUE" in T) == (J("strongest_clue")["linear_a"]["by_label"].get("person", 0) == 0) and J("strongest_clue")["linear_a"]["at_80_all_clues"] == sum(x["label_p"] >= .8 for x in J("evidence")["ledger"].values())
 _q = J("clue_mix"); checks["share right for Linear A's mix of clues: interval contains the line, combinations as in the whole-ledger check"] = ("CLUE-MIX-OPEN" in T) == (_q["arms"]["stored"]["mix"]["ci95"][0] < .8 < _q["arms"]["stored"]["mix"]["ci95"][1]) and all(abs(x["right"] - J("z331_result")["arms"]["stored"]["by_clues"][f]["right"]) < .001 for f, x in _q["arms"]["stored"]["by_clues"].items() if "name match" not in f and x["key_words"])
+# numbers written as words, or typed as digits up to 12, whose value comes from the data
+_g8 = next((g for g in _kw["groups"] if g["run"] == "LATER"), None)
+_lt = J("z316_all_targets")["list_transfer"]; _ut = J("z325b_result")["linear_a_mix"]["transfer"]; checks["list and usage rates carry 'within three points'"] = T.count("within three points") == 2 and max(abs(v["gap"]) for v in _lt.values()) < .035 and max(abs(v["stated"] - v["observed"]) for v in _ut.values()) < .035
+_tj = {k: v for k, v in J("z201_tempered_logscore").items() if isinstance(v, dict) and isinstance(v.get("rho"), list)}; checks["tempered join ahead of the mean 'at two of three archives'"] = len(_tj) == 3 and sum(v["rho"][1] > v["mean"][1] for v in _tj.values()) == 2 and all(v["rho"][1] > v["sum"][1] for v in _tj.values())
+_wr = J("z331_result")["arms"]["stored"]["wrong_at_80"]; _w5 = {}; [_w5.__setitem__(k.split(" ")[0], _w5.get(k.split(" ")[0], 0) + v) for k, v in _wr.items()]; checks["five words make up most wrong labels: so much (two forms), debt, new, old"] = set(sorted(_w5, key=lambda w: -_w5[w])[:5]) == {"to-so", "to-sa", "o-pe-ro", "ne-wo", "pa-ra-jo"}
+checks["ten secure commodity signs"] = J("z165_shrinkage")["linear_a"]["n_goods"] == 10 and "\\robBest{} of 10 signs" in T
+checks["known persons left out: 'all but one of them below 80%'"] = _g8 is not None and sum(v[1][1] >= .8 for v in _g8["lost"].values()) == 1
+# every number typed as digits or as a word, and every number macro, was read in its place once, with the words around it (paper/reviewed_numbers.json);
+# a new or changed one is listed here until it is read and accepted with: python paper/check_paper.py --reviewed
+_W = "two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty hundred half third quarter twice none neither both".split()
+_gen = open(P + "/section_replay.tex").read() if os.path.exists(P + "/section_replay.tex") else ""; assert _gen in body   # written by a script from the data on every build
+_rt = re.sub(r"(?<!\\)%.*", "", body.replace(_gen, " ") if _gen else body); _rt = re.sub(r"\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}", "", _rt, flags=re.S); _rt = re.sub(r"\s+", " ", re.sub(r"\\(ref|label|cite|input|includegraphics|url)(\[[^\]]*\])?\{[^}]*\}", "@", _rt))
+seen_now = sorted({_rt[max(0, m.start() - 30):m.start()] + "[" + m[0] + "]" + _rt[m.end():m.end() + 20] for m in re.finditer(r"(?<![\w.{\\,])\d[\d,]*(?:\.\d+)?(?![\w}])|\b(?:" + "|".join(_W) + r")\b", _rt, re.I)} | {_rt[max(0, m.start() - 30):m.start()] + "[" + m[0] + "]" + _rt[m.end():m.end() + 20] for m in re.finditer(r"\\([A-Za-z]+)", _rt) if m[1] in macros})
+if "--reviewed" in sys.argv: json.dump(seen_now, open(P + "/reviewed_numbers.json", "w"), indent=0, ensure_ascii=False)
+_old = json.load(open(P + "/reviewed_numbers.json")) if os.path.exists(P + "/reviewed_numbers.json") else []; new_numbers = sorted(set(seen_now) - set(_old)) + ["gone: " + x for x in sorted(set(_old) - set(seen_now))]
+checks["every number, number word and number macro was read in its place"] = not new_numbers
 bad = [k for k, v in checks.items() if not v]
 print(f"{len(checks) - len(bad)} of {len(checks)} checks agree" + ("; mismatches: " + ", ".join(bad) if bad else ""))
 if typed: print("typed numbers without a source:", typed)
+if new_numbers: print(f"{len(new_numbers)} places where a number, number word or number macro is new, changed or gone; read them against the data, then run with --reviewed:"); [print("   ", x) for x in new_numbers[:40]]
 if unused: print(f"note: {len(unused)} numbers written but not used in the text:", ", ".join(unused))
