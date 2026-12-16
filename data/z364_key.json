@@ -1,0 +1,18 @@
+{
+ "test": "Z364",
+ "date": "2026-12-16",
+ "question": "Do the hand and the findspot still tell what a Linear B tablet records when the signs are read by a stronger reader than the ordered rule of Section 3.1?",
+ "why": "Recomputing Section 3.1 from the records showed that the ordered rule ignores many signs (EQU, CROC, ZE, *189, signs with a broken edge such as LANA[ or VIR[) and reads one class per tablet. A weak reading of the signs could leave more for the hand and the findspot to add.",
+ "known_before": "The recovery rates of the ordered rule (81.9/85.3, 70.2/79.7, 81.6/90.3, 65.4/85.9) were recomputed and the list of ignored signs was seen. No run of the stronger reader was made.",
+ "tablets": "The same as in Section 3.1: Knossos and Pylos documents of DAMOS with a series kind and a sign group or word; per clue those with a recorded findspot or an attributed hand.",
+ "reader": "Naive Bayes. Features present on the tablet: every commodity or measure sign (brackets removed, the part before '+', ':' or ';'); longest run of entries with the number 1 (0-2, 3 or more); number of numerals (0, 1, 2-4, 5 or more); number of words (0-1, 2-4, 5 or more); starts with a word or not. No word and no series letter is used. Prior = share of each kind among the other tablets of the set; P(feature | kind) with 0.5 added to each count; each tablet left out of all counts.",
+ "with_clue": "One factor more: log of ((n_uk + p_k) / (n_u + 1)) - log p_k, where n_uk counts the other tablets of kind k of the same hand or findspot and p_k is the prior share.",
+ "measure": "Tablets right with the clue minus right without, in points; 95% interval from 10,000 resamples of whole hands or findspots, each tablet predicted once; 1,000 shuffles of the hand or findspot among the tablets of the set.",
+ "rule": "A clue HOLDS at a site if the lower end of the interval is above zero and no shuffle reaches the gain. If the stronger reader is not better than the ordered rule on a set, that set says nothing about the question and is reported as NO STRONGER READER.",
+ "predictions": {
+  "P1": "The reader recovers more than the ordered rule on all four sets.",
+  "P2": "The hand holds at both sites, with a gain smaller than the printed one (8.7 and 20.5 points).",
+  "P3": "The findspot holds at Knossos and does not hold at Pylos."
+ },
+ "use": "If the hand or the Knossos findspot does not hold, Section 3.1 says so and its heading changes."
+}
