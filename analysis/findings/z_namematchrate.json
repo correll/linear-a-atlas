@@ -1,0 +1,468 @@
+[
+ {
+  "id": "flatprior",
+  "area": "Method",
+  "status": "open",
+  "added": "2026-12-15",
+  "title": "Linear B does not decide between a flat prior and its own class mix; the Linear A ledger depends on it in part",
+  "claim": "The ledger multiplies clue rates over a flat prior, although a rate measured on Linear B already contains the class mix there. A form that divides the mix out is neither better nor worse on Linear B words with two or three clues. With it 107 of the 128 Linear A words at 80% stay there, and 28 persons become names without a decision between person and place. The assumed anchor rate matters little between 0.80 and 0.95; below 0.80 the 16 words that rest on an anchor alone would leave the set together.",
+  "numbers": [
+   {
+    "label": "Log loss on 728 Linear B cases with two or three clues (90 words)",
+    "observed": "flat 0.792, class mix 0.795",
+    "control": "95% interval of the difference -0.08 to 0.07, words resampled",
+    "kind": "control"
+   },
+   {
+    "label": "Linear A words at 80% with the class-mix form",
+    "observed": "108 (21 lost, 1 gained, 28 persons become names)",
+    "control": "128 with the flat form",
+    "kind": "control"
+   },
+   {
+    "label": "Linear A words at 80% with other assumed rates",
+    "observed": "127 (anchors 0.80 or 0.85), 128 (0.95), 124 (every assumed rate lowered by 0.10)",
+    "control": "128 with the stored rates",
+    "kind": "control"
+   }
+  ],
+  "data": [
+   "data/z328_key.json",
+   "data/z328_result.json",
+   "data/z328b_result.json"
+  ],
+  "caveat": "Linear A's own class mix is unknown. The 223 added cases with a list vote and a unit list but no usage vote contain no transaction words among the targets; the 505 cases with a usage vote contain every class and give the same verdict.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Prior correction when pooling calibrated classifiers is textbook material.",
+   "ours": "Tested for the clues of the Linear A ledger."
+  },
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "ratesampling",
+  "area": "Method",
+  "status": "holds",
+  "added": "2026-12-15",
+  "title": "Most words of the Linear A ledger keep their class when the sampling error of the clue rates is carried through",
+  "claim": "The rates of the clues are measured on 9 to 208 distinct words, and one rate serves many Linear A words at once. With every measured rate drawn from a Beta distribution of that size, 101 of the 128 words at 80% keep their class at 80% or better in at least 95% of the draws. The number of words at 80% ranges from 112 to 178. The words that do not hold mostly rest on one clue whose rate lies at the threshold (11 on the rate of the people count, 0.80).",
+  "numbers": [
+   {
+    "label": "Words at 80% that hold in 95% of the draws",
+    "observed": "101 of 128 (72 of the 99 that use a measured rate)",
+    "control": "69 with half the number of words behind each rate (97 hold in 90% of the draws)",
+    "kind": "control"
+   },
+   {
+    "label": "Word types at 80% over 20,000 draws",
+    "observed": "median 128, 95% range 112 to 178",
+    "control": "110 to 219 with half the words",
+    "kind": "descriptive"
+   }
+  ],
+  "data": [
+   "data/z327_key.json",
+   "data/z327_result.json"
+  ],
+  "caveat": "Covers the sampling of words within the Linear B archives, not the step from Linear B to Linear A; rates fixed by assumption stay fixed.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Standard propagation of uncertainty.",
+   "ours": "Applied to the clue rates of the Linear A ledger."
+  },
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "wholeledger",
+  "area": "Method",
+  "status": "against",
+  "added": "2026-12-15",
+  "title": "Run on Linear B at Linear A's size, the word ledger is overconfident: labels stated at 80% or better are right 77% of the time",
+  "claim": "Every clue and most pairs of clues had been checked one at a time. Here the complete ledger was computed for Linear B cut to Linear A's number of running words, with about 42 known words, by the same program; the known persons are right only as often as a spelling match with Knossos is (finding namematchrate). Labels stated at 80% or better (0.87 on average) are right in 0.77 of the cases, below the 0.80 fixed in advance; with all rates measured on other words, 0.75 against 0.91 stated. Labels 'person' do better (0.82) than the pooled label 'name' (0.76). The labels are far better than chance (0.43). Combining the clues beats the strongest clue of each word with the ledger's rates, but not with rates from other words. One exponent that tones down the product, fitted on other words, brings the share right to 0.83 with the ledger's rates without lowering the log loss, and to 0.76 with rates from other words, so it is not applied. If it were, 115 of the 128 Linear A words would stay at 80%; the 13 that fall are all labelled 'name'. Pulling rates that rest on few words towards chance also fails (0.75 right, 0.89 stated).",
+  "numbers": [
+   {
+    "label": "Labels at 80% or better, right",
+    "observed": "0.77 of 1,067 cases, 80 words (95% interval 0.64 to 0.89)",
+    "control": "0.87 stated; 0.43 with classes shuffled (p 0.0001)",
+    "kind": "permutation"
+   },
+   {
+    "label": "The same with rates measured on the other half of the words",
+    "observed": "0.75 of 827 cases, 75 words (0.62 to 0.87)",
+    "control": "0.91 stated",
+    "kind": "control"
+   },
+   {
+    "label": "Log loss of five classes, all clues against the strongest clue, 98 words",
+    "observed": "1.39 against 1.51 (difference -0.23 to -0.03)",
+    "control": "with rates from other words 1.41 against 1.45 (-0.15 to 0.06)",
+    "kind": "control"
+   },
+   {
+    "label": "After one exponent fitted on other words (40 divisions in three parts)",
+    "observed": "stored rates 0.83 right, 0.88 stated; rates from other words 0.76 right, 0.90 stated",
+    "control": "with rates from other words and no exponent 0.71 right",
+    "kind": "control"
+   }
+  ],
+  "data": [
+   "data/z331_key.json",
+   "data/z331_result.json",
+   "data/evidence.json",
+   "data/z332_key.json",
+   "data/z332_result.json",
+   "data/z332_la.json",
+   "data/z333_key.json",
+   "data/z333_result.json"
+  ],
+  "caveat": "The key holds mostly frequent words, most Linear A words occur once; clues with a fixed rate are not part of the check; five words make up 66% of the wrong cases.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "That products of dependent clues are overconfident is well known in statistics.",
+   "ours": "Measured for this ledger on a script with known answers."
+  },
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "gateinledger",
+  "area": "Method",
+  "status": "open",
+  "added": "2026-12-15",
+  "title": "Inside the whole ledger two clues earn their place singly, three only as a group",
+  "claim": "The paper admits a clue only if hidden answers are recovered better with it. Tested inside the whole ledger on Linear B cut to Linear A's size, the usage clue and the list clue pass. Runs of unit entries, the entry slot and counts of people do not pass when each is taken out alone; taken out together they pass, with a gain that is clear for the ledger's rates and not shown for rates from other words. They stay in the ledger as a block. Without them 65 Linear A words would stand at 80% instead of 128, 15 of them on measured clues alone.",
+  "numbers": [
+   {
+    "label": "Log loss with minus without the usage clue; the list clue",
+    "observed": "-0.13 (95% interval -0.21 to -0.05); -0.30 (-0.56 to -0.02)",
+    "control": "0 = no gain",
+    "kind": "control"
+   },
+   {
+    "label": "Unit list; entry slot; people count, singly",
+    "observed": "-0.53 (-1.02 to -0.04; +0.09 with rates from other words, so it does not pass); -0.08 (-0.31 to 0.14); -0.13 (-0.50 to 0.28)",
+    "control": "0 = no gain",
+    "kind": "control"
+   },
+   {
+    "label": "The three as a block, 75 words",
+    "observed": "-0.37 (-0.66 to -0.07)",
+    "control": "rates from other words -0.16 (-0.48 to 0.17)",
+    "kind": "control"
+   }
+  ],
+  "data": [
+   "data/z335_key.json",
+   "data/z335_result.json",
+   "data/z336_key.json",
+   "data/z336_result.json",
+   "data/z336_la.json"
+  ],
+  "caveat": "The block test was registered after the single results were known. All cuts use the same 231 key words.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Group selection of correlated features is standard.",
+   "ours": "Applied to the clues of the Linear A ledger."
+  },
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "ledgerorder",
+  "area": "Method",
+  "status": "holds",
+  "added": "2026-12-15",
+  "title": "The word ledger can be used as an order of words, though not by its stated probabilities",
+  "claim": "On Linear B cut to Linear A's size, a hidden word with a right label is shown with a higher probability than one with a wrong label in 0.70 of such pairs (0.65 with the classes shuffled), and in 0.67 (0.61) with rates from other words. From the best quarter of the order to the last, 0.65, 0.52, 0.32 and 0.23 of the labels are right. Inside the group at 80% or better the order is not shown with the ledger's rates, and the strongest clue alone orders the words as well as the product of all clues.",
+  "numbers": [
+   {
+    "label": "Right label above wrong label, ledger's rates",
+    "observed": "0.70 (95% interval 0.66 to 0.74), 226 words",
+    "control": "classes shuffled 0.65, p 0.013",
+    "kind": "permutation"
+   },
+   {
+    "label": "Same, rates from other words",
+    "observed": "0.67 (0.62 to 0.72)",
+    "control": "classes shuffled 0.61, p 0.012",
+    "kind": "permutation"
+   },
+   {
+    "label": "Inside the 80% group",
+    "observed": "0.60 (0.47 to 0.74)",
+    "control": "0.5 = no order",
+    "kind": "control"
+   },
+   {
+    "label": "Order by the strongest clue alone",
+    "observed": "0.70",
+    "control": "product of all clues 0.70",
+    "kind": "control"
+   }
+  ],
+  "data": [
+   "data/z337_key.json",
+   "data/z337_result.json"
+  ],
+  "caveat": "Fresh cuts, but the same 231 key words as the other tests of the ledger.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Discrimination and calibration are separate properties of a probability forecast; standard.",
+   "ours": "Known-answer test for the Linear A word ledger."
+  },
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "ratetransfer",
+  "area": "Method",
+  "status": "open",
+  "added": "2026-12-15",
+  "title": "Do the ledger's layout clues keep their rates from one Linear B archive to the other? The list and usage clues do, the unit list does not, the entry slot lies between",
+  "claim": "Most rows of the Linear A ledger come from clues of layout whose rates are measured on Linear B, Knossos and Pylos pooled. Measured at one archive and applied at the other, with words of every class of the key as targets, the list clue's rates hold within three points both ways (Z316 rerun) and so do the usage clue's (Z325, registered before running), and within four points with the same number of words per class drawn at both sites; the usage clue's strongest bin is less even (right 0.62 at Knossos, 0.76 at Pylos). The entry-slot rate differs by 14 points, undecided by the registered rule; the unit-list rate differs by 22 points and fails. The ledger hardly depends on that difference: with either archive's unit-list rates in place of the pooled ones no word falls below 80%.",
+  "numbers": [
+   {
+    "label": "List clue: rate stated from the other archive against share right",
+    "observed": "Knossos rates at Pylos: stated 0.63, right 0.66 (562 votes); Pylos rates at Knossos: stated 0.65, right 0.62 (276 votes)",
+    "control": "Pass line: gap of 0.10 or less in both directions; 42 known words as neighbours, 30 draws, strength bins with 30+ votes at the source archive"
+   },
+   {
+    "label": "Unit-list clue: a word in a run of three or more entries of 1 each is a person or a title",
+    "observed": "Knossos 0.57 of 23 key words, Pylos 0.79 of 19",
+    "control": "Fail line: gap above 0.20. About twenty words an archive, so the gap itself is uncertain"
+   },
+   {
+    "label": "Entry-slot clue: a word whose longest list has six or more entries is a person, title or place",
+    "observed": "Knossos 0.73 of 15 key words, Pylos 0.87 of 39",
+    "control": "Between the pass line (0.10) and the fail line (0.20); Knossos has the minimum number of words allowed"
+   },
+   {
+    "label": "Ledger rebuilt with one archive's unit-list rates (fine and class-level) in place of the pooled ones",
+    "observed": "128 word types at 80% or better with Knossos rates, 129 with Pylos rates (128 with pooled); none falls below 80%; largest change of a shown probability 0.18; no label changes among words at 80%",
+    "control": "A baseline pass in the scratch copy reproduced the stored ledger exactly",
+    "kind": "control"
+   },
+   {
+    "label": "Usage clue: rate stated from the other archive against share right",
+    "observed": "Knossos rates at Pylos: stated 0.35, right 0.32 (2,130 cases); Pylos rates at Knossos: stated 0.38, right 0.40 (1,770 cases)",
+    "verdict": "TRANSFERS by the registered rule (data/z322_result.json, linear_a_mix)"
+   },
+   {
+    "label": "Usage clue, same class mix at both sites",
+    "observed": "Knossos rates at Pylos: stated 0.35, right 0.32 (1,620 cases); Pylos rates at Knossos: stated 0.37, right 0.40 (1,770 cases)",
+    "verdict": "TRANSFERS by the registered rule (data/z322_result.json, same_mix)"
+   }
+  ],
+  "publication": {
+   "status": "unpublished",
+   "prior": "Raised by an independent cold read of the paper draft: layout clues at Linear B rates in a paper that shows layout tables do not transfer.",
+   "ours": "Transfer of clue rates between two deciphered archives, measured clue by clue, with the ledger's sensitivity to the difference."
+  },
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "peoplecountpairs",
+  "area": "Method",
+  "status": "correction",
+  "added": "2026-12-15",
+  "title": "A people count and a list vote together are overstated; the Linear A ledger uses the stronger of the two only",
+  "claim": "A word counted with two or more people names a group, an office or a place. Combined with the entry slot this clue is calibrated on Linear B; combined with a list vote it states 0.97 and is right 0.74 of the time. The eight Linear A words that had both (and no unit list) now carry the stronger clue only. Five of the eight stand at 0.80, the threshold itself, and one just below it. Together with the usage clue it is calibrated. Its rate on words with no other clue of layout cannot be measured: Linear B has six such words, four of them persons, titles or places.",
+  "numbers": [
+   {
+    "label": "People count with entry slot, cases stated at 0.8 or better",
+    "observed": "right 0.94, stated 0.93 (12 words)",
+    "control": "key classes shuffled 0.62 (p 0.04)",
+    "kind": "permutation"
+   },
+   {
+    "label": "People count with list vote, cases stated at 0.8 or better",
+    "observed": "right 0.74, stated 0.97 (17 words; 95% interval 0.50 to 0.94)",
+    "control": "key classes shuffled 0.63 (p 0.16); pass line 0.75",
+    "kind": "permutation"
+   },
+   {
+    "label": "People count with unit list",
+    "observed": "4 words",
+    "control": "10 needed",
+    "kind": "descriptive"
+   },
+   {
+    "label": "People count with usage and other clues, cases stated at 0.8 or better",
+    "observed": "right 0.81, stated 0.85 (25 words)",
+    "control": "key classes shuffled 0.62 (p 0.03)",
+    "kind": "permutation"
+   },
+   {
+    "label": "People count on words with no other clue of layout",
+    "observed": "4 of 6 words are persons, titles or places",
+    "control": "10 words needed",
+    "kind": "descriptive"
+   }
+  ],
+  "data": [
+   "data/z329_key.json",
+   "data/z329_result.json",
+   "data/evidence.json",
+   "data/z330_key.json",
+   "data/z330_result.json"
+  ],
+  "caveat": "The people-count rate was measured on 25 key words, the same ones that form the combinations.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Standard check of combined classifiers.",
+   "ours": "Applied to the clues of the Linear A ledger."
+  },
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "allclasstargets",
+  "area": "Method",
+  "status": "correction",
+  "added": "2026-12-15",
+  "title": "A clue's rate has to be measured on words of every class: the list and usage clues of the ledger had been stated too high",
+  "claim": "An unread Linear A word that stands in a list or recurs in use can belong to any class, also to one the clue cannot name. The Linear B tests that set the rates of the list clue and the usage clue had left such words out (transaction and function words for the list clue; titles, goods words and qualifiers for the usage clue). With them among the tested words the list clue's rates fall by 0.04 on average over the ledger's rows and the usage clue's by 0.18. The ledger carries rates measured on words of every class and, since finding namematchrate, with known persons as uncertain as Linear A's. Combinations of clues are calibrated on words of every class.",
+  "numbers": [
+   {
+    "label": "List clue, mean rate over 156 ledger rows",
+    "observed": "0.54 with every class among the targets",
+    "control": "0.58 without transaction and function words",
+    "kind": "control"
+   },
+   {
+    "label": "Usage clue, rate per bin of ensemble votes (weakest to strongest)",
+    "observed": "0.18, 0.25, 0.43, 0.79",
+    "control": "0.30, 0.42, 0.67, 0.91 without titles, goods words and qualifiers",
+    "kind": "control"
+   },
+   {
+    "label": "Usage with unit list, cases stated at 0.8 or better",
+    "observed": "right 0.79, stated 0.87 (92 cases, 15 words)",
+    "control": "labels shuffled 0.27 (p 0.0001)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Usage with list and unit list",
+    "observed": "right 0.95, stated 0.95 (114 cases, 24 words)",
+    "control": "labels shuffled 0.27 (p 0.0001)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Word types of the Linear A ledger at 80% or better",
+    "observed": "149 (before finding namematchrate)",
+    "control": "156 with the former rates",
+    "kind": "descriptive"
+   }
+  ],
+  "data": [
+   "data/z320_key.json",
+   "data/z320_result.json",
+   "data/z321_key.json",
+   "data/z321_result.json",
+   "data/z322_key.json",
+   "data/z322_result.json",
+   "data/z324_key.json",
+   "data/z324_result.json",
+   "data/z325_key.json",
+   "data/z325_result.json",
+   "data/z325b_result.json"
+  ],
+  "caveat": "The share of each class among unread Linear A words is unknown; the added classes enter in their proportion in the Linear B key.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Standard practice in calibration: test on the population the score is applied to.",
+   "ours": "Applied clue by clue to the Linear A ledger."
+  },
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "addtabletledger",
+  "area": "Method",
+  "status": "open",
+  "added": "2026-12-15",
+  "title": "Adding a tablet on Linear B: a gain for the words on it is not shown, nor for words on other tablets",
+  "claim": "The step 'add one tablet' was repeated 2,000 times with the word ledger on Linear B cut to Linear A's size, with known persons as uncertain as Linear A's. For words on the added tablet the log probability of the true class changes by +0.04 per word with the ledger's rates, with a 95% interval that starts at zero, so the rule fixed in advance leaves it undecided; with rates from other words +0.03, also undecided. What gain there is comes from tablets that bring a list or counting clue (+0.27; breakdown made after the run). 81% of the labels that come newly to 80% are right. Words elsewhere move only because the usage vote is refitted, and no gain is shown for them.",
+  "numbers": [
+   {
+    "label": "Words on the added tablet, change in log probability of the true class",
+    "observed": "+0.039 (95% interval 0.000 to 0.080)",
+    "control": "with rates from other words +0.027 (-0.015 to 0.072)",
+    "kind": "control"
+   },
+   {
+    "label": "Words elsewhere",
+    "observed": "-0.002 (-0.015 to 0.012)",
+    "control": "0 = no change",
+    "kind": "control"
+   },
+   {
+    "label": "Labels newly at 80%, right",
+    "observed": "on the tablet 0.81 of 81; elsewhere 0.75 of 57",
+    "control": "classes shuffled 0.46 and 0.47 (p 0.0002 and 0.018)",
+    "kind": "permutation"
+   }
+  ],
+  "data": [
+   "data/z334_key.json",
+   "data/z334_result.json",
+   "data/z334_moves.json"
+  ],
+  "caveat": "The breakdown by clue was made after the run. The known words stay the same in each step, so a word elsewhere cannot gain a new known neighbour.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "None known for an undeciphered script.",
+   "ours": "Known-answer test of the update step."
+  },
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "namematchrate",
+  "area": "Method",
+  "status": "correction",
+  "added": "2026-12-15",
+  "title": "A Linear A word spelled like one at Knossos is a person about half the time; the ledger had assumed 0.90",
+  "claim": "All 31 known persons of the Linear A ledger are words that match a word at Knossos in spelling. Against made-up vocabularies with Linear A's sign sequences about half of the looser matches are chance, so such a match marks a person at a rate of 0.53, and at no more than 0.84 if every genuine partner were a person. The ledger now uses the measured rates, and the rates of the list and usage clues are measured on Linear B with known persons that are wrong as often. 128 word types stand at 80% or better in place of 149; the 20 words that rested on a name match alone leave, and RE-ZA falls just below the line.",
+  "numbers": [
+   {
+    "label": "Looser matches of Linear A words with Knossos",
+    "observed": "18",
+    "control": "8.9 by chance (p 0.003, 10,000 made-up vocabularies)",
+    "kind": "phonotactic null"
+   },
+   {
+    "label": "Words spelled exactly alike, places left out",
+    "observed": "4, rate 0.62 (0.27 to 0.79)",
+    "control": "1.4 by chance",
+    "kind": "phonotactic null"
+   },
+   {
+    "label": "Exact matches with places at Knossos",
+    "observed": "3",
+    "control": "0.03 by chance",
+    "kind": "phonotactic null"
+   },
+   {
+    "label": "Rate of a list vote outside unit lists (one vote; three or more)",
+    "observed": "0.42; 0.66 with uncertain known words",
+    "control": "0.47; 0.80 with known words that are all right",
+    "kind": "control"
+   },
+   {
+    "label": "Name match with a run of unit entries, Linear B",
+    "observed": "right 0.89, stated 0.85 (38 words)",
+    "control": "pass line 0.80",
+    "kind": "control"
+   }
+  ],
+  "data": [
+   "data/z351_key.json",
+   "data/z351_result.json",
+   "data/z352_key.json",
+   "data/z352_list_part.json",
+   "data/z352_usage.json",
+   "data/z331_result.json"
+  ],
+  "caveat": "The share of persons among Knossos key words may be too high, since the key takes many persons from their place on the tablet. A low rate does not say that a word is not a name, only that the spelling alone does not show it.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Shared names between the two scripts are long known; chance matches have been discussed for single pairs.",
+   "ours": "The rate measured against a phonotactic null and carried through the ledger."
+  }
+ }
+]
