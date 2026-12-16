@@ -1,0 +1,138 @@
+{
+ "test": "Z364",
+ "kinds": [
+  "aromatics",
+  "cloth",
+  "grain and land",
+  "livestock",
+  "metal",
+  "offerings",
+  "oil, figs, rations",
+  "other",
+  "people",
+  "vessels"
+ ],
+ "sets": {
+  "findspot PY": {
+   "tablets": 897,
+   "units": 104,
+   "ordered_rule": 0.819,
+   "signs": 0.8361,
+   "with_clue": 0.835,
+   "gain": -0.0011,
+   "gain_95": [
+    -0.0225,
+    0.0218
+   ],
+   "shuffles": 1000,
+   "shuffles_that_reach": 692,
+   "largest_net_gain": [
+    [
+     "Room 6, SE sector",
+     4
+    ],
+    [
+     "Room 6, SW sector",
+     3
+    ],
+    [
+     "Room 23",
+     1
+    ]
+   ],
+   "verdict": "DOES NOT HOLD"
+  },
+  "findspot KN": {
+   "tablets": 1606,
+   "units": 80,
+   "ordered_rule": 0.702,
+   "signs": 0.7478,
+   "with_clue": 0.8107,
+   "gain": 0.0629,
+   "gain_95": [
+    0.0334,
+    0.1055
+   ],
+   "shuffles": 1000,
+   "shuffles_that_reach": 0,
+   "largest_net_gain": [
+    [
+     "J1",
+     25
+    ],
+    [
+     "E1",
+     17
+    ],
+    [
+     "L",
+     12
+    ]
+   ],
+   "verdict": "HOLDS"
+  },
+  "hand PY": {
+   "tablets": 899,
+   "units": 67,
+   "ordered_rule": 0.816,
+   "signs": 0.8343,
+   "with_clue": 0.8699,
+   "gain": 0.0356,
+   "gain_95": [
+    0.0117,
+    0.0751
+   ],
+   "shuffles": 1000,
+   "shuffles_that_reach": 0,
+   "largest_net_gain": [
+    [
+     "21",
+     9
+    ],
+    [
+     "5",
+     6
+    ],
+    [
+     "13",
+     4
+    ]
+   ],
+   "verdict": "HOLDS"
+  },
+  "hand KN": {
+   "tablets": 2329,
+   "units": 165,
+   "ordered_rule": 0.654,
+   "signs": 0.7093,
+   "with_clue": 0.903,
+   "gain": 0.1936,
+   "gain_95": [
+    0.1426,
+    0.28
+   ],
+   "shuffles": 1000,
+   "shuffles_that_reach": 0,
+   "largest_net_gain": [
+    [
+     "117",
+     60
+    ],
+    [
+     "141",
+     46
+    ],
+    [
+     "124-S",
+     37
+    ]
+   ],
+   "verdict": "HOLDS"
+  }
+ },
+ "predictions": {
+  "P1": true,
+  "P2": true,
+  "P3": true
+ }
+}
