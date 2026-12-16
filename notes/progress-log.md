@@ -1318,3 +1318,4 @@
 - 16 Dec: Z359, hand and findspot improve the document kind and not the word class on Linear B (both fail, predictions hold); Section 4.6, Table 4, abstract and Discussion.
 - 16 Dec: Z360/Z361, the hand and findspot add nothing to the signs when no kind in the archive is known (new Section 4.4); Z359 rerun without key words (Z359b, same verdicts); abstract rewritten and shortened.
 - 16 Dec: Z362, about 20 of 103 tablets of known kind are enough for the hand to help on Linear B (two of three predictions fail); Section 4.4, 5.5, Table 4, abstract.
+- 16 Dec: add_artifact.py accepts a subject known from outside the text, counts it against the number needed (Z362), moves nothing; Section 5.1 and README; HT 88 recount finished (112 of 1,028).

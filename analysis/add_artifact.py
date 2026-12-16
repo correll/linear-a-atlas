@@ -122,8 +122,8 @@ def typed(doc_id):
     for a, k, l in x.pop("tokens"): parts += ["/"] * ((l or 0) - at) + [a]; at = l or 0
     return dict({k: v for k, v in x.items() if v}, text=" ".join(parts), **({"seal": o["seal"]} if o.get("seal") else {}))
 
-FIELDS = {"id": "id", "site": "site", "support": "object", "object": "object", "group": "group", "scribe": "scribe", "findspot": "findspot", "period": "period", "seal": "seal", "text": None, "tokens": None, "object_row": None, "note": None}
-ALIAS = {"hand": "scribe", "date": "period", "dating": "period", "type": "support", "kind": "support", "findplace": "findspot", "room": "findspot", "transcription": "text", "transliteration": "text", "name": "id", "number": "id"}
+FIELDS = {"id": "id", "site": "site", "support": "object", "object": "object", "group": "group", "scribe": "scribe", "findspot": "findspot", "period": "period", "seal": "seal", "subject": None, "text": None, "tokens": None, "object_row": None, "note": None}
+ALIAS = {"hand": "scribe", "date": "period", "dating": "period", "type": "support", "kind": "support", "findplace": "findspot", "room": "findspot", "transcription": "text", "transliteration": "text", "name": "id", "number": "id", "series": "subject", "topic": "subject"}
 def near(v, known): import difflib; m = difflib.get_close_matches(v, sorted(known), 1, .6); return f"; did you mean '{m[0]}'?" if m else "; check the spelling"
 def fields(x):
     """A field or a name of the corpus typed with other capitals or spaces is put right and said aloud; a field the tool does not know is named, not dropped in silence."""
@@ -191,6 +191,9 @@ def check(x):
             if k == "logogram" and a not in signs_of_corpus(): print(f"warning: {x['id']}: '{a}' is not a sign of the corpus; it is read as a goods sign", file=sys.stderr)
     for k in ("scribe", "findspot", "seal"):
         if x.get(k) and x[k] not in {o.get(k) for o in O}: print(f"note: {x['id']}: {k} '{x[k]}' does not occur in the corpus; it counts as a new one{near(x[k], {o.get(k) for o in O if o.get(k)}).replace('; check the spelling', '')}", file=sys.stderr)
+    if x.get("subject"):   # known from outside the text (Section 4.4, Z362): not a clue of the ledger, but counted, since enough of them would bring the hand into play
+        z = json.load(open(ROOT + "/data/z362_result.json")); n = len({o["id"] for o in O if o.get("subject")} | {x["id"]}); same = sorted(o["id"] for o in O if x.get("scribe") and o.get("scribe") == x["scribe"] and o["id"] != x["id"] and o.get("object") == "Tablet")
+        say(("note", f"the subject '{x['subject']}' is kept with the record and moves no probability: no subject is a clue of the ledger. Objects of known subject with this one: {n}; on Linear B about {z['number_needed']} in {z['shape']['tablets']} tablets are needed before the hand helps to tell what the others record. " + (f"Other tablets of {x['scribe']}: {', '.join(same) or 'none'}" if x.get("scribe") else "No hand is given, so it would tell nothing about other tablets")))
     for k, f in (("site", "site"), ("group", "group"), ("support", "object")):
         if x.get(k) and x[k] not in {o.get(f) for o in O}: print(f"warning: {x['id']}: {k} '{x[k]}' does not occur in the corpus{near(x[k], {o.get(f) for o in O if o.get(f)})}", file=sys.stderr)
 
@@ -209,7 +212,7 @@ def object_row(x):
     if x.get("object_row"): return x["object_row"]
     w = [t[0] for t in x["tokens"] if t[1] == "word"]; lg = [t[0] for t in x["tokens"] if t[1] == "logogram"]
     return dict(id=x["id"], site=x["site"], region="Crete", object=x["support"], group=x["group"], period=x["period"], scribe=x["scribe"],
-                findspot=x["findspot"], words=" ".join(w), logograms=" ".join(lg), reading=" ".join(t[0] for t in x["tokens"]), n_signs=str(sum(len(t.split("-")) for t in w)), new=True, **({"seal": x["seal"]} if x.get("seal") else {}))
+                findspot=x["findspot"], words=" ".join(w), logograms=" ".join(lg), reading=" ".join(t[0] for t in x["tokens"]), n_signs=str(sum(len(t.split("-")) for t in w)), new=True, **{k: x[k] for k in ("seal", "subject") if x.get(k)})
 
 def export(doc_id):
     import aegean
