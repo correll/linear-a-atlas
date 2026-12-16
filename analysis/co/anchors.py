@@ -12,6 +12,7 @@ def anchors(extended=True):
         for r in J("proposals_verdicts")["rows"]:
             if r["basis"] == "external" and r["cat"] == "person" and r["source"].startswith("Younger") and r["verdict"] != "not in the corpus":
                 A.setdefault(r["word"], ("person", "Linear B name match (Younger's lexicon)"))
+    for w in (_os.environ.get("KNOWNDROP") or "").split(): A.pop(w, None)   # check runs only (co/z358.py): known words left out; never set in the pipeline
     return A
 if __name__ == "__main__":
     A = anchors(); new = {w for w, (k, s) in A.items() if s.startswith("Linear B name match")}
