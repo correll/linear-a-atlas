@@ -9,7 +9,7 @@ and cannot be combined with --stamp. Results of tests on Linear B that use the l
 the fingerprint of the rates is stored beside that of the ledger, and a change of rates names them as due."""
 import os, sys, json, hashlib, subprocess, time
 ROOT = os.environ.get("ATLAS_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FAST = [("co/voi_anchors.py", [], ["voi_anchors"]), ("co/language_test.py", [], ["language_test"]), ("co/z328.py", ["A"], ["z328_result"]), ("co/z328.py", ["B"], ["z328b_result"]),
+FAST = [("co/voi_anchors.py", [], ["voi_anchors"]), ("co/language_test.py", [], ["language_test"]), ("co/z355.py", [], ["z355_result"]), ("co/z328.py", ["A"], ["z328_result"]), ("co/z328.py", ["B"], ["z328b_result"]),
         ("co/z332_la.py", [], ["z332_la"]), ("co/ledger_sensitivity.py", [], ["layout_clue_sensitivity", "unit_rate_sensitivity", "z314_result"]), ("co/z336_la.py", ["{work}_block"], ["z336_la"]),
         ("net/specialisation.py", [], ["specialisation"])]   # its comparison of names and terms takes the labels of the ledger
 SETTINGS = {"net/specialisation.py": {"DRAWS": "1000"}}

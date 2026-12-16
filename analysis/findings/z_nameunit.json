@@ -1,0 +1,35 @@
+[
+ {
+  "id": "nameunit",
+  "area": "Method",
+  "status": "open",
+  "added": "2026-12-15",
+  "title": "Words spelled like Knossos names do not stand in runs of unit entries more often than other words; the test is too weak to decide",
+  "claim": "The Linear A ledger takes two clues as signs of a person: a spelling that matches a word at Knossos, and a place in a run of entries counted one each. The clues are independent of each other, so on Linear A they should meet on the same words more often than by chance. Of 17 matched words that stand as entries 5 are in such runs, and 4.8 are expected. With so few words the test would find the expected effect in at most 55% of cases, so it supports neither reading.",
+  "numbers": [
+   {
+    "label": "Matched words in runs of unit entries",
+    "observed": "5 of 17",
+    "control": "4.8 with matches shuffled among words of the same length, number of uses and site (p 0.56, 10,000 draws)",
+    "kind": "permutation"
+   },
+   {
+    "label": "Power of the test",
+    "observed": "0.04 to 0.55",
+    "control": "0.80 needed for a negative to count",
+    "kind": "control"
+   }
+  ],
+  "data": [
+   "data/z355_key.json",
+   "data/z355_power.json",
+   "data/z355_result.json"
+  ],
+  "caveat": "That 10 of the 33 name-match words of the ledger stand in unit runs was known before the test was registered; the comparison with other entry words was not. Matches made by an editor outside the spelling rules are left out.",
+  "publication": {
+   "status": "unpublished",
+   "prior": "Agreement between independent sources of labels is a standard check.",
+   "ours": "Applied to two clues of the Linear A ledger."
+  }
+ }
+]

@@ -37,8 +37,8 @@ if "--power" in sys.argv:
             x, e, p, _ = test(Z, U, S, 1000); hit += p < .05; xs.append(x)
         out["settings"][name] = dict(persons_inside=inside, persons_outside=outside, power=round(hit / n, 3), matched_in_runs_mean=round(float(np.mean(xs)), 1))
     json.dump(out, open(ROOT + "/data/z355_power.json", "w"), indent=1); print(json.dumps(out, indent=1)); sys.exit()
-pw = J("z355_power"); assert pw["margins"] == json.loads(json.dumps(margins)), "margins moved since the power run"
+pw = J("z355_power"); same = pw["margins"] == json.loads(json.dumps(margins))   # false only when a document is added or left out (add_artifact.py --paper)
 x, e, p, q = test(M, U, S); k = ~U; x2, e2, p2, q2 = test(M[k], O[k], S[k]); cautious = pw["settings"]["cautious"]["power"]
 v = "AGREES" if p < .05 else "DOES NOT AGREE" if cautious >= .8 else "UNDECIDED"
-R = dict(test="Z355", margins=margins, matched_in_runs=x, expected=round(e, 2), shuffled_95=q, p=round(p, 4), share_matched=round(x / int(M.sum()), 3), share_unmatched=round(float(U[~M].mean()), 3), secondary_followed_by_1_outside_runs=dict(matched=x2, expected=round(e2, 2), shuffled_95=q2, p=round(p2, 4)), power_cautious=cautious, verdict=v, words=sorted(w for w, a, b in zip(P, M, U) if a and b), matched_outside_runs=sorted(w for w, a, b in zip(P, M, U) if a and not b))
+R = dict(test="Z355", margins=margins, matched_in_runs=x, expected=round(e, 2), shuffled_95=q, p=round(p, 4), share_matched=round(x / int(M.sum()), 3), share_unmatched=round(float(U[~M].mean()), 3), secondary_followed_by_1_outside_runs=dict(matched=x2, expected=round(e2, 2), shuffled_95=q2, p=round(p2, 4)), power_cautious=cautious, power_from_these_margins=same, verdict=v, words=sorted(w for w, a, b in zip(P, M, U) if a and b), matched_outside_runs=sorted(w for w, a, b in zip(P, M, U) if a and not b))
 json.dump(R, open(ROOT + "/data/z355_result.json", "w"), indent=1, ensure_ascii=False); print(json.dumps(R, ensure_ascii=False, indent=1))
