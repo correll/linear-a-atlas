@@ -3,7 +3,7 @@ Writes data/z362_result.json. 'dry' checks shapes and prints no outcome."""
 import os, sys, json, itertools
 import numpy as np
 ROOT = os.environ["ATLAS_ROOT"]; DRY = "dry" in sys.argv; args = sys.argv; sys.argv = ["z361", "dry"]
-src = open(ROOT + "/analysis/co/z361.py").read().split("for col, name in ((3")[0]; exec(compile(src, "z361", "exec")); sys.argv = args
+src = open(ROOT + "/analysis/co/z361.py").read().split("for col, name in ((3")[0]; exec(compile(src, "z361", "exec")); sys.argv = args; DRY = "dry" in args
 DR, TU = (300, 60) if not DRY else (2, 2); CS, AS, VS = (1, 5, 25), (1, 3, 10, 30), (0, 1); NS = (0, 5, 10, 20, 40, 60); FR = (.01, .05, .1, .25, .5)
 EM = {s: emission(s) for s in ("PY", "KN")}; TB = {s: table(s, 3) for s in ("PY", "KN")}; BY = {s: [np.where(TB[s][2] == i)[0] for i in range(TB[s][2].max() + 1)] for s in TB}; OTHER = {"PY": "KN", "KN": "PY"}
 def shape(site, g):
