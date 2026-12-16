@@ -1,0 +1,467 @@
+{
+ "note": "made by analysis/key_order.py from the git history",
+ "tests": 59,
+ "key_before_result": 59,
+ "results_before_their_key": [],
+ "keys_edited_after_the_first_result": {
+  "data/z338_key.json": {
+   "amendment_2_before_run": "added"
+  },
+  "data/z352_key.json": {
+   "amendment_3": "added"
+  },
+  "data/z353_key.json": {
+   "amendment_1": "added"
+  }
+ },
+ "results_without_a_key_file": [
+  "answerability",
+  "artifact_text_format",
+  "artifact_updates/HT88",
+  "artifact_updates/HT88_paper",
+  "artifact_updates/IOZa2",
+  "artifact_updates/example_new_words",
+  "channel_ablation",
+  "entry_slot",
+  "evidence",
+  "fg_anchor_la_nolen",
+  "goods_by_hand",
+  "language_test",
+  "layout_clue_sensitivity",
+  "ledger_stamp",
+  "list_calibration",
+  "list_calibration_certain",
+  "lore/factor_map",
+  "objects",
+  "people_counts_handkey",
+  "pu_persons",
+  "pu_persons_clean",
+  "pu_persons_curve",
+  "questions_jackknife",
+  "roles3",
+  "scribe_commodity_faces",
+  "scribe_seal",
+  "specialisation",
+  "u5_weak_nonperson",
+  "u7_htlike_lb",
+  "unit_rate_sensitivity",
+  "voi_anchors",
+  "w2_pu_handkey",
+  "w3_u5_handkey"
+ ],
+ "rows": {
+  "x2": {
+   "keys": [
+    "data/x2_key.json"
+   ],
+   "key_commit": "c80cf6b",
+   "first_result": "2a5948d"
+  },
+  "x2e": {
+   "keys": [
+    "data/x2e_key.json"
+   ],
+   "key_commit": "406f7d1",
+   "first_result": "6e57c46"
+  },
+  "z165": {
+   "keys": [
+    "data/z165_key.json"
+   ],
+   "key_commit": "a6c5f33",
+   "first_result": "767b4a5"
+  },
+  "z167": {
+   "keys": [
+    "data/z167_key.json"
+   ],
+   "key_commit": "05cad95",
+   "first_result": "6108d49"
+  },
+  "z168": {
+   "keys": [
+    "data/z168_key.json"
+   ],
+   "key_commit": "10d03e2",
+   "first_result": "b9e4d74"
+  },
+  "z181": {
+   "keys": [
+    "data/z181_key.json"
+   ],
+   "key_commit": "7f62612",
+   "first_result": "c52305b"
+  },
+  "z182": {
+   "keys": [
+    "data/z182_key.json"
+   ],
+   "key_commit": "1fe7e99",
+   "first_result": "47f367c"
+  },
+  "z197": {
+   "keys": [
+    "data/z197_key.json"
+   ],
+   "key_commit": "3d053bb",
+   "first_result": "d8ab856"
+  },
+  "z199": {
+   "keys": [
+    "data/z199_key.json"
+   ],
+   "key_commit": "bf2080c",
+   "first_result": "28cb225"
+  },
+  "z201": {
+   "keys": [
+    "data/z201_key.json"
+   ],
+   "key_commit": "4b91b28",
+   "first_result": "3e78905"
+  },
+  "z207": {
+   "keys": [
+    "data/z207_key.json"
+   ],
+   "key_commit": "a36b396",
+   "first_result": "875b78a"
+  },
+  "z211": {
+   "keys": [
+    "data/z211_key.json"
+   ],
+   "key_commit": "50ca201",
+   "first_result": "42c8470"
+  },
+  "z214": {
+   "keys": [
+    "data/z214_key.json"
+   ],
+   "key_commit": "30a57cb",
+   "first_result": "d68abb8"
+  },
+  "z233": {
+   "keys": [
+    "data/z233_key.json"
+   ],
+   "key_commit": "aaeebdf",
+   "first_result": "8312a93"
+  },
+  "z234": {
+   "keys": [
+    "data/z234_key.json"
+   ],
+   "key_commit": "bf48d83",
+   "first_result": "d30e5f7"
+  },
+  "z235": {
+   "keys": [
+    "data/z235_key.json"
+   ],
+   "key_commit": "c0342b6",
+   "first_result": "ac0f310"
+  },
+  "z255": {
+   "keys": [
+    "data/z255_key.json"
+   ],
+   "key_commit": "8b3e4c0",
+   "first_result": "89b025d"
+  },
+  "z262": {
+   "keys": [
+    "data/z262_key.json"
+   ],
+   "key_commit": "9582e56",
+   "first_result": "55657d6"
+  },
+  "z309": {
+   "keys": [
+    "data/z309_key.json"
+   ],
+   "key_commit": "aa2b08a",
+   "first_result": "1509ef9"
+  },
+  "z310": {
+   "keys": [
+    "data/z310_key.json"
+   ],
+   "key_commit": "7437e56",
+   "first_result": "d81ed27"
+  },
+  "z311": {
+   "keys": [
+    "data/z311_key.json"
+   ],
+   "key_commit": "627f266",
+   "first_result": "a07ea8c"
+  },
+  "z314": {
+   "keys": [
+    "data/z314_key.json"
+   ],
+   "key_commit": "a74f609",
+   "first_result": "4c7bfe0"
+  },
+  "z315": {
+   "keys": [
+    "data/z315_key.json"
+   ],
+   "key_commit": "732be48",
+   "first_result": "73b73ef"
+  },
+  "z316": {
+   "keys": [
+    "data/z316_key.json"
+   ],
+   "key_commit": "4265e16",
+   "first_result": "08f5c8f"
+  },
+  "z317": {
+   "keys": [
+    "data/z317_key.json"
+   ],
+   "key_commit": "bdd3e66",
+   "first_result": "d063895"
+  },
+  "z318": {
+   "keys": [
+    "data/z318_key.json"
+   ],
+   "key_commit": "564c632",
+   "first_result": "9dc6adb"
+  },
+  "z320": {
+   "keys": [
+    "data/z320_key.json"
+   ],
+   "key_commit": "8a4eb37",
+   "first_result": "0c6020f"
+  },
+  "z321": {
+   "keys": [
+    "data/z321_key.json"
+   ],
+   "key_commit": "d588d02",
+   "first_result": "0c6020f"
+  },
+  "z323": {
+   "keys": [
+    "data/z323_key.json"
+   ],
+   "key_commit": "cdf87be",
+   "first_result": "f560f36"
+  },
+  "z324": {
+   "keys": [
+    "data/z324_key.json"
+   ],
+   "key_commit": "7d660aa",
+   "first_result": "4db8e2c"
+  },
+  "z325": {
+   "keys": [
+    "data/z325_key.json"
+   ],
+   "key_commit": "65099ce",
+   "first_result": "4db8e2c"
+  },
+  "z327": {
+   "keys": [
+    "data/z327_key.json"
+   ],
+   "key_commit": "83ff7e5",
+   "first_result": "9df7cd0"
+  },
+  "z328": {
+   "keys": [
+    "data/z328_key.json"
+   ],
+   "key_commit": "8f2666c",
+   "first_result": "3425764"
+  },
+  "z329": {
+   "keys": [
+    "data/z329_key.json"
+   ],
+   "key_commit": "1ed948a",
+   "first_result": "0530f00"
+  },
+  "z330": {
+   "keys": [
+    "data/z330_key.json"
+   ],
+   "key_commit": "79617fa",
+   "first_result": "c373cc5"
+  },
+  "z331": {
+   "keys": [
+    "data/z331_key.json"
+   ],
+   "key_commit": "1e8d9e8",
+   "first_result": "48e08d0"
+  },
+  "z332": {
+   "keys": [
+    "data/z332_key.json"
+   ],
+   "key_commit": "4d592b5",
+   "first_result": "a7c7519"
+  },
+  "z333": {
+   "keys": [
+    "data/z333_key.json"
+   ],
+   "key_commit": "77503d9",
+   "first_result": "bf0398d"
+  },
+  "z334": {
+   "keys": [
+    "data/z334_key.json"
+   ],
+   "key_commit": "77503d9",
+   "first_result": "bf0398d"
+  },
+  "z335": {
+   "keys": [
+    "data/z335_key.json"
+   ],
+   "key_commit": "04fed26",
+   "first_result": "7c25f87"
+  },
+  "z336": {
+   "keys": [
+    "data/z336_key.json"
+   ],
+   "key_commit": "d071e45",
+   "first_result": "dc126c6"
+  },
+  "z337": {
+   "keys": [
+    "data/z337_key.json"
+   ],
+   "key_commit": "a72ec37",
+   "first_result": "c33969d"
+  },
+  "z338": {
+   "keys": [
+    "data/z338_key.json"
+   ],
+   "key_commit": "8835e77",
+   "first_result": "e019e4b"
+  },
+  "z339": {
+   "keys": [
+    "data/z339_key.json"
+   ],
+   "key_commit": "8835e77",
+   "first_result": "e019e4b"
+  },
+  "z341": {
+   "keys": [
+    "data/z341_key.json"
+   ],
+   "key_commit": "6e47a7c",
+   "first_result": "2eccbc5"
+  },
+  "z342": {
+   "keys": [
+    "data/z342_key.json"
+   ],
+   "key_commit": "d5eabb9",
+   "first_result": "d2a75a7"
+  },
+  "z343": {
+   "keys": [
+    "data/z343_key.json"
+   ],
+   "key_commit": "909931a",
+   "first_result": "66921d5"
+  },
+  "z344": {
+   "keys": [
+    "data/z344_key.json"
+   ],
+   "key_commit": "ff7b47e",
+   "first_result": "088d8e4"
+  },
+  "z345": {
+   "keys": [
+    "data/z345_key.json"
+   ],
+   "key_commit": "0be1889",
+   "first_result": "d05391a"
+  },
+  "z346": {
+   "keys": [
+    "data/z346_key.json"
+   ],
+   "key_commit": "b59c7f5",
+   "first_result": "4a68afb"
+  },
+  "z347": {
+   "keys": [
+    "data/z347_key.json"
+   ],
+   "key_commit": "9956b26",
+   "first_result": "b97bc3f"
+  },
+  "z348": {
+   "keys": [
+    "data/z348_key.json"
+   ],
+   "key_commit": "6b9bafe",
+   "first_result": "41d9b61"
+  },
+  "z349": {
+   "keys": [
+    "data/z349_key.json"
+   ],
+   "key_commit": "973f327",
+   "first_result": "33b0ca7"
+  },
+  "z350": {
+   "keys": [
+    "data/z350_key.json"
+   ],
+   "key_commit": "9aa88c3",
+   "first_result": "1cf023b"
+  },
+  "z351": {
+   "keys": [
+    "data/z351_key.json"
+   ],
+   "key_commit": "c180d84",
+   "first_result": "e4ff266"
+  },
+  "z352": {
+   "keys": [
+    "data/z352_key.json"
+   ],
+   "key_commit": "e4ff266",
+   "first_result": "4f6ca22"
+  },
+  "z353": {
+   "keys": [
+    "data/z353_key.json"
+   ],
+   "key_commit": "70ea8ef",
+   "first_result": "8210d49"
+  },
+  "z354": {
+   "keys": [
+    "data/z354_key.json"
+   ],
+   "key_commit": "72d5a94",
+   "first_result": "43f49b7"
+  },
+  "z355": {
+   "keys": [
+    "data/z355_key.json"
+   ],
+   "key_commit": "3f2de9f",
+   "first_result": "8c82bdc"
+  }
+ }
+}

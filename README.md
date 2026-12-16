@@ -78,6 +78,28 @@ python3 -m http.server
 ```
 then open http://localhost:8000.
 
+## What does a new find change?
+
+```
+export ATLAS_ROOT="$PWD"
+python analysis/add_artifact.py --add new.json            # add an inscribed object, see which word probabilities and results move
+python analysis/add_artifact.py --replay HT88             # leave a known object out, then add it back
+python analysis/add_artifact.py --replay HT88 --paper     # also list every number of the paper that moves (~25 min)
+```
+The record is one JSON object with the text in plain transliteration and the facts of the find; the format is described at the top of
+the script, and `analysis/artifact/example_new_words.json` is a made-up example. Nothing in `data/` is overwritten: the work is done in
+a scratch copy, and the report goes to `data/artifact_updates/`. A run takes about three minutes. Needs Python with pyaegean, numpy and scipy.
+
+## Reproduce the method paper (paper/paper.tex)
+
+```
+bash paper/rebuild_paper.sh              # numbers, tables, figures, PDF and check from the committed data files: about a minute
+python analysis/ledger_dependents.py DIR # rerun in DIR every result that is computed on the word ledger (about 1.5 hours)
+python analysis/key_order.py             # for each registered test: was its rule committed before its result?
+```
+`PY=` sets the interpreter for the numbers (pyaegean, numpy, scipy), `FIGPY=` the one for the figures (matplotlib). Made with Python
+3.12.12, pyaegean 0.80.0, numpy 2.5.3, scipy 1.18.1, and matplotlib 3.10.8 for the figures.
+
 ## Reproduce the paper draft (v3)
 
 ```
