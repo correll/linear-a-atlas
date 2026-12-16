@@ -1294,3 +1294,4 @@
 - 15 Dec: Z347: the hand-goods contrast is no effect of Haghia Triada's longer lists of goods: it remains with equal lists scored as equal, on single-class tablets and on mixed tablets.
 - 15 Dec: referee read of the whole draft; Section 3.7 restructured around a table of the hand-goods checks; the 0.73 of Section 3.6 named as the rate of the pooled class.
 - 15 Dec: with any one Haghia Triada scribe left out the hand-goods agreement stays between 0.04 and 0.09; Sections 4.1 to 4.3 broken into labelled paragraphs.
+- 15 Dec: Z348: wrong attributions of hands at Haghia Triada are not excluded as the reason for the low hand-goods agreement (best estimate 0.90 of full likeness, interval 0.31 to 2.16, 0.39 needed); the result on departments is stated as conditional. Next: a check without hands.
