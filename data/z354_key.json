@@ -1,0 +1,8 @@
+{
+ "test": "Z354",
+ "registered": "2026-12-15, before the run",
+ "question": "The gain of the document-kind factor for word classes inside an archive (Z338: Pylos 49.0 to 58.3 or as stored, Knossos 75.8 to 83.7) uses document kinds inferred with ties by shared words and rooms whose weights were tuned at Knossos. Those ties do not pass rule (ii) as clues to document kind. Does the gain remain when the kinds come from the commodity signs alone?",
+ "design": "analysis/co/fg_transfer_lb.py with NOTIES=1 (both tie weights zero), wide key and hand-made key (HANDONLY=1); everything else as stored.",
+ "rule": "PASSES if the share of held-out words right within the archive is higher with the kinds than without at both sites on the wide key; the hand-made key is reported beside it. Otherwise the line in the table of gates becomes 'fails' and the text says that the gain comes with the ties.",
+ "prediction": "The gain shrinks at Pylos, where the ties improve the kinds, and stays at Knossos, where they add nothing."
+}

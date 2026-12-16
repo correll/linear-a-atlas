@@ -12,6 +12,7 @@ sys.path.insert(0, ROOT + "/analysis/co")
 src = open(ROOT + "/analysis/co/factor_graph_words_lb.py").read().split("folds = [gold_types")[0]
 ns = {"__name__": "fgw", "__file__": ROOT + "/analysis/co/factor_graph_words_lb.py"}
 with contextlib.redirect_stdout(io.StringIO()): exec(compile(src, "fgw", "exec"), ns)
+if _os.environ.get("NOTIES"): ns["C_W"] = ns["E_R"] = 0.0   # Z354: document kinds from the signs alone, without the ties by shared words and rooms (check run only)
 D, GOLD, CLS, GEN, clean = ns["D"], ns["GOLD"], ns["CLS"], ns["GEN"], ns["clean"]
 by_site = collections.defaultdict(list)
 for i, x in enumerate(D): by_site[x["site"]].append(i)
