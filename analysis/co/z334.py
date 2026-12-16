@@ -5,7 +5,7 @@ import os, sys, json, random, collections, math
 import numpy as np
 ROOT = os.environ["ATLAS_ROOT"]; DRY = "dry" in sys.argv[1:]; PER = 10
 s1 = open(ROOT + "/analysis/co/z331.py").read(); sys.argv = ["z331"] + (["dry"] if DRY else []); G = {"__name__": "x", "SAVE": []}
-a = "    sizes.append((len(take)"; assert s1.count(a) == 1; s1 = s1.replace(a, "    SAVE.append((s, list(take), dict(anc)))\n" + a); exec(compile(s1[:s1.index("def run(arm")], "z331", "exec"), G)
+a = "    sizes.append((len(take)"; assert s1.count(a) == 1; s1 = s1.replace(a, "    SAVE.append((s, list(take), anc))\n" + a); exec(compile(s1[:s1.index("def run(arm")], "z331", "exec"), G)
 i, j = s1.index("    cut = Cut(take)"), s1.index("    SAVE.append("); body = s1[i:j]; b = "cases.append((s, w, n[w], C))"; assert body.count(b) == 1
 exec(compile("def clues(take, anc, s=0):\n    cases = []; n = collections.Counter(w for i in take for w in WD[i]); pres = sorted(w for w in n if w in GOLD)\n" + body + "    return {w: (nn, C) for _s, w, nn, C in cases}\n", "clues", "exec"), G)
 cases, T5, NAME, cls, STO, mk, ledger, GOLD, WD, RT, half, clues = (G[k] for k in ("cases", "T5", "NAME", "cls", "STO", "mk", "ledger", "GOLD", "WD", "RT", "half", "clues"))
