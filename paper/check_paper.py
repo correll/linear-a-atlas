@@ -69,6 +69,19 @@ def _left_out():   # goods signs of Linear A tablets that the project glosses (c
     ns = dict(re=re); exec(_sg[_sg.index("COARSE = ["):_sg.index("def tab_kind")], ns); t = open(ROOT + "/analysis/co/annotate.py").read(); i = t.index("GOODS = {"); gl = _ast.literal_eval(t[i + 8:t.index("}", i) + 1])
     return {x.text.split("+")[0] for d in _ae.load("lineara") if re.match(r"^[A-Z]+\d", d.id) for x in d.tokens if ns["is_good"](x) and not ns["coarse"](x.text) and (x.text in gl or x.text.split("+")[0] in gl)}
 checks["hands and goods: every glossed goods sign is counted, but for hides and the wool sign"] = _left_out() <= {"HIDE", "*560", "*559", "MA"}
+def _knossos_matches():   # the rules of Section 3.6 as printed, from the two corpora and the key
+    import aegean as _ae; sys.path.insert(0, ROOT + "/analysis"); from lb_gold import GOLD as _h; from lb_gold_series import SERIES_GOLD as _s
+    wide = {k.upper(): v for k, v in {**_s, **_h}.items()}; hand = {k.upper(): v for k, v in _h.items()}; pl = {w for w, v in wide.items() if v in ("place", "ethnic")}; plain = re.compile(r"[A-Z]*?[AEIOU]$"); voc = {"KN": set(), "PY": set()}
+    for d in _ae.load("damos"):
+        if d.id.split()[0] in voc: voc[d.id.split()[0]] |= {w.text.upper() for w in d.words if not re.search(r"[\[\]?]", w.text)}
+    la = {w.text.upper() for d in _ae.load("lineara") for w in d.words}; la = {w for w in la if w.count("-") >= 2 and all(plain.match(x) for x in w.split("-"))}; kn = voc["KN"] - pl
+    def near(w): return any(x in kn for x in [w[:-1] + v for v in "AEIOU" if v != w[-1]] + [w + "-JO", w + "-JA"] + ([w[2:]] if w.startswith("A-") and w.count("-") >= 3 else []))
+    nm = {r["word"] for r in J("evidence")["rows"] if r["factor"] == "name match"}; ex = {w for w in la if w in kn}; lo = {w for w in la - ex - voc["KN"] if near(w)}
+    a = [wide[w] for w in kn if w in wide and w.count("-") >= 2]; b = [hand[w] for w in hand if w in voc["KN"] | voc["PY"]]; sh = lambda v, k: round(sum(x in k for x in v) / len(v), 4)
+    return [len(la), len(ex), len(lo), len(nm & ex), len(nm & lo), len(nm - ex - lo), sh(a, ("person", "title")), sh(b, ("person", "title")), sh(a, ("person",)), sh(b, ("person",))]
+_z1 = J("z351_result"); _lm = J("lexicon_matches")
+checks["name matches at Knossos recomputed from the corpora by the printed rules"] = _knossos_matches() == [_z1["linear_a_words"], _z1["groups"]["exact"]["matches"], _z1["groups"]["looser"]["matches"], 4, _lm["name_matches"] - len(_lm["words"]) - 4, len(_lm["words"]), _z1["person_share_of_knossos_key_words"], _z1["person_share_of_hand_key"], _z1["without_titles"]["person_share_of_knossos_key_words"], _z1["without_titles"]["person_share_of_hand_key"]]
+checks["lexicon matches: verdict word in the text"] = "LEXICON-MATCHES-ASSUMED" in T
 def _seal_agreement(P):   # the rule of Materials and methods, "Agreement", counted pair by pair
     import itertools as _it; n = {True: [0, 0], False: [0, 0]}
     for (a, h), (b, g) in _it.combinations(P, 2): n[a == b][0] += h == g; n[a == b][1] += 1

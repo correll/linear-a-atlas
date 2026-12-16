@@ -1,0 +1,73 @@
+{
+ "what": "Ledger with the name matches that only a published lexicon gives at other rates. Written by analysis/co/lexicon_matches.py in a scratch copy; the plain pass reproduces data/evidence.json exactly.",
+ "words": [
+  "KU-KU-DA-RA",
+  "KU-PA₃-NA-TU",
+  "KU-PA₃-NU",
+  "QA-RA₂-WA",
+  "QA-SA-RA-KU",
+  "QE-KU-RE",
+  "RI-RU-MA-TI",
+  "SA-MA-RO",
+  "SI-MI-TA",
+  "TE-JA-RE",
+  "WA-DU-NI-MI",
+  "WI-RA-RE-MI-TE"
+ ],
+ "name_matches": 33,
+ "rate_used": 0.5327,
+ "at_80": 128,
+ "words_at_80": {
+  "KU-KU-DA-RA": "person",
+  "KU-PA₃-NU": "person",
+  "SA-MA-RO": "person",
+  "TE-JA-RE": "person",
+  "WA-DU-NI-MI": "person"
+ },
+ "runs": {
+  "chance": {
+   "rate": 0.2684,
+   "at_80": 124,
+   "lost": [
+    "KU-KU-DA-RA",
+    "SA-MA-RO",
+    "TE-JA-RE",
+    "WA-DU-NI-MI"
+   ],
+   "gained": [],
+   "other_class": [],
+   "now": {
+    "KU-KU-DA-RA": [
+     "name",
+     0.749
+    ],
+    "SA-MA-RO": [
+     "name",
+     0.749
+    ],
+    "TE-JA-RE": [
+     "name",
+     0.749
+    ],
+    "WA-DU-NI-MI": [
+     "name",
+     0.749
+    ]
+   }
+  },
+  "lower_end": {
+   "rate": 0.3556,
+   "at_80": 128,
+   "lost": [],
+   "gained": [],
+   "other_class": [
+    "KU-KU-DA-RA",
+    "SA-MA-RO",
+    "TE-JA-RE",
+    "WA-DU-NI-MI"
+   ],
+   "now": {}
+  }
+ },
+ "lowest_rate_that_keeps_every_label": 0.47
+}

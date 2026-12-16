@@ -1332,3 +1332,4 @@
 - 16 Dec: Z363, Linear A's own animal and vessel signs counted: no departments stands (0.07 against 0.71 and 0.54), a weak tie of hand and goods at Haghia Triada is now shown (p 0.017); ten results and all worked examples rerun; two scripts broken by an edit of evidence.py repaired; 80 checks.
 - 16 Dec: HT 88 recount 121 of 1,100; a check that no glossed goods sign is left out of the list; 81 checks.
 - 16 Dec: seal and hand recomputed from the records: values hold; a misspelt hand on five Khania roundels repaired at the source; agreement formula stated in the paper; 82 checks.
+- 16 Dec: name matches at Knossos recomputed from the corpora: counts hold once the rules are stated; 12 of 33 matches come from a lexicon and were never measured, now stated with a sensitivity run; 84 checks.
