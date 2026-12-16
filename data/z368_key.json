@@ -1,0 +1,16 @@
+{
+ "test": "Z368",
+ "date": "2026-12-16",
+ "question": "Is the class of a word stated better from all its clues than from its strongest clue alone, when a clue enters as P(observation | class)?",
+ "why": "With the ledger's form this stayed open (Z331: a gain on five classes with one set of rates, none on the pooled classes). Hit rates count class frequency once per clue, which could hide a gain from combining (Z367: the new form has the lower log loss).",
+ "known_before": "Z331 and Z367. The strongest clue alone has not been scored in the new form.",
+ "design": "200 further cuts of Linear B (seeds 36800 to 36999, otherwise as Z331), 40 random halvings of the key words (seed 368), the form, the five factors and the 4 pseudo-words of Z367 unchanged. Strongest clue: of the clues a word has, the one whose posterior, taken alone with the same class prior, gives the highest probability to some class. All clues: every factor, absences included.",
+ "measure": "Log loss, all clues minus strongest clue, on words with two or more clues, for the five classes and with person and place pooled; 95% intervals over 10,000 resamples of words. Also for every word, and against no clue.",
+ "rule": "With the explicit prior: SHOWN if both intervals (five classes, pooled) lie below 0; SHOWN ON ONE LEVEL ONLY if one does; else NOT SHOWN. The flat prior is judged by the same rule and reported beside it.",
+ "predictions": {
+  "P1": "SHOWN with the explicit prior.",
+  "P2": "With the flat prior the interval for the five classes lies below 0 as well.",
+  "P3": "The lower log loss of the new form with the explicit prior against the ledger's form repeats on these cuts."
+ },
+ "use": "Reported in Section 4.3 beside the open result for the ledger's form, whatever the outcome. It concerns Linear B; the ledger of Linear A is not changed by it."
+}
