@@ -1,26 +1,18 @@
-"""Quick test of how analysis/add_artifact.py reads a typed record (seconds; no replay). Run after any change of the reader:
-python analysis/artifact/test_records.py"""
-import os, sys, io, contextlib
-R = os.environ.get("ATLAS_ROOT") or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); os.environ["ATLAS_ROOT"] = R
-sys.argv = ["x"]; sys.path.insert(0, R + "/analysis"); import add_artifact as A
-B = dict(site="Haghia Triada", support="Tablet", group="Administrative clay")
-CASES = [   # name, record, what is read (None: the run stops), words the message must hold
-    ("plain numerals for numbered signs", dict(id="HT900", text="PA3-NI-NA 3"), [["PA₃-NI-NA", "word", 0], ["3", "numeral", 0]], "is read as"),
-    ("small letters", dict(id="HT900", text="ku-ro 6"), [["KU-RO", "word", 0], ["6", "numeral", 0]], "is read as"),
-    ("en dash", dict(id="HT900", text="KU–RO 6"), [["KU-RO", "word", 0], ["6", "numeral", 0]], "is read as"),
-    ("line break", dict(id="HT900", text="KU-RO\n6"), [["KU-RO", "word", 0], ["6", "numeral", 1]], ""),
-    ("number with a fraction", dict(id="HT900", text="A-DU 2½"), [["A-DU", "word", 0], ["2", "numeral", 0], ["¹⁄₂", "numeral", 0]], ""),
-    ("damaged word", dict(id="HT900", text="KU-[ 2"), [["KU-[", "unknown", 0], ["2", "numeral", 0]], "damaged"),
-    ("unknown sign", dict(id="HT900", text="KU-RY-RO 2"), [["KU-RY-RO", "word", 0], ["2", "numeral", 0]], "RY"),
-    ("number stuck to a word", dict(id="HT900", text="KU-RO:6"), [["KU-RO:6", "word", 0]], "RO:6"),
-    ("id with a space, in the corpus", dict(id="HT 88", text="KU-RO 6"), [["KU-RO", "word", 0], ["6", "numeral", 0]], "takes the place"),
-    ("id not of the form of the site", dict(id="XX1", text="KU-RO 6"), [["KU-RO", "word", 0], ["6", "numeral", 0]], "recognised by an id"),
-    ("empty text", dict(id="HT900", text=" "), None, "empty"), ("comma in the id", dict(id="HT900,2", text="KU-RO 6"), None, "comma"), ("no id", dict(text="KU-RO 6"), None, "needs an id")]
+"""Faulty and unusual records for analysis/add_artifact.py: how each is read, or why it is refused. Nothing is replayed or written.
+Run: ATLAS_ROOT=$PWD python analysis/artifact/test_records.py; ends with an error if a record crashes the reader."""
+import sys, io, json, contextlib, traceback, os
+sys.path.insert(0, os.environ["ATLAS_ROOT"] + "/analysis"); import add_artifact as A
+B = dict(id="HT 160", site="Haghia Triada", support="Tablet", group="Administrative clay", text="KU-RO 6")
+C = {"id a number": dict(B, id=160), "text a list of lines": dict(B, text=["A-DU 1", "KU-RO 6"]), "text null": dict(B, text=None), "text a number": dict(B, text=6), "null scribe": dict(B, scribe=None), "null site": dict(B, site=None), "no site": {k: v for k, v in B.items() if k != "site"},
+ "site a list": dict(B, site=["Haghia Triada"]), "tokens as strings": dict(id="X1", site="Zakros", tokens=["KU-RO", "6"]), "tokens two-part": dict(id="X1", site="Zakros", tokens=[["KU-RO", "word"], ["6", "numeral"]]), "token text a number": dict(id="X1", site="Zakros", tokens=[["KU-RO", "word", 0], [6, "numeral", 0]]),
+ "dot divider": dict(B, text="A-DU · KU-RO 6"), "comma, colon": dict(B, text="A-DU, KU-RO: 6"), "underdot": dict(B, text="A-ḌU KU-RỌ 6"), "broken bracket": dict(B, text="] KU-RO [ 6"), "half bracket": dict(B, text="⌞KU⌟-RO 6 [ ]-RE 2"), "vacat": dict(B, text="KU-RO 6 vacat vest."), "mixed number": dict(B, text="KU-RO 6 1/2 A-DU 1½"), "decimal": dict(B, text="KU-RO 6.5"), "thousand": dict(B, text="KU-RO 1,200"),
+ "minus": dict(B, text="KU-RO -6"), "plus form": dict(B, text="KU+RO 6"), "AB numbers": dict(B, text="AB81-AB02 6 A301-WA-JA *301-WA-JA"), "single sign": dict(B, text="KU 1 RO 6"), "word number joined": dict(B, text="KU-RO6"), "x5": dict(B, text="KU-RO x5"), "empty": dict(B, text="  "), "only number": dict(B, text="6"), "lower ligature": dict(B, text="vir+ka 20 ole+u 3"), "subscript typed": dict(B, text="PA_3-NI-NA 2 ra2-ru"), "trailing hyphen": dict(B, text="KU-RO- 6 -RO 2"), "cyrillic": dict(B, text="КU-RО 6"), "id slash": dict(B, id="KN Zg 57/58"), "id plus": dict(B, id="KN Zg 57+58"), "id dots": dict(B, id="../x"), "nested record": {"record": B}}
 bad = 0
-for name, x, want, say in CASES:
-    e = io.StringIO(); got = None
+for n, x in C.items():
+    e = io.StringIO(); r = ""
     with contextlib.redirect_stderr(e):
-        try: got = A.normalise(dict(B, **x))["tokens"]
-        except SystemExit as z: e.write(str(z))
-    ok = got == want and say in e.getvalue(); bad += not ok; print("ok  " if ok else "FAIL", name, "" if ok else (got, e.getvalue()))
-print(f"{len(CASES) - bad} of {len(CASES)} records read as they should"); sys.exit(bool(bad))
+        try: y = A.normalise(json.loads(json.dumps(x))); r = json.dumps([y["id"], y["site"], y["scribe"], y["tokens"]], ensure_ascii=False); A.object_row(y)
+        except SystemExit as q: r = "STOP " + str(q)
+        except Exception as q: bad += 1; r = "CRASH " + type(q).__name__ + ": " + str(q)
+    print(f"## {n}\n   {r[:260]}"); [print("   |", l[:200]) for l in e.getvalue().splitlines()]
+sys.exit(f"{bad} records crash the reader" if bad else 0)

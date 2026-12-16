@@ -23,7 +23,7 @@ Input: a JSON list of documents (or one document):
    "text": "A-DU VIR+KA 20 RE-ZA 6 NI | KI-RO | KU-RO 26"}
 'text' is split on spaces: a token with a hyphen is a word, digits and fractions are numbers, '|' is a divider, a new
 line is ' / ' (or a line break); small letters, 'PA3' for 'PA₃' and 'HT 88' for 'HT88' are put into the spelling of the corpus, and
-each such change is printed; a field or a name of the corpus typed with other capitals, or as 'hand', 'date', 'type', is put right and said aloud, an unknown one is named; a word with a bracket or a question mark is kept as damaged and not counted; a sign of the corpus that is not a word keeps its kind there (so '—' is a divider); anything else is a goods sign. For full control give "tokens": [["A-DU", "word", 0], ["20", "numeral", 0]]
+each such change is printed; a field or a name of the corpus typed with other capitals, or as 'hand', 'date', 'type', is put right and said aloud, an unknown one is named; a word with a bracket, a question mark or a hyphen at its end is kept as damaged and not counted; dots under doubtful signs and half brackets are taken off, so the word counts as read; sign numbers (AB81, A301) are put into the spelling of the corpus; remarks such as 'vacat' are left out; a sign of the corpus that is not a word keeps its kind there (so '—' is a divider); anything else is a goods sign. For full control give "tokens": [["A-DU", "word", 0], ["20", "numeral", 0]]
 (text, kind, line) instead. A sealed object may carry "seal" (the CMS number). Tablets of Haghia Triada are recognised
 by an id that starts with HT and a digit. 'group' is one of the groups of data/objects.json; 'Religious / votive' marks an offering
 object, which the object-type clue reads; left out, it is filled with the group that objects of this 'support' mostly have.
@@ -76,13 +76,33 @@ def word_signs():
     """Every sign that stands in a word of the corpus."""
     if not hasattr(word_signs, "W"): word_signs.W = {s for w in words_of_corpus() for s in w.split("-")}
     return word_signs.W
-def damaged(t): return bool(re.search(r"[\[\]?]", t)) and t not in words_of_corpus() and t not in signs_of_corpus()
+def damaged(t): return bool(re.search(r"[\[\]?]|^-.|.-$", t)) and t not in words_of_corpus() and t not in signs_of_corpus()
 
 SUB = str.maketrans("234", "₂₃₄")
+REMARK = {"vacat", "vac.", "vac", "vest.", "vestigia", "mut.", "mutila", "deest"}   # an editor's remark, no part of the text
+def sign_numbers():
+    """{'AB81': 'KU', 'A301': '*301'}: the sign numbers of the editions, from the names of the signs in Unicode, where the corpus writes a value."""
+    if not hasattr(sign_numbers, "N"):
+        import aegean, unicodedata; N = {}; here = word_signs() | set(signs_of_corpus())
+        for g in aegean.load("lineara").sign_inventory:
+            m = re.match(r"LINEAR A SIGN (AB?)0*([0-9]+[A-Z]?)$", unicodedata.name(chr(g.codepoint), "") if g.codepoint else "")
+            for v in (g.label, g.label.translate(SUB)):
+                if m and v in here: N[m[1] + m[2]] = v
+        for v in here:   # signs without a value: A303, *303
+            if re.match(r"\*[0-9]+[A-Z]?$", v): N.setdefault("A" + v[1:], v); N.setdefault("AB" + v[1:], v)
+        sign_numbers.N = N
+    return sign_numbers.N
+def unmarked(t):
+    """Without the marks of an edition that leave the reading as it is: dots under doubtful signs, half brackets, a comma or colon after the word."""
+    import unicodedata
+    if t in signs_of_corpus() or t in words_of_corpus(): return t
+    if t in ("·", "•", "∙", ",", ";", ":"): return "|"
+    q = unicodedata.normalize("NFC", re.sub("[\u0323⌞⌟⸢⸣⌜⌝]", "", unicodedata.normalize("NFD", t))); return re.sub(r"(?<=[^\W_])[,;:]+$", "", q) or t
 def tidy(t):
     """One typed token in the spelling of the corpus: 'ku-ro' -> 'KU-RO', 'PA3-NI-NA' -> 'PA₃-NI-NA', an en dash between signs -> a hyphen."""
-    K, W = signs_of_corpus(), word_signs()
-    if t in K or t == "/" or t in words_of_corpus(): return t
+    K, W = signs_of_corpus(), word_signs(); t = unmarked(t)
+    if t in K or t in ("/", "|") or t in words_of_corpus(): return t
+    N = sign_numbers(); t = "-".join(N.get(re.sub(r"^(AB?)0+", r"\1", g.upper()), g) if g not in W and g not in K else g for g in t.split("-"))
     t = re.sub(r"(?<=[^\W_])[\u2010\u2011\u2012\u2013](?=[^\W_]|\*)", "-", t); known = W if "-" in t else set(K) | W
     return "-".join(next((f for f in (g.translate(SUB) if re.match(r"[A-Za-z]", g) else g, g.upper().translate(SUB) if re.match(r"[A-Za-z]", g) else g, g, g.upper()) if f in known), g) for g in t.split("-"))
 
@@ -91,8 +111,8 @@ def parts_of(text):
     q = re.sub(r"(?<![^\s])([0-9]+)([¼½¾⅓⅔⅕⅙⅛⅜⅝⅞])(?![^\s])", r"\1 \2", re.sub(r"\r?\n", " / ", text.strip("\r\n"))); return q.split()
 
 def tokens_of(x):
-    if "tokens" in x: return [list(t) for t in x["tokens"]]
-    K = signs_of_corpus(); out, line = [], 0; parts = [tidy(t) for t in parts_of(x["text"])]; i = 0
+    if "tokens" in x: return [[str(t[0]), t[1], t[2] if len(t) > 2 else 0] for t in x["tokens"]]
+    K = signs_of_corpus(); out, line = [], 0; parts = [tidy(t) for t in parts_of(x["text"]) if t.lower() not in REMARK]; i = 0
     while i < len(parts):
         t = parts[i]; two = " ".join(parts[i:i + 2]); i += 1
         if t == "/": line += 1
@@ -132,14 +152,18 @@ def fields(x):
         q = k if k in FIELDS else next((f for f in FIELDS if f == flat(k)), None) or (ALIAS.get(flat(k)) if ALIAS.get(flat(k)) not in x else None)
         if q is None: print(f"warning: {name}: the field '{k}' is not known and is left out; the fields are {', '.join(f for f in FIELDS if f not in ('object', 'object_row'))}", file=sys.stderr); continue
         if q != k: print(f"note: {name}: the field '{k}' is read as '{q}'", file=sys.stderr)
-        if q not in ("id", "seal") and FIELDS[q] and v and v not in (known := {o.get(FIELDS[q]) for o in O if o.get(FIELDS[q])}):
+        if q not in ("id", "seal") and FIELDS[q] and v and isinstance(v, str) and v not in (known := {o.get(FIELDS[q]) for o in O if o.get(FIELDS[q])}):
             c = [w for w in sorted(known) if flat(w) == flat(v)]
             if c: c = max(c, key=lambda w: sum(o.get(FIELDS[q]) == w for o in O)); print(f"note: {name}: {q} '{v}' is read as '{c}'", file=sys.stderr); v = c
+        if v is None: continue   # an empty field counts as not given
+        if q == "text" and isinstance(v, list) and all(isinstance(l, str) for l in v): v = "\n".join(v)
+        if q == "id" and isinstance(v, int): v = str(v)
+        if q != "tokens" and not isinstance(v, str): raise SystemExit(f"{name}: the field '{k}' must be a text between quotation marks; found: {json.dumps(v, ensure_ascii=False)[:60]}")
         out[q] = v
     return out
 
 def load_records(path):
-    try: x = json.load(open(path))
+    try: x = json.load(open(path, encoding="utf-8-sig"))
     except FileNotFoundError: raise SystemExit(f"there is no file {path}")
     except json.JSONDecodeError as e: raise SystemExit(f"{path} is not valid JSON: {e.msg}, line {e.lineno}, column {e.colno}. A frequent cause is a comma after the last field, or curly quotation marks")
     x = x if isinstance(x, list) else [x]
@@ -173,7 +197,7 @@ def identifications(known, unknown, docs):
 def check(x):
     """Stops on a record that cannot be read and warns where a field looks unlike the corpus."""
     if not x.get("id") or not ("text" in x or "tokens" in x): raise SystemExit(f"{x.get('id', 'record')}: a record needs an id and either text or tokens; found: {', '.join(k for k in x if x[k]) or 'nothing'}")
-    bad = [t for t in x.get("tokens", []) if len(t) < 2 or t[1] not in KINDS]
+    bad = [t for t in x.get("tokens", []) if not isinstance(t, list) or len(t) < 2 or t[1] not in KINDS]
     if bad: raise SystemExit(f"{x['id']}: token kinds are {', '.join(KINDS)}; not understood: {bad[:3]}")
     if "," in x["id"]: raise SystemExit(f"{x['id']}: an id cannot contain a comma")
     if not tokens_of(x): raise SystemExit(f"{x['id']}: the text is empty")
@@ -182,8 +206,10 @@ def check(x):
     if x.get("site") == "Haghia Triada" and x.get("support", "Tablet") == "Tablet" and not re.match(r"HT[0-9]", x["id"]): say(("warning", "a tablet of Haghia Triada is recognised by an id such as HT160; under this id it is left out of the counts of its tablets"))
     for a, k, *_l in tokens_of(x):
         if k == "word" and (b := [s for s in a.split("-") if s not in word_signs() and s not in signs_of_corpus()]): say(("warning", f"'{a}' has a sign that the corpus does not know: {', '.join(b)}; check the spelling"))
+    if not x.get("site"): say(("warning", "no site given; the object counts for no site"))
     if "text" in x:
         for t in dict.fromkeys(parts_of(x["text"])):
+            if t.lower() in REMARK: say(("note", f"'{t}' is taken for a remark of the editor and left out")); continue
             if tidy(t) != t: say(("note", f"'{t}' is read as '{tidy(t)}'"))
             if damaged(tidy(t)): say(("note", f"'{t}' is damaged; it is kept in the text but not counted as a word"))
         for a, k, _l in tokens_of(x):
@@ -322,7 +348,10 @@ def show(rep, title):
         a, b = q["before"], q["after"]; print(f"      {k}: " + (f"{a['value']} ({a['n']} {a['unit']}) -> {b['value']} ({b['n']}); " if q["moved"] else f"unchanged at {b['value']} ({b['n']} {b['unit']}); ") + (f"RESULT CHANGES: {a['result']} -> {b['result']}" if q["result_changes"] else f"result stands: {b['result']}") + f" [compared with {b['compared_with']}]")
 
 def main():
-    a = sys.argv[1:]; opt = lambda k: a[a.index(k) + 1] if k in a else None
+    a = sys.argv[1:]
+    for k in ("--add", "--drop", "--replay", "--export", "--known", "--without-known", "--work"):
+        if k in a and (a.index(k) + 1 == len(a) or a[a.index(k) + 1].startswith("--")): raise SystemExit(f"{k} needs a value after it; run without options for the instructions")
+    opt = lambda k: a[a.index(k) + 1] if k in a else None
     if "--export" in a: print(json.dumps([export(known_ids([opt("--export")])[0])], ensure_ascii=False, indent=1)); return
     if "--format-test" in a:
         t = format_test(); print(t); json.dump(t, open(ROOT + "/data/artifact_text_format.json", "w"), indent=1, ensure_ascii=False); return

@@ -89,7 +89,7 @@ python analysis/add_artifact.py --replay HT88             # leave a known object
 python analysis/add_artifact.py --replay HT88 --paper     # also list every number of the paper that moves (about half an hour)
 ```
 The record is one JSON object with the text in plain transliteration and the facts of the find; the format is described at the top of
-the script, and `analysis/artifact/example_new_words.json` is a made-up example. Small letters, `PA3` for `PA₃` and `HT 88` for `HT88` are accepted;
+the script, and `analysis/artifact/example_new_words.json` is a made-up example. Small letters, `PA3` for `PA₃`, `HT 88` for `HT88`, the sign numbers of the editions (`AB81-AB2` for `KU-RO`), dots under doubtful signs and a text given as a list of lines are accepted; remarks such as `vacat` are left out;
 a misspelt sign brings a warning, and so does a field, site or kind of object that the corpus does not know, with the nearest known one. A subject known from outside the text
 (`"subject": "livestock"`) is kept with the record and counted, but it moves no probability. Read the
 notes and warnings printed first: they say how the record was understood. Nothing in `data/` is overwritten: the work is done in
