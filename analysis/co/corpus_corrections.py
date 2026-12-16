@@ -69,6 +69,7 @@ def load_lineara():
 def apply(objs):
     log = {}
     for o in objs:
+        if (o.get("scribe") or "").startswith("H Wc "): o["scribe"] = "K" + o["scribe"]   # Khania roundels 2009, 2014-2017: the first letter is missing in the corpus
         new, notes = fix(o)
         if o.get("words") and fix_signs(o["words"]) != o["words"]: o["words"] = fix_signs(o["words"])
         if notes:

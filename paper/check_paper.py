@@ -69,6 +69,12 @@ def _left_out():   # goods signs of Linear A tablets that the project glosses (c
     ns = dict(re=re); exec(_sg[_sg.index("COARSE = ["):_sg.index("def tab_kind")], ns); t = open(ROOT + "/analysis/co/annotate.py").read(); i = t.index("GOODS = {"); gl = _ast.literal_eval(t[i + 8:t.index("}", i) + 1])
     return {x.text.split("+")[0] for d in _ae.load("lineara") if re.match(r"^[A-Z]+\d", d.id) for x in d.tokens if ns["is_good"](x) and not ns["coarse"](x.text) and (x.text in gl or x.text.split("+")[0] in gl)}
 checks["hands and goods: every glossed goods sign is counted, but for hides and the wool sign"] = _left_out() <= {"HIDE", "*560", "*559", "MA"}
+def _seal_agreement(P):   # the rule of Materials and methods, "Agreement", counted pair by pair
+    import itertools as _it; n = {True: [0, 0], False: [0, 0]}
+    for (a, h), (b, g) in _it.combinations(P, 2): n[a == b][0] += h == g; n[a == b][1] += 1
+    s_, d_ = (n[k][0] / n[k][1] for k in (True, False)); return (s_ - d_) / (1 - d_)
+_ob = J("objects"); _ks = J("khania_seals")["objects"]; _ss = J("scribe_seal"); _pk = [(_ks[o["id"]]["seal"], o["scribe"], o["object"]) for o in _ob if o["site"] == "Khania" and o.get("scribe") and _ks.get(o["id"], {}).get("seal")]
+checks["seal and hand recomputed from the records by the printed rule"] = all(abs(x - y) < 6e-4 for x, y in ((_seal_agreement([(o["seal"], o["scribe"]) for o in _ob if o["site"] == "Haghia Triada" and o["object"] == "Nodule" and o.get("seal") and o.get("scribe")]), _ss["Haghia Triada"]["kappa"]), (_seal_agreement([x[:2] for x in _pk]), _ss["Khania"]["kappa"]), (_seal_agreement([x[:2] for x in _pk if x[2] == "Roundel"]), _ss["Khania"]["roundels_only"]["kappa"])))
 checks["hands and goods: samples at the Haghia Triada value only on tablets with one class"] = all(a["at_or_below_haghia_triada"] == 0 for k in ("sets", "mixed") for a in J("z347_result")["comparisons"][k]["archives"].values()) and all(a["at_or_below_haghia_triada"] == 0 for a in J("goods_by_hand")["archives"].values()) and "none in any other line" in T
 checks["departments: none of the Mycenaean kind, a weak tie shown"] = J("goods_by_hand")["no_departments"] and ("HT-WEAK-TIE" in T) == J("goods_by_hand")["tie_shown"]
 if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:

@@ -1331,3 +1331,4 @@
 - 16 Dec: all number macros read in place; one rounding rule; the ledger rebuilt from its rows and the paper's words (rates used now in the rows, definitions of the layout clues printed, one wrong sentence in Section 5.2 corrected); HT 88 recount 124 of 1,096; 79 checks.
 - 16 Dec: Z363, Linear A's own animal and vessel signs counted: no departments stands (0.07 against 0.71 and 0.54), a weak tie of hand and goods at Haghia Triada is now shown (p 0.017); ten results and all worked examples rerun; two scripts broken by an edit of evidence.py repaired; 80 checks.
 - 16 Dec: HT 88 recount 121 of 1,100; a check that no glossed goods sign is left out of the list; 81 checks.
+- 16 Dec: seal and hand recomputed from the records: values hold; a misspelt hand on five Khania roundels repaired at the source; agreement formula stated in the paper; 82 checks.
