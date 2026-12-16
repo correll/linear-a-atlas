@@ -1,0 +1,154 @@
+{
+ "test": "Z349",
+ "samples": 10000,
+ "haghia_triada": {
+  "tablets": 86,
+  "findspots": {
+   "Villa Magazine": 42,
+   "Casa Room 7": 24,
+   "Casa del Lebete": 11,
+   "Casa Room 9": 9
+  },
+  "sets": {
+   "agreement": -0.029,
+   "shuffled_p": 0.87039
+  },
+  "one_class": {
+   "agreement": -0.0082,
+   "shuffled_p": 0.70364
+  }
+ },
+ "archives": {
+  "PY": {
+   "tablets": 382,
+   "findspots": 13,
+   "sets": {
+    "mean": 0.2192,
+    "p5": 0.1757,
+    "p95": 0.2716,
+    "at_or_below_haghia_triada": 0
+   },
+   "one_class": {
+    "mean": 0.1781,
+    "p5": 0.1427,
+    "p95": 0.2202,
+    "at_or_below_haghia_triada": 0
+   }
+  },
+  "KN": {
+   "tablets": 881,
+   "findspots": 46,
+   "sets": {
+    "mean": 0.428,
+    "p5": 0.0848,
+    "p95": 0.9309,
+    "at_or_below_haghia_triada": 9
+   },
+   "one_class": {
+    "mean": 0.4054,
+    "p5": 0.0668,
+    "p95": 0.915,
+    "at_or_below_haghia_triada": 31
+   }
+  }
+ },
+ "verdict": {
+  "PY": "CONTRAST SHOWN",
+  "KN": "CONTRAST SHOWN"
+ },
+ "one_place_left_out": {
+  "PY": {
+   "Room 23": 0.0141,
+   "Room 7": 0.2899,
+   "Room 8": 0.356,
+   "Room 99": 0.1429
+  },
+  "HT": {
+   "Casa Room 7": -0.0807,
+   "Casa Room 9": -0.0002,
+   "Casa del Lebete": -0.0344,
+   "Villa Magazine": -0.0005
+  },
+  "KN": {
+   "J1": {
+    "mean": 0.2808,
+    "p5": 0.0698,
+    "at_or_below_haghia_triada": 3
+   },
+   "I3": {
+    "mean": 0.5054,
+    "p5": 0.1466,
+    "at_or_below_haghia_triada": 0
+   },
+   "C": {
+    "mean": 0.5278,
+    "p5": 0.1867,
+    "at_or_below_haghia_triada": 0
+   },
+   "F14": {
+    "mean": 0.4535,
+    "p5": 0.0635,
+    "at_or_below_haghia_triada": 31
+   },
+   "E1": {
+    "mean": 0.3776,
+    "p5": 0.0616,
+    "at_or_below_haghia_triada": 26
+   },
+   "F10": {
+    "mean": 0.41,
+    "p5": 0.0727,
+    "at_or_below_haghia_triada": 30
+   },
+   "A": {
+    "mean": 0.4134,
+    "p5": 0.0701,
+    "at_or_below_haghia_triada": 26
+   },
+   "F7": {
+    "mean": 0.4281,
+    "p5": 0.0877,
+    "at_or_below_haghia_triada": 18
+   }
+  }
+ },
+ "pylos_four_rooms_all_tablets": 0.1424,
+ "pylos_rooms_7_and_8": {
+  "tablets": 305,
+  "agreement": -0.011
+ },
+ "pylos_goods": {
+  "Room 23": {
+   "oil": 26
+  },
+  "Room 7": {
+   "grain": 49,
+   "livestock": 7,
+   "metal": 3,
+   "people": 47,
+   "spices": 1,
+   "textiles": 1,
+   "vessels": 1,
+   "wine": 3
+  },
+  "Room 8": {
+   "figs": 32,
+   "grain": 99,
+   "livestock": 26,
+   "metal": 10,
+   "olives": 3,
+   "people": 90,
+   "spices": 6,
+   "textiles": 5,
+   "vessels": 1,
+   "wine": 7
+  },
+  "Room 99": {
+   "grain": 2,
+   "livestock": 5,
+   "metal": 1,
+   "people": 10,
+   "wine": 1
+  }
+ }
+}

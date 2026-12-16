@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from ledger_dependents import FAST, SLOW, SETTINGS
 # (script under analysis/, arguments, settings the stored file was made with, files written)
 FIRST = ("net/goods_by_hand.py", [], {}, ["goods_by_hand"])   # artifact/questions.py reads it
-CORPUS = [("net/specialisation.py", [], SETTINGS["net/specialisation.py"], ["specialisation"]), ("net/scribe_seal_khania.py", [], {}, ["scribe_seal"]), ("net/channel_ablation.py", [], {}, ["channel_ablation"]), ("net/z345.py", [], {}, ["z345_result"]), ("co/z346.py", [], {}, ["z346_result"]), ("co/z347.py", [], {}, ["z347_result"]), ("co/z344.py", [], {"NORELIG": "1"}, ["z344_result"]),
+CORPUS = [("net/specialisation.py", [], SETTINGS["net/specialisation.py"], ["specialisation"]), ("net/scribe_seal_khania.py", [], {}, ["scribe_seal"]), ("net/channel_ablation.py", [], {}, ["channel_ablation"]), ("net/z345.py", [], {}, ["z345_result"]), ("co/z346.py", [], {}, ["z346_result"]), ("co/z347.py", [], {}, ["z347_result"]), ("co/z349.py", [], {}, ["z349_result"]), ("co/z344.py", [], {"NORELIG": "1"}, ["z344_result"]),
           ("co/factor_graph_la.py", [], {"GOLDSET": "wide", "LGFROM": "inferred", "ROUNDS": "0", "NORELIG": "1"}, ["factor_graph_la"]), ("co/pu_persons.py", [], {}, ["pu_persons"]),
           ("co/u5_weak_nonperson.py", [], {}, ["u5_weak_nonperson"]), ("artifact/questions.py", ["--jackknife"], {}, ["questions_jackknife"]), ("co/z255.py", [], {}, ["z255_result"]),
           ("co/fg_anchor_la.py", [], {"NOLEN": "1", "OUTF": "fg_anchor_la_nolen"}, ["fg_anchor_la_nolen"]), ("scribe_commodity_faces.py", [], {}, ["scribe_commodity_faces"])]

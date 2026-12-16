@@ -1295,3 +1295,4 @@
 - 15 Dec: referee read of the whole draft; Section 3.7 restructured around a table of the hand-goods checks; the 0.73 of Section 3.6 named as the rate of the pooled class.
 - 15 Dec: with any one Haghia Triada scribe left out the hand-goods agreement stays between 0.04 and 0.09; Sections 4.1 to 4.3 broken into labelled paragraphs.
 - 15 Dec: Z348: wrong attributions of hands at Haghia Triada are not excluded as the reason for the low hand-goods agreement (best estimate 0.90 of full likeness, interval 0.31 to 2.16, 0.39 needed); the result on departments is stated as conditional. Next: a check without hands.
+- 15 Dec: Z349: without hands, goods were not kept apart by findspot at Haghia Triada as they were at Knossos; the Pylos contrast comes from one oil store and its central archive looks like Haghia Triada. The condition on the attributions stays.
