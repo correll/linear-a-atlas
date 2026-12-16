@@ -6,7 +6,7 @@ exec(src[:src.index('if __name__ == "__main__":')], g)
 LR, two_rounds, NAME = g["LR"], g["two_rounds"], g["NAME"]
 from lb_gold import GOLD, TOTAL_WORDS
 import unit_lists as U
-import known_noise as KN_; NOISY = bool(__import__("os").environ.get("KNOWNNOISE"))   # Z352
+import known_noise as KN_; NOISY = not __import__("os").environ.get("CLEANKNOWN")   # Z352: known words as uncertain as Linear A's
 K = {w: LR.k5(k) for w, k in GOLD.items()}
 keep = lambda i: i[:2] in ("KN", "PY")
 D = LR.lists("damos", keep); present = sorted({w for E in D for w in E if w in K})

@@ -13,14 +13,15 @@ INFO = [  # factor, source, what is observed, class it supports, where its rate 
  ("logogram", "script", "a goods or vessel sign written as a word", "other", "fixed (definition)"),
  ("vessel name", "script", "vessel sign with its name written out", "other", "fixed"),
  ("findspot", "find", "only on offering objects: two or more uses, or a close spelling of a formula word", "religious", "Linear A's own known words"),
- ("anchor", "outside", "place on the map, name shared with Knossos, accepted reading", "any", "fixed"),
+ ("name match", "outside", "spelled like a word at Knossos, or close to one", "person", "Matches of made-up words with Knossos$^{c}$"),
+ ("anchor", "outside", "place on the map or in Linear B, accepted reading", "any", "fixed"),
 ]
 R = collections.defaultdict(list)
 for r in E["rows"]: R[r["factor"]].append(r)
 out = ["\\begin{tabular}{llp{4.8cm}lp{3.1cm}rl}", "\\toprule", "Clue & Source & Observation & Supports & Rate measured on & Rows & Rate \\\\", "\\midrule"]
 for f, src, obs, sup, where in INFO:
     rows = R.get(f, []); h = sorted(r["hit_rate"] for r in rows if r["hit_rate"] is not None)
-    rate = "--" if not h else (f"{h[0]:.2f}" if h[0] == h[-1] else f"{h[0]:.2f}--{h[-1]:.2f}")
+    h = [int(x * 100 + .5 + 1e-9) / 100 for x in h]; rate = "--" if not h else (f"{h[0]:.2f}" if h[0] == h[-1] else f"{h[0]:.2f}--{h[-1]:.2f}")
     out.append(f"{ {'findspot': 'object type'}.get(f, f)} & {src} & {obs} & {sup} & {where} & {len(rows)} & {rate} \\\\")
 out += ["\\bottomrule", "\\end{tabular}"]
 open(ROOT + "/paper/table_factors.tex", "w").write("\n".join(out) + "\n"); print("\n".join(out))

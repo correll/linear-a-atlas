@@ -2,27 +2,29 @@
  "summary_before": {
   "word_types": 992,
   "with_evidence": 381,
-  "something_at_80": 149,
-  "posterior_80": 129,
-  "probable_50_80": 169,
+  "something_at_80": 128,
+  "posterior_80": 108,
+  "probable_50_80": 190,
   "two_or_more_factors": 71,
-  "conflicts": 30
+  "conflicts": 26
  },
  "summary_after": {
   "word_types": 994,
   "with_evidence": 381,
-  "something_at_80": 149,
-  "posterior_80": 129,
-  "probable_50_80": 169,
+  "something_at_80": 128,
+  "posterior_80": 108,
+  "probable_50_80": 190,
   "two_or_more_factors": 71,
-  "conflicts": 30
+  "conflicts": 26
  },
- "bits_before": 1269.8,
- "bits_after": 1269.8,
- "words_moved": 0,
+ "bits_before": 1136.9,
+ "bits_after": 1136.9,
+ "words_moved": 1,
  "newly_at_80": [],
  "no_longer_at_80": [],
- "relabelled": [],
+ "relabelled": [
+  "A-JA"
+ ],
  "clue_rows_gained": {
   "findspot": 5,
   "usage": 39
@@ -33,8 +35,47 @@
  },
  "totals_changed": {},
  "step_only": [],
- "why": {},
- "moved": [],
+ "why": {
+  "usage vote only": 1
+ },
+ "moved": [
+  {
+   "word": "A-JA",
+   "before": {
+    "label": "religious",
+    "p": 0.203,
+    "kind": "religious",
+    "posterior": 0.203,
+    "name_class": 0.266,
+    "bits": 0.03,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "after": {
+    "label": "transaction",
+    "p": 0.203,
+    "kind": "transaction",
+    "posterior": 0.203,
+    "name_class": 0.266,
+    "bits": 0.03,
+    "factors": [
+     "usage"
+    ],
+    "uses": 3
+   },
+   "clues_gained": [
+    "usage: transaction (0.36)"
+   ],
+   "clues_lost": [
+    "usage: religious (0.354)"
+   ],
+   "d_bits": 0.0,
+   "step_only": null,
+   "why": "usage vote only"
+  }
+ ],
  "questions": {
   "hands keep to their goods, Haghia Triada": {
    "before": {
@@ -310,6 +351,6 @@
   "IOZa2"
  ],
  "round_trip_exact": true,
- "seconds": 88.4,
- "made": "2026-12-16T01:14Z"
+ "seconds": 82.0,
+ "made": "2026-12-16T02:25Z"
 }

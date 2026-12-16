@@ -159,7 +159,7 @@ def replay(work, drop=(), add=None, quiet=True, paper=None):
 def rowkey(r): return (r["word"], r["factor"], r["kind"], str(r["value"]))
 def view(x): return None if x is None else dict(label=x["label"], p=x["label_p"], kind=x["kind"], posterior=x["posterior"], name_class=x["name_class"], bits=x["bits"], factors=x["factors"], uses=x["uses"])
 
-STEPS = (.5, .7, .9)   # boundaries of the usage-rate table (data/z325_result.json)
+STEPS = (.5, .7, .9)   # boundaries of the usage-rate table (data/z352_usage.json)
 def step_of(m):
     """If the word gained no use and its only change is a usage vote of the same class that passes a boundary of the rate
     table, return (share before, share after, boundary): the move comes from the step in the table, not from a new clue."""

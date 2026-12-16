@@ -11,7 +11,7 @@ sys.path.insert(0, ROOT + "/analysis"); sys.path.insert(0, ROOT + "/analysis/co"
 from second_evidence import NAME, LR, GOLD, SERIES_GOLD, strength
 from lb_gold_series import RARE_OTHER
 NDRAW = int(_os.environ.get("NDRAW", 100))
-import known_noise as KN_; NOISY = bool(__import__("os").environ.get("KNOWNNOISE"))   # Z352
+import known_noise as KN_; NOISY = not __import__("os").environ.get("CLEANKNOWN")   # Z352: known words as uncertain as Linear A's
 K = {w: LR.k5(k) for w, k in {**({} if _os.environ.get('HANDONLY') else SERIES_GOLD), **({} if _os.environ.get('HANDONLY') else RARE_OTHER), **GOLD}.items()}   # HANDONLY=1 hand key
 D = LR.lists("damos", lambda i: i[:2] in ("KN", "PY")); present = sorted({w for E in D for w in E if w in K})
 R = collections.defaultdict(lambda: [0, 0])

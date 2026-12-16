@@ -11,7 +11,7 @@ propagate, strength, GM = g["propagate"], g["strength"], g["GM"]
 import unit_lists as U
 keep = lambda i: i[:2] in ("KN", "PY")
 il, _ = U.scan("damos", keep)
-LC = J("list_calibration")["Linear B, 42 known neighbours (30 draws)"]; XE = J("x2e_fine_outside")
+LC = J("list_calibration_certain")["Linear B, 42 known neighbours (30 draws)"]; XE = J("x2e_fine_outside_certain")
 ub = J("kind_calibration_nolen")["results"]["Linear B, subsets of Linear A's size and mix"]["bins"]
 UX = J("z321_result")["bins"]
 def calp(s):
@@ -152,3 +152,4 @@ def transfer(mix):
 SD = {s: site_data(s) for s in ("KN", "PY")}; m1 = collections.Counter(Yla); av = {s: collections.Counter(SD[s][1]) for s in SD}
 B1 = transfer(m1); B2 = transfer(collections.Counter({k: min(m1[k], av["KN"][k], av["PY"][k]) for k in m1})); print(B1["verdict"], B1["transfer"]); print(B2["verdict"], B2["transfer"]); print({s: B2["sites"][s]["bins"] for s in SD})
 json.dump(dict(test="Z322", unit_rate=round(H_UNIT, 3), added_per_sample=NADD, arms=out, linear_a_mix=B1, same_mix=B2), open(ROOT + "/data/z322_result.json", "w"), indent=1)
+# The rates read here are those measured with certain known words (data/*_certain.json), because this test draws certain known words (Z352).

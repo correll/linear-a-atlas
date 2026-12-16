@@ -63,7 +63,7 @@ def settled(D, anc, K, LC):
         if p[best] / sum(p.values()) >= .8: out[w] = best == K[w]
     return out
 if __name__ == "__main__":
-    K = {w: k5(k) for w, k in {**SERIES_GOLD, **GOLD}.items()}; LC = json.load(open(ROOT + "/data/list_calibration.json"))["Linear B, 42 known neighbours (30 draws)"]
+    K = {w: k5(k) for w, k in {**SERIES_GOLD, **GOLD}.items()}; LC = json.load(open(ROOT + "/data/list_calibration_certain.json"))["Linear B, 42 known neighbours (30 draws)"]
     LB = lists("damos", lambda i: i[:2] in ("KN", "PY")); LA = lists("lineara", lambda i: True); N0 = len(LA)
     res = collections.defaultdict(list); base = []
     for s in range(200):
@@ -87,3 +87,4 @@ if __name__ == "__main__":
         V = np.array(v, float); q = lambda c: [round(float(np.percentile(V[:, c], p)), 1) for p in (2.5, 97.5)]
         out["gains"][k] = dict(more_settled=round(V[:, 0].mean(), 2), interval=q(0), more_right=round(V[:, 1].mean(), 2), interval_right=q(1), accuracy_of_gain=round(V[:, 1].sum() / V[:, 0].sum(), 3) if V[:, 0].sum() else None)
     print(json.dumps(out, indent=1)); json.dump(out, open(ROOT + "/data/voi.json", "w"), indent=1)
+# The rates read here are those measured with certain known words (data/*_certain.json), because this test draws certain known words (Z352).

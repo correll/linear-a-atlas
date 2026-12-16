@@ -2,38 +2,35 @@
  "summary_before": {
   "word_types": 991,
   "with_evidence": 377,
-  "something_at_80": 148,
-  "posterior_80": 127,
-  "probable_50_80": 166,
+  "something_at_80": 128,
+  "posterior_80": 107,
+  "probable_50_80": 186,
   "two_or_more_factors": 72,
-  "conflicts": 29
+  "conflicts": 24
  },
  "summary_after": {
   "word_types": 994,
   "with_evidence": 381,
-  "something_at_80": 149,
-  "posterior_80": 129,
-  "probable_50_80": 169,
+  "something_at_80": 128,
+  "posterior_80": 108,
+  "probable_50_80": 190,
   "two_or_more_factors": 71,
-  "conflicts": 30
+  "conflicts": 26
  },
- "bits_before": 1256.7,
- "bits_after": 1269.8,
+ "bits_before": 1126.3,
+ "bits_after": 1136.9,
  "words_moved": 7,
  "newly_at_80": [
-  "I-TA-JA",
   "VIR+KA-VIN"
  ],
  "no_longer_at_80": [
   "DU-RE-ZA-SE"
  ],
- "relabelled": [
-  "A-RA"
- ],
+ "relabelled": [],
  "clue_rows_gained": {
-  "anchor": 1,
   "list": 4,
   "logogram": 1,
+  "name match": 1,
   "usage": 54
  },
  "clue_rows_lost": {
@@ -45,26 +42,32 @@
   "A-RA",
   "DU-RE-ZA-SE"
  ],
+ "why": {
+  "usage vote only": 2,
+  "clue": 5
+ },
  "moved": [
   {
    "word": "A-RA",
    "before": {
-    "label": "person",
-    "p": 0.206,
-    "kind": "person",
-    "posterior": 0.206,
-    "name_class": 0.275,
-    "bits": 0.06,
-    "factors": [],
+    "label": "transaction",
+    "p": 0.203,
+    "kind": "transaction",
+    "posterior": 0.203,
+    "name_class": 0.266,
+    "bits": 0.03,
+    "factors": [
+     "usage"
+    ],
     "uses": 3
    },
    "after": {
     "label": "transaction",
-    "p": 0.25,
+    "p": 0.256,
     "kind": "transaction",
-    "posterior": 0.25,
-    "name_class": 0.25,
-    "bits": 0.42,
+    "posterior": 0.256,
+    "name_class": 0.248,
+    "bits": 0.46,
     "factors": [
      "usage"
     ],
@@ -76,23 +79,24 @@
    "clues_lost": [
     "usage: transaction (0.491)"
    ],
-   "d_bits": 0.36,
+   "d_bits": 0.43,
    "step_only": {
     "share_before": 0.491,
     "share_after": 0.502,
     "boundary": 0.5
-   }
+   },
+   "why": "usage vote only"
   },
   {
    "word": "A-RU-DA-RA",
    "before": null,
    "after": {
     "label": "name",
-    "p": 0.665,
+    "p": 0.658,
     "kind": "person",
-    "posterior": 0.472,
-    "name_class": 0.665,
-    "bits": 1.84,
+    "posterior": 0.42,
+    "name_class": 0.658,
+    "bits": 1.53,
     "factors": [
      "list"
     ],
@@ -102,18 +106,19 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84,
-   "step_only": null
+   "d_bits": 1.53,
+   "step_only": null,
+   "why": "clue: list"
   },
   {
    "word": "DU-RE-ZA-SE",
    "before": {
     "label": "name",
-    "p": 0.894,
+    "p": 0.844,
     "kind": "person",
-    "posterior": 0.504,
-    "name_class": 0.894,
-    "bits": 2.02,
+    "posterior": 0.436,
+    "name_class": 0.844,
+    "bits": 1.63,
     "factors": [
      "list"
     ],
@@ -121,11 +126,11 @@
    },
    "after": {
     "label": "name",
-    "p": 0.786,
+    "p": 0.652,
     "kind": "person",
-    "posterior": 0.587,
-    "name_class": 0.786,
-    "bits": 2.51,
+    "posterior": 0.552,
+    "name_class": 0.652,
+    "bits": 2.3,
     "factors": [
      "list"
     ],
@@ -137,45 +142,47 @@
    "clues_lost": [
     "usage: place (0.718)"
    ],
-   "d_bits": 0.49,
+   "d_bits": 0.67,
    "step_only": {
     "share_before": 0.718,
     "share_after": 0.691,
     "boundary": 0.7
-   }
+   },
+   "why": "usage vote only"
   },
   {
    "word": "I-TA-JA",
    "before": null,
    "after": {
-    "label": "person",
-    "p": 0.9,
+    "label": "name",
+    "p": 0.615,
     "kind": "person",
-    "posterior": 0.9,
-    "name_class": 0.9,
-    "bits": 5.17,
+    "posterior": 0.615,
+    "name_class": 0.615,
+    "bits": 2.68,
     "factors": [
-     "anchor"
+     "name match"
     ],
     "uses": 1
    },
    "clues_gained": [
-    "anchor: person (roles3 label)"
+    "name match: person (spelled like a word at Knossos)"
    ],
    "clues_lost": [],
-   "d_bits": 5.17,
-   "step_only": null
+   "d_bits": 2.68,
+   "step_only": null,
+   "why": "clue: name match"
   },
   {
    "word": "JA-*21F",
    "before": null,
    "after": {
     "label": "name",
-    "p": 0.665,
+    "p": 0.658,
     "kind": "person",
-    "posterior": 0.472,
-    "name_class": 0.665,
-    "bits": 1.84,
+    "posterior": 0.42,
+    "name_class": 0.658,
+    "bits": 1.53,
     "factors": [
      "list"
     ],
@@ -185,18 +192,19 @@
     "list: person (1 vote, unanimous)"
    ],
    "clues_lost": [],
-   "d_bits": 1.84,
-   "step_only": null
+   "d_bits": 1.53,
+   "step_only": null,
+   "why": "clue: list"
   },
   {
    "word": "SA-RA₂",
    "before": {
     "label": "name",
-    "p": 0.902,
+    "p": 0.923,
     "kind": "place",
-    "posterior": 0.732,
-    "name_class": 0.902,
-    "bits": 3.45,
+    "posterior": 0.742,
+    "name_class": 0.923,
+    "bits": 3.52,
     "factors": [
      "list",
      "usage"
@@ -205,11 +213,11 @@
    },
    "after": {
     "label": "name",
-    "p": 0.902,
+    "p": 0.923,
     "kind": "place",
-    "posterior": 0.388,
-    "name_class": 0.902,
-    "bits": 1.34,
+    "posterior": 0.424,
+    "name_class": 0.923,
+    "bits": 1.56,
     "factors": [
      "usage"
     ],
@@ -223,19 +231,20 @@
     "list: place (1 vote, unanimous)",
     "usage: place (0.759)"
    ],
-   "d_bits": -2.11,
-   "step_only": null
+   "d_bits": -1.96,
+   "step_only": null,
+   "why": "clue: list"
   },
   {
    "word": "VIR+KA-VIN",
    "before": null,
    "after": {
     "label": "other",
-    "p": 0.92,
+    "p": 0.928,
     "kind": "other",
-    "posterior": 0.92,
-    "name_class": 0.092,
-    "bits": 5.53,
+    "posterior": 0.928,
+    "name_class": 0.089,
+    "bits": 5.69,
     "factors": [
      "logogram"
     ],
@@ -246,10 +255,111 @@
     "logogram: other (goods or vessel sign)"
    ],
    "clues_lost": [],
-   "d_bits": 5.53,
-   "step_only": null
+   "d_bits": 5.69,
+   "step_only": null,
+   "why": "clue: list, logogram"
   }
  ],
+ "questions": {
+  "hands keep to their goods, Haghia Triada": {
+   "before": {
+    "value": 0.061,
+    "n": 52,
+    "unit": "tablets with a hand and goods",
+    "compared_with": "Knossos 0.71, Pylos 0.54; lowest 5% of samples 0.30",
+    "result": "no departments, if the attributed hands are right",
+    "numbers": {
+     "k": 0.061,
+     "limit": 0.3016
+    }
+   },
+   "after": {
+    "value": 0.061,
+    "n": 52,
+    "unit": "tablets with a hand and goods",
+    "compared_with": "Knossos 0.71, Pylos 0.54; lowest 5% of samples 0.30",
+    "result": "no departments, if the attributed hands are right",
+    "numbers": {
+     "k": 0.061,
+     "limit": 0.3016
+    }
+   },
+   "moved": false,
+   "result_changes": false
+  },
+  "findspots keep to their goods, Haghia Triada": {
+   "before": {
+    "value": -0.029,
+    "n": 86,
+    "unit": "tablets with goods and a findspot",
+    "compared_with": "Knossos 0.43; lowest 5% of samples 0.08",
+    "result": "goods not kept apart by place, unlike Knossos"
+   },
+   "after": {
+    "value": -0.029,
+    "n": 86,
+    "unit": "tablets with goods and a findspot",
+    "compared_with": "Knossos 0.43; lowest 5% of samples 0.08",
+    "result": "goods not kept apart by place, unlike Knossos"
+   },
+   "moved": false,
+   "result_changes": false
+  },
+  "a seal goes with one hand, Haghia Triada": {
+   "before": {
+    "value": 0.243,
+    "n": 362,
+    "unit": "nodules with a seal and a hand",
+    "compared_with": "1 = one hand per seal",
+    "result": "several hands per seal"
+   },
+   "after": {
+    "value": 0.243,
+    "n": 362,
+    "unit": "nodules with a seal and a hand",
+    "compared_with": "1 = one hand per seal",
+    "result": "several hands per seal"
+   },
+   "moved": false,
+   "result_changes": false
+  },
+  "a seal goes with one hand, Khania": {
+   "before": {
+    "value": 0.441,
+    "n": 34,
+    "unit": "sealed objects with a hand",
+    "compared_with": "Haghia Triada at Khania's profile 0.26 to 0.79",
+    "result": "as at Haghia Triada"
+   },
+   "after": {
+    "value": 0.441,
+    "n": 34,
+    "unit": "sealed objects with a hand",
+    "compared_with": "Haghia Triada at Khania's profile 0.26 to 0.79",
+    "result": "as at Haghia Triada"
+   },
+   "moved": false,
+   "result_changes": false
+  },
+  "order of the offering formula": {
+   "before": {
+    "value": 0,
+    "n": 20,
+    "unit": "texts with two or more of its words",
+    "compared_with": "0 = one order",
+    "result": "one order"
+   },
+   "after": {
+    "value": 0,
+    "n": 20,
+    "unit": "texts with two or more of its words",
+    "compared_with": "0 = one order",
+    "result": "one order"
+   },
+   "moved": false,
+   "result_changes": false
+  }
+ },
  "documents": [
   {
    "id": "HT28a",
@@ -263,7 +373,7 @@
     "VIR+KA-VIN"
    ],
    "tokens_read_at_80_before": 1,
-   "tokens_read_at_80_after": 3,
+   "tokens_read_at_80_after": 2,
    "words": [
     {
      "word": "A-SI-JA-KA",
@@ -275,11 +385,11 @@
      "before": null,
      "after": {
       "label": "name",
-      "p": 0.665,
+      "p": 0.658,
       "kind": "person",
-      "posterior": 0.472,
-      "name_class": 0.665,
-      "bits": 1.84,
+      "posterior": 0.42,
+      "name_class": 0.658,
+      "bits": 1.53,
       "factors": [
        "list"
       ],
@@ -290,11 +400,11 @@
      "word": "SA-RA₂",
      "before": {
       "label": "name",
-      "p": 0.902,
+      "p": 0.923,
       "kind": "place",
-      "posterior": 0.732,
-      "name_class": 0.902,
-      "bits": 3.45,
+      "posterior": 0.742,
+      "name_class": 0.923,
+      "bits": 3.52,
       "factors": [
        "list",
        "usage"
@@ -303,11 +413,11 @@
      },
      "after": {
       "label": "name",
-      "p": 0.902,
+      "p": 0.923,
       "kind": "place",
-      "posterior": 0.388,
-      "name_class": 0.902,
-      "bits": 1.34,
+      "posterior": 0.424,
+      "name_class": 0.923,
+      "bits": 1.56,
       "factors": [
        "usage"
       ],
@@ -319,11 +429,11 @@
      "before": null,
      "after": {
       "label": "other",
-      "p": 0.92,
+      "p": 0.928,
       "kind": "other",
-      "posterior": 0.92,
-      "name_class": 0.092,
-      "bits": 5.53,
+      "posterior": 0.928,
+      "name_class": 0.089,
+      "bits": 5.69,
       "factors": [
        "logogram"
       ],
@@ -335,11 +445,11 @@
      "before": null,
      "after": {
       "label": "name",
-      "p": 0.665,
+      "p": 0.658,
       "kind": "person",
-      "posterior": 0.472,
-      "name_class": 0.665,
-      "bits": 1.84,
+      "posterior": 0.42,
+      "name_class": 0.658,
+      "bits": 1.53,
       "factors": [
        "list"
       ],
@@ -350,14 +460,14 @@
      "word": "I-TA-JA",
      "before": null,
      "after": {
-      "label": "person",
-      "p": 0.9,
+      "label": "name",
+      "p": 0.615,
       "kind": "person",
-      "posterior": 0.9,
-      "name_class": 0.9,
-      "bits": 5.17,
+      "posterior": 0.615,
+      "name_class": 0.615,
+      "bits": 2.68,
       "factors": [
-       "anchor"
+       "name match"
       ],
       "uses": 1
      }

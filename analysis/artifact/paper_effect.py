@@ -15,7 +15,7 @@ CORPUS = [("net/specialisation.py", [], SETTINGS["net/specialisation.py"], ["spe
           ("co/fg_anchor_la.py", [], {"NOLEN": "1", "OUTF": "fg_anchor_la_nolen"}, ["fg_anchor_la_nolen"]), ("scribe_commodity_faces.py", [], {}, ["scribe_commodity_faces"])]
 RENAME = {"factor_graph_la": "z338_factor_graph_la"}   # the paper reads the run without the answer key's religious words
 NOT = {"z309": "the replay of 40 sampled tablets", "z309_parts": "the replay of 40 sampled tablets", "artifact_updates/": "the worked examples of Section 5",
-       "z331": "tests on Linear B cut to the size of Linear A", "z332": "", "z337": "", "answerability": "", "z324": "the ten-seed check (--full)", "z348": "the check of the attributions from drawings"}
+       "z331": "tests on Linear B cut to the size of Linear A", "z332": "", "z337": "", "answerability": "", "z324": "the ten-seed check (--full)", "z348": "the check of the attributions from drawings", "z351": "the rate of a name match with Knossos, measured once on the closed corpus", "z352": ""}
 
 def recount(work, env, full=False):
     """Run the producers in the scratch copy; returns {file: 'ok' or the reason it could not be recounted}."""

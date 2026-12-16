@@ -2,23 +2,23 @@
  "summary_before": {
   "word_types": 991,
   "with_evidence": 380,
-  "something_at_80": 148,
-  "posterior_80": 128,
-  "probable_50_80": 169,
+  "something_at_80": 127,
+  "posterior_80": 107,
+  "probable_50_80": 190,
   "two_or_more_factors": 71,
-  "conflicts": 30
+  "conflicts": 26
  },
  "summary_after": {
   "word_types": 994,
   "with_evidence": 381,
-  "something_at_80": 149,
-  "posterior_80": 129,
-  "probable_50_80": 169,
+  "something_at_80": 128,
+  "posterior_80": 108,
+  "probable_50_80": 190,
   "two_or_more_factors": 71,
-  "conflicts": 30
+  "conflicts": 26
  },
- "bits_before": 1263.6,
- "bits_after": 1269.8,
+ "bits_before": 1130.7,
+ "bits_after": 1136.9,
  "words_moved": 1,
  "newly_at_80": [
   "*403-VS"
@@ -31,6 +31,9 @@
  "clue_rows_lost": {},
  "totals_changed": {},
  "step_only": [],
+ "why": {
+  "clue": 1
+ },
  "moved": [
   {
    "word": "*403-VS",
@@ -52,9 +55,110 @@
    ],
    "clues_lost": [],
    "d_bits": 6.25,
-   "step_only": null
+   "step_only": null,
+   "why": "clue: logogram"
   }
  ],
+ "questions": {
+  "hands keep to their goods, Haghia Triada": {
+   "before": {
+    "value": 0.071,
+    "n": 51,
+    "unit": "tablets with a hand and goods",
+    "compared_with": "Knossos 0.71, Pylos 0.54; lowest 5% of samples 0.30",
+    "result": "no departments, if the attributed hands are right",
+    "numbers": {
+     "k": 0.071,
+     "limit": 0.3016
+    }
+   },
+   "after": {
+    "value": 0.061,
+    "n": 52,
+    "unit": "tablets with a hand and goods",
+    "compared_with": "Knossos 0.71, Pylos 0.54; lowest 5% of samples 0.30",
+    "result": "no departments, if the attributed hands are right",
+    "numbers": {
+     "k": 0.061,
+     "limit": 0.3016
+    }
+   },
+   "moved": true,
+   "result_changes": false
+  },
+  "findspots keep to their goods, Haghia Triada": {
+   "before": {
+    "value": -0.023,
+    "n": 85,
+    "unit": "tablets with goods and a findspot",
+    "compared_with": "Knossos 0.43; lowest 5% of samples 0.08",
+    "result": "goods not kept apart by place, unlike Knossos"
+   },
+   "after": {
+    "value": -0.029,
+    "n": 86,
+    "unit": "tablets with goods and a findspot",
+    "compared_with": "Knossos 0.43; lowest 5% of samples 0.08",
+    "result": "goods not kept apart by place, unlike Knossos"
+   },
+   "moved": true,
+   "result_changes": false
+  },
+  "a seal goes with one hand, Haghia Triada": {
+   "before": {
+    "value": 0.243,
+    "n": 362,
+    "unit": "nodules with a seal and a hand",
+    "compared_with": "1 = one hand per seal",
+    "result": "several hands per seal"
+   },
+   "after": {
+    "value": 0.243,
+    "n": 362,
+    "unit": "nodules with a seal and a hand",
+    "compared_with": "1 = one hand per seal",
+    "result": "several hands per seal"
+   },
+   "moved": false,
+   "result_changes": false
+  },
+  "a seal goes with one hand, Khania": {
+   "before": {
+    "value": 0.441,
+    "n": 34,
+    "unit": "sealed objects with a hand",
+    "compared_with": "Haghia Triada at Khania's profile 0.26 to 0.79",
+    "result": "as at Haghia Triada"
+   },
+   "after": {
+    "value": 0.441,
+    "n": 34,
+    "unit": "sealed objects with a hand",
+    "compared_with": "Haghia Triada at Khania's profile 0.26 to 0.79",
+    "result": "as at Haghia Triada"
+   },
+   "moved": false,
+   "result_changes": false
+  },
+  "order of the offering formula": {
+   "before": {
+    "value": 0,
+    "n": 20,
+    "unit": "texts with two or more of its words",
+    "compared_with": "0 = one order",
+    "result": "one order"
+   },
+   "after": {
+    "value": 0,
+    "n": 20,
+    "unit": "texts with two or more of its words",
+    "compared_with": "0 = one order",
+    "result": "one order"
+   },
+   "moved": false,
+   "result_changes": false
+  }
+ },
  "documents": [
   {
    "id": "HT38",

@@ -3,18 +3,20 @@
  "runs": {
   "0.565": {
    "site": "Knossos",
-   "something_at_80": 149,
-   "largest_shift": 0.03,
-   "fine_at_80": 129,
-   "labels_changed": 0,
+   "something_at_80": 128,
+   "largest_shift": 0.034,
+   "fine_at_80": 108,
+   "labels_changed": 1,
    "cross_80": [],
-   "changes": {}
+   "changes": {
+    "name -> other": 1
+   }
   },
   "0.789": {
    "site": "Pylos",
-   "something_at_80": 149,
-   "largest_shift": 0.058,
-   "fine_at_80": 129,
+   "something_at_80": 128,
+   "largest_shift": 0.103,
+   "fine_at_80": 108,
    "labels_changed": 27,
    "cross_80": [],
    "changes": {
@@ -24,7 +26,7 @@
  },
  "baseline": {
   "rate": 0.634,
-  "something_at_80": 149
+  "something_at_80": 128
  },
  "both_rates": {
   "what": "fine rate (person or title) and class-level rate (person, title or place) both set to one site's values; pooled values 0.634 and 0.854",
@@ -33,20 +35,20 @@
     "site": "Knossos",
     "fine": 0.565,
     "coarse": 0.826,
-    "something_at_80": 149,
+    "something_at_80": 128,
     "labels_changed": {
      "name -> other": 1
     },
     "rise_to_80": [],
     "fall_below_80": [],
-    "largest_shift": 0.03,
+    "largest_shift": 0.034,
     "labels_changed_at_80": {}
    },
    "py": {
     "site": "Pylos",
     "fine": 0.789,
     "coarse": 0.947,
-    "something_at_80": 150,
+    "something_at_80": 129,
     "labels_changed": {
      "name -> person": 27
     },
@@ -54,7 +56,7 @@
      "MA-RU"
     ],
     "fall_below_80": [],
-    "largest_shift": 0.181,
+    "largest_shift": 0.177,
     "labels_changed_at_80": {}
    }
   }

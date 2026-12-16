@@ -4,179 +4,179 @@
  "arms": {
   "stored": {
    "all words with a clue": {
-    "cases": 10353,
+    "cases": 10460,
     "words": 226,
-    "right": 0.412,
-    "wrong_words": 204,
-    "auc": 0.76,
+    "right": 0.426,
+    "wrong_words": 209,
+    "auc": 0.701,
     "ci95": [
-     0.721,
-     0.797
+     0.656,
+     0.744
     ],
-    "shuffled": 0.589,
-    "p": 9.999000099990002e-05
+    "shuffled": 0.651,
+    "p": 0.012898710128987101
    },
    "two or more clues": {
-    "cases": 1807,
-    "words": 93,
-    "right": 0.646,
-    "wrong_words": 36,
-    "auc": 0.75,
+    "cases": 1758,
+    "words": 101,
+    "right": 0.61,
+    "wrong_words": 51,
+    "auc": 0.747,
     "ci95": [
-     0.668,
+     0.661,
      0.835
     ],
-    "shuffled": 0.508,
+    "shuffled": 0.524,
     "p": 9.999000099990002e-05
    },
    "at 80% or better": {
-    "cases": 1209,
-    "words": 75,
-    "right": 0.782,
-    "wrong_words": 19,
-    "auc": 0.628,
+    "cases": 1033,
+    "words": 79,
+    "right": 0.779,
+    "wrong_words": 26,
+    "auc": 0.605,
     "ci95": [
-     0.473,
-     0.749
+     0.471,
+     0.736
     ],
-    "shuffled": 0.437,
-    "p": 0.0006999300069993001
+    "shuffled": 0.47,
+    "p": 0.009099090090990901
    },
    "below 80%": {
-    "cases": 9144,
-    "words": 226,
-    "right": 0.363,
-    "wrong_words": 203,
-    "auc": 0.727,
+    "cases": 9427,
+    "words": 225,
+    "right": 0.387,
+    "wrong_words": 207,
+    "auc": 0.663,
     "ci95": [
-     0.69,
-     0.76
+     0.626,
+     0.7
     ],
-    "shuffled": 0.556,
-    "p": 9.999000099990002e-05
+    "shuffled": 0.633,
+    "p": 0.05499450054994501
    },
    "ordered by the strongest clue, all words": {
-    "cases": 10353,
+    "cases": 10460,
     "words": 226,
-    "right": 0.419,
-    "wrong_words": 200,
-    "auc": 0.754,
+    "right": 0.433,
+    "wrong_words": 206,
+    "auc": 0.701,
     "ci95": [
-     0.71,
-     0.796
+     0.654,
+     0.746
     ],
-    "shuffled": 0.608,
-    "p": 9.999000099990002e-05
+    "shuffled": 0.663,
+    "p": 0.05219478052194781
    },
    "quarters, best first": [
     {
-     "stated": 0.791,
-     "right": 0.687,
-     "words": 158
+     "stated": 0.756,
+     "right": 0.645,
+     "words": 161
     },
     {
-     "stated": 0.407,
-     "right": 0.53,
-     "words": 183
+     "stated": 0.447,
+     "right": 0.516,
+     "words": 184
     },
     {
-     "stated": 0.249,
-     "right": 0.312,
-     "words": 185
+     "stated": 0.25,
+     "right": 0.319,
+     "words": 190
     },
     {
-     "stated": 0.206,
-     "right": 0.119,
+     "stated": 0.203,
+     "right": 0.225,
      "words": 189
     }
    ]
   },
   "cross-fitted": {
    "all words with a clue": {
-    "cases": 10353,
+    "cases": 10460,
     "words": 226,
-    "right": 0.419,
-    "wrong_words": 206,
-    "auc": 0.73,
+    "right": 0.402,
+    "wrong_words": 212,
+    "auc": 0.672,
     "ci95": [
-     0.691,
-     0.769
+     0.624,
+     0.721
     ],
-    "shuffled": 0.615,
-    "p": 9.999000099990002e-05
+    "shuffled": 0.606,
+    "p": 0.0115988401159884
    },
    "two or more clues": {
-    "cases": 1798,
-    "words": 93,
-    "right": 0.636,
-    "wrong_words": 41,
-    "auc": 0.682,
+    "cases": 1757,
+    "words": 101,
+    "right": 0.589,
+    "wrong_words": 60,
+    "auc": 0.684,
     "ci95": [
-     0.603,
+     0.608,
      0.764
     ],
-    "shuffled": 0.492,
+    "shuffled": 0.529,
     "p": 9.999000099990002e-05
    },
    "at 80% or better": {
-    "cases": 976,
-    "words": 69,
-    "right": 0.766,
-    "wrong_words": 21,
-    "auc": 0.693,
+    "cases": 963,
+    "words": 72,
+    "right": 0.739,
+    "wrong_words": 28,
+    "auc": 0.675,
     "ci95": [
-     0.552,
-     0.806
+     0.586,
+     0.75
     ],
-    "shuffled": 0.416,
+    "shuffled": 0.438,
     "p": 9.999000099990002e-05
    },
    "below 80%": {
-    "cases": 9377,
+    "cases": 9497,
     "words": 223,
-    "right": 0.382,
-    "wrong_words": 205,
-    "auc": 0.703,
+    "right": 0.368,
+    "wrong_words": 209,
+    "auc": 0.633,
     "ci95": [
-     0.663,
-     0.741
+     0.585,
+     0.681
     ],
-    "shuffled": 0.606,
-    "p": 0.00029997000299970003
+    "shuffled": 0.588,
+    "p": 0.0690930906909309
    },
    "ordered by the strongest clue, all words": {
-    "cases": 10353,
+    "cases": 10460,
     "words": 226,
-    "right": 0.422,
-    "wrong_words": 207,
-    "auc": 0.723,
+    "right": 0.409,
+    "wrong_words": 212,
+    "auc": 0.667,
     "ci95": [
-     0.682,
-     0.762
+     0.618,
+     0.717
     ],
-    "shuffled": 0.619,
-    "p": 9.999000099990002e-05
+    "shuffled": 0.612,
+    "p": 0.032396760323967606
    },
    "quarters, best first": [
     {
-     "stated": 0.782,
-     "right": 0.623,
-     "words": 142
+     "stated": 0.762,
+     "right": 0.602,
+     "words": 143
     },
     {
-     "stated": 0.472,
-     "right": 0.579,
-     "words": 197
+     "stated": 0.456,
+     "right": 0.407,
+     "words": 196
     },
     {
-     "stated": 0.322,
-     "right": 0.336,
-     "words": 183
+     "stated": 0.313,
+     "right": 0.337,
+     "words": 180
     },
     {
-     "stated": 0.234,
-     "right": 0.137,
-     "words": 189
+     "stated": 0.23,
+     "right": 0.263,
+     "words": 99
     }
    ]
   }

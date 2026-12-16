@@ -4,7 +4,8 @@ bits. Per word the factors are combined as likelihoods (evidence 'kind k' with h
 Factors so far (all from existing, controlled outputs):
   usage      kind_ensemble share, hit rate per share bin from kind_calibration (Linear B at Linear A's size)
   list       kind of labelled list neighbours, hit rate by number of votes from list_calibration
-  anchor     outside label (Linear B name or place match, published accepted reading); hit rate assumed 0.90 (flagged)
+  anchor     outside label (place match or place on the map, published accepted reading); hit rate assumed 0.90 (flagged)
+  name match spelled like, or close to, a word at Knossos: person, at the rate measured against chance matches (co/z351.py)
   arithmetic followed by the sum of the entries above it (total_words; KU-RO only), hit rate assumed 0.95 (flagged)
   derivation base of an X / X-JA pair: place 20 of 31 on Linear B
   findspot   every use on an offering object: religious/formula word (rate from Linear A's own labelled words)
@@ -56,14 +57,19 @@ def add(w, factor, kind, hit, value, note="", assumed=False):
     rows.append(dict(word=w, factor=factor, kind=kind, value=value, hit_rate=round(hit, 3) if hit is not None else None,
                      bits=round(bits(hit, prior(w)[kind]), 2) if hit is not None else None, assumed=assumed, note=note))
 cal = J("kind_calibration" + _NL)["results"]["Linear B, subsets of Linear A's size and mix"]["bins"]
-_UX = J("z325_result")["bins"]   # usage rates with every class among the targets (Z321) and 20,000 refits per case (Z325, 15 Dec)
+_UX = J("z352_usage")["bins"]   # usage rates with every class among the targets (Z321), 20,000 refits per case (Z325), and known words as uncertain as Linear A's (Z352, 15 Dec)
 def calp(s):
     for b, x in cal.items():
         lo, hi = map(float, b.split("-"))
         if lo <= s < hi or (hi == 1.0 and s >= lo): return _UX[b]["incl"]
 lab = J("roles3")["labelled"]
 import sys; sys.path.insert(0, ROOT + "/analysis/co"); from anchors import anchors
-for w, (k, s) in anchors().items(): add(w, "anchor", k, .90, s, "Linear B match, place on the map or accepted reading", True)
+# 15 Dec (Z351): a person anchor is a match in spelling with a name at Knossos; how often such a match is more than chance is measured, so
+# it is a clue of its own at the measured rate. Places, accounting terms and formula words stay assumed at 0.90.
+NMR = {} if LEGACY else {w: J("z351_result")["groups"][q]["rate"] for q, ws in J("z351_result")["anchors"].items() for w in ws}
+for w, (k, s) in anchors().items():
+    if w in NMR: add(w, "name match", k, NMR[w], "spelled like a word at Knossos" if w in J("z351_result")["anchors"]["exact"] else "close in spelling to a word at Knossos", "rate against chance matches (co/z351.py)")
+    else: add(w, "anchor", k, .90, s, "Linear B match, place on the map or accepted reading", True)
 for w, x in J("kind_ensemble" + _NL)["lexicon"].items(): add(w, "usage", x["kind"], calp(x["share"]), x["share"], "share of 100,000 fits; hit rate from Linear B")
 SE = J("second_evidence" + _HK)   # step 41: second round of list votes, and coarse rates for the class 'name (person or place)'
 if _os.environ.get("ULCOARSE"): SE["coarse_rates"]["unit_list"] = float(_os.environ["ULCOARSE"])   # sensitivity run only (15 Dec, data/unit_rate_sensitivity.json); never set in the pipeline
@@ -112,7 +118,7 @@ for w, x in PC.items():
     if ENTRY[w] == "group" and "people count" not in (_os.environ.get("DROPFACTORS") or "").split(","): rows.append(dict(word=w, factor="people count", kind="name", value=f"counted with {max(x['counts'])} people", hit_rate=_PCRATE, bits=None, assumed=False, coarse_only=True, note="a group: a designation, a class of people or the men of a place (co/people_counts.py)"))
 # step 43: entry in a list of 5+ entries: person, title or place 78% on Linear B. Used only for words with no list, unit-list or
 # anchor row (those rates were measured on entry words and already contain this)
-ES = J("entry_slot"); _has = {r["word"] for r in rows if r["factor"] in ("list", "unit list", "anchor")}
+ES = J("entry_slot"); _has = {r["word"] for r in rows if r["factor"] in ("list", "unit list", "anchor", "name match")}
 for w in ES["linear_a_words"]:
     if w in n and w not in _has and "entry slot" not in (_os.environ.get("DROPFACTORS") or "").split(","): rows.append(dict(word=w, factor="entry slot", kind="name", value="entry in a list of " + ("6 or more" if ES["linear_a_longest_list"][w] >= 6 else "5"), hit_rate=(min(ES["rates"]["6+"], J("x2d_entry_outside")["no list vote, no unit list"]["name_class_share"]) if _X2ON("ENTRYOUT") else ES["rates"]["6+"]) if ES["linear_a_longest_list"][w] >= 6 else ES["rates"]["5"], bits=None, assumed=False, coarse_only=True, note="weak: the only evidence at sites without anchors (co/entry_slot.py)"))
 # step 48 (9 Dec, plan P0): the factor interface (co/factors.py): six usage factors with Linear B likelihoods shrunk
@@ -121,7 +127,7 @@ for w in ES["linear_a_words"]:
 # row, so the same usage is not counted twice; hit rate = leave-one-out accuracy of its 80%+ bin.
 try: SL = J("single_list_votes" + _HK)["p_name_given_vote"]
 except Exception: SL = {}
-FX = J("factors" + ("" if LEGACY else "_handkey_nooffer_nolength")); _has2 = {r["word"] for r in rows if r["factor"] in ("usage", "list", "unit list", "anchor", "findspot")}
+FX = J("factors" + ("" if LEGACY else "_handkey_nooffer_nolength")); _has2 = {r["word"] for r in rows if r["factor"] in ("usage", "list", "unit list", "anchor", "name match", "findspot")}
 # Corrected store: the co/factors.py usage model is left out. Without word length and offering objects its gate G5 gains 2
 # points over the commonest kind (0.689 vs 0.667), and its 0.8+ calls are all 'person' on single-use words, i.e. the person
 # base rate (S10b-S12). Fed in with its bin hit rate (0.84) on top of a flat prior it would add ~250 'persons at 80%+'

@@ -16,7 +16,7 @@ def anchors(extended=True):
 if __name__ == "__main__":
     A = anchors(); new = {w for w, (k, s) in A.items() if s.startswith("Linear B name match")}
     ev = json.load(open(ROOT + "/data/evidence.json"))
-    rows = [r for r in ev["rows"] if r["word"] in new and r["factor"] != "anchor" and r["hit_rate"] is not None]
+    rows = [r for r in ev["rows"] if r["word"] in new and r["factor"] not in ("anchor", "name match") and r["hit_rate"] is not None]
     by = {}
     for r in rows: by.setdefault(r["word"], []).append((r["factor"], r["kind"]))
     print(len(A), "anchors;", len(new), "new;", len(by), "of the new ones have other evidence:", by)

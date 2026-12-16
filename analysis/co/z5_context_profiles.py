@@ -89,7 +89,7 @@ PA, DA = profiles(LAD, {"KU-RO", "PO-TO-KU-RO"}, lambda x: "⁄" in x or "≈" i
 LEX = {e["word"]: e for e in json.load(open(ROOT + "/data/lexicon.json"))}
 # KNOWN=indep (amendment 12:58Z, before the full null): keep only known words with evidence that does not come from list
 # position or usage (anchor, logogram, vessel name, arithmetic, derivation, findspot), since Z5's features are positional
-INDEP = {"anchor", "logogram", "vessel name", "arithmetic", "derivation", "findspot"}
+INDEP = {"anchor", "name match", "logogram", "vessel name", "arithmetic", "derivation", "findspot"}
 KNOWN = _os.environ.get("KNOWN", "all")
 KN = [w for w in PA if LEX.get(w, {}).get("colour") in ("green", "lightgreen") and LEX[w].get("kind")
       and (KNOWN == "all" or INDEP & set(LEX[w].get("evidence") or []))]

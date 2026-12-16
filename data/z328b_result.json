@@ -1,11 +1,11 @@
 {
  "test": "Z328 B",
  "stored": {
-  "at_80": 149,
+  "at_80": 128,
   "by_label": {
    "transaction": 9,
    "place": 10,
-   "person": 80,
+   "person": 59,
    "religious": 5,
    "name": 20,
    "other": 25
@@ -16,41 +16,53 @@
   "largest_shift_of_the_shown_probability": 0.0
  },
  "mix_form": {
-  "at_80": 141,
+  "at_80": 108,
   "by_label": {
    "transaction": 9,
    "place": 9,
-   "person": 65,
    "religious": 5,
-   "name": 27,
+   "name": 40,
+   "person": 19,
    "other": 26
   },
   "lost": [
+   "*28B-NU-MA-RE",
+   "DA-I-PI-TA",
+   "DA-ME",
    "DA-SI-*118",
    "JE-DI",
+   "KI-DA-RO",
+   "KU-KU-DA-RA",
+   "KU-PA₃-NU",
+   "KU-RU-KU",
    "KU-ZU-NI",
+   "PA-JA-RE",
    "PA₃-NI",
-   "RE-ZA",
+   "SA-MA-RO",
    "SA-RA₂",
+   "SI-PI-KI",
+   "TA-NA-TI",
+   "TE-JA-RE",
    "TE-KE",
    "TU-RU-SA",
-   "U-*325-ZA"
+   "U-*325-ZA",
+   "WA-DU-NI-MI"
   ],
   "gained": [
    "MA-RU"
   ],
   "relabelled": {
-   "person -> name": 15
+   "person -> name": 28
   },
-  "largest_shift_of_the_shown_probability": 0.417
+  "largest_shift_of_the_shown_probability": 0.412
  },
  "anchor": {
   "0.80": {
-   "at_80": 148,
+   "at_80": 127,
    "by_label": {
     "transaction": 9,
     "place": 9,
-    "person": 80,
+    "person": 59,
     "religious": 5,
     "name": 20,
     "other": 25
@@ -63,11 +75,11 @@
    "largest_shift_of_the_shown_probability": 0.142
   },
   "0.85": {
-   "at_80": 148,
+   "at_80": 127,
    "by_label": {
     "transaction": 9,
     "place": 9,
-    "person": 80,
+    "person": 59,
     "religious": 5,
     "name": 20,
     "other": 25
@@ -80,11 +92,11 @@
    "largest_shift_of_the_shown_probability": 0.071
   },
   "0.95": {
-   "at_80": 149,
+   "at_80": 128,
    "by_label": {
     "transaction": 9,
     "place": 10,
-    "person": 80,
+    "person": 59,
     "religious": 5,
     "name": 20,
     "other": 25
@@ -96,11 +108,11 @@
   }
  },
  "assumed_minus_010": {
-  "at_80": 145,
+  "at_80": 124,
   "by_label": {
    "transaction": 9,
    "place": 9,
-   "person": 80,
+   "person": 59,
    "religious": 5,
    "name": 21,
    "other": 21
@@ -116,6 +128,6 @@
    "MA-RU"
   ],
   "relabelled": {},
-  "largest_shift_of_the_shown_probability": 0.182
+  "largest_shift_of_the_shown_probability": 0.179
  }
 }

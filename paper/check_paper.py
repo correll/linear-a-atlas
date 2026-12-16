@@ -44,7 +44,7 @@ assert "0.1" in json.dumps(json.load(open(ROOT + "/data/z181_key.json"))); ALLOW
 typed = [m for m in re.findall(r"(?<![\w.{\\])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)(?![\w}])", txt) if m not in ALLOW and not (m.isdigit() and int(m) <= 12)]
 checks["no untraced typed number"] = not typed
 H = J("artifact_updates/HT88"); d = H["documents"][0]
-names = {"da-ta-re": "DA-TA-RE", "ka-ju": "KA-JU", "ku-pa$_3$-pa$_3$": "KU-PA₃-PA₃", "sa-ma-ro": "SA-MA-RO", "re-za": "RE-ZA"}
+names = {"da-ta-re": "DA-TA-RE", "ka-ju": "KA-JU", "ku-pa$_3$-pa$_3$": "KU-PA₃-PA₃", "sa-ma-ro": "SA-MA-RO", "pa-ja-re": "PA-JA-RE"}
 checks["HT 88: the five names"] = sorted(names.values()) == sorted(H["newly_at_80"]) and all("\\la{" + k + "}" in T for k in names)
 same = {w["word"]: (w["before"], w["after"]) for w in d["words"]}
 checks["HT 88: KU-RO, KI-RO, A-DU unmoved"] = all(same[w][0] and same[w][0]["p"] == same[w][1]["p"] for w in ("KU-RO", "KI-RO", "A-DU"))
@@ -69,7 +69,9 @@ if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     checks["whole ledger: verdict word matches"] = ("WHOLE-LEDGER-FAILS" in T) == (J("z331_result")["arms"]["stored"]["verdict"] == "FAILS")
     checks["tempering: verdict word matches"] = ("TEMPERING-FAILS" in T) == (J("z332_result")["adopted_form"] is None)
     checks["pulled rates: verdict word matches"] = ("SHRINK-FAILS" in T) == (J("z333_result")["verdict"] == "FAILS"); _a4 = J("z334_result")["arms"]["stored"]
-    checks["tablet added on Linear B: verdict words match"] = ("ADD-DOC-PASSES" in T) == (_a4["verdict"] == "PASSES") and ("ADD-ELSEWHERE-FAILS" in T) == (_a4["elsewhere"]["five_classes"]["ci95"][1] < 0)
+    checks["tablet added on Linear B: verdict words match"] = ("ADD-DOC-UNDECIDED" in T) == (_a4["verdict"] == "UNDECIDED") and ("ADD-ELSEWHERE-UNDECIDED" in T) == (_a4["elsewhere"]["five_classes"]["ci95"][0] < 0 < _a4["elsewhere"]["five_classes"]["ci95"][1])
+    _n5 = J("z351_result"); checks["name matches: verdict word matches, and the ledger uses the measured rates"] = ("NAME-MATCH-HALF-CHANCE" in T) == (_n5["verdict"]["looser"] == "ASSUMED RATE TOO HIGH") and not any(r["factor"] == "anchor" and r["kind"] == "person" for r in J("evidence")["rows"])
+    _l6, _c6 = J("list_calibration"), J("list_calibration_certain"); _b6 = J("z352_usage")["bins"]; checks["list and usage rates are those with uncertain known words"] = _l6["Linear B, 42 known neighbours (30 draws)"] != _c6["Linear B, 42 known neighbours (30 draws)"] and {r["hit_rate"] for r in J("evidence")["rows"] if r["factor"] == "usage"} <= {v["incl"] for v in _b6.values()}
     _c5 = {k: v["verdict"] for k, v in J("z335_result")["clues"].items()}; checks["gate inside the ledger: verdict words match"] = ("GATE-USAGE-LIST-PASS" in T) == (_c5["usage"] == _c5["list"] == "PASSES") and ("GATE-SINGLE-FAIL" in T) == (_c5["unit list"] == _c5["entry slot"] == _c5["people count"] == "LEAVES") and ("GATE-BLOCK-PASSES" in T) == (J("z336_result")["block_verdict"] == "PASSES")
     _qq = {k: v["after"]["value"] for k, v in J("artifact_updates/HT88")["questions"].items()}; _ss = J("scribe_seal"); checks["results recounted by the tool = stored results"] = abs(_qq["hands keep to their goods, Haghia Triada"] - J("goods_by_hand")["haghia_triada"]["kappa"]) < .001 and _qq["a seal goes with one hand, Haghia Triada"] == _ss["Haghia Triada"]["kappa"] and _qq["a seal goes with one hand, Khania"] == _ss["Khania"]["kappa"] and _qq["order of the offering formula"] == J("z235_result")["P1"]["inversions"] and J("artifact_updates/HT88")["questions"]["order of the offering formula"]["after"]["n"] == J("z235_result")["P1"]["texts"]
     checks["ranking of persons on Linear A: verdict word matches"] = ("RANK-LA-FAILS" in T) == (not J("pu_persons")["S5"]["all_known_bottom_half"])

@@ -4,154 +4,154 @@
  "arms": {
   "stored": {
    "on the added document": {
-    "moves": 965,
+    "moves": 969,
     "words": 183,
     "five_classes": {
-     "mean_change": 0.058,
+     "mean_change": 0.039,
      "ci95": [
-      0.015,
-      0.102
+      0.0,
+      0.08
      ],
-     "share_up": 0.477
+     "share_up": 0.349
     },
     "pooled_classes": {
-     "mean_change": 0.076,
+     "mean_change": 0.064,
      "ci95": [
-      0.019,
-      0.135
+      0.01,
+      0.123
      ],
-     "share_up": 0.476
+     "share_up": 0.49
     },
     "newly_at_80": {
-     "cases": 82,
-     "words": 43,
-     "stated": 0.865,
-     "right": 0.817,
+     "cases": 81,
+     "words": 42,
+     "stated": 0.867,
+     "right": 0.815,
      "ci95": [
-      0.68,
-      0.934
+      0.659,
+      0.949
      ],
-     "shuffled": 0.466,
+     "shuffled": 0.459,
+     "p": 0.0001999600079984003
+    },
+    "fell_below_80": {
+     "cases": 8,
+     "words": 5,
+     "were_wrong": 0.0
+    }
+   },
+   "elsewhere": {
+    "moves": 3289,
+    "words": 203,
+    "five_classes": {
+     "mean_change": -0.002,
+     "ci95": [
+      -0.015,
+      0.012
+     ],
+     "share_up": 0.48
+    },
+    "pooled_classes": {
+     "mean_change": -0.007,
+     "ci95": [
+      -0.021,
+      0.007
+     ],
+     "share_up": 0.472
+    },
+    "newly_at_80": {
+     "cases": 57,
+     "words": 21,
+     "stated": 0.825,
+     "right": 0.754,
+     "ci95": [
+      0.489,
+      0.98
+     ],
+     "shuffled": 0.47,
+     "p": 0.01839632073585283
+    },
+    "fell_below_80": {
+     "cases": 48,
+     "words": 25,
+     "were_wrong": 0.417
+    }
+   },
+   "verdict": "UNDECIDED"
+  },
+  "cross-fitted": {
+   "on the added document": {
+    "moves": 969,
+    "words": 183,
+    "five_classes": {
+     "mean_change": 0.027,
+     "ci95": [
+      -0.015,
+      0.072
+     ],
+     "share_up": 0.352
+    },
+    "pooled_classes": {
+     "mean_change": 0.051,
+     "ci95": [
+      -0.007,
+      0.109
+     ],
+     "share_up": 0.491
+    },
+    "newly_at_80": {
+     "cases": 65,
+     "words": 38,
+     "stated": 0.902,
+     "right": 0.785,
+     "ci95": [
+      0.608,
+      0.946
+     ],
+     "shuffled": 0.437,
      "p": 0.0001999600079984003
     },
     "fell_below_80": {
      "cases": 7,
      "words": 4,
-     "were_wrong": 0.143
+     "were_wrong": 0.429
     }
    },
    "elsewhere": {
-    "moves": 3342,
-    "words": 195,
+    "moves": 3289,
+    "words": 203,
     "five_classes": {
-     "mean_change": -0.029,
+     "mean_change": 0.002,
      "ci95": [
-      -0.046,
-      -0.013
-     ],
-     "share_up": 0.461
-    },
-    "pooled_classes": {
-     "mean_change": -0.034,
-     "ci95": [
-      -0.053,
-      -0.016
-     ],
-     "share_up": 0.462
-    },
-    "newly_at_80": {
-     "cases": 54,
-     "words": 24,
-     "stated": 0.82,
-     "right": 0.481,
-     "ci95": [
-      0.26,
-      0.75
-     ],
-     "shuffled": 0.486,
-     "p": 0.5386922615476905
-    },
-    "fell_below_80": {
-     "cases": 60,
-     "words": 24,
-     "were_wrong": 0.233
-    }
-   },
-   "verdict": "PASSES"
-  },
-  "cross-fitted": {
-   "on the added document": {
-    "moves": 968,
-    "words": 183,
-    "five_classes": {
-     "mean_change": 0.034,
-     "ci95": [
-      -0.014,
-      0.083
-     ],
-     "share_up": 0.367
-    },
-    "pooled_classes": {
-     "mean_change": 0.058,
-     "ci95": [
-      -0.003,
-      0.117
-     ],
-     "share_up": 0.523
-    },
-    "newly_at_80": {
-     "cases": 73,
-     "words": 41,
-     "stated": 0.896,
-     "right": 0.726,
-     "ci95": [
-      0.543,
-      0.892
-     ],
-     "shuffled": 0.422,
-     "p": 0.0001999600079984003
-    },
-    "fell_below_80": {
-     "cases": 3,
-     "words": 2,
-     "were_wrong": 0.333
-    }
-   },
-   "elsewhere": {
-    "moves": 3342,
-    "words": 195,
-    "five_classes": {
-     "mean_change": -0.013,
-     "ci95": [
-      -0.028,
-      0.002
+      -0.01,
+      0.015
      ],
      "share_up": 0.482
     },
     "pooled_classes": {
-     "mean_change": -0.016,
+     "mean_change": -0.002,
      "ci95": [
-      -0.032,
-      0.0
+      -0.014,
+      0.01
      ],
-     "share_up": 0.471
+     "share_up": 0.473
     },
     "newly_at_80": {
-     "cases": 29,
-     "words": 13,
+     "cases": 19,
+     "words": 10,
      "stated": 0.846,
-     "right": 0.586,
+     "right": 0.737,
      "ci95": [
-      0.29,
-      0.893
+      0.385,
+      0.952
      ],
-     "shuffled": 0.448,
-     "p": 0.21175764847030593
+     "shuffled": 0.418,
+     "p": 0.04799040191961608
     },
     "fell_below_80": {
-     "cases": 45,
-     "words": 24,
-     "were_wrong": 0.422
+     "cases": 38,
+     "words": 21,
+     "were_wrong": 0.579
     }
    },
    "verdict": "UNDECIDED"

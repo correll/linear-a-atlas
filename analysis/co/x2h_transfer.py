@@ -7,7 +7,7 @@ LR, two_rounds, NAME = g["LR"], g["two_rounds"], g["NAME"]
 from lb_gold import GOLD
 import unit_lists as U
 K = {w: LR.k5(k) for w, k in GOLD.items()}
-H = {k: v["accuracy"] for k, v in json.load(open(ROOT + "/data/list_calibration.json"))["Linear B, 42 known neighbours (30 draws)"].items()}
+H = {k: v["accuracy"] for k, v in json.load(open(ROOT + "/data/list_calibration_certain.json"))["Linear B, 42 known neighbours (30 draws)"].items()}
 def clues(site):
     keep = lambda i: i[:2] == site
     D = LR.lists("damos", keep); present = sorted({w for E in D for w in E if w in K}); il, _ = U.scan("damos", keep)
@@ -50,3 +50,4 @@ if __name__ == "__main__":
     ok = all((out[k]["observed_80"] or 0) >= .75 for k in ("KN -> PY", "PY -> KN"))
     out["verdict"] = "TRANSFERS" if ok else "FAILS"; print(out["verdict"]); print(json.dumps(out["rates"], indent=0))
     json.dump(out, open(ROOT + "/data/x2h_transfer.json", "w"), indent=1)
+# The rates read here are those measured with certain known words (data/*_certain.json), because this test draws certain known words (Z352).

@@ -13,7 +13,7 @@ D = LR.lists("damos", keep); present = sorted({w for E in D for w in E if w in K
 longest = collections.defaultdict(int)
 for E in D:
     for w in E: longest[w] = max(longest[w], len(E))
-H = {k: v["accuracy"] for k, v in json.load(open(ROOT + "/data/list_calibration.json"))["Linear B, 42 known neighbours (30 draws)"].items()}
+H = {k: v["accuracy"] for k, v in json.load(open(ROOT + "/data/list_calibration_certain.json"))["Linear B, 42 known neighbours (30 draws)"].items()}
 il, _ = U.scan("damos", keep)
 C = collections.defaultdict(lambda: [0, 0]); W = collections.defaultdict(set)
 for s in range(200):
@@ -26,3 +26,4 @@ out = {k: dict(cases=n, words=len(W[k]), name_class_share=round(a / n, 3), kinds
 for k, v in out.items(): print(k, v)
 o = out.get("no list vote, no unit list", {}); out["verdict"] = "HOLDS" if o.get("name_class_share", 0) >= 0.75 else "FAILS"; print(out["verdict"])
 json.dump(out, open(ROOT + "/data/x2d_entry_outside.json", "w"), indent=1)
+# The rates read here are those measured with certain known words (data/*_certain.json), because this test draws certain known words (Z352).

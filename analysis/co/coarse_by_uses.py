@@ -11,7 +11,7 @@ from lb_gold_series import RARE_OTHER
 NDRAW = int(_os.environ.get("NDRAW", 200))
 K = {w: LR.k5(k) for w, k in ({**GOLD} if _os.environ.get("HANDKEY") else {**SERIES_GOLD, **RARE_OTHER, **GOLD}).items()}
 D = LR.lists("damos", lambda i: i[:2] in ("KN", "PY")); present = sorted({w for E in D for w in E if w in K})
-H = {k: v["accuracy"] for k, v in json.load(open(ROOT + "/data/list_calibration.json"))["Linear B, 42 known neighbours (30 draws)"].items()}
+H = {k: v["accuracy"] for k, v in json.load(open(ROOT + "/data/list_calibration_certain.json"))["Linear B, 42 known neighbours (30 draws)"].items()}
 U = collections.Counter(t.text for d in aegean.load("damos") if d.id[:2] in ("KN", "PY") for t in d.tokens if t.kind.value == "word")
 def ub(n): return "1-2 uses" if n <= 2 else "3-5 uses" if n <= 5 else "6+ uses"
 A = collections.defaultdict(lambda: [0, 0]); F = collections.Counter()
@@ -25,3 +25,4 @@ out = {k: dict(cases=n, name_class_right=round(a / n, 3)) for k, (a, n) in sorte
 out["rare non-names (1-2 uses) voted into 'name'"] = dict(cases=F[True] + F[False], voted_name=F[True], share=round(F[True] / max(1, F[True] + F[False]), 3))
 out["rare non-name words in the key"] = len([w for w in RARE_OTHER if U[w] <= 2])
 print(json.dumps(out, indent=0)); json.dump(out, open(ROOT + ("/data/coarse_by_uses_handkey.json" if _os.environ.get("HANDKEY") else "/data/coarse_by_uses.json"), "w"), indent=1)
+# The rates read here are those measured with certain known words (data/*_certain.json), because this test draws certain known words (Z352).

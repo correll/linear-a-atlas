@@ -76,7 +76,7 @@ for s in range(DRAWS):
         if w in grp: C.append(("people count", "name", ""))
         if w not in r1 and w not in il and lng[w] >= 5: C.append(("entry slot", "name", "6+" if lng[w] >= 6 else "5"))
         cases.append((s, w, n[w], C))
-    MATCH += [(s, w, n[w], ([("unit list", "person", "alone")] if w in il else []) + ([("people count", "name", "")] if w in grp else [])) for w in sorted(anc) if anc[w] == "person"]
+    MATCH.extend([(s, w, n[w], ([("unit list", "person", "alone")] if w in il else []) + ([("people count", "name", "")] if w in grp else [])) for w in sorted(anc) if anc[w] == "person"])
     sizes.append((len(take), tot, len(n), len(pres), len(anc)))
 print("documents, tokens, types, key words, known words (median)", np.median(np.array(sizes), 0).tolist()); print("cases", len(cases), "with a clue", sum(bool(c[3]) for c in cases), "words", len({c[1] for c in cases if c[3]}), "clues", dict(collections.Counter(x[0] for c in cases for x in c[3])), "two or more", sum(len(c[3]) > 1 for c in cases))
 if COUNT: sys.exit()

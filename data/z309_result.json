@@ -5,18 +5,18 @@
  "median_words_moved": 1.0,
  "median_newly_at_80": 0.0,
  "max_newly_at_80": 6,
- "documents_bringing_none": 27,
- "median_bits": 0.35,
- "mean_bits": 5.1,
- "total_relabelled": 15,
+ "documents_bringing_none": 31,
+ "median_bits": 0.4,
+ "mean_bits": 3.6,
+ "total_relabelled": 13,
  "total_no_longer_at_80": 6,
  "stability": {
-  "kept": 37,
-  "of": 37,
+  "kept": 34,
+  "of": 34,
   "share": 1.0
  },
- "rho_bits_vs_tokens": 0.395,
- "rho_p": 0.0064,
+ "rho_bits_vs_tokens": 0.412,
+ "rho_p": 0.0041,
  "P1": true,
  "P2": true,
  "P3": true,
@@ -28,18 +28,7 @@
    "newly_at_80": 6,
    "no_longer_at_80": 0,
    "relabelled": 1,
-   "bits": 44.0,
-   "stable": 0,
-   "stable_of": 0
-  },
-  {
-   "id": "ZA14",
-   "word_tokens": 8,
-   "words_moved": 11,
-   "newly_at_80": 1,
-   "no_longer_at_80": 0,
-   "relabelled": 1,
-   "bits": 25.7,
+   "bits": 34.6,
    "stable": 0,
    "stable_of": 0
   },
@@ -47,10 +36,21 @@
    "id": "HT96a",
    "word_tokens": 10,
    "words_moved": 6,
-   "newly_at_80": 4,
+   "newly_at_80": 3,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": 24.8,
+   "bits": 20.5,
+   "stable": 0,
+   "stable_of": 0
+  },
+  {
+   "id": "ZA14",
+   "word_tokens": 8,
+   "words_moved": 11,
+   "newly_at_80": 0,
+   "no_longer_at_80": 0,
+   "relabelled": 1,
+   "bits": 15.4,
    "stable": 0,
    "stable_of": 0
   },
@@ -58,45 +58,12 @@
    "id": "ZA9",
    "word_tokens": 5,
    "words_moved": 9,
-   "newly_at_80": 2,
-   "no_longer_at_80": 0,
-   "relabelled": 2,
-   "bits": 23.1,
-   "stable": 0,
-   "stable_of": 0
-  },
-  {
-   "id": "HT115a",
-   "word_tokens": 9,
-   "words_moved": 12,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
-   "relabelled": 1,
-   "bits": 17.4,
-   "stable": 1,
-   "stable_of": 1
-  },
-  {
-   "id": "KH92",
-   "word_tokens": 3,
-   "words_moved": 6,
-   "newly_at_80": 1,
-   "no_longer_at_80": 0,
-   "relabelled": 1,
-   "bits": 16.1,
+   "relabelled": 2,
+   "bits": 11.0,
    "stable": 0,
    "stable_of": 0
-  },
-  {
-   "id": "HT28a",
-   "word_tokens": 6,
-   "words_moved": 7,
-   "newly_at_80": 2,
-   "no_longer_at_80": 1,
-   "relabelled": 1,
-   "bits": 13.1,
-   "stable": 1,
-   "stable_of": 1
   },
   {
    "id": "KH7a",
@@ -110,13 +77,35 @@
    "stable_of": 0
   },
   {
+   "id": "HT28a",
+   "word_tokens": 6,
+   "words_moved": 7,
+   "newly_at_80": 1,
+   "no_longer_at_80": 1,
+   "relabelled": 0,
+   "bits": 10.6,
+   "stable": 1,
+   "stable_of": 1
+  },
+  {
+   "id": "HT115a",
+   "word_tokens": 9,
+   "words_moved": 12,
+   "newly_at_80": 0,
+   "no_longer_at_80": 0,
+   "relabelled": 1,
+   "bits": 10.3,
+   "stable": 0,
+   "stable_of": 0
+  },
+  {
    "id": "HT126a",
    "word_tokens": 4,
    "words_moved": 3,
    "newly_at_80": 1,
    "no_longer_at_80": 0,
    "relabelled": 1,
-   "bits": 7.9,
+   "bits": 8.0,
    "stable": 0,
    "stable_of": 0
   },
@@ -130,6 +119,17 @@
    "bits": 7.8,
    "stable": 2,
    "stable_of": 2
+  },
+  {
+   "id": "KH92",
+   "word_tokens": 3,
+   "words_moved": 6,
+   "newly_at_80": 0,
+   "no_longer_at_80": 0,
+   "relabelled": 1,
+   "bits": 7.3,
+   "stable": 0,
+   "stable_of": 0
   },
   {
    "id": "HT36",
@@ -154,26 +154,26 @@
    "stable_of": 0
   },
   {
-   "id": "HT1",
-   "word_tokens": 6,
-   "words_moved": 9,
-   "newly_at_80": 1,
-   "no_longer_at_80": 1,
-   "relabelled": 1,
-   "bits": 5.3,
-   "stable": 2,
-   "stable_of": 2
-  },
-  {
    "id": "HT119",
    "word_tokens": 7,
    "words_moved": 5,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": 3.8,
-   "stable": 3,
-   "stable_of": 3
+   "bits": 3.9,
+   "stable": 2,
+   "stable_of": 2
+  },
+  {
+   "id": "HT1",
+   "word_tokens": 6,
+   "words_moved": 9,
+   "newly_at_80": 0,
+   "no_longer_at_80": 1,
+   "relabelled": 0,
+   "bits": 3.3,
+   "stable": 2,
+   "stable_of": 2
   },
   {
    "id": "HT102",
@@ -185,17 +185,6 @@
    "bits": 3.1,
    "stable": 3,
    "stable_of": 3
-  },
-  {
-   "id": "KH13",
-   "word_tokens": 3,
-   "words_moved": 3,
-   "newly_at_80": 0,
-   "no_longer_at_80": 0,
-   "relabelled": 1,
-   "bits": 2.5,
-   "stable": 1,
-   "stable_of": 1
   },
   {
    "id": "CR(?)Zf1",
@@ -215,7 +204,18 @@
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": 1.6,
+   "bits": 2.0,
+   "stable": 1,
+   "stable_of": 1
+  },
+  {
+   "id": "KH13",
+   "word_tokens": 3,
+   "words_moved": 4,
+   "newly_at_80": 0,
+   "no_longer_at_80": 0,
+   "relabelled": 1,
+   "bits": 1.2,
    "stable": 1,
    "stable_of": 1
   },
@@ -225,10 +225,10 @@
    "words_moved": 4,
    "newly_at_80": 0,
    "no_longer_at_80": 1,
-   "relabelled": 2,
-   "bits": 1.2,
-   "stable": 5,
-   "stable_of": 5
+   "relabelled": 1,
+   "bits": 1.1,
+   "stable": 4,
+   "stable_of": 4
   },
   {
    "id": "ARKH1a",
@@ -247,8 +247,8 @@
    "words_moved": 1,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
-   "relabelled": 1,
-   "bits": 0.3,
+   "relabelled": 0,
+   "bits": 0.4,
    "stable": 0,
    "stable_of": 0
   },
@@ -402,7 +402,7 @@
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": -0.2,
+   "bits": -0.1,
    "stable": 1,
    "stable_of": 1
   },
@@ -412,7 +412,7 @@
    "words_moved": 1,
    "newly_at_80": 0,
    "no_longer_at_80": 0,
-   "relabelled": 1,
+   "relabelled": 0,
    "bits": -1.1,
    "stable": 1,
    "stable_of": 1
@@ -424,9 +424,20 @@
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": -1.2,
+   "bits": -1.6,
    "stable": 0,
    "stable_of": 0
+  },
+  {
+   "id": "KOZa1",
+   "word_tokens": 7,
+   "words_moved": 35,
+   "newly_at_80": 1,
+   "no_longer_at_80": 1,
+   "relabelled": 1,
+   "bits": -3.9,
+   "stable": 4,
+   "stable_of": 4
   },
   {
    "id": "HT3",
@@ -435,29 +446,18 @@
    "newly_at_80": 0,
    "no_longer_at_80": 0,
    "relabelled": 0,
-   "bits": -3.9,
+   "bits": -6.6,
    "stable": 2,
    "stable_of": 2
   },
   {
-   "id": "KOZa1",
-   "word_tokens": 7,
-   "words_moved": 34,
-   "newly_at_80": 1,
-   "no_longer_at_80": 1,
-   "relabelled": 0,
-   "bits": -4.6,
-   "stable": 4,
-   "stable_of": 4
-  },
-  {
    "id": "PRZa1",
    "word_tokens": 3,
-   "words_moved": 37,
+   "words_moved": 39,
    "newly_at_80": 2,
    "no_longer_at_80": 2,
-   "relabelled": 1,
-   "bits": -7.5,
+   "relabelled": 3,
+   "bits": -7.1,
    "stable": 0,
    "stable_of": 0
   }

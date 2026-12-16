@@ -28,7 +28,7 @@ if PART == "A":
     exec(compile(s, "z325cap", "exec"), {"__name__": "x", "CAP": CAP, "EXTRA": EXTRA, "ENV": ENV})
     add = collections.Counter(ENV["X"]); tot = sum(add.values()); cnt = {k: ENV["mix"].get(k, 0) + ENV["NADD"] * add.get(k, 0) / tot for k in K5}; pi = {k: cnt[k] / sum(cnt.values()) for k in K5}
     assert len(CAP) == 505 and len({c[1] for c in CAP}) == 90, (len(CAP), "the cases must be those of Z325 B")
-    cl = lambda k: "name" if k in ("person", "place") else k; pc = {c: sum(pi[k] for k in K5 if cl(k) == c) for c in C4}; SE = J("second_evidence_handkey")["coarse_rates"]; XO = J("x2c_list_outside")
+    cl = lambda k: "name" if k in ("person", "place") else k; pc = {c: sum(pi[k] for k in K5 if cl(k) == c) for c in C4}; SE = J("second_evidence_handkey_certain")["coarse_rates"]; XO = J("x2c_list_outside_certain")
     def crow(rows, st, ul):
         out = []
         for i, (k, h) in enumerate(rows):
@@ -71,3 +71,4 @@ else:
     anc = lambda v: (lambda w, r, h, l: v if r["factor"] == "anchor" else h)
     out = dict(test="Z328 B", stored=rep(L0), mix_form=rep(led(MIX)), anchor={f"{v:.2f}": rep(led(FLAT, anc(v))) for v in (.80, .85, .95)}, assumed_minus_010=rep(led(FLAT, lambda w, r, h, l: h - .1 if r["assumed"] else h)))
     json.dump(out, open(ROOT + "/data/z328b_result.json", "w"), indent=1, ensure_ascii=False); print(json.dumps(out, indent=1, ensure_ascii=False)[:6000])
+# The rates read here are those measured with certain known words (data/*_certain.json), because this test draws certain known words (Z352).

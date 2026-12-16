@@ -19,7 +19,7 @@ def calib(near, gold, words):
         if not near.get(w): continue
         top, s = strength(near[w]); B[s][0] += top == gold[w]; B[s][1] += 1
     return {k: dict(words=n, accuracy=round(r / n, 3)) for k, (r, n) in sorted(B.items())}
-sys.path.insert(0, os.path.join(HERE, "co")); import known_noise as KN_; NOISY = bool(os.environ.get("KNOWNNOISE"))   # Z352
+sys.path.insert(0, os.path.join(HERE, "co")); import known_noise as KN_; NOISY = not os.environ.get("CLEANKNOWN")   # Z352: known words as uncertain as Linear A's
 GM = {w: k for w, k in GOLD.items() if k in ("person", "place", "religious", "title", "goods", "qualifier")}
 GT = {**GM, **{w: "transaction" for w, k in GOLD.items() if k in ("transaction", "function") and w not in TOTAL_WORDS}}   # targets: every class the clue meets in Linear A (Z320, 15 Dec)
 keep = lambda i: i[:2] in ("KN", "PY")

@@ -15,7 +15,7 @@ EXTRA = {w for w, k in GOLD.items() if k in ("transaction", "function")} - TOT
 K = {w: LR.k5(k) for w, k in GOLD.items()}; il, _ = U.scan("damos", keep)
 share = lambda C: {k: dict(cases=n, right=round(a / n, 3)) for k, (a, n) in sorted(C.items())}
 A = {m: collections.defaultdict(lambda: [0, 0]) for m in ("EXCL", "INCL")}; ADD = collections.defaultdict(lambda: [0, set()])
-cal = J("list_calibration")["Linear B, 42 known neighbours (30 draws)"]; H2 = 0.634
+cal = J("list_calibration_certain")["Linear B, 42 known neighbours (30 draws)"]; H2 = 0.634
 post = lambda a, b: a * b / (a * b + (1 - a) * (1 - b) / 4); comb = {"EXCL": [], "INCL": []}
 for s in range(30):
     known = dict(random.Random(s).sample(sorted(GM.items()), 42)); near = propagate("damos", keep, known)
@@ -42,7 +42,7 @@ for s in range(200):
         key = ("new: " if not old else "raised: ") + st
         put(B, ("inside" if w in il else "outside") + " | round 2 " + key, w, top == K[w]); put(P, key, w, top == K[w])
 R42, RIO, R2P = ({m: share(X[m]) for m in X} for X in (A, B, P))
-sx = J("x2e_fine_outside"); se = J("second_evidence_handkey")
+sx = J("x2e_fine_outside_certain"); se = J("second_evidence_handkey_certain")
 void = [(k, v["right"], cal[k]["accuracy"]) for k, v in R42["EXCL"].items() if abs(v["right"] - cal[k]["accuracy"]) > .002]
 void += [(k, v["right"], sx[k]["share"]) for k, v in RIO["EXCL"].items() if k in sx and abs(v["right"] - sx[k]["share"]) > .002]
 E = J("evidence"); ul = {r["word"] for r in E["rows"] if r["factor"] == "unit list"}; rows = []
@@ -63,3 +63,4 @@ out = dict(test="Z320", void=void, round1_42=R42, inside_outside=RIO, round2_poo
            mean_excl=round(float(np.mean([x[3] for x in rows])), 3), mean_incl=round(float(np.mean([x[4] for x in rows])), 3), drop=round(drop, 4), verdict=verdict)
 json.dump(out, open(ROOT + "/data/z320_result.json", "w"), indent=1, ensure_ascii=False)
 print(verdict, round(drop, 4), void[:5]); print(out["by_bin"]); print(cs); print(out["added"])
+# The rates read here are those measured with certain known words (data/*_certain.json), because this test draws certain known words (Z352).

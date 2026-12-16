@@ -6,38 +6,39 @@
 \newcommand{\nOnce}{84}% corpus
 \newcommand{\nRows}{567}% evidence
 \newcommand{\nWithEvidence}{381}% evidence
-\newcommand{\nAtEighty}{149}% evidence
+\newcommand{\nAtEighty}{128}% evidence
 \newcommand{\nBenchRows}{58}% evidence
-\newcommand{\nAnchorRows}{55}% evidence
-\newcommand{\gatesN}{60}% paper.tex Table 2
-\newcommand{\gatesPass}{18}% paper.tex Table 2
+\newcommand{\nAnchorRows}{24}% evidence
+\newcommand{\gatesN}{61}% paper.tex Table 2
+\newcommand{\gatesPass}{17}% paper.tex Table 2
 \newcommand{\gatesFail}{26}% paper.tex Table 2
-\newcommand{\gatesOther}{16}% paper.tex Table 2
-\newcommand{\regKeys}{200}% data/z*_key.json
-\newcommand{\nFineEighty}{129}% evidence
+\newcommand{\gatesOther}{18}% paper.tex Table 2
+\newcommand{\regKeys}{202}% data/z*_key.json
+\newcommand{\nFineEighty}{108}% evidence
 \newcommand{\nNameOnly}{20}% evidence
-\newcommand{\nProbable}{169}% evidence
+\newcommand{\nProbable}{190}% evidence
 \newcommand{\nTwoClues}{71}% evidence
-\newcommand{\nConflicts}{30}% evidence
-\newcommand{\kPerson}{80}% evidence
+\newcommand{\nConflicts}{26}% evidence
+\newcommand{\kPerson}{59}% evidence
 \newcommand{\kPlace}{10}% evidence
 \newcommand{\kTransaction}{9}% evidence
 \newcommand{\kReligious}{5}% evidence
 \newcommand{\kOther}{25}% evidence
-\newcommand{\shareTokensRead}{28}% evidence + corpus
+\newcommand{\shareTokensRead}{26}% evidence + corpus
 \newcommand{\nLongDocs}{114}% corpus
-\newcommand{\nDarkDocs}{32}% evidence + corpus
+\newcommand{\nDarkDocs}{38}% evidence + corpus
 \newcommand{\rList}{156}% evidence rows
 \newcommand{\rUnit}{86}% evidence rows
 \newcommand{\rEntry}{77}% evidence rows
 \newcommand{\rUsage}{55}% evidence rows
-\newcommand{\rAnchor}{55}% evidence rows
+\newcommand{\rAnchor}{24}% evidence rows
+\newcommand{\rName}{31}% evidence rows
 \newcommand{\rFindspot}{31}% evidence rows
 \newcommand{\rPeople}{21}% evidence rows
 \newcommand{\rArithmetic}{1}% evidence rows
 \newcommand{\rDerivation}{1}% evidence rows
 \newcommand{\rSign}{26}% evidence rows
-\newcommand{\bitsTotal}{1,270}% evidence
+\newcommand{\bitsTotal}{1,137}% evidence
 \newcommand{\xStated}{0.92}% x2_combination
 \newcommand{\xObserved}{0.86}% x2_combination
 \newcommand{\xWords}{14}% x2_combination
@@ -360,9 +361,9 @@
 \newcommand{\cvShuffles}{200}% analysis/co/z323.py
 \newcommand{\cvPmax}{0.05}% z323
 \newcommand{\cvPall}{0.02}% z323
-\newcommand{\nEightyFixedOnly}{49}% evidence
-\newcommand{\nEightyMixed}{31}% evidence
-\newcommand{\nEightyMeasured}{69}% evidence
+\newcommand{\nEightyFixedOnly}{29}% evidence
+\newcommand{\nEightyMixed}{20}% evidence
+\newcommand{\nEightyMeasured}{79}% evidence
 \newcommand{\trUseKnPyStated}{0.35}% z325b
 \newcommand{\trUseKnPyObs}{0.32}% z325b
 \newcommand{\trUsePyKnStated}{0.38}% z325b
@@ -370,122 +371,166 @@
 \newcommand{\trUseKnPersons}{10}% z318
 \newcommand{\trUseLaPersons}{18}% z318
 \newcommand{\smpDraws}{20,000}% z327
-\newcommand{\smpMedian}{150}% z327
-\newcommand{\smpLo}{134}% z327
-\newcommand{\smpHi}{202}% z327
-\newcommand{\smpFirm}{131}% z327
-\newcommand{\smpSoft}{18}% z327
-\newcommand{\smpMeasured}{100}% z327
-\newcommand{\smpMeasuredFirm}{82}% z327
-\newcommand{\smpHalfFirm}{100}% z327
-\newcommand{\smpHalfLo}{134}% z327
-\newcommand{\smpHalfHi}{244}% z327
-\newcommand{\smpMinWords}{7}% z327
+\newcommand{\smpMedian}{128}% z327
+\newcommand{\smpLo}{112}% z327
+\newcommand{\smpHi}{178}% z327
+\newcommand{\smpFirm}{101}% z327
+\newcommand{\smpSoft}{27}% z327
+\newcommand{\smpMeasured}{99}% z327
+\newcommand{\smpMeasuredFirm}{72}% z327
+\newcommand{\smpHalfFirm}{69}% z327
+\newcommand{\smpHalfLo}{110}% z327
+\newcommand{\smpHalfHi}{219}% z327
+\newcommand{\smpMinWords}{9}% z327
 \newcommand{\smpMaxWords}{208}% z327
-\newcommand{\smpCells}{20}% z327
+\newcommand{\smpCells}{22}% z327
 \newcommand{\smpPcOnly}{6}% z327
 \newcommand{\smpPcRate}{0.80}% z327
 \newcommand{\smpUlOnly}{25}% z327
 \newcommand{\smpUlRate}{0.73}% z327
 \newcommand{\smpUlWords}{41}% z327
+\newcommand{\pcLaUnder}{1}% evidence
 \newcommand{\wlDraws}{200}% z331
 \newcommand{\wlDocs}{329}% z331
 \newcommand{\wlTypes}{842}% z331
 \newcommand{\wlKnown}{42}% z331
 \newcommand{\wlShare}{5}% z331
-\newcommand{\wlCases}{1,230}% z331
-\newcommand{\wlWords}{76}% z331
-\newcommand{\wlStated}{0.88}% z331
+\newcommand{\wlCases}{1,067}% z331
+\newcommand{\wlWords}{80}% z331
+\newcommand{\wlStated}{0.87}% z331
 \newcommand{\wlRight}{0.77}% z331
 \newcommand{\wlLo}{0.64}% z331
 \newcommand{\wlHi}{0.89}% z331
 \newcommand{\wlNull}{0.43}% z331
-\newcommand{\wlStatedX}{0.92}% z331
+\newcommand{\wlStatedX}{0.91}% z331
 \newcommand{\wlRightX}{0.75}% z331
 \newcommand{\wlLoX}{0.62}% z331
 \newcommand{\wlHiX}{0.87}% z331
-\newcommand{\wlPerson}{0.87}% z331
-\newcommand{\wlPersonStated}{0.93}% z331
-\newcommand{\wlPersonCases}{375}% z331
-\newcommand{\wlName}{0.73}% z331
-\newcommand{\wlNameStated}{0.86}% z331
-\newcommand{\wlNameCases}{845}% z331
-\newcommand{\wlTopFive}{68}% z331
-\newcommand{\wlMid}{0.61}% z331
-\newcommand{\wlMidStated}{0.71}% z331
-\newcommand{\wlTwoWords}{91}% z331
-\newcommand{\wlAll}{1.31}% z331
-\newcommand{\wlOne}{1.43}% z331
-\newcommand{\wlDlo}{$-0.25$}% z331
-\newcommand{\wlDhi}{$-0.01$}% z331
-\newcommand{\wlAllX}{1.37}% z331
-\newcommand{\wlOneX}{1.36}% z331
-\newcommand{\wlDloX}{$-0.11$}% z331
-\newcommand{\wlDhiX}{0.13}% z331
+\newcommand{\wlPerson}{0.82}% z331
+\newcommand{\wlPersonStated}{0.89}% z331
+\newcommand{\wlPersonCases}{315}% z331
+\newcommand{\wlName}{0.76}% z331
+\newcommand{\wlNameStated}{0.87}% z331
+\newcommand{\wlNameCases}{747}% z331
+\newcommand{\wlTopFive}{66}% z331
+\newcommand{\wlMid}{0.58}% z331
+\newcommand{\wlMidStated}{0.67}% z331
+\newcommand{\wlTwoWords}{98}% z331
+\newcommand{\wlAll}{1.39}% z331
+\newcommand{\wlOne}{1.51}% z331
+\newcommand{\wlDlo}{$-0.23$}% z331
+\newcommand{\wlDhi}{$-0.03$}% z331
+\newcommand{\wlAllX}{1.41}% z331
+\newcommand{\wlOneX}{1.45}% z331
+\newcommand{\wlDloX}{$-0.15$}% z331
+\newcommand{\wlDhiX}{0.06}% z331
+\newcommand{\tpToName}{12}% z332_la
 \newcommand{\tpSplits}{40}% z332
-\newcommand{\tpT}{0.80}% z332
-\newcommand{\tpRight}{0.85}% z332
-\newcommand{\tpStated}{0.89}% z332
-\newcommand{\tpRightX}{0.77}% z332
+\newcommand{\tpT}{0.82}% z332
+\newcommand{\tpRight}{0.83}% z332
+\newcommand{\tpStated}{0.88}% z332
+\newcommand{\tpRightX}{0.76}% z332
 \newcommand{\tpStatedX}{0.90}% z332
-\newcommand{\tpRightXo}{0.72}% z332
+\newcommand{\tpRightXo}{0.71}% z332
 \newcommand{\tpFurther}{0.78}% z332
 \newcommand{\tpFurtherX}{0.72}% z332
 \newcommand{\tpFinal}{0.80}% z332
 \newcommand{\tpMid}{0.85}% z332
 \newcommand{\tpHigh}{0.90}% z332
-\newcommand{\tpLa}{135}% z332
-\newcommand{\tpLost}{14}% z332
-\newcommand{\shRight}{0.77}% z333, z334
-\newcommand{\shStated}{0.90}% z333, z334
+\newcommand{\tpLa}{115}% z332
+\newcommand{\tpLost}{13}% z332
+\newcommand{\shRight}{0.75}% z333, z334
+\newcommand{\shStated}{0.89}% z333, z334
 \newcommand{\adDocs}{2,000}% z333, z334
-\newcommand{\adOn}{$+0.06$}% z333, z334
-\newcommand{\adOnLo}{$+0.01$}% z333, z334
-\newcommand{\adOnHi}{$+0.10$}% z333, z334
+\newcommand{\adOn}{$+0.04$}% z333, z334
+\newcommand{\adOnLo}{$+0.00$}% z333, z334
+\newcommand{\adOnHi}{$+0.08$}% z333, z334
 \newcommand{\adOnX}{$+0.03$}% z333, z334
 \newcommand{\adOnLoX}{$-0.01$}% z333, z334
-\newcommand{\adOnHiX}{$+0.08$}% z333, z334
-\newcommand{\adNew}{82}% z333, z334
-\newcommand{\adNewRight}{0.82}% z333, z334
-\newcommand{\adNewRightX}{0.73}% z333, z334
-\newcommand{\adList}{$+0.32$}% z333, z334
-\newcommand{\adUse}{$-0.02$}% z333, z334
-\newcommand{\adOff}{$-0.03$}% z333, z334
-\newcommand{\adOffLo}{$-0.05$}% z333, z334
-\newcommand{\adOffHi}{$-0.01$}% z333, z334
-\newcommand{\adOffNew}{54}% z333, z334
-\newcommand{\adOffRight}{0.48}% z333, z334
-\newcommand{\adOffNull}{0.49}% z333, z334
-\newcommand{\orAll}{0.76}% z337
-\newcommand{\orAllLo}{0.72}% z337
-\newcommand{\orAllHi}{0.80}% z337
-\newcommand{\orAllNull}{0.59}% z337
-\newcommand{\orX}{0.73}% z337
-\newcommand{\orXLo}{0.69}% z337
-\newcommand{\orXHi}{0.77}% z337
+\newcommand{\adOnHiX}{$+0.07$}% z333, z334
+\newcommand{\adNew}{81}% z333, z334
+\newcommand{\adNewRight}{0.81}% z333, z334
+\newcommand{\adNewRightX}{0.79}% z333, z334
+\newcommand{\adList}{$+0.27$}% z333, z334
+\newcommand{\adUse}{$-0.03$}% z333, z334
+\newcommand{\adOff}{$-0.002$}% z333, z334
+\newcommand{\adOffLo}{$-0.015$}% z333, z334
+\newcommand{\adOffHi}{$+0.012$}% z333, z334
+\newcommand{\adOffNew}{57}% z333, z334
+\newcommand{\adOffRight}{0.75}% z333, z334
+\newcommand{\adOffNull}{0.47}% z333, z334
+\newcommand{\orAll}{0.70}% z337
+\newcommand{\orAllLo}{0.66}% z337
+\newcommand{\orAllHi}{0.74}% z337
+\newcommand{\orAllNull}{0.65}% z337
+\newcommand{\orX}{0.67}% z337
+\newcommand{\orXLo}{0.62}% z337
+\newcommand{\orXHi}{0.72}% z337
 \newcommand{\orXNull}{0.61}% z337
-\newcommand{\orHi}{0.63}% z337
+\newcommand{\orHi}{0.60}% z337
 \newcommand{\orHiLo}{0.47}% z337
-\newcommand{\orHiHi}{0.75}% z337
-\newcommand{\orHiNull}{0.44}% z337
-\newcommand{\orOne}{0.75}% z337
-\newcommand{\orQa}{0.69}% z337
-\newcommand{\orQb}{0.53}% z337
-\newcommand{\orQc}{0.31}% z337
-\newcommand{\orQd}{0.12}% z337
+\newcommand{\orHiHi}{0.74}% z337
+\newcommand{\orHiNull}{0.47}% z337
+\newcommand{\adPool}{$+0.06$}% z334
+\newcommand{\adPoolLo}{$+0.01$}% z334
+\newcommand{\adPoolHi}{$+0.12$}% z334
+\newcommand{\adOffP}{0.02}% z334
+\newcommand{\nmSynth}{10,000}% z351
+\newcommand{\nmWords}{444}% z351
+\newcommand{\nmLooseRows}{27}% z351
+\newcommand{\nmExactRows}{4}% z351
+\newcommand{\nmLoose}{18}% z351
+\newcommand{\nmLooseNull}{8.9}% z351
+\newcommand{\nmLooseP}{0.003}% z351
+\newcommand{\nmLooseGen}{0.51}% z351
+\newcommand{\nmLooseGenLo}{0.17}% z351
+\newcommand{\nmLooseGenHi}{0.78}% z351
+\newcommand{\nmLooseRate}{0.53}% z351
+\newcommand{\nmLooseLo}{0.36}% z351
+\newcommand{\nmLooseHi}{0.68}% z351
+\newcommand{\nmLooseMax}{0.84}% z351
+\newcommand{\nmExact}{4}% z351
+\newcommand{\nmExactNull}{1.4}% z351
+\newcommand{\nmExactRate}{0.62}% z351
+\newcommand{\nmExactLo}{0.27}% z351
+\newcommand{\nmExactHi}{0.79}% z351
+\newcommand{\nmPlace}{3}% z351
+\newcommand{\nmPlaceNull}{0.03}% z351
+\newcommand{\nmBelow}{20}% z351
+\newcommand{\nmAt}{11}% z351
+\newcommand{\nmShare}{0.79}% z351
+\newcommand{\nmKey}{0.27}% z351
+\newcommand{\kuRate}{0.54}% z352
+\newcommand{\kuUseTaken}{8.2}% z352
+\newcommand{\kuUsePersons}{18}% z352
+\newcommand{\kuOne}{0.47}% z352
+\newcommand{\kuOneNew}{0.42}% z352
+\newcommand{\kuThree}{0.80}% z352
+\newcommand{\kuThreeNew}{0.66}% z352
+\newcommand{\kuUse}{0.79}% z352
+\newcommand{\kuUseNew}{0.65}% z352
+\newcommand{\kuMatchStated}{0.85}% z352
+\newcommand{\kuMatchRight}{0.89}% z352
+\newcommand{\kuMatchWords}{38}% z352
+\newcommand{\gtUnitX}{$+0.09$}% z335
+\newcommand{\orOne}{0.70}% z337
+\newcommand{\orQa}{0.65}% z337
+\newcommand{\orQb}{0.52}% z337
+\newcommand{\orQc}{0.32}% z337
+\newcommand{\orQd}{0.23}% z337
 \newcommand{\chanAllAcc}{0.72}% channel_ablation
 \newcommand{\chanBestAcc}{0.73}% channel_ablation
 \newcommand{\chanAllLog}{$-$1.19}% channel_ablation
 \newcommand{\chanBestLog}{$-$1.06}% channel_ablation
-\newcommand{\adOffX}{$-$0.013}% z334
-\newcommand{\adOffLoX}{$-$0.028}% z334
-\newcommand{\adOffHiX}{0.002}% z334
-\newcommand{\adOffNewX}{29}% z334
-\newcommand{\adOffRightX}{0.59}% z334
-\newcommand{\adOffNullX}{0.45}% z334
-\newcommand{\adOffPX}{0.21}% z334
-\newcommand{\gtAgainX}{0.69}% z336
-\newcommand{\gtAgainStatedX}{0.91}% z336
+\newcommand{\adOffX}{0.002}% z334
+\newcommand{\adOffLoX}{$-$0.010}% z334
+\newcommand{\adOffHiX}{0.015}% z334
+\newcommand{\adOffNewX}{19}% z334
+\newcommand{\adOffRightX}{0.74}% z334
+\newcommand{\adOffNullX}{0.42}% z334
+\newcommand{\adOffPX}{0.05}% z334
+\newcommand{\gtAgainX}{0.68}% z336
+\newcommand{\gtAgainStatedX}{0.88}% z336
 \newcommand{\joinMtRho}{$-$2.42}% z201
 \newcommand{\joinMtMean}{$-$2.32}% z201
 \newcommand{\joinMtRhoEx}{0.12}% z201
@@ -494,34 +539,34 @@
 \newcommand{\slotFiveRate}{0.57}% evidence
 \newcommand{\slotFiveKey}{14}% entry_slot
 \newcommand{\gtUse}{$-0.13$}% z335, z336
-\newcommand{\gtUseLo}{$-0.22$}% z335, z336
-\newcommand{\gtUseHi}{$-0.06$}% z335, z336
-\newcommand{\gtList}{$-0.58$}% z335, z336
-\newcommand{\gtListLo}{$-0.92$}% z335, z336
-\newcommand{\gtListHi}{$-0.22$}% z335, z336
-\newcommand{\gtUnit}{$-0.38$}% z335, z336
-\newcommand{\gtUnitLo}{$-0.84$}% z335, z336
-\newcommand{\gtUnitHi}{$+0.08$}% z335, z336
-\newcommand{\gtSlot}{$-0.07$}% z335, z336
-\newcommand{\gtSlotLo}{$-0.30$}% z335, z336
+\newcommand{\gtUseLo}{$-0.21$}% z335, z336
+\newcommand{\gtUseHi}{$-0.05$}% z335, z336
+\newcommand{\gtList}{$-0.30$}% z335, z336
+\newcommand{\gtListLo}{$-0.56$}% z335, z336
+\newcommand{\gtListHi}{$-0.02$}% z335, z336
+\newcommand{\gtUnit}{$-0.53$}% z335, z336
+\newcommand{\gtUnitLo}{$-1.02$}% z335, z336
+\newcommand{\gtUnitHi}{$-0.04$}% z335, z336
+\newcommand{\gtSlot}{$-0.08$}% z335, z336
+\newcommand{\gtSlotLo}{$-0.31$}% z335, z336
 \newcommand{\gtSlotHi}{$+0.14$}% z335, z336
 \newcommand{\gtPc}{$-0.13$}% z335, z336
-\newcommand{\gtPcLo}{$-0.48$}% z335, z336
-\newcommand{\gtPcHi}{$+0.24$}% z335, z336
-\newcommand{\gtUseTwo}{$+0.02$}% z335, z336
+\newcommand{\gtPcLo}{$-0.50$}% z335, z336
+\newcommand{\gtPcHi}{$+0.28$}% z335, z336
+\newcommand{\gtUseTwo}{$+0.03$}% z335, z336
 \newcommand{\gtUseTwoLo}{$-0.04$}% z335, z336
-\newcommand{\gtUseTwoHi}{$+0.10$}% z335, z336
-\newcommand{\gtBl}{$-0.32$}% z335, z336
-\newcommand{\gtBlLo}{$-0.60$}% z335, z336
-\newcommand{\gtBlHi}{$-0.03$}% z335, z336
-\newcommand{\gtBlX}{$-0.11$}% z335, z336
-\newcommand{\gtBlXLo}{$-0.41$}% z335, z336
-\newcommand{\gtBlXHi}{$+0.18$}% z335, z336
-\newcommand{\gtBlWords}{78}% z336
+\newcommand{\gtUseTwoHi}{$+0.12$}% z335, z336
+\newcommand{\gtBl}{$-0.37$}% z335, z336
+\newcommand{\gtBlLo}{$-0.66$}% z335, z336
+\newcommand{\gtBlHi}{$-0.07$}% z335, z336
+\newcommand{\gtBlX}{$-0.16$}% z335, z336
+\newcommand{\gtBlXLo}{$-0.48$}% z335, z336
+\newcommand{\gtBlXHi}{$+0.17$}% z335, z336
+\newcommand{\gtBlWords}{75}% z336
 \newcommand{\gtAgain}{0.77}% z336
 \newcommand{\gtAgainStated}{0.88}% z336
-\newcommand{\gtLaAt}{95}% z336
-\newcommand{\gtLaMeasured}{14}% z336
+\newcommand{\gtLaAt}{65}% z336
+\newcommand{\gtLaMeasured}{15}% z336
 \newcommand{\pcAloneWords}{6}% z330
 \newcommand{\pcAloneRight}{4}% z330
 \newcommand{\pcUseObs}{0.81}% z330
@@ -534,7 +579,7 @@
 \newcommand{\freqLossNo}{1.356}% z330
 \newcommand{\freqLo}{$-0.04$}% z330
 \newcommand{\freqHi}{0.03}% z330
-\newcommand{\smpHalfNinety}{127}% z330
+\newcommand{\smpHalfNinety}{97}% z330
 \newcommand{\smpNinety}{90}% z330
 \newcommand{\pcKeyWords}{25}% z329
 \newcommand{\pcDraws}{200}% z329
@@ -546,7 +591,7 @@
 \newcommand{\pcListWords}{17}% z329
 \newcommand{\pcUnitWords}{4}% z329
 \newcommand{\pcLaBoth}{8}% z329
-\newcommand{\pcLaAtRate}{7}% z329
+\newcommand{\pcLaAtRate}{5}% z329
 \newcommand{\htObjShare}{64}% objects
 \newcommand{\mixPerson}{39}% z328
 \newcommand{\mixCases}{728}% z328
@@ -560,22 +605,22 @@
 \newcommand{\mixStated}{0.66}% z328
 \newcommand{\mixRight}{0.77}% z328
 \newcommand{\mixUsageCases}{505}% z328
-\newcommand{\mixAtEighty}{141}% z328
-\newcommand{\mixStay}{140}% z328
-\newcommand{\mixPersonsToName}{15}% z328
-\newcommand{\ancOnly}{36}% z328
+\newcommand{\mixAtEighty}{108}% z328
+\newcommand{\mixStay}{107}% z328
+\newcommand{\mixPersonsToName}{28}% z328
+\newcommand{\ancOnly}{16}% z328
 \newcommand{\ancLow}{0.80}% z328
 \newcommand{\ancMid}{0.85}% z328
 \newcommand{\ancHigh}{0.95}% z328
 \newcommand{\ancRate}{0.90}% z328
-\newcommand{\asmAtEighty}{145}% z328
+\newcommand{\asmAtEighty}{124}% z328
 \newcommand{\asmStep}{0.10}% z328
-\newcommand{\dropAtEighty}{113}% layout_clue_sensitivity
-\newcommand{\dropLost}{37}% layout_clue_sensitivity
-\newcommand{\dropStay}{112}% layout_clue_sensitivity
+\newcommand{\dropAtEighty}{83}% layout_clue_sensitivity
+\newcommand{\dropLost}{46}% layout_clue_sensitivity
+\newcommand{\dropStay}{82}% layout_clue_sensitivity
 \newcommand{\dropGained}{1}% layout_clue_sensitivity
 \newcommand{\dropChanged}{1}% layout_clue_sensitivity
-\newcommand{\dropPersons}{42}% layout_clue_sensitivity
+\newcommand{\dropPersons}{12}% layout_clue_sensitivity
 \newcommand{\unitNoList}{38}% evidence
 \newcommand{\listLowered}{101}% evidence + x2e_fine_outside
 \newcommand{\objVariants}{22}% evidence
@@ -591,11 +636,11 @@
 \newcommand{\useRowsTop}{6}% evidence
 \newcommand{\useRowsTwo}{18}% evidence
 \newcommand{\useLabelled}{42}% z318
-\newcommand{\useRateTop}{0.79}% evidence
-\newcommand{\useRateTwo}{0.43}% evidence
-\newcommand{\useRateThree}{0.25}% evidence
+\newcommand{\useRateTop}{0.65}% evidence
+\newcommand{\useRateTwo}{0.50}% evidence
+\newcommand{\useRateThree}{0.26}% evidence
 \newcommand{\listAllDrop}{0.04}% z320
-\newcommand{\useAllDrop}{0.18}% z325 + evidence
+\newcommand{\useAllDrop}{0.18}% z352_usage + evidence
 \newcommand{\seedFits}{100,000}% analysis/kind_ensemble.py
 \newcommand{\seedRuns}{ten}% z324
 \newcommand{\seedShare}{0.70}% kind_ensemble_nolen
@@ -604,8 +649,8 @@
 \newcommand{\trSlotKnN}{15}% z317
 \newcommand{\trSlotPy}{0.87}% z317
 \newcommand{\trSlotPyN}{39}% z317
-\newcommand{\sensEightyKn}{149}% unit_rate_sensitivity
-\newcommand{\sensEightyPy}{150}% unit_rate_sensitivity
+\newcommand{\sensEightyKn}{128}% unit_rate_sensitivity
+\newcommand{\sensEightyPy}{129}% unit_rate_sensitivity
 \newcommand{\sensLabelsPy}{27}% unit_rate_sensitivity
 \newcommand{\sensLabelsKn}{1}% unit_rate_sensitivity
 \newcommand{\sensShift}{0.18}% unit_rate_sensitivity
@@ -671,15 +716,15 @@
 \newcommand{\ppEighty}{145}% artifact_updates/HT88_paper
 \newcommand{\ppClaimsWord}{none}% artifact_updates/HT88_paper
 \newcommand{\exWords}{11}% artifact_updates/HT88
-\newcommand{\exBefore}{5}% artifact_updates/HT88
-\newcommand{\exAfter}{10}% artifact_updates/HT88
-\newcommand{\exPajareBefore}{0.90}% artifact_updates/HT88
-\newcommand{\exPajareAfter}{0.98}% artifact_updates/HT88
-\newcommand{\exFallBefore}{0.89}% artifact_updates/HT88
-\newcommand{\exFallAfter}{0.79}% artifact_updates/HT88
+\newcommand{\exBefore}{4}% artifact_updates/HT88
+\newcommand{\exAfter}{9}% artifact_updates/HT88
+\newcommand{\exPajareBefore}{0.53}% artifact_updates/HT88
+\newcommand{\exPajareAfter}{0.84}% artifact_updates/HT88
+\newcommand{\exFallBefore}{0.84}% artifact_updates/HT88
+\newcommand{\exFallAfter}{0.65}% artifact_updates/HT88
 \newcommand{\exNew}{5}% artifact_updates/HT88
-\newcommand{\exBits}{30.1}% artifact_updates/HT88
-\newcommand{\exSeconds}{89}% artifact_updates/HT88
+\newcommand{\exBits}{26.4}% artifact_updates/HT88
+\newcommand{\exSeconds}{85}% artifact_updates/HT88
 \newcommand{\upTwoNKn}{187}% z310
 \newcommand{\upTwoBeforeKn}{61.5}% z310
 \newcommand{\upTwoAfterKn}{62.6}% z310
@@ -761,7 +806,7 @@
 \newcommand{\cvLaFindP}{0.24}% z314
 \newcommand{\cvRateLo}{0.16}% z314
 \newcommand{\cvRateHi}{0.20}% z314
-\newcommand{\cvEightyWith}{134}% z314
+\newcommand{\cvEightyWith}{114}% z314
 \newcommand{\cvManyKn}{0.42}% z323
 \newcommand{\cvManyPy}{0.16}% z323
 \newcommand{\cvRowsAdded}{713}% z314
@@ -773,34 +818,34 @@
 \newcommand{\repPool}{155}% z309
 \newcommand{\repMedianNew}{0}% z309
 \newcommand{\repMaxNew}{6}% z309
-\newcommand{\repNone}{27}% z309
-\newcommand{\repMedianBits}{0.35}% z309
-\newcommand{\repMeanBits}{5.1}% z309
-\newcommand{\repKept}{37}% z309
-\newcommand{\repOf}{37}% z309
-\newcommand{\repRho}{0.40}% z309
-\newcommand{\repRhoP}{0.006}% z309
-\newcommand{\repRelabelled}{15}% z309
+\newcommand{\repNone}{31}% z309
+\newcommand{\repMedianBits}{0.40}% z309
+\newcommand{\repMeanBits}{3.6}% z309
+\newcommand{\repKept}{34}% z309
+\newcommand{\repOf}{34}% z309
+\newcommand{\repRho}{0.41}% z309
+\newcommand{\repRhoP}{0.004}% z309
+\newcommand{\repRelabelled}{13}% z309
 \newcommand{\repLost}{6}% z309
-\newcommand{\repNew}{26}% z309_parts
-\newcommand{\repNewOn}{25}% z309_parts
+\newcommand{\repNew}{19}% z309_parts
+\newcommand{\repNewOn}{18}% z309_parts
 \newcommand{\repNewList}{10}% z309_parts
 \newcommand{\repNewPeople}{3}% z309_parts
-\newcommand{\repNewFixed}{12}% z309_parts
+\newcommand{\repNewFixed}{5}% z309_parts
 \newcommand{\repNewOff}{1}% z309_parts
 \newcommand{\repStep}{0.70}% z309_parts + z325
-\newcommand{\repMoves}{190}% z309_parts
+\newcommand{\repMoves}{194}% z309_parts
 \newcommand{\repMovesOn}{83}% z309_parts
-\newcommand{\repMovesOff}{107}% z309_parts
+\newcommand{\repMovesOff}{111}% z309_parts
 \newcommand{\repMovesRate}{56}% z309_parts
 \newcommand{\repMovesStep}{44}% z309_parts
-\newcommand{\repMovesRest}{7}% z309_parts
+\newcommand{\repMovesRest}{11}% z309_parts
 \newcommand{\smLoss}{0.565}% z326
 \newcommand{\smLossTable}{0.567}% z326
 \newcommand{\smLimit}{0.05}% z326_key
 \newcommand{\smTopStated}{0.63}% z326
 \newcommand{\smTopRight}{0.79}% z326
-\newcommand{\repRelBelow}{10}% z309_parts
+\newcommand{\repRelBelow}{8}% z309_parts
 \newcommand{\repLostOn}{1}% z309_parts
 \newcommand{\repLostWords}{3}% z309_parts
 \newcommand{\repMedianMoved}{1}% z309

@@ -26,7 +26,7 @@ if __name__ == "__main__":
                 a = T[i + 1]; b = T[i + 2] if i + 2 < len(T) else None
                 if a.kind.value == "numeral" or (a.kind.value == "logogram" and b is not None and b.kind.value == "numeral"): E.append(t.text)
         if len(E) >= 2: docs.append(E)
-    il, _ = UL.scan("damos", keep); LC = json.load(open(ROOT + "/data/list_calibration.json"))["Linear B, 42 known neighbours (30 draws)"]
+    il, _ = UL.scan("damos", keep); LC = json.load(open(ROOT + "/data/list_calibration_certain.json"))["Linear B, 42 known neighbours (30 draws)"]
     def strength(c):
         top, v = c.most_common(1)[0]; tot = sum(c.values())
         return top, ("1 vote" if v == 1 else "2 votes" if v == 2 else "3+ votes") + (", unanimous" if v == tot else ", mixed")
@@ -58,3 +58,4 @@ if __name__ == "__main__":
         if m.any(): out["bins"][f"{lo}-{min(hi, 1)}"] = dict(share=round(float(m.mean()), 3), mean_probability=round(float(R[m, 0].mean()), 3), accuracy=round(float(R[m, 1].mean()), 3))
     print(out)
     json.dump(out, open(ROOT + "/data/gate_blind_lb" + ("" if SITES == ("KN", "PY") else "_" + "_".join(SITES).lower()) + ".json", "w"), indent=1)
+# The rates read here are those measured with certain known words (data/*_certain.json), because this test draws certain known words (Z352).
