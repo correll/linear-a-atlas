@@ -1,0 +1,11 @@
+{
+ "name": "Z353",
+ "written": "2026-12-15",
+ "before_running": true,
+ "question": "Z326 kept the table of four ranges for the usage clue's rate because a smooth rate misstated the strongest votes (stated 0.63, right 0.79). Those cases had known words that are all right. With known words as uncertain as Linear A's (Z352) the strongest votes are right 0.65. Does a rate that rises smoothly with the vote share now do at least as well as the table?",
+ "why": "The ledger's usage rates are measured with uncertain known words, so this comparison has to be made on the same cases. The table's steps are also the cause of every fall below 80% in the 40-document replay, and of moves that bring no evidence when a document is added.",
+ "seen_before": "The four rates of Z352 (0.203, 0.256, 0.498, 0.649) and the result of Z326. The smooth form has not been fitted to the new cases. Judging from the four rates the gate is likely to pass.",
+ "design": "analysis/co/z353.py. Cases of co/z352_usage.py (30 draws, 20,000 refits, uncertain known persons, same seeds; the run must reproduce data/z352_usage.json exactly). One smooth form, that of Z326: logit(rate) = a + b * share, weighted maximum likelihood; no other form. Ten folds over words, seed 326.",
+ "rule": "GATE (that of Z326, unchanged): (1) held-out log loss of the smooth form no higher than the table's, and (2) in each of the four ranges its mean stated rate within 0.05 of the share right. If the gate fails the table stays. If it passes, part B: the whole ledger on Linear B (the 200 cuts of Z331, uncertain known words, stored rates) with the smooth usage rate against the table, log loss of five plus pooled classes over hidden key words with a usage vote, words resampled. The smooth form is REJECTED if the 95% interval of smooth minus table lies above zero; otherwise the ledger takes it, and everything that depends on the ledger is rerun, whatever that does to the count of 128. Transfer between the archives is reported, without a rule.",
+ "prediction": "Gate passes; part B: difference within 0.02 of zero, interval contains zero; count at 80% moves by at most 5; falls below 80% in the replay become rarer."
+}
