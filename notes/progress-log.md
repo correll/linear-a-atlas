@@ -1305,3 +1305,4 @@
 - 15 Dec: fresh clone rebuilds the paper with identical numbers; all 59 registered tests behind it had their rule committed before the result (analysis/key_order.py); Methods corrected on the one rule whose order cannot be shown; README explains how to add a find.
 - 16 Dec: referee read of Sections 3 to 6: one interval that rounding had put on zero corrected (Z334, words elsewhere: 0.0002 to 0.0026); HT 88 recount taken over (109 of 888 numbers move).
 - 16 Dec: add_artifact.py now reads records as people type them (ids with a space, PA3, small letters, damaged words) and says what it changed; quick test analysis/artifact/test_records.py; Table 4 widened.
+- 16 Dec: figures of paper.tex checked at print size: own Fig. 2 (paper/fig_power.py), captions of Figs. 1, 2 and 4 corrected, Figs. 3 and 4 back in Section 5.

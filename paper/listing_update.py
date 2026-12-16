@@ -6,7 +6,7 @@ R = os.environ.get("ATLAS_ROOT", os.path.join(os.path.dirname(os.path.abspath(__
 def asc(s): return s.replace("₃", "3").replace("₂", "2").replace("\U00010101", "|")
 rec = json.load(open(os.path.join(R, "analysis", "artifact", "example_HT88.json")))[0]
 rep = json.load(open(os.path.join(R, "data", "artifact_updates", "HT88.json")))
-L = ["\\begin{figure}[t]\\footnotesize", "\\begin{verbatim}", "record (new.json)", "{"]
+L = ["\\begin{figure}[!tp]\\footnotesize", "\\begin{verbatim}", "record (new.json)", "{"]
 for k in ("id", "site", "support", "group", "scribe", "findspot", "period"): L.append(f'  "{k}": "{asc(str(rec[k]))}",')
 parts = []; at = 0
 for a_, k_, l_ in rec["tokens"]: parts += ["/"] * ((l_ or 0) - at) + [a_]; at = l_ or 0   # as add_artifact.typed writes it

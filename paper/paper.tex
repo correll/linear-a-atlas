@@ -64,11 +64,11 @@ The graph has three kinds of hidden variable (Fig.~\ref{fig:graph}): the kind $t
 \node[fac, above right=9mm and 5mm of c] (f5) {}; \node[obs, above=11mm of f5] (o5) {names shared, places on the map}; \draw (o5)--(f5)--(c);
 \node[fac, below left=8mm and 5mm of c] (f6) {}; \node[obs, below=4mm of f6] (o6) {slot, list neighbours}; \draw (o6)--(f6)--(c);
 \node[fac, below right=8mm and 5mm of c] (f7) {}; \node[obs, below=11mm of f7] (o7) {stated sums}; \draw (o7)--(f7)--(c);
-\node[fac, above=9mm of g] (f8) {}; \node[obs, above=4mm of f8] (o8) {goods and crafts excavated}; \draw (o8)--(f8)--(g);
+\node[fac, above=9mm of g] (f8) {}; \node[obs, above=2.2mm of f8] (o8) {goods and crafts excavated}; \draw (o8)--(f8)--(g);
 \node[fac, below=8mm of g] (f9) {}; \node[obs, below=4mm of f9] (o9) {measures, sizes, sex marks}; \draw (o9)--(f9)--(g);
 \node[fac, right=9mm of g] (f10) {}; \draw (g)--(f10); \node[right=1mm of f10, align=left] {one sign,\\one good};
 \end{tikzpicture}
-\caption{\textbf{The graph.} Circles: hidden variables, one per document (its kind $t_d$), word type (its class $c_w$) and unidentified commodity sign (its good $g_s$). Black squares: factors. Grey boxes: what is observed; the upper row comes from excavation, the lower row from the texts. Each factor's strength is a rate measured on Linear~B, with the exceptions marked in Table~\ref{tab:factors}.}\label{fig:graph}
+\caption{\textbf{The graph.} Circles: hidden variables, one per document (its kind $t_d$), word type (its class $c_w$) and unidentified commodity sign (its good $g_s$). Black squares: factors. Grey boxes: what is observed; the lower row is read from the text itself, the upper row comes from outside it (from the excavation, from the hand and seal, or from names and places known elsewhere). Each factor's strength is a rate measured on Linear~B, with the exceptions marked in Table~\ref{tab:factors}.}\label{fig:graph}
 \end{figure}
 
 \subsection{Factors: two kinds of prior, one currency}
@@ -196,8 +196,8 @@ In the layout of its records Haghia Triada thus differs from Knossos and resembl
 Whether Mycenaean practice differed is not shown either. % SEAL-THEBES-NOT-SHOWN
 The one Mycenaean deposit with seals and writers on the same objects is Thebes, with \sealThebesN{} inscribed nodules. Its editors think that the person who sealed a nodule usually also wrote on it, but they name exceptions, and they group only \sealThebesGr{} of the nodules, those on which the same signs recur, each group under a single seal \cite{piteros1990}. If every nodule outside the groups counts as the work of another writer, seal and writer agree at \sealThebesLow; samples of the Haghia Triada nodules with the Thebes profile of seals lie between \sealHtAtThLo{} and \sealHtAtThHi{} (5th to 95th percentile of \sealDraws{} samples), a range that contains this value.
 
-\begin{figure}[t]\centering\includegraphics[width=\linewidth]{fig_answer.pdf}
-\caption{\textbf{Known-answer power.} (A) Share of draws in which a known answer is recovered on Linear~B cut to multiples of Linear A's text; dashed line: Linear A today. (B) Word classes on Linear~B with the answers hidden, from each channel of evidence alone and from all together (balanced accuracy over five classes; chance 0.2).}\label{fig:answer}
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{fig_power.pdf}
+\caption{\textbf{Known-answer power.} (A) Share of draws in which a known answer is recovered on Linear~B cut to multiples of Linear A's text; dashed line: Linear A today. (B) Word classes on Linear~B with the answers hidden, from each channel of evidence alone, from the four channels of Section~\ref{sec:n32} together, and with the hands as a fifth (balanced accuracy over five classes). The hands alone are at chance; with them the balanced accuracy is higher (\chanFive{} against \chanAll), the share of words right lower (\chanFiveAcc{} against \chanAllAcc). The difference was not tested, and the text reports the four.}\label{fig:answer}
 \end{figure}
 
 \section{What the method cannot do}\label{sec:n4}

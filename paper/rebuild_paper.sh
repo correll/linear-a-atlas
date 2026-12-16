@@ -11,6 +11,6 @@ PY="${PY:-$HOME/venv/bin/python}"; FIGPY="${FIGPY:-/usr/local/bin/python3}"
 "$PY" paper/make_numbers.py --check || true
 "$PY" paper/make_numbers.py
 "$PY" paper/table_factors.py > /dev/null
-"$PY" paper/listing_update.py > /dev/null; "$PY" paper/section_replay.py; "$FIGPY" paper/fig_replay.py
+"$PY" paper/listing_update.py > /dev/null; "$PY" paper/section_replay.py; "$FIGPY" paper/fig_replay.py; "$FIGPY" paper/fig_power.py
 (cd paper && pdflatex -interaction=nonstopmode paper.tex > /dev/null; pdflatex -interaction=nonstopmode paper.tex | grep -E "^!|ndefined|Output written" || true)
 "$PY" paper/check_paper.py
