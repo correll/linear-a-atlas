@@ -83,6 +83,8 @@ then open http://localhost:8000.
 ```
 export ATLAS_ROOT="$PWD"
 python analysis/add_artifact.py --add new.json            # add an inscribed object, see which word probabilities and results move
+python analysis/add_artifact.py --known "KA-KU-PA=place"  # try out a new identification (also together with --add)
+python analysis/add_artifact.py --without-known KU-PA-RI  # withdraw a word that was entered by hand as known
 python analysis/add_artifact.py --replay HT88             # leave a known object out, then add it back
 python analysis/add_artifact.py --replay HT88 --paper     # also list every number of the paper that moves (~25 min)
 ```

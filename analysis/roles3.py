@@ -20,7 +20,8 @@ for f in F:
     if f["p"] == "names_place": lab[s[2:]] = "place"
     if f["layer"] == "literature" and f["p"] == "means" and any(k in str(f["o"]) for k in ("total", "deficit", "owed", "balance", "assessment")): lab[s[2:]] = "transaction"
     if f["layer"] == "literature" and f["p"] == "function" and "libation" in str(f["o"]): lab[s[2:]] = "religious"
-for _w in (_os.environ.get("KNOWNDROP") or "").split(): lab.pop(_w, None)   # check runs only (co/z358.py): known words left out
+for _w in (_os.environ.get("KNOWNDROP") or "").split(): lab.pop(_w, None)   # add_artifact.py --without-known and co/z358.py only: known words left out
+for _x in (_os.environ.get("KNOWNADD") or "").split(): lab[_x.split("=")[0]] = _x.split("=")[1]   # add_artifact.py --known only: a new identification tried out
 # features from the corpus
 docs = list(aegean.load("lineara")); O = {o["id"]: o for o in json.load(open(ROOT + "/data/objects.json"))}
 st = collections.defaultdict(lambda: dict(n=0, num=0, log=0, first=0, last=0, ones=0, nums=0, sites=set(), vot=0))

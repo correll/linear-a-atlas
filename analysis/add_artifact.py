@@ -10,6 +10,8 @@ Usage (from the repository root, with ATLAS_ROOT set to it):
                                                             add path gives back the present store exactly
   python analysis/add_artifact.py --export HT88 > ht88.json write a document of the corpus in the input format
   python analysis/add_artifact.py --format-test             every document of the corpus written as plain text and read back
+  python analysis/add_artifact.py --known "KU-PA=place"     a new identification tried out: the word joins the known words (several: comma)
+  python analysis/add_artifact.py --without-known KU-PA-RI  a known word withdrawn; both go alone or together with --add
   options: --work DIR (scratch folder; default a temporary one), --keep (do not delete it), --quiet
            --typed  with --replay: add the document back from plain text and the facts of the find only, as a new find is typed
            --paper  also recount the Linear A results that paper/paper.tex prints and list every number of the paper that
@@ -27,7 +29,8 @@ by an id that starts with HT and a digit. 'group' is one of the groups of data/o
 object, which the object-type clue reads; left out, it is filled with the group that objects of this 'support' mostly have.
 A word of three or more signs is compared with the words of Knossos by rule (co/name_match.py) and receives the name-match
 clue, or the place anchor, like every other word. It does not become one of the known words from which the usage and list
-clues are learned: that set is fixed by hand (data/knowledge.json) and a new identification has to be entered there.
+clues are learned: that set is fixed by hand (data/knowledge.json). --known shows what a new identification would change, at the assumed rate of
+an anchor (0.90); to keep it, enter it there.
 
 How it works: the corpus is edited through analysis/artifact/sitecustomize.py (so every script sees the same corpus
 without being changed), data/objects.json is edited in the scratch copy, and the steps in CHAIN are rerun there. Three
@@ -149,6 +152,24 @@ def known_ids(ids):
         if i not in K: raise SystemExit(f"{i} is not in the corpus{near(i, K)}")
     return ids
 
+CLASSES = ("person", "place", "transaction", "religious")
+def identifications(known, unknown, docs):
+    """--known 'W=class,...' and --without-known 'W,...': words are put into the spelling of the corpus and must occur in it or on an added object."""
+    sys.path.insert(0, ROOT + "/analysis/co"); from anchors import anchors
+    A = {w: k for w, (k, s) in anchors().items()}; here = words_of_corpus() | {t[0] for d in docs for t in d["tokens"] if t[1] == "word"}; K = {}
+    for x in (known or "").replace(" ", "").split(",") if known else []:
+        w, _, k = x.partition("="); w = tidy(w); k = k.lower()
+        if k not in CLASSES: raise SystemExit(f"{x}: write WORD=class with one of the classes {', '.join(CLASSES)}")
+        if w not in here: raise SystemExit(f"{w} is not a word of the corpus{near(w, here)}")
+        if A.get(w) == k: print(f"note: {w} is already entered as a {k}", file=sys.stderr)
+        elif w in A: print(f"note: {w} is entered as a {A[w]}; tried here as a {k}", file=sys.stderr)
+        K[w] = k
+    U = [tidy(w) for w in unknown.replace(" ", "").split(",")] if unknown else []
+    for w in U:
+        if w not in A: raise SystemExit(f"{w} is not one of the {len(A)} known words{near(w, A)}")
+        if w in K: raise SystemExit(f"{w} stands under both --known and --without-known")
+    return K, U
+
 def check(x):
     """Stops on a record that cannot be read and warns where a field looks unlike the corpus."""
     if not x.get("id") or not ("text" in x or "tokens" in x): raise SystemExit(f"{x.get('id', 'record')}: a record needs an id and either text or tokens; found: {', '.join(k for k in x if x[k]) or 'nothing'}")
@@ -206,12 +227,14 @@ def make_work(work):
         shutil.copy(work + "/data/objects.json", work + "/objects_original.json")
     return work
 
-def replay(work, drop=(), add=None, quiet=True, paper=None):
+def replay(work, drop=(), add=None, quiet=True, paper=None, known=None, unknown=()):
     """Rerun the pipeline in the scratch copy with the given documents left out / added; returns the store."""
     objs = json.load(open(work + "/objects_original.json")); dropset = set(drop) | ({x["id"] for x in add} if add else set())
     objs = [o for o in objs if o["id"] not in dropset] + ([object_row(x) for x in add] if add else [])
     json.dump(objs, open(work + "/data/objects.json", "w"), ensure_ascii=False, separators=(",", ":"))
     env = dict(os.environ, ATLAS_ROOT=work, PYTHONHASHSEED="0", PYTHONPATH=HOOK + os.pathsep + os.environ.get("PYTHONPATH", ""), ATLAS_DROP=",".join(drop), ATLAS_ADD="")
+    if known: env["KNOWNADD"] = " ".join(f"{w}={k}" for w, k in known.items())
+    if unknown: env["KNOWNDROP"] = " ".join(unknown)
     if add:
         json.dump(add, open(work + "/added.json", "w"), ensure_ascii=False); env["ATLAS_ADD"] = work + "/added.json"
     def run(steps):
@@ -301,15 +324,23 @@ def main():
     if "--format-test" in a:
         t = format_test(); print(t); json.dump(t, open(ROOT + "/data/artifact_text_format.json", "w"), indent=1, ensure_ascii=False); return
     gone = known_ids((opt("--drop") or opt("--replay")).split(",")) if {"--drop", "--replay"} & set(a) else []
-    if not {"--add", "--drop", "--replay"} & set(a): print(__doc__); return
+    if not {"--add", "--drop", "--replay", "--known", "--without-known"} & set(a): print(__doc__); return
+    ident = bool({"--known", "--without-known"} & set(a))
+    if ident and {"--drop", "--replay"} & set(a): raise SystemExit("--known and --without-known go alone or with --add")
     work = opt("--work") or tempfile.mkdtemp(prefix="artifact_"); make_work(work); quiet = "--quiet" in a; t0 = time.time()
     os.makedirs(ROOT + "/data/artifact_updates", exist_ok=True)
     if "--add" in a:   # read first: a faulty record stops the run before the replay, not after it
         docs = [normalise(d) for d in load_records(opt("--add"))]
         if len({d["id"] for d in docs}) < len(docs): raise SystemExit("two records have the same id")
+    else: docs = []
+    K, U = identifications(opt("--known"), opt("--without-known"), docs) if ident else ({}, [])
     base = replay(work); P = {} if "--paper" in a else None; Q = {} if "--paper" in a else None
-    if "--add" in a:
-        rep = compare(base, replay(work, add=docs, paper=P), docs); rep.update(mode="add", ids=[d["id"] for d in docs]); name = docs[0]["id"] + ("_new_reading" if docs[0]["id"] in {o["id"] for o in json.load(open(ROOT + "/data/objects.json"))} else ""); title = "with " + ", ".join(rep["ids"]) + " against the store now"
+    said = "; ".join(filter(None, [", ".join(f"{w} known as {k}" for w, k in K.items()), ", ".join(f"{w} not known" for w in U)]))
+    words = [dict(id="words identified or withdrawn", tokens=[[w, "word", 0] for w in [*K, *U]])] if ident else []
+    if ident and "--add" not in a:
+        rep = compare(base, replay(work, paper=P, known=K, unknown=U), words); rep.update(mode="known", ids=[], known=K, without_known=U); name = "known_" + "_".join([*K, *("not_" + w for w in U)])[:60]; title = said + ", against the store now"
+    elif "--add" in a:
+        rep = compare(base, replay(work, add=docs, paper=P, known=K, unknown=U), docs + words); rep.update(known=K, without_known=U) if ident else None; rep.update(mode="add", ids=[d["id"] for d in docs]); name = docs[0]["id"] + ("_new_reading" if docs[0]["id"] in {o["id"] for o in json.load(open(ROOT + "/data/objects.json"))} else ""); title = "with " + ", ".join(rep["ids"]) + (f" and {said}" if ident else "") + " against the store now"; name += "_known" if ident else ""
     elif "--drop" in a:
         ids = gone; docs = [normalise(export(i)) for i in ids]
         rep = compare(replay(work, drop=ids, paper=P), base, docs); rep.update(mode="drop", ids=ids); name = ids[0] + "_drop"; title = "what " + ", ".join(ids) + " contributes (store without -> store now)"

@@ -1313,3 +1313,4 @@
 - 16 Dec: recount with HT 88 left out: 112 of 920 numbers move, 0 after the round trip; nested replay taken out of the recount; checker 61 of 61.
 - 16 Dec: outsider test of add_artifact.py from a fresh clone: works; input errors, near-miss names and unknown fields now explained; README and Section 5.1 updated.
 - 16 Dec: Z358, known words left out one at a time: no single one carries the ledger (96.1% or more kept), the group of 13 later name matches does (83.6%); paper corrected on which words the list clue learns from.
+- 16 Dec: add_artifact.py takes new and withdrawn identifications (--known, --without-known), checked against Z358; paper and README updated.

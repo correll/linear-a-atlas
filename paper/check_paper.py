@@ -88,6 +88,7 @@ checks["documents outside GORILA: verdict word matches"] = ("OUTSIDE-GORILA-HOLD
 sys.path[:0] = [ROOT + "/analysis"]; import corpus_corrections as _cc; checks["typed form was tried on every document"] = J("artifact_text_format")["documents"] == len(_cc.load_lineara())
 checks["control for the documents outside GORILA: verdict word matches"] = ("OUTSIDE-POORER-FAILS" in T) == (not J("z357_result")["predictions"]["P1_outside_bring_less"])
 _kw = J("z358_result"); checks["known words left out: verdict words match, and the control run is the stored ledger"] = ("KNOWN-ONE-HOLDS" in T) == (_kw["P1"] == "HOLDS") and ("KNOWN-CLASS-FAILS" in T) == (_kw["P2"] == "FAILS") and ("KNOWN-GROUP-FAILS" in T) == (_kw["P3"] == "FAILS") and J("z358_parts/00")["ledger"] == {w: [x["label"], x["label_p"]] for w, x in J("evidence")["ledger"].items()}
+_k1, _k2 = J("artifact_updates/known_not_PA-I-TO"), J("artifact_updates/known_KU-PA-RI"); _kz = next(r for r in _kw["single"] if r["run"] == "PA-I-TO"); checks["a known word withdrawn or entered again through the tool"] = set(_k1["no_longer_at_80"]) == {w for w, v in _kz["lost"].items() if v[1][1] < .8} and set(_k1["newly_at_80"]) == set(_kz["new"]) and _k2["known"] == {"KU-PA-RI": "place"} and _k2["words_moved"] == 0
 bad = [k for k, v in checks.items() if not v]
 print(f"{len(checks) - len(bad)} of {len(checks)} checks agree" + ("; mismatches: " + ", ".join(bad) if bad else ""))
 if typed: print("typed numbers without a source:", typed)
