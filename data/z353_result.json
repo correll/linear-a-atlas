@@ -1,0 +1,90 @@
+{
+ "test": "Z353",
+ "cases": 4170,
+ "words": 232,
+ "a": -3.2204,
+ "b": 3.964,
+ "log_loss": {
+  "smooth": 0.5819,
+  "table": 0.5854,
+  "difference_ci95_over_words": [
+   -0.0083,
+   0.0015
+  ]
+ },
+ "brier": {
+  "smooth": 0.1969,
+  "table": 0.1987
+ },
+ "ranges": {
+  "0.0-0.5": {
+   "cases": 1514,
+   "right": 0.203,
+   "stated": 0.177
+  },
+  "0.5-0.7": {
+   "cases": 1556,
+   "right": 0.256,
+   "stated": 0.297
+  },
+  "0.7-0.9": {
+   "cases": 948,
+   "right": 0.498,
+   "stated": 0.481
+  },
+  "0.9-1.0": {
+   "cases": 152,
+   "right": 0.649,
+   "stated": 0.611
+  }
+ },
+ "rate_at": {
+  "0.30": 0.116,
+  "0.40": 0.163,
+  "0.50": 0.225,
+  "0.60": 0.301,
+  "0.69": 0.381,
+  "0.70": 0.39,
+  "0.71": 0.4,
+  "0.80": 0.488,
+  "0.90": 0.586,
+  "1.00": 0.678
+ },
+ "log_loss_no_higher": true,
+ "ranges_within_005": true,
+ "gate": "PASSES",
+ "part_B": {
+  "cases": 9229,
+  "words": 224,
+  "log_loss_table": 2.8096,
+  "log_loss_smooth": 2.7986,
+  "smooth_minus_table": -0.011,
+  "ci95": [
+   -0.0186,
+   -0.0035
+  ],
+  "at_80": {
+   "table": {
+    "cases": 1067,
+    "words": 80,
+    "stated": 0.874,
+    "right": 0.774,
+    "ci95": [
+     0.6364,
+     0.8873
+    ]
+   },
+   "smooth": {
+    "cases": 1059,
+    "words": 79,
+    "stated": 0.876,
+    "right": 0.773,
+    "ci95": [
+     0.6402,
+     0.8899
+    ]
+   }
+  },
+  "verdict": "ADOPTED"
+ }
+}
