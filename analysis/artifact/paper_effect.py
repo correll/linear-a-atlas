@@ -16,7 +16,7 @@ CORPUS = [("net/specialisation.py", [], SETTINGS["net/specialisation.py"], ["spe
 NESTED = {"co/z356.py"}   # a replay itself: run inside another replay it would not see the object left out there
 RENAME = {"factor_graph_la": "z338_factor_graph_la"}   # the paper reads the run without the answer key's religious words
 NOT = {"z309": "the replay of 40 sampled tablets", "z309_parts": "the replay of 40 sampled tablets", "z356": "the documents outside GORILA and their control", "z357": "the documents outside GORILA and their control", "z358": "the ledger with known words left out", "z358_parts": "the ledger with known words left out", "artifact_updates/": "the worked examples of Section 5",
-       "z331": "tests on Linear B cut to the size of Linear A", "z332": "", "z337": "", "answerability": "", "z324": "the ten-seed check (--full)", "z348": "the check of the attributions from drawings", "z351": "the rate of a name match with Knossos, measured once on the closed corpus", "z352": "", "z353": "", "z354": "", "z364": "", "z366_result": "", "z366_shifts": ""}
+       "z331": "tests on Linear B cut to the size of Linear A", "z332": "", "z337": "", "answerability": "", "z324": "the ten-seed check (--full)", "z348": "the check of the attributions from drawings", "z351": "the rate of a name match with Knossos, measured once on the closed corpus", "z352": "", "z353": "", "z354": "", "z364": "", "z366_result": "", "z366_shifts": "", "z367": "", "z368": ""}
 
 def recount(work, env, full=False):
     """Run the producers in the scratch copy; returns {file: 'ok' or the reason it could not be recounted}."""
