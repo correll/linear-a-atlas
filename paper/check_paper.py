@@ -19,7 +19,7 @@ unused = sorted(set(macros) - used)
 # numbers typed directly into the text, each with its reason
 ALLOW = {"1751": "name of nodule HT Wa 1751", "2009": "name of roundel KH Wc 2009", "1800": "date", "1450": "date", "80": "label threshold of the ledger / language_test key", "50": "ledger band", "0.5": "chance, two classes", "0.2": "chance, five classes", "0.20": "chance, five classes",
          "0.33": "chance, three classes", "10,000": "permutation draws", "30": "share of meanings hidden (meaning_anneal hide)", "20": "language_test key", "40": "language_test key",
-         "95": "interval level", "88": "tablet HT 88", "100": "", "4": "ledger: (1-h)/4"}
+         "95": "interval level", "88": "tablet HT 88", "89": "tablet HT 89", "100": "", "4": "ledger: (1-h)/4"}
 txt = re.sub(r"\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}", "", body, flags=re.S); txt = re.sub(r"\\(ref|label|cite|input|includegraphics|url|texttt)(\[[^\]]*\])?\{[^}]*\}", "", txt)
 txt = re.sub(r"p\{[\d.]+cm\}|Section~[\d.]+|Fig\.~\\ref|\$_\d\$", "", txt)
 if os.path.exists(ROOT + "/data/z309_result.json"):
