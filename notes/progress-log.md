@@ -1314,3 +1314,4 @@
 - 16 Dec: outsider test of add_artifact.py from a fresh clone: works; input errors, near-miss names and unknown fields now explained; README and Section 5.1 updated.
 - 16 Dec: Z358, known words left out one at a time: no single one carries the ledger (96.1% or more kept), the group of 13 later name matches does (83.6%); paper corrected on which words the list clue learns from.
 - 16 Dec: add_artifact.py takes new and withdrawn identifications (--known, --without-known), checked against Z358; paper and README updated.
+- 16 Dec: whole paper read as a referee; circular rate of the object-type clue stated plainly in 4.6, 4.7, Table 1, abstract and Discussion; introduction corrected.
