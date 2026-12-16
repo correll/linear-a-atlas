@@ -320,6 +320,10 @@ for _t, _r in (("uk", J("z361_result")["results"]), ("um", J("z360_result")["res
     for _kn, _k in (("Hand", "hand"), ("Find", "findspot")):
         for _sn, _s in (("Py", "PY"), ("Kn", "KN")):
             _o = _r[f"{_k} {_s}"]; [put(_t + _kn + n_ + _sn, v_, "z361" if _t == "uk" else "z360") for n_, v_ in [("Base", pc1(_o["right_without"])), ("With", pc1(_o["right_with"]))] + ([("Gain", pt_(_o["gain"])), ("Lo", pt_(_o["ci95"][0])), ("Hi", pt_(_o["ci95"][1]))] if _t == "uk" else [])]
+_nk = J("z362_result"); put("nkTablets", _nk["shape"]["tablets"], "z362"); put("nkHands", _nk["shape"]["hands"], "z362"); put("nkNeeded", _nk["number_needed"], "z362")   # how many tablets of known kind, Section 4.4
+for _nn, _n in (("Ten", 10), ("Twenty", 20), ("Forty", 40)):
+    for _sn, _s in (("Py", "PY"), ("Kn", "KN")): _o = _nk["results"][f"A {_n} {_s}"]; [put("nk" + _nn + a_ + _sn, v_, "z362") for a_, v_ in (("Gain", pt_(_o["gain"])), ("Base", pc1(_o["right_without"])), ("With", pc1(_o["right_with"])), ("Up", f1(100 * _o["above_zero"])))]
+for _sn, _s in (("Py", "PY"), ("Kn", "KN")): put("nkOneGain" + _sn, pt_(_nk["results"][f"B one per hand {_s}"]["gain"]), "z362"); put("nkWholeGain" + _sn, pt_(_nk["results"][f"C 0.05 {_s}"]["gain"]), "z362")
 out = "% Written by paper/make_numbers.py from the data files. Do not edit by hand.\n" + "".join(f"\\newcommand{{\\{k}}}{{{v}}}% {SRC[k]}\n" for k, v in M.items())
 p = ROOT + "/paper/numbers.tex"
 if "--check" in sys.argv:
