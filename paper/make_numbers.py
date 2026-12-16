@@ -324,6 +324,17 @@ _nk = J("z362_result"); put("nkTablets", _nk["shape"]["tablets"], "z362"); put("
 for _nn, _n in (("Ten", 10), ("Twenty", 20), ("Forty", 40)):
     for _sn, _s in (("Py", "PY"), ("Kn", "KN")): _o = _nk["results"][f"A {_n} {_s}"]; [put("nk" + _nn + a_ + _sn, v_, "z362") for a_, v_ in (("Gain", pt_(_o["gain"])), ("Base", pc1(_o["right_without"])), ("With", pc1(_o["right_with"])), ("Up", f1(100 * _o["above_zero"])))]
 for _sn, _s in (("Py", "PY"), ("Kn", "KN")): put("nkOneGain" + _sn, pt_(_nk["results"][f"B one per hand {_s}"]["gain"]), "z362"); put("nkWholeGain" + _sn, pt_(_nk["results"][f"C 0.05 {_s}"]["gain"]), "z362")
+_lp = "log loss, pooled classes, words with two or more clues"   # the halves of Z331 on pooled classes and on the strongest clue, Section 4.1
+for _t, _a in (("", _ws), ("X", _wx)): [put("wl" + n_ + _t, v_, "z331") for n_, v_ in (("PoolAll", f2(_a[_lp]["all_clues"])), ("PoolOne", f2(_a[_lp]["strongest_clue"])), ("PoolLo", _sg(_a[_lp]["ci95"][0])), ("PoolHi", f2(_a[_lp]["ci95"][1])), ("TopOne", f2(_a["strongest_clue_at_80"]["right"])), ("TopOneCases", _a["strongest_clue_at_80"]["cases"]), ("TopOneWords", _a["strongest_clue_at_80"]["words"]), ("TopOneLo", f2(_a["strongest_clue_at_80"]["ci95"][0])), ("TopOneHi", f2(_a["strongest_clue_at_80"]["ci95"][1])))]
+_bc = _ws["by_clues"]; [put("pcUnc" + n_, v_, "z331") for n_, v_ in (("Words", _bc["people count"]["words"]), ("Right", f2(_bc["people count"]["right"])), ("Lo", f2(_bc["people count"]["ci95"][0])), ("Hi", f2(_bc["people count"]["ci95"][1])))]
+for _n, _k in (("Lu", "list + usage"), ("Uu", "unit list + usage"), ("Luu", "list + unit list + usage"), ("Lul", "list + unit list"), ("Pu", "people count + usage"), ("Es", "entry slot + people count"), ("Lp", "list + people count")): put("cb" + _n, f"{f2(_bc[_k]['stated'])} against {f2(_bc[_k]['right'])} ({_bc[_k]['words']} words)", "z331")
+_rw = _c.defaultdict(set); _rn = _c.Counter()
+for _r in E["rows"]:
+    if _r["factor"] != "bench": _rw[_r["word"]].add(_r["factor"]); _rn[_r["word"]] += 1
+put("nTwoAny", sum(v >= 2 for v in _rn.values()), "evidence"); put("nPersUnit", sum(x["label"] == "person" and x["label_p"] >= .8 and "unit list" in _rw[w] for w, x in E["ledger"].items()), "evidence")
+_uk = J("unit_lists_step25_handkey")["Linear B"]["in_unit_lists"]; _pk = J("people_counts_handkey")["Linear B, word + man/woman sign + number"]["counted 2 or more"]
+[put(n_, v_, "unit_lists_step25_handkey") for n_, v_ in (("ukeyWords", _uk["words"]), ("ukeyPers", _uk["kinds"]["person"]), ("ukeyTitle", _uk["kinds"]["title"]), ("ukeyPlace", _uk["kinds"]["place"]))]; [put(n_, v_, "people_counts_handkey") for n_, v_ in (("pkeyWords", _pk["key_words"]), ("pkeyPers", _pk["kinds"]["person"]), ("pkeyTitle", _pk["kinds"]["title"]), ("pkeyPlace", _pk["kinds"]["place"]))]
+put("nkOneUpPy", f1(100 * _nk["results"]["B one per hand PY"]["above_zero"]), "z362"); put("nkUpSe", f1(100 * (_nk["results"]["A 20 PY"]["above_zero"] * (1 - _nk["results"]["A 20 PY"]["above_zero"]) / 300) ** .5), "z362")
 out = "% Written by paper/make_numbers.py from the data files. Do not edit by hand.\n" + "".join(f"\\newcommand{{\\{k}}}{{{v}}}% {SRC[k]}\n" for k, v in M.items())
 p = ROOT + "/paper/numbers.tex"
 if "--check" in sys.argv:

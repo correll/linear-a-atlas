@@ -15,7 +15,7 @@ while len(txt) > 58: cut = txt.rindex(" / ", 0, 58) + 3; rows_.append(txt[:cut])
 rows_.append(txt); L += [('  "text": "' if i == 0 else "           ") + r_ + ('"' if i == len(rows_) - 1 else "") for i, r_ in enumerate(rows_)]
 L += ["}", "", "report"]
 a, b = rep["summary_before"], rep["summary_after"]
-for grp in ((("word_types", "word types"), ("something_at_80", "at 80%+")), (("two_or_more_factors", "on two or more clues"), ("conflicts", "conflicts"))): L.append("  " + "; ".join(f"{n} {a[k]} -> {b[k]}" for k, n in grp))
+for grp in ((("word_types", "word types"), ("something_at_80", "at 80%+")), (("two_or_more_factors", "on two or more agreeing clues"), ("conflicts", "conflicts"))): L.append("  " + "; ".join(f"{n} {a[k]} -> {b[k]}" for k, n in grp))
 L.append(f"  evidence {rep['bits_before']} -> {rep['bits_after']} bits; {rep['words_moved']} words moved")
 f = lambda x: "none" if not x else f"{x['label'] or 'open'} {x['p']:.2f}"
 d = rep["documents"][0]; _why = {m["word"]: m["why"] for m in rep["moved"]}; L.append("  why they moved: " + ", ".join(f"{k} {v}" for k, v in sorted(rep["why"].items())))
