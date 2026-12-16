@@ -1320,3 +1320,4 @@
 - 16 Dec: Z362, about 20 of 103 tablets of known kind are enough for the hand to help on Linear B (two of three predictions fail); Section 4.4, 5.5, Table 4, abstract.
 - 16 Dec: add_artifact.py accepts a subject known from outside the text, counts it against the number needed (Z362), moves nothing; Section 5.1 and README; HT 88 recount finished (112 of 1,028).
 - 16 Dec: independent referee, twelve points confirmed and fixed; main one: a gain of the product over the strongest clue is not established on pooled classes (Z331's second half had not been printed).
+- 16 Dec: no independent Linear B test of product against strongest clue exists (2 new key words at other sites); bound, words needed and the Linear A ledger with the strongest clue only (73 at 80%, no person) in 4.1.
