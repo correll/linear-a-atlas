@@ -1,0 +1,11 @@
+{
+ "test": "Z381",
+ "date": "2026-12-16",
+ "question": "When a tablet is added, can a reader of the report trust a word that gains a clue from a list or a count more than a word that moves by the usage vote alone?",
+ "why": "Section 5.4 gives this advice on a breakdown of Z334 that was made after its run, has no interval and covers the rates of the ledger only.",
+ "known_before": "Z334 and its breakdown: +0.27 where a clue of the lists or counts changed (221 moves), -0.01 where only the usage vote was refitted (1,571 moves). Of this test the counts of the dry run only: 184 moves of 74 words with a new clue, 24 with such a clue changed or lost, 1,609 by the usage vote alone.",
+ "design": "The 200 cuts of Linear B of Z331; in each up to ten documents with three or more word types that Z334 did not draw are left out and added back. Change of the log probability of the true class of hidden key words on the added document (hand-made key), with the rates of the ledger and with rates from the other half of the key words. 95% intervals from 10,000 resamplings of words. The tablets are new, the key words are largely those of Z334, so this confirms the breakdown on other tablets, not on other words.",
+ "rule": "New clue: CONFIRMED if the lower end of the interval lies above zero with both sets of rates; WITH THE RATES OF THE LEDGER ONLY if with those alone; else NOT SHOWN. Usage vote alone: NO GAIN OF A USEFUL SIZE if the upper end stays below 0.05 with both sets of rates, else OPEN.",
+ "predictions": {"P1": "CONFIRMED", "P2": "NO GAIN OF A USEFUL SIZE", "P3": "Of the words that come newly to 80% with a new clue at least 0.80 are right, with the rates of the ledger."},
+ "use": "Section 5.4 prints these figures in place of the breakdown made after the run. If the new clue is not confirmed, the advice is withdrawn from the paper and from the report of the tool."
+}
