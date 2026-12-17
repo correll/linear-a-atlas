@@ -1,0 +1,11 @@
+{
+ "test": "Z382",
+ "date": "2026-12-16",
+ "question": "How many of the words that stand at 80% or better in the Linear A ledger keep their class and the 80% if the measured clues enter as likelihoods, with equal class odds, instead of as hit rates?",
+ "why": "Z367: on Linear B the two forms are equally good with a flat prior (log loss) and equally unreliable at 80%. Where two forms cannot be told apart on known answers, a reader should know which labels of Linear A rest on the choice.",
+ "known_before": "Z367 and its repeats on Linear B. Z328: a Linear B class mix instead of the flat prior changes a few words. Of this test the dry run only: 383 words with evidence, 300 with a measured clue, the stored ledger reproduced word for word, every observation has a Linear B table. The 128 words at 80% are known. Nothing of the arms.",
+ "design": "Tables P(observation | class) for usage, list, unit list, people count and entry slot from all key words of the 200 Linear B cuts (hand-made key), as in Z367; clues of fixed rate unchanged; person and place summed for the pooled class; the label rule of the ledger. Primary arm: flat prior, an absent clue counts as an observation. Beside it: the ledger's form with the rates of the same cuts (rates alone), absent clues left out, Linear B's class frequencies as prior.",
+ "rule": "A word is kept if it stands at 80% or better in the arm with the same label, or with a label that differs only by 'name' against person or place. Over the words at 80% that have a measured clue: ROBUST if at least 90% are kept in the primary arm, PARTLY DEPENDENT ON THE FORM from 70%, DEPENDENT ON THE FORM below.",
+ "predictions": {"P1": "PARTLY DEPENDENT ON THE FORM", "P2": "No word stands at 80% in a contradicting class.", "P3": "More words stand at 80% than in the ledger."},
+ "use": "The paper gives the share kept and the number of words kept in all arms beside the count of words at 80%. The ledger is not changed."
+}
