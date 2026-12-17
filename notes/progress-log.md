@@ -1349,3 +1349,4 @@
 - 16 Dec: Section 5.4: the advice to trust words that gain a clue from a list or a count is withdrawn (Z381: gain clear of zero only with the ledger's own rates; newly at 80% 0.78 right against 0.87 stated); it holds for names against terms.
 - 16 Dec: the Linear A ledger in the likelihood form with equal class odds (Z382): 122 of 128 words at 80% stay, none changes class; the number at 80% runs from 116 to 177 with the form; 111 words hold in every form.
 - 16 Dec: referee read after Z382: wording of 3.7 and the discussion; 60 of the 65 words of the shorter list hold in every form of the ledger.
+- 16 Dec: all reruns of stored reports compared; formula-order counts corrected (12 texts, three added); hands question needs 1.5 to 1.7 times the 70 drawn tablets with a hand.
