@@ -1,0 +1,14 @@
+{
+ "test": "Z376",
+ "date": "2026-12-16",
+ "question": "How many words of known meaning detect the relation between Linear B and later Greek if several candidate languages are tried?",
+ "why": "Section 4.11 gives 36, 74 and 97% of draws at 20, 40 and 80 words for a single candidate language at p < 0.05. For Linear A several families have been proposed, and each candidate tried needs a stricter line.",
+ "known_before": "The shares above (200 sets a size, co/language_test.py). Nothing at a stricter line.",
+ "design": "The same test and word list (142 words); 1,000 random sets of 20, 40, 80 and 120 words; p from 1,999 shuffles; line 0.05 for one candidate, 0.05/5 and 0.05/10 for five and ten. Sets of 80 and 120 out of 142 overlap much, so their shares describe this list and not a new one.",
+ "rule": "The size needed is the smallest of the four with at least 80% of sets detected.",
+ "predictions": {
+  "P1": "With five candidates, 40 words detect the relation in under half of the sets.",
+  "P2": "With five candidates, 80 words detect it in at least 80%."
+ },
+ "use": "Section 4.11 and Section 5.5 give the need for one and for five candidates."
+}
