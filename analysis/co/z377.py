@@ -4,6 +4,7 @@ the signs and rooms as in co/factor_graph_lb.py, weights fixed at its Knossos va
 learned at Knossos. Writes data/z377_result.json. 'dry': numbers of words and tablets only."""
 import os, sys, re, json, math, random, collections, io, contextlib
 import numpy as np, aegean
+os.environ["NORELIG"] = "1"   # as everywhere in the paper since Z338: no word of the answer key enters the kinds told by the signs (missing in the first run)
 ROOT = os.environ["ATLAS_ROOT"]; sys.path[:0] = [ROOT + "/analysis", ROOT + "/analysis/co"]; ONLY_SIZES = "dry" in sys.argv[1:]; ORDERS = 20; C, RM = 2.0, 0.5
 with contextlib.redirect_stdout(io.StringIO()): import story_genres_lb as G
 def room(f): m = re.match(r"(PY|KN),?\s*([^—\-]+)", f or ""); return m and m.group(1) + " " + m.group(2).strip().rstrip(",")

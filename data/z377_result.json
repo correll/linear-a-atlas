@@ -1,0 +1,258 @@
+{
+ "test": "Z377",
+ "tablets": 935,
+ "from_signs": 0.5904,
+ "units_resampled": 103,
+ "cells": {
+  "all words": {
+   "words": 545,
+   "right": 0.6075,
+   "over_orders": [
+    0.6075,
+    0.6075
+   ],
+   "gain": 0.0171,
+   "ci95": [
+    -0.0134,
+    0.0496
+   ],
+   "net_tablets": 16.0,
+   "largest_hands": {
+    "hand 21": 12.0,
+    "hand 43": 4.0,
+    "hand 5": 4.0
+   },
+   "gain_without_largest": 0.0046
+  },
+  "words on 20 tablets or fewer": {
+   "words": 526,
+   "right": 0.5797,
+   "over_orders": [
+    0.5797,
+    0.5797
+   ],
+   "gain": -0.0107,
+   "ci95": [
+    -0.0317,
+    0.0101
+   ],
+   "net_tablets": -10.0,
+   "largest_hands": {
+    "hand 5": 4.0,
+    "hand 2": 4.0,
+    "hand 14": 1.0
+   },
+   "gain_without_largest": -0.0152
+  },
+  "words on more than 20": {
+   "words": 19,
+   "right": 0.6169,
+   "over_orders": [
+    0.616,
+    0.6332
+   ],
+   "gain": 0.0265,
+   "ci95": [
+    0.0067,
+    0.0572
+   ],
+   "net_tablets": 24.8,
+   "largest_hands": {
+    "hand 21": 12.6,
+    "hand 41": 3.1,
+    "hand 1": 3.0
+   },
+   "gain_without_largest": 0.014
+  },
+  "more than 20, at least 70% of one kind": {
+   "words": 15,
+   "right": 0.6342,
+   "over_orders": [
+    0.6342,
+    0.6342
+   ],
+   "gain": 0.0439,
+   "ci95": [
+    0.0125,
+    0.1021
+   ],
+   "net_tablets": 41.0,
+   "largest_hands": {
+    "hand 21": 23.0,
+    "hand 41": 5.0,
+    "hand 23": 3.0
+   },
+   "gain_without_largest": 0.0205
+  },
+  "more than 20, less than 70% of one kind": {
+   "words": 4,
+   "right": 0.5904,
+   "over_orders": [
+    0.5904,
+    0.5904
+   ],
+   "gain": 0.0,
+   "ci95": [
+    -0.0051,
+    0.0058
+   ],
+   "net_tablets": 0.0,
+   "largest_hands": {
+    "hand 2": 2.0,
+    "PY An 1484 (-)": 0.0,
+    "hand 26?": 0.0
+   },
+   "gain_without_largest": -0.0024
+  }
+ },
+ "frequent_words": {
+  "ko-wo": [
+   100,
+   "people",
+   0.99
+  ],
+  "pa-ro": [
+   83,
+   "grain and land",
+   0.72
+  ],
+  "o-na-to": [
+   81,
+   "grain and land",
+   1.0
+  ],
+  "ko-to-na": [
+   71,
+   "grain and land",
+   0.99
+  ],
+  "to-so-de": [
+   70,
+   "grain and land",
+   0.74
+  ],
+  "pe-mo": [
+   63,
+   "grain and land",
+   1.0
+  ],
+  "e-ke-qe": [
+   59,
+   "grain and land",
+   0.98
+  ],
+  "ko-wa": [
+   54,
+   "people",
+   1.0
+  ],
+  "e-ke": [
+   53,
+   "grain and land",
+   0.96
+  ],
+  "pu-ro": [
+   48,
+   "people",
+   0.94
+  ],
+  "ke-ke-me-na": [
+   38,
+   "grain and land",
+   1.0
+  ],
+  "da-mo": [
+   37,
+   "grain and land",
+   0.97
+  ],
+  "do-e-ro": [
+   33,
+   "grain and land",
+   0.76
+  ],
+  "ka-ke-we": [
+   31,
+   "metal",
+   0.55
+  ],
+  "te-o-jo": [
+   30,
+   "grain and land",
+   1.0
+  ],
+  "do-e-ra": [
+   26,
+   "grain and land",
+   0.92
+  ],
+  "o-da-a2": [
+   22,
+   "other",
+   0.55
+  ],
+  "o-pe-ro": [
+   21,
+   "other",
+   0.48
+  ],
+  "we-da-ne-wo": [
+   21,
+   "grain and land",
+   0.52
+  ]
+ },
+ "linear_a_words_on_ten_or_more": {
+  "KU-RO": {
+   "tablets": 34,
+   "kinds": {
+    "other": 9,
+    "people": 8,
+    "aromatics": 8,
+    "oil, figs, rations": 5,
+    "grain and land": 2,
+    "vessels": 1,
+    "livestock": 1
+   }
+  },
+  "SA-RA₂": {
+   "tablets": 20,
+   "kinds": {
+    "aromatics": 9,
+    "livestock": 3,
+    "oil, figs, rations": 2,
+    "grain and land": 2,
+    "people": 2,
+    "vessels": 1,
+    "other": 1
+   }
+  },
+  "KI-RO": {
+   "tablets": 12,
+   "kinds": {
+    "other": 5,
+    "grain and land": 2,
+    "people": 2,
+    "livestock": 1,
+    "oil, figs, rations": 1,
+    "aromatics": 1
+   }
+  },
+  "A-DU": {
+   "tablets": 10,
+   "kinds": {
+    "aromatics": 4,
+    "grain and land": 2,
+    "oil, figs, rations": 2,
+    "people": 1,
+    "other": 1
+   }
+  }
+ },
+ "verdict": "NOT SHOWN",
+ "predictions": {
+  "P1": true,
+  "P2": true,
+  "P3": true
+ }
+}
