@@ -1,0 +1,14 @@
+{
+ "test": "Z375",
+ "date": "2026-12-16",
+ "question": "Are the two provinces of Pylos recovered from the tablets that name their towns together if the tablets that list the districts are left out?",
+ "why": "Section 4.11 gives 14, 35 and 62% of draws at one, two and four times Linear A's text, without saying that three tablets (Cn 608, Jn 829, Vn 20) list the towns in their official order. A script without such lists would do worse.",
+ "known_before": "A note of 9 December says that the provinces are recovered only through the district lists; its numbers were not looked at again. Z375's dry run: 97 of 1,004 tablets name a town, 18 name two or more, three name eight or more.",
+ "design": "Towns linked by the number of tablets naming both, split as in answer/answerability.py; a list is a tablet naming eight or more of the sixteen towns. The whole archive, and 1,000 cuts at one, two and four times Linear A's words, with and without the lists. Recovered: 14 or more towns in the right province, the line used before.",
+ "rule": "ONLY THROUGH THE LISTS if fewer than 14 towns are right on the whole archive without them; else ALSO WITHOUT THEM.",
+ "predictions": {
+  "P1": "Fewer than 14 right without the lists.",
+  "P2": "Without the lists, under 10% of cuts recover the provinces at every size."
+ },
+ "use": "Section 4.11 and the gates table state the outcome."
+}

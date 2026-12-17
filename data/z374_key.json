@@ -1,0 +1,14 @@
+{
+ "test": "Z374",
+ "date": "2026-12-16",
+ "question": "Does a rule that uses only sex marks and fractions tell the kind of a commodity sign (crop, animal, people) better than the statements about the society, if both choose among the same three kinds?",
+ "why": "Section 4.8 gives 10 of 11 Linear A signs for the rule and 5 for the statements (Z168). The statements could also answer with a metal, a cloth or a vessel; the rule could not, and none of the 11 signs is one. Z173's later comparison on Linear B restricted the signs but not the answers.",
+ "known_before": "The Linear A part was computed before this key was written: with the three kinds only, the statements find 10 of 11, the same 10 as the rule. Linear B: Z173 (5 cuts, answers not limited): 0.67 against 0.76 at Pylos, 0.53 against 0.79 at Knossos. With answers limited, nothing has been computed on Linear B; the dry run printed numbers of signs only (median 14 a cut).",
+ "design": "Linear B, 200 cuts of 250 tablets a site, observations as on Linear A (fraction or not, sex mark, number), signs of the three kinds on two or more tablets of the cut; share of signs whose kind is right.",
+ "rule": "RULE BETTER if the mean difference statements minus rule is -0.05 or less at both sites; STATEMENTS BETTER if 0.05 or more at both; else NO CLEAR DIFFERENCE.",
+ "predictions": {
+  "P1": "Limiting the answers raises the statements' share at both sites.",
+  "P2": "The mean difference is below 0.05 in size at both sites."
+ },
+ "use": "Section 4.8 and the gates table give the comparison on equal terms, whatever the outcome."
+}
