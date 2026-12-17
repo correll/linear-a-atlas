@@ -1347,3 +1347,4 @@
 - 16 Dec: Section 4.7 recomputed: with a longer search ties through shared words pass at neither palace (Z379; loss at Knossos), and help at Pylos only through 19 frequent words; joint search with 90% hidden gains 1.4 points but only to the commonest class (Z378).
 - 16 Dec: no figure of the paper uses the ties by shared words and rooms any more (Z380): all outcomes stand; the one transfer of position tables that seemed to work (hand-made key, Pylos to Knossos) is not shown once an interval is given.
 - 16 Dec: Section 5.4: the advice to trust words that gain a clue from a list or a count is withdrawn (Z381: gain clear of zero only with the ledger's own rates; newly at 80% 0.78 right against 0.87 stated); it holds for names against terms.
+- 16 Dec: the Linear A ledger in the likelihood form with equal class odds (Z382): 122 of 128 words at 80% stay, none changes class; the number at 80% runs from 116 to 177 with the form; 111 words hold in every form.

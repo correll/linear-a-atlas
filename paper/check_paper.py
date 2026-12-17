@@ -127,6 +127,7 @@ if os.path.exists(ROOT + "/data/z309_result.json") and "\\repDocs" in T:
     checks["whole ledger: verdict word matches"] = ("WHOLE-LEDGER-FAILS" in T) == (J("z331_result")["arms"]["stored"]["verdict"] == "FAILS")
     checks["tempering: verdict word matches"] = ("TEMPERING-FAILS" in T) == (J("z332_result")["adopted_form"] is None)
     checks["pulled rates: verdict word matches"] = ("SHRINK-FAILS" in T) == (J("z333_result")["verdict"] == "FAILS"); _a4 = J("z334_result")["arms"]["stored"]
+    checks["second form on Linear A: verdict word matches"] = ("LABELS-ROBUST-TO-FORM" in T) == (J("z382_result")["verdict"] == "ROBUST")
     checks["moves in the report: verdict word matches"] = ("NEW-CLUE-LEDGER-RATES-ONLY" in T) == (J("z381_result")["verdict_new_clue"] == "WITH THE RATES OF THE LEDGER ONLY")
     checks["tablet added on Linear B: verdict words match"] = ("ADD-DOC-PASSES" in T) == (_a4["verdict"] == "PASSES") and ("ADD-ELSEWHERE-UNDECIDED" in T) == (_a4["elsewhere"]["five_classes"]["ci95"][0] < 0 < _a4["elsewhere"]["five_classes"]["ci95"][1])
     _n5 = J("z351_result"); checks["name matches: verdict word matches, and the ledger uses the measured rates"] = ("NAME-MATCH-HALF-CHANCE" in T) == (_n5["verdict"]["looser"] == "ASSUMED RATE TOO HIGH") and {r["word"] for r in J("evidence")["rows"] if r["factor"] == "name match"} >= {w for v in _n5["anchors"].values() for w in v} and not any(r["factor"] == "anchor" and r["kind"] == "person" for r in J("evidence")["rows"])
