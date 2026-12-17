@@ -49,12 +49,14 @@ for s, n in (("PY", "Py"), ("KN", "Kn")):
     put("find" + n + "Base", pc1(F[s]["baseline_accuracy"]), "z338_findspot_gate_lb"); put("find" + n + "With", pc1(F[s]["findspot_accuracy"]), "z338_findspot_gate_lb")
     _x = J("z342_result")["results"]; [put(a + n + b, pc1(_x[f"{c} {s}"]["interval_a"][i]).replace("-", "$-$"), "z342_result") for a, c in (("find", "findspot"), ("hand", "hand")) for i, b in enumerate(("Lo", "Hi"))]
     put("hand" + n + "Base", pc1(K[s]["accuracy"]["signature"]), "z338_scribe_prior_lb"); put("hand" + n + "With", pc1(K[s]["accuracy"]["+ scribe"]), "z338_scribe_prior_lb")
-G = J("z338_factor_graph_lb"); t = G["KN -> PY"]["test"]
-put("tiePyBase", pc1(t["signature only"]["accuracy"]), "z338_factor_graph_lb"); put("tiePyFull", pc1(t["full (tuned)"]["accuracy"]), "z338_factor_graph_lb")
-put("tiePeopleBase", f2(t["signature only"]["recall"]["people"]), "z338_factor_graph_lb"); put("tiePeopleFull", f2(t["full (tuned)"]["recall"]["people"]), "z338_factor_graph_lb")
-t = G["PY -> KN"]["test"]; put("tieKnBase", pc1(t["signature only"]["accuracy"]), "z338_factor_graph_lb"); put("tieKnFull", pc1(t["full (tuned)"]["accuracy"]), "z338_factor_graph_lb")
-H = J("z338_fg_hub_lb"); put("hubNone", pc1(H["full, hub limit 20"]), "z338_fg_hub_lb"); D = J("z338_fg_degree_lb")["PY"]["21+"]
-put("degDocs", D["documents"], "z338_fg_degree_lb"); put("degBase", pc1(D["signature"]), "z338_fg_degree_lb"); put("degFull", pc1(D["full"]), "z338_fg_degree_lb")
+_t = J("z379_result"); assert _t["verdict"] == "NOT SHOWN" and _t["cells"]["KN | all words"]["ci95"][1] < 0; _pt = lambda x: f1(100 * x)   # ties through shared words and rooms, Sections 3.1 and 4.7
+for n, s in (("Py", "PY"), ("Kn", "KN")):
+    _c = _t["cells"][f"{s} | all words"]; put(f"tie{n}Base", pc1(_c["from_signs"]), "z379"); put(f"tie{n}Full", pc1(_c["right"]), "z379"); put(f"tie{n}Lo", _pt(_c["ci95"][0]), "z379"); put(f"tie{n}Hi", _pt(_c["ci95"][1]), "z379")
+for n, s in (("hub", "on more than 20"), ("hubSpec", "on more than 20, at least 70% of one kind"), ("hubRare", "on 20 tablets or fewer")):
+    _c = _t["cells"][f"PY | {s}"]; put(n + "Gain", _pt(_c["gain"]), "z379"); put(n + "Lo", _pt(_c["ci95"][0]), "z379"); put(n + "Hi", _pt(_c["ci95"][1]), "z379")
+_h = J("z377_result"); put("hubWords", _h["cells"]["words on more than 20"]["words"], "z377"); put("hubSpecWords", _h["cells"]["more than 20, at least 70% of one kind"]["words"], "z377"); _lw = _h["linear_a_words_on_ten_or_more"]; assert [w for w, v in _lw.items() if v["tablets"] >= 20] == ["KU-RO", "SA-RA₂"]; _nw = {6: "six", 7: "seven", 8: "eight"}
+for n, w in (("laKuro", "KU-RO"), ("laSara", "SA-RA₂")): v = _lw[w]; put(n + "Docs", v["tablets"], "z377"); put(n + "Kinds", _nw[len(v["kinds"])], "z377"); put(n + "Top", max(v["kinds"].values()), "z377")
+_ad = J("z378_result"); assert _ad["verdict"] == "GAIN" and _ad["annealed"] - _ad["commonest"] < .02; put("annDeep", pc1(_ad["annealed"]), "z378"); put("annDeepLocal", pc1(_ad["local"]), "z378"); put("annDeepCommon", pc1(_ad["commonest"]), "z378"); put("annDeepGain", f1(100 * _ad["annealed_minus_local"]["mean"]), "z378"); put("annDeepSplits", _ad["splits"], "z378"); put("annDeepHid", pc(float(_ad["settings"]["HIDE"])), "z378"); assert "at least 70% of their tablets" in J("z379_key")["design"]; put("hubLine", 70, "z379_key")
 # ---- word layer on Linear B
 T = J("z338_fg_transfer_lb")
 for k, n in (("KN -> PY", "Py"), ("PY -> KN", "Kn")):
@@ -386,7 +388,7 @@ for s_, n_ in (("Kn", "Knossos"), ("Py", "Pylos")):
 _wc = J("z372_result"); assert _wc["verdict"] == "ABOVE CHANCE, BELOW THE LINE"; _wh = _wc["cells"]["hand-made key | 1"]   # word classes told from chance, Section 3.8
 put("wcDraws", _wc["draws"], "z372"); put("wcWideOne", pc(_wc["cells"]["wide key | 1"]["told_from_chance"]), "z372"); put("wcHandOne", pc(_wh["told_from_chance"]), "z372"); put("wcHandLo", pc(_wh["ci95"][0]), "z372"); put("wcHandHi", pc(_wh["ci95"][1]), "z372"); put("wcHandTwo", pc(_wc["cells"]["hand-made key | 2"]["told_from_chance"]), "z372"); put("wcHandFour", pc(_wc["cells"]["hand-made key | 4"]["told_from_chance"]), "z372")
 # Numbers added after the recount without HT 88 count as unmoved only if they come from results that no Linear A document can change
-_new = sorted(set(M) - set(_pw["names"])) if "names" in _pw else []; assert all(SRC[k] in ("z364", "z366", "z366_shifts", "z367", "z368", "z369", "z370", "few_anchors_lb", "section32_check", "z371", "z372", "z373", "voi_anchors", "z255_ties", "replay_time", "z374", "z374_key", "z375", "z376", "artifact_updates/HT88_paper") for k in _new), ("run the HT 88 recount again", _new); put("ppTotal", len(M) + 1 if "names" in _pw else _pw["numbers_in_paper"], "artifact_updates/HT88_paper")
+_new = sorted(set(M) - set(_pw["names"])) if "names" in _pw else []; assert all(SRC[k] in ("z364", "z366", "z366_shifts", "z367", "z368", "z369", "z370", "few_anchors_lb", "section32_check", "z371", "z372", "z373", "voi_anchors", "z255_ties", "replay_time", "z377", "z378", "z379", "z379_key", "z374", "z374_key", "z375", "z376", "artifact_updates/HT88_paper") for k in _new), ("run the HT 88 recount again", _new); put("ppTotal", len(M) + 1 if "names" in _pw else _pw["numbers_in_paper"], "artifact_updates/HT88_paper")
 out = "% Written by paper/make_numbers.py from the data files. Do not edit by hand.\n" + "".join(f"\\newcommand{{\\{k}}}{{{v}}}% {SRC[k]}\n" for k, v in M.items())
 p = ROOT + "/paper/numbers.tex"
 if "--check" in sys.argv:
