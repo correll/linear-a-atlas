@@ -1,0 +1,90 @@
+{
+ "test": "Z380",
+ "runs_with_ties_give_the_stored_files": {
+  "wide": true,
+  "hand": true,
+  "la": true
+ },
+ "wide": {
+  "KN -> PY": {
+   "transfer_slot": 0.167,
+   "transfer_slot_genre": 0.118,
+   "within_slot": 0.49,
+   "within_slot_genre": 0.632,
+   "commonest": [
+    "person",
+    0.475
+   ]
+  },
+  "PY -> KN": {
+   "transfer_slot": 0.099,
+   "transfer_slot_genre": 0.171,
+   "within_slot": 0.758,
+   "within_slot_genre": 0.825,
+   "commonest": [
+    "person",
+    0.726
+   ]
+  }
+ },
+ "hand": {
+  "KN -> PY": {
+   "transfer_slot": 0.106,
+   "transfer_slot_genre": 0.082,
+   "within_slot": 0.224,
+   "within_slot_genre": 0.353,
+   "commonest": [
+    "place",
+    0.259
+   ]
+  },
+  "PY -> KN": {
+   "transfer_slot": 0.257,
+   "transfer_slot_genre": 0.514,
+   "within_slot": 0.514,
+   "within_slot_genre": 0.614,
+   "commonest": [
+    "place",
+    0.429
+   ]
+  }
+ },
+ "linear_a": {
+  "word_types": 797,
+  "at_0_8": {
+   "n": 1,
+   "by_class": {
+    "title": 1
+   },
+   "by_documents": {
+    "3+": 1
+   },
+   "all_by_documents": {
+    "3+": 42,
+    "1": 679,
+    "2": 76
+   },
+   "moved_by_genre": 0
+  },
+  "classes": {
+   "title": 381,
+   "person": 183,
+   "place": 182,
+   "qualifier": 14,
+   "goods": 14,
+   "function": 13,
+   "transaction": 8,
+   "religious": 2
+  }
+ },
+ "verdicts": {
+  "wide_key": "FAILS BOTH WAYS",
+  "hand_key": "SPLIT AS BEFORE",
+  "linear_a": "TABLES UNUSABLE"
+ },
+ "predictions": {
+  "P1": true,
+  "P2": true,
+  "P3": true
+ }
+}

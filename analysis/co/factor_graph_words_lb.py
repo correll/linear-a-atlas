@@ -22,7 +22,7 @@ if _os.environ.get("GOLDSET") == "wide":   # hand key + series-format persons an
     import lb_gold_series as _S
     GOLD = {**_S.SERIES_GOLD, **_S.RARE_OTHER, **GOLD}
 import aegean
-LAM = float(_os.environ.get("LAM", 1.0)); TYPEF = [f for f in _os.environ.get("TYPEF", "").split(",") if f]; SLOTW = float(_os.environ.get("SLOTW", 1.0)); NORM = float(_os.environ.get("NORM", 0)); MU = float(_os.environ.get("MU", 0.5)); C_W, E_R = 2.0, 0.5
+LAM = float(_os.environ.get("LAM", 1.0)); TYPEF = [f for f in _os.environ.get("TYPEF", "").split(",") if f]; SLOTW = float(_os.environ.get("SLOTW", 1.0)); NORM = float(_os.environ.get("NORM", 0)); MU = float(_os.environ.get("MU", 0.5)); C_W, E_R = 2.0, 0.5; C_W, E_R = (0.0, 0.0) if _os.environ.get("NOTIES") else (C_W, E_R)   # NOTIES=1 (Z380): kinds from the commodity signs alone, the setting the paper uses
 rng = random.Random(11)
 def room(f):
     if not f: return None

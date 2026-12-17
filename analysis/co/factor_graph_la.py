@@ -69,6 +69,7 @@ def genres(wclass):
     maj = lambda idx: collections.Counter(g[i] for i in idx).most_common(1)[0][0]
     for _ in range(8):
         h = {w: maj(v) for w, v in shared.items()}; rr = {f: maj(v) for f, v in inroom.items()}
+        if _os.environ.get("NOTIES"): h, rr = {}, {}   # Z380: kinds from the commodity signs alone
         for i, x in enumerate(A):
             sc = {k: x["unary"][k] + 2.0 * sum(h[w] == k for w in x["words"] if w in h) + (0.5 * (rr.get(x["room"]) == k) if x["room"] else 0)
                   + (0.5 * sum(PGC[wclass[w]][k] for w in x["words"] if w in wclass) if wclass else 0) for k in GEN}
