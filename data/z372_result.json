@@ -1,0 +1,73 @@
+{
+ "test": "Z372",
+ "draws": 100,
+ "cells": {
+  "wide key | 1": {
+   "told_from_chance": 0.88,
+   "ci95": [
+    0.802,
+    0.93
+   ],
+   "key_words": 179.6,
+   "balanced": 0.293,
+   "shuffled_max": 0.246
+  },
+  "hand-made key | 1": {
+   "told_from_chance": 0.49,
+   "ci95": [
+    0.394,
+    0.587
+   ],
+   "key_words": 135.2,
+   "balanced": 0.264,
+   "shuffled_max": 0.261
+  },
+  "wide key | 2": {
+   "told_from_chance": 0.99,
+   "ci95": [
+    0.946,
+    0.998
+   ],
+   "key_words": 270.3,
+   "balanced": 0.336,
+   "shuffled_max": 0.234
+  },
+  "hand-made key | 2": {
+   "told_from_chance": 0.81,
+   "ci95": [
+    0.722,
+    0.875
+   ],
+   "key_words": 182.4,
+   "balanced": 0.288,
+   "shuffled_max": 0.252
+  },
+  "wide key | 4": {
+   "told_from_chance": 1.0,
+   "ci95": [
+    0.963,
+    1.0
+   ],
+   "key_words": 370.2,
+   "balanced": 0.377,
+   "shuffled_max": 0.225
+  },
+  "hand-made key | 4": {
+   "told_from_chance": 0.98,
+   "ci95": [
+    0.93,
+    0.994
+   ],
+   "key_words": 217.2,
+   "balanced": 0.327,
+   "shuffled_max": 0.245
+  }
+ },
+ "chance": 0.0476,
+ "verdict": "ABOVE CHANCE, BELOW THE LINE",
+ "predictions": {
+  "P1": true,
+  "P2": true,
+  "P3": true
+ }
+}
