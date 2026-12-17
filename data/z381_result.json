@@ -1,0 +1,309 @@
+{
+ "test": "Z381",
+ "documents": 2000,
+ "arms": {
+  "stored": {
+   "on the added document | a new clue from a list or a count": {
+    "moves": 184,
+    "words": 74,
+    "change_five": 0.1845,
+    "ci95_five": [
+     0.0171,
+     0.3571
+    ],
+    "change_pooled": 0.3923,
+    "ci95_pooled": [
+     0.1376,
+     0.6454
+    ],
+    "share_up": 0.478,
+    "newly_at_80": {
+     "cases": 60,
+     "words": 33,
+     "stated": 0.87,
+     "right": 0.783,
+     "ci95": [
+      0.6275,
+      0.9123
+     ]
+    }
+   },
+   "by clue": {
+    "list": {
+     "moves": 69,
+     "words": 45,
+     "change_five": 0.3076,
+     "ci95_five": [
+      0.0133,
+      0.5694
+     ]
+    },
+    "unit list": {
+     "moves": 71,
+     "words": 31,
+     "change_five": 0.315,
+     "ci95_five": [
+      -0.0592,
+      0.6774
+     ]
+    },
+    "entry slot": {
+     "moves": 44,
+     "words": 22,
+     "change_five": -0.036,
+     "ci95_five": [
+      -0.0652,
+      -0.0009
+     ]
+    },
+    "people count": {
+     "moves": 44,
+     "words": 21,
+     "change_five": 0.0091,
+     "ci95_five": [
+      -0.097,
+      0.1116
+     ]
+    }
+   },
+   "on the added document | a clue of that kind changed or lost": {
+    "moves": 24,
+    "words": 15,
+    "change_five": 0.0749,
+    "ci95_five": [
+     -0.3237,
+     0.4623
+    ],
+    "change_pooled": 0.1171,
+    "ci95_pooled": [
+     -0.0507,
+     0.2703
+    ],
+    "share_up": 0.458,
+    "newly_at_80": {
+     "cases": 3,
+     "words": 3,
+     "stated": 0.849,
+     "right": 0.333,
+     "ci95": [
+      0.0,
+      1.0
+     ]
+    }
+   },
+   "on the added document | the usage vote only": {
+    "moves": 1609,
+    "words": 167,
+    "change_five": 0.0051,
+    "ci95_five": [
+     -0.009,
+     0.0199
+    ],
+    "change_pooled": -0.001,
+    "ci95_pooled": [
+     -0.0123,
+     0.0103
+    ],
+    "share_up": 0.468,
+    "newly_at_80": {
+     "cases": 14,
+     "words": 13,
+     "stated": 0.84,
+     "right": 0.714,
+     "ci95": [
+      0.4615,
+      0.9333
+     ]
+    }
+   },
+   "elsewhere | a new clue from a list or a count": {
+    "moves": 0,
+    "words": 0
+   },
+   "elsewhere | a clue of that kind changed or lost": {
+    "moves": 0,
+    "words": 0
+   },
+   "elsewhere | the usage vote only": {
+    "moves": 21418,
+    "words": 221,
+    "change_five": 0.0004,
+    "ci95_five": [
+     -0.0008,
+     0.0017
+    ],
+    "change_pooled": 0.0011,
+    "ci95_pooled": [
+     -0.0006,
+     0.0027
+    ],
+    "share_up": 0.504,
+    "newly_at_80": {
+     "cases": 51,
+     "words": 20,
+     "stated": 0.816,
+     "right": 0.647,
+     "ci95": [
+      0.3623,
+      0.9756
+     ]
+    }
+   }
+  },
+  "cross-fitted": {
+   "on the added document | a new clue from a list or a count": {
+    "moves": 184,
+    "words": 74,
+    "change_five": 0.1635,
+    "ci95_five": [
+     -0.0288,
+     0.3455
+    ],
+    "change_pooled": 0.3425,
+    "ci95_pooled": [
+     0.0851,
+     0.5911
+    ],
+    "share_up": 0.467,
+    "newly_at_80": {
+     "cases": 46,
+     "words": 29,
+     "stated": 0.927,
+     "right": 0.739,
+     "ci95": [
+      0.5532,
+      0.9048
+     ]
+    }
+   },
+   "by clue": {
+    "list": {
+     "moves": 69,
+     "words": 45,
+     "change_five": 0.3038,
+     "ci95_five": [
+      -0.061,
+      0.6117
+     ]
+    },
+    "unit list": {
+     "moves": 71,
+     "words": 31,
+     "change_five": 0.2901,
+     "ci95_five": [
+      -0.1036,
+      0.6746
+     ]
+    },
+    "entry slot": {
+     "moves": 44,
+     "words": 22,
+     "change_five": -0.0688,
+     "ci95_five": [
+      -0.1058,
+      -0.0224
+     ]
+    },
+    "people count": {
+     "moves": 44,
+     "words": 21,
+     "change_five": 0.0277,
+     "ci95_five": [
+      -0.0844,
+      0.1408
+     ]
+    }
+   },
+   "on the added document | a clue of that kind changed or lost": {
+    "moves": 23,
+    "words": 15,
+    "change_five": -0.0428,
+    "ci95_five": [
+     -0.5458,
+     0.4296
+    ],
+    "change_pooled": -0.0496,
+    "ci95_pooled": [
+     -0.2923,
+     0.1838
+    ],
+    "share_up": 0.391,
+    "newly_at_80": {
+     "cases": 4,
+     "words": 4,
+     "stated": 0.856,
+     "right": 0.75,
+     "ci95": [
+      0.25,
+      1.0
+     ]
+    }
+   },
+   "on the added document | the usage vote only": {
+    "moves": 1665,
+    "words": 165,
+    "change_five": -0.0015,
+    "ci95_five": [
+     -0.02,
+     0.0171
+    ],
+    "change_pooled": -0.0018,
+    "ci95_pooled": [
+     -0.0158,
+     0.0119
+    ],
+    "share_up": 0.439,
+    "newly_at_80": {
+     "cases": 14,
+     "words": 12,
+     "stated": 0.846,
+     "right": 0.857,
+     "ci95": [
+      0.6424,
+      1.0
+     ]
+    }
+   },
+   "elsewhere | a new clue from a list or a count": {
+    "moves": 0,
+    "words": 0
+   },
+   "elsewhere | a clue of that kind changed or lost": {
+    "moves": 0,
+    "words": 0
+   },
+   "elsewhere | the usage vote only": {
+    "moves": 22489,
+    "words": 220,
+    "change_five": 0.0005,
+    "ci95_five": [
+     -0.0005,
+     0.0017
+    ],
+    "change_pooled": 0.0008,
+    "ci95_pooled": [
+     -0.0005,
+     0.002
+    ],
+    "share_up": 0.498,
+    "newly_at_80": {
+     "cases": 26,
+     "words": 12,
+     "stated": 0.812,
+     "right": 0.615,
+     "ci95": [
+      0.2941,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "verdict_new_clue": "WITH THE RATES OF THE LEDGER ONLY",
+ "verdict_usage_only": "NO GAIN OF A USEFUL SIZE",
+ "predictions": {
+  "P1": false,
+  "P2": true,
+  "P3": false
+ }
+}
