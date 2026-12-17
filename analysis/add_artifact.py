@@ -286,8 +286,8 @@ def rowkey(r): return (r["word"], r["factor"], r["kind"], str(r["value"]))
 def view(x): return None if x is None else dict(label=x["label"], p=x["label_p"], kind=x["kind"], posterior=x["posterior"], name_class=x["name_class"], bits=x["bits"], factors=x["factors"], uses=x["uses"])
 
 def why_of(m):
-    """What moved the word. On Linear B (data/z334_moves.json) words move towards their true class where the document brings a clue from
-    a list or a count; moves by the refitted usage vote alone do not, so the report keeps the kinds apart."""
+    """What moved the word. On Linear B (data/z381_result.json) a new clue from a list or a count is some support for a name against a
+    term, not safe support for the finer class; a move by the refitted usage vote alone is no evidence. The report keeps the kinds apart."""
     g, l = ({c.split(":")[0] for c in m[k]} for k in ("clues_gained", "clues_lost"))
     if g - {"usage"}: return "clue: " + ", ".join(sorted(g - {"usage"}))
     if l - {"usage"}: return "clue lost: " + ", ".join(sorted(l - {"usage"}))

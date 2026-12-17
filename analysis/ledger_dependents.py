@@ -14,7 +14,7 @@ FAST = [("co/strongest_clue.py", [], ["strongest_clue"]), ("co/clue_mix.py", [],
         ("net/specialisation.py", [], ["specialisation"])]   # its comparison of names and terms takes the labels of the ledger
 SETTINGS = {"net/specialisation.py": {"DRAWS": "1000"}}
 SLOW = [("co/z327.py", [], ["z327_result"]), ("co/z324.py", ["many"], ["z324_result"])]   # z324 last: it leaves the scratch ledger changed
-RATES = ["z331_result", "z332_result", "z333_result", "z334_result", "z335_result", "z336_result", "z337_result"]
+RATES = ["z331_result", "z332_result", "z333_result", "z334_result", "z381_result", "z335_result", "z336_result", "z337_result"]
 def digest(x): return hashlib.sha256(json.dumps(x, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
 def fingerprint(root=ROOT):
     e = json.load(open(root + "/data/evidence.json"))
