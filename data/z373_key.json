@@ -1,0 +1,16 @@
+{
+ "test": "Z373",
+ "date": "2026-12-16",
+ "question": "Do the recurring words of the Linear A offering formula keep one order when no role is defined by its place in the text?",
+ "why": "Section 4.9 gives 20 texts and 0 inversions from Z235. There the word after the opening word counts as a role of its own ('place'), assigned by its position; it can never stand before the opening word, and it adds texts and pairs to the count.",
+ "known_before": "Z235: no inversion in 20 texts with the positional role, so the five families told by their signs have none among themselves in those texts either, if the readings agree. The numbers of texts and pairs without the positional role (dry run). The shuffled counts are not known.",
+ "design": "Texts outside the administrative clay with words of two or more of the five families of Z235 (opening word with *301, *SA-SA-RA*, U-NA-*KA*, I-PI-NA-M*, SI-RU*), told by their signs, read from data/objects.json. Pairs of words of different families within a text. Order of the families: the one with the fewest inversions, for the texts and again for every shuffle.",
+ "measure": "Inversions under the best order; 10,000 shuffles of the words of these families within each text (seed 373), each with its own best order.",
+ "rule": "ONE ORDER if there is no inversion and p < 0.01; MOSTLY ONE ORDER if p < 0.01 with inversions; else NOT SHOWN.",
+ "predictions": {
+  "P1": "No inversion.",
+  "P2": "p < 0.01.",
+  "P3": "The order of Z235 is (one of) the best."
+ },
+ "use": "Section 4.9 gives these counts in place of those of Z235, whatever the outcome."
+}
