@@ -1,0 +1,16 @@
+{
+ "test": "Z372",
+ "date": "2026-12-16",
+ "question": "On Linear B cut to Linear A's size, how often are word classes told from chance on the hand-made key?",
+ "why": "The share of 79% in Section 3.8 and the curve of Fig. 2A come from the wide key, whose persons and places are partly defined by their position in certain series; the text does not say so.",
+ "known_before": "The shares on the wide key (0.79 at one, 1.00 at two and four times Linear A's text, 100 cuts or fewer). Nothing on the hand-made key. The dry run printed numbers of key words per cut only.",
+ "design": "Same question and code as 'classes' in analysis/answer/answerability.py: four channels, five classes, five folds over the key words in the cut, told from chance if the balanced accuracy is above the best of 20 shuffles of the classes (chance 1 in 21). 100 new cuts of Knossos and Pylos at 1, 2 and 4 times Linear A's word tokens, the same cuts for both keys. A cut with fewer than 25 key words counts as not told.",
+ "measure": "Share of cuts in which the classes are told from chance, Wilson 95% interval.",
+ "rule": "For the hand-made key at Linear A's size: ANSWERABLE at a share of 0.80 or more; ABOVE CHANCE, BELOW THE LINE if the interval lies above 1/21; else NOT TOLD FROM CHANCE.",
+ "predictions": {
+  "P1": "The wide key gives 0.70 or more at Linear A's size.",
+  "P2": "The hand-made key gives less than 0.50 at Linear A's size.",
+  "P3": "The hand-made key gives 0.80 or more at four times Linear A's size."
+ },
+ "use": "Section 3.8 and the caption of Fig. 2 name the key and give the share on the hand-made key, whatever the outcome."
+}
