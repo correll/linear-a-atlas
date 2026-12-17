@@ -29,5 +29,7 @@ out = dict(test="Z375", district_lists=LIST, cells={}); R = random.Random(375); 
 null = [max(k, 16 - k) for k in (sum(a == b for a, b in zip(R.sample([0] * 8 + [1] * 8, 16), [T["TRUE"][t] for t in TOWNS])) for _ in range(10000))]
 for name, docs in (("all tablets", D), ("without the district lists", nolist)):
     n, linked, r = right(docs); out["cells"][name] = dict(towns=n, towns_linked=linked, right=r, p=round((1 + sum(x >= r for x in null)) / 10001, 4) if n == 16 else None, recovered={f"{m:g}": round(float(np.mean([right(cut(docs, m * LATOK, random.Random(f"375/{name}/{m}/{s}")))[2] >= 14 for s in range(1000)])), 3) for m in (1, 2, 4)})
+    q = lambda m, s: right(cut(docs, m * LATOK, random.Random(f"375/{name}/{m}/{s}")))   # added after the run: the line of answer/answerability.py is seven eighths of the towns named (ten or more), not 14 of 16
+    out["cells"][name]["recovered_of_towns_named"] = {f"{m:g}": round(float(np.mean([t >= 10 and round(16 * r / t) >= 14 for t, _, r in (q(m, s) for s in range(1000))])), 3) for m in (1, 2, 4)}
 w = out["cells"]["without the district lists"]; out["verdict"] = "ONLY THROUGH THE LISTS" if w["right"] < 14 else "ALSO WITHOUT THEM"; out["predictions"] = dict(P1=w["right"] < 14, P2=max(w["recovered"].values()) < .1)
 json.dump(out, open(ROOT + "/data/z375_result.json", "w"), indent=1, ensure_ascii=False); print(json.dumps(out, indent=1, ensure_ascii=False))

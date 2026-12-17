@@ -1,0 +1,47 @@
+{
+ "test": "Z375",
+ "district_lists": [
+  "PY Cn 608 $608$ (1)",
+  "PY Jn 829 $310$ (2)",
+  "PY Vn 20 $-$ (25)"
+ ],
+ "cells": {
+  "all tablets": {
+   "towns": 16,
+   "towns_linked": 16,
+   "right": 15,
+   "p": 0.0012,
+   "recovered": {
+    "1": 0.07,
+    "2": 0.231,
+    "4": 0.594
+   },
+   "recovered_of_towns_named": {
+    "1": 0.119,
+    "2": 0.323,
+    "4": 0.648
+   }
+  },
+  "without the district lists": {
+   "towns": 15,
+   "towns_linked": 15,
+   "right": 10,
+   "p": null,
+   "recovered": {
+    "1": 0.0,
+    "2": 0.0,
+    "4": 0.0
+   },
+   "recovered_of_towns_named": {
+    "1": 0.014,
+    "2": 0.012,
+    "4": 0.008
+   }
+  }
+ },
+ "verdict": "ONLY THROUGH THE LISTS",
+ "predictions": {
+  "P1": true,
+  "P2": true
+ }
+}

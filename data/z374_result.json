@@ -1,0 +1,111 @@
+{
+ "test": "Z374",
+ "linear_a": {
+  "signs": 11,
+  "statements": 5,
+  "statements_three_kinds": 10,
+  "rule": 10,
+  "always_crop": 6,
+  "by_sign": {
+   "*21": {
+    "kind": "animal",
+    "statements": "animal",
+    "statements_three_kinds": "animal",
+    "rule": "animal"
+   },
+   "*22": {
+    "kind": "animal",
+    "statements": "animal",
+    "statements_three_kinds": "animal",
+    "rule": "animal"
+   },
+   "*23": {
+    "kind": "animal",
+    "statements": "animal",
+    "statements_three_kinds": "animal",
+    "rule": "animal"
+   },
+   "CAP": {
+    "kind": "animal",
+    "statements": "animal",
+    "statements_three_kinds": "animal",
+    "rule": "animal"
+   },
+   "CYP": {
+    "kind": "crop",
+    "statements": "other",
+    "statements_three_kinds": "crop",
+    "rule": "crop"
+   },
+   "GRA": {
+    "kind": "crop",
+    "statements": "people",
+    "statements_three_kinds": "people",
+    "rule": "people"
+   },
+   "NI": {
+    "kind": "crop",
+    "statements": "other",
+    "statements_three_kinds": "crop",
+    "rule": "crop"
+   },
+   "OLE": {
+    "kind": "crop",
+    "statements": "other",
+    "statements_three_kinds": "crop",
+    "rule": "crop"
+   },
+   "OLIV": {
+    "kind": "crop",
+    "statements": "other",
+    "statements_three_kinds": "crop",
+    "rule": "crop"
+   },
+   "VIN": {
+    "kind": "crop",
+    "statements": "other",
+    "statements_three_kinds": "crop",
+    "rule": "crop"
+   },
+   "VIR": {
+    "kind": "people",
+    "statements": "people",
+    "statements_three_kinds": "people",
+    "rule": "people"
+   }
+  }
+ },
+ "linear_b": {
+  "Pylos": {
+   "draws": 200,
+   "signs": 14.1,
+   "statements": 0.63,
+   "statements_three_kinds": 0.862,
+   "rule": 0.854,
+   "always_crop": 0.585,
+   "statements_minus_rule": 0.008,
+   "middle_95_of_draws": [
+    -0.084,
+    0.091
+   ]
+  },
+  "Knossos": {
+   "draws": 200,
+   "signs": 14.3,
+   "statements": 0.488,
+   "statements_three_kinds": 0.778,
+   "rule": 0.827,
+   "always_crop": 0.532,
+   "statements_minus_rule": -0.049,
+   "middle_95_of_draws": [
+    -0.215,
+    0.077
+   ]
+  }
+ },
+ "verdict": "NO CLEAR DIFFERENCE",
+ "predictions": {
+  "P1": true,
+  "P2": true
+ }
+}
