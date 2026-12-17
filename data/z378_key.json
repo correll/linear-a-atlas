@@ -1,0 +1,15 @@
+{
+ "test": "Z378",
+ "date": "2026-12-16",
+ "question": "Does the joint search over word meanings help when as little is known as on Linear A?",
+ "why": "Z341 hides 30% of the known meanings; on Linear A nearly all are unknown. A joint search could gain where few neighbours are known, or lose.",
+ "known_before": "Z341 (30% hidden): 73.7 against 73.1%. A trial of 9 December with 90% hidden on two splits, with another word set and score: the joint search unstable, 12 to 45%. Nothing in this setting.",
+ "design": "Z341 with 90% of the meanings hidden and 100 splits (seeds 3781 to 3790). The meanings are the four broad classes of Z341: people and places, terms, goods, religious.",
+ "rule": "GAIN if the mean of joint minus known neighbours is at least 1.0 point; NO GAIN if below, as in Z341.",
+ "predictions": {
+  "P1": "NO GAIN.",
+  "P2": "The joint search is at least 2 points worse than the known neighbours.",
+  "P3": "Neither beats the commonest class by 2 points."
+ },
+ "use": "Section 4.7 states the outcome beside Z341, whatever it is."
+}

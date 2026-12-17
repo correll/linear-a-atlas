@@ -1,0 +1,15 @@
+{
+ "test": "Z377",
+ "date": "2026-12-16",
+ "question": "Where does the gain at Pylos from tying tablets that share words or a room come from, and does it hold when whole hands are resampled?",
+ "why": "Sections 3.1 and 4.7 give 59.0 to 63.4% at Pylos from one run of the search, without an interval, and 59.8% without the words found on more than twenty tablets. The sentence that the gain comes from frequent words specific to one kind rests on that one comparison.",
+ "known_before": "The stored figures: 59.0, 63.4, 59.8 (words on more than 20 tablets left out), 61.8 and 59.4 (words at least 50 and 70% in one kind as told by the signs). The dry run: 935 tablets, 67 hands, 19 words on more than 20 tablets, 15 of them at least 70% in one kind.",
+ "design": "Own inference (repeated best choice from the kinds told by the signs, 20 random orders). Weights fixed at the Knossos values. Five sets of tied words: all; on 20 tablets or fewer; on more than 20; the latter with at least 70% of their tablets of one true kind; with less. The true kinds serve only to sort the words, not the inference. Interval of the gain from 10,000 resamplings of whole hands (a tablet without a hand counts as its own unit).",
+ "rule": "HOLDS if the lower end of the 95% interval of the gain with all words lies above zero, else NOT SHOWN. It decides nothing about Linear A: the tie fails rule (ii) at Knossos whatever comes out.",
+ "predictions": {
+  "P1": "The interval includes zero, since few hands wrote the land tablets.",
+  "P2": "The words on more than twenty tablets alone give at least 80% of the gain.",
+  "P3": "Those specific to one kind give more than those that are not."
+ },
+ "use": "Sections 3.1 and 4.7 state the interval and what the tied words are."
+}
