@@ -1,5 +1,5 @@
 """Fig. 2 of paper/paper.tex: (A) share of draws in which a known answer is recovered on Linear B cut to multiples of Linear A's text
-(data/answerability.json); (B) word classes on Linear B from each channel of evidence and from several together
+(data/answerability.json; word classes on the hand-made key: data/z372_result.json); (B) word classes on Linear B from each channel of evidence and from several together
 (data/channel_ablation.json). Writes paper/fig_power.pdf."""
 import json, os
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
@@ -11,6 +11,7 @@ Q = [("departments", "scribes keep to their goods", "#a33a2b", "s"), ("grammar",
 fig, (ax, bx) = plt.subplots(1, 2, figsize=(7.2, 3.5), gridspec_kw=dict(width_ratios=[1.45, 1]))
 for q, lab, col, mk in Q:
     xs = sorted(A[q], key=float); ax.plot([float(x) for x in xs], [A[q][x]["power"] for x in xs], marker=mk, ms=4.5, lw=1.5, color=col, label=lab)
+H = json.load(open(ROOT + "/data/z372_result.json"))["cells"]; ax.plot([1, 2, 4], [H[f"hand-made key | {k}"]["told_from_chance"] for k in (1, 2, 4)], marker="o", mfc="white", ms=4.5, lw=1.5, ls="--", color="#2a5b8a", label="word classes, hand-made key")
 ax.axvline(1, color=INK, lw=.9, ls="--", zorder=0); ax.text(1, 1.075, "Linear A today", color=INK, fontsize=8, ha="center")
 ax.axhline(.8, color=MUTED, lw=.8, ls=":", zorder=0); ax.text(.118, .755, "80%", color=INK, fontsize=8, va="top")
 ax.set_xscale("log", base=2); ax.set_xticks([.125, .25, .5, 1, 2, 4]); ax.set_xticklabels(["1/8", "1/4", "1/2", "1", "2", "4"]); ax.set_ylim(-.03, 1.05)

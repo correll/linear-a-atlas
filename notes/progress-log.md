@@ -1341,3 +1341,4 @@
 - 16 Dec: Z370, Section 3.2 recomputed from the records: rates exact, gain from document kinds holds at both sites, but without word length only at Pylos; stated in the paper.
 - 16 Dec: three known persons and places per class recomputed over 2,000 draws (0.77 Pylos, 0.85 Knossos); its conditions (no word length, equal starting odds) now stated in the paper.
 - 16 Dec: rest of Section 3.2 recomputed (unregistered, started by mistake): thinned gain holds (6.3 points); four channels beat the best single one on the wide key only, not on the hand-made key. Stated in the paper.
+- 16 Dec: results resting on the wide key checked on the hand-made key: averaging a word's uses holds (Z371), word classes at Linear A's size told from chance in only 49% of cuts (Z372). Recount tool now works on true copies; HT 88 recount restarted as pe46.

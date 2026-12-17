@@ -251,8 +251,9 @@ def make_work(work):
     if not os.path.exists(work + "/data"):
         if sys.platform == "darwin" and subprocess.run(["cp", "-cR", ROOT + "/data", work + "/data"], capture_output=True).returncode == 0: pass   # copy-on-write clone
         else: shutil.copytree(ROOT + "/data", work + "/data")
-        for d in ("analysis", "paper", "notes"):
-            if os.path.isdir(ROOT + "/" + d): os.symlink(ROOT + "/" + d, work + "/" + d)
+        for d in ("analysis", "paper", "notes"):   # copies, not links: an edit of the repository during a run must not reach the run
+            if not os.path.isdir(ROOT + "/" + d): continue
+            if not (sys.platform == "darwin" and subprocess.run(["cp", "-cR", ROOT + "/" + d, work + "/" + d], capture_output=True).returncode == 0): shutil.copytree(ROOT + "/" + d, work + "/" + d, dirs_exist_ok=True)
         shutil.copy(work + "/data/objects.json", work + "/objects_original.json")
     return work
 
