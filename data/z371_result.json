@@ -1,0 +1,237 @@
+{
+ "test": "Z371",
+ "cells": {
+  "wide key | Pylos | with length": {
+   "summed": {
+    "words": 182,
+    "change": -1.361,
+    "change_95": [
+     -1.9765,
+     -0.8946
+    ],
+    "right_before": 0.3979,
+    "right_after": 0.4286,
+    "log_probability": -15.4613
+   },
+   "averaged": {
+    "words": 182,
+    "change": 0.0851,
+    "change_95": [
+     0.0579,
+     0.1149
+    ],
+    "right_before": 0.399,
+    "right_after": 0.4176,
+    "log_probability": -1.7583
+   }
+  },
+  "wide key | Pylos | without length": {
+   "summed": {
+    "words": 182,
+    "change": -0.8608,
+    "change_95": [
+     -1.2943,
+     -0.5176
+    ],
+    "right_before": 0.3467,
+    "right_after": 0.4011,
+    "log_probability": -10.8662
+   },
+   "averaged": {
+    "words": 182,
+    "change": 0.1015,
+    "change_95": [
+     0.0721,
+     0.1335
+    ],
+    "right_before": 0.3414,
+    "right_after": 0.3791,
+    "log_probability": -1.7631
+   }
+  },
+  "wide key | Knossos | with length": {
+   "summed": {
+    "words": 187,
+    "change": -0.5663,
+    "change_95": [
+     -0.887,
+     -0.2911
+    ],
+    "right_before": 0.5969,
+    "right_after": 0.6096,
+    "log_probability": -3.7468
+   },
+   "averaged": {
+    "words": 187,
+    "change": 0.1259,
+    "change_95": [
+     0.0923,
+     0.1624
+    ],
+    "right_before": 0.5623,
+    "right_after": 0.5936,
+    "log_probability": -1.3061
+   }
+  },
+  "wide key | Knossos | without length": {
+   "summed": {
+    "words": 187,
+    "change": -0.2249,
+    "change_95": [
+     -0.4661,
+     -0.0284
+    ],
+    "right_before": 0.5646,
+    "right_after": 0.5882,
+    "log_probability": -2.4317
+   },
+   "averaged": {
+    "words": 187,
+    "change": 0.1397,
+    "change_95": [
+     0.1046,
+     0.1777
+    ],
+    "right_before": 0.5646,
+    "right_after": 0.5936,
+    "log_probability": -1.2377
+   }
+  },
+  "hand-made key | Pylos | with length": {
+   "summed": {
+    "words": 144,
+    "change": -1.7252,
+    "change_95": [
+     -2.2819,
+     -1.257
+    ],
+    "right_before": 0.3239,
+    "right_after": 0.3472,
+    "log_probability": -19.0884
+   },
+   "averaged": {
+    "words": 144,
+    "change": 0.0472,
+    "change_95": [
+     0.0258,
+     0.072
+    ],
+    "right_before": 0.3094,
+    "right_after": 0.3194,
+    "log_probability": -1.9673
+   }
+  },
+  "hand-made key | Pylos | without length": {
+   "summed": {
+    "words": 144,
+    "change": -1.0955,
+    "change_95": [
+     -1.456,
+     -0.7707
+    ],
+    "right_before": 0.2593,
+    "right_after": 0.2847,
+    "log_probability": -13.3174
+   },
+   "averaged": {
+    "words": 144,
+    "change": 0.0512,
+    "change_95": [
+     0.0297,
+     0.0761
+    ],
+    "right_before": 0.2529,
+    "right_after": 0.25,
+    "log_probability": -2.0198
+   }
+  },
+  "hand-made key | Knossos | with length": {
+   "summed": {
+    "words": 121,
+    "change": -1.0611,
+    "change_95": [
+     -1.4524,
+     -0.7198
+    ],
+    "right_before": 0.4645,
+    "right_after": 0.4628,
+    "log_probability": -6.5387
+   },
+   "averaged": {
+    "words": 121,
+    "change": 0.0375,
+    "change_95": [
+     0.0158,
+     0.0632
+    ],
+    "right_before": 0.4572,
+    "right_after": 0.4628,
+    "log_probability": -1.757
+   }
+  },
+  "hand-made key | Knossos | without length": {
+   "summed": {
+    "words": 121,
+    "change": -0.5337,
+    "change_95": [
+     -0.8325,
+     -0.2951
+    ],
+    "right_before": 0.4317,
+    "right_after": 0.405,
+    "log_probability": -3.7089
+   },
+   "averaged": {
+    "words": 121,
+    "change": 0.044,
+    "change_95": [
+     0.0209,
+     0.071
+    ],
+    "right_before": 0.4141,
+    "right_after": 0.3884,
+    "log_probability": -1.6271
+   }
+  }
+ },
+ "outcome": {
+  "wide key | Pylos | with length": {
+   "summed": "FALLS",
+   "averaged": "RISES"
+  },
+  "wide key | Pylos | without length": {
+   "summed": "FALLS",
+   "averaged": "RISES"
+  },
+  "wide key | Knossos | with length": {
+   "summed": "FALLS",
+   "averaged": "RISES"
+  },
+  "wide key | Knossos | without length": {
+   "summed": "FALLS",
+   "averaged": "RISES"
+  },
+  "hand-made key | Pylos | with length": {
+   "summed": "FALLS",
+   "averaged": "RISES"
+  },
+  "hand-made key | Pylos | without length": {
+   "summed": "FALLS",
+   "averaged": "RISES"
+  },
+  "hand-made key | Knossos | with length": {
+   "summed": "FALLS",
+   "averaged": "RISES"
+  },
+  "hand-made key | Knossos | without length": {
+   "summed": "FALLS",
+   "averaged": "RISES"
+  }
+ },
+ "verdict": "HOLDS AT BOTH SITES",
+ "predictions": {
+  "P1": true,
+  "P2": true,
+  "P3": true
+ }
+}
