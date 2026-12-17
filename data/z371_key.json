@@ -1,0 +1,16 @@
+{
+ "test": "Z371",
+ "date": "2026-12-16",
+ "question": "With one more tablet for a word, does the log probability of its true class fall when evidence is summed over uses and rise when it is averaged, on the hand-made key of Linear B too?",
+ "why": "The paper's advice to average a word's uses in an update rests on Z310 and Z311, both on the wide key, whose persons are partly defined by their place in certain series.",
+ "known_before": "Z310 and Z311 on the wide key (sum falls, mean rises at both sites; kinds with ties). Nothing on the hand-made key. The dry run printed numbers of words only.",
+ "design": "Own code. Key words of one site in five folds; tables of slots and document kinds from the other folds (add-one counts; kinds from the commodity signs, no ties). For each word on two or more tablets of the site every tablet is withheld in turn and added back; the change of the log probability (natural log) of the true class is averaged over its tablets. Evidence over the uses summed, or averaged.",
+ "measure": "Mean change per word, 95% interval over 10,000 resamples of words (seed 371).",
+ "rule": "The contrast holds at a site if the interval lies below 0 for the sum and above 0 for the mean. Verdict from the hand-made key with word length among the slots: HOLDS AT BOTH SITES, AT ONE SITE, or NOT SHOWN ON THE HAND-MADE KEY. Other cells are reported by the same rule.",
+ "predictions": {
+  "P1": "The contrast holds at both sites on the wide key (repeat of Z310 and Z311 with own code).",
+  "P2": "The sum falls at both sites on the hand-made key.",
+  "P3": "The mean rises at both sites on the hand-made key."
+ },
+ "use": "Section 5.4 and Appendix B name the key and give the outcome on the hand-made key whatever it is; the sentence that an update averages a word's uses follows the verdict."
+}
