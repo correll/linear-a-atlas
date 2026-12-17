@@ -25,5 +25,14 @@ if __name__ == "__main__":
             w = max(sorted(reach), key=lambda x: len(reach[x] - covered)); picks.append(w); covered |= reach[w] | {w}   # sorted: ties by word, not by hash order
         out[site] = dict(lists=len(D), entry_words=len(W), with_evidence_now=sum(1 for w in W if w in led), kind_at_80_now=sum(1 for w in W if led.get(w, {}).get("posterior", 0) >= .8),
                          best_single_anchor=best, words_it_reaches=len(reach[best]), anchors_to_reach_half=len(picks), those_anchors=picks[:8])
+        # new identifications only: words not at 80% now. Reach = linked words; first = linked words with no other settled neighbour (80% or better, terms of the accounts not counted)
+        at = {w for w in W if led.get(w, {}).get("label_p", 0) >= .8}; opened = sorted(W - at); settled = {w for w in at if led[w]["label"] != "transaction"}
+        bare = {w for w in W if not reach[w] & settled}; covered = set(); picks = []
+        if opened:
+            b1 = max(opened, key=lambda w: len(reach[w]))
+            while len(covered) < len(W) / 2 and len(picks) < len(opened):
+                w = max(opened, key=lambda x: len((reach[x] | {x}) - covered)); picks.append(w); covered |= reach[w] | {w}
+            b2 = max(opened, key=lambda w: len(reach[w] & bare))
+            out[site]["new"] = dict(settled_now=len(at), open_words=len(opened), best=b1, best_reaches=len(reach[b1]), median_reach=sorted(len(reach[w]) for w in opened)[len(opened) // 2], to_reach_half=len(picks) if len(covered) >= len(W) / 2 else None, without_settled_neighbour=len(bare), best_first=b2, best_first_reaches=len(reach[b2] & bare))
     for s, x in sorted(out.items(), key=lambda x: -x[1]["entry_words"])[:10]: print(s, x)
     json.dump(out, open(ROOT + "/data/voi_anchors.json", "w"), indent=1, ensure_ascii=False)

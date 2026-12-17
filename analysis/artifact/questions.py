@@ -53,8 +53,8 @@ def order_items(objs, words):
     out = {}; F = {r["id"] for r in J("formula")}
     for o in objs:
         if o["id"] not in F and not (o.get("group") or "").startswith("Religious"): continue
-        ws = words.get(o["id"], []); r = [role(w) for w in ws]; seq = [1 if i and r[i - 1] == 0 and x is None else x for i, x in enumerate(r)]; seq = [x for x in seq if x is not None]
-        if len(seq) >= 2: out[o["id"]] = seq
+        ws = words.get(o["id"], []); r = [role(w) for w in ws]; seq = [x for x in r if x is not None]   # families told by their signs only (Z373); the word after the opening word is no role, since its place defines it
+        if len(set(seq)) >= 2: out[o["id"]] = seq
     return out
 inv = lambda q: sum(q[i] > q[j] for i in range(len(q)) for j in range(i + 1, len(q)))
 def load():
