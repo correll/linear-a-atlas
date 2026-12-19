@@ -10,7 +10,7 @@ the fingerprint of the rates is stored beside that of the ledger, and a change o
 import os, sys, json, hashlib, subprocess, time
 ROOT = os.environ.get("ATLAS_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FAST = [("co/strongest_clue.py", [], ["strongest_clue"]), ("co/clue_mix.py", [], ["clue_mix"]), ("co/voi_anchors.py", [], ["voi_anchors"]), ("co/language_test.py", [], ["language_test"]), ("co/z355.py", [], ["z355_result"]), ("co/z356.py", ["run"], ["z356_result"]), ("co/z328.py", ["A"], ["z328_result"]), ("co/z328.py", ["B"], ["z328b_result"]),
-        ("co/z332_la.py", [], ["z332_la"]), ("co/ledger_sensitivity.py", [], ["layout_clue_sensitivity", "unit_rate_sensitivity", "z314_result"]), ("co/z336_la.py", ["{work}_block"], ["z336_la"]), ("co/lexicon_matches.py", [], ["lexicon_matches"]), ("co/z365.py", [], ["z365_result"]), ("co/z365_ledger.py", [], ["z365_ledger"]), ("co/z366_ledger.py", [], ["z366_ledger"]), ("co/z382.py", [], ["z382_result"]),
+        ("co/z332_la.py", [], ["z332_la"]), ("co/ledger_sensitivity.py", [], ["layout_clue_sensitivity", "unit_rate_sensitivity", "z314_result"]), ("co/z336_la.py", ["{work}_block"], ["z336_la"]), ("co/lexicon_matches.py", [], ["lexicon_matches"]), ("co/z365.py", [], ["z365_result"]), ("co/z365_ledger.py", [], ["z365_ledger"]), ("co/z366_ledger.py", [], ["z366_ledger"]), ("co/z382.py", [], ["z382_result"]), ("co/forms_all.py", [], ["forms_all"]),
         ("net/specialisation.py", [], ["specialisation"])]   # its comparison of names and terms takes the labels of the ledger
 SETTINGS = {"net/specialisation.py": {"DRAWS": "1000"}}
 SLOW = [("co/z327.py", [], ["z327_result"]), ("co/z324.py", ["many"], ["z324_result"])]   # z324 last: it leaves the scratch ledger changed
