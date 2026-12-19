@@ -1356,3 +1356,4 @@
 - 19 Dec: HT 88 recount after referee round 6: 146 of 1,374 numbers move; round trip exact. Checker 97/97.
 - 19 Dec: referee round 7 (consistency): 8 points fixed; Table 5 21/34/20; check 97/97; HT 88 recount pe51 started.
 - 19 Dec: HT 88 recount after referee round 7: 148 of 1,377 numbers move; round trip exact. Checker 97/97.
+- 19 Dec: round-7 follow-up: product vs strongest clue stated per z331 key (both comparisons registered). Check 97/97.
