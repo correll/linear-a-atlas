@@ -1,0 +1,5476 @@
+{
+ "test": "Z383",
+ "n_LA_types": 707,
+ "n_KN_types": 1380,
+ "list_sizes": {
+  "test": 1590,
+  "borrowed": 167,
+  "control": 950
+ },
+ "primary (3+ consonants)": {
+  "sizes": {
+   "test": 870,
+   "borrowed": 83,
+   "control": 251
+  },
+  "test_vs_phonotactic": {
+   "real": 378,
+   "synth_mean": 328.1,
+   "synth_p95": 391.0,
+   "p": 0.0919
+  },
+  "test_vs_control": {
+   "real": 378,
+   "control_mean": 491.22,
+   "p": 1.0
+  },
+  "borrowed_vs_phonotactic": {
+   "real": 46,
+   "synth_mean": 34.09,
+   "synth_p95": 44.0,
+   "p": 0.031
+  },
+  "control_vs_phonotactic": {
+   "real": 148,
+   "synth_mean": 112.0,
+   "synth_p95": 133.0,
+   "p": 0.004
+  },
+  "matched": {
+   "Δάρδανος": [
+    "TI-DU-NI"
+   ],
+   "Δαίδαλος": [
+    "DA-TA-RA",
+    "DA-TA-RE",
+    "DI-DE-RU"
+   ],
+   "Δωδώνη": [
+    "TI-DU-NI"
+   ],
+   "Δόλοψ": [
+    "DA-RO-PA"
+   ],
+   "Ζάκυνθος": [
+    "SE-KU-TU"
+   ],
+   "Κάβειροι": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "Κέρβερος": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "Κίλιξ": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "Κιλλύριοι": [
+    "KA-RE-RO"
+   ],
+   "Κνωσός": [
+    "KU-NI-SU"
+   ],
+   "Κρήτη": [
+    "QA-RE-TO"
+   ],
+   "Κόρινθος": [
+    "QA-RE-TO"
+   ],
+   "Κύπρος": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "Κώκαλος": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "Λύστρα": [
+    "A-RU-DA-RA"
+   ],
+   "Σίσυφος": [
+    "A-SI-SU-PO-A"
+   ],
+   "Τάνταλος": [
+    "DA-TA-RA",
+    "DA-TA-RE",
+    "DI-DE-RU"
+   ],
+   "Τιθωνός": [
+    "TI-DU-NI"
+   ],
+   "βάταλος": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "βαλανεῖον": [
+    "A-PA-RA-NE",
+    "PA-RA-NE"
+   ],
+   "βαλαύστιον": [
+    "PA-RI-DE"
+   ],
+   "βαλλάντιον": [
+    "PA-RI-DE"
+   ],
+   "βαλλωτή": [
+    "PA-RI-DE"
+   ],
+   "βδάλλω": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "βλέννα": [
+    "A-PA-RA-NE",
+    "PA-RA-NE"
+   ],
+   "βλέτυες": [
+    "PA-RI-DE"
+   ],
+   "βλίτον": [
+    "PA-RI-DE"
+   ],
+   "βλαισός": [
+    "PA-RO-SU"
+   ],
+   "βλαύτη": [
+    "PA-RI-DE"
+   ],
+   "βρένθος": [
+    "PA-RI-DE"
+   ],
+   "βριθύς": [
+    "PA-RI-DE"
+   ],
+   "βρύσσος": [
+    "PA-RO-SU"
+   ],
+   "βόθρος": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "βόλινθος": [
+    "PA-RI-DE"
+   ],
+   "βότρυς": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "γάλινθοι": [
+    "QA-RE-TO"
+   ],
+   "γέλενος": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "γέφυρα": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "γίγαρτον": [
+    "QA-KI-TI",
+    "QA-QA-DA"
+   ],
+   "γαβαθόν": [
+    "A-KI-PI-E-TE",
+    "QE-PI-TA"
+   ],
+   "γαγγλίον": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "γαμφηλαί": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "γαμψός": [
+    "KU-PA-ZU"
+   ],
+   "γλάμος": [
+    "KU-RA-MU",
+    "KU-RU-MA"
+   ],
+   "γλάνος": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "γλήνη": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "γλήχων": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "γλαυκός": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "γλουτός": [
+    "QA-RE-TO"
+   ],
+   "γλῆνος": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "γλῖνος": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "γνύθος": [
+    "KA-NU-TI",
+    "KU-NI-TE"
+   ],
+   "γρυμέα": [
+    "KU-RA-MU",
+    "KU-RU-MA"
+   ],
+   "γυργαθός": [
+    "QA-KI-TI",
+    "QA-QA-DA"
+   ],
+   "γόργυρα": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "δάπτω": [
+    "DA-I-PI-TA",
+    "TU-PI-TA"
+   ],
+   "δίκελλα": [
+    "DA-QE-RA"
+   ],
+   "δίκτυον": [
+    "A-DI-KI-TE",
+    "DE-KI-TI"
+   ],
+   "δαίδαλος": [
+    "DA-TA-RA",
+    "DA-TA-RE",
+    "DI-DE-RU"
+   ],
+   "δαιδάλλω": [
+    "DA-TA-RA",
+    "DA-TA-RE",
+    "DI-DE-RU"
+   ],
+   "δοῖδυξ": [
+    "TI-TI-KU"
+   ],
+   "δρόσος": [
+    "DU-RE-ZA",
+    "TU-RU-SA"
+   ],
+   "δρώψ": [
+    "DA-RO-PA"
+   ],
+   "δόναξ": [
+    "TA-NI-KA"
+   ],
+   "ζίζυφον": [
+    "A-SI-SU-PO-A"
+   ],
+   "ζιγνίς": [
+    "SI-KI-NE"
+   ],
+   "θάλασσα": [
+    "DU-RE-ZA",
+    "TU-RU-SA"
+   ],
+   "θαμινός": [
+    "DA-MI-NU",
+    "DU-MA-I-NA"
+   ],
+   "θεράπων": [
+    "DA-RO-PA"
+   ],
+   "θιβρός": [
+    "TU-PA-RI"
+   ],
+   "θρίαμβος": [
+    "DA-RO-PA"
+   ],
+   "θρίξ": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "θρίψ": [
+    "DA-RO-PA"
+   ],
+   "θραυπίς": [
+    "DA-RO-PA"
+   ],
+   "θριγκός": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "θρυαλλίς": [
+    "DU-RA-RE"
+   ],
+   "θρόμβος": [
+    "DA-RO-PA"
+   ],
+   "θρόνον": [
+    "DI-RI-NA",
+    "TA-RI-NA"
+   ],
+   "θρόνος": [
+    "DI-RI-NA",
+    "TA-RI-NA"
+   ],
+   "θρᾶνος": [
+    "DI-RI-NA",
+    "TA-RI-NA"
+   ],
+   "θρῆνος": [
+    "DI-RI-NA",
+    "TA-RI-NA"
+   ],
+   "θρῆνυς": [
+    "DI-RI-NA",
+    "TA-RI-NA"
+   ],
+   "θρῦλος": [
+    "DU-RA-RE"
+   ],
+   "θόρυβος": [
+    "DA-RO-PA"
+   ],
+   "θύλακος": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "θύμβρα": [
+    "TU-PA-RI"
+   ],
+   "θύσανος": [
+    "DU-SU-NI"
+   ],
+   "θύσθλα": [
+    "DA-TA-RA",
+    "DA-TA-RE",
+    "DI-DE-RU"
+   ],
+   "θώραξ": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "κάβαισος": [
+    "KU-PA-ZU"
+   ],
+   "κάγκανος": [
+    "KI-KI-NA"
+   ],
+   "κάδυρος": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κάκτος": [
+    "QA-KI-TI",
+    "QA-QA-DA"
+   ],
+   "κάλαθος": [
+    "QA-RE-TO"
+   ],
+   "κάλυξ": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "κάμινος": [
+    "A-KU-MI-NA"
+   ],
+   "κάμμαρος": [
+    "KI-MA-RU",
+    "KU-MA-RO"
+   ],
+   "κάμπτω": [
+    "A-KI-PI-E-TE",
+    "QE-PI-TA"
+   ],
+   "κάνδαρος": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κάπετος": [
+    "A-KI-PI-E-TE",
+    "QE-PI-TA"
+   ],
+   "κάπηλος": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "κάρκαρος": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "κάρταλλος": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κάρχαρος": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "κάστανα": [
+    "KI-DI-NI",
+    "QE-TU-NE"
+   ],
+   "κάχρυς": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "κέγχρος": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "κέδρος": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κέραμος": [
+    "KU-RA-MU",
+    "KU-RU-MA"
+   ],
+   "κέρχνος": [
+    "KI-KI-NA"
+   ],
+   "κήρινθος": [
+    "QA-RE-TO"
+   ],
+   "κίβισις": [
+    "KU-PA-ZU"
+   ],
+   "κίγκλος": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "κίδαλον": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κίλλιξ": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "κίναιδος": [
+    "KA-NU-TI",
+    "KU-NI-TE"
+   ],
+   "κίνδυνος": [
+    "KI-DI-NI",
+    "QE-TU-NE"
+   ],
+   "κίσηρις": [
+    "KA-SA-RU"
+   ],
+   "κίσιρνις": [
+    "KA-U-ZU-NI",
+    "KI-SA-NE",
+    "KU-ZU-NA",
+    "KU-ZU-NI"
+   ],
+   "κίχλη": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "κίχορα": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "καθαρός": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κακκάβη": [
+    "KA-KU-PA"
+   ],
+   "κακκαλία": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "καλάμη": [
+    "KU-RA-MU",
+    "KU-RU-MA"
+   ],
+   "κανθήλια": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κανθύλη": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "καρκίνος": [
+    "KI-KI-NA"
+   ],
+   "καρπήσιον": [
+    "KU-PA-ZU"
+   ],
+   "καρύκη": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "κασαλβάς": [
+    "QE-SU-PU"
+   ],
+   "κασωρίς": [
+    "KA-SA-RU"
+   ],
+   "κελαινός": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "κερασός": [
+    "KI-RE-ZA",
+    "KI-RI-SI"
+   ],
+   "κηρύλος": [
+    "KA-RE-RO"
+   ],
+   "κιθάρα": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κισσύβιον": [
+    "QE-SU-PU"
+   ],
+   "κλάδος": [
+    "QA-RE-TO"
+   ],
+   "κλανίον": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "κλεμμύς": [
+    "KU-RA-MU",
+    "KU-RU-MA"
+   ],
+   "κλόνος": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "κλώθω": [
+    "QA-RE-TO"
+   ],
+   "κλῆμα": [
+    "KU-RA-MU",
+    "KU-RU-MA"
+   ],
+   "κλῆρος": [
+    "KA-RE-RO"
+   ],
+   "κνίδη": [
+    "KA-NU-TI",
+    "KU-NI-TE"
+   ],
+   "κοάλεμος": [
+    "KU-RA-MU",
+    "KU-RU-MA"
+   ],
+   "κολλύρα": [
+    "KA-RE-RO"
+   ],
+   "κολοιτέα": [
+    "QA-RE-TO"
+   ],
+   "κολοιτία": [
+    "QA-RE-TO"
+   ],
+   "κολοσσός": [
+    "KI-RE-ZA",
+    "KI-RI-SI"
+   ],
+   "κομψός": [
+    "KU-PA-ZU"
+   ],
+   "κορίαννον": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "κορδύλη": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κορδύλος": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κορχυρέα": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "κορύνη": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "κοσύμβη": [
+    "QE-SU-PU"
+   ],
+   "κοτυληδών": [
+    "QE-TI-RA-DU"
+   ],
+   "κοτύλη": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κρήγυος": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "κραγγών": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "κραναός": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "κραῦρος": [
+    "KA-RE-RO"
+   ],
+   "κρημνός": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "κρωσσός": [
+    "KI-RE-ZA",
+    "KI-RI-SI"
+   ],
+   "κυλίνδω": [
+    "QA-RE-TO"
+   ],
+   "κόβαλος": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "κόθορνος": [
+    "KI-DI-NI",
+    "QE-TU-NE"
+   ],
+   "κόλαξ": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "κόλλιξ": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "κόμαρος": [
+    "KI-MA-RU",
+    "KU-MA-RO"
+   ],
+   "κόνδυλος": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κόνυζα": [
+    "KU-NI-SU"
+   ],
+   "κόρθιλος": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κόρυδος": [
+    "QA-RE-TO"
+   ],
+   "κόρυζα": [
+    "KI-RE-ZA",
+    "KI-RI-SI"
+   ],
+   "κόρχορος": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "κόσκινον": [
+    "KI-KI-NA"
+   ],
+   "κόσσυφος": [
+    "QE-SU-PU"
+   ],
+   "κότινος": [
+    "KI-DI-NI",
+    "QE-TU-NE"
+   ],
+   "κόχλος": [
+    "KE-KI-RU",
+    "QA-KU-RE",
+    "QA-QA-RU",
+    "QE-KU-RE"
+   ],
+   "κύβηλις": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "κύλιξ": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "κύμβαχος": [
+    "KA-PA-QE"
+   ],
+   "κύμινδις": [
+    "KU-ME-TA"
+   ],
+   "κύνδαλος": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "κύπειρον": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "κύπελλον": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "κύπτω": [
+    "A-KI-PI-E-TE",
+    "QE-PI-TA"
+   ],
+   "κύτινος": [
+    "KI-DI-NI",
+    "QE-TU-NE"
+   ],
+   "κώρυκος": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "κῆρυξ": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "λάθυρος": [
+    "A-RU-DA-RA"
+   ],
+   "λάσανον": [
+    "A-RE-SA-NA",
+    "RU-ZU-NA"
+   ],
+   "λάσαρον": [
+    "RO-SI-RA"
+   ],
+   "λάσταυρος": [
+    "A-RU-DA-RA"
+   ],
+   "λάταξ": [
+    "RA-O-DI-KI"
+   ],
+   "λάτρον": [
+    "A-RU-DA-RA"
+   ],
+   "λέκιθος": [
+    "RI-KA-TA"
+   ],
+   "λήθαργος": [
+    "RA-O-DI-KI"
+   ],
+   "λήκυθος": [
+    "RI-KA-TA"
+   ],
+   "λαῖτμα": [
+    "A-RA-TU-ME",
+    "A-RE-TU-MI"
+   ],
+   "λοιδορέω": [
+    "A-RU-DA-RA"
+   ],
+   "λύγδη": [
+    "RI-KA-TA"
+   ],
+   "λύγδος": [
+    "RI-KA-TA"
+   ],
+   "μάδρυα": [
+    "MA-TE-RE",
+    "MI-DA-RA"
+   ],
+   "μάνδρα": [
+    "MA-TE-RE",
+    "MI-DA-RA"
+   ],
+   "μάνυζα": [
+    "U-MI-NA-SI"
+   ],
+   "μέδιμνος": [
+    "MI-DA-NI"
+   ],
+   "μέταλλον": [
+    "MA-TE-RE",
+    "MI-DA-RA"
+   ],
+   "μαθαλίς": [
+    "MA-TE-RE",
+    "MI-DA-RA"
+   ],
+   "μαρίλη": [
+    "MA-RI-RE-I"
+   ],
+   "μαρῖνος": [
+    "A-MA-RA-NE"
+   ],
+   "μασάομαι": [
+    "MA-SU-MI"
+   ],
+   "μολύνω": [
+    "A-MA-RA-NE"
+   ],
+   "μυστίλη": [
+    "MA-TE-RE",
+    "MI-DA-RA"
+   ],
+   "μόλουρος": [
+    "MA-RI-RE-I"
+   ],
+   "μόχθος": [
+    "MA-KA-I-TA",
+    "ME-KI-DI"
+   ],
+   "μύδρος": [
+    "MA-TE-RE",
+    "MI-DA-RA"
+   ],
+   "μύραινα": [
+    "A-MA-RA-NE"
+   ],
+   "ξένος": [
+    "KA-U-ZU-NI",
+    "KI-SA-NE",
+    "KU-ZU-NA",
+    "KU-ZU-NI"
+   ],
+   "ξίφος": [
+    "QE-SU-PU"
+   ],
+   "ξανθός": [
+    "KA-A-SI-TE",
+    "KA-SI-A-TE",
+    "KE-SI-TE",
+    "KO-SA-I-TI",
+    "QE-SI-TE"
+   ],
+   "ξυρίς": [
+    "KA-SA-RU"
+   ],
+   "πάγασα": [
+    "PI-KU-ZU"
+   ],
+   "πέλανος": [
+    "A-PA-RA-NE",
+    "PA-RA-NE"
+   ],
+   "πέτευρον": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "πέτρα": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "πέτρος": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "πίναξ": [
+    "PA-NU-QE"
+   ],
+   "πίτυρον": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "παλάθη": [
+    "PA-RI-DE"
+   ],
+   "πατάνη": [
+    "PA-DA-NI",
+    "PA-TA-NE",
+    "PI-TI-NE-A"
+   ],
+   "πινυτός": [
+    "PA-NA-TU"
+   ],
+   "πλάδος": [
+    "PA-RI-DE"
+   ],
+   "πλάζω": [
+    "PA-RO-SU"
+   ],
+   "πλάσσω": [
+    "PA-RO-SU"
+   ],
+   "πλίνθος": [
+    "PA-RI-DE"
+   ],
+   "πλανίς": [
+    "A-PA-RA-NE",
+    "PA-RA-NE"
+   ],
+   "πνίγω": [
+    "PA-NU-QE"
+   ],
+   "πνίξ": [
+    "PA-NU-QE"
+   ],
+   "πράσον": [
+    "PA-RO-SU"
+   ],
+   "πρέμνον": [
+    "A-PA-RA-NE",
+    "PA-RA-NE"
+   ],
+   "πρυμνός": [
+    "A-PA-RA-NE",
+    "PA-RA-NE"
+   ],
+   "πτέλας": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "πτίλον": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "πτελέα": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "πτόρθος": [
+    "PA-TA-DA"
+   ],
+   "πυτίνη": [
+    "PA-DA-NI",
+    "PA-TA-NE",
+    "PI-TI-NE-A"
+   ],
+   "σάγουρον": [
+    "A-SI-KI-RA",
+    "O-SU-QA-RE",
+    "SA-QE-RI",
+    "SI-KI-RA"
+   ],
+   "σάλπιγξ": [
+    "SI-PI-KI"
+   ],
+   "σάνδαλον": [
+    "SI-DA-RE",
+    "SI-DA-RO",
+    "ZU-DI-RA"
+   ],
+   "σάνδυξ": [
+    "A-SA-DA-KA"
+   ],
+   "σάρισα": [
+    "A-SE-RE-ZA"
+   ],
+   "σάτυρος": [
+    "SI-DA-RE",
+    "SI-DA-RO",
+    "ZU-DI-RA"
+   ],
+   "σέλαχος": [
+    "I-SA-RI-KE",
+    "SA-RO-QE"
+   ],
+   "σέμελος": [
+    "SA-MA-RO"
+   ],
+   "σέσιλος": [
+    "A-SA-SA-RA"
+   ],
+   "σέσυφος": [
+    "A-SI-SU-PO-A"
+   ],
+   "σίδηρος": [
+    "SI-DA-RE",
+    "SI-DA-RO",
+    "ZU-DI-RA"
+   ],
+   "σίλουρος": [
+    "SA-RA-RA"
+   ],
+   "σαβακός": [
+    "SI-PI-KI"
+   ],
+   "σαγήνη": [
+    "SI-KI-NE"
+   ],
+   "σαθρός": [
+    "SI-DA-RE",
+    "SI-DA-RO",
+    "ZU-DI-RA"
+   ],
+   "σαργάνη": [
+    "SI-KI-NE"
+   ],
+   "σαταρίς": [
+    "SI-DA-RE",
+    "SI-DA-RO",
+    "ZU-DI-RA"
+   ],
+   "σαυκρόν": [
+    "A-SI-KI-RA",
+    "O-SU-QA-RE",
+    "SA-QE-RI",
+    "SI-KI-RA"
+   ],
+   "σενδούκη": [
+    "A-SA-DA-KA"
+   ],
+   "σιγύνης": [
+    "SI-KI-NE"
+   ],
+   "σισύρα": [
+    "A-SA-SA-RA"
+   ],
+   "σκάνδαλον": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "σκάνδιξ": [
+    "QA-TI-KI"
+   ],
+   "σκέρβολος": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "σκαμμωνία": [
+    "A-KU-MI-NA"
+   ],
+   "σκαπέρδα": [
+    "A-KI-PI-E-TE",
+    "QE-PI-TA"
+   ],
+   "σκόλυμος": [
+    "KU-RA-MU",
+    "KU-RU-MA"
+   ],
+   "σκόμβρος": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "σκύβαλον": [
+    "KA-PO-RU",
+    "KU-PA-RI"
+   ],
+   "σκύλαξ": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "σπέλεθος": [
+    "PA-RI-DE"
+   ],
+   "σπατάλη": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "σπατίλη": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "σπύραθος": [
+    "PA-RI-DE"
+   ],
+   "στέμφυλον": [
+    "TU-PA-RI"
+   ],
+   "σταφυλή": [
+    "TU-PA-RI"
+   ],
+   "στλεγγίς": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "στράγξ": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "στρέφω": [
+    "DA-RO-PA"
+   ],
+   "στρίξ": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "στρουθός": [
+    "DA-RI-DA",
+    "DU-RI-TE"
+   ],
+   "στρόβος": [
+    "DA-RO-PA"
+   ],
+   "στρόμβος": [
+    "DA-RO-PA"
+   ],
+   "στόνυξ": [
+    "TA-NI-KA"
+   ],
+   "στόρθυγξ": [
+    "TI-TI-KU"
+   ],
+   "στύραξ": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "σφένδαμνος": [
+    "PA-DA-NI",
+    "PA-TA-NE",
+    "PI-TI-NE-A"
+   ],
+   "σφενδόνη": [
+    "PA-DA-NI",
+    "PA-TA-NE",
+    "PI-TI-NE-A"
+   ],
+   "σφόνδυλος": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "σχέλινος": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "σχενδύλη": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "σῆραγξ": [
+    "I-SA-RI-KE",
+    "SA-RO-QE"
+   ],
+   "σῦριγξ": [
+    "I-SA-RI-KE",
+    "SA-RO-QE"
+   ],
+   "τάγηνον": [
+    "DA-KU-NA",
+    "TU-QE-NU"
+   ],
+   "τάγχουρος": [
+    "DA-QE-RA"
+   ],
+   "τάργανον": [
+    "DA-KU-NA",
+    "TU-QE-NU"
+   ],
+   "τάριχος": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "τέραμνον": [
+    "DI-RI-NA",
+    "TA-RI-NA"
+   ],
+   "τέρμινθος": [
+    "DA-MA-TE",
+    "DE-ME-TE",
+    "DU-ME-DI",
+    "I-DA-MA-TE",
+    "TE-ME-DA-I"
+   ],
+   "τέρχνος": [
+    "DA-KU-NA",
+    "TU-QE-NU"
+   ],
+   "τίτανος": [
+    "TI-DU-NI"
+   ],
+   "τίτυρος": [
+    "DA-TA-RA",
+    "DA-TA-RE",
+    "DI-DE-RU"
+   ],
+   "τεύθριον": [
+    "DA-TA-RA",
+    "DA-TA-RE",
+    "DI-DE-RU"
+   ],
+   "τεύκριον": [
+    "DA-QE-RA"
+   ],
+   "τεῦτλον": [
+    "DA-TA-RA",
+    "DA-TA-RE",
+    "DI-DE-RU"
+   ],
+   "τολύπη": [
+    "DA-RO-PA"
+   ],
+   "τορύνη": [
+    "DI-RI-NA",
+    "TA-RI-NA"
+   ],
+   "τράμπις": [
+    "DA-RO-PA"
+   ],
+   "τρέφω": [
+    "DA-RO-PA"
+   ],
+   "τρίαινα": [
+    "DI-RI-NA",
+    "TA-RI-NA"
+   ],
+   "τραυλός": [
+    "DU-RA-RE"
+   ],
+   "τρύξ": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "τρώγω": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "τύραννος": [
+    "DI-RI-NA",
+    "TA-RI-NA"
+   ],
+   "φάλλαινα": [
+    "A-PA-RA-NE",
+    "PA-RA-NE"
+   ],
+   "φάρμακον": [
+    "PU-MA-KU"
+   ],
+   "φάτνη": [
+    "PA-DA-NI",
+    "PA-TA-NE",
+    "PI-TI-NE-A"
+   ],
+   "φέναξ": [
+    "PA-NU-QE"
+   ],
+   "φλέδων": [
+    "PA-RI-DE"
+   ],
+   "φοξός": [
+    "PI-KU-ZU"
+   ],
+   "φορίνη": [
+    "A-PA-RA-NE",
+    "PA-RA-NE"
+   ],
+   "φρίσσω": [
+    "PA-RO-SU"
+   ],
+   "φρύνη": [
+    "A-PA-RA-NE",
+    "PA-RA-NE"
+   ],
+   "φυλάσσω": [
+    "PA-RO-SU"
+   ],
+   "φόρμιγξ": [
+    "PU-MA-KU"
+   ],
+   "χάλιξ": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "χάραξ": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "χέραδος": [
+    "QA-RE-TO"
+   ],
+   "χαλινός": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "χαράσσω": [
+    "KI-RE-ZA",
+    "KI-RI-SI"
+   ],
+   "χελιδών": [
+    "QA-RE-TO"
+   ],
+   "χελώνη": [
+    "I-KU-RI-NA",
+    "KA-RO-NA"
+   ],
+   "χηραμός": [
+    "KU-RA-MU",
+    "KU-RU-MA"
+   ],
+   "χολέρα": [
+    "KA-RE-RO"
+   ],
+   "χρέμυς": [
+    "KU-RA-MU",
+    "KU-RU-MA"
+   ],
+   "χόλιξ": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "χόνδρος": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "χῖδρον": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "ἀκόνιτον": [
+    "KA-NU-TI",
+    "KU-NI-TE"
+   ],
+   "ἀμακρῶτις": [
+    "MA-KA-RI-TE"
+   ],
+   "ἀνθρήνη": [
+    "DI-RI-NA",
+    "TA-RI-NA"
+   ],
+   "ἀνθρηδών": [
+    "DA-RI-DA",
+    "DU-RI-TE"
+   ],
+   "ἀντικρύ": [
+    "DA-QE-RA"
+   ],
+   "ἀπαρίνη": [
+    "A-PA-RA-NE",
+    "PA-RA-NE"
+   ],
+   "ἀσάμινθος": [
+    "SA-MA-TI",
+    "SA-MI-DA-E",
+    "SI-MI-TA"
+   ],
+   "ἀσκάληρον": [
+    "KA-RE-RO"
+   ],
+   "ἀσπάλαθος": [
+    "PA-RI-DE"
+   ],
+   "ἀστράβη": [
+    "DA-RO-PA"
+   ],
+   "ἀστραπή": [
+    "DA-RO-PA"
+   ],
+   "ἀσφόδελος": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "ἀττάραγος": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "ἀττέλαβος": [
+    "DA-RO-PA"
+   ],
+   "ἄβδελλον": [
+    "PA-DA-RU",
+    "PI-TA-RA",
+    "PI-TE-RI"
+   ],
+   "ἄνθρυσκον": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "ἄνθρωπος": [
+    "DA-RO-PA"
+   ],
+   "ἄφλαστον": [
+    "PA-RI-DE"
+   ],
+   "ἄφρισσα": [
+    "PA-RO-SU"
+   ],
+   "ἅμαξα": [
+    "MA-KA-I-SE"
+   ],
+   "Ἀκράγας": [
+    "I-KI-RU-QE",
+    "KU-RU-KU"
+   ],
+   "Ἀράκυνθος": [
+    "RI-KA-TA"
+   ],
+   "ἐρέχθω": [
+    "RI-KA-TA"
+   ],
+   "ἠλακάτη": [
+    "RI-KA-TA"
+   ],
+   "ἤνυστρον": [
+    "NA-DA-RE"
+   ],
+   "ἴκτερος": [
+    "KA-TA-RE",
+    "KI-DA-RO"
+   ],
+   "ἴξαλος": [
+    "KA-SA-RU"
+   ],
+   "ὄβρυζα": [
+    "PA-RO-SU"
+   ],
+   "ὄστλιγξ": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "ὄστρακον": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ],
+   "ὕστριξ": [
+    "DA-RE-KU",
+    "U-DI-RI-KI"
+   ]
+  }
+ },
+ "secondary (2 consonants)": {
+  "sizes": {
+   "test": 623,
+   "borrowed": 72,
+   "control": 447
+  },
+  "test_vs_phonotactic": {
+   "real": 615,
+   "synth_mean": 588.59,
+   "synth_p95": 611.0,
+   "p": 0.015
+  },
+  "test_vs_control": {
+   "real": 615,
+   "control_mean": 616.05,
+   "p": 0.7381
+  },
+  "borrowed_vs_phonotactic": {
+   "real": 71,
+   "synth_mean": 68.49,
+   "synth_p95": 71.0,
+   "p": 0.2038
+  },
+  "control_vs_phonotactic": {
+   "real": 442,
+   "synth_mean": 424.64,
+   "synth_p95": 439.0,
+   "p": 0.035
+  },
+  "matched": {
+   "Αἰθίοψ": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "Αἴγειρα": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "Αἴτνη": [
+    "A-DI-NE",
+    "A-TA-NA",
+    "DE-NU",
+    "DI-NA",
+    "DI-NA-U",
+    "TA-NE"
+   ],
+   "Γέλας": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "Γίγας": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "Δανάη": [
+    "A-DI-NE",
+    "A-TA-NA",
+    "DE-NU",
+    "DI-NA",
+    "DI-NA-U",
+    "TA-NE"
+   ],
+   "Δαναός": [
+    "A-DI-NE",
+    "A-TA-NA",
+    "DE-NU",
+    "DI-NA",
+    "DI-NA-U",
+    "TA-NE"
+   ],
+   "Δῆλος": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "Κήϋξ": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "Κύνθος": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "Λάδη": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "Λάκων": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "Λάμια": [
+    "RA-ME",
+    "RU-MA",
+    "RU-MI"
+   ],
+   "Λήδα": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "Λητώ": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "Λυδός": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "Μορμώ": [
+    "MA-I-MI"
+   ],
+   "Μοῦσα": [
+    "MA-SI",
+    "MA-ZA",
+    "MA-ZU",
+    "ME-ZA"
+   ],
+   "Μυσός": [
+    "MA-SI",
+    "MA-ZA",
+    "MA-ZU",
+    "ME-ZA"
+   ],
+   "Μῆλος": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "Νέητον": [
+    "I-NA-I-DA",
+    "NA-TI",
+    "NE-TI",
+    "NI-TA",
+    "NU-TE",
+    "NU-TI"
+   ],
+   "Νηρεύς": [
+    "NI-RA",
+    "NU-RO"
+   ],
+   "Πάρος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "Πίνδος": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "Περσεύς": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "Σαπφώ": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "Σείριος": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "Σειρήν": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "Σφίγξ": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "Σόλων": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "Τάρας": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "Τίρυνς": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "Φαιστός": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "Φᾶσις": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "αἰγυπιός": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "αἰσάλων": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "αἴγειρος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "αἴγιθος": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "αἴγλη": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "αἴθουσα": [
+    "A-DU-ZA",
+    "DE-SU",
+    "DI-SI",
+    "TE-ZU",
+    "TI-SA",
+    "TO-SA"
+   ],
+   "αἴλουρος": [
+    "A-RU-RA",
+    "RA-RI",
+    "RE-RO"
+   ],
+   "αἴσακος": [
+    "SI-KA",
+    "SU-KI"
+   ],
+   "αἴσυλος": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "αἶκλον": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "αὖλαξ": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "βάλλις": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "βήξ": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "βήσσω": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "βίλλος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "βίρρη": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "βαίτη": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "βασκᾶς": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "βατίς": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "βαυκός": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "βαῦνος": [
+    "PI-NU"
+   ],
+   "βουνός": [
+    "PI-NU"
+   ],
+   "βοῦττις": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "βυθός": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "βύρσα": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "βῆσσα": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "βῶλος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "γάδος": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "γάθια": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "γέλγις": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "γήθυον": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "γίννος": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "γαυσός": [
+    "KA-SA",
+    "KA-SI",
+    "QA-SA"
+   ],
+   "γελσόν": [
+    "KA-SA",
+    "KA-SI",
+    "QA-SA"
+   ],
+   "γεῖσον": [
+    "KA-SA",
+    "KA-SI",
+    "QA-SA"
+   ],
+   "γιγγίς": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "γονής": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "γουνός": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "γύψ": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "δάμαρ": [
+    "DA-ME",
+    "DE-MI",
+    "I-DA-MI",
+    "TA-MI",
+    "TI-MA",
+    "TO-ME"
+   ],
+   "δάρπη": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "δέλλις": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "δέπας": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "δέρη": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "δέφω": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "δίνη": [
+    "A-DI-NE",
+    "A-TA-NA",
+    "DE-NU",
+    "DI-NA",
+    "DI-NA-U",
+    "TA-NE"
+   ],
+   "δίσκος": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "δειράς": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "δικεῖν": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "διρκαία": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "διώκω": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "δοθιήν": [
+    "A-TA-DE",
+    "DA-DA",
+    "DA-TU",
+    "DE-DI",
+    "DI-DE",
+    "DI-DI"
+   ],
+   "δοῦπος": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "δόλος": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "εἰρήνη": [
+    "RO-NI",
+    "RU-NA",
+    "RU-NI"
+   ],
+   "εἱαμενή": [
+    "MI-NA",
+    "MI-NE"
+   ],
+   "εὔληρα": [
+    "A-RU-RA",
+    "RA-RI",
+    "RE-RO"
+   ],
+   "ζόφος": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "ζῦθος": [
+    "SA-DI",
+    "SA-TA",
+    "SI-DU",
+    "SI-TE",
+    "SI-TU",
+    "SU-DU"
+   ],
+   "θάλπω": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "θάμβος": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "θάμνος": [
+    "A-DI-NE",
+    "A-TA-NA",
+    "DE-NU",
+    "DI-NA",
+    "DI-NA-U",
+    "TA-NE"
+   ],
+   "θέμις": [
+    "DA-ME",
+    "DE-MI",
+    "I-DA-MI",
+    "TA-MI",
+    "TI-MA",
+    "TO-ME"
+   ],
+   "θίασος": [
+    "A-DU-ZA",
+    "DE-SU",
+    "DI-SI",
+    "TE-ZU",
+    "TI-SA",
+    "TO-SA"
+   ],
+   "θαῦμα": [
+    "DA-ME",
+    "DE-MI",
+    "I-DA-MI",
+    "TA-MI",
+    "TI-MA",
+    "TO-ME"
+   ],
+   "θεάομαι": [
+    "DA-ME",
+    "DE-MI",
+    "I-DA-MI",
+    "TA-MI",
+    "TI-MA",
+    "TO-ME"
+   ],
+   "θοίνη": [
+    "A-DI-NE",
+    "A-TA-NA",
+    "DE-NU",
+    "DI-NA",
+    "DI-NA-U",
+    "TA-NE"
+   ],
+   "θρύον": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "θρῖον": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "θόλος": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "θύαρος": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "θύμον": [
+    "DA-ME",
+    "DE-MI",
+    "I-DA-MI",
+    "TA-MI",
+    "TI-MA",
+    "TO-ME"
+   ],
+   "θώψ": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "θᾶκος": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "κάλπις": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κάλχη": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κάμπη": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κάμπος": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κάννα": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "κάρυον": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κάρφω": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κάστον": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κέλωρ": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κέμμορ": [
+    "KO-MU"
+   ],
+   "κέπφος": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κέρθιος": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κέρκα": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κέρκος": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κέρνος": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "κήλων": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κήξ": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κίσθος": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "καιάδας": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "καιέτα": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "καιετός": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κακός": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κανθίαι": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κανθός": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κανών": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "καρίς": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "καρπαία": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "καρώ": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κασσύω": [
+    "KA-SA",
+    "KA-SI",
+    "QA-SA"
+   ],
+   "καττύς": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κειρία": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κελεός": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κελοῖα": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κερκίς": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κηθίς": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κηκίς": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κημός": [
+    "KO-MU"
+   ],
+   "κηφήν": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κιρσός": [
+    "KA-SA",
+    "KA-SI",
+    "QA-SA"
+   ],
+   "κισσός": [
+    "KA-SA",
+    "KA-SI",
+    "QA-SA"
+   ],
+   "κλάω": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κλαίω": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κλοιός": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κολοιός": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κολούω": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κολῳός": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κομμόω": [
+    "KO-MU"
+   ],
+   "κοττίς": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κυκάω": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κυλλός": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κυφός": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κωβιός": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κωκύω": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κωλύω": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κωφός": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κόγχη": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κόγχος": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κόκκος": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κόλος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κόμβος": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κόμη": [
+    "KO-MU"
+   ],
+   "κόνδυ": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κόρις": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κόρυς": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κόϊξ": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κύαθος": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κύαμος": [
+    "KO-MU"
+   ],
+   "κύβη": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κύδαρ": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κύμβη": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κύρβεις": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κύσθος": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κώδεια": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κώδων": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κώθων": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κώμυς": [
+    "KO-MU"
+   ],
+   "κώνειον": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "κᾶλον": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κῆβος": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "κῆτος": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "κῖκυς": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "κῶλον": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "κῶμος": [
+    "KO-MU"
+   ],
+   "κῶνος": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "λάγιον": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "λάμος": [
+    "RA-ME",
+    "RU-MA",
+    "RU-MI"
+   ],
+   "λάμπη": [
+    "A-RI-PA"
+   ],
+   "λάσθη": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "λάττα": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "λέκος": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "λέμνα": [
+    "RO-NI",
+    "RU-NA",
+    "RU-NI"
+   ],
+   "λέμφος": [
+    "A-RI-PA"
+   ],
+   "λέπας": [
+    "A-RI-PA"
+   ],
+   "λέπω": [
+    "A-RI-PA"
+   ],
+   "λήμη": [
+    "RA-ME",
+    "RU-MA",
+    "RU-MI"
+   ],
+   "λαγαίω": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "λαιμός": [
+    "RA-ME",
+    "RU-MA",
+    "RU-MI"
+   ],
+   "λαισήϊον": [
+    "A-RI-SU",
+    "RE-SA",
+    "RE-SU",
+    "RE-ZA",
+    "RU-SA"
+   ],
+   "λαύρα": [
+    "A-RU-RA",
+    "RA-RI",
+    "RE-RO"
+   ],
+   "λαῖφα": [
+    "A-RI-PA"
+   ],
+   "λείτωρ": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "ληκάω": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ληνός": [
+    "RO-NI",
+    "RU-NA",
+    "RU-NI"
+   ],
+   "λούπης": [
+    "A-RI-PA"
+   ],
+   "λύρα": [
+    "A-RU-RA",
+    "RA-RI",
+    "RE-RO"
+   ],
+   "λῆδος": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "μάκαρ": [
+    "MI-KA"
+   ],
+   "μάλθα": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "μάλκη": [
+    "MI-KA"
+   ],
+   "μάργος": [
+    "MI-KA"
+   ],
+   "μάρτυς": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "μάτη": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "μέρμις": [
+    "MA-I-MI"
+   ],
+   "μέρμνος": [
+    "MI-NA",
+    "MI-NE"
+   ],
+   "μήδεα": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "μίλτος": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "μίνθη": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "μίνθος": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "μίσχος": [
+    "MI-KA"
+   ],
+   "ματτύη": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "μελία": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "μιαίνω": [
+    "MI-NA",
+    "MI-NE"
+   ],
+   "μούσμων": [
+    "MA-I-MI"
+   ],
+   "μυελός": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "μυχός": [
+    "MI-KA"
+   ],
+   "μόθος": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "μόργος": [
+    "MI-KA"
+   ],
+   "μύκης": [
+    "MI-KA"
+   ],
+   "μύρσος": [
+    "MA-SI",
+    "MA-ZA",
+    "MA-ZU",
+    "ME-ZA"
+   ],
+   "μύρτος": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "μύσκος": [
+    "MI-KA"
+   ],
+   "μύτις": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "μῆλον": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "μῆνις": [
+    "MI-NA",
+    "MI-NE"
+   ],
+   "μῖμος": [
+    "MA-I-MI"
+   ],
+   "μῖσος": [
+    "MA-SI",
+    "MA-ZA",
+    "MA-ZU",
+    "ME-ZA"
+   ],
+   "μῦθος": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "μῶλυ": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "μῶλυς": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "νάκη": [
+    "NA-KI",
+    "NE-KI",
+    "U-NA-KA"
+   ],
+   "νάπη": [
+    "NI-PI"
+   ],
+   "νάρκη": [
+    "NA-KI",
+    "NE-KI",
+    "U-NA-KA"
+   ],
+   "νάσσω": [
+    "E-NA-SI",
+    "NA-SI",
+    "NU-SE"
+   ],
+   "νίκη": [
+    "NA-KI",
+    "NE-KI",
+    "U-NA-KA"
+   ],
+   "νεῖκος": [
+    "NA-KI",
+    "NE-KI",
+    "U-NA-KA"
+   ],
+   "νοῦθος": [
+    "I-NA-I-DA",
+    "NA-TI",
+    "NE-TI",
+    "NI-TA",
+    "NU-TE",
+    "NU-TI"
+   ],
+   "νυθός": [
+    "I-NA-I-DA",
+    "NA-TI",
+    "NE-TI",
+    "NI-TA",
+    "NU-TE",
+    "NU-TI"
+   ],
+   "νότος": [
+    "I-NA-I-DA",
+    "NA-TI",
+    "NE-TI",
+    "NI-TA",
+    "NU-TE",
+    "NU-TI"
+   ],
+   "νύμφη": [
+    "NI-PI"
+   ],
+   "νύσσα": [
+    "E-NA-SI",
+    "NA-SI",
+    "NU-SE"
+   ],
+   "νῆσος": [
+    "E-NA-SI",
+    "NA-SI",
+    "NU-SE"
+   ],
+   "νῶκαρ": [
+    "NA-KI",
+    "NE-KI",
+    "U-NA-KA"
+   ],
+   "οἰσύπη": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "οὐρανός": [
+    "RO-NI",
+    "RU-NA",
+    "RU-NI"
+   ],
+   "οὐραχός": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "οὖραξ": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "πέλλα": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "πήρα": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "πίθος": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "πίνη": [
+    "PI-NU"
+   ],
+   "πίτυς": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "πανός": [
+    "PI-NU"
+   ],
+   "πείρινς": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "πεσσός": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "πεῖνα": [
+    "PI-NU"
+   ],
+   "πηγή": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "πηλός": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "πιδάω": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "πυλεών": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "πυλών": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "πόσθη": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "πύανος": [
+    "PI-NU"
+   ],
+   "πύελος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "πύλη": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "πύργος": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "πύρνος": [
+    "PI-NU"
+   ],
+   "πώγων": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "πῖσος": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "πῶρος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "σάλπη": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "σέρφος": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "σίαλος": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "σίδη": [
+    "SA-DI",
+    "SA-TA",
+    "SI-DU",
+    "SI-TE",
+    "SI-TU",
+    "SU-DU"
+   ],
+   "σίκυος": [
+    "SI-KA",
+    "SU-KI"
+   ],
+   "σίλβη": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "σίλφη": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "σίραιον": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "σίσυς": [
+    "SE-SI",
+    "SI-I-SI",
+    "ZU-SU"
+   ],
+   "σαργός": [
+    "SI-KA",
+    "SU-KI"
+   ],
+   "σαυκός": [
+    "SI-KA",
+    "SU-KI"
+   ],
+   "σαφής": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "σαύρα": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "σαῦλος": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "σαῦρος": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "σελίαρ": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "σελίς": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "σεῖφα": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "σηκός": [
+    "SI-KA",
+    "SU-KI"
+   ],
+   "σηπία": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "σιαγών": [
+    "SI-KA",
+    "SU-KI"
+   ],
+   "σικχός": [
+    "SI-KA",
+    "SU-KI"
+   ],
+   "σικύα": [
+    "SI-KA",
+    "SU-KI"
+   ],
+   "σιμός": [
+    "SA-MA",
+    "SI-MA"
+   ],
+   "σιρός": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "σιωπή": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "σκίγγος": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "σκίλλα": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "σκίναρ": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "σκίουρος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "σκαλίας": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "σκαμβός": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "σκιμβός": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "σκοίκιον": [
+    "KA-I-KA",
+    "KA-KI",
+    "KA-KU",
+    "KA-QA",
+    "KU-KA",
+    "QA-KI"
+   ],
+   "σκορπίος": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "σκύμνος": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "σκύτη": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "σκύφος": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "σκώψ": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "σκῖρος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "σκῦρος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "σμίλη": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "σμίνθος": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "σμαρίς": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "σμινύη": [
+    "MI-NA",
+    "MI-NE"
+   ],
+   "σμῆνος": [
+    "MI-NA",
+    "MI-NE"
+   ],
+   "σμῦρος": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "σοφός": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "σπάνις": [
+    "PI-NU"
+   ],
+   "σπάρος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "σπήλαιον": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "σπίλος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "σπινθήρ": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "σποδός": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "σπολάς": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "σπολεύς": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "σπυρίς": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "σπόγγος": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "στάχυς": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "στίλβω": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "στενός": [
+    "A-DI-NE",
+    "A-TA-NA",
+    "DE-NU",
+    "DI-NA",
+    "DI-NA-U",
+    "TA-NE"
+   ],
+   "στυππεῖον": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "στύπος": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "σφάζω": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "σφάκος": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "σφέλας": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "σφήξ": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "σφίγγω": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "σφυρόν": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "σχαλίς": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "σχελίς": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "σχοῖνος": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "σχῖνος": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "σωλήν": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "σόγχος": [
+    "SI-KA",
+    "SU-KI"
+   ],
+   "σύβας": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "σύλη": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "σῦκον": [
+    "SI-KA",
+    "SU-KI"
+   ],
+   "σῦφαρ": [
+    "SA-PO",
+    "SA-PU",
+    "SI-PU",
+    "SU-PA"
+   ],
+   "σῶρυ": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "τάπης": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "τάρπη": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "τένδω": [
+    "A-TA-DE",
+    "DA-DA",
+    "DA-TU",
+    "DE-DI",
+    "DI-DE",
+    "DI-DI"
+   ],
+   "τένθης": [
+    "A-TA-DE",
+    "DA-DA",
+    "DA-TU",
+    "DE-DI",
+    "DI-DE",
+    "DI-DI"
+   ],
+   "τήθυον": [
+    "A-TA-DE",
+    "DA-DA",
+    "DA-TU",
+    "DE-DI",
+    "DI-DE",
+    "DI-DI"
+   ],
+   "τίφη": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "τίφυον": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "ταρχύω": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "τευθίς": [
+    "A-TA-DE",
+    "DA-DA",
+    "DA-TU",
+    "DE-DI",
+    "DI-DE",
+    "DI-DI"
+   ],
+   "τηλία": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "τιβήν": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "τινθός": [
+    "A-TA-DE",
+    "DA-DA",
+    "DA-TU",
+    "DE-DI",
+    "DI-DE",
+    "DI-DI"
+   ],
+   "τοπεῖον": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "τόπος": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "τύκος": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "τύλη": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "τύρβη": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "φάλκης": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "φάλος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φάσκον": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "φάσσα": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "φήνη": [
+    "PI-NU"
+   ],
+   "φακός": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "φαλός": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φαρκίς": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "φαῦλος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φελλεύς": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φιάλη": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φιαρός": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φλέω": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φλέως": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φλιά": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φλοιός": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φοιτάω": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "φολίς": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φολκός": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "φορκόν": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "φωλεός": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φύρω": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φώκη": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "φᾶρος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φῆλος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "φῦσα": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "χάβος": [
+    "I-KU-PI",
+    "KA-PA",
+    "KU-PA",
+    "KU-PI",
+    "QA-PU",
+    "QE-PU"
+   ],
+   "χάννη": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "χέννιον": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "χαλάω": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "χερμάς": [
+    "KO-MU"
+   ],
+   "χηλή": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "χολάς": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "χοῖρος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "χώρα": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ψάω": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "ψήν": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "ψιάς": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "ψόα": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "ἀγαθίς": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "ἀγαθός": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "ἀγνύς": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "ἀδίκη": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "ἀζηρίς": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "ἀκαρί": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἀκιρίς": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἀκρίς": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἀκτή": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "ἀλάβη": [
+    "A-RI-PA"
+   ],
+   "ἀλάβης": [
+    "A-RI-PA"
+   ],
+   "ἀλίβας": [
+    "A-RI-PA"
+   ],
+   "ἀλισγέω": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ἀλλοπίας": [
+    "A-RI-PA"
+   ],
+   "ἀμαλός": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "ἀμαυρός": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "ἀμοργίς": [
+    "MI-KA"
+   ],
+   "ἀμύσσω": [
+    "MA-SI",
+    "MA-ZA",
+    "MA-ZU",
+    "ME-ZA"
+   ],
+   "ἀπάτη": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "ἀράζω": [
+    "A-RI-SU",
+    "RE-SA",
+    "RE-SU",
+    "RE-ZA",
+    "RU-SA"
+   ],
+   "ἀρβύλη": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ἀρκάνη": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "ἀσελγής": [
+    "SI-KA",
+    "SU-KI"
+   ],
+   "ἀσκάντης": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "ἀσκέρα": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἀσκαρίς": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἀσταφίς": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "ἀταλός": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "ἀτμήν": [
+    "DA-ME",
+    "DE-MI",
+    "I-DA-MI",
+    "TA-MI",
+    "TI-MA",
+    "TO-ME"
+   ],
+   "ἀτταγᾶς": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "ἀφάρκη": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "ἀφαυρός": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ἀχερωΐς": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἀχράς": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἄβδης": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "ἄγγουρον": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἄγκυρα": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἄγλις": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἄγνος": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "ἄγχουσα": [
+    "KA-SA",
+    "KA-SI",
+    "QA-SA"
+   ],
+   "ἄκαινα": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "ἄκανθα": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "ἄκαστος": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "ἄκινος": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "ἄκολος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἄκορνα": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "ἄκυλος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἄλαρα": [
+    "A-RU-RA",
+    "RA-RI",
+    "RE-RO"
+   ],
+   "ἄμαλλα": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "ἄμπελος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ἄμπυξ": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "ἄναξ": [
+    "NA-KI",
+    "NE-KI",
+    "U-NA-KA"
+   ],
+   "ἄναυρος": [
+    "NI-RA",
+    "NU-RO"
+   ],
+   "ἄνδηρον": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "ἄνηθον": [
+    "I-NA-I-DA",
+    "NA-TI",
+    "NE-TI",
+    "NI-TA",
+    "NU-TE",
+    "NU-TI"
+   ],
+   "ἄννησον": [
+    "E-NA-SI",
+    "NA-SI",
+    "NU-SE"
+   ],
+   "ἄντρον": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "ἄξος": [
+    "KA-SA",
+    "KA-SI",
+    "QA-SA"
+   ],
+   "ἄραβος": [
+    "A-RI-PA"
+   ],
+   "ἄρακις": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ἄρακος": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ἄρβηλος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ἄργελλα": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἄργιλλος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἄρκευθος": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "ἄρκηλος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἄρπιξ": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "ἄρταμος": [
+    "DA-ME",
+    "DE-MI",
+    "I-DA-MI",
+    "TA-MI",
+    "TI-MA",
+    "TO-ME"
+   ],
+   "ἄρυσος": [
+    "A-RI-SU",
+    "RE-SA",
+    "RE-SU",
+    "RE-ZA",
+    "RU-SA"
+   ],
+   "ἄρχανος": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "ἄσαρον": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "ἄσβολος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ἄσιλλα": [
+    "A-ZU-RA",
+    "SA-RA",
+    "SA-RI",
+    "SA-RO",
+    "SA-RU",
+    "SI-RA"
+   ],
+   "ἄσκαρος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἄσκυρον": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἄσπαλος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ἄσταχυς": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "ἄσφαλτος": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "ἄφθα": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "ἄφνω": [
+    "PI-NU"
+   ],
+   "ἄχηρον": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἄχνη": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "ἄχυρον": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἅμιλλα": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "Ἀθήνη": [
+    "A-DI-NE",
+    "A-TA-NA",
+    "DE-NU",
+    "DI-NA",
+    "DI-NA-U",
+    "TA-NE"
+   ],
+   "Ἀμάλθεια": [
+    "A-MI-DA-O",
+    "A-MI-DA-U",
+    "A-MI-TA",
+    "MA-DI",
+    "MI-DA",
+    "MI-TA"
+   ],
+   "Ἀπόλλων": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "Ἀττικός": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "Ἀχέρων": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "Ἀχαρναί": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "Ἀχελῷος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "Ἄρτεμις": [
+    "DA-ME",
+    "DE-MI",
+    "I-DA-MI",
+    "TA-MI",
+    "TI-MA",
+    "TO-ME"
+   ],
+   "Ἄτλας": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "ἐλάδιον": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "ἐλίμαρ": [
+    "RA-ME",
+    "RU-MA",
+    "RU-MI"
+   ],
+   "ἐρινεός": [
+    "RO-NI",
+    "RU-NA",
+    "RU-NI"
+   ],
+   "ἐρῳδιός": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "ἐσχάρα": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ἐφιάλτης": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "ἑλένη": [
+    "RO-NI",
+    "RU-NA",
+    "RU-NI"
+   ],
+   "ἑψία": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "ἔθρις": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "ἔλανος": [
+    "RO-NI",
+    "RU-NA",
+    "RU-NI"
+   ],
+   "ἔλεγος": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ἔλλοψ": [
+    "A-RI-PA"
+   ],
+   "ἔλυμος": [
+    "RA-ME",
+    "RU-MA",
+    "RU-MI"
+   ],
+   "ἔραμαι": [
+    "RA-ME",
+    "RU-MA",
+    "RU-MI"
+   ],
+   "ἔρανος": [
+    "RO-NI",
+    "RU-NA",
+    "RU-NI"
+   ],
+   "ἔριθος": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "ἕλιξ": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ἕψω": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "Ἐρινύς": [
+    "RO-NI",
+    "RU-NA",
+    "RU-NI"
+   ],
+   "Ἔμπουσα": [
+    "PA-SE",
+    "PA-ZA",
+    "PI-SA",
+    "PO-SA"
+   ],
+   "ἠλύγη": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ἠπίαλος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ἠπίολος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ἤλιθα": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "ἤρυγγος": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "Ἠλύσιον": [
+    "A-RI-SU",
+    "RE-SA",
+    "RE-SU",
+    "RE-ZA",
+    "RU-SA"
+   ],
+   "Ἠλύσιος": [
+    "A-RI-SU",
+    "RE-SA",
+    "RE-SU",
+    "RE-ZA",
+    "RU-SA"
+   ],
+   "Ἥφαιστος": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "ἰάλεμος": [
+    "RA-ME",
+    "RU-MA",
+    "RU-MI"
+   ],
+   "ἰβίσκος": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "ἰξύς": [
+    "KA-SA",
+    "KA-SI",
+    "QA-SA"
+   ],
+   "ἰσθμός": [
+    "DA-ME",
+    "DE-MI",
+    "I-DA-MI",
+    "TA-MI",
+    "TI-MA",
+    "TO-ME"
+   ],
+   "ἴβδης": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "ἴγδις": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "ἴθυμβος": [
+    "TA-PA",
+    "TA-PI",
+    "TU-PA"
+   ],
+   "ἴκνυς": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "ἴκταρ": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "ἴμβηρις": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ἴνδουρος": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "ἶδυξ": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "ἶλιγξ": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "Ἰαπετός": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "Ἰλισός": [
+    "A-RI-SU",
+    "RE-SA",
+    "RE-SU",
+    "RE-ZA",
+    "RU-SA"
+   ],
+   "ὀβελός": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ὀξύα": [
+    "KA-SA",
+    "KA-SI",
+    "QA-SA"
+   ],
+   "ὀπτάω": [
+    "PA-DE",
+    "PA-I-TO",
+    "PA-TA",
+    "PU-DE"
+   ],
+   "ὀρόντιον": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "ὀστρύα": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "ὄβρια": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ὄγχνη": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "ὄλιγγος": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ὄλισβος": [
+    "A-RI-PA"
+   ],
+   "ὄλυνθος": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "ὄλυρα": [
+    "A-RU-RA",
+    "RA-RI",
+    "RE-RO"
+   ],
+   "ὄμβρος": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ὄμπνη": [
+    "PI-NU"
+   ],
+   "ὄμφαξ": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "ὄνωνις": [
+    "U-NA-NA"
+   ],
+   "ὄρπηξ": [
+    "A-PA-KI",
+    "PA-I-KI",
+    "PU-KO"
+   ],
+   "ὄρτυξ": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "ὄστρεον": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "ὄτλος": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "ὄχθη": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "ὅμιλος": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "ὅρμινον": [
+    "MI-NA",
+    "MI-NE"
+   ],
+   "Ὀδυσσεύς": [
+    "A-DU-ZA",
+    "DE-SU",
+    "DI-SI",
+    "TE-ZU",
+    "TI-SA",
+    "TO-SA"
+   ],
+   "Ὄθρυς": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "Ὄλυμπος": [
+    "A-RI-PA"
+   ],
+   "ὑάκινθος": [
+    "A-KA-TA",
+    "I-KU-TA",
+    "KA-DI",
+    "KA-TI",
+    "KI-DA",
+    "KI-TA"
+   ],
+   "ὑπήνη": [
+    "PI-NU"
+   ],
+   "ὑριχός": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ὕβρις": [
+    "PA-RA",
+    "PA-RE",
+    "PU-RA"
+   ],
+   "ὕδνον": [
+    "A-DI-NE",
+    "A-TA-NA",
+    "DE-NU",
+    "DI-NA",
+    "DI-NA-U",
+    "TA-NE"
+   ],
+   "ὕραξ": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ὕσκλος": [
+    "A-KA-RU",
+    "A-KI-RO",
+    "E-KU-RU",
+    "I-KI-RA",
+    "KA-I-RO",
+    "KA-RU"
+   ],
+   "ὕσταξ": [
+    "DA-KA",
+    "DA-KI",
+    "DA-KU",
+    "DI-KI",
+    "DU-KA",
+    "TA-KE"
+   ],
+   "ὠλίγγη": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ὠτειλή": [
+    "A-DA-RA",
+    "A-DA-RO",
+    "A-DU-RE",
+    "A-TA-RE",
+    "A-TI-RU",
+    "DA-RA"
+   ],
+   "ὤκιμον": [
+    "KO-MU"
+   ],
+   "ὤκινον": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "ὤμιλλα": [
+    "MA-RE",
+    "MA-RI",
+    "MA-RU",
+    "MA-RU-A",
+    "MI-RE",
+    "MU-RU"
+   ],
+   "ὤρυγγες": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "Ὠκεανός": [
+    "A-KO-A-NE",
+    "KA-NA",
+    "KA-NE",
+    "KI-NU",
+    "KU-NI",
+    "QA-NE"
+   ],
+   "ῥάκος": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ῥάμνος": [
+    "RO-NI",
+    "RU-NA",
+    "RU-NI"
+   ],
+   "ῥάμφος": [
+    "A-RI-PA"
+   ],
+   "ῥάχις": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ῥέγκω": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ῥέμβω": [
+    "A-RI-PA"
+   ],
+   "ῥίσκος": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ῥαιβός": [
+    "A-RI-PA"
+   ],
+   "ῥαχός": [
+    "RE-I-KE",
+    "RO-KE",
+    "RO-QA",
+    "RU-I-KO"
+   ],
+   "ῥοῖζος": [
+    "A-RI-SU",
+    "RE-SA",
+    "RE-SU",
+    "RE-ZA",
+    "RU-SA"
+   ],
+   "ῥυτή": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "ῥόδον": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "ῥόθος": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "ῥώθων": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ],
+   "ῥώψ": [
+    "A-RI-PA"
+   ],
+   "Ῥόδος": [
+    "A-RA-TU",
+    "A-RA-U-DA",
+    "A-RE-DA-I",
+    "A-RO-TE",
+    "RA-TE",
+    "RE-TI"
+   ]
+  }
+ },
+ "known_answer": {
+  "draws": 100,
+  "share_control_beats_null_p05": 0.01,
+  "share_test_beats_null_p05": 0.07,
+  "control_real_mean": 130.9,
+  "control_synth_mean": 126.35,
+  "test_real_mean": 433.36,
+  "test_synth_mean": 414.26,
+  "verdict": "UNDERPOWERED"
+ },
+ "verdict": "NO SIGNAL (UNINFORMATIVE: KNOWN ANSWER UNDERPOWERED)",
+ "predictions": {
+  "P1": false,
+  "P2": true
+ }
+}

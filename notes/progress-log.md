@@ -1358,3 +1358,4 @@
 - 19 Dec: HT 88 recount after referee round 7: 148 of 1,377 numbers move; round trip exact. Checker 97/97.
 - 19 Dec: round-7 follow-up: product vs strongest clue stated per z331 key (both comparisons registered). Check 97/97.
 - 19 Dec: Table 5 verdicts set to the outcomes their keys name (7 rows, statistics paragraph); 22 pass, 30 fail, 23 other. Check 97/97.
+- 19 Dec: outside-sources research report; Z383 (Pre-Greek skeletons vs Linear A) NO SIGNAL, uninformative (known answer underpowered); Z384 (exact syllables) registered and running.
