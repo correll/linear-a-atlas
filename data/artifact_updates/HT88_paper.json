@@ -924,7 +924,7 @@
  "round_trip_exact": true,
  "paper": {
   "errors": [],
-  "numbers_in_paper": 1374,
+  "numbers_in_paper": 1377,
   "names": [
    "adAny",
    "adAnyHi",
@@ -1081,6 +1081,7 @@
    "cmMixXHi",
    "cmMixXLo",
    "cmName",
+   "cmNameWords",
    "cmPair",
    "cmStated",
    "cmUseLa",
@@ -1177,6 +1178,7 @@
    "gatesN",
    "gatesOther",
    "gatesPass",
+   "goodsFixedOnly",
    "gtAgain",
    "gtAgainStated",
    "gtAgainStatedX",
@@ -1422,6 +1424,7 @@
    "lexFallTo",
    "lexKeep",
    "lexLost",
+   "lexMeasOnly",
    "lexToName",
    "lgHiKn",
    "lgHiPy",
@@ -3101,6 +3104,12 @@
     "source": "clue_mix"
    },
    {
+    "name": "cmNameWords",
+    "printed": "10",
+    "now": "8",
+    "source": "clue_mix"
+   },
+   {
     "name": "cmStated",
     "printed": "0.89",
     "now": "0.90",
@@ -3177,6 +3186,12 @@
     "printed": "four",
     "now": "three",
     "source": "z366_ledger"
+   },
+   {
+    "name": "lexMeasOnly",
+    "printed": "5",
+    "now": "4",
+    "source": "evidence"
    }
   ],
   "claims_to_rewrite": [],
@@ -3196,7 +3211,7 @@
  },
  "paper_after_round_trip": {
   "errors": [],
-  "numbers_in_paper": 1374,
+  "numbers_in_paper": 1377,
   "names": [
    "adAny",
    "adAnyHi",
@@ -3353,6 +3368,7 @@
    "cmMixXHi",
    "cmMixXLo",
    "cmName",
+   "cmNameWords",
    "cmPair",
    "cmStated",
    "cmUseLa",
@@ -3449,6 +3465,7 @@
    "gatesN",
    "gatesOther",
    "gatesPass",
+   "goodsFixedOnly",
    "gtAgain",
    "gtAgainStated",
    "gtAgainStatedX",
@@ -3694,6 +3711,7 @@
    "lexFallTo",
    "lexKeep",
    "lexLost",
+   "lexMeasOnly",
    "lexToName",
    "lgHiKn",
    "lgHiPy",
@@ -4589,6 +4607,6 @@
    "the worked examples of Section 5"
   ]
  },
- "seconds": 2402.2,
- "made": "2026-12-19T20:07Z"
+ "seconds": 2215.0,
+ "made": "2026-12-19T21:03Z"
 }
