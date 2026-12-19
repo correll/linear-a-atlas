@@ -1,0 +1,13 @@
+{
+ "test": "Z384",
+ "registered": "2026-12-19, after Z383 (whose known answer was UNDERPOWERED: consonant skeletons match too loosely); before the run; script analysis/co/z384.py committed with this key",
+ "question": "As Z383, with whole syllables: do Greek words of Pre-Greek origin, spelled as Linear B would spell them, occur letter for letter among Linear A words more often than chance and than inherited Greek words?",
+ "lists": "as Z383 (data/raw/wiktionary/pregreek_search.json, pregreek_borrowed.json, inherited_pie.json)",
+ "spelling": "Greek headword spelled in Linear B syllables: diacritics removed; ei -> e, ou -> o; gamma before a velar is n; xi = k s, psi = p s, zeta = z; theta = t, phi = p, chi = k, beta = p, gamma = k, lambda = r (Linear B writes no voicing for labials and velars and no l); delta = d; h dropped; geminates single; word-final consonants dropped; s, l, r, m, n before another consonant dropped; a stop before a consonant takes the vowel of the next syllable (dummy vowel); a vowel after a vowel is written as its own sign (pa-i-to). Linear A words: their transliterated signs.",
+ "statistic": "Number of list words whose syllable string equals some Linear A word type exactly. Primary: three or more signs. Secondary: two signs; the 168-word subcategory.",
+ "nulls": "As Z383: 1,000 Markov synthetic corpora with the corpus's own sign patterns; length-matched (in signs) control list, 10,000 draws.",
+ "known_answer": "As Z383, with whole syllables: Knossos cut to Linear A's number of word types, 100 draws x 100 synthetic corpora; PASSES if the inherited-Greek list beats the phonotactic null at p < 0.05 in at least 80% of draws (primary). Else UNDERPOWERED and a Linear A null result is uninformative.",
+ "rule": "Linear A: SIGNAL if the test list beats the phonotactic null at p < 0.01 AND the length-matched control at p < 0.05 (primary). ABOVE CHANCE ONLY if the first holds alone. Else NO SIGNAL. Matched words listed; no meaning is assigned to any Linear A word from this test.",
+ "predictions": {"P1": "Known answer PASSES (exact syllables are strict enough to show Greek in Linear B).", "P2": "Linear A: NO SIGNAL."},
+ "consequence": "None for the ledger or the paper; recorded in CLAUDE.md and the progress log."
+}
