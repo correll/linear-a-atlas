@@ -1351,3 +1351,4 @@
 - 16 Dec: referee read after Z382: wording of 3.7 and the discussion; 60 of the 65 words of the shorter list hold in every form of the ledger.
 - 16 Dec: all reruns of stored reports compared; formula-order counts corrected (12 texts, three added); hands question needs 1.5 to 1.7 times the 70 drawn tablets with a hand.
 - 19 Dec: referee read of the whole built paper (wording: abstract nouns acting, ~25 sentences); Section 3.6 explains 129 vs 128; HT 88 recount rerun (pe48). Checker 96/96.
+- 19 Dec: HT 88 recount taken in (144 of 1,367 paper numbers move; round trip exact); abstract, Appendix B and table wording. Checker 96/96.
