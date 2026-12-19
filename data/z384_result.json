@@ -1,0 +1,130 @@
+{
+ "test": "Z384",
+ "n_LA_types": 707,
+ "n_KN_types": 1380,
+ "list_sizes": {
+  "test": 1592,
+  "borrowed": 168,
+  "control": 988
+ },
+ "primary (3+ signs)": {
+  "sizes": {
+   "test": 1114,
+   "borrowed": 105,
+   "control": 490
+  },
+  "test_vs_phonotactic": {
+   "real": 7,
+   "synth_mean": 3.19,
+   "synth_p95": 7.0,
+   "p": 0.0659
+  },
+  "test_vs_control": {
+   "real": 7,
+   "control_mean": 2.05,
+   "p": 0.0052
+  },
+  "borrowed_vs_phonotactic": {
+   "real": 1,
+   "synth_mean": 0.31,
+   "synth_p95": 1.0,
+   "p": 0.2747
+  },
+  "control_vs_phonotactic": {
+   "real": 1,
+   "synth_mean": 0.98,
+   "synth_p95": 3.0,
+   "p": 0.5974
+  },
+  "matched": {
+   "Φαιστός": "PA-I-TO",
+   "κίδαλον": "KI-DA-RO",
+   "πατάνη": "PA-TA-NE",
+   "ἀγχίλωψ": "A-KI-RO",
+   "ἀλίβας": "A-RI-PA",
+   "ἄκανθα": "A-KA-TA",
+   "ἄργιλλος": "A-KI-RO"
+  }
+ },
+ "secondary (2 signs)": {
+  "sizes": {
+   "test": 458,
+   "borrowed": 61,
+   "control": 432
+  },
+  "test_vs_phonotactic": {
+   "real": 34,
+   "synth_mean": 32.85,
+   "synth_p95": 43.0,
+   "p": 0.4505
+  },
+  "test_vs_control": {
+   "real": 34,
+   "control_mean": 27.54,
+   "p": 0.1234
+  },
+  "borrowed_vs_phonotactic": {
+   "real": 1,
+   "synth_mean": 2.36,
+   "synth_p95": 5.0,
+   "p": 0.952
+  },
+  "control_vs_phonotactic": {
+   "real": 26,
+   "synth_mean": 33.65,
+   "synth_p95": 45.0,
+   "p": 0.9031
+  },
+  "matched": {
+   "Σαπφώ": "SA-PO",
+   "Τάρας": "TA-RA",
+   "κάλυξ": "KA-RU",
+   "κάννα": "KA-NA",
+   "κυλλός": "KU-RO",
+   "κόρυς": "KO-RU",
+   "κύδαρ": "KU-DA",
+   "κώμυς": "KO-MU",
+   "λάσθη": "RA-TE",
+   "οὖδας": "O-DA",
+   "πύργος": "PU-KO",
+   "σάμαξ": "SA-MA",
+   "σκάνδιξ": "KA-DI",
+   "σκίλλα": "KI-RA",
+   "σκύλαξ": "KU-RA",
+   "σκῖρος": "KI-RO",
+   "σκῦρος": "KU-RO",
+   "σμίλη": "MI-RE",
+   "σμαρίς": "MA-RI",
+   "σπάλαξ": "PA-RA",
+   "στράγξ": "TA-RA",
+   "σύβας": "SU-PA",
+   "σύλη": "SU-RE",
+   "σῦφαρ": "SU-PA",
+   "τένθης": "TE-TE",
+   "φάλαγξ": "PA-RA",
+   "φάραγξ": "PA-RA",
+   "φύλαξ": "PU-RA",
+   "χάννη": "KA-NE",
+   "ἁρπίς": "A-PI",
+   "ἄναξ": "A-NA",
+   "ἄρπιξ": "A-PI",
+   "ἕλμινς": "E-MI",
+   "ἴδη": "I-DE"
+  }
+ },
+ "known_answer": {
+  "draws": 100,
+  "share_control_beats_null_p05": 0.66,
+  "share_test_beats_null_p05": 0.64,
+  "control_real_mean": 13.53,
+  "control_synth_mean": 6.49,
+  "test_real_mean": 19.34,
+  "test_synth_mean": 10.45,
+  "verdict": "UNDERPOWERED"
+ },
+ "verdict": "NO SIGNAL (UNINFORMATIVE: KNOWN ANSWER UNDERPOWERED)",
+ "predictions": {
+  "P1": false,
+  "P2": true
+ }
+}
