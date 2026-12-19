@@ -1,0 +1,25 @@
+{
+ "test": "Z383",
+ "registered": "2026-12-19, before the run; script analysis/co/z383.py committed with this key",
+ "question": "Do Greek words of Pre-Greek origin (Wiktionary, entries whose etymology names Pre-Greek) match Linear A words more often than chance and more often than inherited Indo-European Greek words, as they would if a share of Pre-Greek were Minoan?",
+ "lists": {
+  "test": "data/raw/wiktionary/pregreek_search.json (1,594 Greek-script titles; CC BY-SA 4.0)",
+  "test_secondary": "data/raw/wiktionary/pregreek_borrowed.json (168, the 'borrowed from a Pre-Greek substrate' subcategory)",
+  "control": "data/raw/wiktionary/inherited_pie.json (1,108; inherited from Proto-Indo-European)",
+  "filter": "affixes (titles starting or ending with '-') and titles with a space dropped; capitalised titles (names, places) kept"
+ },
+ "spelling": "Each Greek headword is spelled as Linear B would spell it, then reduced to the Z43 consonant classes (K T P R S M N W Y): diacritics removed; gamma before a velar is n; xi = k s, psi = p s, zeta = s; theta = t, phi = p, chi = k; h dropped; word-final consonants dropped; s, l, r, m, n dropped before another consonant; initial s before a stop dropped. Linear A and Linear B words: Z43 sk_la (syllable-initial consonants, same classes).",
+ "corpora": "Linear A: every clean word type of two or more signs in the atlas corpus. Linear B (known answer): Knossos word types from DAMOS, clean, two or more signs.",
+ "statistic": "Number of list words whose skeleton equals the skeleton of some corpus word type. Primary: skeletons of three or more consonants. Secondary: two consonants; and the 168-word subcategory.",
+ "nulls": {
+  "phonotactic": "1,000 synthetic corpora with the corpus's own sign start frequencies, sign-to-sign transitions and word lengths, as many word types as the corpus (as Z265); p = share of synthetic corpora with at least as many matches",
+  "control_list": "10,000 draws of the control list resampled to the test list's distribution of skeleton lengths and the same size; p = share of draws with at least as many matches"
+ },
+ "known_answer": "Linear B is Greek, so Greek words must match it. Knossos cut to Linear A's number of word types, 100 draws, each against 100 synthetic corpora of that cut: the method PASSES if the control list (inherited Greek) beats the phonotactic null at p < 0.05 in at least 80% of draws (primary skeletons). Else UNDERPOWERED, and a Linear A null result is reported as uninformative.",
+ "rule": "Linear A: SIGNAL if the test list beats the phonotactic null at p < 0.01 AND the length-matched control list at p < 0.05 (primary skeletons). ABOVE CHANCE ONLY if the first holds and the second does not. Else NO SIGNAL. The secondary counts are reported beside it without a verdict. The matched Linear A words are listed with their Greek headwords; no meaning is assigned to any Linear A word from this test.",
+ "predictions": {
+  "P1": "Known answer PASSES.",
+  "P2": "Linear A: NO SIGNAL (expected, since Pre-Greek is defined by form and mixes several sources)."
+ },
+ "consequence": "None for the ledger or the paper whatever the outcome: Pre-Greek words are literature-derived and would enter only as model priors after a separate gate. Recorded in CLAUDE.md and the progress log."
+}
