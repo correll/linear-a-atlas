@@ -924,7 +924,7 @@
  "round_trip_exact": true,
  "paper": {
   "errors": [],
-  "numbers_in_paper": 1367,
+  "numbers_in_paper": 1374,
   "names": [
    "adAny",
    "adAnyHi",
@@ -1149,6 +1149,8 @@
    "findPyWith",
    "fmAll",
    "fmEvery",
+   "fmEveryDrop",
+   "fmEveryMix",
    "fmKept",
    "fmMeas",
    "fmMeasKept",
@@ -1158,6 +1160,7 @@
    "fmNoAbs",
    "fmRates",
    "fmShort",
+   "fmShortMix",
    "fmtDocs",
    "freqHi",
    "freqLo",
@@ -1967,6 +1970,7 @@
    "smpPcOnly",
    "smpPcRate",
    "smpSoft",
+   "smpUlMeas",
    "smpUlOnly",
    "smpUlRate",
    "smpUlWords",
@@ -2055,6 +2059,7 @@
    "trSlotKnN",
    "trSlotPy",
    "trSlotPyN",
+   "trUnitBoth",
    "trUnitKn",
    "trUnitKnN",
    "trUnitPy",
@@ -2134,6 +2139,7 @@
    "ukHandWithPy",
    "ukeyPers",
    "ukeyPlace",
+   "ukeyRate",
    "ukeyTitle",
    "ukeyWords",
    "umFindBaseKn",
@@ -2266,6 +2272,7 @@
    "wlPoolOneX",
    "wlRight",
    "wlRightX",
+   "wlRightXexact",
    "wlShare",
    "wlStated",
    "wlStatedX",
@@ -2824,6 +2831,18 @@
     "source": "z382"
    },
    {
+    "name": "fmEveryMix",
+    "printed": "96",
+    "now": "93",
+    "source": "forms_all"
+   },
+   {
+    "name": "fmEveryDrop",
+    "printed": "15",
+    "now": "13",
+    "source": "forms_all"
+   },
+   {
     "name": "naPop",
     "printed": "227",
     "now": "224",
@@ -3177,7 +3196,7 @@
  },
  "paper_after_round_trip": {
   "errors": [],
-  "numbers_in_paper": 1367,
+  "numbers_in_paper": 1374,
   "names": [
    "adAny",
    "adAnyHi",
@@ -3402,6 +3421,8 @@
    "findPyWith",
    "fmAll",
    "fmEvery",
+   "fmEveryDrop",
+   "fmEveryMix",
    "fmKept",
    "fmMeas",
    "fmMeasKept",
@@ -3411,6 +3432,7 @@
    "fmNoAbs",
    "fmRates",
    "fmShort",
+   "fmShortMix",
    "fmtDocs",
    "freqHi",
    "freqLo",
@@ -4220,6 +4242,7 @@
    "smpPcOnly",
    "smpPcRate",
    "smpSoft",
+   "smpUlMeas",
    "smpUlOnly",
    "smpUlRate",
    "smpUlWords",
@@ -4308,6 +4331,7 @@
    "trSlotKnN",
    "trSlotPy",
    "trSlotPyN",
+   "trUnitBoth",
    "trUnitKn",
    "trUnitKnN",
    "trUnitPy",
@@ -4387,6 +4411,7 @@
    "ukHandWithPy",
    "ukeyPers",
    "ukeyPlace",
+   "ukeyRate",
    "ukeyTitle",
    "ukeyWords",
    "umFindBaseKn",
@@ -4519,6 +4544,7 @@
    "wlPoolOneX",
    "wlRight",
    "wlRightX",
+   "wlRightXexact",
    "wlShare",
    "wlStated",
    "wlStatedX",
@@ -4563,6 +4589,6 @@
    "the worked examples of Section 5"
   ]
  },
- "seconds": 2250.9,
- "made": "2026-12-19T18:55Z"
+ "seconds": 2402.2,
+ "made": "2026-12-19T20:07Z"
 }

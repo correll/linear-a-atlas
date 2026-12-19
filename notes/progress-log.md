@@ -1353,3 +1353,4 @@
 - 19 Dec: referee read of the whole built paper (wording: abstract nouns acting, ~25 sentences); Section 3.6 explains 129 vs 128; HT 88 recount rerun (pe48). Checker 96/96.
 - 19 Dec: HT 88 recount taken in (144 of 1,367 paper numbers move; round trip exact); abstract, Appendix B and table wording. Checker 96/96.
 - 19 Dec: referee round 6 (cold read): 15 points checked; 13 led to fixes, among them the words that hold in all five forms (96, data/forms_all.json). Checker 97/97.
+- 19 Dec: HT 88 recount after referee round 6: 146 of 1,374 numbers move; round trip exact. Checker 97/97.
