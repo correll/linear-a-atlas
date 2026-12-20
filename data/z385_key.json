@@ -1,0 +1,22 @@
+{
+ "test": "Z385",
+ "registered": "2026-12-20, before the run; script analysis/co/z385.py committed with this key",
+ "question": "Taking all candidate lexicons at once: for each candidate language family (Anatolian, Semitic, Hurrian, Tyrsenian; Greek and Elamite as references), how strongly do the Linear A words of published meaning argue for or against Minoan being as close to that language as Mycenaean is to later Greek?",
+ "data": {
+  "linear_a_terms": "the 27 Linear A words with a published meaning and their semantic fields, fixed 9 Dec in analysis/co/language_fine.py (TERMS)",
+  "linear_b_terms": "the 142 Linear B terms with semantic fields (analysis/co/concept_prior.py FIELD), the known answer",
+  "lexicons": "as analysis/co/language_fine.py: Greek (Dodson), Hebrew (Strong), Akkadian (Oracc, ANEE), Hittite (Wiktionary; HPM glossed texts), Ugaritic (Wiktionary), Luwian/Lycian/Lydian/Palaic (eDiAna), Cuneiform Luwian (Melchert CLL), Hurrian, Etruscan, Elamite, Proto-Semitic (ancient-scripts-datasets); read from ~/Downloads/linear-a-lexicons",
+  "families": {"Anatolian": ["Hittite (Wiktionary)", "Hittite (HPM glossed texts)", "Luwian, Lycian, Lydian, Palaic (eDiAna)", "Cuneiform Luwian (Melchert CLL 1993)"], "Semitic": ["Hebrew (Strong)", "Akkadian (Oracc)", "Ugaritic (Wiktionary)", "Proto-Semitic"], "Hurrian": ["Hurrian"], "Tyrsenian": ["Etruscan"], "Greek (reference)": ["Greek (Dodson)"], "Elamite (reference)": ["Elamite"]}
+ },
+ "matching": "As analysis/co/language_test.py: a term is form-matched if some lexicon word has its written shape (key_list of the syllabary rendering); it fits if a form-matched word has a gloss in the term's field (field regexes LT.KEYS, plus 'place' and the fig/fleece addition of language_fine).",
+ "model": {
+  "q0": "for each lexicon and term set, the expected share of form-matched terms that fit when fields are shuffled among the terms (computed exactly from the term-by-field fit matrix)",
+  "q1": "the share of form-matched Linear B terms that fit against Greek (Dodson), the closeness of Mycenaean to later Greek; for the known-answer draws it is measured on the Linear B terms outside the draw",
+  "r": "share of published Linear A meanings that are right; primary r = 0.5, secondary r = 1.0. Under the hypothesis the fit rate is q1x = r*q1 + (1-r)*q0",
+  "bayes_factor": "BF = Binomial(fits; form-matched, q1x) / Binomial(fits; form-matched, q0), per lexicon; family BF = the largest BF among its lexicons (the most favourable to the family)"
+ },
+ "known_answer": "200 random sets of 27 Linear B terms; in each, every field is replaced by a random field with probability 1 - r (r = 0.5, as for Linear A); BF for every lexicon. The method is SAFE if Greek gets BF < 1/10 in under 5% of sets (the true language is rarely excluded) AND non-Greek lexicons get BF > 10 in under 5% of set-lexicon cells (a wrong language is rarely supported). Power is reported as the share of sets in which Greek gets BF > 10.",
+ "rule": "Per family on Linear A (primary r = 0.5): EXCLUDED AS CLOSE if family BF < 1/10; SUPPORTED if family BF > 10; else UNDECIDED. If the method is not SAFE, every verdict is reported as NOT USABLE. A verdict says only whether Minoan could be as close to the family's attested languages as Mycenaean is to later Greek; a more distant relation is never excluded by this test.",
+ "predictions": {"P1": "The method is SAFE.", "P2": "No family is SUPPORTED.", "P3": "At least one family is EXCLUDED AS CLOSE."},
+ "consequence": "None for the ledger or the paper (literature-derived meanings). Recorded in CLAUDE.md, the progress log and the report on language-family proposals."
+}
