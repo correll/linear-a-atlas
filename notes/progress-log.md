@@ -1361,3 +1361,4 @@
 - 19 Dec: outside-sources research report; Z383 (Pre-Greek skeletons vs Linear A) NO SIGNAL, uninformative (known answer underpowered); Z384 (exact syllables) registered and running.
 - 19 Dec: Z384 (exact syllables) NO SIGNAL, uninformative: known answer 66% (line 80%); Linear A 7 matches vs 3.2 (p 0.07), PA-I-TO among them.
 - 20 Dec: Z385 (all candidate families at once, Bayes factors): known answer safe but powerless (Greek supported in 1% of Linear B draws); all families undecided at r 0.5; if every published meaning were right, Anatolian and Hurrian would be excluded as close relatives.
+- 20 Dec: Z386 (Z385 with Urartian eCUT and ETP Etruscan from Larth): nothing changes at r 0.5 (all undecided); Hurro-Urartian no longer excluded at r 1.0 under the max rule (Urartian 0.17); pooled per family, Anatolian is excluded even at r 0.5 (secondary).

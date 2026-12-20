@@ -108,6 +108,15 @@ Only the last row bears on descent, and it is the weakest. One- and two-syllable
 - **eDiAna** now has 3,821 lemmata ([eDiAna](https://ediana.gwi.uni-muenchen.de/)), more than the atlas's copy.
 - **eSAD** and the **ORACC** glossaries widen Akkadian coverage ([eSAD](https://gkr.uni-leipzig.de/en/draft/altorientalisches-institut/forschung/supplement-to-the-akkadian-dictionaries)).
 
+**Addendum, 20 December: the rerun with Larth and eCUT (Z386).** Both sources were added and the Z385 test was rerun under a new pre-registration (`data/z386_key.json`, `analysis/co/z386.py`, `data/z386_result.json`). Larth's word list is smaller than its headline number suggests. Its 2,891 pairs are translated inscriptions, and its glossed vocabulary (the Etruscan Texts Project list) holds 329 common words once names and suffixes are removed. The eCUT glossary gives 563 Urartian words.
+
+- Only four Linear A words match a Urartian word in written shape, and two match an Etruscan word. None of them has a fitting meaning.
+- At the primary setting nothing changes. Anatolian scores 0.26, Semitic 1.54, Hurro-Urartian 0.45 and Tyrsenian 0.64, all undecided. The known-answer check is again safe and again nearly powerless: it supports Greek on Linear B in 1% of draws.
+- One registered prediction failed. If every published meaning were right, Hurro-Urartian would no longer be excluded as a close relative (0.17). The rule scores each family by its most favourable list, and Urartian, with fewer matches, is less unfavourable than Hurrian. Anatolian stays excluded at that setting (0.047).
+- A secondary analysis merges each family's lists into one. Anatolian is then excluded even at the primary setting (18 shape matches, none with a fitting meaning, against 1.7 expected by chance; score 0.036). This was registered as secondary, so the official verdict stays undecided.
+
+The larger lexicons therefore leave the answer where it was. Too few Linear A words even match these lists in written shape, so more secure Linear A meanings are what the test needs, not bigger dictionaries.
+
 Hurrian itself has no open machine-readable lexicon. The standard glossary (Richter 2012) is print, so any Hurrian list keyed from it stays internal. Ugaritic is the weakest Semitic arm: the standard dictionary is closed, and the atlas's 844-entry Wiktionary list produced no form match. Larth and eCUT also hold running text. They can therefore enter the word-shape screen, which needs connected text and so far includes no Etruscan or Hurro-Urartian corpus. That is the cheapest way to test those two families on structure.
 
 Each new list should pass a size gate before it counts. Cut a Greek list to the same number of entries, run the identical pipeline on Linear B, and report the list as able to detect a relative only if the cut-down Greek list finds Greek. The atlas's own caveat on `langnull9` already notes that some lists are too small to find Greek in Linear B.

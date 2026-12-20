@@ -1,0 +1,402 @@
+{
+ "test": "Z386",
+ "r_primary": 0.5,
+ "q1_linear_b_vs_greek": {
+  "fits": 24,
+  "form_matched": 60,
+  "q1": 0.4,
+  "shuffled_expected": 10.82
+ },
+ "linear_a": {
+  "r=0.5": {
+   "Greek (Dodson)": {
+    "entries": 5408,
+    "form_matched": 13,
+    "fits": 5,
+    "shuffled_expected": 3.54,
+    "bf": 1.3761
+   },
+   "Hebrew (Strong)": {
+    "entries": 8674,
+    "form_matched": 16,
+    "fits": 2,
+    "shuffled_expected": 3.56,
+    "bf": 0.3587
+   },
+   "Akkadian (Oracc)": {
+    "entries": 7570,
+    "form_matched": 14,
+    "fits": 4,
+    "shuffled_expected": 2.57,
+    "bf": 1.5384
+   },
+   "Hittite (Wiktionary)": {
+    "entries": 429,
+    "form_matched": 8,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.1678
+   },
+   "Hittite (HPM glossed texts)": {
+    "entries": 11779,
+    "form_matched": 13,
+    "fits": 0,
+    "shuffled_expected": 1.08,
+    "bf": 0.0848
+   },
+   "Ugaritic (Wiktionary)": {
+    "entries": 844,
+    "form_matched": 0,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 1.0
+   },
+   "Luwian, Lycian, Lydian, Palaic (eDiAna)": {
+    "entries": 2337,
+    "form_matched": 16,
+    "fits": 0,
+    "shuffled_expected": 0.56,
+    "bf": 0.035
+   },
+   "Cuneiform Luwian (Melchert CLL 1993)": {
+    "entries": 691,
+    "form_matched": 6,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.2621
+   },
+   "Hurrian": {
+    "entries": 259,
+    "form_matched": 5,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.3277
+   },
+   "Etruscan": {
+    "entries": 503,
+    "form_matched": 3,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.512
+   },
+   "Elamite": {
+    "entries": 286,
+    "form_matched": 2,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.64
+   },
+   "Proto-Semitic": {
+    "entries": 139,
+    "form_matched": 0,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 1.0
+   },
+   "Urartian (eCUT)": {
+    "entries": 563,
+    "form_matched": 4,
+    "fits": 0,
+    "shuffled_expected": 0.25,
+    "bf": 0.4521
+   },
+   "Etruscan (ETP vocabulary, Larth)": {
+    "entries": 329,
+    "form_matched": 2,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.64
+   }
+  },
+  "r=1.0": {
+   "Greek (Dodson)": {
+    "entries": 5408,
+    "form_matched": 13,
+    "fits": 5,
+    "shuffled_expected": 3.54,
+    "bf": 1.4622
+   },
+   "Hebrew (Strong)": {
+    "entries": 8674,
+    "form_matched": 16,
+    "fits": 2,
+    "shuffled_expected": 3.56,
+    "bf": 0.086
+   },
+   "Akkadian (Oracc)": {
+    "entries": 7570,
+    "form_matched": 14,
+    "fits": 4,
+    "shuffled_expected": 2.57,
+    "bf": 1.035
+   },
+   "Hittite (Wiktionary)": {
+    "entries": 429,
+    "form_matched": 8,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.0168
+   },
+   "Hittite (HPM glossed texts)": {
+    "entries": 11779,
+    "form_matched": 13,
+    "fits": 0,
+    "shuffled_expected": 1.08,
+    "bf": 0.004
+   },
+   "Ugaritic (Wiktionary)": {
+    "entries": 844,
+    "form_matched": 0,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 1.0
+   },
+   "Luwian, Lycian, Lydian, Palaic (eDiAna)": {
+    "entries": 2337,
+    "form_matched": 16,
+    "fits": 0,
+    "shuffled_expected": 0.56,
+    "bf": 0.0005
+   },
+   "Cuneiform Luwian (Melchert CLL 1993)": {
+    "entries": 691,
+    "form_matched": 6,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.0467
+   },
+   "Hurrian": {
+    "entries": 259,
+    "form_matched": 5,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.0778
+   },
+   "Etruscan": {
+    "entries": 503,
+    "form_matched": 3,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.216
+   },
+   "Elamite": {
+    "entries": 286,
+    "form_matched": 2,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.36
+   },
+   "Proto-Semitic": {
+    "entries": 139,
+    "form_matched": 0,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 1.0
+   },
+   "Urartian (eCUT)": {
+    "entries": 563,
+    "form_matched": 4,
+    "fits": 0,
+    "shuffled_expected": 0.25,
+    "bf": 0.1678
+   },
+   "Etruscan (ETP vocabulary, Larth)": {
+    "entries": 329,
+    "form_matched": 2,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.36
+   }
+  }
+ },
+ "families": {
+  "r=0.5": {
+   "Anatolian": {
+    "bf": 0.2621,
+    "verdict": "UNDECIDED"
+   },
+   "Semitic": {
+    "bf": 1.5384,
+    "verdict": "UNDECIDED"
+   },
+   "Hurro-Urartian": {
+    "bf": 0.4521,
+    "verdict": "UNDECIDED"
+   },
+   "Tyrsenian": {
+    "bf": 0.64,
+    "verdict": "UNDECIDED"
+   },
+   "Greek (reference)": {
+    "bf": 1.3761,
+    "verdict": "UNDECIDED"
+   },
+   "Elamite (reference)": {
+    "bf": 0.64,
+    "verdict": "UNDECIDED"
+   }
+  },
+  "r=1.0": {
+   "Anatolian": {
+    "bf": 0.0467,
+    "verdict": "EXCLUDED AS CLOSE"
+   },
+   "Semitic": {
+    "bf": 1.035,
+    "verdict": "UNDECIDED"
+   },
+   "Hurro-Urartian": {
+    "bf": 0.1678,
+    "verdict": "UNDECIDED"
+   },
+   "Tyrsenian": {
+    "bf": 0.36,
+    "verdict": "UNDECIDED"
+   },
+   "Greek (reference)": {
+    "bf": 1.4622,
+    "verdict": "UNDECIDED"
+   },
+   "Elamite (reference)": {
+    "bf": 0.36,
+    "verdict": "UNDECIDED"
+   }
+  }
+ },
+ "families_pooled_secondary": {
+  "r=0.5": {
+   "Anatolian": {
+    "form_matched": 18,
+    "fits": 0,
+    "shuffled_expected": 1.72,
+    "bf": 0.0363,
+    "verdict": "EXCLUDED AS CLOSE"
+   },
+   "Semitic": {
+    "form_matched": 21,
+    "fits": 5,
+    "shuffled_expected": 5.14,
+    "bf": 0.6988,
+    "verdict": "UNDECIDED"
+   },
+   "Hurro-Urartian": {
+    "form_matched": 7,
+    "fits": 0,
+    "shuffled_expected": 0.29,
+    "bf": 0.2343,
+    "verdict": "UNDECIDED"
+   },
+   "Tyrsenian": {
+    "form_matched": 4,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.4096,
+    "verdict": "UNDECIDED"
+   },
+   "Greek (reference)": {
+    "form_matched": 13,
+    "fits": 5,
+    "shuffled_expected": 3.54,
+    "bf": 1.3761,
+    "verdict": "UNDECIDED"
+   },
+   "Elamite (reference)": {
+    "form_matched": 2,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.64,
+    "verdict": "UNDECIDED"
+   }
+  },
+  "r=1.0": {
+   "Anatolian": {
+    "form_matched": 18,
+    "fits": 0,
+    "shuffled_expected": 1.72,
+    "bf": 0.0006,
+    "verdict": "EXCLUDED AS CLOSE"
+   },
+   "Semitic": {
+    "form_matched": 21,
+    "fits": 5,
+    "shuffled_expected": 5.14,
+    "bf": 0.2936,
+    "verdict": "UNDECIDED"
+   },
+   "Hurro-Urartian": {
+    "form_matched": 7,
+    "fits": 0,
+    "shuffled_expected": 0.29,
+    "bf": 0.0375,
+    "verdict": "EXCLUDED AS CLOSE"
+   },
+   "Tyrsenian": {
+    "form_matched": 4,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.1296,
+    "verdict": "UNDECIDED"
+   },
+   "Greek (reference)": {
+    "form_matched": 13,
+    "fits": 5,
+    "shuffled_expected": 3.54,
+    "bf": 1.4622,
+    "verdict": "UNDECIDED"
+   },
+   "Elamite (reference)": {
+    "form_matched": 2,
+    "fits": 0,
+    "shuffled_expected": 0.0,
+    "bf": 0.36,
+    "verdict": "UNDECIDED"
+   }
+  }
+ },
+ "known_answer": {
+  "sets": 200,
+  "r": 0.5,
+  "greek_excluded_share": 0.0,
+  "greek_supported_share": 0.01,
+  "wrong_supported_share": 0.0004,
+  "median_bf": {
+   "Greek (Dodson)": 1.2356,
+   "Hebrew (Strong)": 0.6264,
+   "Akkadian (Oracc)": 0.5156,
+   "Hittite (Wiktionary)": 0.6433,
+   "Hittite (HPM glossed texts)": 0.2696,
+   "Ugaritic (Wiktionary)": 1.0,
+   "Luwian, Lycian, Lydian, Palaic (eDiAna)": 0.2811,
+   "Cuneiform Luwian (Melchert CLL 1993)": 0.4071,
+   "Hurrian": 0.659,
+   "Etruscan": 0.6498,
+   "Elamite": 0.79,
+   "Proto-Semitic": 1.0,
+   "Urartian (eCUT)": 0.568,
+   "Etruscan (ETP vocabulary, Larth)": 0.7929
+  },
+  "verdict": "SAFE"
+ },
+ "predictions": {
+  "P1": true,
+  "P2": true,
+  "P3": true,
+  "P4": false
+ },
+ "lexicon_sizes": {
+  "Greek (Dodson)": 5408,
+  "Hebrew (Strong)": 8674,
+  "Akkadian (Oracc)": 7570,
+  "Hittite (Wiktionary)": 429,
+  "Hittite (HPM glossed texts)": 11779,
+  "Ugaritic (Wiktionary)": 844,
+  "Luwian, Lycian, Lydian, Palaic (eDiAna)": 2337,
+  "Cuneiform Luwian (Melchert CLL 1993)": 691,
+  "Hurrian": 259,
+  "Etruscan": 503,
+  "Elamite": 286,
+  "Proto-Semitic": 139,
+  "Urartian (eCUT)": 563,
+  "Etruscan (ETP vocabulary, Larth)": 329
+ }
+}
