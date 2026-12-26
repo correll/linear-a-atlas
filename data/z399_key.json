@@ -1,0 +1,17 @@
+{
+ "test": "Z399",
+ "registered": "2026-12-26, after Z397 on Linear A: no field passed 0.05/6 = 0.0083; spices 0.0084 and wine 0.0118 for All Semitic came close. Before any challenge was run.",
+ "status": "Follow-up of a test that did not pass: it can make a candidate, not a finding.",
+ "challenges": {
+  "1": "The words suit their own goods field best (lowest p) among 19 fields of meaning.",
+  "2": "The same signs reshuffled match less well (p < 0.05).",
+  "3": "Leaving out any one word keeps p < 0.05.",
+  "4": "Only entries that name a real spice (or wine, grape, vine), without 'a plant' or containers: p < 0.05.",
+  "5": "Linear B words before the same signs, mostly people, match as well in at most 5% of equally large sets."
+ },
+ "rule": "CANDIDATE if all five hold, otherwise NOT SUPPORTED.",
+ "predictions": {
+  "P1": "Spices fails 1 or 4.",
+  "P2": "Wine fails 3 or 4."
+ }
+}
