@@ -1,0 +1,15 @@
+{
+ "test": "Z389",
+ "registered": "2026-12-25, before the run; script committed with this key. Loaders were checked for sizes only; no Linear A result was seen.",
+ "scenario": "The prayer was read because prayers are alike. Dedications everywhere name a god, a giver and an act. The behaviour of the formula words (how often they are kept, varied, tied to a place) shows which is which, as in dedications we can read.",
+ "weakest_link": "Roles must be recognisable across unrelated languages, without word order, in 41 short and broken texts.",
+ "method": "Sumerian votive objects (ORACC etcsri), Urartian royal metal and stone objects (eCUT), Latin votive inscriptions (EDH; roles by word lists and the EDH persons table). 60 draws per language of 41 texts cut to the lengths of the Minoan formula texts; words on 3+ texts; six features free of word order; softmax regression with equal class weight.",
+ "known_answer": "Train on two languages, test on the third. A role passes if its AUC is >= 0.65 with p < 0.05 (labels permuted over words) in all three languages.",
+ "rule": "Probabilities for the Minoan words are read only for roles that pass. Otherwise they are recorded and not used.",
+ "predictions": {
+  "P1": "PERSON passes.",
+  "P2": "VERB fails.",
+  "P3": "JA-SA-SA-RA-ME gets its highest probability as DEITY."
+ },
+ "consequence": "Recorded in CLAUDE.md, the progress log and notes/future-scenarios.md; no change to the ledger or the paper without the owner."
+}

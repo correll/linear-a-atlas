@@ -1,0 +1,15 @@
+{
+ "test": "Z388",
+ "registered": "2026-12-25, before the run; script committed with this key. Loaders were checked for sizes only; no Linear A result was seen.",
+ "scenario": "The picture dictionary. HT 31 writes words over drawings of vessels: five words whose meaning is given by a picture. One known language has these words as its vessel names.",
+ "weakest_link": "Five vessel words must match vessel names of a language better than its other nouns.",
+ "method": "Words QA-PA3, SU-PU, KA-RO-PA3, SU-PA3-RA, PA-TA-QE (DA-RO-PA of HT 38 as a sixth in a secondary run). Match = same consonant skeleton (vowels too for two-consonant words), or one extra final consonant. Statistic: words matching at least one entry glossed as a vessel; null: vessel label moved to random entries of the same dictionary, 10,000 draws.",
+ "known_answer": "14 Linear B vessel names against the same dictionaries; 200 draws of five. PASS if Greek p<0.05 in >=60% of draws and no other language in >20%; SAFE, LOW POWER if only the full set of 14 finds Greek.",
+ "rule": "SUPPORTED if p < 0.05 / number of dictionaries. A supported language means shared vessel names (loan or descent), not descent.",
+ "predictions": {
+  "P1": "Greek is found with all 14 words, but not reliably with five.",
+  "P2": "For Linear A a Semitic dictionary (Akkadian or Hebrew) has the smallest p.",
+  "P3": "No language passes the corrected threshold."
+ },
+ "consequence": "Recorded in CLAUDE.md, the progress log and notes/future-scenarios.md; no change to the ledger or the paper without the owner."
+}

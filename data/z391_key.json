@@ -1,0 +1,15 @@
+{
+ "test": "Z391",
+ "registered": "2026-12-25, before the run; script committed with this key. Loaders were checked for sizes only; no Linear A result was seen.",
+ "scenario": "The snowball. A few secure meanings unlock their neighbours, which unlock others, until the vocabulary is read, as with Ventris' place names.",
+ "weakest_link": "Each known word must yield more than one net correct new word (R > 1); below that the snowball melts.",
+ "method": "Linear B words with a known class (13 semantic fields, person, place); k known words; others classed by their five most similar known words (signs, neighbours, number, position), accepted when 70% of the similarity agrees; accepted words join in, repeated to a standstill. Net gain = correct minus wrong. 20 draws at Linear A's size, 4 at full size.",
+ "known_answer": "The test is itself on Linear B.",
+ "rule": "The snowball ROLLS at a size if net gain per known word exceeds 1 for some k and precision exceeds always guessing the commonest class by 10 points.",
+ "predictions": {
+  "P1": "It does not roll at Linear A's size.",
+  "P2": "It does not roll with all of Linear B either.",
+  "P3": "Fewer than 50 further meanings would let half of Linear A's account documents be read in full, names left as names."
+ },
+ "consequence": "Recorded in CLAUDE.md, the progress log and notes/future-scenarios.md; no change to the ledger or the paper without the owner."
+}

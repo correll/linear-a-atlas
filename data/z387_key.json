@@ -1,0 +1,15 @@
+{
+ "test": "Z387",
+ "registered": "2026-12-25, before the run; script committed with this key. Loaders were checked for sizes only; no Linear A result was seen.",
+ "scenario": "The names gave it away. Amorite and Kassite are known almost only from personal names. The Linear A accounts are mostly names; matched against the name lists of the ancient Near East and Greece, one list fits far better than chance and names the people the Minoans were related to.",
+ "weakest_link": "Minoan names must recur, whole or as stems, in some recorded onomasticon beyond what the sound pattern alone gives.",
+ "method": "Words of 3+ signs, consonants merged as Linear B merges them, e=i and o=u (cuneiform), last vowel ignored. 'whole' = same word; 'stem' = same first two syllables and third consonant. Null: 1,000 sets of pseudo-words with the sign-to-sign transitions and lengths of the query words. Ten onomastica. p per onomasticon = 2 x the smaller of the two p values.",
+ "known_answer": "Linear B persons (series key + hand key), 100 draws of 90% of the persons key: PASS if Greek is significant (p<0.05) in >=80% of draws and no other onomasticon in more than 20%.",
+ "rule": "Linear A account words not labelled term, place, religious or other at 80% (primary); ledger names (secondary). SUPPORTED if p < 0.05/10. If the known answer fails, no verdict for or against any people.",
+ "predictions": {
+  "P1": "The known answer passes.",
+  "P2": "No onomasticon is supported for Linear A.",
+  "P3": "If one is nearest, it is the Hittite archives (Anatolia)."
+ },
+ "consequence": "Recorded in CLAUDE.md, the progress log and notes/future-scenarios.md; no change to the ledger or the paper without the owner."
+}

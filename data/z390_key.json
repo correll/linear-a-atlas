@@ -1,0 +1,14 @@
+{
+ "test": "Z390",
+ "registered": "2026-12-25, before the run; script committed with this key. Loaders were checked for sizes only; no Linear A result was seen.",
+ "scenario": "The lost cousin. A related language was in the museum all along, and its word structure gives it away before any word is translated.",
+ "weakest_link": "Some known language must have words shaped like Linear A's as closely as two archives of one language are.",
+ "method": "net/candidate_language.py with Etruscan inscriptions (Larth) and Urartian texts (eCUT) added for the first time, Old Persian as a further control; 1,000 draws.",
+ "known_answer": "Respelled Homeric Greek must lie nearer to Linear B Knossos than to Linear A.",
+ "rule": "CANDIDATE if a language's distance to Linear A is no larger than Knossos to Pylos, at both corpus sizes where measured, in the full and in the structural measure.",
+ "predictions": {
+  "P1": "The known answer passes.",
+  "P2": "Neither Etruscan nor Urartian is a candidate."
+ },
+ "consequence": "Recorded in CLAUDE.md, the progress log and notes/future-scenarios.md; no change to the ledger or the paper without the owner."
+}
