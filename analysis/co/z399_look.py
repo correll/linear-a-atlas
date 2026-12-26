@@ -1,4 +1,4 @@
-"""Look at the wine candidate of Z399 after the run (not pre-registered): nearest entries, tablets, each language alone. Run from the repo root."""
+"""Look at the wine candidate of Z399 after the run (not pre-registered): nearest entries, tablets, each language alone. Run from the repo root with ATLAS_ROOT set."""
 import os,sys,re,json,random,collections; sys.path.insert(0,'analysis/co'); import numpy as np, z397 as z; m=z.m
 T,A=z.tied("LA"); W=T["wine"]; D=m.load(); rx=re.compile(r"\b(wine|must|grapes?|vines?|vineyard|winepress)\b(?!.*(container|vat\b|vinegar))",re.I); full=re.compile(z.FIELD["wine"],re.I)
 E=D["All Semitic"]; f1=np.flatnonzero(m.flags(E,full)); f2=np.flatnonzero(m.flags(E,rx))
