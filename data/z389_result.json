@@ -1,0 +1,260 @@
+{
+ "test": "Z389",
+ "texts": {
+  "Sumerian": 328,
+  "Urartian": 163,
+  "Latin": 11106
+ },
+ "minoan_texts": 41,
+ "minoan_lengths": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  3,
+  3,
+  3,
+  3,
+  3,
+  4,
+  4,
+  5,
+  5,
+  5,
+  5,
+  6,
+  6,
+  7,
+  7,
+  7,
+  9
+ ],
+ "features": [
+  "share of texts",
+  "forms per use",
+  "sites per use",
+  "neighbours per use",
+  "length of its texts",
+  "shared pair"
+ ],
+ "held_out": {
+  "Sumerian": {
+   "recurring_words": 38,
+   "words_per_draw": 9.9,
+   "roles": {
+    "OTHER": 24,
+    "DEITY": 6,
+    "PERSON": 5,
+    "VERB": 3
+   },
+   "DEITY": {
+    "auc": 0.505,
+    "p": 0.5077
+   },
+   "PERSON": {
+    "auc": 0.273,
+    "p": 0.9545
+   },
+   "VERB": {
+    "auc": 0.429,
+    "p": 0.6632
+   },
+   "OTHER": {
+    "auc": 0.545,
+    "p": 0.3228
+   }
+  },
+  "Urartian": {
+   "recurring_words": 47,
+   "words_per_draw": 11.7,
+   "roles": {
+    "PERSON": 9,
+    "OTHER": 31,
+    "DEITY": 1,
+    "VERB": 6
+   },
+   "DEITY": {
+    "auc": 0.0,
+    "p": 1.0
+   },
+   "PERSON": {
+    "auc": 0.465,
+    "p": 0.6287
+   },
+   "VERB": {
+    "auc": 0.329,
+    "p": 0.909
+   },
+   "OTHER": {
+    "auc": 0.44,
+    "p": 0.7561
+   }
+  },
+  "Latin": {
+   "recurring_words": 43,
+   "words_per_draw": 7.0,
+   "roles": {
+    "PERSON": 6,
+    "OTHER": 29,
+    "DEITY": 6,
+    "VERB": 2
+   },
+   "DEITY": {
+    "auc": 0.414,
+    "p": 0.7401
+   },
+   "PERSON": {
+    "auc": 0.559,
+    "p": 0.3238
+   },
+   "VERB": {
+    "auc": 0.829,
+    "p": 0.074
+   },
+   "OTHER": {
+    "auc": 0.667,
+    "p": 0.044
+   }
+  }
+ },
+ "gate": {
+  "DEITY": "FAIL",
+  "PERSON": "FAIL",
+  "VERB": "FAIL",
+  "OTHER": "FAIL"
+ },
+ "minoan": {
+  "A-TA-I-*301-WA-JA": {
+   "share of texts": 0.37,
+   "forms per use": 0.33,
+   "sites per use": 0.47,
+   "neighbours per use": 0.73,
+   "length of its texts": 1.39,
+   "shared pair": 0.2,
+   "probs": {
+    "DEITY": 0.414,
+    "PERSON": 0.084,
+    "VERB": 0.252,
+    "OTHER": 0.25
+   }
+  },
+  "DIKTE": {
+   "share of texts": 0.1,
+   "forms per use": 1.0,
+   "sites per use": 0.5,
+   "neighbours per use": 1.5,
+   "length of its texts": 2.39,
+   "shared pair": 0.75,
+   "probs": {
+    "DEITY": 0.043,
+    "PERSON": 0.694,
+    "VERB": 0.084,
+    "OTHER": 0.179
+   }
+  },
+  "I-DA-MA-TE": {
+   "share of texts": 0.15,
+   "forms per use": 0.83,
+   "sites per use": 0.67,
+   "neighbours per use": 0.67,
+   "length of its texts": 0.8,
+   "shared pair": 0.17,
+   "probs": {
+    "DEITY": 0.501,
+    "PERSON": 0.157,
+    "VERB": 0.211,
+    "OTHER": 0.131
+   }
+  },
+  "I-PI-NA-MA": {
+   "share of texts": 0.2,
+   "forms per use": 0.25,
+   "sites per use": 0.75,
+   "neighbours per use": 0.62,
+   "length of its texts": 1.67,
+   "shared pair": 0.62,
+   "probs": {
+    "DEITY": 0.094,
+    "PERSON": 0.084,
+    "VERB": 0.406,
+    "OTHER": 0.416
+   }
+  },
+  "JA-SA-SA-RA-ME": {
+   "share of texts": 0.34,
+   "forms per use": 0.57,
+   "sites per use": 0.5,
+   "neighbours per use": 1.0,
+   "length of its texts": 1.32,
+   "shared pair": 0.43,
+   "probs": {
+    "DEITY": 0.259,
+    "PERSON": 0.184,
+    "VERB": 0.178,
+    "OTHER": 0.378
+   }
+  },
+  "SI-RU-TE": {
+   "share of texts": 0.27,
+   "forms per use": 0.5,
+   "sites per use": 0.67,
+   "neighbours per use": 0.5,
+   "length of its texts": 1.03,
+   "shared pair": 0.42,
+   "probs": {
+    "DEITY": 0.295,
+    "PERSON": 0.086,
+    "VERB": 0.349,
+    "OTHER": 0.27
+   }
+  },
+  "TA-NA-I-*301-U-TI-NU": {
+   "share of texts": 0.07,
+   "forms per use": 1.0,
+   "sites per use": 0.67,
+   "neighbours per use": 1.33,
+   "length of its texts": 1.59,
+   "shared pair": 0.33,
+   "probs": {
+    "DEITY": 0.187,
+    "PERSON": 0.519,
+    "VERB": 0.112,
+    "OTHER": 0.182
+   }
+  },
+  "U-NA-KA-NA-SI": {
+   "share of texts": 0.29,
+   "forms per use": 0.75,
+   "sites per use": 0.42,
+   "neighbours per use": 0.92,
+   "length of its texts": 1.57,
+   "shared pair": 0.5,
+   "probs": {
+    "DEITY": 0.258,
+    "PERSON": 0.279,
+    "VERB": 0.216,
+    "OTHER": 0.246
+   }
+  }
+ }
+}

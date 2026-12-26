@@ -1,0 +1,263 @@
+{
+ "test": "Z388",
+ "vessel_entries": {
+  "Greek": [
+   183,
+   8469
+  ],
+  "Akkadian": [
+   86,
+   7246
+  ],
+  "Hebrew": [
+   30,
+   6424
+  ],
+  "Aramaic": [
+   6,
+   538
+  ],
+  "Hittite": [
+   339,
+   10779
+  ],
+  "Luwian, Lycian, Lydian, Palaic": [
+   22,
+   1996
+  ],
+  "Sumerian": [
+   4,
+   343
+  ]
+ },
+ "lb_usable": [
+  "ti-ri-po",
+  "di-pa",
+  "a-pi-po-re-we",
+  "a-po-re-we",
+  "ka-ra-te-ra",
+  "u-do-ro",
+  "i-po-no",
+  "ke-ni-qa",
+  "pi-je-ra₃",
+  "qe-to",
+  "ka-ti",
+  "ku-ru-su-pa₃",
+  "qe-ra-na",
+  "a-ta-ra"
+ ],
+ "known_answer_all": {
+  "Greek": {
+   "obs": 6,
+   "exp": 4.9044,
+   "p": 0.33026697330266974
+  },
+  "Akkadian": {
+   "obs": 0,
+   "exp": 1.3356,
+   "p": 1.0
+  },
+  "Hebrew": {
+   "obs": 0,
+   "exp": 0.3681,
+   "p": 1.0
+  },
+  "Aramaic": {
+   "obs": 0,
+   "exp": 0.1318,
+   "p": 1.0
+  },
+  "Hittite": {
+   "obs": 3,
+   "exp": 5.2296,
+   "p": 0.9818018198180182
+  },
+  "Luwian, Lycian, Lydian, Palaic": {
+   "obs": 3,
+   "exp": 0.4482,
+   "p": 0.008999100089991
+  },
+  "Sumerian": {
+   "obs": 0,
+   "exp": 0.0335,
+   "p": 1.0
+  }
+ },
+ "power_five_words": {
+  "Greek": 0.0,
+  "Akkadian": 0.0,
+  "Hebrew": 0.0,
+  "Aramaic": 0.0,
+  "Hittite": 0.0,
+  "Luwian, Lycian, Lydian, Palaic": 0.215,
+  "Sumerian": 0.0
+ },
+ "gate": {
+  "greek": 0.0,
+  "worst_wrong": 0.215,
+  "verdict": "FAIL"
+ },
+ "linear_a_HT31": {
+  "Greek": {
+   "obs": 2,
+   "exp": 1.9,
+   "p": 0.7108,
+   "hits": {
+    "KA-RO-PA₃": [
+     "κελέβη: A cup, a jar",
+     "κρίβανος: covered earthen vessel, wherein bread was baked by"
+    ],
+    "PA-TA-QE": [
+     "βατιάκη: kind of cup",
+     "πιθάκνη: cask or jar, used for storing figs"
+    ]
+   }
+  },
+  "Akkadian": {
+   "obs": 4,
+   "exp": 1.51,
+   "p": 0.0195,
+   "hits": {
+    "SU-PU": [
+     "šulpu: (a vessel); stalk;"
+    ],
+    "KA-RO-PA₃": [
+     "huluppaqqu: (a vessel);"
+    ],
+    "SU-PA₃-RA": [
+     "saplu: bowl;"
+    ],
+    "PA-TA-QE": [
+     "bītu&&kāsu: house&&cup;"
+    ]
+   }
+  },
+  "Hebrew": {
+   "obs": 0,
+   "exp": 0.38,
+   "p": 1.0,
+   "hits": {}
+  },
+  "Aramaic": {
+   "obs": 2,
+   "exp": 0.2,
+   "p": 0.0126,
+   "hits": {
+    "QA-PA₃": [
+     "garbā: jar, bottle",
+     "kappā: palm, hand; spoon, ladle; bundle, bunch, sheaf, ha"
+    ],
+    "KA-RO-PA₃": [
+     "gərāḇā: jar, bottle"
+    ]
+   }
+  },
+  "Hittite": {
+   "obs": 1,
+   "exp": 2.22,
+   "p": 0.9893,
+   "hits": {
+    "KA-RO-PA₃": [
+     "ḫu-u-ru-up-pí-in: (Gefäß) [wheel chariot table footstool sword cup v"
+    ]
+   }
+  },
+  "Luwian, Lycian, Lydian, Palaic": {
+   "obs": 0,
+   "exp": 0.18,
+   "p": 1.0,
+   "hits": {}
+  },
+  "Sumerian": {
+   "obs": 0,
+   "exp": 0.03,
+   "p": 1.0,
+   "hits": {}
+  }
+ },
+ "linear_a_HT31_supported": [],
+ "linear_a_with_DA-RO-PA": {
+  "Greek": {
+   "obs": 3,
+   "exp": 2.75,
+   "p": 0.6406,
+   "hits": {
+    "KA-RO-PA₃": [
+     "κελέβη: A cup, a jar",
+     "κρίβανος: covered earthen vessel, wherein bread was baked by"
+    ],
+    "PA-TA-QE": [
+     "βατιάκη: kind of cup",
+     "πιθάκνη: cask or jar, used for storing figs"
+    ],
+    "DA-RO-PA": [
+     "τρίβανον: oil-flask; kind of measure of capacity",
+     "τρίπους: tripod, three-legged cauldron; three-legged table",
+     "τρύβλιον: kind of cup or bowl of unknown shape and size; kin"
+    ]
+   }
+  },
+  "Akkadian": {
+   "obs": 4,
+   "exp": 1.62,
+   "p": 0.0333,
+   "hits": {
+    "SU-PU": [
+     "šulpu: (a vessel); stalk;"
+    ],
+    "KA-RO-PA₃": [
+     "huluppaqqu: (a vessel);"
+    ],
+    "SU-PA₃-RA": [
+     "saplu: bowl;"
+    ],
+    "PA-TA-QE": [
+     "bītu&&kāsu: house&&cup;"
+    ]
+   }
+  },
+  "Hebrew": {
+   "obs": 0,
+   "exp": 0.41,
+   "p": 1.0,
+   "hits": {}
+  },
+  "Aramaic": {
+   "obs": 2,
+   "exp": 0.2,
+   "p": 0.0122,
+   "hits": {
+    "QA-PA₃": [
+     "garbā: jar, bottle",
+     "kappā: palm, hand; spoon, ladle; bundle, bunch, sheaf, ha"
+    ],
+    "KA-RO-PA₃": [
+     "gərāḇā: jar, bottle"
+    ]
+   }
+  },
+  "Hittite": {
+   "obs": 1,
+   "exp": 2.8,
+   "p": 0.9954,
+   "hits": {
+    "KA-RO-PA₃": [
+     "ḫu-u-ru-up-pí-in: (Gefäß) [wheel chariot table footstool sword cup v"
+    ]
+   }
+  },
+  "Luwian, Lycian, Lydian, Palaic": {
+   "obs": 0,
+   "exp": 0.22,
+   "p": 1.0,
+   "hits": {}
+  },
+  "Sumerian": {
+   "obs": 0,
+   "exp": 0.02,
+   "p": 1.0,
+   "hits": {}
+  }
+ },
+ "linear_a_with_DA-RO-PA_supported": []
+}

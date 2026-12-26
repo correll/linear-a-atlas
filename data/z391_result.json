@@ -1,0 +1,213 @@
+{
+ "test": "Z391",
+ "linear_a_account_word_uses": 1100,
+ "snowball": {
+  "Linear A's size, k=10": {
+   "key_words": 195.8,
+   "accepted": 169.5,
+   "correct": 51.8,
+   "precision": 0.305,
+   "always_commonest": 0.26,
+   "net_gain_per_known": -6.6,
+   "net_gain_first_round": -0.535,
+   "draws": 20
+  },
+  "Linear A's size, k=20": {
+   "key_words": 203.6,
+   "accepted": 154.8,
+   "correct": 56.4,
+   "precision": 0.364,
+   "always_commonest": 0.341,
+   "net_gain_per_known": -2.107,
+   "net_gain_first_round": 0.105,
+   "draws": 20
+  },
+  "Linear A's size, k=40": {
+   "key_words": 204.0,
+   "accepted": 109.6,
+   "correct": 45.4,
+   "precision": 0.414,
+   "always_commonest": 0.382,
+   "net_gain_per_known": -0.474,
+   "net_gain_first_round": 0.1,
+   "draws": 20
+  },
+  "Linear A's size, k=80": {
+   "key_words": 199.4,
+   "accepted": 61.0,
+   "correct": 32.3,
+   "precision": 0.53,
+   "always_commonest": 0.429,
+   "net_gain_per_known": 0.046,
+   "net_gain_first_round": 0.132,
+   "draws": 20
+  },
+  "Linear A's size, k=160": {
+   "key_words": 196.6,
+   "accepted": 14.2,
+   "correct": 10.3,
+   "precision": 0.725,
+   "always_commonest": 0.58,
+   "net_gain_per_known": 0.04,
+   "net_gain_first_round": 0.042,
+   "draws": 19
+  },
+  "all of Linear B (Knossos and Pylos), k=10": {
+   "key_words": 516.0,
+   "accepted": 496.8,
+   "correct": 246.2,
+   "precision": 0.496,
+   "always_commonest": 0.616,
+   "net_gain_per_known": -0.425,
+   "net_gain_first_round": 9.725,
+   "draws": 4
+  },
+  "all of Linear B (Knossos and Pylos), k=20": {
+   "key_words": 516.0,
+   "accepted": 479.5,
+   "correct": 301.2,
+   "precision": 0.628,
+   "always_commonest": 0.626,
+   "net_gain_per_known": 6.15,
+   "net_gain_first_round": 8.525,
+   "draws": 4
+  },
+  "all of Linear B (Knossos and Pylos), k=40": {
+   "key_words": 516.0,
+   "accepted": 443.2,
+   "correct": 300.0,
+   "precision": 0.677,
+   "always_commonest": 0.634,
+   "net_gain_per_known": 3.919,
+   "net_gain_first_round": 5.131,
+   "draws": 4
+  },
+  "all of Linear B (Knossos and Pylos), k=80": {
+   "key_words": 516.0,
+   "accepted": 368.0,
+   "correct": 270.2,
+   "precision": 0.734,
+   "always_commonest": 0.687,
+   "net_gain_per_known": 2.156,
+   "net_gain_first_round": 2.522,
+   "draws": 4
+  },
+  "all of Linear B (Knossos and Pylos), k=160": {
+   "key_words": 516.0,
+   "accepted": 275.2,
+   "correct": 227.5,
+   "precision": 0.827,
+   "always_commonest": 0.752,
+   "net_gain_per_known": 1.123,
+   "net_gain_first_round": 1.061,
+   "draws": 4
+  }
+ },
+ "coverage": {
+  "documents": 403,
+  "word_uses": 1107,
+  "uses_by_status": {
+   "unknown": 640,
+   "known": 55,
+   "name": 412
+  },
+  "unknown_types": 521,
+  "unknown_used_once": 458,
+  "unknown_3plus": [
+   [
+    "*411-VS",
+    15
+   ],
+   [
+    "A-DU",
+    10
+   ],
+   [
+    "I-RA₂",
+    8
+   ],
+   [
+    "SI-KA",
+    6
+   ],
+   [
+    "DA-KA",
+    5
+   ],
+   [
+    "*409-VS",
+    5
+   ],
+   [
+    "SA-RO",
+    4
+   ],
+   [
+    "KU-PA",
+    4
+   ],
+   [
+    "*86-RO",
+    4
+   ],
+   [
+    "*408-VS",
+    4
+   ],
+   [
+    "QE-RA₂-U",
+    3
+   ],
+   [
+    "A-KA-RU",
+    3
+   ],
+   [
+    "DA-QE-RA",
+    3
+   ],
+   [
+    "*21F-TU-NE",
+    3
+   ],
+   [
+    "U-*34-SI",
+    3
+   ],
+   [
+    "KA-KU-PA",
+    3
+   ],
+   [
+    "MA-RU-ME",
+    3
+   ],
+   [
+    "A-RA",
+    3
+   ],
+   [
+    "*188-DU",
+    3
+   ],
+   [
+    "A-RI",
+    3
+   ],
+   [
+    "*304+PA-CYP+D",
+    3
+   ]
+  ],
+  "share_of_documents_fully_read_after_k_more_words": {
+   "0": 0.102,
+   "5": 0.203,
+   "10": 0.238,
+   "20": 0.253,
+   "50": 0.325,
+   "100": 0.407,
+   "200": 0.543,
+   "521": 1.0
+  }
+ }
+}

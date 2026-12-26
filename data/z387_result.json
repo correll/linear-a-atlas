@@ -1,0 +1,695 @@
+{
+ "test": "Z387",
+ "onomastica": {
+  "Greek": 851,
+  "Hittite archives (Luwian, Hittite, Hurrian)": 1896,
+  "Ugarit archives (Semitic, Hurrian)": 1332,
+  "Neo-Assyrian archives": 4993,
+  "Late Babylonian": 503,
+  "Urartian": 68,
+  "Sumerian": 639,
+  "Achaemenid Persian and Elamite": 50,
+  "Etruscan": 244,
+  "Hebrew": 116
+ },
+ "sizes": {
+  "LA_account_words": 340,
+  "LA_ledger_names": 55,
+  "LB_persons": 268,
+  "LB_words": 2599
+ },
+ "known_answer_LB_persons": {
+  "n": 241,
+  "draws": 100,
+  "share_significant": {
+   "Greek": 0.02,
+   "Hittite archives (Luwian, Hittite, Hurrian)": 0.0,
+   "Ugarit archives (Semitic, Hurrian)": 0.0,
+   "Neo-Assyrian archives": 0.02,
+   "Late Babylonian": 0.16,
+   "Urartian": 0.0,
+   "Sumerian": 0.0,
+   "Achaemenid Persian and Elamite": 0.0,
+   "Etruscan": 0.0,
+   "Hebrew": 0.0
+  },
+  "full": {
+   "Greek": {
+    "whole": {
+     "obs": 15,
+     "exp": 11.36,
+     "p": 0.1518
+    },
+    "stem": {
+     "obs": 66,
+     "exp": 55.39,
+     "p": 0.0689
+    },
+    "p_family": 0.1378
+   },
+   "Hittite archives (Luwian, Hittite, Hurrian)": {
+    "whole": {
+     "obs": 31,
+     "exp": 25.48,
+     "p": 0.1289
+    },
+    "stem": {
+     "obs": 93,
+     "exp": 86.69,
+     "p": 0.2358
+    },
+    "p_family": 0.2578
+   },
+   "Ugarit archives (Semitic, Hurrian)": {
+    "whole": {
+     "obs": 15,
+     "exp": 19.68,
+     "p": 0.9091
+    },
+    "stem": {
+     "obs": 67,
+     "exp": 67.21,
+     "p": 0.5475
+    },
+    "p_family": 1
+   },
+   "Neo-Assyrian archives": {
+    "whole": {
+     "obs": 49,
+     "exp": 42.32,
+     "p": 0.1169
+    },
+    "stem": {
+     "obs": 120,
+     "exp": 109.83,
+     "p": 0.1009
+    },
+    "p_family": 0.2018
+   },
+   "Late Babylonian": {
+    "whole": {
+     "obs": 11,
+     "exp": 6.85,
+     "p": 0.0799
+    },
+    "stem": {
+     "obs": 39,
+     "exp": 28.75,
+     "p": 0.027
+    },
+    "p_family": 0.054
+   },
+   "Urartian": {
+    "whole": {
+     "obs": 0,
+     "exp": 0.97,
+     "p": 1.0
+    },
+    "stem": {
+     "obs": 4,
+     "exp": 5.78,
+     "p": 0.8362
+    },
+    "p_family": 1
+   },
+   "Sumerian": {
+    "whole": {
+     "obs": 11,
+     "exp": 8.79,
+     "p": 0.2537
+    },
+    "stem": {
+     "obs": 38,
+     "exp": 30.74,
+     "p": 0.0909
+    },
+    "p_family": 0.1818
+   },
+   "Achaemenid Persian and Elamite": {
+    "whole": {
+     "obs": 3,
+     "exp": 1.25,
+     "p": 0.1289
+    },
+    "stem": {
+     "obs": 6,
+     "exp": 5.33,
+     "p": 0.4466
+    },
+    "p_family": 0.2578
+   },
+   "Etruscan": {
+    "whole": {
+     "obs": 1,
+     "exp": 4.14,
+     "p": 0.99
+    },
+    "stem": {
+     "obs": 16,
+     "exp": 16.05,
+     "p": 0.5644
+    },
+    "p_family": 1
+   },
+   "Hebrew": {
+    "whole": {
+     "obs": 3,
+     "exp": 2.95,
+     "p": 0.5934
+    },
+    "stem": {
+     "obs": 11,
+     "exp": 9.22,
+     "p": 0.3077
+    },
+    "p_family": 0.6154
+   }
+  }
+ },
+ "gate": {
+  "greek": 0.02,
+  "worst_wrong": 0.16,
+  "verdict": "FAIL"
+ },
+ "linear_a_account_words": {
+  "Greek": {
+   "whole": {
+    "obs": 17,
+    "exp": 14.38,
+    "p": 0.2557
+   },
+   "stem": {
+    "obs": 60,
+    "exp": 53.15,
+    "p": 0.1548
+   },
+   "p_family": 0.3096
+  },
+  "Hittite archives (Luwian, Hittite, Hurrian)": {
+   "whole": {
+    "obs": 43,
+    "exp": 42.62,
+    "p": 0.5195
+   },
+   "stem": {
+    "obs": 120,
+    "exp": 112.96,
+    "p": 0.2208
+   },
+   "p_family": 0.4416
+  },
+  "Ugarit archives (Semitic, Hurrian)": {
+   "whole": {
+    "obs": 45,
+    "exp": 37.59,
+    "p": 0.0999
+   },
+   "stem": {
+    "obs": 104,
+    "exp": 94.45,
+    "p": 0.1379
+   },
+   "p_family": 0.1998
+  },
+  "Neo-Assyrian archives": {
+   "whole": {
+    "obs": 82,
+    "exp": 79.06,
+    "p": 0.3497
+   },
+   "stem": {
+    "obs": 162,
+    "exp": 159.63,
+    "p": 0.4076
+   },
+   "p_family": 0.6994
+  },
+  "Late Babylonian": {
+   "whole": {
+    "obs": 10,
+    "exp": 10.53,
+    "p": 0.6284
+   },
+   "stem": {
+    "obs": 45,
+    "exp": 37.3,
+    "p": 0.1059
+   },
+   "p_family": 0.2118
+  },
+  "Urartian": {
+   "whole": {
+    "obs": 2,
+    "exp": 1.98,
+    "p": 0.6134
+   },
+   "stem": {
+    "obs": 4,
+    "exp": 5.82,
+    "p": 0.8482
+   },
+   "p_family": 1
+  },
+  "Sumerian": {
+   "whole": {
+    "obs": 23,
+    "exp": 15.41,
+    "p": 0.029
+   },
+   "stem": {
+    "obs": 48,
+    "exp": 42.11,
+    "p": 0.1618
+   },
+   "p_family": 0.058
+  },
+  "Achaemenid Persian and Elamite": {
+   "whole": {
+    "obs": 0,
+    "exp": 1.61,
+    "p": 1.0
+   },
+   "stem": {
+    "obs": 6,
+    "exp": 6.32,
+    "p": 0.6194
+   },
+   "p_family": 1
+  },
+  "Etruscan": {
+   "whole": {
+    "obs": 7,
+    "exp": 7.79,
+    "p": 0.6613
+   },
+   "stem": {
+    "obs": 27,
+    "exp": 24.18,
+    "p": 0.2817
+   },
+   "p_family": 0.5634
+  },
+  "Hebrew": {
+   "whole": {
+    "obs": 5,
+    "exp": 4.58,
+    "p": 0.4885
+   },
+   "stem": {
+    "obs": 14,
+    "exp": 10.93,
+    "p": 0.2058
+   },
+   "p_family": 0.4116
+  }
+ },
+ "linear_a_ledger_names": {
+  "Greek": {
+   "whole": {
+    "obs": 2,
+    "exp": 2.19,
+    "p": 0.6693
+   },
+   "stem": {
+    "obs": 10,
+    "exp": 9.57,
+    "p": 0.5245
+   },
+   "p_family": 1
+  },
+  "Hittite archives (Luwian, Hittite, Hurrian)": {
+   "whole": {
+    "obs": 4,
+    "exp": 6.28,
+    "p": 0.8981
+   },
+   "stem": {
+    "obs": 15,
+    "exp": 18.48,
+    "p": 0.8911
+   },
+   "p_family": 1
+  },
+  "Ugarit archives (Semitic, Hurrian)": {
+   "whole": {
+    "obs": 7,
+    "exp": 6.65,
+    "p": 0.5225
+   },
+   "stem": {
+    "obs": 12,
+    "exp": 16.06,
+    "p": 0.9281
+   },
+   "p_family": 1
+  },
+  "Neo-Assyrian archives": {
+   "whole": {
+    "obs": 15,
+    "exp": 13.29,
+    "p": 0.3257
+   },
+   "stem": {
+    "obs": 26,
+    "exp": 27.43,
+    "p": 0.7063
+   },
+   "p_family": 0.6514
+  },
+  "Late Babylonian": {
+   "whole": {
+    "obs": 0,
+    "exp": 1.38,
+    "p": 1.0
+   },
+   "stem": {
+    "obs": 7,
+    "exp": 7.04,
+    "p": 0.5684
+   },
+   "p_family": 1
+  },
+  "Urartian": {
+   "whole": {
+    "obs": 0,
+    "exp": 0.07,
+    "p": 1.0
+   },
+   "stem": {
+    "obs": 0,
+    "exp": 0.52,
+    "p": 1.0
+   },
+   "p_family": 1
+  },
+  "Sumerian": {
+   "whole": {
+    "obs": 2,
+    "exp": 2.19,
+    "p": 0.6593
+   },
+   "stem": {
+    "obs": 6,
+    "exp": 5.03,
+    "p": 0.3976
+   },
+   "p_family": 0.7952
+  },
+  "Achaemenid Persian and Elamite": {
+   "whole": {
+    "obs": 0,
+    "exp": 0.26,
+    "p": 1.0
+   },
+   "stem": {
+    "obs": 0,
+    "exp": 1.05,
+    "p": 1.0
+   },
+   "p_family": 1
+  },
+  "Etruscan": {
+   "whole": {
+    "obs": 0,
+    "exp": 0.83,
+    "p": 1.0
+   },
+   "stem": {
+    "obs": 5,
+    "exp": 3.02,
+    "p": 0.1808
+   },
+   "p_family": 0.3616
+  },
+  "Hebrew": {
+   "whole": {
+    "obs": 1,
+    "exp": 0.87,
+    "p": 0.6324
+   },
+   "stem": {
+    "obs": 2,
+    "exp": 1.68,
+    "p": 0.5215
+   },
+   "p_family": 1
+  }
+ },
+ "linear_a_account_words_supported": [],
+ "linear_a_ledger_names_supported": [],
+ "matches": {
+  "Greek": [
+   "A-KA-TA",
+   "A-RA-TU",
+   "A-RI-PA",
+   "A-SI-RI-SA",
+   "A-TA-RI",
+   "A-TA-RU",
+   "A-TI-NI",
+   "A-TI-RU",
+   "A-TU-SA",
+   "I-TU-RI",
+   "KA-RI-TU",
+   "KI-KU-RI",
+   "KI-RI-SA",
+   "KI-RI-SI",
+   "KI-RI-TA",
+   "KI-TI-RA-TU",
+   "RA-U-TI-KI"
+  ],
+  "Hittite archives (Luwian, Hittite, Hurrian)": [
+   "A-KA-RU",
+   "A-MI-TA",
+   "A-RA-TU",
+   "A-RI-JA",
+   "A-RI-PA",
+   "A-RU-RA",
+   "A-SA-RA",
+   "A-SI-JA",
+   "A-SI-RI",
+   "A-TA-RI",
+   "A-TA-RU",
+   "A-TI-NI",
+   "A-TI-RU",
+   "A-TU-RI",
+   "I-TA-KI",
+   "U-TA-RU",
+   "U-TI-SA",
+   "KA-KA-RU",
+   "KA-NU-TI",
+   "KA-RA-WA",
+   "KA-RI-RU",
+   "KA-TA-RI",
+   "KI-KI-RU",
+   "KI-KU-RI",
+   "KI-MI-RA",
+   "KU-PA-PA",
+   "PA-RA-NI",
+   "PA-RU-SU",
+   "RI-SU-MA",
+   "SA-RA-TI",
+   "SA-RI-JU",
+   "SI-TA-RI",
+   "SI-TA-RU",
+   "SI-TA-TI",
+   "TA-KU-NA",
+   "TA-NA-SI",
+   "TA-RI-NA",
+   "TA-TA-RA",
+   "TA-TA-RI",
+   "TI-MI-TI",
+   "TI-TI-MA",
+   "TI-TI-RU",
+   "TU-TA-MA"
+  ],
+  "Ugarit archives (Semitic, Hurrian)": [
+   "A-MA-JA",
+   "A-RI-JA",
+   "A-RI-PA",
+   "A-RI-SU",
+   "A-SI-JA",
+   "A-SI-RI",
+   "A-TA-NA",
+   "A-TA-RI",
+   "A-TA-RU",
+   "A-TI-NI",
+   "A-TU-RI",
+   "I-KI-RA",
+   "I-KU-RU",
+   "I-MI-SA-RA",
+   "I-TU-RI",
+   "U-TI-JA",
+   "U-TI-SA",
+   "JA-RI-MI",
+   "JA-SA-MU",
+   "JA-TU-JA",
+   "KA-KA-RU",
+   "KA-PU-RU",
+   "KA-SA-RU",
+   "KI-KI-RU",
+   "KI-MI-RA",
+   "KI-RA-U",
+   "KI-RI-TA",
+   "KI-SA-NI",
+   "KI-TI-NI",
+   "KU-PA-NU",
+   "KU-PA-PA",
+   "KU-RU-MA",
+   "PA-RA-NI",
+   "PA-RU-SU",
+   "PI-TA-JA",
+   "RU-SU-NA",
+   "SA-KI-RI",
+   "SA-RI-JU",
+   "SA-RU-KI",
+   "SI-KI-NI",
+   "SI-TI-JA",
+   "TA-MI-NU",
+   "TI-JA-RI",
+   "TU-PA-NA",
+   "TU-RI-SA"
+  ],
+  "Neo-Assyrian archives": [
+   "A-KA-RU",
+   "A-KA-TA",
+   "A-MA-JA",
+   "A-RA-JU",
+   "A-RA-TU",
+   "A-RI-JA",
+   "A-RI-PA",
+   "A-RI-SU",
+   "A-RI-TI",
+   "A-RU-RA",
+   "A-SA-RA",
+   "A-SI-RI",
+   "A-TA-NA",
+   "A-TA-NA-TI",
+   "A-TA-RI",
+   "A-TA-RU",
+   "A-TI-NI",
+   "A-TI-RU",
+   "A-TU-RI",
+   "A-TU-SA",
+   "I-KI-RA",
+   "I-KU-RU",
+   "I-KU-TA",
+   "I-TA-JA",
+   "I-TA-KI",
+   "I-TU-RI",
+   "U-NA-NA",
+   "U-TA-RU",
+   "U-TI-SA",
+   "KA-KA-RU",
+   "KA-KU-PA",
+   "KA-NU-TI",
+   "KA-RI-TU",
+   "KA-SA-RU",
+   "KA-TA-RI",
+   "KA-TI-JU",
+   "KI-KI-NA",
+   "KI-MI-RA",
+   "KI-NI-MA",
+   "KI-PI-TA",
+   "KI-RA-JA",
+   "KI-RI-SA",
+   "KI-RI-SI",
+   "KI-RI-TA",
+   "KI-SA-NI",
+   "KI-TA-RU",
+   "KI-TA-TA",
+   "KI-TI-NI",
+   "KU-MA-JU",
+   "KU-MA-RU",
+   "KU-MI-TA",
+   "KU-PA-JA",
+   "KU-PA-NU",
+   "KU-PA-PA",
+   "KU-RU-KU",
+   "KU-SU-NA",
+   "KU-SU-NI",
+   "MA-TI-RI",
+   "PA-NI-NA",
+   "PA-RI-TI",
+   "PI-TA-JA",
+   "PI-TA-RA",
+   "PU-TI-PA",
+   "RA-MA-SI",
+   "SA-KI-RI",
+   "SA-MA-RU",
+   "SA-MA-TI",
+   "SA-RI-JU",
+   "SA-RU-KI",
+   "SI-I-SI",
+   "SI-TA-RI",
+   "SI-TA-RU",
+   "TA-KU-NA",
+   "TA-NA-TI",
+   "TA-NA-TU",
+   "TA-TA-RA",
+   "TA-TA-RI",
+   "TA-TI-TI",
+   "TI-NU-RI",
+   "TU-PA-RI",
+   "TU-RI-SA",
+   "TU-TA-MA"
+  ],
+  "Late Babylonian": [
+   "A-RI-TI",
+   "A-TA-NA",
+   "A-TI-NI",
+   "I-TA-JA",
+   "KA-RI-RU",
+   "KI-PI-TA",
+   "KI-RI-SA",
+   "KI-RI-SI",
+   "KI-SA-NI",
+   "KI-TA-TA"
+  ],
+  "Urartian": [
+   "I-TA-KI",
+   "KA-KU-RI"
+  ],
+  "Sumerian": [
+   "A-KA-RU",
+   "A-KA-TA",
+   "A-RA-TU",
+   "A-RI-JA",
+   "A-RI-SU",
+   "A-TA-NA",
+   "A-TA-RI",
+   "A-TA-RU",
+   "I-KU-RU",
+   "U-TA-RU",
+   "KA-KA-RU",
+   "KA-KA-TA",
+   "KA-NU-TI",
+   "KI-TA-TA",
+   "KU-NI-TI",
+   "NA-TA-RI",
+   "PA-NU-KI",
+   "PA-TA-RU",
+   "RU-MA-TA",
+   "SA-KI-RI",
+   "SA-RI-JU",
+   "SA-RU-KI",
+   "SI-KI-NI"
+  ],
+  "Achaemenid Persian and Elamite": [],
+  "Etruscan": [
+   "A-TA-NA",
+   "A-TI-NI",
+   "A-TI-RU",
+   "U-TA-RU",
+   "TI-RI-NA",
+   "TI-TI-RU",
+   "WI-TI-NA"
+  ],
+  "Hebrew": [
+   "A-MI-TA",
+   "A-RI-TI",
+   "A-TI-NI",
+   "KA-KA-RU",
+   "SI-KI-RA"
+  ]
+ }
+}

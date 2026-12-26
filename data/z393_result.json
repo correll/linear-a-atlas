@@ -1,0 +1,510 @@
+{
+ "test": "Z393",
+ "vessel_words": {
+  "Greek": [
+   195,
+   7273
+  ],
+  "Akkadian": [
+   84,
+   3635
+  ],
+  "Hebrew": [
+   27,
+   3106
+  ],
+  "Aramaic": [
+   5,
+   441
+  ],
+  "Hittite": [
+   189,
+   6131
+  ],
+  "Luwian, Lycian, Lydian, Palaic": [
+   22,
+   1918
+  ],
+  "Sumerian": [
+   4,
+   227
+  ]
+ },
+ "known_answer": {
+  "Greek": {
+   "obs": 0.209,
+   "exp": 0.272,
+   "p": 0.0016
+  },
+  "Akkadian": {
+   "obs": 0.338,
+   "exp": 0.359,
+   "p": 0.1732
+  },
+  "Hebrew": {
+   "obs": 0.435,
+   "exp": 0.415,
+   "p": 0.7606
+  },
+  "Aramaic": {
+   "obs": 0.5,
+   "exp": 0.532,
+   "p": 0.2074
+  },
+  "Hittite": {
+   "obs": 0.332,
+   "exp": 0.315,
+   "p": 0.8148
+  },
+  "Luwian, Lycian, Lydian, Palaic": {
+   "obs": 0.415,
+   "exp": 0.452,
+   "p": 0.0976
+  },
+  "Sumerian": {
+   "obs": 0.591,
+   "exp": 0.574,
+   "p": 0.6481
+  }
+ },
+ "power_five_words": {
+  "Greek": 0.61,
+  "Akkadian": 0.0,
+  "Hebrew": 0.01,
+  "Aramaic": 0.115,
+  "Hittite": 0.0,
+  "Luwian, Lycian, Lydian, Palaic": 0.145,
+  "Sumerian": 0.0
+ },
+ "gate": {
+  "greek": 0.61,
+  "worst_wrong": 0.145,
+  "verdict": "PASS"
+ },
+ "linear_a_HT31": {
+  "Greek": {
+   "obs": 0.253,
+   "exp": 0.256,
+   "p": 0.4643,
+   "nearest": {
+    "QA-PA₃": [
+     0.13,
+     "gabathon: Hesychius gives the definition as: τρύβλιον ("
+    ],
+    "SU-PU": [
+     0.38,
+     "kissubion: rustic drinking-cup of wood, used by the Cycl"
+    ],
+    "KA-RO-PA₃": [
+     0.25,
+     "kribanos: covered earthen vessel, wherein bread was bak"
+    ],
+    "SU-PA₃-RA": [
+     0.33,
+     "sitla: bucket, pail"
+    ],
+    "PA-TA-QE": [
+     0.17,
+     "pithakne: cask or jar, used for storing figs"
+    ]
+   }
+  },
+  "Akkadian": {
+   "obs": 0.22,
+   "exp": 0.301,
+   "p": 0.0288,
+   "nearest": {
+    "QA-PA₃": [
+     0.13,
+     "karpatu: (clay) pot; pot;"
+    ],
+    "SU-PU": [
+     0.0,
+     "šulpu: (a vessel); stalk;"
+    ],
+    "KA-RO-PA₃": [
+     0.32,
+     "kallu: (kind of) bowl;"
+    ],
+    "SU-PA₃-RA": [
+     0.3,
+     "saplu: bowl;"
+    ],
+    "PA-TA-QE": [
+     0.35,
+     "adagurra: (a vessel for libations);"
+    ]
+   }
+  },
+  "Hebrew": {
+   "obs": 0.34,
+   "exp": 0.385,
+   "p": 0.1767,
+   "nearest": {
+    "QA-PA₃": [
+     0.15,
+     "qubbaʻath: a goblet (as deep like a cover); dregs."
+    ],
+    "SU-PU": [
+     0.3,
+     "sâphâh: the lip (as a natural boundary); by implicati",
+     "shâphâth: a (double) stall (for cattle); also a (two-pr"
+    ],
+    "KA-RO-PA₃": [
+     0.33,
+     "qallachath: a kettle; caldron."
+    ],
+    "SU-PA₃-RA": [
+     0.37,
+     "sâphâh: the lip (as a natural boundary); by implicati",
+     "shâphâth: a (double) stall (for cattle); also a (two-pr"
+    ],
+    "PA-TA-QE": [
+     0.55,
+     "mᵉnaqqîyth: a sacrificial basin (for holding blood); bowl"
+    ]
+   }
+  },
+  "Aramaic": {
+   "obs": 0.437,
+   "exp": 0.488,
+   "p": 0.2235,
+   "nearest": {
+    "QA-PA₃": [
+     0.0,
+     "garbā: jar, bottle",
+     "kappā: palm, hand; spoon, ladle; bundle, bunch, shea"
+    ],
+    "SU-PU": [
+     0.65,
+     "garbā: jar, bottle",
+     "kappā: palm, hand; spoon, ladle; bundle, bunch, shea"
+    ],
+    "KA-RO-PA₃": [
+     0.2,
+     "gərāḇā: jar, bottle"
+    ],
+    "SU-PA₃-RA": [
+     0.6,
+     "garbā: jar, bottle",
+     "kappā: palm, hand; spoon, ladle; bundle, bunch, shea"
+    ],
+    "PA-TA-QE": [
+     0.73,
+     "garbā: jar, bottle",
+     "kappā: palm, hand; spoon, ladle; bundle, bunch, shea"
+    ]
+   }
+  },
+  "Hittite": {
+   "obs": 0.235,
+   "exp": 0.263,
+   "p": 0.2202,
+   "nearest": {
+    "QA-PA₃": [
+     0.13,
+     "ḫa-ap-pa-a-aš-ša-an: Wassergefäß(?) [wheel chariot table footstool"
+    ],
+    "SU-PU": [
+     0.15,
+     "šu-up-pa: kultisch rein [wheel chariot table footstool ",
+     "šu-up-pa-az: kultisch rein [wheel chariot table footstool "
+    ],
+    "KA-RO-PA₃": [
+     0.25,
+     "ḫu-u-ru-up-pí-in: (Gefäß) [wheel chariot table footstool sword "
+    ],
+    "SU-PA₃-RA": [
+     0.23,
+     "šu-up-pa-ma: kultisch rein [wheel chariot table footstool "
+    ],
+    "PA-TA-QE": [
+     0.41,
+     "du-pa-an-za-ki-pát: (Gefäß) [wheel chariot table footstool sword "
+    ]
+   }
+  },
+  "Luwian, Lycian, Lydian, Palaic": {
+   "obs": 0.429,
+   "exp": 0.436,
+   "p": 0.4203,
+   "nearest": {
+    "QA-PA₃": [
+     0.47,
+     "ḫarši(ya)-: related to a pithos, lid (?)"
+    ],
+    "SU-PU": [
+     0.33,
+     "šapiya-: washbowl, washing vessel"
+    ],
+    "KA-RO-PA₃": [
+     0.42,
+     "kullitann(i)-: (a small precious vessel)"
+    ],
+    "SU-PA₃-RA": [
+     0.43,
+     "šapiya-: washbowl, washing vessel"
+    ],
+    "PA-TA-QE": [
+     0.49,
+     "altannima-: sacred spring basin"
+    ]
+   }
+  },
+  "Sumerian": {
+   "obs": 0.443,
+   "exp": 0.532,
+   "p": 0.1269,
+   "nearest": {
+    "QA-PA₃": [
+     0.35,
+     "zabar: bronze; bronze vessel, bronze-ware, bronzes; "
+    ],
+    "SU-PU": [
+     0.3,
+     "zabar: bronze; bronze vessel, bronze-ware, bronzes; "
+    ],
+    "KA-RO-PA₃": [
+     0.5,
+     "zabar: bronze; bronze vessel, bronze-ware, bronzes; "
+    ],
+    "SU-PA₃-RA": [
+     0.37,
+     "zabar: bronze; bronze vessel, bronze-ware, bronzes; "
+    ],
+    "PA-TA-QE": [
+     0.7,
+     "šika: shard; pot"
+    ]
+   }
+  }
+ },
+ "linear_a_HT31_supported": [],
+ "linear_a_with_DA-RO-PA": {
+  "Greek": {
+   "obs": 0.253,
+   "exp": 0.257,
+   "p": 0.4378,
+   "nearest": {
+    "QA-PA₃": [
+     0.13,
+     "gabathon: Hesychius gives the definition as: τρύβλιον ("
+    ],
+    "SU-PU": [
+     0.38,
+     "kissubion: rustic drinking-cup of wood, used by the Cycl"
+    ],
+    "KA-RO-PA₃": [
+     0.25,
+     "kribanos: covered earthen vessel, wherein bread was bak"
+    ],
+    "SU-PA₃-RA": [
+     0.33,
+     "sitla: bucket, pail"
+    ],
+    "PA-TA-QE": [
+     0.17,
+     "pithakne: cask or jar, used for storing figs"
+    ],
+    "DA-RO-PA": [
+     0.25,
+     "tribanon: oil-flask; kind of measure of capacity"
+    ]
+   }
+  },
+  "Akkadian": {
+   "obs": 0.236,
+   "exp": 0.309,
+   "p": 0.0247,
+   "nearest": {
+    "QA-PA₃": [
+     0.13,
+     "karpatu: (clay) pot; pot;"
+    ],
+    "SU-PU": [
+     0.0,
+     "šulpu: (a vessel); stalk;"
+    ],
+    "KA-RO-PA₃": [
+     0.32,
+     "kallu: (kind of) bowl;"
+    ],
+    "SU-PA₃-RA": [
+     0.3,
+     "saplu: bowl;"
+    ],
+    "PA-TA-QE": [
+     0.35,
+     "adagurra: (a vessel for libations);"
+    ],
+    "DA-RO-PA": [
+     0.32,
+     "dalû: (land irrigated by bucket); bucket;"
+    ]
+   }
+  },
+  "Hebrew": {
+   "obs": 0.358,
+   "exp": 0.389,
+   "p": 0.2415,
+   "nearest": {
+    "QA-PA₃": [
+     0.15,
+     "qubbaʻath: a goblet (as deep like a cover); dregs."
+    ],
+    "SU-PU": [
+     0.3,
+     "sâphâh: the lip (as a natural boundary); by implicati",
+     "shâphâth: a (double) stall (for cattle); also a (two-pr"
+    ],
+    "KA-RO-PA₃": [
+     0.33,
+     "qallachath: a kettle; caldron."
+    ],
+    "SU-PA₃-RA": [
+     0.37,
+     "sâphâh: the lip (as a natural boundary); by implicati",
+     "shâphâth: a (double) stall (for cattle); also a (two-pr"
+    ],
+    "PA-TA-QE": [
+     0.55,
+     "mᵉnaqqîyth: a sacrificial basin (for holding blood); bowl"
+    ],
+    "DA-RO-PA": [
+     0.45,
+     "tsallachath: something advanced or deep, i.e. a bowl; figu"
+    ]
+   }
+  },
+  "Aramaic": {
+   "obs": 0.436,
+   "exp": 0.494,
+   "p": 0.1707,
+   "nearest": {
+    "QA-PA₃": [
+     0.0,
+     "garbā: jar, bottle",
+     "kappā: palm, hand; spoon, ladle; bundle, bunch, shea"
+    ],
+    "SU-PU": [
+     0.65,
+     "garbā: jar, bottle",
+     "kappā: palm, hand; spoon, ladle; bundle, bunch, shea"
+    ],
+    "KA-RO-PA₃": [
+     0.2,
+     "gərāḇā: jar, bottle"
+    ],
+    "SU-PA₃-RA": [
+     0.6,
+     "garbā: jar, bottle",
+     "kappā: palm, hand; spoon, ladle; bundle, bunch, shea"
+    ],
+    "PA-TA-QE": [
+     0.73,
+     "garbā: jar, bottle",
+     "kappā: palm, hand; spoon, ladle; bundle, bunch, shea"
+    ],
+    "DA-RO-PA": [
+     0.43,
+     "gərāḇā: jar, bottle"
+    ]
+   }
+  },
+  "Hittite": {
+   "obs": 0.249,
+   "exp": 0.265,
+   "p": 0.3103,
+   "nearest": {
+    "QA-PA₃": [
+     0.13,
+     "ḫa-ap-pa-a-aš-ša-an: Wassergefäß(?) [wheel chariot table footstool"
+    ],
+    "SU-PU": [
+     0.15,
+     "šu-up-pa: kultisch rein [wheel chariot table footstool ",
+     "šu-up-pa-az: kultisch rein [wheel chariot table footstool "
+    ],
+    "KA-RO-PA₃": [
+     0.25,
+     "ḫu-u-ru-up-pí-in: (Gefäß) [wheel chariot table footstool sword "
+    ],
+    "SU-PA₃-RA": [
+     0.23,
+     "šu-up-pa-ma: kultisch rein [wheel chariot table footstool "
+    ],
+    "PA-TA-QE": [
+     0.41,
+     "du-pa-an-za-ki-pát: (Gefäß) [wheel chariot table footstool sword "
+    ],
+    "DA-RO-PA": [
+     0.32,
+     "tal-lu-uš: (Gefäß) [wheel chariot table footstool sword "
+    ]
+   }
+  },
+  "Luwian, Lycian, Lydian, Palaic": {
+   "obs": 0.416,
+   "exp": 0.437,
+   "p": 0.2926,
+   "nearest": {
+    "QA-PA₃": [
+     0.47,
+     "ḫarši(ya)-: related to a pithos, lid (?)"
+    ],
+    "SU-PU": [
+     0.33,
+     "šapiya-: washbowl, washing vessel"
+    ],
+    "KA-RO-PA₃": [
+     0.42,
+     "kullitann(i)-: (a small precious vessel)"
+    ],
+    "SU-PA₃-RA": [
+     0.43,
+     "šapiya-: washbowl, washing vessel"
+    ],
+    "PA-TA-QE": [
+     0.49,
+     "altannima-: sacred spring basin"
+    ],
+    "DA-RO-PA": [
+     0.35,
+     "talla- (tallāi-): (a vessel)"
+    ]
+   }
+  },
+  "Sumerian": {
+   "obs": 0.453,
+   "exp": 0.544,
+   "p": 0.1032,
+   "nearest": {
+    "QA-PA₃": [
+     0.35,
+     "zabar: bronze; bronze vessel, bronze-ware, bronzes; "
+    ],
+    "SU-PU": [
+     0.3,
+     "zabar: bronze; bronze vessel, bronze-ware, bronzes; "
+    ],
+    "KA-RO-PA₃": [
+     0.5,
+     "zabar: bronze; bronze vessel, bronze-ware, bronzes; "
+    ],
+    "SU-PA₃-RA": [
+     0.37,
+     "zabar: bronze; bronze vessel, bronze-ware, bronzes; "
+    ],
+    "PA-TA-QE": [
+     0.7,
+     "šika: shard; pot"
+    ],
+    "DA-RO-PA": [
+     0.5,
+     "zabar: bronze; bronze vessel, bronze-ware, bronzes; "
+    ]
+   }
+  }
+ },
+ "linear_a_with_DA-RO-PA_supported": []
+}

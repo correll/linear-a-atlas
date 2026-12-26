@@ -1,0 +1,66 @@
+{
+ "test": "Z394",
+ "linear_b": {
+  "all 14 vessel names": {
+   "Greek": 8e-05,
+   "Anatolian": 0.05755,
+   "Semitic": 0.37953,
+   "Sumerian": 0.78511
+  },
+  "share of 100 draws of five with p < 0.05/4": {
+   "Greek": 1.0,
+   "Semitic": 0.0,
+   "Anatolian": 0.0,
+   "Sumerian": 0.0
+  }
+ },
+ "gate": "PASS",
+ "linear_a": {
+  "Sumerian": 0.01808,
+  "Semitic": 0.12685,
+  "Greek": 0.47464,
+  "Anatolian": 0.56148
+ },
+ "supported": [],
+ "akkadian_vessels_without": {
+  "QA-PA₃": 0.052,
+  "SU-PU": 0.169,
+  "KA-RO-PA₃": 0.0304,
+  "SU-PA₃-RA": 0.0154,
+  "PA-TA-QE": 0.0194
+ },
+ "sumerian_shared": {
+  "A-KA-RU": 3,
+  "A-KA-TA": 3,
+  "A-RA-TU": 4,
+  "A-RI-JA": 3,
+  "A-RI-SU": 3,
+  "A-TA-NA": 6,
+  "A-TA-RI": 5,
+  "A-TA-RU": 5,
+  "I-KU-RU": 3,
+  "U-TA-RU": 3,
+  "KA-KA-RU": 5,
+  "KA-KA-TA": 1,
+  "KA-NU-TI": 2,
+  "KI-TA-TA": 2,
+  "KU-NI-TI": 0,
+  "NA-TA-RI": 0,
+  "PA-NU-KI": 0,
+  "PA-TA-RU": 2,
+  "RU-MA-TA": 0,
+  "SA-KI-RI": 3,
+  "SA-RI-JU": 3,
+  "SA-RU-KI": 2,
+  "SI-KI-NI": 1
+ },
+ "sumerian_names_4plus_signs": {
+  "Sumerian": {
+   "names": 0,
+   "obs": 0.0,
+   "exp": 1.6,
+   "z": -0.61,
+   "p": 1.0
+  }
+ }
+}

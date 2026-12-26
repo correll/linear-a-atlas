@@ -1,0 +1,542 @@
+{
+ "test": "Z392",
+ "onomastica": {
+  "Greek": 3714,
+  "Hittite archives (Luwian, Hittite, Hurrian)": 1813,
+  "Ugarit archives (Semitic, Hurrian)": 1266,
+  "Neo-Assyrian archives": 4533,
+  "Late Babylonian": 494,
+  "Urartian": 67,
+  "Sumerian": 621,
+  "Achaemenid Persian and Elamite": 50,
+  "Etruscan": 232,
+  "Hebrew": 115,
+  "Nuzi (mostly Hurrian)": 1722
+ },
+ "known_answers": {
+  "Pylos persons (Linear B)": {
+   "n": 123,
+   "right": "Greek",
+   "top": "Greek",
+   "p_right": 0.004,
+   "ok": true,
+   "table": {
+    "Greek": {
+     "names": 25,
+     "obs": 87.4,
+     "exp": 53.8,
+     "z": 2.97,
+     "p": 0.004
+    },
+    "Neo-Assyrian archives": {
+     "names": 19,
+     "obs": 66.1,
+     "exp": 48.0,
+     "z": 1.7,
+     "p": 0.0589
+    },
+    "Hittite archives (Luwian, Hittite, Hurrian)": {
+     "names": 13,
+     "obs": 42.7,
+     "exp": 28.8,
+     "z": 1.65,
+     "p": 0.0529
+    },
+    "Achaemenid Persian and Elamite": {
+     "names": 1,
+     "obs": 3.3,
+     "exp": 1.3,
+     "z": 1.0,
+     "p": 0.1648
+    },
+    "Nuzi (mostly Hurrian)": {
+     "names": 11,
+     "obs": 35.2,
+     "exp": 27.5,
+     "z": 0.87,
+     "p": 0.1928
+    },
+    "Late Babylonian": {
+     "names": 4,
+     "obs": 13.0,
+     "exp": 9.5,
+     "z": 0.71,
+     "p": 0.2268
+    },
+    "Hebrew": {
+     "names": 1,
+     "obs": 2.9,
+     "exp": 3.4,
+     "z": -0.19,
+     "p": 0.5235
+    },
+    "Sumerian": {
+     "names": 2,
+     "obs": 6.0,
+     "exp": 8.4,
+     "z": -0.47,
+     "p": 0.6494
+    },
+    "Urartian": {
+     "names": 0,
+     "obs": 0.0,
+     "exp": 1.2,
+     "z": -0.65,
+     "p": 1.0
+    },
+    "Ugarit archives (Semitic, Hurrian)": {
+     "names": 5,
+     "obs": 15.4,
+     "exp": 24.3,
+     "z": -1.13,
+     "p": 0.8681
+    },
+    "Etruscan": {
+     "names": 0,
+     "obs": 0.0,
+     "exp": 4.6,
+     "z": -1.3,
+     "p": 1.0
+    }
+   }
+  },
+  "Late Babylonian Uruk": {
+   "n": 503,
+   "right": "Neo-Assyrian archives",
+   "top": "Neo-Assyrian archives",
+   "p_right": 0.001,
+   "ok": true,
+   "table": {
+    "Neo-Assyrian archives": {
+     "names": 125,
+     "obs": 477.5,
+     "exp": 240.6,
+     "z": 11.11,
+     "p": 0.001
+    },
+    "Greek": {
+     "names": 74,
+     "obs": 313.1,
+     "exp": 156.0,
+     "z": 7.87,
+     "p": 0.001
+    },
+    "Ugarit archives (Semitic, Hurrian)": {
+     "names": 36,
+     "obs": 123.1,
+     "exp": 87.6,
+     "z": 2.39,
+     "p": 0.012
+    },
+    "Achaemenid Persian and Elamite": {
+     "names": 2,
+     "obs": 8.3,
+     "exp": 4.2,
+     "z": 1.12,
+     "p": 0.1469
+    },
+    "Urartian": {
+     "names": 2,
+     "obs": 7.1,
+     "exp": 3.6,
+     "z": 1.0,
+     "p": 0.1808
+    },
+    "Hittite archives (Luwian, Hittite, Hurrian)": {
+     "names": 35,
+     "obs": 119.0,
+     "exp": 106.1,
+     "z": 0.81,
+     "p": 0.1988
+    },
+    "Hebrew": {
+     "names": 6,
+     "obs": 19.4,
+     "exp": 15.0,
+     "z": 0.76,
+     "p": 0.2208
+    },
+    "Etruscan": {
+     "names": 9,
+     "obs": 27.0,
+     "exp": 23.3,
+     "z": 0.47,
+     "p": 0.3087
+    },
+    "Sumerian": {
+     "names": 14,
+     "obs": 47.5,
+     "exp": 49.1,
+     "z": -0.14,
+     "p": 0.5405
+    },
+    "Nuzi (mostly Hurrian)": {
+     "names": 31,
+     "obs": 113.1,
+     "exp": 125.2,
+     "z": -0.75,
+     "p": 0.7792
+    }
+   }
+  },
+  "Amarna vassals": {
+   "n": 135,
+   "right": "Ugarit archives (Semitic, Hurrian)",
+   "top": "Ugarit archives (Semitic, Hurrian)",
+   "p_right": 0.001,
+   "ok": true,
+   "table": {
+    "Ugarit archives (Semitic, Hurrian)": {
+     "names": 34,
+     "obs": 124.1,
+     "exp": 52.0,
+     "z": 6.72,
+     "p": 0.001
+    },
+    "Neo-Assyrian archives": {
+     "names": 35,
+     "obs": 119.4,
+     "exp": 84.0,
+     "z": 2.62,
+     "p": 0.004
+    },
+    "Hittite archives (Luwian, Hittite, Hurrian)": {
+     "names": 17,
+     "obs": 59.0,
+     "exp": 40.1,
+     "z": 1.87,
+     "p": 0.039
+    },
+    "Hebrew": {
+     "names": 3,
+     "obs": 9.4,
+     "exp": 6.4,
+     "z": 0.7,
+     "p": 0.2128
+    },
+    "Nuzi (mostly Hurrian)": {
+     "names": 14,
+     "obs": 46.3,
+     "exp": 41.6,
+     "z": 0.47,
+     "p": 0.3037
+    },
+    "Late Babylonian": {
+     "names": 5,
+     "obs": 15.4,
+     "exp": 12.7,
+     "z": 0.46,
+     "p": 0.3187
+    },
+    "Etruscan": {
+     "names": 2,
+     "obs": 6.3,
+     "exp": 7.6,
+     "z": -0.3,
+     "p": 0.5624
+    },
+    "Sumerian": {
+     "names": 3,
+     "obs": 10.5,
+     "exp": 14.1,
+     "z": -0.57,
+     "p": 0.6993
+    },
+    "Achaemenid Persian and Elamite": {
+     "names": 0,
+     "obs": 0.0,
+     "exp": 1.3,
+     "z": -0.65,
+     "p": 1.0
+    },
+    "Urartian": {
+     "names": 0,
+     "obs": 0.0,
+     "exp": 2.2,
+     "z": -0.86,
+     "p": 1.0
+    },
+    "Greek": {
+     "names": 14,
+     "obs": 44.2,
+     "exp": 54.4,
+     "z": -0.94,
+     "p": 0.8332
+    }
+   }
+  }
+ },
+ "extra_nuzi_as_query": {
+  "Neo-Assyrian archives": {
+   "names": 374,
+   "obs": 1457.8,
+   "exp": 1130.8,
+   "z": 6.87,
+   "p": 0.0033
+  },
+  "Hittite archives (Luwian, Hittite, Hurrian)": {
+   "names": 205,
+   "obs": 784.7,
+   "exp": 575.4,
+   "z": 6.54,
+   "p": 0.0033
+  },
+  "Greek": {
+   "names": 281,
+   "obs": 1079.9,
+   "exp": 885.3,
+   "z": 3.98,
+   "p": 0.0033
+  },
+  "Sumerian": {
+   "names": 81,
+   "obs": 312.4,
+   "exp": 211.4,
+   "z": 3.97,
+   "p": 0.0033
+  },
+  "Ugarit archives (Semitic, Hurrian)": {
+   "names": 133,
+   "obs": 513.1,
+   "exp": 394.3,
+   "z": 3.49,
+   "p": 0.0033
+  },
+  "Late Babylonian": {
+   "names": 39,
+   "obs": 155.8,
+   "exp": 134.6,
+   "z": 1.14,
+   "p": 0.1362
+  },
+  "Hebrew": {
+   "names": 18,
+   "obs": 65.0,
+   "exp": 52.3,
+   "z": 1.11,
+   "p": 0.1329
+  },
+  "Urartian": {
+   "names": 7,
+   "obs": 26.8,
+   "exp": 24.7,
+   "z": 0.26,
+   "p": 0.3688
+  },
+  "Achaemenid Persian and Elamite": {
+   "names": 3,
+   "obs": 11.8,
+   "exp": 15.2,
+   "z": -0.53,
+   "p": 0.6545
+  },
+  "Etruscan": {
+   "names": 17,
+   "obs": 63.3,
+   "exp": 75.7,
+   "z": -0.8,
+   "p": 0.7608
+  }
+ },
+ "gate": "PASS",
+ "power": {
+  "Amarna vassals, 68 real names of 340": 0.29,
+  "Amarna vassals, 102 real names of 340": 0.67,
+  "Amarna vassals, 135 real names of 340": 1.0,
+  "Late Babylonian Uruk, 68 real names of 340": 0.12,
+  "Late Babylonian Uruk, 102 real names of 340": 0.42,
+  "Late Babylonian Uruk, 136 real names of 340": 0.71,
+  "Late Babylonian Uruk, 204 real names of 340": 1.0,
+  "Late Babylonian Uruk, 272 real names of 340": 1.0,
+  "Late Babylonian Uruk, 340 real names of 340": 1.0
+ },
+ "linear_a_account_words": {
+  "Sumerian": {
+   "names": 23,
+   "obs": 79.1,
+   "exp": 52.3,
+   "z": 2.16,
+   "p": 0.0205
+  },
+  "Ugarit archives (Semitic, Hurrian)": {
+   "names": 45,
+   "obs": 158.9,
+   "exp": 131.3,
+   "z": 1.44,
+   "p": 0.08
+  },
+  "ref: Knossos persons (Linear B)": {
+   "names": 10,
+   "obs": 33.3,
+   "exp": 27.8,
+   "z": 0.64,
+   "p": 0.2494
+  },
+  "Neo-Assyrian archives": {
+   "names": 82,
+   "obs": 285.9,
+   "exp": 276.3,
+   "z": 0.39,
+   "p": 0.3628
+  },
+  "Greek": {
+   "names": 61,
+   "obs": 212.2,
+   "exp": 205.2,
+   "z": 0.31,
+   "p": 0.3703
+  },
+  "ref: Pylos persons (Linear B)": {
+   "names": 4,
+   "obs": 12.5,
+   "exp": 12.0,
+   "z": 0.08,
+   "p": 0.4668
+  },
+  "Urartian": {
+   "names": 2,
+   "obs": 6.8,
+   "exp": 6.7,
+   "z": 0.03,
+   "p": 0.4363
+  },
+  "Hebrew": {
+   "names": 5,
+   "obs": 15.5,
+   "exp": 15.7,
+   "z": -0.02,
+   "p": 0.4873
+  },
+  "Hittite archives (Luwian, Hittite, Hurrian)": {
+   "names": 43,
+   "obs": 147.8,
+   "exp": 148.7,
+   "z": -0.05,
+   "p": 0.5122
+  },
+  "Late Babylonian": {
+   "names": 10,
+   "obs": 33.3,
+   "exp": 36.0,
+   "z": -0.26,
+   "p": 0.6022
+  },
+  "Etruscan": {
+   "names": 7,
+   "obs": 23.2,
+   "exp": 27.9,
+   "z": -0.49,
+   "p": 0.6987
+  },
+  "Achaemenid Persian and Elamite": {
+   "names": 0,
+   "obs": 0.0,
+   "exp": 5.5,
+   "z": -1.36,
+   "p": 1.0
+  },
+  "Nuzi (mostly Hurrian)": {
+   "names": 33,
+   "obs": 113.7,
+   "exp": 141.6,
+   "z": -1.41,
+   "p": 0.9265
+  }
+ },
+ "linear_a_account_words_supported": [],
+ "linear_a_ledger_names": {
+  "Greek": {
+   "names": 13,
+   "obs": 39.6,
+   "exp": 31.7,
+   "z": 0.99,
+   "p": 0.1624
+  },
+  "Neo-Assyrian archives": {
+   "names": 15,
+   "obs": 44.7,
+   "exp": 39.5,
+   "z": 0.62,
+   "p": 0.2769
+  },
+  "Hebrew": {
+   "names": 1,
+   "obs": 3.1,
+   "exp": 2.6,
+   "z": 0.21,
+   "p": 0.3678
+  },
+  "Ugarit archives (Semitic, Hurrian)": {
+   "names": 7,
+   "obs": 20.0,
+   "exp": 19.8,
+   "z": 0.03,
+   "p": 0.4868
+  },
+  "ref: Knossos persons (Linear B)": {
+   "names": 1,
+   "obs": 2.8,
+   "exp": 2.8,
+   "z": 0.0,
+   "p": 0.5327
+  },
+  "Sumerian": {
+   "names": 2,
+   "obs": 6.4,
+   "exp": 6.7,
+   "z": -0.07,
+   "p": 0.4363
+  },
+  "Urartian": {
+   "names": 0,
+   "obs": 0.0,
+   "exp": 0.2,
+   "z": -0.24,
+   "p": 1.0
+  },
+  "Achaemenid Persian and Elamite": {
+   "names": 0,
+   "obs": 0.0,
+   "exp": 0.7,
+   "z": -0.54,
+   "p": 1.0
+  },
+  "Etruscan": {
+   "names": 0,
+   "obs": 0.0,
+   "exp": 2.5,
+   "z": -0.95,
+   "p": 1.0
+  },
+  "ref: Pylos persons (Linear B)": {
+   "names": 0,
+   "obs": 0.0,
+   "exp": 2.9,
+   "z": -1.11,
+   "p": 1.0
+  },
+  "Hittite archives (Luwian, Hittite, Hurrian)": {
+   "names": 4,
+   "obs": 11.5,
+   "exp": 19.0,
+   "z": -1.12,
+   "p": 0.8826
+  },
+  "Nuzi (mostly Hurrian)": {
+   "names": 4,
+   "obs": 11.1,
+   "exp": 18.2,
+   "z": -1.15,
+   "p": 0.8861
+  },
+  "Late Babylonian": {
+   "names": 0,
+   "obs": 0.0,
+   "exp": 4.1,
+   "z": -1.23,
+   "p": 1.0
+  }
+ },
+ "linear_a_ledger_names_supported": [],
+ "verdict": "NO PEOPLE SUPPORTED"
+}
