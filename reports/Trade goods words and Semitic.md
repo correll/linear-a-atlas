@@ -30,7 +30,7 @@ The p values move with the random draws: spices ranged from 0.008 to 0.022 and w
 **Wine: passed five planned challenges, but I do not believe it.** Looking at the matches showed why:
 
 - No Semitic language matches on its own: Akkadian p 0.57, Hebrew 0.33, Aramaic 0.24, Ugaritic 0.20. The pooled list picks a different language for each word.
-- Greek matches as well: p 0.05 for all ten words, 0.003 for the seven before the wine sign itself.
+- Greek matches as well: p 0.05 for all ten words, 0.005 for the seven before the wine sign itself.
 - The partners are a mixture: "unripe grape", "vine", "something planted". They do not name what is being counted.
 
 One word is worth remembering. KA-DI stands before wine 3 on Zakros tablet ZA 15b, and resembles Ugaritic *kd* and Hebrew *kad* "jar" (Greek *kados*). "Jars of wine: 3" would make sense. But short words match easily, so this is an observation, not a result.
