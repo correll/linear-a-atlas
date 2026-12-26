@@ -60,7 +60,7 @@ It adds four probable word meanings, all for vessels. It gives no grammar and no
 
 1. A second tablet or vessel with one of these words beside a drawing.
 2. A fuller Ugaritic dictionary; the list here has 11 vessel words and lacks *krpn*, Gordon's partner for KA-RO-PA₃.
-3. Names of metals, textiles and spices tested the same way. The method recovers known Semitic loans in Linear B for gold and cumin, but not clearly for linen or sesame.
+3. Names of metals, textiles and spices tested the same way. **Done on 26 December: nothing held up**, see "Trade goods words and Semitic". Gold and cumin are recognised in Linear B only when the right word is already picked out.
 
 ## Sources
 

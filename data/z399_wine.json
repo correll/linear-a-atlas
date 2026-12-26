@@ -1,0 +1,69 @@
+{
+ "words": [
+  "DI-NA-U",
+  "I-KU-PI",
+  "KA-DI",
+  "KA-U-DE-TA",
+  "MI-DA",
+  "PA-SE",
+  "PU-RA",
+  "RA-KI-TA-NA-SI",
+  "RA-MA-SI",
+  "TI-MA-RU-WI-TE"
+ ],
+ "p_over_seeds": [
+  0.0052,
+  0.0042,
+  0.0054,
+  0.0044,
+  0.0028
+ ],
+ "1_field_p": {
+  "wine": 0.0048,
+  "cloth and wool": 0.0048,
+  "figs and fruit": 0.0174,
+  "vessels": 0.0262,
+  "law and trade": 0.0798,
+  "grain": 0.2945,
+  "professions": 0.3193,
+  "stones and minerals": 0.4031,
+  "disease and magic": 0.4127,
+  "spices": 0.4153,
+  "animals": 0.5067,
+  "metal": 0.5173,
+  "buildings": 0.5219,
+  "land and water": 0.5877,
+  "oil and olives": 0.6749,
+  "body": 0.6769,
+  "livestock": 0.8062,
+  "tools and weapons": 0.9426,
+  "words and time": 0.9986
+ },
+ "1_holds": true,
+ "2_reshuffled": {
+  "u": 0.272,
+  "expected": 0.497,
+  "p": 0.033
+ },
+ "2_holds": true,
+ "3_leave_one_out": [
+  0.0046,
+  0.0206,
+  "TI-MA-RU-WI-TE"
+ ],
+ "3_holds": true,
+ "4_named_goods_only": {
+  "entries": 72,
+  "p": 0.0048
+ },
+ "4_holds": true,
+ "5_linear_b": {
+  "words": 12,
+  "set_size": 6,
+  "linear_a_gain": -0.22,
+  "linear_b_gain": -0.015,
+  "share_as_good": 0.003
+ },
+ "5_holds": true,
+ "verdict": "CANDIDATE"
+}

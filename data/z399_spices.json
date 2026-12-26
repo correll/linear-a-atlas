@@ -1,0 +1,85 @@
+{
+ "words": [
+  "A-DU-RE",
+  "A-MA-JA",
+  "A-PA-RA-NE",
+  "A-SA-RA₂",
+  "A-SI-KI-RA",
+  "AU-RE-TE",
+  "DU-RE-ZA",
+  "I-KU-TA",
+  "I-SI",
+  "KA-KU-PA",
+  "KA-NA",
+  "KA-RU",
+  "KI-SA-NE",
+  "KU-PA-ZU",
+  "MI-NU-TE",
+  "NI-RA",
+  "PA-DA-RU",
+  "PA-NA-TU",
+  "PI-SA",
+  "RE-ZA",
+  "RI-TA-JE",
+  "TI-NI-TA",
+  "U-TA-I-SE",
+  "U-TA-I-SI",
+  "WI-NA-DU",
+  "WI-SA-SA-NE"
+ ],
+ "p_over_seeds": [
+  0.017,
+  0.0196,
+  0.018,
+  0.0222,
+  0.0184
+ ],
+ "1_field_p": {
+  "spices": 0.0156,
+  "cloth and wool": 0.1352,
+  "professions": 0.2404,
+  "law and trade": 0.3017,
+  "buildings": 0.3319,
+  "metal": 0.3335,
+  "words and time": 0.3583,
+  "vessels": 0.3635,
+  "stones and minerals": 0.3665,
+  "grain": 0.3981,
+  "livestock": 0.4673,
+  "tools and weapons": 0.6237,
+  "disease and magic": 0.6819,
+  "oil and olives": 0.6905,
+  "animals": 0.7558,
+  "wine": 0.7568,
+  "land and water": 0.8374,
+  "body": 0.8666,
+  "figs and fruit": 0.9592
+ },
+ "1_holds": true,
+ "2_reshuffled": {
+  "u": 0.4,
+  "expected": 0.542,
+  "p": 0.016
+ },
+ "2_holds": true,
+ "3_leave_one_out": [
+  0.007,
+  0.0318,
+  "A-MA-JA"
+ ],
+ "3_holds": true,
+ "4_named_goods_only": {
+  "entries": 126,
+  "p": 0.6921
+ },
+ "4_holds": false,
+ "5_linear_b": {
+  "words": 55,
+  "set_size": 26,
+  "linear_a_gain": -0.123,
+  "linear_b_gain": -0.015,
+  "share_as_good": 0.004
+ },
+ "5_holds": true,
+ "verdict": "NOT SUPPORTED"
+}

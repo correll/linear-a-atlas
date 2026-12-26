@@ -1,0 +1,1382 @@
+{
+ "script": "LA",
+ "corpus_words": 725,
+ "tied_words": {
+  "spices": [
+   "A-DU-RE",
+   "A-MA-JA",
+   "A-PA-RA-NE",
+   "A-SA-RA₂",
+   "A-SI-KI-RA",
+   "AU-RE-TE",
+   "DU-RE-ZA",
+   "I-KU-TA",
+   "I-SI",
+   "KA-KU-PA",
+   "KA-NA",
+   "KA-RU",
+   "KI-SA-NE",
+   "KU-PA-ZU",
+   "MI-NU-TE",
+   "NI-RA",
+   "PA-DA-RU",
+   "PA-NA-TU",
+   "PI-SA",
+   "RE-ZA",
+   "RI-TA-JE",
+   "TI-NI-TA",
+   "U-TA-I-SE",
+   "U-TA-I-SI",
+   "WI-NA-DU",
+   "WI-SA-SA-NE"
+  ],
+  "grain": [
+   "A-DA-RO",
+   "A-KI-PI-E-TE",
+   "A-PU₂-NA-DU",
+   "A-RU-DA-RA",
+   "A-SA-DA-KA",
+   "A-SE",
+   "DA-ME",
+   "DA-RE",
+   "JA-PI",
+   "KA-NE",
+   "KI-DA-TA",
+   "KI-NU",
+   "KI-RE-TA-NA",
+   "KI-RE-TA₂",
+   "KU-PA-JA",
+   "MI-TA",
+   "MI-TI",
+   "NU-WI",
+   "PA-SE",
+   "PA₃-NI",
+   "PA₃-NI-NA",
+   "PU-MA-KU",
+   "PU-RA₂",
+   "PU₂-RA₂",
+   "QA-NU-MA",
+   "QA-QA-RU",
+   "RE-TA₂",
+   "SI-KI-NE",
+   "SI-MI-TA",
+   "SI-RU-MA-RI-TA₂",
+   "TU-RU-NU-SE-ME",
+   "WA-TU-MA-RE"
+  ],
+  "oil and olives": [
+   "A-DA",
+   "A-KA-RU",
+   "A-TA",
+   "DA-TU",
+   "I-SE",
+   "I-TA-JA",
+   "JA-DI-WI",
+   "KI-RE-TA-NA",
+   "KI-RI-SI",
+   "KI-RI-TA₂",
+   "KI-TA-I",
+   "KO-A-DU-WA",
+   "KU-PA₃",
+   "PI-KU-ZU",
+   "QA-TI-DA-TE",
+   "RE-TU",
+   "SA-RO",
+   "SA-RU",
+   "TE-RI",
+   "TU-ME-PA-JA",
+   "WI-DI-NA"
+  ],
+  "wine": [
+   "DI-NA-U",
+   "I-KU-PI",
+   "KA-DI",
+   "KA-U-DE-TA",
+   "MI-DA",
+   "PA-SE",
+   "PU-RA",
+   "RA-KI-TA-NA-SI",
+   "RA-MA-SI",
+   "TI-MA-RU-WI-TE"
+  ],
+  "figs and fruit": [
+   "A-TA-RE",
+   "KI-RE-ZA",
+   "PU-RA₂",
+   "U-TA₂"
+  ],
+  "livestock": [
+   "A-MI-DA-O",
+   "A-RA-TU-ME",
+   "DI-DI",
+   "DU-JU",
+   "DU-RI",
+   "KU-MI-NA-QE",
+   "MA-DI",
+   "MA-JU",
+   "QA-RE-TO",
+   "RI-RU-MA",
+   "TE-RI",
+   "WI-RA-RE-MI-TE"
+  ],
+  "cloth and wool": [],
+  "metal": []
+ },
+ "forward": {
+  "Akkadian": {
+   "spices": {
+    "words": 26,
+    "entries": 413,
+    "mean_u_expected_p": [
+     0.358,
+     0.473,
+     0.0132
+    ],
+    "best": [
+     [
+      "A-MA-JA",
+      0.0,
+      0.046,
+      [
+       "amaju",
+       "(an aquatic plant); plant list.* fr a-ma-iA(text -si)-u : u tam-ti, u leu-si ia-me : u mul tam-ti Kocher Pflanzenkunde 12 v 12f"
+      ]
+     ],
+     [
+      "AU-RE-TE",
+      0.0,
+      0.054,
+      [
+       "urtu",
+       "(a plant or its dye)"
+      ]
+     ],
+     [
+      "KI-SA-NE",
+      0.0,
+      0.056,
+      [
+       "kissanu",
+       "(a leguminous plant)"
+      ]
+     ],
+     [
+      "U-TA-I-SE",
+      0.16,
+      0.056,
+      [
+       "ataisu",
+       "(a medicinal plant)"
+      ]
+     ]
+    ]
+   },
+   "grain": {
+    "words": 32,
+    "entries": 121,
+    "mean_u_expected_p": [
+     0.494,
+     0.523,
+     0.2815
+    ],
+    "best": [
+     [
+      "PU-RA₂",
+      0.0,
+      0.044,
+      [
+       "burru",
+       "(a cereal)"
+      ]
+     ],
+     [
+      "PU₂-RA₂",
+      0.0,
+      0.044,
+      [
+       "burru",
+       "(a cereal)"
+      ]
+     ],
+     [
+      "A-PU₂-NA-DU",
+      0.11,
+      0.046,
+      [
+       "upuntu",
+       "(a type of flour)"
+      ]
+     ],
+     [
+      "A-KI-PI-E-TE",
+      0.2,
+      0.077,
+      [
+       "kibtu",
+       "wheat"
+      ]
+     ]
+    ]
+   },
+   "oil and olives": {
+    "words": 21,
+    "entries": 26,
+    "mean_u_expected_p": [
+     0.516,
+     0.572,
+     0.2022
+    ],
+    "best": [
+     [
+      "KI-RI-SI",
+      0.0,
+      0.005,
+      [
+       "hilsu",
+       "oil obtained by haldsu "
+      ]
+     ],
+     [
+      "KI-RI-TA₂",
+      0.15,
+      0.095,
+      [
+       "kiradu",
+       "(a leather container for oil)"
+      ]
+     ],
+     [
+      "A-KA-RU",
+      0.1,
+      0.141,
+      [
+       "igulu",
+       "perfumed oil"
+      ]
+     ],
+     [
+      "KI-TA-I",
+      0.38,
+      0.166,
+      [
+       "hatarru",
+       "(a container for oil)"
+      ]
+     ]
+    ]
+   },
+   "wine": {
+    "words": 10,
+    "entries": 21,
+    "mean_u_expected_p": [
+     0.547,
+     0.53,
+     0.5667
+    ],
+    "best": [
+     [
+      "DI-NA-U",
+      0.27,
+      0.007,
+      [
+       "dannu",
+       "vat (used mostly for storing beer, wine, etc.)"
+      ]
+     ],
+     [
+      "KA-DI",
+      0.33,
+      0.145,
+      [
+       "kandu",
+       "(a container of earthenware or silver, mainly for wine)"
+      ]
+     ],
+     [
+      "RA-KI-TA-NA-SI",
+      0.52,
+      0.273,
+      [
+       "arazapanatasu",
+       "vineyard-keeper"
+      ]
+     ],
+     [
+      "KA-U-DE-TA",
+      0.45,
+      0.45,
+      [
+       "kandu",
+       "(a container of earthenware or silver, mainly for wine)"
+      ]
+     ]
+    ]
+   },
+   "figs and fruit": {
+    "words": 4,
+    "entries": 21,
+    "mean_u_expected_p": [
+     0.413,
+     0.575,
+     0.1608
+    ],
+    "best": [
+     [
+      "KI-RE-ZA",
+      0.05,
+      0.016,
+      [
+       "harsu",
+       "(a food, probably a fruit)"
+      ]
+     ],
+     [
+      "PU-RA₂",
+      0.33,
+      0.21,
+      [
+       "tubru",
+       "(a fruit?)"
+      ]
+     ],
+     [
+      "U-TA₂",
+      0.5,
+      0.515,
+      [
+       "uribtu",
+       "dried fig"
+      ]
+     ],
+     [
+      "A-TA-RE",
+      0.55,
+      0.912,
+      [
+       "tubru",
+       "(a fruit?)"
+      ]
+     ]
+    ]
+   },
+   "livestock": {
+    "words": 12,
+    "entries": 81,
+    "mean_u_expected_p": [
+     0.436,
+     0.483,
+     0.2865
+    ],
+    "best": [
+     [
+      "MA-JU",
+      0.45,
+      0.086,
+      [
+       "imbd",
+       "baa (the bleat of a sheep)"
+      ]
+     ],
+     [
+      "A-RA-TU-ME",
+      0.25,
+      0.09,
+      [
+       "armu",
+       "buck (of gazelle or mountain goat)"
+      ]
+     ],
+     [
+      "KU-MI-NA-QE",
+      0.29,
+      0.113,
+      [
+       "gumahu",
+       "choice bull"
+      ]
+     ],
+     [
+      "RI-RU-MA",
+      0.33,
+      0.18,
+      [
+       "lilu",
+       "(a kind of sheep?)"
+      ]
+     ]
+    ]
+   }
+  },
+  "All Semitic": {
+   "spices": {
+    "words": 26,
+    "entries": 493,
+    "mean_u_expected_p": [
+     0.402,
+     0.54,
+     0.0084
+    ],
+    "best": [
+     [
+      "AU-RE-TE",
+      0.0,
+      0.031,
+      [
+       "urtu",
+       "(a plant or its dye)"
+      ]
+     ],
+     [
+      "A-MA-JA",
+      0.0,
+      0.046,
+      [
+       "amaju",
+       "(an aquatic plant); plant list.* fr a-ma-iA(text -si)-u : u tam-ti, u leu-si ia-me : u mul tam-ti Kocher Pflanzenkunde 12 v 12f"
+      ]
+     ],
+     [
+      "U-TA-I-SE",
+      0.16,
+      0.062,
+      [
+       "ataisu",
+       "(a medicinal plant)"
+      ]
+     ],
+     [
+      "U-TA-I-SI",
+      0.16,
+      0.062,
+      [
+       "ataisu",
+       "(a medicinal plant)"
+      ]
+     ]
+    ]
+   },
+   "grain": {
+    "words": 32,
+    "entries": 159,
+    "mean_u_expected_p": [
+     0.53,
+     0.538,
+     0.4325
+    ],
+    "best": [
+     [
+      "A-PU₂-NA-DU",
+      0.11,
+      0.034,
+      [
+       "upuntu",
+       "(a type of flour)"
+      ]
+     ],
+     [
+      "PU-RA₂",
+      0.0,
+      0.056,
+      [
+       "burru",
+       "(a cereal)"
+      ]
+     ],
+     [
+      "PU₂-RA₂",
+      0.0,
+      0.056,
+      [
+       "burru",
+       "(a cereal)"
+      ]
+     ],
+     [
+      "A-KI-PI-E-TE",
+      0.2,
+      0.106,
+      [
+       "kibtu",
+       "wheat"
+      ]
+     ]
+    ]
+   },
+   "oil and olives": {
+    "words": 21,
+    "entries": 40,
+    "mean_u_expected_p": [
+     0.547,
+     0.557,
+     0.4361
+    ],
+    "best": [
+     [
+      "KI-RI-SI",
+      0.0,
+      0.003,
+      [
+       "hilsu",
+       "oil obtained by haldsu "
+      ]
+     ],
+     [
+      "QA-TI-DA-TE",
+      0.25,
+      0.02,
+      [
+       "kâthîyth",
+       "beaten, i.e. pure (oil); beaten."
+      ]
+     ],
+     [
+      "KI-RI-TA₂",
+      0.15,
+      0.139,
+      [
+       "kiradu",
+       "(a leather container for oil)"
+      ]
+     ],
+     [
+      "A-KA-RU",
+      0.1,
+      0.14,
+      [
+       "igulu",
+       "perfumed oil"
+      ]
+     ]
+    ]
+   },
+   "wine": {
+    "words": 10,
+    "entries": 80,
+    "mean_u_expected_p": [
+     0.262,
+     0.455,
+     0.0118
+    ],
+    "best": [
+     [
+      "DI-NA-U",
+      0.27,
+      0.055,
+      [
+       "dannu",
+       "vat (used mostly for storing beer, wine, etc.)"
+      ]
+     ],
+     [
+      "TI-MA-RU-WI-TE",
+      0.39,
+      0.085,
+      [
+       "tîyrôwsh",
+       "must or fresh grape-juice (as just squeezed out); by implication (rarely) fermented wine; (new, sweet) wine."
+      ]
+     ],
+     [
+      "PA-SE",
+      0.15,
+      0.156,
+      [
+       "beser",
+       "an immature grape; unripe grape."
+      ]
+     ],
+     [
+      "I-KU-PI",
+      0.22,
+      0.168,
+      [
+       "qâphâʼ",
+       "to shrink, i.e. thicken (as unracked wine, curdled milk, clouded sky, frozen water); congeal, curdle, dark, settle."
+      ]
+     ]
+    ]
+   },
+   "figs and fruit": {
+    "words": 4,
+    "entries": 56,
+    "mean_u_expected_p": [
+     0.501,
+     0.578,
+     0.3183
+    ],
+    "best": [
+     [
+      "PU-RA₂",
+      0.0,
+      0.009,
+      [
+       "pr",
+       "fruit"
+      ]
+     ],
+     [
+      "KI-RE-ZA",
+      0.05,
+      0.056,
+      [
+       "harsu",
+       "(a food, probably a fruit)"
+      ]
+     ],
+     [
+      "U-TA₂",
+      0.5,
+      0.954,
+      [
+       "uribtu",
+       "dried fig"
+      ]
+     ],
+     [
+      "A-TA-RE",
+      0.5,
+      0.986,
+      [
+       "pârâʼ",
+       "to bear fruit; be fruitful."
+      ]
+     ]
+    ]
+   },
+   "livestock": {
+    "words": 12,
+    "entries": 140,
+    "mean_u_expected_p": [
+     0.435,
+     0.508,
+     0.193
+    ],
+    "best": [
+     [
+      "TE-RI",
+      0.0,
+      0.072,
+      [
+       "ṭelâʼ",
+       "a lamb; lamb."
+      ]
+     ],
+     [
+      "A-RA-TU-ME",
+      0.25,
+      0.154,
+      [
+       "armu",
+       "buck (of gazelle or mountain goat)"
+      ]
+     ],
+     [
+      "DU-JU",
+      0.33,
+      0.158,
+      [
+       "gaḏyā",
+       "kid (young goat)"
+      ]
+     ],
+     [
+      "KU-MI-NA-QE",
+      0.29,
+      0.224,
+      [
+       "gumahu",
+       "choice bull"
+      ]
+     ]
+    ]
+   }
+  },
+  "Greek": {
+   "spices": {
+    "words": 26,
+    "entries": 195,
+    "mean_u_expected_p": [
+     0.473,
+     0.495,
+     0.3397
+    ],
+    "best": [
+     [
+      "MI-NU-TE",
+      0.0,
+      0.006,
+      [
+       "minthe",
+       "mint (Mentha viridis)"
+      ]
+     ],
+     [
+      "WI-SA-SA-NE",
+      0.32,
+      0.022,
+      [
+       "souson",
+       "lily (plant of the genus Lilium)"
+      ]
+     ],
+     [
+      "RE-ZA",
+      0.02,
+      0.046,
+      [
+       "riza",
+       "root (of a plant); source; base; foundation; stock; family; race"
+      ]
+     ],
+     [
+      "PI-SA",
+      0.0,
+      0.051,
+      [
+       "pissa",
+       "pitch; resin used for treating wine jars"
+      ]
+     ]
+    ]
+   },
+   "grain": {
+    "words": 32,
+    "entries": 85,
+    "mean_u_expected_p": [
+     0.432,
+     0.513,
+     0.0512
+    ],
+    "best": [
+     [
+      "KI-RE-TA₂",
+      0.02,
+      0.01,
+      [
+       "krithe",
+       "barley; stye (pustule on the eyelid); barleycorn (unit of weight); penis"
+      ]
+     ],
+     [
+      "A-KI-PI-E-TE",
+      0.3,
+      0.068,
+      [
+       "akte",
+       "corn (grains of cereal crops)"
+      ]
+     ],
+     [
+      "QA-QA-RU",
+      0.07,
+      0.101,
+      [
+       "kakhrus",
+       "parched barley; winter bud"
+      ]
+     ],
+     [
+      "KI-RE-TA-NA",
+      0.24,
+      0.109,
+      [
+       "krithidion",
+       "Small grain of barley"
+      ]
+     ]
+    ]
+   },
+   "oil and olives": {
+    "words": 21,
+    "entries": 69,
+    "mean_u_expected_p": [
+     0.513,
+     0.534,
+     0.3713
+    ],
+    "best": [
+     [
+      "KI-RE-TA-NA",
+      0.07,
+      0.007,
+      [
+       "kroton",
+       "tick (Ixodes ricinus); castor oil plant (Ricinus communis); castor beans"
+      ]
+     ],
+     [
+      "KI-RI-SI",
+      0.05,
+      0.11,
+      [
+       "gloios",
+       "any glutinous substance; gum; mud, mire; sludge; oil and dirt scraped off with the strigil; oily sediment in baths; oil used as lube for machines"
+      ]
+     ],
+     [
+      "TU-ME-PA-JA",
+      0.46,
+      0.114,
+      [
+       "stemphulon",
+       "mass of olives from which the oil has been pressed; mass of pressed grapes"
+      ]
+     ],
+     [
+      "QA-TI-DA-TE",
+      0.38,
+      0.156,
+      [
+       "kedrites",
+       "wine flavoured with the oil of the Syrian cedar"
+      ]
+     ]
+    ]
+   },
+   "wine": {
+    "words": 10,
+    "entries": 117,
+    "mean_u_expected_p": [
+     0.327,
+     0.467,
+     0.0494
+    ],
+    "best": [
+     [
+      "KA-U-DE-TA",
+      0.24,
+      0.013,
+      [
+       "kadutas",
+       "love vine (Cassytha filiformis)"
+      ]
+     ],
+     [
+      "DI-NA-U",
+      0.22,
+      0.048,
+      [
+       "dana",
+       "jug for wine"
+      ]
+     ],
+     [
+      "PA-SE",
+      0.0,
+      0.062,
+      [
+       "baiessa",
+       "bunch of grapes"
+      ]
+     ],
+     [
+      "KA-DI",
+      0.15,
+      0.092,
+      [
+       "kados",
+       "pail, bucket, jar, cask, vessel for water or wine; liquid measure; funerary urn"
+      ]
+     ]
+    ]
+   },
+   "figs and fruit": {
+    "words": 4,
+    "entries": 83,
+    "mean_u_expected_p": [
+     0.304,
+     0.465,
+     0.1222
+    ],
+    "best": [
+     [
+      "PU-RA₂",
+      0.02,
+      0.092,
+      [
+       "phora",
+       "an act; carrying; gestation; bringing in of money, payment; bringing forth, productiveness; being borne or carried along, motion; rapid motion, rush; impulse; tendency; line of thought or action; time, occasion; load, freight, burden; rent, tribute; that which is brought forth, fruit, produce, crop"
+      ]
+     ],
+     [
+      "U-TA₂",
+      0.2,
+      0.135,
+      [
+       "athos",
+       "flower, blossom; (figuratively) an ornament, beautiful object or person; (colloquial) an endearing term of address; (figuratively) a select group of people, cream of the crop; (figuratively) effect or consequence, fruit of one's actions"
+      ]
+     ],
+     [
+      "KI-RE-ZA",
+      0.14,
+      0.436,
+      [
+       "akris",
+       "grasshopper, locust, cricket; locust bean: the fruit of the carob tree"
+      ]
+     ],
+     [
+      "A-TA-RE",
+      0.28,
+      0.551,
+      [
+       "thrion",
+       "fig leaf; mixture of eggs, milk, lard, honey, cheese wrapped in figleaves"
+      ]
+     ]
+    ]
+   },
+   "livestock": {
+    "words": 12,
+    "entries": 99,
+    "mean_u_expected_p": [
+     0.587,
+     0.555,
+     0.6545
+    ],
+    "best": [
+     [
+      "DI-DI",
+      0.22,
+      0.071,
+      [
+       "edode",
+       "food, meat, victuals; fodder for cattle; bait for fish"
+      ]
+     ],
+     [
+      "MA-JU",
+      0.46,
+      0.181,
+      [
+       "amnos",
+       "a lamb; a sheep, whether ram or ewe"
+      ]
+     ],
+     [
+      "KU-MI-NA-QE",
+      0.41,
+      0.448,
+      [
+       "akmon",
+       "meteoric stone; anvil; pestle; head of a battering ram"
+      ]
+     ],
+     [
+      "TE-RI",
+      0.2,
+      0.453,
+      [
+       "tauros",
+       "bull; ox, chiefly as a sacrificial animal"
+      ]
+     ]
+    ]
+   }
+  },
+  "Hittite": {
+   "spices": {
+    "words": 26,
+    "entries": 57,
+    "mean_u_expected_p": [
+     0.473,
+     0.556,
+     0.0806
+    ],
+    "best": [
+     [
+      "AU-RE-TE",
+      0.07,
+      0.013,
+      [
+       "aliitta",
+       "(Art Wolle) [cloth garment bronze copper oil olive linen flax wool ivory spice purple red]"
+      ]
+     ],
+     [
+      "KA-NA",
+      0.07,
+      0.043,
+      [
+       "kuunni",
+       "Kupfererz [cloth garment bronze copper oil olive linen flax wool ivory spice purple red]"
+      ]
+     ],
+     [
+      "A-SA-RA₂",
+      0.05,
+      0.056,
+      [
+       "ešari",
+       "(breites) Band (aus Wolle) [cloth garment bronze copper oil olive linen flax wool ivory spice purple red]"
+      ]
+     ],
+     [
+      "WI-SA-SA-NE",
+      0.29,
+      0.094,
+      [
+       "waaššapaan",
+       "Kleidung [cloth garment bronze copper oil olive linen flax wool ivory spice purple red]"
+      ]
+     ]
+    ]
+   },
+   "oil and olives": {
+    "words": 21,
+    "entries": 51,
+    "mean_u_expected_p": [
+     0.527,
+     0.544,
+     0.3991
+    ],
+    "best": [
+     [
+      "RE-TU",
+      0.18,
+      0.024,
+      [
+       "aliitta",
+       "(Art Wolle) [cloth garment bronze copper oil olive linen flax wool ivory spice purple red]"
+      ]
+     ],
+     [
+      "KI-RI-TA₂",
+      0.05,
+      0.041,
+      [
+       "ḫuulti",
+       "(Stoff oder ein Kleidungsstück) [cloth garment bronze copper oil olive linen flax wool ivory spice purple red]"
+      ]
+     ],
+     [
+      "A-TA",
+      0.33,
+      0.163,
+      [
+       "aliitta",
+       "(Art Wolle) [cloth garment bronze copper oil olive linen flax wool ivory spice purple red]"
+      ]
+     ],
+     [
+      "KU-PA₃",
+      0.33,
+      0.172,
+      [
+       "ḫuupriit",
+       "(Gewebe oder Kleidungsstück) [cloth garment bronze copper oil olive linen flax wool ivory spice purple red]"
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "reverse": {
+  "goods": {
+   "gold": {
+    "akkadian": [
+     "ḫurāṣu",
+     "KI-RE-ZA",
+     0.1,
+     0.312
+    ],
+    "hebrew_or_aramaic": [
+     "ḥāruṣ",
+     "KI-RE-ZA",
+     0.1,
+     0.312
+    ],
+    "best_p": 0.312
+   },
+   "linen, tunic": {
+    "akkadian": [
+     "kitû",
+     "KI-TA",
+     0.0,
+     0.338
+    ],
+    "hebrew_or_aramaic": [
+     "kuttonet",
+     "KI-TA-NI-TE",
+     0.09,
+     0.024
+    ],
+    "best_p": 0.024
+   },
+   "sesame": {
+    "akkadian": [
+     "šamaššammu",
+     "SA-SA-ME",
+     0.25,
+     0.276
+    ],
+    "hebrew_or_aramaic": [
+     "šumšəmā",
+     "MA-SU-MI",
+     0.25,
+     0.276
+    ],
+    "best_p": 0.276
+   },
+   "cumin": {
+    "akkadian": [
+     "kamūnu",
+     "A-KU-MI-NA",
+     0.2,
+     0.458
+    ],
+    "hebrew_or_aramaic": [
+     "kammon",
+     "A-KU-MI-NA",
+     0.2,
+     0.458
+    ],
+    "best_p": 0.458
+   },
+   "cassia": {
+    "akkadian": [
+     "kasiya",
+     "KA-A-SI-TE",
+     0.33,
+     0.962
+    ],
+    "hebrew_or_aramaic": [
+     "qəṣiʿa",
+     "KA-SA",
+     0.0,
+     0.338
+    ],
+    "best_p": 0.338
+   },
+   "myrrh": {
+    "akkadian": [
+     "murru",
+     "MU-RU",
+     0.0,
+     0.338
+    ],
+    "hebrew_or_aramaic": [
+     "mor",
+     "MU-RU",
+     0.02,
+     0.394
+    ],
+    "best_p": 0.338
+   },
+   "frankincense": {
+    "akkadian": [
+     "labanātu",
+     "PA-NA-TU",
+     0.25,
+     0.276
+    ],
+    "hebrew_or_aramaic": [
+     "ləbona",
+     "RO-NI",
+     0.33,
+     0.962
+    ],
+    "best_p": 0.276
+   },
+   "nard": {
+    "akkadian": [
+     "lardu",
+     "RA-RI-DE",
+     0.0,
+     0.044
+    ],
+    "hebrew_or_aramaic": [
+     "nerd",
+     "RA₂-DU",
+     0.33,
+     0.962
+    ],
+    "best_p": 0.044
+   },
+   "saffron": {
+    "akkadian": [
+     "kurkānu",
+     "KA-RO-NA",
+     0.29,
+     0.618
+    ],
+    "hebrew_or_aramaic": [
+     "karkom",
+     "KU-RA-MU",
+     0.29,
+     0.618
+    ],
+    "best_p": 0.618
+   },
+   "fine linen": {
+    "akkadian": [
+     "būṣu",
+     "PO-SA",
+     0.02,
+     0.394
+    ],
+    "hebrew_or_aramaic": [
+     "buṣ",
+     "PO-SA",
+     0.02,
+     0.394
+    ],
+    "best_p": 0.394
+   },
+   "sack": {
+    "akkadian": [
+     "saqqu",
+     "SI-KA",
+     0.07,
+     0.638
+    ],
+    "hebrew_or_aramaic": [
+     "saq",
+     "SI-KA",
+     0.07,
+     0.638
+    ],
+    "best_p": 0.638
+   },
+   "balsam": {
+    "akkadian": [
+     "baśāmu",
+     "JA-SA-MU",
+     0.33,
+     0.962
+    ],
+    "hebrew_or_aramaic": [
+     "bośem",
+     "SI-MA",
+     0.35,
+     0.98
+    ],
+    "best_p": 0.962
+   },
+   "reed": {
+    "akkadian": [
+     "qanû",
+     "KA-NA",
+     0.0,
+     0.338
+    ],
+    "hebrew_or_aramaic": [
+     "qane",
+     "KA-NA",
+     0.0,
+     0.338
+    ],
+    "best_p": 0.338
+   },
+   "galbanum": {
+    "akkadian": [
+     "ḫelbeneh",
+     "KU-RU-KU",
+     0.43,
+     0.736
+    ],
+    "hebrew_or_aramaic": [
+     "ḥelbəna",
+     "KI-RE-TA-NA",
+     0.26,
+     0.35
+    ],
+    "best_p": 0.35
+   },
+   "natron": {
+    "akkadian": [
+     "nitiru",
+     "NA-DA-RE",
+     0.2,
+     0.458
+    ],
+    "hebrew_or_aramaic": [
+     "neter",
+     "NA-DA-RE",
+     0.2,
+     0.458
+    ],
+    "best_p": 0.458
+   },
+   "jasper": {
+    "akkadian": [
+     "yašpû",
+     "JA-KI-PA₃",
+     0.33,
+     0.962
+    ],
+    "hebrew_or_aramaic": [
+     "yašpe",
+     "JA-KI-PA₃",
+     0.33,
+     0.962
+    ],
+    "best_p": 0.962
+   },
+   "hyssop": {
+    "akkadian": [
+     "zūpu",
+     "SU-PA",
+     0.0,
+     0.338
+    ],
+    "hebrew_or_aramaic": [
+     "ʾezob",
+     "SU-PA",
+     0.18,
+     0.894
+    ],
+    "best_p": 0.338
+   },
+   "sycamore, mulberry": {
+    "akkadian": [
+     "šiqmu",
+     "KO-MU",
+     0.33,
+     0.962
+    ],
+    "hebrew_or_aramaic": [
+     "šiqma",
+     "KO-MU",
+     0.33,
+     0.962
+    ],
+    "best_p": 0.962
+   },
+   "cinnamon": {
+    "akkadian": [
+     "qinnamon",
+     "NE-MI-NA",
+     0.32,
+     0.734
+    ],
+    "hebrew_or_aramaic": [
+     "qinnāmon",
+     "NE-MI-NA",
+     0.32,
+     0.734
+    ],
+    "best_p": 0.734
+   },
+   "jar (kados)": {
+    "akkadian": [
+     "kandu",
+     "KA-NU-TI",
+     0.1,
+     0.312
+    ],
+    "hebrew_or_aramaic": [
+     "kad",
+     "KA-DI",
+     0.0,
+     0.338
+    ],
+    "best_p": 0.312
+   }
+  },
+  "mean_p_akkadian": 0.523,
+  "expected": 0.572,
+  "p": 0.2164
+ }
+}
