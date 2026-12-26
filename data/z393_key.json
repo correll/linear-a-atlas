@@ -1,0 +1,14 @@
+{
+ "test": "Z393",
+ "registered": "2026-12-25, before the run on Linear A; script committed with this key. The likeness measure was set once, on the 14 Linear B vessel names only, after Z388 failed its known answer (Greek p 0.001 with 14 words; 62% of 100 draws with five; no other language above 19%). Post hoc with respect to Linear A: Z388 had already shown Akkadian (p 0.02) and Aramaic (p 0.013) as the nearest under the cruder measure.",
+ "scenario": "The picture dictionary (second version)",
+ "method": "Edit distance over syllables (sound class 0.7, vowel 0.15-0.3, gap 0.8, last syllable of the dictionary word 0.4, divided by the longer length) between each vessel word and the nearest vessel name of the dictionary, averaged over words; null: as many random words of the same dictionary.",
+ "known_answer": "PASS if Greek p < 0.01 with 14 words and p < 0.05 in at least half of 200 draws of five, and no other language in more than 20% of draws.",
+ "rule": "SUPPORTED if p < 0.05/7 for the five HT 31 words. Means shared vessel names (trade or descent).",
+ "predictions": {
+  "P1": "The gate passes.",
+  "P2": "Akkadian has the smallest p.",
+  "P3": "No language passes the corrected threshold."
+ },
+ "consequence": "As Z388."
+}

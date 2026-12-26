@@ -1,0 +1,14 @@
+{
+ "test": "Z392",
+ "registered": "2026-12-25, before the run on Linear A; script committed with this key. The statistic was chosen after Z387's known answer failed, on known archives only (Pylos, Uruk, Amarna); their results had been seen with 150-300 draws. Linear A had been seen only with Z387's unweighted counts (no people supported; smallest p Sumerian 0.058).",
+ "scenario": "The names gave it away (second version)",
+ "method": "As Z387, whole names only; each query word found in an onomasticon counts by minus log10 of its probability under the query's own sign-to-sign model. Null: pseudo-words from that model. Eleven onomastica incl. Greek (Wiktionary, Homer, Pausanias) and Nuzi (OIP 57, all headwords; mostly Hurrian, some Akkadian).",
+ "known_answer": "PASS if Pylos persons are nearest to Greek, Late Babylonian Uruk (own list removed) to the Neo-Assyrian archives, and the Amarna vassals to Ugarit, each p < 0.05. Power: known names diluted with pseudo-words to Linear A's 340 words.",
+ "rule": "SUPPORTED if p < 0.05/11 for the account words. Knossos and Pylos persons are references outside the family.",
+ "predictions": {
+  "P1": "The gate passes.",
+  "P2": "No people is supported.",
+  "P3": "The reference Knossos persons lies nearer to Linear A than Pylos persons do."
+ },
+ "consequence": "As Z387."
+}
