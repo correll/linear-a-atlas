@@ -1,0 +1,18 @@
+{
+ "test": "Z396",
+ "registered": "2026-12-25, after Z395 passed parts B and C for Akkadian and All Semitic (against the predictions) and before any of these challenges was run. The list of other vessel words was made from the corpus alone.",
+ "question": "Does the Semitic match of the HT 31 vessel words survive attempts to break it?",
+ "challenges": {
+  "1": "Meaning field: of 16 fields in the dictionary, 'vessels' must suit the five words best (lowest mean u) for Akkadian.",
+  "2": "The thirteen signs of the five words reshuffled into words of the same lengths: p < 0.05 for All Semitic (guards against P- and K-rich words matching P- and K-rich vessel names).",
+  "3": "Leave one word out, vowel weights 0, 0.15, 0.3: All Semitic stays at p < 0.05 throughout.",
+  "4": "Replication on the five other words that stand directly beside a vessel sign (PU-KO, DA-RO-PA, DA-RI-DA, DU-KA, PU2-RE): p < 0.05 for All Semitic. These words need not name the vessel, so a failure is weak evidence.",
+  "5": "Linear B vessel names of the same shape: at most 5% of their fives match Semitic as well."
+ },
+ "rule": "STANDS if 1, 2, 3 and 5 hold; REPLICATED if 4 holds too. What would stand is that the vessel names are shared with Semitic languages, by trade or descent, not that the language is Semitic.",
+ "predictions": {
+  "P1": "2 weakens the match to p between 0.01 and 0.1.",
+  "P2": "4 fails.",
+  "P3": "1 holds."
+ }
+}

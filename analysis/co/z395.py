@@ -107,7 +107,7 @@ def main():
     import z387, z393
     T = os.environ.get("PART"); rng = np.random.default_rng(395); r = random.Random(395); LA = z.LA
     LBW = sorted({t.text for d in z387.damos for t in d.tokens if t.kind.value == "word"}); VL = [w for w in z.LB if signs(w)]
-    LAW = sorted({w for o in json.load(open(ROOT + "/data/objects.json")) for w in o["words"].split() if "*" not in w and "-" in w}) if True else []
+    LAW = sorted({w for o in json.load(open(ROOT + "/data/objects.json")) for w in (o.get("words") or "").split() if "*" not in w and "-" in w})
     ctA = [w for w in controls(LAW, LA + ["DA-RO-PA"]) if len(w.split("-")) in (2, 3)]; ctB = r.sample([w for w in LBW if signs(w) and w not in VL and len(w.split("-")) > 1], 700); res = {}
     if T == "A":      # the vowel-sensitive measure of Z393 with the full Akkadian dictionary
         seen = {}
