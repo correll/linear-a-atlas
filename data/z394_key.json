@@ -1,0 +1,13 @@
+{
+ "test": "Z394",
+ "registered": "2026-12-25, script committed with this key before its first run. The Linear A p values it combines (Z392, Z393) had been seen, so its Linear A part is post hoc; the Linear B part is new.",
+ "scenario": "It all adds up. No single clue decides; the names, the vessel words and other weak clues each lean the same way, and together they are decisive.",
+ "method": "Per family the smallest p of its members times their number, separately for names and vessel words; Fisher's product of the two. Four families have both kinds of evidence: Greek, Semitic, Anatolian, Sumerian.",
+ "known_answer": "Linear B: PASS if Greek has p < 0.05/4 in at least 80% of 100 draws of five vessel names and no other family in more than 5%.",
+ "rule": "SUPPORTED if p < 0.05/4. Challenges (descriptive): Akkadian vessel names with one word left out; Sumerian names by how many other lists share them, and words of four or more signs only.",
+ "predictions": {
+  "P1": "The gate passes.",
+  "P2": "No family is supported for Linear A.",
+  "P3": "Akkadian vessel p rises above 0.1 without SU-PU."
+ }
+}
