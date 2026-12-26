@@ -1,0 +1,12 @@
+{
+ "test": "Z397",
+ "registered": "2026-12-26, after the Linear B runs and before any Linear A run; the lists of Linear A words beside each sign had been seen, no dictionary match had. ",
+ "question": "Do Linear A words written directly before a goods sign match Semitic names of that kind of goods?",
+ "method": "Z395 measure; words directly before a sign of the field (words before more than two kinds of sign left out); controls: other words of the same script and length. Reverse: 20 goods whose Semitic names Greek borrowed, nearest word in the whole corpus.",
+ "known_answer": "Linear B: FORWARD fails on words before signs (Greek p 0.65 for spices, none below 0.05), because most are people and places; it works on clean goods words (Z398: spices Greek p 0.0002, Semitic 0.001; metals Greek 0.002; cloth fails) and in 67% of draws when a quarter are goods words. REVERSE fails (p 0.35).",
+ "rule": "Primary: All Semitic, six fields with Linear A words (spices, grain, oil and olives, wine, figs, livestock), SUPPORTED if p < 0.05/6. A null result only says that fewer than about a quarter of the words are goods words shared with Semitic. Reverse output is not usable. Cloth and metal cannot be tested: no Linear A word stands directly before such a sign.",
+ "predictions": {
+  "P1": "No field is supported.",
+  "P2": "Spices has the smallest p."
+ }
+}
