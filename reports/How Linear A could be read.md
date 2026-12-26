@@ -51,14 +51,14 @@
 
 *Known answers.* It passes: Greek is nearer to Linear B than to Linear A.
 
-*Linear A.* No language is close enough. Akkadian is nearest (about 10), then Hebrew (11 to 12). Etruscan and Urartian are at 14 to 16. On word structure alone Akkadian is within range, but languages without a common origin can share a structure.
+*Linear A.* No language is close enough. Akkadian is nearest (about 10), then Hebrew (10 to 12). Etruscan and Urartian are at 14 to 16. On word structure alone Akkadian is within range, but languages without a common origin can share a structure.
 
 ### 5. The snowball
 *The story.* As with Ventris's place names, a few certain words unlock their neighbours, and those unlock more.
 
 *The test.* Hide the meanings of Linear B, reveal 10 to 160 words, and let the known words label the rest. The snowball rolls only if each known word yields more than one correct new word, net of mistakes, and the labels are clearly better than always guessing the commonest class.
 
-*Result.* With a text the size of Linear A it never rolls. With 10 to 40 known words it makes more mistakes than discoveries; with 80 or more, almost nothing is added. With all of Linear B each known word does yield more than one, but the labels are at most 8 points better than guessing.
+*Result.* With a text the size of Linear A it never rolls. With 10 to 40 known words it makes more mistakes than discoveries; with 80 or more, almost nothing is added. With all of Linear B each known word does yield more than one (from 20 known words on), but the labels are at most 8 points better than guessing.
 
 *How many words are missing.* If names are left as names, about 10% of 403 account documents can be read in full today. Fifty more word meanings, chosen in the best order, would give about 33%; 200 would give 54%. I had predicted that fewer than 50 would reach half, which was wrong. Of the 521 unknown word types, 458 occur only once.
 
