@@ -1,0 +1,18 @@
+{
+ "test": "Z395",
+ "registered": "2026-12-25, before any Linear A run with the new dictionary or measure; script committed with this key. The measure was tried on Linear B only (four vowel weights). There, light vowels make Semitic look significant for Linear B's vessel names (All Semitic p 0.0004; 57% of draws of five), which are mostly Greek, so significance alone cannot count.",
+ "question": "Do the vessel words of HT 31 match Akkadian or Semitic vessel names better than chance, and better than vessel names that are known not to be Semitic do?",
+ "data": "CAD: 10,462 noun headwords from the archive.org text layer, about 300 vessels and containers; Ugaritic, Aramaic (Wiktionary), Hebrew (Strong), and the Greek, Hittite, Luwian-group and Sumerian lists of Z393.",
+ "parts": {
+  "A": "Z393's vowel-sensitive measure (which passed its gate) with the full CAD in place of the ORACC list. SUPPORTED if p < 0.05/7 and Linear B fives give Akkadian in <= 20% of draws.",
+  "B": "Consonants first, vowel weight 0.15, closing consonants kept. SUPPORTED only if (i) p < 0.05/8 against other Linear A words of the same length and (ii) at most 5% of fives of Linear B vessel names match that dictionary as well.",
+  "C": "The published kind of equation: same consonants in order, vowels ignored, a final n or t optional. How many of the five words, and of other Linear A words of the same length, have such a partner among vessel names? SUPPORTED if p < 0.05/8.",
+  "D": "Drawings (cup sign *402: QA-PA3, SU-PA3-RA, PA-TA-QE; jar *415: SU-PU; pithos *416: KA-RO-PA3) against open and closed vessels; only ten assignments exist, so descriptive."
+ },
+ "predictions": {
+  "P1": "A: Akkadian p rises above 0.05 with the full dictionary.",
+  "P2": "B: condition (ii) fails.",
+  "P3": "C: four of five words have a Semitic partner, but random Linear A words would have two or more."
+ },
+ "consequence": "Recorded; no change to ledger or paper without the owner."
+}
