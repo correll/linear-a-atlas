@@ -8,7 +8,7 @@
   More search can only find better wrong readings, so the lengths near the change-over get 4 and 16 times the steps (effort) and 40
   texts; where a wrong reading wins every time at effort 1, more search cannot change that.
 Writes data/disc_length.json (about four minutes on 11 cores)."""
-import collections, ctypes, json, os, random, re, subprocess, tempfile
+import collections, ctypes, json, math, os, random, re, subprocess, tempfile
 from multiprocessing import Pool
 import numpy as np, disc_davis49 as D
 aegean = D.aegean; HERE = os.path.dirname(os.path.abspath(__file__))
@@ -19,13 +19,13 @@ def lb():
         if w: out.append(w)
     return out
 def init(a, b):
-    global L, C; D.init(a); L = ctypes.CDLL(b); L.fit.argtypes = [ctypes.c_int]*3 + [ctypes.c_void_p]*4 + [ctypes.c_double, ctypes.c_int, ctypes.c_uint64, ctypes.c_void_p]
+    global L, C; D.init(a); L = ctypes.CDLL(b); L.fit.argtypes = [ctypes.c_int]*4 + [ctypes.c_void_p]*4 + [ctypes.c_double, ctypes.c_int, ctypes.c_uint64, ctypes.c_void_p]
     C = {"lb": lb(), "la": [w for w in ([w for w in d if len(w) > 1] for d in D.DOCS) if w]}
 def null(a):
     tx, an, la, K, s = a; D.STEPS, D.RESTARTS = 30000, 2
     return D.stats(tx, D.fit(tx, D.relabelled(tx, an, random.Random(s)), la[0], K, s), la)[0]
 def length(a):
-    k, n, i, effort = a; docs = C[k][:]; r = random.Random(f"{k}{n}/{i}"); r.shuffle(docs)
+    k, n, i, effort, nfix = (*a, 0)[:5]; docs = C[k][:]; r = random.Random(f"{k}{n}/{i}"); r.shuffle(docs)
     F = collections.Counter(s for d in C[k] for w in d for s in w); vals = [v for v, c in F.most_common() if c >= 3][:87 if k == "lb" else 65]; vi = {v: j for j, v in enumerate(vals)}; nv = len(vals)
     ok = lambda w: all(s in vi for s in w); known = set(); j = 0
     while (j < .7 * len(docs)) if k == "la" else len(known) < 995: known |= {w for w in docs[j] if ok(w)}; j += 1
@@ -33,10 +33,15 @@ def length(a):
     for w in known:
         for x, y in zip(w, w[1:]): A[vi[x], vi[y]] = 1
     sg = sorted({s for w in words for s in w}); ix = {s: q for q, s in enumerate(sg)}; P = sorted({(ix[x], ix[y]) for w in words for x, y in zip(w, w[1:])})
-    pa, pb = (np.array(z, np.int32) for z in zip(*P)); tr = np.array([vi[s] for s in sg], np.int32); ns = len(sg)
+    pa, pb = (np.array(z, np.int32) for z in zip(*P)); tr = np.array([vi[s] for s in sg], np.int32); ns = len(sg); nfree = ns - nfix
+    if nfix:  # the fixed signs, chosen at random, go last
+        q = r.sample(range(ns), ns); back = np.argsort(q); pa, pb, tr = back[pa].astype(np.int32), back[pb].astype(np.int32), tr[q]
+    rest = [v for v in range(nv) if v not in set(tr[nfree:].tolist())]; rnd = lambda: np.concatenate([np.array(r.sample(rest, nfree), np.int32), tr[nfree:]]).astype(np.int32)
     def f(st, T0, seed):
-        o = np.zeros(ns, np.int32); b = L.fit(ns, nv, len(P), pa.ctypes.data, pb.ctypes.data, A.ctypes.data, st.ctypes.data, T0, 400000 * effort, seed, o.ctypes.data); return b, float((o == tr).mean())
-    best = max(f(np.array(r.sample(range(nv), ns), np.int32), 3., s + 1) for s in range(8)); near = max(f(tr.copy(), .6, s + 99) for s in range(4))
+        o = np.zeros(ns, np.int32); b = L.fit(ns, nfree, nv, len(P), pa.ctypes.data, pb.ctypes.data, A.ctypes.data, st.ctypes.data, T0, 400000 * effort, seed, o.ctypes.data); return b, float((o == tr)[:nfree].mean())
+    best = max(f(rnd(), 3., s + 1) for s in range(8)); near = max(f(tr.copy(), .6, s + 99) for s in range(4))
+    if len(a) == 5:  # pairs with a free sign; how many a correct and a random reading finds; size of the key
+        u = (pa < nfree) | (pb < nfree); return ns, len(P), int(A[tr[pa], tr[pb]].sum()), *best, *near, int(u.sum()), float(A[tr[pa], tr[pb]][u].mean()), float(np.mean([A[m[pa], m[pb]][u].mean() for m in (rnd() for _ in range(200))])), (math.lgamma(nv - nfix + 1) - math.lgamma(nv - ns + 1)) / math.log(2)
     return ns, len(P), int(A[tr[pa], tr[pb]].sum()), *best, *near
 if __name__ == "__main__":
     t = tempfile.mkdtemp(); so = []
