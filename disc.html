@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read the Phaistos Disc yourself</title>
+<meta name="description" content="Give the signs of the Phaistos Disc any sound values you like, let a search fill in the rest, and see how well almost any reading seems to match Linear A.">
+<link rel="icon" href="assets/img/labrys.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+Linear+A&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+@font-face { font-family: "Phaistos"; src: url(assets/fonts/phaistos.woff) format("woff"); font-display: block; }
+[hidden] { display: none !important; }
+.play { padding-top: 30px; padding-bottom: 60px; }
+.play h1 { font-size: clamp(2rem, 4.4vw, 3rem); max-width: 18em; }
+.play .lede { max-width: 44em; }
+.g { font-family: "Phaistos", var(--lina); font-weight: 400; line-height: 1; }
+.tabs, .acts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.tabs .chip, .acts .chip { min-height: 44px; font-size: .95rem; }
+.acts .btn { min-height: 44px; }
+.stage { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 26px; align-items: start; }
+.faces { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.faces figure { margin: 0; } .faces figcaption { text-align: center; }
+.faces svg { width: 100%; height: auto; display: block; }
+.faces text { fill: #3a2415; text-anchor: middle; dominant-baseline: central; cursor: pointer; }
+.faces text.sel { fill: #fff; } .faces .halo { fill: var(--deep); }
+.link { stroke-width: 4; stroke-linecap: round; fill: none; stroke: #b08a63; opacity: .6; }
+.link.y { stroke: var(--blue); opacity: 1; } .link.n { stroke: var(--red); stroke-dasharray: 1 6; opacity: 1; }
+.big { font: 700 clamp(2.8rem, 6vw, 4rem)/1 var(--serif); color: var(--deep); }
+.big small { font-size: .42em; color: var(--muted); }
+.meter { position: relative; height: 22px; background: var(--plaster-3); border-radius: 4px; margin: 34px 0 30px; }
+.meter i { position: absolute; inset: 0 auto 0 0; background: var(--blue); border-radius: 4px 0 0 4px; }
+.meter .band { position: absolute; top: -7px; bottom: -7px; border: 2px solid var(--ink); border-radius: 4px; }
+.meter span { position: absolute; font-size: .85rem; line-height: 1.2; white-space: nowrap; }
+.meter .bl { bottom: calc(100% + 10px); transform: translateX(-50%); }
+.meter .lo, .meter .hi { top: calc(100% + 9px); color: var(--muted); } .meter .hi { right: 0; }
+.say { min-height: 5.2em; margin-top: 14px; }
+.pick { display: flex; gap: 14px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; }
+.pick .g { font-size: 52px; flex: none; width: 60px; text-align: center; }
+.pick select { font: 600 16px var(--sans); min-height: 44px; width: 100%; max-width: 15em; padding: 4px 8px; border: 1.5px solid var(--deep); border-radius: 6px; background: #fff; color: var(--ink); }
+.pick label { display: block; font-size: .9rem; }
+.signs { display: grid; grid-template-columns: repeat(auto-fill, minmax(58px, 1fr)); gap: 6px; }
+.sg { min-height: 66px; padding: 6px 2px; background: var(--card); border: 1.5px solid var(--line); border-radius: 6px; cursor: pointer; color: var(--ink); font: 600 .85rem var(--sans); }
+.sg .g { display: block; font-size: 28px; margin-bottom: 5px; }
+.sg.lock { background: var(--deep); color: #fff; border-color: var(--deep); }
+.sg.sel, button:focus-visible, select:focus-visible { outline: 3px solid var(--ochre); outline-offset: 1px; }
+.words { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 215px), 1fr)); gap: 6px 22px; }
+.w { padding: 8px 0; border-bottom: 1px solid var(--line); display: flex; align-items: flex-start; }
+.s { width: 34px; flex: 0 1 34px; text-align: center; font-size: .8rem; font-weight: 600; background: none; border: 0; padding: 0; color: var(--ink); cursor: pointer; font-family: var(--sans); }
+.s .g { display: block; font-size: 24px; margin-bottom: 4px; } .s.sel .g { color: var(--red); }
+.s em { display: block; font-style: normal; font-weight: 400; color: var(--muted); } .s em.r { color: var(--blue); font-weight: 700; }
+.lk { flex: 0 0 10px; height: 26px; border: 0; padding: 0; background: none; font: 700 14px/26px var(--sans); color: var(--red); cursor: pointer; }
+.lk.y::before { content: ""; display: block; height: 5px; border-radius: 3px; background: var(--blue); }
+.proof { background: var(--deep); color: var(--plaster); border-radius: var(--r); padding: 10px 14px; margin: 0 0 14px; } .proof a { color: var(--saffron); }
+.log { width: 100%; border-collapse: collapse; } .log th, .log td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); } .log th { font-size: .88rem; color: var(--muted); } .log td:last-child { font-weight: 700; white-space: nowrap; }
+.sec { margin-top: 44px; } .scroll { overflow-x: auto; }
+@media (max-width: 900px) { .stage { grid-template-columns: minmax(0, 1fr); } .stage > div:last-child { order: -1; } }
+@media (max-width: 520px) { .faces { grid-template-columns: 1fr; } .say { min-height: 0; } }
+</style>
+</head>
+<body>
+<div class="frieze" aria-hidden="true"></div>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html#/"><img src="assets/img/labrys.svg" alt=""><b>Linear A Atlas</b><span aria-hidden="true">𐘇𐘳𐘚𐙕𐘮𐘱</span></a>
+    <nav class="main" aria-label="Sections">
+      <a href="index.html#/" data-nav="places">Places</a>
+      <a href="index.html#/texts" data-nav="texts">Texts</a>
+      <a href="index.html#/words" data-nav="words">Words</a>
+      <a href="index.html#/evidence" data-nav="evidence">Evidence</a>
+    </nav>
+  </div>
+</header>
+
+<main><div class="wrap play">
+  <h1>Read the Phaistos Disc yourself</h1>
+  <p class="lede">Nobody can read the Disc. One way to test a proposed reading is to ask how many of its neighbouring sounds also stand side by side in Linear A words. Choose sounds for any signs you like, let a search fill in the rest, and see how easily the matches come.</p>
+  <div class="tabs" id="tabs" role="group" aria-label="Text to read">
+    <button class="chip" id="t-disc" type="button">The Phaistos Disc</button>
+    <button class="chip" id="t-la" type="button">A Linear A text we can check</button>
+  </div>
+  <div class="acts" id="acts"></div>
+  <div class="stage">
+    <div class="faces" id="faces"></div>
+    <div>
+      <div class="big"><span id="n"></span> <small id="of"></small></div>
+      <div class="meter" id="meter" role="img"></div>
+      <p class="say" id="say" aria-live="polite"></p>
+      <div class="pick"><span class="g" id="pg"></span><label for="val"><span id="pt"></span><select id="val"></select></label></div>
+    </div>
+  </div>
+  <p class="small muted" id="cap"></p>
+
+  <div class="sec"><h2>The signs</h2><p class="muted">Dark tiles keep the sound you gave them. The search fills in the light ones. Tap a sign to change it.</p><div class="signs" id="signs"></div></div>
+  <div class="sec"><h2>The words</h2><p class="muted">A blue bar means the two sounds stand side by side in a Linear A word: tap it to see which. A red cross means they do not.</p><div class="proof" id="proof" hidden></div><div class="words" id="words"></div></div>
+  <div class="sec" id="logsec" hidden><h2>Your readings so far</h2><div class="scroll"><table class="log"><thead><tr><th>Started from</th><th>First four words</th><th>Pairs found</th></tr></thead><tbody id="log"></tbody></table></div></div>
+  <div class="sec"><h2>What this shows</h2>
+    <p class="lede">The search is told to find matches, so it finds them, whatever the text says. A high score is what you get from choosing sounds to fit. It does not show that the sounds are right.</p>
+    <p class="muted small">Davis's values are from B. Davis, <a href="https://doi.org/10.1017/S0068245426100446">Annual of the British School at Athens (2026)</a>, Table 49. He calls the exercise artificial. Linear A is read with Linear B sound values, by convention. The Linear A text is a set of real Linear A words with the Disc's number of words and nearly its word lengths; its pairs are looked up only in documents not used to make it. Disc signs: Noto Sans Symbols 2 (SIL Open Font License).</p></div>
+</div></main>
+<footer class="site">
+  <div class="wrap cols">
+    <div><h4>Linear A Atlas</h4><p>An open, testable map of what is known about Linear A. Every number links to the file it comes from.</p><p>Created by <b>Nikolaus Correll</b>, Department of Aerospace and Mechanical Engineering, University of Notre Dame.</p></div>
+    <div><h4>Images</h4><p>Drawings and photos © École française d'Athènes (GORILA), served by <a href="https://lineara.xyz/">lineara.xyz</a>.</p></div>
+    <div><h4>Repository</h4><p>Code, data and analysis scripts on <a href="https://github.com/correll/linear-a-atlas">GitHub</a>.</p></div>
+  </div>
+</footer>
+<script src="assets/js/disc-fit.js"></script>
+<script src="assets/js/disc.js"></script>
+</body>
+</html>

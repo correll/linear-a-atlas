@@ -17,6 +17,8 @@ They combine and transform:
   commentary, from which museum numbers, seal (CMS) numbers and tablet types were extracted.
   The commentary text itself is **not** included; the site links to it.
 - **Natural Earth** coastline (public domain).
+- **Phaistos Disc signs** (`assets/fonts/phaistos.woff`): a subset of Noto Sans Symbols 2, © The Noto Project
+  Authors, SIL Open Font License 1.1 (`assets/fonts/OFL.txt`). The Disc sign values are from B. Davis (2026), Table 49.
 
 **Images are not included.** Drawings and photographs of the inscriptions are © École française d'Athènes
 (GORILA). The site displays them by linking to their copies on lineara.xyz.
