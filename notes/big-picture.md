@@ -63,25 +63,23 @@ repeat a published claim (24), test one (32) and have no published counterpart f
 ### All hypotheses
 
 <!-- AUTO -->
-Generated from the data files: 124 findings (49 hold, 49 open, 19 against, 7 corrections); 279 p-values in the ledger, 168 survive Benjamini–Hochberg at 5%.
+Generated from the data files: 129 findings (53 hold, 49 open, 19 against, 8 corrections); 280 p-values in the ledger, 168 survive Benjamini–Hochberg at 5%.
 
 | Hypothesis | Support : against (weighted links) |
 |---|---|
 | H1 Linear B sound values (mostly) hold for Linear A | 12 : 1 |
 | H4 The language is not Greek | 8 : 0 |
-| H2 One language across Minoan Crete | 7 : 1 |
-| H21 Conventions are set by the settlement | 8 : 2 |
 | H9 Seals stood for offices with fixed procedures | 6 : 0 |
 | H25 Knossos Linear B preserves Minoan names | 6 : 0 |
+| H2 One language across Minoan Crete | 6 : 1 |
 | H19 Prefixes A- and I- are grammar | 5 : 0 |
+| H21 Conventions are set by the settlement | 7 : 2 |
 | H11 KU-RO means 'total' | 4 : 0 |
-| H15 Grain-linked words are recipients | 6 : 2 |
 | H7 The libation formula is a fixed liturgy | 3 : 0 |
 | H13 Fraction signs are measures | 3 : 0 |
-| H14 SA-RA₂ is a store or allocation | 3 : 0 |
 | H8 A-DI-KI-TE names Dikte | 2 : 0 |
 | H12 KI-RO marks a shortfall | 2 : 0 |
-| H16 Scribes specialised by goods | 2 : 0 |
+| H14 SA-RA₂ is a store or allocation | 2 : 0 |
 | H20 Seals trace chains of handling between sites | 2 : 0 |
 | H29 KU-NI-SU is a Semitic loan for emmer | 2 : 0 |
 | H31 Allotments followed fixed ration scales | 2 : 0 |
@@ -91,10 +89,14 @@ Generated from the data files: 124 findings (49 hold, 49 open, 19 against, 7 cor
 | H32 Linear A D was a fricative close to l/r | 1 : 0 |
 | H33 The P, J and Z series had other values in Linear A | 1 : 0 |
 | H22 Regional spelling or dialects | 1 : 1 |
+| H35 Related to a Semitic language | 0 : 0 |
 | H6 Related to an Anatolian language | 1 : 1 |
 | H24 The Egyptian 'Keftiu' spell is Minoan | 0 : 0 |
+| H15 Grain-linked words are recipients | 2 : 3 |
 | H28 Cretan Hieroglyphic writes the Linear A language | 1 : 2 |
 | H30 Minoan put the verb first (VSO) | 0 : 1 |
+| H16 Scribes specialised by goods | 1 : 3 |
+| H36 Scribes did the sealing themselves | 0 : 2 |
 | H17 The Phaistos Disc is in the Linear A language | 1 : 3 |
 | H27 Look-alikes of Greek place names reveal Linear A words | 0 : 2 |
 | H3 Words meant different things at different sites | 1 : 7 |

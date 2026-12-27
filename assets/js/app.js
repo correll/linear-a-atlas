@@ -29,9 +29,9 @@
 
   /* ---------- router ---------- */
   /* Organising principle: place -> text -> word -> evidence. Four top tabs; every page links to the others. */
-  const pages = ['home', 'place', 'atlas', 'text', 'words', 'word', 'key', 'meaning', 'knowledge', 'seals', 'clues', 'stats', 'hypotheses', 'findings', 'literature', 'data', 'generator'];
+  const pages = ['home', 'place', 'atlas', 'text', 'words', 'word', 'key', 'meaning', 'knowledge', 'seals', 'clues', 'stats', 'hypotheses', 'findings', 'literature', 'data', 'generator', 'join'];
   const TOP = { home: 'places', place: 'places', atlas: 'texts', text: 'texts', words: 'words', word: 'words' };
-  const EVID = [['key', 'Key findings'], ['hypotheses', 'Hypotheses'], ['findings', 'Findings'], ['stats', 'Statistics'], ['seals', 'Seals'], ['clues', 'Archaeology clues'], ['meaning', 'Meaning map'], ['knowledge', 'Knowledge graph'], ['literature', 'Literature'], ['generator', 'Hypothesis generator'], ['data', 'Data & methods']];
+  const EVID = [['key', 'Key findings'], ['hypotheses', 'Hypotheses'], ['findings', 'Findings'], ['stats', 'Statistics'], ['seals', 'Seals'], ['clues', 'Archaeology clues'], ['meaning', 'Meaning map'], ['knowledge', 'Knowledge graph'], ['literature', 'Literature'], ['generator', 'Hypothesis generator'], ['data', 'Data & methods'], ['join', 'Join in']];
   const ALIAS = { '': 'home', places: 'home', texts: 'atlas', evidence: 'key' };
   const rendered = {};
   function route() {
@@ -52,7 +52,7 @@
     if (page === 'word') { renderWordPage(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
     if (page === 'place') { renderPlace(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
     if (page === 'clues') { renderClues(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
-    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, key: renderKey, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, knowledge: renderKnowledge, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData, generator: () => {} })[page](); }
+    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, key: renderKey, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, knowledge: renderKnowledge, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData, generator: () => {}, join: renderJoin })[page](); }
     if (page === 'knowledge' && id) { const go = () => showEntity(decodeURIComponent(id)); if (KG) go(); else load('knowledge').then(() => setTimeout(go, 50)); }
     else window.scrollTo({ top: 0 });
   }
@@ -1062,7 +1062,7 @@
       nodes.classed('off', (n) => off.has(n.id));
       nodes.select('rect').attr('fill', (n) => (n.type === 'hypothesis' ? STC[st.get(n.id)] : n.type === 'evidence' ? '#fbf6ea' : '#f6ead0'))
         .attr('stroke', (n) => (n.type === 'hypothesis' ? STC[st.get(n.id)] : n.type === 'evidence' ? '#2a5b8a' : '#c8892f'));
-      nodes.select('text').attr('fill', (n) => (n.type === 'hypothesis' && !off.has(n.id) ? '#fff' : null));
+      nodes.select('text').style('fill', (n) => (n.type === 'hypothesis' ? '#fff' : null));
       if (sel) {
         const nb = new Set([sel]); LK.forEach((l) => { if (l.source === sel) nb.add(l.target); if (l.target === sel) nb.add(l.source); });
         nodes.classed('dim', (n) => !nb.has(n.id)); links.classed('dim', (l) => l.source !== sel && l.target !== sel);
@@ -1322,6 +1322,12 @@
       el('tbody', {}, ...AU.map((r) => el('tr', {}, el('td', { text: r.kind }), el('td', {}, el('button', { class: 'wordlink', type: 'button', text: r.id, onclick: () => openObject(r.id) })), el('td', { class: 'mono', text: r.detail })))));
   }
 
+  function renderJoin() {
+    const b = $('#join-copy');
+    b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText($('#join-prompt').textContent.trim()); b.textContent = 'Copied'; } catch { b.textContent = 'Please select and copy the text'; }
+    });
+  }
   async function renderKey() {
     const F = await load('findings'); const T = new Map(F.map((f) => [f.id, f.title]));
     $$('.keylinks').forEach((sp) => sp.replaceChildren(...sp.dataset.f.split(' ').filter((id) => T.has(id)).flatMap((id, i) => [i ? ' · ' : '', el('a', { href: '#/evidence/findings', class: 'small', title: T.get(id), onclick: () => setTimeout(() => { const e = $('#f-' + id); if (e) e.scrollIntoView({ behavior: 'smooth' }); }, 120), text: T.get(id).length > 64 ? T.get(id).slice(0, 62).replace(/\s\S*$/, '') + '…' : T.get(id) })])));

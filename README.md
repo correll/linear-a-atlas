@@ -2,7 +2,7 @@
 
 **Site:** https://correll.github.io/linear-a-atlas/
 
-Every known Linear A inscription in one place, each linked to its findspot, object, scribe, seal,
+1,735 Linear A inscriptions in one place, each linked to its findspot, object, scribe, seal,
 measurements, images and publications, together with a set of statistical tests, each run against a
 control, including the ones that failed.
 
@@ -28,19 +28,20 @@ Created by Nikolaus Correll, Department of Aerospace and Mechanical Engineering,
 
 ## Headline results
 
-The Findings page has a 'Strongest' filter: results that hold, survive the correction across all findings and
-pass three or more robustness checks. Among them and the other main results:
+The page [Key findings](https://correll.github.io/linear-a-atlas/#/evidence/key) gives the current list; each entry links to its numbers, control and caveats.
 
-- Linear B sound values carry over: 11 Linear A words occur letter for letter in Linear B, against 0.7 on average with shuffled values (6 at most in 10,000 shuffles). Knossos Linear B kept Minoan names and writes them with a Greek -o (13 against 1.6 by chance).
-- The language is not Greek-like in its morphology: prefixes stand out as much as suffixes (A- on both transcriptions), word-final e behaves as an ending, o is rare in every position.
-- A word's kind (person, place, transaction term, formula word) can be predicted from how it is used: 71% against 26% by chance, judged against outside labels (Linear B control 46% vs 25%). A word's place in the document is stable across tablets; its goods are not, so goods meanings cannot be learned from this corpus.
-- Accounting: KU-RO totals, KI-RO lists of persons with one unit each, goods allotted in fixed proportions (grain : oil about 3 : 1).
-- Vocabulary is local to sites, but Greek Linear B is local in the same way, so locality is no evidence of locally different meanings.
-- At Haghia Triada each seal goes with one of two sets of written marks; whether a nodule was written on depended on the seal.
-- A vocabulary test bench scores any proposed set of word meanings on every document; published meanings from outside Linear A pass as a group, single words rarely can.
-- Corrections: the D~R alternation is no more than consonant frequency predicts; several results were restated or set back to 'open' by the robustness checks.
+- At Haghia Triada, scribes were not divided by goods, as they were at Knossos and Pylos. This was observed before (Schoep, Montecchi, Militello); the measurement against Linear B is new here.
+- Each seal goes with its own set of written marks, but not with one writer.
+- Linear B sound values work for Linear A, and the Linear B tablets of Knossos keep Minoan names, some with a Greek ending.
+- Signs added at the front of words stand out as much as signs added at the end, where Greek favours endings.
+- Totals add up commodity by commodity, goods were allotted in steady proportions (about three of grain to one of oil), and goods are listed in one order at every site.
+- What kind of word it is can often be told; what it means cannot. On Linear B such labels are right about three times in four.
+- No known language can be matched to Linear A yet, and the Phaistos Disc is too short to be read from its agreement with Linear A.
 
-See the Findings page for numbers, controls, caveats and the negative results.
+## Take part with your own AI agent
+
+Point an agent that can run programs (Claude Code, Codex, Gemini CLI, Cursor or another) at your copy of this repository and tell it to read
+[AGENTS.md](AGENTS.md). [CONTRIBUTING.md](CONTRIBUTING.md) has a first message to paste.
 
 ## Knowledge graph
 
@@ -63,7 +64,8 @@ index.html            single-page site (no build step)
 assets/css, js, img   styles, app code (d3 v7 from cdnjs), motifs
 data/                 JSON data behind every number (CC BY-NC-SA 4.0, see DATA_LICENSE.md)
 analysis/             Python scripts that produced the data (index in analysis/README.md)
-notes/                dated working notes on test sessions
+notes/                dated working notes on test sessions; notes/work-log.md holds the plans and the rules written before each test
+AGENTS.md             instructions for AI agents that work on the atlas
 ```
 
 The analysis scripts were written in a working environment and read local copies of the sources

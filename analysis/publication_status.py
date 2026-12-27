@@ -72,6 +72,8 @@ S = {
  "goods": ("unpublished", "Commodity bundles are described in Schoep (2002).", "The co-occurrence test against shuffles."),
  "power": ("unpublished", "", "Growth of testable words with corpus size."),
  "coverage": ("unpublished", "Uses Del Freo's report on new texts 2016-2021.", "Audit of the online corpus."),
+ "disclength": ("partly published", "That the Disc is too short to be read is an old view, and an estimate from Shannon's theory put the text needed near the Disc's own length.", "The trials on texts whose sounds are known, and what each kind of find would change."),
+ "specialisation": ("partly published", "Schoep (2002), Montecchi and Militello (1989) observed that Haghia Triada scribes did not keep to particular goods; Palaima (1987) contrasted mixed Linear A tablets with specialised Linear B series.", "The measurement against Linear B samples with the same number of scribes and tablets."),
  "discreadings": ("unpublished", "Many published Disc decipherments propose single readings in a chosen language; none we know of counts how many structure-preserving readings a period vocabulary admits, against scrambled Discs.", "Generation of readings from period vocabularies with controls; positive control shows the generator lacks power."),
  "lorenames": ("partly published", "The individual resemblances are published: DA-MA-TE and I-DA-MA-TE (Duhoux 1997; Owens; Davis 2026), A-TA-NA and PA-DE (Younger's lexicon and commentary).", "The test of a whole cult-and-myth name list against shuffled sign values and against random Linear B words, split by administrative and other objects."),
  "dikte": ("partly published", "Valério (2008) on A-DI-KI-TE / Dikte.", "The site-concentration test is ours."),

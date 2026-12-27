@@ -685,7 +685,7 @@ project-identifying terms were used in any query.
   abstract pages; Corazza et al. 2021. Descriptions of these rest on abstracts and search extracts.
 - **One accidental file save.** The first fetch of the Braovic et al. survey was sent to a PDF address; the
   fetch tool returned nothing readable and stored the PDF in its own session cache
-  (/Users/ncorrell/.claude/projects/-Users-ncorrell-Downloads/06757490-6832-4fd1-ac84-636369089c4d/tool-results/webfetch-1797268449938-z0euh4.pdf).
+  (local copy, not in the repository).
   It was not opened and no PDF address was fetched afterwards. It can be deleted.
 - **Books not online:** Packard 1974, Barber 1974, Schoep 2002, Hallager 1996, Olivier 1967, Palaima 1988,
   Driessen 2000, Nakassis 2013, Davis 2014, Kessler 2001, Cherry 1977. Existence checked through catalogues

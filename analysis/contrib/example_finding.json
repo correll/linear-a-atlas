@@ -1,0 +1,16 @@
+{"id": "example",
+ "area": "Accounting",
+ "status": "open",
+ "added": "2026-12-27",
+ "title": "One sentence that says what was found, not what was tested",
+ "claim": "Two to six sentences: the question, what was compared with what, the result, and what it does not show.",
+ "numbers": [
+  {"label": "What was counted", "observed": "12 of 40", "control": "7.1 of 40 with the words shuffled among tablets, p 0.03 (10,000 draws)", "kind": "control"},
+  {"label": "The same test on Linear B, cut to Linear A's size", "observed": "found in 81% of samples", "control": "5% with shuffled words", "kind": "control"}],
+ "key": "data/example_key.json",
+ "data": ["example_result"],
+ "script": "analysis/contrib/example.py",
+ "prior_work": "Who said or tested this before, with year and page, and where you searched. If nothing was found, say where you looked.",
+ "sources": ["Author Year, title, page or link"],
+ "caveat": "The weakest point of the result.",
+ "by": "Name of the person; AI model used; what the person checked"}

@@ -16,6 +16,7 @@ They combine and transform:
 - **lineara.xyz** (R. Hogan): object metadata, museum numbers and GORILA page references, and John Younger's
   commentary, from which museum numbers, seal (CMS) numbers and tablet types were extracted.
   The commentary text itself is **not** included; the site links to it.
+- **Wiktionary** contributors, CC BY-SA 4.0: lists of words described there as Pre-Greek (`data/raw/wiktionary/`).
 - **Natural Earth** coastline (public domain).
 - **Phaistos Disc signs** (`assets/fonts/phaistos.woff`): a subset of Noto Sans Symbols 2, © The Noto Project
   Authors, SIL Open Font License 1.1 (`assets/fonts/OFL.txt`). The Disc sign values are from B. Davis (2026), Table 49.

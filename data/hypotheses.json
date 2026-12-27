@@ -12,7 +12,7 @@
 "type": "hypothesis",
 "title": "Mycenaeans reused the shapes only",
 "text": "Linear B took over Linear A's sign shapes but not their sounds.",
-"origin": "your hypothesis"
+"origin": "this atlas"
 },
 {
 "id": "H2",
@@ -32,7 +32,7 @@
 "id": "H4",
 "type": "hypothesis",
 "title": "The language is not Greek",
-"text": "Linear A's language is unrelated to Greek.",
+"text": "Linear A does not write Greek.",
 "origin": "standard view"
 },
 {
@@ -50,6 +50,13 @@
 "origin": "Duhoux; this project"
 },
 {
+"id": "H35",
+"type": "hypothesis",
+"title": "Related to a Semitic language",
+"text": "Linear A's language belongs with the Semitic languages. Respelled Hebrew comes nearest in word shape among the languages compared, but no language passes as the same.",
+"origin": "proposed (Gordon, Best)"
+},
+{
 "id": "H6",
 "type": "hypothesis",
 "title": "Related to an Anatolian language",
@@ -61,7 +68,7 @@
 "type": "hypothesis",
 "title": "Words meant different things at different sites",
 "text": "Meaning was local: the same written word could mean different things in different places.",
-"origin": "your hypothesis"
+"origin": "this atlas"
 },
 {
 "id": "H21",
@@ -123,7 +130,7 @@
 "id": "H16",
 "type": "hypothesis",
 "title": "Scribes specialised by goods",
-"text": "Individual scribes handled particular commodities, like Linear B departments.",
+"text": "Individual scribes at Haghia Triada handled particular commodities, like the departments of the Mycenaean palaces.",
 "origin": "this project"
 },
 {
@@ -132,6 +139,13 @@
 "title": "Seals stood for offices with fixed procedures",
 "text": "Each seal belonged to an official or office that used its own set of written marks, or none.",
 "origin": "Pope 1960; Hallager 1996; this project"
+},
+{
+"id": "H36",
+"type": "hypothesis",
+"title": "Scribes did the sealing themselves",
+"text": "The scribes sealed their own documents, so each seal belonged to one scribe.",
+"origin": "Pope 1960"
 },
 {
 "id": "H10",
@@ -145,7 +159,7 @@
 "type": "hypothesis",
 "title": "Seals trace chains of handling between sites",
 "text": "The same seals at several sites mark goods or documents moving between them.",
-"origin": "your hypothesis"
+"origin": "this atlas"
 },
 {
 "id": "H17",
@@ -215,7 +229,7 @@
 "type": "hypothesis",
 "title": "The P, J and Z series had other values in Linear A",
 "text": "Most Linear B consonants carry over, but signs of the P, J and Z series do not keep company like a consonant series in Linear A, so their Minoan values may differ.",
-"origin": "this atlas (lead)"
+"origin": "this atlas"
 },
 {
 "id": "H34",
@@ -340,10 +354,28 @@
 "finding": "roleslb"
 },
 {
-"id": "E_frac",
+"id": "E_spec",
 "type": "evidence",
-"title": "Hands differ in fraction use beyond goods and size (p .0003)",
-"finding": "scribefractions"
+"title": "Two tablets by one Haghia Triada scribe agree on goods at 0.07; at Knossos 0.71, at Pylos 0.54",
+"finding": "specialisation"
+},
+{
+"id": "E_desk",
+"type": "evidence",
+"title": "Haghia Triada tablets that share a word do not share goods, unlike Mycenaean ones",
+"finding": "desktest"
+},
+{
+"id": "E_sealhand",
+"type": "evidence",
+"title": "Most Haghia Triada seals were used on nodules written by several hands",
+"finding": "scribeseal"
+},
+{
+"id": "E_disclen",
+"type": "evidence",
+"title": "In texts of the Disc's length a wrong reading fits Linear A better than the correct one",
+"finding": "disclength"
 },
 {
 "id": "E_chcomp",
@@ -396,7 +428,7 @@
 {
 "id": "E_adapt",
 "type": "evidence",
-"title": "13 Linear A words turn up at Knossos with a Greek -o (1.6 expected); none at Pylos",
+"title": "13 Linear A words turn up at Knossos with a Greek -o (1.6 expected); at Pylos no more than chance",
 "finding": "greekadaptation"
 },
 {
@@ -438,13 +470,13 @@
 {
 "id": "E_sara",
 "type": "evidence",
-"title": "SA-RA₂ heads two fixed bundles (38 of 46 pairs)",
+"title": "SA-RA₂ is followed by several goods on 11 of its 15 tablets (other words: 41 of 151)",
 "finding": "sara"
 },
 {
 "id": "E_roles",
 "type": "evidence",
-"title": "Role model: grain-linked words behave as recipients (78%)",
+"title": "Used like transaction terms, not like names of persons or places",
 "finding": "recipients"
 },
 {
@@ -456,7 +488,7 @@
 {
 "id": "E_scribe",
 "type": "evidence",
-"title": "Scribes lean to particular goods, within site (p 0.006)",
+"title": "Haghia Triada scribes lean faintly towards particular goods, most of it one scribe",
 "finding": "scribegoods"
 },
 {
@@ -498,7 +530,7 @@
 {
 "id": "E_knpy",
 "type": "evidence",
-"title": "Linear A names in Knossos Linear B, not Pylos (p 0.003)",
+"title": "Linear A words found at Knossos are Cretan names; those found at Pylos are Greek words",
 "finding": "knossosnames"
 },
 {
@@ -552,7 +584,7 @@
 {
 "id": "E_loan",
 "type": "evidence",
-"title": "KU-NI-SU on grain tablets 2 of 2 (p 0.08)",
+"title": "KU-NI-SU stands on grain tablets, 2 of 2 (p 0.08)",
 "finding": "loanwords"
 },
 {
@@ -582,7 +614,7 @@
 {
 "id": "E_econ",
 "type": "evidence",
-"title": "Each archive records different goods (χ² 145 vs 32)",
+"title": "Sites recorded different goods, firm only for Haghia Triada against Khania (p 0.016 by tablet)",
 "finding": "siteeconomy"
 },
 {
@@ -634,15 +666,9 @@
 "finding": "signsites"
 },
 {
-"id": "E_spread",
-"type": "evidence",
-"title": "Formula and account terms are Crete-wide, names stay local (1.2 sites vs 2.4)",
-"finding": "wordspread"
-},
-{
 "id": "E_affix9",
 "type": "evidence",
-"title": "-TI, -TE, -JA, A-, I- pair up beyond chance; JA- only in the formula",
+"title": "I- and probably A- pair up beyond chance; the endings -TI, -TE and -JA are not established",
 "finding": "affixes9"
 },
 {
@@ -674,6 +700,12 @@
 "type": "future",
 "title": "Libation formula in west Crete with east-Cretan spellings",
 "text": "Would separate dialect from local workshop habits."
+},
+{
+"id": "T18",
+"type": "future",
+"title": "Tablets from another large Minoan archive whose scribes can be told apart",
+"text": "Would show whether the lack of commodity departments is Minoan practice or a habit of Haghia Triada. Khania and Zakros have too few scribes to tell."
 },
 {
 "id": "T5",
@@ -750,8 +782,8 @@
 {
 "id": "T8",
 "type": "future",
-"title": "A second object printed with Phaistos-Disc stamps",
-"text": "More text is the only way to test any Disc reading."
+"title": "More text in the script of the Phaistos Disc",
+"text": "A search finds the correct sounds of a readable text once it is about eight times as long as the Disc, or three times as long if 25 sounds are known from other evidence."
 }
 ],
 "links": [
@@ -942,10 +974,22 @@
 "w": 1
 },
 {
-"source": "E_frac",
+"source": "E_spec",
 "target": "H16",
-"rel": "supports",
+"rel": "undermines",
+"w": 2
+},
+{
+"source": "E_desk",
+"target": "H16",
+"rel": "undermines",
 "w": 1
+},
+{
+"source": "E_sealhand",
+"target": "H36",
+"rel": "undermines",
+"w": 2
 },
 {
 "source": "E_onelang",
@@ -1095,13 +1139,13 @@
 "source": "E_sara",
 "target": "H14",
 "rel": "supports",
-"w": 2
+"w": 1
 },
 {
 "source": "E_roles",
 "target": "H15",
-"rel": "supports",
-"w": 2
+"rel": "undermines",
+"w": 1
 },
 {
 "source": "E_net",
@@ -1209,7 +1253,7 @@
 "source": "E_econ",
 "target": "H21",
 "rel": "supports",
-"w": 2
+"w": 1
 },
 {
 "source": "E_dr",
@@ -1314,12 +1358,6 @@
 "w": 1
 },
 {
-"source": "E_loan",
-"target": "H15",
-"rel": "supports",
-"w": 1
-},
-{
 "source": "H29",
 "target": "H15",
 "rel": "contradicts",
@@ -1386,12 +1424,6 @@
 "w": 1
 },
 {
-"source": "E_spread",
-"target": "H2",
-"rel": "supports",
-"w": 1
-},
-{
 "source": "E_affix9",
 "target": "H19",
 "rel": "supports",
@@ -1400,12 +1432,6 @@
 {
 "source": "E_cyp",
 "target": "H4",
-"rel": "supports",
-"w": 1
-},
-{
-"source": "E_roles2",
-"target": "H15",
 "rel": "supports",
 "w": 1
 },
@@ -1530,6 +1556,18 @@
 "w": 1
 },
 {
+"source": "H35",
+"target": "H4",
+"rel": "requires",
+"w": 1
+},
+{
+"source": "H35",
+"target": "H1",
+"rel": "requires",
+"w": 1
+},
+{
 "source": "H17",
 "target": "H2",
 "rel": "requires",
@@ -1585,6 +1623,12 @@
 },
 {
 "source": "T1",
+"target": "H35",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T1",
 "target": "H8",
 "rel": "would test",
 "w": 1
@@ -1610,6 +1654,12 @@
 {
 "source": "T2",
 "target": "H6",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T2",
+"target": "H35",
 "rel": "would test",
 "w": 1
 },
@@ -1658,6 +1708,18 @@
 {
 "source": "T4",
 "target": "H2",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T18",
+"target": "H16",
+"rel": "would test",
+"w": 1
+},
+{
+"source": "T18",
+"target": "H21",
 "rel": "would test",
 "w": 1
 },

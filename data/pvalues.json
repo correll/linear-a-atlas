@@ -667,19 +667,11 @@
    "survives_bh": true
   },
   {
-   "finding": "specialisation",
-   "status": "holds",
-   "label": "Two tablets sharing a word are by one hand (Z297; Haghia Triada, 71 pairs, 41 words; transaction words left out)",
-   "p": 0.001,
-   "bh_threshold": 0.015,
-   "survives_bh": true
-  },
-  {
    "finding": "handscale",
    "status": "open",
    "label": "Variance in a tablet's mean log amount between hands (41 tablets, 12 hands)",
    "p": 0.001,
-   "bh_threshold": 0.01518,
+   "bh_threshold": 0.015,
    "survives_bh": true
   },
   {
@@ -687,13 +679,21 @@
    "status": "holds",
    "label": "Pylos (27 lists, 190 pairs)",
    "p": 0.001,
-   "bh_threshold": 0.01536,
+   "bh_threshold": 0.01518,
    "survives_bh": true
   },
   {
    "finding": "meaningsearch",
    "status": "open",
    "label": "Step 8: a per-artifact sense score (slot fit learned from the labelled words) and a global score that one gibberish artifact pulls down (power mean, exponent −2), artifacts of 4+ words",
+   "p": 0.001,
+   "bh_threshold": 0.01536,
+   "survives_bh": true
+  },
+  {
+   "finding": "specialisation",
+   "status": "holds",
+   "label": "Two tablets sharing a word are by one hand (Z297; Haghia Triada, 71 pairs, 41 words; transaction words left out)",
    "p": 0.001,
    "bh_threshold": 0.01554,
    "survives_bh": true
@@ -1363,11 +1363,19 @@
    "survives_bh": false
   },
   {
+   "finding": "wordspread",
+   "status": "open",
+   "label": "transaction + religious vs person + name spread",
+   "p": 0.039,
+   "bh_threshold": 0.03054,
+   "survives_bh": false
+  },
+  {
    "finding": "formulaslots",
    "status": "open",
    "label": "Only slot whose variant follows region: I-PI-NA-MA / I-PI-NA-MI-NA",
    "p": 0.04,
-   "bh_threshold": 0.03054,
+   "bh_threshold": 0.03071,
    "survives_bh": false
   },
   {
@@ -1375,7 +1383,7 @@
    "status": "holds",
    "label": "Grain : figs, Linear A (8 tablets) vs Linear B (10 entries, Knossos and Pylos)",
    "p": 0.04,
-   "bh_threshold": 0.03071,
+   "bh_threshold": 0.03089,
    "survives_bh": false
   },
   {
@@ -1383,7 +1391,7 @@
    "status": "holds",
    "label": "Against synthetic Linear A with the real sign-to-sign patterns (Z265, 200 corpora): all rules together at Knossos",
    "p": 0.04,
-   "bh_threshold": 0.03089,
+   "bh_threshold": 0.03107,
    "survives_bh": false
   },
   {
@@ -1391,7 +1399,7 @@
    "status": "open",
    "label": "Same, shuffling whole tablets between hands (faces merged, 60 tablets)",
    "p": 0.04,
-   "bh_threshold": 0.03107,
+   "bh_threshold": 0.03125,
    "survives_bh": false
   },
   {
@@ -1399,7 +1407,7 @@
    "status": "correction",
    "label": "People count with entry slot, cases stated at 0.8 or better",
    "p": 0.04,
-   "bh_threshold": 0.03125,
+   "bh_threshold": 0.03143,
    "survives_bh": false
   },
   {
@@ -1407,21 +1415,13 @@
    "status": "open",
    "label": "Frequency-matched random values",
    "p": 0.043,
-   "bh_threshold": 0.03143,
+   "bh_threshold": 0.03161,
    "survives_bh": false
   },
   {
    "finding": "siglahands",
    "status": "holds",
    "label": "Same published hand draws more alike (HT tablets)",
-   "p": 0.043,
-   "bh_threshold": 0.03161,
-   "survives_bh": false
-  },
-  {
-   "finding": "wordspread",
-   "status": "open",
-   "label": "transaction + religious vs person + name spread",
    "p": 0.043,
    "bh_threshold": 0.03179,
    "survives_bh": false
