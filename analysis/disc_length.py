@@ -25,10 +25,10 @@ def null(a):
     tx, an, la, K, s = a; D.STEPS, D.RESTARTS = 30000, 2
     return D.stats(tx, D.fit(tx, D.relabelled(tx, an, random.Random(s)), la[0], K, s), la)[0]
 def length(a):
-    k, n, i, effort, nfix = (*a, 0)[:5]; docs = C[k][:]; r = random.Random(f"{k}{n}/{i}"); r.shuffle(docs)
+    k, n, i, effort, nfix = (*a, 0)[:5]; nk = a[5] if len(a) > 5 else 995; docs = C[k][:]; r = random.Random(f"{k}{n}/{i}"); r.shuffle(docs)
     F = collections.Counter(s for d in C[k] for w in d for s in w); vals = [v for v, c in F.most_common() if c >= 3][:87 if k == "lb" else 65]; vi = {v: j for j, v in enumerate(vals)}; nv = len(vals)
     ok = lambda w: all(s in vi for s in w); known = set(); j = 0
-    while (j < .7 * len(docs)) if k == "la" else len(known) < 995: known |= {w for w in docs[j] if ok(w)}; j += 1
+    while (j < .7 * len(docs)) if k == "la" else len(known) < nk: known |= {w for w in docs[j] if ok(w)}; j += 1
     words = r.sample([w for d in docs[j:] for w in d if ok(w)], n); A = np.zeros((nv, nv), np.uint8)
     for w in known:
         for x, y in zip(w, w[1:]): A[vi[x], vi[y]] = 1
@@ -40,7 +40,7 @@ def length(a):
     def f(st, T0, seed):
         o = np.zeros(ns, np.int32); b = L.fit(ns, nfree, nv, len(P), pa.ctypes.data, pb.ctypes.data, A.ctypes.data, st.ctypes.data, T0, 400000 * effort, seed, o.ctypes.data); return b, float((o == tr)[:nfree].mean())
     best = max(f(rnd(), 3., s + 1) for s in range(8)); near = max(f(tr.copy(), .6, s + 99) for s in range(4))
-    if len(a) == 5:  # pairs with a free sign; how many a correct and a random reading finds; size of the key
+    if len(a) >= 5:  # pairs with a free sign; how many a correct and a random reading finds; size of the key
         u = (pa < nfree) | (pb < nfree); return ns, len(P), int(A[tr[pa], tr[pb]].sum()), *best, *near, int(u.sum()), float(A[tr[pa], tr[pb]][u].mean()), float(np.mean([A[m[pa], m[pb]][u].mean() for m in (rnd() for _ in range(200))])), (math.lgamma(nv - nfix + 1) - math.lgamma(nv - ns + 1)) / math.log(2)
     return ns, len(P), int(A[tr[pa], tr[pb]].sum()), *best, *near
 if __name__ == "__main__":
