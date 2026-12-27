@@ -1,0 +1,79 @@
+{
+ "values_allowed": 65,
+ "distinct_pairs": 115,
+ "trios": 92,
+ "place_signs": 28,
+ "davis": {
+  "pairs": 106,
+  "trios": 4,
+  "place": 0.221,
+  "pairs_not_attested_here": [
+   "TI-I",
+   "DI-NU",
+   "RA-SU",
+   "RE-RE",
+   "QI-TU",
+   "MA-NI",
+   "PA-TU",
+   "TE-NA",
+   "QA-SU"
+  ]
+ },
+ "own_fit_mean": [
+  108.88,
+  3.48,
+  0.078
+ ],
+ "relabelled_2p5_50_97p5": {
+  "pairs": [
+   102.0,
+   106.0,
+   110.0
+  ],
+  "trios": [
+   0.0,
+   4.0,
+   8.0
+  ],
+  "place": [
+   -0.204,
+   0.135,
+   0.454
+  ]
+ },
+ "relabelled_max_pairs": 113,
+ "relabelled_at_or_above_davis_pairs": 2893,
+ "runs": 5000,
+ "p": {
+  "T1_fit": 0.11277744451109778,
+  "T2_trios": 0.5096980603879224,
+  "T3_place": 0.3217356528694261
+ },
+ "own_fit_p": {
+  "trios": 0.5096980603879224,
+  "place": 0.6270745850829834
+ },
+ "K0": {
+  "own_mean": 100.38,
+  "relabelled": [
+   89.0,
+   97.0,
+   103.0
+  ],
+  "p": 0.15516896620675866
+ },
+ "pass_rate_at_05": {
+  "la": {
+   "texts": 60,
+   "fit": 0.7,
+   "trios": 0.233,
+   "place": 0.3
+  },
+  "lb": {
+   "texts": 60,
+   "fit": 0.133,
+   "trios": 0.033,
+   "place": 0.067
+  }
+ }
+}
