@@ -98,6 +98,12 @@ notes and warnings printed first: they say how the record was understood. Nothin
 a scratch copy, and the report goes to `data/artifact_updates/`. A run takes one to three minutes. Needs Python with pyaegean, numpy and scipy;
 on its first run pyaegean fetches its copy of the Linear B corpus (DAMOS, 3 MB) from the web into `~/.cache/pyaegean`.
 
+## Work on Aegean scripts released on Zenodo
+
+`data/aegean_releases.json` lists 298 works on Aegean and Cypriot scripts found on Zenodo on 27 December 2026, with the signs of AI use
+in each; `python analysis/aegean_releases.py` counts the people per month. `data/unread_signs.json` (`analysis/unread_signs.py`) lists the
+Linear A objects with signs marked as not identified in SigLA, and which of them the INSCRIBE project shows as a 3D model.
+
 ## Reproduce the method paper (paper/paper.tex)
 
 ```

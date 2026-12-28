@@ -5,6 +5,7 @@ Each script writes the data files listed (a blank means it prints results or fee
 | Script | What it does | Writes | Corpora |
 |---|---|---|---|
 | add_literature_objects.py | Append Linear A documents known only from the literature to data/objects.json, flagged as provisional. Run after build_site_data.py. Readings are as cited in the source; check against the edition. | objects |  |
+| aegean_releases.py | How many people release work on Aegean scripts on Zenodo each month, and in how many cases is there a sign of AI use? | aegean_releases (written by hand and search) |  |
 | alternations.py * | Which consonants alternate in Linear A? Word pairs that differ in one syllable with the same vowel (e.g. DA-x / RA-x). Davis's phonology predicts D~R (a dental fricative written d, heard near l/r) and PU₂~PU / P~W alt… | alternations | damos, lineara |
 | alternations_sigla.py * | Replication of the D~R alternation count (alternations.py) on the SigLA transcription. |  |  |
 | analyze.py | Build the geographic + semantic dataset for the Linear A explorer. |  | lineara |
@@ -80,6 +81,7 @@ Each script writes the data files listed (a blank means it prints results or fee
 | structure_compare.py | Assemble the 'Linear A against Greek' table on the Statistics page from the data files of the individual tests. | structure_compare |  |
 | suffix_lb.py * | Suffix pairs (w and w-X both attested) in Linear A vs Linear B, each against pseudo-vocabularies made by shuffling signs among words of the same length position by position (keeps positional sign frequencies). | suffix_lb |  |
 | swaps.py | Which signs swap for each other in minimal pairs more often than their frequency predicts? |  |  |
+| unread_signs.py | Which objects carry signs that SigLA marks as not identified, and which of these does INSCRIBE show as a 3D model? | unread_signs |  |
 | variants.py * | Regional spelling (H22): are near-identical words (one sign different) attested at different sites more often than random word pairs of similar frequency? Same test on Linear B (KN, PY, TH, MY...) as control. | spelling_variants | damos, lineara |
 | variants_sigla.py * | Replication of the last-sign variant site test (variants.py) on the SigLA transcription. |  |  |
 | vowel_harmony.py * | Vowel agreement between neighbouring syllables: share of adjacent sign pairs inside words with the same (Linear B) vowel, against the same words with signs reshuffled within position classes (first/middle/last) across… | vowel_harmony |  |
