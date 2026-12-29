@@ -29,9 +29,9 @@
 
   /* ---------- router ---------- */
   /* Organising principle: place -> text -> word -> evidence. Four top tabs; every page links to the others. */
-  const pages = ['home', 'place', 'atlas', 'text', 'words', 'word', 'key', 'meaning', 'knowledge', 'seals', 'clues', 'stats', 'hypotheses', 'findings', 'literature', 'data', 'generator', 'join'];
+  const pages = ['home', 'place', 'atlas', 'text', 'words', 'word', 'key', 'meaning', 'knowledge', 'seals', 'clues', 'stats', 'hypotheses', 'findings', 'literature', 'data', 'generator', 'join', 'news'];
   const TOP = { home: 'places', place: 'places', atlas: 'texts', text: 'texts', words: 'words', word: 'words' };
-  const EVID = [['key', 'Key findings'], ['hypotheses', 'Hypotheses'], ['findings', 'Findings'], ['stats', 'Statistics'], ['seals', 'Seals'], ['clues', 'Archaeology clues'], ['meaning', 'Meaning map'], ['knowledge', 'Knowledge graph'], ['literature', 'Literature'], ['generator', 'Hypothesis generator'], ['data', 'Data & methods'], ['join', 'Join in']];
+  const EVID = [['key', 'Key findings'], ['news', 'News'], ['hypotheses', 'Hypotheses'], ['findings', 'Findings'], ['stats', 'Statistics'], ['seals', 'Seals'], ['clues', 'Archaeology clues'], ['meaning', 'Meaning map'], ['knowledge', 'Knowledge graph'], ['literature', 'Literature'], ['generator', 'Hypothesis generator'], ['data', 'Data & methods'], ['join', 'Join in']];
   const ALIAS = { '': 'home', places: 'home', texts: 'atlas', evidence: 'key' };
   const rendered = {};
   function route() {
@@ -52,7 +52,7 @@
     if (page === 'word') { renderWordPage(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
     if (page === 'place') { renderPlace(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
     if (page === 'clues') { renderClues(decodeURIComponent(id)); window.scrollTo({ top: 0 }); return; }
-    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, key: renderKey, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, knowledge: renderKnowledge, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData, generator: () => {}, join: renderJoin })[page](); }
+    if (!rendered[page]) { rendered[page] = true; ({ home: renderMap, key: renderKey, atlas: renderAtlas, meaning: renderMeaning, words: renderWords, knowledge: renderKnowledge, seals: renderSeals, stats: renderStats, hypotheses: renderHypotheses, findings: renderFindings, literature: renderLiterature, data: renderData, generator: () => {}, join: renderJoin, news: renderNews })[page](); }
     if (page === 'knowledge' && id) { const go = () => showEntity(decodeURIComponent(id)); if (KG) go(); else load('knowledge').then(() => setTimeout(go, 50)); }
     else window.scrollTo({ top: 0 });
   }
@@ -214,6 +214,7 @@
     return o.id.toUpperCase() === Q || toks.some((t) => t === Q || (Q.length >= 3 && t.includes(Q))) || (o.seal || '').toUpperCase() === Q;
   };
   async function renderMap() {
+    homeNews().catch(() => {});
     const [S, L, C, SL] = await Promise.all([load('sites'), load('links'), load('coastline'), load('seal_links')]);
     await objects();
     const box = $('#map');
@@ -1229,6 +1230,8 @@
     objects: 'One record per inscribed object: text, glyphs, findspot, scribe, museum number, size, seal, SigLA reading, meaning-map position, image links.',
     object_links: 'Pairs of objects sharing a scribe, a seal, a rare word, or cited together in Younger\'s commentary.',
     findings: 'The findings on this site, with numbers and controls.',
+    new_finds: 'Texts taken in by the monthly search, with their sources. Not yet part of objects.json (analysis/monthly/update.py).',
+    news: 'What new texts and identifications changed: words before and after.',
     sites: 'Findspots with coordinates, counts and a short archaeological profile.',
     words: 'Every word of two or more signs, with its sites and inscriptions.',
     word_context: 'Words and the commodity signs, site types and object types they go with beyond chance.',
@@ -1322,6 +1325,32 @@
       el('tbody', {}, ...AU.map((r) => el('tr', {}, el('td', { text: r.kind }), el('td', {}, el('button', { class: 'wordlink', type: 'button', text: r.id, onclick: () => openObject(r.id) })), el('td', { class: 'mono', text: r.detail })))));
   }
 
+  /* ---------- news: written once a month by analysis/monthly/update.py ---------- */
+  const longDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const sourceLine = (s) => el('span', {}, [s.authors, s.year].filter(Boolean).join(' ') + ', ', el('a', { href: safeUrl(s.url), text: s.title }), s.where ? ', ' + s.where : '');
+  const oddsText = (v) => (v ? `${v.label} ${Math.round(v.p * 100)}%` : 'not known');
+  const CLUE = { anchor: 'known place, term or name', 'name match': 'close to a name in Linear B', list: 'stands in lists', arithmetic: 'its sums match', derivation: 'built on another word', findspot: 'where it was found', 'unit list': 'list entries of one each', logogram: 'goods or vessel sign', 'vessel name': 'written beside a vessel sign', bench: 'a published meaning', 'people count': 'counted with people', 'entry slot': 'entry in a long list' };
+  const reasonText = (w) => { const [k, v] = w.split(': '); return v ? (k === 'clue lost' ? 'clue lost: ' : 'new clue: ') + v.split(', ').map((c) => CLUE[c] || c).join('; ') : w; };
+  async function renderNews() {
+    const [N, F, W] = await Promise.all(['news', 'new_finds', 'watch'].map(load));
+    $('#news-checked').textContent = 'Last search: ' + longDate(W.checked) + '.';
+    $('#news-items').replaceChildren(...(N.length ? N.map((n) => el('article', { class: 'card', style: 'margin-bottom:14px' },
+      el('div', { class: 'kicker', text: longDate(n.date) }), el('h3', { text: n.title }),
+      n.kind === 'identification' ? el('p', { text: `A publication argues that ${n.word} is a ${n.class === 'person' || n.class === 'place' ? n.class : n.class + ' term'}. The atlas has not adopted this. The table shows what else would change if it is right.` }) : null,
+      n.words.length ? el('div', { class: 'tablewrap' }, el('table', { class: 't' }, el('thead', {}, el('tr', {}, ...['Word', 'Before', 'After', 'Reason'].map((t) => el('th', { text: t })))),
+        el('tbody', {}, ...n.words.map((m) => el('tr', {}, el('td', {}, m.before ? el('a', { class: 'mono', href: '#/word/' + encodeURIComponent(m.word), text: m.word }) : el('span', { class: 'mono', text: m.word })), el('td', { text: oddsText(m.before) }), el('td', { text: oddsText(m.after) }), el('td', { text: reasonText(m.why) })))))) : null,
+      n.results.length ? el('ul', {}, ...n.results.map((r) => el('li', { text: `${r.name}: ${r.before} → ${r.after}` }))) : null,
+      n.sums.length ? el('p', { text: 'Sums that match, of those that can be checked: ' + n.sums.map((t) => `${t.word} ${t.before.join(' of ')} → ${t.after.join(' of ')}`).join('; ') + '.' }) : null,
+      el('p', { class: 'small muted' }, 'Source: ', ...n.sources.flatMap((s, i) => [i ? '; ' : '', sourceLine(s)])))) : [el('p', { class: 'muted', text: 'No new text or identification has changed a result since the monthly search began.' })]));
+    $('#news-finds').hidden = !F.length;
+    $('#news-findlist').replaceChildren(...F.slice().reverse().map((f) => el('tr', {}, el('td', { text: f.id }), el('td', { text: [f.site, f.support].join(', ') }), el('td', { class: 'mono', text: f.text }), el('td', { class: 'small' }, sourceLine(f.source)))));
+    const P = W.seen.filter((s) => s.reviewed); $('#news-papers').hidden = !P.length;
+    $('#news-paperlist').replaceChildren(...P.slice().reverse().slice(0, 60).map((s) => el('li', {}, sourceLine(s))));
+  }
+  async function homeNews() {
+    const N = await load('news'); if (!N.length) return;
+    $('#homenews').append(el('b', { text: N[0].title }), el('span', { text: longDate(N[0].date) + '. Read the news.' })); $('#homenews').hidden = false;
+  }
   function renderJoin() {
     const b = $('#join-copy');
     b.addEventListener('click', async () => {

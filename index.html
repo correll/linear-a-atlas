@@ -39,6 +39,7 @@
         </div>
       </div>
       <nav class="sitegrid" aria-label="What the site holds">
+        <a class="sitecard wide" id="homenews" href="#/evidence/news" hidden></a>
         <a class="sitecard" href="#/"><b>Places</b><span>A map of every findspot on Crete and around the Aegean. Each site page says what was built and found there and what its texts record.</span></a>
         <a class="sitecard" href="#/texts"><b>Texts</b><span>Each inscription with its drawing or photo, a word-by-word reading, scribe, seal and findspot, and a hypothesis generator that drafts readings in plain English.</span></a>
         <a class="sitecard" href="#/words"><b>Words</b><span>A lexicon of 995 words: what is known about each, how sure that is, where it occurs, its Linear B parallels and its word family.</span></a>
@@ -535,6 +536,25 @@ P(reading) ∝ exp( score / randomness )</pre>
   </section>
 
   <!-- JOIN -->
+  <section class="page" id="page-news">
+    <div class="wrap">
+      <div class="kicker">News</div>
+      <h2>What new texts change</h2>
+      <p class="lede">Once a month an AI model searches for newly published Linear A texts and for new identifications of words. Each one is added to the evidence, and every probability is computed again. If something changes, it is reported here.</p>
+      <p class="muted small"><span id="news-checked"></span> A text is taken in only if it stands in a registered publication or a known digital edition, and if two separate AI readings of the source agree. No person has checked these entries.</p>
+      <div id="news-items"></div>
+      <div id="news-finds" hidden>
+        <h3>Texts taken in</h3>
+        <p class="muted small">These count in the monthly computation. They are not yet on the map or in the lexicon.</p>
+        <div class="tablewrap"><table class="t"><thead><tr><th>Object</th><th>Place and kind</th><th>Text</th><th>Source</th></tr></thead><tbody id="news-findlist"></tbody></table></div>
+      </div>
+      <div id="news-papers" hidden>
+        <h3>New peer-reviewed publications</h3>
+        <ul id="news-paperlist"></ul>
+      </div>
+    </div>
+  </section>
+
   <section class="page" id="page-join">
     <div class="wrap">
       <div class="kicker">Join in</div>
